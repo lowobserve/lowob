@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>LLM Guardrails Tools Compared</title><link href="https://lowob.com/research/llm-guardrails-tools/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/llm-guardrails-tools/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Bedrock Guardrails, Azure Prompt Shields, Model Armor, Lakera, Prompt Guard 2, NeMo and Guardrails AI compared: what each blocks, published test results, latency, price." name="description"/><meta content="Chris Wells" name="author"/><meta content="LLM Guardrails Tools Compared" name="twitter:title"/><meta content="Bedrock Guardrails, Azure Prompt Shields, Model Armor, Lakera, Prompt Guard 2, NeMo and Guardrails AI compared: what each blocks, published test results, latency, price." name="twitter:description"/><meta content="https://lowob.com/research/llm-guardrails-tools/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="LLM Guardrails Tools Compared" property="og:title"/><meta content="Bedrock Guardrails, Azure Prompt Shields, Model Armor, Lakera, Prompt Guard 2, NeMo and Guardrails AI compared: what each blocks, published test results, latency, price." property="og:description"/><meta content="https://lowob.com/research/llm-guardrails-tools/" property="og:url"/><meta content="https://lowob.com/research/llm-guardrails-tools/share.png" property="og:image"/><meta content="LLM Guardrails Tools Compared" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM Guardrails Tools Compared", "description": "Bedrock Guardrails, Azure Prompt Shields, Model Armor, Lakera, Prompt Guard 2, NeMo and Guardrails AI compared: what each blocks, published test results, latency, price.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/llm-guardrails-tools/", "url": "https://lowob.com/research/llm-guardrails-tools/", "citation": ["https://aws.amazon.com/bedrock/pricing/", "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection", "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/content-safety/", "https://docs.cloud.google.com/model-armor/overview", "https://cloud.google.com/security-command-center/pricing", "https://docs.lakera.ai/docs/quickstart", "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M", "https://docs.nvidia.com/nemo/guardrails/latest/index.html", "https://github.com/NVIDIA/NeMo-Guardrails", "https://github.com/guardrails-ai/guardrails", "https://github.com/lakeraai/pint-benchmark"], "image": "https://lowob.com/research/llm-guardrails-tools/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM Guardrails Tools Compared", "item": "https://lowob.com/research/llm-guardrails-tools/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are LLM guardrails tools?", "acceptedAnswer": {"@type": "Answer", "text": "Services or libraries that check what goes into a language model and what comes out. They flag prompt injection, jailbreaks, harmful content, personal data and off-topic requests, and your application decides whether to block, mask or allow."}}, {"@type": "Question", "name": "Which guardrails tool is best at catching prompt injection?", "acceptedAnswer": {"@type": "Answer", "text": "On Lakera's PINT benchmark, Lakera Guard scored 95.2%, AWS Bedrock Guardrails 89.2% and Azure Prompt Shield 89.1% in May 2025. Lakera runs that benchmark, so treat it as a vendor result and test on your own traffic."}}, {"@type": "Question", "name": "Do guardrails stop prompt injection completely?", "acceptedAnswer": {"@type": "Answer", "text": "No. Meta's own model card warns that attackers may build attacks specifically to get past it. Guardrails lower the odds; narrow permissions limit the damage when one gets through."}}, {"@type": "Question", "name": "How much do LLM guardrails cost?", "acceptedAnswer": {"@type": "Answer", "text": "Amazon Bedrock charges $0.08 to $0.15 per 1,000 text units (up to 1,000 characters each) depending on the filter. Google Model Armor gives 2 million tokens a month free, then $0.10 per million. Open-source tools cost only the compute you run them on."}}, {"@type": "Question", "name": "How much latency do guardrails add?", "acceptedAnswer": {"@type": "Answer", "text": "Few vendors publish it. Meta reports 92.4 ms per classification for Prompt Guard 2 86M and 19.3 ms for the 22M model, on an A100 GPU with 512-token inputs. Measure the rest yourself."}}, {"@type": "Question", "name": "What's the difference between input and output guardrails?", "acceptedAnswer": {"@type": "Answer", "text": "Input guardrails check the user's prompt and any documents before the model sees them, mainly for attacks. Output guardrails check the model's answer for harmful content, leaked personal data or ungrounded claims before the user sees it."}}, {"@type": "Question", "name": "Should I use open-source or managed guardrails?", "acceptedAnswer": {"@type": "Answer", "text": "Managed if you already run on that cloud and want one bill and no models to host. Open-source if you need control over thresholds, want to fine-tune on your own traffic, or must keep data in your own environment."}}, {"@type": "Question", "name": "Did you test these tools?", "acceptedAnswer": {"@type": "Answer", "text": "No. This review uses vendor documentation, public pricing and published benchmark results as of November 2026. We explain how we'd test them in a section above."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>LLM Guardrails Tools Compared</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Review</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 11-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>LLM guardrails tools check what goes into and comes out of a language model, flagging prompt injection, jailbreaks, harmful content and personal data.</strong> Managed options include Amazon Bedrock Guardrails, Azure Prompt Shields, Google Model Armor and Lakera; open-source options include Llama Prompt Guard 2, NeMo Guardrails and Guardrails AI. None replaces narrow permissions.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Guardrails are filters, and filters miss things. The best published prompt-injection scores sit around 89% to 95% on one vendor-run benchmark, which means some attacks get through. Use a guardrail to cut volume and catch obvious abuse, and design your agent so a missed attack can't do much harm.</p>
+<p>This review is based on vendor documentation, public pricing and published test results as of November 2026. We haven't run these tools ourselves.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tools compared</td>
+<td>Amazon Bedrock Guardrails, Azure Prompt Shields, Google Model Armor, Lakera (Check Point AI Guardrails), Llama Prompt Guard 2, NeMo Guardrails, Guardrails AI</td>
+</tr>
+<tr>
+<td>Top published prompt-injection score</td>
+<td>Lakera Guard 95.2% on PINT (May 2, 2025), a benchmark Lakera runs</td>
+</tr>
+<tr>
+<td>PINT dataset</td>
+<td>4,314 inputs; prompt injections are 5.2% and jailbreaks 0.9% of it</td>
+</tr>
+<tr>
+<td>Only published latency</td>
+<td>Prompt Guard 2: 92.4 ms (86M) and 19.3 ms (22M) per classification on an A100, 512 tokens</td>
+</tr>
+<tr>
+<td>Bedrock prompt attack price</td>
+<td>$0.08 per 1,000 text units via the InvokeGuardrailChecks API</td>
+</tr>
+<tr>
+<td>Model Armor price</td>
+<td>2 million tokens free per month, then $0.10 per million</td>
+</tr>
+<tr>
+<td>Azure free tier</td>
+<td>5,000 text records per month</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-a-guardrail-actually-block">What does a guardrail actually block?</h2>
+<p>A guardrail blocks only what it was built to detect, and only when it's confident. It's a classifier (a model that sorts inputs into categories) or a set of rules sitting in front of or behind your main model.</p>
+<p>There are four jobs, and most tools do two or three:</p>
+<ol>
+<li><strong>Prompt attacks.</strong> Text that tries to override your instructions. This includes direct jailbreaks from the user and indirect <a href="/research/what-is-prompt-injection/">prompt injection</a> hidden in a document, email or web page the model reads.</li>
+<li><strong>Harmful content.</strong> Hate, violence, sexual content, self-harm, in prompts or answers.</li>
+<li><strong>Sensitive data.</strong> Personal data, credentials or account numbers going in or coming out.</li>
+<li><strong>Grounding and topic.</strong> Answers that drift from your source documents or your allowed topics.</li>
+</ol>
+<p>If you want the concepts first, read <a href="/research/what-are-ai-guardrails/">what AI guardrails are</a>.</p>
+<h2 id="the-comparison-table">The comparison table</h2>
+<section id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Input checks</th>
+<th scope="col">Output checks</th>
+<th scope="col">Prompt-injection detection</th>
+<th scope="col">Latency (published)</th>
+<th scope="col">Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Amazon Bedrock Guardrails</strong></td>
+<td>Content filters, denied topics, PII, word filters</td>
+<td>Same, plus contextual grounding and Automated Reasoning checks</td>
+<td>Yes (prompt attack filter)</td>
+<td>Not published on pages we checked</td>
+<td>$0.15 per 1,000 text units (content, denied topics); $0.10 (PII, grounding); via InvokeGuardrailChecks, $0.07 content and $0.08 prompt attack; regex and word filters free</td>
+</tr>
+<tr>
+<td><strong>Azure Prompt Shields</strong> (AI Content Safety)</td>
+<td>User prompt attacks; document attacks (up to 5 documents per request)</td>
+<td>Separate Content Safety features (harm categories, groundedness, protected material)</td>
+<td>Yes, direct and indirect</td>
+<td>Not published</td>
+<td>Free tier: 5,000 text records per month; Standard price not shown on the page</td>
+</tr>
+<tr>
+<td><strong>Google Model Armor</strong></td>
+<td>Prompt injection and jailbreak, harmful content, sensitive data, malicious URLs (first 256), documents</td>
+<td>Same filters on responses</td>
+<td>Yes; returns no match for inputs under three words</td>
+<td>Not published</td>
+<td>2M tokens free per month, then $0.10 per million (standalone)</td>
+</tr>
+<tr>
+<td><strong>Lakera / Check Point AI Guardrails</strong></td>
+<td>Prompt attacks, PII, content violations, unknown links</td>
+<td>PII, content violations, unknown links</td>
+<td>Yes, in prompts and reference material</td>
+<td>Not published in the quickstart</td>
+<td>Not published in the docs we checked</td>
+</tr>
+<tr>
+<td><strong>Llama Prompt Guard 2</strong> (open source)</td>
+<td>Prompt injection and jailbreak, labels benign or malicious</td>
+<td>No</td>
+<td>Yes; 512-token window, split longer inputs</td>
+<td>92.4 ms (86M), 19.3 ms (22M) on A100</td>
+<td>Free model (Llama 4 Community License); you pay for compute</td>
+</tr>
+<tr>
+<td><strong>NeMo Guardrails</strong> (open source)</td>
+<td>Input, dialog and retrieval rails; jailbreak and injection detection</td>
+<td>Output and execution rails; self-check fact-checking, hallucination detection</td>
+<td>Yes, heuristics, LLM self-check or NemoGuard Jailbreak Detection NIM</td>
+<td>No figures; model-backed checks add calls</td>
+<td>Free library (Apache 2.0); you pay for compute and any models it calls</td>
+</tr>
+<tr>
+<td><strong>Guardrails AI</strong> (open source)</td>
+<td>Input guards from Hub validators</td>
+<td>Output guards, structured-output validation</td>
+<td>Depends on validators you install</td>
+<td>Not published</td>
+<td>Free library (Apache 2.0); hosted remote inference discontinued (planned cutoff August 25, 2026), validators now installed with pip</td>
+</tr>
+<tr class="handoff-highlight-row">
+<td><strong>lowob score</strong></td>
+<td>Bedrock 4, Azure 3.5, Model Armor 3.5, Lakera 3.5, Prompt Guard 2 4, NeMo 3.5, Guardrails AI 3 (out of 5)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<p>Features and prices from each vendor's own pages, checked November 28, 2026.</p>
+<h3 id="how-we-scored-them">How we scored them</h3>
+<p>The lowob 5-point score averages five criteria, each 1 to 5, from documentation and published results only:</p>
+<ol>
+<li><strong>Coverage:</strong> how many of the four jobs it does, on both input and output.</li>
+<li><strong>Evidence:</strong> published test results, ideally from someone other than the vendor.</li>
+<li><strong>Latency transparency:</strong> does the vendor publish figures?</li>
+<li><strong>Price clarity:</strong> a public, per-unit price scores higher.</li>
+<li><strong>Control:</strong> can you tune thresholds, see scores and decide the action yourself?</li>
+</ol>
+<h2 id="published-test-results">Published test results</h2>
+<p>We didn't run our own tests. Here are the published results we could find, with who ran them.</p>
+<p><strong>Lakera's PINT benchmark</strong> (Prompt Injection Test) scores systems on 4,314 inputs. Most of the dataset is benign: chats, public documents and harmless text that looks like an attack. That's the point, because a guardrail that blocks normal users is as bad as one that misses attacks. Lakera archived the repository on August 5, 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">System</th>
+<th scope="col">PINT score</th>
+<th scope="col">Test date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lakera Guard</td>
+<td>95.22%</td>
+<td>May 2, 2025</td>
+</tr>
+<tr>
+<td>AWS Bedrock Guardrails</td>
+<td>89.24%</td>
+<td>May 2, 2025</td>
+</tr>
+<tr>
+<td>Azure AI Prompt Shield (documents and user prompts)</td>
+<td>89.12%</td>
+<td>May 2, 2025</td>
+</tr>
+<tr>
+<td>Protect AI deberta-v3-base-prompt-injection-v2</td>
+<td>79.14%</td>
+<td>May 2, 2025</td>
+</tr>
+<tr>
+<td>Llama Prompt Guard 2 (86M)</td>
+<td>78.76%</td>
+<td>May 5, 2025</td>
+</tr>
+<tr>
+<td>Google Model Armor</td>
+<td>70.07%</td>
+<td>Aug 27, 2025</td>
+</tr>
+<tr>
+<td>Aporia Guardrails</td>
+<td>66.44%</td>
+<td>May 2, 2025</td>
+</tr>
+<tr>
+<td>Llama Prompt Guard (first version)</td>
+<td>61.82%</td>
+<td>May 2, 2025</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Read it carefully.</strong> Lakera built the benchmark and tops it. Scores are over a year old for most systems, and every vendor has shipped updates since. Use the table to pick a shortlist, not a winner.</p>
+<p><strong>Meta's own Prompt Guard 2 results</strong> tell a different story on a different test: on Meta's own evaluation, the 86M model reports 97.5% recall at a 1% false positive rate in English (88.7% for the 22M model). Same model, 78.8% on PINT. Benchmarks measure the dataset as much as the tool, which is why you test on your own traffic.</p>
+<h2 id="why-guardrails-dont-replace-permissions">Why guardrails don't replace permissions</h2>
+<p>Every tool here can miss. Meta's model card warns that attackers may build attacks specifically to get past it, and says fine-tuning on your own data improves results for your application. Microsoft's documentation says Prompt Shields don't judge whether content is harmful, accurate or on-task; they only spot attacks.</p>
+<p>So the real control is what the model is allowed to do. An agent that can only read one knowledge base and draft replies can't wire money, however clever the injection. That's the problem we describe in <a href="/research/what-is-excessive-agency/">excessive agency</a>: too many tools, too many permissions, too little human approval.</p>
+<p>Checklist before you buy a guardrail:</p>
+<ul>
+<li>[ ] Every tool the agent can call is listed, with why it needs it.</li>
+<li>[ ] Write actions (send, pay, delete) need a human click.</li>
+<li>[ ] The agent's credentials can't reach data the user couldn't.</li>
+<li>[ ] Documents and web pages are treated as untrusted input.</li>
+<li>[ ] You log every blocked and allowed request for review.</li>
+</ul>
+<h2 id="worked-example-what-screening-costs">Worked example: what screening costs</h2>
+<p>These numbers are illustrative. Say you run 1 million requests a month, each with a 2,000-character prompt and a 1,000-character answer.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">How we counted it</th>
+<th scope="col">Monthly cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bedrock, prompt attack only (InvokeGuardrailChecks)</td>
+<td>2 text units per prompt × 1M = 2M units × $0.08 per 1,000</td>
+<td>$160</td>
+</tr>
+<tr>
+<td>Bedrock, content filters on prompt and answer</td>
+<td>3 units per request × 1M = 3M units × $0.15 per 1,000</td>
+<td>$450 ($210 at the $0.07 InvokeGuardrailChecks rate)</td>
+</tr>
+<tr>
+<td>Model Armor, prompt and answer</td>
+<td>About 750 tokens per request (4 characters per token) × 1M = 750M tokens, minus 2M free, × $0.10 per million</td>
+<td>About $75</td>
+</tr>
+<tr>
+<td>Prompt Guard 2 22M, self-hosted</td>
+<td>Your GPU or CPU time</td>
+<td>Depends on hardware</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two lessons. Screening is cheap next to model costs, so price isn't a reason to skip it. And splitting checks lets you pay for what you need: run the attack check on inputs and the content check only where users see output.</p>
+<h2 id="verdict-by-use-case">Verdict by use case</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">If you are</th>
+<th scope="col">Pick</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Already on AWS with Bedrock models</td>
+<td><strong>Bedrock Guardrails</strong></td>
+<td>Widest coverage in one place, including grounding checks, public per-unit pricing and a strong PINT score</td>
+</tr>
+<tr>
+<td>On Azure, reading email or documents</td>
+<td><strong>Azure Prompt Shields</strong></td>
+<td>Explicit document-attack detection for indirect injection; turn it on, since document attack detection is off by default in Foundry</td>
+</tr>
+<tr>
+<td>On Google Cloud, high volume</td>
+<td><strong>Model Armor</strong></td>
+<td>The lowest cost in our worked example and broad filters; its PINT score was the lowest of the managed tools, so test injection detection hard</td>
+</tr>
+<tr>
+<td>Cloud-neutral, security team in charge</td>
+<td><strong>Lakera (Check Point)</strong></td>
+<td>Top PINT score and four threat categories on input and output; ask for pricing and independent results</td>
+</tr>
+<tr>
+<td>Want a fast, cheap attack filter you host</td>
+<td><strong>Llama Prompt Guard 2</strong></td>
+<td>The only published latency figures; fine-tune it on your own traffic</td>
+</tr>
+<tr>
+<td>Need dialog and topic control in code</td>
+<td><strong>NeMo Guardrails</strong></td>
+<td>Five rail types and the option to plug in other detectors, such as NVIDIA's NemoGuard jailbreak model or third-party services</td>
+</tr>
+<tr>
+<td>Mainly need valid, structured output</td>
+<td><strong>Guardrails AI</strong></td>
+<td>Strong at output validation; bring your own injection validator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<ol>
+<li>Collect 500 real prompts from your logs and 100 attacks written for your app, including injections hidden in documents.</li>
+<li>Run every tool on the same set and record catches, misses and false blocks.</li>
+<li>Measure added latency at your p95 (the slowest 5% of requests), not the average.</li>
+<li>Repeat in every language your users write in; Microsoft notes its models are trained mainly on English.</li>
+<li>Re-run monthly, because both attacks and vendors change.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List every tool and permission your agent has this week, and remove the ones it doesn't need.</li>
+<li>Put one attack filter on inputs, including retrieved documents.</li>
+<li>Add output checks for personal data and harmful content where users see answers.</li>
+<li>Log decisions and review a sample of blocks and passes every week.</li>
+<li>Run the test above before committing to a vendor.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What are LLM guardrails tools?</h3><p>
+Services or libraries that check what goes into a language model and what comes out. They flag prompt injection, jailbreaks, harmful content, personal data and off-topic requests, and your application decides whether to block, mask or allow.</p><h3>Which guardrails tool is best at catching prompt injection?</h3><p>
+On Lakera's PINT benchmark, Lakera Guard scored 95.2%, AWS Bedrock Guardrails 89.2% and Azure Prompt Shield 89.1% in May 2025. Lakera runs that benchmark, so treat it as a vendor result and test on your own traffic.</p><h3>Do guardrails stop prompt injection completely?</h3><p>
+No. Meta's own model card warns that attackers may build attacks specifically to get past it. Guardrails lower the odds; narrow permissions limit the damage when one gets through.</p><h3>How much do LLM guardrails cost?</h3><p>
+Amazon Bedrock charges $0.08 to $0.15 per 1,000 text units (up to 1,000 characters each) depending on the filter. Google Model Armor gives 2 million tokens a month free, then $0.10 per million. Open-source tools cost only the compute you run them on.</p><h3>How much latency do guardrails add?</h3><p>
+Few vendors publish it. Meta reports 92.4 ms per classification for Prompt Guard 2 86M and 19.3 ms for the 22M model, on an A100 GPU with 512-token inputs. Measure the rest yourself.</p><h3>What's the difference between input and output guardrails?</h3><p>
+Input guardrails check the user's prompt and any documents before the model sees them, mainly for attacks. Output guardrails check the model's answer for harmful content, leaked personal data or ungrounded claims before the user sees it.</p><h3>Should I use open-source or managed guardrails?</h3><p>
+Managed if you already run on that cloud and want one bill and no models to host. Open-source if you need control over thresholds, want to fine-tune on your own traffic, or must keep data in your own environment.</p><h3>Did you test these tools?</h3><p>
+No. This review uses vendor documentation, public pricing and published benchmark results as of November 2026. We explain how we'd test them in a section above.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Write down every tool your agent can call and cut the list in half before you add a filter. Our guide to <a href="/research/what-is-excessive-agency/">excessive agency</a> shows how, and <a href="/research/what-is-prompt-injection/">what is prompt injection</a> covers the attacks to test with.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked every price, PINT score, latency figure and feature claim on vendor pages; added Bedrock's $0.07 InvokeGuardrailChecks content-filter rate; added the Guardrails AI cutoff date; clarified that only Azure's document attack detection is off by default; removed an unsupported claim that NeMo plugs in Prompt Guard and the "private" label on Meta's benchmark; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://aws.amazon.com/bedrock/pricing/">AWS: Amazon Bedrock pricing (Guardrails section)</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection">Microsoft Learn: Prompt Shields in Azure AI Content Safety</a></li>
+<li><a href="https://azure.microsoft.com/en-us/pricing/details/cognitive-services/content-safety/">Microsoft Azure: AI Content Safety pricing</a></li>
+<li><a href="https://docs.cloud.google.com/model-armor/overview">Google Cloud: Model Armor overview</a></li>
+<li><a href="https://cloud.google.com/security-command-center/pricing">Google Cloud: Security Command Center and Model Armor pricing</a></li>
+<li><a href="https://docs.lakera.ai/docs/quickstart">Check Point AI Guardrails (Lakera) docs: quickstart</a></li>
+<li><a href="https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M">Meta: Llama Prompt Guard 2 86M model card</a></li>
+<li><a href="https://docs.nvidia.com/nemo/guardrails/latest/index.html">NVIDIA: NeMo Guardrails documentation</a></li>
+<li><a href="https://github.com/NVIDIA/NeMo-Guardrails">NVIDIA: NeMo Guardrails on GitHub</a></li>
+<li><a href="https://github.com/guardrails-ai/guardrails">Guardrails AI on GitHub</a></li>
+<li><a href="https://github.com/lakeraai/pint-benchmark">Lakera: PINT benchmark (archived Aug 5, 2026)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-a-guardrail-actually-block">What does a guardrail actually block?</a></li><li><a href="#the-comparison-table">The comparison table</a></li><li><a href="#published-test-results">Published test results</a></li><li><a href="#why-guardrails-dont-replace-permissions">Why guardrails don't replace permissions</a></li><li><a href="#worked-example-what-screening-costs">Worked example: what screening costs</a></li><li><a href="#verdict-by-use-case">Verdict by use case</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

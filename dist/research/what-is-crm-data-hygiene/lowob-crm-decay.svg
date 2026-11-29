@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#0e0f0e"/>
+<g font-family="IBM Plex Mono, monospace">
+<text x="48" y="64" fill="#f2f2ee" font-size="26" font-weight="600">What goes stale in 12 months</text>
+<text x="48" y="96" fill="#9a9a94" font-size="15">Share of records that changed or went bad in one year, by measure</text>
+<g font-size="15">
+<!-- scale: 0-25% over 520px starting x=360 => 20.8px per % -->
+<line x1="360" y1="136" x2="360" y2="462" stroke="#9a9a94" stroke-width="1"/>
+<text x="340" y="160" fill="#f2f2ee" text-anchor="end">Email addresses invalid</text>
+<text x="340" y="179" fill="#9a9a94" text-anchor="end" font-size="12">ZeroBounce, 11B+ checked, 2025</text>
+<rect x="361" y="146" width="478" height="30" rx="4" fill="#3dff1f"/>
+<text x="849" y="167" fill="#f2f2ee">23%</text>
+
+<text x="340" y="216" fill="#f2f2ee" text-anchor="end">UK sales VP / C-suite</text>
+<text x="340" y="235" fill="#9a9a94" text-anchor="end" font-size="12">job changes, Lusha</text>
+<rect x="361" y="202" width="445" height="30" rx="4" fill="#3dff1f"/>
+<text x="816" y="223" fill="#f2f2ee">21.4%</text>
+
+<text x="340" y="272" fill="#f2f2ee" text-anchor="end">Germany sales VP / C-suite</text>
+<text x="340" y="291" fill="#9a9a94" text-anchor="end" font-size="12">job changes, Lusha</text>
+<rect x="361" y="258" width="358" height="30" rx="4" fill="#3dff1f"/>
+<text x="729" y="279" fill="#f2f2ee">17.2%</text>
+
+<text x="340" y="328" fill="#f2f2ee" text-anchor="end">US marketing VP / C-suite</text>
+<text x="340" y="347" fill="#9a9a94" text-anchor="end" font-size="12">job changes, Lusha</text>
+<rect x="361" y="314" width="286" height="30" rx="4" fill="#3dff1f"/>
+<text x="657" y="335" fill="#f2f2ee">13.7%</text>
+
+<text x="340" y="384" fill="#f2f2ee" text-anchor="end">US sales VP / C-suite</text>
+<text x="340" y="403" fill="#9a9a94" text-anchor="end" font-size="12">job changes, Lusha</text>
+<rect x="361" y="370" width="255" height="30" rx="4" fill="#3dff1f"/>
+<text x="626" y="391" fill="#f2f2ee">12.3%</text>
+
+<text x="340" y="436" fill="#f2f2ee" text-anchor="end">US engineering VP / C-suite</text>
+<text x="340" y="455" fill="#9a9a94" text-anchor="end" font-size="12">job changes, Lusha</text>
+<rect x="361" y="422" width="206" height="30" rx="4" fill="#3dff1f"/>
+<text x="577" y="443" fill="#f2f2ee">9.9%</text>
+</g>
+<text x="48" y="500" fill="#9a9a94" font-size="12">Job-change rates are floors (detected moves only), measured Aug to Sep 2026.</text>
+<text x="48" y="518" fill="#9a9a94" font-size="12">Sources: ZeroBounce Email List Decay Report 2026; Lusha, Sep 2026.</text>
+<text x="912" y="518" fill="#f2f2ee" font-size="16" font-weight="600" text-anchor="end">lowob</text>
+</g>
+</svg>

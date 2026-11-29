@@ -1,133 +1,156 @@
-# What Is Organizational Memory, and How AI Changes It
+# What Is Organizational Memory? Definition, Examples and How AI Changes It
 
 Source: https://lowob.com/research/what-is-organizational-memory/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
 Function: Strategy
+Research checked: 2026-11-28
 
-> Summary: Organizational memory, as Walsh and Ungson defined it in 1991, is stored information from an organization's history that can be brought to bear on present decisions. It lives in people, culture, procedures, structures, workplaces and outside archives, and research led by Linda Argote shows it can decay and resists transfer. AI makes retrieval cheap but adds new risks: answers built on superseded records and summaries that outlive their sources.
+> Summary: Organizational memory (organisational memory in UK spelling) is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.
 
-Organisational memory is the stored information from a company's history that can be brought to bear on present decisions, held in people, culture, procedures, roles, workplaces and outside archives, as Walsh and Ungson defined it in 1991. Research since shows it decays and resists transfer. AI makes retrieving it cheap, but it does not tell an agent which decision is current or why, so the memory still needs an accountable record.
+<section id="answer">
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
+**Organizational memory (organisational memory in UK spelling) is the stored information from a company's history that can be brought to bear on present decisions.** It lives in people, culture, procedures, roles, workplaces and outside archives. AI makes it cheaper to search, but it can't tell an agent which decision is current, or why, unless someone recorded it.
 
-Organisational memory is the store at the base of **lowob**'s model of the enterprise brain, a loop of store, wiring, record, reasoning and learning. [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/) sets out why memory alone is not enough.
+</section>
 
-## What is organisational memory?
+**IN SHORT:** Your company remembers in six places, and only some of them are written down. AI retrieval is now cheap, so the bottleneck has moved to whether the record says what was decided, why, and whether it still stands. Record decisions where they're made, capture reasons at handovers, and keep the source records even when you summarize them.
 
-It is what a company can recall to inform a decision now. Walsh and Ungson's 1991 paper in the *Academy of Management Review* defined it as "stored information from an organization's history that can be brought to bear on present decisions."
+## Key facts
 
-Argyris and Schön had written in 1978, as Walsh and Ungson quote, that "organizations do not literally remember." Walsh and Ungson accepted that memory is not literal recall, but argued it is real all the same: distributed across people and artefacts, and stored "as a consequence of implementing decisions."
+| | |
+| --- | --- |
+| Standard definition | Walsh and Ungson, Academy of Management Review, vol. 16, no. 1, 1991, pp. 57 to 91 |
+| Where it's kept | Six retention bins: individuals, culture, transformations, structures, ecology, external archives |
+| US median job tenure | 4.1 years in January 2026, up from 3.9 in January 2024 (BLS, released September 24, 2026) |
+| Median tenure, ages 25 to 34 | 3.0 years (January 2026) |
+| AI assistant effect, one study | About 14% more issues resolved per hour across 5,179 support agents; about 34% for novices (NBER, April 2023) |
+| Memory benchmark finding | Relevant evidence was retrievable about 10 times more often than missing when systems failed (MemTrace, June 2026) |
+| Cost of poor knowledge sharing | About $47 million a year per large US business, per a 2018 Panopto report (vendor survey) |
+| Spelling | Organizational (US), organisational (UK) |
 
-## Where does organisational memory live?
+## What is organizational memory?
 
-In six places, five inside the firm. The *International Encyclopedia of Organization Studies* (2008) describes this as the traditional framework, five internal archives plus external archives, and later work attributes these "retention bins" to Walsh and Ungson. Linda Argote's 2013 textbook uses the terms "retention bins" and "repositories". The table maps each to a commercial example and to what AI changes.
+It's what a company keeps from its past that it can use for a decision today. That's Walsh and Ungson's 1991 definition, and it's still the one most researchers start from. The key word is "brought to bear." A memory that exists but can't be found, or can't be trusted, doesn't help the decision in front of you.
+
+The authors describe memory as something an organization acquires, retains and retrieves. Information gets stored through decisions being carried out, through what individuals recall, and through shared interpretations. That last one matters: a lot of what a company "knows" is agreement about what things mean, not a document.
+
+**If you already know this:** the term organisational memory (with an s) is the same concept in UK spelling. The research literature uses both.
+
+## Where does organizational memory live? Six retention bins, with examples
+
+Walsh and Ungson's framework names six places, often called retention bins. Five are inside the company and one is outside. Here's each, with a commercial example and what AI changes. The examples are illustrative.
 
 | Retention bin | What it holds | Commercial example | What AI changes |
 | --- | --- | --- | --- |
-| Individuals | Experience, judgment, who to ask | The account manager who knows why a client was given special terms | Assistants can spread an expert's practice, but cannot recall what was never written |
-| Culture | Shared language, stories, norms | "We never discount in the last week of the quarter" | Models absorb the written version of norms, which may lag the lived one |
+| Individuals | Experience, judgment, who to ask | The account manager who knows why one client got special terms | Assistants can spread an expert's practice, but can't recall what was never written |
+| Culture | Shared language, stories, norms | "We never discount in the last week of the quarter" | Models absorb the written version of a norm, which may lag the lived one |
 | Transformations | Procedures that turn inputs into outputs | The approval steps for a pricing exception | Agents can follow written procedures and expose gaps in them |
 | Structures | Roles and reporting lines | Who signs off a discount above a threshold | Agent identities and permissions become part of the structure |
-| Ecology | The physical and digital workplace | Which channel deals are actually negotiated in | Work moving into chat and calls creates more transcript, not more reason |
-| External archives | Records held outside the firm | Clients' copies of contracts, partners' records, filings | Connectors reach some outside sources; most stay unreachable |
+| Ecology | The physical and digital workplace | Which channel deals actually get negotiated in | Work moving into chat and calls creates more transcript, not more reasons |
+| External archives | Records held outside the firm | Clients' copies of contracts, partners' records, public filings | Connectors reach some outside sources; most stay out of reach |
 
-The commercial examples and the AI column are **lowob**'s. A seventh bin has arrived since: [agent memory](https://lowob.com/research/what-is-agent-memory/), what an AI system retains between sessions. It records what an agent saw, not what the organisation decided.
+We'd add a seventh: **agent memory**, the facts and summaries an AI agent stores between sessions. It behaves like a new bin, with one difference. It's often a summary of the other six, so it can drift from its sources without anyone noticing.
 
-## How quickly do organisations forget?
+## Examples of organizational memory working, and failing
 
-Faster than cumulative experience suggests, on the best-known evidence. How much faster is disputed.
+Memory works when the reason travels with the decision. It fails when only the outcome does.
 
-Argote, Beckman and Epple's study of production sites, in *Management Science* in February 1990, reports that "knowledge acquired through production depreciates rapidly" and that cumulative output, the conventional measure of learning, "significantly overstates the persistence of learning." Peter Thompson's 2007 re-analysis of Liberty shipbuilders' wartime records, in the same journal, found rates of forgetting "much smaller than previously reported, and may well be zero." Both concern manufacturing.
+**Example 1: the discount nobody can explain (illustrative).** A sales leader approves a 25% renewal discount for a client after a service outage. The CRM records 25%. The reason sits in a call. Two years later, a new rep sees the number, assumes it's the client's normal rate and offers it again. The memory survived in a field. The reason didn't.
 
-Turnover sets the clock for the first bin: the US Bureau of Labor Statistics reported on 24 September 2026 that median tenure with the current employer was 4.1 years in January 2026, falling to 3.0 years for workers aged 25 to 34. In Panopto's survey of 1,000 respondents, reported by HR Dive on 18 July 2018, 42% of institutional knowledge was estimated to be unique to the individual: a vendor survey of self-estimates, so treat it as direction.
+**Example 2: the procedure without a purpose (illustrative).** Finance requires two sign-offs on any contract over $100,000. The rule was added after a specific bad deal. The person who added it leaves. A new controller sees a slow process with no stated reason and removes it. That's a transformation (procedure) outliving its reason, which is common.
 
-## Why is organisational knowledge hard to transfer?
+**Example 3: the handover (illustrative).** An account moves from sales to customer success. The handover note lists the products, the price and the renewal date. It doesn't say the champion only signed because of a promised integration. The integration slips, and the new owner doesn't know it was the reason for the deal.
 
-Because much of it is embedded in the interaction of people, tasks and tools, which does not move cleanly.
+**Example 4: Liberty ships (documented).** Wartime shipyards are one of the most studied cases of organizational learning and forgetting. Argote, Beckman and Epple (1990), studying production across several organizations, found knowledge acquired through production depreciated rapidly. Thompson (2007) rebuilt the US wartime ship production data from National Archives records and estimated forgetting was much smaller than earlier reports, possibly zero. The lesson for you: how fast companies forget is genuinely disputed, so don't build a plan on a single decay rate.
 
-Argote and Ingram, in *Organizational Behavior and Human Decision Processes* in 2000, argued that "the creation and transfer of knowledge are a basis for competitive advantage in firms." Their framework held that "interactions among people, tasks, and tools are least likely to fit the new context," so knowledge moves more easily inside a firm than between firms. Argote and Fahrenkopf's 2016 review extended it to members, tasks, tools and networks.
+## Why is organizational knowledge hard to transfer?
 
-On the commercial line, the reason behind a pricing exception lives in a seller's head, a call and a chat thread. When the seller leaves, the procedure survives without its purpose.
+Because a lot of it isn't a fact. It's a way of combining people, tasks and tools. Argote and Fahrenkopf's 2016 review frames knowledge transfer in exactly those terms: members, tasks, tools and the networks between them. Our reading: knowledge embedded in those combinations moves badly. You can copy a playbook. You can't easily copy the judgment of the person who knows when to ignore it.
 
-## How does AI change organisational memory?
+Turnover makes this routine. US median tenure was 4.1 years in January 2026, and 3.0 years for workers aged 25 to 34, according to the Bureau of Labor Statistics. In a team of 20, that's several departures a year, each taking some reasons with it. A 2018 Panopto survey reported by HR Dive put the cost of inefficient knowledge sharing at about $47 million a year for a large US business, and 5.3 hours a week per knowledge worker spent waiting for information or recreating it. That's a vendor survey with an undisclosed method, so treat the dollar figure as a signal, not a benchmark.
 
-It makes retrieval cheap and spreads expert practice, but cannot supply unrecorded reasons, and adds two risks.
+## How does AI change organizational memory?
 
-**Spreading practice.** In a study of 5,179 customer support agents, first issued by NBER in April 2023 and published in the *Quarterly Journal of Economics* in 2025, Brynjolfsson, Li and Raymond found an AI assistant raised issues resolved per hour by 14% on average and by 34% for novice and low-skilled workers, with "suggestive evidence that the AI model disseminates the best practices of more able workers."
+AI makes retrieval cheap. It doesn't make the record better. Three effects matter.
 
-**Misusing what is found.** The MemTrace benchmark, posted to arXiv on 15 June 2026, tested 13 memory-system configurations and concluded that "the dominant bottleneck is evidence use, not retrieval." When systems failed, the evidence was retrievable ten times more often than it was missing. Finding three versions of a policy is not knowing which one stands; [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) sets out how records mark that.
+**1. It spreads expert practice.** Brynjolfsson, Li and Raymond studied 5,179 customer support agents using an AI assistant. Issues resolved per hour rose about 14% on average and about 34% for novice and low-skilled workers. The assistant was, in effect, carrying the best agents' habits to everyone else. That's memory from the individuals bin becoming usable by others.
 
-**Summaries replacing sources.** When a summary is the only surviving copy of a meeting, memory narrows to what one model judged important. [Keep the sources, let the summary regenerate](https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/) covers the evidence and the fix.
+**2. Retrieval isn't the bottleneck anymore.** The MemTrace benchmark (June 2026) tested 13 memory-system configurations. When systems failed, the relevant evidence was retrievable about 10 times more often than it was missing. The problem was using the evidence, not finding it. The authors also found that recovering a fact's current and earlier states didn't mean a system could track how it changed.
 
-## What should a company do about it?
+**3. Stale records get more dangerous.** If an agent can find every past decision instantly, it can also find every superseded one. Without a status that says "this was reversed," old precedent looks as authoritative as new. And when agent memory stores a summary, the summary can outlive the source it came from.
 
-Treat memory as the store and build the record on top.
+The pattern: AI rewards companies whose records say what was decided, why, and whether it still stands. It punishes the ones whose records only say what happened.
 
-1. **Record decisions where they are made.** Use a [decision record](https://lowob.com/research/what-is-a-decision-record/) with the decision, reason, owner, status, expected outcome, check date and falsifier.
-2. **Capture reasons at handovers.** A handover that lists open decisions and their reasons protects the individuals bin.
-3. **Keep sources immutable.** Summaries and agent memory are views over them, not replacements.
+## Organizational memory vs knowledge management vs enterprise brain
 
-## lowob takeaways
+These get blurred. Here's the difference.
 
-- **Memory serves decisions.** Walsh and Ungson defined it by its use in present decisions, not by volume stored.
-- **It lives in six places.** No single system holds it, and AI adds a seventh: agent memory.
-- **It decays and resists transfer.** The evidence differs on how fast, not on whether maintenance is needed.
-- **AI needs the record.** Retrieval is cheap; knowing which decision is current is not.
+| | Organizational memory | Knowledge management | Enterprise brain |
+| --- | --- | --- | --- |
+| What it is | Everything a company retains from its past | The deliberate effort to capture and share part of it | A system that makes the record usable by people and agents |
+| Where it lives | All six bins, mostly unwritten | Wikis, documents, intranets | Connected sources, decision records, agent memory |
+| Who owns it | Nobody, and everybody | A KM or ops team | Should be whoever owns each decision |
+| Main failure | Leaves with people | Goes stale | Treats retrieval as understanding |
+
+Our view: an enterprise brain should be a record, not a mind. We make that case in [the enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/).
+
+## What we'd do
+
+1. **Pick one decision type** (discount exceptions, refunds, hiring approvals) and record each one where it's made, with the reason, the owner, the status and a date to check whether it worked.
+2. **Fix the next handover.** Add one line to your handover template: "Why did this happen the way it did?" Capture it before the person moves on.
+3. **Keep source records unchanged.** Treat summaries and agent memory as views over those sources, rebuilt when the sources change.
+4. **Mark superseded decisions.** When a policy or precedent is reversed, say so on the old record.
+5. **Test your agent on reasons.** Ask it why a past decision was made. If it guesses, the reason was never recorded.
 
 ## Common questions
 
-### What is organisational memory?
+**What is organizational memory?**
+Stored information from a company's history that can be brought to bear on present decisions, in Walsh and Ungson's 1991 definition. It's spread across people, culture, procedures, roles, the workplace and outside archives, so no single system holds all of it.
 
-Organisational memory is the stored information from an organisation's history that can be brought to bear on present decisions, in Walsh and Ungson's 1991 definition. It is distributed across individuals, culture, procedures, structures, the workplace and external archives, so no single system holds it. In AI terms it is the store an enterprise brain reads before acting.
+**Is organisational memory the same as organizational memory?**
+Yes. Organisational memory is the UK and Commonwealth spelling, organizational memory the US spelling. The concept, the research and the retention bins are the same either way.
 
-### What are the retention bins of organisational memory?
+**What are the retention bins of organizational memory?**
+Walsh and Ungson's framework names six places memory is kept: individuals, culture, transformations (procedures), structures (roles), ecology (the physical and digital workplace) and external archives. We'd add agent memory as a newer, seventh bin.
 
-The framework associated with Walsh and Ungson's 1991 paper identifies six: individuals, culture, transformations (procedures that turn inputs into outputs), structures (roles), ecology (the physical workplace) and external archives held outside the firm. Linda Argote's textbook on organisational learning uses the terms retention bins and repositories. AI agent memory can be treated as an additional, newer bin.
+**What is an example of organizational memory?**
+A pricing approval workflow is memory held in a procedure. The account manager who knows why one client got special terms is memory held in a person. The client's signed copy of the contract is memory held in an external archive.
 
-### How does AI affect organisational memory?
+**How does AI affect organizational memory?**
+It makes stored knowledge cheaper to find and can spread expert practice: one study of 5,179 support agents found about a 14% productivity gain. It can't recover reasons nobody wrote down, and a June 2026 benchmark found memory systems mostly fail at using evidence they already retrieved.
 
-AI makes stored knowledge cheaper to find and can spread expert practice: one study of 5,179 support agents found a 14% average productivity gain. But it cannot recover reasons nobody recorded, and a June 2026 benchmark found memory systems failed mostly by misusing evidence they had found. Decision records marking the current version address that.
+**What is the difference between organizational memory and knowledge management?**
+Organizational memory is everything a company retains from its past, including what sits in people and culture. Knowledge management is the deliberate effort to capture and share part of it, usually in documents. Most memory is never formally managed.
 
-### What is the difference between organisational memory and knowledge management?
+**Why do companies lose knowledge when employees leave?**
+Much of it sits in individuals and in how they combine people, tasks and tools, which transfers poorly. Procedures survive, but often without their reasons. With US median job tenure at 4.1 years in January 2026, this is a routine problem, not a rare one.
 
-Organisational memory is what a company retains from its past, wherever it sits, including people's heads and culture. Knowledge management is the deliberate practice of capturing, organising and sharing some of that memory, usually in documents and knowledge bases. Most organisational memory is never formally managed, which is why departures lose it.
-
-### Why do companies lose knowledge when employees leave?
-
-Because much of it is held by individuals and embedded in how they combine people, tasks and tools, which Argote's research shows does not transfer cleanly. Procedures often survive without the reasons behind them. Median US job tenure was 4.1 years in January 2026, so for most teams this loss is routine rather than exceptional.
-
-## In the news
-
-- 24 September 2026 · US Bureau of Labor Statistics[BLS publishes Employee Tenure in 2026](https://lowob.com/news/#2026-09-24-bls-publishes-employee-tenure-in-2026)People move on faster than decisions expire. That is the case for writing down why, not just what.
-
-Tracked on the [**lowob** News Desk](https://lowob.com/news/).
-
-## Sources and notes
-
-- [Wikiquote, Organizational memory](https://en.wikiquote.org/wiki/Organizational_memory), quoting Walsh and Ungson, *Academy of Management Review* 16(1), 1991, pp. 57 to 61, and Argyris and Schön (1978) as cited there. Secondary compilation of quotations; the original paper was not opened directly.
-- [SAGE, International Encyclopedia of Organization Studies, Organizational memory](https://sk.sagepub.com/ency/edvol/embed/organization/chpt/organizational-memory), 2008, pp. 1140 to 1142. Reference entry; describes the five internal archives and external archives without a direct citation.
-- [Franco and Mariano, Meeting Organizational Performance with Shared Knowledge Management Processes](https://intechopen.com/chapters/9671), IntechOpen, 2010. Secondary summary of Walsh and Ungson's retention bins.
-- [Argote, Organizational Memory, chapter 4 of Organizational Learning](https://econpapers.repec.org/RePEc:spr:sprchp:978-1-4614-5251-5_4), Springer, 2013. Chapter abstract only.
-- [Argote, Beckman and Epple, The Persistence and Transfer of Learning in Industrial Settings](https://ideas.repec.org/a/inm/ormnsc/v36y1990i2p140-154.html), *Management Science* 36(2), February 1990. Abstract only; manufacturing settings.
-- [Thompson, How Much Did the Liberty Shipbuilders Forget?](https://ideas.repec.org/a/inm/ormnsc/v53y2007i6p908-918.html), *Management Science* 53(6), 2007. Re-analysis that contests earlier forgetting estimates.
-- [Argote and Ingram, Knowledge Transfer: A Basis for Competitive Advantage in Firms](https://data.zhenzhi.com/details/1/871725872), *Organizational Behavior and Human Decision Processes* 82(1), 2000. Abstract via a bibliographic database.
-- [Argote and Fahrenkopf, Knowledge transfer in organizations: The roles of members, tasks, tools, and networks](https://econpapers.repec.org/RePEc:eee:jobhdp:v:136:y:2016:i:c:p:146-159), *OBHDP* 136, 2016. Review article; abstract only.
-- [US Bureau of Labor Statistics, Employee Tenure in 2026](https://www.bls.gov/news.release/tenure.nr0.htm), 24 September 2026. Official statistics; US wage and salary workers.
-- [HR Dive, Inefficient knowledge sharing costs large US businesses $47M a year](https://www.hrdive.com/news/inefficient-knowledge-sharing-costs-large-us-businesses-47m-a-year/527892/), 18 July 2018. Report of a Panopto vendor survey; self-estimates.
-- [Brynjolfsson, Li and Raymond, Generative AI at Work, NBER Working Paper 31161](https://nber.org/papers/w31161), April 2023, revised November 2023; published in the *Quarterly Journal of Economics*, 2025. Customer support only.
-- [Long et al., MemTrace: Probing What Final Accuracy Misses in Long-Term Memory](https://arxiv.org/abs/2606.17328), arXiv, 15 June 2026. Research preprint; not a test of enterprise products.
-- The commercial examples, the AI column of the retention table and the three steps are **lowob**'s analysis.
-
-## Related research
-
-- [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
-- [What Is Agent Memory?](https://lowob.com/research/what-is-agent-memory/)
-- [Handovers Are Where Reasoning Pours Out](https://lowob.com/research/handovers-are-where-reasoning-pours-out/)
-- [Enterprise Brain vs Knowledge Base: What Is the Difference?](https://lowob.com/research/enterprise-brain-vs-knowledge-base/)
+**Can an AI agent's memory replace organizational memory?**
+No. Agent memory is usually a summary of the other bins, so it can drift from its sources without anyone noticing. Keep the source records, treat agent memory as a view over them, and rebuild it when the sources change.
 
 ## Next move
 
-Ask the person on your team with the longest tenure to name three decisions whose reasons only they know. Write each one up as a decision record this week, with an owner and a check date.
+Before your next handover, add the "why" line to the template and fill it in for one account. Then read [the enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/) and [handovers are where reasoning pours out](https://lowob.com/research/handovers-are-where-reasoning-pours-out/).
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Edited and fact-checked before launch: rechecked the Walsh and Ungson definition and bins, BLS tenure, NBER, MemTrace, Panopto and the shipyard studies against sources; tightened the Argote, Beckman and Epple and Thompson descriptions to what the abstracts say; marked the knowledge-transfer point as our reading; added an eighth Common question on agent memory; added visual direction and a retention-bins diagram.
+- 2026-11-28: New title, description and answer block; UK spelling added to the answer and FAQ; four worked examples; organizational memory vs knowledge management vs enterprise brain table; BLS age-group tenure figure; linked the enterprise brain hub.
+- 2026-11-16: First published.
+
+## Sources
+
+- [Walsh and Ungson, Organizational Memory, Academy of Management Review 16(1), 1991 (via Wikiquote)](https://en.wikiquote.org/wiki/Organizational_memory)
+- [SAGE International Encyclopedia of Organization Studies: Organizational memory](https://sk.sagepub.com/ency/edvol/embed/organization/chpt/organizational-memory)
+- [Franco and Mariano: Meeting Organizational Performance with Shared Knowledge Management Processes (IntechOpen)](https://intechopen.com/chapters/9671)
+- [Argote, Beckman and Epple: The Persistence and Transfer of Learning in Industrial Settings, Management Science, 1990](https://ideas.repec.org/a/inm/ormnsc/v36y1990i2p140-154.html)
+- [Thompson: How Much Did the Liberty Shipbuilders Forget?, Management Science, 2007](https://ideas.repec.org/a/inm/ormnsc/v53y2007i6p908-918.html)
+- [Argote and Fahrenkopf: Knowledge transfer in organizations: the roles of members, tasks, tools, and networks, 2016](https://econpapers.repec.org/RePEc:eee:jobhdp:v:136:y:2016:i:c:p:146-159)
+- [US Bureau of Labor Statistics: Employee Tenure in January 2026 (released Sep 24, 2026)](https://www.bls.gov/news.release/tenure.nr0.htm)
+- [HR Dive: Inefficient knowledge sharing costs large US businesses $47M a year (Panopto report), Jul 18, 2018](https://www.hrdive.com/news/inefficient-knowledge-sharing-costs-large-us-businesses-47m-a-year/527892/)
+- [Brynjolfsson, Li and Raymond: Generative AI at Work, NBER Working Paper 31161, Apr 2023](https://www.nber.org/papers/w31161)
+- [Long et al.: MemTrace: probing what final accuracy misses in long-term memory (arXiv, Jun 15, 2026)](https://arxiv.org/abs/2606.17328)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

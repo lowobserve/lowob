@@ -1,26 +1,364 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css?v=18"><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"><link rel="stylesheet" href="/assets/research-release.css?v=1"><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"><title>NIST AI Risk Management Framework (AI RMF) Explained | lowob</title><meta name="description" content="The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: govern, map, measure and manage. What it asks and how to use it."><link rel="canonical" href="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/"><meta name="author" content="Chris Wells"><meta property="article:published_time" content="2026-08-13">
-<meta property="og:title" content="NIST AI Risk Management Framework (AI RMF) Explained"><meta property="og:description" content="The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: govern, map, measure and manage. What it asks and how to use it."><meta property="og:url" content="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/"><meta property="og:type" content="article"><meta property="og:image" content="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NIST AI Risk Management Framework (AI RMF) Explained"><meta name="twitter:description" content="The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: govern, map, measure and manage. What it asks and how to use it."><meta name="twitter:image" content="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/share.png"><meta name="robots" content="index, follow">  <meta property="og:site_name" content="lowob">
-  <meta property="og:image:alt" content="What Is the NIST AI Risk Management Framework?">
-<meta property="article:modified_time" content="2026-11-17T04:55:10Z"><link rel="stylesheet" href="/assets/research-design.css?v=sidebar-scroll-only-20261112"><link rel="stylesheet" href="/assets/build-order.css?v=final-20261116"><link rel="alternate" type="text/markdown" href="/research/what-is-the-nist-ai-risk-management-framework/index.md" title="Markdown version"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What Is the NIST AI Risk Management Framework?","description":"The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: govern, map, measure and manage. What it asks and how to use it.","articleSection":"Strategy","keywords":"AI, enterprise brain, AI agents","abstract":"The NIST AI Risk Management Framework is voluntary guidance, released in January 2023, that organises AI risk work into four functions: govern, map, measure and manage. A Generative AI Profile followed in July 2024, and NIST says the framework is being revised. For a mid-size firm it is most useful as a structure for an AI inventory and a review routine, not as a certification.","datePublished":"2026-08-13","dateModified":"2026-11-17T04:55:10Z","mainEntityOfPage":"https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/","image":"https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/share.png","author":{"@type":"Person","name":"Chris Wells","url":"https://lowob.com/about/#chris","jobTitle":"Founder, lowob","sameAs":["https://x.com/lowobco"]},"publisher":{"@type":"Organization","name":"lowob","url":"https://lowob.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the NIST AI Risk Management Framework?","acceptedAnswer":{"@type":"Answer","text":"Voluntary guidance from NIST, released in January 2023, for managing AI risks through four functions: govern, map, measure and manage."}},{"@type":"Question","name":"Is the NIST AI RMF mandatory?","acceptedAnswer":{"@type":"Answer","text":"No. NIST states it is intended for voluntary use. Contracts, sector regulators or customers may still ask organisations to show they follow it."}},{"@type":"Question","name":"Can you get certified to the NIST AI RMF?","acceptedAnswer":{"@type":"Answer","text":"No. There is no certification scheme for the AI RMF. Organisations that need a certificate usually pursue ISO/IEC 42001."}},{"@type":"Question","name":"What is NIST AI 600-1?","acceptedAnswer":{"@type":"Answer","text":"The Generative AI Profile of the AI RMF, published in July 2024. It lists 12 risks specific to or worsened by generative AI and suggests actions for each."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"lowob","item":"https://lowob.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://lowob.com/research/"},{"@type":"ListItem","position":3,"name":"What Is the NIST AI Risk Management Framework?","item":"https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/"}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>What Is the NIST AI Risk Management Framework?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span>lowob research</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-08-13">13 August 2026</time> · 5-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-the-nist-ai-risk-management-framework" id="article-body"><p class="kol-intro lowob-intro">The NIST AI Risk Management Framework (AI RMF) is voluntary guidance from the US National Institute of Standards and Technology for identifying and managing the risks of designing, developing, deploying and using AI. Its core is four functions: govern, map, measure and manage. It cannot be certified against and carries no legal force, but buyers, auditors and other frameworks refer to it, so it is a common language for AI risk.</p>
-<figure class="bo-figure" role="group" aria-label="The Build Order: Gateway 0 highlighted"><svg viewBox="0 0 1000 96" role="img" aria-label="The Build Order: Gateway 0 highlighted" font-family="Arial, Helvetica, sans-serif" xmlns="http://www.w3.org/2000/svg"><defs><marker id="bo-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a9d97"/></marker><marker id="bo-arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#39FF14"/></marker></defs><line x1="70.0" y1="34" x2="141.42857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="201.42857142857142" y1="34" x2="272.85714285714283" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="332.85714285714283" y1="34" x2="404.2857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="464.2857142857142" y1="34" x2="535.7142857142857" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="595.7142857142857" y1="34" x2="667.1428571428571" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="727.1428571428571" y1="34" x2="798.5714285714284" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="858.5714285714284" y1="34" x2="929.9999999999999" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><polygon points="22.0,34 40.0,16 58.0,34 40.0,52" fill="rgba(57,255,20,.08)" stroke="#39FF14" stroke-width="2"/><text x="40.0" y="78" font-size="14" font-weight="600" fill="#39FF14" text-anchor="middle">Gateway 0</text><rect x="143.42857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="171.42857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Tooling</text><rect x="274.85714285714283" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="302.85714285714283" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Context</text><rect x="406.2857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="434.2857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Record</text><rect x="537.7142857142857" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="565.7142857142857" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Reasoning</text><polygon points="679.1428571428571,34 697.1428571428571,16 715.1428571428571,34 697.1428571428571,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="697.1428571428571" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 1</text><polygon points="810.5714285714284,34 828.5714285714284,16 846.5714285714284,34 828.5714285714284,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="828.5714285714284" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 2</text><polygon points="941.9999999999999,34 959.9999999999999,16 977.9999999999999,34 959.9999999999999,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="959.9999999999999" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 3</text></svg><figcaption>Where this piece sits in The Build Order: Gateway 0.</figcaption></figure>
-<h2 id="what-the-ai-rmf-is">What the AI RMF is</h2>
-<p>The framework is a structured way to think about AI risk across a system&#x27;s life. It is technology-neutral and sector-neutral, and it applies to organisations that build AI and those that only use it. A 50-person firm that relies on vendor tools is in scope in the same way as a model developer, though its answers are much shorter.</p>
-<div class="article-table-scroll"><table><thead><tr><th>The AI RMF is</th><th>The AI RMF is not</th></tr></thead><tbody><tr><td>Voluntary guidance from a US standards agency</td><td>A law or a regulation</td></tr><tr><td>A vocabulary and structure for AI risk</td><td>A certifiable standard (ISO/IEC 42001 fills that role)</td></tr><tr><td>Applicable to builders and users of AI</td><td>Limited to model developers</td></tr><tr><td>Supported by a Playbook and profiles</td><td>A fixed checklist to complete once</td></tr></tbody></table></div>
-<h2 id="the-four-functions">The four functions</h2>
-<p><strong>Govern</strong> sets the conditions for everything else: policies, roles, accountability, culture and how the organisation handles third-party AI. NIST treats it as cross-cutting, informing the other three functions rather than coming first in a sequence.</p>
-<p><strong>Map</strong> establishes context for each AI use: its purpose, the people affected, the data involved, the expected benefits and the ways it could fail. For a commercial team this is the inventory line for each tool.</p>
-<p><strong>Measure</strong> assesses the risks that mapping found, using tests, metrics and review. For a vendor tool that can be as simple as sampling outputs each month and recording error rates.</p>
-<p><strong>Manage</strong> decides what to do about each risk: accept, mitigate, transfer or stop. It also covers incident response and decommissioning.</p>
-<div class="article-table-scroll"><table><thead><tr><th>Function</th><th>Question it answers</th><th>Mid-size firm example (illustrative)</th></tr></thead><tbody><tr><td>Govern</td><td>Who decides, and by what rules?</td><td>AI policy, named owner per tool, approval matrix</td></tr><tr><td>Map</td><td>What is this use, and what could go wrong?</td><td>Inventory entry: purpose, data, users, client exposure</td></tr><tr><td>Measure</td><td>How well is it working?</td><td>Monthly sample of outputs scored for accuracy</td></tr><tr><td>Manage</td><td>What are we doing about the risks?</td><td>Autonomy level set per use, kill switch owner named</td></tr></tbody></table></div>
-<h2 id="profiles-and-what-has-changed-since-2023">Profiles and what has changed since 2023</h2>
-<p>NIST extends the framework through profiles that apply it to a technology or sector. The Generative AI Profile, NIST AI 600-1, lists 12 risks, among them confabulation, information security, intellectual property, harmful bias and value chain and component integration, which covers risks from third-party models and data. It then maps suggested actions to each function.</p>
-<p>Three developments matter for anyone using the framework in 2026. First, NIST says AI RMF 1.0 is being revised under the White House AI Action Plan, so section references may change. Second, NIST published a concept note on 7 April 2026 for a profile on trustworthy AI in critical infrastructure. Third, a Cybersecurity Framework Profile for AI is in preparation: NIST held a workshop on the preliminary draft, NIST IR 8596, in January 2026, and has said it plans control overlays for predictive and agentic AI, with finalisation expected by 2027.</p>
-<h2 id="how-a-mid-size-company-uses-it">How a mid-size company uses it</h2>
-<p>The framework is long, and most of it is written for organisations with dedicated risk teams. A proportionate approach takes the structure and leaves the detail.</p>
-<div class="article-table-scroll"><table><thead><tr><th>Step</th><th>AI RMF function</th><th>What to produce</th></tr></thead><tbody><tr><td>Write a one-page AI policy and name an accountable executive</td><td>Govern</td><td>Policy and owner</td></tr><tr><td>List every AI use, including features inside existing software</td><td>Map</td><td>Inventory with purpose, data and exposure</td></tr><tr><td>Use the 12 generative AI risks as a review checklist per tool</td><td>Map, Measure</td><td>Risk notes per inventory line</td></tr><tr><td>Set an autonomy level and approver for each use</td><td>Manage</td><td>Approval matrix</td></tr><tr><td>Record decisions, incidents and outcomes</td><td>Govern, Manage</td><td>Decision record reviewed quarterly</td></tr></tbody></table></div>
-<p>This matches the <strong>lowob</strong> view that governance is a record, not a document. The framework tells you which questions to ask; the decision record shows which ones were answered, by whom and with what result. When a buyer&#x27;s due diligence asks whether you follow the NIST AI RMF, the inventory and record are the evidence.</p>
-<section class="lowob-takeaways" aria-labelledby="archive-what-is-the-nist-ai-risk-management-framework-takeaways"><h2 id="archive-what-is-the-nist-ai-risk-management-framework-takeaways">lowob takeaways</h2><ul><li><strong>Voluntary but widely referenced.</strong> The AI RMF has no legal force, yet buyers and auditors use its vocabulary.</li><li><strong>Four functions, one loop.</strong> Govern sets the rules; map, measure and manage apply them to each use.</li><li><strong>Use the generative profile as a checklist.</strong> NIST AI 600-1&#x27;s 12 risks make a practical review list for vendor tools.</li><li><strong>Expect revisions.</strong> NIST is revising the framework and adding cyber and sector profiles.</li></ul></section>
-<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is the NIST AI Risk Management Framework?</h3><p>Voluntary guidance from NIST, released in January 2023, for managing AI risks through four functions: govern, map, measure and manage.</p><h3>Is the NIST AI RMF mandatory?</h3><p>No. NIST states it is intended for voluntary use. Contracts, sector regulators or customers may still ask organisations to show they follow it.</p><h3>Can you get certified to the NIST AI RMF?</h3><p>No. There is no certification scheme for the AI RMF. Organisations that need a certificate usually pursue ISO/IEC 42001.</p><h3>What is NIST AI 600-1?</h3><p>The Generative AI Profile of the AI RMF, published in July 2024. It lists 12 risks specific to or worsened by generative AI and suggests actions for each.</p></section>
-<section class="kol-sources archive-sources" aria-labelledby="archive-what-is-the-nist-ai-risk-management-framework-sources"><h2 id="archive-what-is-the-nist-ai-risk-management-framework-sources">Sources and notes</h2><ul><li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">NIST, AI Risk Management Framework</a>, page updated 13 August 2026. Primary source; release dates, revision status and critical infrastructure concept note.</li><li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" target="_blank" rel="noopener noreferrer">NIST, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)</a>, 26 July 2024. Primary publication; list of 12 risks.</li><li><a href="https://www.nist.gov/node/1917811" target="_blank" rel="noopener noreferrer">NIST, Workshop summary report for Cyber AI Profile hybrid workshop (NIST IR 8607)</a>, 3 August 2026. Primary source on the NIST IR 8596 draft.</li><li><a href="https://washingtontechnology.com/companies/2026/05/nist-aims-summer-release-ai-cyber-guidelines/413590/" target="_blank" rel="noopener noreferrer">Washington Technology, NIST aims for summer release of AI cyber guidelines</a>, 15 May 2026. Trade press; NIST&#x27;s stated timetable for overlays.</li></ul></section>
-<nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul><li><a href="/research/what-is-ai-governance/">What Is AI Governance?</a></li><li><a href="/research/gateway-zero-three-decisions-before-any-ai-tool/">Gateway 0: Three Decisions Before Any AI Tool</a></li><li><a href="/research/top-5-ai-governance-and-audit-trail-tools/">Top 5 AI Governance and Audit-Trail Tools</a></li><li><a href="/research/what-is-a-decision-record/">What Is a Decision Record?</a></li></ul></nav>
-<aside class="research-next-action archive-next-action" aria-label="Next move"><h2>Next move</h2><p>Take your current list of AI tools and add four columns: owner, purpose and data (map), how you check output (measure), and approval level (manage). Any blank cell is your first governance task.</p><a href="/contact/">Start a conversation</a></aside></div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#what-the-ai-rmf-is">What the AI RMF is</a></li><li><a href="#the-four-functions">The four functions</a></li><li><a href="#profiles-and-what-has-changed-since-2023">Profiles and what has changed since 2023</a></li><li><a href="#how-a-mid-size-company-uses-it">How a mid-size company uses it</a></li><li><a href="#archive-what-is-the-nist-ai-risk-management-framework-takeaways"><strong>lowob</strong> takeaways</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#archive-what-is-the-nist-ai-risk-management-framework-sources">Sources and notes</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-an-ai-agent/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">What Is an AI Agent, and Where Does It Fit in the Brain?</span></a><a href="/research/gateway-zero-three-decisions-before-any-ai-tool/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">Gateway 0: Three Decisions Before Any AI Tool</span></a><a href="/research/enterprise-ai-glossary/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">The Enterprise AI and Commercial System Glossary</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-an-ai-agent/" style="--next-signal:#39FF14"><div><h2>What Is an AI Agent, and Where Does It Fit in the Brain?</h2><p>Read next in The Build Order</p></div></a><nav class="detail-system" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/">Services</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=4" defer></script><script src="/assets/scroll-reveal.js?v=6" defer></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer></script></body></html>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist</title><link href="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-the-nist-ai-risk-management-framework/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist" name="twitter:title"/><meta content="The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start." name="twitter:description"/><meta content="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist" property="og:title"/><meta content="The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start." property="og:description"/><meta content="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/" property="og:url"/><meta content="https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/share.png" property="og:image"/><meta content="What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-08-13" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist", "description": "The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/", "url": "https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/", "citation": ["https://www.nist.gov/itl/ai-risk-management-framework", "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/", "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf", "https://www.nist.gov/node/1917811", "https://washingtontechnology.com/companies/2026/05/nist-aims-summer-release-ai-cyber-guidelines/413590/"], "datePublished": "2026-08-13", "image": "https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist", "item": "https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the NIST AI Risk Management Framework?", "acceptedAnswer": {"@type": "Answer", "text": "It's voluntary guidance from the US National Institute of Standards and Technology, released January 26, 2023, for managing AI risk through four functions: Govern, Map, Measure and Manage."}}, {"@type": "Question", "name": "What does NIST AI RMF stand for?", "acceptedAnswer": {"@type": "Answer", "text": "NIST is the National Institute of Standards and Technology, a US standards agency. AI RMF is the Artificial Intelligence Risk Management Framework. People also write it as NIST AI RMF 1.0."}}, {"@type": "Question", "name": "Is the NIST AI RMF mandatory?", "acceptedAnswer": {"@type": "Answer", "text": "No. NIST says it's intended for voluntary use. Contracts, sector regulators and enterprise customers can still ask you to show that you follow it, which makes it mandatory in practice for some vendors."}}, {"@type": "Question", "name": "Can you get certified to the NIST AI RMF?", "acceptedAnswer": {"@type": "Answer", "text": "No. There's no certification scheme. If a buyer wants a certificate, the usual route is ISO/IEC 42001, which is a certifiable management system standard."}}, {"@type": "Question", "name": "What are the four functions of the NIST AI RMF?", "acceptedAnswer": {"@type": "Answer", "text": "Govern (who decides, under what rules), Map (what the AI use is and what could go wrong), Measure (how well it's working and how risky it is) and Manage (what you do about the risks). Govern cuts across the other three."}}, {"@type": "Question", "name": "What is NIST AI 600-1?", "acceptedAnswer": {"@type": "Answer", "text": "The Generative AI Profile of the AI RMF, published July 26, 2024. It lists 12 risks that are specific to or made worse by generative AI and suggests actions for each."}}, {"@type": "Question", "name": "Is the NIST AI RMF being updated?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. NIST's page says AI RMF 1.0 is being revised as part of the White House AI Action Plan, with no date given. A critical infrastructure profile and a Cyber AI Profile are also in progress."}}, {"@type": "Question", "name": "How is the NIST AI RMF different from ISO 42001?", "acceptedAnswer": {"@type": "Answer", "text": "The AI RMF is free, voluntary guidance with no audit. ISO/IEC 42001 is a paid standard you can be audited and certified against. Many companies use the RMF to organize the work and ISO 42001 to prove it."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-08-13">13 August 2026</time> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-the-nist-ai-risk-management-framework" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The NIST AI Risk Management Framework (AI RMF) is voluntary guidance from the US National Institute of Standards and Technology, released January 26, 2023, for managing the risks of building or using AI.</strong> It organizes the work into four functions: Govern, Map, Measure and Manage. It isn't a law and you can't be certified against it.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The AI RMF gives you a shared vocabulary and a structure for AI risk: who decides, what each AI use is, how you check it, and what you do when something's wrong. Nobody forces you to use it, but banks, public agencies and large buyers increasingly ask vendors whether they do. A small company can meet its spirit with a one-page policy, an inventory and a quarterly review.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Published by</td>
+<td>NIST, the US National Institute of Standards and Technology</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>AI RMF 1.0, released January 26, 2023</td>
+</tr>
+<tr class="handoff-highlight-row">
+<td>Status</td>
+<td>Voluntary guidance; not a law, not certifiable</td>
+</tr>
+<tr>
+<td>Structure</td>
+<td>4 functions, 19 categories, 72 subcategories</td>
+</tr>
+<tr>
+<td>The four functions</td>
+<td>Govern, Map, Measure, Manage</td>
+</tr>
+<tr>
+<td>Generative AI Profile</td>
+<td>NIST AI 600-1, July 26, 2024; 12 risks</td>
+</tr>
+<tr>
+<td>In progress</td>
+<td>A revision of AI RMF 1.0; a critical infrastructure profile (concept note April 7, 2026); a Cyber AI Profile</td>
+</tr>
+<tr>
+<td>Companion materials</td>
+<td>Playbook, Roadmap, Crosswalks, the Trustworthy and Responsible AI Resource Center (launched March 30, 2023)</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Free</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-the-ai-rmf-and-what-isnt-it">What is the AI RMF, and what isn't it?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">It is</th>
+<th scope="col">It is not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voluntary guidance from a US standards agency</td>
+<td>A law or regulation</td>
+</tr>
+<tr>
+<td>A shared vocabulary and structure for AI risk</td>
+<td>A certifiable standard (that's ISO/IEC 42001)</td>
+</tr>
+<tr>
+<td>For both builders and users of AI</td>
+<td>Only for model developers</td>
+</tr>
+<tr>
+<td>Supported by a Playbook and profiles</td>
+<td>A one-time checklist</td>
+</tr>
+</tbody>
+</table></div>
+<p>The practical value is the vocabulary. When a bank's vendor questionnaire asks how you "map" and "measure" AI risk, it's quoting this framework. Answering in its terms saves a round of questions.</p>
+<h2 id="what-are-the-four-functions">What are the four functions?</h2>
+<p>Govern sits across the other three: it sets the culture, roles and rules that Map, Measure and Manage run on.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Function</th>
+<th scope="col">Question it answers</th>
+<th scope="col">Size (categories / subcategories)</th>
+<th scope="col">What it looks like at a 50-person firm (illustrative)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Govern</strong></td>
+<td>Who decides, and under what rules?</td>
+<td>6 / 19</td>
+<td>A one-page AI policy, a named owner per tool, an approval matrix</td>
+</tr>
+<tr>
+<td><strong>Map</strong></td>
+<td>What is this use, and what could go wrong?</td>
+<td>5 / 18</td>
+<td>An inventory entry per AI use: purpose, data, users, client exposure</td>
+</tr>
+<tr>
+<td><strong>Measure</strong></td>
+<td>How well is it working, and how risky is it?</td>
+<td>4 / 22</td>
+<td>A monthly sample of outputs scored for accuracy and problems</td>
+</tr>
+<tr>
+<td><strong>Manage</strong></td>
+<td>What are we doing about the risks?</td>
+<td>4 / 13</td>
+<td>An autonomy level per use, a named person who can switch it off, an incident log</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="govern-who-decides">Govern: who decides</h3>
+<p>Policies, roles and accountability. The test is whether someone outside the team could find out who approved an AI use and on what basis. Concrete actions: name an accountable executive, write down which uses need approval, train the people using the tools, and cover third-party AI in vendor reviews.</p>
+<h3 id="map-what-it-is-and-what-could-go-wrong">Map: what it is and what could go wrong</h3>
+<p>Context before measurement. For each AI use, record its purpose, who uses it, what data it touches, who's affected and what the worst plausible outcome is. Map ends in a go or no-go decision. Most companies discover in this step that they have more AI in use than they thought, because features inside existing software count.</p>
+<h3 id="measure-how-well-its-working">Measure: how well it's working</h3>
+<p>Testing and monitoring, with numbers where you can get them and structured review where you can't. For a model you build, that's evaluation on a fixed test set. For a tool you buy, it's sampling real outputs and scoring them. The framework accepts quantitative, qualitative or mixed methods; what it doesn't accept is not looking.</p>
+<h3 id="manage-what-you-do-about-it">Manage: what you do about it</h3>
+<p>Prioritize the risks you found, decide how to treat each, and plan for when things go wrong. This is where autonomy limits, human approval steps, kill switches and incident response live.</p>
+<h2 id="what-does-trustworthy-ai-mean-in-the-framework">What does "trustworthy AI" mean in the framework?</h2>
+<p>The AI RMF describes seven characteristics a trustworthy AI system should have. They're the yardstick the four functions measure against.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Characteristic</th>
+<th scope="col">Plain meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Valid and reliable</td>
+<td>It does what it's meant to, consistently</td>
+</tr>
+<tr>
+<td>Safe</td>
+<td>It doesn't endanger people or property</td>
+</tr>
+<tr>
+<td>Secure and resilient</td>
+<td>It withstands attacks and recovers from failure</td>
+</tr>
+<tr>
+<td>Accountable and transparent</td>
+<td>You can tell who's responsible and how it works</td>
+</tr>
+<tr>
+<td>Explainable and interpretable</td>
+<td>You can understand why it gave an output</td>
+</tr>
+<tr>
+<td>Privacy-enhanced</td>
+<td>It protects personal data</td>
+</tr>
+<tr>
+<td>Fair, with harmful bias managed</td>
+<td>It doesn't disadvantage groups unjustly</td>
+</tr>
+</tbody>
+</table></div>
+<p>These pull against each other. A more explainable model may be less accurate; more logging may mean less privacy. The framework asks you to make those trade-offs on purpose and write them down.</p>
+<h2 id="what-is-the-generative-ai-profile-nist-ai-600-1">What is the Generative AI Profile (NIST AI 600-1)?</h2>
+<p>A profile applies the framework to a particular setting. NIST AI 600-1, published July 26, 2024, does it for generative AI. It names 12 risks that are new with generative AI or made worse by it, and suggests actions under each function.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Risk</th>
+<th scope="col">In plain words</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>CBRN information or capabilities</td>
+<td>Easier access to chemical, biological, radiological or nuclear weapons information</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Confabulation</td>
+<td>Confident, false output (often called hallucination)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Dangerous, violent or hateful content</td>
+<td>Output that incites or instructs harm</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Data privacy</td>
+<td>Leaking or inferring personal data</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Environmental impacts</td>
+<td>Energy and resource use of training and running models</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Harmful bias and homogenization</td>
+<td>Skewed or samey outputs across groups</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Human-AI configuration</td>
+<td>Over-reliance, misplaced trust, emotional entanglement</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Information integrity</td>
+<td>Misinformation and deepfakes at scale</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Information security</td>
+<td>New attack surfaces such as prompt injection</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Intellectual property</td>
+<td>Infringing or exposing protected work</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Obscene, degrading or abusive content</td>
+<td>Including non-consensual imagery</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Value chain and component integration</td>
+<td>Risk from third-party models, data and tools you don't control</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a company buying AI tools rather than building models, risks 2, 4, 7, 9, 10 and 12 are the ones that show up in daily work.</p>
+<h2 id="what-has-changed-since-2023">What has changed since 2023?</h2>
+<ul>
+<li><strong>March 30, 2023:</strong> NIST launched the Trustworthy and Responsible AI Resource Center, which hosts the Playbook and crosswalks.</li>
+<li><strong>July 26, 2024:</strong> the Generative AI Profile (NIST AI 600-1).</li>
+<li><strong>January 2026:</strong> a NIST workshop on the preliminary draft Cyber AI Profile (NIST IR 8596), which applies cybersecurity practice to AI. The workshop summary is a separate document, NIST IR 8607, published August 3, 2026. Trade press reported in May 2026 that NIST was aiming for a summer release of the guidelines; finalization is expected in 2027.</li>
+<li><strong>April 7, 2026:</strong> a concept note for an AI RMF profile on trustworthy AI in critical infrastructure.</li>
+<li><strong>Ongoing:</strong> NIST says AI RMF 1.0 itself is being revised as part of the White House AI Action Plan. No date has been given.</li>
+</ul>
+<p>If you already know this: there's no NIST profile for AI agents yet. Until there is, the Generative AI Profile's "human-AI configuration" and "value chain" risks are the closest fit.</p>
+<h2 id="how-does-it-fit-with-iso-42001-and-the-eu-ai-act">How does it fit with ISO 42001 and the EU AI Act?</h2>
+<p>This table is <strong>lowob</strong>'s own simplification, not an official crosswalk. NIST publishes formal crosswalks in its resource center.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">NIST AI RMF</th>
+<th scope="col">ISO/IEC 42001</th>
+<th scope="col">EU AI Act</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>Voluntary guidance</td>
+<td>Certifiable management system standard</td>
+<td>Law</td>
+</tr>
+<tr>
+<td>Who it binds</td>
+<td>Nobody, unless a contract says so</td>
+<td>Those who choose to certify</td>
+<td>Providers and deployers of AI in the EU</td>
+</tr>
+<tr>
+<td>Proof</td>
+<td>Your own documentation</td>
+<td>Third-party audit and certificate</td>
+<td>Conformity assessment for high-risk systems</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Free</td>
+<td>Standard purchase plus audit fees</td>
+<td>Compliance cost; fines for breach</td>
+</tr>
+<tr>
+<td>Key dates</td>
+<td>Revision in progress</td>
+<td>Published 2023</td>
+<td>High-risk rules from December 2, 2027 (Annex III)</td>
+</tr>
+</tbody>
+</table></div>
+<p>A workable order: use the AI RMF to organize the work, add ISO 42001 if buyers want a certificate, and check the EU AI Act if you sell into Europe. Work done for one carries over: an AI inventory, a risk assessment per use and a record of decisions satisfy the core of all three. See <a href="/research/nist-ai-rmf-vs-iso-42001/">NIST AI RMF vs ISO 42001</a> and <a href="/research/eu-ai-act-after-the-omnibus/">the EU AI Act after the Omnibus</a>.</p>
+<h2 id="who-actually-asks-for-it">Who actually asks for it?</h2>
+<ul>
+<li><strong>Regulated buyers.</strong> Banks, insurers and healthcare groups put AI RMF questions in vendor due diligence.</li>
+<li><strong>Public sector.</strong> US agencies and their contractors use it as the common reference.</li>
+<li><strong>Enterprise procurement.</strong> Security questionnaires now carry an AI section, often organized by the four functions.</li>
+<li><strong>Your own board or investors</strong>, who want to know that someone owns AI risk.</li>
+</ul>
+<p>If none of these apply yet, the framework is still a cheap way to avoid the common failure: nobody knows what AI is in use or who approved it.</p>
+<h2 id="a-proportionate-checklist-for-a-mid-size-company">A proportionate checklist for a mid-size company</h2>
+<ul>
+<li>[ ] <strong>Govern:</strong> write a one-page AI policy and name an accountable executive</li>
+<li>[ ] <strong>Govern:</strong> set which AI uses need approval, and by whom</li>
+<li>[ ] <strong>Map:</strong> list every AI use, including AI features inside software you already pay for</li>
+<li>[ ] <strong>Map:</strong> for each, record purpose, data touched, users and client exposure</li>
+<li>[ ] <strong>Map and Measure:</strong> review each use against the 12 generative AI risks; note the ones that apply</li>
+<li>[ ] <strong>Measure:</strong> sample outputs monthly and score them; keep the results</li>
+<li>[ ] <strong>Manage:</strong> set an autonomy level and an approver for each use</li>
+<li>[ ] <strong>Manage:</strong> name who can switch each tool off, and test that they can</li>
+<li>[ ] <strong>Govern and Manage:</strong> record decisions, incidents and outcomes; review quarterly</li>
+<li>[ ] <strong>All:</strong> keep one page that answers a buyer's "how do you manage AI risk?" in the framework's four words</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Do the inventory first. An afternoon with finance's software list and a short survey finds most AI in use.</li>
+<li>Write the one-page policy and name the owner the same week.</li>
+<li>Pick your three riskiest uses and run them through the 12 risks.</li>
+<li>Start a monthly output sample for those three.</li>
+<li>Put a quarterly review in the calendar, and bring the decision record to it.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is the NIST AI Risk Management Framework?</h3><p>
+It's voluntary guidance from the US National Institute of Standards and Technology, released January 26, 2023, for managing AI risk through four functions: Govern, Map, Measure and Manage.</p><h3>What does NIST AI RMF stand for?</h3><p>
+NIST is the National Institute of Standards and Technology, a US standards agency. AI RMF is the Artificial Intelligence Risk Management Framework. People also write it as NIST AI RMF 1.0.</p><h3>Is the NIST AI RMF mandatory?</h3><p>
+No. NIST says it's intended for voluntary use. Contracts, sector regulators and enterprise customers can still ask you to show that you follow it, which makes it mandatory in practice for some vendors.</p><h3>Can you get certified to the NIST AI RMF?</h3><p>
+No. There's no certification scheme. If a buyer wants a certificate, the usual route is ISO/IEC 42001, which is a certifiable management system standard.</p><h3>What are the four functions of the NIST AI RMF?</h3><p>
+Govern (who decides, under what rules), Map (what the AI use is and what could go wrong), Measure (how well it's working and how risky it is) and Manage (what you do about the risks). Govern cuts across the other three.</p><h3>What is NIST AI 600-1?</h3><p>
+The Generative AI Profile of the AI RMF, published July 26, 2024. It lists 12 risks that are specific to or made worse by generative AI and suggests actions for each.</p><h3>Is the NIST AI RMF being updated?</h3><p>
+Yes. NIST's page says AI RMF 1.0 is being revised as part of the White House AI Action Plan, with no date given. A critical infrastructure profile and a Cyber AI Profile are also in progress.</p><h3>How is the NIST AI RMF different from ISO 42001?</h3><p>
+The AI RMF is free, voluntary guidance with no audit. ISO/IEC 42001 is a paid standard you can be audited and certified against. Many companies use the RMF to organize the work and ISO 42001 to prove it.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>List every AI tool and AI feature your company uses, with one owner next to each. That inventory is the Map function, and everything else hangs off it. Then use our <a href="/research/ai-governance-framework-template/">AI governance framework template</a> and see <a href="/research/what-is-a-decision-record/">what a decision record is</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Added the size of each function (19 categories, 72 subcategories), the seven trustworthy AI characteristics, the full list of 12 generative AI risks, a timeline of changes since 2023, a comparison with ISO 42001 and the EU AI Act, a 10-point checklist and four more common questions. Clarified that NIST IR 8596 is the draft Cyber AI Profile and NIST IR 8607 is the workshop summary.</li>
+<li>2026-11-17: Updated.</li>
+<li>2026-08-13: Published.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST: AI Risk Management Framework (page updated August 13, 2026)</a></li>
+<li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST AI Resource Center: AI RMF Core</a></li>
+<li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST AI 600-1: Generative Artificial Intelligence Profile, July 26, 2024</a></li>
+<li><a href="https://www.nist.gov/node/1917811">NIST: Workshop summary report for Cyber AI Profile hybrid workshop (NIST IR 8607), August 3, 2026</a></li>
+<li><a href="https://washingtontechnology.com/companies/2026/05/nist-aims-summer-release-ai-cyber-guidelines/413590/">Washington Technology: NIST aims for summer release of AI cyber guidelines, May 15, 2026</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-the-ai-rmf-and-what-isnt-it">What is the AI RMF, and what isn't it?</a></li><li><a href="#what-are-the-four-functions">What are the four functions?</a></li><li><a href="#what-does-trustworthy-ai-mean-in-the-framework">What does "trustworthy AI" mean in the framework?</a></li><li><a href="#what-is-the-generative-ai-profile-nist-ai-600-1">What is the Generative AI Profile (NIST AI 600-1)?</a></li><li><a href="#what-has-changed-since-2023">What has changed since 2023?</a></li><li><a href="#how-does-it-fit-with-iso-42001-and-the-eu-ai-act">How does it fit with ISO 42001 and the EU AI Act?</a></li><li><a href="#who-actually-asks-for-it">Who actually asks for it?</a></li><li><a href="#a-proportionate-checklist-for-a-mid-size-company">A proportionate checklist for a mid-size company</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

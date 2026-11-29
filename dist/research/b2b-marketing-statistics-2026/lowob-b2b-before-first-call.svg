@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680">
+<rect width="960" height="680" fill="#0e0f0e"/>
+<g font-family="IBM Plex Mono, monospace">
+<text x="40" y="62" fill="#f2f2ee" font-size="26" font-weight="600">Most of the B2B deal happens before you are called</text>
+<text x="40" y="96" fill="#9a9a94" font-size="15">Share of buyers or journeys, %. Sources: 6sense 2026 Buyer Experience Report; Gartner 2026.</text>
+<text x="40" y="150" fill="#f2f2ee" font-size="16">Requirements set before first contact</text>
+<rect x="40" y="162" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="162" width="627.5" height="22" rx="4" fill="#3dff1f"/>
+<text x="796" y="179" fill="#f2f2ee" font-size="18" font-weight="600">84.8%</text>
+<text x="40" y="204" fill="#9a9a94" font-size="12">6sense, 2026</text>
+<text x="40" y="242" fill="#f2f2ee" font-size="16">First contact started by the buyer's team</text>
+<rect x="40" y="254" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="254" width="606.8" height="22" rx="4" fill="#3dff1f"/>
+<text x="796" y="271" fill="#f2f2ee" font-size="18" font-weight="600">82%</text>
+<text x="40" y="296" fill="#9a9a94" font-size="12">6sense, 2026</text>
+<text x="40" y="334" fill="#f2f2ee" font-size="16">Pre-contact favorite wins the deal</text>
+<rect x="40" y="346" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="346" width="603.1" height="22" rx="4" fill="#3dff1f"/>
+<text x="796" y="363" fill="#f2f2ee" font-size="18" font-weight="600">81.5%</text>
+<text x="40" y="388" fill="#9a9a94" font-size="12">6sense, 2026</text>
+<text x="40" y="426" fill="#f2f2ee" font-size="16">Buyers who prefer a rep-free experience</text>
+<rect x="40" y="438" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="438" width="495.8" height="22" rx="4" fill="#3dff1f"/>
+<text x="796" y="455" fill="#f2f2ee" font-size="18" font-weight="600">67%</text>
+<text x="40" y="480" fill="#9a9a94" font-size="12">Gartner, fielded Aug-Sep 2025</text>
+<text x="40" y="518" fill="#f2f2ee" font-size="16">Share of the cycle gone at first seller contact</text>
+<rect x="40" y="530" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="530" width="436.6" height="22" rx="4" fill="#3dff1f"/>
+<text x="796" y="547" fill="#f2f2ee" font-size="18" font-weight="600">59%</text>
+<text x="40" y="572" fill="#9a9a94" font-size="12">6sense, 2026</text>
+<text x="920" y="652" fill="#f2f2ee" font-size="20" font-weight="700" text-anchor="end">lowob</text>
+</g></svg>

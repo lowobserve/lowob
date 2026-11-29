@@ -1,122 +1,193 @@
-# What Is a Context Graph?
+# What Is a Context Graph? Definition, Diagram and How It Differs From a Knowledge Graph
 
 Source: https://lowob.com/research/what-is-a-context-graph/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
 Function: Strategy
+Research checked: 2026-11-28
 
-> Summary: A context graph is a connected record of decision traces, such as the rules applied, exceptions granted, approvals given and precedents used, linked to the people, accounts and documents they concern. The term was popularised by Foundation Capital in December 2025 and vendors now define it in different ways. In lowob's model it captures part of the decision record automatically, but not the expected outcome, falsifier or check date.
+> Summary: A context graph links decision traces (rules, exceptions, approvals, precedent) to the people and records involved. Diagram and knowledge graph comparison.
 
-A context graph is a connected record of decision traces, meaning the rules applied, exceptions granted, approvals given and precedents used, linked to the people, accounts and documents they concern, so an AI agent can see how a company actually decides. The term spread after a December 2025 Foundation Capital essay. Vendors now use it for different things, and most capture what was done and by whom better than whether it worked.
+<section id="answer">
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
+**A context graph is a connected record of decision traces: the rules applied, exceptions granted, approvals given and precedents used, each linked to the people, accounts and documents involved.** A system of record shows what's true now. A context graph shows how and why it got that way, so an AI agent can follow how your company actually decides.
 
-Context graphs try to automate part of the record layer of the enterprise brain, the loop of store, wiring, record, reasoning and learning described in [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/). The buyer's question is which parts of a decision a product captures.
+</section>
 
-## What is a context graph?
+**IN SHORT:** A knowledge graph maps things. A context graph maps decisions about those things, in order, with the approver and the policy attached. Vendors use the term differently, so ask what a product captures (approvals and exceptions, or just activity) before you buy, and remember that the reasons and the expected outcome still need a person to write them down.
 
-A context graph is a graph of decisions as well as things: each decision trace is linked to the entities, policies and earlier decisions it touched. It answers "how and why was this done?" where a system of record answers "what is the state now?"
+## Key facts
 
-Foundation Capital partner Ashu Garg's essay of 26 December 2025, co-written with Jaya Gupta, gives the definition most others cite: "a living record of decision traces stitched across entities and time so precedent becomes searchable." Its example of a trace is "we used X definition, under policy v3.2, with a VP exception, based on precedent Z, and here's what we changed." The essay's sharpest line is about CRMs: "Salesforce knows what happened. It doesn't know why."
+| | |
+| --- | --- |
+| What it is | A graph of decision traces linked to entities (people, accounts, tickets, policies) and time |
+| Popularized by | Jaya Gupta and Ashu Garg, Foundation Capital, essay published December 22, 2025 |
+| Core unit | A decision trace: policy, exception, approver, precedent, resulting change |
+| Built on | Usually a knowledge graph (Glean and Neo4j both describe it this way) |
+| Closest research design | Zep's Graphiti, a temporal knowledge graph for agent memory (arXiv, January 20, 2025) |
+| What it rarely captures | The argument behind a decision, the expected outcome, the check date |
+| Who it's for | Teams with frequent, exception-heavy decisions across many tools |
+| Last checked | November 28, 2026 |
 
-## Where did the term come from?
+## What is a context graph, in plain terms?
 
-From venture investors, in late 2025. The essay argued that the next generation of enterprise platforms would be "systems of record for decisions, not just objects."
+It's the record of how decisions got made, stored so a machine can follow it. Your CRM, ERP and HR system are systems of record. They hold the current state: this renewal closed at a 20% discount. What they usually don't hold is the path: policy capped renewals at 10%, the account had a service outage, finance approved an exception, and the rep cited a similar deal from last quarter.
 
-Foundation Capital's follow-up of 30 January 2026, "Context graphs, one month in," called the context graph "institutional memory for how an organization makes decisions" and set out the objections it had received. Critics argued that intent is unobservable, so only actions can be captured; the authors replied that recording the policy applied, the evidence used and the approver is enough to infer reasons from patterns. Others called it "data catalog 3.0." The follow-up also acknowledged that precedent decays when policy or leadership changes. On a Foundation Capital podcast of 16 January 2026, Altimeter's Jamin Ball gave the bear case: context graphs could "become like semantic layers," "great in theory, but never fully realized in practice."
+Foundation Capital's essay uses almost exactly that example. In its telling, an agent gathers the incident history, an open escalation and a past exception a VP approved, then routes the request to finance. The CRM keeps only the final 20% and loses the reasoning and the approval trail. The authors call each of those case histories a decision trace. Link enough traces across accounts, approvers, policies and time, and precedent becomes searchable. That linked structure is the context graph.
+
+The essay is careful on one point worth keeping: a context graph is not the model's chain of thought. It's a record of real decisions connected by "why" links, not a transcript of what an AI was thinking.
+
+**If you already know this:** the essay's commercial argument is that agent orchestration tools sit in the execution path, where a decision is committed, so they can capture the trace at the moment it happens. Data warehouses receive data after the fact, through ETL (the batch jobs that copy data between systems), by which point the context is gone.
+
+## What does a context graph look like?
+
+Here's one decision trace and the entities it links to. Nodes are things (an account, a person, a policy). Edges are what happened between them, with a time attached.
+
+
+```text
+                    [Policy: renewal discount cap 10%]
+                                 ^
+                                 | applied, exception granted
+                                 |
+ [Account: Acme] --renewal--> [Decision: 20% discount, 2026-03-14] --approved by--> [Person: VP Finance]
+        |                         |            |
+        | had                     | cites      | changed
+        v                         v            v
+ [Incident: outage, Feb]   [Precedent: Beta Co   [CRM field: discount = 20%]
+                            renewal, Q4 2025]
+```
+
+*Illustrative example. Acme, Beta Co and the dates are made up.*
+
+A knowledge graph would hold the bottom row: Acme, the incident, the CRM field. The context graph adds the middle: the decision node, which policy it broke, who signed off and which earlier case it leaned on. Six months later, when an agent drafts the next renewal for a similar account, it can find this trace and see both the precedent and the conditions that justified it.
+
+## Context graph vs knowledge graph: what's the difference?
+
+A knowledge graph answers "what exists and how is it related?" A context graph answers "what happened, in what order, and why?" Google made knowledge graphs mainstream in May 2012, when it launched its Knowledge Graph with more than 500 million objects and 3.5 billion facts, under the slogan "things, not strings." Context graphs are the next layer: decisions, not just things.
+
+| | Knowledge graph | Context graph |
+| --- | --- | --- |
+| Question it answers | What exists, and how is it related? | What happened, why, and what did we decide last time? |
+| Nodes | Entities: people, products, accounts, documents | Entities plus actions and decisions |
+| Edges | Stable relationships ("works at", "bought") | Events in time ("approved", "cited", "overrode") |
+| Time | Often a snapshot; may be versioned | Central: order and timing are the point |
+| Typical source | Master data, documents, schemas, ontologies | App activity, approvals, tickets, agent run logs |
+| Who writes it | Data teams, curated or extracted | Mostly captured as work happens |
+| Main risk | Stale or wrong facts | Superseded precedent treated as current |
+| Example query | Which accounts use product X? | Which discounts over 10% were approved, by whom, and why? |
+
+Neo4j frames the three layers as a progression: a graph tells you what's connected, a knowledge graph tells you what the connections mean, and a context graph tells you what matters right now for a given task. Glean puts it more sharply: in its design, the nodes of a context graph are actions, and it sits on a knowledge graph because raw activity is too noisy to interpret on its own. For more on the base layer, see our guide to [what a knowledge graph is](https://lowob.com/research/what-is-a-knowledge-graph/).
 
 ## How do vendors define a context graph?
 
-Differently, and the differences matter more than the shared name.
+Differently, and the differences matter when you're buying. Here's how each source uses the term.
 
-| Source and date | Type | Definition or description | What it emphasises |
+| Source and date | Type | How it defines a context graph | What it emphasizes |
 | --- | --- | --- | --- |
-| Garg and Gupta, Foundation Capital, 26 December 2025 | Investor essay | "A living record of decision traces stitched across entities and time" | Exceptions, approvals and precedent |
-| Glean blog, 5 February 2026 | Vendor | "A model that connects your enterprise entities (people, documents, tickets, systems)" plus traces of actions between them | Aggregated behaviour: "who did what, in which apps, in what order" |
-| Arize blog, 8 January 2026 | Vendor | Uses Foundation Capital's framing; treats agent traces as "durable business artifacts" | Agent run logs kept and analysed |
-| Neo4j blog, 4 August 2026 | Vendor | "A connected representation of the knowledge, state, history, and decision records" an agent needs | Three memories: enterprise knowledge, conversation, reasoning traces |
-| Zep paper, 20 January 2025 | Vendor research | A "temporally-aware knowledge graph engine" for agent memory; not branded a context graph | Facts that change over time, with history kept |
+| Foundation Capital (Gupta and Garg), December 22, 2025 | Investor essay | Decision traces accumulated and linked across entities and time, so precedent is searchable | Exceptions, approvals, precedent |
+| Arize, January 8, 2026 | Vendor (observability) | Adopts Foundation Capital's framing; treats agent traces as durable business records, not throwaway debug logs | Keeping and analyzing agent run logs |
+| Glean, February 5, 2026 | Vendor (enterprise search) | Entities (people, documents, tickets, systems) linked to timed sequences of actions, built on its knowledge graph | How work actually gets done: common paths and next steps |
+| IBM Think, May 6, 2026 | Vendor explainer | A form of knowledge graph that selects and arranges what goes into an LLM's prompt at inference time | Assembling context for one model call |
+| Neo4j, September 15, 2026 | Vendor (graph database) | The relevant context for a task, drawing on knowledge, conversation history and decision traces | Three kinds of agent memory |
+| Zep paper, January 20, 2025 | Vendor research | Does not use the term; describes a temporally aware knowledge graph for agent memory | Facts that change over time, with history kept |
 
-All five come from parties with a product or portfolio interest; none is independently tested. Glean's version, built from views, edits and comments, is a map of how work flows, not a record of who approved which exception. Neo4j's version is closer to a decision record: its example support agent's trace shows it "checked the order record, compared the request against policy" before approving a refund.
+Two things stand out. First, IBM's version is much narrower: a prompt-assembly structure, not a company-wide decision record. Second, Glean's version is about aggregated behavior (who did what, in which apps, in what order), which is useful but is not the same as recording why an exception was approved. None of these claims has been independently tested that we know of, and most products capture actions more reliably than outcomes.
 
-## How is a context graph different from a knowledge graph?
+## Is a context graph the same as a decision record?
 
-A knowledge graph stores entities and their relationships; a context graph adds decisions, actions and their sequence. Glean's February 2026 post puts it in one line: "Traditional data and knowledge systems model things," while a context graph "models behavior."
+No. A context graph captures part of a decision automatically. A decision record holds the parts only a person can supply. Here's the split, field by field.
 
-The two are layered. Glean writes that "activity signals on their own are noisy, you need knowledge graphs underneath." Neo4j treats the knowledge graph as an agent's long-term memory and adds short-term conversation memory and reasoning memory on top. The [knowledge graph explainer](https://lowob.com/research/what-is-a-knowledge-graph/) covers the base layer; [Semantic layer vs knowledge graph](https://lowob.com/research/semantic-layer-vs-knowledge-graph/) covers shared definitions.
-
-## How does a context graph relate to a decision record?
-
-A decision trace is a partial decision record, captured automatically. It usually holds the decision, the policy, the approver and the precedent. It rarely holds the expected outcome, the falsifier or the check date.
-
-| Decision record field | Typical context graph trace |
+| Decision record field | What a typical context graph trace captures |
 | --- | --- |
 | Decision | Captured, as the action taken |
 | Reason | Partly: the policy and precedent cited, not the argument |
 | Owner and approver | Captured where the approval happened in a connected tool |
-| Status | Rarely: traces are events, not current or superseded states |
-| Expected outcome | Not captured; it was never written down |
-| Falsifier | Not captured; it requires a stated measure, threshold, date and observer |
+| Status (current or superseded) | Rarely; traces are events, not states |
+| Expected outcome | Not captured |
+| Falsifier (the measure, threshold, date and observer that would prove it wrong) | Not captured |
 | Check date | Not captured |
 | Supersedes | Sometimes, in temporal designs such as Zep's |
-| Outcome written back | Possible where results flow back from the CRM |
+| Outcome written back | Possible, where results flow back from the CRM |
 
-The missing fields make a record gradable; [The field that makes a record a judgment](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/) explains why the falsifier is the one that matters most. Status and supersession matter for agents in particular: a trace from last year's pricing policy is a misleading precedent unless something marks it replaced, which is the decay the Foundation Capital follow-up conceded. [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) sets out the rule, and [Decision precedent in AI](https://lowob.com/research/what-is-decision-precedent-in-ai/) covers how precedents should be selected for an agent.
+The gap that bites is status. If last year's pricing exception was later reversed, but the trace still sits in the graph unmarked, an agent may cite it as precedent. Temporal designs help: Zep's paper describes a graph that keeps history and tracks when relationships change, rather than overwriting. But someone still has to mark the old precedent as superseded. See [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) for the full field list.
 
-**lowob**'s rule applies: rent the wiring, own the record. Rent the graph if it captures traces well; own the fields no trace can supply, and check that the record exports whole.
+## When is a context graph worth building?
 
-## Does a company need a context graph?
+When decisions are frequent, exception-heavy and spread across many tools and people. That's where precedent gets lost and agents most need it. Use this checklist.
 
-Not as a first step. A mid-size company gains more from recording one recurring decision class well before automating capture.
+- [ ] You make the same kind of decision (discounts, refunds, credit limits, escalations) at least weekly.
+- [ ] Exceptions are common, and the reasons live in calls, chat or people's heads.
+- [ ] More than one team or tool is involved in each decision.
+- [ ] You plan to let agents draft or make these decisions.
+- [ ] Someone will own marking precedent as superseded.
 
-A context graph earns its cost where decisions are frequent and spread across many tools and people, as in large support, sales and finance operations. For a 50-person firm making a few dozen pricing exceptions a quarter, a structured [decision record](https://lowob.com/research/decision-record-template/) in a shared table captures the same information and adds the fields a graph leaves out.
+If you tick fewer than three, start with a structured decision log in a shared table. It captures the same fields, costs nothing and tells you whether the traces are worth automating. If you tick all five, a context graph product is worth a pilot.
 
-## lowob takeaways
+## How do you evaluate a context graph vendor?
 
-- **It records decisions, not just things.** Traces of rules, exceptions, approvals and precedents, linked to entities.
-- **Definitions vary by vendor.** Check whether a product captures approvals and exceptions or only activity.
-- **Traces are partial records.** Expected outcome, falsifier and check date still need a person.
-- **Mark what is superseded.** Old precedent misleads an agent unless it is flagged as replaced.
+Ask what it captures, not what it's called. Five questions:
+
+1. **Does it capture approvals and exceptions, or only activity?** "Who edited which doc" is activity. "Who approved a 20% discount against a 10% policy" is a decision.
+2. **Can it record why?** Look for a place to attach the reason, not just the event.
+3. **How does it handle superseded precedent?** Ask to see a reversed decision and how an agent sees it.
+4. **Where do the traces live, and can you export them?** Arize argues for open formats in a data lake; ask every vendor.
+5. **What permissions apply?** A trace that cites a confidential deal is itself confidential.
+
+For a full question set to send vendors, use our [enterprise brain RFP guide](https://lowob.com/research/enterprise-brain-rfp-guide/).
+
+## What we'd do
+
+1. List the three decisions your team makes most often that involve an exception or an approval.
+2. For one of them, write down the last five cases: what was decided, who approved it, which policy, which precedent, and why.
+3. Count how many of those reasons you could only get by asking a person. That's the gap a context graph would close.
+4. Start a shared decision log with those fields, plus status, expected outcome and check date.
+5. After a month, decide: if the log is busy and agents need it, pilot a context graph product against the five questions above.
 
 ## Common questions
 
-### What is a context graph in AI?
+**What is a context graph in AI?**
+A connected record of decision traces (the rules applied, exceptions granted, approvals given and precedents used) linked to the people, accounts and documents involved. It lets an AI agent see how your company has handled similar cases before, not just what your records say today.
 
-A context graph is a connected record of decision traces, such as the rules applied, exceptions granted, approvals given and precedents used, linked to the people, accounts and documents involved. It lets an AI agent see how an organisation has actually decided similar cases. The term was popularised by a Foundation Capital essay in December 2025 and vendors define it differently.
+**What is the difference between a context graph and a knowledge graph?**
+A knowledge graph stores things and how they relate: this customer bought this product. A context graph adds what happened and why: who approved the exception, under which policy, citing which earlier case. Glean and Neo4j both build the context graph on top of a knowledge graph.
 
-### What is the difference between a context graph and a knowledge graph?
+**What are decision traces?**
+Records of how one specific case was handled: the policy applied, any exception, the precedent relied on, who approved it and what changed as a result. Foundation Capital's essay describes the context graph as what you get when those traces pile up and get linked.
 
-A knowledge graph stores entities and the relationships between them, such as which contact works at which account. A context graph adds decisions and actions: what was done, under which policy, with whose approval and in what order. Vendors such as Glean and Neo4j build the context graph on top of a knowledge graph rather than in place of one.
+**Who coined the term context graph?**
+The term was popularized by Jaya Gupta and Ashu Garg of Foundation Capital in a December 2025 essay. Other vendors now use it in their own ways; IBM, for example, uses it more narrowly for the structure that assembles an LLM's prompt.
 
-### What are decision traces?
+**Is a context graph the same as a decision record?**
+No. Traces capture part of a decision record automatically, usually the action, policy, approver and precedent. A full decision record also holds the reason, expected outcome, the test that would prove it wrong and a check date, which exist only if a person writes them down.
 
-Decision traces are records of how a specific case was handled: the policy applied, any exception granted, the precedent relied on, who approved it and what changed. Foundation Capital's December 2025 essay gives the example of a definition used under a named policy version with a VP exception based on an earlier precedent. Traces accumulate into a context graph.
+**Do I need a graph database to build a context graph?**
+Not to start. The value is in capturing approvals and exceptions with links to the records involved. A small team can do that in a structured table; a graph database earns its place when the volume of linked decisions makes tables hard to query.
 
-### Is a context graph the same as a decision record?
+**Is a context graph worth it for a small company?**
+Usually not as a first step. It pays off where decisions are frequent, exception-heavy and spread across many tools and people. Under that bar, a decision log in a shared table gets you most of the benefit.
 
-No. A decision trace captures part of a decision record automatically, usually the action, policy, approver and precedent. A decision record also holds the reason in full, a status, the expected outcome, a falsifier and a check date, which no tool can observe because they exist only when someone writes them down at the moment of decision.
-
-## Sources and notes
-
-- [Ashu Garg, AI's trillion-dollar opportunity: Context graphs](https://ashugarg.substack.com/p/ais-trillion-dollar-opportunity-context), 26 December 2025, co-written with Jaya Gupta. Investor essay; argument, not evidence.
-- [Foundation Capital, Context graphs, one month in](https://foundationcapital.com/context-graphs-one-month-in/), 30 January 2026. Investor follow-up summarising objections.
-- [Foundation Capital, Why context graphs are the missing layer for AI](https://foundationcapital.com/ai-context-graphs/), 16 January 2026. Podcast page with guests from Altimeter and PlayerZero; opinion.
-- [Glean, How do you build a context graph?](https://www.glean.com/blog/how-do-you-build-a-context-graph), 5 February 2026. Vendor blog describing its own product.
-- [Neo4j, What is a context graph?](https://neo4j.com/blog/agentic-ai/what-is-context-graph/), 4 August 2026. Vendor blog; byline and metadata name different authors.
-- [Arize, How context graphs turn agent traces into durable business assets](https://arize.com/blog/how-context-graphs-turn-agent-traces-into-durable-business-assets/), 8 January 2026. Vendor blog.
-- [Rasmussen et al., Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956), arXiv, 20 January 2025. Vendor research paper on its own product.
-- The field-by-field comparison with the decision record and the sizing guidance are **lowob**'s analysis.
-
-## Related research
-
-- [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
-- [What Is a Knowledge Graph (for AI)?](https://lowob.com/research/what-is-a-knowledge-graph/)
-- [What Is Decision Precedent in AI?](https://lowob.com/research/what-is-decision-precedent-in-ai/)
-- [Decision Record Template: Fields, Example and How to Use It](https://lowob.com/research/decision-record-template/)
-- [Five Invariants, From Two People to Ten Thousand](https://lowob.com/research/five-invariants-from-two-people-to-ten-thousand/)
+**Is a context graph the same as agent memory?**
+It's one form of it. Neo4j describes a context graph as memory for an agent that combines enterprise knowledge, conversation history and decision traces. The decision part, who approved what under which rule, is what sets it apart from a plain memory store.
 
 ## Next move
 
-Take the last pricing exception your team approved and check which parts of it a tool could have captured: the action, the approver, the policy. Then write down the parts no tool saw, the reason and the expected outcome, as a decision record.
+Write down your last five discount or refund exceptions this week, with approver, policy and reason. Then read [the enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/) and, if you're heading to vendors, take the [enterprise brain RFP guide](https://lowob.com/research/enterprise-brain-rfp-guide/) with you.
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Added a decision-trace diagram, a context graph vs knowledge graph table, IBM's and Neo4j's September 2026 definitions, an evaluation checklist and vendor questions; expanded the FAQ; linked the hub and RFP guide.
+- 2026-11-28: Edited and fact-checked before launch: verified all vendor definitions and dates; corrected the Foundation Capital essay date to December 22, 2025 and its example to match the essay; added an eighth FAQ on agent memory; shortened the description; added an SVG diagram and visual direction.
+- 2026-11-16: First published.
+
+## Sources
+
+- [Foundation Capital (Gupta and Garg): AI's trillion-dollar opportunity: context graphs, Dec 22, 2025](https://foundationcapital.com/context-graphs-ais-trillion-dollar-opportunity/)
+- [Glean: How do you build a context graph?, Feb 5, 2026](https://www.glean.com/blog/how-do-you-build-a-context-graph)
+- [Arize: How context graphs turn agent traces into durable business assets, Jan 8, 2026](https://arize.com/blog/how-context-graphs-turn-agent-traces-into-durable-business-assets/)
+- [Neo4j: Graphs, knowledge graphs and context graphs: which one do you need?, Sep 15, 2026](https://neo4j.com/blog/agentic-ai/context-graph-vs-knowledge-graph/)
+- [IBM Think: What is a context graph?, May 6, 2026](https://www.ibm.com/think/topics/context-graph)
+- [Rasmussen et al.: Zep, a temporal knowledge graph architecture for agent memory (arXiv, Jan 20, 2025)](https://arxiv.org/abs/2501.13956)
+- [Google: Introducing the Knowledge Graph: things, not strings, May 16, 2012](https://blog.google/products/search/introducing-knowledge-graph-things-not/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

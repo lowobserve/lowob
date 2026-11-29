@@ -1,86 +1,141 @@
-/* GROUND CONTROL / 2027 — refreshes the homepage board from /assets/gc-2027.json.
-   No dependencies. If the JSON can't be read, the HTML fallback stays and only the
-   day counts are worked out. The form itself is still handled by ground-control-entry.js. */
-(function () {
-  var root = document.querySelector('.gc27');
+(() => {
+  const root = document.querySelector("#ground-control-beta");
   if (!root) return;
+  const get = (key) => root.querySelector(`[data-gc27="${key}"]`);
+  const picked = new Set();
+  const dateLabel = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
+  const shortDate = new Intl.DateTimeFormat("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" });
+  const arrow = " →";
+  const field = root.querySelector("[name=markets_selected]");
 
-  var DATA_URL = '/assets/gc-2027.json';
-  var SHOW_GATES = 4;
-  var SOON_DAYS = 30;
-  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function make(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
 
-  function $(sel) { return root.querySelector('[data-gc27="' + sel + '"]'); }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  // Only permit same-site relative links from the editorial data file.
-  function internalHref(url, fallback) { return typeof url === 'string' && /^\/(?!\/)[^\s]*$/.test(url) ? url : fallback; }
-  function parse(iso) { var p = iso.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
-  function today() { var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
-  function daysLeft(iso) { return Math.round((parse(iso) - today()) / 86400000); }
-  function fmt(iso) { var d = parse(iso); return ('0' + d.getDate()).slice(-2) + ' ' + MONTHS[d.getMonth()]; }
-  function fmtLong(iso) { var d = parse(iso); return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
+  function refreshSelection() {
+    const buttons = [...get("chips").querySelectorAll("button[data-market]")];
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(picked.has(button.dataset.market)));
+    }
+    for (const card of get("calls").querySelectorAll("[data-call]")) {
+      const on = picked.has(card.dataset.call);
+      card.classList.toggle("is-picked", on);
+      card.querySelector("[data-call-status]").textContent = on ? "In your letter" : "Locked";
+    }
+    const count = picked.size;
+    const calls = count === 1 ? "call" : "calls";
+    const total = buttons.length;
+    get("count").textContent = count ? `${count} of ${total} in your letter` : "Pick a market to choose your calls";
+    get("cta").textContent = (count ? `Send me my ${count} ${calls}` : "Send me the 2027 forecast") + arrow;
+    get("second-cta").textContent = (count ? `Get my ${count} ${calls}` : "Get the forecast") + arrow;
+    field.value = buttons.map((button) => button.dataset.market).filter((id) => picked.has(id)).join(",");
+  }
 
-  // Day counts; drop anything already closed.
-  function tick() {
-    var rows = root.querySelectorAll('.gc27-gates li[data-date]');
-    var shown = 0;
-    for (var i = 0; i < rows.length; i++) {
-      var n = daysLeft(rows[i].getAttribute('data-date'));
-      var el = rows[i].querySelector('.gc27-days');
-      if (n < 0 || shown >= SHOW_GATES) { rows[i].hidden = true; continue; }
+  get("chips").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-market]");
+    if (!button) return;
+    const id = button.dataset.market;
+    if (picked.has(id)) picked.delete(id);
+    else picked.add(id);
+    refreshSelection();
+  });
+
+  function refreshDeadlines() {
+    const now = new Date();
+    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    let shown = 0;
+    for (const row of get("closing").querySelectorAll("li[data-date]")) {
+      const days = Math.round((Date.parse(row.dataset.date) - today) / 86400000);
+      row.hidden = days < 0 || shown >= 4;
+      if (row.hidden) continue;
       shown++;
-      el.textContent = n === 0 ? 'Closes today' : n === 1 ? '1 day' : n + ' days';
-      el.classList.toggle('is-soon', n <= SOON_DAYS);
+      const label = row.querySelector(".gc27-days");
+      label.textContent = days === 0 ? "Today" : days === 1 ? "1 day" : `${days} days`;
+      label.classList.toggle("is-soon", days <= 14);
     }
-    var list = $('closing');
-    if (list && shown === 0) list.innerHTML = '<li><span class="gc27-gate">New dates are being checked. The next letter has them.</span></li>';
+    const empty = get("closing").querySelector(".gc27-empty");
+    if (!shown && !empty) get("closing").append(make("li", "New dates are being checked.", "gc27-empty"));
+    else if (shown) empty?.remove();
   }
 
-  function render(d) {
-    if (d.lastVerified && $('verified')) $('verified').textContent = 'Last verified ' + fmtLong(d.lastVerified);
-
-    if (d.closing && d.closing.length && $('closing')) {
-      $('closing').innerHTML = d.closing.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }).map(function (g) {
-        var href = internalHref(g.url, '/research/ground-control/deadlines/');
-        return '<li data-date="' + esc(g.date) + '"><a class="gc27-gate-link" href="' + esc(href) + '" aria-label="View ' + esc(g.name) + ' in Ground Control">' +
-          '<time datetime="' + esc(g.date) + '">' + fmt(g.date) + '</time>' +
-          '<span class="gc27-gate"><b>' + esc(g.name) + '</b> ' + esc(g.gate) + '</span><span class="gc27-days"></span></a></li>';
-      }).join('');
-    }
-
-    if (d.findings && d.findings.length && $('findings')) {
-      $('findings').innerHTML = d.findings.slice(0, 3).map(function (f) {
-        return '<li><a href="' + esc(f.url) + '"><span class="gc27-tag">' + esc(f.tag) + '</span><b>' + esc(f.title) + '</b><span>' + esc(f.body) + '</span></a></li>';
-      }).join('');
-    }
-
-    if (d.forecast) {
-      if (d.forecast.body && $('forecast')) $('forecast').textContent = d.forecast.body;
-      if (d.forecast.markets && $('markets')) {
-        var examples = d.forecast.marketLinks || {};
-        $('markets').innerHTML = d.forecast.markets.map(function (market) {
-          var url = internalHref(examples[market], '/research/ground-control/directory/');
-          return '<a href="' + esc(url) + '" aria-label="View a Ground Control example for ' + esc(market) + '">' + esc(market) + '</a>';
-        }).join(' <span aria-hidden="true">·</span> ');
-      }
-    }
-
-    if (d.allDatesUrl && $('all-dates')) $('all-dates').setAttribute('href', d.allDatesUrl);
+  function renderData(data) {
+    get("verified").textContent = `Checked by hand · ${dateLabel.format(new Date(data.verified))}`;
+    if (data.issueDate) get("issue").textContent = `Issue 01 · The 2027 forecast · Ships ${dateLabel.format(new Date(data.issueDate))}`;
+    get("all-dates").href = data.allDatesUrl;
+    const chips = data.markets.map((market) => {
+      const button = make("button", market.label, "gc27-chip");
+      button.type = "button";
+      button.dataset.market = market.id;
+      return button;
+    });
+    const forecasts = data.markets.map((market) => {
+      const column = make("li", null, "gc27-call");
+      column.dataset.call = market.id;
+      const top = make("div");
+      const link = make("a", market.label);
+      link.href = market.url;
+      const status = make("span");
+      status.dataset.callStatus = "";
+      top.append(link, status);
+      const bars = make("span", null, "gc27-redacted");
+      bars.setAttribute("aria-hidden", "true");
+      column.append(top, bars, make("p", "+ What would prove it wrong"));
+      return column;
+    });
+    get("chips").replaceChildren(...chips);
+    get("calls").replaceChildren(...forecasts);
+    get("closing").replaceChildren(...data.deadlines.slice().sort((a, b) => a.date.localeCompare(b.date)).map((event) => {
+      const row = make("li");
+      row.dataset.date = event.date;
+      const anchor = make("a", null, "gc27-gate-link");
+      anchor.href = event.url;
+      const time = make("time", shortDate.format(new Date(event.date)));
+      time.dateTime = event.date;
+      const detail = make("span", null, "gc27-gate");
+      detail.append(make("b", event.name), make("span", event.gate));
+      anchor.append(time, detail, make("span", null, "gc27-days"));
+      const cal = make("a", "+ Calendar", "gc27-calendar");
+      cal.href = event.calendar;
+      cal.download = "";
+      cal.setAttribute("aria-label", `Add ${event.name} to Calendar`);
+      row.append(anchor, cal);
+      return row;
+    }));
+    get("findings").replaceChildren(...data.findings.map((finding) => {
+      const row = make("li");
+      const link = make("a");
+      link.href = finding.url;
+      link.append(make("span", finding.tag, "gc27-tag"), make("b", finding.title));
+      if (finding.body) link.append(make("span", finding.body));
+      row.append(link);
+      return row;
+    }));
   }
 
-  // Hide "See every date" until the Ground Control page is actually live.
-  function checkAllDates() {
-    var a = $('all-dates');
-    if (!a || !window.fetch) return;
-    fetch(a.getAttribute('href'), { method: 'HEAD' }).then(function (r) { if (!r.ok) a.hidden = true; }).catch(function () { a.hidden = true; });
+  async function load() {
+    try {
+      const response = await fetch("/assets/gc-2027.json", { cache: "no-cache" });
+      if (response.ok) renderData(await response.json());
+    } catch {
+      // The initial server-generated board is usable if the data request fails.
+    }
+    refreshSelection();
+    refreshDeadlines();
+    const allDates = get("all-dates");
+    try {
+      allDates.hidden = !(await fetch(allDates.href, { method: "HEAD" })).ok;
+    } catch {
+      allDates.hidden = true;
+    }
   }
 
-  tick();
-  checkAllDates();
-  if (window.fetch) {
-    fetch(DATA_URL, { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw r; return r.json(); })
-      .then(function (d) { render(d); tick(); checkAllDates(); })
-      .catch(function () { /* keep the HTML fallback */ });
-  }
+  refreshSelection();
+  refreshDeadlines();
+  load();
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) refreshDeadlines();
+  });
 })();

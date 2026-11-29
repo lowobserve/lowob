@@ -1,0 +1,217 @@
+# The Enterprise Brain in 2027: Buyers Pay for Context, Not Another Tool
+
+Source: https://lowob.com/research/enterprise-context-layer-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Function: Strategy
+Research checked: 2026-11-28
+
+> Summary: AI agents fail on missing context, not weak models. Why the context layer becomes a budget line in 2027, what Gartner predicts, and how to start one.
+
+**IN SHORT:** AI agents are only as good as what they know about your business. Gartner now tells data leaders to build a "context layer" (a shared, governed record of what your data means and how your business works) as core infrastructure. In 2027, that layer becomes something companies buy and build on purpose, because agents without it give confident, wrong answers.
+
+## The problem in one sentence
+
+Ask two teams what "active customer" means and you'll often get two answers. A human analyst knows which one the CFO uses. An AI agent doesn't, unless someone wrote it down in a place the agent can read.
+
+That gap is now the main reason AI projects stall. Gartner predicts that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk)). In a 2026 survey cited by Gartner, 63% of organizations said they either don't have, or aren't sure they have, the right data management practices for AI ([Neo4j, citing Gartner](https://neo4j.com/?p=405183)).
+
+If you already know this: the 60% figure is a prediction scoped to projects lacking AI-ready data, not a measurement across all AI projects. Treat it as direction.
+
+## 1. What a context layer is, in plain words
+
+A context layer is the part of your systems that tells an AI:
+
+- **What things mean.** "Revenue" means recognized revenue, net of refunds, in USD. (This part is often called a semantic layer.)
+- **How things relate.** This customer belongs to this account, which belongs to this region, owned by this person. (Often a knowledge graph.)
+- **How and why decisions were made.** We gave this discount because of this policy, approved by this person. (Sometimes called a context graph or decision record.)
+- **Who's allowed to see what.** Permissions that travel with the data.
+
+We've argued before that the enterprise brain is [a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/). The context layer is that record made usable by machines.
+
+## 2. What the analysts now say
+
+In 2026, Gartner moved from describing this to telling clients to build it:
+
+- In May 2026, Gartner advised data and analytics leaders to "establish a context layer as a core component" of their infrastructure, saying agentic AI outcomes depend on context including semantic representations of data ([Gartner, 11 May 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending)).
+- Gartner predicts 60% of agentic analytics projects relying solely on Model Context Protocol (MCP, a standard way for AI tools to connect to data sources) will fail because they lack a consistent semantic layer ([Gartner](https://www.gartner.com/en/articles/data-and-analytics-ai-success)).
+- Gartner's 2026 data predictions say that by 2030 universal semantic layers will be treated as critical infrastructure, alongside data platforms and cybersecurity ([Gartner, March 2026](https://www.gartner.com/en/newsroom/press-releases/2026-03-11-gartner-announces-top-predictions-for-data-and-analytics-in-2026)).
+
+**Why the MCP point matters:** MCP makes it easy to connect an agent to many systems. Connection is not understanding. An agent that can read your CRM and your billing system still doesn't know which "customer" field to trust. Plumbing without meaning gives you faster wrong answers.
+
+## 3. What practitioners report
+
+A 2026 VentureBeat survey of enterprises running agents found 57% had seen agents be confidently wrong, and only 25% ran a governed semantic layer (one governed definition of the business that every AI reads from) ([VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)). The same survey found 66% let agents push to production on automated evaluations alone, or were working toward it, while only 5% fully trusted those evaluations.
+
+Forrester describes "agentic sprawl" driven by governance gaps: agents built by different teams, on different definitions, with no shared record of what they did ([Forrester](https://forrester.com/blogs/the-state-of-agentic-ai-in-2026-companies-are-chasing-few-are-catching)).
+
+**What it means:** most companies have more agents than context. The fix isn't fewer agents. It's one shared source of meaning they all read from.
+
+![Bar chart from a 2026 VentureBeat survey: 66% push agents to production on automated evaluations or are working toward it, 57% have seen agents be confidently wrong, 25% run a governed semantic layer, 5% fully trust automated evaluations.](https://lowob.com/assets/research/2027/enterprise-context-layer-2027-1.svg)
+*Chart: lowob RESEARCH. Source: VentureBeat enterprise agent survey, 2026.*
+
+## 4. Why 2027 is when it becomes a budget line
+
+Three pressures land at once in 2027:
+
+1. **Agents move from drafting to acting.** An agent that drafts can be wrong cheaply. One that updates records or sends messages can't. Acting agents force the context question.
+2. **Audit and regulation.** The EU AI Act's high-risk obligations now apply from 2 December 2027 for stand-alone systems ([Orrick](https://www.orrick.com/de-DE/Insights/2026/05/EUs-Digital-Omnibus-on-AI-7-Key-Changes-You-Need-to-Know)). Proving what a system knew and why it decided requires a decision record.
+3. **Cost pressure.** Model prices are falling fast (see our [AI budgets piece](https://lowob.com/research/ai-budgets-2027/)), so buyers look for where the real cost and risk sit. It's in the data and context work.
+
+We're seeing more and more requests for proposals that name the context layer, the semantic layer or the enterprise brain directly. That's the shift: from "buy an AI tool" to "build the thing every AI tool reads from."
+
+## 5. Build, buy, or both
+
+There's no single product called "context layer" yet. Most companies assemble it from:
+
+| Piece | What it does | Typical owner |
+|---|---|---|
+| Semantic layer | One definition of each metric and entity | Data team |
+| Knowledge graph or entity store | How customers, accounts, products relate | Data or platform team |
+| Decision log | What was decided, by whom, on what basis | Ops, finance, legal |
+| Access controls | Who and what can see which data | Security |
+| Connectors (often MCP) | How agents reach each source | Platform team |
+
+**Our view:** buy the plumbing, own the meaning. Connectors and storage are commodities. The definitions, relationships and decision history are yours and are the asset. Don't let a vendor's schema become your company's definition of a customer by default.
+
+## 6. The plumbing is standardizing fast
+
+Two standards matured in 2026, and together they explain why the context layer is buildable now when it wasn't two years ago.
+
+**MCP for connection.** Model Context Protocol, the open standard Anthropic released in November 2024 for connecting AI agents to tools and data, went from experiment to default in about 18 months. Its SDKs hit 97 million monthly downloads by March 2026, and the protocol was donated to the Linux Foundation in December 2025, putting it on the same governance track as Kubernetes and PyTorch ([DEV Community](https://dev.to/akaranjkar08/mcp-hit-97m-downloads-what-developers-need-to-know-in-2026-1552)). Anthropic confirmed more than 10,000 active public MCP servers ([DreamFactory](https://www.dreamfactory.com/hub/mcp-server-statistics)). A July 2026 spec release made MCP servers stateless and added a formal deprecation policy with a 12-month minimum window, the kind of stability enterprises need ([CData](https://cdata.com/blog/2026-year-enterprise-ready-mcp-adoption)).
+
+Enterprise production use is real but partial. The most reliable survey we found, Stacklok's 2026 report, shows 41% of surveyed software organizations in limited or broad production with MCP servers ([Digital Applied](https://digitalapplied.com/blog/mcp-adoption-statistics-2026)). And security lags adoption: 38.7% of MCP servers analyzed operate without authentication ([DreamFactory](https://www.dreamfactory.com/hub/mcp-server-statistics)).
+
+**OSI for meaning.** The Open Semantic Interchange (OSI) specification went live on 27 January 2026 under an Apache 2.0 license. It's a vendor-neutral format for writing down semantic definitions (data sets, metrics, dimensions, relationships and context) so they can be read the same way across tools and AI agents ([Snowflake](https://www.snowflake.com/en/blog/open-semantic-interchanges-specs-finalized/)). Snowflake, Salesforce, dbt Labs and others launched the initiative in September 2025; the working group has since added members including Databricks and AtScale, and the project has moved to the Apache Foundation as Apache Ossie (Incubating) ([Tableau](https://www.tableau.com/de-de/blog/ending-semantic-drift-unified-business-logic-foundation)). The spec supports AI context directly, letting teams embed synonyms ("sales" means "purchases") and usage instructions inside the definitions ([Tableau](https://www.tableau.com/fr-fr/blog/ending-semantic-drift-unified-business-logic-foundation)).
+
+**Why both matter:** MCP is the road. OSI is the dictionary. You need both, and for the first time both are open standards you can adopt without betting on a single vendor.
+
+If you already know this: the practical consequence of OSI is portability. For fifteen years a company's metric definitions lived inside whichever BI tool it bought first. A portable semantic layer means you can switch BI tools or add agents without rebuilding definitions, which lowers the risk of investing in the layer now.
+
+![Four statistics on Model Context Protocol in 2026: 97 million SDK downloads a month, more than 10,000 public servers, 41% of software organizations in production, and 38.7% of servers without authentication.](https://lowob.com/assets/research/2027/enterprise-context-layer-2027-2.svg)
+*Chart: lowob RESEARCH. Source: DEV Community; DreamFactory; Digital Applied (citing Stacklok).*
+
+## 7. A maturity model you can use
+
+Most companies aren't at zero; they're somewhere in the middle. Here's a simple way to place yourself.
+
+| Level | What it looks like | Typical symptom |
+|---|---|---|
+| **0. Tribal** | Definitions live in people's heads and slide decks | Every meeting starts by arguing over numbers |
+| **1. Documented** | A data dictionary exists but nothing enforces it | Dashboards disagree with each other |
+| **2. Governed** | Key metrics defined once in a semantic layer, with owners | BI is consistent; AI still isn't wired to it |
+| **3. Connected** | Agents read definitions and data through governed connectors | Agent answers match the dashboard |
+| **4. Recorded** | Decisions and their reasons are logged and machine-readable | You can audit why an agent or person did something |
+
+Most of the companies we see sit at level 1. The jump from 1 to 2 delivers most of the value for the least money, because it fixes humans and machines at once.
+
+## 8. Build vs buy: what the market is telling you
+
+McKinsey's 2026 survey found nearly a third of organizations decided against buying at least one software product or feature because they could now build it in-house with agentic coding tools ([McKinsey](https://www.mckinsey.com/capabilities/퀀텀블랙/our-insights/the-state-of-ai)). That shifts the build-vs-buy line for context work too. Building a thin connector or a custom agent is cheaper than ever. Building good definitions is not; that's organizational work no tool does for you.
+
+Gartner's warning applies directly: CIOs risk overfunding visible AI budget items rather than their invisible foundations ([Gartner](https://www.gartner.com/en/documents/8234693)). The context layer is the invisible foundation.
+
+## 9. Three scenarios for 2027
+
+| Scenario | What happens | Signs it's happening |
+|---|---|---|
+| **Base case (our view)** | Context layer becomes a named budget line; OSI and MCP adoption grow; definitions work becomes the bottleneck | RFPs naming semantic or context layers; data governance roles rebranded around AI context |
+| **Upside** | Vendors ship strong off-the-shelf context layers for common functions (sales, finance) | Packaged "context" products with OSI support from major platforms |
+| **Downside** | Agent cancellations sour budgets before foundations get funded | Context work cut alongside failed pilots, repeating the cycle |
+
+## Key dates to watch
+
+| When | What | Why it matters |
+|---|---|---|
+| Through 2027 | Apache Ossie releases and member growth | Whether OSI becomes the default definition format |
+| Through 2027 | MCP spec updates under the Linux Foundation | Auth and enterprise features close the security gap |
+| 2 December 2027 | EU AI Act high-risk obligations | Decision records become a compliance need |
+| End of 2027 | Gartner's agentic cancellation prediction | Agent projects without context are the likeliest casualties |
+
+## The case against our view
+
+A fair objection: models keep getting better at inferring meaning from messy data, so maybe the context layer is a temporary crutch. If a model can read a CRM, a billing system and a Slack thread and work out which "customer" field the CFO trusts, the governed layer adds cost without much benefit. We think that's unlikely for regulated decisions, where you need a documented reason, not a good guess. But for low-stakes questions, smarter models may make a heavy semantic layer unnecessary.
+
+## Glossary
+
+- **Context layer:** the shared, governed record of what data means, how things relate, how decisions were made and who can see what.
+- **Semantic layer:** the part of the context layer that defines metrics and entities once, for every tool.
+- **Knowledge graph:** a database of entities and the relationships between them.
+- **MCP (Model Context Protocol):** an open standard for connecting AI agents to tools and data sources.
+- **OSI / Apache Ossie:** an open, vendor-neutral format for writing semantic definitions so tools and agents read them the same way.
+- **Decision log:** a record of what was decided, by whom and on what basis.
+
+## The 2027 call
+
+**Our call:** in 2027, "context layer" or "semantic layer" appears as a named line in a majority of serious enterprise AI RFPs, and the most common reason given for pausing an agent rollout is data and definitions, not model quality.
+
+**What would prove us wrong:** if model vendors ship agents that reliably infer business definitions from raw systems without a governed layer, and enterprises accept that in production. We'd see this as falling demand for semantic layer tooling while agent deployments keep growing.
+
+## What we'd do
+
+Start small, in one function. Commercial (sales, marketing, revenue) is a good first gateway because the definitions are contested and the stakes are visible.
+
+1. **Pick the 20 terms your leadership argues about.** Customer, pipeline, churn, qualified lead, revenue.
+2. **Write one definition for each, with an owner.** Plain words plus the exact field and logic.
+3. **Put the definitions where machines can read them.** A semantic layer in your warehouse or BI tool, not a slide.
+4. **Point one agent at it.** Measure how often it was wrong before and after.
+5. **Start a decision log for one process.** Discounts or approvals are good first candidates.
+
+## Common questions
+
+**What is a context layer for AI?**
+It's the shared record that tells AI systems what your data means, how things relate, how decisions were made, and who can see what. Gartner now advises data leaders to treat it as core infrastructure.
+
+**What's the difference between a semantic layer and a context layer?**
+A semantic layer defines metrics and entities (what "revenue" means). A context layer is broader: it includes the semantic layer plus relationships, decision history and permissions.
+
+**Isn't MCP enough to connect AI agents to company data?**
+MCP connects agents to data sources, but it doesn't tell them what the data means. Gartner predicts 60% of agentic analytics projects relying only on MCP will fail without a semantic layer.
+
+**Why do AI agents give wrong answers about company data?**
+Usually because definitions conflict across systems and nothing tells the agent which to use. In one 2026 survey, 57% of enterprises had seen agents be confidently wrong, and only 25% had a governed semantic layer.
+
+**Where should a company start building an enterprise brain?**
+With one function and the 20 terms people argue about most. Define them, assign owners, put the definitions where machines can read them, and test one agent against them.
+
+**What is the Open Semantic Interchange (OSI)?**
+An open, vendor-neutral specification for writing semantic definitions (metrics, dimensions, relationships and context) so different tools and AI agents interpret them the same way. Version 1 went live in January 2026 under Apache 2.0, and the project has moved to the Apache Foundation as Apache Ossie (Incubating).
+
+**How widely is MCP used?**
+Widely by developers: SDK downloads hit 97 million a month by March 2026, with more than 10,000 public servers. In enterprises, about 41% of surveyed software organizations had MCP servers in limited or broad production in 2026.
+
+**Is MCP secure?**
+Not by default. One analysis found 38.7% of MCP servers operate without authentication. Enterprises should run MCP through gateways with access control and logging.
+
+**How long does it take to build a context layer?**
+A first useful version for one function (20 key terms, owners, a governed semantic layer, one agent) can take weeks. The full enterprise record is a multi-year program.
+
+**Who should own the context layer?**
+Shared ownership works best: the data team owns the platform, business leaders own the definitions, and security owns access. One person should be accountable for keeping definitions current.
+
+## Next move
+
+Book 60 minutes with your sales, finance and data leads. Agree on one definition of "customer." If you can't do it in the hour, you've found your first context layer project.
+
+## Method and limits
+
+Analyst predictions (Gartner) are forecasts, not measurements. Practitioner figures come from a VentureBeat survey and Forrester research with different samples. Our observation about RFPs reflects requests we see directly and is not a market-wide count. Product categories here are evolving and vendors use the terms differently.
+
+## References
+
+1. Gartner, Lack of AI-ready data puts AI projects at risk. https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk
+2. Gartner, Lack of semantics causes inaccurate AI agents and wasted spending (11 May 2026). https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending
+3. Gartner, Data is stepping out of AI's shadow. https://www.gartner.com/en/articles/data-and-analytics-ai-success
+4. Gartner, Top predictions for data and analytics in 2026 (11 March 2026). https://www.gartner.com/en/newsroom/press-releases/2026-03-11-gartner-announces-top-predictions-for-data-and-analytics-in-2026
+5. VentureBeat, enterprise agent survey 2026. https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less
+6. Forrester, The State of Agentic AI in 2026. https://forrester.com/blogs/the-state-of-agentic-ai-in-2026-companies-are-chasing-few-are-catching
+7. Orrick, EU Digital Omnibus on AI: 7 key changes (May 2026). https://www.orrick.com/de-DE/Insights/2026/05/EUs-Digital-Omnibus-on-AI-7-Key-Changes-You-Need-to-Know
+8. Neo4j, citing Gartner on AI-ready data. https://neo4j.com/?p=405183
+9. DEV Community, MCP hit 97M downloads. https://dev.to/akaranjkar08/mcp-hit-97m-downloads-what-developers-need-to-know-in-2026-1552
+10. DreamFactory, MCP server statistics 2026. https://www.dreamfactory.com/hub/mcp-server-statistics
+11. CData, Why 2026 is the critical year for enterprise-ready MCP adoption. https://cdata.com/blog/2026-year-enterprise-ready-mcp-adoption
+12. Digital Applied, MCP adoption statistics 2026 (citing Stacklok). https://digitalapplied.com/blog/mcp-adoption-statistics-2026
+13. Snowflake, Open Semantic Interchange specification now live (27 January 2026). https://www.snowflake.com/en/blog/open-semantic-interchanges-specs-finalized/
+14. Tableau, Ending semantic drift (Apache Ossie). https://www.tableau.com/de-de/blog/ending-semantic-drift-unified-business-logic-foundation
+15. McKinsey, The state of AI in 2026. https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+16. Gartner, Avoid the AI budget trap (August 2026). https://www.gartner.com/en/documents/8234693

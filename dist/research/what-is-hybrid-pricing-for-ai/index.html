@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Hybrid Pricing for AI Products?</title><link href="https://lowob.com/research/what-is-hybrid-pricing-for-ai/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-hybrid-pricing-for-ai/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Hybrid pricing combines a fixed platform or seat fee with usage or outcome charges. Models compared, real examples from Intercom, Salesforce and HubSpot, and margin math." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Hybrid Pricing for AI Products?" name="twitter:title"/><meta content="Hybrid pricing combines a fixed platform or seat fee with usage or outcome charges. Models compared, real examples from Intercom, Salesforce and HubSpot, and margin math." name="twitter:description"/><meta content="https://lowob.com/research/what-is-hybrid-pricing-for-ai/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Hybrid Pricing for AI Products?" property="og:title"/><meta content="Hybrid pricing combines a fixed platform or seat fee with usage or outcome charges. Models compared, real examples from Intercom, Salesforce and HubSpot, and margin math." property="og:description"/><meta content="https://lowob.com/research/what-is-hybrid-pricing-for-ai/" property="og:url"/><meta content="https://lowob.com/research/what-is-hybrid-pricing-for-ai/share.png" property="og:image"/><meta content="What Is Hybrid Pricing for AI Products?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Hybrid Pricing for AI Products?", "description": "Hybrid pricing combines a fixed platform or seat fee with usage or outcome charges. Models compared, real examples from Intercom, Salesforce and HubSpot, and margin math.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-hybrid-pricing-for-ai/", "url": "https://lowob.com/research/what-is-hybrid-pricing-for-ai/", "citation": ["https://www.intercom.com/pricing", "https://www.salesforce.com/agentforce/pricing/", "https://www.hubspot.com/products/artificial-intelligence/credits", "https://www.hubspot.com/pricing/suite"], "image": "https://lowob.com/research/what-is-hybrid-pricing-for-ai/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Hybrid Pricing for AI Products?", "item": "https://lowob.com/research/what-is-hybrid-pricing-for-ai/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is hybrid pricing for AI?", "acceptedAnswer": {"@type": "Answer", "text": "A pricing model that combines a fixed fee, such as a platform fee or per-seat price, with a variable charge based on usage or outcomes. The fixed part covers access and baseline cost; the variable part scales with the work the AI does."}}, {"@type": "Question", "name": "What is platform fee plus usage pricing?", "acceptedAnswer": {"@type": "Answer", "text": "A common hybrid where the customer pays a flat recurring fee for access, often with some usage included, then pays per unit beyond that, such as per credit, per task or per resolved conversation."}}, {"@type": "Question", "name": "Why is hybrid pricing popular for AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "Because AI has a real cost every time it runs. Pure seat pricing loses money on heavy users, and pure usage pricing makes revenue hard to forecast. A hybrid gives the vendor a floor and keeps price tied to cost."}}, {"@type": "Question", "name": "What are examples of hybrid AI pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Intercom charges per seat plus $0.99 per Fin outcome. Salesforce sells Agentforce as per-user add-ons or as Flex Credits at $0.005 each. HubSpot includes monthly credits with its subscriptions and sells more at $10 per 1,000."}}, {"@type": "Question", "name": "Is hybrid pricing the same as usage-based pricing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Usage-based pricing charges only for what's used. Hybrid adds a fixed component on top, so the customer pays something even in a quiet month."}}, {"@type": "Question", "name": "When shouldn't you use hybrid pricing?", "acceptedAnswer": {"@type": "Answer", "text": "When usage is flat and predictable, a simple subscription is easier to sell. When your buyer can't forecast usage at all, such as in an early pilot, a hybrid can feel like two bills; a fixed pilot fee may close faster."}}, {"@type": "Question", "name": "How do you set the platform fee?", "acceptedAnswer": {"@type": "Answer", "text": "Start from what it costs you to serve a customer who barely uses the product, add the value of anything that isn't metered (integrations, support, admin), and make sure the fee alone covers that baseline with margin."}}, {"@type": "Question", "name": "What's the difference between an included allowance and a minimum commit?", "acceptedAnswer": {"@type": "Answer", "text": "An included allowance comes with the fixed fee and usually expires each month if unused. A minimum commit is a promise to spend a set amount over a term, usually in exchange for a lower unit rate, and you pay it whether or not you use it."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Hybrid Pricing for AI Products?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Hybrid pricing combines a fixed fee, such as a platform fee or per-seat price, with a variable charge for usage or outcomes.</strong> The fixed part gives the vendor predictable revenue and covers baseline cost. The variable part scales with the work the AI actually does. For AI agents, where every run has a real compute cost, it's fast becoming the default.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Seats alone lose money on heavy users. Usage alone makes revenue lumpy and buyers nervous. Hybrid pricing takes a floor from one and a meter from the other. The hard part isn't choosing it; it's setting the fee, the included allowance and the overage rate so margin holds at both ends.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>Fixed fee (platform or seat) plus variable charge (usage or outcome)</td>
+</tr>
+<tr>
+<td>Common shapes</td>
+<td>Platform fee plus usage; seat plus included credits plus overage; seat plus per-outcome fee</td>
+</tr>
+<tr>
+<td>Intercom</td>
+<td>$19 (new-customer discount from $29) to $132 per seat a month on annual billing, plus $0.99 per Fin outcome; Fin Voice $1.99</td>
+</tr>
+<tr>
+<td>Salesforce Agentforce</td>
+<td>$125 per user a month add-ons (Sales, Service, Field Service), or Flex Credits at $0.005 each (20 credits per action)</td>
+</tr>
+<tr>
+<td>Salesforce bundle</td>
+<td>Agentforce 1 Editions from $550 per user a month, including 2.5M Flex Credits per org per year</td>
+</tr>
+<tr>
+<td>HubSpot</td>
+<td>Customer Platform includes 500, 5,000 or 10,000 credits a month (Starter, Professional, Enterprise); capacity packs $10 per 1,000 credits; unused credits expire monthly</td>
+</tr>
+<tr>
+<td>Prices checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-does-hybrid-pricing-work">How does hybrid pricing work?</h2>
+<p>The customer pays two things on one invoice: a fixed amount that doesn't change month to month, and a variable amount that tracks usage or results.</p>
+<p>The fixed part usually buys access: the platform, a number of seats, integrations, admin and support, and often an included allowance of usage. The variable part kicks in for usage beyond the allowance, or for every outcome the AI delivers. For the two pure models it borrows from, see <a href="/research/what-is-seat-based-pricing-for-ai/">what seat-based pricing for AI is</a> and <a href="/research/what-is-outcome-based-pricing-for-ai/">what outcome-based pricing for AI is</a>.</p>
+<blockquote>
+<p><strong>If you already know this:</strong> the included allowance is the lever most teams get wrong. Too small and every customer hits overage in month one and feels nickel-and-dimed. Too large and you've rebuilt seat pricing with a heavy-user problem.</p>
+</blockquote>
+<h2 id="how-do-hybrid-models-compare-with-the-alternatives">How do hybrid models compare with the alternatives?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th scope="col">What the customer pays</th>
+<th scope="col">Vendor revenue</th>
+<th scope="col">Buyer predictability</th>
+<th scope="col">Risk for the vendor</th>
+<th scope="col">Good fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Seat only</strong></td>
+<td>Fixed per user</td>
+<td>Predictable</td>
+<td>High</td>
+<td>Heavy users erode margin</td>
+<td>Copilots used by every employee at similar intensity</td>
+</tr>
+<tr>
+<td><strong>Usage only</strong></td>
+<td>Per credit, token or task</td>
+<td>Lumpy</td>
+<td>Low</td>
+<td>Revenue swings, hard to forecast</td>
+<td>Developer APIs</td>
+</tr>
+<tr>
+<td><strong>Outcome only</strong></td>
+<td>Per resolved ticket, booked meeting</td>
+<td>Lumpy</td>
+<td>Medium</td>
+<td>Disputes over what counts</td>
+<td>Clear, measurable jobs</td>
+</tr>
+<tr>
+<td><strong>Platform fee plus usage</strong></td>
+<td>Flat fee, then per unit</td>
+<td>Floor plus upside</td>
+<td>Medium</td>
+<td>Fee set too low to cover baseline</td>
+<td>Agents and workflow automation</td>
+</tr>
+<tr>
+<td><strong>Seat plus included credits plus overage</strong></td>
+<td>Per user, allowance, then per credit</td>
+<td>Floor plus upside</td>
+<td>Medium to high</td>
+<td>Allowance mis-sized</td>
+<td>Suites adding AI to existing seats</td>
+</tr>
+<tr>
+<td><strong>Seat plus per-outcome fee</strong></td>
+<td>Per user, then per result</td>
+<td>Floor plus upside</td>
+<td>Medium</td>
+<td>Outcome definition</td>
+<td>Support and service AI</td>
+</tr>
+</tbody>
+</table></div>
+<p>We compare all three families in depth in <a href="/research/seats-usage-or-outcomes/">seats, usage or outcomes</a>.</p>
+<h2 id="what-do-real-hybrid-prices-look-like">What do real hybrid prices look like?</h2>
+<p>Three large vendors each run a different hybrid. Prices below are from their own pricing pages, checked November 28, 2026.</p>
+<p><strong>Intercom: seat plus per-outcome.</strong> Support teams pay per seat (Essential $19, a new-customer discount from $29; Advanced $85; Expert $132; all per month on annual billing). Advanced includes 20 free Lite seats and Expert 50. The Fin AI Agent is charged at $0.99 per outcome on every plan, at most once per conversation, and refunded if the conversation is reopened. Voice outcomes cost $1.99. The seat pays for humans; the outcome fee pays for the AI's work.</p>
+<p><strong>Salesforce Agentforce: a menu of hybrids.</strong> You can buy Agentforce per user, at $125 a month for the Sales, Service and Field Service add-ons or $150 for Industries. Or you can pay by consumption with Flex Credits at $500 per 100,000 ($0.005 each), where an action burns 20 credits, about $0.10. A $5 per user a month Agentforce User License requires Flex Credits. And Agentforce 1 Editions start at $550 per user a month with 2.5M Flex Credits per org per year included. That last one is the classic hybrid: seat price with an included pool.</p>
+<p><strong>HubSpot: subscription plus included credits plus packs.</strong> HubSpot subscriptions include a monthly credit allowance that varies by product and tier: on the Customer Platform it's 500 credits on Starter, 5,000 on Professional and 10,000 on Enterprise. Agents burn credits per action: 50 per resolved customer agent conversation, 100 per lead for the prospecting agent, 1,000 per piece of content. Extra capacity costs $10 per 1,000 credits. Credits refresh monthly and unused ones expire. For how those burn rates turn into bills, see <a href="/research/ai-credits-explained/">AI credits explained</a>.</p>
+<h2 id="what-does-the-margin-math-look-like">What does the margin math look like?</h2>
+<p>Hybrid pricing protects margin at both ends of your customer base. Here's an illustrative example with made-up numbers for a single AI agent product.</p>
+<p><strong>Assumptions (illustrative):</strong></p>
+<ul>
+<li>Platform fee: $2,000 a month. Usage fee: $0.50 per task.</li>
+<li>Your cost to serve: $400 a month per customer (hosting, support) plus $0.15 per task in inference.</li>
+<li>Customer A runs 1,000 tasks a month. Customer B runs 20,000.</li>
+</ul>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Pricing</th>
+<th scope="col">Customer A revenue / cost / margin</th>
+<th scope="col">Customer B revenue / cost / margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hybrid:</strong> $2,000 + $0.50 per task</td>
+<td>$2,500 / $550 / <strong>78%</strong></td>
+<td>$12,000 / $3,400 / <strong>72%</strong></td>
+</tr>
+<tr>
+<td><strong>Flat only:</strong> $2,500 a month</td>
+<td>$2,500 / $550 / <strong>78%</strong></td>
+<td>$2,500 / $3,400 / <strong>minus 36%</strong></td>
+</tr>
+<tr>
+<td><strong>Usage only:</strong> $0.60 per task</td>
+<td>$600 / $550 / <strong>8%</strong></td>
+<td>$12,000 / $3,400 / <strong>72%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Flat pricing makes money on the light user and loses it on the heavy one. Usage pricing does the reverse: the light user barely covers the $400 baseline. The hybrid keeps both customers above 70%.</p>
+<p>Two formulas to keep handy:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>gross margin = (fee + units × price − baseline cost − units × unit cost) ÷ (fee + units × price)
+fee floor    = baseline cost ÷ (1 − target margin)
+</code></pre></div>
+<p>With a $400 baseline and a 75% target margin, the platform fee should be at least $1,600. Below that, light users are a loss before they run a single task.</p>
+<h2 id="how-do-you-design-a-hybrid-price">How do you design a hybrid price?</h2>
+<ol>
+<li><strong>Find your baseline cost per customer</strong> with zero usage: hosting, support, onboarding amortized over a year.</li>
+<li><strong>Set the fixed fee</strong> to cover baseline at your target margin (the fee floor), then price up for unmetered value such as integrations and admin.</li>
+<li><strong>Pick one value metric</strong> for the variable part: a task, a resolution, a credit. One. Two meters on one product confuse buyers.</li>
+<li><strong>Size the allowance</strong> so a typical customer uses 60 to 80% of it. Light users feel they got value; heavy users see overage as a sign of success.</li>
+<li><strong>Set the overage rate</strong> above your unit cost by at least your target margin, and publish it.</li>
+<li><strong>Give buyers controls:</strong> usage caps, alerts and a forecast. Intercom's refund on reopened conversations is a good example of a trust feature.</li>
+<li><strong>Offer a commit option</strong> for large customers who want a lower rate in exchange for a floor; see <a href="/research/what-is-a-minimum-commit/">what a minimum commit is</a>.</li>
+</ol>
+<h2 id="when-is-hybrid-pricing-the-wrong-choice">When is hybrid pricing the wrong choice?</h2>
+<p>Hybrid isn't always worth the complexity. Skip it when:</p>
+<ul>
+<li><strong>Usage is flat and predictable.</strong> If every customer uses roughly the same amount, a subscription is simpler to sell and to bill.</li>
+<li><strong>You're in a pilot.</strong> A buyer who can't forecast usage may stall on a variable line. A fixed pilot fee with a usage cap often closes faster; switch to hybrid at renewal.</li>
+<li><strong>Your unit cost is negligible.</strong> If inference is a rounding error in your cost of goods, the meter adds friction without protecting margin.</li>
+<li><strong>You can't measure the variable unit reliably.</strong> If you and the customer can't agree on a count, you'll spend the margin on disputes.</li>
+<li><strong>Procurement needs one number.</strong> Some enterprise buyers need a fixed annual figure; offer a committed hybrid instead of an open meter.</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Calculate your baseline cost per customer and the fee floor this week.</li>
+<li>Pull last quarter's usage by customer and plot it; find your light, typical and heavy users.</li>
+<li>Model flat, usage and hybrid pricing for those three customers, as in the table above.</li>
+<li>Choose one variable unit you can count and the customer can verify.</li>
+<li>Size the included allowance at the typical customer's usage.</li>
+<li>Test the new price on new deals for one quarter before moving existing customers.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is hybrid pricing for AI?</h3><p>
+A pricing model that combines a fixed fee, such as a platform fee or per-seat price, with a variable charge based on usage or outcomes. The fixed part covers access and baseline cost; the variable part scales with the work the AI does.</p><h3>What is platform fee plus usage pricing?</h3><p>
+A common hybrid where the customer pays a flat recurring fee for access, often with some usage included, then pays per unit beyond that, such as per credit, per task or per resolved conversation.</p><h3>Why is hybrid pricing popular for AI agents?</h3><p>
+Because AI has a real cost every time it runs. Pure seat pricing loses money on heavy users, and pure usage pricing makes revenue hard to forecast. A hybrid gives the vendor a floor and keeps price tied to cost.</p><h3>What are examples of hybrid AI pricing?</h3><p>
+Intercom charges per seat plus $0.99 per Fin outcome. Salesforce sells Agentforce as per-user add-ons or as Flex Credits at $0.005 each. HubSpot includes monthly credits with its subscriptions and sells more at $10 per 1,000.</p><h3>Is hybrid pricing the same as usage-based pricing?</h3><p>
+No. Usage-based pricing charges only for what's used. Hybrid adds a fixed component on top, so the customer pays something even in a quiet month.</p><h3>When shouldn't you use hybrid pricing?</h3><p>
+When usage is flat and predictable, a simple subscription is easier to sell. When your buyer can't forecast usage at all, such as in an early pilot, a hybrid can feel like two bills; a fixed pilot fee may close faster.</p><h3>How do you set the platform fee?</h3><p>
+Start from what it costs you to serve a customer who barely uses the product, add the value of anything that isn't metered (integrations, support, admin), and make sure the fee alone covers that baseline with margin.</p><h3>What's the difference between an included allowance and a minimum commit?</h3><p>
+An included allowance comes with the fixed fee and usually expires each month if unused. A minimum commit is a promise to spend a set amount over a term, usually in exchange for a lower unit rate, and you pay it whether or not you use it.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run the three-customer margin table on your own numbers this week. If one column goes negative, you've found your pricing problem. Then compare the options in <a href="/research/seats-usage-or-outcomes/">seats, usage or outcomes</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: confirmed Intercom, Salesforce and HubSpot prices; noted that Intercom's $19 Essential seat is a new-customer discount from $29; added HubSpot's Customer Platform credit allowances and the Lite seat counts; checked the margin math; added an eighth FAQ on allowances vs minimum commits; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.intercom.com/pricing">Intercom: Pricing</a></li>
+<li><a href="https://www.salesforce.com/agentforce/pricing/">Salesforce: Agentforce pricing</a></li>
+<li><a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot Credits</a></li>
+<li><a href="https://www.hubspot.com/pricing/suite">HubSpot pricing: Customer Platform</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-does-hybrid-pricing-work">How does hybrid pricing work?</a></li><li><a href="#how-do-hybrid-models-compare-with-the-alternatives">How do hybrid models compare with the alternatives?</a></li><li><a href="#what-do-real-hybrid-prices-look-like">What do real hybrid prices look like?</a></li><li><a href="#what-does-the-margin-math-look-like">What does the margin math look like?</a></li><li><a href="#how-do-you-design-a-hybrid-price">How do you design a hybrid price?</a></li><li><a href="#when-is-hybrid-pricing-the-wrong-choice">When is hybrid pricing the wrong choice?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

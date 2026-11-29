@@ -1,115 +1,156 @@
-# What Is Marketing Mix Modeling? A Small-Company Guide
+# What Is Marketing Mix Modeling (MMM)? A Small-Company Guide With a Worked Example
 
 Source: https://lowob.com/research/what-is-marketing-mix-modeling/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-24 · Updated: 2026-11-17
-Function: Distribution
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-24
+Function: Growth
+Research checked: 2026-11-28
 
-> Summary: Marketing mix modelling estimates each channel's total contribution to an outcome from aggregate weekly data, without tracking individuals. Google's Meridian and Meta's Robyn have made the method free, but both are clear that it needs history, variation and calibration. Combined with attribution and incrementality tests, it gives the most honest picture a company can assemble.
+> Summary: Marketing mix modeling estimates what each channel contributed to sales using weekly totals, not user tracking. How it works, what data it needs, Meridian vs Robyn, and a worked example.
 
-Marketing mix modelling (MMM) is a statistical method that estimates how much each marketing channel, and other factors such as price and seasonality, contributed to an outcome. It works from aggregate weekly data and does not track any individual, which is why it has returned as individual tracking has declined. Google's Meridian and Meta's Robyn have made the software free. Both are clear about what it needs: history, real variation in spend, and experiments to calibrate it. The results are rough, and combined with attribution and incrementality tests they are the most honest picture a company can assemble.
+<section id="answer">
 
-MMM was built for large consumer companies with years of data and television budgets. A version of it now works for companies much smaller than that, provided they accept what the method can and cannot tell them.
+**Marketing mix modeling (MMM) is a statistical method that estimates how much each channel, and factors like price and seasonality, contributed to sales, using weekly totals rather than tracking individual users.** Google's Meridian and Meta's Robyn are free open-source tools for it. Both need at least a year or two of weekly data and real variation in spend, and work best checked against experiments.
 
-## What it does
+</section>
 
-Given a history of spend by channel and outcomes over the same periods, the model estimates the relationship between each channel's spend and the outcome. It allows for two things a simple regression misses. Google researchers set them out in the 2017 paper behind much of the current tooling: advertising "usually has lag effects and diminishing returns." The lag is called carryover or adstock, the decaying effect of an ad after it runs. The diminishing return is called saturation or shape: each extra dollar buys less than the last.
+**IN SHORT:** Attribution tells you what a buyer touched; MMM estimates what each channel caused over time, including offline and untrackable channels. It's rough, it needs history, and it can't measure a channel whose spend never changes. For a small company, a small model refreshed quarterly and calibrated with one or two holdout tests is the honest version.
 
-The model also includes factors the company does not control, so they are not mistaken for channel effects. The output is an estimate of each channel's contribution, its return at the current spend, and, with care, what would happen if spend were shifted between channels.
+## Key facts
 
-| Method | Question it answers | Data it needs | Main weakness |
+| | |
+| --- | --- |
+| What it estimates | Each channel's contribution to an outcome, plus return on spend |
+| Data unit | Weekly (or monthly) totals per channel |
+| Minimum history (Robyn guide) | Two years of weekly data, or four to five years monthly |
+| Rule of thumb (Robyn guide) | About 10 observations per independent variable |
+| Meridian's warning | 104 weekly points for a 26-parameter model is about 4 per parameter: too few for reliable estimates |
+| Free tools | Google Meridian (open to everyone since January 2025), Meta Robyn, PyMC-Marketing |
+| Best paired with | Incrementality tests (holdouts, geo-lift) |
+| Refresh | Quarterly for most small companies |
+
+## How does MMM work?
+
+MMM fits a regression of your outcome, say weekly sales, on weekly spend in each channel plus control factors. Two adjustments make it marketing-specific:
+
+1. **Adstock (carryover).** Advertising this week keeps working for a few weeks. The model spreads each week's spend into later weeks with a decay rate.
+2. **Saturation (diminishing returns).** The tenth thousand dollars in a channel buys less than the first. The model bends each channel's effect into a curve that flattens.
+
+The output is each channel's estimated contribution, its return on spend, and a response curve showing where extra money would do the most.
+
+## A worked example (illustrative)
+
+A B2B software company with $60,000 a month across five channels, two years of weekly data and weekly qualified pipeline as the outcome. These numbers are invented to show how to read results, not benchmarks.
+
+| Channel | Monthly spend | Estimated share of pipeline | Return on spend | Where it sits on its curve |
+| --- | --- | --- | --- | --- |
+| Paid search | $20,000 | 28% | 1.9x | Flattening: more spend buys little |
+| LinkedIn ads | $15,000 | 14% | 1.3x | Middle |
+| Events | $12,000 | 12% | 1.4x | Lumpy; wide uncertainty |
+| Content and SEO | $8,000 | 18% | 3.1x | Rising: room to grow |
+| Partner co-marketing | $5,000 | 9% | 2.5x | Rising |
+| Baseline (brand, word of mouth, seasonality) | | 19% | | |
+
+**How to read it:** don't cut paid search because its return is lower; check whether it's saturated, then test moving $3,000 to content for a quarter and see whether the model and a holdout agree. Wide uncertainty on events means the model can't tell you much there; that's a signal to run an experiment, not to trust the point estimate.
+
+## Attribution vs incrementality vs MMM
+
+| Method | Question it answers | Needs | Weakness |
 | --- | --- | --- | --- |
-| Attribution | Which touches preceded each conversion? | User-level tracking | Counts presence, not cause |
+| Attribution | Which touches came before each conversion? | User-level tracking | Counts presence, not cause |
 | Incrementality test | What did this channel cause, in this window? | A holdout group or region | One channel, one period at a time |
-| Marketing mix model | What did each channel contribute, in total, over time? | Two-plus years of weekly aggregate data | Rough, and sensitive to assumptions |
+| Marketing mix model | What did each channel contribute over time? | One to two years or more of weekly totals | Rough; sensitive to assumptions |
 
-Unlike attribution, which assigns credit to touches on converting customers, MMM attempts to measure the total effect of a channel, including the customers it influenced without a trackable touch. Unlike incrementality tests, it does not require holding anything out; it infers from natural variation in spend and outcomes. Our piece on [attribution versus incrementality](https://lowob.com/research/attribution-vs-incrementality/) covers the other two.
+Use them together: MMM for the overall picture, tests to check the biggest claims, attribution for day-to-day optimization within a channel.
 
-## The tools: Meridian and Robyn
+## Meridian vs Robyn vs PyMC-Marketing
 
-Two open-source packages from the largest ad platforms have changed who can run MMM.
+| | Google Meridian | Meta Robyn | PyMC-Marketing |
+| --- | --- | --- | --- |
+| Approach | Bayesian | Ridge regression with automated search over carryover and saturation | Bayesian |
+| Language | Python | R (with Python options) | Python |
+| Use experiment results | Yes, as priors | Yes, as calibration | Yes, as priors |
+| Geo-level data | Supported | Mainly national | Supported |
+| Best for | Teams that want uncertainty estimates and experiment priors | Teams that want fast automated model search | Teams already using Python and Bayesian tools |
+| Cost | Free; your analyst's time | Free; your analyst's time | Free; your analyst's time |
 
-**Meridian** is Google's. It opened to all marketers in January 2025, after testing with hundreds of brands. It is Bayesian: it combines prior knowledge with the data, and lets results from incrementality experiments be added as priors. It can use reach and frequency, not only impressions, and works at national or regional (geo) level.
+All three are free to download and expensive to staff. Expect a capable analyst to need several weeks for a first credible model.
 
-**Robyn** is Meta's. It uses ridge regression, which handles channels whose spend moves together better than ordinary regression, and tunes adstock and saturation settings within ranges the analyst sets. Its documentation includes an analyst's guide that is one of the clearest public statements of what an MMM needs.
+## What MMM needs: the data checklist
 
-Both are built by companies that sell advertising. The code is open and inspectable, which is the main safeguard. The assumptions, priors and channel definitions are still the analyst's, and they decide the answer.
-
-## What it needs
-
-**Enough history.** Robyn's guide is direct: "an MMM will need a minimum of two years of historical weekly data." With only monthly data, it suggests four to five years.
-
-**Enough data per thing being estimated.** Robyn recommends about ten observations per independent variable. Meridian frames the same point as data points per model parameter, and is more cautious. Its own worked example: two years of weekly national data, 104 points, for a model with 26 parameters gives about four points per parameter, and "this sample size is too low to estimate the model reliably." Three years for ten parameters might "glean some directional information." The fix is fewer channels, more history, or regional data.
-
-**Real variation in spend.** If a channel was always on at the same level, the model cannot tell what it did. Meridian notes that insufficient variation in spend "adversely impacts national models."
-
-**Clean, consistent data.** Spend, impressions where available, and outcomes, all by week, all defined the same way throughout.
-
-**Knowledge of the external factors.** Pricing changes, launches, seasonality, competitor events, platform policy changes, so they can be included rather than mistaken for channel effects.
-
-**Experiments to calibrate it.** Robyn's guide says "we strongly recommend using experimental and causal results that are considered to be the ground truth to calibrate MMM", and warns against using low-confidence ones. Meridian accepts experiment results as priors. And someone who understands both the statistics and the business, because a model will produce a confident answer to a badly posed question.
-
-> A mix model will produce a confident answer to a badly posed question. The variation in the data, not the software, decides what it can know.
+- [ ] One to two years or more of weekly spend by channel
+- [ ] The same weeks of your outcome (sales, pipeline, sign-ups)
+- [ ] Controls: price changes, promotions, launches, holidays, seasonality
+- [ ] Real variation in spend for every channel you want to measure
+- [ ] Notes on anything unusual (outages, PR spikes, stock-outs)
+- [ ] At least one incrementality result to calibrate against
 
 ## Where it goes wrong
 
-Too little variation, so the model attributes outcomes to whatever happened to move. Channels that were turned on and off together, so their effects cannot be separated; Robyn's guide calls this multicollinearity and recommends checking correlations before modelling. Outcomes with long lags, where this quarter's result reflects last quarter's spend. Over-trust in point estimates that have wide uncertainty: the 2017 Google paper found that with small samples the priors strongly shape the results and may bias them, and that the recommended optimal mix has high variance. And the temptation to use the model to justify a plan already decided, by adjusting assumptions until it agrees.
+- **No variation.** A channel with flat spend can't be measured. You have to vary it on purpose.
+- **Too many channels for the data.** Split into 15 channels with two years of data and the model is guessing.
+- **Correlated channels.** If search and social always rise together, the model can't separate them.
+- **Wrong outcome.** Modeling revenue for a business with a six-month sales cycle mixes this quarter's marketing with last year's.
+- **Treating outputs as precise.** A 1.9x return is an estimate with a range. Report the range.
 
 ## A lightweight version for a small company
 
-A company with a year or two of weekly data across four to eight channels can run a simple model with Meridian or Robyn. At that size, the documentation's own arithmetic says to keep the model small: group minor channels, keep only the controls that matter, and treat the output as directional. The results will be rough. They will also be more informative than a platform's attribution report, because they attempt to answer the right question.
-
-The practical approach is to combine three things: attribution for running the week, one or two incrementality tests per quarter on the biggest channels, and a simple mix model refreshed quarterly to check that the whole picture is consistent. The tests also calibrate the model. Where the three disagree, the disagreement is the finding. Our piece on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers test design at low volumes, and [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/) covers effects too slow for weekly data to show.
-
-A company can also create the variation a model needs. Deliberately flexing a channel's spend up and down in planned weeks, or in chosen regions, turns a flat history into one the model can read.
-
-## For companies whose tracking is fragile
-
-Companies in restricted categories lose pixel history every time an account is suspended and cannot rely on platform reporting. Aggregate methods do not care. A model built on the company's own weekly spend and outcome data survives every account reset, which makes it unusually valuable for exactly the companies least likely to have heard of it. Our piece on [distribution when ad platforms restrict you](https://lowob.com/research/distribution-when-ad-platforms-restrict-you/) covers the channel side.
-
-## lowob takeaways
-
-- **History and variation come first.** Two years of weekly data with real movement in spend, or the model guesses.
-- **Keep the model small.** Data points per parameter, not the number of channels, decides what it can estimate.
-- **Calibrate with experiments.** Both Meridian and Robyn are built to accept incrementality results.
-- **Use all three methods.** Attribution for the week, tests for allocation, MMM for the whole picture; disagreement is the finding.
+1. Put two years of weekly spend by channel and weekly outcomes into one sheet.
+2. Group into four to eight channels.
+3. Count the channels whose spend never changed. Plan to vary each one for a few weeks.
+4. Run one holdout or geo-lift test a quarter on your biggest channel.
+5. Fit a small model quarterly and feed the test results in.
+6. Move budget in steps of 10% to 20%, then check the next quarter's model and tests.
 
 ## Common questions
 
-### What is marketing mix modelling?
+**What is marketing mix modeling?**
+A statistical method that estimates how much each marketing channel, plus factors like price, promotions and seasonality, contributed to an outcome such as sales or sign-ups, using aggregate weekly or monthly data.
 
-A statistical method that estimates how much each marketing channel, and factors such as price and seasonality, contributed to an outcome such as sales. It works from aggregate data over time and does not track individuals.
+**Is it marketing mix modeling or modelling?**
+Both. 'Modeling' is the US spelling and 'modelling' the UK spelling; they mean the same thing, and MMM covers either.
 
-### How much data do you need for marketing mix modelling?
+**How much data do I need for MMM?**
+Meta's Robyn guide asks for at least two years of weekly data, or four to five years of monthly data, and about ten observations per variable. Google's Meridian notes that two years of weekly national data supports only a small model.
 
-Meta's Robyn guide asks for at least two years of weekly data and about ten observations per variable. Google's Meridian documentation warns that two years of national data supports only a small model.
+**Can a small company use MMM?**
+Yes, with a small model of four to eight channels, results treated as directional, and calibration from at least one holdout test a quarter.
 
-### Can a small company use marketing mix modelling?
+**What's the difference between Meridian and Robyn?**
+Meridian is Google's Bayesian tool and accepts experiment results as priors. Robyn is Meta's tool built on ridge regression, which searches for carryover and saturation settings within ranges you set.
 
-Yes, with limits. A company with a year or two of weekly data across four to eight channels can run a small model in Meridian or Robyn. Treat the result as directional and calibrate it with holdout tests.
+**How is MMM different from attribution?**
+Attribution follows individual users' touches before a conversion and counts presence. MMM uses totals over time and estimates contribution, so it works without user-level tracking and includes offline channels.
 
-### What is the difference between Meridian and Robyn?
+**What is adstock?**
+The carryover effect of advertising: spend this week still influences sales in later weeks. MMM models it so a channel gets credit for its delayed effect.
 
-Meridian is Google's Bayesian MMM, which accepts experiment results as priors and supports geo-level and reach and frequency data. Robyn is Meta's, using ridge regression and tuning adstock and saturation within set ranges. Both are free and open source.
-
-## Sources and notes
-
-- [Google, announcement opening Meridian to all marketers](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/), 29 January 2025. Vendor announcement; Google sells advertising.
-- [Google for Developers, Meridian: amount of data needed](https://developers.google.cn/meridian/docs/pre-modeling/amount-data-needed?hl=en). Vendor documentation; Google calls its guidance "rough and directional."
-- [Meta, Robyn: An Analyst's Guide to MMM](https://facebookexperimental.github.io/Robyn/docs/analysts-guide-to-MMM). Vendor documentation; Meta sells advertising.
-- [Jin, Wang, Sun, Chan and Koehler, Bayesian Methods for Media Mix Modeling with Carryover and Shape Effects](https://research.google/pubs/bayesian-methods-for-media-mix-modeling-with-carryover-and-shape-effects/), Google, 2017. Research paper by Google authors; applied to one advertiser's data.
-- The method comparison table is **lowob**'s synthesis.
-
-## Related research
-
-- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
-- [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)
-- [Measuring Brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/)
-- [How Marketing Tracking Works: Pixels to Server-Side](https://lowob.com/research/how-marketing-tracking-works/)
-- [What Is Retargeting, and Why It Overclaims Credit](https://lowob.com/research/what-is-retargeting/)
+**How often should I rerun the model?**
+Quarterly is enough for most small companies, plus whenever you finish an incrementality test you can feed in.
 
 ## Next move
 
-Pull two years of weekly spend by channel and weekly outcomes into one sheet. Count the channels whose spend never moved; those are the ones no model can measure until you flex them on purpose.
+Open your spend data and count the channels whose weekly spend never changed in the last year. Those can't be measured until you change them on purpose. Then plan one holdout test on your biggest channel for next quarter.
 
-[Start a conversation](https://lowob.com/contact/)
+
+
+## Changelog
+
+- 2026-11-28: Added a worked example, adstock and saturation explained, a three-tool comparison including PyMC-Marketing, a data checklist and eight common questions. Consolidated the duplicate URL. Sources re-checked.
+- 2026-11-17: Updated.
+- 2026-07-24: Published.
+
+## Sources
+
+- [Google: Meridian is now available to everyone (Jan 29, 2025)](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/)
+- [Google Meridian docs: Amount of data needed](https://developers.google.com/meridian/docs/pre-modeling/amount-data-needed)
+- [Google Meridian docs: Collect and organize your data](https://developers.google.com/meridian/docs/user-guide/collect-data)
+- [Google Meridian (GitHub)](https://github.com/google/meridian)
+- [Meta Robyn: An Analyst's Guide to MMM](https://facebookexperimental.github.io/Robyn/docs/analysts-guide-to-MMM)
+- [Meta Robyn (GitHub)](https://github.com/facebookexperimental/Robyn)
+- [Runge, Skokan and Zhou: Packaging Up Media Mix Modeling (arXiv 2403.14674)](https://arxiv.org/abs/2403.14674)
+- [Jin, Wang, Sun, Chan and Koehler: Bayesian Methods for Media Mix Modeling with Carryover and Shape Effects (Google, 2017)](https://research.google/pubs/pub46001/)
+- [PyMC-Marketing](https://www.pymc-marketing.io/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

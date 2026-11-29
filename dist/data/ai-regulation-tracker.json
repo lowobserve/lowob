@@ -1,0 +1,157 @@
+{
+  "checked": "2026-11-28",
+  "items": [
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: banned practices and AI literacy (Articles 4 and 5)",
+      "status": "In effect",
+      "date": "Feb 2, 2025",
+      "scope": "All providers and deployers in the EU market",
+      "source_url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: general-purpose AI (GPAI) model rules; penalties",
+      "status": "In effect",
+      "date": "Aug 2, 2025",
+      "scope": "Providers of GPAI models",
+      "source_url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "Digital Omnibus on AI, Regulation (EU) 2026/1744",
+      "status": "In effect",
+      "date": "Jul 27, 2026",
+      "scope": "Amends the AI Act's dates and scope",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "Commission guidelines on Article 50 transparency (non-binding)",
+      "status": "In effect",
+      "date": "Jul 20, 2026",
+      "scope": "Providers and deployers covered by Article 50",
+      "source_url": "https://www.stephensonharwood.com/post/102nfqh/eu-ai-act-update-european-commission-adopts-guidelines-on-article-50-transparenc/"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: general application, including Article 50 transparency",
+      "status": "In effect",
+      "date": "Aug 2, 2026",
+      "scope": "Providers of chatbots and generative AI; deployers publishing deepfakes or public-interest text",
+      "source_url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: Article 50(2) marking for systems placed on the market before Aug 2, 2026",
+      "status": "Scheduled",
+      "date": "Dec 2, 2026",
+      "scope": "Providers of existing generative AI systems",
+      "source_url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: new ban on AI generating child sexual abuse material or non-consensual intimate imagery",
+      "status": "Scheduled",
+      "date": "Dec 2, 2026",
+      "scope": "Providers and deployers of image, video and audio generators",
+      "source_url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: GPAI models placed on the market before Aug 2, 2025 must comply; one national sandbox per member state",
+      "status": "Scheduled",
+      "date": "Aug 2, 2027",
+      "scope": "Providers of older GPAI models; member states",
+      "source_url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: high-risk rules for Annex III systems",
+      "status": "Scheduled",
+      "date": "Dec 2, 2027",
+      "scope": "Biometrics, critical infrastructure, education, employment, migration and other listed uses",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+    },
+    {
+      "jurisdiction": "EU",
+      "rule": "AI Act: high-risk rules for Annex I products",
+      "status": "Scheduled",
+      "date": "Aug 2, 2028",
+      "scope": "AI in regulated products such as lifts or toys",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+    },
+    {
+      "jurisdiction": "US (federal)",
+      "rule": "Executive Order 14365, national policy framework for AI",
+      "status": "In effect",
+      "date": "Dec 11, 2025",
+      "scope": "Federal agencies; aimed at state AI laws",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+      "jurisdiction": "US (Texas)",
+      "rule": "Texas Responsible AI Governance Act (TRAIGA)",
+      "status": "In effect",
+      "date": "Jan 1, 2026",
+      "scope": "Anyone doing business in Texas or developing or deploying AI there",
+      "source_url": "https://www.nortonrosefulbright.com/en-us/knowledge/publications/c6c60e0c/the-texas-responsible-ai-governance-act"
+    },
+    {
+      "jurisdiction": "US (California)",
+      "rule": "CCPA regulations on risk assessments, cybersecurity audits and automated decisionmaking (ADMT)",
+      "status": "Phased",
+      "date": "Jan 1, 2026; ADMT Jan 1, 2027; first attestations Apr 1, 2028",
+      "scope": "Businesses subject to the CCPA",
+      "source_url": "https://www.cppa.ca.gov/announcements/2025/20250923.html"
+    },
+    {
+      "jurisdiction": "US (California)",
+      "rule": "AI Transparency Act (SB 942, as amended by AB 853), phase 1",
+      "status": "In effect",
+      "date": "Aug 2, 2026",
+      "scope": "Generative AI providers with over 1 million monthly users in California",
+      "source_url": "https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative"
+    },
+    {
+      "jurisdiction": "US (California)",
+      "rule": "AI Transparency Act, phases 2 and 3",
+      "status": "Scheduled",
+      "date": "Jan 1, 2027 (large platforms); Jan 1, 2028 (capture devices)",
+      "scope": "Large online platforms, AI hosting platforms, device makers",
+      "source_url": "https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative"
+    },
+    {
+      "jurisdiction": "US (Colorado)",
+      "rule": "Colorado Automated Decision-Making Technology in Consequential Decisions Act",
+      "status": "Scheduled",
+      "date": "Jan 1, 2027",
+      "scope": "Developers and deployers of automated decision tools in lending, insurance, hiring, housing and other covered areas",
+      "source_url": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act"
+    },
+    {
+      "jurisdiction": "US (New York)",
+      "rule": "RAISE Act (as amended March 27, 2026)",
+      "status": "Scheduled",
+      "date": "Jan 1, 2027",
+      "scope": "Developers of frontier models trained above 10^26 operations; extra duties above $500 million revenue",
+      "source_url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+    },
+    {
+      "jurisdiction": "South Korea",
+      "rule": "AI Basic Act and Enforcement Decree",
+      "status": "In effect (fines grace period)",
+      "date": "Jan 22, 2026",
+      "scope": "AI businesses serving Korea; some foreign firms must appoint a local representative",
+      "source_url": "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act"
+    },
+    {
+      "jurisdiction": "China",
+      "rule": "Measures for Labeling AI-Generated Synthetic Content",
+      "status": "In effect",
+      "date": "Sep 1, 2025",
+      "scope": "AI service providers, app stores and users publishing AI content",
+      "source_url": "https://www.loeb.com/en/insights/publications/2025/03/chinas-ai-labeling-measures-and-mandatory-national-standards-take-effect-september-1"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="IBM Plex Mono, monospace">
+<rect width="960" height="520" fill="#0e0f0e"/>
+<text x="48" y="60" fill="#f2f2ee" font-size="26" font-weight="600">One trace, six spans</text>
+<text x="48" y="90" fill="#9a9a94" font-size="15">An agent answers "Where is order 1042?" (illustrative timings)</text>
+<text x="48" y="132" fill="#9a9a94" font-size="13">SPAN NAME</text>
+<text x="330" y="132" fill="#9a9a94" font-size="13">KIND</text>
+<line x1="420" y1="142" x2="420" y2="400" stroke="#2a2b2a" stroke-width="1"/>
+<text x="420" y="132" fill="#9a9a94" font-size="13" text-anchor="middle">0s</text>
+<line x1="518" y1="142" x2="518" y2="400" stroke="#2a2b2a" stroke-width="1"/>
+<text x="518" y="132" fill="#9a9a94" font-size="13" text-anchor="middle">1s</text>
+<line x1="617" y1="142" x2="617" y2="400" stroke="#2a2b2a" stroke-width="1"/>
+<text x="617" y="132" fill="#9a9a94" font-size="13" text-anchor="middle">2s</text>
+<line x1="715" y1="142" x2="715" y2="400" stroke="#2a2b2a" stroke-width="1"/>
+<text x="715" y="132" fill="#9a9a94" font-size="13" text-anchor="middle">3s</text>
+<line x1="814" y1="142" x2="814" y2="400" stroke="#2a2b2a" stroke-width="1"/>
+<text x="814" y="132" fill="#9a9a94" font-size="13" text-anchor="middle">4s</text>
+<line x1="912" y1="142" x2="912" y2="400" stroke="#2a2b2a" stroke-width="1"/>
+<text x="912" y="132" fill="#9a9a94" font-size="13" text-anchor="middle">5s</text>
+<text x="48" y="179" fill="#f2f2ee" font-size="14" font-weight="600">invoke_agent support_agent</text>
+<text x="330" y="179" fill="#9a9a94" font-size="12">INTERNAL</text>
+<rect x="420" y="164" width="472" height="22" fill="#3dff1f"/>
+<text x="72" y="219" fill="#f2f2ee" font-size="14">chat model-a</text>
+<text x="330" y="219" fill="#9a9a94" font-size="12">CLIENT</text>
+<rect x="430" y="204" width="118" height="22" fill="#f2f2ee"/>
+<text x="72" y="259" fill="#f2f2ee" font-size="14">execute_tool lookup_order</text>
+<text x="330" y="259" fill="#9a9a94" font-size="12">INTERNAL</text>
+<rect x="558" y="244" width="49" height="22" fill="#9a9a94"/>
+<text x="72" y="299" fill="#f2f2ee" font-size="14">chat model-a</text>
+<text x="330" y="299" fill="#9a9a94" font-size="12">CLIENT</text>
+<rect x="617" y="284" width="89" height="22" fill="#f2f2ee"/>
+<text x="72" y="339" fill="#f2f2ee" font-size="14">execute_tool track_shipment</text>
+<text x="330" y="339" fill="#9a9a94" font-size="12">INTERNAL</text>
+<rect x="715" y="324" width="59" height="22" fill="#9a9a94"/>
+<text x="72" y="379" fill="#f2f2ee" font-size="14">chat model-a</text>
+<text x="330" y="379" fill="#9a9a94" font-size="12">CLIENT</text>
+<rect x="784" y="364" width="98" height="22" fill="#f2f2ee"/>
+<rect x="48" y="420" width="14" height="14" fill="#3dff1f"/><text x="70" y="432" fill="#f2f2ee" font-size="14">Root span: the whole request (trace ID shared by all)</text>
+<rect x="48" y="444" width="14" height="14" fill="#f2f2ee"/><text x="70" y="456" fill="#f2f2ee" font-size="14">Model call: tokens, model, finish reason</text>
+<rect x="48" y="468" width="14" height="14" fill="#9a9a94"/><text x="70" y="480" fill="#f2f2ee" font-size="14">Tool call: tool name, call ID, duration</text>
+<text x="48" y="504" fill="#9a9a94" font-size="12">Span names follow OpenTelemetry GenAI conventions (Development status, Nov 2026)</text>
+<text x="912" y="500" fill="#f2f2ee" font-size="18" font-weight="600" text-anchor="end">lowob</text>
+</svg>

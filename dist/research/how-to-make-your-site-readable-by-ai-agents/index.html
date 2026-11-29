@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How to Make Your Website Readable by AI Agents</title><link href="https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/how-to-make-your-site-readable-by-ai-agents/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Agents read your site like a parser. Give every fact a stable place, a date and a source, in HTML, Markdown and JSON. What helps you get read correctly, what helps you get cited, and the difference." name="description"/><meta content="Chris Wells" name="author"/><meta content="How to Make Your Website Readable by AI Agents" name="twitter:title"/><meta content="Agents read your site like a parser. Give every fact a stable place, a date and a source, in HTML, Markdown and JSON. What helps you get read correctly, what helps you get cited, and the difference." name="twitter:description"/><meta content="https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="How to Make Your Website Readable by AI Agents" property="og:title"/><meta content="Agents read your site like a parser. Give every fact a stable place, a date and a source, in HTML, Markdown and JSON. What helps you get read correctly, what helps you get cited, and the difference." property="og:description"/><meta content="https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/" property="og:url"/><meta content="https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/share.png" property="og:image"/><meta content="How to Make Your Website Readable by AI Agents" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Make Your Website Readable by AI Agents", "description": "Agents read your site like a parser. Give every fact a stable place, a date and a source, in HTML, Markdown and JSON. What helps you get read correctly, what helps you get cited, and the difference.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/", "url": "https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/", "citation": ["https://llmstxt.org/", "https://ahrefs.com/blog/llmstxt-study/", "https://ahrefs.com/blog/schema-ai-citations/", "https://arxiv.org/html/2607.14035v1", "https://schema.org/"], "image": "https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/share.png", "articleSection": "Distribution"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How to Make Your Website Readable by AI Agents", "item": "https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need all of this for a small site?", "acceptedAnswer": {"@type": "Answer", "text": "No. Start with an answer block and dated, sourced facts on each key page. Add a Markdown copy, an llms.txt and data files when you have the time; they're cheap and help tools read you correctly."}}, {"@type": "Question", "name": "Should I block AI crawlers?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you don't want to be quoted. If AI answers are a channel for you, allow them in robots.txt."}}, {"@type": "Question", "name": "Does structured data get me cited in AI answers?", "acceptedAnswer": {"@type": "Answer", "text": "Not on current evidence. An Ahrefs study of 1,885 pages that added schema, against 4,000 matched controls, found no measurable citation benefit. Keep schema for search features and accurate parsing, not as an AI citation fix."}}, {"@type": "Question", "name": "Does llms.txt get me cited?", "acceptedAnswer": {"@type": "Answer", "text": "Not on current evidence. Ahrefs found 97% of llms.txt files on 137,210 domains received zero requests in May 2026. It's cheap to publish, so keep one, but don't spend more on it."}}, {"@type": "Question", "name": "What's the single highest-value change?", "acceptedAnswer": {"@type": "Answer", "text": "Specific, dated, sourced facts near the top of each important page, starting with a 40 to 60 word answer under the H1. The best controlled evidence says AI answers favor pages that are relevant, recent and full of checkable facts, especially pricing."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How to Make Your Website Readable by AI Agents</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Research</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 5-minute read · Distribution</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To make a website readable by AI agents, give every important fact a stable place, a date and a source, and publish it in forms a program can parse: clean HTML with structured data, a Markdown copy, and JSON for anything that's data.</strong> That helps agents read you correctly. Getting cited is a separate question, and the evidence says content wins it, not files or markup.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> People skim; agents parse. An agent asked about your pricing or a regulatory date wants the answer, its date and where it came from, without your navigation. The cheap technical layer (Markdown copies, llms.txt, JSON-LD, data files) makes that easy, but controlled studies find it doesn't move AI citations. What does is relevant, recent, specific, checkable facts. This is the spec we're applying across lowob.com's 400+ pages, with each layer labeled for what it actually does.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">What to publish</th>
+<th scope="col">What it does</th>
+<th scope="col">Effect on AI citations (current evidence)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Page</td>
+<td>Answer block, key-facts table, question-shaped H2s, FAQ, sources, dates</td>
+<td>Gives people and agents the answer and its proof</td>
+<td>The part that matters: relevance, recency, specific facts</td>
+</tr>
+<tr>
+<td>Structured data</td>
+<td>JSON-LD by page type</td>
+<td>Search features; unambiguous meaning for parsers</td>
+<td>No measurable effect in a matched-control study</td>
+</tr>
+<tr>
+<td>Markdown</td>
+<td>A <code>.md</code> copy of each page with front matter</td>
+<td>Clean text without layout</td>
+<td>Not measured; cheap</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>JSON files with stable IDs per dataset</td>
+<td>Lets agents pull rows, not paragraphs</td>
+<td>Not measured; useful for tools that fetch data</td>
+</tr>
+<tr>
+<td>Discovery</td>
+<td>llms.txt, sitemap with lastmod, feeds</td>
+<td>Helps tools find the right page</td>
+<td>llms.txt: 97% of files got zero requests</td>
+</tr>
+<tr>
+<td>Access</td>
+<td>robots.txt allowing AI crawlers</td>
+<td>Lets them in</td>
+<td>Required: blocked pages can't be cited</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-the-page-this-is-what-earns-citations">1. The page (this is what earns citations)</h2>
+<ol>
+<li><strong>H1 phrased as the question.</strong></li>
+<li><strong>Answer block</strong> in a <code>&lt;section id="answer"&gt;</code>: 40 to 60 words that answer the H1 on their own.</li>
+<li><strong>Key-facts table</strong> of 5 to 10 rows with units and dates.</li>
+<li><strong>Question-shaped H2s</strong>, each with a stable <code>id</code> and an answer in its first sentence.</li>
+<li><strong>Common questions</strong>: real queries from Search Console, answered in 2 to 3 sentences.</li>
+<li><strong>Sources</strong> with the date each was checked, and a visible author and "last updated".</li>
+</ol>
+<p>The best controlled evidence we've found says AI answers favor pages that are relevant to the question, recently updated and full of specific, checkable facts, especially prices. Everything in this section serves that. See our <a href="/research/ai-search-citations-2027/">2027 outlook on AI search citations</a> for the studies.</p>
+<h2 id="2-structured-data">2. Structured data</h2>
+<p>Match the JSON-LD to the page type: <code>Article</code> or <code>TechArticle</code> for essays and explainers, <code>DefinedTerm</code> inside one site-wide <code>DefinedTermSet</code> for glossary entries, <code>FAQPage</code> for Q&amp;A, <code>Dataset</code> for statistics, <code>Event</code> for events, and <code>ItemList</code> of <code>SoftwareApplication</code> with <code>Review</code> for tool rankings. Always add <code>BreadcrumbList</code>, <code>dateModified</code> and an <code>Organization</code> with <code>sameAs</code> links.</p>
+<p>Do it for search features and accurate parsing. Don't do it to get cited: Ahrefs tracked 1,885 pages that added JSON-LD against 4,000 matched controls and found citation changes in ChatGPT and Google AI Mode close enough to zero to count as noise.</p>
+<h2 id="3-markdown-copies">3. Markdown copies</h2>
+<p>Publish <code>/research/&lt;slug&gt;/index.md</code> for every article, with front matter (title, type, hub, published, updated, checked, author, summary, sources). Link it from the HTML head with <code>rel="alternate" type="text/markdown"</code>, as the llms.txt v2.1 proposal recommends.</p>
+<h2 id="4-data-files">4. Data files</h2>
+<p>Anything people compare or look up belongs in JSON: deadlines, events, tools, statistics, glossary terms. Each row gets an <code>id</code>, a date, a <code>date_status</code> (confirmed, estimated, not published), a <code>source_url</code> and a <code>last_checked</code>. Rows are what agents want; paragraphs make them guess.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-json">{"id": "eic-accelerator-2027-01", "name": "EIC Accelerator, first 2027 cut-off", "date": "2027-01-20", "date_status": "confirmed", "last_checked": "2026-11-28"}
+</code></pre></div>
+<h2 id="5-discovery-and-access">5. Discovery and access</h2>
+<ul>
+<li>An llms.txt grouped by topic, with one-line notes per link. Keep it short; almost nothing requests it yet.</li>
+<li>A sitemap with real <code>&lt;lastmod&gt;</code> dates.</li>
+<li>RSS for news and research, and an <code>.ics</code> feed for dated items.</li>
+<li>robots.txt that allows the AI crawlers you want to be quoted by.</li>
+</ul>
+<h2 id="6-writing-for-extraction">6. Writing for extraction</h2>
+<p>One claim per sentence, numbers with sources and dates, tables for comparisons, consistent names. You'll also see a "+40% from GEO" figure quoted for this. It comes from a 2024 paper that measured word count inside a simulated answer, not whether a page gets found or cited, and a July 2026 survey of GEO research rejects it as a general claim. Write this way because it's clearer and easier to check, not because of that number.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Add an answer block and a dated key-facts table to your 10 most important pages this week.</li>
+<li>Make sure robots.txt lets in the AI crawlers you want to be quoted by.</li>
+<li>Publish Markdown copies and a short llms.txt, and stop there on that layer.</li>
+<li>Add JSON-LD by page type for search features.</li>
+<li>Move any list people look up into a JSON file.</li>
+<li>Ask three AI assistants questions only your site can answer, and check what they say.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>Do I need all of this for a small site?</h3><p>
+No. Start with an answer block and dated, sourced facts on each key page. Add a Markdown copy, an llms.txt and data files when you have the time; they're cheap and help tools read you correctly.</p><h3>Should I block AI crawlers?</h3><p>
+Only if you don't want to be quoted. If AI answers are a channel for you, allow them in robots.txt.</p><h3>Does structured data get me cited in AI answers?</h3><p>
+Not on current evidence. An Ahrefs study of 1,885 pages that added schema, against 4,000 matched controls, found no measurable citation benefit. Keep schema for search features and accurate parsing, not as an AI citation fix.</p><h3>Does llms.txt get me cited?</h3><p>
+Not on current evidence. Ahrefs found 97% of llms.txt files on 137,210 domains received zero requests in May 2026. It's cheap to publish, so keep one, but don't spend more on it.</p><h3>What's the single highest-value change?</h3><p>
+Specific, dated, sourced facts near the top of each important page, starting with a 40 to 60 word answer under the H1. The best controlled evidence says AI answers favor pages that are relevant, recent and full of checkable facts, especially pricing.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pick the page you most want quoted. Write its 50-word answer block today, with one number, its date and its source.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://llmstxt.org/">llmstxt.org: The /llms.txt file, v2.1</a></li>
+<li><a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs: llms.txt study (137,210 domains, May 2026)</a></li>
+<li><a href="https://ahrefs.com/blog/schema-ai-citations/">Ahrefs (Linehan and Guan): We tracked 1,885 pages adding schema</a></li>
+<li><a href="https://arxiv.org/html/2607.14035v1">Martinez: critical survey of GEO research (arXiv 2607.14035, July 2026)</a></li>
+<li><a href="https://schema.org/">Schema.org</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#1-the-page-this-is-what-earns-citations">1. The page (this is what earns citations)</a></li><li><a href="#2-structured-data">2. Structured data</a></li><li><a href="#3-markdown-copies">3. Markdown copies</a></li><li><a href="#4-data-files">4. Data files</a></li><li><a href="#5-discovery-and-access">5. Discovery and access</a></li><li><a href="#6-writing-for-extraction">6. Writing for extraction</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

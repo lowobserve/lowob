@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-17-canada-ai-compute-access-fund@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Canada AI Compute Access Fund: Statement of interest
+URL:https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-
+ strategy/ai-compute-access-fund
+END:VEVENT
+END:VCALENDAR

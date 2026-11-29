@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//AI model retirement calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AI model retirements (lowob)
+BEGIN:VEVENT
+UID:openai-agent-builder-2026-11-30@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:OpenAI retires Agent Builder\; reusable prompts (/v1/prompts)\; ho
+ sted Evals goes read-only
+DESCRIPTION:Retired: Agent Builder\; reusable prompts (/v1/prompts)\; host
+ ed Evals goes read-only. Replacement: Promptfoo suggested for evals. Sour
+ ce: https://developers.openai.com/api/docs/deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:anthropic-claude-sonnet-4-5-2026-11-30@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Anthropic retires claude-sonnet-4-5
+DESCRIPTION:Retired: claude-sonnet-4-5. Replacement: Claude Sonnet 5.5. So
+ urce: https://platform.claude.com/docs/en/about-claude/model-deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-image-models-2026-12-01@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:OpenAI retires gpt-image-1-mini\, gpt-image-1.5\, chatgpt-image-la
+ test
+DESCRIPTION:Retired: gpt-image-1-mini\, gpt-image-1.5\, chatgpt-image-late
+ st. Replacement: not stated. Source: https://developers.openai.com/api/do
+ cs/deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-5-family-o3-2026-12-11@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenAI retires GPT-5\, GPT-5 mini\, GPT-5 nano\, GPT-5 pro\, o3
+DESCRIPTION:Retired: GPT-5\, GPT-5 mini\, GPT-5 nano\, GPT-5 pro\, o3. Rep
+ lacement: GPT-6.1 Sol\, GPT-6.1 Terra\, GPT-6 Luna. Source: https://devel
+ opers.openai.com/api/docs/deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:inception-mercury-api-2026-12-28@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Inception retires Mercury API and dashboard (whole service)
+DESCRIPTION:Retired: Mercury API and dashboard (whole service). Replacemen
+ t: not stated. Source: https://docs.inceptionlabs.ai/support/wind-down
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-dated-gpt-4o-gpt-4-1-2027-01-14@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:OpenAI retires Dated GPT-4o and GPT-4.1 versions
+DESCRIPTION:Retired: Dated GPT-4o and GPT-4.1 versions. Replacement: not s
+ tated. Source: https://developers.openai.com/api/docs/deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:anthropic-claude-opus-4-5-2027-01-22@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Anthropic retires Claude Opus 4.5
+DESCRIPTION:Retired: Claude Opus 4.5. Replacement: Claude Opus 5.5. Source
+ : https://platform.claude.com/docs/en/about-claude/model-deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+END:VCALENDAR

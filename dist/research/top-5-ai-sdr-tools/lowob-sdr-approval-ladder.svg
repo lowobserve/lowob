@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Four levels of AI SDR autonomy, from drafts only, to approving the first touch, to approving every message, to full auto-send. lowob recommends starting at 'approve every message' and moving down only when edit rates are low.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <text x="48" y="64" fill="#3dff1f" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="2">FIG. 1 · THE APPROVAL LADDER</text>
+  <text x="48" y="102" fill="#f2f2ee" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="500">Who presses send decides the risk</text>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="48" y="140" width="600" height="72" fill="#1c1d1c" stroke="#2f312f"/>
+    <text x="72" y="172" fill="#f2f2ee" font-size="20" font-weight="500">0 · Drafts only</text>
+    <text x="72" y="198" fill="#9a9a94" font-size="15">Agent researches and writes; a person sends</text>
+    <rect x="48" y="226" width="600" height="72" fill="#1c1d1c" stroke="#3dff1f" stroke-width="2"/>
+    <text x="72" y="258" fill="#f2f2ee" font-size="20" font-weight="500">1 · Approve every message</text>
+    <text x="72" y="284" fill="#9a9a94" font-size="15">Nothing leaves until a named person approves it</text>
+    <rect x="48" y="312" width="600" height="72" fill="#1c1d1c" stroke="#2f312f"/>
+    <text x="72" y="344" fill="#f2f2ee" font-size="20" font-weight="500">2 · Approve the first touch</text>
+    <text x="72" y="370" fill="#9a9a94" font-size="15">Openers reviewed; follow-ups send on schedule</text>
+    <rect x="48" y="398" width="600" height="72" fill="#1c1d1c" stroke="#2f312f"/>
+    <text x="72" y="430" fill="#f2f2ee" font-size="20" font-weight="500">3 · Auto-send</text>
+    <text x="72" y="456" fill="#9a9a94" font-size="15">Agent sends within caps; you can cancel what's scheduled</text>
+  </g>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14">
+    <line x1="684" y1="262" x2="720" y2="262" stroke="#3dff1f" stroke-width="2"/>
+    <text x="732" y="258" fill="#3dff1f">START HERE</text>
+    <text x="732" y="280" fill="#9a9a94">every new campaign</text>
+    <text x="732" y="344" fill="#9a9a94">when edit rate</text>
+    <text x="732" y="364" fill="#9a9a94">is low for weeks</text>
+    <text x="732" y="430" fill="#9a9a94">proven segments only</text>
+    <line x1="696" y1="160" x2="696" y2="452" stroke="#9a9a94" stroke-width="1"/>
+    <path d="M690 444 L696 456 L702 444 Z" fill="#9a9a94"/>
+    <text x="710" y="164" fill="#9a9a94">MORE AUTONOMY</text>
+  </g>
+  <text x="48" y="508" fill="#9a9a94" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">lowob RESEARCH · NOVEMBER 2026</text>
+  <text x="912" y="508" fill="#f2f2ee" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" text-anchor="end">lowob</text>
+</svg>

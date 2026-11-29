@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Incrementality Testing?</title><link href="https://lowob.com/research/what-is-incrementality-testing/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-incrementality-testing/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Incrementality testing measures what your marketing caused by holding some people or places back. Methods, sample size, cost, and how to read the result." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Incrementality Testing?" name="twitter:title"/><meta content="Incrementality testing measures what your marketing caused by holding some people or places back. Methods, sample size, cost, and how to read the result." name="twitter:description"/><meta content="https://lowob.com/research/what-is-incrementality-testing/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Incrementality Testing?" property="og:title"/><meta content="Incrementality testing measures what your marketing caused by holding some people or places back. Methods, sample size, cost, and how to read the result." property="og:description"/><meta content="https://lowob.com/research/what-is-incrementality-testing/" property="og:url"/><meta content="https://lowob.com/research/what-is-incrementality-testing/share.png" property="og:image"/><meta content="What Is Incrementality Testing?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Incrementality Testing?", "description": "Incrementality testing measures what your marketing caused by holding some people or places back. Methods, sample size, cost, and how to read the result.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-incrementality-testing/", "url": "https://lowob.com/research/what-is-incrementality-testing/", "citation": ["https://s3.amazonaws.com/media.mediapost.com/uploads/IAB_StateofDataReport_February_2026pdf.pdf", "https://www.emarketer.com/content/incrementality-testing-earns-marketers--top-trust", "https://support.google.com/google-ads/answer/16719772", "https://support.google.com/google-ads/answer/16627074", "https://searchengineland.com/google-makes-incrementality-testing-easier-cheaper-and-faster-464575", "https://facebookincubator.github.io/GeoLift/docs/intro", "https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough", "https://conference.nber.org/conf_papers/f84173.pdf", "https://tinuiti.com/blog/measurement/ghost-ads/", "https://jhanley.biostat.mcgill.ca/c607/ch07/16_s_sq_over_d_sq.pdf"], "image": "https://lowob.com/research/what-is-incrementality-testing/share.png", "articleSection": "Growth", "additionalType": "https://schema.org/TechArticle"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Incrementality Testing?", "item": "https://lowob.com/research/what-is-incrementality-testing/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is incrementality testing in simple terms?", "acceptedAnswer": {"@type": "Answer", "text": "It's a controlled experiment for marketing. You show ads to one group and hold back a similar group, then compare. The gap between the two is what your marketing actually caused, as opposed to what it got credit for."}}, {"@type": "Question", "name": "What's the difference between incrementality and attribution?", "acceptedAnswer": {"@type": "Answer", "text": "Attribution assigns credit for conversions that happened to the touchpoints people saw. Incrementality asks whether those conversions would have happened anyway. Attribution is a bookkeeping rule; incrementality is a measurement."}}, {"@type": "Question", "name": "What is a lift test?", "acceptedAnswer": {"@type": "Answer", "text": "Another name for an incrementality test. Ad platforms call theirs conversion lift or brand lift. The lift is the percentage increase in the test group's outcome over the control group's."}}, {"@type": "Question", "name": "How much does an incrementality test cost?", "acceptedAnswer": {"@type": "Answer", "text": "Google lowered the minimum spend for its incrementality experiments to $5,000, from tests that could cost upwards of $100,000. The bigger cost is usually the sales you give up in the holdout group, plus weeks of time."}}, {"@type": "Question", "name": "How long should an incrementality test run?", "acceptedAnswer": {"@type": "Answer", "text": "Long enough to cover at least one full purchase cycle and hit your planned sample size, whichever takes longer. Meta's GeoLift guidance uses the full-purchase-cycle rule, and Google's lift reports need several days before results appear."}}, {"@type": "Question", "name": "What is a holdout group?", "acceptedAnswer": {"@type": "Answer", "text": "The people or regions you deliberately don't advertise to during the test. They show what would have happened without the campaign. They must be randomly chosen or carefully matched, or the comparison is meaningless."}}, {"@type": "Question", "name": "Is a geo-lift test better than a user holdout?", "acceptedAnswer": {"@type": "Answer", "text": "Neither is better in general. User holdouts have more statistical power and work inside one platform. Geo-lift works for channels without user-level tracking, like TV, radio, retail or cross-platform spend."}}, {"@type": "Question", "name": "What if my test result is inconclusive?", "acceptedAnswer": {"@type": "Answer", "text": "It means the test couldn't tell the effect apart from noise, not that the effect is zero. Check whether you had enough conversions, then either run longer, raise spend, or accept that the channel's effect is smaller than you hoped."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Incrementality Testing", "description": "Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it. The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale, not whether they made it happen.", "url": "https://lowob.com/research/what-is-incrementality-testing/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "lowob glossary", "url": "https://lowob.com/data/glossary.json"}}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Incrementality Testing?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 11-minute read · Growth</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it.</strong> The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale, not whether they made it happen.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Attribution gives credit; incrementality tests for cause. You split your audience or your markets, advertise to one side only, and measure the gap. It's now the most-used and most-trusted measurement method among large US advertisers, and the cost of entry has dropped to a few thousand dollars on Google.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use among US brands and agencies</td>
+<td>76% run incrementality tests, the most common approach (IAB, February 2026, n=430)</td>
+</tr>
+<tr>
+<td>Use all three methods</td>
+<td>39% combine incrementality, attribution and MMM (IAB, February 2026)</td>
+</tr>
+<tr>
+<td>Test frequency</td>
+<td>Buyers expect testing to grow from 3 to 5 tests a year to 11+ (IAB, February 2026)</td>
+</tr>
+<tr>
+<td>Trust</td>
+<td>60% trust independent incrementality testing vs 40% for MMM and 37% for in-platform reporting (Haus survey, January 2026, n=500)</td>
+</tr>
+<tr>
+<td>Google minimum spend</td>
+<td>$5,000 per experiment, down from tests that could cost over $100,000</td>
+</tr>
+<tr>
+<td>Google minimum conversions</td>
+<td>150 in the treatment group and 65 in the control group (Bayesian Conversion Lift)</td>
+</tr>
+<tr>
+<td>Google reporting</td>
+<td>Results from about day 4, once certainty of lift passes 50%; processing up to 10 days</td>
+</tr>
+<tr>
+<td>PSA vs ghost ads</td>
+<td>Ghost ads can measure lift as precisely at least an order of magnitude cheaper (Johnson, Lewis, Nubbemeyer, 2016)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-incrementality-testing-exactly">What is incrementality testing, exactly?</h2>
+<p>It's a controlled experiment applied to marketing. You take a population, split it into a test group that can see your ads and a control group that can't, and run the campaign. After the test, you compare the outcome you care about (purchases, sign-ups, revenue) between the two groups.</p>
+<p>The control group tells you what would have happened anyway. Some people would have bought without seeing a single ad: loyal customers, people who searched your brand name, people a friend sent. Attribution counts many of those sales as ad-driven. An incrementality test doesn't, because the control group buys them too.</p>
+<p>That's why the two numbers often disagree. Attribution answers "which touchpoints were present before the sale?" Incrementality answers "how many extra sales did the spend cause?" Only the second one tells you whether to spend another dollar. We go deeper on the difference in <a href="/research/attribution-vs-incrementality/">attribution vs incrementality</a>.</p>
+<p>A "lift test" is the same thing. Ad platforms call their versions conversion lift (did people buy?) or brand lift (did people remember the ad?).</p>
+<h2 id="what-are-the-main-methods">What are the main methods?</h2>
+<p>There are five common designs. The right one depends on where the ads run and whether you can track individuals.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Method</th>
+<th scope="col">How the control works</th>
+<th scope="col">Best for</th>
+<th scope="col">Cost</th>
+<th scope="col">The catch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>User holdout (platform conversion lift)</td>
+<td>Platform randomly withholds your ads from a share of users</td>
+<td>Single-platform digital: Google, Meta</td>
+<td>Lost sales in the holdout; Google from $5,000 spend</td>
+<td>The platform grades its own homework, and it measures one channel only</td>
+</tr>
+<tr>
+<td>Ghost ads</td>
+<td>Control users see whatever they'd normally see; the platform logs where your ad would have shown</td>
+<td>Display and social where offered</td>
+<td>No extra media cost for the control</td>
+<td>Only available where the platform builds it</td>
+</tr>
+<tr>
+<td>PSA test</td>
+<td>Control users are shown an unrelated ad, often a charity public service ad</td>
+<td>Older display setups, custom deals</td>
+<td>You pay for the control's impressions</td>
+<td>Biased on platforms that optimize delivery</td>
+</tr>
+<tr>
+<td>Geo-lift</td>
+<td>Turn spend on in some regions, off or held flat in matched regions</td>
+<td>TV, radio, out-of-home, retail, cross-channel</td>
+<td>Lost sales in holdout regions, plus analysis time</td>
+<td>Lower statistical power; needs stable regional data</td>
+</tr>
+<tr>
+<td>On/off (time-based)</td>
+<td>Stop the channel for a period and compare with before</td>
+<td>Last resort</td>
+<td>Lost sales while paused</td>
+<td>Seasonality and news can swamp the result</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>PSA tests are mostly obsolete, and here's why.</strong> In their 2016 paper on ghost ads, Johnson, Lewis and Nubbemeyer note that PSAs cost real money and coordination, and that platforms which optimize delivery show the PSA and your ad to different kinds of people. That breaks the comparison. Ghost ads fix both problems by logging the impressions your ad would have won without buying anything for the control.</p>
+<p><strong>Geo-lift is the workhorse for everything outside a walled garden.</strong> Meta's open-source GeoLift tool uses the Augmented Synthetic Control Method: it builds a weighted blend of untreated regions that tracked your test regions closely before the test, then compares the two during it. Meta's own documentation says people-based tests have higher power and recommends them where possible. We cover geo design in <a href="/research/what-is-a-geo-lift-test/">what is a geo-lift test</a>.</p>
+<h2 id="how-big-does-the-test-need-to-be">How big does the test need to be?</h2>
+<p>Big enough to tell a real effect from noise, and the smaller the effect you want to detect, the bigger the test. Sample size is driven by three things: your baseline conversion rate, the smallest lift you care about (the minimum detectable effect), and how sure you want to be.</p>
+<p>A useful rule of thumb, attributed to Lehr (1992), says the sample per group is about 16 times the variance divided by the square of the difference you want to detect, for 80% power and a two-sided 5% significance level. For conversion rates, the variance is the average rate times one minus that rate.</p>
+<p><strong>Worked example (illustrative numbers):</strong> your baseline conversion rate is 2%.</p>
+<ul>
+<li>To detect a 20% relative lift (2.0% to 2.4%), you need about 21,500 people per group.</li>
+<li>To detect a 10% relative lift (2.0% to 2.2%), you need about 82,000 per group.</li>
+</ul>
+<p>Halving the lift you want to detect roughly quadruples the sample. That's the most common reason tests come back inconclusive: the team planned to detect a 5% lift with a test sized for 20%.</p>
+<p>Platforms set their own floors. Google's Bayesian Conversion Lift needs at least 150 conversions in the treatment group and 65 in the control, and at least $5,000 of spend. For geo tests, run a power analysis on your historical regional data before you start; GeoLift's walkthrough uses 90 days of pre-test data and simulates which market combinations give enough power for the budget.</p>
+<p><strong>Duration rule:</strong> run for at least one full purchase cycle, the rule GeoLift's walkthrough uses. If people take three weeks to decide, a ten-day test misses most of the effect.</p>
+<h2 id="what-does-an-incrementality-test-cost">What does an incrementality test cost?</h2>
+<p>Less than it used to, but more than the media line suggests. There are four costs:</p>
+<ol>
+<li><strong>Minimum spend.</strong> Google says an incrementality experiment that might have cost upwards of $100,000 can now run for $5,000, and that its updated methods give conclusive results up to 50% more often.</li>
+<li><strong>Forgone sales in the holdout.</strong> If the channel works, the control group buys less. That's the real price of knowing. A 10% holdout on a channel that truly drives 1,000 extra sales a month costs about 100 sales for that month (illustrative).</li>
+<li><strong>Control media, for PSA tests only.</strong> The 2016 ghost ads paper estimated that PSAs for a 30% control group would have raised one retargeting test's cost by 43%.</li>
+<li><strong>People and time.</strong> Someone has to design, monitor and read the test, and nobody can change the campaign while it runs.</li>
+</ol>
+<p>If you use a third-party testing vendor, add their fee. We don't quote vendor prices here because the main ones don't publish them.</p>
+<h2 id="how-do-you-read-the-results">How do you read the results?</h2>
+<p>Start with three numbers: lift, incremental conversions, and cost per incremental conversion. Then decide whether the uncertainty is small enough to act on.</p>
+<ul>
+<li><strong>Lift</strong> = (test conversion rate minus control conversion rate) divided by control conversion rate.</li>
+<li><strong>Incremental conversions</strong> = test-group conversions minus what the test group would have done at the control rate.</li>
+<li><strong>Incremental cost per acquisition (iCPA)</strong> = spend divided by incremental conversions. Compare it with the CPA your platform reports.</li>
+</ul>
+<figure class="bo-figure handoff-figure"><img alt="Illustrative incrementality test. The control group converts at 1.0% and the test group at 1.2%, a 20% lift. Of 10,800 test-group conversions, only 1,800 were caused by the ads, so the real cost per incremental conversion is $50, not the $15 the platform reports." decoding="async" height="500" loading="lazy" src="/research/what-is-incrementality-testing/lowob-incrementality-readout.svg" width="960"/></figure>
+<p><strong>Worked example (illustrative numbers):</strong> you spend $90,000. The test group has 900,000 people and converts at 1.2%, so 10,800 conversions. The 100,000-person control converts at 1.0%. At the control rate, the test group would have made 9,000 conversions anyway. So the campaign caused 1,800. Lift is 20%. Your iCPA is $90,000 / 1,800 = $50. If the platform's dashboard credits 6,000 conversions to the campaign, it's showing a $15 CPA. The real cost of a new customer is more than three times that.</p>
+<p>Then read the uncertainty. Google's Bayesian reports give a credible interval and a probability that the campaign increased conversions; its help page uses an example with 90% certainty and a 5% to 15% lift range. A wide interval that includes zero means inconclusive, not "doesn't work."</p>
+<p><strong>Checklist before you act on a result:</strong></p>
+<ul>
+<li>Did both groups get the same treatment apart from the ads (same prices, same emails, same offers)?</li>
+<li>Did you hit the planned sample size and run a full purchase cycle?</li>
+<li>Did anything unusual happen in one group only (a store opening, a regional news story)?</li>
+<li>Is the interval tight enough that both ends lead to the same decision?</li>
+</ul>
+<h2 id="when-is-incrementality-testing-not-worth-it">When is incrementality testing not worth it?</h2>
+<p>When the decision doesn't hinge on the answer, or when you can't get enough volume. A channel spending $2,000 a month with 20 conversions won't produce a readable test. Neither will a B2B program with a six-month sales cycle and 40 deals a quarter, at least not on closed revenue; test on an earlier signal like qualified pipeline instead (see our <a href="/research/b2b-incrementality-test-guide/">B2B incrementality test guide</a>).</p>
+<p>It's also not a replacement for a full model. Tests measure one channel at one time. Marketing mix modeling estimates every channel at once from history, and tests are the best way to calibrate it. The IAB found only 39% of brands and agencies use all three methods together; that's the setup we'd aim for. More in <a href="/research/what-is-marketing-mix-modeling/">what is marketing mix modeling</a>.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Pick the channel with the biggest gap between spend and doubt.</strong> Usually branded search, retargeting or a large social budget, where attribution credit looks too good.</li>
+<li><strong>Write the decision down first.</strong> "If iCPA is under $X we keep spending; if over $Y we cut by half." No decision, no test.</li>
+<li><strong>Size it before you launch.</strong> Use your baseline rate and the smallest lift that would change the decision. If the sample is out of reach, test a bigger budget change or a different channel.</li>
+<li><strong>Use the cheapest valid design.</strong> Platform conversion lift for one walled garden; geo-lift for TV, retail or cross-channel.</li>
+<li><strong>Freeze everything else.</strong> No creative swaps, price changes or regional promos in one group only.</li>
+<li><strong>Read iCPA, not platform CPA,</strong> and feed the result into your budget and, if you have one, your mix model.</li>
+<li><strong>Put the next test on the calendar.</strong> One test is a data point. A quarterly cadence is a measurement program.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is incrementality testing in simple terms?</h3><p>
+It's a controlled experiment for marketing. You show ads to one group and hold back a similar group, then compare. The gap between the two is what your marketing actually caused, as opposed to what it got credit for.</p><h3>What's the difference between incrementality and attribution?</h3><p>
+Attribution assigns credit for conversions that happened to the touchpoints people saw. Incrementality asks whether those conversions would have happened anyway. Attribution is a bookkeeping rule; incrementality is a measurement.</p><h3>What is a lift test?</h3><p>
+Another name for an incrementality test. Ad platforms call theirs conversion lift or brand lift. The lift is the percentage increase in the test group's outcome over the control group's.</p><h3>How much does an incrementality test cost?</h3><p>
+Google lowered the minimum spend for its incrementality experiments to $5,000, from tests that could cost upwards of $100,000. The bigger cost is usually the sales you give up in the holdout group, plus weeks of time.</p><h3>How long should an incrementality test run?</h3><p>
+Long enough to cover at least one full purchase cycle and hit your planned sample size, whichever takes longer. Meta's GeoLift guidance uses the full-purchase-cycle rule, and Google's lift reports need several days before results appear.</p><h3>What is a holdout group?</h3><p>
+The people or regions you deliberately don't advertise to during the test. They show what would have happened without the campaign. They must be randomly chosen or carefully matched, or the comparison is meaningless.</p><h3>Is a geo-lift test better than a user holdout?</h3><p>
+Neither is better in general. User holdouts have more statistical power and work inside one platform. Geo-lift works for channels without user-level tracking, like TV, radio, retail or cross-platform spend.</p><h3>What if my test result is inconclusive?</h3><p>
+It means the test couldn't tell the effect apart from noise, not that the effect is zero. Check whether you had enough conversions, then either run longer, raise spend, or accept that the channel's effect is smaller than you hoped.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pick your most over-credited channel and write the one-line decision rule for it this week. Then read <a href="/research/attribution-vs-incrementality/">attribution vs incrementality</a> to see where your current numbers are likely inflated, and <a href="/research/what-is-a-geo-lift-test/">what is a geo-lift test</a> if the channel isn't on Google or Meta.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://s3.amazonaws.com/media.mediapost.com/uploads/IAB_StateofDataReport_February_2026pdf.pdf">IAB: State of Data 2026, the AI-powered measurement transformation (February 2026)</a></li>
+<li><a href="https://www.emarketer.com/content/incrementality-testing-earns-marketers--top-trust">EMARKETER: Incrementality testing earns marketers' top trust (Haus 2026 Marketing Decision Confidence Index)</a></li>
+<li><a href="https://support.google.com/google-ads/answer/16719772">Google Ads Help: Incrementality experiments, lower minimum spend</a></li>
+<li><a href="https://support.google.com/google-ads/answer/16627074">Google Ads Help: About Bayesian methodology in Conversion Lift</a></li>
+<li><a href="https://searchengineland.com/google-makes-incrementality-testing-easier-cheaper-and-faster-464575">Search Engine Land: Google makes incrementality testing easier, cheaper, and faster</a></li>
+<li><a href="https://facebookincubator.github.io/GeoLift/docs/intro">Meta GeoLift documentation: Introduction</a></li>
+<li><a href="https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough">Meta GeoLift documentation: Walkthrough</a></li>
+<li><a href="https://conference.nber.org/conf_papers/f84173.pdf">Johnson, Lewis and Nubbemeyer: Ghost Ads, improving the economics of measuring ad effectiveness (February 2016)</a></li>
+<li><a href="https://tinuiti.com/blog/measurement/ghost-ads/">Tinuiti: Ghost ads explained (December 15, 2025)</a></li>
+<li><a href="https://jhanley.biostat.mcgill.ca/c607/ch07/16_s_sq_over_d_sq.pdf">James Hanley, McGill: The 16 s-squared over d-squared rule for sample size (after Lehr, 1992)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-incrementality-testing-exactly">What is incrementality testing, exactly?</a></li><li><a href="#what-are-the-main-methods">What are the main methods?</a></li><li><a href="#how-big-does-the-test-need-to-be">How big does the test need to be?</a></li><li><a href="#what-does-an-incrementality-test-cost">What does an incrementality test cost?</a></li><li><a href="#how-do-you-read-the-results">How do you read the results?</a></li><li><a href="#when-is-incrementality-testing-not-worth-it">When is incrementality testing not worth it?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

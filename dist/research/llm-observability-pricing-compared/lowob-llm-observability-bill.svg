@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Illustrative monthly list-price bill for 600,000 agent runs: Langfuse Pro about $705, Datadog Pro about $755, Braintrust Pro about $1,095, LangSmith Plus about $3,340 at a reported rate, Arize AX Pro about $4,816.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">SAME AGENT, FIVE BILLS · 600,000 RUNS A MONTH</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">The billing unit moves the bill almost 7x</text>
+    <g font-size="14">
+      <text x="48" y="140" fill="#9a9a94">Vendor and plan</text><text x="840" y="140" fill="#9a9a94">Retention</text>
+      <text x="48" y="186" fill="#f2f2ee">Langfuse Pro</text>
+      <rect x="250" y="168" width="76.7" height="28" fill="#3dff1f"/><text x="336" y="188" fill="#f2f2ee">~$705</text><text x="840" y="188" fill="#3dff1f">3 years</text>
+      <text x="48" y="246" fill="#f2f2ee">Datadog Pro</text>
+      <rect x="250" y="228" width="82.2" height="28" fill="#f2f2ee"/><text x="342" y="248" fill="#f2f2ee">~$755</text><text x="840" y="248" fill="#9a9a94">15 days</text>
+      <text x="48" y="306" fill="#f2f2ee">Braintrust Pro</text>
+      <rect x="250" y="288" width="119.2" height="28" fill="#f2f2ee"/><text x="379" y="308" fill="#f2f2ee">~$1,095</text><text x="840" y="308" fill="#9a9a94">30 days</text>
+      <text x="48" y="366" fill="#f2f2ee">LangSmith Plus*</text>
+      <rect x="250" y="348" width="363.6" height="28" fill="#f2f2ee"/><text x="624" y="368" fill="#f2f2ee">~$3,340</text><text x="840" y="368" fill="#9a9a94">14 days</text>
+      <text x="48" y="426" fill="#f2f2ee">Arize AX Pro</text>
+      <rect x="250" y="408" width="524.3" height="28" fill="#f2f2ee"/><text x="784" y="428" fill="#f2f2ee" text-anchor="start"></text><text x="764" y="428" fill="#0e0f0e" text-anchor="end">~$4,816</text><text x="840" y="428" fill="#9a9a94">30 days</text>
+    </g>
+    <text x="48" y="478" fill="#9a9a94" font-size="12">*At a reported $5.00 per 1,000 traces; LangSmith doesn't publish the rate on its pricing page.</text>
+    <text x="48" y="516" fill="#9a9a94" font-size="12" letter-spacing="1">ILLUSTRATIVE RUN SHAPE · LIST PRICES CHECKED NOV 28, 2026</text>
+    <text x="912" y="516" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

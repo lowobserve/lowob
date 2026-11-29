@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is a Minimum Commit in an AI Contract?</title><link href="https://lowob.com/research/what-is-a-minimum-commit/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-a-minimum-commit/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="A minimum commit is spend you promise up front for a better rate. How commits draw down, what a shortfall or true-up costs, and how to negotiate one, with worked math." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is a Minimum Commit in an AI Contract?" name="twitter:title"/><meta content="A minimum commit is spend you promise up front for a better rate. How commits draw down, what a shortfall or true-up costs, and how to negotiate one, with worked math." name="twitter:description"/><meta content="https://lowob.com/research/what-is-a-minimum-commit/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is a Minimum Commit in an AI Contract?" property="og:title"/><meta content="A minimum commit is spend you promise up front for a better rate. How commits draw down, what a shortfall or true-up costs, and how to negotiate one, with worked math." property="og:description"/><meta content="https://lowob.com/research/what-is-a-minimum-commit/" property="og:url"/><meta content="https://lowob.com/research/what-is-a-minimum-commit/share.png" property="og:image"/><meta content="What Is a Minimum Commit in an AI Contract?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is a Minimum Commit in an AI Contract?", "description": "A minimum commit is spend you promise up front for a better rate. How commits draw down, what a shortfall or true-up costs, and how to negotiate one, with worked math.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-a-minimum-commit/", "url": "https://lowob.com/research/what-is-a-minimum-commit/", "citation": ["https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/track-consumption-commitment", "https://learn.microsoft.com/en-us/marketplace/azure-consumption-commitment-benefit", "https://www.snowflake.com/pricing/pricing-guide/", "https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html", "https://openai.com/api-scale-tier/", "https://openai.com/api-reserved-tier/"], "image": "https://lowob.com/research/what-is-a-minimum-commit/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is a Minimum Commit in an AI Contract?", "item": "https://lowob.com/research/what-is-a-minimum-commit/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a minimum commit?", "acceptedAnswer": {"@type": "Answer", "text": "A promise to spend at least a set amount with a vendor over a set term, usually a year, in exchange for a lower unit price or other benefits. If you spend less, you usually still pay the difference."}}, {"@type": "Question", "name": "What's the difference between committed spend and a prepaid commit?", "acceptedAnswer": {"@type": "Answer", "text": "Committed spend is a promise to spend that amount over the term, billed as you go or in installments. A prepaid commit means you pay the money up front and draw it down. Both leave you on the hook for unused amounts; prepaid also ties up cash."}}, {"@type": "Question", "name": "What happens if you don't use your minimum commit?", "acceptedAnswer": {"@type": "Answer", "text": "You typically pay for the shortfall anyway. On Microsoft's Azure commitment, a missed commitment triggers a shortfall charge for the remaining balance, issued as an Azure prepayment credit."}}, {"@type": "Question", "name": "What is a true-up?", "acceptedAnswer": {"@type": "Answer", "text": "A reconciliation at a set point, often annually, where actual usage is compared with what you committed or licensed. If you used more, you pay the extra, sometimes at a contracted rate; if you used less, the shortfall terms apply."}}, {"@type": "Question", "name": "Does unused commit roll over?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the contract says so. Many credit and commit programs reset at the end of a period. Rollover is one of the most valuable terms to negotiate."}}, {"@type": "Question", "name": "How much should I commit?", "acceptedAnswer": {"@type": "Answer", "text": "Commit below your confident forecast, not at it. A common approach is to measure a few months of real usage on pay as you go, then commit to the lower end of what you'd still spend in a slow quarter."}}, {"@type": "Question", "name": "Why do AI vendors want minimum commits?", "acceptedAnswer": {"@type": "Answer", "text": "Commits make revenue predictable and move forecast risk from the vendor to you. For AI vendors with volatile usage and real compute costs, that predictability is worth a discount."}}, {"@type": "Question", "name": "Can a cloud commitment pay for third-party AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. On Azure, purchases of offers marked Azure benefit eligible in Microsoft Marketplace count 100% of the pretax amount toward your commitment, if bought through the Azure portal on your agreement's subscription."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is a Minimum Commit in an AI Contract?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A minimum commit is an amount you promise to spend with a vendor over a set term, usually a year, in exchange for a lower rate or better terms.</strong> Your usage draws the commitment down. If you use less than you promised, you typically pay the difference anyway. The discount is the vendor's price for moving forecast risk onto you.</p>
+</section><figure class="bo-figure handoff-figure"><img alt='Illustrative $120,000 annual commit: actual spend of $99,000 leaves a $21,000 shortfall, so the commit saves only about 3% against list." SVG drawn: what-is-a-minimum-commit-drawdown.svg (PNG preview alongside). Also style the break-even table (10%, 20%, 30% discount) as a small inset figure. Alt text: "Break-even usage for a commit equals 1 minus the discount: 90%, 80% and 70% of the commit.' decoding="async" height="540" loading="lazy" src="/research/what-is-a-minimum-commit/what-is-a-minimum-commit-drawdown.svg" width="960"/></figure>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Commits trade flexibility for price. They work when your usage is predictable and hurt when it isn't, which describes most AI products in their first year. Measure before you commit, commit below forecast, and negotiate rollover and shortfall terms harder than the discount.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>A contractual floor on spend over a term, in return for better pricing</td>
+</tr>
+<tr>
+<td>Two forms</td>
+<td>Committed spend (pay as you use, floor at end) and prepaid commit (pay up front, draw down)</td>
+</tr>
+<tr>
+<td>If you under-use</td>
+<td>Usually a shortfall charge for the remaining balance (Azure: issued as an Azure prepayment credit)</td>
+</tr>
+<tr>
+<td>If you over-use</td>
+<td>Usually on-demand or overage rates, settled at a true-up (Snowflake: on-demand rates after capacity is used)</td>
+</tr>
+<tr>
+<td>Microsoft warning schedule</td>
+<td>Alerts 90, 60 and 30 days before a commitment expires</td>
+</tr>
+<tr>
+<td>Snowflake balance alert</td>
+<td>Notification at 70% of capacity used</td>
+</tr>
+<tr>
+<td>Reserved AI capacity terms</td>
+<td>30 days minimum (OpenAI Scale Tier, models before GPT-5.6); term not published (OpenAI Reserved Tier, GPT-5.6 and later); none, 1 or 6 months (Bedrock Provisioned Throughput)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-does-a-minimum-commit-work">How does a minimum commit work?</h2>
+<p>You agree to a number and a term, for example $120,000 over 12 months. Every eligible charge during the term reduces what's left. At the end, the vendor compares what you spent with what you promised.</p>
+<p>There are two common shapes:</p>
+<ul>
+<li><strong>Committed spend.</strong> You're billed as you use, and the commitment is a floor checked at milestones or the end. Microsoft's Azure Consumption Commitment (MACC) works like this: eligible invoiced spending decrements the commitment, and the portal shows each decrement and the remaining balance.</li>
+<li><strong>Prepaid commit (capacity).</strong> You buy a block up front and draw it down. Snowflake describes a capacity purchase as a specific dollar commitment, with storage, data transfer, compute and serverless usage deducted from the balance each month. The credit price is locked when you order and depends on the size of the commitment.</li>
+</ul>
+<p>AI model providers add a third shape: <strong>reserved capacity.</strong> You commit to throughput, not dollars. OpenAI's Scale Tier sells token units (a set number of tokens per minute for one model snapshot) for a minimum of 30 days, but only for models released before GPT-5.6. For GPT-5.6 and later, OpenAI's Reserved Tier pre-buys a dollar-per-minute amount for one model: usage burns down at list price, your discount is applied at purchase, and anything above the reservation is billed at pay-as-you-go rates. OpenAI doesn't publish the minimum term, so ask. Amazon Bedrock's Provisioned Throughput lets you choose no commitment, 1 month or 6 months, billed hourly, with longer terms getting a lower hourly price; on a 1- or 6-month term you can't delete it until the term is over.</p>
+<blockquote>
+<p><strong>If you already know this:</strong> read what <em>doesn't</em> count. On Azure, consumption covered by Microsoft-issued credits doesn't decrement your MACC, and neither does consumption covered by a prepayment (the prepayment purchase itself does). A commit can look on track in your own dashboard and be behind in the vendor's.</p>
+</blockquote>
+<h2 id="how-does-drawdown-math-work">How does drawdown math work?</h2>
+<p>Drawdown is simple subtraction, but the timing is what bites. Here's an illustrative example.</p>
+<p><strong>Assumptions (illustrative):</strong> a $120,000 annual commit for an AI platform at a 20% discount off list. You expect to spend $10,000 a month at the discounted rate.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Quarter</th>
+<th scope="col">Planned spend</th>
+<th scope="col">Actual spend</th>
+<th scope="col">Remaining commit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1</td>
+<td>$30,000</td>
+<td>$18,000</td>
+<td>$102,000</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>$30,000</td>
+<td>$24,000</td>
+<td>$78,000</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>$30,000</td>
+<td>$27,000</td>
+<td>$51,000</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>$30,000</td>
+<td>$30,000</td>
+<td>$21,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>At the end of the year you've spent $99,000 and owe a $21,000 shortfall. Your effective price is $120,000 for $99,000 of usage, 21% above the discounted rate. That $99,000 of usage would have cost $123,750 at list, so the commit still saved you about 3%. Barely. Under-use by a little more and the commit costs more than never committing.</p>
+<p>The break-even rule: <strong>a commit only saves money if you use at least (1 minus the discount) of it.</strong> At a 20% discount, using less than 80% of the commit means you'd have been better off on pay as you go.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Discount</th>
+<th scope="col">Break-even usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10%</td>
+<td>90% of commit</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>80% of commit</td>
+</tr>
+<tr>
+<td>30%</td>
+<td>70% of commit</td>
+</tr>
+</tbody>
+</table></div>
+<p>AI usage ramps unevenly. Pilots stall, a model upgrade halves your token count, a new feature doubles it. That's why the first-year commit is the riskiest one you'll sign.</p>
+<h2 id="what-is-a-true-up-and-what-happens-at-the-end-of-the-term">What is a true-up, and what happens at the end of the term?</h2>
+<p>A true-up is the reconciliation point: actual usage against what you committed. What happens next depends on which side of the line you're on.</p>
+<p><strong>If you under-used:</strong> you pay the gap. Microsoft says that if you don't meet the total MACC by the end date, a shortfall charge is applied for the remaining balance, in the form of an Azure prepayment credit. Missed milestones within the term get the same treatment. And consumption covered by those shortfall credits doesn't count toward the commitment. If the term ends unmet, the status shows as Expired and you're told to contact your account team.</p>
+<p><strong>If you over-used:</strong> you keep running, usually at a higher rate. Snowflake says that after capacity is used up or the term ends, you can keep using the service at on-demand rates. Many contracts let you buy more capacity mid-term at your committed rate instead; get that in writing.</p>
+<p><strong>If you renew:</strong> expect the vendor to anchor the next commit on this year's peak, not your average.</p>
+<h2 id="why-do-ai-vendors-push-minimum-commits">Why do AI vendors push minimum commits?</h2>
+<p>Commits turn usage revenue into something the vendor can forecast, book and report. Usage-priced AI products have volatile revenue and real compute costs behind every request, so a floor is worth a discount to them. It's the same logic as <a href="/research/what-is-committed-vs-consumption-revenue/">committed vs consumption revenue</a> on the vendor's side.</p>
+<p>There's also an ecosystem angle. On Azure, offers marked Azure benefit eligible in Microsoft Marketplace count 100% of the pretax purchase toward the buyer's MACC, as long as they're bought through the Azure portal on a subscription tied to the buyer's agreement. Card purchases made directly on Marketplace don't count. If you sell AI software to enterprises with Azure commitments, listing there lets them spend money they've already promised. If you're the buyer, it's a way to burn down a commit you're behind on.</p>
+<h2 id="how-do-you-negotiate-a-minimum-commit">How do you negotiate a minimum commit?</h2>
+<p>Negotiate the terms around the number, not just the discount.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Term</th>
+<th scope="col">What to ask for</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Commit level</td>
+<td>60 to 70% of your confident forecast</td>
+<td>Leaves room for slow ramps and efficiency gains</td>
+</tr>
+<tr>
+<td>Ramp</td>
+<td>Lower commit in the first quarters, rising later</td>
+<td>Matches how AI rollouts actually grow</td>
+</tr>
+<tr>
+<td>Rollover</td>
+<td>Unused balance carries into the next term on renewal</td>
+<td>Turns a shortfall into a prepayment, not a loss</td>
+</tr>
+<tr>
+<td>Shortfall</td>
+<td>Credit toward future use, not a cash invoice</td>
+<td>Same idea; Azure already issues shortfall as prepayment credit</td>
+</tr>
+<tr>
+<td>Scope</td>
+<td>All products and models count, including new ones</td>
+<td>Avoids being stuck on a model you've moved off</td>
+</tr>
+<tr>
+<td>Overage rate</td>
+<td>Same as committed rate, or a modest premium</td>
+<td>Stops success from being punished</td>
+</tr>
+<tr>
+<td>Price protection</td>
+<td>Unit prices fixed for the term; notice before burn-rate changes</td>
+<td>Snowflake locks the credit price at order; ask others for the same</td>
+</tr>
+<tr>
+<td>Exit</td>
+<td>Right to reduce or exit if unit price rises or a model is retired</td>
+<td>Model snapshots change; your commit shouldn't strand</td>
+</tr>
+<tr>
+<td>Visibility</td>
+<td>Monthly drawdown reports and alerts</td>
+<td>Microsoft alerts at 90, 60 and 30 days; Snowflake at 70% used</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the wider playbook, see <a href="/research/how-to-negotiate-an-ai-software-contract/">how to negotiate an AI software contract</a>.</p>
+<p>Who shouldn't commit: if you're less than three months into using a tool, or your usage depends on a launch that hasn't happened, stay on pay as you go and accept the higher rate. The premium is cheaper than a shortfall.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Run at least two to three months on pay as you go and record monthly spend.</li>
+<li>Take your slowest month, multiply by 12, and treat that as the ceiling for a first commit.</li>
+<li>Work out break-even usage (1 minus the discount) and check you'd clear it in a bad year.</li>
+<li>Ask for a ramp, rollover and scope that includes new models before you discuss the discount.</li>
+<li>Put shortfall terms in the order form: credit, not cash, and how long the credit lasts.</li>
+<li>Set your own alert at 50% and 75% of the term elapsed, and compare drawdown against plan.</li>
+<li>If you're behind by Q3, look for eligible spend you can move under the commit (for example, Marketplace purchases on Azure).</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is a minimum commit?</h3><p>
+A promise to spend at least a set amount with a vendor over a set term, usually a year, in exchange for a lower unit price or other benefits. If you spend less, you usually still pay the difference.</p><h3>What's the difference between committed spend and a prepaid commit?</h3><p>
+Committed spend is a promise to spend that amount over the term, billed as you go or in installments. A prepaid commit means you pay the money up front and draw it down. Both leave you on the hook for unused amounts; prepaid also ties up cash.</p><h3>What happens if you don't use your minimum commit?</h3><p>
+You typically pay for the shortfall anyway. On Microsoft's Azure commitment, a missed commitment triggers a shortfall charge for the remaining balance, issued as an Azure prepayment credit.</p><h3>What is a true-up?</h3><p>
+A reconciliation at a set point, often annually, where actual usage is compared with what you committed or licensed. If you used more, you pay the extra, sometimes at a contracted rate; if you used less, the shortfall terms apply.</p><h3>Does unused commit roll over?</h3><p>
+Only if the contract says so. Many credit and commit programs reset at the end of a period. Rollover is one of the most valuable terms to negotiate.</p><h3>How much should I commit?</h3><p>
+Commit below your confident forecast, not at it. A common approach is to measure a few months of real usage on pay as you go, then commit to the lower end of what you'd still spend in a slow quarter.</p><h3>Why do AI vendors want minimum commits?</h3><p>
+Commits make revenue predictable and move forecast risk from the vendor to you. For AI vendors with volatile usage and real compute costs, that predictability is worth a discount.</p><h3>Can a cloud commitment pay for third-party AI tools?</h3><p>
+Sometimes. On Azure, purchases of offers marked Azure benefit eligible in Microsoft Marketplace count 100% of the pretax amount toward your commitment, if bought through the Azure portal on your agreement's subscription.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pull your last three months of spend with your biggest AI vendor and calculate break-even usage at the discount they're offering. If credits are involved, read <a href="/research/ai-credits-explained/">AI credits explained</a> before you sign, then use <a href="/research/how-to-negotiate-an-ai-software-contract/">how to negotiate an AI software contract</a> for the call.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked Azure MACC, Marketplace, Snowflake and Bedrock terms against their docs; updated the OpenAI section because Scale Tier now covers only models released before GPT-5.6, and added OpenAI's Reserved Tier (with source) for newer models; added data transfer to Snowflake's drawdown list; added visual direction and a drawdown chart.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/track-consumption-commitment">Microsoft Learn: Track your Microsoft Azure Consumption Commitment (MACC)</a></li>
+<li><a href="https://learn.microsoft.com/en-us/marketplace/azure-consumption-commitment-benefit">Microsoft Learn: Azure Consumption Commitment benefit (Marketplace)</a></li>
+<li><a href="https://www.snowflake.com/pricing/pricing-guide/">Snowflake: Pricing guide (capacity vs on demand)</a></li>
+<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html">AWS Docs: Provisioned Throughput for Amazon Bedrock</a></li>
+<li><a href="https://openai.com/api-scale-tier/">OpenAI: API Scale Tier</a></li>
+<li><a href="https://openai.com/api-reserved-tier/">OpenAI: API Reserved Tier</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-does-a-minimum-commit-work">How does a minimum commit work?</a></li><li><a href="#how-does-drawdown-math-work">How does drawdown math work?</a></li><li><a href="#what-is-a-true-up-and-what-happens-at-the-end-of-the-term">What is a true-up, and what happens at the end of the term?</a></li><li><a href="#why-do-ai-vendors-push-minimum-commits">Why do AI vendors push minimum commits?</a></li><li><a href="#how-do-you-negotiate-a-minimum-commit">How do you negotiate a minimum commit?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

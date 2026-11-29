@@ -1,0 +1,26 @@
+/* Handoff content in the site’s existing research theme. */
+.research-article-body .handoff-figure img { display: block; width: 100%; max-width: 100%; height: auto; }
+.research-article-body .handoff-figure::before { content: none !important; }
+.handoff-in-short, .research-article-body .handoff-answer { padding: 13px 17px; border-left: 2px solid var(--lime,#39ff14); background: #151a14; }
+.handoff-in-short { clear: both; }
+.research-article-body .handoff-answer > :first-child { margin-top: 0; }
+.research-article-body .handoff-answer > :last-child { margin-bottom: 0; }
+.handoff-highlight-row { background: #1d2c18; }
+.handoff-compare table :is(th,td):first-child { min-width: 9rem; position: sticky; left: 0; background-color: #161917; }
+.handoff-compare .handoff-highlight-row :first-child { color: var(--lime,#39ff14); background: #1d2c18; }
+.handoff-closing-cell { color: #a4aba1; background: #232723; }
+.handoff-closing-cell small { display: block; font-size: .75em; }
+.handoff-review-tag { color: #9da79a; }
+.handoff-downloads { display: flex; flex-wrap: wrap; gap: 8px; }
+.handoff-downloads a, .handoff-copy, [data-handoff-article] :is(#credit-calculator,#tam-calculator) button { border: 1px solid #485145; color: #e8ebe6; background: #20261f; border-radius: 4px; padding: 8px 12px; text-decoration: none; cursor: pointer; font: inherit; font-size: 13px; }
+.handoff-downloads a:hover, .handoff-copy:hover { color: var(--lime,#39ff14); }
+.handoff-code { position: relative; min-width: 0; max-width: 100%; }
+.handoff-code pre { white-space: pre; max-width: 100%; overflow: auto; padding: 40px 12px 13px; background: #171917; border: 1px solid #343a33; }
+.handoff-copy { position: absolute; top: 4px; right: 4px; }
+.handoff-outlook-group > h2 { margin: 26px 0 12px; }
+.handoff-outlook-group .research-grid { margin-bottom: 20px; }
+[data-handoff-article] :is(#credit-calculator,#tam-calculator) { border: 1px solid #353d33; padding: clamp(12px, 2vw, 24px); min-width: 0; }
+[data-handoff-article] :is(#credit-calculator,#tam-calculator) label { display: grid; gap: 3px; margin-bottom: 8px; }
+[data-handoff-article] :is(#credit-calculator,#tam-calculator) :is(input,select) { max-width: 100%; color: #f2f3f1; border: 1px solid #424941; background: #171a17; padding: 6px 9px; }
+[data-handoff-article] :is(#credit-calculator,#tam-calculator) table input { min-width: 5rem; }
+.handoff-held-link { text-decoration: none; }

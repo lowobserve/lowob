@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team</title><link href="https://lowob.com/research/clay-vs-apollo-vs-zoominfo/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/clay-vs-apollo-vs-zoominfo/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Clay vs Apollo vs ZoomInfo: what each is, real pricing, cost per enriched contact, an accuracy test you can run, and compliance notes. Vendor docs, November 2026." name="description"/><meta content="Chris Wells" name="author"/><meta content="Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team" name="twitter:title"/><meta content="Clay vs Apollo vs ZoomInfo: what each is, real pricing, cost per enriched contact, an accuracy test you can run, and compliance notes. Vendor docs, November 2026." name="twitter:description"/><meta content="https://lowob.com/research/clay-vs-apollo-vs-zoominfo/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team" property="og:title"/><meta content="Clay vs Apollo vs ZoomInfo: what each is, real pricing, cost per enriched contact, an accuracy test you can run, and compliance notes. Vendor docs, November 2026." property="og:description"/><meta content="https://lowob.com/research/clay-vs-apollo-vs-zoominfo/" property="og:url"/><meta content="https://lowob.com/research/clay-vs-apollo-vs-zoominfo/share.png" property="og:image"/><meta content="Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team", "description": "Clay vs Apollo vs ZoomInfo: what each is, real pricing, cost per enriched contact, an accuracy test you can run, and compliance notes. Vendor docs, November 2026.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/", "url": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/", "citation": ["https://www.clay.com/pricing", "https://www.apollo.io/pricing", "https://www.apollo.io/insights/more-information-on-what-they-are-paying-for-in-apollo-plan-detailsusage-walkthrough", "https://www.apollo.io/pricing/about-credits", "https://www.zoominfo.com/pricing", "https://pipeline.zoominfo.com/sales/how-does-zoominfo-get-data", "https://www.zoominfo.com/trust-center/security", "https://gdpr-info.eu/art-14-gdpr/", "https://privacy.ca.gov/drop-for-data-brokers/process-drop-requests/"], "image": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team", "item": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Clay better than Apollo?", "acceptedAnswer": {"@type": "Answer", "text": "Not better, different. Apollo is one contact database with a sequencer, sold per seat. Clay is a workbench that pulls from 150+ data providers and lets you build custom columns. Pick Apollo for standard lists on a small budget and Clay when your list needs signals no single database has."}}, {"@type": "Question", "name": "Is Apollo cheaper than ZoomInfo?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always for small teams. Apollo has a free plan and its own walkthrough lists paid seats from $49 a user a month billed annually. ZoomInfo publishes no prices; every package is quoted by sales and priced by features, seats and credits."}}, {"@type": "Question", "name": "Can you use Clay and Apollo together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A common setup is a database for search and sequencing and Clay for filling gaps and adding signals. If you already pay a data provider, Clay lets you bring your own API key, which it says uses one action and no data credits per run."}}, {"@type": "Question", "name": "How much does Clay cost?", "acceptedAnswer": {"@type": "Answer", "text": "Clay has a free plan with 100 data credits and 500 actions a month. Paid plans in November 2026 start at $167 a month for Launch and $446 for Growth on the headline, though the FAQ on the same page quotes slightly different starting prices. Enterprise is custom."}}, {"@type": "Question", "name": "How accurate is ZoomInfo data?", "acceptedAnswer": {"@type": "Answer", "text": "ZoomInfo claims up to 95% accuracy on first-party data but doesn't explain the method, so treat that as a vendor claim. The only accuracy number that matters is the one you measure on your own sample, which the test on this page shows how to run."}}, {"@type": "Question", "name": "Do failed lookups cost credits?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the tool. Clay says it doesn't charge data credits or actions when an enrichment returns nothing. Apollo says you're only charged for emails it can verify. ZoomInfo charges a credit when you export a profile, not when you view it."}}, {"@type": "Question", "name": "Is it legal to email contacts from these tools in Europe?", "acceptedAnswer": {"@type": "Answer", "text": "It can be, but the obligations sit with you. Under GDPR Article 14, if you got someone's data from a third party you must tell them where it came from no later than your first message. Check local e-marketing rules too, which can be stricter than GDPR."}}, {"@type": "Question", "name": "What is a waterfall enrichment?", "acceptedAnswer": {"@type": "Answer", "text": "Querying several data providers in sequence until one returns a valid result, such as a work email. It raises coverage because no single database has everyone. It also makes cost harder to predict, because each extra step can use credits."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "Clay", "url": "https://www.clay.com/pricing"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "Apollo", "url": "https://www.apollo.io/pricing"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "ZoomInfo", "url": "https://www.zoominfo.com/pricing"}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 10-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Pick Apollo if you need standard B2B lists cheaply, ZoomInfo if you need a bigger database with intent data and can sign a sales-led contract, and Clay if your list needs custom signals no single database has.</strong> Apollo is a database. ZoomInfo is a bigger database with a contract. Clay is a workbench that queries many.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The question isn't which tool has the best data. It's how custom your list needs to be. If "VP Sales at 50 to 200 person fintechs in the US" is enough, a database does the job. If you need "companies that just hired a head of compliance and use Stripe," you need a workbench. This review is based on vendor documentation and public pricing as of November 2026, not hands-on testing.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clay free plan</td>
+<td>100 data credits and 500 actions a month, up to 200 rows per table</td>
+</tr>
+<tr>
+<td>Clay paid plans</td>
+<td>Launch from $167/mo, Growth from $446/mo (headline, November 2026); Enterprise custom</td>
+</tr>
+<tr>
+<td>Clay data sources</td>
+<td>150+ data partners, per its pricing page</td>
+</tr>
+<tr>
+<td>Apollo database</td>
+<td>240M contacts and 30M companies, per its pricing page</td>
+</tr>
+<tr>
+<td>Apollo paid seats</td>
+<td>Basic $49, Professional $79, Organization $119 per user a month (Apollo walkthrough, September 17, 2026)</td>
+</tr>
+<tr>
+<td>ZoomInfo pricing</td>
+<td>Not published; quoted by features, seats and credits</td>
+</tr>
+<tr>
+<td>ZoomInfo credits</td>
+<td>1 credit per exported contact or company profile; viewing is free</td>
+</tr>
+<tr>
+<td>California DROP</td>
+<td>Registered data brokers must pull deletion lists at least every 45 days from August 1, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-the-real-difference-between-clay-apollo-and-zoominfo">What is the real difference between Clay, Apollo and ZoomInfo?</h2><figure class="bo-figure handoff-figure"><img alt="Pick a data tool by how custom your list needs to be: Apollo for standard filters on a small budget, ZoomInfo for standard filters at scale with a sales-led contract, Clay for custom signals pulled from many sources." decoding="async" height="540" loading="lazy" src="/research/clay-vs-apollo-vs-zoominfo/lowob-data-tool-fit.svg" width="960"/></figure>
+<p>They solve different problems that happen to overlap. Apollo and ZoomInfo own a database: you search it with filters and export contacts. Clay owns almost no data of its own. It's a spreadsheet-like workbench where each column can call a data provider, an AI model or your own API, row by row.</p>
+<ul>
+<li><strong>Apollo</strong> is one database plus a sales engagement tool (sequences, dialer, CRM sync), sold per seat with a free tier. Apollo says it covers 240 million contacts and 30 million companies.</li>
+<li><strong>ZoomInfo</strong> is a larger, sales-led platform with intent data (signals that a company is researching a topic), org charts and technographics (what software a company runs). It sells packages through its sales team and charges credits when you export.</li>
+<li><strong>Clay</strong> queries many sources. Its pricing page says it connects to 150+ data partners, and you can also plug in your own API keys.</li>
+</ul>
+<p>If you already know this: the catch with databases is coverage in your niche, and the catch with Clay is that cost depends on how you build the table. A badly built waterfall can burn five lookups to find one email.</p>
+<h2 id="how-do-they-compare-side-by-side">How do they compare side by side?</h2>
+<div id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Clay</th>
+<th scope="col">Apollo</th>
+<th scope="col">ZoomInfo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>Enrichment workbench over many providers</td>
+<td>Contact database + sequencer</td>
+<td>Contact database + intent + org charts</td>
+</tr>
+<tr>
+<td>Free option</td>
+<td>Yes: 100 data credits, 500 actions a month</td>
+<td>Yes, no time limit; Gmail only for email</td>
+<td>No free tier; free trials on sales packages</td>
+</tr>
+<tr>
+<td>Entry paid price</td>
+<td>Launch from $167/mo (headline)</td>
+<td>Basic $49/user/mo billed annually</td>
+<td>Quote only</td>
+</tr>
+<tr>
+<td>Pricing unit</td>
+<td>Data credits (from $0.05 each) + actions</td>
+<td>Seats + pooled credits</td>
+<td>Packages + credits per exported profile</td>
+</tr>
+<tr>
+<td>Failed lookups</td>
+<td>No charge, per Clay</td>
+<td>Charged only for emails Apollo can verify</td>
+<td>Credits used on export, not viewing</td>
+</tr>
+<tr>
+<td>Unused credits</td>
+<td>Some rollover on Launch and Growth (page gives two versions of the rule)</td>
+<td>Reset each cycle, no rollover</td>
+<td>Not stated on pricing page</td>
+</tr>
+<tr>
+<td>Top-ups</td>
+<td>30% premium on Launch and Growth</td>
+<td>Added by slider, renew each cycle</td>
+<td>Can buy more; richer data costs more</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Custom lists, signals, multi-source coverage</td>
+<td>Small teams, standard filters, all-in-one</td>
+<td>Larger teams needing intent and breadth</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p>Two things the demos won't tell you. Clay's pricing page quotes different starting prices in its headline ($167 and $446) and its FAQ ($185 and $495), so confirm in checkout. And Apollo's public pricing page shows plan names but no dollar figures or credit amounts; the per-seat prices above come from Apollo's own plan walkthrough dated September 17, 2026, which also lists an Organization tier with a three-user minimum.</p>
+<h2 id="what-does-an-enriched-contact-actually-cost">What does an enriched contact actually cost?</h2>
+<p>Cost per enriched contact is total spend divided by contacts you actually got usable data for. That's the number to compare, not the sticker price. Here's a worked example with <strong>illustrative</strong> volumes and assumptions, not vendor quotes.</p>
+<p>You want 2,000 enriched contacts a month (verified work email plus title) for a three-person sales team.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Clay</th>
+<th scope="col">Apollo</th>
+<th scope="col">ZoomInfo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monthly spend</td>
+<td>$185 on Launch, monthly: $60 for 15,000 actions + $125 for 2,500 data credits</td>
+<td>3 seats x $79 Professional = $237</td>
+<td>Illustrative: a $30,000 a year quote = $2,500/mo (not a ZoomInfo price)</td>
+</tr>
+<tr>
+<td>Lookups needed</td>
+<td>Illustrative: 1.2 credits per contact found, since failed lookups are free = 2,400 credits</td>
+<td>Up to 1 credit per verified email, inside the plan allowance</td>
+<td>1 credit per exported profile</td>
+</tr>
+<tr>
+<td>Usable contacts</td>
+<td>Illustrative: 2,000</td>
+<td>Illustrative: 1,700 (300 not found or not verified)</td>
+<td>Illustrative: 1,900</td>
+</tr>
+<tr>
+<td>Cost per usable contact</td>
+<td>about $0.09</td>
+<td>about $0.14</td>
+<td>about $1.32</td>
+</tr>
+</tbody>
+</table></div>
+<p>What this shows: at small volumes, the seat or contract fee dominates. ZoomInfo looks expensive per contact unless you use most of your credits and its intent data, which is what you're really paying for. Clay looks cheapest per contact, but only if someone builds the table well; staff time is the hidden line. Apollo sits in the middle and includes a sequencer, so you may cancel another tool.</p>
+<p>Run the same math with your real quote: (subscription + top-ups + staff hours x hourly cost) / usable contacts.</p>
+<h2 id="how-do-you-test-data-accuracy-before-you-buy">How do you test data accuracy before you buy?</h2>
+<p>Test on your own market, because every vendor's accuracy claim is measured on theirs. ZoomInfo, for example, claims up to 95% accuracy on first-party data, and its page doesn't explain how that was measured. Here's a test you can run in a week on free plans and trials.</p>
+<ol>
+<li><strong>Build a truth set of 200 contacts.</strong> Pull people you've spoken to in the last 90 days, so you know their current title, company and email.</li>
+<li><strong>Strip it to name + company domain.</strong> That's what each tool gets as input.</li>
+<li><strong>Run it through each tool.</strong> For Clay, use one waterfall you'd actually use in production and note credits spent.</li>
+<li><strong>Score five fields:</strong></li>
+</ol>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">How to score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Match rate</td>
+<td>% of the 200 where the tool returned the right person</td>
+</tr>
+<tr>
+<td>Email correct</td>
+<td>% that match your known email</td>
+</tr>
+<tr>
+<td>Title current</td>
+<td>% that match the title you know today</td>
+</tr>
+<tr>
+<td>Mobile present</td>
+<td>% with a direct dial, then call 20 to check connects</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Credits or dollars spent for the run</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="5">
+<li><strong>Run a second set of 200 in your niche</strong> (say, compliance leads at crypto exchanges) that you can verify by hand. Niche coverage is where tools differ most.</li>
+</ol>
+<p>A tool that wins on your general set and loses on your niche set is the wrong tool for you.</p>
+<h2 id="what-do-the-compliance-notes-say">What do the compliance notes say?</h2>
+<p>The tool gives you data; the legal obligations of using it sit mostly with you. Three things to know.</p>
+<ul>
+<li><strong>GDPR (EU and UK).</strong> Article 14 says that when you get someone's personal data from a third party, you must give them specific information, including where you got it, within a month and at the latest when you first contact them. That means your first cold email to an EU contact needs a short privacy notice. ZoomInfo says it relies on legitimate interest as its legal basis for professional contact data and that it emails people when their profile first appears.</li>
+<li><strong>California.</strong> Under the Delete Act, registered data brokers must download consumer deletion requests from the state's DROP platform at least every 45 days, starting August 1, 2026, and CalPrivacy says a 30-day processing rule follows from January 1, 2027. ZoomInfo states it's a registered California data broker. Ask any vendor how DROP deletions flow through to records you've already exported.</li>
+<li><strong>Terms of use.</strong> Apollo says its data is for internal business use only and resale or use in external products needs a separate agreement. If you're building a product on enrichment data, read each vendor's terms first.</li>
+</ul>
+<p>ZoomInfo lists ISO 27001 and ISO 27701 certification, a SOC 2 report and TrustArc privacy validations on its trust center. Ask Clay and Apollo for their current security reports during procurement; we didn't verify those for this page.</p>
+<h2 id="who-should-pick-which">Who should pick which?</h2>
+<div id="verdict">
+<ul>
+<li><strong>Seed to Series A team, one or two reps, standard ICP (ideal customer profile):</strong> Apollo. Free to start, sequencer included, good enough coverage for mainstream B2B titles.</li>
+<li><strong>Team that sells to a niche or needs signals (hiring, funding, tech stack, website changes):</strong> Clay. Nothing else lets you combine sources and custom logic per row. Budget for someone who can build tables.</li>
+<li><strong>Sales org of 20+ reps that needs intent data, org charts and procurement-grade compliance paperwork:</strong> ZoomInfo. Get competing quotes and negotiate credits to match real usage.</li>
+<li><strong>Most growing teams:</strong> Clay plus one database. Use the database for search and Clay to fill gaps and add signals.</li>
+</ul>
+</div>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>We'd run the 200-contact accuracy test above on all three, using free plans and trials, in one market we know well and one niche. We'd log credits spent per usable contact, then rerun the same set 90 days later to see how fast each tool's data decays.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List the three filters your best customers share. If they're all standard (title, size, industry), start with Apollo's free plan.</li>
+<li>Write down one signal you wish you had, like "hired a new CFO in the last 60 days." If no database offers it, trial Clay.</li>
+<li>Build the 200-contact truth set from your CRM this week.</li>
+<li>Run it through two tools and calculate cost per usable contact.</li>
+<li>Add a one-paragraph privacy notice to your outbound templates for EU contacts.</li>
+<li>Only then talk to ZoomInfo, with your test results and usage numbers in hand for the negotiation.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>Is Clay better than Apollo?</h3><p>
+Not better, different. Apollo is one contact database with a sequencer, sold per seat. Clay is a workbench that pulls from 150+ data providers and lets you build custom columns. Pick Apollo for standard lists on a small budget and Clay when your list needs signals no single database has.</p><h3>Is Apollo cheaper than ZoomInfo?</h3><p>
+Almost always for small teams. Apollo has a free plan and its own walkthrough lists paid seats from $49 a user a month billed annually. ZoomInfo publishes no prices; every package is quoted by sales and priced by features, seats and credits.</p><h3>Can you use Clay and Apollo together?</h3><p>
+Yes. A common setup is a database for search and sequencing and Clay for filling gaps and adding signals. If you already pay a data provider, Clay lets you bring your own API key, which it says uses one action and no data credits per run.</p><h3>How much does Clay cost?</h3><p>
+Clay has a free plan with 100 data credits and 500 actions a month. Paid plans in November 2026 start at $167 a month for Launch and $446 for Growth on the headline, though the FAQ on the same page quotes slightly different starting prices. Enterprise is custom.</p><h3>How accurate is ZoomInfo data?</h3><p>
+ZoomInfo claims up to 95% accuracy on first-party data but doesn't explain the method, so treat that as a vendor claim. The only accuracy number that matters is the one you measure on your own sample, which the test on this page shows how to run.</p><h3>Do failed lookups cost credits?</h3><p>
+It depends on the tool. Clay says it doesn't charge data credits or actions when an enrichment returns nothing. Apollo says you're only charged for emails it can verify. ZoomInfo charges a credit when you export a profile, not when you view it.</p><h3>Is it legal to email contacts from these tools in Europe?</h3><p>
+It can be, but the obligations sit with you. Under GDPR Article 14, if you got someone's data from a third party you must tell them where it came from no later than your first message. Check local e-marketing rules too, which can be stricter than GDPR.</p><h3>What is a waterfall enrichment?</h3><p>
+Querying several data providers in sequence until one returns a valid result, such as a work email. It raises coverage because no single database has everyone. It also makes cost harder to predict, because each extra step can use credits.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Build your 200-contact truth set this week and run it through two tools. If you're not sure what "enriched" should mean for your team, start with <a href="/research/what-is-data-enrichment/">what data enrichment is</a>, keep the results clean with <a href="/research/what-is-crm-data-hygiene/">CRM data hygiene</a>, and put the signals to work with <a href="/research/signal-based-outbound/">signal-based outbound</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.clay.com/pricing">Clay: pricing</a></li>
+<li><a href="https://www.apollo.io/pricing">Apollo: pricing</a></li>
+<li><a href="https://www.apollo.io/insights/more-information-on-what-they-are-paying-for-in-apollo-plan-detailsusage-walkthrough">Apollo: plan details walkthrough (September 17, 2026)</a></li>
+<li><a href="https://www.apollo.io/pricing/about-credits">Apollo: what are Apollo credits?</a></li>
+<li><a href="https://www.zoominfo.com/pricing">ZoomInfo: pricing</a></li>
+<li><a href="https://pipeline.zoominfo.com/sales/how-does-zoominfo-get-data">ZoomInfo: how ZoomInfo gets data (updated July 7, 2026)</a></li>
+<li><a href="https://www.zoominfo.com/trust-center/security">ZoomInfo: trust center, security</a></li>
+<li><a href="https://gdpr-info.eu/art-14-gdpr/">GDPR Article 14: information where data is not obtained from the data subject</a></li>
+<li><a href="https://privacy.ca.gov/drop-for-data-brokers/process-drop-requests/">CalPrivacy: processing DROP requests</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-the-real-difference-between-clay-apollo-and-zoominfo">What is the real difference between Clay, Apollo and ZoomInfo?</a></li><li><a href="#how-do-they-compare-side-by-side">How do they compare side by side?</a></li><li><a href="#what-does-an-enriched-contact-actually-cost">What does an enriched contact actually cost?</a></li><li><a href="#how-do-you-test-data-accuracy-before-you-buy">How do you test data accuracy before you buy?</a></li><li><a href="#what-do-the-compliance-notes-say">What do the compliance notes say?</a></li><li><a href="#who-should-pick-which">Who should pick which?</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

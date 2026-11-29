@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="A B2B funnel from 4,000 visitors to 400 sign-ups, 120 demos and 6 customers. The drop from demos to customers, 5%, is highlighted as the leak.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <text x="48" y="64" fill="#3dff1f" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="2">FIG. 1 · FIND THE LEAK</text>
+  <text x="48" y="102" fill="#f2f2f0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="500">The drop that matters is demo to customer</text>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="48" y="150" width="560" height="64" fill="#2a2c2a"/>
+    <text x="68" y="190" fill="#f2f2f0" font-size="20">Visitors</text><text x="588" y="190" fill="#f2f2f0" font-size="20" text-anchor="end">4,000</text>
+    <rect x="48" y="234" width="420" height="64" fill="#2a2c2a"/>
+    <text x="68" y="274" fill="#f2f2f0" font-size="20">Sign-ups</text><text x="448" y="274" fill="#f2f2f0" font-size="20" text-anchor="end">400</text>
+    <rect x="48" y="318" width="290" height="64" fill="#2a2c2a"/>
+    <text x="68" y="358" fill="#f2f2f0" font-size="20">Demos</text><text x="318" y="358" fill="#f2f2f0" font-size="20" text-anchor="end">120</text>
+    <rect x="48" y="402" width="120" height="64" fill="#3dff1f"/>
+    <text x="148" y="442" fill="#0e0f0e" font-size="20" font-weight="600" text-anchor="end">6</text>
+    <text x="188" y="442" fill="#f2f2f0" font-size="20">Customers</text>
+  </g>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15">
+    <text x="640" y="230" fill="#9a9c98">10% sign up</text>
+    <text x="640" y="314" fill="#9a9c98">30% book a demo</text>
+    <line x1="640" y1="394" x2="904" y2="394" stroke="#3dff1f" stroke-width="2"/>
+    <text x="640" y="420" fill="#3dff1f">5% BUY  ← THE LEAK</text>
+    <text x="640" y="446" fill="#9a9c98">was 10% last year</text>
+  </g>
+  <text x="48" y="508" fill="#6f716d" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">ILLUSTRATIVE NUMBERS · lowob RESEARCH</text>
+</svg>

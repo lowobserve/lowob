@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is a Golden Dataset for AI Evals?</title><link href="https://lowob.com/research/what-is-a-golden-dataset/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-a-golden-dataset/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="A golden dataset is the set of real inputs with known-good answers you test every AI change against. How to build, size, label and version one." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is a Golden Dataset for AI Evals?" name="twitter:title"/><meta content="A golden dataset is the set of real inputs with known-good answers you test every AI change against. How to build, size, label and version one." name="twitter:description"/><meta content="https://lowob.com/research/what-is-a-golden-dataset/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is a Golden Dataset for AI Evals?" property="og:title"/><meta content="A golden dataset is the set of real inputs with known-good answers you test every AI change against. How to build, size, label and version one." property="og:description"/><meta content="https://lowob.com/research/what-is-a-golden-dataset/" property="og:url"/><meta content="https://lowob.com/research/what-is-a-golden-dataset/share.png" property="og:image"/><meta content="What Is a Golden Dataset for AI Evals?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is a Golden Dataset for AI Evals?", "description": "A golden dataset is the set of real inputs with known-good answers you test every AI change against. How to build, size, label and version one.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-a-golden-dataset/", "url": "https://lowob.com/research/what-is-a-golden-dataset/", "citation": ["https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents", "https://hamel.dev/blog/posts/evals-faq/how-many-examples-do-i-need-for-an-eval.html", "https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html", "https://langfuse.com/resources/engineering/golden-dataset-evaluation", "https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/", "https://developers.openai.com/api/docs/guides/evaluation-best-practices", "https://developers.openai.com/api/docs/guides/evaluation-getting-started"], "image": "https://lowob.com/research/what-is-a-golden-dataset/share.png", "articleSection": "Strategy", "additionalType": "https://schema.org/TechArticle"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is a Golden Dataset for AI Evals?", "item": "https://lowob.com/research/what-is-a-golden-dataset/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a golden dataset?", "acceptedAnswer": {"@type": "Answer", "text": "A fixed, reviewed set of real inputs paired with known-good answers or explicit pass criteria. You run your AI system against it before every meaningful change, so you can see whether the change made things better or worse."}}, {"@type": "Question", "name": "How many examples does a golden dataset need?", "acceptedAnswer": {"@type": "Answer", "text": "Start with 20 to 50 reviewed items drawn from real failures. Grow toward 100 to 1,000 for checks on bigger changes, and keep a smaller subset of tens to low hundreds for quick checks on every pull request."}}, {"@type": "Question", "name": "Is a golden dataset the same as training data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Training data teaches a model; a golden dataset tests it. If your golden items leak into fine-tuning data or prompt examples, your scores go up without the system getting better, so keep the two apart."}}, {"@type": "Question", "name": "Who should label a golden dataset?", "acceptedAnswer": {"@type": "Answer", "text": "Someone who knows the domain well enough to say what a correct answer is, such as a senior support agent for a support bot. One trusted owner should make final calls, with a second person labeling a sample to check the rubric."}}, {"@type": "Question", "name": "Can I use synthetic data in a golden dataset?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, to fill gaps where real traffic is thin, such as rare intents or attacks. Flag synthetic items, review them as strictly as real ones, and keep real production inputs as the core of the set."}}, {"@type": "Question", "name": "How often should a golden dataset be updated?", "acceptedAnswer": {"@type": "Answer", "text": "Add new items whenever production shows you a new failure. Review the whole set about quarterly, or monthly if your product changes fast, and retire items only when the behavior no longer exists or the expected answer is now wrong."}}, {"@type": "Question", "name": "What's the difference between a golden dataset and a golden record?", "acceptedAnswer": {"@type": "Answer", "text": "A golden dataset is a test set for AI systems. A golden record is the single trusted version of a customer or account in your data, merged from duplicates. Both are about trust, but they do different jobs."}}, {"@type": "Question", "name": "What happens to golden datasets stored in OpenAI's Evals platform?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI says its Evals platform became read-only for existing users on October 31, 2026 and is scheduled to shut down on November 30, 2026. If your test sets live there, export them now and store them in your own repository."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Golden Dataset for AI Evals", "description": "A golden dataset is a fixed set of real inputs, each paired with a known-good answer or clear pass criteria, that you run against every change to your AI system. It's how you tell whether a new model, prompt or tool actually made things better. Without one, every upgrade is a guess dressed up as a demo.", "url": "https://lowob.com/research/what-is-a-golden-dataset/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "lowob glossary", "url": "https://lowob.com/data/glossary.json"}}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is a Golden Dataset for AI Evals?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 11-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A golden dataset is a fixed set of real inputs, each paired with a known-good answer or clear pass criteria, that you run against every change to your AI system.</strong> It's how you tell whether a new model, prompt or tool actually made things better. Without one, every upgrade is a guess dressed up as a demo.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Pull real cases from your support tickets, CRM and logs, have someone who knows the domain write down what good looks like, and store the result in version control. Start with 20 to 50 items, grow toward a few hundred, and run it every time something changes.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>Reviewed test inputs plus reference answers or pass/fail criteria</td>
+</tr>
+<tr>
+<td>What "golden" means</td>
+<td>Someone with domain knowledge confirmed the expected output</td>
+</tr>
+<tr>
+<td>Starting size</td>
+<td>20 to 50 tasks drawn from real failures (Anthropic, January 2026)</td>
+</tr>
+<tr>
+<td>Size for checks on bigger changes</td>
+<td>100 to 1,000 items (Langfuse and OpenRouter guides, 2026)</td>
+</tr>
+<tr>
+<td>First review pass</td>
+<td>At least 100 diverse traces, 30 or more annotated by you (Husain and Shankar)</td>
+</tr>
+<tr>
+<td>Labels for an AI judge</td>
+<td>100 to 200 labeled examples per failure mode (Husain and Shankar)</td>
+</tr>
+<tr>
+<td>Refresh cadence</td>
+<td>Quarterly, or monthly for fast-changing products (OpenRouter, September 2026)</td>
+</tr>
+<tr>
+<td>OpenAI Evals platform</td>
+<td>Read-only October 31, 2026; scheduled shutdown November 30, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-a-golden-dataset-exactly">What is a golden dataset, exactly?</h2>
+<p>A golden dataset is your answer key. Each item has an input (a customer question, a contract, a sales call transcript), an expected output or a rubric, and some tags that say what kind of case it is. Langfuse's guide describes it as the fixed set of test cases you run before every meaningful change, and says what makes it "golden" is that someone with domain knowledge confirmed the expected outputs.</p>
+<p>Three things it is not:</p>
+<ul>
+<li><strong>Not training data.</strong> Training data teaches a model. A golden dataset tests it. If test items leak into fine-tuning data or into the examples in your prompt, scores rise without the system improving.</li>
+<li><strong>Not a public benchmark.</strong> It measures general skill, not your product on your customers' questions.</li>
+<li><strong>Not a golden record.</strong> A <a href="/research/what-is-a-golden-record/">golden record</a> is the single trusted version of a customer or account, merged from duplicates in your CRM. Similar word, different job.</li>
+</ul>
+<p>If you already know this: the useful split is between items with a reference answer (checked by exact match, code or a model-graded comparison) and items checked only by reference-free criteria such as format, safety or tone. Both OpenRouter and Langfuse note that the second kind needs no expected output at all.</p>
+<h2 id="why-do-you-need-one">Why do you need one?</h2>
+<p>Because every change to an AI system has side effects you can't see in a demo. Swap a model or edit a prompt, and something that worked last week quietly breaks. A golden dataset turns "it feels better" into a pass rate you can compare across versions.</p>
+<p>Anthropic's engineering team makes the timing point bluntly: waiting too long makes evals harder, because you end up reverse-engineering what success meant from a system that's already live. Early changes tend to have large effects, so a small, real set catches them.</p>
+<p>There's a second reason this matters now. OpenAI's docs say its Evals platform became read-only for existing users on October 31, 2026 and is scheduled to shut down on November 30, 2026. Teams that kept their test sets only inside that dashboard are moving them right now. A golden dataset you own, in plain files, survives any tool change. See our guide to <a href="/research/openai-evals-alternatives/">OpenAI Evals alternatives</a> for where to run it next.</p>
+<h2 id="how-do-you-build-a-golden-dataset-from-tickets-and-crm-data">How do you build a golden dataset from tickets and CRM data?</h2>
+<p>You build it from what real users already sent you, not from examples you invent. Anthropic recommends starting with the manual checks you run before a release and the tasks users commonly attempt, then mining your bug tracker and support queue once you're live. OpenAI's best practices page gives the same advice in different words: log everything as you develop so you can mine the logs for good eval cases.</p>
+<figure class="bo-figure handoff-figure"><img alt="How a golden dataset is built, from tickets and CRM data to a versioned test set" decoding="async" height="520" loading="lazy" src="/research/what-is-a-golden-dataset/lowob-golden-dataset-loop.svg" width="960"/></figure>
+<p>The sequence, combining the Anthropic, OpenRouter and Husain and Shankar guidance:</p>
+<ol>
+<li><strong>Pull real inputs.</strong> OpenRouter suggests logging a week or two of traffic, sampling randomly first, then checking that rare but important intents show up. For a support assistant, pull closed tickets. For a sales assistant, pull CRM records: call notes, emails and the deal stage that followed. Keep metadata: intent, segment, date, and the model and prompt that answered.</li>
+<li><strong>Scrub personal data.</strong> Remove names, emails, account numbers and anything else personal before the data reaches your eval tools. OpenRouter also says to confirm your terms allow this use.</li>
+<li><strong>Deduplicate and tag.</strong> Fifty versions of "where's my refund" teach you one thing. Collapse near-duplicates, then tag each item by intent and difficulty. Weight the set toward failures you can't afford.</li>
+<li><strong>Read before you label.</strong> Husain and Shankar recommend reviewing at least 100 diverse traces and annotating at least 30 yourself, writing open notes on what went wrong, then grouping those notes into failure categories. Stop when new traces stop showing you new failure types.</li>
+<li><strong>Write expected outputs or rubrics.</strong> Langfuse notes that expected outputs often start as the model's production answer, corrected by a domain expert. For tickets, the answer the best agent actually sent is a strong starting point. For CRM cases, the expected output might be the right next step or the right field values, checked against what actually happened in the deal.</li>
+<li><strong>Run once and fix the set.</strong> Run your current system. OpenRouter says to sort each failure into a real failure, a rubric problem (fix the expected answer) or an ambiguous item (cut it). Expect to cut some.</li>
+<li><strong>Commit it.</strong> Store it as JSONL (one JSON object per line) in Git with the rubric and a baseline pass rate, and run it in CI so a drop past a set threshold fails the build.</li>
+</ol>
+<p>Cover both sides. Anthropic's point is that one-sided sets produce one-sided systems: test cases where a behavior should happen and cases where it shouldn't, such as questions that need a search and questions that don't.</p>
+<h2 id="how-big-should-a-golden-dataset-be">How big should a golden dataset be?</h2>
+<p>Small enough to label well, big enough to cover your real failure types: start in the dozens, grow into the hundreds.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Purpose</th>
+<th scope="col">Size</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exploring one specific issue</td>
+<td>About 10 items</td>
+<td>Langfuse, OpenRouter</td>
+</tr>
+<tr>
+<td>First repeatable suite</td>
+<td>20 to 50 tasks from real failures</td>
+<td>Anthropic; Langfuse and OpenRouter FAQs</td>
+</tr>
+<tr>
+<td>Error analysis review</td>
+<td>At least 100 diverse traces</td>
+<td>Husain and Shankar</td>
+</tr>
+<tr>
+<td>Validating an AI judge</td>
+<td>100 to 200 labeled examples per failure mode</td>
+<td>Husain and Shankar</td>
+</tr>
+<tr>
+<td>Gate on every pull request</td>
+<td>Tens to low hundreds</td>
+<td>Langfuse, OpenRouter</td>
+</tr>
+<tr>
+<td>Checks on larger changes, nightly or release</td>
+<td>100 to 1,000 items</td>
+<td>Langfuse, OpenRouter</td>
+</tr>
+</tbody>
+</table></div>
+<p>The catch in the fine print: if you use an AI model as the grader, Husain and Shankar suggest splitting your labels into roughly 10 to 20 percent for training the judge prompt and 40 to 45 percent each for dev and final test, with 30 to 50 passes and 30 to 50 fails in each where you can.</p>
+<h2 id="how-should-you-label-it">How should you label it?</h2>
+<p>Label with binary pass/fail criteria and a written rubric, and get the right person to do it. OpenRouter recommends binary met/unmet criteria scored one at a time, rather than a single 1 to 10 score. OpenAI's best practices add clear rubrics, examples of each score level for graders, and calibrating automated scoring against human labels.</p>
+<p>Husain and Shankar recommend one person with domain expertise owning the open review, a "benevolent dictator" in their phrase. Then check the rubric, not the people: OpenRouter suggests two people label a subset independently and treat disagreement as a rubric problem.</p>
+<p>A test for each item, from Anthropic: two domain experts working alone should reach the same pass/fail verdict. If they wouldn't, the item is ambiguous and will produce failures that aren't the system's fault. Anthropic also recommends a reference solution for each task, proof that the task can be passed and that the grader works.</p>
+<p>Labeling checklist:</p>
+<ul>
+<li>[ ] Each item has an input, an expected output or rubric, tags, and a synthetic flag</li>
+<li>[ ] Rubric criteria are pass/fail and written down</li>
+<li>[ ] A domain expert confirmed every expected output</li>
+<li>[ ] A second person labeled at least a sample, and disagreements changed the rubric</li>
+<li>[ ] The set includes should-do and should-not-do cases</li>
+<li>[ ] No item appears in training data or prompt examples</li>
+</ul>
+<h2 id="how-do-you-version-a-golden-dataset">How do you version a golden dataset?</h2>
+<p>Version the dataset, the rubric and the baseline score together, so you can tell whether a score moved because the system changed or because the test did. OpenRouter recommends storing all three in Git, with rubric edits visible as diffs in pull requests. Langfuse's platform versions datasets automatically on every change and recommends pinning a version when you compare runs across days or weeks.</p>
+<p>Two rules keep history readable. Archive items instead of deleting them, so old runs still make sense (Langfuse). Retire an item only when the behavior it tests no longer exists or its expected answer is now wrong (both Langfuse and OpenRouter). Review the full set about quarterly; OpenRouter says monthly if your product changes fast.</p>
+<h3 id="what-one-golden-item-looks-like">What one golden item looks like</h3>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-json">{"id": "refund-0042", "input": "I was charged twice for my November invoice. Can you fix it?", "expected_output": "Confirms duplicate charge, issues refund for one charge, gives timeline", "rubric": ["Identifies duplicate charge", "Does not ask for card number", "States refund timeline from policy"], "tags": ["billing", "refund", "common"], "synthetic": false, "source": "ticket", "added": "2026-11-28", "dataset_version": "1.0"}
+</code></pre></div>
+<h2 id="worked-example-a-support-assistant-illustrative-numbers">Worked example: a support assistant (illustrative numbers)</h2>
+<p>These numbers are illustrative, not from a real company. A software company has an AI assistant drafting replies to support tickets and wants to swap to a cheaper model.</p>
+<ul>
+<li><strong>Pull:</strong> 2,400 closed tickets from the last 30 days. Random sample of 300, plus 40 hand-picked from rare intents (cancellations, security questions).</li>
+<li><strong>Clean:</strong> Scrub personal data. Deduplicate down to 140 distinct cases.</li>
+<li><strong>Review:</strong> The head of support reads 100, notes failures, and finds five categories: wrong refund policy, missing escalation, invented features, tone on angry customers, and asking for data the assistant shouldn't request.</li>
+<li><strong>Label:</strong> She writes pass/fail rubrics for 60 items, 12 per category, using the best human reply as the reference. A second agent labels 15; they disagree on four, so two rubric lines get rewritten.</li>
+<li><strong>Run:</strong> The current model passes 51 of 60 (85%). Three of the nine failures turn out to be bad expected answers, so those get fixed. Version 1.0 goes into Git.</li>
+<li><strong>Decide:</strong> The cheaper model scores 49 of 60 but fails 7 of 12 escalation cases. The decision is now specific: switch, but add an escalation rule first, and rerun.</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>This week, pull 200 real cases.</strong> Export recent closed tickets or CRM activity for one workflow your AI touches. Scrub personal data before anyone opens it in a tool.</li>
+<li><strong>Name one owner.</strong> Pick the person who knows what a great answer looks like, not the person who knows the eval tool.</li>
+<li><strong>Read 100 and write down what goes wrong.</strong> Group the notes into five to eight failure types.</li>
+<li><strong>Label 30 to 50 items</strong> with pass/fail rubrics, weighted toward your worst failure types, with should-not-do cases included.</li>
+<li><strong>Commit version 1.0 to Git</strong> as JSONL with the rubric and today's pass rate. If any test sets still live in OpenAI's Evals dashboard, export them before the November 30, 2026 shutdown date.</li>
+<li><strong>Run it on every change</strong> and add every new production failure as a new item.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is a golden dataset?</h3><p>
+A fixed, reviewed set of real inputs paired with known-good answers or explicit pass criteria. You run your AI system against it before every meaningful change, so you can see whether the change made things better or worse.</p><h3>How many examples does a golden dataset need?</h3><p>
+Start with 20 to 50 reviewed items drawn from real failures. Grow toward 100 to 1,000 for checks on bigger changes, and keep a smaller subset of tens to low hundreds for quick checks on every pull request.</p><h3>Is a golden dataset the same as training data?</h3><p>
+No. Training data teaches a model; a golden dataset tests it. If your golden items leak into fine-tuning data or prompt examples, your scores go up without the system getting better, so keep the two apart.</p><h3>Who should label a golden dataset?</h3><p>
+Someone who knows the domain well enough to say what a correct answer is, such as a senior support agent for a support bot. One trusted owner should make final calls, with a second person labeling a sample to check the rubric.</p><h3>Can I use synthetic data in a golden dataset?</h3><p>
+Yes, to fill gaps where real traffic is thin, such as rare intents or attacks. Flag synthetic items, review them as strictly as real ones, and keep real production inputs as the core of the set.</p><h3>How often should a golden dataset be updated?</h3><p>
+Add new items whenever production shows you a new failure. Review the whole set about quarterly, or monthly if your product changes fast, and retire items only when the behavior no longer exists or the expected answer is now wrong.</p><h3>What's the difference between a golden dataset and a golden record?</h3><p>
+A golden dataset is a test set for AI systems. A golden record is the single trusted version of a customer or account in your data, merged from duplicates. Both are about trust, but they do different jobs.</p><h3>What happens to golden datasets stored in OpenAI's Evals platform?</h3><p>
+OpenAI says its Evals platform became read-only for existing users on October 31, 2026 and is scheduled to shut down on November 30, 2026. If your test sets live there, export them now and store them in your own repository.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pick one AI workflow, export 200 real cases from it this week, and get your best domain expert to label 30. Then read <a href="/research/what-are-ai-evals/">what AI evals are</a> to decide how to grade them, and our <a href="/research/openai-evals-alternatives/">OpenAI Evals alternatives</a> guide to pick where to run them.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic Engineering: Demystifying evals for AI agents, Jan 9, 2026</a></li>
+<li><a href="https://hamel.dev/blog/posts/evals-faq/how-many-examples-do-i-need-for-an-eval.html">Hamel Husain and Shreya Shankar: How many examples do I need for an eval?</a></li>
+<li><a href="https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html">Hamel Husain and Shreya Shankar: Why is error analysis so important?</a></li>
+<li><a href="https://langfuse.com/resources/engineering/golden-dataset-evaluation">Langfuse: Golden dataset evaluation (vendor guide)</a></li>
+<li><a href="https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/">OpenRouter: Building a golden eval dataset from production traffic, Sep 30, 2026 (vendor guide)</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices">OpenAI: Evaluation best practices</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/evaluation-getting-started">OpenAI: Getting started with datasets (Evals platform deprecation notice)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-a-golden-dataset-exactly">What is a golden dataset, exactly?</a></li><li><a href="#why-do-you-need-one">Why do you need one?</a></li><li><a href="#how-do-you-build-a-golden-dataset-from-tickets-and-crm-data">How do you build a golden dataset from tickets and CRM data?</a></li><li><a href="#how-big-should-a-golden-dataset-be">How big should a golden dataset be?</a></li><li><a href="#how-should-you-label-it">How should you label it?</a></li><li><a href="#how-do-you-version-a-golden-dataset">How do you version a golden dataset?</a></li><li><a href="#worked-example-a-support-assistant-illustrative-numbers">Worked example: a support assistant (illustrative numbers)</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">
+  <rect width="960" height="460" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#f2f2ee" font-size="22" font-weight="bold">Function calling: the model asks, your code acts</text>
+  <text x="40" y="76" fill="#9a9a94" font-size="14">One round trip. Same at OpenAI, Anthropic and Google; only the field names differ.</text>
+
+  <!-- Boxes -->
+  <rect x="40" y="110" width="250" height="300" rx="6" fill="none" stroke="#f2f2ee" stroke-width="2"/>
+  <text x="165" y="142" fill="#f2f2ee" font-size="17" font-weight="bold" text-anchor="middle">Your app</text>
+  <text x="165" y="164" fill="#9a9a94" font-size="13" text-anchor="middle">holds the tools and the rules</text>
+
+  <rect x="670" y="110" width="250" height="300" rx="6" fill="none" stroke="#f2f2ee" stroke-width="2"/>
+  <text x="795" y="142" fill="#f2f2ee" font-size="17" font-weight="bold" text-anchor="middle">Model API</text>
+  <text x="795" y="164" fill="#9a9a94" font-size="13" text-anchor="middle">asks for a tool you defined</text>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3dff1f"/>
+    </marker>
+  </defs>
+
+  <!-- Step 1 -->
+  <line x1="290" y1="200" x2="668" y2="200" stroke="#3dff1f" stroke-width="2" marker-end="url(#a)"/>
+  <text x="310" y="190" fill="#3dff1f" font-size="15" font-weight="bold">1</text>
+  <text x="332" y="190" fill="#f2f2ee" font-size="14">Question + tool definitions</text>
+  <text x="332" y="222" fill="#9a9a94" font-size="12">name, description, JSON Schema</text>
+
+  <!-- Step 2 -->
+  <line x1="670" y1="262" x2="292" y2="262" stroke="#3dff1f" stroke-width="2" marker-end="url(#a)"/>
+  <text x="310" y="252" fill="#3dff1f" font-size="15" font-weight="bold">2</text>
+  <text x="332" y="252" fill="#f2f2ee" font-size="14">Tool call: name, arguments, ID</text>
+  <text x="332" y="284" fill="#9a9a94" font-size="12">get_order_status {"order_id": "1234"}</text>
+
+  <!-- Step 3 inside app -->
+  <rect x="62" y="294" width="206" height="76" rx="4" fill="#3dff1f" fill-opacity="0.12" stroke="#3dff1f" stroke-width="1.5"/>
+  <text x="76" y="318" fill="#3dff1f" font-size="15" font-weight="bold">3</text>
+  <text x="96" y="318" fill="#f2f2ee" font-size="13">Check, then run</text>
+  <text x="96" y="342" fill="#9a9a94" font-size="12">permissions, limits,</text>
+  <text x="96" y="360" fill="#9a9a94" font-size="12">approvals live here</text>
+
+  <!-- Step 4 -->
+  <line x1="290" y1="384" x2="668" y2="384" stroke="#3dff1f" stroke-width="2" marker-end="url(#a)"/>
+  <text x="310" y="374" fill="#3dff1f" font-size="15" font-weight="bold">4</text>
+  <text x="332" y="374" fill="#f2f2ee" font-size="14">Result + the same ID, then the answer</text>
+
+  <text x="920" y="445" fill="#9a9a94" font-size="14" text-anchor="end">lowob</text>
+</svg>

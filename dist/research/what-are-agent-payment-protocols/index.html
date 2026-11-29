@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Are Agent Payment Protocols? x402, AP2 and Others Explained</title><link href="https://lowob.com/research/what-are-agent-payment-protocols/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-are-agent-payment-protocols/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Agent payment protocols let software pay software with a permission trail. x402, AP2, ACP, MPP and the card networks' versions compared side by side." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Are Agent Payment Protocols? x402, AP2 and Others Explained" name="twitter:title"/><meta content="Agent payment protocols let software pay software with a permission trail. x402, AP2, ACP, MPP and the card networks' versions compared side by side." name="twitter:description"/><meta content="https://lowob.com/research/what-are-agent-payment-protocols/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Are Agent Payment Protocols? x402, AP2 and Others Explained" property="og:title"/><meta content="Agent payment protocols let software pay software with a permission trail. x402, AP2, ACP, MPP and the card networks' versions compared side by side." property="og:description"/><meta content="https://lowob.com/research/what-are-agent-payment-protocols/" property="og:url"/><meta content="https://lowob.com/research/what-are-agent-payment-protocols/share.png" property="og:image"/><meta content="What Are Agent Payment Protocols? x402, AP2 and Others Explained" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Are Agent Payment Protocols? x402, AP2 and Others Explained", "description": "Agent payment protocols let software pay software with a permission trail. x402, AP2, ACP, MPP and the card networks' versions compared side by side.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-are-agent-payment-protocols/", "url": "https://lowob.com/research/what-are-agent-payment-protocols/", "citation": ["https://docs.cdp.coinbase.com/x402/welcome", "https://docs.cdp.coinbase.com/x402/core-concepts/how-it-works", "https://docs.x402.org/core-concepts/http-402", "https://docs.cdp.coinbase.com/x402/seller/facilitator", "https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications", "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol", "https://fidoalliance.org/google-donates-agent-payments-protocol-to-fido-alliance/", "https://stripe.com/newsroom/news/stripe-openai-instant-checkout", "https://www.agenticcommerce.dev/", "https://stripe.com/blog/machine-payments-protocol", "https://corporate.visa.com/en/sites/visa-perspectives/innovation/visa-card-specification-sdk-for-machine-payments-protocol.html", "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html", "https://www.mastercard.com/us/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html", "https://docs.nansen.ai/getting-started/agentic-payments"], "image": "https://lowob.com/research/what-are-agent-payment-protocols/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Are Agent Payment Protocols? x402, AP2 and Others Explained", "item": "https://lowob.com/research/what-are-agent-payment-protocols/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an agent payment protocol?", "acceptedAnswer": {"@type": "Answer", "text": "A shared set of rules that lets an AI agent pay a merchant or an API on a person's behalf, with proof of what the person allowed. It covers how the price is requested, how the agent proves it's authorized, and how the payment settles."}}, {"@type": "Question", "name": "What is x402?", "acceptedAnswer": {"@type": "Answer", "text": "An open protocol that uses the HTTP 402 Payment Required status code so a server can ask for payment inside a normal web request. The client signs a payment, usually in USDC, resends the request, and gets the resource. Coinbase contributed it to the x402 Foundation at the Linux Foundation."}}, {"@type": "Question", "name": "What is AP2?", "acceptedAnswer": {"@type": "Answer", "text": "Google's Agent Payments Protocol, announced September 16, 2025. It uses signed digital contracts called mandates to prove what a user asked for and approved, and it works with cards, stablecoins and real-time bank transfers. Google donated it to the FIDO Alliance in April 2026."}}, {"@type": "Question", "name": "What's the difference between x402 and AP2?", "acceptedAnswer": {"@type": "Answer", "text": "x402 is a payment handshake: how a server asks for money and gets paid in one request. AP2 is a permission layer: how an agent proves a person authorized a purchase. They can work together; Google and Coinbase built an A2A x402 extension for that."}}, {"@type": "Question", "name": "What is the Agentic Commerce Protocol?", "acceptedAnswer": {"@type": "Answer", "text": "ACP is an open standard from Stripe and OpenAI, released September 29, 2025 under Apache 2.0, for checkout between buyers, AI agents and merchants. It powers Instant Checkout in ChatGPT and passes a Shared Payment Token scoped to one merchant and one cart total."}}, {"@type": "Question", "name": "Which agent payment protocol should I build for first?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on who pays you. If agents buy your API or data per call, add x402 or MPP. If people buy products through ChatGPT, look at ACP. If you sell to enterprises through Google's agent ecosystem, watch AP2."}}, {"@type": "Question", "name": "Do agent payments need crypto?", "acceptedAnswer": {"@type": "Answer", "text": "No. x402 and MPP lean on stablecoins, but MPP also takes cards and buy now, pay later through Stripe, and ACP, AP2, Visa and Mastercard all support cards."}}, {"@type": "Question", "name": "Who pays the fees on x402?", "acceptedAnswer": {"@type": "Answer", "text": "On Coinbase's hosted facilitator, the seller's first 1,000 onchain transactions each month are free, then $0.001 each. Verification is free. Network gas and your own payment processor's terms are separate."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Are Agent Payment Protocols? x402, AP2 and Others Explained</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>An agent payment protocol is a shared set of rules that lets an AI agent pay a merchant or an API on someone's behalf, with a verifiable trail of what that person allowed.</strong> x402 and MPP bet on per-request payments, mostly in stablecoins. AP2 and ACP focus on authorization and checkout. Visa and Mastercard extend card tokens to agents.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Card checkouts assume a human clicks "buy." Agent payment protocols replace that click with signed proof of intent and a machine-readable way to ask for, make and confirm a payment. Six matter in November 2026, and they mostly stack rather than compete.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What they do</td>
+<td>Let software pay software, with proof of authorization</td>
+</tr>
+<tr>
+<td>Main protocols</td>
+<td>x402, AP2, ACP, MPP, Visa Trusted Agent Protocol, Mastercard Agent Pay</td>
+</tr>
+<tr>
+<td>Oldest of the six</td>
+<td>Mastercard Agent Pay, announced April 29, 2025</td>
+</tr>
+<tr>
+<td>Newest</td>
+<td>MPP (Stripe and Tempo), March 18, 2026</td>
+</tr>
+<tr>
+<td>x402 governance</td>
+<td>x402 Foundation at the Linux Foundation, operational July 14, 2026, 40 member organizations</td>
+</tr>
+<tr>
+<td>AP2 governance</td>
+<td>Donated by Google to the FIDO Alliance, April 29, 2026</td>
+</tr>
+<tr>
+<td>x402 facilitator fee (Coinbase)</td>
+<td>First 1,000 onchain transactions a month free, then $0.001 each</td>
+</tr>
+<tr>
+<td>Typical per-call price in the wild</td>
+<td>$0.01 to $0.05 a call (Nansen's data API, for example)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-problem-do-agent-payment-protocols-solve">What problem do agent payment protocols solve?</h2>
+<p>They answer three questions that card checkout never had to: did a real person authorize this, is this agent who it says it is, and how does a machine pay a few cents without a signup form? Google's AP2 announcement frames it as authorization, authenticity and accountability.</p>
+<p>Today, if an agent wants to buy something, it either fills in a card form built for humans or uses a stored credential with no record of what the person actually approved. If the purchase goes wrong, nobody can prove who asked for what. And for small, frequent purchases, such as an agent paying for one API call, card fees and account creation make no sense.</p>
+<p>Each protocol takes a different piece of that problem. That's why you'll hear about several at once. For the bigger picture, see what agentic commerce is.</p>
+<h2 id="how-do-the-main-protocols-compare">How do the main protocols compare?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Protocol</th>
+<th scope="col">Rails</th>
+<th scope="col">How the agent proves authorization</th>
+<th scope="col">Who backs it</th>
+<th scope="col">Status (Nov 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>x402</strong></td>
+<td>Mostly stablecoins (USDC most common; any ERC-20 on EVM chains, SPL tokens on Solana). The Linux Foundation describes it as supporting cards to stablecoins</td>
+<td>Signed payment payload sent in an HTTP header, verified by a facilitator</td>
+<td>Contributed by Coinbase; stewarded by the x402 Foundation (Linux Foundation). Members include Google, Visa, Mastercard, Stripe, AWS, Cloudflare, Circle, Shopify</td>
+<td>Live; V2 headers. Coinbase reports more than 100 million x402 payments on Base and Solana</td>
+</tr>
+<tr>
+<td><strong>AP2</strong> (Agent Payments Protocol)</td>
+<td>Cards, stablecoins, real-time bank transfers</td>
+<td>Mandates: signed digital contracts (Intent and Cart) backed by verifiable credentials</td>
+<td>Google, with 60+ organizations at launch including Mastercard, American Express, PayPal, Coinbase, Adyen; now at the FIDO Alliance</td>
+<td>Open spec on GitHub; v0.2 adds "Human Not Present" purchases</td>
+</tr>
+<tr>
+<td><strong>ACP</strong> (Agentic Commerce Protocol)</td>
+<td>Cards and other methods through the merchant's payment provider</td>
+<td>Shared Payment Token, scoped to one merchant and one cart total</td>
+<td>Stripe and OpenAI; Apache 2.0</td>
+<td>Live in ChatGPT Instant Checkout; Stripe is the first compatible processor</td>
+</tr>
+<tr>
+<td><strong>MPP</strong> (Machine Payments Protocol)</td>
+<td>Stablecoins on Tempo; cards and buy now, pay later via Shared Payment Tokens; Visa card spec</td>
+<td>Programmatic payment request and credential, per call or per session</td>
+<td>Stripe and Tempo; Visa published a card spec and SDK the same day</td>
+<td>Live through Stripe's PaymentIntents API</td>
+</tr>
+<tr>
+<td><strong>Visa Trusted Agent Protocol</strong></td>
+<td>Visa cards</td>
+<td>Agent-specific cryptographic signatures on HTTP Message Signatures, aligned with IETF Web Bot Auth</td>
+<td>Visa, built with Cloudflare</td>
+<td>Available via Visa Developer Center; initial specs cover the Visa network only</td>
+</tr>
+<tr>
+<td><strong>Mastercard Agent Pay</strong></td>
+<td>Mastercard cards</td>
+<td>Registered, verified agents using Mastercard Agentic Tokens; user-set limits</td>
+<td>Mastercard, with Microsoft, IBM, Braintree, Checkout.com named at launch</td>
+<td>Announced April 2025</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>If you already know this:</strong> x402 and MPP are the "how does money move in one HTTP request" layer. AP2, Trusted Agent Protocol and Agent Pay are the "prove the agent is allowed" layer. ACP is a checkout layer for merchants. A single purchase can touch more than one.</p>
+</blockquote>
+<h2 id="how-does-an-agent-payment-work-step-by-step">How does an agent payment work, step by step?</h2>
+<p>Here's the x402 flow, the simplest to picture, based on Coinbase's documentation:</p><figure class="bo-figure handoff-figure"><img alt="The x402 payment flow: the agent requests data, the API server replies 402 Payment Required with price and payee, the agent signs a payment and resends, the server asks a facilitator to verify, does the work, settles onchain through the facilitator, and returns 200 OK with the data and a payment response." decoding="async" height="620" loading="lazy" src="/research/what-are-agent-payment-protocols/what-are-agent-payment-protocols-x402-flow.svg" width="960"/></figure>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>Agent                       API server                 Facilitator
+  |  1. GET /data              |                            |
+  |---------------------------&gt;|                            |
+  |  2. 402 Payment Required   |                            |
+  |     PAYMENT-REQUIRED:      |                            |
+  |     price, payee, options  |                            |
+  |&lt;---------------------------|                            |
+  |  3. Sign payment, resend   |                            |
+  |     PAYMENT-SIGNATURE      |                            |
+  |---------------------------&gt;|  4. Verify payment         |
+  |                            |---------------------------&gt;|
+  |                            |  5. Valid                  |
+  |                            |&lt;---------------------------|
+  |                            |  6. Do the work            |
+  |                            |  7. Settle onchain         |
+  |                            |---------------------------&gt;|
+  |  8. 200 OK + data          |                            |
+  |     PAYMENT-RESPONSE       |                            |
+  |&lt;---------------------------|                            |
+</code></pre></div>
+<p>Three things to notice. The price arrives inside the normal response, so there's no checkout page. The seller can charge a fixed price, authorize a maximum and settle only what was used, or batch many payments into one onchain transaction. And verification is separate from settlement, so the server can check the money is good before doing expensive work.</p>
+<p>AP2 adds a step before all this. The user's request becomes an Intent Mandate with rules (for example, a price limit). When the agent finds a cart that fits, it produces a Cart Mandate with the exact items and price. The signed chain from intent to cart to payment is the audit trail.</p>
+<h2 id="what-does-it-cost-in-practice">What does it cost, in practice?</h2>
+<p>Protocol fees are small; the real cost is your processor and network. Two published examples:</p>
+<ul>
+<li><strong>Coinbase's x402 facilitator:</strong> the first 1,000 onchain transactions each month are free, then $0.001 each. Verification is always free. Batch settlement can cover thousands of payments with one onchain transaction.</li>
+<li><strong>Nansen's data API:</strong> accepts x402 (USDC on Base, Solana or Monad) and MPP on Tempo at $0.01 a call for basic endpoints and $0.05 for premium ones. Most of those per-call endpoints need no API key.</li>
+</ul>
+<p><strong>Worked example (illustrative):</strong> you sell an API at $0.01 a call and an agent makes 50,000 calls a month. Revenue is $500. If each call settles as its own onchain transaction on Coinbase's facilitator, you pay for 49,000 transactions at $0.001, or $49, about 10% of revenue. Switch to batch settlement and the facilitator fee drops toward zero. That's why the settlement scheme matters more than the headline protocol.</p>
+<h2 id="which-protocol-is-winning">Which protocol is winning?</h2>
+<p>None yet, and they're converging more than competing. The x402 Foundation's premier members include Google, Visa, Mastercard and Stripe, the same companies behind the other protocols. Stripe supports both MPP and x402. Visa built its MPP card spec on top of its Trusted Agent Protocol. Google and Coinbase built an x402 extension for A2A, the agent-to-agent protocol that AP2 also extends (see <a href="/research/what-is-the-agent2agent-protocol/">what the Agent2Agent protocol is</a>).</p>
+<p>Our view: bet on the layer, not the brand. Per-call payment for APIs and data is real today. Agent checkout for consumer goods depends on platforms (ChatGPT, Google) and is moving fast. Card-network agent programs matter most if you already take cards at scale.</p>
+<h2 id="what-should-you-build-now">What should you build now?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">If you are...</th>
+<th scope="col">Build this</th>
+<th scope="col">Skip for now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An API or data seller</td>
+<td>x402 (and MPP if you're on Stripe) with per-call pricing</td>
+<td>Full checkout protocols</td>
+</tr>
+<tr>
+<td>An ecommerce merchant on Stripe</td>
+<td>ACP for ChatGPT checkout; watch MPP</td>
+<td>Running your own stablecoin infrastructure</td>
+</tr>
+<tr>
+<td>A B2B software vendor</td>
+<td>Usage pricing that an agent can read, plus AP2 awareness for enterprise buyers</td>
+<td>Crypto rails unless customers ask</td>
+</tr>
+<tr>
+<td>A wallet or fintech</td>
+<td>AP2 mandates and card network agent tokens</td>
+<td>Picking one protocol exclusively</td>
+</tr>
+</tbody>
+</table></div>
+<p>Who this isn't for yet: if your customers buy annual contracts through procurement, agent payments are a 2027 conversation, not a this-quarter project.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List every place a machine could pay you per use: API calls, data pulls, reports.</li>
+<li>Price one endpoint per call and put it behind x402 on a testnet this week (Coinbase's facilitator supports Base Sepolia).</li>
+<li>If you're on Stripe, ask your account team about MPP and ACP access.</li>
+<li>Write your own "intent" rules: what an agent may buy, the cap, and who gets notified. You'll need them whatever protocol wins.</li>
+<li>Decide which stablecoin you'll accept and where it lands; see <a href="/research/what-is-a-stablecoin/">what a stablecoin is</a> if that's new.</li>
+<li>Revisit in 90 days. These specs are still changing.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is an agent payment protocol?</h3><p>
+A shared set of rules that lets an AI agent pay a merchant or an API on a person's behalf, with proof of what the person allowed. It covers how the price is requested, how the agent proves it's authorized, and how the payment settles.</p><h3>What is x402?</h3><p>
+An open protocol that uses the HTTP 402 Payment Required status code so a server can ask for payment inside a normal web request. The client signs a payment, usually in USDC, resends the request, and gets the resource. Coinbase contributed it to the x402 Foundation at the Linux Foundation.</p><h3>What is AP2?</h3><p>
+Google's Agent Payments Protocol, announced September 16, 2025. It uses signed digital contracts called mandates to prove what a user asked for and approved, and it works with cards, stablecoins and real-time bank transfers. Google donated it to the FIDO Alliance in April 2026.</p><h3>What's the difference between x402 and AP2?</h3><p>
+x402 is a payment handshake: how a server asks for money and gets paid in one request. AP2 is a permission layer: how an agent proves a person authorized a purchase. They can work together; Google and Coinbase built an A2A x402 extension for that.</p><h3>What is the Agentic Commerce Protocol?</h3><p>
+ACP is an open standard from Stripe and OpenAI, released September 29, 2025 under Apache 2.0, for checkout between buyers, AI agents and merchants. It powers Instant Checkout in ChatGPT and passes a Shared Payment Token scoped to one merchant and one cart total.</p><h3>Which agent payment protocol should I build for first?</h3><p>
+It depends on who pays you. If agents buy your API or data per call, add x402 or MPP. If people buy products through ChatGPT, look at ACP. If you sell to enterprises through Google's agent ecosystem, watch AP2.</p><h3>Do agent payments need crypto?</h3><p>
+No. x402 and MPP lean on stablecoins, but MPP also takes cards and buy now, pay later through Stripe, and ACP, AP2, Visa and Mastercard all support cards.</p><h3>Who pays the fees on x402?</h3><p>
+On Coinbase's hosted facilitator, the seller's first 1,000 onchain transactions each month are free, then $0.001 each. Verification is free. Network gas and your own payment processor's terms are separate.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pick one endpoint you'd happily sell for a cent and put a 402 in front of it on testnet this week. Then read what agentic commerce is to see where checkout protocols fit.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: verified x402 Foundation membership, Coinbase facilitator pricing and payment count, x402 V2 headers, AP2, FIDO, ACP, MPP, Visa and Mastercard details, and Nansen pricing; corrected the Nansen API-key claim; shortened the description; added an x402 flow diagram and visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.cdp.coinbase.com/x402/welcome">Coinbase Developer Platform: x402 overview</a></li>
+<li><a href="https://docs.cdp.coinbase.com/x402/core-concepts/how-it-works">Coinbase Developer Platform: How x402 works</a></li>
+<li><a href="https://docs.x402.org/core-concepts/http-402">x402 Docs: HTTP 402</a></li>
+<li><a href="https://docs.cdp.coinbase.com/x402/seller/facilitator">Coinbase Developer Platform: x402 Facilitator</a></li>
+<li><a href="https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications">Linux Foundation: operational launch of the x402 Foundation (July 14, 2026)</a></li>
+<li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol">Google Cloud: Announcing Agent Payments Protocol (AP2) (September 16, 2025)</a></li>
+<li><a href="https://fidoalliance.org/google-donates-agent-payments-protocol-to-fido-alliance/">FIDO Alliance: Google donates Agent Payments Protocol to FIDO Alliance (April 29, 2026)</a></li>
+<li><a href="https://stripe.com/newsroom/news/stripe-openai-instant-checkout">Stripe: Instant Checkout in ChatGPT and the Agentic Commerce Protocol (September 29, 2025)</a></li>
+<li><a href="https://www.agenticcommerce.dev/">Agentic Commerce Protocol</a></li>
+<li><a href="https://stripe.com/blog/machine-payments-protocol">Stripe: Introducing the Machine Payments Protocol (March 18, 2026)</a></li>
+<li><a href="https://corporate.visa.com/en/sites/visa-perspectives/innovation/visa-card-specification-sdk-for-machine-payments-protocol.html">Visa: card specification and SDK for Machine Payments Protocol (March 18, 2026)</a></li>
+<li><a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html">Visa: Trusted Agent Protocol (October 14, 2025)</a></li>
+<li><a href="https://www.mastercard.com/us/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html">Mastercard: Agent Pay (April 29, 2025)</a></li>
+<li><a href="https://docs.nansen.ai/getting-started/agentic-payments">Nansen Docs: Agentic payments</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-problem-do-agent-payment-protocols-solve">What problem do agent payment protocols solve?</a></li><li><a href="#how-do-the-main-protocols-compare">How do the main protocols compare?</a></li><li><a href="#how-does-an-agent-payment-work-step-by-step">How does an agent payment work, step by step?</a></li><li><a href="#what-does-it-cost-in-practice">What does it cost, in practice?</a></li><li><a href="#which-protocol-is-winning">Which protocol is winning?</a></li><li><a href="#what-should-you-build-now">What should you build now?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

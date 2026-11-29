@@ -1,29 +1,370 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css?v=18"><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"><link rel="stylesheet" href="/assets/research-release.css?v=1"><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"><title>What Is Entity Resolution? Record Matching Explained | lowob</title><meta name="description" content="Entity resolution decides which records refer to the same real company or person, so duplicates merge and history stays whole. How matching works and fails."><link rel="canonical" href="https://lowob.com/research/what-is-entity-resolution/"><meta name="author" content="Chris Wells"><meta property="article:published_time" content="2026-10-28">
-<meta property="og:title" content="What Is Entity Resolution? Record Matching Explained"><meta property="og:description" content="Entity resolution decides which records refer to the same real company or person, so duplicates merge and history stays whole. How matching works and fails."><meta property="og:url" content="https://lowob.com/research/what-is-entity-resolution/"><meta property="og:type" content="article"><meta property="og:image" content="https://lowob.com/research/what-is-entity-resolution/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="What Is Entity Resolution? Record Matching Explained"><meta name="twitter:description" content="Entity resolution decides which records refer to the same real company or person, so duplicates merge and history stays whole. How matching works and fails."><meta name="twitter:image" content="https://lowob.com/research/what-is-entity-resolution/share.png"><meta name="robots" content="index, follow">  <meta property="og:site_name" content="lowob">
-  <meta property="og:image:alt" content="What Is Entity Resolution?">
-<meta property="article:modified_time" content="2026-11-17T04:55:10Z"><link rel="stylesheet" href="/assets/research-design.css?v=sidebar-scroll-only-20261112"><link rel="stylesheet" href="/assets/build-order.css?v=final-20261116"><link rel="alternate" type="text/markdown" href="/research/what-is-entity-resolution/index.md" title="Markdown version"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What Is Entity Resolution?","description":"Entity resolution decides which records refer to the same real company or person, so duplicates merge and history stays whole. How matching works and fails.","articleSection":"Revenue","keywords":"Emerging technology, enterprise brain, AI agents","abstract":"Entity resolution is the work of deciding which records describe the same real-world company or person. The statistical method most tools still rest on dates from 1969. For a commercial team it is what keeps an account's history in one place, and what stops two agents treating one buyer as two.","datePublished":"2026-10-28","dateModified":"2026-11-17T04:55:10Z","mainEntityOfPage":"https://lowob.com/research/what-is-entity-resolution/","image":"https://lowob.com/research/what-is-entity-resolution/share.png","author":{"@type":"Person","name":"Chris Wells","url":"https://lowob.com/about/#chris","jobTitle":"Founder, lowob","sameAs":["https://x.com/lowobco"]},"publisher":{"@type":"Organization","name":"lowob","url":"https://lowob.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between entity resolution and deduplication?","acceptedAnswer":{"@type":"Answer","text":"Deduplication finds repeated records inside one system. Entity resolution is the wider task, including linking records about the same entity across different systems."}},{"@type":"Question","name":"What is probabilistic record linkage?","acceptedAnswer":{"@type":"Answer","text":"A method that scores how likely two records are to match by weighing agreement across several fields, rather than requiring exact matches on one field."}},{"@type":"Question","name":"Can a CRM do entity resolution on its own?","acceptedAnswer":{"@type":"Answer","text":"For entry-time duplicates, mostly yes, through matching and duplicate rules. Linking the CRM with billing, support and product data usually needs a separate tool or warehouse process."}},{"@type":"Question","name":"Why does entity resolution matter for AI agents?","acceptedAnswer":{"@type":"Answer","text":"Agents act on records directly. Two records for one buyer can produce two outreach sequences, conflicting quotes or a history that looks thinner than it is."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"lowob","item":"https://lowob.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://lowob.com/research/"},{"@type":"ListItem","position":3,"name":"What Is Entity Resolution?","item":"https://lowob.com/research/what-is-entity-resolution/"}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>What Is Entity Resolution?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span>lowob research</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-10-28">28 October 2026</time> · 5-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-entity-resolution" id="article-body"><p class="kol-intro lowob-intro">Entity resolution is the process of deciding which records, within one system or across several, refer to the same real-world entity, such as a company or a person. It covers deduplication inside a CRM and record linkage between systems such as the CRM, billing and support. Good entity resolution sorts each pair of records into match, non-match or &quot;needs a person to look&quot;, and keeps the history of every merge.</p>
-<figure class="bo-figure" role="group" aria-label="The Build Order: Context highlighted"><svg viewBox="0 0 1000 96" role="img" aria-label="The Build Order: Context highlighted" font-family="Arial, Helvetica, sans-serif" xmlns="http://www.w3.org/2000/svg"><defs><marker id="bo-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a9d97"/></marker><marker id="bo-arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#39FF14"/></marker></defs><line x1="70.0" y1="34" x2="141.42857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="201.42857142857142" y1="34" x2="272.85714285714283" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="332.85714285714283" y1="34" x2="404.2857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="464.2857142857142" y1="34" x2="535.7142857142857" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="595.7142857142857" y1="34" x2="667.1428571428571" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="727.1428571428571" y1="34" x2="798.5714285714284" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="858.5714285714284" y1="34" x2="929.9999999999999" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><polygon points="22.0,34 40.0,16 58.0,34 40.0,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="40.0" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 0</text><rect x="143.42857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="171.42857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Tooling</text><rect x="274.85714285714283" y="18" width="56" height="32" rx="10" fill="rgba(57,255,20,.08)" stroke="#39FF14" stroke-width="2"/><text x="302.85714285714283" y="78" font-size="14" font-weight="600" fill="#39FF14" text-anchor="middle">Context</text><rect x="406.2857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="434.2857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Record</text><rect x="537.7142857142857" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="565.7142857142857" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Reasoning</text><polygon points="679.1428571428571,34 697.1428571428571,16 715.1428571428571,34 697.1428571428571,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="697.1428571428571" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 1</text><polygon points="810.5714285714284,34 828.5714285714284,16 846.5714285714284,34 828.5714285714284,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="828.5714285714284" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 2</text><polygon points="941.9999999999999,34 959.9999999999999,16 977.9999999999999,34 959.9999999999999,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="959.9999999999999" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 3</text></svg><figcaption>Where this piece sits in The Build Order: the context layer.</figcaption></figure>
-<h2 id="what-entity-resolution-means">What entity resolution means</h2>
-<p>A firm rarely has one record per customer. The same company appears under its trading name in the CRM, its registered name with &quot;Limited&quot; in billing and only as a web domain in the support desk. The same buyer appears twice after changing email address. Entity resolution decides which of these belong together.</p>
-<p>Two jobs sit under the term. <strong>Deduplication</strong> finds repeats inside one system. <strong>Record linkage</strong> connects records across systems that share no common identifier. Both rest on the same question: given two records, how likely is it that they describe the same thing?</p>
-<div class="article-table-scroll"><table><thead><tr><th>Entity resolution is</th><th>Entity resolution is not</th></tr></thead><tbody><tr><td>Deciding which records describe one real entity</td><td>Enrichment, which adds new attributes from outside</td></tr><tr><td>A scored judgment with an uncertain middle band</td><td>A single exact-match rule on email address</td></tr><tr><td>Recorded, so merges can be traced and reversed</td><td>Deleting the losing record</td></tr><tr><td>Ongoing, because new duplicates arrive daily</td><td>A one-off clean-up project</td></tr></tbody></table></div>
-<h2 id="how-it-works">How it works</h2>
-<h3>The 1969 model still underneath</h3>
-<p>Ivan Fellegi and Alan Sunter set out the theory in the <em>Journal of the American Statistical Association</em> in December 1969. Each pair of records is compared field by field. The pattern of agreements is scored by how likely it is among true matches versus non-matches. Two thresholds then sort pairs into three outcomes: link, non-link, or possible link where the evidence is insufficient and a person reviews it. The rule is designed to minimise how many pairs land in that middle band for a chosen error rate.</p>
-<h3>Deterministic and probabilistic matching</h3>
-<p>Deterministic matching applies fixed rules: same email domain and same postcode means same company. It is easy to explain but misses variants. Probabilistic matching weighs partial agreement across many fields, so a near-identical name plus the same phone number can outweigh a different address.</p>
-<p>The UK Ministry of Justice built Splink, an open-source library, to link justice data that lacks a consistent person identifier. Government guidance describes it as implementing the Fellegi-Sunter model and returning a match score between 0 and 1. The team designed it to handle around 100 million records and reported using it on problems of about 15 million records with runtimes under an hour.</p>
-<h3>What a CRM gives you</h3>
-<p>Most CRMs ship a simpler version. Salesforce&#x27;s matching rules combine exact and fuzzy methods, such as Jaro-Winkler distance for first names and edit distance for street names. Duplicate rules then decide whether to block the save or warn and allow it. Each object can have up to five active matching rules. This handles entry-time duplicates well and cross-system linkage poorly.</p>
-<h2 id="why-it-matters-for-a-commercial-team">Why it matters for a commercial team</h2>
-<p>Account history is only useful if it is in one place. A win-loss review that misses half a client&#x27;s deals because they sit under a second account record draws the wrong conclusion. In <strong>lowob</strong>&#x27;s model, the CRM is the store and the decision record sits on top of it; both depend on knowing which account a decision belongs to.</p>
-<p>Agents make the cost visible. A sales agent working from two records for one buyer can enrol the same person in two sequences, or quote two prices. An agent at autonomy level 2 or above should not run against accounts whose identity is unresolved.</p>
-<blockquote class="bo-pull"><p>An unresolved duplicate in a report is an error. An unresolved duplicate read by an agent is two actions.</p></blockquote>
-<h2 id="how-to-start">How to start</h2>
-<div class="article-table-scroll"><table><thead><tr><th>Step</th><th>What to do</th><th>Who owns it</th></tr></thead><tbody><tr><td>Pick the entity</td><td>Start with accounts, not contacts; fewer records, higher value</td><td>Revenue operations</td></tr><tr><td>Choose match fields</td><td>Domain, registered name, company number, billing address</td><td>Revenue operations</td></tr><tr><td>Set two thresholds</td><td>Auto-merge above the upper one, review between, ignore below</td><td>Revenue operations with sales lead</td></tr><tr><td>Staff the middle band</td><td>A named person reviews possible matches weekly</td><td>Revenue operations</td></tr><tr><td>Merge without deleting</td><td>Keep the losing record as superseded, with a pointer to the survivor</td><td>System rule</td></tr><tr><td>Measure</td><td>Count new duplicates created each month</td><td>Revenue operations</td></tr></tbody></table></div>
-<p>Two mistakes recur. One is setting the auto-merge threshold low to clear the queue, which merges subsidiaries into parents and loses their separate contracts. The other is deleting the merged record, which breaks links from old emails, invoices and decisions. Mark it superseded instead.</p>
-<section class="lowob-takeaways" aria-labelledby="archive-what-is-entity-resolution-takeaways"><h2 id="archive-what-is-entity-resolution-takeaways">lowob takeaways</h2><ul><li><strong>Identity before automation.</strong> Agents should not act on accounts whose records are unresolved.</li><li><strong>Respect the middle band.</strong> Possible matches go to a person, as Fellegi and Sunter proposed in 1969.</li><li><strong>Merge, never delete.</strong> Keep the superseded record so history and decisions stay attached.</li><li><strong>Start with accounts.</strong> Company records are fewer and carry more value than contacts.</li></ul></section>
-<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is the difference between entity resolution and deduplication?</h3><p>Deduplication finds repeated records inside one system. Entity resolution is the wider task, including linking records about the same entity across different systems.</p><h3>What is probabilistic record linkage?</h3><p>A method that scores how likely two records are to match by weighing agreement across several fields, rather than requiring exact matches on one field.</p><h3>Can a CRM do entity resolution on its own?</h3><p>For entry-time duplicates, mostly yes, through matching and duplicate rules. Linking the CRM with billing, support and product data usually needs a separate tool or warehouse process.</p><h3>Why does entity resolution matter for AI agents?</h3><p>Agents act on records directly. Two records for one buyer can produce two outreach sequences, conflicting quotes or a history that looks thinner than it is.</p></section>
-<section class="kol-sources archive-sources" aria-labelledby="archive-what-is-entity-resolution-sources"><h2 id="archive-what-is-entity-resolution-sources">Sources and notes</h2><ul><li><a href="https://cs.cornell.edu/~shmat/courses/cs6434/fellegi-sunter.pdf" target="_blank" rel="noopener noreferrer">Fellegi and Sunter, A Theory for Record Linkage</a>, Journal of the American Statistical Association, Vol. 64, No. 328, December 1969. Foundational academic paper; course-hosted copy.</li><li><a href="https://www.gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/splink-mojs-open-source-library-for-probabilistic-record-linkage-at-scale" target="_blank" rel="noopener noreferrer">UK Government, Splink: MoJ&#x27;s open source library for probabilistic record linkage at scale</a>, first published August 2020, updated July 2021. Scale figures are the team&#x27;s own and dated.</li><li><a href="https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2" target="_blank" rel="noopener noreferrer">Salesforce Trailhead, Duplicate Management: matching and duplicate rules</a>. Vendor documentation; other CRMs offer comparable features.</li></ul></section>
-<nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul><li><a href="/research/what-is-crm-data-hygiene/">What Is CRM Data Hygiene?</a></li><li><a href="/research/your-crm-is-memory-not-a-brain/">Your CRM Is Memory, Not a Brain</a></li><li><a href="/research/supersede-never-overwrite/">Supersede, Never Overwrite</a></li><li><a href="/research/what-is-a-system-of-record/">What Is a System of Record?</a></li></ul></nav>
-<aside class="research-next-action archive-next-action" aria-label="Next move"><h2>Next move</h2><p>Export your account list and sort it by website domain. Count the domains that appear on more than one account; that number is your starting duplicate rate.</p><a href="/contact/">Start a conversation</a></aside></div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#what-entity-resolution-means">What entity resolution means</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#why-it-matters-for-a-commercial-team">Why it matters for a commercial team</a></li><li><a href="#how-to-start">How to start</a></li><li><a href="#archive-what-is-entity-resolution-takeaways"><strong>lowob</strong> takeaways</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#archive-what-is-entity-resolution-sources">Sources and notes</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-an-ai-agent/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">What Is an AI Agent, and Where Does It Fit in the Brain?</span></a><a href="/research/the-rfp-nobody-can-answer-yet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">The RFP Nobody Can Answer Yet</span></a><a href="/research/your-crm-is-memory-not-a-brain/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">Your CRM Is Memory, Not a Brain</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-an-ai-agent/" style="--next-signal:#39FF14"><div><h2>What Is an AI Agent, and Where Does It Fit in the Brain?</h2><p>Read next in The Build Order</p></div></a><nav class="detail-system" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/">Services</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=4" defer></script><script src="/assets/scroll-reveal.js?v=6" defer></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer></script></body></html>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Entity Resolution? Matching Methods, a Worked Example and the Tools</title><link href="https://lowob.com/research/what-is-entity-resolution/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-entity-resolution/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Entity resolution decides which records are the same company or person. Deterministic vs probabilistic matching, a scored worked example, and tools with prices." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Entity Resolution? Matching Methods, a Worked Example and the Tools" name="twitter:title"/><meta content="Entity resolution decides which records are the same company or person. Deterministic vs probabilistic matching, a scored worked example, and tools with prices." name="twitter:description"/><meta content="https://lowob.com/research/what-is-entity-resolution/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Entity Resolution? Matching Methods, a Worked Example and the Tools" property="og:title"/><meta content="Entity resolution decides which records are the same company or person. Deterministic vs probabilistic matching, a scored worked example, and tools with prices." property="og:description"/><meta content="https://lowob.com/research/what-is-entity-resolution/" property="og:url"/><meta content="https://lowob.com/research/what-is-entity-resolution/share.png" property="og:image"/><meta content="What Is Entity Resolution? Matching Methods, a Worked Example and the Tools" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-10-28" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Entity Resolution? Matching Methods, a Worked Example and the Tools", "description": "Entity resolution decides which records are the same company or person. Deterministic vs probabilistic matching, a scored worked example, and tools with prices.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-entity-resolution/", "url": "https://lowob.com/research/what-is-entity-resolution/", "citation": ["https://cs.cornell.edu/~shmat/courses/cs6434/fellegi-sunter.pdf", "https://www.gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/splink-mojs-open-source-library-for-probabilistic-record-linkage-at-scale", "https://moj-analytical-services.github.io/splink/", "https://github.com/moj-analytical-services/splink", "https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2", "https://knowledge.hubspot.com/records/deduplication-of-records", "https://aws.amazon.com/entity-resolution/pricing/", "https://senzing.com/pricing", "https://www.zingg.ai/"], "datePublished": "2026-10-28", "image": "https://lowob.com/research/what-is-entity-resolution/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Entity Resolution? Matching Methods, a Worked Example and the Tools", "item": "https://lowob.com/research/what-is-entity-resolution/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is entity resolution?", "acceptedAnswer": {"@type": "Answer", "text": "The process of deciding which records, in one system or across several, refer to the same real company or person. It covers deduplication inside one system and record linkage between systems such as CRM, billing and support."}}, {"@type": "Question", "name": "What's the difference between entity resolution and deduplication?", "acceptedAnswer": {"@type": "Answer", "text": "Deduplication finds repeats inside one system. Entity resolution is the broader job: it includes deduplication and also links records across systems that share no common ID."}}, {"@type": "Question", "name": "What is the difference between deterministic and probabilistic matching?", "acceptedAnswer": {"@type": "Answer", "text": "Deterministic matching uses fixed rules, such as same email or same domain, so it's easy to explain but misses variants. Probabilistic matching scores agreement across many fields and weighs each by how much it tells you, so it catches near matches and flags the uncertain ones."}}, {"@type": "Question", "name": "What is probabilistic record linkage?", "acceptedAnswer": {"@type": "Answer", "text": "Scoring how likely two records are to be the same entity across several fields, instead of requiring an exact match on one. The standard method comes from Fellegi and Sunter's 1969 paper and uses two thresholds: match, possible match and non-match."}}, {"@type": "Question", "name": "Can a CRM do entity resolution on its own?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly for duplicates created at entry. Salesforce matching and duplicate rules and HubSpot's email and domain checks handle that well. Linking CRM to billing, support and product data usually needs a separate tool or a warehouse process."}}, {"@type": "Question", "name": "What tools do entity resolution?", "acceptedAnswer": {"@type": "Answer", "text": "Open source libraries such as Splink and Zingg, managed services such as AWS Entity Resolution at $0.25 per 1,000 records processed, and commercial engines such as Senzing, priced by records loaded. CRMs cover the basics."}}, {"@type": "Question", "name": "How much does entity resolution cost?", "acceptedAnswer": {"@type": "Answer", "text": "From free to six figures a year. Splink and Zingg Community are free but need engineering time. AWS charges $0.25 per 1,000 records processed. Senzing lists $58,560 a year for 10 million records."}}, {"@type": "Question", "name": "Why does entity resolution matter for AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "Agents act on records directly. Two records for one buyer can mean duplicate outreach, conflicting quotes or a history that looks thinner than it is. Resolve identity before an agent is allowed to act on an account."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Entity Resolution? Matching Methods, a Worked Example and the Tools</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-10-28">28 October 2026</time> · 12-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-entity-resolution" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Entity resolution is the process of deciding which records, inside one system or across several, refer to the same real company or person.</strong> It covers deduplication inside a CRM and record linkage between systems like CRM, billing and support. Good practice scores each pair of records, sorts it into match, non-match or human review, and keeps a history of every merge.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Entity resolution is a scored judgment with an uncertain middle, not an exact-match rule, and it's ongoing, not a one-off cleanup. Fixed rules are easy to explain but miss variants; probabilistic scoring catches them and tells you which pairs a person should check. It matters more now because AI agents act on whatever record they find.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it decides</td>
+<td>Whether two or more records are the same real-world entity</td>
+</tr>
+<tr>
+<td>Two jobs inside it</td>
+<td>Deduplication (one system) and record linkage (across systems)</td>
+</tr>
+<tr>
+<td>Standard method</td>
+<td>Fellegi-Sunter, 1969: score field agreement, then two thresholds</td>
+</tr>
+<tr>
+<td>Salesforce limit</td>
+<td>Up to 5 active matching rules per object; up to 3 matching rules per duplicate rule</td>
+</tr>
+<tr>
+<td>AWS Entity Resolution price</td>
+<td>$0.25 per 1,000 records processed (rule-based or ML), no free tier, as of November 2026</td>
+</tr>
+<tr>
+<td>Senzing list price</td>
+<td>$58,560 a year for 10 million records; $1,497,000 for 1 billion</td>
+</tr>
+<tr>
+<td>Open source options</td>
+<td>Splink (MIT license) and Zingg Community, both free</td>
+</tr>
+<tr>
+<td>Splink speed, per its docs</td>
+<td>About a million records in about a minute on a laptop</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-entity-resolution-mean">What does entity resolution mean?</h2>
+<p>Entity resolution answers one question: are these records the same thing? "Acme Holdings Inc" in your CRM, "ACME HOLDINGS" in billing and "acme.com" in your support desk may all be one customer. Until something decides they are, your systems treat them as three.</p>
+<p>It has two parts:</p>
+<ul>
+<li><strong>Deduplication</strong> finds repeats inside one system, such as two account records for the same company in your CRM.</li>
+<li><strong>Record linkage</strong> connects records across systems that don't share a common identifier, such as a CRM account and a billing customer.</li>
+</ul>
+<p>The output is usually a cluster of records with one stable ID, plus a <a href="/research/what-is-a-golden-record/">golden record</a>: the single best version of the entity's details, assembled from the cluster.</p>
+<p>If you already know this: the fine print that matters is what you do with the uncertain middle. Every serious method produces pairs it can't call. A process that has no owner for those pairs either merges too much or too little.</p>
+<h2 id="deterministic-vs-probabilistic-matching-which-should-you-use">Deterministic vs probabilistic matching: which should you use?</h2>
+<p>Use deterministic rules for the obvious cases and probabilistic scoring for everything else. Deterministic matching uses fixed rules: if the email or domain is the same, it's a match. Probabilistic matching scores how much each field agrees and weighs each field by how much it actually tells you.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Deterministic (rules)</th>
+<th scope="col">Probabilistic (scored)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How it decides</td>
+<td>Fixed rule, such as same domain and same ZIP</td>
+<td>Sum of field weights compared with two thresholds</td>
+</tr>
+<tr>
+<td>Handles typos and variants</td>
+<td>Only if you write a rule for each</td>
+<td>Yes, through fuzzy comparisons and partial credit</td>
+</tr>
+<tr>
+<td>Output</td>
+<td>Match or no match</td>
+<td>Match, possible match (review) or non-match</td>
+</tr>
+<tr>
+<td>Explainability</td>
+<td>Very easy: "same email"</td>
+<td>Good if the tool shows per-field weights</td>
+</tr>
+<tr>
+<td>Setup effort</td>
+<td>Low at first, grows with every exception</td>
+<td>Higher up front; weights can be estimated from your data</td>
+</tr>
+<tr>
+<td>Failure mode</td>
+<td>Misses near matches; brittle rules merge the wrong things</td>
+<td>Bad thresholds merge subsidiaries or miss real duplicates</td>
+</tr>
+<tr>
+<td>Where you see it</td>
+<td>HubSpot email and domain checks; exact rules in Salesforce</td>
+<td>Splink, Zingg, AWS ML matching, Senzing</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Entry-time duplicates, unique IDs, small datasets</td>
+<td>Cross-system linkage, messy names, millions of records</td>
+</tr>
+</tbody>
+</table></div>
+<p>The line between them is blurrier than vendors suggest. Salesforce matching rules mix exact methods with fuzzy ones such as Jaro-Winkler, Metaphone 3, Name Variant and Edit Distance, then score each field. Zingg's paid tiers add deterministic rules on top of its learned matching. Most real setups are hybrids.</p>
+<h2 id="how-does-entity-resolution-work-a-worked-example">How does entity resolution work? A worked example</h2>
+<p>The method most tools use traces to Fellegi and Sunter's 1969 paper in the Journal of the American Statistical Association. You compare two records field by field, give each field a weight for agreeing or disagreeing, add the weights up, and compare the total with two thresholds.</p>
+<p>Each field has two numbers:</p>
+<ul>
+<li><strong>m</strong>: how often the field agrees when the two records really are the same entity.</li>
+<li><strong>u</strong>: how often it agrees by coincidence when they aren't.</li>
+</ul>
+<p>The weight for agreeing is log2(m/u). The weight for disagreeing is log2((1-m)/(1-u)). A field that rarely agrees by chance, like a web domain, earns a big weight. A field many companies share, like a ZIP code, earns less.</p>
+<p><strong>Illustrative example.</strong> The m and u values below are made up for teaching. In practice a tool estimates them from your data.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Counts as agreeing when</th>
+<th scope="col">m</th>
+<th scope="col">u</th>
+<th scope="col">Weight if agree</th>
+<th scope="col">Weight if disagree</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web domain</td>
+<td>Same root domain</td>
+<td>0.95</td>
+<td>0.0005</td>
+<td>+10.9</td>
+<td>-4.3</td>
+</tr>
+<tr>
+<td>Company name</td>
+<td>Fuzzy similarity of 0.9 or more</td>
+<td>0.85</td>
+<td>0.01</td>
+<td>+6.4</td>
+<td>-2.7</td>
+</tr>
+<tr>
+<td>ZIP or postcode</td>
+<td>Exact</td>
+<td>0.90</td>
+<td>0.02</td>
+<td>+5.5</td>
+<td>-3.3</td>
+</tr>
+<tr>
+<td>Phone</td>
+<td>Exact after formatting</td>
+<td>0.60</td>
+<td>0.001</td>
+<td>+9.2</td>
+<td>-1.3</td>
+</tr>
+</tbody>
+</table></div>
+<p>A blank field scores 0. Now compare one CRM account, <strong>Acme Holdings Inc, acme.com, 94107, +1 415 555 0100</strong>, with three other records:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Pair</th>
+<th scope="col">Other record</th>
+<th scope="col">Domain</th>
+<th scope="col">Name</th>
+<th scope="col">ZIP</th>
+<th scope="col">Phone</th>
+<th scope="col">Score</th>
+<th scope="col">Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Billing: ACME HOLDINGS, acme.com, 94107, no phone</td>
+<td>+10.9</td>
+<td>+6.4</td>
+<td>+5.5</td>
+<td>0</td>
+<td><strong>22.8</strong></td>
+<td>Auto-merge</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Support: Acme Holdings, acme.com, 10001, +1 212 555 0199</td>
+<td>+10.9</td>
+<td>+6.4</td>
+<td>-3.3</td>
+<td>-1.3</td>
+<td><strong>12.7</strong></td>
+<td>Review</td>
+</tr>
+<tr>
+<td>C</td>
+<td>CRM: Acme Holdings UK Ltd, acme.co.uk, EC1A 1BB, no phone</td>
+<td>-4.3</td>
+<td>+6.4</td>
+<td>-3.3</td>
+<td>0</td>
+<td><strong>-1.2</strong></td>
+<td>Non-match</td>
+</tr>
+</tbody>
+</table></div>
+<p>With an upper threshold of 15 and a lower one of 0, pair A merges, pair B goes to a person, and pair C stays separate.</p>
+<figure class="bo-figure handoff-figure"><img alt="A score line split into three bands: non-match below 0, human review from 0 to 15, auto-merge at 15 and above. Three example record pairs sit at -1.2, 12.7 and 22.8." decoding="async" height="480" loading="lazy" src="/research/what-is-entity-resolution/lowob-match-thresholds.svg" width="960"/></figure>
+<p>Three things the example shows:</p>
+<ol>
+<li><strong>A simple rule would get two of three wrong.</strong> "Exact company name" misses pair A, because "ACME HOLDINGS" isn't "Acme Holdings Inc". "Same domain" merges pair B without anyone checking whether the New York office should be its own account.</li>
+<li><strong>The review band is where judgment lives.</strong> Pair B is probably the same customer at another site. A person who knows the account can decide in seconds; a rule can't.</li>
+<li><strong>Non-match doesn't mean unrelated.</strong> Pair C is likely a subsidiary. You don't merge it; you link it as a child of the parent account. Setting the upper threshold too low is how subsidiaries get swallowed by their parents.</li>
+</ol>
+<h2 id="which-entity-resolution-tools-are-there">Which entity resolution tools are there?</h2>
+<p>Your choice depends on where your data lives and how much of it there is. This table is based on each vendor's own documentation and public pricing as of November 2026, not hands-on testing.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Type</th>
+<th scope="col">How it matches</th>
+<th scope="col">Price (November 2026)</th>
+<th scope="col">Good for</th>
+<th scope="col">Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Salesforce Duplicate Management</strong></td>
+<td>Built into CRM</td>
+<td>Matching rules with exact and fuzzy methods; duplicate rules block or warn</td>
+<td>Included with Salesforce</td>
+<td>Stopping duplicates at entry</td>
+<td>Up to 5 active matching rules per object; poor at linking outside systems</td>
+</tr>
+<tr>
+<td><strong>HubSpot deduplication</strong></td>
+<td>Built into CRM</td>
+<td>Contacts by email; companies by primary domain</td>
+<td>Included</td>
+<td>Small teams on HubSpot</td>
+<td>Companies created through the API, including some sync apps, aren't deduplicated by domain</td>
+</tr>
+<tr>
+<td><strong>AWS Entity Resolution</strong></td>
+<td>Managed cloud service</td>
+<td>Rule-based, ML-powered or data-provider matching</td>
+<td>$0.25 per 1,000 records (rules or ML); $0.10 per 1,000 plus a provider subscription</td>
+<td>Teams already on AWS</td>
+<td>You pay for every record processed, matched or not; no free tier</td>
+</tr>
+<tr>
+<td><strong>Splink</strong></td>
+<td>Open source Python library (MIT)</td>
+<td>Fellegi-Sunter probabilistic scoring</td>
+<td>Free</td>
+<td>Data teams with DuckDB, Spark or Postgres</td>
+<td>You own the setup, tuning and review workflow</td>
+</tr>
+<tr>
+<td><strong>Zingg</strong></td>
+<td>Open source, with paid tiers</td>
+<td>Learns matches from 40 to 50 pairs you label</td>
+<td>Community free; Enterprise Lite and Enterprise custom-priced</td>
+<td>Spark, Databricks and Snowflake shops</td>
+<td>Persistent IDs and incremental runs are in the paid tiers</td>
+</tr>
+<tr>
+<td><strong>Senzing</strong></td>
+<td>Commercial engine</td>
+<td>Its own entity resolution engine, priced by records loaded</td>
+<td>$58,560 a year for 10 million records; evaluation mode limited to 500 records without a license</td>
+<td>Large, multi-source datasets</td>
+<td>Published tiers start at 10 million records</td>
+</tr>
+</tbody>
+</table></div>
+<p>A few details worth knowing:</p>
+<ul>
+<li><strong>Splink scale.</strong> Its docs say a laptop links about a million records in about a minute and big-data backends handle 100 million or more. The UK Ministry of Justice reported problems of around 15 million records running in under an hour, in a page last updated in 2021. These are the team's own figures.</li>
+<li><strong>Who uses Splink.</strong> Its docs list the UK Office for National Statistics, NHS England, the Australian Bureau of Statistics and Germany's Destatis among users.</li>
+<li><strong>Enrichment helps matching.</strong> A clean domain or company registration number is the strongest field you can have. Data vendors can fill those in; see our <a href="/research/clay-vs-apollo-vs-zoominfo/">Clay vs Apollo vs ZoomInfo comparison</a> for what each supplies.</li>
+</ul>
+<h3 id="what-does-it-cost-a-worked-example">What does it cost? A worked example</h3>
+<p><strong>Illustrative example.</strong> Say you have 400,000 CRM accounts, 250,000 billing customers and 150,000 support organizations: 800,000 records.</p>
+<ul>
+<li><strong>AWS Entity Resolution:</strong> 800,000 / 1,000 × $0.25 = <strong>$200 for a full run</strong>. With rule-based incremental processing you pay only for new records, so 20,000 new records a month costs about $5.</li>
+<li><strong>Senzing:</strong> the smallest published tier is 10 million records at $58,560 a year, so at this size you'd ask for a quote.</li>
+<li><strong>Splink or Zingg Community:</strong> no license fee. The cost is the data engineer's time to set up blocking, tune thresholds and build the review queue.</li>
+</ul>
+<p>The software is rarely the expensive part. The review band is: someone has to own it every week.</p>
+<h3 id="how-wed-test-a-tool">How we'd test a tool</h3>
+<p>Take 2,000 records you've already resolved by hand. Run each tool on them, then count false merges (two different entities joined) and missed matches. False merges matter more: they're harder to undo and they corrupt history. Then check whether each tool shows why it matched two records, and whether you can unmerge.</p>
+<h2 id="why-does-entity-resolution-matter-for-ai-agents">Why does entity resolution matter for AI agents?</h2>
+<p>Because agents act on records, not reports. An unresolved duplicate in a dashboard is a reporting error. An unresolved duplicate read by an agent is two actions: two follow-up emails, two quotes, or a renewal flagged as a new deal.</p>
+<p>It also changes what the agent sees. If one customer's history is split across three records, the agent reads a third of it and draws conclusions from that. Your CRM is <a href="/research/your-crm-is-memory-not-a-brain/">memory, not a brain</a>, and memory split three ways is worse than none.</p>
+<p>Our rule: don't let an agent at <a href="/research/what-is-an-ai-autonomy-level/">autonomy level</a> 2 or above act on an account whose identity isn't resolved.</p>
+<h2 id="what-are-the-common-mistakes">What are the common mistakes?</h2>
+<ul>
+<li><strong>Auto-merge threshold too low.</strong> Subsidiaries get merged into parents, and regional offices disappear.</li>
+<li><strong>Deleting merged records.</strong> Emails, invoices and decisions point at the old ID. Mark the losing record as superseded instead; see <a href="/research/supersede-never-overwrite/">supersede, never overwrite</a>.</li>
+<li><strong>Starting with contacts.</strong> People change jobs and emails. Resolve accounts first; contacts hang off them.</li>
+<li><strong>Treating it as a project.</strong> Duplicates are created every day. Measure new duplicates per month, not just the backlog.</li>
+<li><strong>No owner for the review band.</strong> If nobody reviews possible matches, they pile up and the team quietly lowers the threshold.</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>This week:</strong> export your accounts, sort by website domain, and count domains that appear on more than one account. That's your starting duplicate rate.</li>
+<li><strong>Pick match fields:</strong> domain, registered name, company number where you have it, and billing address.</li>
+<li><strong>Set two thresholds:</strong> auto-merge above the upper one, review in between, ignore below. Start the upper one high.</li>
+<li><strong>Staff the review band:</strong> one named person, one hour a week, with a target to clear it.</li>
+<li><strong>Merge without deleting:</strong> keep the losing record, mark it superseded, and point it at the survivor.</li>
+<li><strong>Then link across systems:</strong> CRM to billing first, since that's where revenue lives, then support.</li>
+<li><strong>Track monthly:</strong> new duplicates created, false merges found, and review backlog.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is entity resolution?</h3><p>
+The process of deciding which records, in one system or across several, refer to the same real company or person. It covers deduplication inside one system and record linkage between systems such as CRM, billing and support.</p><h3>What's the difference between entity resolution and deduplication?</h3><p>
+Deduplication finds repeats inside one system. Entity resolution is the broader job: it includes deduplication and also links records across systems that share no common ID.</p><h3>What is the difference between deterministic and probabilistic matching?</h3><p>
+Deterministic matching uses fixed rules, such as same email or same domain, so it's easy to explain but misses variants. Probabilistic matching scores agreement across many fields and weighs each by how much it tells you, so it catches near matches and flags the uncertain ones.</p><h3>What is probabilistic record linkage?</h3><p>
+Scoring how likely two records are to be the same entity across several fields, instead of requiring an exact match on one. The standard method comes from Fellegi and Sunter's 1969 paper and uses two thresholds: match, possible match and non-match.</p><h3>Can a CRM do entity resolution on its own?</h3><p>
+Mostly for duplicates created at entry. Salesforce matching and duplicate rules and HubSpot's email and domain checks handle that well. Linking CRM to billing, support and product data usually needs a separate tool or a warehouse process.</p><h3>What tools do entity resolution?</h3><p>
+Open source libraries such as Splink and Zingg, managed services such as AWS Entity Resolution at $0.25 per 1,000 records processed, and commercial engines such as Senzing, priced by records loaded. CRMs cover the basics.</p><h3>How much does entity resolution cost?</h3><p>
+From free to six figures a year. Splink and Zingg Community are free but need engineering time. AWS charges $0.25 per 1,000 records processed. Senzing lists $58,560 a year for 10 million records.</p><h3>Why does entity resolution matter for AI agents?</h3><p>
+Agents act on records directly. Two records for one buyer can mean duplicate outreach, conflicting quotes or a history that looks thinner than it is. Resolve identity before an agent is allowed to act on an account.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run the domain count from step 1 on your accounts this week, and write the number down. Then read <a href="/research/what-is-a-golden-record/">what a golden record is</a> to decide which field values survive a merge, and <a href="/research/what-is-crm-data-hygiene/">what CRM data hygiene covers</a> to keep new duplicates from coming back.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Added a scored worked example with three record pairs and a threshold diagram; a deterministic vs probabilistic comparison table; a tools table with November 2026 prices for AWS Entity Resolution, Senzing, Splink, Zingg, Salesforce and HubSpot; a cost example; a testing method; and four new FAQ.</li>
+<li>2026-10-28: First published.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://cs.cornell.edu/~shmat/courses/cs6434/fellegi-sunter.pdf">Fellegi and Sunter: A Theory for Record Linkage, Journal of the American Statistical Association, Vol. 64, No. 328, December 1969</a></li>
+<li><a href="https://www.gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/splink-mojs-open-source-library-for-probabilistic-record-linkage-at-scale">UK Government: Splink, MoJ's open source library for probabilistic record linkage at scale (first published August 25, 2020; updated July 16, 2021)</a></li>
+<li><a href="https://moj-analytical-services.github.io/splink/">Splink documentation</a></li>
+<li><a href="https://github.com/moj-analytical-services/splink">Splink on GitHub (MIT license)</a></li>
+<li><a href="https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2">Salesforce Trailhead: Duplicate Management, matching and duplicate rules</a></li>
+<li><a href="https://knowledge.hubspot.com/records/deduplication-of-records">HubSpot Knowledge Base: deduplication of records</a></li>
+<li><a href="https://aws.amazon.com/entity-resolution/pricing/">AWS Entity Resolution pricing</a></li>
+<li><a href="https://senzing.com/pricing">Senzing pricing</a></li>
+<li><a href="https://www.zingg.ai/">Zingg: open source entity resolution</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-entity-resolution-mean">What does entity resolution mean?</a></li><li><a href="#deterministic-vs-probabilistic-matching-which-should-you-use">Deterministic vs probabilistic matching: which should you use?</a></li><li><a href="#how-does-entity-resolution-work-a-worked-example">How does entity resolution work? A worked example</a></li><li><a href="#which-entity-resolution-tools-are-there">Which entity resolution tools are there?</a></li><li><a href="#why-does-entity-resolution-matter-for-ai-agents">Why does entity resolution matter for AI agents?</a></li><li><a href="#what-are-the-common-mistakes">What are the common mistakes?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

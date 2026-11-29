@@ -5,6 +5,8 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-22 · Updated: 2026-11-16
 Function: Strategy
 
+**Checked November 28, 2026.** The final EU AI Omnibus, Regulation (EU) 2026/1744 , was published July 24, 2026 and entered into force July 27, 2026. Article 50(2) marking for generative systems already on the market applies December 2, 2026. Annex III high-risk obligations apply December 2, 2027 and Annex I product obligations apply August 2, 2028. The regulatory calendar also tracks the UK crypto regime start on October 25, 2027.
+
 > Summary: The AI-specific rules keep slipping, but the record-keeping, supervision and resilience rules that already apply do not. Refreshed in November 2026, this list covers the ten dates that change what a financial firm in the US, UK or EU must do or show, and what happened to the ones that have passed. Every date points to the same need: a record you can reconstruct.
 
 The AI-specific rules keep slipping. The record-keeping, supervision and resilience rules that already apply do not. Most of what binds a bank's AI in 2027 is old law, newly read to cover agents. This list, refreshed on 16 November 2026, sets out the ten dates that change what a financial firm in the US, UK or EU must do or show, and what happened to the dates that have passed since it was first published.

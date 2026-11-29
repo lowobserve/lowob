@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</title><link href="https://lowob.com/research/ai-credit-cost-calculator/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/ai-credit-cost-calculator/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Pick a vendor and your monthly usage to see credits used, monthly cost and overage risk. Dated rate table for Salesforce, Microsoft, HubSpot and Fin, with CSV export." name="description"/><meta content="Chris Wells" name="author"/><meta content="AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk" name="twitter:title"/><meta content="Pick a vendor and your monthly usage to see credits used, monthly cost and overage risk. Dated rate table for Salesforce, Microsoft, HubSpot and Fin, with CSV export." name="twitter:description"/><meta content="https://lowob.com/research/ai-credit-cost-calculator/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk" property="og:title"/><meta content="Pick a vendor and your monthly usage to see credits used, monthly cost and overage risk. Dated rate table for Salesforce, Microsoft, HubSpot and Fin, with CSV export." property="og:description"/><meta content="https://lowob.com/research/ai-credit-cost-calculator/" property="og:url"/><meta content="https://lowob.com/research/ai-credit-cost-calculator/share.png" property="og:image"/><meta content="AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk", "description": "Pick a vendor and your monthly usage to see credits used, monthly cost and overage risk. Dated rate table for Salesforce, Microsoft, HubSpot and Fin, with CSV export.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/ai-credit-cost-calculator/", "url": "https://lowob.com/research/ai-credit-cost-calculator/", "citation": ["https://www.salesforce.com/agentforce/pricing/", "https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management", "https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio", "https://www.hubspot.com/products/artificial-intelligence/credits", "https://www.hubspot.com/pricing/suite", "https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions"], "image": "https://lowob.com/research/ai-credit-cost-calculator/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk", "item": "https://lowob.com/research/ai-credit-cost-calculator/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does an AI credit cost?", "acceptedAnswer": {"@type": "Answer", "text": "Between half a cent and a cent at the vendors we track. Salesforce Flex Credits cost $0.005, Microsoft Copilot Credits $0.01 pay as you go or $0.008 in a 25,000-credit pack, and HubSpot Credits $0.010."}}, {"@type": "Question", "name": "How do I calculate AI credit cost?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply each task's monthly volume by the credits it burns, add them up, subtract any included credits, and multiply what's left by the price per credit. The calculator on this page does that for you."}}, {"@type": "Question", "name": "What is overage risk?", "acceptedAnswer": {"@type": "Answer", "text": "The chance that real usage goes past what you bought or were given, so you're billed extra or features pause. It also works the other way: if you prepay for more than you use, unused credits usually expire."}}, {"@type": "Question", "name": "Is a Microsoft Copilot Credit pack cheaper than pay as you go?", "acceptedAnswer": {"@type": "Answer", "text": "Only above 20,000 credits a month. A pack costs $200 for 25,000 credits, and pay as you go is $0.01 each, so below 20,000 credits pay as you go is cheaper."}}, {"@type": "Question", "name": "Do unused AI credits roll over?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Salesforce Flex Credits don't roll into later terms, Microsoft pack credits don't roll over, and HubSpot Credits expire at the end of each month."}}, {"@type": "Question", "name": "How accurate is this calculator?", "acceptedAnswer": {"@type": "Answer", "text": "It uses each vendor's published rates as of November 28, 2026. It doesn't include seat fees, discounts or taxes, and vendors change rates, so treat it as an estimate and check the vendor's page before you sign."}}, {"@type": "Question", "name": "Why compare cost per task instead of price per credit?", "acceptedAnswer": {"@type": "Answer", "text": "Because a credit means something different at each vendor. A HubSpot resolution burns 50 credits; a Microsoft generative answer burns 2. Only cost per finished task is comparable."}}, {"@type": "Question", "name": "What happens when you run out of Microsoft Copilot Credits?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft starts enforcement when a tenant reaches 125% of its prepaid capacity, and the environment's agents are blocked, even mid-conversation. Environments linked to a pay-as-you-go plan aren't blocked; the extra usage is billed instead."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Template / tool</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 8-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To work out what AI credits cost, multiply each task's monthly volume by the credits it burns, subtract any included credits, and multiply the rest by the price per credit.</strong> Pick a vendor below, enter your usage, and the calculator shows credits used, monthly cost and overage risk, using published rates checked November 28, 2026.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> One AI credit costs half a cent to a cent at the big vendors, but the task cost is what matters: a HubSpot resolved conversation is about $0.50, a Microsoft agent action about $0.04 to $0.05. Use the calculator to price your own volumes, then check two things before you buy: where pay as you go beats a prepaid pack, and what happens to credits you don't use.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price per credit</td>
+<td>Salesforce $0.005; Microsoft $0.01 (pay as you go) or $0.008 (pack); HubSpot $0.010</td>
+</tr>
+<tr>
+<td>Typical burn</td>
+<td>Salesforce 20 credits per agent action; Microsoft 5 per agent action, 2 per generative answer; HubSpot 50 per resolution</td>
+</tr>
+<tr>
+<td>Microsoft pack</td>
+<td>25,000 credits for $200 a month; breaks even with pay as you go at 20,000 credits</td>
+</tr>
+<tr>
+<td>HubSpot included credits</td>
+<td>500 (Starter), 5,000 (Professional), 10,000 (Enterprise) on the Customer Platform</td>
+</tr>
+<tr>
+<td>Outcome pricing</td>
+<td>Fin $0.99 per resolution</td>
+</tr>
+<tr>
+<td>Rollover</td>
+<td>None at Salesforce, Microsoft (packs) or HubSpot</td>
+</tr>
+<tr>
+<td>Rates last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-calculator">The calculator</h2>
+<div data-rates-checked="2026-11-28" id="credit-calculator">
+<label>Vendor
+<select id="cc-vendor"></select></label>
+<label>Price per credit beyond allowance (USD) <input id="cc-price" step="0.0001" type="number"/></label>
+<label>Fixed monthly fee for packs (USD) <input id="cc-fee" type="number" value="0"/></label>
+<label>Included or prepaid credits per month <input id="cc-included" type="number" value="0"/></label>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table id="cc-actions"><thead><tr><th scope="col">Action</th><th scope="col">Credits each</th><th scope="col">Per month</th></tr></thead><tbody></tbody></table></div>
+<p aria-live="polite" id="cc-result"></p>
+<button id="cc-csv" type="button">Download CSV</button>
+<button id="cc-md" type="button">Copy as Markdown</button>
+</div>
+<script>
+(function(){
+var V={
+ salesforce:{name:"Salesforce Flex Credits",price:0.005,inc:0,fee:0,a:[["Agent action (standard)",20]]},
+ microsoft_payg:{name:"Microsoft Copilot Studio (pay as you go)",price:0.01,inc:0,fee:0,a:[["Classic answer",1],["Generative answer",2],["Agent action",5],["Tenant graph grounding",10],["Content processing (per page)",8],["Agent flow actions (per 100)",13]]},
+ microsoft_pack:{name:"Microsoft Copilot Studio (one 25,000-credit pack)",price:0.01,inc:25000,fee:200,a:[["Classic answer",1],["Generative answer",2],["Agent action",5],["Tenant graph grounding",10],["Content processing (per page)",8],["Agent flow actions (per 100)",13]]},
+ hubspot:{name:"HubSpot Credits",price:0.01,inc:5000,fee:0,a:[["Customer agent resolution",50],["Prospecting agent lead",100],["Data agent response",10],["Nurture agent email",10],["Knowledge base article",200],["Content agent piece",1000]]},
+ fin:{name:"Fin (per outcome, priced in dollars)",price:1,inc:0,fee:0,a:[["Resolution ($0.99)",0.99],["Procedure handoff ($0.99)",0.99],["Qualification ($9.99)",9.99],["Fin Voice outcome ($1.99)",1.99]]}
+};
+var $=function(i){return document.getElementById(i)};
+var sel=$("cc-vendor");
+Object.keys(V).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=V[k].name;sel.appendChild(o)});
+function load(){var v=V[sel.value];$("cc-price").value=v.price;$("cc-included").value=v.inc;$("cc-fee").value=v.fee;
+ var tb=$("cc-actions").querySelector("tbody");tb.innerHTML="";
+ v.a.forEach(function(r){var tr=document.createElement("tr");tr.innerHTML="<td>"+r[0]+"</td><td><input type='number' value='"+r[1]+"'></td><td><input type='number' value='0'></td>";tb.appendChild(tr)});
+ calc()}
+function rows(){return Array.prototype.map.call($("cc-actions").querySelectorAll("tbody tr"),function(tr){var i=tr.querySelectorAll("input");return{n:tr.cells[0].textContent,c:+i[0].value||0,q:+i[1].value||0}})}
+function calc(){var p=+$("cc-price").value||0,inc=+$("cc-included").value||0,fee=+$("cc-fee").value||0,used=0;
+ rows().forEach(function(r){used+=r.c*r.q});
+ var over=Math.max(0,used-inc),unused=Math.max(0,inc-used),cost=fee+over*p;
+ var risk=used===0?"Enter usage to see risk.":(inc===0?"Pay as you go: no allowance, so every credit is billed.":over>0?"Over allowance by "+over.toLocaleString()+" credits: expect overage billing or paused features.":(unused/inc>0.3?"Under allowance by "+Math.round(unused/inc*100)+"%: unused credits usually expire.":"Within allowance."));
+ $("cc-result").textContent="Credits used: "+used.toLocaleString()+". Billable beyond allowance: "+over.toLocaleString()+". Estimated monthly cost including any pack fee: $"+cost.toFixed(2)+". "+risk+" Seat fees, discounts and taxes are not included.";
+ return{used:used,over:over,cost:cost,p:p,inc:inc}}
+function table(sepCSV){var r=calc(),out=[];
+ if(sepCSV){out.push("action,credits_each,per_month,credits");rows().forEach(function(x){out.push('"'+x.n+'",'+x.c+","+x.q+","+x.c*x.q)});out.push("total,,,"+r.used);out.push("billable_beyond_allowance,,,"+r.over);out.push("estimated_cost_usd,,,"+r.cost.toFixed(2));return out.join("\n")}
+ out.push("| Action | Credits each | Per month | Credits |","| --- | --- | --- | --- |");rows().forEach(function(x){out.push("| "+x.n+" | "+x.c+" | "+x.q+" | "+x.c*x.q+" |")});
+ out.push("| Total | | | "+r.used+" |","| Billable beyond allowance | | | "+r.over+" |","| Estimated cost (USD) | | | "+r.cost.toFixed(2)+" |");return out.join("\n")}
+sel.addEventListener("change",load);
+$("credit-calculator").addEventListener("input",calc);
+$("cc-csv").addEventListener("click",function(){var b=new Blob([table(true)],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="ai-credit-cost.csv";a.click()});
+$("cc-md").addEventListener("click",function(){navigator.clipboard&&navigator.clipboard.writeText(table(false))});
+load()})();
+</script>
+<p><noscript>The calculator needs JavaScript. Use the copyable template and the formula below instead.</noscript></p>
+<p>Three defaults to know. For the Microsoft pack option, the calculator adds the $200 pack fee and prices usage beyond 25,000 credits at the $0.01 pay-as-you-go rate. That only applies if you link a pay-as-you-go plan: without one, Microsoft blocks the environment's agents once the tenant reaches 125% of prepaid capacity. HubSpot starts with 5,000 included credits, the Professional Customer Platform allowance; change it to 500 or 10,000 for Starter or Enterprise. Fin isn't a credit model, so the calculator sets the price to $1 and enters each outcome's dollar price as its "credits", which gives the right total.</p>
+<h2 id="vendor-rate-table-dated-november-28-2026">Vendor rate table (dated November 28, 2026)</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Price per credit</th>
+<th scope="col">Action</th>
+<th scope="col">Credits</th>
+<th scope="col">Cost per action</th>
+<th scope="col">Included or packs</th>
+<th scope="col">Rollover</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Salesforce Flex Credits</strong></td>
+<td>$500 per 100,000 ($0.005)</td>
+<td>Agent action (standard)</td>
+<td>20, per Salesforce's worked examples</td>
+<td>$0.10</td>
+<td>Agentforce 1 Editions include 2.5M Flex Credits per org per year</td>
+<td>Don't roll into later terms</td>
+</tr>
+<tr>
+<td><strong>Microsoft Copilot Studio</strong></td>
+<td>$0.01 pay as you go; $200 per 25,000-credit pack ($0.008)</td>
+<td>Classic answer / generative answer / agent action</td>
+<td>1 / 2 / 5</td>
+<td>$0.01 / $0.02 / $0.05 pay as you go</td>
+<td>Prepurchase plan tiers from $2,850 for 300,000 credits (5% off) to 20% off at the top tier</td>
+<td>Pack credits don't roll over</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Tenant graph grounding</td>
+<td>10 per message</td>
+<td>$0.10</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Content processing</td>
+<td>8 per page</td>
+<td>$0.08</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Voice (classic / GenAI / premium GenAI)</td>
+<td>10 / 35 / 75 per minute</td>
+<td>$0.10 / $0.35 / $0.75 per minute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>HubSpot Credits</strong></td>
+<td>$0.010; packs of 1,000 for $10</td>
+<td>Customer agent resolution (messaging)</td>
+<td>50</td>
+<td>$0.50</td>
+<td>500 / 5,000 / 10,000 a month (Customer Platform Starter / Professional / Enterprise)</td>
+<td>Expire monthly</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Customer agent (voice), per minute</td>
+<td>50</td>
+<td>$0.50</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Prospecting agent, per lead</td>
+<td>100</td>
+<td>$1.00</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Data agent, per response</td>
+<td>10</td>
+<td>$0.10</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Content agent, per piece</td>
+<td>1,000</td>
+<td>$10.00</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Fin</strong></td>
+<td>Per outcome, not credits</td>
+<td>Resolution / procedure handoff</td>
+<td>1 outcome</td>
+<td>$0.99</td>
+<td>None</td>
+<td>Not applicable</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Qualification</td>
+<td>1 outcome</td>
+<td>$9.99</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Fin Voice</td>
+<td>1 outcome</td>
+<td>$1.99</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Two fine-print points. Microsoft doesn't charge for most of these features when a user with a Microsoft 365 Copilot license uses an agent under their own identity, but autonomous agents and agent flows are charged at the standard rate. Reasoning models add 10 credits per 1,000 billed tokens on top. Vendors change burn rates; their own pages win.</p>
+<h2 id="how-do-you-calculate-ai-credit-cost-by-hand">How do you calculate AI credit cost by hand?</h2>
+<p>Use one formula for every credit vendor:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>credits used   = sum of (monthly volume x credits per action)
+billable       = credits used - included or prepaid credits (if positive)
+monthly cost   = billable x price per credit  (+ any pack or seat fees)
+unused credits = included or prepaid credits - credits used (if positive)
+</code></pre></div>
+<p>For outcome pricing, skip the credit step: cost = outcomes x price per outcome.</p>
+<h2 id="copyable-template">Copyable template</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">Credits each</th>
+<th scope="col">Per month</th>
+<th scope="col">Credits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(action 1)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>(action 2)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="handoff-highlight-row">
+<td>Total</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Included or prepaid</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Billable beyond allowance</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Price per credit</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Estimated monthly cost</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The same template as CSV:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-csv">action,credits_each,per_month,credits
+action_1,,,
+action_2,,,
+total,,,
+included_or_prepaid,,,
+billable_beyond_allowance,,,
+price_per_credit,,,
+estimated_monthly_cost_usd,,,
+</code></pre></div>
+<h2 id="worked-examples">Worked examples</h2><figure class="bo-figure handoff-figure"><img alt="Microsoft Copilot Studio: pay as you go is cheaper below 20,000 credits a month; one $200 pack of 25,000 credits is cheaper from 20,000 credits up." decoding="async" height="540" loading="lazy" src="/research/ai-credit-cost-calculator/lowob-copilot-pack-vs-payg.svg" width="960"/></figure>
+<p>These use published rates and illustrative volumes. Your volumes will differ.</p>
+<p><strong>Salesforce (illustrative):</strong> 3,000 agent actions a month x 20 credits = 60,000 credits. At $0.005, that's $300 a month. Because Flex Credits don't roll into later terms, a prepaid commitment you underuse is money lost.</p>
+<p><strong>Microsoft, pack vs pay as you go (illustrative):</strong> 5,000 generative answers (10,000 credits) plus 1,000 agent actions (5,000 credits) = 15,000 credits. Pay as you go: $150. One pack: $200, with 10,000 credits expiring unused. The pack only wins above 20,000 credits a month ($200 divided by $0.01).</p>
+<p><strong>HubSpot (illustrative):</strong> 1,200 resolved conversations x 50 credits = 60,000 credits. A Professional Customer Platform account includes 5,000, so 55,000 are billable: about $550 a month at $0.010.</p>
+<p><strong>Fin (illustrative):</strong> the same 1,200 resolutions at $0.99 each = $1,188 a month. Higher than HubSpot on the AI fee alone, but the two products differ in seats and features, so compare the whole bill.</p>
+<h2 id="what-drives-overage-risk">What drives overage risk?</h2>
+<p>Overage risk is the gap between what you bought and what you use, in either direction. These are the usual causes:</p>
+<ul>
+<li>[ ] <strong>Volume spikes.</strong> A launch, an outage or a seasonal peak can double conversations in a week.</li>
+<li>[ ] <strong>Hidden multipliers.</strong> Grounding (10 credits at Microsoft), voice minutes and reasoning tokens add up faster than answers.</li>
+<li>[ ] <strong>Automations that run unattended.</strong> Scheduled agents burn credits with nobody watching.</li>
+<li>[ ] <strong>Monthly resets.</strong> HubSpot credits expire monthly, so you can't bank a quiet month against a busy one.</li>
+<li>[ ] <strong>Over-buying.</strong> A pack or commitment above real use expires unused.</li>
+<li>[ ] <strong>Hard stops.</strong> Microsoft blocks agents at 125% of prepaid capacity unless pay as you go is linked, so an under-bought pack can take a live agent offline.</li>
+<li>[ ] <strong>Caps you didn't set.</strong> HubSpot lets the account limit run up to 50% above your total monthly credits if you've bought extra; set alerts below that.</li>
+</ul>
+<p>For what each vendor does when you run out, read <a href="/research/what-are-ai-credit-overages/">what AI credit overages are</a>.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List your three highest-volume AI tasks and their monthly counts from the last 30 days.</li>
+<li>Run them through the calculator for each vendor you're considering.</li>
+<li>Check where pay as you go beats a pack or commitment at your volume.</li>
+<li>Commit to roughly what a quiet month uses, and pay as you go above it.</li>
+<li>Set usage alerts at 70% and 90% of allowance on day one.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>How much does an AI credit cost?</h3><p>
+Between half a cent and a cent at the vendors we track. Salesforce Flex Credits cost $0.005, Microsoft Copilot Credits $0.01 pay as you go or $0.008 in a 25,000-credit pack, and HubSpot Credits $0.010.</p><h3>How do I calculate AI credit cost?</h3><p>
+Multiply each task's monthly volume by the credits it burns, add them up, subtract any included credits, and multiply what's left by the price per credit. The calculator on this page does that for you.</p><h3>What is overage risk?</h3><p>
+The chance that real usage goes past what you bought or were given, so you're billed extra or features pause. It also works the other way: if you prepay for more than you use, unused credits usually expire.</p><h3>Is a Microsoft Copilot Credit pack cheaper than pay as you go?</h3><p>
+Only above 20,000 credits a month. A pack costs $200 for 25,000 credits, and pay as you go is $0.01 each, so below 20,000 credits pay as you go is cheaper.</p><h3>Do unused AI credits roll over?</h3><p>
+Usually not. Salesforce Flex Credits don't roll into later terms, Microsoft pack credits don't roll over, and HubSpot Credits expire at the end of each month.</p><h3>How accurate is this calculator?</h3><p>
+It uses each vendor's published rates as of November 28, 2026. It doesn't include seat fees, discounts or taxes, and vendors change rates, so treat it as an estimate and check the vendor's page before you sign.</p><h3>Why compare cost per task instead of price per credit?</h3><p>
+Because a credit means something different at each vendor. A HubSpot resolution burns 50 credits; a Microsoft generative answer burns 2. Only cost per finished task is comparable.</p><h3>What happens when you run out of Microsoft Copilot Credits?</h3><p>
+Microsoft starts enforcement when a tenant reaches 125% of its prepaid capacity, and the environment's agents are blocked, even mid-conversation. Environments linked to a pay-as-you-go plan aren't blocked; the extra usage is billed instead.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Put last month's volume for your busiest AI task into the calculator for two vendors this week. For the background, read <a href="/research/ai-credits-explained/">AI credits explained</a> and <a href="/research/what-are-ai-credit-overages/">what AI credit overages are</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: confirmed Salesforce, Microsoft, HubSpot and Fin rates against vendor pages; added Microsoft's 125% enforcement rule and corrected the pack-overage note (excess is billed only if pay as you go is linked); added HubSpot's voice rate; added an eighth FAQ; added a pack vs pay-as-you-go break-even chart and visual direction.</li>
+</ul>
+<p class="handoff-downloads"><a download="" href="/data/ai-credit-cost.csv">Download CSV</a></p><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.salesforce.com/agentforce/pricing/">Salesforce: Agentforce pricing</a></li>
+<li><a href="https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn: Copilot Studio billing rates</a></li>
+<li><a href="https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio">Microsoft licensing guidance: Copilot Studio</a></li>
+<li><a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot Credits</a></li>
+<li><a href="https://www.hubspot.com/pricing/suite">HubSpot pricing: Customer Platform</a></li>
+<li><a href="https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions">Intercom Help: Fin outcomes and pricing</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-calculator">The calculator</a></li><li><a href="#vendor-rate-table-dated-november-28-2026">Vendor rate table (dated November 28, 2026)</a></li><li><a href="#how-do-you-calculate-ai-credit-cost-by-hand">How do you calculate AI credit cost by hand?</a></li><li><a href="#copyable-template">Copyable template</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#what-drives-overage-risk">What drives overage risk?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

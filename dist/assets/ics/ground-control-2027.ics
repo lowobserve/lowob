@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-11-30-filecoin-kernel-fy27@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Filecoin Kernel FY27: Intake closes
+URL:https://www.filpgf.io/kernel/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01-insead-ai-founder-sprint@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:INSEAD AI Founder Sprint: Applications close
+URL:https://venture-lab.ai/sprint2027
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-consensus-hong-kong@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Consensus Hong Kong: Speaker deadline
+URL:https://consensus-hongkong.coindesk.com/speaker-application/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-money20-20-asia@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Money20/20 Asia: $600 discount ends
+URL:https://asia.money2020.com/register-now
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-canada-ai-compute-access-fund@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Canada AI Compute Access Fund: Statement of interest
+URL:https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-
+ strategy/ai-compute-access-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-gsma-ai-financial-health-fund@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:GSMA AI financial health fund: Applications close
+URL:https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-
+ for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabl
+ ed-financial-health/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-prezenti-grants@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Prezenti grants: Round closes
+URL:https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-
+ boost-grants-for-celo/13714
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-humanx@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:HumanX: Pitch applications close
+URL:https://www.humanx.co/us/pitch-competitions
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-eic-accelerator-2027@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:EIC Accelerator 2027: First cut-off
+URL:https://eic.ec.europa.eu/eic-accelerator_en
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-uk-fca-crypto-authorization@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:UK FCA crypto authorization: Application window closes
+URL:https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you
+ -need-to-do
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-17-eic-accelerator-2027@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:EIC Accelerator 2027: Second cut-off
+URL:https://eic.ec.europa.eu/eic-accelerator_en
+END:VEVENT
+END:VCALENDAR

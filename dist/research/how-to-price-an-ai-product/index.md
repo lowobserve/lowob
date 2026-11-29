@@ -1,130 +1,216 @@
-# How to Price an AI Product: A Step-by-Step Method
+# How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages
 
 Source: https://lowob.com/research/how-to-price-an-ai-product/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: Pricing an AI product starts with cost per completed task, because AI has a real marginal cost that SaaS mostly did not. Choose a value metric that tracks how customers get value, set the price between the cost floor and the buyer's next best alternative, check the margin, and run every change as an experiment with a stop rule.
+> Summary: How to price an AI product in seven steps: cost per task, a seat, usage, outcome or hybrid decision tree, a gross-margin worked example and real pricing pages.
 
-To price an AI product, measure your cost per completed task, choose a value metric that tracks how customers get value, set the price between that cost floor and the buyer's next best alternative, then test it on new customers with a stop rule. Most AI companies now combine a fixed fee with a variable one. The order matters: a price set before the cost is known is a guess.
+<section id="answer">
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
+**To price an AI product, measure what one finished task costs you to serve, pick a billing unit that grows with customer value, and set the price between that cost and the buyer's next best alternative.** Then choose seat, usage, outcome or hybrid pricing with the decision tree below, check margin on your heaviest users, and test on new customers first.
 
-The choice between seats, usage and outcomes is covered in **lowob**'s pricing hub, [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), with one explainer per model. This page sets out the method around that choice.
+</section>
+
+**IN SHORT:** AI pricing breaks the old software habit of near-zero cost per user, because every task burns model time and often human review. Start from cost per task, not from a competitor's price. Most teams land on a hybrid of a fixed fee plus a variable part, and the hard work is making that one sentence a buyer can repeat.
+
+## Key facts
+
+| | |
+| --- | --- |
+| Companies using hybrid pricing | 37%, up from 25% a year earlier (Poyar, 230+ companies, May 2026) |
+| Median AI gross margin target | About 50% (Poyar, May 2026); 12% of companies aim for 80% or more |
+| Average AI product gross margin | 45% in 2025, projected 53% in 2026 (ICONIQ, July 2026) |
+| Pricing models blended per AI company | 1.7 on average (ICONIQ, July 2026) |
+| Companies that changed pricing or packaging | Three in four, in the year to May 2026 (Poyar) |
+| Top factor in AI pricing decisions | Internal costs and margins, ranked first by 54% (Poyar) |
+| Public outcome prices | Fin $0.99 per outcome ($1.99 voice); Agentforce $2 per conversation |
+| Last checked | November 28, 2026 |
 
 ## What are the steps to price an AI product?
 
-Seven, each producing a written output that the next step needs.
+There are seven steps, and the order matters: a price set before you know the cost is a guess.
 
-| Step | Question to answer | Output | Evidence to use |
-| --- | --- | --- | --- |
-| 1. Cost per task | What does one completed task cost us to serve? | A cost figure, including human review | Last month's model, compute and review cost over tasks completed |
-| 2. Value metric | What unit grows as the customer gets more value? | One billing unit, defined in a sentence | Customer interviews and usage logs |
-| 3. Next best alternative | What would the buyer do without us? | A money value for the alternative | Field interviews, competitor list prices |
-| 4. Price band | Where between cost floor and value ceiling do we sit? | A list price and a margin floor | Steps 1 and 3 |
-| 5. Packaging | What is fixed, what is variable, what is included? | A one-sentence pricing description | Published hybrids in the market |
-| 6. Margin check | Does the price hold for heavy users? | Margin by customer segment | Usage distribution, not the average |
-| 7. Test | What would make us reverse the change? | A hypothesis and a stop rule | New-customer cohort results |
+| Step | What you do |
+| --- | --- |
+| 1. Cost per task | Measure what one completed task costs to serve, including human review |
+| 2. Value metric | Pick one billing unit that grows as the customer gets more value |
+| 3. Next best alternative | Put a dollar value on what the buyer would do without you |
+| 4. Price band | Set a list price between cost floor and value ceiling, with a margin floor |
+| 5. Packaging | Decide what's fixed, what's variable and what's included |
+| 6. Margin check | Run the price against your real usage distribution, by segment |
+| 7. Test | Write a hypothesis and a stop rule, then try it on new customers |
 
 ## Why start with cost per task?
 
-Because AI has a real cost every time a customer uses it, and that cost varies by customer. Poyar's May 2026 survey found 54% of respondents ranked internal costs and margins as the single most important factor when pricing AI capabilities.
+Because AI has a real cost every time it runs, and that cost is uneven across customers. Classic software costs almost nothing to serve one more user. An AI product pays for tokens, tool calls, retrieval and, very often, a person checking the output.
 
-Cost per task is model cost plus compute plus human review, divided by tasks completed. The pillar's worked example shows review costing about five times the model in a healthy month. The token side is explained in [what AI inference cost is](https://lowob.com/research/what-is-ai-inference-cost/). If you cannot produce last month's figure, stop here and build the measurement first.
+Cost per task is model tokens (with retries), tools and retrieval, infrastructure, and human review or correction, divided by tasks completed. Human time is the line teams forget, and it's often the largest. Count completed tasks, not attempts: a task retried three times costs four runs.
 
-## How do you choose a value metric for an AI product?
+**If you already know this:** the number that breaks your model isn't the average, it's the tail. Poyar's own estimate (from experience, not survey data) is that the top 10% of power users drive more than 70% of token consumption. Price on the median and the tail will eat your margin.
 
-Pick the unit that rises when the customer gets more value and that the customer can predict. The three model explainers cover the trade-offs: [seats](https://lowob.com/research/what-is-seat-based-pricing-for-ai/), [usage](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) and [outcomes](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/).
+## Seat, usage, outcome or hybrid? A decision tree
 
-A quick test: if one customer's heaviest user could cost you more than their seat price, a pure seat metric is risky. Anthropic's Claude Team page, checked 16 November 2026, shows how vendors manage this. It sells standard seats at $20 per seat per month on annual billing and premium seats at $100 with "5x more usage than standard seats", and says usage limits apply to both.
+Answer three questions in order and stop at the first yes.
+
+```
+1. Can you count a finished result that the buyer agrees is worth paying for,
+   and can you prove your product produced it?
+      Yes -> Outcome pricing (usually with a platform fee: hybrid)
+      No  -> go to 2
+
+2. Does your cost per customer swing widely with how much they use it,
+   or does value come from volume (documents, calls, runs)?
+      Yes -> Usage or credit pricing (usually with a platform fee: hybrid)
+      No  -> go to 3
+
+3. Is the value tied to a named person using the product most days,
+   with usage fairly even across people?
+      Yes -> Seat pricing, with a usage allowance and a fair-use cap
+      No  -> Platform fee plus usage: the default hybrid
+```
+
+| Model | Bill on | Works when | Breaks when |
+| --- | --- | --- | --- |
+| [Seat](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) | Users per month | People use it daily, usage is even, buyers budget per head | A few heavy users cost more than their seat; agents replace the people you charge for |
+| [Usage or credits](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) | Tokens, runs, documents, credits | Cost and value both scale with volume | Buyers can't forecast the bill and slow adoption to control it |
+| [Outcome](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) | Resolved tickets, booked meetings, finished tasks | The result is countable, attributable and trusted by both sides | You and the buyer disagree on what counts |
+| [Hybrid](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) | A fixed fee plus one variable unit | Most AI products past their first customers | It takes more than one sentence to explain |
+
+The data says hybrid is where most people end up. Poyar found 37% of companies on hybrid models, up from 25% the year before, and 29% now let customers choose among models (up from 21%). ICONIQ found the average AI company blends 1.7 pricing models. Metronome's review of 50+ AI pricing models describes single-track pricing as the minority.
+
+The three common hybrid shapes, each as the one sentence a buyer should be able to repeat:
+
+- **Seat plus usage allowance:** "$X per user per month, including Y tasks; extra tasks at $Z each." Fits daily human use with occasional heavy work.
+- **Platform fee plus credits:** "$X per month, plus credits at $Z per thousand." Fits agents whose volume changes month to month.
+- **Platform fee plus outcome fee:** "$X per month, plus $Z per resolved conversation." Fits countable results the buyer trusts.
+
+## What does the gross margin look like? A worked example
+
+Gross margin is revenue minus the cost of serving it, divided by revenue. Here's how a seat price and a hybrid price behave on the same product. **All numbers below are illustrative, not from a real company.**
+
+A product drafts research memos. Per completed memo:
+
+| Cost line | Per memo |
+| --- | --- |
+| Model tokens, including retries | $0.08 |
+| Retrieval and tool calls | $0.02 |
+| Human review: 10% of memos, 4 minutes each at a $60 an hour loaded cost ($4.00 per reviewed memo) | $0.40 |
+| **Cost per task** | **$0.50** |
+
+Review costs five times the model here, which is why cost per task beats token cost as a starting point.
+
+Option A is a flat seat at $50 per user per month. Option B is a hybrid: $40 per user per month including 50 memos, then $1.00 per extra memo.
+
+| User type | Memos a month | Cost to serve | A: revenue | A: margin | B: revenue | B: margin |
+| --- | --- | --- | --- | --- | --- | --- |
+| Light | 20 | $10 | $50 | 80% | $40 | 75% |
+| Typical | 60 | $30 | $50 | 40% | $50 | 40% |
+| Heavy | 200 | $100 | $50 | -100% | $190 | 47% |
+
+The light and typical users barely notice the change. The heavy user goes from losing you $50 a month to earning you $90. Now blend it: if your customer base is 50% light, 40% typical and 10% heavy, Option A earns $50 per user against $27 of cost (46% margin), and Option B earns $59 against the same $27 (about 54%). Same product, same costs, different packaging.
+
+Before you trust a model like this, run it on 90 days of your real task counts per account. And don't bank on falling model prices: ICONIQ reports two thirds of companies saw per-query unit economics improve, but agentic features can multiply tasks per request.
+
+## What do real AI pricing pages look like?
+
+Public pricing pages are the best free research you'll get. From the vendors' own pages, as of November 28, 2026:
+
+| Vendor and product | Model | Published price | What it teaches |
+| --- | --- | --- | --- |
+| Fin AI Agent | Outcome | $0.99 per outcome; Fin Voice $1.99. At most once per conversation; nothing if Fin can't answer or act | Outcome pricing needs a sharp definition and a no-charge rule |
+| Salesforce Agentforce | Conversation, credits or user | $2 per conversation; Flex Credits $500 per 100,000; add-ons $125 per user per month; Agentforce 1 Editions from $550 per user per month | Offer several models and let the buyer choose; unused Flex Credits don't roll over |
+| Microsoft 365 Copilot Business | Seat add-on | $21 per user per month list on a yearly plan; $18 as a first-year promotion that ends December 31, 2026; $25.20 on monthly billing | Basic Copilot Chat is included; heavier AI is sold on top |
+| Claude Team (Anthropic) | Seat with usage tiers | Standard $20 per seat per month annually ($25 monthly); Premium $100 annually ($125 monthly) with 5x the usage of standard | Two seat prices separated by usage, not features |
+| Google Workspace | Bundled | Gemini included in Business and Enterprise plans from January 15, 2025; Google's example: $32 per user with the add-on became $14 | When AI is table stakes, the add-on folds into the base price |
+
+A note on Fin: it's the company formerly called Intercom. Salesforce agreed on June 15, 2026 to buy it for about $3.6 billion and completed the deal on September 10, 2026. Fin now sits inside Salesforce's AI Labs. The prices above are still the ones on Intercom's pricing page, but expect them to move as Salesforce folds Fin into its own packaging.
+
+For a deeper read of how agent vendors package all this, see our [AI agent pricing teardown](https://lowob.com/research/ai-agent-pricing-teardown-2026/) and the numbers in [AI pricing statistics 2026](https://lowob.com/research/ai-pricing-statistics-2026/).
 
 ## How do you set the price level?
 
-Set it between your cost floor and the value of the buyer's next best alternative, closer to value where your product is clearly better. [Value-based pricing](https://lowob.com/research/what-is-value-based-pricing/) explains the method: cost sets the floor, the buyer's alternative sets the ceiling, and the gap is the buyer's reason to sign.
+Set it between your cost floor and the buyer's next best alternative, closer to the alternative when you can prove the value. The alternative is whatever the buyer would do without you: hire a contractor, use a cheaper tool, or do nothing.
 
-Published prices are reference points, not targets. Intercom lists Fin from $0.99 per outcome and Salesforce lists $2 per Agentforce conversation, as checked on 16 November 2026. Know your own price per equivalent unit. Intercom renamed itself Fin in May 2026, and on 15 June 2026 Salesforce signed a definitive agreement to acquire it for about $3.6 billion.
+- **Floor:** cost per task divided by (1 minus your margin floor). At $0.50 and a 50% floor, that's $1.00.
+- **Ceiling:** what the alternative costs per task. If a contractor charges $15 a memo (illustrative), you have room.
+- **List price:** in between, well below the ceiling so the saving is obvious.
 
-## What gross margin should an AI product target?
-
-Most AI companies target about 50%, well below classic SaaS. Poyar's survey put the median target at about 50% in May 2026. Only 12% aimed for 80% or more, and a similar share targeted 20% or lower. ICONIQ's July 2026 report put average AI product gross margins at 45% in 2025, projected at 53% for 2026.
-
-Set a margin floor per task and check it by segment, not on the average. Poyar estimates from his own experience, not the survey, that the top 10% of power users drive more than 70% of token consumption. [AI gross margin explained](https://lowob.com/research/ai-gross-margin-explained/) covers the calculation.
+If the floor sits above the ceiling, pricing can't save you. Fix cost first: cache more, route easy tasks to cheaper models, or cut review time.
 
 ## Should you charge for AI separately or include it?
 
-Include it when AI is now the expected core of the product; charge separately when it serves a subset of users with a distinct job.
-
-Google included Gemini in Workspace Business and Enterprise plans from January 2025. Its announcement gave the example of a Business Standard customer who had paid $32 per user per month with the Gemini Business add-on now paying $14. Microsoft does both. Its pricing page, checked 16 November 2026, says Copilot Chat is "included at no additional cost" with eligible plans, while Microsoft 365 Copilot Business is an add-on at $21 per user per month on annual billing.
-
-Poyar found 70% of respondents said AI spend comes out of customers' technology or software budgets. A separate AI line competes inside the same budget, so it needs its own case.
-
-## How should you package a hybrid price?
-
-Keep the fixed part for the platform and the variable part for the AI work, and describe the whole price in one sentence. Poyar found 37% of companies used a hybrid model in 2026, up from 25% a year earlier, and 29% let customers choose between pricing models, up from 21%.
-
-| Hybrid shape | When it fits | One-sentence test |
-| --- | --- | --- |
-| Seat plus usage allowance | Daily human use with occasional heavy work | "Each seat includes a monthly allowance; extra use is billed at the order-form rate" |
-| Platform fee plus credits | Agents whose volume varies by month | "The fee covers the platform; credits pay for agent actions" |
-| Platform fee plus outcome fee | Countable results the buyer trusts | "The fee covers the platform; each defined result is billed once" |
-
-If the price needs a calculator to explain, buyers will assume the worst case. [AI credits explained](https://lowob.com/research/ai-credits-explained/) covers how to make a credit model legible.
+Charge separately when the AI does work the customer would otherwise pay a person or another tool to do, and when cost varies a lot by customer. Include it when it mainly keeps the core product competitive. Microsoft includes Copilot Chat with eligible plans but sells Copilot Business on top; Google folded Gemini into Workspace and nudged the base price up instead. And since Poyar found 70% of companies say AI spend comes from technology or software budgets, you're usually competing for the same software line, not a new one.
 
 ## How do you test a new AI price?
 
-Run it on new customers first, with a written hypothesis and a stop rule, and keep existing customers on the old price until the result is in. Poyar found three in four software companies changed pricing or packaging in the year to May 2026. Metronome, a billing vendor, noted in April 2026 that Cursor had made four major pricing structure changes in under two years.
+Test on new customers first, with a written hypothesis and a stop rule; existing customers on a working contract are not your lab.
 
-Our guide to [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers reading results at low volume. Record each pricing decision with its reason, owner and expected result, so the next change can learn from this one.
+- [ ] Hypothesis with a target, for example win rate within 5 points and new-account margin above 50% (set your own)
+- [ ] New deals only, for a fixed window
+- [ ] Track win rate, time to close, first-90-day usage and margin by account
+- [ ] Stop rule and review date written down before you start
 
-## lowob takeaways
+See [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) for test designs.
 
-- **Cost first.** Know last month's cost per completed task, review included, before choosing a price.
-- **Pick a predictable metric.** The unit should grow with value and be forecastable by the buyer.
-- **Price to the alternative.** Cost is the floor; the buyer's next best option is the ceiling.
-- **Test with a stop rule.** New customers first, existing customers grandfathered until the result is in.
+## What we'd do
+
+1. This week, calculate cost per completed task for your top three use cases, including human review time.
+2. Pull 90 days of usage per account and find what your top 10% of users cost to serve.
+3. Run your product through the decision tree and write your price as one sentence.
+4. Rebuild the margin table above with your own numbers for light, typical and heavy users.
+5. Launch the new price to new customers only, with a stop rule and a review date.
 
 ## Common questions
 
-### How do you price an AI product?
+**How do you price an AI product?**
+Measure what one finished task costs you to serve, pick a billing unit that grows with the customer's value, price between your cost floor and the buyer's next best alternative, check margin on your heaviest users, then test on new customers with a written stop rule.
 
-Measure cost per completed task, including human review. Choose a value metric that grows with customer value. Set a price between that cost floor and the value of the buyer's next best alternative. Package fixed and variable parts so the price fits in one sentence, check margin by segment, then test the price on new customers with a stop rule.
+**What is a good gross margin for an AI product?**
+There's no fixed number, but the benchmarks cluster around 45 to 55%. ICONIQ reports AI product gross margins averaged 45% in 2025 and are projected at 53% for 2026, and Kyle Poyar's 2026 survey found a median target of about 50%.
 
-### What is a good gross margin for an AI product?
+**Should AI features be priced separately?**
+Charge separately when the AI does work a customer would otherwise pay a person or another tool to do, and when its cost varies a lot by customer. Include it when it mainly protects the core product. Microsoft and Google have both moved basic AI into the base plan while selling heavier AI on top.
 
-Kyle Poyar's May 2026 survey of more than 230 software companies found a median target AI margin of about 50%, with only 12% aiming for 80% or more. ICONIQ's July 2026 report put average AI product gross margins at 45% in 2025, projected at 53% for 2026. Set your own floor per task and check it by customer segment.
+**What is hybrid pricing for AI?**
+A price with a fixed part and a variable part, such as a seat with a usage allowance, a platform fee with credits, or a platform fee with a per-outcome charge. Poyar's survey found 37% of companies use hybrid models, up from 25% a year earlier.
 
-### Should AI features be priced separately?
+**Should I use seat, usage or outcome pricing?**
+Use seats when a person uses the product daily and usage is fairly even. Use usage or credits when cost per customer swings widely. Use outcomes when you can count a finished result the buyer trusts. Most AI products end up combining two of these.
 
-Charge separately when AI serves a subset of users with a distinct job; include it when AI is the expected core. Google included Gemini in Workspace plans in January 2025, while Microsoft sells Microsoft 365 Copilot Business as a $21 add-on and includes Copilot Chat at no extra cost, as listed in November 2026.
+**How do I calculate cost per task for an AI product?**
+Add model and token costs, retrieval and tool calls, infrastructure, and the human time spent reviewing or fixing output, then divide by the number of tasks completed. Human review is often the biggest line, so don't leave it out.
 
-### What is hybrid pricing for AI?
+**What does outcome pricing for AI cost today?**
+Public examples sit around $1 to $2 per result. Fin charges $0.99 per outcome and $1.99 per voice outcome, at most once per conversation. Salesforce Agentforce lists $2 per conversation.
 
-A price with a fixed part, such as a platform fee or seats, and a variable part tied to usage, credits or outcomes. Growth Unhinged's May 2026 survey found 37% of software companies used one, up from 25% a year earlier. ICONIQ found AI companies blend an average of 1.7 pricing models.
-
-## Sources and notes
-
-- [Salesforce, Salesforce signs definitive agreement to acquire Fin](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/), 15 June 2026. Vendor press release; Fin is the former Intercom.
-- [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), 13 May 2026. Newsletter survey of more than 230 companies, supported by Metronome, a billing vendor; self-reported.
-- [ICONIQ, 2026 State of AI Report](https://iconiq.com/growth/reports/state-of-ai-2026), July 2026. Investor research; about 300 executives; 2026 margins are projections.
-- [Google Workspace blog, The future of AI-powered work for every business](https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI), 15 January 2025, updated 28 April 2025. Vendor announcement.
-- [Microsoft, Microsoft 365 Copilot plans and pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), accessed 16 November 2026. Vendor pricing page; US prices.
-- [Anthropic, Claude pricing](https://claude.com/pricing), accessed 16 November 2026. Vendor pricing page; usage limits described, not quantified.
-- [Intercom, Pricing](https://www.intercom.com/pricing), accessed 16 November 2026. Vendor pricing page.
-- [Salesforce, Agentforce pricing](https://www.salesforce.com/in/agentforce//pricing), accessed 16 November 2026. Vendor pricing page; subject to change.
-- [Metronome, 2026 trends from cataloging 50+ AI pricing models](https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models), 2 April 2026. Billing-vendor analysis.
-- The seven-step method and the hybrid table are **lowob**'s framework.
-
-## Related research
-
-- [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/)
-- [What Is Value-Based Pricing?](https://lowob.com/research/what-is-value-based-pricing/)
-- [AI Gross Margin Explained: Why AI Products Earn Less Than SaaS](https://lowob.com/research/ai-gross-margin-explained/)
-- [Pricing Experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/)
-- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)
+**Will falling model prices fix my AI margins?**
+Not on their own. ICONIQ found two thirds of companies saw per-query unit economics improve, but agentic features can multiply the work behind each request. Model your margin at today's costs and treat price drops as upside.
 
 ## Next move
 
-Write down last month's cost per completed task and the price per equivalent unit you charge today. If the margin is below 50% for your heaviest customer segment, draft one pricing experiment with a stop rule this week.
+Work out your cost per completed task this week, then read [what hybrid pricing for AI looks like](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) and compare your sentence to the vendors in our [AI agent pricing teardown](https://lowob.com/research/ai-agent-pricing-teardown-2026/).
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Edited and fact-checked before launch: rechecked all vendor prices and survey figures against sources; updated the Fin note (Salesforce completed the acquisition on September 10, 2026) and added the completion release as a source; flagged that the Microsoft Copilot Business promotion ends December 31, 2026; added Fin Voice pricing; added two Common questions to reach eight; added visual direction.
+- 2026-11-28: Added a seat, usage, outcome and hybrid decision tree; a gross-margin worked example comparing seat and hybrid packaging; a pricing-page table (Fin, Intercom seats, Agentforce, Microsoft, Claude, Google); updated Microsoft Copilot Business to show the 2026 promotional price; added ICONIQ and Poyar figures on pricing-model mix; expanded Common questions; linked the pricing statistics page and agent pricing teardown.
+- 2026-11-16: Prices checked.
+
+## Sources
+
+- [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026)](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
+- [ICONIQ: 2026 State of AI Report (July 2026)](https://iconiq.com/growth/reports/state-of-ai-2026)
+- [Metronome: 2026 trends from cataloging 50+ AI pricing models (April 2, 2026)](https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models)
+- [Intercom: Pricing](https://www.intercom.com/pricing)
+- [Salesforce: Agentforce pricing](https://www.salesforce.com/agentforce/pricing/)
+- [Salesforce: Salesforce signs definitive agreement to acquire Fin (June 15, 2026)](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/)
+- [Salesforce: Salesforce completes acquisition of Fin (September 10, 2026)](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)
+- [Microsoft 365 Copilot plans and pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing)
+- [Anthropic: Claude pricing](https://claude.com/pricing)
+- [Google Workspace blog: The future of AI-powered work for every business (January 15, 2025)](https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

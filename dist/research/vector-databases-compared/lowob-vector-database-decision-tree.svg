@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#0e0f0e"/>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#9a9a94"/></marker>
+  </defs>
+  <g font-family="IBM Plex Mono, monospace">
+    <text x="48" y="56" fill="#f2f2ee" font-size="22" font-weight="600">Which vector database? Start where your data already lives</text>
+    <text x="48" y="84" fill="#9a9a94" font-size="14">Rules of thumb, not benchmarks. Test on your own data before you move.</text>
+
+    <!-- Q1 -->
+    <rect x="48" y="112" width="400" height="64" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+    <text x="64" y="140" fill="#f2f2ee" font-size="15">Q1  Do you already run Postgres?</text>
+    <text x="64" y="162" fill="#9a9a94" font-size="13">(including Supabase, Neon, RDS, Cloud SQL)</text>
+
+    <!-- Q2 -->
+    <rect x="48" y="232" width="400" height="84" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+    <text x="64" y="260" fill="#f2f2ee" font-size="15">Q2  Under ~10M vectors, and recall</text>
+    <text x="64" y="282" fill="#f2f2ee" font-size="15">    and latency OK on your queries?</text>
+    <text x="64" y="304" fill="#9a9a94" font-size="13">(test with your real filters)</text>
+
+    <!-- pgvector result -->
+    <rect x="540" y="232" width="372" height="84" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
+    <text x="556" y="264" fill="#3dff1f" font-size="16" font-weight="600">pgvector</text>
+    <text x="556" y="290" fill="#f2f2ee" font-size="13">One database, SQL joins and filters,</text>
+    <text x="556" y="308" fill="#f2f2ee" font-size="13">no new vendor</text>
+
+    <!-- Q3 -->
+    <rect x="48" y="372" width="400" height="64" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+    <text x="64" y="400" fill="#f2f2ee" font-size="15">Q3  Do you want zero database ops?</text>
+    <text x="64" y="422" fill="#9a9a94" font-size="13">(no clusters, pay for usage)</text>
+
+    <rect x="540" y="372" width="372" height="64" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
+    <text x="556" y="400" fill="#3dff1f" font-size="16" font-weight="600">Pinecone</text>
+    <text x="556" y="422" fill="#f2f2ee" font-size="13">Fully managed, serverless</text>
+
+    <!-- Q4 -->
+    <rect x="48" y="492" width="400" height="64" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+    <text x="64" y="520" fill="#f2f2ee" font-size="15">Q4  Is keyword + vector (hybrid)</text>
+    <text x="64" y="542" fill="#f2f2ee" font-size="15">    search the main need?</text>
+
+    <rect x="540" y="492" width="176" height="64" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
+    <text x="556" y="520" fill="#3dff1f" font-size="16" font-weight="600">Weaviate</text>
+    <text x="556" y="542" fill="#f2f2ee" font-size="13">yes</text>
+    <rect x="736" y="492" width="176" height="64" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
+    <text x="752" y="520" fill="#3dff1f" font-size="16" font-weight="600">Qdrant</text>
+    <text x="752" y="542" fill="#f2f2ee" font-size="13">no: filter-heavy</text>
+
+    <!-- arrows -->
+    <line x1="248" y1="176" x2="248" y2="226" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="258" y="206" fill="#9a9a94" font-size="13">yes</text>
+    <line x1="448" y1="274" x2="534" y2="274" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="474" y="266" fill="#9a9a94" font-size="13">yes</text>
+    <line x1="248" y1="316" x2="248" y2="366" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="258" y="346" fill="#9a9a94" font-size="13">no</text>
+    <!-- Q1 no -> Q3 : side path -->
+    <polyline points="48,144 24,144 24,404 42,404" fill="none" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="28" y="280" fill="#9a9a94" font-size="13" transform="rotate(-90 28 280)">no</text>
+    <line x1="448" y1="404" x2="534" y2="404" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="474" y="396" fill="#9a9a94" font-size="13">yes</text>
+    <line x1="248" y1="436" x2="248" y2="486" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="258" y="466" fill="#9a9a94" font-size="13">no</text>
+    <line x1="448" y1="524" x2="534" y2="524" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+
+    <text x="48" y="600" fill="#9a9a94" font-size="12">Weaviate and Qdrant both offer managed clouds and open-source self-hosting.</text>
+    <text x="912" y="616" fill="#f2f2ee" font-size="14" font-weight="600" text-anchor="end">lowob</text>
+  </g>
+</svg>

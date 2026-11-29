@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="IBM Plex Mono, monospace">
+  <rect width="960" height="560" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#f2f2ee" font-size="20" font-weight="600">Plan, owner or hands: which one is missing?</text>
+  <text x="40" y="74" fill="#9a9a94" font-size="13">Answer in order. Stop at the first answer that sends you right.</text>
+  <g font-size="14" fill="#f2f2ee">
+    <!-- rows -->
+    <g>
+      <rect x="40" y="100" width="520" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="58" y="128">1. Can you name who buys, why now,</text>
+      <text x="58" y="149">and the two channels you'll win in?</text>
+      <text x="580" y="137" fill="#9a9a94" font-size="12">NO</text>
+      <line x1="610" y1="132" x2="680" y2="132" stroke="#f2f2ee" stroke-width="1.5"/>
+      <polygon points="680,126 690,132 680,138" fill="#f2f2ee"/>
+      <rect x="700" y="100" width="220" height="64" fill="none" stroke="#3dff1f" stroke-width="2"/>
+      <text x="718" y="128" fill="#3dff1f">Advisor or a</text>
+      <text x="718" y="149" fill="#3dff1f">strategy project</text>
+    </g>
+    <g>
+      <rect x="40" y="188" width="520" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="58" y="216">2. Is one channel producing pipeline,</text>
+      <text x="58" y="237">not just traffic?</text>
+      <text x="580" y="225" fill="#9a9a94" font-size="12">NO</text>
+      <line x1="610" y1="220" x2="680" y2="220" stroke="#f2f2ee" stroke-width="1.5"/>
+      <polygon points="680,214 690,220 680,226" fill="#f2f2ee"/>
+      <rect x="700" y="188" width="220" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="718" y="216">Cheap tests,</text>
+      <text x="718" y="237">no agency retainer</text>
+    </g>
+    <g>
+      <rect x="40" y="276" width="520" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="58" y="304">3. Is someone senior accountable for</text>
+      <text x="58" y="325">marketing results week to week?</text>
+      <text x="580" y="313" fill="#9a9a94" font-size="12">NO</text>
+      <line x1="610" y1="308" x2="680" y2="308" stroke="#f2f2ee" stroke-width="1.5"/>
+      <polygon points="680,302 690,308 680,314" fill="#f2f2ee"/>
+      <rect x="700" y="276" width="220" height="64" fill="none" stroke="#3dff1f" stroke-width="2"/>
+      <text x="718" y="314" fill="#3dff1f">Fractional CMO</text>
+    </g>
+    <g>
+      <rect x="40" y="364" width="520" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="58" y="392">4. Do you have more proven work than</text>
+      <text x="58" y="413">your team can produce?</text>
+      <text x="576" y="401" fill="#9a9a94" font-size="12">YES</text>
+      <line x1="610" y1="396" x2="680" y2="396" stroke="#f2f2ee" stroke-width="1.5"/>
+      <polygon points="680,390 690,396 680,402" fill="#f2f2ee"/>
+      <rect x="700" y="364" width="220" height="64" fill="none" stroke="#3dff1f" stroke-width="2"/>
+      <text x="718" y="392" fill="#3dff1f">Agency or</text>
+      <text x="718" y="413" fill="#3dff1f">specialist freelancers</text>
+    </g>
+    <g>
+      <rect x="40" y="452" width="520" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="58" y="480">5. Does marketing need 40+ hours a</text>
+      <text x="58" y="501">week of leadership, for good?</text>
+      <text x="576" y="489" fill="#9a9a94" font-size="12">YES</text>
+      <line x1="610" y1="484" x2="680" y2="484" stroke="#f2f2ee" stroke-width="1.5"/>
+      <polygon points="680,478 690,484 680,490" fill="#f2f2ee"/>
+      <rect x="700" y="452" width="220" height="64" fill="none" stroke="#9a9a94"/>
+      <text x="718" y="480">Full-time head</text>
+      <text x="718" y="501">of marketing</text>
+    </g>
+  </g>
+  <g stroke="#9a9a94" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="80" y1="164" x2="80" y2="188"/>
+    <line x1="80" y1="252" x2="80" y2="276"/>
+    <line x1="80" y1="340" x2="80" y2="364"/>
+    <line x1="80" y1="428" x2="80" y2="452"/>
+  </g>
+  <text x="920" y="545" fill="#9a9a94" font-size="13" text-anchor="end">lowob</text>
+</svg>

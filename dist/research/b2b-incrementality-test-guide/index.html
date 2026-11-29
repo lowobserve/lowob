@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How to Run an Incrementality Test on a B2B Budget</title><link href="https://lowob.com/research/b2b-incrementality-test-guide/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/b2b-incrementality-test-guide/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Run a B2B incrementality test on about $10k: one channel, one region split, one outcome you can count. Step plan, worked example and how to read noisy results." name="description"/><meta content="Chris Wells" name="author"/><meta content="How to Run an Incrementality Test on a B2B Budget" name="twitter:title"/><meta content="Run a B2B incrementality test on about $10k: one channel, one region split, one outcome you can count. Step plan, worked example and how to read noisy results." name="twitter:description"/><meta content="https://lowob.com/research/b2b-incrementality-test-guide/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="How to Run an Incrementality Test on a B2B Budget" property="og:title"/><meta content="Run a B2B incrementality test on about $10k: one channel, one region split, one outcome you can count. Step plan, worked example and how to read noisy results." property="og:description"/><meta content="https://lowob.com/research/b2b-incrementality-test-guide/" property="og:url"/><meta content="https://lowob.com/research/b2b-incrementality-test-guide/share.png" property="og:image"/><meta content="How to Run an Incrementality Test on a B2B Budget" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Run an Incrementality Test on a B2B Budget", "description": "Run a B2B incrementality test on about $10k: one channel, one region split, one outcome you can count. Step plan, worked example and how to read noisy results.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/b2b-incrementality-test-guide/", "url": "https://lowob.com/research/b2b-incrementality-test-guide/", "citation": ["https://developers.google.com/meridian/geox/faqs", "https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough", "https://support.google.com/google-ads/answer/14097193?hl=en", "https://support.google.com/google-ads/answer/14097991", "https://business.linkedin.com/advertise/ads/testing"], "image": "https://lowob.com/research/b2b-incrementality-test-guide/share.png", "articleSection": "Growth"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How to Run an Incrementality Test on a B2B Budget", "item": "https://lowob.com/research/b2b-incrementality-test-guide/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a B2B incrementality test?", "acceptedAnswer": {"@type": "Answer", "text": "An experiment that measures how many extra leads, demos or deals a channel causes, by comparing a group that sees your ads with a similar group that doesn't. It answers what would have happened anyway, which platform-reported conversions can't."}}, {"@type": "Question", "name": "Can you run an incrementality test with $10,000?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you test one channel, split by region, and measure an outcome with enough volume, like demo requests or sign-ups. A go-dark test, where you pause spend in some regions, can even cost less than business as usual."}}, {"@type": "Question", "name": "How long should a B2B incrementality test run?", "acceptedAnswer": {"@type": "Answer", "text": "Four to six weeks for most B2B tests. Google's GeoX docs use a 28-day example and suggest six to eight weeks for volatile metrics, plus a one to two week cooldown before you read the final numbers."}}, {"@type": "Question", "name": "How many regions do I need for a geo test?", "acceptedAnswer": {"@type": "Answer", "text": "At least 10 for a simple two-group design, according to Google's GeoX guidance. With 10 to 20 regions, assign them at random; with more, group similar regions first and randomize within each group."}}, {"@type": "Question", "name": "What outcome should a B2B incrementality test measure?", "acceptedAnswer": {"@type": "Answer", "text": "The earliest outcome that matters to revenue and that you can count by region and week: demo requests, trial sign-ups or sales-accepted leads. Closed revenue is too slow and too rare for a small test."}}, {"@type": "Question", "name": "What if the incrementality test result isn't statistically significant?", "acceptedAnswer": {"@type": "Answer", "text": "Read the range, not the verdict. A wide range that still rules out the platform's reported number tells you the platform is overcounting, which is often the decision you needed."}}, {"@type": "Question", "name": "Can I use LinkedIn or Google's built-in lift tests instead?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Google's geography-based Conversion Lift needs an account representative and a feasibility check. LinkedIn's ads testing page describes A/B tests and Brand Lift; ask your rep what conversion lift options your account has. A do-it-yourself region split works either way."}}, {"@type": "Question", "name": "What's the difference between incrementality and attribution?", "acceptedAnswer": {"@type": "Answer", "text": "Attribution splits credit for conversions that happened among the touchpoints. Incrementality asks how many of those conversions would have happened without the ad at all. You need an experiment to answer the second."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "The step plan", "step": [{"@type": "HowToStep", "position": 1, "text": "Pick one channel. Choose the one with the biggest spend and the least certainty, often paid social or non-brand search. Test one at a time, or you won't know which one moved the number."}, {"@type": "HowToStep", "position": 2, "text": "Pick one outcome you can count. Use the earliest stage that matters: demo requests, trial sign-ups or sales-accepted leads. You need the region on every record and enough volume that each group sees dozens per test window, not a handful."}, {"@type": "HowToStep", "position": 3, "text": "Pull the history. Get weekly counts by region for at least the last 90 days. The GeoLift tool wants location, date and the outcome as columns, with no gaps."}, {"@type": "HowToStep", "position": 4, "text": "Split the regions. Use at least 10 (US states, metro areas or countries). With 10 to 20, GeoX suggests random assignment; with more, group similar regions first, then randomize within each group. Keep your largest regions out if one would swamp a group."}, {"@type": "HowToStep", "position": 5, "text": "Check the fit. Plot both groups over the pre-period. They should rise and fall together. GeoX recommends an R² (how closely one group predicts the other) of at least 0.8 and warns against going below 0.5. If the fit is poor, re-split."}, {"@type": "HowToStep", "position": 6, "text": "Write down the decision rule before you start. For example: \"If incremental cost per demo is under $600, we keep the channel; if the range rules out the platform's number, we cut its reported CPA from planning.\""}, {"@type": "HowToStep", "position": 7, "text": "Run it. Pause the channel in group B for four to six weeks, covering at least one full buying cycle for your earliest outcome (the GeoLift walkthrough's rule of thumb). Freeze other changes in those regions: no new campaigns, no pricing changes."}, {"@type": "HowToStep", "position": 8, "text": "Cool down, then read. Leave a one to two week cooldown so late conversions land, then analyze."}], "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How to Run an Incrementality Test on a B2B Budget</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 10-minute read · Growth</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>You can run a B2B incrementality test on about $10,000 if you test one channel, split your market into matched groups of regions, and measure one outcome you can count every week, like demo requests.</strong> Keep ads running in one group, pause them in the other for four to six weeks, and compare the change against how the two groups tracked before.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Big lift studies need big budgets because they chase small effects. A B2B team can skip that by asking a blunter question: is this channel doing anything at all, and is it close to what the platform claims? A region holdout on one channel, read honestly, answers that for the cost of a month of paused spend.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test design</td>
+<td>Geo holdout: pause one channel in some regions, keep it on in others</td>
+</tr>
+<tr>
+<td>Regions needed</td>
+<td>At least 10 for a two-group design (Google GeoX guidance)</td>
+</tr>
+<tr>
+<td>Pre-period</td>
+<td>Around 90 days of weekly or daily history (the GeoLift walkthrough example uses 90 days)</td>
+</tr>
+<tr>
+<td>Test length</td>
+<td>4 to 6 weeks; GeoX uses 28 days in its example and suggests 6 to 8 weeks for volatile metrics</td>
+</tr>
+<tr>
+<td>Cooldown</td>
+<td>1 to 2 weeks after the test (GeoX)</td>
+</tr>
+<tr>
+<td>Pre-test fit check</td>
+<td>Groups should track closely; GeoX recommends R² of at least 0.8</td>
+</tr>
+<tr>
+<td>Confidence level</td>
+<td>GeoLift's default alpha is 0.1 (90% confidence)</td>
+</tr>
+<tr>
+<td>Budget in this guide</td>
+<td>About $10,000 of media in the treated regions over the test</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-is-incrementality-hard-in-b2b">Why is incrementality hard in B2B?</h2>
+<p>It's hard because B2B has small numbers, long cycles and buyers who touch many channels before they ever fill in a form. A consumer brand can count thousands of purchases a day. A B2B company might see 100 demo requests a month, and a deal closes months later.</p>
+<p>That breaks the usual approach in two ways. First, user-level lift studies run by ad platforms need volume your account may not have, and Google's geography-based Conversion Lift is only available through an account representative, with a feasibility rating it advises you not to ignore. Second, platform-reported conversions count people who saw or clicked an ad and later converted, including the ones who would have converted anyway. That's the gap an incrementality test measures. If the difference is new to you, start with <a href="/research/what-is-incrementality-testing/">what incrementality testing is</a> and <a href="/research/attribution-vs-incrementality/">attribution vs incrementality</a>.</p>
+<p>The fix is to shrink the question. You aren't trying to measure a 3% lift with precision. You're trying to find out whether a channel you spend real money on is driving roughly what it claims, or a fraction of it.</p>
+<h2 id="how-does-a-geo-holdout-test-work">How does a geo holdout test work?</h2><figure class="bo-figure handoff-figure"><img alt="Line chart of weekly demo requests in two region groups. They move together for about 90 days, then group B pauses ads for 4 to 6 weeks and drops below group A; the extra gap during the test is the lift. A 1 to 2 week cooldown follows. Illustrative shape, not data." decoding="async" height="520" loading="lazy" src="/research/b2b-incrementality-test-guide/lowob-geo-holdout-timeline.svg" width="960"/></figure>
+<p>A geo holdout splits your market into two groups of regions that behave alike, then changes only one thing in one group. In a go-dark test, the change is pausing a channel. Google's GeoX docs describe go-dark, heavy-up and holdback designs; for a small B2B budget, go-dark is the cheapest because it saves money rather than spending more.</p>
+<p>You compare each group against its own history. Before the test, group B produced some steady share of group A's demos. During the test, if group B's share drops, that drop is what the ads were doing. Regions work because you can target ads by location and you usually know a lead's state or country from your form or CRM, without any user-level tracking. Google's comparison of its own lift types calls geo splits noisier than user splits, but notes they capture offline conversions and work across channels, which suits B2B.</p>
+<h2 id="which-design-fits-your-budget">Which design fits your budget?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Design</th>
+<th scope="col">What you do</th>
+<th scope="col">Cost</th>
+<th scope="col">Fits when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Go-dark holdout</td>
+<td>Pause the channel in test regions</td>
+<td>Saves spend during the test</td>
+<td>You already spend on the channel and want to know if it works</td>
+</tr>
+<tr>
+<td>Heavy-up</td>
+<td>Increase spend in test regions</td>
+<td>Extra media</td>
+<td>You want to know if more spend would pay</td>
+</tr>
+<tr>
+<td>Platform lift study</td>
+<td>Ad platform runs the split</td>
+<td>Media, plus access requirements</td>
+<td>You have a rep and enough volume</td>
+</tr>
+<tr>
+<td>Matched-market launch</td>
+<td>Launch a new channel in some regions only</td>
+<td>The new spend</td>
+<td>You're testing a channel you don't run yet</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a first test on $10,000, go-dark on an existing channel gives the most answer per dollar.</p>
+<h2 id="the-step-plan">The step plan</h2>
+<ol>
+<li><strong>Pick one channel.</strong> Choose the one with the biggest spend and the least certainty, often paid social or non-brand search. Test one at a time, or you won't know which one moved the number.</li>
+<li><strong>Pick one outcome you can count.</strong> Use the earliest stage that matters: demo requests, trial sign-ups or sales-accepted leads. You need the region on every record and enough volume that each group sees dozens per test window, not a handful.</li>
+<li><strong>Pull the history.</strong> Get weekly counts by region for at least the last 90 days. The GeoLift tool wants location, date and the outcome as columns, with no gaps.</li>
+<li><strong>Split the regions.</strong> Use at least 10 (US states, metro areas or countries). With 10 to 20, GeoX suggests random assignment; with more, group similar regions first, then randomize within each group. Keep your largest regions out if one would swamp a group.</li>
+<li><strong>Check the fit.</strong> Plot both groups over the pre-period. They should rise and fall together. GeoX recommends an R² (how closely one group predicts the other) of at least 0.8 and warns against going below 0.5. If the fit is poor, re-split.</li>
+<li><strong>Write down the decision rule before you start.</strong> For example: "If incremental cost per demo is under $600, we keep the channel; if the range rules out the platform's number, we cut its reported CPA from planning."</li>
+<li><strong>Run it.</strong> Pause the channel in group B for four to six weeks, covering at least one full buying cycle for your earliest outcome (the GeoLift walkthrough's rule of thumb). Freeze other changes in those regions: no new campaigns, no pricing changes.</li>
+<li><strong>Cool down, then read.</strong> Leave a one to two week cooldown so late conversions land, then analyze.</li>
+</ol>
+<h2 id="a-worked-example">A worked example</h2>
+<p>Here's how one test plays out (illustrative numbers throughout).</p>
+<p>A software company spends on LinkedIn ads across the US and gets about 120 demo requests a month. LinkedIn reports 60 conversions a month from its ads.</p>
+<p><strong>The setup.</strong> It splits 20 states into two groups with similar demo volume. Over the 90-day pre-period, group B produced 0.95 demos for every demo in group A, and the two tracked closely week to week.</p>
+<p><strong>The test.</strong> For six weeks, ads keep running in group A, which spends $10,000. Ads pause in group B.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Group</th>
+<th scope="col">Demos during test</th>
+<th scope="col">Ads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>95</td>
+<td>On, $10,000</td>
+</tr>
+<tr>
+<td>B</td>
+<td>70</td>
+<td>Paused</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The math.</strong></p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Calculation</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What A would have done without ads</td>
+<td>70 / 0.95</td>
+<td>73.7 demos</td>
+</tr>
+<tr>
+<td>Incremental demos</td>
+<td>95 minus 73.7</td>
+<td>21.3 demos</td>
+</tr>
+<tr>
+<td>Incremental cost per demo</td>
+<td>$10,000 / 21.3</td>
+<td>about $470</td>
+</tr>
+<tr>
+<td>LinkedIn-reported conversions in A over the same period</td>
+<td>(from the platform report)</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Platform-reported cost per demo</td>
+<td>$10,000 / 45</td>
+<td>about $222</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the channel works, but it drives about half of what the platform says, and each extra demo costs about twice as much.</p>
+<h2 id="how-do-you-read-noisy-results">How do you read noisy results?</h2>
+<p>Read the range around the estimate, not just the estimate. Small counts are noisy, and in B2B that noise is often as big as the effect.</p>
+<p>A rough way to size it: treat each count as varying by about its square root (a standard assumption for counts of independent events). In the example, 95 demos vary by about 9.7 and the 73.7 baseline by about 8.8, so the incremental estimate of 21.3 has a standard error of about 13.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Confidence</th>
+<th scope="col">Range for incremental demos</th>
+<th scope="col">Includes zero?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>90% (plus or minus 1.645 x 13)</td>
+<td>about -0.3 to 43</td>
+<td>Just</td>
+</tr>
+<tr>
+<td>95% (plus or minus 1.96 x 13)</td>
+<td>about -4 to 47</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>A statistician would call the lift not significant at 95%. But look at what the range rules out. At 90%, even the top of the range, 43, sits below the platform's 45, so the test says the platform overcounts. At 95% the top is 47, so it can't quite say so. Either way, the honest planning number is closer to 21 than 45. That's a decision you can act on without a significant lift.</p>
+<p>Three rules for noisy results:</p>
+<ul>
+<li><strong>Decide what number would change your plan, before you look.</strong> A result is useful if its range is entirely on one side of that number.</li>
+<li><strong>Use 90% confidence for go or no-go marketing calls.</strong> GeoLift uses alpha 0.1 as its default. Be stricter only when the decision is expensive to reverse.</li>
+<li><strong>Treat the square-root shortcut as a floor on noise.</strong> Real data has more variance (weekly swings, one big account), so actual ranges are wider. If you have the history, run GeoLift's market selection or GeoX to get a proper minimum detectable effect, the smallest lift the test can reliably see. In the GeoLift walkthrough, a 15-day test in two cities had a minimum detectable effect of about 10%.</li>
+</ul>
+<p>If the range is too wide to decide anything, don't run it again the same way. Run longer, add regions, or move to a higher-volume outcome. Our guide to <a href="/research/tests-that-close-questions/">tests that close questions</a> covers how to size a test so it ends with a decision.</p>
+<h2 id="what-can-go-wrong">What can go wrong?</h2>
+<p>Most failed geo tests fail on contamination, not statistics.</p>
+<ul>
+<li><strong>Ads leak across borders.</strong> Location targeting isn't perfect, and remote buyers can live in one state while their company sits in another. Use company HQ region if that's how you route leads.</li>
+<li><strong>Sales behavior changes.</strong> If reps hear about the test and push harder in the dark regions, you'll measure the reps. Tell as few people as possible.</li>
+<li><strong>Something else changes.</strong> An event, a press hit or a price change in one group breaks the comparison. Log everything that happens during the window.</li>
+<li><strong>The outcome is too late.</strong> If you measure closed deals, a six-week test will show almost nothing. Measure the first stage and follow those leads into pipeline afterward.</li>
+<li><strong>One region dominates.</strong> If California is a third of your demos, it belongs in neither group, or in its own matched pair.</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Pick the channel with the most spend and least certainty, and confirm you can target it by region.</li>
+<li>Export 90 days of demo requests (or your earliest real outcome) by region and week.</li>
+<li>Split into two groups of at least 10 regions and plot them. Re-split until they track.</li>
+<li>Write the decision rule and share it with whoever owns the budget.</li>
+<li>Run a six-week go-dark in one group, then a two-week cooldown.</li>
+<li>Report the range, the platform's number and the decision, on one page.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is a B2B incrementality test?</h3><p>
+An experiment that measures how many extra leads, demos or deals a channel causes, by comparing a group that sees your ads with a similar group that doesn't. It answers what would have happened anyway, which platform-reported conversions can't.</p><h3>Can you run an incrementality test with $10,000?</h3><p>
+Yes, if you test one channel, split by region, and measure an outcome with enough volume, like demo requests or sign-ups. A go-dark test, where you pause spend in some regions, can even cost less than business as usual.</p><h3>How long should a B2B incrementality test run?</h3><p>
+Four to six weeks for most B2B tests. Google's GeoX docs use a 28-day example and suggest six to eight weeks for volatile metrics, plus a one to two week cooldown before you read the final numbers.</p><h3>How many regions do I need for a geo test?</h3><p>
+At least 10 for a simple two-group design, according to Google's GeoX guidance. With 10 to 20 regions, assign them at random; with more, group similar regions first and randomize within each group.</p><h3>What outcome should a B2B incrementality test measure?</h3><p>
+The earliest outcome that matters to revenue and that you can count by region and week: demo requests, trial sign-ups or sales-accepted leads. Closed revenue is too slow and too rare for a small test.</p><h3>What if the incrementality test result isn't statistically significant?</h3><p>
+Read the range, not the verdict. A wide range that still rules out the platform's reported number tells you the platform is overcounting, which is often the decision you needed.</p><h3>Can I use LinkedIn or Google's built-in lift tests instead?</h3><p>
+Sometimes. Google's geography-based Conversion Lift needs an account representative and a feasibility check. LinkedIn's ads testing page describes A/B tests and Brand Lift; ask your rep what conversion lift options your account has. A do-it-yourself region split works either way.</p><h3>What's the difference between incrementality and attribution?</h3><p>
+Attribution splits credit for conversions that happened among the touchpoints. Incrementality asks how many of those conversions would have happened without the ad at all. You need an experiment to answer the second.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>This week, export 90 days of demo requests by state and plot two random halves against each other. If they track, you have a test. For the background, read <a href="/research/what-is-incrementality-testing/">what incrementality testing is</a>; to size it so it ends in a decision, read <a href="/research/tests-that-close-questions/">tests that close questions</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://developers.google.com/meridian/geox/faqs">Google Meridian: GeoX FAQs</a></li>
+<li><a href="https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough">GeoLift (Meta open source): Walkthrough</a></li>
+<li><a href="https://support.google.com/google-ads/answer/14097193?hl=en">Google Ads Help: Set up Conversion Lift based on geography</a></li>
+<li><a href="https://support.google.com/google-ads/answer/14097991">Google Ads Help: Comparing lift types</a></li>
+<li><a href="https://business.linkedin.com/advertise/ads/testing">LinkedIn Marketing Solutions: Ads testing</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-is-incrementality-hard-in-b2b">Why is incrementality hard in B2B?</a></li><li><a href="#how-does-a-geo-holdout-test-work">How does a geo holdout test work?</a></li><li><a href="#which-design-fits-your-budget">Which design fits your budget?</a></li><li><a href="#the-step-plan">The step plan</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#how-do-you-read-noisy-results">How do you read noisy results?</a></li><li><a href="#what-can-go-wrong">What can go wrong?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

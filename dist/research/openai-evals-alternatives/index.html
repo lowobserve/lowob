@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>OpenAI Evals Alternatives: 5 Eval Platforms to Move To</title><link href="https://lowob.com/research/openai-evals-alternatives/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/openai-evals-alternatives/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist." name="description"/><meta content="Chris Wells" name="author"/><meta content="OpenAI Evals Alternatives: 5 Eval Platforms to Move To" name="twitter:title"/><meta content="OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist." name="twitter:description"/><meta content="https://lowob.com/research/openai-evals-alternatives/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="OpenAI Evals Alternatives: 5 Eval Platforms to Move To" property="og:title"/><meta content="OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist." property="og:description"/><meta content="https://lowob.com/research/openai-evals-alternatives/" property="og:url"/><meta content="https://lowob.com/research/openai-evals-alternatives/share.png" property="og:image"/><meta content="OpenAI Evals Alternatives: 5 Eval Platforms to Move To" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "OpenAI Evals Alternatives: 5 Eval Platforms to Move To", "description": "OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/openai-evals-alternatives/", "url": "https://lowob.com/research/openai-evals-alternatives/", "citation": ["https://developers.openai.com/api/docs/deprecations.md", "https://community.openai.com/t/deprecation-notice-evals-will-be-shut-down-on-november-30th-2026/1385537", "https://langfuse.com/resources/engineering/migrate-from-openai-evals.md", "https://langfuse.com/pricing", "https://www.promptfoo.dev/pricing/", "https://langfuse.com/pricing-self-host", "https://www.braintrust.dev/pricing", "https://docs.braintrust.dev/evaluate/run-evaluations.md", "https://www.langchain.com/pricing", "https://arize.com/pricing/"], "image": "https://lowob.com/research/openai-evals-alternatives/share.png", "articleSection": "Operations"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "OpenAI Evals Alternatives: 5 Eval Platforms to Move To", "item": "https://lowob.com/research/openai-evals-alternatives/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When does OpenAI Evals shut down?", "acceptedAnswer": {"@type": "Answer", "text": "November 30, 2026. OpenAI announced it on June 3, 2026, and existing evals became read-only on October 31, 2026, according to Langfuse's migration guide. The dashboard, API and graders for eval workflows all go."}}, {"@type": "Question", "name": "What does OpenAI recommend instead of Evals?", "acceptedAnswer": {"@type": "Answer", "text": "Promptfoo. OpenAI's deprecations page points to a cookbook guide for moving to it, and the cookbook can export supported evals as runnable Promptfoo configurations."}}, {"@type": "Question", "name": "Can I export my OpenAI evals?", "acceptedAnswer": {"@type": "Answer", "text": "Partly, and only while the API is up. The dashboard's Export option gives a JSONL file of a completed run's results, not the config to rerun it, so pull eval definitions, run settings and uploaded files through the API before November 30."}}, {"@type": "Question", "name": "What is the best free OpenAI Evals alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Promptfoo's Community edition is free and open source with CI/CD support, and it's the path OpenAI recommends. Langfuse's free Hobby cloud plan includes 50,000 units a month if you want a hosted UI."}}, {"@type": "Question", "name": "Which eval platform suits a large team?", "acceptedAnswer": {"@type": "Answer", "text": "Braintrust or LangSmith if you want a managed product with unlimited users or seats; Langfuse if you want open-source roots and three years of data access on Pro. All three offer enterprise self-hosting."}}, {"@type": "Question", "name": "Will my scores match after migrating?", "acceptedAnswer": {"@type": "Answer", "text": "Not exactly. Langfuse's guide warns scores will differ slightly from exported OpenAI results, and per-grader pass thresholds need to be rebuilt as run-level logic. Rerun a fresh baseline before you compare."}}, {"@type": "Question", "name": "Do these tools support LLM-as-a-judge?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly yes. Langfuse maps OpenAI's label_model and score_model graders to its LLM-as-a-judge evaluators, and Braintrust counts LLM-as-a-judge scores against its plan allowance. LangSmith and Arize list online and offline evals; check their docs for the judge setup you need."}}, {"@type": "Question", "name": "Does the OpenAI Evals shutdown affect fine-tuning?", "acceptedAnswer": {"@type": "Answer", "text": "Indirectly. Graders used for reinforcement fine-tuning follow a separate fine-tuning timeline, and OpenAI's deprecations page says no new self-serve fine-tuning jobs can be created from December 15, 2026. Plan both moves together."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>OpenAI Evals Alternatives: 5 Eval Platforms to Move To</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Operations</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The best OpenAI Evals alternative for most teams is Promptfoo, the tool OpenAI itself recommends, because it's free, open source and runs in CI.</strong> Pick Langfuse if you want an open-source platform with a hosted UI, Braintrust or LangSmith for a managed product, and Arize if you already trace in Phoenix. Export before November 30, 2026.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> OpenAI's hosted Evals (dashboard, API and graders) shuts down on November 30, 2026, and existing evals have been read-only since October 31. Your test sets are the asset; the platform is replaceable. Pull definitions, data and run settings through the API now, then rebuild graders in whichever tool fits your team size.</p>
+<p>This comparison is based on vendor documentation and public pricing as of November 2026. We have not migrated a production eval suite into each tool for this page; "How we'd test it" says how we would.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shutdown notice</td>
+<td>June 3, 2026</td>
+</tr>
+<tr>
+<td>Read-only from</td>
+<td>October 31, 2026 (per Langfuse's migration guide)</td>
+</tr>
+<tr>
+<td>Shutdown date</td>
+<td>November 30, 2026: Evals dashboard, API and graders</td>
+</tr>
+<tr>
+<td>Same-day shutdowns</td>
+<td>Agent Builder; prompt objects (<code>/v1/prompts</code>)</td>
+</tr>
+<tr>
+<td>OpenAI's recommended path</td>
+<td>Promptfoo, via an OpenAI cookbook guide</td>
+</tr>
+<tr>
+<td>Fine-tuning knock-on</td>
+<td>No new self-serve fine-tuning jobs from Dec 15, 2026</td>
+</tr>
+<tr>
+<td>Cheapest paid hosted plan we list</td>
+<td>Langfuse Core, $29 a month</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-exactly-is-shutting-down">What exactly is shutting down?</h2>
+<p>OpenAI's deprecations page lists the Evals dashboard, the Evals API and graders for eval workflows, all with a November 30, 2026 shutdown and a June 3 notice. Agent Builder and reusable prompt objects go the same day. If you used graders for reinforcement fine-tuning, note the separate timeline: from December 15, 2026, no organization can create new self-serve fine-tuning jobs.</p>
+<p>The practical catch is export. A user on OpenAI's developer forum reports that the dashboard's Export option produces a JSONL file of a finished run's results, not the configuration you'd need to rerun it. OpenAI's cookbook exports supported evals as runnable Promptfoo configs, but not every eval type is supported. So the API is your real export path, and it stops working on November 30.</p>
+<h2 id="how-do-you-export-your-evals-before-the-shutdown">How do you export your evals before the shutdown?</h2>
+<p>Script it against the API, following the order Langfuse's guide lays out:</p>
+<p><strong>Migration checklist</strong></p>
+<ul>
+<li>[ ] <strong>List every eval</strong> and save its definition, including <code>data_source_config</code> and <code>testing_criteria</code> (your graders).</li>
+<li>[ ] <strong>List each eval's runs</strong> and save the run settings: <code>input_messages</code>, <code>model</code> and sampling parameters.</li>
+<li>[ ] <strong>Collect the rows</strong> from each run's source (uploaded file, inline content or output items), deduplicated.</li>
+<li>[ ] <strong>Download every file</strong> uploaded with the <code>evals</code> purpose, so data from evals that never ran is kept.</li>
+<li>[ ] <strong>Commit the export</strong> to version control or object storage. Treat old run results as an archive, not live experiments.</li>
+<li>[ ] <strong>Run the cookbook export</strong> for any eval type it supports, to get Promptfoo configs for free.</li>
+<li>[ ] <strong>Map your graders</strong> using the table below.</li>
+<li>[ ] <strong>Run a fresh baseline</strong> in the new tool before comparing anything to old scores.</li>
+</ul>
+<h2 id="how-do-openai-graders-map-to-the-new-tools">How do OpenAI graders map to the new tools?</h2>
+<p>Most graders have a direct equivalent. Langfuse publishes this mapping, and it's a fair guide for any platform:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">OpenAI grader</th>
+<th scope="col">Equivalent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>string_check</code></td>
+<td>Code evaluator</td>
+</tr>
+<tr>
+<td><code>text_similarity</code> (fuzzy match)</td>
+<td>Code evaluator using a fuzzy-match library</td>
+</tr>
+<tr>
+<td><code>text_similarity</code> (cosine)</td>
+<td>Embedding similarity scorer</td>
+</tr>
+<tr>
+<td><code>text_similarity</code> (BLEU, ROUGE and similar)</td>
+<td>Code evaluator calling an NLP library</td>
+</tr>
+<tr>
+<td><code>label_model</code></td>
+<td>LLM-as-a-judge with a categorical score</td>
+</tr>
+<tr>
+<td><code>score_model</code></td>
+<td>LLM-as-a-judge with a numeric score</td>
+</tr>
+<tr>
+<td><code>python</code></td>
+<td>Code evaluator</td>
+</tr>
+<tr>
+<td><code>multi</code></td>
+<td>Run-level or combined evaluator</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two gaps to plan for: per-grader pass thresholds have no dedicated setting in Langfuse (compute pass rates at run level), and scores will drift slightly from OpenAI's. If your judges are model-graded, our guide to <a href="/research/llm-as-a-judge-explained/">LLM-as-a-judge</a> covers how to keep them honest.</p>
+<h2 id="how-do-the-five-platforms-compare">How do the five platforms compare?</h2>
+<div id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Promptfoo</th>
+<th scope="col">Langfuse</th>
+<th scope="col">Braintrust</th>
+<th scope="col">LangSmith</th>
+<th scope="col">Arize (Phoenix / AX)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Open-source CLI and library; Enterprise cloud and on-prem</td>
+<td>Open-source platform; cloud plans</td>
+<td>Managed platform</td>
+<td>Managed platform (LangChain)</td>
+<td>Phoenix open source, local-first; AX managed</td>
+</tr>
+<tr>
+<td><strong>Dataset management</strong></td>
+<td>Test cases in config files you version</td>
+<td>Datasets with items, expected outputs, optional JSON schemas, CSV upload</td>
+<td>Unlimited datasets, experiments and playgrounds on all plans</td>
+<td>Dataset collection, annotation queues</td>
+<td>AX: unlimited datasets, experiments, prompts</td>
+</tr>
+<tr>
+<td><strong>LLM-as-judge</strong></td>
+<td>Receives OpenAI's exported graders as runnable configs (supported types)</td>
+<td>LLM-as-a-judge evaluators (categorical or numeric)</td>
+<td>LLM-as-a-judge, autoevals and code scorers, counted as scores</td>
+<td>Online and offline evals; tuned evaluators in beta</td>
+<td>Online and offline evals; custom code evaluators not on Free or Pro</td>
+</tr>
+<tr>
+<td><strong>CI hooks</strong></td>
+<td>CI/CD on all tiers</td>
+<td>Experiments via UI or SDK; CI not stated in pages we read</td>
+<td>Runs evals in CI to catch regressions on every pull request</td>
+<td>Not stated on pricing page</td>
+<td>Not stated on pricing page</td>
+</tr>
+<tr>
+<td><strong>Free tier</strong></td>
+<td>Community: free, open source, self-host</td>
+<td>Hobby: 50k units a month, 30-day data access</td>
+<td>Starter: 1 GB data, 10k scores, 14-day retention</td>
+<td>Developer: 1 seat, 5k traces a month</td>
+<td>AX Free: 25k spans, 15-day retention</td>
+</tr>
+<tr>
+<td><strong>Paid price</strong></td>
+<td>Enterprise and on-prem: custom</td>
+<td>Core $29, Pro $199, Enterprise $2,499 a month; $8 per 100k extra units</td>
+<td>Pro $249 a month; Enterprise custom</td>
+<td>Plus $39 per seat a month; Enterprise custom</td>
+<td>AX Pro $50 a month; Enterprise custom</td>
+</tr>
+<tr>
+<td><strong>Self-host</strong></td>
+<td>Yes, free</td>
+<td>Yes: MIT open source, core features free; Enterprise custom</td>
+<td>Enterprise only</td>
+<td>Enterprise only</td>
+<td>Phoenix yes; AX Enterprise</td>
+</tr>
+<tr class="handoff-highlight-row">
+<td><strong>lowob score</strong></td>
+<td>5/5</td>
+<td>4/5</td>
+<td>3/5</td>
+<td>2/5</td>
+<td>3/5</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p><strong>How we score (5 points):</strong> one point each for (1) a clean import path for OpenAI eval data and graders, (2) LLM-as-a-judge and code scorers, (3) CI integration documented in the vendor pages we reviewed, (4) a usable free or low-cost tier, and (5) a self-host or open-source option below enterprise pricing. Promptfoo gets all five because OpenAI built the export path to it. Langfuse loses the CI point only because we didn't find it documented in the pages we read. Braintrust loses the migration and self-host points. LangSmith also loses the CI point on what we read. Arize keeps the exit point through open-source Phoenix. If you want the wider field, our ranking of <a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability and evaluation platforms</a> covers tracing too.</p>
+<h2 id="worked-example-a-3-person-teams-monthly-bill-illustrative">Worked example: a 3-person team's monthly bill (illustrative)</h2>
+<p>Illustrative numbers. A team runs 300 test cases nightly, about 9,000 eval rows a month, plus light tracing.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Option</th>
+<th scope="col">What they'd pay</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Promptfoo Community</td>
+<td>$0 plus model costs</td>
+<td>Runs in CI, results in the repo</td>
+</tr>
+<tr>
+<td>Langfuse Hobby</td>
+<td>$0</td>
+<td>Likely under 50k units; data kept 30 days</td>
+</tr>
+<tr>
+<td>Braintrust Starter</td>
+<td>$0</td>
+<td>Under 10k scores if each row gets one score</td>
+</tr>
+<tr>
+<td>LangSmith Plus</td>
+<td>$117 a month</td>
+<td>3 seats at $39</td>
+</tr>
+<tr>
+<td>Arize AX Pro</td>
+<td>$50 a month</td>
+<td>If they outgrow 25k spans on Free</td>
+</tr>
+</tbody>
+</table></div>
+<p>The model calls for LLM-as-a-judge cost the same everywhere because you pay your provider. The platform fee is the small number; the judge calls are the big one.</p>
+<h2 id="which-should-you-pick-by-team-size">Which should you pick by team size?</h2>
+<ul>
+<li><strong>Solo developer or a team under 5:</strong> Promptfoo. Free, in your repo, recommended by OpenAI, and the cookbook export lands there directly.</li>
+<li><strong>5 to 20 people, product and engineering both reviewing results:</strong> Langfuse Core or Pro for a shared UI, or Braintrust Pro for unlimited users at a flat $249.</li>
+<li><strong>Already on LangChain or LangGraph:</strong> LangSmith, priced per seat.</li>
+<li><strong>Already tracing with Phoenix:</strong> stay in the Arize family and add datasets and experiments there.</li>
+<li><strong>Enterprise with data residency rules:</strong> any of the five on a self-hosted or on-prem plan; Promptfoo and Langfuse are the cheapest to start self-hosting.</li>
+</ul>
+<p>Not sure what you're actually testing? Start with <a href="/research/what-are-ai-evals/">what AI evals are</a> before you buy anything.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<ol>
+<li>Export one real eval suite from OpenAI with the API script above.</li>
+<li>Import it into each tool and time how long until the first run completes.</li>
+<li>Rebuild one <code>score_model</code> grader as LLM-as-a-judge and compare scores to the exported OpenAI run.</li>
+<li>Wire one tool into a pull-request check and see whether a deliberately broken prompt fails the build.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Today: run the export script against the Evals API. Don't wait for the last day.</li>
+<li>Commit the export to your repo, including uploaded files.</li>
+<li>Run the OpenAI cookbook export to Promptfoo for whatever eval types it supports.</li>
+<li>Rebuild your three most important graders in your chosen tool and run a fresh baseline.</li>
+<li>Add one eval as a required check on pull requests this week.</li>
+<li>Move any <code>/v1/prompts</code> prompt objects into your application code, since they shut down the same day.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>When does OpenAI Evals shut down?</h3><p>
+November 30, 2026. OpenAI announced it on June 3, 2026, and existing evals became read-only on October 31, 2026, according to Langfuse's migration guide. The dashboard, API and graders for eval workflows all go.</p><h3>What does OpenAI recommend instead of Evals?</h3><p>
+Promptfoo. OpenAI's deprecations page points to a cookbook guide for moving to it, and the cookbook can export supported evals as runnable Promptfoo configurations.</p><h3>Can I export my OpenAI evals?</h3><p>
+Partly, and only while the API is up. The dashboard's Export option gives a JSONL file of a completed run's results, not the config to rerun it, so pull eval definitions, run settings and uploaded files through the API before November 30.</p><h3>What is the best free OpenAI Evals alternative?</h3><p>
+Promptfoo's Community edition is free and open source with CI/CD support, and it's the path OpenAI recommends. Langfuse's free Hobby cloud plan includes 50,000 units a month if you want a hosted UI.</p><h3>Which eval platform suits a large team?</h3><p>
+Braintrust or LangSmith if you want a managed product with unlimited users or seats; Langfuse if you want open-source roots and three years of data access on Pro. All three offer enterprise self-hosting.</p><h3>Will my scores match after migrating?</h3><p>
+Not exactly. Langfuse's guide warns scores will differ slightly from exported OpenAI results, and per-grader pass thresholds need to be rebuilt as run-level logic. Rerun a fresh baseline before you compare.</p><h3>Do these tools support LLM-as-a-judge?</h3><p>
+Mostly yes. Langfuse maps OpenAI's label_model and score_model graders to its LLM-as-a-judge evaluators, and Braintrust counts LLM-as-a-judge scores against its plan allowance. LangSmith and Arize list online and offline evals; check their docs for the judge setup you need.</p><h3>Does the OpenAI Evals shutdown affect fine-tuning?</h3><p>
+Indirectly. Graders used for reinforcement fine-tuning follow a separate fine-tuning timeline, and OpenAI's deprecations page says no new self-serve fine-tuning jobs can be created from December 15, 2026. Plan both moves together.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run the export today, before the API goes dark on November 30. Then read <a href="/research/llm-as-a-judge-explained/">LLM-as-a-judge explained</a> before you rebuild your model-graded checks, and compare tracing options in our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">observability and evaluation ranking</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: verified OpenAI shutdown, read-only and fine-tuning dates, the export behavior reported on OpenAI's forum, and every price in the comparison table; added an eighth FAQ on fine-tuning; moved the pillar to Operations to match the hub; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://developers.openai.com/api/docs/deprecations.md">OpenAI API: Deprecations</a></li>
+<li><a href="https://community.openai.com/t/deprecation-notice-evals-will-be-shut-down-on-november-30th-2026/1385537">OpenAI Developer Community: Evals will be shut down on November 30th, 2026</a></li>
+<li><a href="https://langfuse.com/resources/engineering/migrate-from-openai-evals.md">Langfuse: Migrate from OpenAI Evals</a></li>
+<li><a href="https://langfuse.com/pricing">Langfuse pricing</a></li>
+<li><a href="https://www.promptfoo.dev/pricing/">Promptfoo pricing</a></li>
+<li><a href="https://langfuse.com/pricing-self-host">Langfuse self-host pricing</a></li>
+<li><a href="https://www.braintrust.dev/pricing">Braintrust pricing</a></li>
+<li><a href="https://docs.braintrust.dev/evaluate/run-evaluations.md">Braintrust docs: Run evaluations</a></li>
+<li><a href="https://www.langchain.com/pricing">LangSmith pricing (LangChain)</a></li>
+<li><a href="https://arize.com/pricing/">Arize pricing (Phoenix and AX)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-exactly-is-shutting-down">What exactly is shutting down?</a></li><li><a href="#how-do-you-export-your-evals-before-the-shutdown">How do you export your evals before the shutdown?</a></li><li><a href="#how-do-openai-graders-map-to-the-new-tools">How do OpenAI graders map to the new tools?</a></li><li><a href="#how-do-the-five-platforms-compare">How do the five platforms compare?</a></li><li><a href="#worked-example-a-3-person-teams-monthly-bill-illustrative">Worked example: a 3-person team's monthly bill (illustrative)</a></li><li><a href="#which-should-you-pick-by-team-size">Which should you pick by team size?</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

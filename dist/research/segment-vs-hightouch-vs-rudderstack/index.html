@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared</title><link href="https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/segment-vs-hightouch-vs-rudderstack/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Segment, Hightouch and RudderStack compared on architecture, pricing, warehouse support and AI features, with a verdict per use case and migration notes." name="description"/><meta content="Chris Wells" name="author"/><meta content="Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared" name="twitter:title"/><meta content="Segment, Hightouch and RudderStack compared on architecture, pricing, warehouse support and AI features, with a verdict per use case and migration notes." name="twitter:description"/><meta content="https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared" property="og:title"/><meta content="Segment, Hightouch and RudderStack compared on architecture, pricing, warehouse support and AI features, with a verdict per use case and migration notes." property="og:description"/><meta content="https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/" property="og:url"/><meta content="https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/share.png" property="og:image"/><meta content="Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared", "description": "Segment, Hightouch and RudderStack compared on architecture, pricing, warehouse support and AI features, with a verdict per use case and migration notes.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/", "url": "https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/", "citation": ["https://www.twilio.com/en-us/products/connections/pricing", "https://www.twilio.com/en-us/pricing/customer-data", "https://www.twilio.com/docs/segment/connections/reverse-etl/setup", "https://www.twilio.com/docs/segment/unify/data-graph", "https://www.twilio.com/docs/segment/unify", "https://hightouch.com/pricing", "https://docs.hightouch.com/getting-started/concepts", "https://docs.hightouch.com/sources/overview", "https://hightouch.com/platform/ai-decisioning", "https://hightouch.com/blog/hightouch-funding-series-d", "https://www.rudderstack.com/pricing/", "https://www.rudderstack.com/docs/get-started/introduction/", "https://github.com/rudderlabs/rudder-server"], "image": "https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared", "item": "https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What's the main difference between Segment and Hightouch?", "acceptedAnswer": {"@type": "Answer", "text": "Segment collects events and keeps customer profiles in its own system, then sends them to your tools. Hightouch reads data that already sits in your warehouse and syncs it to your tools, without keeping its own copy by default."}}, {"@type": "Question", "name": "Is Hightouch a CDP?", "acceptedAnswer": {"@type": "Answer", "text": "It sells a Composable CDP plan built on reverse ETL, identity resolution, an audience builder and event collection, all running on your warehouse. It began as a reverse ETL tool, and its free tier is still just that."}}, {"@type": "Question", "name": "Is RudderStack cheaper than Segment?", "acceptedAnswer": {"@type": "Answer", "text": "At list price for small volumes, often yes, but they meter different things. Segment Team starts at $120 a month for 10,000 monthly tracked users; RudderStack Growth starts at $265 a month for 1 million events. Model your own users and events before comparing."}}, {"@type": "Question", "name": "Does Segment do reverse ETL?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Segment Reverse ETL reads from Snowflake, BigQuery, Databricks, Redshift, Postgres, Azure and Db2. The free plan includes 500,000 reverse ETL records a month and Team includes 1 million."}}, {"@type": "Question", "name": "Which tool is best if I don't have a data warehouse?", "acceptedAnswer": {"@type": "Answer", "text": "Segment. It works without a warehouse because it stores profiles itself. Hightouch and RudderStack's profile features assume a warehouse is already the center of your data."}}, {"@type": "Question", "name": "Can I use Segment and Hightouch together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: Segment collects events into the warehouse, and Hightouch syncs modeled data out. The cost is two vendors and two bills, so check whether one of them can do both jobs for you."}}, {"@type": "Question", "name": "What AI features do these tools have?", "acceptedAnswer": {"@type": "Answer", "text": "Hightouch sells AI Decisioning, which uses reinforcement learning to pick messages and timing per customer. Segment's CDP plan includes AI predictions and recommendations. RudderStack offers RudderAI, a Slack assistant for pipeline operations, plus an MCP server."}}, {"@type": "Question", "name": "How hard is it to migrate from Segment to RudderStack?", "acceptedAnswer": {"@type": "Answer", "text": "Event collection is usually the simpler part, since both collect events through SDKs on your site, apps and servers. The hard part is rebuilding audiences, identity rules and destination mappings, so run both in parallel and compare counts before switching."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 11-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Segment is a packaged customer data platform that collects events and keeps customer profiles in its own system; Hightouch and RudderStack are composable tools that treat your data warehouse as the place profiles live.</strong> Pick Segment if you don't have a warehouse team. Pick Hightouch or RudderStack if your warehouse is already the source of truth.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The first decision isn't the vendor, it's where your customer profile lives: in a vendor's system (packaged) or in your own warehouse (composable). Segment is the packaged default and works without a data team. Hightouch is strongest at activation and AI-driven marketing on top of a warehouse. RudderStack is the developer-first, warehouse-native option with transparent event pricing. This comparison is based on vendor documentation and public pricing as of November 2026, not hands-on testing.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segment Free</td>
+<td>$0, up to 1,000 monthly tracked users (MTUs), 2 sources, 1 warehouse</td>
+</tr>
+<tr>
+<td>Segment Team</td>
+<td>From $120/month for 10,000 MTUs; extra MTUs $10 to $12 per 1,000</td>
+</tr>
+<tr>
+<td>Hightouch free tier</td>
+<td>Basic Reverse ETL: up to 2 active syncs, unlimited destinations and seats</td>
+</tr>
+<tr>
+<td>Hightouch paid plans</td>
+<td>Composable CDP and Agentic Marketing Platform, usage-based, price by demo</td>
+</tr>
+<tr>
+<td>RudderStack Free</td>
+<td>$0, 250,000 events/month, includes reverse ETL</td>
+</tr>
+<tr>
+<td>RudderStack Growth</td>
+<td>From $265/month for 1 million events; 15% off with annual billing</td>
+</tr>
+<tr>
+<td>Hightouch funding</td>
+<td>$150M at a $2.75B valuation, announced April 29, 2026</td>
+</tr>
+<tr>
+<td>RudderStack license</td>
+<td>rudder-server is Elastic License 2.0</td>
+</tr>
+<tr>
+<td>Prices checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="whats-the-real-difference-between-a-packaged-and-a-composable-cdp">What's the real difference between a packaged and a composable CDP?</h2><figure class="bo-figure handoff-figure"><img alt="Two flows compared. Packaged CDP: apps send events to a vendor profile store, which feeds CRM, ad and email tools and copies profiles to your warehouse. Composable CDP: data lands in your warehouse, where the profile lives, and a vendor app queries it and syncs it to your tools." decoding="async" height="560" loading="lazy" src="/research/segment-vs-hightouch-vs-rudderstack/lowob-cdp-architecture.svg" width="960"/></figure>
+<p>The difference is who holds the customer profile. A customer data platform (CDP) is software that pulls together everything you know about each customer, matches it to one person, and sends that profile to the tools that act on it, like your CRM (customer relationship management system), ad platforms and email tools.</p>
+<p>In a <strong>packaged CDP</strong>, the vendor stores the profiles. Segment's docs say Unify profiles are stored and viewed in Segment, with Profiles Sync sending a copy to your warehouse for analysis. You get identity matching and audiences without building a data model yourself.</p>
+<p>In a <strong>composable CDP</strong>, your data warehouse (Snowflake, BigQuery, Databricks and the like) is the profile store, and the vendor queries it. Hightouch's docs say it does not copy customer data into its own storage by default; queries run against your source. RudderStack's docs say it does not store or persist customer data, and that loading and modeling happen in your warehouse or data lake.</p>
+<p><strong>Reverse ETL</strong> is the piece that makes the composable model work. ETL (extract, transform, load) moves data from apps into a warehouse; reverse ETL moves modeled data from the warehouse back out to the apps. If that's new, our explainer on <a href="/research/what-is-reverse-etl/">what reverse ETL is</a> covers it.</p>
+<p>If you already know this: the lines have blurred. Segment now reads from warehouses too (Reverse ETL, plus Data Graph and Linked Audiences on Business), and Hightouch and RudderStack both collect events. The question is which system is the master copy of the profile, not which features are on the list.</p>
+<h2 id="side-by-side">Side by side</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Twilio Segment</th>
+<th scope="col">Hightouch</th>
+<th scope="col">RudderStack</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model</td>
+<td>Packaged CDP; profiles stored in Segment</td>
+<td>Composable CDP on your warehouse</td>
+<td>Warehouse-native CDP; no customer data persisted</td>
+</tr>
+<tr>
+<td>Starts with</td>
+<td>Event collection (Connections)</td>
+<td>Reverse ETL</td>
+<td>Event collection, open-core server</td>
+</tr>
+<tr>
+<td>Free tier</td>
+<td>1,000 MTUs, 2 sources, 500,000 reverse ETL records/month</td>
+<td>2 active reverse ETL syncs</td>
+<td>250,000 events/month, 10 reverse ETL connections</td>
+</tr>
+<tr>
+<td>Entry paid price</td>
+<td>Team from $120/month (10,000 MTUs)</td>
+<td>By demo, usage-based</td>
+<td>Growth from $265/month (1M events)</td>
+</tr>
+<tr>
+<td>Billing unit</td>
+<td>Monthly tracked users</td>
+<td>Usage (no MTU limits, per vendor)</td>
+<td>Events; reverse ETL records count as events</td>
+</tr>
+<tr>
+<td>Warehouse sources for reverse ETL</td>
+<td>Snowflake, BigQuery, Databricks, Redshift, Postgres, Azure, Db2</td>
+<td>Snowflake, BigQuery, Databricks, Redshift, Azure, plus databases, files and BI tools</td>
+<td>"8+" warehouse and lake sources (names not listed on pricing page)</td>
+</tr>
+<tr>
+<td>Identity resolution</td>
+<td>Unify, a Business tier add-on</td>
+<td>Identity Resolution, in Composable CDP plan</td>
+<td>Profiles, Enterprise plan only</td>
+</tr>
+<tr>
+<td>AI features</td>
+<td>AI predictions and recommendations in CDP plan; add-ons on Pipeline</td>
+<td>AI Decisioning (reinforcement learning), Data Agents, MCP access</td>
+<td>RudderAI Slack assistant, MCP server, Rudder CLI</td>
+</tr>
+<tr>
+<td>Integrations (vendor count)</td>
+<td>550+ destinations (some pages say 700+)</td>
+<td>300+</td>
+<td>200+</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things in that table deserve a second look. First, the billing units differ, so list prices don't compare directly. One busy user on a product site can fire hundreds of events a month, which is cheap on Segment's per-user meter and expensive on RudderStack's per-event one. A large list of light users is the reverse. Second, identity resolution sits on the top tier at both Segment and RudderStack, so the entry price is rarely the price of the thing you actually want.</p>
+<h2 id="twilio-segment-when-does-packaged-win">Twilio Segment: when does packaged win?</h2>
+<p>Segment wins when you need customer data working fast and nobody on the team owns a warehouse. You add its tracking code, pick destinations from a large catalog, and your tools start receiving the same events.</p>
+<p>The pricing ladder is clear at the bottom. Free covers up to 1,000 MTUs, 2 sources and one daily warehouse sync. Team starts at $120 a month with 10,000 MTUs included, then charges $12 per 1,000 extra MTUs from 10,000 to 25,000, $11 up to 100,000, and $10 beyond that, with two warehouse syncs a day. Twilio's own FAQ on the same page quotes $10 per 1,000 for Team, so confirm the rate in your order form.</p>
+<p>The catch is above Team. Unify, Segment's identity and profile product, is an add-on to the Business tier and is required for Engage, its audience and journey product. Data Graph and Linked Audiences, which let marketers build audiences from warehouse tables, are Business-only and need Profiles Sync turned on. So the profile features most teams buy a CDP for are custom-priced.</p>
+<p><strong>Not for:</strong> teams whose warehouse is already the source of truth. You'd be paying to keep a second copy of the profile in sync with the first.</p>
+<h2 id="hightouch-when-does-composable-activation-win">Hightouch: when does composable activation win?</h2>
+<p>Hightouch wins when you have a modeled warehouse and the bottleneck is getting that data into marketing and sales tools. Its building blocks are simple: a source (your warehouse), a model (a query with a unique primary key), a sync (how and when rows land in a tool) and a destination. Its Lightning sync engine computes the changes between runs inside your warehouse, so only new, changed and removed rows move.</p>
+<p>The free Basic Reverse ETL tier allows 2 active syncs, enough to prove one use case such as pushing product usage into your CRM. Everything above that is usage-based and quoted after a demo. The pricing page says there are no MTU limits or caps on sources, destinations or seats, but gives no unit prices.</p>
+<p>Hightouch has pushed hardest on AI. Its AI Decisioning product uses reinforcement learning to pick the message, offer, channel and timing per customer, within guardrails the marketer sets. The figures on its page (for example, a 22% increase in loyalty offer activation at WHOOP) are vendor-reported, without stated baselines. On April 29, 2026 Hightouch announced a $150M round at a $2.75B valuation led by Goldman Sachs and Bain Capital Ventures, and described an Agentic Marketing Platform with ad and lifecycle products plus MCP access for agents in assistants like Claude, ChatGPT and Gemini.</p>
+<p><strong>Not for:</strong> teams without a warehouse or someone who can write SQL models. Hightouch moves good data well; it doesn't create it.</p>
+<h2 id="rudderstack-when-does-warehouse-native-collection-win">RudderStack: when does warehouse-native collection win?</h2>
+<p>RudderStack wins when engineers own the data stack and want event collection that lands in the warehouse, with public prices. It describes itself as a warehouse-native CDP, and its server is published under the Elastic License 2.0, a source-available license.</p>
+<p>The pricing is the most transparent of the three. Free covers 250,000 events a month with reverse ETL and warehouse destinations, syncing to the warehouse every 3 hours. Growth starts at $265 a month for 1 million events, with tiers up to 25 million, 25 reverse ETL connections and a 30-minute warehouse sync. Enterprise adds 5-minute syncs, unlimited transformations and Profiles, its identity resolution and customer 360 product. Note that reverse ETL records sent downstream count as events on the Core plan, so heavy syncing raises your event bill.</p>
+<p>RudderStack's AI work is aimed at the data team, not the marketer: RudderAI is a Slack assistant for checking pipeline health and debugging, there's an MCP server for coding assistants, and Rudder CLI lets an agent write pipeline specs as YAML for you to approve. It also sells Lookout, a separate product for agentic audience building, from $1,000 a month billed annually.</p>
+<p><strong>Not for:</strong> marketing teams who want a finished audience and journey tool without engineering help.</p>
+<h2 id="verdict-8">Verdict</h2>
+<section id="verdict">
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">If you are...</th>
+<th scope="col">Pick</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A startup with no warehouse and under 10,000 users</td>
+<td>Segment Free or Team</td>
+<td>Works without a data team; clear entry price</td>
+</tr>
+<tr>
+<td>A B2B company with a modeled warehouse, syncing to CRM</td>
+<td>Hightouch</td>
+<td>Built around warehouse models; free tier proves one sync</td>
+</tr>
+<tr>
+<td>A consumer brand wanting AI-picked offers and timing</td>
+<td>Hightouch</td>
+<td>AI Decisioning is the most developed product here, though results are vendor-reported</td>
+</tr>
+<tr>
+<td>An engineering-led team wanting events in the warehouse</td>
+<td>RudderStack</td>
+<td>Public per-event prices, warehouse-native, source-available server</td>
+</tr>
+<tr>
+<td>A large company already on Segment Business</td>
+<td>Stay, and test Linked Audiences</td>
+<td>Migration cost is real; check if Data Graph closes the gap first</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="migration-notes">Migration notes</h2>
+<p>Migrations between these tools fail on the logic, not the pipes. Moving event collection is usually the simpler part: you swap one set of SDKs for another and check the events that arrive. What breaks is everything built on top: audience definitions, identity rules and destination field mappings.</p>
+<p>Checklist before you switch:</p>
+<ul>
+<li>[ ] Export every audience definition and destination mapping, in writing.</li>
+<li>[ ] Rebuild identity rules in the new tool and compare matched profile counts against the old one.</li>
+<li>[ ] Run both systems in parallel for at least one full billing cycle.</li>
+<li>[ ] Compare event counts per day and audience sizes; investigate any gap over a few percent.</li>
+<li>[ ] Re-check consent and deletion flows, since profile storage moves.</li>
+<li>[ ] Model the new bill on your real volumes: MTUs for Segment, events (including reverse ETL records) for RudderStack, usage for Hightouch.</li>
+</ul>
+<p><strong>Worked example (illustrative numbers):</strong> a SaaS company tracks 40,000 users who each fire about 60 events a month, 2.4 million events. On Segment Team that's 10,000 included MTUs plus 30,000 extra (15,000 at $12 and 15,000 at $11 per 1,000), so about $120 + $180 + $165 = $465 a month at list. On RudderStack Growth, 2.4 million events falls in the tier above the 1 million base, which isn't priced publicly beyond the $265 start, so you'd need a quote. The point: model both meters before you trust a headline price.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>We haven't run these tools head to head. If we were choosing for a client, we'd do this:</p>
+<ol>
+<li>Send one week of real events into each tool's free tier and compare what arrives in the warehouse.</li>
+<li>Build the same audience (for example, trial users active in the last 7 days) in each and compare counts.</li>
+<li>Sync that audience to one CRM and time how long changes take to show up.</li>
+<li>Ask each vendor for a written quote on your 12-month projected volume, including identity resolution.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Write down where your customer profile lives today. If the answer is "the warehouse," shortlist Hightouch and RudderStack. If it's "nowhere," start with Segment.</li>
+<li>Count your monthly tracked users and monthly events from your analytics tool.</li>
+<li>Price both meters using the numbers above.</li>
+<li>Pick one use case, such as product usage into the CRM, and prove it on a free tier this week.</li>
+<li>Ask every vendor what identity resolution costs, since it's top tier at two of the three.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What's the main difference between Segment and Hightouch?</h3><p>
+Segment collects events and keeps customer profiles in its own system, then sends them to your tools. Hightouch reads data that already sits in your warehouse and syncs it to your tools, without keeping its own copy by default.</p><h3>Is Hightouch a CDP?</h3><p>
+It sells a Composable CDP plan built on reverse ETL, identity resolution, an audience builder and event collection, all running on your warehouse. It began as a reverse ETL tool, and its free tier is still just that.</p><h3>Is RudderStack cheaper than Segment?</h3><p>
+At list price for small volumes, often yes, but they meter different things. Segment Team starts at $120 a month for 10,000 monthly tracked users; RudderStack Growth starts at $265 a month for 1 million events. Model your own users and events before comparing.</p><h3>Does Segment do reverse ETL?</h3><p>
+Yes. Segment Reverse ETL reads from Snowflake, BigQuery, Databricks, Redshift, Postgres, Azure and Db2. The free plan includes 500,000 reverse ETL records a month and Team includes 1 million.</p><h3>Which tool is best if I don't have a data warehouse?</h3><p>
+Segment. It works without a warehouse because it stores profiles itself. Hightouch and RudderStack's profile features assume a warehouse is already the center of your data.</p><h3>Can I use Segment and Hightouch together?</h3><p>
+Yes: Segment collects events into the warehouse, and Hightouch syncs modeled data out. The cost is two vendors and two bills, so check whether one of them can do both jobs for you.</p><h3>What AI features do these tools have?</h3><p>
+Hightouch sells AI Decisioning, which uses reinforcement learning to pick messages and timing per customer. Segment's CDP plan includes AI predictions and recommendations. RudderStack offers RudderAI, a Slack assistant for pipeline operations, plus an MCP server.</p><h3>How hard is it to migrate from Segment to RudderStack?</h3><p>
+Event collection is usually the simpler part, since both collect events through SDKs on your site, apps and servers. The hard part is rebuilding audiences, identity rules and destination mappings, so run both in parallel and compare counts before switching.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Before you book any demo, read <a href="/research/crm-vs-cdp-vs-data-warehouse/">CRM vs CDP vs data warehouse</a> and decide which system holds the master profile. If you're still unsure you need a CDP at all, start with <a href="/research/what-is-a-customer-data-platform/">what a customer data platform is</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.twilio.com/en-us/products/connections/pricing">Twilio Segment: Connections pricing</a></li>
+<li><a href="https://www.twilio.com/en-us/pricing/customer-data">Twilio Segment: customer data pricing (Pipeline vs CDP)</a></li>
+<li><a href="https://www.twilio.com/docs/segment/connections/reverse-etl/setup">Twilio Segment docs: Set up Reverse ETL</a></li>
+<li><a href="https://www.twilio.com/docs/segment/unify/data-graph">Twilio Segment docs: Data Graph</a></li>
+<li><a href="https://www.twilio.com/docs/segment/unify">Twilio Segment docs: Unify</a></li>
+<li><a href="https://hightouch.com/pricing">Hightouch: pricing</a></li>
+<li><a href="https://docs.hightouch.com/getting-started/concepts">Hightouch docs: core concepts</a></li>
+<li><a href="https://docs.hightouch.com/sources/overview">Hightouch docs: sources overview</a></li>
+<li><a href="https://hightouch.com/platform/ai-decisioning">Hightouch: AI Decisioning (vendor-reported results)</a></li>
+<li><a href="https://hightouch.com/blog/hightouch-funding-series-d">Hightouch blog: Series D announcement, Apr 29, 2026</a></li>
+<li><a href="https://www.rudderstack.com/pricing/">RudderStack: pricing</a></li>
+<li><a href="https://www.rudderstack.com/docs/get-started/introduction/">RudderStack docs: introduction</a></li>
+<li><a href="https://github.com/rudderlabs/rudder-server">rudder-server README on GitHub</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#whats-the-real-difference-between-a-packaged-and-a-composable-cdp">What's the real difference between a packaged and a composable CDP?</a></li><li><a href="#side-by-side">Side by side</a></li><li><a href="#twilio-segment-when-does-packaged-win">Twilio Segment: when does packaged win?</a></li><li><a href="#hightouch-when-does-composable-activation-win">Hightouch: when does composable activation win?</a></li><li><a href="#rudderstack-when-does-warehouse-native-collection-win">RudderStack: when does warehouse-native collection win?</a></li><li><a href="#verdict-8">Verdict</a></li><li><a href="#migration-notes">Migration notes</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

@@ -1,118 +1,179 @@
-# Affiliate vs Partner vs Referral Programs: What's the Difference?
+# Affiliate vs Referral vs Partner Programs: Differences, Payouts, Examples
 
 Source: https://lowob.com/research/affiliate-vs-partner-vs-referral/
-Publisher: lowob (https://lowob.com)
-Published: 2026-03-20 · Updated: 2026-11-17
-Function: Revenue
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-03-20
+Function: Distribution
+Research checked: 2026-11-28
 
-> Summary: Affiliate programmes pay professional publishers a commission per defined event, at scale. Partner programmes are fewer, larger deals negotiated company to company. Referral schemes give existing customers small rewards for bringing people they know. Which one a company needs depends on who could plausibly send it a customer, and each needs different terms, tools and measures.
+> Summary: Referral programs reward customers; affiliate programs pay publishers; partner programs pay companies. Real payouts from Amazon, HubSpot, Shopify and Dropbox.
 
-Affiliate, partner and referral programmes all pay other people to bring a company customers, but each needs different incentives and different measures. Affiliate programmes pay professional publishers a commission per defined event, at scale; US affiliate investment was about $13.6 billion in 2024. Partner programmes are fewer, larger deals negotiated between companies. Referral schemes give existing customers small rewards for bringing people they know, and the best study of them, at a bank, found referred customers were worth at least 16% more. Which one a company needs depends on who could plausibly send it a customer.
+<section id="answer">
 
-Three arrangements pay other people to bring a company customers. They share vocabulary, they are often run from the same software, and confusing them costs companies real money in the wrong terms offered to the wrong partners.
+**A referral program rewards your existing customers for introducing people they know, usually with credit or a discount. An affiliate program pays outside publishers a commission per sale, at scale.** A partner program is a few negotiated deals with other companies, often paid a revenue share. Pick the one that matches who already sends you customers.
 
-| Dimension | Affiliate programme | Partner programme | Referral scheme |
+</section>
+
+**IN SHORT:** Ask who already has your buyers' attention. Your own customers point to referrals, publishers point to affiliates, and other companies point to partners. Payouts differ by an order of magnitude, from a storage bonus to a four-year revenue share, so set terms to match the effort you're asking for.
+
+## Key facts
+
+| | |
+| --- | --- |
+| US affiliate investment | $13.62 billion in 2024, up 49.8% from $9.1 billion in 2021 (PMA, June 2025) |
+| E-commerce sales supported by affiliates | $113 billion, 9.4% of US e-commerce (PMA, June 2025) |
+| Typical retail affiliate rate | 0% to 10% by category (Amazon Associates US) |
+| Typical SaaS affiliate rate | 30% recurring for up to 12 months (HubSpot) |
+| Typical partner payout | $2,500 per new Shopify Plus merchant, or 20% of a built store's subscription fee for 4 years (Shopify) |
+| Typical referral reward | 500 MB to 1 GB of storage per referral (Dropbox) |
+| Value of a referred customer | About 16% higher over six years (bank study, 2011) |
+| Last checked | November 28, 2026 |
+
+## What's the difference between a referral program and an affiliate program?
+
+**The difference is who refers and why.** A referral program asks your customers to tell friends or colleagues, and thanks them with something small. An affiliate program recruits people whose job is recommending products (review sites, creators, newsletters, coupon sites) and pays them commission as income.
+
+That one difference drives everything else. Referrers do it because they like you; the reward is a nudge. Affiliates do it because it pays; the commission is the business model. So referral rewards are small and often in product, while affiliate commissions are cash and large enough to compete with every other program the affiliate could promote.
+
+## How do partner programs differ?
+
+**Partner programs are company-to-company.** The partner is an integrator, agency, reseller or complementary product that sells to your buyers already. There are few of them, each matters, and terms are negotiated. Someone on your side manages each relationship.
+
+Partners are paid more because they do more: implementation, account management, or a product that makes yours stickier. Shopify is a clean public example. A partner who refers a merchant gets a one-time payment, but a partner who builds and launches a store earns an ongoing share of that store's fees.
+
+## Side by side
+
+| | Referral program | Affiliate program | Partner program |
 | --- | --- | --- | --- |
-| Who refers | Professional publishers: comparison and review sites, creators, newsletters, deal and coupon sites, sub-networks | Other companies: integration partners, resellers, agencies, platforms, complementary products | Existing customers, sometimes employees |
-| Scale | Many partners, each running many programmes | Few partners, each significant | Many referrers, low volume each |
-| How they are paid | Commission per defined event | Revenue share, referral fees, co-marketing or reciprocal distribution, negotiated | Small reward: account credit, discount or bonus |
-| Where it runs | An affiliate network or a direct platform | Contracts and a partner manager | Inside the product |
-| What decides success | Terms, recruitment and validation | The relationship and the fit between customer bases | Whether people talk about the product anyway |
-| Main failure | Paying for sales that would have happened anyway | Slow deals that never produce customers | Rewards that are ignored, or large enough to corrupt |
+| Who refers | Existing customers, sometimes staff | Professional publishers: review sites, creators, newsletters, coupon sites | Other companies: integrators, agencies, resellers, platforms |
+| Scale | Many referrers, low volume each | Many affiliates, each running many programs | Few partners, each significant |
+| How paid | Credit, discount, storage, small gift | Commission per sale, sign-up or lead | Revenue share, bounties, referral fees, co-marketing |
+| Terms | Same for everyone | Standard, with tiers for top performers | Negotiated per partner |
+| Where it runs | Inside your product | Affiliate network or platform | Contracts and a partner manager |
+| What decides success | Whether people talk about you anyway | Terms, recruitment and validation | Fit between customer bases |
+| Main failure | Rewards ignored, or big enough to distort | Paying for sales that would have happened anyway | Slow deals that never produce customers |
 
-## Affiliate programmes
+## How much does each one pay? Real public examples
 
-An affiliate programme pays independent publishers a commission for customers they send. The publishers are professionals: comparison sites, review sites, content creators, newsletters, deal and coupon sites, and sub-networks that aggregate smaller publishers. They choose products to promote on the commission, the conversion rate and the fit with their audience, and they do it at scale, across many programmes at once.
+These are published rates from each company's own pages, checked November 28, 2026.
 
-The channel is large and diversifying. The Performance Marketing Association's 2025 industry study put US affiliate investment at about $13.6 billion in 2024, up 49.8% from 2021, supporting an estimated $113 billion in e-commerce sales. Retail's share of spend fell from 76% to 63% as financial services, travel and telecoms grew. This is trade-body research, and the release does not state its method.
+| Program | Type | Payout | Fine print |
+| --- | --- | --- | --- |
+| Amazon Associates (US) | Affiliate, retail | 0% to 10% by category: 10% luxury beauty; 4.5% physical books, kitchen; 4% most other categories; 3% toys, home, sports; 1% grocery, video game consoles; 0% gift cards | Fixed standard rates; no recurring revenue |
+| HubSpot | Affiliate, SaaS | 30% recurring commission for up to one year | 180-day cookie; tiers by monthly sign-ups (custom terms at 100+); $10 withdrawal minimum |
+| Shopify Affiliate Program | Affiliate, SaaS | Flat $150 per merchant in the US, Canada, UK, most of Europe and others; $25 elsewhere | Merchant must pay full price for at least a month after any trial; Basic, Grow and Advanced only; reversible for fraud or refunds |
+| Shopify Partner Program | Partner | $2,500 per new Plus or Enterprise merchant; $500 per POS Pro merchant; or 20% of a built store's subscription fee plus 0.1% of eligible GMV for 4 years | Plus bounty needs over $5,000 in GMV and a paid first invoice; Starter and Lite plans excluded from revenue share |
+| Dropbox | Referral | 500 MB per referral on Basic, up to 16 GB; 1 GB on Plus, Family or Professional, up to 32 GB | Both sides get the bonus once the friend installs and verifies |
+| German bank in Schmitt et al. (2011) | Referral | 25 euro retail voucher per referred customer | Academic study, 2006 to 2008 data |
 
-The company sets the terms: what event is paid for, how much, for how long after the click, and what is prohibited. The programme lives on an affiliate network, which recruits publishers, tracks clicks and conversions and handles payments for a fee, or on a direct platform the company runs itself.
+**What the range tells you:** retail affiliates earn single-digit percentages because margins are thin and volume is high. SaaS affiliates earn 30% or a flat bounty because a subscriber is worth years of revenue. Partners earn the most because they often deliver the customer and keep them. Referral rewards are the smallest, and that's fine: the referrer wasn't doing it for money.
 
-Affiliate is a performance channel in the strict sense. The company pays only when the defined event occurs. It scales with the number and quality of publishers recruited. It is available to many categories the ad platforms restrict, because publishers decide what to carry, though the publishers' own platforms and the category's rules still apply. The main risk is paying for customers who had already decided, which [Build an affiliate programme without paying for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/) covers in detail. The research is clear that the merchant should keep control: Edelman and Brandi found in-house staff were better than outside specialists at spotting "borderline" affiliates whose practices worked against the merchant.
+## Worked example: one SaaS product, three programs
 
-## Partner programmes
+This is an illustration with made-up numbers, not a client's. Say you sell software at $100 a month, and a customer stays 24 months on average, so lifetime revenue is $2,400.
 
-A partner programme is a relationship between companies rather than with individual publishers. Integration partners, resellers, agencies, platforms and complementary products agree to distribute, recommend or embed the company's product in exchange for revenue share, referral fees, co-marketing or reciprocal distribution.
+| Program | Terms (illustrative) | Cost per customer | Share of lifetime revenue |
+| --- | --- | --- | --- |
+| Referral | One month free for the referrer | $100 | About 4% |
+| Affiliate | 30% recurring for 12 months, HubSpot-style | $360 | 15% |
+| Partner | 20% revenue share for the full 24 months | $480 | 20% |
 
-Partner deals are fewer, larger and slower, and each is negotiated individually. A single partnership with a platform that already has the customer relationship can outweigh an entire affiliate programme. Partner programmes are run by people, not software; the tracking and payment tools matter less than the relationship and the terms.
+The partner is the most expensive per customer, and can still be the best deal if partner-sourced customers stay longer or need less support. The referral is the cheapest, but you can't buy more of it: volume depends on how much people already talk about you. The affiliate sits in between and is the only one you can scale on demand, which is also why it's the one most likely to pay for sales you'd have got anyway.
 
-The design questions are different from affiliate ones: what role the partner plays in the sale, how each partner type is paid, what tiers reward, and who owns an account both sides touch. Our [Partner channel design](https://lowob.com/research/partner-channel-design/) works through those questions, [What is a partner programme?](https://lowob.com/research/what-is-a-partner-program/) defines the parts, and [Integrators, OEMs and channel partners](https://lowob.com/research/integrators-oems-and-channel-partners/) covers the main partner types.
+**Who polices affiliates matters too.** Edelman and Brandi (2015) found outside specialists were best at removing affiliates that plainly broke the rules, while in-house staff were better at spotting borderline affiliates whose tactics still worked against the merchant. If you outsource affiliate management, keep someone in-house reviewing who gets paid.
 
-## Referral schemes
+## When should you use each one?
 
-A referral scheme pays existing customers, or sometimes employees, for bringing in people they know. The reward is usually small, such as account credit, a discount or a bonus, and the volume per referrer is low, because each person knows a limited number of relevant others.
+**Use a referral program when** customers already recommend you unprompted and you want more of it. It's cheap and it compounds. It's not for you if your product is used privately or your customers don't know other buyers.
 
-The evidence that referred customers are worth having is strong. Schmitt, Skiera and Van den Bulte tracked about 10,000 customers at a German bank that paid referrers a €25 voucher. Referred customers had a higher margin at first, a lasting retention advantage and at least 16% higher value over six years. The authors estimated a return of about 60% on the reward.
+**Use an affiliate program when** buyers research online before they buy, and publishers in your category already review or compare products. It's not for you if your sales cycle runs through procurement, because affiliate tracking windows rarely survive a six-month deal.
 
-Reward size and context matter. Ryu and Feick's experiments found rewards raised referral likelihood most where ties were weak, and that a reward lifted referral likelihood by more than 20 percentage points for a weaker brand. Close friends refer without being paid. Referral works when the product is something people talk about anyway and the reward is enough to prompt the conversation without being enough to corrupt it. It is a product feature more than a marketing channel, and it is usually run from inside the product.
+**Use a partner program when** someone else already sells to, implements for, or integrates with your buyers. It's not for you if you can't staff it: a partner program with no partner manager is a list of logos.
 
-> Ask who could plausibly send you a customer. The answer tells you which programme to build.
+**Use all three when** you've proven each one separately. Most mature companies run all three, with separate owners and separate budgets.
 
-## Which one a company needs
+## What do the numbers say about referred customers?
 
-Ask who could plausibly send you a customer.
+**Referred customers were measurably more valuable in the best-known study, but by less than people often claim.** Schmitt, Skiera and Van den Bulte tracked customers a German bank acquired in 2006, comparing 5,181 referred customers with a random sample of 4,633 others through September 2008.
 
-If the answer is professional publishers who already reach your buyer, such as comparison sites, creators and newsletters, you need an affiliate programme, with terms designed to exclude the coupon leak.
+| Finding | Referred vs non-referred |
+| --- | --- |
+| Contribution margin | About 25% higher at first, fading after about 29 months |
+| Churn | About 18% less likely to leave at any point; the gap did not fade |
+| Six-year customer value | About 40 euros (16%) higher |
+| Return on the 25 euro reward | About 60% over six years, which the authors call conservative |
 
-If the answer is other companies whose customers are your customers, such as platforms, integrations and service providers, you need a partner programme, and probably a person to run it.
+The lesson isn't that referrals are magic. It's that a small, honest reward to existing customers pays back, and the advantage comes mostly from referred customers staying longer.
 
-If the answer is your own customers, you need a referral scheme, built into the product.
+**Rewards matter more if your brand is less known.** In experiments by Ryu and Feick, summarized by Baylor's Keller Center in 2008, a reward raised referral likelihood by more than 20 percentage points for weaker brands but by under 10 points for strong ones. People already feel safe recommending a brand everyone knows.
 
-Most companies past a certain size need all three, run differently. Do not try to run a partner programme on affiliate software, or an affiliate programme with referral-sized rewards. Business-to-business introductions sit between the partner and referral models, and [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers how to register, protect and pay them.
+## What disclosure rules apply?
 
-## Disclosure applies to all three
+**All three need disclosure in the US when someone is paid or given a perk for a recommendation.** The FTC's endorsement guidance says the disclosure must be clear, close to the recommendation, and hard to miss.
 
-Each arrangement pays someone to recommend you, so each carries disclosure duties. The FTC's guidance says an affiliate should disclose the relationship clearly and close to the recommendation, that "affiliate link" alone is not adequate, and that advertisers need "reasonable programs in place to train and monitor members of their network." It also says a business cannot condition an incentive, such as a discount, on a review being positive. Regulated products add their own rules. Match customer referral rewards to the product and the applicable rules before launch.
+- [ ] Affiliates: plain wording near the link. The FTC says labels like "affiliate link" alone likely aren't understood; "paid link" beside the link is adequate.
+- [ ] Referrers: a free month or discount generally needs disclosing if it could affect how much weight people give the recommendation.
+- [ ] Reviews: never tie a reward to a positive review.
+- [ ] Video and live streams: disclose in the video itself, early and more than once; in long streams, keep it on screen throughout.
+- [ ] Don't rely on a platform's built-in disclosure tool alone.
 
-## Why they should be built and owned
+## What we'd do
 
-Affiliate and partner programmes are among the few distribution channels a company can own outright. The terms, the partner base, the reporting history and the relationships are assets that keep working when any single ad platform changes its mind. For a company in a restricted category, they are usually the first thing worth building properly, and the last thing worth outsourcing to a network's default settings.
-
-## lowob takeaways
-
-- **Pay affiliates for a clearly defined and verifiable outcome.** Validate it with your own tracking.
-- **Treat strategic partners as ongoing company-to-company relationships.** Staff them with a person, not a dashboard.
-- **Match customer referral rewards to the product and the applicable rules.** Small, disclosed and built into the product.
-- **Do not mix the tools.** Partner programmes on affiliate software and affiliate programmes with referral-sized rewards both fail.
+1. List your last 20 customers and write down who first told each one about you. That tells you which program to build first.
+2. For referrals, offer a reward in your own product (a month free, more capacity) before you offer cash.
+3. For affiliates, pay on a verifiable outcome, like a paid plan after trial, the way Shopify does, not on a click or sign-up.
+4. For partners, name one owner and sign three partners before you build a portal.
+5. Write a one-paragraph disclosure rule for each program and put it in the terms.
+6. Decide in advance which program gets credit when two touch the same customer.
 
 ## Common questions
 
-### What is the difference between an affiliate programme and a referral programme?
+**What is the difference between a referral program and an affiliate program?**
+A referral program rewards your existing customers for introducing people they know, usually with credit, a discount or a small gift. An affiliate program pays outside publishers, like review sites and creators, a commission for sales they drive, at scale.
 
-An affiliate programme pays professional publishers, such as comparison sites and creators, a commission per defined event at scale. A referral programme gives existing customers a small reward for bringing people they know, and usually runs inside the product.
+**What is the difference between a partner program and an affiliate program?**
+Partner programs are few, negotiated company-to-company deals: integrators, resellers, agencies and platforms, often paid a revenue share. Affiliate programs are many standard-term deals with publishers, paid per sale or sign-up.
 
-### What is the difference between a partner programme and an affiliate programme?
+**How much do affiliate programs pay?**
+It varies by product. Amazon Associates pays fixed rates from 0% to 10% depending on category. HubSpot pays 30% recurring for up to a year. Shopify pays a flat $150 or $25 per qualifying merchant, depending on country.
 
-A partner programme is a negotiated relationship between companies, such as integrations, resellers and platforms, run by people. An affiliate programme is a set of public terms many publishers join, run on a network or platform.
+**What do referral programs usually pay?**
+Less than affiliate programs, and often in product rather than cash. Dropbox gives 500 MB per referral on Basic, up to 16 GB, and 1 GB on paid plans, up to 32 GB. The bank in a widely cited study paid a 25 euro voucher.
 
-### Are referred customers more valuable?
+**Are referred customers more valuable?**
+In the best-known study, yes. Referred customers at a German bank were about 18% less likely to churn and worth about 16% more over six years, a return of about 60% on the reward.
 
-The best evidence says yes. A study of about 10,000 customers at a German bank found referred customers were at least 16% more valuable over six years, with lower churn.
+**Do affiliate and referral programs need disclosures?**
+Yes, in the US. The FTC expects anyone paid or given a perk for a recommendation to disclose it clearly and close to the recommendation. Vague labels like "affiliate link" alone likely aren't enough.
 
-### Do affiliate and referral programmes need disclosures?
+**Can one company run all three?**
+Yes, and most mature companies do, but run them separately. They need different terms, tools, owners and measures, and mixing them leads to paying twice for the same customer.
 
-Yes. In the US, the FTC expects paid relationships to be disclosed clearly and close to the recommendation, and advertisers to train and monitor their network. Regulated products may have extra rules.
-
-## Sources and notes
-
-- [Performance Marketing Association, Industry Study 2025](https://thepma.org/pma-study-affiliate-marketing-industry-grows-49-8-to-13-63-b-outpacing-e-commerce-growth-by-2x/), 18 June 2025. Trade association research with London Research; methodology not stated in the release.
-- [Schmitt, Skiera and Van den Bulte, Referral Programs and Customer Value](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Schmitt-Skiera-vandenBulte-2011-Referral-Programs-Customer-Value.pdf), Journal of Marketing, 2011. Academic study of one German bank, 2006 to 2008.
-- [Baylor University Keller Center, Referral reward programs and referral likelihood](https://kellercenter.hankamer.baylor.edu/news/story/2008/insider-referral-reward-programs-and-referral-likelihood), 2008. Secondary summary of Ryu and Feick's Journal of Marketing experiments.
-- [Edelman and Brandi, Risk, Information, and Incentives in Online Affiliate Marketing](https://www.benedelman.org/risk-information-and-incentives-in-online-affiliate-marketing/), Journal of Marketing Research 52(1), 2015. Academic study of affiliate program management.
-- [FTC, Endorsement Guides: What People Are Asking](https://consumer.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking), last updated July 2025. US staff guidance, not a rule.
-- The comparison table and the selection question are **lowob**'s framework.
-
-## Related research
-
-- [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
-- [Referral Partners Without Leakage](https://lowob.com/research/referral-partners-without-leakage/)
-- [What Is a Partner Program?](https://lowob.com/research/what-is-a-partner-program/)
-- [Build an Affiliate Program Without Paying for Coupon Leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/)
-- [The Build Order for Industrial Distribution](https://lowob.com/research/the-build-order-for-industrial-distribution/)
-- [A Distribution Plan for a Product the Platforms Restrict: One Fintech Company, Ninety Days.](https://lowob.com/research/restricted-category-distribution-worked-example/)
+**Which program should I start first?**
+Start with whoever already sends you customers. List your last 20 customers and note who first told each one about you: customers point to referrals, publishers to affiliates, other companies to partners.
 
 ## Next move
 
-List the last twenty customers who arrived through someone else and tag each as publisher, company partner or customer referral. The largest group tells you which programme to build properly first.
+Run the last-20-customers exercise this week. If partners come out on top, read [how to run referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) and compare [partner ecosystem platforms](https://lowob.com/research/partner-ecosystem-platforms/). If affiliates win, start with [building an affiliate program without paying for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/).
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Retitled for "referral program vs affiliate program"; added a sourced payout table (Amazon, HubSpot, Shopify, Dropbox); a worked example; when-to-use guidance; a disclosure checklist; expanded FAQ. Kept all original sources.
+- 2026-11-28: Edited and fact-checked before launch: rechecked every payout against Amazon, HubSpot, Shopify and Dropbox pages, the PMA study, the bank study and FTC guidance (all current); added Shopify Plus bounty and affiliate payment conditions; corrected the live-stream disclosure line to match FTC guidance; tightened the answer block; added an eighth FAQ; added visual direction.
+- 2026-11-17: Updated.
+
+## Sources
+
+- [Amazon Associates: standard commission income rates](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ)
+- [HubSpot: Affiliate program](https://www.hubspot.com/partners/affiliates)
+- [Shopify Help Center: Affiliate earnings](https://help.shopify.com/affiliates/earnings)
+- [Shopify Help Center: Shopify Partner earnings](https://help.shopify.com/en/partners/how-to-earn)
+- [Dropbox Help: How much free referral space can I earn?](https://help.dropbox.com/storage-space/how-much-free-space)
+- [Performance Marketing Association: Industry Study 2025 (Jun 18, 2025)](https://thepma.org/pma-study-affiliate-marketing-industry-grows-49-8-to-13-63-b-outpacing-e-commerce-growth-by-2x/)
+- [Schmitt, Skiera and Van den Bulte: Referral Programs and Customer Value, Journal of Marketing (2011)](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Schmitt-Skiera-vandenBulte-2011-Referral-Programs-Customer-Value.pdf)
+- [Baylor University Keller Center: Referral reward programs and referral likelihood (2008)](https://kellercenter.hankamer.baylor.edu/news/story/2008/insider-referral-reward-programs-and-referral-likelihood)
+- [Edelman and Brandi: Risk, Information, and Incentives in Online Affiliate Marketing, Journal of Marketing Research 52(1), 2015](https://www.benedelman.org/risk-information-and-incentives-in-online-affiliate-marketing/)
+- [FTC: Endorsement Guides, What People Are Asking](https://consumer.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

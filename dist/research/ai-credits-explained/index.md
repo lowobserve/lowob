@@ -1,118 +1,158 @@
-# AI Credits Explained: How Credit-Based Pricing Works and How to Budget
+# AI Credits Explained: What One Costs, How They Burn, and How to Budget
 
 Source: https://lowob.com/research/ai-credits-explained/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: AI credits are a prepaid or metered currency that a vendor converts into AI work at its own burn rates. They let one price cover many features, and they move forecasting risk to the buyer. Budget by converting credits into cost per task, and negotiate rollover, true-up and alerts before you commit.
+> Summary: What an AI credit is, what one costs at Salesforce, Microsoft and HubSpot, how credits burn per action, how outcome pricing compares, and how to negotiate. With worked examples.
 
-AI credits are a currency a vendor sells in bulk and burns per AI action: Salesforce, for example, sells 100,000 Flex Credits for $500 and charges 20 credits, or $0.10, per agent action, as listed in November 2026. Credits let one price cover many features. They also make the bill harder to read, because the vendor sets the burn rates.
+<section id="answer">
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
+**An AI credit is a vendor's own unit of currency for AI features: you buy credits, and the vendor deducts a set number every time an agent or feature does something.** What one credit costs ranges from half a cent to a cent, but the number that matters is the cost per task, which is the credit price times how many credits the task burns.
 
-Credits are one form of usage-based pricing, which **lowob**'s pricing hub, [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), compares with seats and outcomes. The general case for metering is in [what usage-based pricing for AI is](https://lowob.com/research/what-is-usage-based-pricing-for-ai/). This page covers the credit mechanics and how to budget for them.
+</section>
 
-## What are AI credits?
+**IN SHORT:** Every credit model has three numbers: the price per credit, the burn rate per action, and the effective price per action. Vendors publish the first, sometimes the second, and rarely the third. Work it out yourself, convert it to cost per finished task, and negotiate rollover and overage terms before you prepay.
 
-AI credits are units a buyer purchases in advance or pays for as used, which the vendor then deducts at different rates for different AI activities. The credit is an exchange rate between money and work, set by the vendor.
+## Key facts
 
-A credit model has three numbers. The purchase price says what a credit costs. The burn rate says how many credits an activity uses. The effective unit price is the first multiplied by the second. Vendors usually publish the first, sometimes the second, and rarely the third.
-
-## How much do AI credits cost?
-
-Published credit prices range from about $0.005 to $0.008 per credit at Salesforce and Microsoft, but burn rates differ, so the per-credit price says little on its own. The table shows what each vendor published on the pages checked on 16 November 2026.
-
-| Vendor and credit | Purchase price | Burn rate | Effective unit price | Rollover and expiry |
-| --- | --- | --- | --- | --- |
-| Salesforce Flex Credits | $500 per 100,000 ($0.005 each) | 20 per action; 30 per voice action | $0.10 per action; $0.15 per voice action | Unused credits do not roll over into later terms |
-| Microsoft Copilot Credits (Copilot Studio pack) | $200 per pack of 25,000 per month (about $0.008 each) | "A varying number" by usage; rates not on the pricing page | Not published on the page | Not stated on the pages checked |
-| Microsoft Copilot Credits (prepaid plan) | Up to 20% saving for paying up front | As above | Not published on the page | Pay-as-you-go cover when prepaid credits run out |
-| OpenAI ChatGPT Business workspace credits | Not stated in the help article | Extend usage beyond included rate limits | Not published in the article | Not stated |
-
-Two contrasts help. Anthropic's Claude Enterprise plan, as listed on 16 November 2026, charges a seat price plus usage "at API rates" instead of credits, so the unit is the token. And Salesforce's per-user add-on, at $125 per user per month, gives unmetered employee use with no credits at all. The same vendor can sell both.
-
-## Why are vendors moving to credits?
-
-Credits let a vendor price many AI features with one currency and change the burn rates without rewriting the price list. Poyar found AI credit models grew 126% year on year in 2025, and that roughly one in two companies above $50 million in annual recurring revenue planned to introduce credits in 2026.
-
-Metronome, a billing vendor that has catalogued more than 50 AI companies, wrote in April 2026 that "nearly every category" in its index features some version of a credit model. It also recorded a move the other way: Windsurf replaced a credit-based system with fixed usage quotas across a tier structure. Credits are popular with sellers and not always kept.
-
-Microsoft describes Copilot Credits as "a common currency for eligible Microsoft services with usage-based billing", per its documentation updated on 3 November 2026. The benefit to the vendor is flexibility. The cost to the buyer is that one currency spread across many services is harder to forecast.
-
-## How do you budget for AI credits?
-
-Convert credits into tasks: tasks per month, multiplied by actions per task, by credits per action and by the credit price. Then add a buffer and test it against a month of real use.
-
-The example is illustrative and uses Salesforce's published rates. A service team expects 2,000 agent conversations a month, each taking four actions.
-
-| Line | Figure |
+| | |
 | --- | --- |
-| Actions per month | 2,000 conversations x 4 actions = 8,000 |
-| Credits per month | 8,000 x 20 = 160,000 |
-| Monthly cost at $500 per 100,000 | $800 |
-| Annual prepaid commitment | 1.92 million credits, $9,600 |
-| If real use is 30% lower | 576,000 credits unused, $2,880 lost if they do not roll over |
-| Same volume at $2 per conversation | $4,000 a month |
+| What a credit is | A vendor-defined unit deducted per AI action |
+| Cheapest list price per credit we track | Salesforce Flex Credits, $0.005 |
+| Typical cost of one agent action | About $0.04 (Microsoft) to $0.10 (Salesforce) |
+| Common outcome price for support AI | $0.99 per outcome (Fin); reported $1.50 to $2.00 per automated resolution (Zendesk) |
+| Rollover | Often none: Salesforce Flex Credits don't roll over; HubSpot Credits reset monthly |
+| The number to compare | Cost per finished task, not price per credit |
+| Last checked | November 28, 2026 |
 
-The example shows why credits can be cheaper than per-conversation pricing and why they carry forecasting risk. Salesforce's page says Flex Credits and Conversations "will not be supported in the same org", so a buyer cannot hedge by mixing both. Size the first commitment below forecast, and pay for the rest as you go.
+## How do AI credits work?
 
-Keep the budget honest. Measure actions per task in a pilot rather than accepting a vendor average. Set alerts at 50%, 75% and 90% of the monthly budget; Microsoft's pricing page says administrators manage spending in Cost Management in the Microsoft 365 admin center. And recalculate cost per task each month, since burn rates can change.
+You get credits in one of three ways: included with a subscription, bought in packs or commitments, or charged per credit as you go. Each AI action has a published or negotiated burn rate. When an agent answers, acts or processes a document, the vendor deducts that many credits.
 
-## What should you negotiate in a credit contract?
+Vendors like credits because one currency covers many features, and they can change burn rates without rewriting a price list. Buyers find them hard to budget because the unit has no meaning outside that vendor.
 
-Rollover, true-up, overage rate and notice of burn-rate changes. Salesforce's page sets some useful precedents: "There is no overage penalty", usage beyond the entitlement is billed monthly in arrears at the contracted rate, and its Pre-Commit option includes a "True-up at term end if usage is below commitment".
+> **The three numbers to ask for:** price per credit, credits burned per action, and effective price per action. If a vendor can't give you the third, work it out from the first two before you sign.
 
-Ask for the burn rate of every action you expect to use, in the order form, and for notice before any change. [How to negotiate an AI software contract](https://lowob.com/research/how-to-negotiate-an-ai-software-contract/) covers the clauses in order.
+## What does one AI credit cost? Vendor by vendor
 
-## lowob takeaways
+| Vendor and unit | Price per unit | How it burns | Effective price | Notes |
+| --- | --- | --- | --- | --- |
+| **Salesforce Flex Credits** | $500 per 100,000 credits ($0.005 each) | Agent action: 20 credits. Voice action: 30 credits | $0.10 per agent action; $0.15 per voice action | Unused credits don't roll over. Per-user unmetered add-on also offered at $125 per user per month |
+| **Microsoft Copilot Credits** (Copilot Studio) | Pack of 25,000 credits a month for $200 (about $0.008 each); pay as you go also offered | Classic answer: 1. Generative answer: 2. Agent action: 5. Tenant graph grounding: 10. Agent flow actions: 13 per 100. Content processing: 8 per page | About $0.016 per generative answer; $0.04 per agent action | Many uses are not charged for users with a Microsoft 365 Copilot license |
+| **HubSpot Credits** | $0.010 per credit pay as you go; $9.00 per 1,000 on annual billing | 50 per conversation resolved; 10 per smart properties run; 100 per recommended outreach for one lead; 25 to 200 per dataset action | About $0.45 to $0.50 per resolved conversation; $0.90 to $1.00 per recommended outreach | Included monthly on the Customer Platform: 500 (Starter), 5,000 (Professional), 10,000 (Enterprise); credits reset monthly |
+| **Fin (formerly Intercom)** | $0.99 per outcome | One outcome per conversation, however many actions | $0.99 per resolved conversation or configured handoff | Outcome pricing, not credits |
+| **Zendesk AI agents** | Per automated resolution; rates reported by third parties | One automated resolution per qualifying conversation | Reported $1.50 committed, $2.00 pay as you go | Overages reportedly billed automatically with no cap since January 2026 |
+| **Anthropic Claude Enterprise** | Seat price plus usage at API rates | Tokens, not credits | Depends on model and prompt size | No credit layer |
 
-- **A credit is an exchange rate the vendor sets.** Ask for purchase price, burn rate and effective unit price.
-- **Prepaid credits carry forecasting risk.** Unused Salesforce Flex Credits do not roll over.
-- **Commit below forecast.** Pay as you go for the rest until a month of real use is measured.
-- **Compare on cost per task.** Credit prices are not comparable across vendors; completed tasks are.
+Rates checked November 28, 2026 (Salesforce from our November 16 check). Vendors change burn rates; their own pages win.
+
+## The same job, priced five ways
+
+Here's one support conversation that an AI agent resolves on its own, using two generative answers and one action. This is an illustration: your mix of actions will differ.
+
+| Vendor | How we counted it | Cost per resolved conversation |
+| --- | --- | --- |
+| Microsoft Copilot Studio | 2 generative answers (4 credits) + 1 agent action (5 credits) = 9 credits at $0.008 | About $0.07 |
+| Salesforce Flex Credits | 1 agent action at 20 credits, assuming answers are counted as actions; 3 actions would be 60 credits | $0.10 to $0.30 |
+| HubSpot | 50 credits per conversation resolved | $0.45 to $0.50 |
+| Fin | 1 outcome | $0.99 |
+| Zendesk (reported) | 1 automated resolution | $1.50 to $2.00 |
+
+Two lessons. First, a cheap credit can still mean an expensive task, and the reverse. Second, the AI fee is rarely the whole bill: most of these also need seats on the underlying platform.
+
+## How to budget for credits
+
+Turn credits into tasks:
+
+```
+monthly credits = tasks per month × actions per task × credits per action
+monthly cost    = monthly credits × price per credit
+```
+
+**Worked example (Salesforce rates):** 2,000 conversations a month, four agent actions each, 20 credits per action = 160,000 credits, about $800 a month. If usage comes in 30% below what you prepaid on an annual commitment, the unused credits are worth about $2,880 a year and don't roll over.
+
+**Worked example (Microsoft rates):** an internal helpdesk agent with 900 sessions a day, each with 4 classic answers and 2 generative answers, uses (4×1 + 2×2) × 900 = 7,200 credits a day, about 216,000 a month, roughly $1,700 to $2,200 depending on how you buy.
+
+**Worked example (HubSpot rates):** 1,500 resolved conversations a month at 50 credits = 75,000 credits. A Professional account on the Customer Platform includes 5,000, so 70,000 are billed: about $630 to $700 a month.
+
+## What drives the bill up
+
+- **Retries and long conversations.** Every extra answer or action burns more credits.
+- **Grounding and reasoning.** Microsoft charges 10 credits for tenant graph grounding per message, and reasoning models add a premium meter.
+- **Automations that run on their own.** Scheduled workflows burn credits whether anyone is watching or not.
+- **Generous outcome definitions.** If silence counts as a resolution, abandoned chats get billed.
+- **Burn-rate changes.** Vendors can change how many credits an action costs. Ask for notice in the contract.
+
+## How to negotiate credits
+
+| Term | What to ask for |
+| --- | --- |
+| Rollover | Unused credits carry over at least one quarter |
+| Commit level | Commit below forecast; pay as you go for the rest |
+| Overage rate | Same rate as committed, or a cap on monthly overage |
+| Burn-rate changes | 90 days' notice and a right to exit if effective price rises |
+| True-up | Annual, not monthly, so you can average out spikes |
+| Usage controls | Feature-level limits and alerts (HubSpot and Fin both offer caps) |
+| Outcome definition | Written into the order form, with a way to dispute counts |
+
+## What we'd do
+
+1. Ask every vendor for price per credit, burn rate per action, and effective price per action.
+2. Price your top three tasks in each vendor's units, then compare cost per finished task.
+3. Run a month on pay as you go before you commit.
+4. Commit to about 70% of what that month shows, and negotiate rollover.
+5. Set usage caps and alerts on day one.
 
 ## Common questions
 
-### What are AI credits?
+**What is an AI credit?**
+A unit of a vendor's own currency for AI features. You buy credits in bulk or pay as you go, and the vendor deducts a set number each time an AI feature or agent does something.
 
-AI credits are a vendor-defined currency bought in advance or paid as used, which the vendor deducts at different rates for different AI activities. Salesforce sells 100,000 Flex Credits for $500 and burns 20 per agent action, so each action costs $0.10, as listed in November 2026. The burn rate, not the credit price, decides what a task costs.
+**How much is one AI credit?**
+It depends on the vendor, so a credit price alone tells you little. Salesforce Flex Credits cost $0.005 each, Microsoft Copilot Credits about $0.008 in a 25,000-credit pack, and HubSpot Credits $0.01 pay as you go or $0.009 on annual billing.
 
-### How much do Microsoft Copilot Credits cost?
+**How much does an AI credit cost per action?**
+Multiply the credit price by the burn rate. A Salesforce agent action burns 20 credits, about $0.10. A Microsoft Copilot Studio agent action burns 5 credits, about $0.04. A HubSpot resolved conversation burns 50 credits, about $0.50.
 
-Microsoft's Copilot Studio pricing page, checked in November 2026, sells capacity packs of 25,000 Copilot Credits for $200 a month, about $0.008 per credit. A prepaid plan offers savings of up to 20%, and pay-as-you-go needs no up-front commitment. The page does not list how many credits each feature uses.
+**Can AI credits be negotiated as well as seat price?**
+Yes, and the terms around credits often matter more than the price: rollover of unused credits, the overage rate, true-up timing and notice before burn rates change.
 
-### Do unused AI credits roll over?
+**What are AI credit overages?**
+Charges for usage beyond what you bought or were given. HubSpot bills usage above your monthly limit per credit on pay as you go; Zendesk reportedly auto-bills automated resolutions above your allowance with no cap.
 
-It depends on the contract. Salesforce's pricing page, checked in November 2026, says unused Flex Credits do not roll over into later subscription terms. Zendesk's help centre says unused automated resolutions do not roll over to the next usage period. Negotiate rollover, a smaller commitment, or a true-up before signing a prepaid amount.
+**Do unused credits roll over?**
+Often not. Salesforce Flex Credits don't roll over, and HubSpot Credits reset every month. Ask before you prepay.
 
-### Are AI credits cheaper than per-seat pricing?
+**Is per-resolution pricing better than credits?**
+It's easier to budget against a business outcome, but you pay for what the vendor counts as a resolution. Read the definition: Fin counts a conversation where no further help is requested after the last AI answer.
 
-Sometimes. Credits are cheaper when usage is low or uneven across users, and dearer when a few heavy users or agents run many actions. Convert both offers into cost per completed task for your own volumes. Salesforce, for example, sells unmetered Agentforce add-ons at $125 per user per month beside its credit option.
-
-## Sources and notes
-
-- [Salesforce, Agentforce pricing](https://www.salesforce.com/in/agentforce//pricing), accessed 16 November 2026. Vendor pricing page; source of burn rates, rollover, overage and true-up terms; subject to change.
-- [Microsoft, Copilot Studio plans and pricing](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio), accessed 16 November 2026. Vendor pricing page; per-feature rates not shown.
-- [Microsoft Learn, Copilot Credits overview](https://learn.microsoft.com/microsoft-copilot-studio/copilot-credits-overview), last updated 3 November 2026. Vendor documentation.
-- [Microsoft, Microsoft 365 Copilot plans and pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), accessed 16 November 2026. Vendor pricing page; source of the Cost Management note.
-- [OpenAI Help Center, ChatGPT Business](https://help.openai.com/en/articles/8792828), accessed 16 November 2026. Vendor documentation; credit prices not stated.
-- [Anthropic, Claude pricing](https://claude.com/pricing), accessed 16 November 2026. Vendor pricing page.
-- [Zendesk Help Center, Upgrading from automated resolutions to resolution allowances](https://support.zendesk.com/hc/en-us/articles/10479528943130), accessed 16 November 2026. Vendor documentation; example prices are placeholders.
-- [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), 13 May 2026. Newsletter survey supported by Metronome; self-reported.
-- [Metronome, 2026 trends from cataloging 50+ AI pricing models](https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models), 2 April 2026. Billing-vendor analysis.
-- The budget example is **lowob**'s illustration; conversation volume, actions per conversation and the 30% shortfall are assumptions.
-
-## Related research
-
-- [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/)
-- [What Is Usage-Based Pricing for AI?](https://lowob.com/research/what-is-usage-based-pricing-for-ai/)
-- [How to Negotiate an AI Software Contract: Caps, Credits and Outcome Terms](https://lowob.com/research/how-to-negotiate-an-ai-software-contract/)
-- [How Much Does an AI Agent Cost? Build, Buy and Run Costs in 2026](https://lowob.com/research/how-much-does-an-ai-agent-cost/)
-- [AI Pricing Statistics 2026: Models, Price Points and Trends](https://lowob.com/research/ai-pricing-statistics-2026/)
+**How do I compare AI credit prices across vendors?**
+Convert everything to cost per finished task, using your own mix of actions. Credit prices aren't comparable on their own because each vendor defines a credit differently.
 
 ## Next move
 
-For one credit-billed tool, ask the vendor for the burn rate of the three actions you use most, then divide last month's credit spend by tasks completed. If no one can produce the task count, set it up before the next commitment.
+Pick your highest-volume AI task and price it in two vendors' units this week, using the formula above. If it's an AI feature you sell rather than buy, read [how outcome-based pricing for AI works](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/).
 
-[Start a conversation](https://lowob.com/contact/)
+
+
+## Changelog
+
+- 2026-11-28: Added HubSpot, Fin and Zendesk; Microsoft burn rates; a cost-per-task comparison; two new worked examples; negotiation table; FAQ from search queries.
+- 2026-11-16: Prices checked.
+
+## Sources
+
+- [Salesforce: Agentforce Flex Credits (from our Nov 16 check)](https://www.salesforce.com/agentforce/pricing/)
+- [Microsoft Learn: Copilot Studio billing rates](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management)
+- [Microsoft licensing guidance: Copilot Studio](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)
+- [HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits)
+- [HubSpot pricing: credit rates](https://www.hubspot.com/pricing/suite)
+- [HubSpot Knowledge Base: understand HubSpot Credits and billing](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
+- [Intercom Help: Fin AI Agent outcomes](https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions)
+- [eesel: Zendesk AI pricing (reported per-resolution rates)](https://eesel.ai/blog/zendesk-ai-pricing/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

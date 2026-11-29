@@ -1,0 +1,162 @@
+# Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector
+
+Source: https://lowob.com/research/vector-databases-compared/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Function: Strategy
+Research checked: 2026-11-28
+
+> Summary: Pinecone, Weaviate, Qdrant and pgvector compared on scale, filtering, hybrid search and price, with a decision tree. Start in the database you already run.
+
+<section id="answer">
+
+**Pinecone is the most hands-off vector database, Weaviate the strongest at built-in hybrid search, Qdrant the strongest at heavy filtering and self-hosting, and pgvector the right start if you already run Postgres.** Most teams under about 10 million vectors should start in the database they already have, and move only when tests on their own data say so.
+
+</section>
+
+**IN SHORT:** A vector database stores embeddings (lists of numbers that capture meaning) and finds the nearest ones fast. All four here do that well enough for most products; they differ on who runs it, how filtering and keyword search work, and how you pay. This comparison is based on vendor documentation, GitHub pages and public pricing as of November 2026, not hands-on testing.
+
+## Key facts
+
+| | |
+| --- | --- |
+| Compared | Pinecone, Weaviate, Qdrant, pgvector |
+| Open source | Weaviate (BSD-3-Clause, written in Go), Qdrant (Apache 2.0, Rust), pgvector (Postgres extension, v0.8.7) |
+| Managed only | Pinecone |
+| Free tiers | Pinecone Starter (2 GB); Weaviate Free (100,000 objects); Qdrant free cluster (1 GB RAM, 4 GB disk) |
+| Entry paid plans | Pinecone Builder $20 a month flat, Standard $50 a month minimum; Weaviate Flex $45 a month minimum |
+| pgvector index limit | 2,000 dimensions (vector), 4,000 (halfvec) |
+| GitHub stars (November 2026) | Qdrant about 35.4k; pgvector about 23.5k; Weaviate about 16.8k |
+| Basis | Vendor pricing pages, docs and GitHub, checked November 28, 2026 |
+
+## Why start in the database you already run?
+
+Because the hard part of retrieval is rarely the vector math. It's keeping embeddings in sync with the source data, applying permissions and filters, and joining results back to the rest of your records. If your product data already lives in Postgres, pgvector does all of that in one place: one backup, one access model, plain SQL joins, no second vendor.
+
+Adding a dedicated vector database means a sync pipeline, a second set of permissions and a second bill. That's worth it when Postgres stops meeting your needs, not before. Our rule of thumb is about 10 million vectors, but treat it as a prompt to test, not a hard line. The real signal is your own recall and latency numbers with your real filters. For the basics, see [what a vector database is](https://lowob.com/research/what-is-a-vector-database/) and [what embeddings are](https://lowob.com/research/what-are-embeddings/).
+
+If you already know this: the line moves with dimensions and filters more than with row count. A 3,000-dimension model, multi-tenant filters and frequent re-embedding will hit Postgres limits well before a 768-dimension model on a static corpus does.
+
+## Side-by-side comparison
+
+We don't publish speed benchmarks here. Vendor benchmarks are run by the vendors, and results swing with hardware, dimensions and filters. This table compares what each product documents on the four things that decide fit.
+
+<section id="compare">
+
+| | Pinecone | Weaviate | Qdrant | pgvector |
+| --- | --- | --- | --- | --- |
+| **Scale model** | Managed serverless; storage billed per GB; Dedicated Read Nodes for steady high read loads | Open source or managed; up to 1,000 collections on Flex; built-in multi-tenancy | Open source or managed; horizontal sharding and replication; resize without downtime | Scales with your Postgres instance; HNSW or IVFFlat indexes |
+| **Filtering** | Metadata or text-match filters narrow candidates before ranking, in one request | Filtering combined with vector and keyword search | Rich JSON payload filters: keyword, full-text, numeric range, geo, with must, should and must_not | SQL `WHERE`; since v0.8.0, iterative index scans stop filtered queries returning too few rows |
+| **Hybrid search** | Full-text plus dense in one index on all plans; or client-side fusion with RRF | BM25 keyword plus vector, natively | Sparse plus dense vectors, fused with RRF or DBSF | Postgres full-text search plus pgvector, merged with RRF or a cross-encoder |
+| **Built-in embedding** | Yes (integrated embedding) | Yes (vectorizer modules for OpenAI, Cohere, Hugging Face, Google); $0.025 to $0.065 per million tokens on cloud | Free cloud inference on selected models | No; bring your own vectors |
+| **Cost** | Free Starter; Builder $20/month; Standard $50/month minimum, $0.33/GB/month storage, $16 to $18 per million read units | Free tier; Flex from $45/month, from $0.00465 per million vector dimensions and $0.12/GiB storage; Premium from $400/month | Free 1 GB cluster; Standard billed hourly on vCPU, memory and storage (rates via calculator); Premium has an unstated minimum | Free extension; you pay for the Postgres instance |
+| **License** | Proprietary | BSD-3-Clause | Apache 2.0 | Open source (see repository license) |
+
+</section>
+
+Two details the fluent reader will care about. First, pgvector's approximate indexes apply `WHERE` filters after the index scan, so a narrow filter used to return fewer results than you asked for. Iterative index scans, added in 0.8.0, fix that, but you have to turn them on. Second, Pinecone's docs note that a legacy index converted to its document search can't run a combined dense and sparse query in one request, because a document search ranks by one scoring type per request. Check which index type you're on before you plan hybrid search.
+
+## Which one should you pick?
+
+Start with Postgres, and move only for a reason you can name. The decision tree below is how we'd run it.
+
+![Decision tree for choosing between pgvector, Pinecone, Weaviate and Qdrant](https://lowob.com/research/vector-databases-compared/lowob-vector-database-decision-tree.svg)
+
+| If this is you | Pick | Why |
+| --- | --- | --- |
+| You run Postgres, under about 10 million vectors, recall and latency fine | **pgvector** | One database, SQL joins and filters, no new vendor |
+| No one on the team wants to run a database | **Pinecone** | Fully managed, usage-priced, free and $20 tiers to start |
+| Search mixes keywords (product codes, names) with meaning | **Weaviate** | Native BM25 plus vector hybrid, built-in embedding modules |
+| Heavy filtering by tenant, region, permissions or price | **Qdrant** | Rich payload filters, sparse plus dense fusion, Apache 2.0 for self-hosting |
+| Strict data residency or you must self-host | **Qdrant or Weaviate** | Both open source with managed and private options |
+
+The deeper question is whether you need vectors at all, or a graph of how your entities relate. See [vector database vs knowledge graph](https://lowob.com/research/vector-database-vs-knowledge-graph/).
+
+## What does it cost at 1 million and 10 million vectors?
+
+**Worked example (illustrative numbers, storage and minimums only):** 1,536-dimension embeddings stored as 32-bit floats take 6,144 bytes each, so 1 million vectors are about 6 GB of raw vectors and 10 million about 61 GB, before indexes and metadata.
+
+| | 1 million vectors (about 6 GB) | 10 million vectors (about 61 GB) |
+| --- | --- | --- |
+| Pinecone Standard | Storage about $2 a month at $0.33/GB, so the $50 minimum applies | Storage about $20 a month; reads at $16 to $18 per million read units decide the bill |
+| Weaviate Flex | 1,536 million dimensions at a "from" rate of $0.00465 per million is about $7, so the $45 minimum applies | 15,360 million dimensions is about $71 at the "from" rate, plus storage |
+| Qdrant Standard | Size a cluster in the calculator; the free 1 GB RAM tier won't hold it uncompressed | Size in the calculator; quantization reduces memory |
+| pgvector | Your existing Postgres, if it has the memory for the index | A bigger instance, or `halfvec` to roughly halve vector storage |
+
+The point: at 1 million vectors, storage is close to free everywhere and minimums decide the bill. At 10 million, query volume and memory decide it. Neither number is large next to the engineering time a second database costs.
+
+## lowob scores
+
+We score each tool out of 5 on five equal criteria: fit for a team under 10 million vectors, filtering, hybrid search, operational effort, and pricing clarity. Scores are based on vendor documentation, GitHub pages and public pricing as of November 2026, not hands-on use.
+
+| Tool | Score | Best for | Why |
+| --- | --- | --- | --- |
+| pgvector | 4.5 | Teams already on Postgres | No new system, SQL filters and joins, iterative scans fixed the filtering gap; you tune it yourself |
+| Pinecone | 4.0 | Teams that want no database ops | Fully managed with clear published rates; proprietary, and reads add up at scale |
+| Weaviate | 4.0 | Hybrid keyword and semantic search | Native BM25 hybrid, embedding modules, open source; rates are "from" prices that vary by region and compression |
+| Qdrant | 4.0 | Filter-heavy and self-hosted workloads | Rich filters, Apache 2.0, strong quantization; cloud unit rates not published on the pricing page |
+
+## How we'd test it
+
+We haven't benchmarked these ourselves. This is the test we'd run before moving off Postgres:
+
+1. Take 100 real queries from your logs, with the filters users actually apply.
+2. Label the right answers for each, or use an exact (brute-force) search as the reference.
+3. Measure recall at 10 and p95 latency in pgvector with an HNSW index and iterative scans on.
+4. Run the same queries in one dedicated database on a free or trial tier.
+5. Add your heaviest filter (one tenant, one region) and measure again. This is where differences show.
+6. Price both at your expected query volume for a year, including the sync pipeline's engineering time.
+
+## What we'd do
+
+1. Count your vectors and dimensions today, and estimate them in 12 months.
+2. If you run Postgres, install pgvector, build an HNSW index and turn on iterative scans.
+3. Run the six-step test above with your real filters.
+4. Only if recall, latency or memory fail, trial the dedicated database the decision tree points to.
+5. Keep embeddings reproducible: store the model name and version next to every vector, so you can re-embed and switch later.
+
+## Common questions
+
+**Pinecone vs Weaviate: which is better?**
+Pinecone if you want a fully managed service with no clusters to run and usage-based pricing from a $50 monthly minimum on Standard. Weaviate if you want open source (BSD-3) with a managed option, built-in BM25 plus vector hybrid search and embedding modules, from $45 a month on Flex.
+
+**pgvector vs Pinecone: when should I switch?**
+Stay on pgvector while your queries return the right results fast enough on your own data, which for many teams covers millions of vectors. Consider Pinecone or another dedicated database when index builds, memory or filtered-query recall start to hurt, or when you don't want to tune Postgres.
+
+**What is the best vector database?**
+There isn't one best. pgvector is the best start if you already run Postgres. Pinecone is the least operational work. Weaviate is strong for hybrid search with built-in embedding. Qdrant is strong for heavy filtering and self-hosting.
+
+**Is pgvector good enough for production?**
+For many teams, yes. It supports HNSW and IVFFlat indexes, and since version 0.8.0 its iterative index scans fix the problem of filtered queries returning too few rows. Test recall and latency with your real filters before you commit.
+
+**Which vector databases are open source?**
+Weaviate (BSD-3-Clause), Qdrant (Apache 2.0) and pgvector, a Postgres extension, are open source. Pinecone is a proprietary managed service.
+
+**Do vector databases support hybrid search?**
+All four can. Weaviate combines BM25 keyword and vector search natively. Qdrant fuses sparse and dense results with RRF or DBSF. Pinecone supports full-text plus dense search on all plans. pgvector pairs with Postgres full-text search, merged with reciprocal rank fusion.
+
+**How much does a vector database cost?**
+Less than most teams expect at small scale. Pinecone and Weaviate both have free tiers; Pinecone Standard storage is $0.33 per GB a month and Weaviate Flex starts at $45 a month. The bigger costs are usually reads, embedding and the people who run it.
+
+**What's the maximum dimension pgvector can index?**
+2,000 dimensions for the standard vector type, 4,000 for halfvec, 64,000 for bit and 1,000 non-zero elements for sparsevec. If your embedding model outputs more than 2,000 dimensions, index it as halfvec.
+
+## Next move
+
+Run 100 real queries with their filters against pgvector this week and write down recall and p95 latency. If both are fine, you're done. Read [what a vector database is](https://lowob.com/research/what-is-a-vector-database/) and [vector database vs knowledge graph](https://lowob.com/research/vector-database-vs-knowledge-graph/) for the wider picture.
+
+## Changelog
+
+- 2026-11-28: First published.
+
+## Sources
+
+- [Pinecone: pricing](https://www.pinecone.io/pricing/)
+- [Pinecone docs: hybrid search](https://docs.pinecone.io/guides/search/hybrid-search)
+- [Weaviate: pricing](https://weaviate.io/pricing)
+- [Weaviate on GitHub](https://github.com/weaviate/weaviate)
+- [Qdrant: pricing](https://qdrant.tech/pricing/)
+- [Qdrant on GitHub](https://github.com/qdrant/qdrant)
+- [pgvector on GitHub](https://github.com/pgvector/pgvector)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

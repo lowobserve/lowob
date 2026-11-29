@@ -26,7 +26,7 @@ E = html.escape
 MONTHS = 'January February March April May June July August September October November December'.split()
 KINDS = {'grant': 'Grant', 'accel': 'Accelerator', 'pitch': 'Pitch competition', 'event': 'Event gate', 'research': 'Research deadline'}
 CONFS = {'confirmed': 'Confirmed', 'estimated': 'Estimated', 'tba': 'Date not published'}
-MARKETS = {'web3': 'Web3', 'ai': 'AI', 'both': 'AI and Web3', 'fintech': 'Fintech'}
+MARKETS = {'web3': 'web3', 'ai': 'AI', 'both': 'AI and web3', 'fintech': 'Fintech', 'funding': 'Funding'}
 BASE = '/research/ground-control/'
 SITE = 'https://lowob.com'
 
@@ -53,14 +53,15 @@ def main():
     gates = sorted(dl['items'], key=lambda x: (x['date'], x['name']))
     for g in gates:
         g['id'] = slug(g['date'] + '-' + g['name']); g['checked'] = g.get('checked', dl['checked'])
+    undated = dl.get('undated', [])
     upcoming = [g for g in gates if d(g['date']) >= today and g.get('status') != 'closed']
     closed = [g for g in gates if g not in upcoming]
     events = sorted(ev['items'], key=lambda x: (x['start'] or '9999', x['name']))
     for e in events: e['id'] = slug(e['name'])
-    ev_up = [e for e in events if not e['start'] or d(e['start']) >= today - timedelta(days=3)]
+    ev_up = [e for e in events if not e.get('archive') and (not e['start'] or d(e.get('end') or e['start']) >= today)]
     ev_past = [e for e in events if e not in ev_up]
     regs = rg['items']
-    for r in regs: r['id'] = slug(r['when'] + '-' + r['what'][:40])
+    for r in regs: r.setdefault('id', slug(r['when'] + '-' + r['what'][:40]))
     stories = sorted(news['items'], key=lambda x: x['date'], reverse=True)
     for st in stories: st.setdefault('id', re.sub(r'[^a-z0-9]+', '-', (st['date'] + '-' + st['headline']).lower()).strip('-')[:70])
     YEAR = str(today.year + 1 if today.month >= 10 else today.year)  # the watch year: next year from October
@@ -82,14 +83,15 @@ def main():
         if link and link not in e['links']: e['links'].append(link)
         for r in research or []: e['research'].add(r)
         if url and not e['url']: e['url'] = url
-    for g in gates:
+    for g in gates + undated:
         typ = 'Accelerator' if g['kind'] == 'accel' else 'Event organiser' if g['kind'] in ('event', 'pitch', 'research') else 'Funder'
         add(org_name(g['org']), typ, g['market'], KINDS[g['kind']], (f'{BASE}deadlines/#{g["id"]}', g['name']))
     for r in dl['rolling']:
         add(dr.get('rolling_funders', {}).get(r['name'], r['name']),
             'Accelerator' if r['kind'] == 'accel' else 'Funder', r['market'], 'Always-open programme', (f'{BASE}deadlines/#always-open', r['name']), url=r['url'])
     for e in events:
-        add(e['name'], 'Event', e['market'], 'Event', (f'{BASE}events/#{e["id"]}', e['name']), [e['source'].strip('/').split('/')[-1]], e['url'] or None)
+        related = [e['source'].strip('/').split('/')[-1]] if e['source'].startswith('/research/') else []
+        add(e['name'], 'Event', e['market'], 'Event', (f'{BASE}events/#{e["id"]}', e['name']), related, e['url'] or None)
     for v in dr['items']:
         add(v['name'], 'Vendor', v['market'], v['category'], None, v['research'])
     for c in dr.get('companies', []):
@@ -118,7 +120,7 @@ def main():
     last_checked = max(g['checked'] for g in gates)
     n_fresh = sum(1 for g in gates + dl['rolling'] if g.get('checked', dl['checked']) == last_checked)
 
-    def page(path, title, desc, h1, lead, body, ld_extra, index=True, crumb=None):
+    def page(path, title, desc, h1, lead, body, ld_extra, index=True, crumb=None, checked=None):
         url = SITE + path
         head = hub[:head_end]
         head = re.sub(r'<title>.*?</title>', f'<title>{E(title)} | lowob</title>', head)
@@ -142,7 +144,9 @@ def main():
                   f'<b class="c-confirmed">confirmed</b>, <b class="c-estimated">estimated</b> from the last cycle, or <b class="c-tba">date not published</b>. '
                   f'Check the source before you apply. {n_fresh} of {len(gates) + len(dl["rolling"])} records checked on {human(last_checked)}; each row shows its own check date.</p>'
                   f'<a class="gc-banner-cta" href="/#ground-control-beta">Get alerts: join the beta</a></div>')
-        hero = (f'<section class="detail-hero research-hero gc-hero"><span><strong>lowob</strong> GROUND CONTROL · BETA</span><h1>{h1}</h1><p>{lead}</p></section>'
+        checked_label = date.fromisoformat(checked).strftime('%B %-d, %Y') if checked else ''
+        checked_line = f'<p class="gc-sub">Checked <time datetime="{checked}">{checked_label}</time></p>' if checked else ''
+        hero = (f'<section class="detail-hero research-hero gc-hero"><span><strong>lowob</strong> GROUND CONTROL · BETA</span><h1>{h1}</h1><p>{lead}</p>{checked_line}</section>'
                 f'<nav class="gc-tabs" aria-label="Ground Control">{nav}</nav>{banner}')
         script = ('<script>(()=>{const now=new Date();now.setHours(0,0,0,0);document.querySelectorAll("[data-due]").forEach(el=>{const t=new Date(el.dataset.due+"T00:00:00");const n=Math.round((t-now)/864e5);'
                   'const c=el.querySelector(".gc-countdown");if(c)c.textContent=n<0?"closed":n===0?"today":n===1?"tomorrow":"in "+n+" days";if(n<0)el.classList.add("is-past");if(n>=0&&n<=30)el.classList.add("is-near")});'
@@ -185,9 +189,17 @@ def main():
     # ---------- deadlines (funding tracker)
     rolling = ''.join(f'<li class="gc-roll" data-gc-row data-kind="{r["kind"]}" data-market="{r["market"] if r["market"] != "both" else "ai web3 both"}" data-conf="rolling"><h3><a href="{E(r["url"])}" target="_blank" rel="noopener">{E(r["name"])}</a></h3>'
                       f'<p class="gc-org">{E(r["org"])}</p><p class="gc-amt">{E(r["amount"])}</p><p class="gc-detail">{E(r["detail"])}</p></li>' for r in dl['rolling'])
-    body = (filters([('kind', 'Type', [(k, KINDS[k]) for k in ['grant', 'accel', 'pitch', 'event', 'research']]),
-                     ('market', 'Market', [('ai', 'AI'), ('web3', 'Web3')]), ('conf', 'Date', list(CONFS.items()))])
+    spotlight = [g for g in upcoming if g.get('closes_this_week') and d(g['date']) <= today + timedelta(days=7)]
+    highlighted = ('<section class="gc-section"><h2 class="gc-h2">Closes this week</h2><ol class="gc-mini">' + ''.join(
+        f'<li><time datetime="{g["date"]}">{short(g["date"])}</time><a href="#{g["id"]}">{E(g["name"])}</a></li>'
+        for g in spotlight) + '</ol></section>') if spotlight else ''
+    waiting = ('<section class="gc-section"><h2 class="gc-h2">Dates not announced</h2><ul class="gc-rollgrid">' + ''.join(
+        f'<li class="gc-roll" id="{g["id"]}"><h3><a href="{E(g["url"])}">{E(g["name"])}</a></h3><p class="gc-detail">{E(g["detail"])}</p></li>'
+        for g in undated) + '</ul></section>') if undated else ''
+    body = (highlighted + filters([('kind', 'Type', [(k, KINDS[k]) for k in ['grant', 'accel', 'pitch', 'event', 'research']]),
+                     ('market', 'Market', [('ai', 'AI'), ('web3', 'web3'), ('fintech', 'Fintech')]), ('conf', 'Date', list(CONFS.items()))])
             + f'<div class="gc-section">{by_month(upcoming, gate_row, "date")}</div>'
+            + waiting
             + f'<section class="gc-section" id="always-open"><h2 class="gc-h2">Always open</h2><p class="gc-sub">No deadline to work against. Apply when ready.</p><ul class="gc-rollgrid">{rolling}</ul></section>'
             + f'<details class="gc-closed"><summary>Closed this cycle ({len(closed)})</summary><ol class="gc-list">{"".join(gate_row(g) for g in reversed(closed))}</ol></details>'
             + listing_box(f'{BASE}deadlines/', 'grant, accelerator or pitch competition') + downloads(['deadlines.csv', 'deadlines.json', 'deadlines.ics']))
@@ -197,32 +209,41 @@ def main():
                     f'{len(upcoming)} upcoming grant, accelerator and pitch competition deadlines for AI and Web3 founders, each with a date-confidence flag and source.',
                     'Funding deadlines.<br>Grants, accelerators, pitch competitions.',
                     f'{len(upcoming)} dated gates ahead and {len(dl["rolling"])} always-open programmes for AI and Web3 founders. Every date shows how sure we are of it and where it came from.',
-                    body, ld, index=deadlines_indexable, crumb='Deadlines and grants')
+                    body, ld, index=deadlines_indexable, crumb='Deadlines and grants', checked=dl.get('update_checked'))
 
     # ---------- events
     def ev_row(e):
-        loc = {"@type": "Place", "name": e['where']}
+        rank = f'<span>Ranked #{e["rank"]}</span>' if e['rank'] else ''
+        source_label = 'Why it ranks' if e['source'].startswith('/') else 'Source ↗'
         return (f'<li class="gc-row" id="{e["id"]}" data-gc-row data-market="{e["market"]}" ' + (f'data-due="{e["start"]}"' if e['start'] else '') + '>'
                 f'<div class="gc-date"><time' + (f' datetime="{e["start"]}"' if e['start'] else '') + f'>{short(e["start"]) if e["start"] else "TBC"}</time><span>{d(e["start"]).year if e["start"] else ""}</span><em class="gc-countdown"></em></div>'
                 f'<div class="gc-main"><h3>' + (f'<a href="{E(e["url"])}" target="_blank" rel="noopener">{E(e["name"])}</a>' if e['url'] else E(e['name'])) + f'</h3><p class="gc-org">{E(e["dates"])} · {E(e["where"])}</p>'
-                f'<p class="gc-chips"><span>{MARKETS[e["market"]]}</span><span>Ranked #{e["rank"]}</span></p><p class="gc-detail"><b>Best for:</b> {E(e["best_for"])}. <b>Watch out:</b> {E(e["watch"])}</p></div>'
-                f'<div class="gc-side"><a href="{e["source"]}">Why it ranks</a></div></li>')
+                f'<p class="gc-chips"><span>{MARKETS[e["market"]]}</span>{rank}</p><p class="gc-detail"><b>Best for:</b> {E(e["best_for"])}. <b>Watch out:</b> {E(e["watch"])}</p></div>'
+                f'<div class="gc-side"><a href="{E(e["source"])}">{source_label}</a></div></li>')
     ev_ld = [{"@type": "Event", "name": e['name'], "startDate": e['start'], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-              "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": e['where'], "address": e['where']}, **({"url": e['url']} if e['url'] else {})}
+              "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": e['where'], "address": e['where']},
+              **({"endDate": e['end']} if e.get('end') else {}), **({"url": e['url']} if e['url'] else {})}
              for e in ev_up if e['start']]
-    body = (filters([('market', 'Market', [('ai', 'AI'), ('web3', 'Web3')])]) + f'<div class="gc-section">{by_month(ev_up, ev_row, "start")}</div>'
-            + (f'<details class="gc-closed"><summary>Already happened ({len(ev_past)})</summary><ol class="gc-list">{"".join(ev_row(e) for e in ev_past)}</ol></details>' if ev_past else '')
+    archive_rows = ''.join(
+        f'<li class="gc-roll" id="{e["id"]}"><h3>{E(e["name"])}</h3><p class="gc-org">{E(e["dates"])} · {E(e["where"])}</p>'
+        f'<p class="gc-detail">{E(e["archive"])}</p></li>' if e.get('archive') else ev_row(e) for e in ev_past)
+    body = (filters([('market', 'Market', [('ai', 'AI'), ('web3', 'web3'), ('fintech', 'Fintech'), ('funding', 'Funding')])]) + f'<div class="gc-section">{by_month(ev_up, ev_row, "start")}</div>'
+            + (f'<section class="gc-section" id="archive"><h2 class="gc-h2">Archive</h2><ul class="gc-rollgrid">{archive_rows}</ul></section>' if ev_past else '')
             + listing_box(f'{BASE}events/', 'event') + downloads(['events.csv', 'events.ics']))
     page(f'{BASE}events/', 'AI and Crypto Events Worth the Trip, 2026 to 2027', f'{len(ev_up)} AI and crypto events ranked for deal-making, with dates, venues, who each suits and what to watch for.',
-         'Events worth the trip.', 'The AI and crypto events where deals get done, from our two rankings. Dates as organisers publish them; confirm before you book.', body, ev_ld, crumb='Events')
+         'Events worth the trip.', 'The AI and crypto events where deals get done. Confirm the dates with the organizer before you book.', body, ev_ld, crumb='Events', checked=ev.get('checked') if dl.get('update_checked') else None)
 
     # ---------- regulatory dates
     rrows = ''.join(f'<li class="gc-row" id="{r["id"]}" ' + (f'data-due="{r["date"]}"' if r['date'] else '') + f'><div class="gc-date"><time' + (f' datetime="{r["date"]}"' if r['date'] else '') + f'>{E(r["when"])}</time><em class="gc-countdown"></em></div>'
                     f'<div class="gc-main"><h3>{E(r.get("title") or r["what"])}</h3><p class="gc-org">Affects: {E(r["who"])}</p><p class="gc-detail">{E(r["what"])} <b>Do now:</b> {E(r["todo"])}</p></div>'
-                    f'<div class="gc-side"><a href="{r["source"]}">Full analysis</a></div></li>' for r in regs)
+                    f'<div class="gc-side"><a href="{E(r["source"])}">Full analysis</a>'
+                    + (f'<a href="{E(r["source_url"])}">Source ↗</a>' if r.get('source_url') and r["source_url"] != r["source"] else '')
+                    + '</div></li>' for r in regs)
+    regulation_summary = f'<p class="gc-section gc-detail">{E(rg["summary"])}</p>' if rg.get('summary') else ''
     page(f'{BASE}regulation/', 'AI Regulatory Dates to Watch Through 2027', 'The AI regulatory dates that matter for financial and commercial teams through 2027, with who each affects and what to do now.',
          'Regulatory dates.', 'What changes, who it affects and what to do now, from our regulatory tracker. Undated items are listed where we expect them.',
-         f'<ol class="gc-list gc-section">{rrows}</ol>' + downloads(['regulatory.csv']), [], crumb='Regulatory dates')
+         regulation_summary + f'<ol class="gc-list gc-section">{rrows}</ol>' + downloads(['regulatory.csv']), [], crumb='Regulatory dates',
+         checked=rg.get('checked') if dl.get('update_checked') else None)
 
     # ---------- directory
     groups = {}
@@ -284,9 +305,9 @@ def main():
     wcsv('deadlines.csv', [dict(g, kind=KINDS[g['kind']], conf=CONFS[g['conf']], market=MARKETS[g['market']], status=g.get('status', 'closed' if g in closed else 'upcoming')) for g in gates] +
          [dict(r, date='', conf='Always open', kind=KINDS[r['kind']], market=MARKETS[r['market']], status='rolling', checked=dl['checked']) for r in dl['rolling']],
          ['date', 'name', 'org', 'kind', 'market', 'conf', 'status', 'detail', 'amount', 'url', 'checked'])
-    (out / 'deadlines.json').write_text(json.dumps({'checked': last_checked, 'items': gates, 'rolling': dl['rolling']}, ensure_ascii=False, indent=1, default=str))
-    wcsv('events.csv', events, ['start', 'dates', 'name', 'where', 'market', 'rank', 'best_for', 'watch', 'url', 'source'])
-    wcsv('regulatory.csv', regs, ['when', 'date', 'what', 'who', 'todo', 'source'])
+    (out / 'deadlines.json').write_text(json.dumps({'checked': last_checked, 'items': gates, 'rolling': dl['rolling'], 'undated': undated}, ensure_ascii=False, indent=1, default=str))
+    wcsv('events.csv', events, ['start', 'end', 'dates', 'name', 'where', 'market', 'rank', 'best_for', 'watch', 'url', 'source', 'checked', 'archive'])
+    wcsv('regulatory.csv', regs, ['when', 'date', 'what', 'who', 'todo', 'source', 'source_url', 'checked'])
     wcsv('directory.csv', [{'name': e['name'], 'types': '; '.join(sorted(e['types'])), 'categories': '; '.join(sorted(e['cats'])), 'markets': '; '.join(sorted(e['markets'])), 'url': e['url'] or '', 'description': e.get('desc') or '',
                             'tracked': '; '.join(n for _, n in e['links']), 'research': '; '.join(f'{SITE}/research/{s}/' for s in sorted(e['research']))} for e in entities],
          ['name', 'types', 'categories', 'markets', 'description', 'url', 'tracked', 'research'])
@@ -295,14 +316,14 @@ def main():
         for it in items:
             s = it.get('date') or it.get('start')
             if not s: continue
-            day = d(s).strftime('%Y%m%d'); nxt_day = (d(s) + timedelta(days=1)).strftime('%Y%m%d')
+            day = d(s).strftime('%Y%m%d'); nxt_day = (d(it.get('end') or s) + timedelta(days=1)).strftime('%Y%m%d')
             desc = (it.get('detail') or f"{it.get('dates', '')} · {it.get('where', '')}").replace(',', '\\,').replace(';', '\\;')
             lines += ['BEGIN:VEVENT', f'UID:{it["id"]}@lowob.com', f'DTSTAMP:{today.strftime("%Y%m%d")}T000000Z', f'DTSTART;VALUE=DATE:{day}', f'DTEND;VALUE=DATE:{nxt_day}',
                       'SUMMARY:' + it['name'].replace(',', '\\,').replace(';', '\\;'), 'DESCRIPTION:' + desc[:600], f'URL:{it.get("url") or SITE + BASE}', 'END:VEVENT']
         return '\n'.join(lines + ['END:VCALENDAR']) + '\n'
     (out / 'deadlines.ics').write_text(ics(upcoming, 'lowob Ground Control: funding deadlines'))
     (out / 'events.ics').write_text(ics([e for e in ev_up if e['start']], 'lowob Ground Control: events'))
-    (out / 'ground-control.json').write_text(json.dumps({'built': today.isoformat(), 'deadlines': gates, 'rolling': dl['rolling'], 'events': events, 'regulatory': regs,
+    (out / 'ground-control.json').write_text(json.dumps({'built': today.isoformat(), 'deadlines': gates, 'rolling': dl['rolling'], 'undated': undated, 'events': events, 'regulatory': regs,
         'directory': [{'name': e['name'], 'types': sorted(e['types']), 'categories': sorted(e['cats']), 'markets': sorted(e['markets']), 'url': e['url'], 'research': sorted(e['research'])} for e in entities],
         'news': stories}, ensure_ascii=False, indent=1))
 

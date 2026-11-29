@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is AI Watermarking? The EU Marking Rule Explained</title><link href="https://lowob.com/research/what-is-ai-watermarking/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-ai-watermarking/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="AI watermarking embeds a machine-readable signal that content was AI-made. The techniques, the EU Article 50 dates, and who must mark or label what." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is AI Watermarking? The EU Marking Rule Explained" name="twitter:title"/><meta content="AI watermarking embeds a machine-readable signal that content was AI-made. The techniques, the EU Article 50 dates, and who must mark or label what." name="twitter:description"/><meta content="https://lowob.com/research/what-is-ai-watermarking/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is AI Watermarking? The EU Marking Rule Explained" property="og:title"/><meta content="AI watermarking embeds a machine-readable signal that content was AI-made. The techniques, the EU Article 50 dates, and who must mark or label what." property="og:description"/><meta content="https://lowob.com/research/what-is-ai-watermarking/" property="og:url"/><meta content="https://lowob.com/research/what-is-ai-watermarking/share.png" property="og:image"/><meta content="What Is AI Watermarking? The EU Marking Rule Explained" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is AI Watermarking? The EU Marking Rule Explained", "description": "AI watermarking embeds a machine-readable signal that content was AI-made. The techniques, the EU Article 50 dates, and who must mark or label what.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-ai-watermarking/", "url": "https://lowob.com/research/what-is-ai-watermarking/", "citation": ["https://artificialintelligenceact.eu/article/50/", "https://artificialintelligenceact.eu/article/99/", "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en", "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act", "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus", "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content", "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content", "https://www.jonesday.com/en/insights/2026/06/european-commission-publishes-final-code-of-practice-on-marking-and-labelling-aigenerated-content", "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html", "https://ai.google.dev/responsible/docs/safeguards/synthid?hl=en", "https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative", "https://www.loeb.com/en/insights/publications/2025/03/chinas-ai-labeling-measures-and-mandatory-national-standards-take-effect-september-1"], "image": "https://lowob.com/research/what-is-ai-watermarking/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is AI Watermarking? The EU Marking Rule Explained", "item": "https://lowob.com/research/what-is-ai-watermarking/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI watermarking?", "acceptedAnswer": {"@type": "Answer", "text": "A signal embedded in AI-generated content so software can later tell it was made by AI. It can sit in the file's metadata, in the pixels or audio themselves, or in the statistical pattern of generated text."}}, {"@type": "Question", "name": "Does the EU AI Act require watermarking?", "acceptedAnswer": {"@type": "Answer", "text": "It requires providers of generative AI systems to mark outputs in a machine-readable, detectable way, under Article 50(2). It doesn't name one technique; the Commission's Code of Practice expects at least two layers where needed, such as metadata plus a watermark."}}, {"@type": "Question", "name": "When does the EU marking rule apply?", "acceptedAnswer": {"@type": "Answer", "text": "From August 2, 2026 for generative systems placed on the market from that date. Systems already on the market before August 2, 2026 have until December 2, 2026, after the Digital Omnibus on AI added that grace period."}}, {"@type": "Question", "name": "What's the difference between watermarking and labeling?", "acceptedAnswer": {"@type": "Answer", "text": "Watermarking is machine-readable and mostly invisible, and it's the provider's job. Labeling is a visible notice for people, and under Article 50(4) it's the deployer's job for deepfakes and certain public-interest text."}}, {"@type": "Question", "name": "Can AI watermarks be removed?", "acceptedAnswer": {"@type": "Answer", "text": "Some can. Metadata can be stripped, and Google says its SynthID Text detector loses confidence when text is thoroughly rewritten or translated. That's why the Code of Practice asks for layered marking rather than one method."}}, {"@type": "Question", "name": "Is C2PA the same as a watermark?", "acceptedAnswer": {"@type": "Answer", "text": "No. C2PA Content Credentials are a signed provenance record attached to a file. They can be paired with an invisible watermark or fingerprint, called a soft binding, so the record can still be found if the metadata is removed."}}, {"@type": "Question", "name": "What are the fines for not marking AI content in the EU?", "acceptedAnswer": {"@type": "Answer", "text": "Breaches of Article 50 can be fined up to 15 million euros or 3% of worldwide annual turnover, whichever is higher. For SMEs and start-ups, the lower of the two applies."}}, {"@type": "Question", "name": "Do I need to label AI-generated marketing copy?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a general rule under the AI Act. The text-labeling duty covers AI text published to inform the public on matters of public interest, and it falls away if a human reviewed it and someone holds editorial responsibility."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/news.css?v=20261128"></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is AI Watermarking? The EU Marking Rule Explained</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 12-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>AI watermarking embeds a machine-readable signal in AI-generated images, audio, video or text so software can later detect that AI made it.</strong> In the EU, Article 50(2) of the AI Act requires providers of generative AI systems to mark outputs this way from August 2, 2026, with a grace period to December 2, 2026 for systems already on the market.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Watermarking is the machine-readable layer; labeling is the visible one. The EU puts marking on whoever provides the generative system and labeling on whoever publishes deepfakes or public-interest text. No single technique is good enough on its own, so plan for at least two layers.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The rule</td>
+<td>Article 50(2), EU AI Act (Regulation (EU) 2024/1689)</td>
+</tr>
+<tr>
+<td>Who it binds</td>
+<td>Providers of AI systems, including general-purpose ones, that generate synthetic audio, images, video or text</td>
+</tr>
+<tr>
+<td>Applies from</td>
+<td>August 2, 2026 (systems placed on the market from that date)</td>
+</tr>
+<tr>
+<td>Grace period</td>
+<td>Systems placed on the market before August 2, 2026: comply by December 2, 2026</td>
+</tr>
+<tr>
+<td>Source of the grace period</td>
+<td>Regulation (EU) 2026/1744, the Digital Omnibus on AI, in force July 27, 2026</td>
+</tr>
+<tr>
+<td>Code of Practice</td>
+<td>Final version published June 10, 2026; voluntary</td>
+</tr>
+<tr>
+<td>Maximum fine</td>
+<td>15 million euros or 3% of worldwide annual turnover, whichever is higher</td>
+</tr>
+<tr>
+<td>Other markets with similar rules</td>
+<td>China (since September 1, 2025); California (first phase since August 2, 2026)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-ai-watermarking-exactly">What is AI watermarking, exactly?</h2>
+<p>AI watermarking is any technique that leaves a detectable trace in generated content saying "a machine made this." The trace is meant for software, not people. A detector reads it later and reports whether the content came from a given model or system.</p>
+<p>There are three broad places to put the signal. You can attach it to the file as metadata. You can weave it into the content itself, as a pattern in pixels, sound or the choice of words. Or you can store a fingerprint of the content in a database and match against it later. Each has a different failure mode, which is why regulators now talk about layers.</p>
+<p>If you already know this: the EU text doesn't say "watermark." It says outputs must be "marked in a machine-readable format and detectable," using solutions that are effective, interoperable, robust and reliable as far as technically feasible. Watermarking is one way to get there.</p>
+<h2 id="which-watermarking-techniques-exist-and-what-breaks-them">Which watermarking techniques exist, and what breaks them?</h2>
+<p>Each technique answers a different question, so compare them on what survives normal handling.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Technique</th>
+<th scope="col">How it works</th>
+<th scope="col">Works on</th>
+<th scope="col">Main weakness</th>
+<th scope="col">Who uses it (examples)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain metadata</td>
+<td>A tag in the file's metadata fields saying the content is AI-generated</td>
+<td>Images, video, audio, documents</td>
+<td>Easy to remove; anyone can edit it</td>
+<td>China's rules require these "implicit labels" in file metadata</td>
+</tr>
+<tr>
+<td>C2PA Content Credentials</td>
+<td>A digitally signed provenance record (a "manifest") bound to the file by a cryptographic hash</td>
+<td>Images, video, audio, documents</td>
+<td>The manifest can be stripped; the signature shows tampering, not truth</td>
+<td>An open standard from the Coalition for Content Provenance and Authenticity</td>
+</tr>
+<tr>
+<td>Invisible watermark</td>
+<td>A pattern embedded in the pixels or audio that a detector can read</td>
+<td>Images, video, audio</td>
+<td>Can weaken under heavy editing or re-encoding; detectors are vendor-specific</td>
+<td>Used as a C2PA "soft binding" to relocate a lost manifest</td>
+</tr>
+<tr>
+<td>Statistical text watermark</td>
+<td>The model nudges its word choices in a pattern only the key holder can test for</td>
+<td>Text</td>
+<td>Confidence drops when text is heavily rewritten or translated; weaker on factual answers</td>
+<td>Google's SynthID Text, open source in Hugging Face Transformers</td>
+</tr>
+<tr>
+<td>Fingerprinting</td>
+<td>A compact signature of the content is stored and matched in a lookup service</td>
+<td>Any media</td>
+<td>Needs the provider to keep and run the database</td>
+<td>Also a C2PA soft binding option</td>
+</tr>
+<tr>
+<td>Visible label</td>
+<td>A notice or icon people can see</td>
+<td>Any media</td>
+<td>Not machine-readable; easy to crop out</td>
+<td>The deployer's job in the EU, via labels, disclaimers or the EU icon</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two details matter here. First, the C2PA's own explainer accepts that provenance metadata can be removed, and it pairs the signed record with a watermark or fingerprint (a "soft binding") so a verifier can find the record again. It calls that combination a durable Content Credential. Second, Google says SynthID Text survives cropping and light paraphrasing but loses confidence when text is thoroughly rewritten or translated, and that it isn't built to stop a determined adversary.</p>
+<p>That's the case for layering. Metadata gives you rich detail but falls off easily. A watermark survives more handling but carries less information. Together they cover each other's gaps.</p>
+<h2 id="what-does-eu-article-50-actually-require">What does EU Article 50 actually require?</h2>
+<p>Article 50 has four separate transparency duties, and they don't all land on the same company. The marking duty sits with the provider; the visible labeling duties sit with the deployer, meaning the organization that uses the system.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Duty</th>
+<th scope="col">Article</th>
+<th scope="col">Who</th>
+<th scope="col">What they must do</th>
+<th scope="col">Main exceptions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tell people they're talking to AI</td>
+<td>50(1)</td>
+<td>Provider of a system that interacts with people</td>
+<td>Design it so people know they're dealing with AI</td>
+<td>Obvious from context; authorized law enforcement use</td>
+</tr>
+<tr>
+<td>Mark synthetic output</td>
+<td>50(2)</td>
+<td>Provider of a generative AI system</td>
+<td>Machine-readable, detectable marking of audio, image, video and text output</td>
+<td>Assistive standard editing; tools that don't substantially change the input; authorized law enforcement use</td>
+</tr>
+<tr>
+<td>Disclose emotion recognition or biometric categorization</td>
+<td>50(3)</td>
+<td>Deployer</td>
+<td>Inform people exposed to the system</td>
+<td>Certain authorized law enforcement uses</td>
+</tr>
+<tr>
+<td>Label deepfakes</td>
+<td>50(4)</td>
+<td>Deployer</td>
+<td>Disclose that realistic image, audio or video was generated or manipulated</td>
+<td>Evidently artistic, satirical or fictional work only needs a light-touch disclosure</td>
+</tr>
+<tr>
+<td>Label public-interest text</td>
+<td>50(4)</td>
+<td>Deployer</td>
+<td>Disclose AI-generated text published to inform the public on matters of public interest</td>
+<td>Human review plus someone holding editorial responsibility</td>
+</tr>
+</tbody>
+</table></div>
+<p>Article 50(5) adds that the information must be clear and given no later than the first interaction or exposure. Article 50(7) tells the Commission to encourage codes of practice and lets it adopt implementing acts if a code falls short.</p>
+<h2 id="when-do-the-eu-dates-apply">When do the EU dates apply?</h2>
+<p>The dates moved once in 2026, so check which version you're reading. The Digital Omnibus on AI, Regulation (EU) 2026/1744 of July 8, 2026, was published on July 24 and entered into force on July 27. It kept the August 2, 2026 start for Article 50 and added a short grace period for marking.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Date</th>
+<th scope="col">What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>September 2025</td>
+<td>Code of Practice drafting starts, with more than 187 participants</td>
+</tr>
+<tr>
+<td>June 10, 2026</td>
+<td>Final Code of Practice on transparency of AI-generated content published</td>
+</tr>
+<tr>
+<td>July 20, 2026</td>
+<td>Commission publishes guidelines on Article 50 transparency duties</td>
+</tr>
+<tr>
+<td>July 27, 2026</td>
+<td>Digital Omnibus on AI enters into force</td>
+</tr>
+<tr>
+<td>August 2, 2026</td>
+<td>Article 50 applies; new generative systems must mark output</td>
+</tr>
+<tr>
+<td>December 2, 2026</td>
+<td>Generative systems placed on the market before August 2, 2026 must comply with Article 50(2)</td>
+</tr>
+<tr>
+<td>At least every two years</td>
+<td>AI Office reviews the Code</td>
+</tr>
+</tbody>
+</table></div>
+<p>As of November 28, 2026, that legacy deadline is days away. The same December 2, 2026 date also brings a new ban on AI systems that generate child sexual abuse material or non-consensual intimate imagery of identifiable people. If you run an image or video generator, both dates matter to you. See our <a href="/news/eu-ai-act-ai-content-marking-dec-2026/">news analysis of the December marking deadline</a> for the short version.</p>
+<h2 id="what-does-the-code-of-practice-ask-for">What does the Code of Practice ask for?</h2>
+<p>The Code is voluntary, but it's the clearest map of what regulators will accept. Signing signals you intend to follow it, and the Commission says enforcement will focus on monitoring adherence for signatories. If you don't sign, you'll have to show market surveillance authorities that your own measures are adequate.</p>
+<p>Section 1 covers providers. It says no single marking technique currently meets the Act's bar, so signatories should use at least two layers where necessary, such as metadata and a watermark. Providers should also offer detection, so deployers, users, authorities, researchers and other legitimate parties can check content.</p>
+<p>Section 2 covers deployers. It explains where and how to show labels for deepfakes and public-interest text, including an optional EU icon in three variants, and audio disclaimers where a visual label won't work. Signing means a senior person with authority to bind the company signs a form and emails it to the AI Office.</p>
+<p>The Commission also published guidelines on the transparency duties under Article 50 on July 20, 2026, covering scope, key terms and exemptions. Read the two together.</p>
+<h2 id="who-counts-as-the-provider">Who counts as the provider?</h2>
+<p>This is the question most commercial teams get wrong. If you use ChatGPT or Midjourney to make an ad, the model company is the provider of that system and the marking duty is theirs. You're a deployer, and your duty is labeling if the output is a realistic deepfake.</p>
+<p>It changes when you build a product. If you put a generative feature in your own app under your own name, say an "AI product photo" button for your customers, you may be the provider of that AI system even though someone else trained the model. On our reading, the marking duty then follows you. Confirm this with counsel; the line between provider and deployer is where the legal work is.</p>
+<h2 id="a-worked-example">A worked example</h2>
+<p>Here's an illustration, with invented numbers. A European e-commerce software company launched an AI image feature in March 2026. Merchants use it to generate 40,000 lifestyle product shots a month.</p>
+<ol>
+<li><strong>Status.</strong> The feature was placed on the market before August 2, 2026, so the company has until December 2, 2026 to mark output.</li>
+<li><strong>Layer one.</strong> Attach a C2PA manifest to each image stating it was AI-generated and which tool made it.</li>
+<li><strong>Layer two.</strong> Ask the model vendor whether its output already carries an invisible watermark. If not, add one, so the manifest can be relocated after a merchant's site strips metadata.</li>
+<li><strong>Detection.</strong> Offer a way to check an image, even a simple upload tool, as the Code expects.</li>
+<li><strong>Deployers.</strong> Tell merchants that if they make realistic images of real people or events, the labeling duty under Article 50(4) is theirs.</li>
+</ol>
+<p>Ordinary product shots of a real product aren't obviously deepfakes. A realistic photo of a celebrity holding the product would be. That's the kind of call your merchants will ask you about, so write guidance before they do.</p>
+<h2 id="how-do-other-markets-handle-it">How do other markets handle it?</h2>
+<p>The EU isn't alone, and the rules rhyme.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Market</th>
+<th scope="col">Rule</th>
+<th scope="col">Status</th>
+<th scope="col">What's required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EU</td>
+<td>AI Act Article 50</td>
+<td>Applies from August 2, 2026; legacy systems by December 2, 2026</td>
+<td>Machine-readable marking by providers; labels by deployers</td>
+</tr>
+<tr>
+<td>China</td>
+<td>Measures for Labeling AI-Generated Synthetic Content</td>
+<td>In effect since September 1, 2025</td>
+<td>Visible labels and metadata labels; platforms check labeling</td>
+</tr>
+<tr>
+<td>California</td>
+<td>AI Transparency Act (SB 942 as amended by AB 853)</td>
+<td>First phase operative August 2, 2026</td>
+<td>Providers with over 1 million monthly users: embedded disclosure in image, video and audio, optional visible label, free detection tool; $5,000 per violation</td>
+</tr>
+<tr>
+<td>California, next phases</td>
+<td>Same act</td>
+<td>January 1, 2027 (large platforms); January 1, 2028 (capture devices)</td>
+<td>Platforms must detect and show provenance data; devices must enable disclosures</td>
+</tr>
+</tbody>
+</table></div>
+<p>One difference worth noting: California's act doesn't cover AI-generated text. The EU's does. Morgan Lewis also flags two pending California bills, SB 1000 and AB 2713, that could change the threshold and platform duties, so check their status before you rely on the table.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List every place your product generates images, audio, video or text, and mark each one provider or deployer.</li>
+<li>For anything you provide, note whether it was on the market before August 2, 2026. If it was, December 2, 2026 is your date.</li>
+<li>Ask each model vendor in writing what marking their output already carries: C2PA, invisible watermark, or nothing.</li>
+<li>Pick two layers. For media, C2PA plus a watermark is the common pairing. For text, ask the vendor; it's the hardest case.</li>
+<li>Read the Code of Practice and decide whether to sign. Signing is the cheaper route to showing compliance.</li>
+<li>Write a one-page labeling rule for your marketing and content teams covering deepfakes and public-interest text.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is AI watermarking?</h3><p>
+A signal embedded in AI-generated content so software can later tell it was made by AI. It can sit in the file's metadata, in the pixels or audio themselves, or in the statistical pattern of generated text.</p><h3>Does the EU AI Act require watermarking?</h3><p>
+It requires providers of generative AI systems to mark outputs in a machine-readable, detectable way, under Article 50(2). It doesn't name one technique; the Commission's Code of Practice expects at least two layers where needed, such as metadata plus a watermark.</p><h3>When does the EU marking rule apply?</h3><p>
+From August 2, 2026 for generative systems placed on the market from that date. Systems already on the market before August 2, 2026 have until December 2, 2026, after the Digital Omnibus on AI added that grace period.</p><h3>What's the difference between watermarking and labeling?</h3><p>
+Watermarking is machine-readable and mostly invisible, and it's the provider's job. Labeling is a visible notice for people, and under Article 50(4) it's the deployer's job for deepfakes and certain public-interest text.</p><h3>Can AI watermarks be removed?</h3><p>
+Some can. Metadata can be stripped, and Google says its SynthID Text detector loses confidence when text is thoroughly rewritten or translated. That's why the Code of Practice asks for layered marking rather than one method.</p><h3>Is C2PA the same as a watermark?</h3><p>
+No. C2PA Content Credentials are a signed provenance record attached to a file. They can be paired with an invisible watermark or fingerprint, called a soft binding, so the record can still be found if the metadata is removed.</p><h3>What are the fines for not marking AI content in the EU?</h3><p>
+Breaches of Article 50 can be fined up to 15 million euros or 3% of worldwide annual turnover, whichever is higher. For SMEs and start-ups, the lower of the two applies.</p><h3>Do I need to label AI-generated marketing copy?</h3><p>
+Not as a general rule under the AI Act. The text-labeling duty covers AI text published to inform the public on matters of public interest, and it falls away if a human reviewed it and someone holds editorial responsibility.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>This week, email each AI vendor you use and ask what machine-readable marking their output carries today. Then read <a href="/research/the-eu-ai-act-for-commercial-teams/">the EU AI Act for commercial teams</a> to see where Article 50 sits among your other duties.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: verified Article 50 and 99, the Digital Omnibus dates, the Code of Practice, SynthID, and the California and China rules; replaced the "will publish guidelines" line with the July 20, 2026 Article 50 guidelines; corrected who the Code's detection duty serves; flagged pending California bills; added visual direction.</li>
+</ul>
+<!--bo-news--><section class="bo-news" aria-labelledby="in-the-news"><h2 id="in-the-news">In the news</h2><ul><li><time datetime="2026-12-02">2 December 2026 · ai-act-service-desk.ec.europa.eu</time><a href="/news/eu-ai-act-ai-content-marking-dec-2026/">EU AI Act: AI-Generated Content Must Be Marked From December</a><span>From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply.</span></li></ul><p>Tracked on the <a href="/news/"><strong>lowob</strong> News Desk</a>.</p></section><!--/bo-news--><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://artificialintelligenceact.eu/article/50/">AI Act Explorer: Article 50, transparency obligations (Regulation (EU) 2024/1689)</a></li>
+<li><a href="https://artificialintelligenceact.eu/article/99/">AI Act Explorer: Article 99, penalties</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en">EUR-Lex: Regulation (EU) 2026/1744, the Digital Omnibus on AI</a></li>
+<li><a href="https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act">White &amp; Case: EU AI Omnibus enters into force, amending the AI Act</a></li>
+<li><a href="https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus">Future of Privacy Forum: the AI Act implementation timeline after the AI Omnibus</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content">European Commission: Commission publishes Code of Practice on marking and labelling AI-generated content</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content">European Commission: FAQ, Code of Practice on transparency of AI-generated content</a></li>
+<li><a href="https://www.jonesday.com/en/insights/2026/06/european-commission-publishes-final-code-of-practice-on-marking-and-labelling-aigenerated-content">Jones Day: European Commission publishes final Code of Practice on marking and labelling AI-generated content</a></li>
+<li><a href="https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html">C2PA: technical explainer (Content Credentials, hard and soft bindings)</a></li>
+<li><a href="https://ai.google.dev/responsible/docs/safeguards/synthid?hl=en">Google AI for Developers: SynthID Text</a></li>
+<li><a href="https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative">Morgan Lewis: new California AI disclosure rules become operative (Aug 2026)</a></li>
+<li><a href="https://www.loeb.com/en/insights/publications/2025/03/chinas-ai-labeling-measures-and-mandatory-national-standards-take-effect-september-1">Loeb &amp; Loeb: China's AI labeling measures take effect September 1 (2025)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-ai-watermarking-exactly">What is AI watermarking, exactly?</a></li><li><a href="#which-watermarking-techniques-exist-and-what-breaks-them">Which watermarking techniques exist, and what breaks them?</a></li><li><a href="#what-does-eu-article-50-actually-require">What does EU Article 50 actually require?</a></li><li><a href="#when-do-the-eu-dates-apply">When do the EU dates apply?</a></li><li><a href="#what-does-the-code-of-practice-ask-for">What does the Code of Practice ask for?</a></li><li><a href="#who-counts-as-the-provider">Who counts as the provider?</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#how-do-other-markets-handle-it">How do other markets handle it?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

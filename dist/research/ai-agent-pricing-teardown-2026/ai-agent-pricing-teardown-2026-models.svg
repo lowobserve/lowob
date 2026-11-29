@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="IBM Plex Mono, monospace">
+<rect width="960" height="420" fill="#0e0f0e"/>
+<text x="48" y="64" fill="#f2f2ee" font-size="26" font-weight="600">How 20 AI agent pricing pages charge</text>
+<text x="48" y="96" fill="#9a9a94" font-size="15">One cell per vendor pricing page, checked November 28, 2026</text>
+<rect x="48" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="92" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="136" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="180" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="224" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="268" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="312" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="356" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="400" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="444" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="488" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="532" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="576" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="620" y="130" width="40" height="80" fill="#3dff1f"/>
+<rect x="664" y="130" width="40" height="80" fill="#f2f2ee"/>
+<rect x="708" y="130" width="40" height="80" fill="#f2f2ee"/>
+<rect x="752" y="130" width="40" height="80" fill="#f2f2ee"/>
+<rect x="796" y="130" width="40" height="80" fill="#f2f2ee"/>
+<rect x="840" y="130" width="40" height="80" fill="#9a9a94"/>
+<rect x="884" y="130" width="40" height="80" fill="none" stroke="#9a9a94" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="48" y="248" width="16" height="16" fill="#3dff1f"/>
+<text x="76" y="262" fill="#f2f2ee" font-size="16"><tspan font-weight="600">14</tspan>  Recurring fee plus metered usage</text>
+<rect x="48" y="278" width="16" height="16" fill="#f2f2ee"/>
+<text x="76" y="292" fill="#f2f2ee" font-size="16"><tspan font-weight="600">4</tspan>  Mainly pay per unit</text>
+<rect x="48" y="308" width="16" height="16" fill="#9a9a94"/>
+<text x="76" y="322" fill="#f2f2ee" font-size="16"><tspan font-weight="600">1</tspan>  Pure outcome pricing (Fin)</text>
+<rect x="48" y="338" width="16" height="16" fill="none" stroke="#9a9a94" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="76" y="352" fill="#f2f2ee" font-size="16"><tspan font-weight="600">1</tspan>  No published price</text>
+<text x="48" y="392" fill="#9a9a94" font-size="13">Source: vendor pricing pages. No hands-on testing.</text>
+<text x="912" y="392" fill="#f2f2ee" font-size="18" font-weight="600" text-anchor="end">lowob</text>
+</svg>

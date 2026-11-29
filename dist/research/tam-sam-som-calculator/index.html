@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>TAM SAM SOM Calculator</title><link href="https://lowob.com/research/tam-sam-som-calculator/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/tam-sam-som-calculator/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Free bottom-up TAM SAM SOM calculator: enter segments, account counts, price and sales capacity, see the math, export CSV. Worked example included." name="description"/><meta content="Chris Wells" name="author"/><meta content="TAM SAM SOM Calculator" name="twitter:title"/><meta content="Free bottom-up TAM SAM SOM calculator: enter segments, account counts, price and sales capacity, see the math, export CSV. Worked example included." name="twitter:description"/><meta content="https://lowob.com/research/tam-sam-som-calculator/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="TAM SAM SOM Calculator" property="og:title"/><meta content="Free bottom-up TAM SAM SOM calculator: enter segments, account counts, price and sales capacity, see the math, export CSV. Worked example included." property="og:description"/><meta content="https://lowob.com/research/tam-sam-som-calculator/" property="og:url"/><meta content="https://lowob.com/research/tam-sam-som-calculator/share.png" property="og:image"/><meta content="TAM SAM SOM Calculator" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "TAM SAM SOM Calculator", "description": "Free bottom-up TAM SAM SOM calculator: enter segments, account counts, price and sales capacity, see the math, export CSV. Worked example included.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/tam-sam-som-calculator/", "url": "https://lowob.com/research/tam-sam-som-calculator/", "citation": ["https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som"], "image": "https://lowob.com/research/tam-sam-som-calculator/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "TAM SAM SOM Calculator", "item": "https://lowob.com/research/tam-sam-som-calculator/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate TAM, SAM and SOM?", "acceptedAnswer": {"@type": "Answer", "text": "Bottom-up: TAM is the number of accounts in each segment times what one account pays a year. SAM is the share of those accounts you can actually serve today. SOM is what your sales capacity can win: sellers times opportunities per seller times win rate times average contract value, capped at SAM."}}, {"@type": "Question", "name": "What's the difference between TAM, SAM and SOM?", "acceptedAnswer": {"@type": "Answer", "text": "TAM is the total possible market for your product. SAM is the part within reach of your current product, geography and channels. SOM is the part of SAM you can realistically win in a set period, given your resources and competition."}}, {"@type": "Question", "name": "Should I use top-down or bottom-up market sizing?", "acceptedAnswer": {"@type": "Answer", "text": "Bottom-up for anything you'll plan or raise against, because every input can be checked. Top-down is fine for a first sense of scale, but Wing Venture Capital warns it can produce an impressive but unrealistic number."}}, {"@type": "Question", "name": "What price should I use in the calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Your median closed-won annual contract value, not list price. Discounts and smaller first deals make list price overstate the market. If you have no sales yet, use the price your best pilot customers agreed to and say so."}}, {"@type": "Question", "name": "What is a good SOM as a percentage of SAM?", "acceptedAnswer": {"@type": "Answer", "text": "There isn't a standard number. A credible SOM matches the deals your team can run and win in the period. If the percentage looks small, that's usually honest; if it looks large, check your capacity inputs."}}, {"@type": "Question", "name": "How big should TAM be for a startup?", "acceptedAnswer": {"@type": "Answer", "text": "Wing Venture Capital suggests a rough benchmark of $10 million to $300 million. Much bigger can mean the market is defined too broadly; much smaller can mean it's too narrow. Treat it as a sanity check, not a rule."}}, {"@type": "Question", "name": "Can I export the results?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The calculator has an Export CSV button that saves your segments, totals, capacity inputs and the SOM formula. You can also copy the CSV template on this page into any spreadsheet."}}, {"@type": "Question", "name": "Why is my SOM so much smaller than my TAM?", "acceptedAnswer": {"@type": "Answer", "text": "Because SOM is capped by what your sellers can win in a year, not by the size of the market. In our illustrative example, a $483 million TAM gives a SOM of about $1.66 million. To grow SOM, change sellers, opportunities per seller or win rate."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>TAM SAM SOM Calculator</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 8-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>This TAM SAM SOM calculator builds your market size bottom-up: enter each customer segment's account count, annual price and the share you can serve, then your sales capacity.</strong> It returns TAM (all accounts times price), SAM (accounts you can serve today) and SOM (what your sellers can win this year), with the math shown and CSV export.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Top-down market sizes look big and convince no one. Bottom-up sizing starts from accounts you can count and a price you've actually charged, so an investor or board can check every number. Use the calculator below, then sanity-check the result against your team's capacity.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Method</td>
+<td>Bottom-up: accounts × annual contract value, filtered by serviceability and capacity</td>
+</tr>
+<tr>
+<td>TAM formula</td>
+<td>Sum of (accounts × annual contract value) across segments</td>
+</tr>
+<tr>
+<td>SAM formula</td>
+<td>Sum of (accounts × serviceable % × annual contract value)</td>
+</tr>
+<tr>
+<td>SOM formula</td>
+<td>Sellers × qualified opportunities per seller × win rate × blended SAM contract value, capped at SAM</td>
+</tr>
+<tr>
+<td>Period</td>
+<td>One year</td>
+</tr>
+<tr>
+<td>Rough startup TAM benchmark</td>
+<td>$10 million to $300 million (Wing Venture Capital)</td>
+</tr>
+<tr>
+<td>Export</td>
+<td>CSV</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-do-tam-sam-and-som-mean">What do TAM, SAM and SOM mean?</h2>
+<p>They're three nested slices of the same market.</p>
+<ul>
+<li><strong>TAM (total addressable market):</strong> the total possible market for your product, in dollars a year.</li>
+<li><strong>SAM (serviceable available market):</strong> the part of TAM within reach today. Wing Venture Capital describes this mostly in terms of geography or culture, such as a product offered in only one language; we also include product fit and channel.</li>
+<li><strong>SOM (serviceable obtainable market):</strong> the part of SAM you can realistically win, given your resources and competition.</li>
+</ul>
+<p>If you want the longer explanation, with the Uber sizing debate as a case study, read <a href="/research/what-is-tam-sam-som/">what TAM, SAM and SOM are</a>.</p>
+<h2 id="how-to-use-the-calculator">How to use the calculator</h2>
+<ol>
+<li><strong>List your segments.</strong> One row per group of buyers that differ in price or reachability, for example "US mid-market retailers."</li>
+<li><strong>Count accounts.</strong> Use a named, dated source: a company database export, a government business register, a membership list. Write the source next to the number.</li>
+<li><strong>Enter annual contract value.</strong> Your median closed-won value per account per year, not list price.</li>
+<li><strong>Set serviceable %.</strong> The share of those accounts you can sell to and serve today, given language, region, integrations and compliance.</li>
+<li><strong>Enter capacity.</strong> Number of sellers, qualified opportunities each can run in a year, and your win rate.</li>
+<li><strong>Read the math.</strong> Every result shows its formula. Export the CSV and keep it with your plan.</li>
+</ol>
+<h2 id="the-calculator">The calculator</h2>
+<div id="tam-calculator">
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table id="tam-segments">
+<thead><tr><th scope="col">Segment</th><th scope="col">Accounts</th><th scope="col">Annual contract value ($)</th><th scope="col">Serviceable %</th><th scope="col"></th></tr></thead>
+<tbody></tbody>
+</table></div>
+<p><button id="tam-add" type="button">Add segment</button></p>
+<p>
+<label>Sellers <input id="tam-sellers" min="0" type="number" value="6"/></label>
+<label>Qualified opportunities per seller per year <input id="tam-opps" min="0" type="number" value="45"/></label>
+<label>Win rate % <input id="tam-win" max="100" min="0" type="number" value="22"/></label>
+</p>
+<p><button id="tam-calc" type="button">Calculate</button> <button id="tam-export" type="button">Export CSV</button></p>
+<div aria-live="polite" id="tam-results"></div>
+</div>
+<script>
+(function () {
+  var defaults = [
+    ["US mid-market retailers", 12000, 24000, 40],
+    ["US enterprise retailers", 1500, 90000, 20],
+    ["UK mid-market retailers", 3000, 20000, 0]
+  ];
+  var body = document.querySelector("#tam-segments tbody");
+  function addRow(v) {
+    v = v || ["", 0, 0, 0];
+    var tr = document.createElement("tr");
+    tr.innerHTML =
+      '<td><input type="text" value="' + esc(v[0]) + '"></td>' +
+      '<td><input type="number" min="0" value="' + v[1] + '"></td>' +
+      '<td><input type="number" min="0" value="' + v[2] + '"></td>' +
+      '<td><input type="number" min="0" max="100" value="' + v[3] + '"></td>' +
+      '<td><button type="button">Remove</button></td>';
+    tr.querySelector("button").onclick = function () { tr.remove(); };
+    body.appendChild(tr);
+  }
+  defaults.forEach(addRow);
+  document.getElementById("tam-add").onclick = function () { addRow(); };
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); }
+  function num(x) { var n = parseFloat(x); return isNaN(n) ? 0 : n; }
+  function usd(x) { return "$" + Math.round(x).toLocaleString("en-US"); }
+  function compute() {
+    var rows = [], tam = 0, samAcc = 0, sam = 0;
+    body.querySelectorAll("tr").forEach(function (tr) {
+      var i = tr.querySelectorAll("input");
+      var r = { name: i[0].value, acc: num(i[1].value), acv: num(i[2].value), pct: num(i[3].value) / 100 };
+      r.tam = r.acc * r.acv; r.samAcc = r.acc * r.pct; r.sam = r.samAcc * r.acv;
+      tam += r.tam; samAcc += r.samAcc; sam += r.sam; rows.push(r);
+    });
+    var sellers = num(document.getElementById("tam-sellers").value);
+    var opps = num(document.getElementById("tam-opps").value);
+    var win = num(document.getElementById("tam-win").value) / 100;
+    var wins = sellers * opps * win;
+    var blended = samAcc > 0 ? sam / samAcc : 0;
+    var som = Math.min(wins * blended, sam);
+    return { rows: rows, tam: tam, samAcc: samAcc, sam: sam, sellers: sellers, opps: opps, win: win, wins: wins, blended: blended, som: som };
+  }
+  function render() {
+    var c = compute(), h = "<table><thead><tr><th>Segment</th><th>TAM</th><th>Serviceable accounts</th><th>SAM</th></tr></thead><tbody>";
+    c.rows.forEach(function (r) {
+      h += "<tr><td>" + esc(r.name) + "</td><td>" + usd(r.tam) + " (" + r.acc.toLocaleString("en-US") + " × " + usd(r.acv) + ")</td><td>" +
+        Math.round(r.samAcc).toLocaleString("en-US") + "</td><td>" + usd(r.sam) + "</td></tr>";
+    });
+    h += "</tbody></table>";
+    h += "<p><strong>TAM:</strong> " + usd(c.tam) + "</p>";
+    h += "<p><strong>SAM:</strong> " + usd(c.sam) + " across " + Math.round(c.samAcc).toLocaleString("en-US") + " serviceable accounts (blended contract value " + usd(c.blended) + ")</p>";
+    h += "<p><strong>Expected wins:</strong> " + c.sellers + " sellers × " + c.opps + " opportunities × " + (c.win * 100).toFixed(1) + "% = " + c.wins.toFixed(1) + "</p>";
+    h += "<p><strong>SOM:</strong> " + c.wins.toFixed(1) + " wins × " + usd(c.blended) + " = " + usd(c.som) + (c.sam > 0 ? " (" + (c.som / c.sam * 100).toFixed(2) + "% of SAM)" : "") + "</p>";
+    document.getElementById("tam-results").innerHTML = h;
+  }
+  function exportCsv() {
+    var c = compute(), lines = ["segment,accounts,annual_contract_value,serviceable_pct,tam,serviceable_accounts,sam"];
+    c.rows.forEach(function (r) {
+      lines.push(['"' + r.name.replace(/"/g, '""') + '"', r.acc, r.acv, r.pct * 100, r.tam, r.samAcc, r.sam].join(","));
+    });
+    lines.push("");
+    lines.push("total_tam," + c.tam);
+    lines.push("total_sam," + c.sam);
+    lines.push("serviceable_accounts," + c.samAcc);
+    lines.push("blended_contract_value," + c.blended.toFixed(2));
+    lines.push("sellers," + c.sellers);
+    lines.push("opportunities_per_seller," + c.opps);
+    lines.push("win_rate_pct," + c.win * 100);
+    lines.push("expected_wins," + c.wins.toFixed(2));
+    lines.push("som," + c.som.toFixed(2));
+    lines.push('formula_som,"min(sellers x opportunities x win rate x blended contract value, SAM)"');
+    var blob = new Blob([lines.join("\n")], { type: "text/csv" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "tam-sam-som.csv"; a.click();
+  }
+  document.getElementById("tam-calc").onclick = render;
+  document.getElementById("tam-export").onclick = exportCsv;
+  render();
+})();
+</script>
+<p>If the calculator doesn't load, use the spreadsheet version below. It runs the same math.</p>
+<h2 id="the-math-written-out">The math, written out</h2>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>For each segment:
+  segment TAM          = accounts × annual contract value
+  serviceable accounts = accounts × serviceable %
+  segment SAM          = serviceable accounts × annual contract value
+
+TAM = sum of segment TAM
+SAM = sum of segment SAM
+blended contract value = SAM ÷ total serviceable accounts
+
+expected wins = sellers × qualified opportunities per seller × win rate
+SOM = min(expected wins × blended contract value, SAM)
+</code></pre></div>
+<p><strong>If you already know this:</strong> the blended contract value weights each segment by its share of serviceable accounts. If your sellers will focus on one segment, run the calculator with only that segment's serviceable accounts, or your SOM will mix prices you won't actually see.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>These numbers are illustrative: a payments software company selling to retailers.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Segment</th>
+<th scope="col">Accounts</th>
+<th scope="col">Annual contract value</th>
+<th scope="col">Segment TAM</th>
+<th scope="col">Serviceable %</th>
+<th scope="col">Serviceable accounts</th>
+<th scope="col">Segment SAM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US mid-market retailers</td>
+<td>12,000</td>
+<td>$24,000</td>
+<td>$288,000,000</td>
+<td>40%</td>
+<td>4,800</td>
+<td>$115,200,000</td>
+</tr>
+<tr>
+<td>US enterprise retailers</td>
+<td>1,500</td>
+<td>$90,000</td>
+<td>$135,000,000</td>
+<td>20%</td>
+<td>300</td>
+<td>$27,000,000</td>
+</tr>
+<tr>
+<td>UK mid-market retailers</td>
+<td>3,000</td>
+<td>$20,000</td>
+<td>$60,000,000</td>
+<td>0%</td>
+<td>0</td>
+<td>$0</td>
+</tr>
+<tr class="handoff-highlight-row">
+<td><strong>Total</strong></td>
+<td>16,500</td>
+<td></td>
+<td><strong>$483,000,000</strong></td>
+<td></td>
+<td><strong>5,100</strong></td>
+<td><strong>$142,200,000</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The UK row is in TAM but contributes nothing to SAM: there's no UK entity or local payment support yet. That's the honest way to show it. It tells an investor where the next market is without pretending you can sell there today.</p>
+<p><strong>Capacity:</strong> 6 sellers × 45 qualified opportunities each × 22% win rate = <strong>59.4 expected wins</strong> a year.</p>
+<p><strong>Blended contract value:</strong> $142,200,000 ÷ 5,100 = <strong>$27,882</strong>.</p>
+<p><strong>SOM:</strong> 59.4 × $27,882 = <strong>about $1.66 million</strong>, or about <strong>1.16% of SAM</strong>.</p>
+<p>Read that last line carefully. A TAM of $483 million and a SOM of $1.66 million are both true. The gap isn't a weakness; it's the plan. If the board wants a bigger SOM, the inputs that move it are sellers, opportunities per seller and win rate, not the size of the market.</p>
+<h2 id="copy-the-template-csv">Copy the template: CSV</h2><p class="handoff-downloads"><a download="" href="/data/tam-sam-som.csv">Download CSV</a></p>
+<p>Paste into a file named <code>tam-sam-som.csv</code>. Formulas work in Google Sheets and Excel with US settings; columns E, F and G calculate from B to D.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-csv">segment,accounts,annual_contract_value,serviceable_pct,tam,serviceable_accounts,sam
+US mid-market retailers,12000,24000,0.40,=B2*C2,=B2*D2,=F2*C2
+US enterprise retailers,1500,90000,0.20,=B3*C3,=B3*D3,=F3*C3
+UK mid-market retailers,3000,20000,0,=B4*C4,=B4*D4,=F4*C4
+Total,=SUM(B2:B4),,,=SUM(E2:E4),=SUM(F2:F4),=SUM(G2:G4)
+,,,,,,
+sellers,6,,,,,
+opportunities_per_seller,45,,,,,
+win_rate,0.22,,,,,
+expected_wins,=B7*B8*B9,,,,,
+blended_contract_value,=G5/F5,,,,,
+som,"=MIN(B10*B11,G5)",,,,,
+</code></pre></div>
+<p>The <code>som</code> formula is in quotes so the comma inside it doesn't split the cell.</p>
+<h2 id="where-do-the-inputs-come-from">Where do the inputs come from?</h2>
+<p>Every input needs a source and a date. Here's where we'd look, and what to watch for.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Input</th>
+<th scope="col">Good source</th>
+<th scope="col">Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accounts per segment</td>
+<td>Company database export with filters saved; government business registers; industry association member lists</td>
+<td>Counts that include inactive or tiny firms</td>
+</tr>
+<tr>
+<td>Annual contract value</td>
+<td>Median of your closed-won deals in the last 12 months</td>
+<td>Using list price, or averages skewed by one big deal</td>
+</tr>
+<tr>
+<td>Serviceable %</td>
+<td>Product and ops: which regions, languages, integrations and compliance you support today</td>
+<td>Counting accounts you'd need a roadmap item to serve</td>
+</tr>
+<tr>
+<td>Sellers</td>
+<td>Headcount plan, ramped sellers only</td>
+<td>Counting new hires at full productivity</td>
+</tr>
+<tr>
+<td>Opportunities per seller</td>
+<td>CRM: qualified opportunities per ramped seller last year</td>
+<td>Counting leads, not qualified opportunities</td>
+</tr>
+<tr>
+<td>Win rate</td>
+<td>CRM: won ÷ (won + lost) on qualified opportunities</td>
+<td>Excluding deals that went quiet</td>
+</tr>
+</tbody>
+</table></div>
+<p>Wing Venture Capital's own bottom-up example makes the same point at small scale: a $20 a month app with 2,000 first-year customers is $20 × 12 × 2,000 = $480,000 a year. Wing then warns that app downloads aren't the same as paying customers. Choosing which segments to size is its own decision; see <a href="/research/segment-selection-with-evidence/">segment selection with evidence</a>.</p>
+<h2 id="common-mistakes-the-calculator-wont-catch">Common mistakes the calculator won't catch</h2>
+<ul>
+<li><strong>Double counting.</strong> The same account in two segments. Make segments mutually exclusive.</li>
+<li><strong>A TAM from a headline report.</strong> If the report's category doesn't match your product, its number isn't your TAM.</li>
+<li><strong>SOM as a flat percentage.</strong> "We'll take 2% of SAM" isn't linked to any team. Use capacity.</li>
+<li><strong>No dates.</strong> An account count from three years ago isn't a count.</li>
+<li><strong>Pre-revenue guesses presented as facts.</strong> If you have no closed deals, label contract value and win rate as assumptions.</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Write down your three to five segments and make sure no account sits in two.</li>
+<li>Pull an account count for each from one named source, and note the date.</li>
+<li>Take your median closed-won contract value from the CRM.</li>
+<li>Run the calculator, export the CSV, and attach it to your plan or deck appendix.</li>
+<li>Show the board SOM first, then SAM, then TAM, so the conversation starts with what your team can actually win.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>How do you calculate TAM, SAM and SOM?</h3><p>
+Bottom-up: TAM is the number of accounts in each segment times what one account pays a year. SAM is the share of those accounts you can actually serve today. SOM is what your sales capacity can win: sellers times opportunities per seller times win rate times average contract value, capped at SAM.</p><h3>What's the difference between TAM, SAM and SOM?</h3><p>
+TAM is the total possible market for your product. SAM is the part within reach of your current product, geography and channels. SOM is the part of SAM you can realistically win in a set period, given your resources and competition.</p><h3>Should I use top-down or bottom-up market sizing?</h3><p>
+Bottom-up for anything you'll plan or raise against, because every input can be checked. Top-down is fine for a first sense of scale, but Wing Venture Capital warns it can produce an impressive but unrealistic number.</p><h3>What price should I use in the calculator?</h3><p>
+Your median closed-won annual contract value, not list price. Discounts and smaller first deals make list price overstate the market. If you have no sales yet, use the price your best pilot customers agreed to and say so.</p><h3>What is a good SOM as a percentage of SAM?</h3><p>
+There isn't a standard number. A credible SOM matches the deals your team can run and win in the period. If the percentage looks small, that's usually honest; if it looks large, check your capacity inputs.</p><h3>How big should TAM be for a startup?</h3><p>
+Wing Venture Capital suggests a rough benchmark of $10 million to $300 million. Much bigger can mean the market is defined too broadly; much smaller can mean it's too narrow. Treat it as a sanity check, not a rule.</p><h3>Can I export the results?</h3><p>
+Yes. The calculator has an Export CSV button that saves your segments, totals, capacity inputs and the SOM formula. You can also copy the CSV template on this page into any spreadsheet.</p><h3>Why is my SOM so much smaller than my TAM?</h3><p>
+Because SOM is capped by what your sellers can win in a year, not by the size of the market. In our illustrative example, a $483 million TAM gives a SOM of about $1.66 million. To grow SOM, change sellers, opportunities per seller or win rate.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run your own segments through the calculator this week and compare the expected wins with the qualified opportunities your team actually ran last year. Then read <a href="/research/what-is-tam-sam-som/">what TAM, SAM and SOM are</a> and <a href="/research/segment-selection-with-evidence/">segment selection with evidence</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: verified every Wing Venture Capital claim and rechecked the worked example math; fixed the CSV template's SOM formula (quoted comma instead of a semicolon that broke in US Excel); tightened the SAM and Wing example wording; added an eighth FAQ on why SOM is small; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som">Wing Venture Capital: Understanding TAM (and SAM and SOM)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-do-tam-sam-and-som-mean">What do TAM, SAM and SOM mean?</a></li><li><a href="#how-to-use-the-calculator">How to use the calculator</a></li><li><a href="#the-calculator">The calculator</a></li><li><a href="#the-math-written-out">The math, written out</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#copy-the-template-csv">Copy the template: CSV</a></li><li><a href="#where-do-the-inputs-come-from">Where do the inputs come from?</a></li><li><a href="#common-mistakes-the-calculator-wont-catch">Common mistakes the calculator won't catch</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

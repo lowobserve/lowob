@@ -252,6 +252,10 @@
     event.preventDefault();
     const button = briefForm.querySelector('button[type="submit"]');
     const status = document.querySelector("#brief-form-status");
+    if (briefForm.hasAttribute("data-staging-preview")) {
+      status.textContent = "Preview only. Form inputs are kept on this page.";
+      return;
+    }
     const label = button.textContent;
     button.disabled = true;
     button.textContent = "Sending…";

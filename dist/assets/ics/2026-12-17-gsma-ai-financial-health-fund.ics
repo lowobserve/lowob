@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-17-gsma-ai-financial-health-fund@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:GSMA AI financial health fund: Applications close
+URL:https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-
+ for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabl
+ ed-financial-health/
+END:VEVENT
+END:VCALENDAR

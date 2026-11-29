@@ -22,7 +22,10 @@
     form.addEventListener("submit", (event) => {
       event.preventDefault();
       const status = document.querySelector("#gc-beta-status");
-      if (status) status.textContent = "Staging preview — no submission was sent.";
+      const picked = new FormData(form).get("markets_selected");
+      if (status) status.textContent = picked
+        ? `Preview selection confirmed for ${String(picked).split(",").length} markets.`
+        : "Preview selection confirmed for the full forecast.";
     });
     return;
   }

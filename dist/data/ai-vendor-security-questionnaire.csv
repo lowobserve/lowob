@@ -1,0 +1,51 @@
+section,number,question,what_a_good_answer_looks_like
+1. Company and assurance,1,Do you have a current SOC 2 report or ISO 27001 certificate?,"Yes, report dated within 12 months, shared under NDA. See SOC 2 for AI vendors ."
+1. Company and assurance,2,Is your AI system in scope of that audit?,"Yes, the product and its model pipeline are named in scope."
+1. Company and assurance,3,Do you hold or plan ISO/IEC 42001 certification?,"A dated plan, or a clear reason it isn't needed yet."
+1. Company and assurance,4,Have you completed the CSA AI-CAIQ?,"Yes, available on request or in a trust center."
+1. Company and assurance,5,Who owns security and AI risk?,"Named people, with titles and a contact route."
+2. Data handling and retention,6,"What customer data does the product collect, including prompts, files and outputs?","A data inventory by type, not ""only what's needed."""
+2. Data handling and retention,7,"Where is data stored and processed, by region?",Named regions; a choice of region for regulated customers.
+2. Data handling and retention,8,"How long do you retain prompts, outputs and logs?","A number of days per data type, and how deletion works."
+2. Data handling and retention,9,Can we get zero or reduced retention?,"Yes, with the conditions written down."
+2. Data handling and retention,10,Can we delete our data on request and at contract end?,"Yes, with a timeline and written confirmation."
+2. Data handling and retention,11,Do your staff ever read customer prompts or outputs?,"Only for named reasons (abuse review, support with consent), logged."
+2. Data handling and retention,12,Is customer data isolated from other customers?,"Tenant isolation described, including in vector stores and caches."
+3. Model training and data use,13,Is our data used to train or fine-tune any model?,"No by default, stated in the contract, not just a policy page."
+3. Model training and data use,14,Does that apply to every model provider you call?,"Yes, with each provider's terms cited."
+3. Model training and data use,15,"Do you use our data to improve the product in other ways (evals, analytics)?","Described plainly, with an opt-out."
+3. Model training and data use,16,"If we fine-tune a model, who owns it and who can use it?",We do; it is never served to anyone else.
+3. Model training and data use,17,How is feedback (thumbs up or down) handled?,Treated as customer data under the same terms.
+4. Model providers and supply chain,18,Which foundation models and providers do you use?,"A named list, kept current, with notice before changes."
+4. Model providers and supply chain,19,Are model providers listed as subprocessors?,"Yes, in the subprocessor list with locations."
+4. Model providers and supply chain,20,Do you host any open-weight models yourself?,"Named models, where they run, how they were sourced."
+4. Model providers and supply chain,21,"How do you vet third-party models, datasets and libraries?","A documented review, tied to OWASP's supply chain risk (LLM04 in the 2026 list)."
+4. Model providers and supply chain,22,What happens if a provider has an outage or changes terms?,A fallback model or a documented degradation plan.
+5. Access and identity,23,Do you support SSO and SCIM provisioning?,"Yes, on the plan we're buying."
+5. Access and identity,24,Does the AI respect our existing permissions when it retrieves data?,Yes: users only see answers built from data they can already access.
+5. Access and identity,25,How is staff access to production controlled?,"Least privilege, MFA, just-in-time access, logged and reviewed."
+5. Access and identity,26,"What can admins control (features, models, connectors)?",Admin settings per feature and per connector.
+5. Access and identity,27,How are API keys and connector credentials stored?,"In a secrets manager, encrypted, rotated, never in prompts."
+6. Infrastructure and encryption,28,How is data encrypted at rest and in transit?,"Named standards (for example AES-256 at rest, TLS 1.2 or higher in transit)."
+6. Infrastructure and encryption,29,Do you support customer-managed keys?,"Yes, or a dated plan."
+6. Infrastructure and encryption,30,Where does the infrastructure run?,Named cloud providers and regions.
+6. Infrastructure and encryption,31,"How often do you run penetration tests, and do they cover the AI features?","At least yearly by a third party, AI features in scope, summary shared."
+6. Infrastructure and encryption,32,Do you have a vulnerability disclosure or bug bounty program?,"Yes, public, with response times."
+7. AI-specific threats,33,How do you defend against direct and indirect prompt injection?,"Layered controls mapped to OWASP LLM01: input and output filtering, least privilege, segregated external content."
+7. AI-specific threats,34,"Can content the AI reads (web pages, emails, files) trigger actions?",Not without checks; external content is marked and treated as untrusted.
+7. AI-specific threats,35,Which actions can the AI take on its own?,"A list, with high-risk actions needing human approval (OWASP LLM03, Excessive Agency)."
+7. AI-specific threats,36,How do you stop sensitive data leaking in outputs?,"Output filtering and permission checks, tested (OWASP LLM02)."
+7. AI-specific threats,37,"Is your system prompt protected, and does it contain secrets?","No secrets in prompts; leakage tested (OWASP LLM08, Hidden Context Exposure, formerly System Prompt Leakage)."
+7. AI-specific threats,38,How are outputs validated before other systems use them?,"Format validation and sanitizing before any downstream use (OWASP LLM10, Improper Output Handling)."
+7. AI-specific threats,39,How do you limit runaway usage or cost?,"Rate limits, quotas and alerts (OWASP LLM06, Unbounded Consumption)."
+7. AI-specific threats,40,Do you red-team the product?,"Yes, before major releases, with findings tracked to fixes."
+"8. Monitoring, logging and incidents",41,"What do you log about AI use, and can we export it?","Prompts, actions and admin changes, exportable to our security tools."
+"8. Monitoring, logging and incidents",42,How do you detect abuse or unusual model behavior?,"Named monitoring, with alert thresholds."
+"8. Monitoring, logging and incidents",43,What is your incident notification time?,A contractual number of hours.
+"8. Monitoring, logging and incidents",44,"Does your incident process cover AI incidents, such as a harmful output or a data leak through a prompt?","Yes, with an example scenario in the plan."
+"8. Monitoring, logging and incidents",45,How do you measure accuracy and errors?,"Evals run before each release, with results summarized for customers."
+"9. Governance, transparency and regulation",46,Do you follow a recognized AI risk framework?,"Yes, named (NIST AI RMF, ISO/IEC 42001), with how it's applied."
+"9. Governance, transparency and regulation",47,How do you classify the product under the EU AI Act?,A stated classification and the obligations that follow.
+"9. Governance, transparency and regulation",48,Do you tell users when they're interacting with AI or seeing AI output?,"Yes, in the interface."
+"9. Governance, transparency and regulation",49,How do you notify customers of model or feature changes?,"Advance notice in writing, with a changelog."
+"9. Governance, transparency and regulation",50,Will you sign a data processing agreement with AI-specific terms?,"Yes: no training, retention limits, subprocessor notice."

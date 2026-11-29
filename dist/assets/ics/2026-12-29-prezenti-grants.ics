@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-29-prezenti-grants@lowob.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Prezenti grants: Round closes
+URL:https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-
+ boost-grants-for-celo/13714
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="The programmatic chain: advertiser, DSP, ad exchange and SSP, publisher. Of $100 entering a DSP, $26.90 goes to transaction costs, $73.20 reaches the publisher and $47.10 lands on qualified impressions (ANA Q3 2025, web and mobile).">
+  <rect width="960" height="560" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">THE PROGRAMMATIC CHAIN</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">Every layer between you and the publisher takes a cut</text>
+    <g font-size="15" text-anchor="middle">
+      <rect x="48" y="130" width="180" height="70" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
+      <text x="138" y="162" fill="#f2f2ee">Advertiser</text><text x="138" y="184" fill="#9a9a94" font-size="12">(+ agency)</text>
+      <rect x="276" y="130" width="180" height="70" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
+      <text x="366" y="162" fill="#f2f2ee">DSP</text><text x="366" y="184" fill="#9a9a94" font-size="12">platform + data fees</text>
+      <rect x="504" y="130" width="180" height="70" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
+      <text x="594" y="162" fill="#f2f2ee">Exchange / SSP</text><text x="594" y="184" fill="#9a9a94" font-size="12">auction + SSP fee</text>
+      <rect x="732" y="130" width="180" height="70" fill="none" stroke="#3dff1f" stroke-width="2"/>
+      <text x="822" y="162" fill="#3dff1f">Publisher</text><text x="822" y="184" fill="#9a9a94" font-size="12">shows the ad</text>
+    </g>
+    <g stroke="#9a9a94" stroke-width="1.5" fill="#9a9a94">
+      <line x1="228" y1="165" x2="268" y2="165"/><polygon points="268,160 276,165 268,170"/>
+      <line x1="456" y1="165" x2="496" y2="165"/><polygon points="496,160 504,165 496,170"/>
+      <line x1="684" y1="165" x2="724" y2="165"/><polygon points="724,160 732,165 724,170"/>
+    </g>
+    <text x="48" y="236" fill="#9a9a94" font-size="13">An ad network replaces the middle: advertiser, network, publishers.</text>
+    <text x="48" y="296" fill="#3dff1f" font-size="14" letter-spacing="2">WHERE $100 GOES</text>
+    <g font-size="14">
+      <text x="48" y="336" fill="#9a9a94">Enters the DSP</text>
+      <rect x="300" y="320" width="612" height="24" fill="#2a2c2a"/>
+      <text x="906" y="337" fill="#f2f2ee" text-anchor="end">$100.00</text>
+      <text x="48" y="384" fill="#9a9a94">Transaction costs</text>
+      <rect x="300" y="368" width="164.6" height="24" fill="#9a9a94"/>
+      <text x="474" y="385" fill="#f2f2ee">$26.90</text>
+      <text x="48" y="432" fill="#9a9a94">Reaches the publisher</text>
+      <rect x="300" y="416" width="448" height="24" fill="#f2f2ee"/>
+      <text x="758" y="433" fill="#f2f2ee">$73.20</text>
+      <text x="48" y="480" fill="#9a9a94">Qualified impressions</text>
+      <rect x="300" y="464" width="288.3" height="24" fill="#3dff1f"/>
+      <text x="598" y="481" fill="#3dff1f">$47.10</text>
+    </g>
+    <text x="48" y="536" fill="#9a9a94" font-size="12" letter-spacing="1">SOURCE: ANA Q3 2025 BENCHMARK, WEB AND MOBILE WATERFALL AVERAGES</text>
+    <text x="912" y="536" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

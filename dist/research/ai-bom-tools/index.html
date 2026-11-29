@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>AI Bill of Materials Tools: How to Generate an AIBOM</title><link href="https://lowob.com/research/ai-bom-tools/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/ai-bom-tools/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Seven ways to generate an AI bill of materials compared: CycloneDX and SPDX support, what each scans, model cards and price. With a sample ML-BOM." name="description"/><meta content="Chris Wells" name="author"/><meta content="AI Bill of Materials Tools: How to Generate an AIBOM" name="twitter:title"/><meta content="Seven ways to generate an AI bill of materials compared: CycloneDX and SPDX support, what each scans, model cards and price. With a sample ML-BOM." name="twitter:description"/><meta content="https://lowob.com/research/ai-bom-tools/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="AI Bill of Materials Tools: How to Generate an AIBOM" property="og:title"/><meta content="Seven ways to generate an AI bill of materials compared: CycloneDX and SPDX support, what each scans, model cards and price. With a sample ML-BOM." property="og:description"/><meta content="https://lowob.com/research/ai-bom-tools/" property="og:url"/><meta content="https://lowob.com/research/ai-bom-tools/share.png" property="og:image"/><meta content="AI Bill of Materials Tools: How to Generate an AIBOM" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Bill of Materials Tools: How to Generate an AIBOM", "description": "Seven ways to generate an AI bill of materials compared: CycloneDX and SPDX support, what each scans, model cards and price. With a sample ML-BOM.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/ai-bom-tools/", "url": "https://lowob.com/research/ai-bom-tools/", "citation": ["https://cyclonedx.org/capabilities/mlbom/", "https://cyclonedx.org/news/cyclonedx-v1.5-released/", "https://cyclonedx.org/docs/1.6/json/", "https://spdx.dev/learn/areas-of-interest/ai/", "https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/", "https://cdn.jsdelivr.net/gh/GenAI-Security-Project/aibom-generator@main/README.md", "https://github.com/cdxgen/cdxgen", "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom", "https://snyk.io/de/blog/evo-adds-cyclonedx/", "https://pypi.org/p/cisco-aibom/", "https://blogs.cisco.com/ai/know-your-ai-stack-introducing-ai-bom-in-cisco-ai-defense", "https://prnewswire.com/news-releases/manifests-breakthrough-artificial-intelligence-bill-of-materials-aiboms-capability-delivers-ai-transparency-and-security-302007699.html", "https://wiz.io/blog/ai-security-posture-management", "https://www.morganlewis.com/pubs/2026/06/us-cisa-g7-partners-in-europe-and-asia-release-minimum-elements-for-ai-software-bills-of-materials"], "image": "https://lowob.com/research/ai-bom-tools/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI Bill of Materials Tools: How to Generate an AIBOM", "item": "https://lowob.com/research/ai-bom-tools/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an AIBOM?", "acceptedAnswer": {"@type": "Answer", "text": "An AI bill of materials: a machine-readable list of the models, datasets, libraries, prompts, agents and tools inside an AI system, with versions, sources and licenses. It's a software bill of materials extended to cover AI parts."}}, {"@type": "Question", "name": "What format should an AIBOM use?", "acceptedAnswer": {"@type": "Answer", "text": "CycloneDX or SPDX. CycloneDX added machine learning support in v1.5 in 2023 and most tools we checked output CycloneDX 1.6 JSON. SPDX 3.0 has AI and Dataset profiles. Pick the one your buyers and security tools already read."}}, {"@type": "Question", "name": "What is a CycloneDX ML-BOM?", "acceptedAnswer": {"@type": "Answer", "text": "CycloneDX's machine learning bill of materials capability. It describes models and datasets as components, with a model card section covering things like task, architecture family, inputs and outputs."}}, {"@type": "Question", "name": "Is there a free AIBOM generator?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The OWASP AIBOM Generator, cdxgen and Cisco's aibom tool are all Apache 2.0 open source. Snyk's CLI also has an aibom command; check your Snyk plan for access."}}, {"@type": "Question", "name": "Who asks for an AIBOM?", "acceptedAnswer": {"@type": "Answer", "text": "Enterprise security and procurement teams, government buyers, and regulators asking for technical documentation. In 2026 CISA and G7 partners published voluntary minimum elements for SBOMs for AI, which gives buyers a checklist to ask against."}}, {"@type": "Question", "name": "Is an AIBOM required by law?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a named document in the guidance we checked. The CISA and G7 minimum elements are voluntary. But regulators and large buyers ask for the same facts an AIBOM holds, so having one makes those requests quick."}}, {"@type": "Question", "name": "How is an AIBOM different from a model card?", "acceptedAnswer": {"@type": "Answer", "text": "A model card describes one model: what it's for, how it was trained and evaluated, its limits. An AIBOM inventories every component of a system, and can embed model card data for each model it lists."}}, {"@type": "Question", "name": "How often should I regenerate an AIBOM?", "acceptedAnswer": {"@type": "Answer", "text": "On every release, from your build pipeline, the same way you'd generate an SBOM. Models, prompts and MCP servers change more often than libraries, so a quarterly manual inventory goes stale fast."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>AI Bill of Materials Tools: How to Generate an AIBOM</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>AIBOM tools scan your code, containers or model hub entries and write a machine-readable list of the models, datasets, agents and libraries inside an AI system.</strong> Free open-source options (OWASP AIBOM Generator, cdxgen, Cisco's aibom) cover most needs and output CycloneDX 1.6 or later. Commercial platforms like Snyk, Wiz and Manifest add continuous inventory and policy on top.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> If you ship an AI feature to enterprise buyers, you'll be asked what's inside it. Generate a CycloneDX AIBOM from your build pipeline with a free scanner, fill in the model card gaps by hand, and keep it with each release. Buy a platform only when you need inventory across many teams.</p>
+<blockquote>
+<p><strong>How this comparison was made:</strong> from each project's or vendor's own documentation and announcements as of November 2026. We haven't run these scanners against a shared test repo here. See <a href="#how-wed-test-it">How we'd test it</a>.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What an AIBOM is</td>
+<td>A bill of materials for AI systems: models, datasets, dependencies, agents, tools</td>
+</tr>
+<tr>
+<td>Main formats</td>
+<td>CycloneDX (ML-BOM since v1.5, June 2023); SPDX 3.0 AI and Dataset profiles</td>
+</tr>
+<tr>
+<td>Format most tools emit</td>
+<td>CycloneDX 1.6 JSON (cdxgen defaults to 1.7)</td>
+</tr>
+<tr>
+<td>Free generators</td>
+<td>OWASP AIBOM Generator, cdxgen, Cisco aibom (all Apache 2.0)</td>
+</tr>
+<tr>
+<td>Commercial options</td>
+<td>Snyk (CLI and Evo), Wiz (AI-SPM), Manifest, Cisco AI Defense</td>
+</tr>
+<tr>
+<td>Government guidance</td>
+<td>CISA and G7 partners, "Software Bill of Materials for AI: Minimum Elements," voluntary, June 2026</td>
+</tr>
+<tr>
+<td>Minimum element clusters</td>
+<td>7: metadata, system properties, models, datasets, infrastructure, security, KPIs</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-goes-in-an-aibom">What goes in an AIBOM?</h2>
+<p>Everything an AI system is made of, not just its code libraries. A plain software bill of materials (SBOM) lists packages and versions. An AIBOM adds the parts that make AI behave the way it does:</p>
+<ul>
+<li><strong>Models:</strong> name, version, source (for example a Hugging Face ID), license, hash.</li>
+<li><strong>Model card data:</strong> task, architecture family, inputs and outputs, known limits.</li>
+<li><strong>Datasets:</strong> what trained or tuned the model, where it came from, how it's classified.</li>
+<li><strong>Agents, prompts and tools:</strong> including MCP clients and servers an agent calls.</li>
+<li><strong>Infrastructure and services:</strong> hosted model APIs and cloud AI services in use.</li>
+</ul>
+<p>The CISA and G7 guidance groups its minimum elements into seven clusters: metadata, system-level properties, models, dataset properties, infrastructure, security properties and key performance indicators. For the concept itself, see <a href="/research/what-is-an-ai-bill-of-materials/">what an AI bill of materials is</a>.</p>
+<h2 id="cyclonedx-or-spdx">CycloneDX or SPDX?</h2>
+<p>Use CycloneDX unless a buyer asks for SPDX. Most of the generators we checked emit CycloneDX 1.6, and its model card fields map neatly to what security reviewers ask.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">CycloneDX</th>
+<th scope="col">SPDX</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI support since</td>
+<td>v1.5 (ML-BOM), announced June 2023</td>
+<td>3.0, with AI and Dataset profiles</td>
+</tr>
+<tr>
+<td>Model component</td>
+<td><code>machine-learning-model</code> with a <code>modelCard</code></td>
+<td><code>AIPackage</code></td>
+</tr>
+<tr>
+<td>Model fields (examples)</td>
+<td><code>modelParameters</code>: approach, task, architectureFamily, modelArchitecture, datasets, inputs, outputs</td>
+<td>autonomyType, domain, energyConsumption, limitation, metric, safetyRiskAssessment, typeOfModel</td>
+</tr>
+<tr>
+<td>Dataset fields (examples)</td>
+<td><code>data</code> component with classification, governance, sensitive data</td>
+<td><code>DatasetPackage</code> with datasetType, datasetSize, intendedUse, knownBias</td>
+</tr>
+<tr>
+<td>Where SPDX goes further</td>
+<td></td>
+<td>Energy use, safety risk assessment, sensitive personal data flags</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>If you already know this:</strong> SPDX's AI profile is stronger on regulatory-style fields (energy, safety risk, explainability). CycloneDX is stronger on tooling. Cisco's aibom is the one tool we found that writes both: CycloneDX 1.6 ML-BOM and SPDX 3.0 with AI and Dataset profiles.</p>
+<h2 id="aibom-tools-compared">AIBOM tools compared</h2>
+<div id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Type</th>
+<th scope="col">What it scans</th>
+<th scope="col">Output formats</th>
+<th scope="col">Model card data</th>
+<th scope="col">Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OWASP AIBOM Generator</strong></td>
+<td>Open source (Apache 2.0); CLI plus hosted demo</td>
+<td>Hugging Face model IDs: model cards, configs, repo files</td>
+<td>CycloneDX 1.6 JSON; aligned with SPDX AI profile</td>
+<td>Yes, pulled from Hugging Face; adds a completeness score</td>
+<td>Free</td>
+</tr>
+<tr>
+<td><strong>cdxgen</strong> (OWASP)</td>
+<td>Open source (Apache 2.0) CLI</td>
+<td>Codebases, plus prompt files, AI services, MCP configs, model metadata; Hugging Face purls and URLs via <code>aibom</code></td>
+<td>CycloneDX 1.7 by default; 1.6 and 2.0 supported</td>
+<td>Model metadata</td>
+<td>Free</td>
+</tr>
+<tr>
+<td><strong>Cisco aibom</strong></td>
+<td>Open source (Apache 2.0) CLI; v1.10.1, Nov 4, 2026</td>
+<td>Codebases, container images, cloud environments; Python, JS/TS, Java, Go, Rust, Ruby, C#</td>
+<td>CycloneDX 1.6 ML-BOM, SPDX 3.0 AI and Dataset, JSON, SARIF, HTML, Markdown, CSV and more</td>
+<td>Agents, prompts, models, tools and how they connect</td>
+<td>Free; optional upload to Cisco AI Defense</td>
+</tr>
+<tr>
+<td><strong>Snyk CLI <code>snyk aibom</code></strong></td>
+<td>Commercial vendor CLI; no longer needs the experimental flag from CLI v1.1304.0</td>
+<td>Local projects in Python, Java, JavaScript, Go</td>
+<td>CycloneDX 1.6 JSON</td>
+<td>Model card and license info where available; agents, tools, MCP clients and servers</td>
+<td>Plan requirements not stated in the docs we checked</td>
+</tr>
+<tr>
+<td><strong>Snyk Evo</strong></td>
+<td>Commercial platform</td>
+<td>AI components across projects</td>
+<td>CycloneDX 1.6 (all ModelCard fields, per Snyk)</td>
+<td>Yes, plus origin, hash and license normalization</td>
+<td>Not published</td>
+</tr>
+<tr>
+<td><strong>Wiz AI-SPM</strong></td>
+<td>Commercial cloud security platform</td>
+<td>Cloud environments, agentless: AI services (such as Bedrock, SageMaker, Vertex AI), libraries, SDKs</td>
+<td>Export format not stated in the announcement</td>
+<td>Not described</td>
+<td>Not published</td>
+</tr>
+<tr>
+<td><strong>Manifest</strong></td>
+<td>Commercial supply chain platform; AIBOM capability announced December 2023</td>
+<td>Generates, ingests and analyzes AIBOMs and SBOMs</td>
+<td>Format not stated in the announcement</td>
+<td>Built on SBOM and model card concepts</td>
+<td>Demo only</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p>Checked November 28, 2026. Vendor pages win if they disagree.</p>
+<h2 id="sample-output-what-a-cyclonedx-aibom-looks-like">Sample output: what a CycloneDX AIBOM looks like</h2>
+<p>Here's a trimmed example of the shape a CycloneDX 1.6 AIBOM takes for one model and one dataset. The field names follow the CycloneDX 1.6 schema; the values are illustrative.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-json">{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "model-support-classifier",
+      "name": "support-ticket-classifier",
+      "version": "2.3.0",
+      "licenses": [{ "license": { "id": "Apache-2.0" } }],
+      "modelCard": {
+        "modelParameters": {
+          "approach": { "type": "supervised" },
+          "task": "text-classification",
+          "architectureFamily": "BERT",
+          "modelArchitecture": "BertForSequenceClassification",
+          "datasets": [{ "ref": "data-tickets-2025" }],
+          "inputs": [{ "format": "text" }],
+          "outputs": [{ "format": "label" }]
+        }
+      }
+    },
+    {
+      "type": "data",
+      "bom-ref": "data-tickets-2025",
+      "name": "support-tickets-2025",
+      "data": [
+        {
+          "type": "dataset",
+          "name": "support-tickets-2025",
+          "classification": "confidential"
+        }
+      ]
+    }
+  ]
+}
+</code></pre></div>
+<p>Notice what a scanner can't know: that the training data is confidential, what the model's limits are, who owns it. Scanners fill the technical half. Your team fills the rest, usually from a <a href="/research/what-is-a-model-card/">model card</a>.</p>
+<h2 id="who-asks-for-an-aibom">Who asks for an AIBOM?</h2>
+<p>Three groups, in the order you'll meet them.</p>
+<ol>
+<li><strong>Enterprise security reviewers.</strong> When a buyer's security team wants to know which models you use, where they're hosted and what data they saw, an AIBOM answers in one file.</li>
+<li><strong>Government buyers.</strong> CISA and G7 partners (Canada, France, Germany, Italy, Japan, the UK and the EU) published minimum elements for SBOMs for AI. It's voluntary and creates no new legal duty, per Morgan Lewis, but it gives buyers a checklist.</li>
+<li><strong>Regulators.</strong> Rules that ask for technical documentation of AI systems ask for the facts an AIBOM holds. Our guide to <a href="/research/how-to-document-an-ai-model-for-regulators/">documenting an AI model for regulators</a> maps that out.</li>
+</ol>
+<h2 id="worked-example-a-sales-teams-ai-email-assistant">Worked example: a sales team's AI email assistant</h2>
+<p>Illustrative numbers. A startup sells an AI email assistant to a bank. The bank's security team asks for an AIBOM before the pilot.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Tool</th>
+<th scope="col">Time (illustrative)</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scan the repo and container</td>
+<td>Cisco aibom or cdxgen</td>
+<td>15 minutes</td>
+<td>2 hosted model APIs, 1 open model, 3 agent tools, 2 MCP servers found</td>
+</tr>
+<tr>
+<td>Pull model card data for the open model</td>
+<td>OWASP AIBOM Generator</td>
+<td>5 minutes</td>
+<td>Model card fields plus a completeness score</td>
+</tr>
+<tr>
+<td>Fill gaps by hand</td>
+<td>Spreadsheet, then merge</td>
+<td>2 hours</td>
+<td>Dataset classification, owner, known limits</td>
+</tr>
+<tr>
+<td>Add to CI</td>
+<td>Pipeline step on each release</td>
+<td>1 hour</td>
+<td>A fresh AIBOM stored with every build</td>
+</tr>
+</tbody>
+</table></div>
+<p>About half a day, once. After that it's free on every release. Compare that with answering the same component questions by email for each new buyer.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>Point every free tool at the same repo with a known set of AI components and score:</p>
+<ol>
+<li><strong>Recall:</strong> share of known models, datasets, prompts and MCP servers each tool finds.</li>
+<li><strong>False positives:</strong> components reported that aren't really there.</li>
+<li><strong>Validity:</strong> whether the output passes a CycloneDX or SPDX schema validator.</li>
+<li><strong>Model card depth:</strong> how many <code>modelCard</code> fields come back filled.</li>
+<li><strong>Pipeline fit:</strong> time to run in CI and whether it fails the build cleanly.</li>
+</ol>
+<h2 id="our-verdict-by-use-case">Our verdict, by use case</h2>
+<p>We score on five criteria, one point each: open format output (CycloneDX or SPDX), breadth of what it scans (code, containers, cloud, model hubs), model card depth, documented agent and MCP coverage, and public pricing or a free tier. A point is awarded only where the tool's own documentation shows it.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col"><strong>lowob</strong> score</th>
+<th scope="col">Use it when</th>
+<th scope="col">Skip it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cisco aibom</td>
+<td>5/5</td>
+<td>You want CycloneDX and SPDX from one free scanner across code and containers</td>
+<td>You need a hosted dashboard without Cisco AI Defense</td>
+</tr>
+<tr>
+<td>cdxgen</td>
+<td>4/5</td>
+<td>You already generate SBOMs with it and want AI parts in the same file</td>
+<td>You need SPDX AI fields</td>
+</tr>
+<tr>
+<td>OWASP AIBOM Generator</td>
+<td>3/5</td>
+<td>You ship or fine-tune Hugging Face models and need model card data fast</td>
+<td>Your system mostly calls hosted APIs</td>
+</tr>
+<tr>
+<td>Snyk CLI and Evo</td>
+<td>3/5</td>
+<td>You already use Snyk for code security</td>
+<td>You want a free standalone tool</td>
+</tr>
+<tr>
+<td>Wiz AI-SPM</td>
+<td>2/5</td>
+<td>You need cloud-wide AI inventory, agentless</td>
+<td>You need a portable AIBOM file for a buyer</td>
+</tr>
+<tr>
+<td>Manifest</td>
+<td>2/5</td>
+<td>You manage SBOMs and AIBOMs from many suppliers</td>
+<td>You need a quick self-serve start</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Our pick for most teams: start with Cisco aibom or cdxgen in CI, add the OWASP generator for open models.</strong> Move to a platform when more than a handful of teams ship AI.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Run one free scanner on your main AI repo today and save the CycloneDX file.</li>
+<li>Compare what it found with what your engineers say is in there. Note the gaps.</li>
+<li>Add owner, data classification and known limits by hand for each model.</li>
+<li>Put the scan in your build pipeline so every release gets a fresh AIBOM.</li>
+<li>Check the file against the CISA and G7 minimum element clusters before your next security review.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is an AIBOM?</h3><p>
+An AI bill of materials: a machine-readable list of the models, datasets, libraries, prompts, agents and tools inside an AI system, with versions, sources and licenses. It's a software bill of materials extended to cover AI parts.</p><h3>What format should an AIBOM use?</h3><p>
+CycloneDX or SPDX. CycloneDX added machine learning support in v1.5 in 2023 and most tools we checked output CycloneDX 1.6 JSON. SPDX 3.0 has AI and Dataset profiles. Pick the one your buyers and security tools already read.</p><h3>What is a CycloneDX ML-BOM?</h3><p>
+CycloneDX's machine learning bill of materials capability. It describes models and datasets as components, with a model card section covering things like task, architecture family, inputs and outputs.</p><h3>Is there a free AIBOM generator?</h3><p>
+Yes. The OWASP AIBOM Generator, cdxgen and Cisco's aibom tool are all Apache 2.0 open source. Snyk's CLI also has an aibom command; check your Snyk plan for access.</p><h3>Who asks for an AIBOM?</h3><p>
+Enterprise security and procurement teams, government buyers, and regulators asking for technical documentation. In 2026 CISA and G7 partners published voluntary minimum elements for SBOMs for AI, which gives buyers a checklist to ask against.</p><h3>Is an AIBOM required by law?</h3><p>
+Not as a named document in the guidance we checked. The CISA and G7 minimum elements are voluntary. But regulators and large buyers ask for the same facts an AIBOM holds, so having one makes those requests quick.</p><h3>How is an AIBOM different from a model card?</h3><p>
+A model card describes one model: what it's for, how it was trained and evaluated, its limits. An AIBOM inventories every component of a system, and can embed model card data for each model it lists.</p><h3>How often should I regenerate an AIBOM?</h3><p>
+On every release, from your build pipeline, the same way you'd generate an SBOM. Models, prompts and MCP servers change more often than libraries, so a quarterly manual inventory goes stale fast.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run one free scanner against your main AI repo this week and send the file to whoever answers your security questionnaires. Then read <a href="/research/what-is-an-ai-bill-of-materials/">what an AI bill of materials is</a> and <a href="/research/how-to-document-an-ai-model-for-regulators/">how to document an AI model for regulators</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked CycloneDX and SPDX details, the OWASP generator, cdxgen (defaults to CycloneDX 1.7), Cisco aibom v1.10.1 (November 4, 2026), Snyk CLI and Evo, Wiz, Manifest and the CISA and G7 guidance (June 2026, seven clusters, voluntary) against sources; answer block now says free tools output CycloneDX 1.6 or later; noted the Snyk command no longer needs the experimental flag and that Manifest's announcement dates from December 2023; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://cyclonedx.org/capabilities/mlbom/">CycloneDX: ML-BOM capability</a></li>
+<li><a href="https://cyclonedx.org/news/cyclonedx-v1.5-released/">CycloneDX: v1.5 released</a></li>
+<li><a href="https://cyclonedx.org/docs/1.6/json/">CycloneDX v1.6 JSON reference</a></li>
+<li><a href="https://spdx.dev/learn/areas-of-interest/ai/">SPDX: AI and datasets</a></li>
+<li><a href="https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/">SPDX 3.0.1 specification: AI profile</a></li>
+<li><a href="https://cdn.jsdelivr.net/gh/GenAI-Security-Project/aibom-generator@main/README.md">OWASP GenAI Security Project: AIBOM Generator README</a></li>
+<li><a href="https://github.com/cdxgen/cdxgen">cdxgen on GitHub</a></li>
+<li><a href="https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom">Snyk docs: snyk aibom</a></li>
+<li><a href="https://snyk.io/de/blog/evo-adds-cyclonedx/">Snyk blog: Evo adds CycloneDX AI-BOM support</a></li>
+<li><a href="https://pypi.org/p/cisco-aibom/">PyPI: cisco-aibom</a></li>
+<li><a href="https://blogs.cisco.com/ai/know-your-ai-stack-introducing-ai-bom-in-cisco-ai-defense">Cisco blog: AI BOM in Cisco AI Defense</a></li>
+<li><a href="https://prnewswire.com/news-releases/manifests-breakthrough-artificial-intelligence-bill-of-materials-aiboms-capability-delivers-ai-transparency-and-security-302007699.html">PR Newswire: Manifest AIBOM capability</a></li>
+<li><a href="https://wiz.io/blog/ai-security-posture-management">Wiz blog: AI Security Posture Management</a></li>
+<li><a href="https://www.morganlewis.com/pubs/2026/06/us-cisa-g7-partners-in-europe-and-asia-release-minimum-elements-for-ai-software-bills-of-materials">Morgan Lewis: CISA and G7 partners release minimum elements for AI SBOMs</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-goes-in-an-aibom">What goes in an AIBOM?</a></li><li><a href="#cyclonedx-or-spdx">CycloneDX or SPDX?</a></li><li><a href="#aibom-tools-compared">AIBOM tools compared</a></li><li><a href="#sample-output-what-a-cyclonedx-aibom-looks-like">Sample output: what a CycloneDX AIBOM looks like</a></li><li><a href="#who-asks-for-an-aibom">Who asks for an AIBOM?</a></li><li><a href="#worked-example-a-sales-teams-ai-email-assistant">Worked example: a sales team's AI email assistant</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#our-verdict-by-use-case">Our verdict, by use case</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

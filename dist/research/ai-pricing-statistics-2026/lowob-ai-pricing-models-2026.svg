@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500">
+  <rect width="960" height="500" fill="#0e0f0e"/>
+  <g font-family="IBM Plex Mono, monospace">
+    <text x="48" y="60" fill="#f2f2ee" font-size="24" font-weight="600">How B2B software companies price AI features</text>
+    <text x="48" y="90" fill="#9a9a94" font-size="14">Share of companies using each model, mid-2026. Multi-select, so shares add to more than 100%.</text>
+    <g font-size="15" fill="#f2f2ee">
+      <text x="48" y="150">Usage-based (metered AI use)</text>
+      <rect x="400" y="132" width="330" height="26" rx="4" fill="#3dff1f"/>
+      <text x="742" y="151" font-weight="600">66%</text>
+
+      <text x="48" y="205">Credit or token bundles</text>
+      <rect x="400" y="187" width="260" height="26" rx="4" fill="#3dff1f"/>
+      <text x="672" y="206" font-weight="600">52%</text>
+
+      <text x="48" y="260">Seat plan with AI included</text>
+      <rect x="400" y="242" width="245" height="26" rx="4" fill="#3dff1f"/>
+      <text x="657" y="261" font-weight="600">49%</text>
+
+      <text x="48" y="315">Outcome or value-based</text>
+      <rect x="400" y="297" width="220" height="26" rx="4" fill="#3dff1f"/>
+      <text x="632" y="316" font-weight="600">44%</text>
+
+      <text x="48" y="370" fill="#9a9a94">Has AI, not charging separately</text>
+      <rect x="400" y="352" width="135" height="26" rx="4" fill="#9a9a94"/>
+      <text x="547" y="371" font-weight="600">27%</text>
+    </g>
+    <line x1="400" y1="118" x2="400" y2="392" stroke="#9a9a94" stroke-width="1"/>
+    <text x="48" y="440" fill="#9a9a94" font-size="12">Source: Nalpeiron, 2026 State of B2B Software Monetization, n=255, fielded June 2026.</text>
+    <text x="48" y="460" fill="#9a9a94" font-size="12">Checked November 28, 2026.</text>
+    <text x="912" y="470" fill="#3dff1f" font-size="18" font-weight="600" text-anchor="end">lowob</text>
+  </g>
+</svg>

@@ -1,101 +1,174 @@
-# What Is a Quarterly Business Review (QBR)?
+# QBR Agenda for SaaS: What a Quarterly Business Review Covers, Slide by Slide
 
 Source: https://lowob.com/research/what-is-a-quarterly-business-review/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-10
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: A quarterly business review is a scheduled meeting in which a supplier and a customer review results against the goals they agreed, discuss changes in the customer's business and set goals for the next quarter. Done well, it is the main place where renewal evidence is built. Done badly, it is a usage slide deck. Gartner's research on buyer regret shows why the difference matters.
+> Summary: A quarterly business review (QBR) is a one-hour customer meeting every three months. A 60-minute SaaS QBR agenda, a 10-slide outline and the metrics to bring.
 
-A quarterly business review (QBR) is a meeting held every three months in which a supplier and a customer review results against the goals they agreed, discuss what has changed in the customer's business and set goals for the next quarter. Its purpose is to keep both sides agreed on the value being delivered, well before a renewal date. A QBR that only presents usage statistics is a report, not a review. The test is whether the customer leaves with decisions and owners.
+<section id="answer">
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
+**A QBR agenda has five parts: results against last quarter's goals, the value delivered, challenges, next quarter's goals and owned next steps.** A quarterly business review (QBR) is the meeting where you cover them with a customer every three months. In SaaS, keep it to an hour and give value the most time.
 
-## What a quarterly business review means
+</section>
 
-A QBR is part of account management, not support. It sits between day-to-day contact and the renewal conversation. Gainsight's guide lists five core elements: a review of performance against agreed goals using data, a discussion of the customer's challenges and changes, joint goal-setting for the next quarter, a demonstration of value including return on investment, and next steps with owners and timelines.
+**IN SHORT:** A good QBR is about the customer's business, not your product. Bring three metrics tied to the goals they named, one honest problem, and a short list of decisions. Run live QBRs only for accounts that justify the time, and go digital for the rest.
 
-The term is used loosely. Three related meetings are often confused.
+## Key facts
 
-| Meeting | Who attends (customer side) | Focus | Typical frequency |
+| | |
+| --- | --- |
+| Cadence | Every three months (Gainsight) |
+| Length | No more than about one hour (Gainsight) |
+| Core parts | 5: performance, challenges, goal setting, value, next steps (Gainsight) |
+| Executive business review (EBR) | Every 6 months for strategic accounts, every 12 for growth accounts; first EBR 3 to 6 months after go-live (Gainsight) |
+| Buyer regret at renewal | 60% of tech buyers in renewal or expansion decisions regret nearly every purchase (Gartner, 1,503 respondents, Feb to Mar 2023) |
+| Sales leaders focused on existing customers | 73% of chief sales officers prioritizing growth from existing customers for 2025 (Gartner via Demand Gen Report, 243 respondents, published May 20, 2025) |
+| Our renewal checkpoint | One renewal value review about 120 days before renewal (**lowob** practice) |
+| Last checked | November 28, 2026 |
+
+## What is a quarterly business review?
+
+**A QBR is a scheduled, structured conversation about whether the customer is getting what they paid for.** Gainsight defines it as a strategic meeting held once every three months between a vendor and a customer. The point is to show business impact and agree what happens next, not to demo features.
+
+Why bother? Because buyers who can't see value don't renew. Gartner's 2023 survey found 60% of technology buyers involved in renewal or expansion decisions regret nearly every purchase, up 6% from 2020. And sellers are leaning on the existing base: a Gartner survey of chief sales officers, reported by Demand Gen Report in May 2025, found 73% were prioritizing growth from existing customers that year. Both surveys are a few years old now, but we haven't seen anything suggesting the trend reversed. The QBR is where that growth is either earned or lost.
+
+**If you already know this:** the QBR's real job in SaaS is to create a written, customer-agreed value statement before the renewal conversation starts. Everything else is supporting material.
+
+## What goes on a QBR agenda? A 60-minute template
+
+**Build the agenda around Gainsight's five core elements, and give value the most time.** Here's the 60-minute version we use. Timings are our recommendation, not a standard.
+
+| Time | Section | What happens | Who leads |
 | --- | --- | --- | --- |
-| QBR | Managers, team leads and active users | Progress against goals, usage, issues, next quarter's goals | Every three months |
-| Executive business review (EBR) | C-suite, vice presidents and directors | Business outcomes and strategic value | Every six months for strategic accounts; yearly for growth accounts (Gainsight) |
-| Renewal value review | Sponsor and decision makers | What the term achieved and what the next term should deliver | Once, about 120 days before renewal in **lowob**'s calendar |
+| 0 to 5 min | Goals recap | Restate the two or three goals the customer set last quarter | Customer success manager |
+| 5 to 15 min | Performance | Results against each goal, with data | Customer success manager |
+| 15 to 30 min | Value | The business outcome in their terms: hours, revenue, cost, risk | Customer's owner, ideally |
+| 30 to 40 min | Challenges and changes | What's blocking them; what's changed in their business | Customer |
+| 40 to 50 min | Next quarter's goals | Two or three measurable goals, agreed in the room | Both |
+| 50 to 60 min | Next steps | Owners, dates, and the date of the next QBR | Account owner |
 
-For new customers, Gainsight suggests the first EBR after initial value is realised, typically three to six months after implementation. Not every account needs a quarterly meeting; smaller accounts can get a lighter digital review.
+Three rules make this work. Send the agenda to everyone well ahead, as Gainsight advises, so they arrive with questions. Book the next QBR before you leave the room. And let the customer present the value section if you can: a number they say out loud is worth more than one on your slide.
 
-## Why it matters for a commercial team
+## QBR slide outline: 10 slides, no more
 
-### Buyers often regret what they bought
+**A QBR deck should be short enough to send as a pre-read.** Gainsight's template has seven sections: executive summary, key metrics, ROI, progress against goals, benchmarking, health update and action items. We expand that to ten slides:
 
-Gartner's 2023 survey, run from February to March across North America, Western Europe and Asia/Pacific, found 60% of technology buyers involved in renewal or expansion decisions regret nearly every purchase. Gartner attributes most of that regret to dysfunction inside distributed buying teams, not to the supplier or the product. Its recommendations include training customer-facing teams to spot regret signals, such as buyers revisiting decisions or internal conflict, and giving buying teams shared spaces to review objectives and build business cases.
+1. **Title and attendees.** Names, roles, date.
+2. **Executive summary.** Three lines: what we set out to do, what happened, what we propose.
+3. **Last quarter's goals.** In the customer's words, copied from last QBR's notes.
+4. **Results against goals.** One row per goal: target, actual, status.
+5. **Value delivered.** The outcome in money or time, with the calculation shown.
+6. **Adoption.** Active users and use of the features tied to their goals.
+7. **Benchmark.** How they compare with similar customers, if you have honest data. Skip it if not.
+8. **What's not working.** One or two real problems, with what you'll do.
+9. **Next quarter's goals.** Draft goals for discussion, not decisions.
+10. **Next steps.** Owner, action, date. Plus the date of the next QBR.
 
-A QBR is the natural place to do both, while there is still time to act.
+What to leave out: roadmap slides, feature tours and upsell pricing. If expansion makes sense, it should fall out of slide 9, not be bolted on as slide 11. A ready-made version is in our [QBR template](https://lowob.com/research/qbr-template/).
 
-### Growth is expected from the existing base
+## Which metrics belong in a SaaS QBR?
 
-Gartner's 2025 survey of chief sales officers found 73% focused on growing revenue from existing customers, and 57% ranked retention and growth among their top three priorities. [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/) sets out why: for most mid-size B2B firms the existing base barely grows on its own. QBRs are where the evidence for an expansion is built, in the customer's terms.
+**Show the metrics that prove the customer's goals, not the ones that flatter your product.** Gainsight lists adoption rates, feature use, time to value, efficiencies, hours saved, revenue gained, satisfaction scores and the health score with the factors behind it. Pick three that map to what they told you they wanted.
 
-> A QBR that shows usage charts is a report. A QBR that ends with agreed goals, owners and dates is a review.
-
-## How to run one
-
-| Section | What to bring | What to leave with |
+| Metric group | Examples | Answers the question |
 | --- | --- | --- |
-| Goals from last quarter | The goals agreed at the last review, with results | Each goal marked met, missed or changed, with the reason |
-| Customer changes | Questions about strategy, people and budget | Updated sponsor and stakeholder list |
-| Value delivered | Outcomes in the customer's measures, not product metrics | An agreed statement of value for the quarter |
-| Issues | Open support cases and risks | Owners and dates for each |
-| Next quarter | Proposed goals | Two or three goals the customer has agreed |
-| Next steps | A draft action list | Actions with owners on both sides |
+| Adoption | Active users vs licensed seats; use of the two or three features tied to their goals | Are they using what they bought? |
+| Time to value | Days from contract to first agreed outcome | How fast did it start paying back? |
+| Business outcome | Hours saved, revenue influenced, cost removed, errors avoided | Was it worth it? |
+| Experience | Support tickets, resolution time, satisfaction | Is it painful to use? |
+| Health | Your [customer health score](https://lowob.com/research/what-is-customer-health-scoring/) and its trend | Are they likely to renew? |
 
-Three habits separate useful QBRs from routine ones. Send a short pre-read so the meeting is spent on decisions. Let the customer present part of it, so the value statement is theirs. Keep it to an hour, as Gainsight advises.
+Keep your internal metrics, like net revenue retention, out of the customer's deck. They matter to you; they mean nothing to the buyer.
 
-In **lowob**'s model, the goals agreed at a QBR are decisions with a reason, an owner, a status and an expected outcome. The next QBR is the natural point for [outcome write-back](https://lowob.com/research/what-is-outcome-write-back/): each goal is graded against what happened. Over a year, that record becomes the renewal case, and it feeds the [customer health score](https://lowob.com/research/what-is-customer-health-scoring/) with evidence rather than impressions. An agent can draft the pre-read from CRM, usage and support data at autonomy level 1. A person checks and presents it, and nothing goes to the customer without that review.
+## Worked example: a QBR two quarters before renewal
 
-## lowob takeaways
+This example is illustrative, with made-up numbers. A 200-seat customer bought your software to cut the time their team spends on monthly reporting. Renewal is in seven months.
 
-- **A QBR is a review, not a report.** It should end with agreed goals, owners and dates.
-- **It is an early warning system.** Sponsor changes and internal conflict surface here before renewal.
-- **Match the meeting to the account.** QBRs for the top tier, EBRs for executives, lighter reviews for the rest.
-- **Grade last quarter's goals.** The written record of goals and results becomes the renewal case.
+- **Goal from last QBR:** cut reporting time from 5 days to 2 by quarter end.
+- **Result:** 3 days. 140 of 200 seats active; the team that does the most reporting is fully on.
+- **Value slide:** 2 days saved a month × 6 analysts × 12 months = 144 analyst-days a year. At the customer's own figure of $500 a day, that's $72,000 a year, against a contract of $60,000.
+- **What's not working:** the finance team hasn't been trained, and they're 40 of the 60 inactive seats.
+- **Next quarter's goal:** train finance; reach 2 days; agree the value figure in writing.
+
+The renewal now has a number the customer calculated with you. That's the point of the meeting. See [the QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/) for how we turn this into the renewal conversation.
+
+## QBR vs EBR: what's the difference?
+
+| | QBR | EBR (executive business review) |
+| --- | --- | --- |
+| Cadence | Every 3 months | Every 6 months (strategic) or 12 (growth) |
+| Focus | Operational results, short-term goals | Strategy, long-term direction |
+| Attendees | Day-to-day owners, plus a budget influencer | C-suite, VPs and directors |
+| Length | Up to an hour | About an hour (Gainsight's agenda totals 55 minutes) |
+| First one | End of first full quarter | 3 to 6 months after implementation |
+
+Many accounts need both: QBRs to manage the work, an EBR once or twice a year to keep the sponsor engaged.
+
+## Do all customers need a QBR?
+
+**No. Match the format to the account's value.** Gainsight suggests high-touch live meetings for strategic accounts, digital-first reviews (video or an email recap with a dashboard) for growth accounts, light-touch, mostly automated engagement for emerging or small accounts, and a short live session with a risk plan for at-risk accounts. A live hour with three of your people on a small account usually costs more than the renewal it protects.
+
+Checklist for deciding:
+
+- [ ] Is the account in your top tier by revenue or expansion potential? Live QBR.
+- [ ] Is it mid-tier and healthy? Send a one-page digital review; offer a call.
+- [ ] Is it small? Automate a quarterly summary email.
+- [ ] Is it at risk on any tier? Skip the QBR format and run a recovery meeting.
+
+## What we'd do
+
+1. List your accounts by tier this week and decide which get a live QBR.
+2. For each live account, find last quarter's goals. If nobody wrote them down, the first QBR's job is to set them.
+3. Build one 10-slide deck and reuse it; change only slides 3 to 9.
+4. Have an AI assistant draft the pre-read from your notes and usage data, and have a person check every number before it goes out.
+5. Book every account's next QBR before the current one ends.
+6. Put a renewal value review on the calendar about 120 days before each renewal.
 
 ## Common questions
 
-### What should be included in a quarterly business review?
+**What should be on a QBR agenda?**
+Five things: results against last quarter's goals, the value delivered in the customer's own terms, problems and changes in their business, goals for next quarter, and named next steps. Spend the most time on value.
 
-Results against last quarter's goals, changes in the customer's business, the value delivered in the customer's terms, open issues, and agreed goals and actions for the next quarter.
+**How long should a QBR be?**
+No more than an hour. Gainsight advises not letting it run past an hour. If you need longer, you've brought too much product detail and too little decision.
 
-### What is the difference between a QBR and an EBR?
+**What metrics go in a SaaS QBR?**
+Adoption (active users and the features tied to their goals), time to value, the business outcome they bought you for (hours saved, revenue, cost), support and satisfaction, and their health score. Pick the three that map to the goals they named.
 
-A QBR reviews progress and usage with managers and users every quarter. An executive business review covers business outcomes with senior leaders, usually every six or twelve months.
+**What's the difference between a QBR and an EBR?**
+A QBR is quarterly, operational and run with day-to-day owners. An executive business review (EBR) is strategic and run with senior leaders, every six months for strategic accounts or yearly for growth accounts, per Gainsight.
 
-### How long should a QBR be?
+**Do all customers need a QBR?**
+No. Gainsight suggests live QBRs for strategic accounts, digital-first reviews for growth accounts and mostly automated touchpoints for emerging or small accounts. A live QBR for a small account usually costs more than it protects.
 
-Gainsight recommends no more than an hour. A pre-read sent in advance keeps the meeting on decisions rather than presentation.
+**Who should attend a QBR?**
+On the customer side, the day-to-day owner plus at least one person who can influence budget or direction. On yours, the account owner and customer success manager. Keep it small enough for a real conversation.
 
-### Do all customers need a QBR?
+**When should a QBR mention the renewal?**
+Not as a sales pitch, but the QBR two quarters before renewal should end with an agreed value statement the renewal can rest on. We plan one renewal value review about 120 days before the date.
 
-No. Most firms run them for their largest or most strategic accounts and use lighter, often digital, reviews for smaller ones.
-
-## Sources and notes
-
-- [Gainsight, The Essential Guide to Quarterly Business Reviews (QBRs)](https://www.gainsight.com/essential-guide/quarterly-business-reviews-qbrs/), last modified 22 August 2025. Vendor guide; figures it quotes from third parties are not verified here.
-- [Gainsight, How to Run an Executive Business Review That Drives Impact](https://www.gainsight.com/?p=55318), 6 December 2022. Vendor blog; frequencies are recommendations, not benchmarks.
-- [Gartner, Gartner Survey Reveals 60% of Technology Buyers Involved in Renewal Decisions Regret Nearly Every Purchase They Make](https://www.gartner.com/en/newsroom/press-releases/2023-06-14-gartner-survey-reveals-60-percent-of-technology-buyers-involved-in-renewal-decisions-regret-nearly-every-purchase-they-make), 14 June 2023. Analyst survey of 1,503 respondents at firms with $50m+ revenue; technology purchases only.
-- [Demand Gen Report, Gartner Survey: 73% of CSOs Prioritizing 2025 Growth from Existing Customers](https://www.demandgenreport.com/?p=49415), 20 May 2025. Trade press report of a Gartner survey of 243 sales leaders.
-
-## Related research
-
-- [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/)
-- [What Is Customer Health Scoring?](https://lowob.com/research/what-is-customer-health-scoring/)
-- [What Is Account Planning?](https://lowob.com/research/what-is-account-planning/)
-- [What Is Customer Churn?](https://lowob.com/research/what-is-customer-churn/)
-- [What Is Lead Scoring?](https://lowob.com/research/what-is-lead-scoring/)
+**What slides go in a QBR deck?**
+Ten at most: title, executive summary, last quarter's goals, results, value delivered, adoption, benchmark, what's not working, next quarter's goals and next steps. Leave out roadmap tours and upsell pricing.
 
 ## Next move
 
-Pull the notes from your last three QBRs with your largest account and list every goal agreed in them. If you cannot say which were met, start the next QBR by grading them with the customer.
+Pick your next live QBR and rebuild it on the 10-slide outline using our [QBR template](https://lowob.com/research/qbr-template/). If renewal is within two quarters, read [the QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/) first.
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Edited and fact-checked before launch: rechecked Gainsight, Gartner and Demand Gen Report figures; fixed the Gainsight EBR source to its canonical URL; corrected tier wording (emerging or small accounts) and the one-hour guidance; dated the 2025 survey; rewrote the answer block to lead with the agenda; added an eighth common question on deck slides; added visual direction.
+- 2026-11-28: Retargeted to "QBR agenda" and "QBR for SaaS"; added a 60-minute agenda, a 10-slide outline, a metrics table, a worked example, a QBR vs EBR table and a tiering checklist; linked the QBR template; expanded FAQ.
+- 2026-11-17: Updated.
+
+## Sources
+
+- [Gainsight: The Essential Guide to Quarterly Business Reviews (QBRs)](https://www.gainsight.com/essential-guide/quarterly-business-reviews-qbrs/)
+- [Gainsight: How to Run an Executive Business Review That Drives Impact](https://www.gainsight.com/blog/executive-business-review/)
+- [Gartner: 60% of technology buyers involved in renewal decisions regret nearly every purchase (Jun 14, 2023)](https://www.gartner.com/en/newsroom/press-releases/2023-06-14-gartner-survey-reveals-60-percent-of-technology-buyers-involved-in-renewal-decisions-regret-nearly-every-purchase-they-make)
+- [Demand Gen Report: Gartner survey, 73% of CSOs prioritizing 2025 growth from existing customers (May 20, 2025)](https://www.demandgenreport.com/?p=49415)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

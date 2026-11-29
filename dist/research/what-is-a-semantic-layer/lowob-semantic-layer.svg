@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="IBM Plex Mono, monospace">
+  <rect width="960" height="460" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#f2f2ee" font-size="20" font-weight="600">One definition, every consumer</text>
+  <text x="40" y="74" fill="#9a9a94" font-size="13">How a semantic layer sits between your data and the tools that ask questions of it</text>
+  <!-- column headers -->
+  <text x="40" y="118" fill="#9a9a94" font-size="12" letter-spacing="1">DATA SOURCES</text>
+  <text x="340" y="118" fill="#3dff1f" font-size="12" letter-spacing="1">SEMANTIC LAYER</text>
+  <text x="700" y="118" fill="#9a9a94" font-size="12" letter-spacing="1">CONSUMERS</text>
+  <!-- sources -->
+  <g fill="none" stroke="#9a9a94" stroke-width="1">
+    <rect x="40" y="134" width="220" height="44"/>
+    <rect x="40" y="190" width="220" height="44"/>
+    <rect x="40" y="246" width="220" height="44"/>
+    <rect x="40" y="302" width="220" height="44"/>
+  </g>
+  <g fill="#f2f2ee" font-size="14">
+    <text x="58" y="161">CRM</text>
+    <text x="58" y="217">Billing</text>
+    <text x="58" y="273">Product data</text>
+    <text x="58" y="329">Support</text>
+  </g>
+  <text x="40" y="372" fill="#9a9a94" font-size="12">loaded into a warehouse</text>
+  <!-- layer -->
+  <rect x="340" y="134" width="280" height="212" fill="none" stroke="#3dff1f" stroke-width="2"/>
+  <g font-size="14" fill="#f2f2ee">
+    <text x="360" y="166"><tspan fill="#3dff1f">Entities</tspan>  account, deal</text>
+    <text x="360" y="202"><tspan fill="#3dff1f">Dimensions</tspan>  region, month</text>
+    <text x="360" y="238"><tspan fill="#3dff1f">Metrics</tspan>  revenue, NRR,</text>
+    <text x="360" y="258">qualified pipeline</text>
+    <text x="360" y="294"><tspan fill="#3dff1f">Owners</tspan>  and definitions</text>
+  </g>
+  <text x="360" y="330" fill="#9a9a94" font-size="12">dbt MetricFlow, Cube, or a doc</text>
+  <!-- consumers -->
+  <g fill="none" stroke="#9a9a94" stroke-width="1">
+    <rect x="700" y="134" width="220" height="44"/>
+    <rect x="700" y="190" width="220" height="44"/>
+    <rect x="700" y="246" width="220" height="44" stroke="#3dff1f"/>
+    <rect x="700" y="302" width="220" height="44"/>
+  </g>
+  <g fill="#f2f2ee" font-size="14">
+    <text x="718" y="161">BI dashboards</text>
+    <text x="718" y="217">Spreadsheets</text>
+    <text x="718" y="273">AI agents (MCP)</text>
+    <text x="718" y="329">Embedded apps</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#f2f2ee" stroke-width="1.5" fill="none">
+    <line x1="260" y1="240" x2="330" y2="240"/>
+    <line x1="620" y1="240" x2="690" y2="240"/>
+  </g>
+  <g fill="#f2f2ee">
+    <polygon points="330,234 340,240 330,246"/>
+    <polygon points="690,234 700,240 690,246"/>
+  </g>
+  <text x="340" y="400" fill="#f2f2ee" font-size="14">"Revenue" is defined once here.</text>
+  <text x="340" y="422" fill="#9a9a94" font-size="13">Every consumer asks for it by name, so every answer matches.</text>
+  <text x="920" y="440" fill="#9a9a94" font-size="13" text-anchor="end">lowob</text>
+</svg>

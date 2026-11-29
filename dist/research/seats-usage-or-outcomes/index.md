@@ -1,93 +1,141 @@
-# Seats, Usage or Outcomes
+# Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product
 
 Source: https://lowob.com/research/seats-usage-or-outcomes/
-Publisher: lowob (https://lowob.com)
-Published: 2026-04-29 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-04-29
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: There are three ways to charge for an AI product, seats, usage and outcomes, and most companies now combine them. This guide sets out the fit test, real published price points from Microsoft, Salesforce, Intercom and Zendesk, a worked cost-per-task and gross-margin example, the contract terms that protect both sides and the eight monthly numbers that show whether the business works.
+> Summary: Seat vs usage pricing for AI products: a decision table, real 2026 prices from Microsoft, Salesforce, Fin and Zendesk, a break-even example and the margin trap.
 
-Pick the pricing model that matches how value shows up, know your cost per task, and report the eight numbers that show whether the business works. Seats fit when a named person uses the product daily; usage fits when value scales with volume; outcomes fit when both sides trust the measurement. Most AI companies now land on a hybrid: Kyle Poyar's 2026 survey of 230 software companies found 37% use one, up from 25% a year earlier. Whatever the model, a price set without a known cost per task is a guess.
+<section id="answer">
 
-This page is the hub of **lowob**'s pricing library. Each model has its own explainer: [seat-based pricing](https://lowob.com/research/what-is-seat-based-pricing-for-ai/), [usage-based pricing](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) and [outcome-based pricing](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/). The cost side is covered in [what AI inference cost is](https://lowob.com/research/what-is-ai-inference-cost/), and the logic behind charging for results in [value-based pricing](https://lowob.com/research/what-is-value-based-pricing/). This piece is where they meet: which model to choose, what it costs to serve, and how to write the contract.
+**Seat pricing charges a fixed fee per named user; usage pricing charges per unit of work, so the bill moves with volume.** Choose seats when a named person uses the product daily and the value is their time. Choose usage when value scales with volume and nobody needs a seat. Outcome pricing charges per result. Most AI companies now blend them.
 
-## Three models and the fit test
+</section>
 
-There are three ways to charge for an AI product. Each fits a specific situation, and forcing the wrong one creates friction with buyers and finance teams.
+**IN SHORT:** Match the pricing unit to how value shows up for the customer, and know your cost per task before you pick. Seats are easy to budget but undercharge when an agent does several people's work. Usage tracks value but scares finance teams unless you add caps and alerts.
 
-| Model | Fits when | Watch for |
-| --- | --- | --- |
-| Seats | A named human uses it daily and the value is their time | Usage spread across few heavy users |
-| Usage | Value scales with volume and the buyer accepts variable bills | Bill shock, procurement blocking variable spend |
-| Outcomes | You can measure the result and the buyer trusts the measurement | Disputes over attribution |
+## Key facts
 
-Seats work when the product sits in a person's daily workflow. The buyer understands the model and can budget for it. The weakness is that AI products often do the work of several people. Seat pricing then undercharges.
+| | |
+| --- | --- |
+| Seat example | Microsoft 365 Copilot Business: $21 per user per month on annual billing ($18 on a first-year promotion through December 31, 2026), $25.20 monthly |
+| Usage example | Salesforce Flex Credits: $500 per 100,000 credits, about $0.10 per agent action |
+| Per-conversation example | Salesforce Conversations: $2 per conversation |
+| Outcome example | Fin: $0.99 per outcome, charged at most once per conversation |
+| Companies using hybrid pricing | 37%, up from 25% a year earlier (Poyar, 230+ companies, April to May 2026) |
+| Buyers preferring consumption pricing for GenAI | 42.9% (Futurum, 830 IT decision makers, April 2026) |
+| Average pricing models blended | 1.7 (ICONIQ, 300+ executives, Q2 2026) |
+| Prices checked | November 28, 2026, USD |
 
-Usage pricing matches value to volume. It fits products that process documents, tickets, calls or records. Buyers accept it only with caps, estimates and alerts. Without them, finance will not sign.
+## What is the difference between seat and usage pricing?
 
-Outcome pricing is the most attractive and the hardest to run. You need a result you can measure, and a buyer who accepts your measurement. Resolved tickets, qualified leads, completed filings. If either side can argue about the number, the model breaks.
+Seat pricing charges per named user per month. A user who opens the product once pays the same as one who lives in it. It's predictable for the buyer and simple to sell, which is why most software started there.
 
-### What the market charges
+Usage pricing charges per unit of work: an action, a conversation, a document, a token. The bill rises and falls with volume. It matches cost to value more closely, but nobody knows the exact bill in advance.
 
-Prices below were checked on the vendors' own pages on 16 November 2026, in US dollars.
+Outcome pricing is a narrower form of usage pricing: you pay only when a defined result happens, such as a support conversation the AI resolves. It's the closest to value, and the hardest to count fairly. Our [outcome-based pricing explainer](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) goes deeper.
 
-| Vendor and product | Model | Published price | Detail that matters |
+| | Seats | Usage | Outcomes |
 | --- | --- | --- | --- |
-| Microsoft 365 Copilot Business | Seat, with metered extras | $21 per user per month on annual billing; $25.20 monthly | Promotional $18 for the first year, 1 July to 31 December 2026. Some advanced features bill through Copilot Credits |
-| Salesforce Agentforce add-ons | Seat (unmetered) | $125 per user per month | Sales, Service, Field Service and Operations; Industries add-ons $150 |
-| Salesforce Flex Credits | Usage (prepaid credits) | $500 per 100,000 credits | Salesforce prices each action at $0.10 |
-| Salesforce Conversations | Usage (per conversation) | $2 per conversation | The original Agentforce unit, regardless of task complexity |
-| Intercom Fin | Outcome | From $0.99 per Fin outcome | Charged at most once per conversation; no seats needed for Fin alone |
-| Zendesk AI agents | Outcome, with an allowance | Not published; through sales | 5 to 15 automated resolutions per agent per month included, by plan |
+| You pay for | Access per named person | Units of work | Defined results |
+| Buyer's budget | Fixed, easy | Variable, needs a forecast | Variable, tied to results |
+| Vendor's risk | Heavy users cost more than they pay | Revenue swings with volume | Failed attempts still cost money |
+| Works best when | Value is a person's time | Value scales with volume | Results are measurable and trusted |
+| Watch for | Usage concentrated in a few heavy users | Bill shock; procurement blocking variable spend | Disputes over what counts |
 
-Salesforce is the clearest case: the same agent can be bought per user, per conversation or per action. Its own example puts a three-to-six action sales interaction at $0.30 to $0.60 under Flex Credits, against $2 per conversation.
+## Which should you choose? The decision table
 
-The table also shows why seat pricing undercharges for agents. One $125 seat covers a person supervising an agent. If that agent handles 2,000 conversations a month, the vendor collects $125 for work that would bill at $4,000 on Salesforce's own $2 per-conversation meter. Our piece on [which AI assistant to buy and for which seats](https://lowob.com/research/which-ai-assistant-which-seats/) covers the buyer's side of the same arithmetic.
+Start with how value shows up, then check the other rows. If two or more answers point the same way, that's your primary unit.
 
-## How pricing is shifting: the evidence
-
-Four recent surveys point the same way, with a caveat on outcomes. All are run by investors, analysts or newsletter authors, not audited market data, and their samples differ.
-
-| Publisher | Sample and date | Finding |
+| Question | If yes, lean toward | Why |
 | --- | --- | --- |
-| Kyle Poyar, Growth Unhinged | 230 B2B software and AI companies, April to May 2026 | 37% use a hybrid model, up from 25%; 29% offer AI credits and 33% plan to within 6 to 12 months; three in four changed pricing or packaging in the past year |
-| ICONIQ (investor), January 2026 snapshot | About 300 executives at AI software companies | Outcome-based pricing at 18%, up from 2% in Q2 2025; 37% plan to change their AI pricing model within a year |
-| ICONIQ (investor), State of AI, July 2026 | About 300 executives, Q2 2026 survey | Consumption-based pricing rose from 35% to 42% and outcome-based from 18% to 23% in six months; companies blend an average of 1.7 models |
-| The Futurum Group (analyst) | 830 IT decision makers, 1H 2026 | For GenAI features, 42.9% of buyers prefer consumption pricing; preference for outcome-based GenAI pricing fell from 30.9% to 26.8% |
+| Does a named person use the product most days? | Seats | Value is that person's time, and seats are easy to approve |
+| Does the AI do work with no human seat attached, such as an agent answering customers? | Usage or outcomes | No seat to charge, and volume is the value |
+| Could one user do 10x the work of another? | Usage | Seats undercharge the heavy user and overcharge the light one |
+| Is cost to serve high and variable per task? | Usage | You need revenue to move with model cost |
+| Is the result countable without argument, such as a resolved ticket? | Outcomes | Price matches what the buyer actually wants |
+| Does the buyer's finance team need a fixed annual number? | Seats, or usage with a committed allowance | Predictability wins deals in procurement |
+| Are you early, with few customers and unclear usage patterns? | Seats plus a usage allowance | Simple to sell while you learn the real usage curve |
 
-Sellers' and buyers' data diverge on outcomes: more vendors offer outcome pricing while fewer buyers say they prefer it for AI features. Futurum's analyst read this as a case for hybrids, with stable subscriptions for the platform and transparent metering for AI. That matches **lowob**'s view. Outcome pricing is easier in a pitch than in a contract, because the buyer has to accept the seller's count.
+**The one-sentence test:** if either side can argue about the number on the invoice, the model breaks. That applies to seats (who counts as a user) as much as outcomes (what counts as resolved).
 
-> If either side can argue about the number, the model breaks.
+## What do real vendors charge in 2026?
 
-## Hybrids are normal
+These are list prices from each vendor's own pages, checked November 28, 2026. Almost none is a pure model.
 
-Most AI companies land on a hybrid. A platform fee plus usage. Seats with a usage allowance and overage. A base fee with an outcome bonus.
-
-Hybrids are fine as long as they are simple to explain in one sentence. If your pricing page needs a calculator, buyers will assume the worst case.
-
-The platform fee covers your fixed cost of serving a customer. The variable part tracks inference. That split keeps gross margin predictable even when usage swings.
-
-| Hybrid structure | Published example | What the variable part tracks | Main risk |
+| Vendor and product | Model | Published price | The detail that matters |
 | --- | --- | --- | --- |
-| Seat plus metered extras | Microsoft 365 Copilot Business | Advanced features and custom agents, in Copilot Credits | Metered spend nobody budgeted for |
-| Seat plus included allowance plus overage | Zendesk Suite, with 5 to 15 automated resolutions per agent included | Resolutions above the allowance, billed monthly | Allowance expiring unused at year end |
-| Seats plus per-outcome fee | Intercom seats from $19 to $132 per seat, plus Fin from $0.99 per outcome | Fin outcomes | Disputes over what counts as an outcome |
-| Prepaid credits with drawdown | Salesforce Flex Credits | Actions drawn down from the prepaid credits | Credit burn rate faster than forecast |
-| Platform fee plus graduated usage | Langfuse Pro: $199 a month, then $8 per 100,000 units falling to $6 at volume | Volume above an included tier, at falling unit rates | Tier boundaries that create cliff edges |
+| Microsoft 365 Copilot Business | Seat with metered extras | $21 per user per month annual; $25.20 monthly. Promotion at $18 for year one on annual commitment, July 1 to December 31, 2026 | Advanced features such as Copilot Cowork and Autopilot bill through Copilot Credits |
+| Salesforce Agentforce add-ons (Sales, Service, Field Service) | Seat | $125 per user per month; Industries add-ons $150 | Agentforce 1 Editions start at $550 per user per month and include 2.5 million Flex Credits per org per year |
+| Salesforce Flex Credits | Prepaid usage | $500 per 100,000 credits; about 20 credits per action, so about $0.10 | Unused credits don't roll over into the next term |
+| Salesforce Conversations | Usage per conversation | $2 per conversation | Can't be used in the same org as Flex Credits |
+| Fin (formerly Intercom; Salesforce completed its acquisition September 10, 2026) | Outcome | $0.99 per outcome; Fin Voice $1.99 per voice outcome | No charge when the customer asks for a human; charged at most once per conversation |
+| Intercom helpdesk seats | Seat | $19, $85 or $132 per seat per month, annual | Fin can be bought alongside seats or standalone |
+| Zendesk AI agents | Outcome with allowance | Rate not published | Plans include 5 (Team), 10 (Professional, Growth) or 15 (Enterprise) automated resolutions per agent per month. Zendesk is moving accounts to a prepaid "resolution allowance" priced by resolution tier, with 30 days' notice |
+| Langfuse Pro | Platform fee plus usage | $199 per month with 100,000 units, then $8 per 100,000 units | Langfuse says the overage rate is lower with volume |
 
-The one-sentence test applies to every row. "Each seat includes ten AI resolutions a month, and extras are billed monthly at the rate on your order form" passes.
+If you already know this: the vendors that sell to IT buyers (Microsoft, Salesforce) anchor on seats and meter the edges. The vendors that replace work outright (support agents) anchor on outcomes. That split tracks who signs the budget.
 
-## The gross-margin trap
+## What does the market data say?
 
-Every AI pricing model fails in the same way: the company does not know what a task costs to run.
+Hybrids are winning, and buyers prefer consumption over outcomes for AI. Three surveys point the same way.
 
-Cost per task is model cost plus compute plus any human review, divided by tasks completed. If you cannot produce that number for last month, you do not know your gross margin. Pricing decisions made without it are guesses.
+| Survey | Sample and date | Finding |
+| --- | --- | --- |
+| Kyle Poyar, Growth Unhinged | 230+ B2B software and AI companies, April to May 2026 | 37% use hybrid pricing, up from 25%; 29% offer AI credits and 33% plan to within 6 to 12 months; three in four changed pricing or packaging in the past year |
+| ICONIQ, State of AI | 300+ executives at companies building AI products, Q2 2026 survey (July 2026 edition) | Consumption pricing rose from 35% to 42% and outcome pricing from 18% to 23% in six months; companies blend 1.7 models on average |
+| The Futurum Group | 830 IT decision makers, 1H 2026 (released April 10, 2026) | 42.9% of buyers prefer consumption pricing for GenAI, up 5.3 points; preference for outcome pricing for GenAI fell from 30.9% to 26.8% |
 
-The trap is real at the industry level. ICONIQ's July 2026 report puts average AI product gross margins at 45% in 2025, projected at 53% for 2026, and notes that inference takes a growing share of cost as products scale. A margin that low leaves little room for a pricing model that misreads cost.
+These are investor, analyst and newsletter surveys, not audited data. Read them as direction, not precision.
 
-### A worked example
+## Worked example: where seats break
 
-The example below is illustrative. It prices an AI support agent sold at $0.99 per resolution, the entry rate Intercom lists for Fin, and runs it on a mid-tier model at Anthropic's published Claude Sonnet 5.5 rates of $2 per million input tokens, $10 per million output tokens and $0.10 per million cached input tokens (checked 16 November 2026). Intercom renamed itself Fin in May 2026, and on 15 June 2026 Salesforce signed a definitive agreement to acquire it for about $3.6 billion.
+Here's a single product priced both ways. **All numbers are illustrative.** Seat price: $40 per user per month. Usage price: $0.05 per task. Your cost to serve: $0.02 per task.
+
+**Scenario A: a team of 50 people.** Forty light users run 100 tasks a month each (4,000 tasks). Ten heavy users run 2,000 each (20,000 tasks). Total 24,000 tasks, costing you $480.
+
+| | Seats | Usage |
+| --- | --- | --- |
+| Revenue | 50 × $40 = $2,000 | 24,000 × $0.05 = $1,200 |
+| Cost to serve | $480 | $480 |
+| Gross margin | 76% | 60% |
+
+Seats win here. The light users subsidize the heavy ones, and the buyer gets a fixed bill.
+
+**Scenario B: one operator running an agent.** One seat, but the agent runs 30,000 tasks a month, costing you $600.
+
+| | Seats | Usage |
+| --- | --- | --- |
+| Revenue | 1 × $40 = $40 | 30,000 × $0.05 = $1,500 |
+| Cost to serve | $600 | $600 |
+| Gross margin | Negative ($560 loss) | 60% |
+
+This is why seat pricing fails for agents. The break-even here is 800 tasks per seat per month ($40 ÷ $0.05). Past that, every seat customer is a usage customer you're undercharging.
+
+## What hybrid structures actually look like
+
+Most teams end up here. Each structure has a variable part and a risk. For the definitions, see [what hybrid pricing for AI is](https://lowob.com/research/what-is-hybrid-pricing-for-ai/).
+
+| Structure | Real example | Variable part | Risk |
+| --- | --- | --- | --- |
+| Seat plus metered extras | Microsoft 365 Copilot Business | Advanced features and custom agents via Copilot Credits | Unbudgeted metered spend |
+| Seat plus allowance plus overage | Zendesk, 5 to 15 resolutions per agent per month | Resolutions above the allowance, billed monthly | Allowance expiring unused; allocations expire annually and are capped at 10,000 a year |
+| Seats plus per-outcome fee | Intercom seats ($19 to $132) plus Fin at $0.99 | Fin outcomes | Disputes over what counts |
+| Prepaid credits with drawdown | Salesforce Flex Credits | Actions drawn from credits | Burn faster than forecast, or unused credits lost at term end |
+| Platform fee plus usage | Langfuse Pro, $199 then $8 per 100,000 units | Volume above the included units | Spend that grows quietly with traffic |
+
+## The gross-margin trap in usage and outcome pricing
+
+Usage and outcome pricing only work if you know your cost per task, and that cost drifts. The formula:
+
+```
+cost per task = (model cost + retrieval and compute + human review) ÷ tasks completed
+```
+
+**Worked example (illustrative), a support agent charging $0.99 per resolution.** Model rates are Anthropic's Claude Sonnet 5.5 list prices: $2 per million input tokens, $0.10 per million cached input tokens, $10 per million output tokens.
 
 | Line | Healthy month | Drifted month |
 | --- | --- | --- |
@@ -95,137 +143,91 @@ The example below is illustrative. It prices an AI support agent sold at $0.99 p
 | Tokens per call | 6,000 input (5,000 cached), 400 output | 6,000 input (none cached), 400 output |
 | Model cost per call | $0.0065 | $0.016 |
 | Model cost per conversation | $0.026 | $0.064 |
-| Retrieval, tools and compute per conversation (assumed) | $0.010 | $0.010 |
-| Human review: share of conversations checked, at 2 minutes and $40 an hour | 10%, so $0.133 | 20%, so $0.267 |
+| Retrieval, tools, compute (assumed) | $0.010 | $0.010 |
+| Human review (2 minutes at $40 an hour) | 10% of conversations, $0.133 | 20% of conversations, $0.267 |
 | Total cost per conversation | $0.169 | $0.341 |
 | Resolution rate (only resolutions bill) | 60% | 40% |
 | Cost per resolution | $0.28 | $0.85 |
 | Gross margin at $0.99 | 71.5% | 14.0% |
 
-Human review costs about five times the model in the healthy month, so a cost per task that leaves out people misses most of the cost. Caching alone more than halves model cost. And the resolution rate is the denominator: when fewer conversations resolve, every cost is spread over fewer billable outcomes. Under outcome pricing the drift shows up in the margin within the month.
+Three things moved: caching broke, review doubled and resolution rate fell. The price didn't change and the margin went from healthy to almost nothing. Human review, not the model, is the biggest line.
 
-The number must be falling. Caching repeated context, routing simple tasks to smaller models, shortening prompts, batching requests. Each one is an operating project with an owner and a target. Anthropic's published rates show the scale: its smallest current model lists at $0.10 per million input tokens against $2 for the mid-tier model, and the Batch API halves both input and output prices. Our piece on [raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) covered why investors ask for this. Here it is the difference between a business and a hobby. The [token explainer](https://lowob.com/research/what-is-a-token-in-ai/) shows how to estimate the inputs.
+## Contract terms to settle before you sign
 
-Set a margin floor per task and price above it. If a customer's usage pattern drops below the floor, you need to know within the month, not at renewal.
+Whichever model you pick, write these into the order form.
 
-### Free tiers are acquisition cost
+| Term | What it settles | Published precedent |
+| --- | --- | --- |
+| Outcome definition | What counts as billable | Fin charges nothing when the customer asks for a human |
+| Verification method | How a result is confirmed | Zendesk uses an LLM to check conversations; failures don't consume a resolution |
+| Counting window | When a result is final | Zendesk evaluates email 72 hours after the first email |
+| Charge limit | No double counting | Fin charges at most once per conversation |
+| Allowance and expiry | Whether unused volume carries over | Zendesk allocations expire annually; Salesforce Flex Credits don't roll over |
+| Overage | Price beyond commitment | Zendesk bills overage monthly at a higher rate; Salesforce bills at the contracted rate, monthly in arrears |
+| Spend cap | Protection from bill shock | Zendesk can pause AI agents at the limit; Intercom advertises spending limits and alerts for Fin |
+| Unit change notice | Protection when the metric changes | Zendesk gives 30 days' notice before moving accounts to new tier pricing; ask for more, and the old unit until renewal |
 
-A free tier is a marketing expense that happens to look like a product. Treat it that way.
+## What we'd do
 
-Every free task has an inference cost. Add those up by month and you have a number to put next to paid channels. If free-tier conversion to paid is weak, the free tier is an expensive campaign with no stop date.
-
-Do not count free users as users in any report that goes to the board or to investors. Count them as a channel with a cost per acquired team, and compare that cost to the others.
-
-## Contract terms that protect both sides
-
-Variable pricing moves risk into the contract. The large vendors' published terms show which clauses matter.
-
-| Term | What it settles | Published precedent | Buyer asks for | Seller needs |
-| --- | --- | --- | --- | --- |
-| Outcome definition | What counts as a billable result | Intercom bills resolutions, procedure handoffs, qualifications and disqualifications; a customer asking for a human is not billed | A written definition and a list of exclusions | A definition it can count automatically |
-| Verification method | How a result is confirmed | Zendesk uses an LLM to check each conversation; those that fail do not consume a resolution | Access to the evidence behind each charge | Agreement that its method is the count |
-| Counting window | When a result is final | Zendesk evaluates email conversations 72 hours after the first email, messaging after 2 hours by default | A window long enough for reopened cases to surface | A window short enough to bill monthly |
-| Charge limit per interaction | Stops double counting | Intercom charges at most once per conversation | The same, in the order form | Clarity on what a conversation is |
-| Allowance and expiry | Whether unused volume carries over | Zendesk allocations expire annually or at term end, capped at 10,000 a year | Rollover, or a lower commitment | Commitment it can plan capacity around |
-| Overage rate and billing | Price beyond the commitment | Zendesk bills overage monthly, at a higher rate than committed usage | A capped overage rate and alerts at set thresholds | The right to bill monthly |
-| Spend cap or pause | Protection from bill shock | Zendesk lets accounts pause AI features at the limit or pay overage as they go | A hard cap option | Notice before a cap stops service |
-| True-up | Reconciling commitment with actual use | Practice varies; not on the public pages checked | Credit for under-use against renewal | Payment for over-use at an agreed rate |
-| Metric change notice | Protection when the unit changes | Intercom moved from resolutions to outcomes on 12 March 2026 after emailing customers in February; Zendesk gives 30 days' notice of plan moves | Notice, and the old unit until renewal | The ability to evolve the product |
-
-The Intercom change is the one to study. Its billable unit now includes some procedure handoffs to a human or a workflow, which a buyer might not call an outcome. That is why the definition belongs in the contract, not on a help page that can change. For the buyer's side of outcome deals, see [what outcome-based pricing for AI is](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/); for credit deals, [usage-based pricing](https://lowob.com/research/what-is-usage-based-pricing-for-ai/).
-
-## What to report, and what to stop
-
-Our piece [Stop reporting reach](https://lowob.com/research/stop-reporting-reach/) made the case for activation, retention, revenue, efficiency and source over reach. For an AI product those become eight monthly numbers.
-
-| Number | Definition |
-| --- | --- |
-| Activation | Share of new teams that complete a first real task within a week |
-| Weekly active teams | Teams, not individuals |
-| Tasks completed | The unit of value delivered, defined once and not changed |
-| Retention at 30 and 90 days | Measured on teams that activated |
-| Net revenue retention | What last year's customers are paying now |
-| Gross margin | Net of inference, with the trend |
-| Cost per task | Model, compute and human review over tasks completed |
-| Cost per acquired team by source | With the free tier shown as a source |
-
-Stop reporting sign-ups, which measure a landing page. Stop reporting prompts sent, which measure curiosity. Stop reporting anything counted as "AI-generated". None of them tells you whether the product works or whether the business does.
-
-### Pricing changes as experiments
-
-Pricing is not set once. It is changed in small steps, each run as an experiment.
-
-Write down the hypothesis, the segment it applies to, the number you expect to move and the stop rule. A stop rule is the condition under which you revert. Activation falls by a set amount, or churn rises, or support tickets about billing double.
-
-Run it on new customers first. Existing customers get grandfathered until the result is in. Then decide, record the decision, and move on to the next one. Our guide to [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers how to read results at low volume.
-
-## lowob takeaways
-
-- **Run the fit test first.** Seat pricing often undercharges because AI products can do the work of several people.
-- **Know the cost per task.** Model cost plus compute plus human review, divided by tasks completed, and it must fall.
-- **Write the outcome into the contract.** Definition, verification, counting window and change notice, not a help-centre link.
-- **Keep hybrids to one sentence.** If the pricing page needs a calculator, buyers will assume the worst case.
-- **Report eight numbers.** Stop reporting sign-ups, prompts sent and anything counted as AI-generated.
-
-Gateway card
-
-### Before you publish a price
-
-- Pricing model chosen against the fit test, explained in one sentence
-- Cost per task known for last month, including human review, with a reduction target and an owner
-- Margin floor per task set, with alerts when a customer drops below it
-- Outcome or usage unit defined in the contract, with exclusions and a counting window
-- Overage rate, cap option and true-up terms written down
-- Free tier costed and reported as an acquisition channel
-- The eight monthly numbers on one page, sign-ups and prompt counts removed
-- Next pricing experiment written down with a stop rule
+1. Write down, in one sentence, how value shows up for your customer. Pick the unit that matches it.
+2. Work out your cost per task this week, including human review, using last month's real numbers.
+3. Find your break-even: seat price divided by usage price. Count how many customers are already past it.
+4. If you're on seats, add an included usage allowance with overage before you change anything else.
+5. Test any new model on new customers first, with a written hypothesis, an expected effect and a stop rule. Our guide to [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) has the template.
+6. Track eight numbers monthly: activation, weekly active teams, tasks completed, 30 and 90 day retention, net revenue retention, gross margin, cost per task, and cost per acquired team by source.
 
 ## Common questions
 
-### Should I price my AI product per seat or by usage?
+**What is the difference between seat and usage pricing?**
+Seat pricing charges a fixed fee per named user per month, however much each user does. Usage pricing charges per unit of work, such as an action, a conversation or a token, so the bill moves with volume.
 
-Seats fit when a named person uses it daily and the value is their time. Usage fits when value scales with volume and the buyer accepts variable bills, provided you offer caps, estimates and alerts. Many vendors now combine both.
+**Is seat or usage pricing better for an AI product?**
+Seats fit when a named person uses the product daily and the value is their time. Usage fits when value scales with volume, such as an agent handling conversations with no human seat attached. Most AI companies now blend the two.
 
-### How do you calculate cost per task for an AI product?
+**Why do AI companies move away from seat pricing?**
+Because one AI agent can do the work of several people, so charging per person undercharges the heaviest value. It also leaves the vendor exposed when a few heavy users drive most of the model cost.
 
-Add model cost, compute and any human review for the month, then divide by tasks completed. Include review: in our illustrative support example it cost about five times more than the model.
+**What is the main risk of usage pricing for buyers?**
+Bill shock. Finance teams struggle to approve variable spend, so usage pricing needs estimates, caps and alerts. Zendesk, for example, lets accounts pause AI agents at a limit instead of paying overage.
 
-### What is outcome-based pricing for AI, and how much does it cost?
+**What is outcome-based pricing?**
+Charging per result, such as a resolved support conversation. Fin charges $0.99 per outcome, at most once per conversation. It works only when both sides trust how the result is counted.
 
-The buyer pays per defined result, such as a resolved ticket. Intercom lists Fin from $0.99 per outcome, charged at most once per conversation, as checked in November 2026. The contract must define what counts.
+**What is hybrid pricing for AI?**
+A mix of models, such as seats plus an included usage allowance plus overage. Kyle Poyar's 2026 survey found 37% of software companies use a hybrid, up from 25% a year earlier.
 
-### What is hybrid pricing for AI products?
+**How do you calculate cost per task for an AI product?**
+Add model cost, retrieval and compute, and human review, then divide by tasks completed. If you charge per outcome, divide by billable outcomes instead, because failed attempts still cost you.
 
-A fixed part, such as a platform fee or seats, plus a variable part tied to usage or outcomes. Kyle Poyar's 2026 survey found 37% of software companies use one, up from 25% a year earlier.
-
-## Sources and notes
-
-- [Salesforce, Salesforce signs definitive agreement to acquire Fin](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/), 15 June 2026. Vendor press release; Fin is the former Intercom.
-- [Microsoft, Microsoft 365 Copilot plans and pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), accessed 16 November 2026. Vendor pricing page; US prices; the $18 promotion is time-limited and first-year only.
-- [Salesforce, Agentforce pricing](https://www.salesforce.com/in/agentforce//pricing), accessed 16 November 2026. Vendor pricing page; Salesforce states prices are for information and subject to change.
-- [Salesforce, Flex Credits](https://www.salesforce.com/blog/flex-credits/), accessed 16 November 2026. Vendor blog; source of the $0.10 per action figure and the SDR example.
-- [Intercom, Pricing](https://www.intercom.com/pricing), accessed 16 November 2026. Vendor pricing page; billing basis for seat prices not stated in the captured text.
-- [Intercom Help Center, Understanding Fin outcomes](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes), accessed 16 November 2026. Vendor documentation; states pricing varies by outcome type.
-- [Zendesk Help Center, About automated resolutions for AI agents](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents), accessed 16 November 2026. Vendor documentation for the platform in place before 18 May 2026; no prices given.
-- [Zendesk Help Center, resolution tiers and allowance](https://support.zendesk.com/hc/en-us/articles/10479528943130), accessed 16 November 2026. Vendor documentation on the newer allowance model; example prices are placeholders.
-- [Langfuse, Pricing](https://langfuse.com/pricing.md), accessed 16 November 2026. Vendor pricing page; used here only as an example of graduated usage pricing.
-- [Anthropic, Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing), accessed 16 November 2026. Vendor list prices; change often.
-- [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), 13 May 2026. Newsletter survey of 230 companies, sponsored by a billing vendor; self-reported.
-- [ICONIQ, 2026 State of AI Report](https://iconiq.com/growth/reports/state-of-ai-2026), July 2026. Investor research; about 300 executives; margins for 2026 are projections.
-- [SaaStr, five takeaways from ICONIQ's State of AI snapshot](https://www.saastr.com/the-execution-era-of-ai-5-key-takeaways-from-iconiqs-state-of-ai-report), January 2026. Secondary summary of ICONIQ investor research; we did not open the underlying report.
-- [The Futurum Group, 42.9% of buyers prefer consumption pricing for GenAI](https://futurumgroup.com/press-release/42-9-of-buyers-prefer-consumption-pricing-for-genai-reject-it-for-core-saas/), 10 April 2026. Analyst press release; 830 IT decision makers; fielding dates and method not disclosed.
-- The fit test, the hybrid and contract tables, the worked example and the eight numbers are **lowob**'s framework and illustration. The example's volumes, review time and hourly rate are assumptions.
-
-## Related research
-
-- [What Is Seat-Based Pricing for AI?](https://lowob.com/research/what-is-seat-based-pricing-for-ai/)
-- [What Is Usage-Based Pricing for AI?](https://lowob.com/research/what-is-usage-based-pricing-for-ai/)
-- [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)
-- [What Is Value-Based Pricing?](https://lowob.com/research/what-is-value-based-pricing/)
-- [What Is AI Inference Cost?](https://lowob.com/research/what-is-ai-inference-cost/)
+**How do I switch from seat to usage pricing?**
+Test it on new customers first, with a written hypothesis, an expected effect and a stop rule. Keep existing customers on seats until renewal, and give notice before the unit changes.
 
 ## Next move
 
-Work out last month's cost per task, including the people who review the AI's work, and divide your price by it. If the margin is below your floor for any customer segment, write down one cost-reduction project with an owner and one pricing experiment with a stop rule this week.
+Pull last month's usage by customer and divide your seat price by your usage price to find the break-even. If more than a few customers sit past it, read [what hybrid pricing for AI is](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) and draft a seat-plus-allowance plan. For the pure models, see [seat-based](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) and [usage-based](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) pricing.
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Retargeted to "seat vs usage pricing"; added a seat vs usage vs outcome comparison, a seven-question decision table, a seat vs usage break-even example, Salesforce Conversations and Agentforce 1 Edition pricing, Fin Voice pricing and Zendesk allowance detail; rechecked all prices; rewrote the FAQ from search queries.
+- 2026-11-28: Edited and fact-checked before launch: rechecked every price and survey figure on vendor and publisher pages; noted Salesforce completed its Fin acquisition (September 10, 2026), Microsoft's first-year promotion and Zendesk's move to resolution tiers; removed two unsupported claims (Fin refunds on reopened conversations, Langfuse "graduated" tiers) and Copilot Code from the Copilot Credits list; added visual direction.
+- 2026-11-16: Prices checked.
+
+## Sources
+
+- [Microsoft 365 Copilot pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing)
+- [Salesforce: Agentforce pricing](https://www.salesforce.com/agentforce/pricing/)
+- [Salesforce blog: Flex Credits](https://www.salesforce.com/blog/flex-credits/)
+- [Salesforce press release: agreement to acquire Fin, June 15, 2026](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/)
+- [Salesforce press release: Salesforce completes acquisition of Fin, September 10, 2026](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)
+- [Intercom pricing](https://www.intercom.com/pricing)
+- [Intercom Help: understanding Fin outcomes](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes)
+- [Zendesk: about automated resolutions for AI agents](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents)
+- [Zendesk: resolution tiers](https://support.zendesk.com/hc/en-us/articles/10479528943130)
+- [Langfuse pricing](https://langfuse.com/pricing)
+- [Anthropic: Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Kyle Poyar, Growth Unhinged: the state of B2B monetization in 2026](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
+- [ICONIQ: State of AI 2026](https://iconiq.com/growth/reports/state-of-ai-2026)
+- [SaaStr: five takeaways from ICONIQ's State of AI report](https://www.saastr.com/the-execution-era-of-ai-5-key-takeaways-from-iconiqs-state-of-ai-report)
+- [The Futurum Group: 42.9% of buyers prefer consumption pricing for GenAI](https://futurumgroup.com/press-release/42-9-of-buyers-prefer-consumption-pricing-for-genai-reject-it-for-core-saas/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

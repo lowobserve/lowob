@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'IBM Plex Mono', monospace">
+  <rect width="960" height="560" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">HOW A TOKENIZED ASSET IS BUILT</text>
+  <text x="40" y="80" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Four layers. Only one of them is the blockchain.</text>
+
+  <!-- layer 4 distribution (top) -->
+  <rect x="40" y="112" width="660" height="84" rx="6" fill="#1a1c1a" stroke="#3dff1f" stroke-width="1.5"/>
+  <text x="64" y="140" fill="#3dff1f" font-size="11" letter-spacing="1.5">4. DISTRIBUTION</text>
+  <text x="64" y="164" fill="#f2f2ee" font-size="14">Transfer agent, platforms, wallets, exchanges,</text>
+  <text x="64" y="184" fill="#f2f2ee" font-size="14">on-chain apps that accept it as collateral</text>
+
+  <!-- layer 3 token -->
+  <rect x="40" y="212" width="660" height="84" rx="6" fill="none" stroke="#9a9a94" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="64" y="240" fill="#9a9a94" font-size="11" letter-spacing="1.5">3. TOKEN</text>
+  <text x="64" y="264" fill="#f2f2ee" font-size="14">Smart contract: balances, allowlist of approved</text>
+  <text x="64" y="284" fill="#f2f2ee" font-size="14">wallets, transfer rules, one or more chains</text>
+
+  <!-- layer 2 wrapper -->
+  <rect x="40" y="312" width="660" height="84" rx="6" fill="#1a1c1a" stroke="#3dff1f" stroke-width="1.5"/>
+  <text x="64" y="340" fill="#3dff1f" font-size="11" letter-spacing="1.5">2. LEGAL WRAPPER</text>
+  <text x="64" y="364" fill="#f2f2ee" font-size="14">Fund, SPV, trust or custody arrangement that</text>
+  <text x="64" y="384" fill="#f2f2ee" font-size="14">makes the token a real claim on the asset</text>
+
+  <!-- layer 1 asset -->
+  <rect x="40" y="412" width="660" height="84" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="64" y="440" fill="#9a9a94" font-size="11" letter-spacing="1.5">1. THE ASSET</text>
+  <text x="64" y="464" fill="#f2f2ee" font-size="14">Treasury bills, loans, gold, property, fund</text>
+  <text x="64" y="484" fill="#f2f2ee" font-size="14">shares, held off-chain by a custodian</text>
+
+  <!-- right labels -->
+  <line x1="712" y1="154" x2="740" y2="154" stroke="#3dff1f" stroke-width="2"/>
+  <text x="750" y="150" fill="#3dff1f" font-size="13" font-weight="600">THE WORK</text>
+  <text x="750" y="170" fill="#9a9a94" font-size="11">Who can buy it,</text>
+  <text x="750" y="186" fill="#9a9a94" font-size="11">and where</text>
+
+  <line x1="712" y1="254" x2="740" y2="254" stroke="#9a9a94" stroke-width="2"/>
+  <text x="750" y="250" fill="#f2f2ee" font-size="13" font-weight="600">EASY PART</text>
+  <text x="750" y="270" fill="#9a9a94" font-size="11">Well-understood</text>
+  <text x="750" y="286" fill="#9a9a94" font-size="11">code</text>
+
+  <line x1="712" y1="354" x2="740" y2="354" stroke="#3dff1f" stroke-width="2"/>
+  <text x="750" y="350" fill="#3dff1f" font-size="13" font-weight="600">THE WORK</text>
+  <text x="750" y="370" fill="#9a9a94" font-size="11">What the holder</text>
+  <text x="750" y="386" fill="#9a9a94" font-size="11">legally owns</text>
+
+  <line x1="712" y1="454" x2="740" y2="454" stroke="#f2f2ee" stroke-width="2"/>
+  <text x="750" y="450" fill="#f2f2ee" font-size="13" font-weight="600">STAYS PUT</text>
+  <text x="750" y="470" fill="#9a9a94" font-size="11">Custodian holds</text>
+  <text x="750" y="486" fill="#9a9a94" font-size="11">the real thing</text>
+
+  <text x="40" y="530" fill="#9a9a94" font-size="11">Example: BlackRock BUIDL. BNY Mellon custody, private fund, Securitize transfer agent, many chains.</text>
+  <text x="920" y="548" fill="#f2f2ee" font-size="13" text-anchor="end" font-weight="600">lowob</text>
+</svg>

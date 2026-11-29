@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'IBM Plex Mono', monospace">
+  <rect width="960" height="520" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">A RECORD, NOT A MIND</text>
+  <text x="40" y="78" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Same question, two kinds of enterprise brain</text>
+
+  <text x="40" y="122" fill="#9a9a94" font-size="12" letter-spacing="1.5">QUESTION</text>
+  <text x="40" y="144" fill="#f2f2ee" font-size="14">"Can we say instant withdrawals in our ads?"</text>
+
+  <!-- left: mind -->
+  <text x="40" y="190" fill="#f2f2ee" font-size="12" letter-spacing="1.5">SEARCH AND SUMMARIZE</text>
+  <rect x="40" y="204" width="130" height="40" rx="4" fill="none" stroke="#9a9a94" stroke-dasharray="5 4"/>
+  <text x="105" y="229" fill="#9a9a94" font-size="11" text-anchor="middle">Old deck</text>
+  <rect x="40" y="254" width="130" height="40" rx="4" fill="none" stroke="#9a9a94" stroke-dasharray="5 4"/>
+  <text x="105" y="279" fill="#9a9a94" font-size="11" text-anchor="middle">Meeting summary</text>
+  <rect x="40" y="304" width="130" height="40" rx="4" fill="none" stroke="#9a9a94" stroke-dasharray="5 4"/>
+  <text x="105" y="329" fill="#9a9a94" font-size="11" text-anchor="middle">New FAQ</text>
+  <path d="M170 224 L210 274 M170 274 L210 274 M170 324 L210 274" stroke="#9a9a94" stroke-width="1.5" fill="none"/>
+  <rect x="210" y="244" width="220" height="60" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.2"/>
+  <text x="320" y="270" fill="#f2f2ee" font-size="13" text-anchor="middle">Confident blend</text>
+  <text x="320" y="288" fill="#9a9a94" font-size="11" text-anchor="middle">"Yes, mostly instant"</text>
+  <text x="40" y="384" fill="#9a9a94" font-size="11">No date, no owner, no sign of</text>
+  <text x="40" y="400" fill="#9a9a94" font-size="11">which source is current.</text>
+  <text x="40" y="424" fill="#f2f2ee" font-size="12">Can stay wrong for months.</text>
+
+  <line x1="480" y1="180" x2="480" y2="440" stroke="#9a9a94" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- right: record -->
+  <text x="520" y="190" fill="#3dff1f" font-size="12" letter-spacing="1.5">READ THE DECISION RECORD</text>
+  <rect x="520" y="204" width="400" height="160" rx="6" fill="#1a1c1a" stroke="#3dff1f" stroke-width="1.5"/>
+  <text x="540" y="230" fill="#9a9a94" font-size="11">DECISION</text>
+  <text x="650" y="230" fill="#f2f2ee" font-size="12">No "instant" in public ads</text>
+  <text x="540" y="256" fill="#9a9a94" font-size="11">REASON</text>
+  <text x="650" y="256" fill="#f2f2ee" font-size="12">Some transfers take longer</text>
+  <text x="540" y="282" fill="#9a9a94" font-size="11">OWNER, DATE</text>
+  <text x="650" y="282" fill="#f2f2ee" font-size="12">Compliance, signed and dated</text>
+  <text x="540" y="308" fill="#9a9a94" font-size="11">EVIDENCE</text>
+  <text x="650" y="308" fill="#f2f2ee" font-size="12">Links to transfer data</text>
+  <text x="540" y="334" fill="#9a9a94" font-size="11">SUPERSEDES</text>
+  <text x="650" y="334" fill="#f2f2ee" font-size="12">Old deck claim, marked stale</text>
+  <rect x="520" y="380" width="400" height="44" rx="6" fill="#3dff1f"/>
+  <text x="720" y="407" fill="#0e0f0e" font-size="13" text-anchor="middle" font-weight="600">"No. Here's why, who decided, and when."</text>
+
+  <text x="40" y="478" fill="#9a9a94" font-size="11">Illustrative workflow, not a customer result.</text>
+  <text x="920" y="496" fill="#f2f2ee" font-size="14" text-anchor="end" font-weight="600">lowob</text>
+</svg>

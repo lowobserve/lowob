@@ -1,0 +1,12 @@
+segment,accounts,annual_contract_value,serviceable_pct,tam,serviceable_accounts,sam
+US mid-market retailers,12000,24000,0.40,=B2*C2,=B2*D2,=F2*C2
+US enterprise retailers,1500,90000,0.20,=B3*C3,=B3*D3,=F3*C3
+UK mid-market retailers,3000,20000,0,=B4*C4,=B4*D4,=F4*C4
+Total,=SUM(B2:B4),,,=SUM(E2:E4),=SUM(F2:F4),=SUM(G2:G4)
+,,,,,,
+sellers,6,,,,,
+opportunities_per_seller,45,,,,,
+win_rate,0.22,,,,,
+expected_wins,=B7*B8*B9,,,,,
+blended_contract_value,=G5/F5,,,,,
+som,"=MIN(B10*B11,G5)",,,,,

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How 20 AI Companies Price Their Agents (2026 Teardown)</title><link href="https://lowob.com/research/ai-agent-pricing-teardown-2026/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/ai-agent-pricing-teardown-2026/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="We read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each." name="description"/><meta content="Chris Wells" name="author"/><meta content="How 20 AI Companies Price Their Agents (2026 Teardown)" name="twitter:title"/><meta content="We read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each." name="twitter:description"/><meta content="https://lowob.com/research/ai-agent-pricing-teardown-2026/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="How 20 AI Companies Price Their Agents (2026 Teardown)" property="og:title"/><meta content="We read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each." property="og:description"/><meta content="https://lowob.com/research/ai-agent-pricing-teardown-2026/" property="og:url"/><meta content="https://lowob.com/research/ai-agent-pricing-teardown-2026/share.png" property="og:image"/><meta content="How 20 AI Companies Price Their Agents (2026 Teardown)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How 20 AI Companies Price Their Agents (2026 Teardown)", "description": "We read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/ai-agent-pricing-teardown-2026/", "url": "https://lowob.com/research/ai-agent-pricing-teardown-2026/", "citation": ["https://www.salesforce.com/agentforce/pricing/", "https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio", "https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management", "https://www.hubspot.com/products/artificial-intelligence/credits", "https://www.hubspot.com/pricing/suite", "https://www.intercom.com/pricing", "https://www.zendesk.com/pricing/", "https://www.gorgias.com/pricing", "https://www.freshworks.com/freshdesk/pricing/", "https://www.lindy.ai/pricing", "https://relevanceai.com/pricing", "https://zapier.com/pricing", "https://www.clay.com/pricing", "https://devin.ai/pricing", "https://cursor.com/pricing", "https://docs.github.com/en/copilot/get-started/plans", "https://replit.com/pricing", "https://lovable.dev/pricing", "https://github.blog/changelog/2026/04/27/github-copilot-is-moving-to-usage-based-billing/", "https://claude.com/pricing", "https://www.retellai.com/pricing", "https://vapi.ai/pricing", "https://elevenlabs.io/pricing/agents"], "image": "https://lowob.com/research/ai-agent-pricing-teardown-2026/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How 20 AI Companies Price Their Agents (2026 Teardown)", "item": "https://lowob.com/research/ai-agent-pricing-teardown-2026/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do most AI companies price their agents?", "acceptedAnswer": {"@type": "Answer", "text": "With a recurring fee plus metered usage. In our 20-page sample, 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions, and charge for usage beyond it."}}, {"@type": "Question", "name": "Who uses pure outcome pricing for AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "In our sample, only Fin by Intercom, at $0.99 per outcome with no separate platform fee stated for the standalone product. Zendesk and Gorgias also charge per resolution, but on top of a helpdesk plan."}}, {"@type": "Question", "name": "What is a typical price per AI agent action?", "acceptedAnswer": {"@type": "Answer", "text": "There isn't one, because units differ. A Salesforce agent action is 20 Flex Credits, or $0.10. A Microsoft Copilot Studio agent action is 5 credits, about $0.04 at pack rates. A HubSpot Customer Agent resolution is 50 credits, or $0.50."}}, {"@type": "Question", "name": "How are AI voice agents priced?", "acceptedAnswer": {"@type": "Answer", "text": "Per minute. Retell lists $0.07 to $0.31 per minute depending on components, Vapi charges a $0.05 per minute hosting fee plus provider costs at cost, and ElevenLabs bundles minutes into monthly plans."}}, {"@type": "Question", "name": "Do AI agent vendors publish overage rates?", "acceptedAnswer": {"@type": "Answer", "text": "About half of our sample did. GitHub charges $0.01 per extra AI credit on Business and Enterprise, Zendesk lists $2.00 per pay-as-you-go resolution, and Lindy sells top-ups at $10 per 1,000 credits. Others say only that extra usage is billed."}}, {"@type": "Question", "name": "Do AI agent companies offer free tiers?", "acceptedAnswer": {"@type": "Answer", "text": "Most do. 13 of our 20 offer a free plan, free credits or a free allowance, often small: ElevenLabs gives 15 call minutes, Retell $10 in credits and Vapi $5."}}, {"@type": "Question", "name": "What should I copy for my own AI pricing?", "acceptedAnswer": {"@type": "Answer", "text": "A clear unit, a published overage rate, an included allowance that shows value, and controls such as pausing or caps. Avoid units buyers can't relate to a task."}}, {"@type": "Question", "name": "How often is this teardown updated?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly. Every row carries the date we checked the vendor's own page, and vendors change prices often, so their pages win if they differ."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How 20 AI Companies Price Their Agents (2026 Teardown)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Research</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 13-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Most AI companies price agents with a recurring fee plus metered usage.</strong> We read 20 public pricing pages in November 2026: 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions; 4 charge mainly per unit; 1 (Fin) uses pure outcome pricing; and 1 publishes no prices. Few publish what happens at the limit.</p>
+</section><figure class="bo-figure handoff-figure"><img alt="Of 20 AI agent pricing pages checked in November 2026, 14 pair a recurring fee with metered usage, 4 charge mainly per unit, 1 uses pure outcome pricing and 1 publishes no price." decoding="async" height="420" loading="lazy" src="/research/ai-agent-pricing-teardown-2026/ai-agent-pricing-teardown-2026-models.svg" width="960"/></figure>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The hybrid model has won: a fee to get in, an allowance to show value, and a meter for the rest. Outcome pricing is talked about far more than it's used. The details that separate good pricing pages from bad ones are a unit a buyer can understand and a published overage rate.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pricing pages reviewed</td>
+<td>20, all checked November 28, 2026</td>
+</tr>
+<tr>
+<td>Recurring fee plus metered usage</td>
+<td>14 of 20</td>
+</tr>
+<tr>
+<td>Mainly pay per unit (credits or minutes)</td>
+<td>4 of 20</td>
+</tr>
+<tr>
+<td>Pure outcome pricing</td>
+<td>1 of 20 (Fin, $0.99 per outcome)</td>
+</tr>
+<tr>
+<td>Any per-resolution component</td>
+<td>3 of 20 (Fin, Zendesk, Gorgias)</td>
+</tr>
+<tr>
+<td>Price not published</td>
+<td>1 of 20 (Relevance AI), plus several enterprise tiers</td>
+</tr>
+<tr>
+<td>Free plan, credits or allowance offered</td>
+<td>13 of 20</td>
+</tr>
+<tr>
+<td>Lowest published per-unit voice rate</td>
+<td>$0.05 per minute hosting fee (Vapi), plus provider costs</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>Vendor pricing pages and docs only; no hands-on testing</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-we-did-this">How we did this</h2>
+<p>We picked 20 companies selling AI agents or agent-like products across sales and CRM, customer support, automation, coding and app building, general assistants and voice. We read each company's own pricing page or docs on November 28, 2026, and recorded the pricing model, the billing unit, the list price, what happens beyond the included amount, and any free tier. We did not test the products or negotiate with vendors, and list prices are not what large customers pay. Where a page didn't say something, the table says "not stated." This page is refreshed monthly; each row is also a record in our statistics dataset with the value, unit, date and source URL.</p>
+<h2 id="the-20-row-table">The 20-row table</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Company and product</th>
+<th scope="col">Model</th>
+<th scope="col">Billing unit</th>
+<th scope="col">List price</th>
+<th scope="col">Beyond the allowance</th>
+<th scope="col">Free tier</th>
+<th scope="col">Checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Salesforce Agentforce</td>
+<td>Usage (credits)</td>
+<td>Flex Credit; 20 per agent action</td>
+<td>$500 per 100,000 credits ($0.005 each; $0.10 per action)</td>
+<td>Billed at contracted rate, monthly in arrears; "no overage penalty"</td>
+<td>Not stated; Agentforce 1 Editions include 2.5M Flex Credits per org per year</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Microsoft Copilot Studio</td>
+<td>Usage (credits)</td>
+<td>Copilot Credit; 5 per agent action, 2 per generative answer</td>
+<td>$200 per 25,000-credit pack per month; pay as you go also offered</td>
+<td>Agents blocked at 125% of prepaid capacity unless a pay-as-you-go meter is set</td>
+<td>$200 Azure credit with a free Azure account</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>3</td>
+<td>HubSpot Breeze agents</td>
+<td>Fee plus credits</td>
+<td>HubSpot Credit; 50 per Customer Agent resolution</td>
+<td>$0.010 per credit; packs of 1,000 for $10</td>
+<td>Billed per credit at the pay-as-you-go rate above the monthly limit; features can be paused; unused credits expire monthly</td>
+<td>Free CRM at $0; paid plans include 500 (Starter), 5,000 (Professional), 10,000 (Enterprise) credits</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Fin (Intercom)</td>
+<td>Outcome</td>
+<td>Outcome (resolution or configured handoff)</td>
+<td>$0.99 per outcome; $1.99 per voice outcome</td>
+<td>At most one outcome per conversation; spending limits and alerts available</td>
+<td>14-day free trial (not counted as a free tier)</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Zendesk AI agents</td>
+<td>Fee plus outcome</td>
+<td>Automated resolution</td>
+<td>Plans from $19 per agent per month (annual); $1.50 committed or $2.00 pay-as-you-go per resolution</td>
+<td>Usage beyond allowance billed on consumption</td>
+<td>5 resolutions per agent per month (Team plans), 10 (Suite Professional)</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Gorgias AI Agent</td>
+<td>Fee plus outcome</td>
+<td>Resolved conversation</td>
+<td>Not stated on the page</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Freshworks Freddy AI Agent</td>
+<td>Fee plus usage</td>
+<td>Session</td>
+<td>$49 per 100 extra sessions; Copilot $29 per agent per month</td>
+<td>Additional sessions at $49 per 100</td>
+<td>First 500 sessions on Growth, Pro and Enterprise</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Lindy</td>
+<td>Seat plus credits</td>
+<td>Credit; 2 to 2,500 per task</td>
+<td>Team $49.99 a month for 5,000 credits, billed per active user (the page's meta description still says $29.99)</td>
+<td>Actions pause until the next cycle, or top up at $10 per 1,000 credits</td>
+<td>$50 in credits for 7 days</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Relevance AI</td>
+<td>Custom</td>
+<td>Actions and vendor credits (custom)</td>
+<td>Not published; talk to sales</td>
+<td>Not stated</td>
+<td>Not described</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Zapier Agents</td>
+<td>Tier plus allowance</td>
+<td>Activity</td>
+<td>Pro: $400 billed annually ($33.33 a month) for 1,500 activities a month</td>
+<td>Not stated for Agents</td>
+<td>400 activities a month</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Clay</td>
+<td>Tier plus credits</td>
+<td>Action and data credit</td>
+<td>Launch headlined at $167 a month; data credits from $0.05 each</td>
+<td>Extra data credits at a 30% premium (Launch, Growth)</td>
+<td>500 actions and 100 data credits a month</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Devin</td>
+<td>Tier plus quota</td>
+<td>Usage quota (unit not named)</td>
+<td>Pro $20, Teams $80, Max $200 a month</td>
+<td>Extra usage at API pricing (Pro, Max)</td>
+<td>Free plan with a light quota</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Cursor</td>
+<td>Tier plus usage pool</td>
+<td>Shared AI usage pool, refreshed weekly</td>
+<td>Plus $8 (Grok models only), Premium $30, Super $100, Ultra $200 a month; Teams from $30 per user; pool is shared with Grok</td>
+<td>Top-offs, or wait for the weekly refresh</td>
+<td>Free plan, limited</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>14</td>
+<td>GitHub Copilot</td>
+<td>Seat plus credits</td>
+<td>GitHub AI Credit</td>
+<td>Pro $10 (1,500 credits), Pro+ $39 (7,000), Max $100 (20,000); Business $19 and Enterprise $39 per seat</td>
+<td>$0.01 per extra AI credit (Business, Enterprise)</td>
+<td>Copilot Free</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Replit Agent</td>
+<td>Tier plus credits</td>
+<td>Usage credits (effort-based)</td>
+<td>Core $20 a month ($18 annual) with $20 of credits; Pro $100 with $100</td>
+<td>Not stated on the pricing page</td>
+<td>Free Mode limits on Core</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Lovable</td>
+<td>Tier plus credits</td>
+<td>Credit</td>
+<td>Pro $25 and Business $50 a month, each listing 100 monthly credits</td>
+<td>On-demand top-ups; rollovers</td>
+<td>Free plan</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Anthropic Claude</td>
+<td>Seat plus usage</td>
+<td>Seat, then usage at API rates</td>
+<td>Pro $20; Max $100; Team $25 standard or $125 premium per seat monthly; Enterprise $20 per seat annual, 20-seat minimum</td>
+<td>Usage credits at standard API rates; Enterprise usage billed at API rates</td>
+<td>Free plan</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Retell AI</td>
+<td>Usage</td>
+<td>Minute</td>
+<td>$0.07 to $0.31 per minute; voice infrastructure $0.055 per minute</td>
+<td>Pay as you go; first 20 concurrent calls free, then $8 each a month</td>
+<td>$10 in free credits</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Vapi</td>
+<td>Usage</td>
+<td>Minute</td>
+<td>$0.05 per minute hosting, providers at cost; Core plan $29 a month</td>
+<td>Pay as you go</td>
+<td>$5 in free credits</td>
+<td>2026-11-28</td>
+</tr>
+<tr>
+<td>20</td>
+<td>ElevenLabs ElevenAgents</td>
+<td>Tier plus minutes</td>
+<td>Call minute</td>
+<td>Starter $6 (75 min), Creator $22 (275), Pro $99 (1,238), Scale $299 (3,738), Business $990 (12,375) a month, standard monthly rates (first-month and Black Friday promotions also shown)</td>
+<td>Extra-minute rate not clearly labeled on the page; LLM costs extra</td>
+<td>15 minutes a month</td>
+<td>2026-11-28</td>
+</tr>
+</tbody>
+</table></div>
+<p>Notes on the fine print: Clay's plan cards ($167 Launch, $446 Growth) don't match its own FAQ ($185 and $495), Lindy's page says it never sends a surprise bill but its meta description quotes an old price, and ElevenLabs lists hosting rates whose column labels don't line up. When a vendor's page contradicts itself, ask for the order form.</p>
+<h2 id="what-patterns-show-up">What patterns show up?</h2>
+<p><strong>The hybrid is the default.</strong> Fourteen of twenty charge a recurring fee and include an allowance, then meter what's beyond it. The fee covers access and support. The allowance lets a buyer see value before the meter starts. Pure usage pricing shows up mainly in infrastructure-like products (voice minutes at Retell and Vapi) and in enterprise platforms that sell prepaid capacity (Salesforce, Microsoft).</p>
+<p><strong>Outcome pricing is rare.</strong> Only Fin charges purely per outcome. Zendesk and Gorgias charge per resolution, but alongside a helpdesk plan. Outcome pricing needs an outcome both sides can count, and support resolution is one of the few that qualifies. Fin's terms show the work involved: no charge if Fin can't answer or the customer asks for a human, and at most one outcome per conversation.</p>
+<p><strong>Credits are everywhere, and they don't compare.</strong> Salesforce, Microsoft, HubSpot, Lindy, Clay, GitHub, Replit and Lovable all sell credits, and each credit means something different. A HubSpot credit is $0.010, a Salesforce credit $0.005, a GitHub AI credit $0.01 on overage. The number that matters is cost per task. Our explainer on <a href="/research/ai-credits-explained/">AI credits</a> shows how to convert.</p>
+<p><strong>Overage terms are the weak spot.</strong> About half of the pages give an explicit overage rate. The rest say extra usage is billed, or don't say. Microsoft's docs are unusually clear about enforcement: agents are blocked at 125% of prepaid capacity unless you set a pay-as-you-go meter.</p>
+<p><strong>Free tiers are small and time-boxed.</strong> Thirteen offer a free plan or free credits (we don't count time-limited trials or allowances inside paid plans), usually enough to see the product work, not enough to run a workflow: 15 call minutes at ElevenLabs, $5 of credit at Vapi, $50 of credit for 7 days at Lindy.</p>
+<p><strong>Coding tools moved from flat to metered.</strong> GitHub moved Copilot to usage-based billing with GitHub AI Credits from June 1, 2026 (annual Pro and Pro+ subscribers move when their plan ends), and Devin, Cursor, Replit and Claude all describe usage allowances that reset daily, weekly or monthly rather than unlimited use.</p>
+<h2 id="worked-example-one-task-three-pricing-models">Worked example: one task, three pricing models</h2>
+<p>These numbers are illustrative. Say a support team gets 4,000 conversations a month and an AI agent resolves 2,000 of them.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Model</th>
+<th scope="col">Example vendor</th>
+<th scope="col">How we counted</th>
+<th scope="col">Monthly AI cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pure outcome</td>
+<td>Fin</td>
+<td>2,000 outcomes × $0.99</td>
+<td>$1,980</td>
+</tr>
+<tr>
+<td>Fee plus outcome</td>
+<td>Zendesk, 10 agents on Suite Professional</td>
+<td>100 included resolutions; 1,900 × $2.00, assuming the pay-as-you-go rate applies (Zendesk's page doesn't say which rate covers usage above the allowance)</td>
+<td>$3,800 in resolutions, plus seats</td>
+</tr>
+<tr>
+<td>Fee plus credits</td>
+<td>HubSpot</td>
+<td>2,000 × 50 credits = 100,000 credits × $0.010</td>
+<td>$1,000, less included credits, plus seats</td>
+</tr>
+</tbody>
+</table></div>
+<p>The cheapest-looking unit is not the cheapest bill, and the seat fees sit outside this table. Always price your own volume.</p>
+<h2 id="what-should-you-copy">What should you copy?</h2>
+<p>If you're pricing your own AI product, here's what the better pages do. Our guide to <a href="/research/how-to-price-an-ai-product/">pricing an AI product</a> goes deeper.</p>
+<ul>
+<li>[ ] <strong>Name a unit the buyer understands.</strong> Resolutions, minutes and sessions beat abstract credits. If you must use credits, publish credits per action, as HubSpot and Microsoft do.</li>
+<li>[ ] <strong>Publish the overage rate.</strong> GitHub's $0.01 per AI credit and Zendesk's $2.00 per pay-as-you-go resolution remove a reason not to buy.</li>
+<li>[ ] <strong>Offer a commit discount.</strong> Zendesk shows $1.50 committed against $2.00 pay as you go. That's a reason to sign a bigger deal.</li>
+<li>[ ] <strong>Give a stop switch.</strong> Lindy pauses actions at the limit; Zapier pauses Zaps if pay-per-task is off. Buyers who fear runaway bills will pay for control.</li>
+<li>[ ] <strong>Define the outcome in writing.</strong> If you charge per outcome, say what isn't billed, as Fin does.</li>
+<li>[ ] <strong>Keep the free tier honest.</strong> Enough to see one task work end to end.</li>
+</ul>
+<p>What not to copy: headline prices that differ from the plan table, units with no published conversion to tasks, and enterprise-only pages for products sold to small teams.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>This teardown is based on vendor documentation and public pricing as of November 2026. To go further, we'd run the same three tasks (answer a support question, enrich a lead, draft and send an email) through each relevant product for a month, record units burned per task, and compare the invoice to the list price. We'd also ask each vendor for its order form overage clause and default behavior at 100% and 125% of allowance.</p>
+<h2 id="verdict-by-use-case">Verdict by use case</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Use case</th>
+<th scope="col">Model we'd prefer as a buyer</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customer support agents</td>
+<td>Outcome, with a written definition</td>
+<td>Ties cost to the result you want; Fin's terms show how to limit disputes</td>
+</tr>
+<tr>
+<td>Sales and CRM agents</td>
+<td>Fee plus credits, with a cap</td>
+<td>Tasks vary too much for one outcome; caps protect the budget</td>
+</tr>
+<tr>
+<td>Coding agents</td>
+<td>Seat plus allowance, with a budget</td>
+<td>Predictable per developer; budgets stop heavy users draining a pool</td>
+</tr>
+<tr>
+<td>Voice agents</td>
+<td>Per minute</td>
+<td>Minutes track cost and value closely; watch add-ons and concurrency fees</td>
+</tr>
+<tr>
+<td>Automation platforms</td>
+<td>Tier plus allowance, pause at limit</td>
+<td>Background workflows can run unattended; pausing beats surprise bills</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the trade-offs between models in more depth, see <a href="/research/seats-usage-or-outcomes/">seats, usage or outcomes</a>.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Pick the three competitors closest to you from this table and write down their unit, allowance and overage rate.</li>
+<li>Convert each to cost per task for your buyer's typical month.</li>
+<li>Decide your unit: a task outcome if you can count it cleanly, otherwise a credit with a published per-action rate.</li>
+<li>Publish your overage rate and a stop switch on your pricing page.</li>
+<li>Add a committed rate below pay as you go to reward bigger contracts.</li>
+<li>Put a monthly reminder on the calendar to recheck competitors' pages.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>How do most AI companies price their agents?</h3><p>
+With a recurring fee plus metered usage. In our 20-page sample, 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions, and charge for usage beyond it.</p><h3>Who uses pure outcome pricing for AI agents?</h3><p>
+In our sample, only Fin by Intercom, at $0.99 per outcome with no separate platform fee stated for the standalone product. Zendesk and Gorgias also charge per resolution, but on top of a helpdesk plan.</p><h3>What is a typical price per AI agent action?</h3><p>
+There isn't one, because units differ. A Salesforce agent action is 20 Flex Credits, or $0.10. A Microsoft Copilot Studio agent action is 5 credits, about $0.04 at pack rates. A HubSpot Customer Agent resolution is 50 credits, or $0.50.</p><h3>How are AI voice agents priced?</h3><p>
+Per minute. Retell lists $0.07 to $0.31 per minute depending on components, Vapi charges a $0.05 per minute hosting fee plus provider costs at cost, and ElevenLabs bundles minutes into monthly plans.</p><h3>Do AI agent vendors publish overage rates?</h3><p>
+About half of our sample did. GitHub charges $0.01 per extra AI credit on Business and Enterprise, Zendesk lists $2.00 per pay-as-you-go resolution, and Lindy sells top-ups at $10 per 1,000 credits. Others say only that extra usage is billed.</p><h3>Do AI agent companies offer free tiers?</h3><p>
+Most do. 13 of our 20 offer a free plan, free credits or a free allowance, often small: ElevenLabs gives 15 call minutes, Retell $10 in credits and Vapi $5.</p><h3>What should I copy for my own AI pricing?</h3><p>
+A clear unit, a published overage rate, an included allowance that shows value, and controls such as pausing or caps. Avoid units buyers can't relate to a task.</p><h3>How often is this teardown updated?</h3><p>
+Monthly. Every row carries the date we checked the vendor's own page, and vendors change prices often, so their pages win if they differ.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Put your own pricing page in row 21 of this table this week and see where it's vague. Then compare against the wider market numbers in our <a href="/research/ai-pricing-statistics-2026/">AI pricing statistics for 2026</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked all 20 pricing pages; updated Lindy (now $49.99 Team plan with 5,000 credits); removed an unverified HubSpot auto-upgrade claim and added monthly credit expiry; noted Fin's 14-day trial, Cursor's Grok-shared pool, ElevenLabs promotions and Clay's conflicting prices; added the GitHub changelog as the source for the June 1, 2026 billing change; defined how free tiers were counted; added a figure and visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.salesforce.com/agentforce/pricing/">Salesforce: Agentforce pricing</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio">Microsoft: Copilot Studio pricing</a></li>
+<li><a href="https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn: Copilot Studio billing rates and management</a></li>
+<li><a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot Credits</a></li>
+<li><a href="https://www.hubspot.com/pricing/suite">HubSpot pricing: suite</a></li>
+<li><a href="https://www.intercom.com/pricing">Intercom: pricing (Fin AI Agent)</a></li>
+<li><a href="https://www.zendesk.com/pricing/">Zendesk: pricing</a></li>
+<li><a href="https://www.gorgias.com/pricing">Gorgias: pricing</a></li>
+<li><a href="https://www.freshworks.com/freshdesk/pricing/">Freshworks: Freshdesk pricing</a></li>
+<li><a href="https://www.lindy.ai/pricing">Lindy: pricing</a></li>
+<li><a href="https://relevanceai.com/pricing">Relevance AI: pricing</a></li>
+<li><a href="https://zapier.com/pricing">Zapier: pricing</a></li>
+<li><a href="https://www.clay.com/pricing">Clay: pricing</a></li>
+<li><a href="https://devin.ai/pricing">Devin: pricing</a></li>
+<li><a href="https://cursor.com/pricing">Cursor: pricing</a></li>
+<li><a href="https://docs.github.com/en/copilot/get-started/plans">GitHub Docs: Copilot plans</a></li>
+<li><a href="https://replit.com/pricing">Replit: pricing</a></li>
+<li><a href="https://lovable.dev/pricing">Lovable: pricing</a></li>
+<li><a href="https://github.blog/changelog/2026/04/27/github-copilot-is-moving-to-usage-based-billing/">GitHub Changelog: Copilot is moving to usage-based billing (Apr 27, 2026)</a></li>
+<li><a href="https://claude.com/pricing">Claude: pricing</a></li>
+<li><a href="https://www.retellai.com/pricing">Retell AI: pricing</a></li>
+<li><a href="https://vapi.ai/pricing">Vapi: pricing</a></li>
+<li><a href="https://elevenlabs.io/pricing/agents">ElevenLabs: ElevenAgents pricing</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-we-did-this">How we did this</a></li><li><a href="#the-20-row-table">The 20-row table</a></li><li><a href="#what-patterns-show-up">What patterns show up?</a></li><li><a href="#worked-example-one-task-three-pricing-models">Worked example: one task, three pricing models</a></li><li><a href="#what-should-you-copy">What should you copy?</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#verdict-by-use-case">Verdict by use case</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="ANA Q1 2026 benchmark: on average 43.3% of programmatic spend reached fraud-free, measurable, viewable, non-MFA impressions; higher-performing advertisers reached 54.0% and lower performers 32.1%.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">WHERE THE PROGRAMMATIC DOLLAR GOES · Q1 2026</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">Under half of spend reaches quality impressions</text>
+    <!-- bar track: x=300 to 860 = 560px for 100% -->
+    <g font-size="15">
+      <text x="48" y="183" fill="#f2f2ee">Higher performers</text>
+      <rect x="300" y="160" width="560" height="36" fill="#1f201f"/>
+      <rect x="300" y="160" width="302.4" height="36" fill="#3dff1f"/>
+      <text x="614" y="184" fill="#f2f2ee">54.0%</text>
+      <text x="48" y="263" fill="#f2f2ee">Average (index)</text>
+      <rect x="300" y="240" width="560" height="36" fill="#1f201f"/>
+      <rect x="300" y="240" width="242.5" height="36" fill="#f2f2ee"/>
+      <text x="554" y="264" fill="#f2f2ee">43.3%</text>
+      <text x="48" y="343" fill="#f2f2ee">Lower performers</text>
+      <rect x="300" y="320" width="560" height="36" fill="#1f201f"/>
+      <rect x="300" y="320" width="179.8" height="36" fill="#9a9a94"/>
+      <text x="492" y="344" fill="#f2f2ee">32.1%</text>
+    </g>
+    <g font-size="12" fill="#9a9a94">
+      <text x="300" y="384">0%</text>
+      <text x="860" y="384" text-anchor="end">100% of spend</text>
+    </g>
+    <text x="48" y="430" fill="#9a9a94" font-size="13">Quality = fraud-free, measurable, viewable, not made-for-advertising</text>
+    <text x="48" y="454" fill="#9a9a94" font-size="13">The 21.9-point gap is the largest the benchmark has recorded</text>
+    <text x="48" y="510" fill="#9a9a94" font-size="12" letter-spacing="1">SOURCE: ANA PROGRAMMATIC TRANSPARENCY BENCHMARK, MAY 27, 2026</text>
+    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

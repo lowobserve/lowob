@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Committed vs Consumption Revenue?</title><link href="https://lowob.com/research/what-is-committed-vs-consumption-revenue/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-committed-vs-consumption-revenue/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Committed revenue is contracted; consumption revenue depends on usage. How to define, report and forecast each, and why investors value them differently." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Committed vs Consumption Revenue?" name="twitter:title"/><meta content="Committed revenue is contracted; consumption revenue depends on usage. How to define, report and forecast each, and why investors value them differently." name="twitter:description"/><meta content="https://lowob.com/research/what-is-committed-vs-consumption-revenue/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Committed vs Consumption Revenue?" property="og:title"/><meta content="Committed revenue is contracted; consumption revenue depends on usage. How to define, report and forecast each, and why investors value them differently." property="og:description"/><meta content="https://lowob.com/research/what-is-committed-vs-consumption-revenue/" property="og:url"/><meta content="https://lowob.com/research/what-is-committed-vs-consumption-revenue/share.png" property="og:image"/><meta content="What Is Committed vs Consumption Revenue?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Committed vs Consumption Revenue?", "description": "Committed revenue is contracted; consumption revenue depends on usage. How to define, report and forecast each, and why investors value them differently.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-committed-vs-consumption-revenue/", "url": "https://lowob.com/research/what-is-committed-vs-consumption-revenue/", "citation": ["https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm", "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Fourth-Quarter-and-Full-Year-of-Fiscal-2026/default.aspx", "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/audit-assurance/2024/us-audit-tech-alert-accounting-for-cloud-basedor-hosted-software-arrangements-with-variable-consideration.pdf", "https://www.lek.com/insights/technology/how-ai-redefining-saas-metrics-and-forecasting", "https://www.intelcapital.com/your-ai-revenue-is-not-recurrent/", "https://techcrunch.com/2026/05/22/how-vcs-and-founders-use-inflated-arr-to-kingmake-ai-startups/"], "image": "https://lowob.com/research/what-is-committed-vs-consumption-revenue/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Committed vs Consumption Revenue?", "item": "https://lowob.com/research/what-is-committed-vs-consumption-revenue/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is committed revenue?", "acceptedAnswer": {"@type": "Answer", "text": "Revenue a customer has signed a contract to pay, whether or not they use the product. Fixed subscriptions, minimum spend commitments and prepaid capacity all count. It's the part of your revenue you can see before it arrives."}}, {"@type": "Question", "name": "What is consumption revenue?", "acceptedAnswer": {"@type": "Answer", "text": "Revenue that depends on how much a customer actually uses: per API call, per token, per credit, per gigabyte. It can grow fast when usage grows, and it can fall just as fast when a customer optimizes or stops a test."}}, {"@type": "Question", "name": "Can revenue be both committed and consumption-based?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and at scale it often is. Snowflake's customers mostly sign capacity contracts committing to a level of spend, but Snowflake recognizes the revenue only as customers consume compute, storage and data transfer."}}, {"@type": "Question", "name": "Is consumption revenue the same as ARR?", "acceptedAnswer": {"@type": "Answer", "text": "No. ARR traditionally means the annual value of active contracts. Annualizing a month of usage gives you a run-rate, which is a different and less reliable number, especially for usage-priced AI products."}}, {"@type": "Question", "name": "How do investors value consumption revenue?", "acceptedAnswer": {"@type": "Answer", "text": "Usually below committed recurring revenue, because it's less predictable. Intel Capital, for example, argues that experimental usage revenue should get a lower multiple than contracted ARR and that companies should report the two separately."}}, {"@type": "Question", "name": "What is CARR?", "acceptedAnswer": {"@type": "Answer", "text": "Contracted ARR: the annual value of signed contracts, including customers who haven't gone live yet. It's useful for tracking bookings, but TechCrunch reports some AI startups present it as ARR, and Bessemer has said it should be adjusted for expected churn and downsell."}}, {"@type": "Question", "name": "How do you forecast consumption revenue?", "acceptedAnswer": {"@type": "Answer", "text": "Forecast it by cohort, not as one number. Track how fast new customers start using the product, how quickly usage ramps over the first six to 12 months, and how volatile it is after that, then compare forecasts with actuals every month."}}, {"@type": "Question", "name": "What are remaining performance obligations?", "acceptedAnswer": {"@type": "Answer", "text": "Under US GAAP, the contracted revenue a company hasn't recognized yet. It's the closest public measure of committed revenue, but for consumption businesses the timing is uncertain. Snowflake says when it recognizes RPO depends on customers' future consumption, which is variable and at their discretion."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Committed vs Consumption Revenue?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Committed revenue is money a customer has contractually agreed to pay; consumption revenue is money that depends on how much they actually use.</strong> Committed revenue is predictable, so investors pay more for it. Consumption revenue can grow faster but swings with usage. Report the two separately, forecast them differently, and never annualize a spike and call it ARR.</p>
+</section><figure class="bo-figure handoff-figure"><img alt="Illustrative: a $10 million headline made of $3M committed recurring, $4M committed consumption and $3M usage run-rate becomes about $7 million forward: $2.7M, $2.8M and $1.5M." decoding="async" height="540" loading="lazy" src="/research/what-is-committed-vs-consumption-revenue/lowob-committed-vs-consumption.svg" width="960"/></figure>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The split isn't subscription versus usage pricing. It's what the customer has promised versus what they've chosen to spend so far. AI products sell mostly on usage, which makes this the first question a sharp investor asks about your revenue line.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Committed revenue</td>
+<td>Contracted: subscriptions, minimum commits, prepaid capacity</td>
+</tr>
+<tr>
+<td>Consumption revenue</td>
+<td>Usage-driven: per call, token, credit, seat-hour, gigabyte</td>
+</tr>
+<tr>
+<td>Public-company measure of commitments</td>
+<td>Remaining performance obligations (RPO)</td>
+</tr>
+<tr>
+<td>Example: Snowflake RPO, Jan 31, 2026</td>
+<td>$9.77 billion, up 42% year over year; about 46% expected within 12 months</td>
+</tr>
+<tr>
+<td>Example: Snowflake on-demand share</td>
+<td>About 1% of fiscal 2026 revenue; capacity contracts are the majority</td>
+</tr>
+<tr>
+<td>Accounting treatment of usage fees</td>
+<td>Variable consideration under US GAAP (ASC 606)</td>
+</tr>
+<tr>
+<td>Time for usage to stabilize</td>
+<td>6 to 12 months, per L.E.K. Consulting</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="whats-the-difference-between-committed-and-consumption-revenue">What's the difference between committed and consumption revenue?</h2>
+<p>Committed revenue is the part a customer must pay under contract, even if they barely use the product. Consumption revenue is the part that moves with usage. The cleanest way to see it is as three buckets, not two.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Bucket</th>
+<th scope="col">What it is</th>
+<th scope="col">Example</th>
+<th scope="col">Predictability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Committed recurring</strong></td>
+<td>Fixed fee for a fixed term</td>
+<td>$50,000 a year for 100 seats</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>Committed consumption</strong></td>
+<td>A minimum spend or prepaid capacity, drawn down by usage</td>
+<td>$500,000 of credits over two years</td>
+<td>Medium: the total is known, the timing isn't</td>
+</tr>
+<tr>
+<td><strong>Uncommitted consumption</strong></td>
+<td>Pay as you go, or overage above a commitment</td>
+<td>API calls billed monthly in arrears</td>
+<td>Low</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle bucket is where most confusion starts. Snowflake is the textbook case. Its customers mostly sign capacity contracts, which its 10-K describes as a commitment to a certain amount of consumption at set prices, typically for one to four years. But Snowflake recognizes revenue only as customers consume compute, storage and data transfer, not evenly across the term. So the contract is committed, while the revenue is consumption-timed. Snowflake says plainly that this gives it less visibility into revenue timing than a typical subscription company.</p>
+<p><strong>If you already know this:</strong> under ASC 606 (the US revenue recognition standard), usage-based fees in a software-as-a-service contract are variable consideration. Deloitte's technology guidance sets out when you can recognize them as you invoice, when you allocate them to the period of usage, and when you have to estimate and constrain them up front. Substantive minimums, minimums that don't reset each period and rates that change during the term are what usually push you off the simple path.</p>
+<h2 id="why-do-investors-value-them-differently">Why do investors value them differently?</h2>
+<p>Investors pay for revenue they can count on next year. A dollar of committed recurring revenue will very likely recur. A dollar of usage revenue might be a production workload that grows for years, or a test that ends next month.</p>
+<p>Intel Capital's Assaf Araki makes the sharpest version of this argument. He calls much early AI usage revenue "experimental run-rate revenue" and argues it shouldn't be valued like contracted ARR. His illustration: a company with $1.4 million of monthly revenue annualizes to $16.8 million. At 15 times revenue, that's a $252 million headline valuation. Split it into $4.8 million of production ARR at 15 times ($72 million) and $12 million of experimental revenue at 5 times ($60 million), and the value is $132 million. Same revenue, roughly half the valuation.</p>
+<p>Three patterns are drawing scrutiny, as reported by TechCrunch in May 2026:</p>
+<ul>
+<li><strong>Run-rate dressed as ARR.</strong> Annualizing a short period of usage is especially misleading for usage- and outcome-priced products.</li>
+<li><strong>Contracted ARR (CARR) labeled as ARR.</strong> CARR includes signed customers who aren't live yet. One VC told TechCrunch he'd seen CARR run 70% above ARR.</li>
+<li><strong>Front-loaded discounts.</strong> Counting a multiyear deal at its full later-year price when the customer may leave before paying it.</li>
+<li><strong>Free pilots counted as revenue.</strong> A former employee told TechCrunch one company counted the expected paid portion of a yearlong free pilot as ARR.</li>
+</ul>
+<p>The fix isn't to stop selling on usage. It's to show the split so nobody has to guess.</p>
+<h2 id="how-should-you-report-committed-and-consumption-revenue">How should you report committed and consumption revenue?</h2>
+<p>Report them as separate lines, every month, with the definitions written down. Here's the table we'd put in a board deck or data room.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Line</th>
+<th scope="col">Definition</th>
+<th scope="col">What it tells an investor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Committed ARR</td>
+<td>Annual value of live, signed, non-cancellable contracts</td>
+<td>The floor</td>
+</tr>
+<tr>
+<td>Committed consumption (contracted, unrecognized)</td>
+<td>Remaining value of minimum commits and prepaid capacity</td>
+<td>Visible future revenue, timing uncertain</td>
+</tr>
+<tr>
+<td>Consumption run-rate</td>
+<td>Last full month of uncommitted usage × 12, labeled as run-rate</td>
+<td>Momentum, not durability</td>
+</tr>
+<tr>
+<td>Total revenue (recognized)</td>
+<td>GAAP or management revenue in the period</td>
+<td>What actually happened</td>
+</tr>
+<tr>
+<td>Commitment coverage</td>
+<td>Committed ÷ total revenue, trailing 12 months</td>
+<td>How much of the business is promised</td>
+</tr>
+<tr>
+<td>Net revenue retention, by bucket</td>
+<td>Revenue from last year's customers ÷ their revenue a year ago</td>
+<td>Whether usage sticks</td>
+</tr>
+<tr>
+<td>Gross revenue retention</td>
+<td>Same, excluding expansion</td>
+<td>How much leaks out</td>
+</tr>
+<tr>
+<td>Burn-down vs commitment</td>
+<td>Usage to date ÷ commitment, pro rata</td>
+<td>Early warning for under-consumption and renewal risk</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four rules make this trustworthy:</p>
+<ol>
+<li><strong>Label run-rates as run-rates.</strong> Never fold them into ARR.</li>
+<li><strong>Don't count signed but not-live contracts as ARR.</strong> Show them as CARR, on their own line, adjusted for expected churn and downsell, as Bessemer recommended in 2021 (reported by TechCrunch).</li>
+<li><strong>Split by production versus experiment</strong> if you sell AI usage. Intel Capital suggests committed versus uncommitted, production versus experimentation, and stable versus volatile.</li>
+<li><strong>Reconcile to recognized revenue.</strong> Every management metric should tie back to the revenue line.</li>
+</ol>
+<h2 id="how-do-you-forecast-consumption-revenue">How do you forecast consumption revenue?</h2>
+<p>Forecast committed revenue from contracts and renewal dates. Forecast consumption revenue from cohorts and usage curves. They're different jobs.</p>
+<p>L.E.K. Consulting suggests tracking three things for usage revenue: time to usage (how fast a new customer starts consuming), ramp rate (growth over the first six to 12 months), and volatility (how stable usage is once it settles). It also recommends comparing realized against predicted revenue every period so the model learns. It cites Monte Carlo, a data observability company, which found AI-driven usage spiky enough that monthly forecasts stopped working and moved to daily revenue tracking.</p>
+<p>A simple structure:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>next-quarter revenue =
+    committed recurring (from contracts)
+  + committed consumption drawdown (commitment × expected burn rate)
+  + uncommitted usage (by cohort: customers × usage per customer × price)
+  − expected churn and downsell (by bucket)
+</code></pre></div>
+<h3 id="worked-example-illustrative-numbers">Worked example (illustrative numbers)</h3>
+<p>A company reports $10 million of "ARR." Split it:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Bucket</th>
+<th scope="col">Amount</th>
+<th scope="col">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Committed recurring</td>
+<td>$3.0M</td>
+<td>120 annual platform contracts</td>
+</tr>
+<tr>
+<td>Committed consumption</td>
+<td>$4.0M</td>
+<td>15 customers with prepaid credit commitments</td>
+</tr>
+<tr>
+<td>Uncommitted usage run-rate</td>
+<td>$3.0M</td>
+<td>Last month's pay-as-you-go × 12</td>
+</tr>
+<tr>
+<td><strong>Headline</strong></td>
+<td><strong>$10.0M</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Now apply what you know. The committed recurring line renews at 90% gross retention: $2.7 million. The prepaid commitments are burning at 70% of pro-rata pace, so expect about $2.8 million recognized this year and a tougher renewal. Half of the usage run-rate comes from three customers running pilots: at most $1.5 million is likely to persist. A realistic forward view is closer to $7 million than $10 million. That's not bad news. It's the number an investor will get to anyway, and you look better getting there first.</p>
+<h2 id="what-does-this-mean-for-ai-companies">What does this mean for AI companies?</h2>
+<p>AI products lean hard toward consumption pricing, because the vendor's own costs scale with usage. That's why the committed versus consumption split now sits alongside gross margin as the first diligence questions. Intel Capital notes AI gross margins tend to run around 50% to 60% against 70% to 85% for classic SaaS, so a dollar of volatile, low-margin usage revenue is worth less on two counts.</p>
+<p>The best response is to convert usage into commitments where you can: annual prepaid credits, minimum monthly spend, or committed tiers with a discount for the commitment. You trade a little price for a lot of predictability.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Tag every customer contract this week as committed recurring, committed consumption or uncommitted.</li>
+<li>Rebuild your revenue headline as three lines, and add a commitment coverage ratio.</li>
+<li>Stop calling any annualized usage number ARR. Label it run-rate.</li>
+<li>Build a burn-down report for every prepaid commitment and flag anyone below 80% of pro-rata pace.</li>
+<li>Offer your top five pay-as-you-go customers a discounted annual commitment.</li>
+<li>Write down your definitions in one paragraph each and put them in the data room.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is committed revenue?</h3><p>
+Revenue a customer has signed a contract to pay, whether or not they use the product. Fixed subscriptions, minimum spend commitments and prepaid capacity all count. It's the part of your revenue you can see before it arrives.</p><h3>What is consumption revenue?</h3><p>
+Revenue that depends on how much a customer actually uses: per API call, per token, per credit, per gigabyte. It can grow fast when usage grows, and it can fall just as fast when a customer optimizes or stops a test.</p><h3>Can revenue be both committed and consumption-based?</h3><p>
+Yes, and at scale it often is. Snowflake's customers mostly sign capacity contracts committing to a level of spend, but Snowflake recognizes the revenue only as customers consume compute, storage and data transfer.</p><h3>Is consumption revenue the same as ARR?</h3><p>
+No. ARR traditionally means the annual value of active contracts. Annualizing a month of usage gives you a run-rate, which is a different and less reliable number, especially for usage-priced AI products.</p><h3>How do investors value consumption revenue?</h3><p>
+Usually below committed recurring revenue, because it's less predictable. Intel Capital, for example, argues that experimental usage revenue should get a lower multiple than contracted ARR and that companies should report the two separately.</p><h3>What is CARR?</h3><p>
+Contracted ARR: the annual value of signed contracts, including customers who haven't gone live yet. It's useful for tracking bookings, but TechCrunch reports some AI startups present it as ARR, and Bessemer has said it should be adjusted for expected churn and downsell.</p><h3>How do you forecast consumption revenue?</h3><p>
+Forecast it by cohort, not as one number. Track how fast new customers start using the product, how quickly usage ramps over the first six to 12 months, and how volatile it is after that, then compare forecasts with actuals every month.</p><h3>What are remaining performance obligations?</h3><p>
+Under US GAAP, the contracted revenue a company hasn't recognized yet. It's the closest public measure of committed revenue, but for consumption businesses the timing is uncertain. Snowflake says when it recognizes RPO depends on customers' future consumption, which is variable and at their discretion.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Split last month's revenue into the three buckets before your next board meeting. Then use <a href="/research/forecasting-that-holds/">forecasting that holds</a> to build the forecast, check margins with <a href="/research/ai-gross-margin-explained/">AI gross margin explained</a>, and pick the board metrics from <a href="/research/commercial-kpis-a-board-will-trust/">commercial KPIs a board will trust</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked Snowflake's fiscal 2026 RPO, on-demand share and contract terms in the 10-K, plus the Intel Capital, TechCrunch and L.E.K. figures; replaced a Deloitte DART link that no longer loads with Deloitte's technology alert PDF and sharpened what pushes usage fees off the simple path; replaced an RPO claim we couldn't find in the filing with Snowflake's own wording; added TechCrunch's free-pilot pattern and dated Bessemer's CARR advice; added a chart of the worked example.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm">Snowflake Form 10-K, fiscal year ended January 31, 2026 (SEC)</a></li>
+<li><a href="https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Fourth-Quarter-and-Full-Year-of-Fiscal-2026/default.aspx">Snowflake: Q4 and full-year fiscal 2026 results (Feb 25, 2026)</a></li>
+<li><a href="https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/audit-assurance/2024/us-audit-tech-alert-accounting-for-cloud-basedor-hosted-software-arrangements-with-variable-consideration.pdf">Deloitte Technology Alert: cloud-based or hosted software arrangements with variable consideration (Dec 2, 2019)</a></li>
+<li><a href="https://www.lek.com/insights/technology/how-ai-redefining-saas-metrics-and-forecasting">L.E.K. Consulting: How AI is redefining SaaS metrics and forecasting (July 2025)</a></li>
+<li><a href="https://www.intelcapital.com/your-ai-revenue-is-not-recurrent/">Intel Capital: Your AI revenue is not recurrent (Jan 26, 2026)</a></li>
+<li><a href="https://techcrunch.com/2026/05/22/how-vcs-and-founders-use-inflated-arr-to-kingmake-ai-startups/">TechCrunch: How VCs and founders use inflated ARR to crown AI startups (May 22, 2026)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#whats-the-difference-between-committed-and-consumption-revenue">What's the difference between committed and consumption revenue?</a></li><li><a href="#why-do-investors-value-them-differently">Why do investors value them differently?</a></li><li><a href="#how-should-you-report-committed-and-consumption-revenue">How should you report committed and consumption revenue?</a></li><li><a href="#how-do-you-forecast-consumption-revenue">How do you forecast consumption revenue?</a></li><li><a href="#what-does-this-mean-for-ai-companies">What does this mean for AI companies?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

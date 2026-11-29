@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector</title><link href="https://lowob.com/research/vector-databases-compared/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/vector-databases-compared/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Pinecone, Weaviate, Qdrant and pgvector compared on scale, filtering, hybrid search and price, with a decision tree. Start in the database you already run." name="description"/><meta content="Chris Wells" name="author"/><meta content="Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector" name="twitter:title"/><meta content="Pinecone, Weaviate, Qdrant and pgvector compared on scale, filtering, hybrid search and price, with a decision tree. Start in the database you already run." name="twitter:description"/><meta content="https://lowob.com/research/vector-databases-compared/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector" property="og:title"/><meta content="Pinecone, Weaviate, Qdrant and pgvector compared on scale, filtering, hybrid search and price, with a decision tree. Start in the database you already run." property="og:description"/><meta content="https://lowob.com/research/vector-databases-compared/" property="og:url"/><meta content="https://lowob.com/research/vector-databases-compared/share.png" property="og:image"/><meta content="Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector", "description": "Pinecone, Weaviate, Qdrant and pgvector compared on scale, filtering, hybrid search and price, with a decision tree. Start in the database you already run.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/vector-databases-compared/", "url": "https://lowob.com/research/vector-databases-compared/", "citation": ["https://www.pinecone.io/pricing/", "https://docs.pinecone.io/guides/search/hybrid-search", "https://weaviate.io/pricing", "https://github.com/weaviate/weaviate", "https://qdrant.tech/pricing/", "https://github.com/qdrant/qdrant", "https://github.com/pgvector/pgvector"], "image": "https://lowob.com/research/vector-databases-compared/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector", "item": "https://lowob.com/research/vector-databases-compared/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pinecone vs Weaviate: which is better?", "acceptedAnswer": {"@type": "Answer", "text": "Pinecone if you want a fully managed service with no clusters to run and usage-based pricing from a $50 monthly minimum on Standard. Weaviate if you want open source (BSD-3) with a managed option, built-in BM25 plus vector hybrid search and embedding modules, from $45 a month on Flex."}}, {"@type": "Question", "name": "pgvector vs Pinecone: when should I switch?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on pgvector while your queries return the right results fast enough on your own data, which for many teams covers millions of vectors. Consider Pinecone or another dedicated database when index builds, memory or filtered-query recall start to hurt, or when you don't want to tune Postgres."}}, {"@type": "Question", "name": "What is the best vector database?", "acceptedAnswer": {"@type": "Answer", "text": "There isn't one best. pgvector is the best start if you already run Postgres. Pinecone is the least operational work. Weaviate is strong for hybrid search with built-in embedding. Qdrant is strong for heavy filtering and self-hosting."}}, {"@type": "Question", "name": "Is pgvector good enough for production?", "acceptedAnswer": {"@type": "Answer", "text": "For many teams, yes. It supports HNSW and IVFFlat indexes, and since version 0.8.0 its iterative index scans fix the problem of filtered queries returning too few rows. Test recall and latency with your real filters before you commit."}}, {"@type": "Question", "name": "Which vector databases are open source?", "acceptedAnswer": {"@type": "Answer", "text": "Weaviate (BSD-3-Clause), Qdrant (Apache 2.0) and pgvector, a Postgres extension, are open source. Pinecone is a proprietary managed service."}}, {"@type": "Question", "name": "Do vector databases support hybrid search?", "acceptedAnswer": {"@type": "Answer", "text": "All four can. Weaviate combines BM25 keyword and vector search natively. Qdrant fuses sparse and dense results with RRF or DBSF. Pinecone supports full-text plus dense search on all plans. pgvector pairs with Postgres full-text search, merged with reciprocal rank fusion."}}, {"@type": "Question", "name": "How much does a vector database cost?", "acceptedAnswer": {"@type": "Answer", "text": "Less than most teams expect at small scale. Pinecone and Weaviate both have free tiers; Pinecone Standard storage is $0.33 per GB a month and Weaviate Flex starts at $45 a month. The bigger costs are usually reads, embedding and the people who run it."}}, {"@type": "Question", "name": "What's the maximum dimension pgvector can index?", "acceptedAnswer": {"@type": "Answer", "text": "2,000 dimensions for the standard vector type, 4,000 for halfvec, 64,000 for bit and 1,000 non-zero elements for sparsevec. If your embedding model outputs more than 2,000 dimensions, index it as halfvec."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "pgvector", "url": "https://github.com/pgvector/pgvector", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.5, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "Pinecone", "url": "https://www.pinecone.io/pricing/", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "Weaviate", "url": "https://weaviate.io/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "Qdrant", "url": "https://qdrant.tech/pricing/", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Vector Databases Compared: Pinecone, Weaviate, Qdrant and pgvector</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Pinecone is the most hands-off vector database, Weaviate the strongest at built-in hybrid search, Qdrant the strongest at heavy filtering and self-hosting, and pgvector the right start if you already run Postgres.</strong> Most teams under about 10 million vectors should start in the database they already have, and move only when tests on their own data say so.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A vector database stores embeddings (lists of numbers that capture meaning) and finds the nearest ones fast. All four here do that well enough for most products; they differ on who runs it, how filtering and keyword search work, and how you pay. This comparison is based on vendor documentation, GitHub pages and public pricing as of November 2026, not hands-on testing.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compared</td>
+<td>Pinecone, Weaviate, Qdrant, pgvector</td>
+</tr>
+<tr>
+<td>Open source</td>
+<td>Weaviate (BSD-3-Clause, written in Go), Qdrant (Apache 2.0, Rust), pgvector (Postgres extension, v0.8.7)</td>
+</tr>
+<tr>
+<td>Managed only</td>
+<td>Pinecone</td>
+</tr>
+<tr>
+<td>Free tiers</td>
+<td>Pinecone Starter (2 GB); Weaviate Free (100,000 objects); Qdrant free cluster (1 GB RAM, 4 GB disk)</td>
+</tr>
+<tr>
+<td>Entry paid plans</td>
+<td>Pinecone Builder $20 a month flat, Standard $50 a month minimum; Weaviate Flex $45 a month minimum</td>
+</tr>
+<tr>
+<td>pgvector index limit</td>
+<td>2,000 dimensions (vector), 4,000 (halfvec)</td>
+</tr>
+<tr>
+<td>GitHub stars (November 2026)</td>
+<td>Qdrant about 35.4k; pgvector about 23.5k; Weaviate about 16.8k</td>
+</tr>
+<tr>
+<td>Basis</td>
+<td>Vendor pricing pages, docs and GitHub, checked November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-start-in-the-database-you-already-run">Why start in the database you already run?</h2>
+<p>Because the hard part of retrieval is rarely the vector math. It's keeping embeddings in sync with the source data, applying permissions and filters, and joining results back to the rest of your records. If your product data already lives in Postgres, pgvector does all of that in one place: one backup, one access model, plain SQL joins, no second vendor.</p>
+<p>Adding a dedicated vector database means a sync pipeline, a second set of permissions and a second bill. That's worth it when Postgres stops meeting your needs, not before. Our rule of thumb is about 10 million vectors, but treat it as a prompt to test, not a hard line. The real signal is your own recall and latency numbers with your real filters. For the basics, see <a href="/research/what-is-a-vector-database/">what a vector database is</a> and <a href="/research/what-are-embeddings/">what embeddings are</a>.</p>
+<p>If you already know this: the line moves with dimensions and filters more than with row count. A 3,000-dimension model, multi-tenant filters and frequent re-embedding will hit Postgres limits well before a 768-dimension model on a static corpus does.</p>
+<h2 id="side-by-side-comparison">Side-by-side comparison</h2>
+<p>We don't publish speed benchmarks here. Vendor benchmarks are run by the vendors, and results swing with hardware, dimensions and filters. This table compares what each product documents on the four things that decide fit.</p>
+<section id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Pinecone</th>
+<th scope="col">Weaviate</th>
+<th scope="col">Qdrant</th>
+<th scope="col">pgvector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Scale model</strong></td>
+<td>Managed serverless; storage billed per GB; Dedicated Read Nodes for steady high read loads</td>
+<td>Open source or managed; up to 1,000 collections on Flex; built-in multi-tenancy</td>
+<td>Open source or managed; horizontal sharding and replication; resize without downtime</td>
+<td>Scales with your Postgres instance; HNSW or IVFFlat indexes</td>
+</tr>
+<tr>
+<td><strong>Filtering</strong></td>
+<td>Metadata or text-match filters narrow candidates before ranking, in one request</td>
+<td>Filtering combined with vector and keyword search</td>
+<td>Rich JSON payload filters: keyword, full-text, numeric range, geo, with must, should and must_not</td>
+<td>SQL <code>WHERE</code>; since v0.8.0, iterative index scans stop filtered queries returning too few rows</td>
+</tr>
+<tr>
+<td><strong>Hybrid search</strong></td>
+<td>Full-text plus dense in one index on all plans; or client-side fusion with RRF</td>
+<td>BM25 keyword plus vector, natively</td>
+<td>Sparse plus dense vectors, fused with RRF or DBSF</td>
+<td>Postgres full-text search plus pgvector, merged with RRF or a cross-encoder</td>
+</tr>
+<tr>
+<td><strong>Built-in embedding</strong></td>
+<td>Yes (integrated embedding)</td>
+<td>Yes (vectorizer modules for OpenAI, Cohere, Hugging Face, Google); $0.025 to $0.065 per million tokens on cloud</td>
+<td>Free cloud inference on selected models</td>
+<td>No; bring your own vectors</td>
+</tr>
+<tr>
+<td><strong>Cost</strong></td>
+<td>Free Starter; Builder $20/month; Standard $50/month minimum, $0.33/GB/month storage, $16 to $18 per million read units</td>
+<td>Free tier; Flex from $45/month, from $0.00465 per million vector dimensions and $0.12/GiB storage; Premium from $400/month</td>
+<td>Free 1 GB cluster; Standard billed hourly on vCPU, memory and storage (rates via calculator); Premium has an unstated minimum</td>
+<td>Free extension; you pay for the Postgres instance</td>
+</tr>
+<tr>
+<td><strong>License</strong></td>
+<td>Proprietary</td>
+<td>BSD-3-Clause</td>
+<td>Apache 2.0</td>
+<td>Open source (see repository license)</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<p>Two details the fluent reader will care about. First, pgvector's approximate indexes apply <code>WHERE</code> filters after the index scan, so a narrow filter used to return fewer results than you asked for. Iterative index scans, added in 0.8.0, fix that, but you have to turn them on. Second, Pinecone's docs note that a legacy index converted to its document search can't run a combined dense and sparse query in one request, because a document search ranks by one scoring type per request. Check which index type you're on before you plan hybrid search.</p>
+<h2 id="which-one-should-you-pick">Which one should you pick?</h2>
+<p>Start with Postgres, and move only for a reason you can name. The decision tree below is how we'd run it.</p>
+<figure class="bo-figure handoff-figure"><img alt="Decision tree for choosing between pgvector, Pinecone, Weaviate and Qdrant" decoding="async" height="640" loading="lazy" src="/research/vector-databases-compared/lowob-vector-database-decision-tree.svg" width="960"/></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">If this is you</th>
+<th scope="col">Pick</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You run Postgres, under about 10 million vectors, recall and latency fine</td>
+<td><strong>pgvector</strong></td>
+<td>One database, SQL joins and filters, no new vendor</td>
+</tr>
+<tr>
+<td>No one on the team wants to run a database</td>
+<td><strong>Pinecone</strong></td>
+<td>Fully managed, usage-priced, free and $20 tiers to start</td>
+</tr>
+<tr>
+<td>Search mixes keywords (product codes, names) with meaning</td>
+<td><strong>Weaviate</strong></td>
+<td>Native BM25 plus vector hybrid, built-in embedding modules</td>
+</tr>
+<tr>
+<td>Heavy filtering by tenant, region, permissions or price</td>
+<td><strong>Qdrant</strong></td>
+<td>Rich payload filters, sparse plus dense fusion, Apache 2.0 for self-hosting</td>
+</tr>
+<tr>
+<td>Strict data residency or you must self-host</td>
+<td><strong>Qdrant or Weaviate</strong></td>
+<td>Both open source with managed and private options</td>
+</tr>
+</tbody>
+</table></div>
+<p>The deeper question is whether you need vectors at all, or a graph of how your entities relate. See <a href="/research/vector-database-vs-knowledge-graph/">vector database vs knowledge graph</a>.</p>
+<h2 id="what-does-it-cost-at-1-million-and-10-million-vectors">What does it cost at 1 million and 10 million vectors?</h2>
+<p><strong>Worked example (illustrative numbers, storage and minimums only):</strong> 1,536-dimension embeddings stored as 32-bit floats take 6,144 bytes each, so 1 million vectors are about 6 GB of raw vectors and 10 million about 61 GB, before indexes and metadata.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">1 million vectors (about 6 GB)</th>
+<th scope="col">10 million vectors (about 61 GB)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pinecone Standard</td>
+<td>Storage about $2 a month at $0.33/GB, so the $50 minimum applies</td>
+<td>Storage about $20 a month; reads at $16 to $18 per million read units decide the bill</td>
+</tr>
+<tr>
+<td>Weaviate Flex</td>
+<td>1,536 million dimensions at a "from" rate of $0.00465 per million is about $7, so the $45 minimum applies</td>
+<td>15,360 million dimensions is about $71 at the "from" rate, plus storage</td>
+</tr>
+<tr>
+<td>Qdrant Standard</td>
+<td>Size a cluster in the calculator; the free 1 GB RAM tier won't hold it uncompressed</td>
+<td>Size in the calculator; quantization reduces memory</td>
+</tr>
+<tr>
+<td>pgvector</td>
+<td>Your existing Postgres, if it has the memory for the index</td>
+<td>A bigger instance, or <code>halfvec</code> to roughly halve vector storage</td>
+</tr>
+</tbody>
+</table></div>
+<p>The point: at 1 million vectors, storage is close to free everywhere and minimums decide the bill. At 10 million, query volume and memory decide it. Neither number is large next to the engineering time a second database costs.</p>
+<h2 id="lowob-scores">lowob scores</h2>
+<p>We score each tool out of 5 on five equal criteria: fit for a team under 10 million vectors, filtering, hybrid search, operational effort, and pricing clarity. Scores are based on vendor documentation, GitHub pages and public pricing as of November 2026, not hands-on use.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Score</th>
+<th scope="col">Best for</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pgvector</td>
+<td>4.5</td>
+<td>Teams already on Postgres</td>
+<td>No new system, SQL filters and joins, iterative scans fixed the filtering gap; you tune it yourself</td>
+</tr>
+<tr>
+<td>Pinecone</td>
+<td>4.0</td>
+<td>Teams that want no database ops</td>
+<td>Fully managed with clear published rates; proprietary, and reads add up at scale</td>
+</tr>
+<tr>
+<td>Weaviate</td>
+<td>4.0</td>
+<td>Hybrid keyword and semantic search</td>
+<td>Native BM25 hybrid, embedding modules, open source; rates are "from" prices that vary by region and compression</td>
+</tr>
+<tr>
+<td>Qdrant</td>
+<td>4.0</td>
+<td>Filter-heavy and self-hosted workloads</td>
+<td>Rich filters, Apache 2.0, strong quantization; cloud unit rates not published on the pricing page</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>We haven't benchmarked these ourselves. This is the test we'd run before moving off Postgres:</p>
+<ol>
+<li>Take 100 real queries from your logs, with the filters users actually apply.</li>
+<li>Label the right answers for each, or use an exact (brute-force) search as the reference.</li>
+<li>Measure recall at 10 and p95 latency in pgvector with an HNSW index and iterative scans on.</li>
+<li>Run the same queries in one dedicated database on a free or trial tier.</li>
+<li>Add your heaviest filter (one tenant, one region) and measure again. This is where differences show.</li>
+<li>Price both at your expected query volume for a year, including the sync pipeline's engineering time.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Count your vectors and dimensions today, and estimate them in 12 months.</li>
+<li>If you run Postgres, install pgvector, build an HNSW index and turn on iterative scans.</li>
+<li>Run the six-step test above with your real filters.</li>
+<li>Only if recall, latency or memory fail, trial the dedicated database the decision tree points to.</li>
+<li>Keep embeddings reproducible: store the model name and version next to every vector, so you can re-embed and switch later.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>Pinecone vs Weaviate: which is better?</h3><p>
+Pinecone if you want a fully managed service with no clusters to run and usage-based pricing from a $50 monthly minimum on Standard. Weaviate if you want open source (BSD-3) with a managed option, built-in BM25 plus vector hybrid search and embedding modules, from $45 a month on Flex.</p><h3>pgvector vs Pinecone: when should I switch?</h3><p>
+Stay on pgvector while your queries return the right results fast enough on your own data, which for many teams covers millions of vectors. Consider Pinecone or another dedicated database when index builds, memory or filtered-query recall start to hurt, or when you don't want to tune Postgres.</p><h3>What is the best vector database?</h3><p>
+There isn't one best. pgvector is the best start if you already run Postgres. Pinecone is the least operational work. Weaviate is strong for hybrid search with built-in embedding. Qdrant is strong for heavy filtering and self-hosting.</p><h3>Is pgvector good enough for production?</h3><p>
+For many teams, yes. It supports HNSW and IVFFlat indexes, and since version 0.8.0 its iterative index scans fix the problem of filtered queries returning too few rows. Test recall and latency with your real filters before you commit.</p><h3>Which vector databases are open source?</h3><p>
+Weaviate (BSD-3-Clause), Qdrant (Apache 2.0) and pgvector, a Postgres extension, are open source. Pinecone is a proprietary managed service.</p><h3>Do vector databases support hybrid search?</h3><p>
+All four can. Weaviate combines BM25 keyword and vector search natively. Qdrant fuses sparse and dense results with RRF or DBSF. Pinecone supports full-text plus dense search on all plans. pgvector pairs with Postgres full-text search, merged with reciprocal rank fusion.</p><h3>How much does a vector database cost?</h3><p>
+Less than most teams expect at small scale. Pinecone and Weaviate both have free tiers; Pinecone Standard storage is $0.33 per GB a month and Weaviate Flex starts at $45 a month. The bigger costs are usually reads, embedding and the people who run it.</p><h3>What's the maximum dimension pgvector can index?</h3><p>
+2,000 dimensions for the standard vector type, 4,000 for halfvec, 64,000 for bit and 1,000 non-zero elements for sparsevec. If your embedding model outputs more than 2,000 dimensions, index it as halfvec.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run 100 real queries with their filters against pgvector this week and write down recall and p95 latency. If both are fine, you're done. Read <a href="/research/what-is-a-vector-database/">what a vector database is</a> and <a href="/research/vector-database-vs-knowledge-graph/">vector database vs knowledge graph</a> for the wider picture.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: First published.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.pinecone.io/pricing/">Pinecone: pricing</a></li>
+<li><a href="https://docs.pinecone.io/guides/search/hybrid-search">Pinecone docs: hybrid search</a></li>
+<li><a href="https://weaviate.io/pricing">Weaviate: pricing</a></li>
+<li><a href="https://github.com/weaviate/weaviate">Weaviate on GitHub</a></li>
+<li><a href="https://qdrant.tech/pricing/">Qdrant: pricing</a></li>
+<li><a href="https://github.com/qdrant/qdrant">Qdrant on GitHub</a></li>
+<li><a href="https://github.com/pgvector/pgvector">pgvector on GitHub</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-start-in-the-database-you-already-run">Why start in the database you already run?</a></li><li><a href="#side-by-side-comparison">Side-by-side comparison</a></li><li><a href="#which-one-should-you-pick">Which one should you pick?</a></li><li><a href="#what-does-it-cost-at-1-million-and-10-million-vectors">What does it cost at 1 million and 10 million vectors?</a></li><li><a href="#lowob-scores">lowob scores</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

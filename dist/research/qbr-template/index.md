@@ -1,0 +1,250 @@
+# QBR Template (Free, With Example)
+
+Source: https://lowob.com/research/qbr-template/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Function: Revenue
+Research checked: 2026-11-28
+
+> Summary: A free one-page QBR template: a 60-minute agenda, a 10-slide outline and a filled-in example. Copy it as a table, Markdown or CSV.
+
+<section id="answer">
+
+**A good QBR template is one page: a 60-minute agenda in six blocks (last quarter's goals, customer changes, value delivered, issues, next quarter's goals, actions) plus a 10-slide outline.** Copy it as a table, Markdown or CSV, and use the filled-in example to see what good looks like. The meeting ends when both sides own named actions with dates.
+
+</section>
+
+**IN SHORT:** Most QBR templates are slide decks full of usage charts. This one is built around decisions: every block ends with something the customer agrees to. Fill the "Bring" column before the meeting and the "Leave with" column during it.
+
+## Key facts
+
+| | |
+| --- | --- |
+| What a QBR is | A meeting every three months to review results against agreed goals and set the next quarter's |
+| Length | 60 minutes at most (Gainsight's rule of thumb is no longer than an hour) |
+| Blocks in this template | 6 agenda blocks, 10 slides |
+| Pre-read | One page, sent 3 to 5 days before (our recommendation) |
+| Who attends | Day-to-day users plus a stakeholder who sets direction (Gainsight) |
+| Related meeting | Executive business review with senior leaders, annually or twice a year (Gainsight) |
+| Formats on this page | Copyable table, Markdown, CSV |
+| Last checked | November 28, 2026 |
+
+## What goes in a QBR?
+
+Six things, in this order. Gainsight's guide names five elements: performance against goals, obstacles and changes, joint goal setting, business impact, and next steps with owners. We split value from issues, because mixing them lets problems hide behind good news.
+
+1. **Last quarter's goals:** each one graded met, missed or changed, with a reason.
+2. **What changed for the customer:** strategy, people, budget, priorities.
+3. **Value delivered:** in the customer's own measures, not your feature list.
+4. **Open issues and risks:** with owners and dates.
+5. **Next quarter's goals:** two or three, agreed in the room.
+6. **Actions:** owners on both sides, with dates.
+
+If you want the background on why QBRs exist and how they differ from other reviews, read [what a quarterly business review is](https://lowob.com/research/what-is-a-quarterly-business-review/).
+
+## The QBR template: one-page agenda
+
+Copy this into a doc or your CRM. Fill "Bring" before the meeting. Fill "Leave with" live.
+
+| Time | Block | Bring | Leave with | Owner |
+| --- | --- | --- | --- | --- |
+| 0 to 5 min | Purpose and agenda | One-line purpose; the pre-read | Agreement on what this hour decides | Account owner |
+| 5 to 15 min | Last quarter's goals | Each goal, its target and the result | Each goal graded met, missed or changed, with a reason | CS lead |
+| 15 to 25 min | What changed for you | 3 questions on strategy, people and budget | Updated stakeholder list and priorities | Customer sponsor |
+| 25 to 35 min | Value delivered | Outcomes in the customer's measures | One agreed sentence on this quarter's value | Customer presents, CS supports |
+| 35 to 45 min | Issues and risks | Open cases, blockers, renewal risks | Owner and date per issue | CS lead |
+| 45 to 55 min | Next quarter | 2 or 3 proposed goals with targets | 2 or 3 goals the customer agrees to | Both |
+| 55 to 60 min | Actions | Draft action list | Actions with owners on both sides and dates | Account owner |
+
+## The 10-slide outline
+
+One slide per question. Anything that doesn't drive a decision goes in the appendix.
+
+| Slide | Title | What's on it |
+| --- | --- | --- |
+| 1 | Why we're here | Purpose, attendees, what we'll decide |
+| 2 | Last quarter's goals | Table: goal, target, result, grade |
+| 3 | What we learned | Two or three reasons behind the grades |
+| 4 | What changed for you | Your questions, their answers (fill live) |
+| 5 | Value delivered | The outcomes, in their numbers |
+| 6 | Issues and risks | Open items with owners and dates |
+| 7 | Proposed goals | Two or three goals with targets |
+| 8 | What we need from you | Access, data, people, decisions |
+| 9 | Actions | Owner, action, date, both sides |
+| 10 | Next review | Date, attendees, what we'll measure |
+| Appendix | Usage and support detail | Charts for those who want them |
+
+**If you already know this:** slide 8 is the one most teams skip and the one that moves goals. Customers miss goals because of their own blockers as often as yours. Name the blocker and ask for the decision.
+
+## Copy the template: Markdown
+
+```markdown
+# QBR: [Customer] | [Quarter] | [Date]
+
+**Purpose:** [One sentence: what this hour decides]
+**Attendees:** [Customer names and roles] / [Your names and roles]
+
+## 1. Last quarter's goals
+| Goal | Target | Result | Grade (met / missed / changed) | Reason |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+## 2. What changed for you
+- Strategy:
+- People:
+- Budget:
+
+## 3. Value delivered
+**Agreed value statement:** [One sentence in the customer's words]
+
+## 4. Issues and risks
+| Issue | Owner | Date |
+| --- | --- | --- |
+| | | |
+
+## 5. Next quarter's goals
+| Goal | Target | How we'll measure |
+| --- | --- | --- |
+| | | |
+
+## 6. Actions
+| Action | Owner | Side (us / you) | Date |
+| --- | --- | --- | --- |
+| | | | |
+
+**Next review:** [Date]
+```
+
+## Copy the template: CSV
+
+Paste this into a file named `qbr-template.csv` and open it in Sheets or Excel.
+
+```csv
+time,block,bring,leave_with,owner
+0-5 min,Purpose and agenda,One-line purpose; the pre-read,Agreement on what this hour decides,Account owner
+5-15 min,Last quarter's goals,Each goal with target and result,Each goal graded met/missed/changed with a reason,CS lead
+15-25 min,What changed for you,3 questions on strategy people and budget,Updated stakeholder list and priorities,Customer sponsor
+25-35 min,Value delivered,Outcomes in the customer's measures,One agreed sentence on this quarter's value,Customer presents; CS supports
+35-45 min,Issues and risks,Open cases blockers renewal risks,Owner and date per issue,CS lead
+45-55 min,Next quarter,2 or 3 proposed goals with targets,2 or 3 goals the customer agrees to,Both
+55-60 min,Actions,Draft action list,Actions with owners on both sides and dates,Account owner
+```
+
+## Filled-in example
+
+This example is invented to show the level of detail. The company, people and numbers are illustrative.
+
+**QBR: a 200-person logistics company using a sales engagement platform | Q3 | October 14**
+
+**Purpose:** Agree whether to expand from the outbound team to account management in Q4.
+
+**Last quarter's goals**
+
+| Goal | Target | Result | Grade | Reason |
+| --- | --- | --- | --- | --- |
+| Reps active weekly | 90% of 40 reps | 34 of 40 (85%) | Missed | 6 new hires not yet onboarded |
+| Meetings booked from sequences | 300 | 342 | Met | New sequence for freight brokers |
+| CRM sync errors | Under 1% | 0.4% | Met | Field mapping fixed in July |
+| Launch call recording | By August 31 | Moved to Q4 | Changed | Legal review of consent wording |
+
+**What changed for them:** new VP of Sales started in September; budget for Q4 frozen except for projects tied to revenue; account managers now carry a renewal quota.
+
+**Agreed value statement:** "Sequences produced 342 meetings this quarter, 14% over target, without adding headcount."
+
+**Issues and risks**
+
+| Issue | Owner | Date |
+| --- | --- | --- |
+| Onboard 6 new reps | Customer sales ops lead | October 31 |
+| Consent wording for call recording | Customer legal, with our template | November 15 |
+
+**Next quarter's goals**
+
+| Goal | Target | How we'll measure |
+| --- | --- | --- |
+| Reps active weekly | 95% | Platform activity report |
+| Pilot with account managers | 8 users, 60 renewal touches | Pilot dashboard |
+| Call recording live | By December 1 | Go-live confirmed by legal |
+
+**Actions**
+
+| Action | Owner | Side | Date |
+| --- | --- | --- | --- |
+| Send onboarding plan for new reps | CS lead | Us | October 17 |
+| Introduce new VP of Sales to our executive sponsor | Customer sponsor | You | October 24 |
+| Scope account manager pilot | Account owner | Us | October 21 |
+| Approve consent wording | Customer legal | You | November 15 |
+
+**Next review:** January 13.
+
+Notice three things. One goal was missed, and that's fine: the reason and the fix are written down. The value statement uses their numbers. And half the actions belong to the customer.
+
+## How to prepare in one hour
+
+A checklist for the week before:
+
+- [ ] Pull last quarter's goals from the previous QBR notes or the success plan.
+- [ ] Grade each goal with the data, before the meeting, and write the reason.
+- [ ] Draft the value statement in the customer's measures.
+- [ ] List open support cases and any renewal risk.
+- [ ] Draft two or three goals for next quarter.
+- [ ] Ask your sponsor which part they'd like to present.
+- [ ] Send the one-page pre-read 3 to 5 days ahead.
+
+Gainsight's guide also recommends that customer success and account teams plan the QBR together, and that you tailor each meeting to the customer's own goals instead of reusing a generic deck.
+
+## When the QBR turns into a renewal conversation
+
+From two quarters before renewal, add one slide: what this term achieved against what was promised at signing. That record, built quarter by quarter from the "graded goals" block, becomes your renewal case. We cover that in [the QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/).
+
+## What we'd do
+
+1. Copy the one-page agenda into your CRM as the QBR note template.
+2. For your next three QBRs, grade every goal before the meeting.
+3. Cut your deck to ten slides and move usage charts to an appendix.
+4. Ask the customer sponsor to present the value block.
+5. After each QBR, send the actions table within 24 hours and check it at the next one.
+
+## Common questions
+
+**What should a QBR template include?**
+Last quarter's goals and results, what changed in the customer's business, value delivered in their terms, open issues, next quarter's goals, and actions with owners on both sides. Everything else is optional.
+
+**How long should a QBR be?**
+An hour at most. Gainsight treats one hour as the ceiling, and our template fits in 60 minutes with a pre-read sent a few days before.
+
+**How many slides should a QBR deck have?**
+About ten. Our outline uses ten slides, one per decision or question, and puts detailed usage data in an appendix the customer can read later.
+
+**Who should attend a QBR?**
+On the customer side, the day-to-day users who know the product and a stakeholder who can set direction. On yours, the account owner and the customer success lead. Bring an executive when the account is strategic or a renewal is close.
+
+**What's the difference between a QBR and an EBR?**
+A QBR happens every quarter and covers goals, usage and issues with managers and users. An executive business review covers business outcomes with senior leaders, usually once or twice a year.
+
+**Should I send the QBR deck in advance?**
+Send a one-page pre-read, not the full deck. Gainsight recommends sending the agenda well before the meeting; a short pre-read lets the hour go to decisions instead of reading slides aloud.
+
+**What's the most common QBR mistake?**
+Presenting usage charts and calling it a review. If the customer leaves without agreed goals, owners and dates, you held a report, not a review.
+
+**How often should you hold a QBR?**
+Every quarter, as the name says. If a customer is small or stable, a lighter quarterly check-in plus a fuller review once or twice a year is fine; keep the graded goals going either way.
+
+## Next move
+
+Copy the agenda table into your next QBR invite today and grade last quarter's goals before you build a single slide. Then read [the QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/) and [what a quarterly business review is](https://lowob.com/research/what-is-a-quarterly-business-review/).
+
+## Changelog
+
+- 2026-11-28: Edited and fact-checked before launch: checked every Gainsight claim against the guide and corrected the list of its five QBR elements; added an eighth common question on QBR frequency; tightened wording; added an SVG of the 60-minute agenda and visual direction.
+
+## Sources
+
+- [Gainsight: The Essential Guide to Quarterly Business Reviews (QBRs)](https://www.gainsight.com/essential-guide/quarterly-business-reviews-qbrs/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Files
+
+- [Download CSV](https://lowob.com/data/qbr-template.csv)

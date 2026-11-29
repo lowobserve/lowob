@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+  <style>
+    text { font-family: 'IBM Plex Mono', monospace; }
+    .t { fill: #f2f2ee; font-size: 15px; }
+    .m { fill: #9a9a94; font-size: 12px; }
+    .h { fill: #3dff1f; font-size: 13px; letter-spacing: 1.5px; }
+    .box { fill: none; stroke: #9a9a94; stroke-width: 1.5; }
+    .hot { fill: none; stroke: #3dff1f; stroke-width: 2; }
+    .ln { stroke: #9a9a94; stroke-width: 1.5; fill: none; }
+    .lnh { stroke: #3dff1f; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#9a9a94"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3dff1f"/></marker>
+  </defs>
+  <rect width="960" height="560" fill="#0e0f0e"/>
+
+  <text x="40" y="44" class="t" style="font-size:20px">Where the customer profile lives decides the rest</text>
+
+  <!-- Packaged -->
+  <text x="40" y="92" class="h">PACKAGED CDP (SEGMENT CONNECTIONS + UNIFY)</text>
+  <rect x="40" y="110" width="170" height="64" class="box"/>
+  <text x="56" y="138" class="t">Apps, site,</text>
+  <text x="56" y="158" class="t">servers</text>
+  <rect x="290" y="104" width="230" height="76" class="hot"/>
+  <text x="306" y="134" class="t">Vendor profile store</text>
+  <text x="306" y="156" class="m">identity, traits, audiences</text>
+  <rect x="610" y="110" width="170" height="64" class="box"/>
+  <text x="626" y="138" class="t">CRM, ads,</text>
+  <text x="626" y="158" class="t">email tools</text>
+  <path d="M210,142 L284,142" class="lnh" marker-end="url(#b)"/>
+  <path d="M520,142 L604,142" class="lnh" marker-end="url(#b)"/>
+  <rect x="290" y="214" width="230" height="44" class="box"/>
+  <text x="306" y="241" class="t">Your warehouse</text>
+  <path d="M405,180 L405,208" class="ln" marker-end="url(#a)"/>
+  <text x="540" y="241" class="m">gets a copy (Profiles Sync)</text>
+
+  <line x1="40" y1="290" x2="920" y2="290" stroke="#2a2b2a" stroke-width="1"/>
+
+  <!-- Composable -->
+  <text x="40" y="330" class="h">COMPOSABLE CDP (HIGHTOUCH, RUDDERSTACK)</text>
+  <rect x="40" y="348" width="170" height="64" class="box"/>
+  <text x="56" y="376" class="t">Apps, site,</text>
+  <text x="56" y="396" class="t">SaaS tools</text>
+  <rect x="290" y="342" width="230" height="76" class="hot"/>
+  <text x="306" y="372" class="t">Your warehouse</text>
+  <text x="306" y="394" class="m">the profile lives here</text>
+  <rect x="610" y="348" width="170" height="64" class="box"/>
+  <text x="626" y="376" class="t">CRM, ads,</text>
+  <text x="626" y="396" class="t">email tools</text>
+  <path d="M210,380 L284,380" class="lnh" marker-end="url(#b)"/>
+  <path d="M520,380 L604,380" class="lnh" marker-end="url(#b)"/>
+  <text x="214" y="440" class="m">event collection</text>
+  <text x="530" y="440" class="m">reverse ETL sync</text>
+  <rect x="290" y="458" width="230" height="44" class="box"/>
+  <text x="306" y="485" class="t">Vendor app</text>
+  <path d="M405,452 L405,424" class="ln" marker-end="url(#a)"/>
+  <text x="540" y="478" class="m">queries the warehouse,</text>
+  <text x="540" y="496" class="m">keeps no profile copy by default</text>
+
+  <text x="864" y="540" class="h" style="font-size:16px;letter-spacing:0">lowob</text>
+</svg>

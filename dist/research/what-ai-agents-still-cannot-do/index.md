@@ -32,10 +32,10 @@ The ratings describe a clear boundary. Agents are rated highly on internal, freq
 
 | Function | Task | Autonomy | Main risk | Failure pattern behind it |
 | --- | --- | --- | --- | --- |
-| Sales | Price a proposal | 1 Draft | Margin loss; inconsistent pricing | Judgement with no graded precedent |
-| Sales | Approve a discount | 0 Answer | Commits money without accountability | Judgement with no graded precedent |
+| Sales | Price a proposal | 1 Draft | Margin loss; inconsistent pricing | Judgment with no graded precedent |
+| Sales | Approve a discount | 0 Answer | Commits money without accountability | Judgment with no graded precedent |
 | Sales | Send outbound sequences autonomously | 2 Act with approval | Reputational and deliverability damage | Excessive agency; long horizon |
-| Marketing | Reallocate campaign budget | 1 Draft | Spend moved on weak evidence | Judgement with no graded precedent |
+| Marketing | Reallocate campaign budget | 1 Draft | Spend moved on weak evidence | Judgment with no graded precedent |
 | Commercial operations | Maintain shared definitions | 0 Answer | Definitions drift silently | Changed facts |
 | Commercial operations | Grant or change system access | 0 Answer | Excessive agency; data exposure | Excessive agency; prompt injection |
 
@@ -69,7 +69,7 @@ An agent reads instructions wherever they appear. OWASP's LLM01:2025 entry disti
 
 OWASP's LLM06:2025 defines excessive agency as a system taking damaging actions in response to unexpected, ambiguous or manipulated outputs. It names three root causes: excessive functionality, excessive permissions and excessive autonomy. Its mitigations are architectural: grant the minimum tools and permissions, enforce authorisation in downstream systems rather than trusting the model, and require human approval for high-impact actions. This is why "grant or change system access" sits at level 0 in the directory and is never delegated.
 
-### Judgement calls with no graded precedent
+### Judgment calls with no graded precedent
 
 Pricing an unusual deal, approving a discount, moving budget between channels and choosing which accounts to prioritise are low-volume calls whose outcomes arrive months later. The agent has nothing to learn from unless the company recorded similar past decisions with their reasons and what happened next. Most companies have not. Gartner's analyst Anushree Verma made a related point when explaining the cancellation forecast: current models lack the maturity to pursue complex goals autonomously. A record with graded outcomes does not make the model wiser. It gives the person approving the call better evidence.
 

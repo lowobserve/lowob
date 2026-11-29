@@ -13,6 +13,15 @@ DESCRIPTION:Intake opens October\, closes November\, awards in December\, term f
 URL:https://www.filpgf.io/kernel/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-01-insead-ai-founder-sprint-2027-applications-close@lowob.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:INSEAD AI Founder Sprint 2027 applications close
+DESCRIPTION:Apply to the 2027 AI Founder Sprint.
+URL:https://venture-lab.ai/sprint2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-04-consensus-hong-kong-2027@lowob.com
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261204
@@ -20,6 +29,33 @@ DTEND;VALUE=DATE:20261205
 SUMMARY:Consensus Hong Kong 2027
 DESCRIPTION:Event runs 1 to 3 Feb 2027 in Hong Kong. Speaker submissions close 4 Dec 2026.
 URL:https://consensus-hongkong.coindesk.com/speaker-application/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends@lowob.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Money20/20 Asia 2027: $600 off Standard passes ends
+DESCRIPTION:The $600 discount on Standard passes ends.
+URL:https://asia.money2020.com/register-now
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-canada-ai-compute-access-fund-statement-of-interest@lowob.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Canada AI Compute Access Fund: statement of interest
+DESCRIPTION:Submit a statement of interest for the AI Compute Access Fund.
+URL:https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes@lowob.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:GSMA Innovation Fund for AI-enabled financial health closes
+DESCRIPTION:Apply to the Innovation Fund for AI-enabled financial health.
+URL:https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-prezenti-grants-round-closes@lowob.com
@@ -85,6 +121,24 @@ DESCRIPTION:Research and innovation action\, €30M across roughly five projects
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-08-y-combinator-spring-2027-x27-application-deadline@lowob.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Y Combinator Spring 2027 (X27) application deadline
+DESCRIPTION:Estimated from previous cycles. Use the organizer’s announcement when available.
+URL:https://www.roundfunded.com/en/blogs/yc-application-deadlines-2026-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-uk-fca-crypto-authorization-application-window-closes@lowob.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:UK FCA crypto authorization application window closes
+DESCRIPTION:Application window for crypto authorization under the new UK regime.
+URL:https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-04-nsf-sbir-sttr-phase-i-second-fy27-window@lowob.com
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -139,15 +193,6 @@ DESCRIPTION:Tenth edition\, 12 to 15 Apr 2027 at the Palais des Festivals. Speak
 URL:https://ethcc.io/forms/speakers
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-21-token2049-dubai-nexus-2027@lowob.com
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:TOKEN2049 Dubai NEXUS 2027
-DESCRIPTION:Event runs 21 to 22 Apr 2027 at Madinat Jumeirah. NEXUS 2027 deadline not yet posted\; the Singapore gate closed about three weeks before its event.
-URL:https://www.token2049.com/dubai
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-04-22-survival-and-flourishing-fund-2027-main-round@lowob.com
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -182,15 +227,6 @@ DTEND;VALUE=DATE:20270623
 SUMMARY:DARPA IPTO office-wide BAA\, abstracts close
 DESCRIPTION:Rolling abstracts to 22 Jun 2027\; full proposals by invitation only. Needs SAM.gov registration before any award.
 URL:https://simpler.grants.gov/opportunity/4ec76651-17d7-47fd-ac5e-377e8673b3a4
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-06-30-ai-engineer-world-s-fair-2027@lowob.com
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
-SUMMARY:AI Engineer World's Fair 2027
-DESCRIPTION:Moscone West. Targeting 10\,000 AI engineers\, founders and technical leaders\, up from 7\,500 in 2026. Call for papers not yet open.
-URL:https://ai.engineer/worldsfair/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-nsf-sbir-sttr-phase-i-third-fy27-window@lowob.com

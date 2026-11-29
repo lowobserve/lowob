@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms</title><link href="https://lowob.com/research/marketing-mix-modeling-tools/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/marketing-mix-modeling-tools/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Google Meridian vs Meta Robyn vs paid MMM software: data needed, time to first model, real prices, and which fits your ad spend. Based on vendor docs, November 2026." name="description"/><meta content="Chris Wells" name="author"/><meta content="Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms" name="twitter:title"/><meta content="Google Meridian vs Meta Robyn vs paid MMM software: data needed, time to first model, real prices, and which fits your ad spend. Based on vendor docs, November 2026." name="twitter:description"/><meta content="https://lowob.com/research/marketing-mix-modeling-tools/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms" property="og:title"/><meta content="Google Meridian vs Meta Robyn vs paid MMM software: data needed, time to first model, real prices, and which fits your ad spend. Based on vendor docs, November 2026." property="og:description"/><meta content="https://lowob.com/research/marketing-mix-modeling-tools/" property="og:url"/><meta content="https://lowob.com/research/marketing-mix-modeling-tools/share.png" property="og:image"/><meta content="Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms", "description": "Google Meridian vs Meta Robyn vs paid MMM software: data needed, time to first model, real prices, and which fits your ad spend. Based on vendor docs, November 2026.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/marketing-mix-modeling-tools/", "url": "https://lowob.com/research/marketing-mix-modeling-tools/", "citation": ["https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/", "https://developers.google.com/meridian", "https://github.com/google/meridian", "https://developers.google.com/meridian/docs/user-guide/collect-data", "https://developers.google.com/meridian/docs/pre-modeling/amount-data-needed", "https://blog.google/products/ads-commerce/new-meridian-tool-puts-mmm-insights-directly-in-marketers-hands/", "https://business.google.com/us/accelerate/announcements/meridian-updates/", "https://ppc.land/googles-pre-gml-measurement-push-data-manager-geox-and-meridian-studio/", "https://ppc.land/meridian-lands-inside-analytics-360-as-google-links-ad-spend-to-future-sales/", "https://facebookexperimental.github.io/Robyn/", "https://github.com/facebookexperimental/Robyn", "https://www.pymc-marketing.io/en/stable/", "https://getrecast.com/", "https://cassandra.app/pricing", "https://lifesight.io/pricing/", "https://www.prescientai.com/pricing", "https://www.haus.io/pricing", "https://sellforte.com/blog/how-much-ad-spend-is-needed-for-marketing-mix-modeling", "https://www.emarketer.com/content/nearly-half-of-us-marketers-plan-invest-mmm-over-next-year", "https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/", "https://www.bls.gov/ooh/math/data-scientists.htm"], "image": "https://lowob.com/research/marketing-mix-modeling-tools/share.png", "articleSection": "Growth"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms", "item": "https://lowob.com/research/marketing-mix-modeling-tools/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best marketing mix modeling tool?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your spend and your team. Google Meridian is the strongest free option if you have a data scientist. Below about $1 million a year in paid media, skip MMM and run lift tests. Above about $5 million, a paid platform usually pays for itself."}}, {"@type": "Question", "name": "Google Meridian vs Robyn: which should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Meridian for most new projects: it's Bayesian, handles geo-level data, takes experiment results as priors and now has a no-code Scenario Planner. Robyn suits R teams with granular digital data who want fast automated model search and an existing workflow."}}, {"@type": "Question", "name": "Is Google Meridian free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Meridian is open source under Apache 2.0. The cost is the people, data work and compute: Google recommends at least one GPU and two to three years of weekly data."}}, {"@type": "Question", "name": "How much does MMM software cost?", "acceptedAnswer": {"@type": "Answer", "text": "Most paid vendors quote on request. Cassandra publishes prices: from €3,000 a month self-serve, or 0.6% of media spend up to €20 million. Prescient AI says it's built for brands spending $100,000 or more a month on ads."}}, {"@type": "Question", "name": "How much ad spend do you need for marketing mix modeling?", "acceptedAnswer": {"@type": "Answer", "text": "Our rule of thumb is about $1 million a year in paid media across at least three channels with real week-to-week variation. Below that, the model can't separate channels well, and lift tests give you more for the money."}}, {"@type": "Question", "name": "How much data do you need for MMM?", "acceptedAnswer": {"@type": "Answer", "text": "Google's Meridian guidance is at least two years of weekly data for a geo-level model and three years for a national one. Fewer channels and more geos help more than extra controls."}}, {"@type": "Question", "name": "What is incrementality calibration in MMM?", "acceptedAnswer": {"@type": "Answer", "text": "Feeding the results of real experiments, like geo lift tests, into the model so its estimate for a channel lines up with what the test measured. Meridian uses them as priors; Robyn minimizes the gap between model and test."}}, {"@type": "Question", "name": "How long does it take to get a first MMM?", "acceptedAnswer": {"@type": "Answer", "text": "Vendors quote one to two weeks once data is ready: Lifesight says five business days, Prescient says two weeks. Open-source builds usually take longer because your team does the data work and validation."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms", "numberOfItems": 8, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "Google Meridian", "url": "https://developers.google.com/meridian", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.5, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "Meta Robyn", "url": "https://facebookexperimental.github.io/Robyn/", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 3.5, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "PyMC-Marketing", "url": "https://www.pymc-marketing.io/en/stable/", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "Recast", "url": "https://getrecast.com/", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "Cassandra", "url": "https://cassandra.app/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareApplication", "name": "Lifesight", "url": "https://lifesight.io/pricing/", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 3.5, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "SoftwareApplication", "name": "Prescient AI", "url": "https://www.prescientai.com/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 3.5, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "SoftwareApplication", "name": "Haus", "url": "https://www.haus.io/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 3.5, "bestRating": 5, "worstRating": 1}}}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Marketing Mix Modeling Tools Compared: Meridian, Robyn and Paid Platforms</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 12-minute read · Growth</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The main marketing mix modeling tools are free open-source libraries (Google Meridian, Meta Robyn, PyMC-Marketing) and paid platforms (Recast, Cassandra, Lifesight, Prescient AI, Haus).</strong> Open source is free to run and expensive to staff; paid tools sell you the staffing. Pick by how much media spend you're modeling and who on your team can own the model.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Under about $1 million a year in paid media, MMM (a statistical model that estimates what each channel adds to sales) usually isn't worth it yet: run lift tests instead. Between $1 million and $5 million, Meridian with a capable analyst, or a self-serve tool, is the sweet spot. Above that, a paid platform's fee is small next to the budget it moves. Whatever you pick, calibrate it with real experiments.</p>
+<p>This review is based on vendor documentation and public pricing as of November 2026. We haven't run these tools hands-on for this page; see "How we'd test it" below.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Leading free option</td>
+<td>Google Meridian, Apache 2.0, open to everyone since January 29, 2025</td>
+</tr>
+<tr>
+<td>Meridian data guidance</td>
+<td>At least 2 years of weekly data (geo model) or 3 years (national model)</td>
+</tr>
+<tr>
+<td>Meridian hardware</td>
+<td>At least one GPU recommended; tested on a T4 with 16 GB</td>
+</tr>
+<tr>
+<td>No-code layer</td>
+<td>Meridian Scenario Planner, launched February 19, 2026</td>
+</tr>
+<tr>
+<td>Published SaaS price we found</td>
+<td>Cassandra: from €3,000/month self-serve, or 0.6% of media spend up to €20M</td>
+</tr>
+<tr>
+<td>Fastest stated time to first model</td>
+<td>Lifesight: 5 business days once data is ready</td>
+</tr>
+<tr>
+<td>Spend floor stated by a vendor</td>
+<td>Prescient AI: built for $100K+/month in ad spend</td>
+</tr>
+<tr>
+<td>Measurement confidence</td>
+<td>75% of marketers say attribution, incrementality and MMM fall short on speed, accuracy or trust (IAB State of Data 2026)</td>
+</tr>
+<tr>
+<td>Demand</td>
+<td>46.9% of US marketers plan to invest in MMM in the next year (EMARKETER and TransUnion, survey July 2025)</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-are-the-main-marketing-mix-modeling-tools">What are the main marketing mix modeling tools?</h2>
+<p>There are two camps. Open-source libraries give you the model and leave the data pipeline, validation and interpretation to you. Paid platforms bundle the model with connectors, refreshes, dashboards and, often, people who run it with you.</p>
+<p><strong>Open source:</strong></p>
+<ul>
+<li><strong>Google Meridian.</strong> Google's Bayesian MMM, opened to everyone in January 2025, with more than 20 certified measurement partners at launch. It models geo-level data, uses experiment results as priors, models reach and frequency for video, and can include Google Query Volume (search interest) as a signal. Python 3.11 to 3.13. In 2026 Google added a no-code Scenario Planner (February), GeoX for geo experiments (announced in May, described as globally available in September), and a Meridian integration in Google Analytics 360 (May).</li>
+<li><strong>Meta Robyn.</strong> Meta Marketing Science's MMM package, MIT licensed. It uses ridge regression, Prophet for trend and seasonality, and Nevergrad for automated model search. The core is in R; the Python API is a beta wrapper that still needs R installed.</li>
+<li><strong>PyMC-Marketing.</strong> A Bayesian library from PyMC Labs, Apache 2.0, version 1.5.0. Supports lift test calibration, time-varying baselines and media effects, and budget optimization.</li>
+</ul>
+<p><strong>Paid platforms:</strong> Recast, Cassandra, Lifesight, Prescient AI and Haus. All bundle connectors, refreshes and support; only Cassandra publishes a full price list. Details are in the table below.</p>
+<p>Demand is real and so is the frustration. In an EMARKETER and TransUnion survey from July 2025, 46.9% of US marketers planned to invest in MMM and 27.6% called it the most reliable measurement method, ahead of multi-touch attribution at 19.4%. The IAB's State of Data 2026 found 75% saying their current mix of attribution, incrementality and MMM doesn't deliver the speed, accuracy or trust they need.</p>
+<h2 id="open-source-vs-paid-the-comparison">Open source vs paid: the comparison</h2>
+<div id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Type</th>
+<th scope="col">Data needed</th>
+<th scope="col">Time to first model</th>
+<th scope="col">Price</th>
+<th scope="col">Calibration with experiments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google Meridian</strong></td>
+<td>Open source (Apache 2.0)</td>
+<td>KPI, media spend and exposure, controls; 2 to 3 years weekly; geo-level preferred</td>
+<td>Not stated; depends on your team (we'd plan on weeks, not days)</td>
+<td>Free; you pay for people and GPU compute</td>
+<td>Yes: experiment results as priors; GeoX for geo tests</td>
+</tr>
+<tr>
+<td><strong>Meta Robyn</strong></td>
+<td>Open source (MIT)</td>
+<td>Granular datasets with many variables; no user-level data</td>
+<td>Not stated</td>
+<td>Free</td>
+<td>Yes: geo tests, lift studies, MTA as ground truth</td>
+</tr>
+<tr>
+<td><strong>PyMC-Marketing</strong></td>
+<td>Open source (Apache 2.0)</td>
+<td>Aggregate spend and outcomes</td>
+<td>Not stated</td>
+<td>Free</td>
+<td>Yes: lift tests, ROAS or CAC priors</td>
+</tr>
+<tr>
+<td><strong>Recast</strong></td>
+<td>SaaS</td>
+<td>Not stated publicly</td>
+<td>Not stated</td>
+<td>Quote only</td>
+<td>Yes: GeoLift results feed the MMM</td>
+</tr>
+<tr>
+<td><strong>Cassandra</strong></td>
+<td>SaaS</td>
+<td>Not stated publicly</td>
+<td>Guided plan includes six-week onboarding</td>
+<td>Starter €500/mo (up to €1M spend, no MMM); Self-serve from €3,000/mo; Guided from €3,750/mo; Managed from €5,400/mo; 6-month minimum</td>
+<td>Geo tests included (5 to 25 a year by plan)</td>
+</tr>
+<tr>
+<td><strong>Lifesight</strong></td>
+<td>SaaS</td>
+<td>Connector data, verified</td>
+<td>5 business days once data is ready</td>
+<td>Quote only, annual</td>
+<td>Yes, on Precision and Enterprise</td>
+</tr>
+<tr>
+<td><strong>Prescient AI</strong></td>
+<td>SaaS</td>
+<td>112 integrations</td>
+<td>Live within 2 weeks</td>
+<td>Quote only, annual; for $100K+/month ad spend</td>
+<td>Validation layer (details not stated)</td>
+</tr>
+<tr>
+<td><strong>Haus</strong></td>
+<td>SaaS</td>
+<td>Not stated publicly</td>
+<td>Not stated</td>
+<td>Quote only</td>
+<td>Causal MMM built on its experiments (Plus, Enterprise)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p>"Not stated" means the vendor's own pages didn't say. Ask in the demo.</p>
+<h2 id="google-meridian-vs-robyn-which-should-you-use">Google Meridian vs Robyn: which should you use?</h2>
+<p>Use Meridian for most new projects, and Robyn if you're an R team with rich digital data and an existing Robyn workflow. Both are free and both calibrate against experiments. The differences are in approach and momentum.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Google Meridian</th>
+<th scope="col">Meta Robyn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Method</td>
+<td>Bayesian (priors and credible intervals)</td>
+<td>Ridge regression with automated hyperparameter search (Nevergrad)</td>
+</tr>
+<tr>
+<td>Language</td>
+<td>Python</td>
+<td>R, with a beta Python wrapper</td>
+</tr>
+<tr>
+<td>Geo-level modeling</td>
+<td>Yes, recommended</td>
+<td>Not a stated focus</td>
+</tr>
+<tr>
+<td>Reach and frequency</td>
+<td>Yes, for video</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Experiment calibration</td>
+<td>Priors from any experiment; GeoX</td>
+<td>Minimizes error against lift and geo tests</td>
+</tr>
+<tr>
+<td>No-code layer</td>
+<td>Scenario Planner (2026)</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Hardware</td>
+<td>GPU recommended</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>GitHub stars (Nov 2026)</td>
+<td>About 1,600</td>
+<td>About 1,500</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>If you already know this:</strong> Meridian's docs are candid about data limits. A national model with 12 channels, 6 controls and 8 knots has about 26 parameters; two years of weekly data gives roughly 4 data points per parameter, which Google calls too low. Its suggested fix is to combine channels, cut knots and add a year of data, getting to about 15 points per parameter. That's the most useful paragraph in any MMM doc we read, and it applies to every tool on this page.</p>
+<h2 id="how-much-spend-do-you-need-before-mmm-is-worth-it">How much spend do you need before MMM is worth it?</h2>
+<p>Our rule of thumb is about $1 million a year in paid media, spread across at least three channels, with real variation in spend from week to week. No vendor publishes a hard floor, so treat this as our view, not a rule.</p>
+<figure class="bo-figure handoff-figure"><img alt="Which marketing mix modeling option fits your annual paid media spend: under $1 million, run lift tests and skip MMM; $1 million to $5 million, open-source Meridian or Robyn with an analyst, or a self-serve tool; over $5 million, a paid platform or managed service, calibrated with experiments." decoding="async" height="540" loading="lazy" src="/research/marketing-mix-modeling-tools/lowob-mmm-spend-fit.svg" width="960"/></figure>
+<p>Here's what the evidence says. Sellforte, an MMM vendor, wrote in February 2025 that traditional MMM vendors may turn away advertisers below $5 million a year, and argued its own approach works at around $1 million. Prescient AI says it's built for brands spending $100,000 or more a month, which is $1.2 million a year. Cassandra's Starter plan covers up to €1 million a year in spend and doesn't include MMM; modeling starts on the Self-serve plan. And Google's own guidance says low spend variation hurts national models.</p>
+<p>The reason for a floor is mechanical. The model learns a channel's effect from how outcomes move when spend moves. Small, steady budgets don't move enough to measure.</p>
+<h2 id="open-source-is-free-to-run-and-expensive-to-staff">Open source is free to run and expensive to staff</h2>
+<p>The license is free; the analyst isn't. The median US data scientist earned $120,230 in May 2025, per the Bureau of Labor Statistics. Meridian also expects two to three years of clean weekly data and a GPU.</p>
+<p><strong>Worked example (illustrative numbers):</strong> a brand with $8 million a year in paid media across six channels.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Option</th>
+<th scope="col">What you pay</th>
+<th scope="col">What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Meridian in-house</td>
+<td>About $60,000 a year for half of a median data scientist's salary, before overhead, plus compute</td>
+<td>Full control; you own the data work, validation and refreshes</td>
+</tr>
+<tr>
+<td>Cassandra Managed (published rates, in euros)</td>
+<td>0.6% of media spend is €48,000 a year on €8 million; the plan is listed from €5,400 a month (€64,800 a year), so budget for the higher figure</td>
+<td>Up to 9 MMMs and 25 geo tests a year, weekly support</td>
+</tr>
+<tr>
+<td>Quote-only platform</td>
+<td>Ask; budget against the two lines above</td>
+<td>Connectors, refreshes and a team</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the model helps you move 10% of that $8 million budget from a weak channel to a stronger one, the fee is small next to the decision. At $500,000 a year in spend, it isn't.</p>
+<h2 id="what-is-incrementality-calibration-and-why-does-it-matter">What is incrementality calibration, and why does it matter?</h2>
+<p>Calibration means feeding real experiment results into the model so its estimate for a channel agrees with what a test actually measured. Without it, an MMM can credit a channel for sales that would have happened anyway, especially branded search and retargeting.</p>
+<p>Most tools on this page support it, though Cassandra's and Prescient's pricing pages don't describe how. Meridian takes experiment results as priors, from any channel or test type. Robyn uses multi-objective optimization to shrink the gap between model output and lift or geo tests. PyMC-Marketing calibrates with lift tests or ROAS and CAC priors. Recast, Lifesight and Haus pair their models with their own geo experiments. For the difference between attribution and incrementality, see <a href="/research/attribution-vs-incrementality/">attribution vs incrementality</a>; for how tests work, see <a href="/research/what-is-incrementality-testing/">what incrementality testing is</a>.</p>
+<h2 id="lowob-scores">lowob scores</h2>
+<p>We score each tool out of 5 on five equal criteria: fit for mid-market budgets, transparency of method, calibration support, time to a usable first model, and pricing clarity. Scores are based on vendor documentation and public pricing as of November 2026, not hands-on use.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Score</th>
+<th scope="col">Best for</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Meridian</td>
+<td>4.5</td>
+<td>Teams with a data scientist and $1M+ spend</td>
+<td>Free, transparent, strong calibration and a no-code planner; you supply the people</td>
+</tr>
+<tr>
+<td>PyMC-Marketing</td>
+<td>4.0</td>
+<td>Python teams wanting full Bayesian control</td>
+<td>Flexible and well documented; more build work than Meridian</td>
+</tr>
+<tr>
+<td>Recast</td>
+<td>4.0</td>
+<td>Brands that want a vendor-run Bayesian model plus geo tests</td>
+<td>Experiments feed the model; no public price</td>
+</tr>
+<tr>
+<td>Cassandra</td>
+<td>4.0</td>
+<td>European and mid-market brands wanting known costs</td>
+<td>Only full public price list; six-month minimum</td>
+</tr>
+<tr>
+<td>Meta Robyn</td>
+<td>3.5</td>
+<td>R teams with granular digital data</td>
+<td>Fast automated search; Python is still a beta wrapper</td>
+</tr>
+<tr>
+<td>Lifesight</td>
+<td>3.5</td>
+<td>Teams wanting MMM and tests in one place quickly</td>
+<td>Five-day first model; MMM only on upper plans</td>
+</tr>
+<tr>
+<td>Prescient AI</td>
+<td>3.5</td>
+<td>DTC brands at $100K+/month</td>
+<td>Daily models, many integrations; quote only</td>
+</tr>
+<tr>
+<td>Haus</td>
+<td>3.5</td>
+<td>Brands that start with experiments</td>
+<td>Strong on tests; Causal MMM only on Plus and Enterprise</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<ol>
+<li>Take two years of your weekly spend and outcome data.</li>
+<li>Hold out the last 12 weeks.</li>
+<li>Fit Meridian and one paid tool on the rest; compare their forecasts for the holdout.</li>
+<li>Run one geo lift test on your biggest channel and check which model's estimate lands closest.</li>
+<li>Check the stability of each model's channel ranking across two refreshes a month apart.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Add up last year's paid media by channel this week. If it's under $1 million, plan a lift test instead.</li>
+<li>Check your data: two to three years of weekly spend, outcomes and promotions, in one table.</li>
+<li>Cut channels to the five to eight that carry real spend; combine the rest.</li>
+<li>If you have an analyst, start a Meridian model and use the Scenario Planner for the business readout.</li>
+<li>If you don't, get quotes from two paid platforms and ask each for time to first model, refresh cadence, and how they calibrate.</li>
+<li>Book one geo test on your largest channel and feed the result into whichever model you choose.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is the best marketing mix modeling tool?</h3><p>
+It depends on your spend and your team. Google Meridian is the strongest free option if you have a data scientist. Below about $1 million a year in paid media, skip MMM and run lift tests. Above about $5 million, a paid platform usually pays for itself.</p><h3>Google Meridian vs Robyn: which should I use?</h3><p>
+Meridian for most new projects: it's Bayesian, handles geo-level data, takes experiment results as priors and now has a no-code Scenario Planner. Robyn suits R teams with granular digital data who want fast automated model search and an existing workflow.</p><h3>Is Google Meridian free?</h3><p>
+Yes. Meridian is open source under Apache 2.0. The cost is the people, data work and compute: Google recommends at least one GPU and two to three years of weekly data.</p><h3>How much does MMM software cost?</h3><p>
+Most paid vendors quote on request. Cassandra publishes prices: from €3,000 a month self-serve, or 0.6% of media spend up to €20 million. Prescient AI says it's built for brands spending $100,000 or more a month on ads.</p><h3>How much ad spend do you need for marketing mix modeling?</h3><p>
+Our rule of thumb is about $1 million a year in paid media across at least three channels with real week-to-week variation. Below that, the model can't separate channels well, and lift tests give you more for the money.</p><h3>How much data do you need for MMM?</h3><p>
+Google's Meridian guidance is at least two years of weekly data for a geo-level model and three years for a national one. Fewer channels and more geos help more than extra controls.</p><h3>What is incrementality calibration in MMM?</h3><p>
+Feeding the results of real experiments, like geo lift tests, into the model so its estimate for a channel lines up with what the test measured. Meridian uses them as priors; Robyn minimizes the gap between model and test.</p><h3>How long does it take to get a first MMM?</h3><p>
+Vendors quote one to two weeks once data is ready: Lifesight says five business days, Prescient says two weeks. Open-source builds usually take longer because your team does the data work and validation.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pull last year's spend by channel and week into one sheet this week. If you're new to the method, read <a href="/research/what-is-marketing-mix-modeling/">what marketing mix modeling is</a> first, then plan your first calibration test with <a href="/research/what-is-incrementality-testing/">what incrementality testing is</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/">Google: Meridian is now available to everyone (January 29, 2025)</a></li>
+<li><a href="https://developers.google.com/meridian">Google for Developers: Meridian</a></li>
+<li><a href="https://github.com/google/meridian">Meridian on GitHub</a></li>
+<li><a href="https://developers.google.com/meridian/docs/user-guide/collect-data">Meridian docs: collect and organize your data</a></li>
+<li><a href="https://developers.google.com/meridian/docs/pre-modeling/amount-data-needed">Meridian docs: amount of data needed</a></li>
+<li><a href="https://blog.google/products/ads-commerce/new-meridian-tool-puts-mmm-insights-directly-in-marketers-hands/">Google: new Meridian tool puts MMM insights in marketers' hands (Scenario Planner, February 19, 2026)</a></li>
+<li><a href="https://business.google.com/us/accelerate/announcements/meridian-updates/">Google Business: Meridian updates (GeoX, September 2, 2026)</a></li>
+<li><a href="https://ppc.land/googles-pre-gml-measurement-push-data-manager-geox-and-meridian-studio/">PPC Land: Data Manager, GeoX and Meridian Studio (May 5, 2026)</a></li>
+<li><a href="https://ppc.land/meridian-lands-inside-analytics-360-as-google-links-ad-spend-to-future-sales/">PPC Land: Meridian lands inside Analytics 360 (May 20, 2026)</a></li>
+<li><a href="https://facebookexperimental.github.io/Robyn/">Meta Robyn: project site</a></li>
+<li><a href="https://github.com/facebookexperimental/Robyn">Robyn on GitHub</a></li>
+<li><a href="https://www.pymc-marketing.io/en/stable/">PyMC-Marketing documentation</a></li>
+<li><a href="https://getrecast.com/">Recast: homepage</a></li>
+<li><a href="https://cassandra.app/pricing">Cassandra: pricing</a></li>
+<li><a href="https://lifesight.io/pricing/">Lifesight: pricing</a></li>
+<li><a href="https://www.prescientai.com/pricing">Prescient AI: pricing</a></li>
+<li><a href="https://www.haus.io/pricing">Haus: pricing</a></li>
+<li><a href="https://sellforte.com/blog/how-much-ad-spend-is-needed-for-marketing-mix-modeling">Sellforte: how much ad spend is needed for MMM (February 12, 2025)</a></li>
+<li><a href="https://www.emarketer.com/content/nearly-half-of-us-marketers-plan-invest-mmm-over-next-year">EMARKETER: nearly half of US marketers plan to invest in MMM</a></li>
+<li><a href="https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/">MarTech: 75% of marketers say measurement is falling short (IAB State of Data 2026, February 3, 2026)</a></li>
+<li><a href="https://www.bls.gov/ooh/math/data-scientists.htm">US Bureau of Labor Statistics: data scientists, pay</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-are-the-main-marketing-mix-modeling-tools">What are the main marketing mix modeling tools?</a></li><li><a href="#open-source-vs-paid-the-comparison">Open source vs paid: the comparison</a></li><li><a href="#google-meridian-vs-robyn-which-should-you-use">Google Meridian vs Robyn: which should you use?</a></li><li><a href="#how-much-spend-do-you-need-before-mmm-is-worth-it">How much spend do you need before MMM is worth it?</a></li><li><a href="#open-source-is-free-to-run-and-expensive-to-staff">Open source is free to run and expensive to staff</a></li><li><a href="#what-is-incrementality-calibration-and-why-does-it-matter">What is incrementality calibration, and why does it matter?</a></li><li><a href="#lowob-scores">lowob scores</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

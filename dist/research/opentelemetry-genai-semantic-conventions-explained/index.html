@@ -1,34 +1,446 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css?v=18"><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"><link rel="stylesheet" href="/assets/research-release.css?v=1"><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"><title>OpenTelemetry GenAI Semantic Conventions in 2026 | lowob</title><meta name="description" content="OpenTelemetry&#x27;s GenAI conventions name the spans, metrics and events for model calls, agents and tools. What they define and why they are not yet stable."><link rel="canonical" href="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/"><meta name="author" content="Chris Wells"><meta property="article:published_time" content="2026-11-16">
-<meta property="og:title" content="OpenTelemetry GenAI Semantic Conventions in 2026"><meta property="og:description" content="OpenTelemetry's GenAI conventions name the spans, metrics and events for model calls, agents and tools. What they define and why they are not yet stable."><meta property="og:url" content="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/"><meta property="og:type" content="article"><meta property="og:image" content="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="OpenTelemetry GenAI Semantic Conventions in 2026"><meta name="twitter:description" content="OpenTelemetry's GenAI conventions name the spans, metrics and events for model calls, agents and tools. What they define and why they are not yet stable."><meta name="twitter:image" content="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/share.png"><meta name="robots" content="index, follow">  <meta property="og:site_name" content="lowob">
-  <meta property="og:image:alt" content="OpenTelemetry GenAI Semantic Conventions Explained">
-<meta property="article:modified_time" content="2026-11-17T04:55:10Z"><link rel="stylesheet" href="/assets/research-design.css?v=sidebar-scroll-only-20261112"><link rel="stylesheet" href="/assets/build-order.css?v=final-20261116"><link rel="alternate" type="text/markdown" href="/research/opentelemetry-genai-semantic-conventions-explained/index.md" title="Markdown version"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"OpenTelemetry GenAI Semantic Conventions Explained","description":"OpenTelemetry's GenAI conventions name the spans, metrics and events for model calls, agents and tools. What they define and why they are not yet stable.","articleSection":"Strategy","keywords":"AI, enterprise brain, AI agents","abstract":"The OpenTelemetry GenAI semantic conventions are the open naming standard for traces of model calls, agent runs, tool calls, token use and evaluation scores. They moved to their own repository in June 2026 and every gen_ai attribute is still at Development status. This guide sets out what they define, how vendors use them and what to do while they change.","datePublished":"2026-11-16","dateModified":"2026-11-17T04:55:10Z","mainEntityOfPage":"https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/","image":"https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/share.png","author":{"@type":"Person","name":"Chris Wells","url":"https://lowob.com/about/#chris","jobTitle":"Founder, lowob","sameAs":["https://x.com/lowobco"]},"publisher":{"@type":"Organization","name":"lowob","url":"https://lowob.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are OpenTelemetry GenAI semantic conventions?","acceptedAnswer":{"@type":"Answer","text":"They are OpenTelemetry's standard names for telemetry from generative AI systems: spans for model calls, agent runs, planning and tool calls, metrics for duration and tokens, and an event for evaluation scores. Instrumenting against them means any compatible backend can read the same traces, which reduces lock-in to one observability vendor."}},{"@type":"Question","name":"Are the OpenTelemetry GenAI conventions stable?","acceptedAnswer":{"@type":"Answer","text":"No. As of 16 November 2026, every GenAI span, metric, event and attribute is at Development status. The conventions moved to a separate repository in version 1.42.0 on 12 June 2026, and that repository had no tagged release. Pin your instrumentation version and expect attribute names to change."}},{"@type":"Question","name":"Where did the GenAI semantic conventions move to?","acceptedAnswer":{"@type":"Answer","text":"In version 1.42.0 of the core semantic conventions, dated 12 June 2026, the GenAI, OpenAI and MCP conventions moved to a dedicated repository, open-telemetry/semantic-conventions-genai. The core repository marks its old GenAI definitions as deprecated and points instrumentations to the new repository for the schema URL to use."}},{"@type":"Question","name":"Does OpenTelemetry record prompts and responses?","acceptedAnswer":{"@type":"Answer","text":"Only if you opt in. The conventions say capturing prompts, completions, tool arguments and results requires explicit configuration, and the environment variable `OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT` defaults to `NO_CONTENT`. Content can also be stored externally and referenced from the trace, which helps when traces would otherwise hold personal data."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"lowob","item":"https://lowob.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://lowob.com/research/"},{"@type":"ListItem","position":3,"name":"OpenTelemetry GenAI Semantic Conventions Explained","item":"https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/"}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>OpenTelemetry GenAI Semantic Conventions Explained</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span>lowob research</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-11-16">16 November 2026</time> · 7-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="opentelemetry-genai-semantic-conventions-explained" id="article-body"><p class="kol-intro lowob-intro">OpenTelemetry&#x27;s GenAI semantic conventions are an open naming standard for recording model calls, agent runs, tool calls, token counts and evaluation scores as telemetry, so any compatible backend can read the same trace. As of 16 November 2026 every `gen_ai` attribute is at Development status, and names are still changing. Use them as your exit route from a vendor, but pin the version you instrument against.</p>
-<figure class="bo-figure" role="group" aria-label="The Build Order: Reasoning highlighted"><svg viewBox="0 0 1000 96" role="img" aria-label="The Build Order: Reasoning highlighted" font-family="Arial, Helvetica, sans-serif" xmlns="http://www.w3.org/2000/svg"><defs><marker id="bo-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a9d97"/></marker><marker id="bo-arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#39FF14"/></marker></defs><line x1="70.0" y1="34" x2="141.42857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="201.42857142857142" y1="34" x2="272.85714285714283" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="332.85714285714283" y1="34" x2="404.2857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="464.2857142857142" y1="34" x2="535.7142857142857" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="595.7142857142857" y1="34" x2="667.1428571428571" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="727.1428571428571" y1="34" x2="798.5714285714284" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="858.5714285714284" y1="34" x2="929.9999999999999" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><polygon points="22.0,34 40.0,16 58.0,34 40.0,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="40.0" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 0</text><rect x="143.42857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="171.42857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Tooling</text><rect x="274.85714285714283" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="302.85714285714283" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Context</text><rect x="406.2857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="434.2857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Record</text><rect x="537.7142857142857" y="18" width="56" height="32" rx="10" fill="rgba(57,255,20,.08)" stroke="#39FF14" stroke-width="2"/><text x="565.7142857142857" y="78" font-size="14" font-weight="600" fill="#39FF14" text-anchor="middle">Reasoning</text><polygon points="679.1428571428571,34 697.1428571428571,16 715.1428571428571,34 697.1428571428571,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="697.1428571428571" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 1</text><polygon points="810.5714285714284,34 828.5714285714284,16 846.5714285714284,34 828.5714285714284,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="828.5714285714284" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 2</text><polygon points="941.9999999999999,34 959.9999999999999,16 977.9999999999999,34 959.9999999999999,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="959.9999999999999" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 3</text></svg><figcaption>Agents are the reasoning layer, and they touch every stage of the build.</figcaption></figure>
-<p>These conventions are the reason trace portability is possible at all, which is why our ranking of the <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a> weights OpenTelemetry support at 25%. If the wider topic is new, start with <a href="/research/what-is-llm-observability/">what LLM observability is</a>.</p>
-<h2 id="what-are-the-opentelemetry-genai-semantic-conventions">What are the OpenTelemetry GenAI semantic conventions?</h2>
-<p>They are a shared vocabulary for AI telemetry: agreed span, attribute and metric names for generative AI operations. OpenTelemetry publishes them so an agent instrumented once can send the same data to any backend that understands it.</p>
-<p>The repository README, read on 16 November 2026, describes its scope as &quot;spans, metrics, and events for GenAI clients, MCP (Model Context Protocol), and provider-specific conventions&quot;. Provider pages exist for Anthropic, Azure AI Inference, AWS Bedrock and OpenAI, and there are separate pages for MCP and the Agent2Agent protocol. Shared attributes such as `error.type` and `server.address` still come from the core conventions, and those are the parts marked Stable.</p>
-<h2 id="what-do-the-conventions-define">What do the conventions define?</h2>
-<p>They define spans, metrics and events for an AI system, each with a fixed name pattern. The table summarises the main ones as they stood in the repository&#x27;s main branch on 16 November 2026.</p>
-<div class="article-table-scroll"><table><thead><tr><th>Signal</th><th>Name or pattern</th><th>What it records</th></tr></thead><tbody><tr><td>Inference span</td><td>`{operation} {model}`, for example `chat` plus the model name</td><td>One model call; requires `gen_ai.operation.name` and `gen_ai.provider.name`; recommends input and output token counts</td></tr><tr><td>Agent span</td><td>`invoke_agent {agent name}` or `invoke_workflow`</td><td>One agent run, or a workflow whose control flow the application defines</td></tr><tr><td>Plan span</td><td>`plan {agent name}`</td><td>The step where an agent decides what to do before doing it</td></tr><tr><td>Tool span</td><td>`execute_tool {tool name}`</td><td>One tool call; MCP tool calls are defined as compatible with it</td></tr><tr><td>Agent metrics</td><td>`gen_ai.invoke_agent.duration`, `.inference_calls`, `.tool_calls`</td><td>How long a run took and how many model and tool calls it made</td></tr><tr><td>Token metrics</td><td>`gen_ai.client.inference.usage.<em>` counters and `gen_ai.client.inference.operation.</em>` histograms</td><td>Tokens spent over time, including cache and reasoning tokens, as a proxy for cost</td></tr><tr><td>Evaluation event</td><td>`gen_ai.evaluation.result`</td><td>A quality score attached to the span it judges, with name, value, label and explanation</td></tr></tbody></table></div>
-<p>The evaluation event requires `gen_ai.evaluation.name` and should be parented to the span being evaluated, so a grader&#x27;s score and the run it scored travel together. Our explainer on <a href="/research/what-are-ai-evals/">AI evals</a> covers what those scores should measure.</p>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support</title><link href="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/opentelemetry-genai-semantic-conventions-explained/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="The OpenTelemetry GenAI conventions explained: gen_ai.* attribute reference, span and metric names, a Python example, tool support and spec status as of November 2026." name="description"/><meta content="Chris Wells" name="author"/><meta content="OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support" name="twitter:title"/><meta content="The OpenTelemetry GenAI conventions explained: gen_ai.* attribute reference, span and metric names, a Python example, tool support and spec status as of November 2026." name="twitter:description"/><meta content="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support" property="og:title"/><meta content="The OpenTelemetry GenAI conventions explained: gen_ai.* attribute reference, span and metric names, a Python example, tool support and spec status as of November 2026." property="og:description"/><meta content="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/" property="og:url"/><meta content="https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/share.png" property="og:image"/><meta content="OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support", "description": "The OpenTelemetry GenAI conventions explained: gen_ai.* attribute reference, span and metric names, a Python example, tool support and spec status as of November 2026.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/", "url": "https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/", "citation": ["https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/README.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/README.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/client-inference.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/execute-tool.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-spans.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-events.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-metrics.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-token-metrics.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/CHANGELOG.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions/main/CHANGELOG.md", "https://github.com/open-telemetry/semantic-conventions/releases", "https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.45.0", "https://github.com/open-telemetry/semantic-conventions-genai/commit/d0e74ba6c48bcc4ded473b1828a8212f06b23753", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions/v1.41.0/docs/gen-ai/gen-ai-metrics.md", "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/specification/versioning-and-stability.md", "https://opentelemetry.io/docs/specs/otel/maturity-levels/index.md", "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-genai/main/README.md", "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-genai/main/instrumentation/opentelemetry-instrumentation-genai-openai/README.rst", "https://pypi.org/project/opentelemetry-instrumentation-openai-v2/", "https://langfuse.com/integrations/native/opentelemetry", "https://langfuse.com/resources/engineering/opentelemetry-languages.md", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/", "https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/", "https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained"], "datePublished": "2026-11-16", "image": "https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/share.png", "articleSection": "Operations"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support", "item": "https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are OpenTelemetry GenAI semantic conventions?", "acceptedAnswer": {"@type": "Answer", "text": "They're OpenTelemetry's shared names for telemetry from AI systems: model calls, agent runs, tool calls, token counts and evaluation scores, all under the gen_ai.* prefix. Any backend that reads them can show the same traces, so you aren't locked into one vendor's format."}}, {"@type": "Question", "name": "Are the OpenTelemetry GenAI conventions stable?", "acceptedAnswer": {"@type": "Answer", "text": "No. As of November 28, 2026 every GenAI signal is at Development status, which means breaking changes may occur and long-term dependencies shouldn't be taken against them. Pin the version your instrumentation targets."}}, {"@type": "Question", "name": "Where did the GenAI semantic conventions move to?", "acceptedAnswer": {"@type": "Answer", "text": "To a dedicated repository, open-telemetry/semantic-conventions-genai. The core repo recorded the move in v1.42.0, released June 12, 2026, and the new repo published its first standalone release, v0.1.0, in November 2026."}}, {"@type": "Question", "name": "Does OpenTelemetry record prompts and responses?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. Content capture is controlled by OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT, which defaults to NO_CONTENT. You can opt into SPAN_ONLY, EVENT_ONLY or SPAN_AND_EVENT, but set retention and access rules first."}}, {"@type": "Question", "name": "What are the required attributes on a GenAI inference span?", "acceptedAnswer": {"@type": "Answer", "text": "gen_ai.operation.name and gen_ai.provider.name are required. The model, error type and several request settings are conditionally required, and token usage, response ID and finish reasons are recommended."}}, {"@type": "Question", "name": "What's the difference between gen_ai.usage.input_tokens and gen_ai.usage.prompt_tokens?", "acceptedAnswer": {"@type": "Answer", "text": "input_tokens is the current name; prompt_tokens is an older spelling. Some backends, LangSmith included, still read the old spelling, but new instrumentation should emit the current one."}}, {"@type": "Question", "name": "Which observability tools support the GenAI conventions?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse, LangSmith, Arize AX and Datadog all document OTLP ingestion of gen_ai.* spans, each mapping them into its own data model. Check which convention version each one reads before you rely on a field."}}, {"@type": "Question", "name": "Which version of the GenAI conventions should I target?", "acceptedAnswer": {"@type": "Answer", "text": "Target semantic-conventions-genai v0.1.0 for new work, since the gen_ai.* names in the core repo are deprecated. Write the version down next to your instrumentation, because your backend may still read an older one."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-11-16">16 November 2026</time> · 10-minute read · Operations</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="opentelemetry-genai-semantic-conventions-explained" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><em><em>The OpenTelemetry GenAI semantic conventions are a shared set of names, under the gen_ai.</em> prefix, for telemetry from model calls, agent runs, tool calls, token usage and evaluations.</em>* They let any compatible backend read the same traces. As of November 28, 2026, every GenAI signal is still at Development status, so names can change and you should pin versions.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> If you instrument your AI app with these names, you can switch or add observability vendors without re-instrumenting. The catch is that the standard is still moving: names changed between June and November 2026. Pin the conventions version, keep attribute names in one place, and leave prompt capture off until you've decided who can see it.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>OpenTelemetry's naming standard for GenAI spans, metrics and events</td>
+</tr>
+<tr>
+<td>Prefix</td>
+<td><code>gen_ai.*</code></td>
+</tr>
+<tr class="handoff-highlight-row">
+<td>Status</td>
+<td>Development, for every GenAI signal (checked November 28, 2026)</td>
+</tr>
+<tr>
+<td>Home</td>
+<td>open-telemetry/semantic-conventions-genai, a dedicated repo</td>
+</tr>
+<tr>
+<td>Move recorded</td>
+<td>semantic-conventions v1.42.0, released June 12, 2026</td>
+</tr>
+<tr>
+<td>First standalone release</td>
+<td>v0.1.0, release commit dated November 21, 2026; depends on semantic-conventions v1.45.0 (released November 2, 2026)</td>
+</tr>
+<tr>
+<td>Content capture default</td>
+<td><code>NO_CONTENT</code> (prompts and outputs are not recorded)</td>
+</tr>
+<tr>
+<td>Well-known providers listed</td>
+<td>17, from <code>anthropic</code> to <code>x_ai</code></td>
+</tr>
+<tr>
+<td>Python instrumentations</td>
+<td>13 released packages in opentelemetry-python-genai: 12 at 1.3b0, one at 1.2b0</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-do-the-genai-conventions-define">What do the GenAI conventions define?</h2>
+<p>They define span types, metrics and events for the main things an AI app does, so every tool records them the same way. A span is one timed operation inside a trace (see <a href="/research/what-are-traces-and-spans-in-llm-apps/">what traces and spans are in LLM apps</a>).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Span</th>
+<th scope="col">Name format</th>
+<th scope="col">Kind</th>
+<th scope="col">What it records</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inference (<code>gen_ai.client.inference</code>)</td>
+<td><code>{gen_ai.operation.name} {gen_ai.request.model}</code>, for example <code>chat my-model</code></td>
+<td>CLIENT (INTERNAL for in-process models)</td>
+<td>One model call</td>
+</tr>
+<tr>
+<td>Invoke agent (<code>gen_ai.invoke_agent.internal</code>)</td>
+<td><code>invoke_agent {gen_ai.agent.name}</code></td>
+<td>INTERNAL</td>
+<td>One agent or workflow run</td>
+</tr>
+<tr>
+<td>Plan (<code>gen_ai.plan.internal</code>)</td>
+<td><code>plan {gen_ai.agent.name}</code></td>
+<td>INTERNAL</td>
+<td>A planning or task-breakdown step, when it can be identified</td>
+</tr>
+<tr>
+<td>Execute tool (<code>gen_ai.execute_tool</code>)</td>
+<td><code>execute_tool {gen_ai.tool.name}</code></td>
+<td>INTERNAL</td>
+<td>One tool call</td>
+</tr>
+<tr>
+<td>Create agent (<code>gen_ai.create_agent.client</code>)</td>
+<td><code>create_agent {gen_ai.agent.name}</code></td>
+<td>CLIENT</td>
+<td>Creating a remote agent</td>
+</tr>
+</tbody>
+</table></div>
+<p>The index also covers embeddings, retrieval, remote agent invocations, realtime streaming, exceptions, and provider-specific pages for Anthropic, Azure AI Inference, AWS Bedrock and OpenAI. MCP (Model Context Protocol, the standard for connecting agents to tools) and A2A (Agent2Agent) have their own pages.</p>
+<h2 id="gen-ai-attribute-reference">gen_ai.* attribute reference</h2>
+<p>These are the attributes on the inference span, from the client inference spec as of November 28, 2026. Requirement levels: Required means always set it; Conditionally Required means set it when the condition holds; Recommended means set it if you can; Opt-In means off unless the user turns it on.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Attribute</th>
+<th scope="col">Level</th>
+<th scope="col">What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gen_ai.operation.name</code></td>
+<td>Required</td>
+<td>The operation, such as <code>chat</code>, <code>generate_content</code>, <code>embeddings</code>, <code>execute_tool</code></td>
+</tr>
+<tr>
+<td><code>gen_ai.provider.name</code></td>
+<td>Required</td>
+<td>The provider, such as <code>openai</code>, <code>anthropic</code>, <code>aws.bedrock</code>, <code>gcp.vertex_ai</code></td>
+</tr>
+<tr>
+<td><code>gen_ai.request.model</code></td>
+<td>Conditionally Required (if available)</td>
+<td>The model the request was sent to</td>
+</tr>
+<tr>
+<td><code>error.type</code></td>
+<td>Conditionally Required (on error)</td>
+<td>The class of error that ended the call</td>
+</tr>
+<tr>
+<td><code>gen_ai.request.seed</code>, <code>gen_ai.request.stream</code>, <code>gen_ai.request.top_k</code>, <code>gen_ai.request.service_tier</code></td>
+<td>Conditionally Required</td>
+<td>Request settings, when set</td>
+</tr>
+<tr>
+<td><code>gen_ai.request.temperature</code>, <code>gen_ai.request.top_p</code>, <code>gen_ai.request.max_tokens</code>, <code>gen_ai.request.stop_sequences</code></td>
+<td>Recommended</td>
+<td>Sampling settings</td>
+</tr>
+<tr>
+<td><code>gen_ai.request.reasoning.level</code></td>
+<td>Recommended (when applicable)</td>
+<td>Requested reasoning effort</td>
+</tr>
+<tr>
+<td><code>gen_ai.response.id</code>, <code>gen_ai.response.model</code>, <code>gen_ai.response.finish_reasons</code></td>
+<td>Recommended</td>
+<td>What came back</td>
+</tr>
+<tr>
+<td><code>gen_ai.response.time_to_first_chunk</code></td>
+<td>Recommended (streaming)</td>
+<td>Seconds to first output chunk</td>
+</tr>
+<tr>
+<td><code>gen_ai.usage.input_tokens</code>, <code>gen_ai.usage.output_tokens</code></td>
+<td>Recommended</td>
+<td>Total tokens in and out, all modalities</td>
+</tr>
+<tr>
+<td><code>gen_ai.usage.cache_read.input_tokens</code>, <code>gen_ai.usage.cache_write.input_tokens</code></td>
+<td>Recommended (when non-zero)</td>
+<td>Cached input tokens</td>
+</tr>
+<tr>
+<td><code>gen_ai.usage.reasoning.output_tokens</code></td>
+<td>Recommended (when non-zero)</td>
+<td>Reasoning tokens, included in output tokens</td>
+</tr>
+<tr>
+<td><code>server.address</code></td>
+<td>Recommended</td>
+<td>The server called</td>
+</tr>
+<tr>
+<td><code>gen_ai.input.messages</code>, <code>gen_ai.output.messages</code></td>
+<td>Opt-In</td>
+<td>The actual prompt and response content</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tool spans add <code>gen_ai.tool.name</code> (Required), <code>gen_ai.tool.call.id</code> (Conditionally Required), <code>gen_ai.tool.type</code> and <code>gen_ai.tool.description</code> (Recommended), and <code>gen_ai.tool.call.arguments</code> and <code>gen_ai.tool.call.result</code> (Opt-In). Agent spans use <code>gen_ai.agent.name</code> and <code>gen_ai.conversation.id</code>.</p>
+<h3 id="metrics-and-events">Metrics and events</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Name</th>
+<th scope="col">Type</th>
+<th scope="col">Measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gen_ai.client.inference.duration</code></td>
+<td>Histogram, seconds</td>
+<td>Model call duration</td>
+</tr>
+<tr>
+<td><code>gen_ai.client.inference.time_to_first_chunk</code></td>
+<td>Histogram, seconds</td>
+<td>Streaming latency</td>
+</tr>
+<tr>
+<td><code>gen_ai.client.inference.usage.input_tokens</code> / <code>.output_tokens</code></td>
+<td>Counter, tokens</td>
+<td>Running token totals</td>
+</tr>
+<tr>
+<td><code>gen_ai.client.inference.operation.input_tokens</code> / <code>.output_tokens</code></td>
+<td>Histogram, tokens</td>
+<td>Tokens per call</td>
+</tr>
+<tr>
+<td><code>gen_ai.invoke_agent.duration</code></td>
+<td>Histogram, seconds</td>
+<td>End-to-end agent run</td>
+</tr>
+<tr>
+<td><code>gen_ai.invoke_agent.inference_calls</code>, <code>gen_ai.invoke_agent.tool_calls</code></td>
+<td>Histogram</td>
+<td>Model and tool calls per agent run</td>
+</tr>
+<tr>
+<td><code>gen_ai.evaluation.result</code></td>
+<td>Event</td>
+<td>An evaluation score (<code>gen_ai.evaluation.name</code> required; score value, label and explanation)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Attach the evaluation event to the span it judges. If you can't, set <code>gen_ai.response.id</code> so it can still be matched to the response.</p>
+<h2 id="what-does-it-look-like-in-code">What does it look like in code?</h2>
+<p>The quickest route in Python is an official instrumentation package. For the OpenAI client:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">pip install opentelemetry-instrumentation-genai-openai
+export OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=no_content
+</code></pre></div>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python">from opentelemetry.instrumentation.genai.openai import OpenAIInstrumentor
+
+OpenAIInstrumentor().instrument()
+# Every OpenAI client call now emits gen_ai spans and token metrics
+</code></pre></div>
+<p>If you call a model through your own code, set the attributes yourself. A minimal manual span, with your own model name and response object:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python">from opentelemetry import trace
+
+tracer = trace.get_tracer("my-ai-app")
+MODEL = "your-model-name"
+
+with tracer.start_as_current_span(f"chat {MODEL}", kind=trace.SpanKind.CLIENT) as span:
+    span.set_attribute("gen_ai.operation.name", "chat")
+    span.set_attribute("gen_ai.provider.name", "openai")
+    span.set_attribute("gen_ai.request.model", MODEL)
+    span.set_attribute("gen_ai.request.max_tokens", 500)
+
+    response = call_model(MODEL, messages)  # your client call
+
+    span.set_attribute("gen_ai.response.id", response.id)
+    span.set_attribute("gen_ai.response.model", response.model)
+    span.set_attribute("gen_ai.usage.input_tokens", response.input_tokens)
+    span.set_attribute("gen_ai.usage.output_tokens", response.output_tokens)
+</code></pre></div>
+<p>Keep those attribute names in one constants file, so a rename is one change, not fifty.</p>
+<p><strong>If you already know this:</strong> the OpenAI package's README names its content switch <code>OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT</code>, with lowercase values, not the <code>OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT</code> variable in the spec. Check each package's README for the switch it actually reads. The package also continues the project previously published as <code>opentelemetry-instrumentation-openai-v2</code>, whose last PyPI release was 2.4b0 on May 1, 2026. If you're on the old name, read the new package's changelog before you swap.</p>
 <h2 id="are-the-genai-conventions-stable">Are the GenAI conventions stable?</h2>
-<p>No. Every GenAI span, metric, event and attribute in the repository was marked Development on 16 November 2026. OpenTelemetry&#x27;s maturity-level definitions say that at Development, configuration options &quot;might break often&quot; and a component &quot;MAY be removed without prior notice&quot;.</p>
-<p>Three dated facts set the position. The core repository&#x27;s changelog for version 1.42.0 lists the move as a breaking change: all `gen_ai.*` attributes, metrics, events and spans there &quot;are deprecated in this repository and have moved&quot; to the new one. Dash0&#x27;s guide, updated 15 September 2026, dates that move to 12 June 2026. The core conventions have since reached version 1.45.0, while the GenAI repository&#x27;s changelog still shows only an &quot;Unreleased&quot; section.</p>
-<p>The changes are real, not theoretical. In version 1.41.0 of the core conventions, token use was a single histogram, `gen_ai.client.token.usage`, and workflows had their own &quot;Invoke workflow span&quot;. In the GenAI repository&#x27;s main branch on 16 November 2026, tokens are split into separate counters for input, output, cache reads, cache writes and reasoning, and `invoke_workflow` is an operation name on the internal agent span. Dashboards and cost reports built on the old names would need rework.</p>
+<p>No. Every GenAI document is marked Development. Under OpenTelemetry's stability rules, signals in Development may have breaking changes, and long-term dependencies shouldn't be taken against them.</p>
+<p>That isn't theoretical. The v0.1.0 changelog lists breaking changes since semantic-conventions v1.41.0, including:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">What changed</th>
+<th scope="col">Before (v1.41.0)</th>
+<th scope="col">Now (v0.1.0)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Token metric</td>
+<td>One <code>gen_ai.client.token.usage</code> histogram with <code>gen_ai.token.type</code></td>
+<td>Separate <code>...inference.operation.input_tokens</code> and <code>...output_tokens</code> histograms</td>
+</tr>
+<tr>
+<td>Inference duration</td>
+<td>Reported on <code>gen_ai.client.operation.duration</code></td>
+<td><code>gen_ai.client.inference.duration</code></td>
+</tr>
+<tr>
+<td>Workflows</td>
+<td>Separate invoke workflow span, <code>gen_ai.workflow.name</code></td>
+<td>Merged into the invoke agent span; uses <code>gen_ai.agent.name</code></td>
+</tr>
+<tr>
+<td>Cache writes</td>
+<td><code>gen_ai.usage.cache_creation.input_tokens</code></td>
+<td><code>gen_ai.usage.cache_write.input_tokens</code></td>
+</tr>
+<tr>
+<td>Mistral provider value</td>
+<td><code>mistral_ai</code></td>
+<td><code>mistral</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Even OpenTelemetry's own packages lag: the OpenAI instrumentation README still lists <code>mistral_ai</code> and the older <code>gen_ai.system</code> label. Expect the same drift in every tool.</p>
+<h3 id="timeline">Timeline</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Date</th>
+<th scope="col">Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>June 12, 2026</td>
+<td>semantic-conventions v1.42.0 deprecates <code>gen_ai.*</code> in the core repo and records the move</td>
+</tr>
+<tr>
+<td>August 11, 2026</td>
+<td>Arize AX announces native ingestion of GenAI conventions</td>
+</tr>
+<tr>
+<td>November 2, 2026</td>
+<td>semantic-conventions v1.45.0 released</td>
+</tr>
+<tr>
+<td>November 21, 2026</td>
+<td>semantic-conventions-genai v0.1.0, the first standalone release (release commit date)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The new repo's README still lists its schema URL as "TODO".</p>
 <h2 id="how-do-the-conventions-handle-prompts-and-personal-data">How do the conventions handle prompts and personal data?</h2>
-<p>Content is off by default. Capturing instructions, prompts, completions, tool arguments, tool results, retrieval queries and memory records requires an explicit opt-in.</p>
-<p>The spans document, read on 16 November 2026, says an environment variable for this MUST be named `OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT`, with four values: `NO_CONTENT` (the default), `SPAN_ONLY`, `EVENT_ONLY` and `SPAN_AND_EVENT`. An invalid value should fall back to no content. The conventions also define reference attributes, such as `gen_ai.input.messages_ref`, that point to content held in external storage rather than in the trace. Dash0&#x27;s September 2026 guide describes an earlier example variable name, which shows how quickly these details move.</p>
-<p>A sales or service agent&#x27;s trace can hold client names, prices and email text, so set retention and access rules before switching capture on.</p>
-<blockquote class="bo-pull"><p>The standard makes traces portable in principle. Pinning the version is what makes them portable in practice.</p></blockquote>
-<h2 id="how-do-observability-vendors-use-the-conventions">How do observability vendors use the conventions?</h2>
-<p>Each vendor maps `gen_ai.*` spans into its own data model, so support means different things. These were the documented behaviours when we checked in November 2026.</p>
-<ul><li><strong>Langfuse</strong> accepts OTLP at `/api/public/otel`, and its guide says &quot;OpenTelemetry spans carrying gen_ai.* attributes become generations&quot;, with model, token and cost fields.</li><li><strong>LangSmith</strong> accepts OTLP at its API URL plus `/otel`, maps `gen_ai.usage.input_tokens` and similar attributes to its own fields, and still reads deprecated spellings such as `gen_ai.usage.prompt_tokens`. It also documents sending the same spans to a second backend through an OpenTelemetry Collector.</li><li><strong>Arize AX</strong> added native ingestion on 11 August 2026, mapping attributes into its OpenInference format while it &quot;also preserves the original gen_ai.* attributes on the span&quot;.</li></ul>
-<p>On exit, what matters is whether the original attributes survive conversion.</p>
-<h2 id="what-should-a-team-do-while-the-standard-is-in-development">What should a team do while the standard is in Development?</h2>
-<p>Instrument against the conventions now, and treat the version as a dependency you manage.</p>
-<ol><li><strong>Pin the instrumentation library</strong> and record which conventions version or commit it targets.</li><li><strong>Keep attribute names in one place</strong> in your code or collector configuration, so a rename is one change.</li><li><strong>Set content capture deliberately.</strong> Start at `NO_CONTENT` in production and enable content per workflow once retention rules exist.</li><li><strong>Emit evaluation results as events</strong> on the span they judge, so scores are portable too.</li><li><strong>Test the exit.</strong> Send one full agent run to a second backend through a collector and check that tool calls and scores arrive intact.</li></ol>
-<section class="lowob-takeaways" aria-labelledby="archive-opentelemetry-genai-semantic-conventions-explained-takeaways"><h2 id="archive-opentelemetry-genai-semantic-conventions-explained-takeaways">lowob takeaways</h2><ul><li><strong>The conventions are the portability layer.</strong> They give model calls, agents, tools and scores shared names.</li><li><strong>They are not stable.</strong> Every `gen_ai` item was at Development on 16 November 2026, with no tagged release.</li><li><strong>Names have already changed.</strong> Token metrics and workflow spans differ between version 1.41.0 and the current repository.</li><li><strong>Content capture is opt-in.</strong> Set retention and access rules before switching it on.</li></ul></section>
-<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What are OpenTelemetry GenAI semantic conventions?</h3><p>They are OpenTelemetry&#x27;s standard names for telemetry from generative AI systems: spans for model calls, agent runs, planning and tool calls, metrics for duration and tokens, and an event for evaluation scores. Instrumenting against them means any compatible backend can read the same traces, which reduces lock-in to one observability vendor.</p><h3>Are the OpenTelemetry GenAI conventions stable?</h3><p>No. As of 16 November 2026, every GenAI span, metric, event and attribute is at Development status. The conventions moved to a separate repository in version 1.42.0 on 12 June 2026, and that repository had no tagged release. Pin your instrumentation version and expect attribute names to change.</p><h3>Where did the GenAI semantic conventions move to?</h3><p>In version 1.42.0 of the core semantic conventions, dated 12 June 2026, the GenAI, OpenAI and MCP conventions moved to a dedicated repository, open-telemetry/semantic-conventions-genai. The core repository marks its old GenAI definitions as deprecated and points instrumentations to the new repository for the schema URL to use.</p><h3>Does OpenTelemetry record prompts and responses?</h3><p>Only if you opt in. The conventions say capturing prompts, completions, tool arguments and results requires explicit configuration, and the environment variable `OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT` defaults to `NO_CONTENT`. Content can also be stored externally and referenced from the trace, which helps when traces would otherwise hold personal data.</p></section>
-<section class="kol-sources archive-sources" aria-labelledby="archive-opentelemetry-genai-semantic-conventions-explained-sources"><h2 id="archive-opentelemetry-genai-semantic-conventions-explained-sources">Sources and notes</h2><ul><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/README.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, semantic-conventions-genai README</a>, accessed 16 November 2026. Primary standards repository; schema URL listed as &quot;TODO&quot;.</li><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/README.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, Semantic conventions for generative AI systems</a>, accessed 16 November 2026. Primary; index of signals, all at Development.</li><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, GenAI agent and framework spans</a>, accessed 16 November 2026. Primary; main branch, subject to change.</li><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-spans.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, GenAI spans and content capture configuration</a>, accessed 16 November 2026. Primary; main branch.</li><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-events.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, GenAI events</a> and <a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-token-metrics.md" target="_blank" rel="noopener noreferrer">GenAI inference token metrics</a>, accessed 16 November 2026. Primary; main branch.</li><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, semantic-conventions changelog</a>, accessed 16 November 2026. Primary; v1.42.0 entry records the move; the changelog gives no dates.</li><li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions/v1.41.0/docs/gen-ai/gen-ai-metrics.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, GenAI metrics at v1.41.0</a>, accessed 16 November 2026. Primary; earlier version used for comparison.</li><li><a href="https://opentelemetry.io/docs/specs/otel/maturity-levels/index.md" target="_blank" rel="noopener noreferrer">OpenTelemetry, Maturity levels</a>, accessed 16 November 2026. Primary; general definitions that govern document status.</li><li><a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained" target="_blank" rel="noopener noreferrer">Dash0, OpenTelemetry GenAI semantic conventions explained</a>, updated 15 September 2026. Observability vendor&#x27;s guide; source for the 12 June 2026 date.</li><li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry" target="_blank" rel="noopener noreferrer">LangChain, Trace with OpenTelemetry</a>, accessed 16 November 2026. Vendor documentation.</li><li><a href="https://langfuse.com/resources/engineering/opentelemetry-languages.md" target="_blank" rel="noopener noreferrer">Langfuse, OpenTelemetry languages guide</a>, accessed 16 November 2026. Vendor documentation.</li><li><a href="https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/" target="_blank" rel="noopener noreferrer">Arize, Arize AX adds native support for OpenTelemetry GenAI semantic conventions</a>, 11 August 2026. Vendor announcement.</li></ul></section>
-<nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul><li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">Top 5 LLM Observability and Evaluation Platforms</a></li><li><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a></li><li><a href="/research/llm-observability-vs-apm/">LLM Observability vs Application Monitoring</a></li><li><a href="/research/ai-agent-monitoring-checklist/">AI Agent Monitoring Checklist: What to Watch in Production</a></li></ul></nav>
-<aside class="research-next-action archive-next-action" aria-label="Next move"><h2>Next move</h2><p>Find which OpenTelemetry instrumentation library your agents use and write down the version and the conventions commit it targets. Then export one full agent run to a second backend and check that tool calls arrive intact.</p><a href="/contact/">Start a conversation</a></aside></div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#what-are-the-opentelemetry-genai-semantic-conventions">What are the OpenTelemetry GenAI semantic conventions?</a></li><li><a href="#what-do-the-conventions-define">What do the conventions define?</a></li><li><a href="#are-the-genai-conventions-stable">Are the GenAI conventions stable?</a></li><li><a href="#how-do-the-conventions-handle-prompts-and-personal-data">How do the conventions handle prompts and personal data?</a></li><li><a href="#how-do-observability-vendors-use-the-conventions">How do observability vendors use the conventions?</a></li><li><a href="#what-should-a-team-do-while-the-standard-is-in-development">What should a team do while the standard is in Development?</a></li><li><a href="#archive-opentelemetry-genai-semantic-conventions-explained-takeaways"><strong>lowob</strong> takeaways</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#archive-opentelemetry-genai-semantic-conventions-explained-sources">Sources and notes</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/top-5-llm-observability-and-evaluation-platforms/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">Top 5 LLM Observability and Evaluation Platforms</span></a><a href="/research/what-is-llm-observability/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">What Is LLM Observability?</span></a><a href="/research/llm-observability-vs-apm/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">LLM Observability vs Application Monitoring</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/top-5-llm-observability-and-evaluation-platforms/" style="--next-signal:#39FF14"><div><h2>Top 5 LLM Observability and Evaluation Platforms</h2><p>Read next in lowob research</p></div></a><nav class="detail-system" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/">Services</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=4" defer></script><script src="/assets/scroll-reveal.js?v=6" defer></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer></script></body></html>
+<p>Content is off by default. In the spec, the environment variable <code>OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT</code> takes four values: <code>NO_CONTENT</code> (the default), <code>SPAN_ONLY</code>, <code>EVENT_ONLY</code> and <code>SPAN_AND_EVENT</code>. An invalid value should fall back to <code>NO_CONTENT</code>. Individual packages may use a different variable name (see the OpenAI note above), so test that capture is really off before you ship.</p>
+<p>Prompts often contain customer data. Decide retention, access and redaction before you switch capture on in production.</p>
+<h2 id="which-tools-support-the-genai-conventions">Which tools support the GenAI conventions?</h2>
+<p>Based on vendor documentation as of November 2026, not hands-on testing.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">How to send</th>
+<th scope="col">GenAI support</th>
+<th scope="col">Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse</td>
+<td>OTLP over HTTP (JSON or protobuf) to <code>/api/public/otel</code>; no gRPC yet</td>
+<td>Maps <code>gen_ai.request.model</code>, <code>gen_ai.usage.*</code>, <code>gen_ai.conversation.id</code> (as session) and tool call fields; infers observation type from <code>gen_ai.operation.name</code></td>
+<td>Check message mapping: its docs list <code>gen_ai.prompt</code> and <code>gen_ai.completion</code> for input and output</td>
+</tr>
+<tr>
+<td>LangSmith</td>
+<td>OTLP to your API URL plus <code>/otel</code></td>
+<td>Maps current and deprecated token spellings, request settings and message attributes</td>
+<td>Prefers current names but reads <code>gen_ai.usage.prompt_tokens</code>; can fan out to a second backend via a Collector</td>
+</tr>
+<tr>
+<td>Arize AX</td>
+<td>Native ingestion since August 11, 2026</td>
+<td>Maps <code>gen_ai.*</code> into OpenInference fields and keeps the original attributes on the span</td>
+<td>Leaves span kind unset if it can't classify an operation</td>
+</tr>
+<tr>
+<td>Datadog Agent Observability (formerly LLM Observability)</td>
+<td>OTLP http/protobuf with <code>dd-otlp-source=llmobs</code>, plus <code>dd_llmobs_enabled=true</code> to turn on conversion</td>
+<td>Reads conventions from v1.37 on; <code>OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_latest_experimental</code> for frameworks that default older</td>
+<td>Keeps only spans with <code>gen_ai.*</code> (or a few other framework) attributes and drops the rest; about 3 to 5 minutes before traces appear</td>
+</tr>
+</tbody>
+</table></div>
+<p>For pricing and evaluation features beyond the conventions, see our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability platforms roundup</a>.</p>
+<h3 id="how-wed-test-portability">How we'd test portability</h3>
+<ol>
+<li>Instrument one agent with the official packages, content capture off.</li>
+<li>Send the same run to two backends through one OpenTelemetry Collector.</li>
+<li>Compare model, token counts, tool calls and parent-child structure field by field.</li>
+<li>Repeat after any instrumentation or conventions upgrade.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Pin your instrumentation packages and write down which conventions version they target.</li>
+<li>Put every <code>gen_ai.*</code> name you set by hand in one constants file.</li>
+<li>Start with <code>NO_CONTENT</code> in production and decide content retention in writing.</li>
+<li>Emit evaluation scores as <code>gen_ai.evaluation.result</code> events on the span being judged.</li>
+<li>Send one full agent run to a second backend this month to prove portability.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What are OpenTelemetry GenAI semantic conventions?</h3><p>
+They're OpenTelemetry's shared names for telemetry from AI systems: model calls, agent runs, tool calls, token counts and evaluation scores, all under the gen_ai.* prefix. Any backend that reads them can show the same traces, so you aren't locked into one vendor's format.</p><h3>Are the OpenTelemetry GenAI conventions stable?</h3><p>
+No. As of November 28, 2026 every GenAI signal is at Development status, which means breaking changes may occur and long-term dependencies shouldn't be taken against them. Pin the version your instrumentation targets.</p><h3>Where did the GenAI semantic conventions move to?</h3><p>
+To a dedicated repository, open-telemetry/semantic-conventions-genai. The core repo recorded the move in v1.42.0, released June 12, 2026, and the new repo published its first standalone release, v0.1.0, in November 2026.</p><h3>Does OpenTelemetry record prompts and responses?</h3><p>
+Not by default. Content capture is controlled by OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT, which defaults to NO_CONTENT. You can opt into SPAN_ONLY, EVENT_ONLY or SPAN_AND_EVENT, but set retention and access rules first.</p><h3>What are the required attributes on a GenAI inference span?</h3><p>
+gen_ai.operation.name and gen_ai.provider.name are required. The model, error type and several request settings are conditionally required, and token usage, response ID and finish reasons are recommended.</p><h3>What's the difference between gen_ai.usage.input_tokens and gen_ai.usage.prompt_tokens?</h3><p>
+input_tokens is the current name; prompt_tokens is an older spelling. Some backends, LangSmith included, still read the old spelling, but new instrumentation should emit the current one.</p><h3>Which observability tools support the GenAI conventions?</h3><p>
+Langfuse, LangSmith, Arize AX and Datadog all document OTLP ingestion of gen_ai.* spans, each mapping them into its own data model. Check which convention version each one reads before you rely on a field.</p><h3>Which version of the GenAI conventions should I target?</h3><p>
+Target semantic-conventions-genai v0.1.0 for new work, since the gen_ai.* names in the core repo are deprecated. Write the version down next to your instrumentation, because your backend may still read an older one.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Install the official instrumentation for your main model client this week and send one trace to two backends. If you route calls through a gateway, check what it emits against this table using our <a href="/research/best-llm-gateways/">LLM gateways comparison</a>, and brush up on <a href="/research/what-are-traces-and-spans-in-llm-apps/">traces and spans</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: New title; added a gen_ai.* attribute reference table, span, metric and event tables, Python code examples, a tool support matrix (Langfuse, LangSmith, Arize AX, Datadog), the v0.1.0 standalone release and its breaking changes, and a dated spec timeline.</li>
+<li>2026-11-28: Edited and fact-checked before launch: fixed the OpenAI package's content-capture variable (it reads OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT, not the spec name); removed an unsupported claim that the old openai-v2 package is security-patch only; corrected the v1.45.0 release date to November 2; updated Datadog to Agent Observability and its required conversion setting; added an eighth FAQ; added visual direction.</li>
+<li>2026-11-16: Spec status checked.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/README.md">OpenTelemetry semantic-conventions-genai: repository README</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/README.md">OpenTelemetry: Semantic conventions for generative AI systems (index of signals)</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/client-inference.md">OpenTelemetry: Client inference spans and metrics</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md">OpenTelemetry: GenAI agent spans</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/execute-tool.md">OpenTelemetry: Execute tool spans</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-spans.md">OpenTelemetry: GenAI spans and content capture configuration</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-events.md">OpenTelemetry: GenAI events</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-metrics.md">OpenTelemetry: GenAI metrics</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-token-metrics.md">OpenTelemetry: Inference token metrics</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/CHANGELOG.md">OpenTelemetry semantic-conventions-genai: CHANGELOG (v0.1.0)</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions/main/CHANGELOG.md">OpenTelemetry semantic-conventions: CHANGELOG (v1.42.0 records the move)</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions/releases">OpenTelemetry semantic-conventions: releases</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.45.0">OpenTelemetry semantic-conventions: v1.45.0 release</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/commit/d0e74ba6c48bcc4ded473b1828a8212f06b23753">OpenTelemetry semantic-conventions-genai: release commit for v0.1.0</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions/v1.41.0/docs/gen-ai/gen-ai-metrics.md">OpenTelemetry semantic-conventions v1.41.0: GenAI metrics</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/specification/versioning-and-stability.md">OpenTelemetry specification: versioning and stability</a></li>
+<li><a href="https://opentelemetry.io/docs/specs/otel/maturity-levels/index.md">OpenTelemetry: maturity levels</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-genai/main/README.md">OpenTelemetry Python GenAI instrumentations</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-genai/main/instrumentation/opentelemetry-instrumentation-genai-openai/README.rst">OpenTelemetry Python: opentelemetry-instrumentation-genai-openai</a></li>
+<li><a href="https://pypi.org/project/opentelemetry-instrumentation-openai-v2/">PyPI: opentelemetry-instrumentation-openai-v2</a></li>
+<li><a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse: OpenTelemetry integration</a></li>
+<li><a href="https://langfuse.com/resources/engineering/opentelemetry-languages.md">Langfuse: OpenTelemetry languages</a></li>
+<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangSmith: Trace with OpenTelemetry</a></li>
+<li><a href="https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/">Arize: Arize AX supports OpenTelemetry GenAI semantic conventions (August 11, 2026)</a></li>
+<li><a href="https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/">Datadog: Agent Observability OpenTelemetry instrumentation</a></li>
+<li><a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained">Dash0: OpenTelemetry GenAI semantic conventions explained</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-do-the-genai-conventions-define">What do the GenAI conventions define?</a></li><li><a href="#gen-ai-attribute-reference">gen_ai.* attribute reference</a></li><li><a href="#what-does-it-look-like-in-code">What does it look like in code?</a></li><li><a href="#are-the-genai-conventions-stable">Are the GenAI conventions stable?</a></li><li><a href="#how-do-the-conventions-handle-prompts-and-personal-data">How do the conventions handle prompts and personal data?</a></li><li><a href="#which-tools-support-the-genai-conventions">Which tools support the GenAI conventions?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

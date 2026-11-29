@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+  <rect width="960" height="520" fill="#0e0f0e"/>
+  <g font-family="IBM Plex Mono, monospace">
+    <text x="48" y="56" fill="#f2f2ee" font-size="22" font-weight="600">Asia crypto GTM: the 2027 calendar</text>
+    <text x="48" y="84" fill="#9a9a94" font-size="14">Rules (above the line) and events (below). est. = our estimate.</text>
+
+    <line x1="60" y1="270" x2="900" y2="270" stroke="#9a9a94" stroke-width="2"/>
+    <!-- ticks: Jan 2027 at 80, each month 60px; Jan 2028 at 800 -->
+    <g fill="#9a9a94" font-size="12" text-anchor="middle">
+      <text x="80" y="292">Jan 27</text>
+      <text x="260" y="292">Apr</text>
+      <text x="440" y="292">Jul</text>
+      <text x="620" y="292">Oct</text>
+      <text x="800" y="292">Jan 28</text>
+    </g>
+    <g stroke="#9a9a94" stroke-width="1.5">
+      <line x1="80" y1="264" x2="80" y2="276"/><line x1="260" y1="264" x2="260" y2="276"/>
+      <line x1="440" y1="264" x2="440" y2="276"/><line x1="620" y1="264" x2="620" y2="276"/>
+      <line x1="800" y1="264" x2="800" y2="276"/>
+    </g>
+
+    <!-- Rules above -->
+    <line x1="440" y1="264" x2="440" y2="200" stroke="#3dff1f" stroke-width="1.5"/>
+    <circle cx="440" cy="270" r="5" fill="#3dff1f"/>
+    <text x="380" y="140" fill="#3dff1f" font-size="13">JAPAN</text>
+    <text x="380" y="160" fill="#f2f2ee" font-size="13">FIEA crypto rules</text>
+    <text x="380" y="178" fill="#f2f2ee" font-size="13">in force by about</text>
+    <text x="380" y="196" fill="#9a9a94" font-size="13">mid-2027 (est.)</text>
+
+    <line x1="800" y1="264" x2="800" y2="200" stroke="#3dff1f" stroke-width="1.5"/>
+    <circle cx="800" cy="270" r="5" fill="#3dff1f"/>
+    <text x="676" y="140" fill="#3dff1f" font-size="13">JAPAN</text>
+    <text x="676" y="160" fill="#f2f2ee" font-size="13">About 20% crypto</text>
+    <text x="676" y="178" fill="#f2f2ee" font-size="13">tax expected</text>
+    <text x="676" y="196" fill="#9a9a94" font-size="13">from Jan 2028</text>
+
+    <!-- Events below -->
+    <line x1="140" y1="302" x2="140" y2="332" stroke="#f2f2ee" stroke-width="1.5"/>
+    <rect x="136" y="266" width="8" height="8" fill="#f2f2ee"/>
+    <text x="96" y="352" fill="#f2f2ee" font-size="13" font-weight="600">Consensus HK</text>
+    <text x="96" y="370" fill="#9a9a94" font-size="13">Feb 1-3</text>
+
+    <line x1="300" y1="302" x2="300" y2="332" stroke="#f2f2ee" stroke-width="1.5"/>
+    <rect x="296" y="266" width="8" height="8" fill="#f2f2ee"/>
+    <text x="256" y="352" fill="#f2f2ee" font-size="13" font-weight="600">TOKEN2049 Dubai</text>
+    <text x="256" y="370" fill="#9a9a94" font-size="13">Apr 21-22</text>
+
+    <line x1="630" y1="302" x2="630" y2="332" stroke="#f2f2ee" stroke-width="1.5"/>
+    <rect x="626" y="266" width="8" height="8" fill="#f2f2ee"/>
+    <text x="560" y="352" fill="#f2f2ee" font-size="13" font-weight="600">TOKEN2049 Singapore</text>
+    <text x="560" y="370" fill="#9a9a94" font-size="13">Oct 6-7</text>
+
+    <text x="48" y="420" fill="#9a9a94" font-size="12">Not dated yet: Hong Kong's VA dealing and custody law (bill expected in 2026, hard start date).</text>
+    <text x="48" y="438" fill="#9a9a94" font-size="12">Korea's Digital Asset Basic Act has no passage date; Korea's crypto tax delay to 2029 is tied to it.</text>
+    <text x="48" y="456" fill="#9a9a94" font-size="12">Singapore's DTSP rules have applied since June 30, 2025.</text>
+    <text x="912" y="496" fill="#f2f2ee" font-size="14" font-weight="600" text-anchor="end">lowob</text>
+  </g>
+</svg>

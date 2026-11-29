@@ -1,24 +1,404 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css?v=18"><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"><link rel="stylesheet" href="/assets/research-release.css?v=1"><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"><title>What Is Function Calling? How Models Request Actions | lowob</title><meta name="description" content="Function calling, or tool use, lets an AI model request an action as structured data that your software runs. How it works, its risks, how to design tools."><link rel="canonical" href="https://lowob.com/research/what-is-function-calling/"><meta name="author" content="Chris Wells"><meta property="article:published_time" content="2026-09-05">
-<meta property="og:title" content="What Is Function Calling? How Models Request Actions"><meta property="og:description" content="Function calling, or tool use, lets an AI model request an action as structured data that your software runs. How it works, its risks, how to design tools."><meta property="og:url" content="https://lowob.com/research/what-is-function-calling/"><meta property="og:type" content="article"><meta property="og:image" content="https://lowob.com/research/what-is-function-calling/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="What Is Function Calling? How Models Request Actions"><meta name="twitter:description" content="Function calling, or tool use, lets an AI model request an action as structured data that your software runs. How it works, its risks, how to design tools."><meta name="twitter:image" content="https://lowob.com/research/what-is-function-calling/share.png"><meta name="robots" content="index, follow">  <meta property="og:site_name" content="lowob">
-  <meta property="og:image:alt" content="What Is Function Calling (Tool Use) in AI?">
-<meta property="article:modified_time" content="2026-11-17T04:55:10Z"><link rel="stylesheet" href="/assets/research-design.css?v=sidebar-scroll-only-20261112"><link rel="stylesheet" href="/assets/build-order.css?v=final-20261116"><link rel="alternate" type="text/markdown" href="/research/what-is-function-calling/index.md" title="Markdown version"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What Is Function Calling (Tool Use) in AI?","description":"Function calling, or tool use, lets an AI model request an action as structured data that your software runs. How it works, its risks, how to design tools.","articleSection":"Strategy","keywords":"AI, enterprise brain, AI agents","abstract":"Function calling is the mechanism by which a language model asks for an action: it returns a structured request naming a function and its arguments, and the application decides whether to run it. OpenAI introduced it to its API in June 2023, and Anthropic and other providers now offer it too. It is the point where permissions, validation and approvals belong.","datePublished":"2026-09-05","dateModified":"2026-11-17T04:55:10Z","mainEntityOfPage":"https://lowob.com/research/what-is-function-calling/","image":"https://lowob.com/research/what-is-function-calling/share.png","author":{"@type":"Person","name":"Chris Wells","url":"https://lowob.com/about/#chris","jobTitle":"Founder, lowob","sameAs":["https://x.com/lowobco"]},"publisher":{"@type":"Organization","name":"lowob","url":"https://lowob.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between function calling and tool use?","acceptedAnswer":{"@type":"Answer","text":"They are the same mechanism. OpenAI mostly says function calling; Anthropic mostly says tool use. Both mean the model returns a structured request for your application to run."}},{"@type":"Question","name":"Does the AI model execute the function itself?","acceptedAnswer":{"@type":"Answer","text":"No, for functions you define. The model only proposes the call; your application decides whether to run it. Some providers also offer server tools, such as web search, that they run on their own infrastructure."}},{"@type":"Question","name":"How is function calling related to MCP?","acceptedAnswer":{"@type":"Answer","text":"MCP is a standard for describing and serving tools so any compatible application can use them. Function calling is the model-side mechanism that requests those tools."}},{"@type":"Question","name":"Is function calling safe for sending emails or updating records?","acceptedAnswer":{"@type":"Answer","text":"Only with controls. Expose draft actions rather than send actions, validate arguments in code and require a person's approval for anything client-facing."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"lowob","item":"https://lowob.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://lowob.com/research/"},{"@type":"ListItem","position":3,"name":"What Is Function Calling (Tool Use) in AI?","item":"https://lowob.com/research/what-is-function-calling/"}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>What Is Function Calling (Tool Use) in AI?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span>lowob research</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-09-05">5 September 2026</time> · 5-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-function-calling" id="article-body"><p class="kol-intro lowob-intro">Function calling, also called tool use, is the mechanism that lets a language model ask for an action. The application tells the model which functions exist and what each one does. The model replies with a structured request naming a function and its arguments, the application runs it, and the result goes back to the model. The model never runs anything itself. Function calling is the building block under agents, connectors and MCP, and it is where permissions and approvals belong.</p>
-<figure class="bo-figure" role="group" aria-label="The Build Order: Reasoning highlighted"><svg viewBox="0 0 1000 96" role="img" aria-label="The Build Order: Reasoning highlighted" font-family="Arial, Helvetica, sans-serif" xmlns="http://www.w3.org/2000/svg"><defs><marker id="bo-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a9d97"/></marker><marker id="bo-arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#39FF14"/></marker></defs><line x1="70.0" y1="34" x2="141.42857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="201.42857142857142" y1="34" x2="272.85714285714283" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="332.85714285714283" y1="34" x2="404.2857142857142" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="464.2857142857142" y1="34" x2="535.7142857142857" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="595.7142857142857" y1="34" x2="667.1428571428571" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="727.1428571428571" y1="34" x2="798.5714285714284" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><line x1="858.5714285714284" y1="34" x2="929.9999999999999" y2="34" stroke="#3a3f3a" stroke-width="1.2"/><polygon points="22.0,34 40.0,16 58.0,34 40.0,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="40.0" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 0</text><rect x="143.42857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="171.42857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Tooling</text><rect x="274.85714285714283" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="302.85714285714283" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Context</text><rect x="406.2857142857142" y="18" width="56" height="32" rx="10" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="434.2857142857142" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Record</text><rect x="537.7142857142857" y="18" width="56" height="32" rx="10" fill="rgba(57,255,20,.08)" stroke="#39FF14" stroke-width="2"/><text x="565.7142857142857" y="78" font-size="14" font-weight="600" fill="#39FF14" text-anchor="middle">Reasoning</text><polygon points="679.1428571428571,34 697.1428571428571,16 715.1428571428571,34 697.1428571428571,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="697.1428571428571" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 1</text><polygon points="810.5714285714284,34 828.5714285714284,16 846.5714285714284,34 828.5714285714284,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="828.5714285714284" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 2</text><polygon points="941.9999999999999,34 959.9999999999999,16 977.9999999999999,34 959.9999999999999,52" fill="#121412" stroke="#3a3f3a" stroke-width="1.2"/><text x="959.9999999999999" y="78" font-size="14" font-weight="400" fill="#9a9d97" text-anchor="middle">Gateway 3</text></svg><figcaption>Agents are the reasoning layer, and they touch every stage of the build.</figcaption></figure>
-<h2 id="what-function-calling-means">What function calling means</h2>
-<p>Before function calling, getting a model to trigger software meant asking for text and parsing it, which broke whenever the wording changed. Function calling makes the request structured. Each function is described with a name, a plain-language description and a schema for its inputs.</p>
-<p>Take an illustrative commercial example. A team defines a tool called `find_open_deals` that takes an account name. A seller asks: &quot;What is still open with this client?&quot; The round trip runs like this:</p>
-<ol><li>The application sends the question and the tool definition to the model.</li><li>The model replies with a tool call: `find_open_deals`, account name filled in.</li><li>The application checks the request, queries the CRM and returns the result.</li><li>The model writes its answer from that result.</li></ol>
-<p>In Anthropic&#x27;s API the model&#x27;s reply carries a `tool_use` stop reason, and the application returns a `tool_result` that references the call. OpenAI&#x27;s API follows the same pattern with different field names.</p>
-<div class="article-table-scroll"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Tool or function definition</td><td>Name, description and input schema the model reads</td></tr><tr><td>Tool call</td><td>The model&#x27;s structured request to run one function with given arguments</td></tr><tr><td>Tool result</td><td>What the application sends back after running it</td></tr><tr><td>Tool choice</td><td>Whether the model may decide (auto), must call a tool, or may not call one</td></tr><tr><td>Parallel calls</td><td>Several tool calls in one reply, run together</td></tr><tr><td>Client tool</td><td>Runs in your application, under your permissions</td></tr><tr><td>Server tool</td><td>Runs on the model provider&#x27;s infrastructure, such as web search</td></tr><tr><td>Strict mode</td><td>Forces calls to match the schema exactly</td></tr></tbody></table></div>
-<h2 id="why-it-matters-for-a-commercial-team">Why it matters for a commercial team</h2>
-<p>Every action an agent takes passes through a function call, which makes it the natural checkpoint. The model proposes; the application disposes. Three design choices follow.</p>
-<p><strong>Design tools at the autonomy level you want.</strong> If an agent should never send email, do not give it a `send_email` tool. Give it `create_draft`. A tool that does not exist cannot be misused. This is how <strong>lowob</strong>&#x27;s rule that nothing sends without a person is enforced in practice.</p>
-<p><strong>Validate arguments in code, not in the prompt.</strong> If discounts above 10% need finance approval, the function that applies a discount should check the figure and refuse or route it. A prompt instruction can be ignored or overridden; a check in code cannot.</p>
-<p><strong>Treat tool output as data.</strong> OpenAI&#x27;s 2023 warning still stands: text returned by a tool, such as an inbound email or a web page, can contain instructions. Our explainers on <a href="/research/what-is-prompt-injection/">prompt injection</a> and <a href="/research/what-is-excessive-agency/">excessive agency</a> cover the attacks and the controls.</p>
-<p>Function calling also explains how MCP fits. The <a href="/research/what-is-the-model-context-protocol/">Model Context Protocol</a> standardises how tools are described and served across applications. Function calling is how the model then asks to use them.</p>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP</title><link href="https://lowob.com/research/what-is-function-calling/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-function-calling/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Function calling lets an AI model ask your software to run a tool. How it works, side-by-side code for OpenAI, Claude and Gemini, and function calling vs MCP." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP" name="twitter:title"/><meta content="Function calling lets an AI model ask your software to run a tool. How it works, side-by-side code for OpenAI, Claude and Gemini, and function calling vs MCP." name="twitter:description"/><meta content="https://lowob.com/research/what-is-function-calling/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP" property="og:title"/><meta content="Function calling lets an AI model ask your software to run a tool. How it works, side-by-side code for OpenAI, Claude and Gemini, and function calling vs MCP." property="og:description"/><meta content="https://lowob.com/research/what-is-function-calling/" property="og:url"/><meta content="https://lowob.com/research/what-is-function-calling/share.png" property="og:image"/><meta content="What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-05" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP", "description": "Function calling lets an AI model ask your software to run a tool. How it works, side-by-side code for OpenAI, Claude and Gemini, and function calling vs MCP.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-function-calling/", "url": "https://lowob.com/research/what-is-function-calling/", "citation": ["https://openai.com/index/function-calling-and-other-api-updates", "https://developers.openai.com/api/docs/guides/function-calling", "https://developers.openai.com/api/docs/guides/tools-connectors-mcp", "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview", "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools", "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector", "https://ai.google.dev/gemini-api/docs/generate-content/function-calling.md.txt", "https://ai.google.dev/gemini-api/docs/function-calling.md.txt", "https://modelcontextprotocol.io/specification/latest", "https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md", "https://proceedings.mlr.press/v267/patil25a.html"], "datePublished": "2026-09-05", "image": "https://lowob.com/research/what-is-function-calling/share.png", "articleSection": "Systems", "additionalType": "https://schema.org/TechArticle"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP", "item": "https://lowob.com/research/what-is-function-calling/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is function calling?", "acceptedAnswer": {"@type": "Answer", "text": "A way for an AI model to ask your application to run a function. You describe the functions; the model replies with a structured request naming one and its arguments; your code decides whether to run it and sends back the result."}}, {"@type": "Question", "name": "Is function calling the same as tool use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. OpenAI and Google say function calling, Anthropic says tool use. The mechanism is the same: a tool definition goes in, a structured call comes out, a result goes back."}}, {"@type": "Question", "name": "Does the model run the function itself?", "acceptedAnswer": {"@type": "Answer", "text": "Not for functions you define. Your code runs them. The exception is vendor-hosted tools, such as Anthropic's web search or code execution, which run on the provider's side."}}, {"@type": "Question", "name": "What is the difference between function calling and MCP?", "acceptedAnswer": {"@type": "Answer", "text": "Function calling is how a model asks for a tool inside one API request. MCP is an open protocol for how tools are described, discovered and served, so one tool server can work with many AI apps. MCP tools usually reach the model through function calling."}}, {"@type": "Question", "name": "How many functions can I give a model?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI's guide suggests aiming for fewer than 20 available at the start of a turn, as a soft limit. Past that, use tool search or split the work, because every definition costs tokens and makes the choice harder."}}, {"@type": "Question", "name": "What does strict mode do?", "acceptedAnswer": {"@type": "Answer", "text": "It makes the model's arguments match your JSON schema exactly. OpenAI and Anthropic both support a strict flag; Gemini's VALIDATED mode enforces schemas. You should still validate arguments in your own code."}}, {"@type": "Question", "name": "Is function calling safe for sending emails or updating a CRM?", "acceptedAnswer": {"@type": "Answer", "text": "Only with controls. Offer draft tools instead of send tools, check every argument in code, and require a person to approve anything that reaches a customer or moves money."}}, {"@type": "Question", "name": "Do tool definitions cost money?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Definitions are billed as input tokens on OpenAI, and Anthropic adds a tool-use system prompt of a few hundred tokens per request on top of your definitions."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-09-05">5 September 2026</time> · 11-minute read · Systems</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-function-calling" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Function calling (also called tool use) is how an AI model asks your software to do something.</strong> You describe the functions available; the model replies with a structured request naming one function and its arguments; your code decides whether to run it and sends the result back. The model never runs your function itself. OpenAI introduced it on June 13, 2023.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The model asks, your software acts. Every major API (OpenAI, Anthropic, Google) works the same way with different field names, and the code below shows all three. MCP sits one layer up: it standardizes how tools are served, while function calling is how the model asks to use them.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Also called</td>
+<td>Tool use (Anthropic), function calling (OpenAI, Google)</td>
+</tr>
+<tr>
+<td>Introduced</td>
+<td>OpenAI, June 13, 2023, for gpt-4-0613 and gpt-3.5-turbo-0613</td>
+</tr>
+<tr>
+<td>What you send</td>
+<td>Tool definitions: name, description, JSON Schema for the arguments</td>
+</tr>
+<tr>
+<td>What comes back</td>
+<td>A structured call: tool name, arguments, and an ID to match the result</td>
+</tr>
+<tr>
+<td>Who runs the function</td>
+<td>Your code (except vendor-hosted tools such as web search)</td>
+</tr>
+<tr>
+<td>Suggested tool count</td>
+<td>Fewer than 20 at the start of a turn (OpenAI guide, soft limit)</td>
+</tr>
+<tr>
+<td>Token cost</td>
+<td>Definitions billed as input tokens; Anthropic adds 286 to 804 system prompt tokens depending on model and tool_choice</td>
+</tr>
+<tr>
+<td>Related standard</td>
+<td>Model Context Protocol, current spec version 2026-07-28</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-does-function-calling-work">How does function calling work?</h2><figure class="bo-figure handoff-figure"><img alt='Diagram of the function calling round trip: your app sends the question and tool definitions, the model replies with a tool call, your code checks and runs it, and the result goes back with the same ID." Style "The same idea, three vocabularies" table as a figure with the three vendor columns. Alt text: "Table mapping function calling field names across Anthropic, OpenAI and Google Gemini.' decoding="async" height="460" loading="lazy" src="/research/what-is-function-calling/what-is-function-calling-round-trip.svg" width="960"/></figure>
+<p>Function calling is a four-step round trip, and it's the same at every vendor.</p>
+<ol>
+<li><strong>You send the question plus tool definitions.</strong> Each definition has a name, a plain-language description and an input schema (a JSON Schema that lists the arguments and their types).</li>
+<li><strong>The model replies with a tool call instead of an answer.</strong> It names the function and fills in the arguments, for example <code>get_order_status</code> with <code>{"order_id": "1234"}</code>.</li>
+<li><strong>Your code checks the request and runs it.</strong> This is where your rules live: permissions, limits, approvals.</li>
+<li><strong>You send the result back and the model writes its answer.</strong> The result carries the call's ID so the model knows which request it answers.</li>
+</ol>
+<p>The model may ask for several tools in one reply (parallel calls), or chain calls across turns, for example looking up a customer and then their open invoices. Google calls the second pattern compositional calling.</p>
+<p><strong>If you already know this:</strong> the parts that matter in production are the controls around step 3, the <code>tool_choice</code> setting, strict schemas, and what you do with tool output, which is untrusted text.</p>
+<h2 id="function-calling-code-openai-vs-claude-vs-gemini">Function calling code: OpenAI vs Claude vs Gemini</h2>
+<p>Here's the same tool, an order lookup, in each vendor's Python SDK. These are minimal sketches written from each vendor's docs as of November 2026; replace <code>MODEL_ID</code> with a current model from the vendor's models page, and check the docs before you ship, because field names change.</p>
+<h3 id="anthropic-claude-messages-api">Anthropic (Claude Messages API)</h3>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python">import anthropic
+client = anthropic.Anthropic()
+
+tools = [{
+    "name": "get_order_status",
+    "description": "Look up the shipping status of one order by its ID. "
+                   "Use when the customer asks where an order is. "
+                   "Returns status and carrier only, not payment details.",
+    "input_schema": {
+        "type": "object",
+        "properties": {"order_id": {"type": "string"}},
+        "required": ["order_id"],
+    },
+    "strict": True,
+}]
+
+messages = [{"role": "user", "content": "Where is order 1234?"}]
+resp = client.messages.create(model="MODEL_ID", max_tokens=1024,
+                              tools=tools, messages=messages)
+
+if resp.stop_reason == "tool_use":
+    call = next(b for b in resp.content if b.type == "tool_use")
+    result = lookup_order(call.input["order_id"])   # your code
+    messages += [
+        {"role": "assistant", "content": resp.content},
+        {"role": "user", "content": [{"type": "tool_result",
+                                      "tool_use_id": call.id,
+                                      "content": result}]},
+    ]
+    final = client.messages.create(model="MODEL_ID", max_tokens=1024,
+                                   tools=tools, messages=messages)
+</code></pre></div>
+<p>The signal is <code>stop_reason: "tool_use"</code>; the reply is a <code>tool_result</code> block that quotes the call's <code>id</code> as <code>tool_use_id</code>.</p>
+<h3 id="openai-responses-api">OpenAI (Responses API)</h3>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python">import json
+from openai import OpenAI
+client = OpenAI()
+
+tools = [{
+    "type": "function",
+    "name": "get_order_status",
+    "description": "Look up the shipping status of one order by its ID.",
+    "parameters": {
+        "type": "object",
+        "properties": {"order_id": {"type": "string"}},
+        "required": ["order_id"],
+        "additionalProperties": False,
+    },
+    "strict": True,
+}]
+
+items = [{"role": "user", "content": "Where is order 1234?"}]
+resp = client.responses.create(model="MODEL_ID", tools=tools, input=items)
+items += resp.output
+
+for item in resp.output:
+    if item.type == "function_call":
+        args = json.loads(item.arguments)
+        items.append({"type": "function_call_output",
+                      "call_id": item.call_id,
+                      "output": lookup_order(args["order_id"])})
+
+final = client.responses.create(model="MODEL_ID", tools=tools, input=items)
+print(final.output_text)
+</code></pre></div>
+<p>OpenAI's guide says to assume a response may contain zero, one or several calls, so loop over them. Older Chat Completions code uses <code>tool_calls</code> and <code>role: "tool"</code> messages instead; OpenAI says some newer models need the Responses API for tool calling.</p>
+<h3 id="google-gemini-api-generatecontent">Google (Gemini API, generateContent)</h3>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python">from google import genai
+from google.genai import types
+client = genai.Client()
+
+get_order_status = {
+    "name": "get_order_status",
+    "description": "Look up the shipping status of one order by its ID.",
+    "parameters": {
+        "type": "object",
+        "properties": {"order_id": {"type": "string"}},
+        "required": ["order_id"],
+    },
+}
+config = types.GenerateContentConfig(
+    tools=[types.Tool(function_declarations=[get_order_status])])
+
+resp = client.models.generate_content(
+    model="MODEL_ID", contents="Where is order 1234?", config=config)
+
+part = resp.candidates[0].content.parts[0]
+if part.function_call:
+    call = part.function_call
+    reply = types.Part.from_function_response(
+        name=call.name,
+        response={"result": lookup_order(call.args["order_id"])},
+        id=call.id)
+    # send the model's turn plus `reply` back in the next request
+</code></pre></div>
+<p>Google tells you to pass back the exact <code>id</code> from the call. Its newer Interactions API uses <code>function_call</code> and <code>function_result</code> steps with a <code>call_id</code>, and the Python SDK can run calls for you automatically (a Python-only feature, per Google's docs).</p>
+<h3 id="the-same-idea-three-vocabularies">The same idea, three vocabularies</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Anthropic</th>
+<th scope="col">OpenAI (Responses)</th>
+<th scope="col">Google Gemini</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schema field</td>
+<td><code>input_schema</code></td>
+<td><code>parameters</code></td>
+<td><code>parameters</code></td>
+</tr>
+<tr>
+<td>Model's request</td>
+<td><code>tool_use</code> block, <code>stop_reason: "tool_use"</code></td>
+<td><code>function_call</code> item</td>
+<td><code>function_call</code> part</td>
+</tr>
+<tr>
+<td>Your reply</td>
+<td><code>tool_result</code> with <code>tool_use_id</code></td>
+<td><code>function_call_output</code> with <code>call_id</code></td>
+<td><code>function_response</code> with <code>id</code></td>
+</tr>
+<tr>
+<td>Let the model decide</td>
+<td><code>{"type": "auto"}</code></td>
+<td><code>"auto"</code></td>
+<td><code>AUTO</code></td>
+</tr>
+<tr>
+<td>Force some tool</td>
+<td><code>{"type": "any"}</code></td>
+<td><code>"required"</code></td>
+<td><code>ANY</code></td>
+</tr>
+<tr>
+<td>Force one tool</td>
+<td><code>{"type": "tool", "name": ...}</code></td>
+<td><code>{"type": "function", "name": ...}</code></td>
+<td><code>ANY</code> with <code>allowed_function_names</code></td>
+</tr>
+<tr>
+<td>Turn tools off</td>
+<td><code>{"type": "none"}</code></td>
+<td><code>"none"</code></td>
+<td><code>NONE</code></td>
+</tr>
+<tr>
+<td>Schema enforcement</td>
+<td><code>strict: true</code></td>
+<td><code>strict: true</code></td>
+<td><code>VALIDATED</code> mode</td>
+</tr>
+<tr>
+<td>One call per turn</td>
+<td><code>disable_parallel_tool_use</code></td>
+<td><code>parallel_tool_calls: false</code></td>
+<td>Not a single flag in the docs we read</td>
+</tr>
+<tr>
+<td>Vendor-run tools</td>
+<td>Web search, web fetch, code execution</td>
+<td>Built-in tools, remote MCP</td>
+<td>Google Search and others</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fine print worth knowing:</p>
+<ul>
+<li><strong>OpenAI strict mode</strong> needs <code>additionalProperties: false</code> on every object and every field listed in <code>required</code>; optional fields are modeled by allowing <code>null</code>. A strict request with a non-conforming schema is rejected.</li>
+<li><strong>Anthropic</strong> says some recent Claude models, including Opus 5.5 and Sonnet 5.5, return an error for forced <code>any</code> and <code>tool</code> choices; for those, use <code>auto</code> with strict tool use. It also recommends at least three to four sentences per tool description.</li>
+<li><strong>Gemini's VALIDATED mode</strong> is the default when built-in tools or structured outputs are also on, and Google says it reduces malformed calls compared with AUTO. Gemini 3 models attach an ID to every call, and you must send that exact ID back.</li>
+</ul>
+<h2 id="whats-the-difference-between-function-calling-and-mcp">What's the difference between function calling and MCP?</h2>
+<p>Function calling is the request a model makes inside one API call. The Model Context Protocol (MCP) is an open standard for how tools are described, discovered and served, so the same tool server can plug into many AI applications. In most setups MCP tools reach the model through function calling: the app lists a server's tools, passes them to the model as definitions, and forwards the model's call to the server.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Function calling</th>
+<th scope="col">MCP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>A feature of a model API</td>
+<td>An open protocol (JSON-RPC 2.0) between apps and tool servers</td>
+</tr>
+<tr>
+<td>Where tools are defined</td>
+<td>In your request, per call</td>
+<td>On an MCP server, discovered with <code>tools/list</code></td>
+</tr>
+<tr>
+<td>How a tool runs</td>
+<td>Your code runs it</td>
+<td>The server runs it after <code>tools/call</code></td>
+</tr>
+<tr>
+<td>Portability</td>
+<td>Rewritten per vendor (see table above)</td>
+<td>One server works with any MCP-capable host</td>
+</tr>
+<tr>
+<td>Beyond tools</td>
+<td>Tools only</td>
+<td>Tools, resources (data) and prompts; clients can offer elicitation</td>
+</tr>
+<tr>
+<td>Result format</td>
+<td>Text or JSON you choose</td>
+<td><code>content</code> blocks, optional <code>structuredContent</code>, <code>isError</code> flag</td>
+</tr>
+<tr>
+<td>Safety stance</td>
+<td>Up to your code</td>
+<td>Spec says hosts must get consent before invoking tools; a human should be able to deny calls</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>A few tools inside one product</td>
+<td>Tools shared across many assistants and teams</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both big API vendors now let a remote MCP server stand in for your own tool code. OpenAI's Responses API takes a tool of type <code>mcp</code> with a <code>server_url</code>, an <code>allowed_tools</code> list and a <code>require_approval</code> setting, and by default asks for approval before sending data to the server. Anthropic's Messages API takes an <code>mcp_servers</code> list plus an <code>mcp_toolset</code> entry in <code>tools</code>. It's in beta, supports only the tool part of MCP, and only reaches remote servers over HTTPS.</p>
+<p>Our view: start with plain function calling for your first two or three tools. Move to MCP when the same tool (say, a CRM lookup) is needed by more than one assistant, because that's when rewriting definitions per vendor starts to cost you. More on that trade-off in <a href="/research/mcp-vs-api-integrations/">MCP vs API integrations</a>.</p>
+<h2 id="why-does-function-calling-matter-for-a-commercial-team">Why does function calling matter for a commercial team?</h2>
+<p>It turns an assistant from something that writes into something that does. That's where the value and the risk both come from.</p>
+<ul>
+<li><strong>The tool list is a permission list.</strong> Offer <code>create_draft_email</code>, not <code>send_email</code>. A tool that doesn't exist can't be misused. See <a href="/research/what-is-excessive-agency/">excessive agency</a>.</li>
+<li><strong>Put rules in code, not prompts.</strong> If discounts above 15% need approval, the function enforces it, whatever the model asks for.</li>
+<li><strong>Treat tool output as data.</strong> An email body or web page returned by a tool can contain instructions. That's how <a href="/research/what-is-prompt-injection/">prompt injection</a> gets in.</li>
+<li><strong>Narrow tools beat broad ones.</strong> A free-form <code>update_crm</code> invites mistakes; <code>set_deal_stage</code> with a fixed list of stages doesn't.</li>
+</ul>
+<h2 id="worked-example-a-meeting-prep-assistant">Worked example: a meeting-prep assistant</h2>
+<p>Here's an illustrative design for a seller's meeting-prep assistant. The tool names are ours, not a product's.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Reads or writes</th>
+<th scope="col">Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_account(account_id)</code></td>
+<td>Read</td>
+<td>Only accounts the seller owns</td>
+</tr>
+<tr>
+<td><code>list_open_opportunities(account_id)</code></td>
+<td>Read</td>
+<td>Same scope</td>
+</tr>
+<tr>
+<td><code>get_recent_emails(account_id, days)</code></td>
+<td>Read</td>
+<td><code>days</code> capped at 30 in code; output treated as untrusted</td>
+</tr>
+<tr>
+<td><code>create_brief_draft(account_id, text)</code></td>
+<td>Write, draft only</td>
+<td>Saved to the seller's drafts, never sent</td>
+</tr>
+<tr>
+<td><code>log_note(opportunity_id, text)</code></td>
+<td>Write</td>
+<td>Seller approves before it saves</td>
+</tr>
+</tbody>
+</table></div>
+<p>Five tools, three of them read-only, no send, no delete, no pay. Each call costs tokens: on Anthropic, the tool-use system prompt alone is 286 tokens on recent models with <code>auto</code>, before your definitions. Keeping the list short is cheaper as well as safer.</p>
 <h2 id="common-mistakes">Common mistakes</h2>
-<ul><li><strong>Vague descriptions.</strong> Anthropic&#x27;s documentation notes the model &quot;determines when to call a tool based on the user&#x27;s request and the tool&#x27;s description&quot;. &quot;Gets data&quot; is not a description.</li><li><strong>Too many tools.</strong> Each definition takes context, and every extra tool is another wrong choice available.</li><li><strong>Tools that do too much.</strong> A single `update_crm` tool with free-form fields is harder to check than `set_deal_stage` with fixed values.</li><li><strong>Trusting benchmark scores for long tasks.</strong> BFCL&#x27;s results suggest single calls are largely solved; multi-step sequences with state are not. Test your own sequences.</li></ul>
-<section class="lowob-takeaways" aria-labelledby="archive-what-is-function-calling-takeaways"><h2 id="archive-what-is-function-calling-takeaways">lowob takeaways</h2><ul><li><strong>The model asks; your software acts.</strong> Function calling returns a structured request, never an executed action.</li><li><strong>The tool list is a permission list.</strong> Leave out actions the agent should not take.</li><li><strong>Put rules in code.</strong> Validate arguments where the function runs.</li><li><strong>Tool output can carry instructions.</strong> Treat it as untrusted data.</li></ul></section>
-<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is the difference between function calling and tool use?</h3><p>They are the same mechanism. OpenAI mostly says function calling; Anthropic mostly says tool use. Both mean the model returns a structured request for your application to run.</p><h3>Does the AI model execute the function itself?</h3><p>No, for functions you define. The model only proposes the call; your application decides whether to run it. Some providers also offer server tools, such as web search, that they run on their own infrastructure.</p><h3>How is function calling related to MCP?</h3><p>MCP is a standard for describing and serving tools so any compatible application can use them. Function calling is the model-side mechanism that requests those tools.</p><h3>Is function calling safe for sending emails or updating records?</h3><p>Only with controls. Expose draft actions rather than send actions, validate arguments in code and require a person&#x27;s approval for anything client-facing.</p></section>
-<section class="kol-sources archive-sources" aria-labelledby="archive-what-is-function-calling-sources"><h2 id="archive-what-is-function-calling-sources">Sources and notes</h2><ul><li><a href="https://openai.com/index/function-calling-and-other-api-updates" target="_blank" rel="noopener noreferrer">OpenAI, Function calling and other API updates</a>, 13 June 2023. Vendor announcement.</li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview" target="_blank" rel="noopener noreferrer">Anthropic, Tool use with Claude</a>, accessed November 2026. Vendor documentation.</li><li><a href="https://proceedings.mlr.press/v267/patil25a.html" target="_blank" rel="noopener noreferrer">Patil et al., The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models</a>, ICML 2025. Academic benchmark; tasks are general, not commercial.</li><li>The draft-not-send tool design is <strong>lowob</strong>&#x27;s working method.</li></ul></section>
-<nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul><li><a href="/research/mcp-vs-api-integrations/">MCP vs API Integrations: What Changes and What Does Not</a></li><li><a href="/research/what-is-an-agent-loop/">What Is an Agent Loop?</a></li><li><a href="/research/what-is-excessive-agency/">What Is Excessive Agency in AI?</a></li><li><a href="/research/nothing-sends-without-a-person/">Gateway 1: Nothing Sends Without a Person</a></li></ul></nav>
-<aside class="research-next-action archive-next-action" aria-label="Next move"><h2>Next move</h2><p>List every tool your current assistant or agent can call. Strike out any that send, delete or pay, and replace each with a draft or request version that a person completes.</p><a href="/contact/">Start a conversation</a></aside></div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#what-function-calling-means">What function calling means</a></li><li><a href="#why-it-matters-for-a-commercial-team">Why it matters for a commercial team</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#archive-what-is-function-calling-takeaways"><strong>lowob</strong> takeaways</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#archive-what-is-function-calling-sources">Sources and notes</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-an-ai-agent/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">What Is an AI Agent, and Where Does It Fit in the Brain?</span></a><a href="/research/the-rfp-nobody-can-answer-yet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">The RFP Nobody Can Answer Yet</span></a><a href="/research/nothing-sends-without-a-person/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">Gateway 1: Nothing Sends Without a Person</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-an-ai-agent/" style="--next-signal:#39FF14"><div><h2>What Is an AI Agent, and Where Does It Fit in the Brain?</h2><p>Read next in The Build Order</p></div></a><nav class="detail-system" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/">Services</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=4" defer></script><script src="/assets/scroll-reveal.js?v=6" defer></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer></script></body></html>
+<ul>
+<li><strong>Vague descriptions.</strong> The model picks tools from the description. Say what it does, when to use it, when not to, and what it returns.</li>
+<li><strong>Too many tools.</strong> Past about 20, use tool search (OpenAI and Anthropic both offer it; on OpenAI it needs gpt-5.4 or later) or split by task.</li>
+<li><strong>Trusting benchmark scores for long tasks.</strong> The Berkeley Function Calling Leaderboard paper (ICML 2025) finds top models handle single calls well but still struggle with memory, dynamic decisions and long-horizon reasoning.</li>
+<li><strong>No logging.</strong> If you can't see which tool ran with which arguments, you can't debug or audit it.</li>
+</ul>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List every tool your assistant or agent can call today, with what it reads and writes.</li>
+<li>Remove any tool that sends, deletes or pays, and replace it with a draft or request version a person completes.</li>
+<li>Rewrite each description to three or four sentences: what, when, when not, what it returns.</li>
+<li>Turn on strict schemas, then add argument checks in code for anything with money or customer impact.</li>
+<li>Log every call with tool name, arguments, result size and who approved it.</li>
+<li>Once a second assistant needs the same tool, wrap it as an MCP server instead of copying the definition.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is function calling?</h3><p>
+A way for an AI model to ask your application to run a function. You describe the functions; the model replies with a structured request naming one and its arguments; your code decides whether to run it and sends back the result.</p><h3>Is function calling the same as tool use?</h3><p>
+Yes. OpenAI and Google say function calling, Anthropic says tool use. The mechanism is the same: a tool definition goes in, a structured call comes out, a result goes back.</p><h3>Does the model run the function itself?</h3><p>
+Not for functions you define. Your code runs them. The exception is vendor-hosted tools, such as Anthropic's web search or code execution, which run on the provider's side.</p><h3>What is the difference between function calling and MCP?</h3><p>
+Function calling is how a model asks for a tool inside one API request. MCP is an open protocol for how tools are described, discovered and served, so one tool server can work with many AI apps. MCP tools usually reach the model through function calling.</p><h3>How many functions can I give a model?</h3><p>
+OpenAI's guide suggests aiming for fewer than 20 available at the start of a turn, as a soft limit. Past that, use tool search or split the work, because every definition costs tokens and makes the choice harder.</p><h3>What does strict mode do?</h3><p>
+It makes the model's arguments match your JSON schema exactly. OpenAI and Anthropic both support a strict flag; Gemini's VALIDATED mode enforces schemas. You should still validate arguments in your own code.</p><h3>Is function calling safe for sending emails or updating a CRM?</h3><p>
+Only with controls. Offer draft tools instead of send tools, check every argument in code, and require a person to approve anything that reaches a customer or moves money.</p><h3>Do tool definitions cost money?</h3><p>
+Yes. Definitions are billed as input tokens on OpenAI, and Anthropic adds a tool-use system prompt of a few hundred tokens per request on top of your definitions.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Write down every tool your assistant can call and mark each one read, draft or act. Anything marked act gets a person in front of it this week. Then read <a href="/research/what-is-the-model-context-protocol/">what MCP is</a> and <a href="/research/mcp-vs-api-integrations/">when MCP beats a direct API integration</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked token counts, the 20-tool guidance, strict mode, tool_choice limits, Gemini modes, the MCP spec version and both vendors' MCP connectors against current docs (all confirmed); named the Claude models that reject forced tool choice; added Gemini's call ID requirement and OpenAI's tool search model floor; added a round-trip diagram for Rob.</li>
+<li>2026-11-28: Added side-by-side code for Anthropic, OpenAI and Gemini; a field-name comparison table; tool_choice and strict-mode details; a function calling vs MCP table using the 2026-07-28 MCP spec; remote MCP options from OpenAI and Anthropic; a worked tool design; token cost notes; expanded FAQ.</li>
+<li>2026-11-17: Previous update.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://openai.com/index/function-calling-and-other-api-updates">OpenAI: Function calling and other API updates, June 13, 2023</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/function-calling">OpenAI API docs: Function calling guide</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/tools-connectors-mcp">OpenAI API docs: Connectors and MCP servers</a></li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview">Anthropic: Tool use with Claude, overview</a></li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools">Anthropic: Define tools (tool_choice and descriptions)</a></li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/mcp-connector">Anthropic: MCP connector</a></li>
+<li><a href="https://ai.google.dev/gemini-api/docs/generate-content/function-calling.md.txt">Google: Gemini API function calling (generateContent)</a></li>
+<li><a href="https://ai.google.dev/gemini-api/docs/function-calling.md.txt">Google: Gemini API function calling (Interactions API)</a></li>
+<li><a href="https://modelcontextprotocol.io/specification/latest">Model Context Protocol: Specification (version 2026-07-28)</a></li>
+<li><a href="https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md">Model Context Protocol: Tools</a></li>
+<li><a href="https://proceedings.mlr.press/v267/patil25a.html">Patil et al.: The Berkeley Function Calling Leaderboard (BFCL), ICML 2025</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-does-function-calling-work">How does function calling work?</a></li><li><a href="#function-calling-code-openai-vs-claude-vs-gemini">Function calling code: OpenAI vs Claude vs Gemini</a></li><li><a href="#whats-the-difference-between-function-calling-and-mcp">What's the difference between function calling and MCP?</a></li><li><a href="#why-does-function-calling-matter-for-a-commercial-team">Why does function calling matter for a commercial team?</a></li><li><a href="#worked-example-a-meeting-prep-assistant">Worked example: a meeting-prep assistant</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

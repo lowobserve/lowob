@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is llms.txt? A Plain Guide With a Working Example</title><link href="https://lowob.com/research/what-is-llms-txt/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-llms-txt/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and lowob's own file as an example." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is llms.txt? A Plain Guide With a Working Example" name="twitter:title"/><meta content="llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and lowob's own file as an example." name="twitter:description"/><meta content="https://lowob.com/research/what-is-llms-txt/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is llms.txt? A Plain Guide With a Working Example" property="og:title"/><meta content="llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and lowob's own file as an example." property="og:description"/><meta content="https://lowob.com/research/what-is-llms-txt/" property="og:url"/><meta content="https://lowob.com/research/what-is-llms-txt/share.png" property="og:image"/><meta content="What Is llms.txt? A Plain Guide With a Working Example" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is llms.txt? A Plain Guide With a Working Example", "description": "llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and lowob's own file as an example.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-llms-txt/", "url": "https://lowob.com/research/what-is-llms-txt/", "citation": ["https://llmstxt.org/", "https://www.answer.ai/posts/2024-09-03-llmstxt", "https://ahrefs.com/blog/llmstxt-study/", "https://lowob.com/llms.txt"], "image": "https://lowob.com/research/what-is-llms-txt/share.png", "articleSection": "Distribution"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is llms.txt? A Plain Guide With a Working Example", "item": "https://lowob.com/research/what-is-llms-txt/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does llms.txt help Google rankings or AI citations?", "acceptedAnswer": {"@type": "Answer", "text": "Not on current evidence. Ahrefs found that 97% of llms.txt files on 137,210 domains received zero requests in May 2026. Treat it as a cheap way to be read correctly by tools that do fetch it, not as an SEO or citation lever."}}, {"@type": "Question", "name": "Where does llms.txt go?", "acceptedAnswer": {"@type": "Answer", "text": "At the root of your site, /llms.txt, or at any path, where it covers the pages under that path. A /docs/llms.txt describes everything in /docs/."}}, {"@type": "Question", "name": "What's the difference between llms.txt and robots.txt?", "acceptedAnswer": {"@type": "Answer", "text": "robots.txt says what crawlers may access. llms.txt says what's worth reading and where the clean version is. They do different jobs, and robots.txt is the one that actually decides whether AI crawlers get in."}}, {"@type": "Question", "name": "What's llms-full.txt?", "acceptedAnswer": {"@type": "Answer", "text": "A common companion file with the full text of the linked pages in one place, so a tool can load everything at once. Useful for documentation; for a large library, split it by section."}}, {"@type": "Question", "name": "Who reads llms.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly AI coding and chat assistants that fetch pages on demand, such as a developer pointing a tool at a documentation site. That's a narrow audience, which is why most files get no requests."}}, {"@type": "Question", "name": "Is it worth the effort?", "acceptedAnswer": {"@type": "Answer", "text": "A hand-written 20-line file takes under an hour, so yes for most sites. A big generated project isn't."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is llms.txt? A Plain Guide With a Working Example</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 6-minute read · Distribution</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>llms.txt is a Markdown file at your site's root that tells AI tools what your site covers and links to clean, text-only versions of your pages.</strong> Jeremy Howard of Answer.AI proposed it in September 2024. It doesn't control access the way robots.txt does, and it's rarely requested: Ahrefs found 97% of llms.txt files got zero requests in May 2026. Keep one because it's cheap, not because it gets you cited.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Web pages are built for people, wrapped in navigation and scripts. llms.txt gives AI tools a short, structured map of what matters and where the plain-text version is. It costs an hour, helps the few tools that look for it, and does nothing measurable for AI citations. Write a short one, then spend your time on the pages themselves.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>A Markdown file, usually at <code>/llms.txt</code></td>
+</tr>
+<tr>
+<td>Proposed by</td>
+<td>Jeremy Howard (Answer.AI), September 3, 2024</td>
+</tr>
+<tr>
+<td>Current version</td>
+<td>v2.1 of the proposal on llmstxt.org, last modified November 28, 2026</td>
+</tr>
+<tr>
+<td>Adoption</td>
+<td>28% of 137,210 domains with traffic publish one (Ahrefs, May 2026)</td>
+</tr>
+<tr>
+<td>Usage</td>
+<td>97% of those files received zero requests that month</td>
+</tr>
+<tr>
+<td>Companion files</td>
+<td>Markdown copies of pages; an optional <code>llms-full.txt</code> is common practice</td>
+</tr>
+<tr>
+<td>Link relations</td>
+<td><code>rel="alternate" type="text/markdown"</code> for a page's Markdown copy; <code>rel="describedby"</code> for the llms.txt covering it</td>
+</tr>
+<tr>
+<td>Effort</td>
+<td>Under an hour by hand for a small site; generated automatically for a large one</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-does-llms-txt-work">How does llms.txt work?</h2>
+<p>An assistant answering a question about your product needs your facts without your menus, cookie banners and scripts. Turning HTML back into clean text is slow and error-prone. llms.txt helps with a predictable file in a predictable place, written in Markdown that both people and programs can read.</p>
+<p>The v2.1 proposal says the file can sit at the root or at any path, covering the pages under it. It also recommends two link relations in each page's HTML head, or as HTTP <code>Link:</code> headers: one pointing to the page's Markdown version, and one pointing to the llms.txt that covers it. That way a tool that lands on any page can find the clean copy and the map.</p>
+<h2 id="does-it-do-anything">Does it do anything?</h2>
+<p>Less than its popularity suggests. Ahrefs looked at 137,210 domains that got traffic in May 2026. About 38,000 published an llms.txt, and 97% of those files received no requests of any kind that month. No major AI search product has said it uses llms.txt to decide what to cite. Our own <a href="/research/ai-search-citations-2027/">2027 outlook on AI search citations</a> puts it in the "no effect" column.</p>
+<p>The honest case for it is narrow: a developer or an assistant that does fetch it gets a clean map instead of guessing. That's worth an hour, not a project.</p>
+<h2 id="what-goes-in-the-file">What goes in the file?</h2>
+<p>The format is deliberately simple:</p>
+<ol>
+<li><strong>An H1 with the site or project name.</strong> The only required part.</li>
+<li><strong>A one-paragraph summary in a blockquote.</strong> What this is and who it's for.</li>
+<li><strong>An optional <code>Base URL:</code> line</strong>, so relative links resolve.</li>
+<li><strong>A few lines of context</strong>, if a reader needs them before the links make sense. H1 and H2 are reserved for structure, so use H3 or lower here.</li>
+<li><strong>H2 sections with lists of links</strong>, each link followed by a colon and a short note on what's there.</li>
+</ol>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-markdown"># lowob
+
+&gt; lowob is a commercial growth practice for AI, Web3, fintech and media companies. Research articles are available as Markdown.
+
+## Core pages
+- [The Read](https://lowob.com/the-read/): a paid marketing and commercial audit
+- [Ground Control](https://lowob.com/research/ground-control/): 2027 deadlines, events and rules
+
+## Research: AI pricing
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/index.md): what a credit costs and how credits burn
+</code></pre></div>
+<h2 id="llms-txt-vs-robots-txt-vs-sitemap-xml">llms.txt vs robots.txt vs sitemap.xml</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">File</th>
+<th scope="col">Job</th>
+<th scope="col">Reader</th>
+<th scope="col">Matters for AI citations?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>robots.txt</td>
+<td>Says which crawlers may access what</td>
+<td>Search and AI crawlers</td>
+<td>Yes: a blocked page can't be cited</td>
+</tr>
+<tr>
+<td>sitemap.xml</td>
+<td>Lists every indexable URL</td>
+<td>Search engines</td>
+<td>Indirectly: pages must be found first</td>
+</tr>
+<tr>
+<td>llms.txt</td>
+<td>Points to what matters, with notes, and to clean text versions</td>
+<td>AI tools at the moment of a question</td>
+<td>No measured effect</td>
+</tr>
+</tbody>
+</table></div>
+<p>A sitemap lists everything and usually has no Markdown versions or notes. llms.txt is curated. robots.txt is the one to get right first.</p>
+<h2 id="our-own-file-honestly">Our own file, honestly</h2>
+<p>lowob.com already publishes an llms.txt and a Markdown copy of every research article. Ours is long, about 107,000 characters, because it lists 400+ articles A to Z. We're cutting it to a short file grouped by topic hub, with a one-line note per page, because nothing in the evidence justifies maintaining the long version.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Check robots.txt first: make sure the AI crawlers you want to be quoted by are allowed.</li>
+<li>Write a 10 to 30 line llms.txt by hand: name, summary, your 5 to 10 most important pages with one-line notes.</li>
+<li>Publish a Markdown copy of each important page at a stable URL, and add the two <code>&lt;link&gt;</code> tags.</li>
+<li>Group links by topic, not alphabetically, once you pass about 50 pages.</li>
+<li>Then stop. Spend the next hour on the answer block of your most important page.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>Does llms.txt help Google rankings or AI citations?</h3><p>
+Not on current evidence. Ahrefs found that 97% of llms.txt files on 137,210 domains received zero requests in May 2026. Treat it as a cheap way to be read correctly by tools that do fetch it, not as an SEO or citation lever.</p><h3>Where does llms.txt go?</h3><p>
+At the root of your site, /llms.txt, or at any path, where it covers the pages under that path. A /docs/llms.txt describes everything in /docs/.</p><h3>What's the difference between llms.txt and robots.txt?</h3><p>
+robots.txt says what crawlers may access. llms.txt says what's worth reading and where the clean version is. They do different jobs, and robots.txt is the one that actually decides whether AI crawlers get in.</p><h3>What's llms-full.txt?</h3><p>
+A common companion file with the full text of the linked pages in one place, so a tool can load everything at once. Useful for documentation; for a large library, split it by section.</p><h3>Who reads llms.txt?</h3><p>
+Mostly AI coding and chat assistants that fetch pages on demand, such as a developer pointing a tool at a documentation site. That's a narrow audience, which is why most files get no requests.</p><h3>Is it worth the effort?</h3><p>
+A hand-written 20-line file takes under an hour, so yes for most sites. A big generated project isn't.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Open yoursite.com/robots.txt and check which AI crawlers it allows. Then open yoursite.com/llms.txt; if it's a 404, write the 20-line version and move on.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://llmstxt.org/">llmstxt.org: The /llms.txt file, v2.1</a></li>
+<li><a href="https://www.answer.ai/posts/2024-09-03-llmstxt">Answer.AI: the original proposal, Sep 3, 2024</a></li>
+<li><a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs: llms.txt study (137,210 domains, May 2026)</a></li>
+<li><a href="/llms.txt">lowob llms.txt</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-does-llms-txt-work">How does llms.txt work?</a></li><li><a href="#does-it-do-anything">Does it do anything?</a></li><li><a href="#what-goes-in-the-file">What goes in the file?</a></li><li><a href="#llms-txt-vs-robots-txt-vs-sitemap-xml">llms.txt vs robots.txt vs sitemap.xml</a></li><li><a href="#our-own-file-honestly">Our own file, honestly</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

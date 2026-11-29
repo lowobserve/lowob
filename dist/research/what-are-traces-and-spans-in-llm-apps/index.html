@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Are Traces and Spans in LLM Applications?</title><link href="https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-are-traces-and-spans-in-llm-apps/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="A trace is one request's full journey through your LLM app; spans are its steps. How it works, OpenTelemetry GenAI names, an example agent trace and tools." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Are Traces and Spans in LLM Applications?" name="twitter:title"/><meta content="A trace is one request's full journey through your LLM app; spans are its steps. How it works, OpenTelemetry GenAI names, an example agent trace and tools." name="twitter:description"/><meta content="https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Are Traces and Spans in LLM Applications?" property="og:title"/><meta content="A trace is one request's full journey through your LLM app; spans are its steps. How it works, OpenTelemetry GenAI names, an example agent trace and tools." property="og:description"/><meta content="https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/" property="og:url"/><meta content="https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/share.png" property="og:image"/><meta content="What Are Traces and Spans in LLM Applications?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Are Traces and Spans in LLM Applications?", "description": "A trace is one request's full journey through your LLM app; spans are its steps. How it works, OpenTelemetry GenAI names, an example agent trace and tools.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/", "url": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/", "citation": ["https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/main/content/en/docs/concepts/signals/traces.md", "https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-spans/", "https://github.com/open-telemetry/semantic-conventions-genai", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/README.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/client-inference.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/execute-tool.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-spans.md", "https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-metrics.md", "https://raw.githubusercontent.com/langfuse/langfuse/main/README.md", "https://raw.githubusercontent.com/Arize-ai/phoenix/main/README.md", "https://raw.githubusercontent.com/traceloop/openllmetry/main/README.md"], "image": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/share.png", "articleSection": "Strategy", "additionalType": "https://schema.org/TechArticle"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Are Traces and Spans in LLM Applications?", "item": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is LLM tracing?", "acceptedAnswer": {"@type": "Answer", "text": "LLM tracing records every step your application takes to answer one request: each model call, tool call and retrieval, with timing, tokens and errors. The full record is a trace, and each step inside it is a span."}}, {"@type": "Question", "name": "What's the difference between a trace and a span?", "acceptedAnswer": {"@type": "Answer", "text": "A trace is the whole journey of one request. A span is one unit of work inside it, with a name, start and end time, attributes and a parent. Every span in a trace shares the same trace ID."}}, {"@type": "Question", "name": "Why do AI agents need tracing more than chatbots?", "acceptedAnswer": {"@type": "Answer", "text": "An agent decides its own steps, so one answer can involve many model and tool calls in an order you didn't write. Without a trace, you only see the final answer, not which step went wrong or which one burned the tokens."}}, {"@type": "Question", "name": "What are the OpenTelemetry GenAI semantic conventions?", "acceptedAnswer": {"@type": "Answer", "text": "A shared set of span names and attribute names for AI operations, such as gen_ai.operation.name and gen_ai.usage.input_tokens. They let any compliant tool read your traces. As of November 28, 2026 they are at Development status, so names can still change."}}, {"@type": "Question", "name": "Does LLM tracing record prompts and responses?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default under the OpenTelemetry GenAI conventions. Content capture is opt-in and controlled by OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT, which defaults to NO_CONTENT. Turn it on deliberately, and think about personal data first."}}, {"@type": "Question", "name": "What is a root span?", "acceptedAnswer": {"@type": "Answer", "text": "The first span in a trace, with no parent. It covers the whole request from start to finish. In an agent trace it is usually the invoke_agent or invoke_workflow span."}}, {"@type": "Question", "name": "Which tools support LLM tracing?", "acceptedAnswer": {"@type": "Answer", "text": "Open-source options include Langfuse (MIT license), Arize Phoenix (Elastic License 2.0, self-hosted) and Traceloop's OpenLLMetry instrumentation (Apache 2.0). All three are built on or accept OpenTelemetry data."}}, {"@type": "Question", "name": "Is LLM tracing the same as LLM observability?", "acceptedAnswer": {"@type": "Answer", "text": "Tracing is the core of it. Observability adds metrics, such as cost and latency over time, and evaluations, which score whether answers were any good. You need traces first because the other two are built from them."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "LLM trace", "description": "LLM tracing records the full journey of one request through your AI application: the trace is that journey, and spans are its individual steps, such as a model call, a tool call or a retrieval. Each span carries timing, tokens and errors. Agents need tracing most, because one answer can involve many model and tool calls you didn't script.", "url": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "lowob glossary", "url": "https://lowob.com/data/glossary.json"}}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Are Traces and Spans in LLM Applications?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>LLM tracing records the full journey of one request through your AI application: the trace is that journey, and spans are its individual steps, such as a model call, a tool call or a retrieval.</strong> Each span carries timing, tokens and errors. Agents need tracing most, because one answer can involve many model and tool calls you didn't script.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A trace answers "what happened on this request, in what order, and what did each step cost?" OpenTelemetry, the open standard for telemetry, gives AI steps shared names like <code>chat</code>, <code>execute_tool</code> and <code>invoke_agent</code>, though those names are still at Development status. Turn tracing on before you ship an agent, keep prompt capture off until you've thought about personal data, and pick a tool that accepts OpenTelemetry data so you're not locked in.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trace</td>
+<td>The path of one request through your app; every span in it shares one trace ID</td>
+</tr>
+<tr>
+<td>Span</td>
+<td>One unit of work: name, parent span ID, start and end timestamps, attributes, events, links, status</td>
+</tr>
+<tr>
+<td>Span status values</td>
+<td><code>Unset</code> (default), <code>Error</code>, <code>Ok</code></td>
+</tr>
+<tr>
+<td>Span kinds</td>
+<td>Client, Server, Internal, Producer, Consumer</td>
+</tr>
+<tr>
+<td>GenAI conventions status</td>
+<td>Development, as of November 28, 2026; moved to the separate <code>semantic-conventions-genai</code> repository</td>
+</tr>
+<tr>
+<td>Model call span name</td>
+<td><code>{gen_ai.operation.name} {gen_ai.request.model}</code>, for example <code>chat</code> plus the model name</td>
+</tr>
+<tr>
+<td>Tool and agent span names</td>
+<td><code>execute_tool {gen_ai.tool.name}</code>; <code>invoke_agent {gen_ai.agent.name}</code></td>
+</tr>
+<tr>
+<td>Prompt and response capture</td>
+<td>Off by default (<code>NO_CONTENT</code>), opt-in via <code>OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT</code></td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-a-trace-and-what-is-a-span">What is a trace, and what is a span?</h2>
+<p>A trace is the complete record of one request, from the moment it enters your system to the moment you send the answer back. OpenTelemetry's own docs describe traces as the big picture of what happens when a request is made, whether your app is one service or many.</p>
+<p>A span is one unit of work inside that trace. Spans are the building blocks. Per the OpenTelemetry docs, each span holds:</p>
+<ul>
+<li><strong>A name</strong>, such as <code>chat</code> or <code>execute_tool lookup_order</code>.</li>
+<li><strong>A parent span ID</strong>, which is empty for the root span (the first span, which covers the whole request).</li>
+<li><strong>Start and end timestamps</strong>, so you can see duration and order.</li>
+<li><strong>Span context</strong>: the trace ID it belongs to and its own span ID.</li>
+<li><strong>Attributes</strong>: key-value pairs, such as the model name or tokens used.</li>
+<li><strong>Span events</strong>: timestamped notes inside the span, such as an exception.</li>
+<li><strong>Span links</strong>: pointers to related spans in other traces.</li>
+<li><strong>Span status</strong>: <code>Unset</code> by default, <code>Error</code> if something failed, or <code>Ok</code> if you explicitly mark it successful.</li>
+</ul>
+<p>Spans nest. A child span is a sub-operation of its parent, which is how a trace becomes a tree rather than a flat log. That tree is the whole point: it shows which step called which, and where the time went.</p>
+<blockquote>
+<p><strong>If you already know this:</strong> span kind is a hint to the backend about how to assemble the tree. A Client span is an outgoing remote call (a request to a model provider's API, say), Internal stays inside one process, and Server, Producer and Consumer cover incoming calls and queued jobs. If no kind is set, Internal is assumed.</p>
+</blockquote>
+<h2 id="why-do-llm-apps-and-agents-need-tracing">Why do LLM apps and agents need tracing?</h2>
+<p>Because the model, not your code, decides some of the steps. In a normal web app, you wrote every function call, so a stack trace and a log line usually tell you what went wrong. In an agent, the model chooses which tool to call, with what arguments, and whether to call another model afterward. The same question can take three steps on Monday and twelve on Tuesday.</p>
+<p>That creates four problems that only a trace solves:</p>
+<ol>
+<li><strong>Wrong answers.</strong> You need to see which step produced the bad input. Was the retrieval empty, did the tool return an error, or did the model ignore a correct tool result?</li>
+<li><strong>Slow answers.</strong> A five-second response might be one slow tool, not a slow model. The timeline shows it at a glance.</li>
+<li><strong>Cost.</strong> Tokens are billed per model call. A trace adds them up per request, so you can see that one kind of question costs ten times another.</li>
+<li><strong>Loops.</strong> Agents sometimes repeat a tool call or keep re-planning. A trace with 30 spans where you expected 6 is the fastest way to spot it.</li>
+</ol>
+<p>The OpenTelemetry GenAI metrics even include counters built for this: <code>gen_ai.invoke_agent.inference_calls</code> and <code>gen_ai.invoke_agent.tool_calls</code>, which count model and tool calls per agent run.</p>
+<h2 id="what-does-an-agent-trace-look-like">What does an agent trace look like?</h2><figure class="bo-figure handoff-figure"><img alt="Waterfall chart of one illustrative agent trace: a root invoke_agent span of about 4.8 seconds containing three chat model spans and two execute_tool spans, laid out on a 0 to 5 second timeline." decoding="async" height="520" loading="lazy" src="/research/what-are-traces-and-spans-in-llm-apps/lowob-llm-trace-waterfall.svg" width="960"/></figure>
+<p>Here is one illustrative trace for a support agent asked "Where is order 1042?". The names follow the OpenTelemetry GenAI conventions; the timings and the model name are made up for the example.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Span</th>
+<th scope="col">Parent</th>
+<th scope="col">Kind</th>
+<th scope="col">Illustrative duration</th>
+<th scope="col">What it records</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>invoke_agent support_agent</code></td>
+<td>none (root)</td>
+<td>Internal</td>
+<td>4.8 s</td>
+<td>The whole run</td>
+</tr>
+<tr>
+<td><code>chat model-a</code></td>
+<td>root</td>
+<td>Client</td>
+<td>1.2 s</td>
+<td>Model decides to look up the order</td>
+</tr>
+<tr>
+<td><code>execute_tool lookup_order</code></td>
+<td>root</td>
+<td>Internal</td>
+<td>0.5 s</td>
+<td>Order database call</td>
+</tr>
+<tr>
+<td><code>chat model-a</code></td>
+<td>root</td>
+<td>Client</td>
+<td>0.9 s</td>
+<td>Model decides to check shipping</td>
+</tr>
+<tr>
+<td><code>execute_tool track_shipment</code></td>
+<td>root</td>
+<td>Internal</td>
+<td>0.6 s</td>
+<td>Carrier API call</td>
+</tr>
+<tr>
+<td><code>chat model-a</code></td>
+<td>root</td>
+<td>Client</td>
+<td>1.0 s</td>
+<td>Model writes the final answer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Six spans for a simple question. Add retrieval, a guardrail check, a retry and a sub-agent, and 20 or more spans per answer is easy to reach. Here's what one model-call span might carry, using attribute names from the current conventions (values illustrative):</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-json">{
+  "name": "chat model-a",
+  "kind": "CLIENT",
+  "trace_id": "5b8aa5a2d2c872e8321cf37308d69df2",
+  "parent_id": "a1f0c3d2e4b5a697",
+  "attributes": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.provider.name": "openai",
+    "gen_ai.request.model": "model-a",
+    "gen_ai.conversation.id": "conv_7781",
+    "gen_ai.usage.input_tokens": 1840,
+    "gen_ai.usage.output_tokens": 96,
+    "gen_ai.response.finish_reasons": ["tool_calls"]
+  },
+  "status": "Unset"
+}
+</code></pre></div>
+<p>Read that span and you know which provider was called, how many tokens went in and out, and that the model stopped to request a tool, not because it finished. Multiply by every span and you have the full story of the request.</p>
+<h2 id="which-opentelemetry-genai-attributes-matter">Which OpenTelemetry GenAI attributes matter?</h2>
+<p>Start with the handful that tell you what was called, what it cost and how it ended. The full list is long; these are the ones we'd make sure every span carries.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Attribute</th>
+<th scope="col">Requirement level</th>
+<th scope="col">What it tells you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gen_ai.operation.name</code></td>
+<td>Required</td>
+<td>The operation: <code>chat</code>, <code>generate_content</code>, <code>execute_tool</code>, <code>invoke_agent</code> and so on</td>
+</tr>
+<tr>
+<td><code>gen_ai.provider.name</code></td>
+<td>Required</td>
+<td>Who served it, for example <code>openai</code>, <code>aws.bedrock</code>, <code>gcp.vertex_ai</code></td>
+</tr>
+<tr>
+<td><code>gen_ai.request.model</code></td>
+<td>Conditionally required (if available)</td>
+<td>The model you asked for</td>
+</tr>
+<tr>
+<td><code>gen_ai.response.model</code></td>
+<td>Recommended</td>
+<td>The model that actually answered, which can differ</td>
+</tr>
+<tr>
+<td><code>gen_ai.usage.input_tokens</code> / <code>output_tokens</code></td>
+<td>Recommended</td>
+<td>Tokens billed for this call</td>
+</tr>
+<tr>
+<td><code>gen_ai.usage.cache_read.input_tokens</code></td>
+<td>Recommended when non-zero</td>
+<td>Tokens served from the provider's cache</td>
+</tr>
+<tr>
+<td><code>gen_ai.response.finish_reasons</code></td>
+<td>Recommended</td>
+<td>Why the model stopped</td>
+</tr>
+<tr>
+<td><code>gen_ai.conversation.id</code></td>
+<td>Conditionally required</td>
+<td>Ties spans from one chat session together</td>
+</tr>
+<tr>
+<td><code>gen_ai.tool.name</code></td>
+<td>Required on tool spans</td>
+<td>Which tool ran</td>
+</tr>
+<tr>
+<td><code>error.type</code></td>
+<td>Conditionally required on error</td>
+<td>The class of failure (this one is Stable)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three things in the fine print are worth knowing:</p>
+<ul>
+<li><strong>Status is Development.</strong> Every <code>gen_ai</code> span and attribute in the GenAI repository showed Development status when we checked on November 28, 2026. Development status means names can still change, so pin the version your instrumentation uses.</li>
+<li><strong>The conventions moved.</strong> The GenAI pages on opentelemetry.io now point to a separate repository, <code>open-telemetry/semantic-conventions-genai</code>, and say the old location is no longer maintained.</li>
+<li><strong>Agents versus workflows.</strong> The agent span uses <code>invoke_agent</code> when the model drives control flow through tool calls, and <code>invoke_workflow</code> when your application defines the flow, as with a LangGraph graph or a CrewAI crew.</li>
+</ul>
+<h2 id="should-traces-record-prompts-and-responses">Should traces record prompts and responses?</h2>
+<p>Only when you've decided to, because prompts often contain customer data. Under the GenAI conventions, the message attributes (<code>gen_ai.input.messages</code>, <code>gen_ai.output.messages</code>, <code>gen_ai.system_instructions</code>) are opt-in. The setting is an environment variable, <code>OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT</code>, with four values: <code>NO_CONTENT</code> (the default), <code>SPAN_ONLY</code>, <code>EVENT_ONLY</code> and <code>SPAN_AND_EVENT</code>. An invalid value falls back to no content.</p>
+<p>There is also a middle path: the conventions define <code>_ref</code> attributes, such as <code>gen_ai.input.messages_ref</code>, that point to content stored somewhere else (an S3 bucket, for example). That keeps the trace light and lets you apply stricter access rules to the text itself.</p>
+<p>Our view: in development, capture everything. In production, start with no content, add it for a sampled slice of traffic, and make sure whoever can read traces is allowed to read customer messages.</p>
+<h2 id="which-tools-support-llm-tracing">Which tools support LLM tracing?</h2>
+<p>Most LLM tracing tools now accept OpenTelemetry data, so the choice is less about lock-in than it was. This summary is based on each project's public README as of November 2026, not hands-on testing.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">License</th>
+<th scope="col">How it relates to OpenTelemetry</th>
+<th scope="col">Self-host</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse</td>
+<td>MIT</td>
+<td>Says it's built on OpenTelemetry; accepts OTLP traces from any instrumented app or collector. Part of ClickHouse since January 2026, per its README</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Arize Phoenix</td>
+<td>Elastic License 2.0 (source-available)</td>
+<td>Tracing uses OpenTelemetry-based instrumentation via Arize's OpenInference libraries</td>
+<td>Yes; Arize AX is the managed option</td>
+</tr>
+<tr>
+<td>OpenLLMetry (Traceloop)</td>
+<td>Apache 2.0</td>
+<td>A set of OpenTelemetry extensions; sends to existing observability backends</td>
+<td>Instrumentation only, not a backend</td>
+</tr>
+</tbody>
+</table></div>
+<p>Your existing application monitoring vendor may also ingest GenAI spans. If you already pay for one, check its GenAI support before adding a separate tool. Our pages on <a href="/research/llm-observability-vs-apm/">LLM observability vs APM</a> and <a href="/research/what-is-llm-observability/">what LLM observability is</a> cover that decision.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Instrument one flow this week.</strong> Pick your highest-traffic AI feature and add OpenTelemetry-based instrumentation for your framework. Don't start with everything.</li>
+<li><strong>Name the root span after the job.</strong> <code>invoke_agent support_agent</code> is searchable; <code>run</code> is not.</li>
+<li><strong>Set <code>gen_ai.conversation.id</code>.</strong> Without it you can't stitch a multi-turn chat back together.</li>
+<li><strong>Leave content capture at <code>NO_CONTENT</code> in production</strong> until someone has signed off on what's stored and who can read it.</li>
+<li><strong>Build three views:</strong> cost per trace, spans per trace, and error rate by tool. The second one catches loops.</li>
+<li><strong>Pin the conventions version</strong> in your instrumentation, because Development-status names can change.</li>
+<li><strong>Review ten traces by hand each week.</strong> Read them like transcripts. You'll find problems no dashboard shows.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is LLM tracing?</h3><p>
+LLM tracing records every step your application takes to answer one request: each model call, tool call and retrieval, with timing, tokens and errors. The full record is a trace, and each step inside it is a span.</p><h3>What's the difference between a trace and a span?</h3><p>
+A trace is the whole journey of one request. A span is one unit of work inside it, with a name, start and end time, attributes and a parent. Every span in a trace shares the same trace ID.</p><h3>Why do AI agents need tracing more than chatbots?</h3><p>
+An agent decides its own steps, so one answer can involve many model and tool calls in an order you didn't write. Without a trace, you only see the final answer, not which step went wrong or which one burned the tokens.</p><h3>What are the OpenTelemetry GenAI semantic conventions?</h3><p>
+A shared set of span names and attribute names for AI operations, such as gen_ai.operation.name and gen_ai.usage.input_tokens. They let any compliant tool read your traces. As of November 28, 2026 they are at Development status, so names can still change.</p><h3>Does LLM tracing record prompts and responses?</h3><p>
+Not by default under the OpenTelemetry GenAI conventions. Content capture is opt-in and controlled by OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT, which defaults to NO_CONTENT. Turn it on deliberately, and think about personal data first.</p><h3>What is a root span?</h3><p>
+The first span in a trace, with no parent. It covers the whole request from start to finish. In an agent trace it is usually the invoke_agent or invoke_workflow span.</p><h3>Which tools support LLM tracing?</h3><p>
+Open-source options include Langfuse (MIT license), Arize Phoenix (Elastic License 2.0, self-hosted) and Traceloop's OpenLLMetry instrumentation (Apache 2.0). All three are built on or accept OpenTelemetry data.</p><h3>Is LLM tracing the same as LLM observability?</h3><p>
+Tracing is the core of it. Observability adds metrics, such as cost and latency over time, and evaluations, which score whether answers were any good. You need traces first because the other two are built from them.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pick one agent, trace 100 real requests, and sort them by span count. The top five will tell you more about your agent than any benchmark. For the attribute details, read our guide to the <a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI semantic conventions</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/main/content/en/docs/concepts/signals/traces.md">OpenTelemetry docs: Traces (source file for opentelemetry.io/docs/concepts/signals/traces/)</a></li>
+<li><a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-spans/">OpenTelemetry: GenAI spans page, notice that the conventions moved</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai">OpenTelemetry: semantic-conventions-genai repository</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/README.md">OpenTelemetry: Semantic conventions for generative AI systems (README)</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/client-inference.md">OpenTelemetry: GenAI client inference spans</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/execute-tool.md">OpenTelemetry: GenAI execute tool spans</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md">OpenTelemetry: GenAI agent spans</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-spans.md">OpenTelemetry: GenAI spans and content capture</a></li>
+<li><a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-metrics.md">OpenTelemetry: GenAI metrics</a></li>
+<li><a href="https://raw.githubusercontent.com/langfuse/langfuse/main/README.md">Langfuse README (GitHub)</a></li>
+<li><a href="https://raw.githubusercontent.com/Arize-ai/phoenix/main/README.md">Arize Phoenix README (GitHub)</a></li>
+<li><a href="https://raw.githubusercontent.com/traceloop/openllmetry/main/README.md">Traceloop OpenLLMetry README (GitHub)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-a-trace-and-what-is-a-span">What is a trace, and what is a span?</a></li><li><a href="#why-do-llm-apps-and-agents-need-tracing">Why do LLM apps and agents need tracing?</a></li><li><a href="#what-does-an-agent-trace-look-like">What does an agent trace look like?</a></li><li><a href="#which-opentelemetry-genai-attributes-matter">Which OpenTelemetry GenAI attributes matter?</a></li><li><a href="#should-traces-record-prompts-and-responses">Should traces record prompts and responses?</a></li><li><a href="#which-tools-support-llm-tracing">Which tools support LLM tracing?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

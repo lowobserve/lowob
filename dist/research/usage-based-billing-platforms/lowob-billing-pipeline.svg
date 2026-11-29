@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', monospace">
+    <text x="48" y="58" fill="#9a9a94" font-size="13" letter-spacing="2">USAGE-BASED BILLING: WHERE EACH EVENT GOES</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="22">Six steps from an API call to booked revenue</text>
+    <line x1="48" y1="112" x2="912" y2="112" stroke="#3dff1f" stroke-width="1"/>
+
+    <!-- boxes -->
+    <g font-size="14">
+      <rect x="48" y="150" width="128" height="96" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="62" y="178" fill="#3dff1f" font-size="12">01</text>
+      <text x="62" y="204" fill="#f2f2ee">Usage event</text>
+      <text x="62" y="226" fill="#9a9a94" font-size="11">tokens, calls</text>
+
+      <rect x="194" y="150" width="128" height="96" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="208" y="178" fill="#3dff1f" font-size="12">02</text>
+      <text x="208" y="204" fill="#f2f2ee">Meter</text>
+      <text x="208" y="226" fill="#9a9a94" font-size="11">sum, count, max</text>
+
+      <rect x="340" y="150" width="128" height="96" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="354" y="178" fill="#3dff1f" font-size="12">03</text>
+      <text x="354" y="204" fill="#f2f2ee">Rate</text>
+      <text x="354" y="226" fill="#9a9a94" font-size="11">price per unit</text>
+
+      <rect x="486" y="150" width="128" height="96" fill="none" stroke="#3dff1f" stroke-width="2"/>
+      <text x="500" y="178" fill="#3dff1f" font-size="12">04</text>
+      <text x="500" y="204" fill="#f2f2ee">Balance</text>
+      <text x="500" y="226" fill="#9a9a94" font-size="11">credit balance</text>
+
+      <rect x="632" y="150" width="128" height="96" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="646" y="178" fill="#3dff1f" font-size="12">05</text>
+      <text x="646" y="204" fill="#f2f2ee">Invoice</text>
+      <text x="646" y="226" fill="#9a9a94" font-size="11">and payment</text>
+
+      <rect x="778" y="150" width="134" height="96" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="792" y="178" fill="#3dff1f" font-size="12">06</text>
+      <text x="792" y="204" fill="#f2f2ee">Rev. rec.</text>
+      <text x="792" y="226" fill="#9a9a94" font-size="11">ASC 606, ERP</text>
+    </g>
+
+    <!-- arrows -->
+    <g stroke="#9a9a94" stroke-width="1.5">
+      <line x1="176" y1="198" x2="190" y2="198"/>
+      <line x1="322" y1="198" x2="336" y2="198"/>
+      <line x1="468" y1="198" x2="482" y2="198"/>
+      <line x1="614" y1="198" x2="628" y2="198"/>
+      <line x1="760" y1="198" x2="774" y2="198"/>
+    </g>
+
+    <!-- the catch -->
+    <text x="486" y="290" fill="#3dff1f" font-size="13">THE STEP THAT DECIDES THE PLATFORM</text>
+    <line x1="550" y1="246" x2="550" y2="272" stroke="#3dff1f" stroke-width="1.5"/>
+
+    <rect x="48" y="316" width="420" height="150" fill="none" stroke="#9a9a94" stroke-width="1"/>
+    <text x="68" y="346" fill="#9a9a94" font-size="12">INVOICE-TIME CREDITS</text>
+    <text x="68" y="376" fill="#f2f2ee" font-size="15">Balance checked when the bill closes</text>
+    <text x="68" y="404" fill="#9a9a94" font-size="13">Customers can overspend mid-cycle.</text>
+    <text x="68" y="428" fill="#9a9a94" font-size="13">Fine for postpaid usage.</text>
+    <text x="68" y="452" fill="#f2f2ee" font-size="13">e.g. Stripe Meters + credit grants</text>
+
+    <rect x="492" y="316" width="420" height="150" fill="none" stroke="#3dff1f" stroke-width="1.5"/>
+    <text x="512" y="346" fill="#3dff1f" font-size="12">REAL-TIME DRAWDOWN</text>
+    <text x="512" y="376" fill="#f2f2ee" font-size="15">Balance falls as usage arrives</text>
+    <text x="512" y="404" fill="#9a9a94" font-size="13">You can alert, top up or cut off.</text>
+    <text x="512" y="428" fill="#9a9a94" font-size="13">Needed for prepaid AI credits.</text>
+    <text x="512" y="452" fill="#f2f2ee" font-size="13">e.g. Metronome, Orb, Lago wallets</text>
+
+    <text x="48" y="506" fill="#9a9a94" font-size="11">Source: vendor docs, November 2026</text>
+    <text x="912" y="506" fill="#f2f2ee" font-size="16" font-weight="bold" text-anchor="end">lowob</text>
+  </g>
+</svg>

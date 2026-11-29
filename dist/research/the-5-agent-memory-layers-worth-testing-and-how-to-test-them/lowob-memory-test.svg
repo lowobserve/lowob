@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="A two-week memory layer test: 50 questions from your own history (20 lookups, 20 how-did-this-change, 10 reversed premise) run through three setups on the same model: no memory, each candidate layer, and full history in context. Score correctness and whether false premises get corrected.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <text x="48" y="60" fill="#3dff1f" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="2">FIG. 1 · THE TWO-WEEK MEMORY TEST</text>
+  <text x="48" y="98" fill="#f2f2ee" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="500">Same 50 questions, same model, three setups</text>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="150" fill="#9a9a94" font-size="13" letter-spacing="1">1 · BUILD FROM YOUR HISTORY</text>
+    <rect x="48" y="166" width="260" height="70" fill="#1c1e1c" stroke="#9a9a94" stroke-width="1"/>
+    <text x="64" y="196" fill="#f2f2ee" font-size="18">20 lookups</text>
+    <text x="64" y="220" fill="#9a9a94" font-size="13">"what did we agree?"</text>
+    <rect x="48" y="250" width="260" height="70" fill="#1c1e1c" stroke="#3dff1f" stroke-width="2"/>
+    <text x="64" y="280" fill="#3dff1f" font-size="18">20 change questions</text>
+    <text x="64" y="304" fill="#9a9a94" font-size="13">"how did this change?"</text>
+    <rect x="48" y="334" width="260" height="70" fill="#1c1e1c" stroke="#9a9a94" stroke-width="1"/>
+    <text x="64" y="364" fill="#f2f2ee" font-size="18">10 reversed premise</text>
+    <text x="64" y="388" fill="#9a9a94" font-size="13">a false claim to correct</text>
+
+    <text x="372" y="150" fill="#9a9a94" font-size="13" letter-spacing="1">2 · RUN THREE WAYS</text>
+    <line x1="316" y1="285" x2="364" y2="285" stroke="#9a9a94" stroke-width="2"/>
+    <polygon points="364,279 374,285 364,291" fill="#9a9a94"/>
+    <rect x="382" y="166" width="250" height="70" fill="#1c1e1c"/>
+    <text x="398" y="196" fill="#f2f2ee" font-size="18">A · no memory</text>
+    <text x="398" y="220" fill="#9a9a94" font-size="13">the floor</text>
+    <rect x="382" y="250" width="250" height="70" fill="#1c1e1c"/>
+    <text x="398" y="280" fill="#f2f2ee" font-size="18">B · each candidate</text>
+    <text x="398" y="304" fill="#9a9a94" font-size="13">Zep, Mem0, Letta ...</text>
+    <rect x="382" y="334" width="250" height="70" fill="#1c1e1c"/>
+    <text x="398" y="364" fill="#f2f2ee" font-size="18">C · full history</text>
+    <text x="398" y="388" fill="#9a9a94" font-size="13">in context: the ceiling</text>
+
+    <text x="696" y="150" fill="#9a9a94" font-size="13" letter-spacing="1">3 · SCORE</text>
+    <line x1="640" y1="285" x2="688" y2="285" stroke="#9a9a94" stroke-width="2"/>
+    <polygon points="688,279 698,285 688,291" fill="#9a9a94"/>
+    <rect x="706" y="166" width="206" height="238" fill="#1c1e1c" stroke="#3dff1f" stroke-width="2"/>
+    <text x="722" y="200" fill="#f2f2ee" font-size="16">correct?</text>
+    <text x="722" y="232" fill="#f2f2ee" font-size="16">premise fixed?</text>
+    <text x="722" y="264" fill="#f2f2ee" font-size="16">tokens used</text>
+    <text x="722" y="296" fill="#f2f2ee" font-size="16">latency</text>
+    <text x="722" y="346" fill="#3dff1f" font-size="14">B must beat A,</text>
+    <text x="722" y="368" fill="#3dff1f" font-size="14">and cost less than C</text>
+  </g>
+  <text x="48" y="456" fill="#9a9a94" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16">The change questions are the ones every layer struggles with in independent tests. Weight them.</text>
+  <text x="48" y="508" fill="#9a9a94" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">lowob RESEARCH · AGENT MEMORY</text>
+  <text x="912" y="508" fill="#f2f2ee" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" text-anchor="end">lowob</text>
+</svg>

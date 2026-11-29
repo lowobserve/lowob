@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Illustrative: a $10 million headline made of $3M committed recurring, $4M committed consumption and $3M usage run-rate becomes about $7 million forward: $2.7M, $2.8M and $1.5M.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">SPLIT THE HEADLINE · ILLUSTRATIVE</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">"$10M ARR" is closer to $7M once you split it</text>
+    <g font-size="14">
+      <text x="48" y="168" fill="#f2f2ee">Headline</text>
+      <rect x="220" y="140" width="195" height="44" fill="#3dff1f"/>
+      <rect x="415" y="140" width="260" height="44" fill="#f2f2ee"/>
+      <rect x="675" y="140" width="195" height="44" fill="#9a9a94"/>
+      <text x="317" y="167" fill="#0e0f0e" text-anchor="middle">$3.0M</text>
+      <text x="545" y="167" fill="#0e0f0e" text-anchor="middle">$4.0M</text>
+      <text x="772" y="167" fill="#0e0f0e" text-anchor="middle">$3.0M</text>
+      <text x="880" y="167" fill="#f2f2ee">$10M</text>
+      <text x="48" y="268" fill="#f2f2ee">Forward view</text>
+      <rect x="220" y="240" width="175.5" height="44" fill="#3dff1f"/>
+      <rect x="395.5" y="240" width="182" height="44" fill="#f2f2ee"/>
+      <rect x="577.5" y="240" width="97.5" height="44" fill="#9a9a94"/>
+      <text x="307" y="267" fill="#0e0f0e" text-anchor="middle">$2.7M</text>
+      <text x="486" y="267" fill="#0e0f0e" text-anchor="middle">$2.8M</text>
+      <text x="626" y="267" fill="#0e0f0e" text-anchor="middle">$1.5M</text>
+      <text x="685" y="267" fill="#f2f2ee">~$7M</text>
+    </g>
+    <g font-size="13">
+      <rect x="48" y="340" width="14" height="14" fill="#3dff1f"/>
+      <text x="72" y="352" fill="#f2f2ee">Committed recurring: renews at 90% gross retention</text>
+      <rect x="48" y="376" width="14" height="14" fill="#f2f2ee"/>
+      <text x="72" y="388" fill="#f2f2ee">Committed consumption: burning at 70% of pro-rata pace</text>
+      <rect x="48" y="412" width="14" height="14" fill="#9a9a94"/>
+      <text x="72" y="424" fill="#f2f2ee">Usage run-rate: half is three pilots, so at most half persists</text>
+    </g>
+    <text x="48" y="510" fill="#9a9a94" font-size="12" letter-spacing="1">ILLUSTRATIVE NUMBERS, NOT A REAL COMPANY</text>
+    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

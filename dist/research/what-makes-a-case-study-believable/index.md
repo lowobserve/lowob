@@ -1,122 +1,194 @@
-# What Makes a Case Study Believable
+# How to Write a B2B Case Study People Believe: Checklist and Before/After Example
 
 Source: https://lowob.com/research/what-makes-a-case-study-believable/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-21 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-21
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: A case study is evidence, not advertising. A believable one keeps the specific situation, the real sequence including setbacks, dated numbers with a baseline and the customer's own voice, even when the name has to go. Research on reviews and two-sided messages suggests some acknowledged weakness raises credibility, and US rules treat testimonials as claims that need substantiation.
+> Summary: A believable B2B case study shows the baseline, dated numbers, the setbacks and the customer's voice. Checklist, template and a before/after example.
 
-A prospective customer reads your case study to learn one thing: have you solved a problem like mine, and can you show me what happened? A logo, a polished testimonial and a large percentage will not answer that on their own. A believable case study reads like an account of a project: the starting situation, the decisions made, what changed with a baseline and a date, and what the evidence cannot support. Research on reviews suggests a little visible imperfection raises trust, and in the US, the FTC treats claims made through testimonials as claims the advertiser must substantiate.
+<section id="answer">
 
-## Start with a situation the reader recognises
+**A B2B case study is a short, factual account of how one business customer solved a problem with your product, and it only works if a buyer believes it.** Show the starting situation, the real sequence of work including a setback, results with a baseline and a date, and the customer's own words. If a skeptical buyer could check every claim, it works.
 
-"We helped a fintech company grow" tells a potential client almost nothing. What kind of fintech company? Was it struggling to acquire users, get partners to respond or explain a complex product? What could the team afford to try? Which constraints made the job difficult?
+</section>
 
-For example, an anonymous payments start-up with a two-person sales team and a limited marketing budget is already more useful context than "a leading fintech innovator." The reader can judge whether the example resembles their own business.
+**IN SHORT:** Buyers read case studies to answer one question: will this work for a company like mine? Give them the starting point, checkable numbers and the honest sequence, and get written permission for every detail. Treat each testimonial as a claim you have to be able to support.
 
-Then explain what the provider actually did. Do not say it "optimised the growth engine." Say that it rewrote an unclear landing page, interviewed five customers, launched a partner referral campaign or stopped spending on ads that brought the wrong people. The specific work is the useful part of the story.
+## Key facts
 
-| Element | Weak version | Believable version |
+| | |
+| --- | --- |
+| What a case study is for | Showing a buyer that the result can happen for a company like theirs |
+| The four parts that create belief | Recognizable situation, real sequence, dated numbers with a baseline, customer voice |
+| US rules that apply | FTC Endorsement Guides, revised and effective July 26, 2023 |
+| FTC reviews and testimonials rule | Announced August 14, 2024; effective October 21, 2024 |
+| Maximum civil penalty per violation | $53,088 (2025 adjustment, effective January 17, 2025; FTC kept 2025 amounts for 2026) |
+| Ratings research | Purchase likelihood peaks at average ratings of 4.2 to 4.5 stars, across 40+ categories (Spiegel Research Center, 2021) |
+| Typical length | 600 to 1,200 words, plus a one-page sales version (our guideline) |
+
+## What is a B2B case study?
+
+A B2B case study is a short, factual account of how one business customer solved a specific problem with your product or service. It covers where they started, what was done, what changed and how it was measured.
+
+It isn't a testimonial page or a press release. A testimonial is one sentence of praise. A case study is the evidence behind the praise. Sales teams use it late in a deal, when a buyer has to justify the choice to someone else, so it has to survive a skeptical second reader.
+
+## What makes a case study believable? The checklist
+
+Use this before anything goes live. Every "no" is a reason a buyer will discount the story.
+
+**Situation**
+- [ ] The opening describes a situation the target reader would recognize: sector, size, the problem in their words
+- [ ] The problem is specific ("onboarding took 19 days"), not generic ("they wanted to grow")
+
+**Numbers**
+- [ ] Every result has a starting value, an end value and a time period
+- [ ] You say how it was measured and by whom (their system, your system, a survey)
+- [ ] Results are rounded honestly and not cherry-picked from the best week
+- [ ] Anything illustrative or estimated is labeled as such
+
+**Sequence**
+- [ ] The story includes at least one thing that didn't go to plan, and what was done about it
+- [ ] It says what the customer's team did, not only what you did
+
+**Voice**
+- [ ] Quotes are the customer's words, approved in writing, with a name and role or an agreed description
+- [ ] No quote claims more than the numbers show
+
+**Permission and compliance**
+- [ ] Written approval covers every detail, number and quote you publish
+- [ ] Any material connection (discount, free work, referral fee) is disclosed
+- [ ] If the result isn't typical, you say what customers can generally expect
+
+## Before and after: the same story, rewritten
+
+Here's one case study told two ways. The company and figures are **illustrative**: a payments startup that hired an agency to improve inbound demand.
+
+**Before (the version buyers skim past):**
+
+> Working with us, a leading fintech transformed its marketing and achieved a 40% uplift in qualified demand. "They were fantastic partners," said the CMO. The client now has a scalable growth engine.
+
+**After (the version buyers believe):**
+
+> A 30-person payments startup selling to online retailers was getting about 10 qualified demo requests a month, mostly from founder referrals. We rebuilt the pricing page and two comparison pages, and started a weekly email to past trial users. The first comparison page underperformed: it ranked, but visitors left within seconds because it led with features, not fees. We rewrote it around a fee table in week four. Over eight weeks, qualified demo requests rose from 10 to 14 a month, measured in the client's CRM using their existing definition of "qualified." "The fee table did more than anything else we tried," said the head of growth.
+
+What changed, line by line:
+
+| Element | Before | After |
 | --- | --- | --- |
-| Situation | "A leading fintech innovator" | An anonymous payments start-up, two sellers, limited budget, partners not responding |
-| Work | "Optimised the growth engine" | Rewrote the landing page, interviewed five customers, launched partner referrals |
-| Result | "Leads up 40%" | Qualified demo requests from 10 to 14 a month over eight weeks |
-| Limits | None stated | The sales process changed too, so the result cannot be attributed to one activity |
-| Cost | Omitted | The time, people and budget the work required |
-| Voice | "They were amazing to work with" | The customer describing what was hard or surprising |
+| Situation | "A leading fintech" | Size, sector, buyer, starting channel |
+| Result | "40% uplift" with no baseline | 10 to 14 a month, over eight weeks |
+| Measurement | Not stated | Client's CRM, client's definition |
+| Sequence | Smooth success | One page underperformed, was fixed in week four |
+| Quote | Praise for the vendor | A specific observation about what worked |
+| Claim size | "Scalable growth engine" | Only what the numbers show |
 
-## A percentage needs a starting point and a date
+Notice the honest version reports a 40% rise too (10 to 14). It's the same result. The difference is that a buyer can now check it, and it sounds like it happened.
 
-Imagine a case study that says "qualified leads increased 40%." Did the company go from five to seven leads a month, or 500 to 700? Was this measured over a week or a year? Did the sales team also hire more people or change the definition of a qualified lead?
+## Why do setbacks make the story more credible?
 
-**Hard to evaluate:** "We boosted qualified leads by 40% through our proprietary approach."
+Because a story with no friction reads as edited, and buyers know real projects have friction. Including a setback that was fixed is a form of two-sided message: one that mentions a negative as well as positives.
 
-**Much more useful:** "In this illustrative eight-week project, monthly qualified demo requests rose from 10 to 14 after changes to the website and partner outreach. The team also changed its sales process, so the result cannot be attributed to one activity alone."
+Martin Eisend's 2006 meta-analysis of two-sided advertising found that the effect depends on how the negative information is handled, and that the relationship between the amount of negative information and brand attitude is curvilinear. In plain terms: some negative information helps, too much hurts.
 
-Both statements are illustrative, not real campaign results. The second tells a reader what the number means and what remains uncertain. That is more valuable than an enormous percentage with no baseline.
+Review research points the same way. Northwestern's Spiegel Research Center found that across more than 40 product categories, purchase likelihood peaks at average ratings between 4.2 and 4.5 stars and falls as ratings approach a perfect 5. It also cited earlier PowerReviews research finding that 82% of shoppers specifically look for negative reviews. That's consumer data, not B2B, but the mechanism is the same: perfect looks fake.
 
-Be just as clear about the cost of the work. If the result required six months of engineering, a new salesperson and a large advertising budget, that matters to a buyer deciding whether the approach is realistic for them.
+The practical rule: one setback, explained in two or three sentences, with what was done about it. Don't turn the case study into a confession.
 
-## Why setbacks make the story more credible
+## Are testimonials in a case study legally claims?
 
-Real projects involve delays, wrong assumptions and changes in direction. Perhaps the first set of ads attracted too many irrelevant visitors. Maybe the original message confused customers. Or a potential partner declined to participate, forcing a different approach.
+In the US, yes. Treat every quote and result as a claim you need to be able to support.
 
-The research on persuasion supports including them. Martin Eisend's 2006 meta-analysis of two-sided advertising, messages that admit a weakness alongside strengths, found the effect depends on how much negative information is included, and that the relationship with brand attitude is curvilinear: some acknowledged weakness helps, too much hurts. Consumer review data point the same way. Northwestern University's Spiegel Research Center, analysing PowerReviews data across more than 40 product categories, found purchase likelihood peaks when average ratings sit between 4.2 and 4.5 stars and falls as they approach a perfect 5. It also cited PowerReviews research that 82% of shoppers seek out negative reviews.
+The FTC's Endorsement Guides, revised effective July 26, 2023, define "product" to include services, brands and companies, so don't assume B2B marketing sits outside them. Three points matter most for case studies:
 
-Retail ratings are not B2B case studies, but the mechanism is general. Include one or two meaningful decisions the team changed because of what it learned. That lets the reader see judgment in action rather than a flawless sequence written after the fact.
+- **Substantiation.** An advertiser needs adequate support for claims made through an endorsement, just as for claims it makes itself.
+- **Typical results.** If you can't show a customer's result is representative, you should clearly disclose what people can generally expect. The Guides say a generic "results not typical" line isn't enough.
+- **Material connections.** If the customer got a discount, free work or a referral fee, and readers wouldn't expect that, disclose it.
 
-> A case study with no setbacks reads as edited. One honest correction does more for credibility than five adjectives.
+Separately, the FTC's rule on consumer reviews and testimonials, announced August 14, 2024 and effective October 21, 2024, bans fake testimonials, undisclosed insider testimonials and suppressing negative reviews, among other practices. It allows civil penalties for knowing violations. The maximum was adjusted to $53,088 per violation in January 2025, and in a notice published September 15, 2026 the FTC said its penalty amounts would stay unchanged for 2026, because the 2026 inflation adjustment was cancelled. This isn't legal advice; if you operate in a regulated sector, have counsel read your case study program.
 
-## Testimonials are claims, too
+## What if the client can't be named?
 
-A direct customer comment can help, especially when it describes what was difficult or surprising. But a quote is not proof of every claimed outcome.
+You can still publish, but the bar for permission goes up, not down.
 
-The US Federal Trade Commission's revised Guides Concerning the Use of Endorsements and Testimonials in Advertising, effective 26 July 2023, are specific. Advertisers must have adequate substantiation for claims made through endorsements, just as for claims they make directly; "consumer endorsements themselves are not competent and reliable scientific evidence." And when a testimonial describes a result on a key attribute, the ad is likely to be read as saying that result is typical. If the advertiser cannot substantiate that, it must clearly disclose what people can generally expect.
+- Get explicit written approval for everything you publish, including the anonymized description.
+- Describe the client by sector, size band and region ("a 200-person logistics software company in the US Midwest").
+- Check combinations. Sector plus city plus headcount plus a funding date can identify a company even without its name.
+- Keep the numbers. An anonymous story with dated figures is more believable than a named one with none.
 
-The FTC went further in August 2024 with a final rule on consumer reviews and testimonials, effective 21 October 2024. It prohibits creating or disseminating testimonials that misrepresent whether the person exists, whether they used the product or service, or what their experience was. Morgan Lewis's summary notes penalties of up to $51,744 per violation, adjusted annually for inflation.
+## What if you don't have a case study yet?
 
-The practical rule: a happy customer can describe their experience; factual performance claims still need evidence you can produce.
+Don't invent one, and don't let a composite pass as a real client. Instead:
 
-## When the client cannot be named
+1. Publish your method: how you'd approach the problem, step by step.
+2. Use a worked example and label it illustrative.
+3. With your first clients, agree at the start which metric you'll track, where it's measured, and that you can publish the result if they approve it.
 
-For regulated financial products, enterprise infrastructure and competitive projects, naming the client or sharing exact figures may not be allowed. That does not mean the case study must become useless. It does mean the provider needs explicit permission for whatever it publishes.
+## A simple B2B case study template
 
-Describe the business problem, type of customer, work and outcome at a level the client approves. Use ranges or percentages only when the underlying figures are real and the client agrees to that presentation. Be careful: revealing the geography, company size, product category and timeline together may identify a customer even without its name.
+| Section | What goes in it | Length |
+| --- | --- | --- |
+| Summary | Who, the problem, the result with baseline and period | 50 to 80 words |
+| The starting point | The situation in the customer's terms, with the baseline number | 100 to 200 words |
+| What we did | The work in sequence, including the customer's role | 200 to 400 words |
+| What didn't go to plan | One setback and the fix | 50 to 120 words |
+| The result | End value, period, how it was measured | 80 to 150 words |
+| In their words | One or two approved quotes | 40 to 80 words |
+| What it would take for you | Timeline and inputs for a similar company | 60 to 120 words |
 
-Ask for approval of the project description, individual quotes, performance claims and any screenshots. A composite story based on several engagements may be useful as an industry observation, but it must be labelled as a composite and never passed off as a single verified customer result.
+## What we'd do
 
-## When you do not have a case study yet
-
-Do not manufacture one. Instead, show how you would approach a problem: the questions you would ask, what you would inspect, the work you would try first, and what evidence you would need before recommending more spending.
-
-Then make case-study permission part of the next engagement. Agree early which measurements can be retained and whether the customer might approve a public or anonymous summary. You cannot force an endorsement, but you can make it easier to document real work without scrambling for data months later. A [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) of recent deals will show which proof buyers actually asked for, and our piece on [proposal standards](https://lowob.com/research/proposal-standards/) covers where that proof belongs in a bid.
-
-One believable story about a modest result is more useful than five vaguely impressive success stories. In the terms of [content with a job](https://lowob.com/research/content-with-a-job/), a case study serves the supplier-selection stage, and its reader is usually the evaluator who has to defend the choice to everyone else.
-
-## lowob takeaways
-
-- **Show the starting situation.** The buyer needs to recognise the problem, the customer and the constraints.
-- **Make results checkable.** Baseline, time period, method and what else changed.
-- **Keep the setbacks.** Some acknowledged weakness raises credibility; a flawless story does not.
-- **Treat testimonials as claims.** Substantiate what they imply, get approval, and label composites.
+1. Pick your three most recent wins and run each through the checklist above. Note every missing baseline or date.
+2. Email one client this week asking for permission to publish, and send them the draft numbers to confirm.
+3. Rewrite your strongest existing case study using the "after" pattern: situation, sequence, setback, dated numbers, quote.
+4. Add a measurement and permission clause to new client kickoffs so the next case study is ready when the work ends.
+5. Make a one-page version sales can attach to a follow-up email.
 
 ## Common questions
 
-### What makes a good B2B case study?
+**What is a B2B case study?**
+A short, factual account of how one business customer solved a specific problem with your product or service: where they started, what was done, what changed and how it was measured. It's evidence for buyers, not an ad.
 
-A recognisable starting situation, the specific work done, results with a baseline and a time period, the cost of the work, at least one setback or change of course, and the customer's own description of what was hard. All of it should be approved by the customer.
+**What makes a good B2B case study?**
+A situation the reader recognizes, numbers with a baseline and a date, the real sequence including what went wrong, and the customer's own words. If a skeptical buyer could check it, it's good.
 
-### Can you publish a case study without naming the client?
+**How long should a B2B case study be?**
+Long enough to show the baseline, the work and the result, usually 600 to 1,200 words, plus a one-paragraph summary at the top. Sales teams also need a one-page version they can send in an email.
 
-Yes, with the client's explicit permission for every element you publish. Describe the type of company and problem, use ranges only if the client agrees, and check that the combination of details does not identify them anyway.
+**Can you publish a case study without naming the client?**
+Yes, with explicit written approval for everything you publish. Describe the client by sector and size, and check that the combination of details doesn't identify them anyway.
 
-### Do testimonials need to be substantiated?
+**Do testimonials need to be substantiated?**
+In the US, yes. The FTC's Endorsement Guides say an advertiser needs the same support for a claim made through an endorsement as for one it makes directly, and that a customer's result implies it's typical unless you show what's generally expected.
 
-In the US, yes. The FTC's Endorsement Guides require advertisers to substantiate claims made through testimonials, and a testimonial about a key result is read as typical unless the advertiser can support that or discloses otherwise.
+**Should a case study include what went wrong?**
+Yes, briefly. Research on two-sided messages finds some negative information makes a message more persuasive, up to a point. A setback that was fixed also shows the buyer how you behave under pressure.
 
-### Should a case study include what went wrong?
+**What metrics belong in a B2B case study?**
+One or two that the buyer's boss cares about, each with a starting value, an end value, the time period and how it was measured. A percentage without a baseline can't be checked.
 
-Yes, within reason. Research on two-sided messages finds that some acknowledged weakness increases credibility, while too much hurts. One or two real corrections show judgment and make the result easier to believe.
-
-## Sources and notes
-
-- [Federal Register, Guides Concerning the Use of Endorsements and Testimonials in Advertising](https://www.federalregister.gov/documents/2023/07/26/2023-14795/guides-concerning-the-use-of-endorsements-and-testimonials-in-advertising), 26 July 2023. Primary US regulatory guidance (16 CFR Part 255); US only.
-- [Morgan Lewis, FTC issues final rule on consumer reviews and testimonials](https://www.morganlewis.com/pubs/2024/08/ftc-issues-final-rule-on-consumer-reviews-and-testimonials), August 2024. Law firm summary of the rule; penalty figure adjusts annually.
-- [Spiegel Research Center, Star ratings and review content](https://spiegel.medill.northwestern.edu/?p=1962), 14 April 2021. University research centre analysing PowerReviews data; consumer products, not B2B.
-- [Eisend, Two-sided advertising: a meta-analysis](https://data.zhenzhi.com/details/1/862192765), International Journal of Research in Marketing, 2006. Peer-reviewed meta-analysis; abstract consulted via an index listing.
-- The element table and the lead-growth example are **lowob**'s framework and illustration; the example is not a client result.
-
-## Related research
-
-- [Proposal Standards That Win and Teach](https://lowob.com/research/proposal-standards/)
-- [What Is Win-Loss Analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
-- [Content With a Job](https://lowob.com/research/content-with-a-job/)
-- [The Agency You Hired Spent $50K. What Did You Actually Get?](https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/)
-- [How to Run a Marketing RFP Without Wasting a Quarter](https://lowob.com/research/how-to-run-a-marketing-rfp/)
+**What if you don't have a case study yet?**
+Don't invent one. Show your method and a worked example labeled as illustrative, and agree measurement and permission with your first clients at the start of the work.
 
 ## Next move
 
-Before publishing your next customer story, give it to someone outside the project and ask them to name the baseline, the time period, the cost and one thing that went wrong. Anything they cannot find, add or cut.
+Rewrite one existing case study with the before/after pattern this week and send it to the client for approval. Then give sales a way to use it: see [thought leadership that sales can use](https://lowob.com/research/thought-leadership-that-sales-can-use/) and [the people who vouch for you](https://lowob.com/research/the-people-who-vouch-for-you/).
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Edited and fact-checked before launch: rechecked the FTC Guides, the reviews rule dates, the $53,088 penalty and the 2026 no-change notice (dated September 15, 2026) against sources; attributed the 82% negative-reviews figure to the PowerReviews research Spiegel cites; rewrote the answer block so its first sentence defines a B2B case study; added visual direction.
+- 2026-11-28: Retitled for "B2B case study"; new answer block and description; added a pre-publish checklist, a before/after rewrite with a comparison table, a section template and an expanded FAQ; updated the FTC maximum civil penalty to the 2025 figure ($53,088), unchanged for 2026. This is the canonical URL; the www copy should redirect here.
+- 2026-11-17: Updated.
+
+## Sources
+
+- [Federal Register: Guides Concerning the Use of Endorsements and Testimonials in Advertising (July 26, 2023)](https://www.federalregister.gov/documents/2023/07/26/2023-14795/guides-concerning-the-use-of-endorsements-and-testimonials-in-advertising)
+- [Morgan Lewis: FTC issues final rule on consumer reviews and testimonials (August 2024)](https://www.morganlewis.com/pubs/2024/08/ftc-issues-final-rule-on-consumer-reviews-and-testimonials)
+- [Federal Register: FTC adjustments to civil penalty amounts (January 17, 2025)](https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01361.htm)
+- [FTC: Civil penalty inflation adjustments, amounts unchanged for 2026 (public inspection copy)](https://public-inspection.federalregister.gov/2026-18853.pdf)
+- [Spiegel Research Center, Northwestern: Star ratings and review content (April 14, 2021)](https://spiegel.medill.northwestern.edu/?p=1962)
+- [Eisend: Two-sided advertising, a meta-analysis (2006)](https://data.zhenzhi.com/details/1/862192765)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="IBM Plex Mono, monospace">
+<rect width="960" height="600" fill="#0e0f0e"/>
+<text x="48" y="60" fill="#f2f2ee" font-size="26" font-weight="600">Stablecoin supply by token</text>
+<text x="48" y="90" fill="#9a9a94" font-size="15">Top 10 by circulating supply, $ billions, 16 November 2026. Total $288.87B</text>
+<text x="136" y="148" fill="#f2f2ee" font-size="15" text-anchor="end">USDT</text>
+<rect x="150" y="130" width="600.0" height="26" rx="3" fill="#3dff1f"/>
+<text x="760.0" y="148" fill="#f2f2ee" font-size="14">$175.33B  <tspan fill="#9a9a94">60.7%</tspan></text>
+<text x="136" y="184" fill="#f2f2ee" font-size="15" text-anchor="end">USDC</text>
+<rect x="150" y="166" width="236.9" height="26" rx="3" fill="#3dff1f"/>
+<text x="396.9" y="184" fill="#f2f2ee" font-size="14">$69.24B  <tspan fill="#9a9a94">24.0%</tspan></text>
+<text x="136" y="220" fill="#f2f2ee" font-size="15" text-anchor="end">USDS</text>
+<rect x="150" y="202" width="18.3" height="26" rx="3" fill="#3dff1f"/>
+<text x="178.3" y="220" fill="#f2f2ee" font-size="14">$5.34B  <tspan fill="#9a9a94">1.8%</tspan></text>
+<text x="136" y="256" fill="#f2f2ee" font-size="15" text-anchor="end">USDe</text>
+<rect x="150" y="238" width="16.7" height="26" rx="3" fill="#3dff1f"/>
+<text x="176.7" y="256" fill="#f2f2ee" font-size="14">$4.87B  <tspan fill="#9a9a94">1.7%</tspan></text>
+<text x="136" y="292" fill="#f2f2ee" font-size="15" text-anchor="end">DAI</text>
+<rect x="150" y="274" width="15.8" height="26" rx="3" fill="#3dff1f"/>
+<text x="175.8" y="292" fill="#f2f2ee" font-size="14">$4.63B  <tspan fill="#9a9a94">1.6%</tspan></text>
+<text x="136" y="328" fill="#f2f2ee" font-size="15" text-anchor="end">USD1</text>
+<rect x="150" y="310" width="10.5" height="26" rx="3" fill="#3dff1f"/>
+<text x="170.5" y="328" fill="#f2f2ee" font-size="14">$3.08B  <tspan fill="#9a9a94">1.1%</tspan></text>
+<text x="136" y="364" fill="#f2f2ee" font-size="15" text-anchor="end">RLUSD</text>
+<rect x="150" y="346" width="9.5" height="26" rx="3" fill="#3dff1f"/>
+<text x="169.5" y="364" fill="#f2f2ee" font-size="14">$2.79B  <tspan fill="#9a9a94">1.0%</tspan></text>
+<text x="136" y="400" fill="#f2f2ee" font-size="15" text-anchor="end">USDG</text>
+<rect x="150" y="382" width="9.1" height="26" rx="3" fill="#3dff1f"/>
+<text x="169.1" y="400" fill="#f2f2ee" font-size="14">$2.65B  <tspan fill="#9a9a94">0.9%</tspan></text>
+<text x="136" y="436" fill="#f2f2ee" font-size="15" text-anchor="end">PYUSD</text>
+<rect x="150" y="418" width="8.9" height="26" rx="3" fill="#3dff1f"/>
+<text x="168.9" y="436" fill="#f2f2ee" font-size="14">$2.60B  <tspan fill="#9a9a94">0.9%</tspan></text>
+<text x="136" y="472" fill="#f2f2ee" font-size="15" text-anchor="end">U</text>
+<rect x="150" y="454" width="5.6" height="26" rx="3" fill="#3dff1f"/>
+<text x="165.6" y="472" fill="#f2f2ee" font-size="14">$1.63B  <tspan fill="#9a9a94">0.6%</tspan></text>
+<line x1="150" y1="125" x2="150" y2="490" stroke="#9a9a94" stroke-width="1"/>
+<text x="48" y="530" fill="#f2f2ee" font-size="14">USDT and USDC together: 84.7% of supply</text>
+<text x="48" y="572" fill="#9a9a94" font-size="13">Source: DefiLlama data via Stablecoin Insider snapshot, 16 Nov 2026</text>
+<text x="912" y="572" fill="#f2f2ee" font-size="18" font-weight="600" text-anchor="end">lowob</text></svg>

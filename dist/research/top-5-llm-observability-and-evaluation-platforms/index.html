@@ -1,68 +1,368 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css?v=18"><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"><link rel="stylesheet" href="/assets/research-release.css?v=1"><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"><title>Top 5 LLM Observability and Evaluation Platforms (2026) | lowob</title><meta name="description" content="This category consolidated hard in 2026. Three well-known names are gone or folded into bigger companies."><link rel="canonical" href="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/"><meta name="author" content="Chris Wells"><meta property="article:published_time" content="2026-10-20">
-<meta property="og:title" content="Top 5 LLM Observability and Evaluation Platforms (2026)"><meta property="og:description" content="This category consolidated hard in 2026. Three well-known names are gone or folded into bigger companies."><meta property="og:url" content="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/"><meta property="og:type" content="article"><meta property="og:image" content="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Top 5 LLM Observability and Evaluation Platforms (2026)"><meta name="twitter:description" content="This category consolidated hard in 2026. Three well-known names are gone or folded into bigger companies."><meta name="twitter:image" content="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/share.png"><meta name="robots" content="index, follow">  <meta property="og:site_name" content="lowob">
-  <meta property="og:image:alt" content="Top 5 LLM Observability and Evaluation Platforms">
-<meta property="article:modified_time" content="2026-11-16"><link rel="stylesheet" href="/assets/research-design.css?v=sidebar-scroll-only-20261112"><link rel="stylesheet" href="/assets/build-order.css?v=final-20261116"><link rel="alternate" type="text/markdown" href="/research/top-5-llm-observability-and-evaluation-platforms/index.md" title="Markdown version"><link rel="stylesheet" href="/assets/ground-control.css?v=20261116"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Top 5 LLM Observability and Evaluation Platforms","description":"This category consolidated hard in 2026. Three well-known names are gone or folded into bigger companies.","articleSection":"Strategy","keywords":"AI, enterprise brain, AI agents","abstract":"The top five LLM observability and evaluation platforms, ranked for regulated teams, are Langfuse, LangSmith, Arize, Braintrust and Datadog. The deciding questions are whether you can self-host, whether it supports OpenTelemetry so you are not locked in, and whether human review is logged alongside traces. This guide compares them side by side, prices them at production volume and sets out where the OpenTelemetry standard stands.","datePublished":"2026-10-20","dateModified":"2026-11-16","mainEntityOfPage":"https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/","image":"https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/share.png","author":{"@type":"Person","name":"Chris Wells","url":"https://lowob.com/about/#chris","jobTitle":"Founder, lowob","sameAs":["https://x.com/lowobco"]},"publisher":{"@type":"Organization","name":"lowob","url":"https://lowob.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best LLM observability platform for regulated companies?","acceptedAnswer":{"@type":"Answer","text":"Langfuse ranks first because its core is open source and free to self-host, it accepts OpenTelemetry traces and records agent and tool steps. Check that audit logs and retention controls are in the paid self-hosted edition."}},{"@type":"Question","name":"How much does Langfuse cost?","acceptedAnswer":{"@type":"Answer","text":"Hobby is free; Core is $29, Pro $199 and Enterprise $2,499 a month, each with 100,000 units, then $8 per 100,000 units falling to $6 at volume, as listed in November 2026. Self-hosting the open-source core is free."}},{"@type":"Question","name":"Is the OpenTelemetry GenAI semantic convention stable?","acceptedAnswer":{"@type":"Answer","text":"No. As of November 2026 the GenAI conventions are at Development status and moved to a separate repository in June 2026 with no tagged release. Pin your instrumentation version and test export."}},{"@type":"Question","name":"What happened to Humanloop and Helicone?","acceptedAnswer":{"@type":"Answer","text":"Humanloop joined Anthropic and its platform was sunset on 8 September 2025. Helicone was acquired by Mintlify, announced 3 March 2026, and runs in maintenance mode."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"lowob","item":"https://lowob.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://lowob.com/research/"},{"@type":"ListItem","position":3,"name":"Top 5 LLM Observability and Evaluation Platforms","item":"https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/"}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>Top 5 LLM Observability and Evaluation Platforms</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span>lowob research</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-10-20">20 October 2026</time> · Updated <time datetime="2026-11-16">16 November 2026</time> · 11-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="top-5-llm-observability-and-evaluation-platforms" id="article-body"><p class="kol-intro lowob-intro">The top five LLM observability and evaluation platforms for regulated teams are Langfuse, LangSmith, Arize, Braintrust and Datadog, in that order. For a regulated firm the deciding questions are whether you can host it yourself, whether it speaks the OpenTelemetry standard so you are not locked in, and whether human review is logged alongside the traces. The category consolidated hard in 2026: Humanloop is gone, Helicone is in maintenance mode and Galileo is now part of Cisco. Skip this list if you only need basic logs for a prototype.</p>
-<p>This list is for teams that need to trace what their agents did, evaluate quality and show a supervisor the record. If the terms are new, start with <a href="/research/what-is-llm-observability/">what LLM observability is</a> and <a href="/research/llm-observability-vs-apm/">how it differs from application monitoring</a>. The reason regulated firms care is the record itself: an <a href="/research/what-is-an-ai-audit-trail/">AI audit trail</a> has to show what the system saw, what it did and who approved it.</p>
-<h2 id="how-we-ranked">How we ranked</h2>
-<div class="article-table-scroll"><table><thead><tr><th>Criterion</th><th>Weight</th><th>Why it matters</th></tr></thead><tbody><tr><td>Self-hosting and data control</td><td>30%</td><td>Many regulated firms cannot send prompts and outputs to a third-party cloud.</td></tr><tr><td>Open standards</td><td>25%</td><td>OpenTelemetry support means your traces outlive your vendor.</td></tr><tr><td>Agent tracing and human review</td><td>25%</td><td>The trace a supervisor needs includes tool calls and who approved what.</td></tr><tr><td>Price at production volume</td><td>20%</td><td>Free tiers are small; real usage is where the bills differ.</td></tr></tbody></table></div>
-<p>Every vendor fact and price below was checked on the vendor&#x27;s own pages in November 2026. Prices are monthly list prices in US dollars. The ranks are unchanged from our October edition; where a fact has changed, we say so.</p>
-<h2 id="the-list">The list</h2>
-<h3>1. Langfuse</h3>
-<p><strong>Best for:</strong> regulated teams that must self-host.</p>
-<p><strong>Why it ranks first:</strong> the core product is open source under the MIT licence and free to self-host &quot;without any limitations&quot;, using Docker Compose or Kubernetes. Cloud plans run in US, EU or Japan regions. It accepts OpenTelemetry traces over HTTP at `/api/public/otel`, and spans carrying `gen_ai.*` attributes become generations with model, token and cost fields. ClickHouse acquired Langfuse on 16 January 2026 and said it &quot;remains 100% open-source under its existing MIT license for core features&quot; and that for self-hosted deployments &quot;nothing changes&quot;. Fintechs Ramp and Trade Republic appear among the testimonials on its enterprise page.</p>
-<p><strong>Watch out for:</strong> roadmap risk after the acquisition. SOC 2 Type II and ISO 27001 certify Langfuse Cloud, not your self-hosted copy. Audit logs, project-level access control and data retention management are paid Self-Hosted Enterprise features. Air-gapped deployment is listed under a separate Government edition, and Langfuse&#x27;s enterprise FAQ says full air-gapped documentation is still in development.</p>
-<p><strong>Pricing (November 2026):</strong> Hobby free with 50,000 units; Core $29, Pro $199 and Enterprise $2,499 a month, each with 100,000 units. Overage is graduated per 100,000 units: $8 up to 1 million, $7 to 10 million, $6.50 to 50 million and $6 above. A unit is any tracing data point: a trace, an observation or a score. Self-hosted Enterprise is custom-priced.</p>
-<p><strong>What would change its rank:</strong> any move away from the open-source core.</p>
-<h3>2. LangSmith</h3>
-<p><strong>Best for:</strong> teams building on LangChain or LangGraph.</p>
-<p><strong>Why it ranks here:</strong> deep integration with LangChain&#x27;s frameworks, an OTLP endpoint at `/otel` that maps `gen_ai.*` attributes to LangSmith fields, and annotation queues for human feedback. Its documentation also shows how to send the same OpenTelemetry traces to other backends through a collector, which is the portability test in practice.</p>
-<p><strong>Watch out for:</strong> self-hosted and hybrid deployment are listed only on Enterprise. Base traces are kept for 14 days; extended traces are kept for 180 days at an extra fee that the pricing page does not state. LangChain&#x27;s pricing page lists cloud data location as US or EU (November 2026). The pull towards the LangChain ecosystem is real.</p>
-<p><strong>Pricing (November 2026):</strong> Developer free for one seat with 5,000 base traces; Plus $39 per seat a month with 10,000 base traces, then pay as you go; Enterprise custom, invoiced annually.</p>
-<p><strong>What would change its rank:</strong> self-hosting below the Enterprise tier.</p>
-<h3>3. Arize (Phoenix and AX)</h3>
-<p><strong>Best for:</strong> teams that want a free tool to start and an enterprise product to grow into.</p>
-<p><strong>Why it ranks here:</strong> Phoenix is free to self-host, and from version 15.10.0 (May 2026) converts OpenTelemetry GenAI attributes to Arize&#x27;s OpenInference format on arrival, including tool calls. On 11 August 2026 Arize AX added native ingestion of `gen_ai.*` spans, keeping the original attributes on each span.</p>
-<p><strong>Watch out for:</strong> the Pro tier covers 50,000 spans a month with 30-day retention, so production use means Enterprise pricing. Self-hosting AX is Enterprise only. Human-review logging was the least documented of the five in the pages we checked.</p>
-<p><strong>Pricing (November 2026):</strong> AX Free with 25,000 spans and 15-day retention; Pro $50 a month; Enterprise custom. Listed overage is $0.0008 per span and $3 per GB.</p>
-<p><strong>What would change its rank:</strong> clearer human-review features.</p>
-<h3>4. Braintrust</h3>
-<p><strong>Best for:</strong> teams whose main problem is evaluation, not monitoring.</p>
-<p><strong>Why it ranks here:</strong> built around experiments, scoring and human review, with unlimited users, playgrounds and experiments on every plan, configurable human-review scores, OTLP ingestion at `api.braintrust.dev/otel/v1/traces` and SOC 2 Type II.</p>
-<p><strong>Watch out for:</strong> no open-source edition is listed, on-premises deployment is an Enterprise option, and a HIPAA business associate agreement is Enterprise only. We found no named regulated financial customers on the pages we checked. In October we cited a reported funding round and named customers; we could not reconfirm them on a primary source for this edition and have removed them.</p>
-<p><strong>Pricing (November 2026):</strong> Starter free; Pro $249 a month with 5 GB of processed data ($3 per GB after) and 50,000 scores ($1.50 per 1,000 after); Enterprise custom. Pro retention is 30 days, extendable to 180 days at $0.50 per GB a month.</p>
-<p><strong>What would change its rank:</strong> a regulated reference customer.</p>
-<h3>5. Datadog LLM Observability</h3>
-<p><strong>Best for:</strong> firms already running Datadog for everything else.</p>
-<p><strong>Why it ranks here:</strong> tracing across &quot;prompts, retrieval steps, tool calls, and agent decisions&quot;, evaluations, annotations and human review, and OpenTelemetry ingestion, inside the monitoring tool many operations teams already use. Datadog now markets the product as Agent Observability.</p>
-<p><strong>Watch out for:</strong> SaaS only; the local tracing option is for development, not a self-hosted backend. Default retention is 15 days, with paid add-ons to 30, 60 or 90.</p>
-<p><strong>Pricing (November 2026):</strong> Free up to 40,000 LLM spans; Pro $160 a month for up to 100,000 LLM spans, where an LLM span is one call to a model provider. On-demand use above that is billed at a rate the page does not state. In October we could not confirm pricing at all; it is now published, which narrows but does not remove this watch-out.</p>
-<p><strong>What would change its rank:</strong> a self-hosted option, or a published overage rate.</p>
-<h2 id="side-by-side">Side by side</h2>
-<div class="article-table-scroll"><table><thead><tr><th></th><th>Langfuse</th><th>LangSmith</th><th>Arize</th><th>Braintrust</th><th>Datadog</th></tr></thead><tbody><tr><td>Self-hosting</td><td><span class="bo-chip bo-holds">Yes, free (MIT core); paid Enterprise adds audit logs and retention controls</span></td><td>Enterprise only (self-hosted, hybrid, BYOC)</td><td>Phoenix free; AX on Enterprise</td><td>Enterprise only</td><td><span class="bo-chip bo-bends">No</span></td></tr><tr><td>OpenTelemetry</td><td>OTLP over HTTP; maps `gen_ai.*`</td><td>OTLP; maps `gen_ai.*`; documents fan-out export</td><td>Native `gen_ai.*` in AX (Aug 2026) and Phoenix (May 2026)</td><td>OTLP endpoint; GenAI mapping not named on page</td><td>Accepts OpenTelemetry</td></tr><tr><td>Agent and tool tracing</td><td><span class="bo-chip bo-holds">Yes</span></td><td><span class="bo-chip bo-holds">Yes</span></td><td><span class="bo-chip bo-holds">Yes</span></td><td><span class="bo-chip bo-holds">Yes</span></td><td><span class="bo-chip bo-holds">Yes</span></td></tr><tr><td>Human-review logging</td><td>Scores on traces and observations</td><td>Annotation queues</td><td>Least documented</td><td>Human-review scores</td><td>Annotations and human review</td></tr><tr><td>Retention at list price</td><td>30 days (Hobby) to 3 years (Pro, Enterprise)</td><td>14 days base, 180 days extended</td><td>15 to 30 days; configurable on Enterprise</td><td>14 to 30 days; up to 180 paid</td><td>15 days; add-ons to 90</td></tr><tr><td>Pricing model</td><td>Platform fee plus graduated per-unit</td><td>Per seat plus per trace</td><td>Tier plus per span and per GB</td><td>Platform fee plus per GB and per score</td><td>Tier per LLM span</td></tr></tbody></table></div>
-<blockquote class="bo-pull"><p>A trace that expires after 14 days is a debugging aid. A supervisor&#x27;s record has to outlast the review cycle.</p></blockquote>
-<h2 id="where-the-opentelemetry-genai-standard-stands">Where the OpenTelemetry GenAI standard stands</h2>
-<p>The case for OpenTelemetry is that your traces outlive your vendor. The status of the standard tempers that case without undoing it.</p>
-<p>Every `gen_ai.*` span, metric and attribute is at Development status, the earliest of OpenTelemetry&#x27;s maturity levels, which run through Alpha, Beta and Release Candidate to Stable. Dash0&#x27;s guide, updated in September 2026, notes that only three attributes on a GenAI span are stable, all inherited from the core conventions, and that GenAI attributes can be renamed between releases. On 12 June 2026, in version 1.42.0, the GenAI conventions moved out of the core repository into a separate `semantic-conventions-genai` repository, which covers spans, metrics and events for GenAI clients, MCP and provider-specific conventions. That repository has no tagged release and lists its schema URL as &quot;TODO&quot;.</p>
-<p>The conventions already define agent operations such as `invoke_agent` and `execute_tool`, and an agent calling a tool over MCP emits the same `execute_tool` shape as a direct call. Vendors are converging on them in different ways. Arize maps them into its own OpenInference schema and keeps the originals; LangSmith maps them and flags some as deprecated; Langfuse turns them into generations.</p>
-<div class="article-table-scroll"><table><thead><tr><th>What the status means</th><th>Practical step</th></tr></thead><tbody><tr><td>Attribute names can change without a deprecation window</td><td>Pin the instrumentation library version and record which schema it targets</td></tr><tr><td>Vendors map `gen_ai.*` into their own schemas</td><td>Ask whether the original attributes are kept on export</td></tr><tr><td><span class="bo-chip bo-bends">No stable release yet</span></td><td>Treat OTLP export as the exit route, and test it before you need it</td></tr><tr><td>Agent and MCP spans are defined but not stable</td><td>Check that tool calls and agent steps survive a round trip to a second backend</td></tr></tbody></table></div>
-<p>Our explainer on <a href="/research/what-are-ai-evals/">AI evals</a> covers what the scores attached to these traces should measure.</p>
-<h2 id="what-it-costs-at-volume-a-worked-example">What it costs at volume: a worked example</h2>
-<p>The example is illustrative. A team runs an agent 20,000 times a day, or 600,000 runs in a 30-day month. Each run produces one trace with 10 spans, of which 3 are model calls, plus one quality score. Each run carries about 20 KB of prompt and output data. The calculation uses each vendor&#x27;s mid-tier plan at November 2026 list prices.</p>
-<div class="article-table-scroll"><table><thead><tr><th>Vendor and plan</th><th>Billed quantity</th><th>Calculation</th><th>Monthly list cost</th><th>Retention</th></tr></thead><tbody><tr><td>Langfuse Pro</td><td>7.2 million units (trace, 10 observations and a score per run)</td><td>$199 + 9 × $8 (to 1 million) + 62 × $7 (to 7.2 million)</td><td>$705</td><td>3 years</td></tr><tr><td>Braintrust Pro</td><td>12 GB processed; 600,000 scores</td><td>$249 + 7 GB × $3 + 550 × $1.50</td><td>$1,095</td><td>30 days</td></tr><tr><td>Arize AX Pro</td><td>6 million spans</td><td>$50 + 5.95 million × $0.0008, before any GB charge</td><td>$4,810</td><td>30 days</td></tr><tr><td>LangSmith Plus</td><td>600,000 traces, plus seats at $39</td><td>Per-trace rate not stated on the pricing page</td><td>Ask for a quote</td><td>14 days</td></tr><tr><td>Datadog Pro</td><td>1.8 million LLM spans</td><td>$160 covers 100,000; on-demand rate not stated</td><td>Ask for a quote</td><td>15 days</td></tr></tbody></table></div>
-<p>Three things follow. The cheapest list price here also comes with the longest retention, which supports Langfuse&#x27;s rank. The billing unit drives the answer as much as the rate: Braintrust charges by data and scores, so the same workload with 100 KB per run would add about $144 in data, while scoring every run is the largest line. And at this volume Arize Pro is no longer the right plan; the figure shows why a team would move to Enterprise pricing. Self-hosting Langfuse or Phoenix replaces the licence fee with your own infrastructure and staff cost, which this table does not price.</p>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</title><link href="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/top-5-llm-observability-and-evaluation-platforms/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><link href="/assets/ground-control.css?v=20261116" rel="stylesheet"/><meta content="Langfuse, LangSmith, Arize, Braintrust and Datadog compared on tracing, evals, OpenTelemetry, self-hosting and list price, plus how to move off OpenAI Evals." name="description"/><meta content="Chris Wells" name="author"/><meta content="LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price" name="twitter:title"/><meta content="Langfuse, LangSmith, Arize, Braintrust and Datadog compared on tracing, evals, OpenTelemetry, self-hosting and list price, plus how to move off OpenAI Evals." name="twitter:description"/><meta content="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price" property="og:title"/><meta content="Langfuse, LangSmith, Arize, Braintrust and Datadog compared on tracing, evals, OpenTelemetry, self-hosting and list price, plus how to move off OpenAI Evals." property="og:description"/><meta content="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/" property="og:url"/><meta content="https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/share.png" property="og:image"/><meta content="LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-10-20" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price", "description": "Langfuse, LangSmith, Arize, Braintrust and Datadog compared on tracing, evals, OpenTelemetry, self-hosting and list price, plus how to move off OpenAI Evals.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/", "url": "https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/", "citation": ["https://langfuse.com/pricing", "https://langfuse.com/pricing-self-host", "https://langfuse.com/resources/engineering/migrate-from-openai-evals", "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability", "https://www.langchain.com/pricing", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://arize.com/pricing/", "https://arize.com/docs/ax/get-started/pricing-and-usage", "https://github.com/Arize-ai/phoenix", "https://www.braintrust.dev/pricing", "https://docs.braintrust.dev/integrations/sdk-integrations/opentelemetry/send-traces-and-logs.md", "https://www.datadoghq.com/product/llm-observability/", "https://developers.openai.com/api/docs/deprecations.md", "https://opentelemetry.io/docs/specs/semconv/gen-ai/", "https://github.com/open-telemetry/semantic-conventions-genai", "https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained", "https://humanloop.com/docs/changelog", "https://helicone.ai/blog/joining-mintlify", "https://www.splunk.com/en_us/about-splunk/acquisitions/galileo.html"], "datePublished": "2026-10-20", "image": "https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/share.png", "articleSection": "Operations"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price", "item": "https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the best LLM observability tools in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Our top five are Langfuse, LangSmith, Arize (Phoenix and AX), Braintrust and Datadog LLM Observability. Langfuse wins if you need to self-host; LangSmith if you build on LangChain or LangGraph; Braintrust if evals are the main job; Datadog if you already run Datadog."}}, {"@type": "Question", "name": "Which LLM observability tools can I self-host?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse's MIT-licensed core and Arize Phoenix are free to self-host. LangSmith, Arize AX and Braintrust offer self-hosted or on-prem deployment only on their Enterprise plans. Datadog's page makes no self-hosting offer."}}, {"@type": "Question", "name": "How much does Langfuse cost?", "acceptedAnswer": {"@type": "Answer", "text": "Hobby is free with 50,000 units a month. Core is $29, Pro $199 and Enterprise $2,499 a month, each with 100,000 units, then $8 per 100,000 units, falling to $6 at high volume. Self-hosting the open-source core is free."}}, {"@type": "Question", "name": "What happens to OpenAI Evals?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI gave notice on June 3, 2026 that Evals (dashboard, API and graders) shuts down on November 30, 2026. Export your evals, runs and data while the API still works, then rebuild them as datasets and evaluators elsewhere."}}, {"@type": "Question", "name": "Is the OpenTelemetry GenAI standard stable?", "acceptedAnswer": {"@type": "Answer", "text": "No. The GenAI conventions are still at Development status and moved to their own repository in June 2026, so attribute names can change. Pin your instrumentation versions and test export before you rely on it."}}, {"@type": "Question", "name": "What's the difference between LLM observability and evals?", "acceptedAnswer": {"@type": "Answer", "text": "Observability records what your app actually did: each trace, model call, tool call, cost and latency. Evals score whether the output was good, on test datasets or on live traffic. Every tool here does both; they differ in which they do best."}}, {"@type": "Question", "name": "Which LLM observability tool is cheapest at scale?", "acceptedAnswer": {"@type": "Answer", "text": "In our illustrative example of 600,000 agent runs a month, Langfuse Pro came out cheapest at about $705 a month at list price. Arize AX Pro came out most expensive at about $4,816, because it bills per span. Your result depends on your billing unit, so price your own volume."}}, {"@type": "Question", "name": "How long do these tools keep my traces?", "acceptedAnswer": {"@type": "Answer", "text": "It varies a lot. Langfuse Pro keeps data for 3 years, Braintrust Pro and Arize AX Pro for 30 days, Datadog for 15 days by default, and LangSmith base traces for 14 days. Match retention to your audit cycle before you compare prices."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Review</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <time datetime="2026-10-20">20 October 2026</time> · 12-minute read · Operations</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="top-5-llm-observability-and-evaluation-platforms" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The five LLM observability tools we'd shortlist in November 2026 are Langfuse, LangSmith, Arize (Phoenix and AX), Braintrust and Datadog LLM Observability.</strong> Langfuse is the pick if you must self-host, LangSmith if you build on LangChain, Braintrust if evals are the job, and Datadog if you already pay for Datadog. Arize suits teams that want a free open-source start.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Pick on three questions: can it run in your environment, can you export every trace in OpenTelemetry format, and what does it cost at your real volume. List prices differ by up to seven times on the same workload. If you're on OpenAI Evals, it has been read-only since October 31 and shuts down November 30, 2026: export now.</p>
+<p>This review is based on vendor documentation and public pricing as of November 2026. We haven't run these tools head to head; the "How we'd test it" section says how we would.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tools compared</td>
+<td>Langfuse, LangSmith, Arize, Braintrust, Datadog</td>
+</tr>
+<tr>
+<td>Free to self-host</td>
+<td>Langfuse core (MIT license), Arize Phoenix</td>
+</tr>
+<tr>
+<td>Cheapest paid plan</td>
+<td>Langfuse Core, $29 a month</td>
+</tr>
+<tr>
+<td>Lowest priced at our worked volume (600,000 runs a month)</td>
+<td>Langfuse Pro, about $705 a month at list price</td>
+</tr>
+<tr>
+<td>Shortest default retention</td>
+<td>LangSmith base traces, 14 days</td>
+</tr>
+<tr>
+<td>OpenTelemetry GenAI conventions</td>
+<td>Still at Development status; moved to their own repository in v1.42.0, June 12, 2026</td>
+</tr>
+<tr>
+<td>OpenAI Evals shutdown</td>
+<td>November 30, 2026 (notice given June 3, 2026)</td>
+</tr>
+<tr>
+<td>Prices checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-llm-observability-and-why-do-you-need-a-tool-for-it">What is LLM observability, and why do you need a tool for it?</h2>
+<p>LLM observability means recording what your AI application actually did on each request: the prompt, each model call, each tool call, the output, the cost and the time taken. A "trace" is the full record of one request; a "span" is one step inside it. Evals (evaluations) are the other half: scoring whether the output was any good, either on a fixed test set or on live traffic.</p>
+<p>You need a dedicated tool because ordinary application monitoring tells you a request was slow, not that the answer was wrong. See <a href="/research/what-is-llm-observability/">what LLM observability is</a> and <a href="/research/llm-observability-vs-apm/">how it differs from APM</a>.</p>
+<p><strong>If you already know this:</strong> the real differences are data location, OpenTelemetry export, and the billing unit (Langfuse: traces, observations and scores; Arize: spans plus GB; Braintrust: GB plus scores; Datadog: LLM spans only; LangSmith: traces plus seats).</p>
+<h2 id="how-we-ranked-them">How we ranked them</h2>
+<p>We weighted four things for a 20 to 500 person company that may face a security review:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Criterion</th>
+<th scope="col">Weight</th>
+<th scope="col">What we looked for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Self-hosting and data control</td>
+<td>30%</td>
+<td>Can it run in your cloud, and on which plan</td>
+</tr>
+<tr>
+<td>Open standards</td>
+<td>25%</td>
+<td>OpenTelemetry (OTel) ingest and export, so you can leave</td>
+</tr>
+<tr>
+<td>Agent tracing and evals</td>
+<td>25%</td>
+<td>Nested tool calls, datasets, LLM-as-judge scoring, human review</td>
+</tr>
+<tr>
+<td>Price at production volume</td>
+<td>20%</td>
+<td>List price at 600,000 agent runs a month</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="llm-observability-tools-compared">LLM observability tools compared</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Langfuse</th>
+<th scope="col">LangSmith</th>
+<th scope="col">Arize (Phoenix / AX)</th>
+<th scope="col">Braintrust</th>
+<th scope="col">Datadog LLM Observability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Best for</td>
+<td>Self-hosting, open source</td>
+<td>LangChain and LangGraph teams</td>
+<td>Free open-source start, ML teams</td>
+<td>Eval-first teams</td>
+<td>Teams already on Datadog</td>
+</tr>
+<tr>
+<td>Tracing</td>
+<td>Yes; traces, observations, scores</td>
+<td>Yes</td>
+<td>Yes; Phoenix built on OTel</td>
+<td>Yes</td>
+<td>Yes; only LLM spans billed</td>
+</tr>
+<tr>
+<td>Evals</td>
+<td>Datasets, experiments, LLM-as-judge</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Core product; scores billed</td>
+<td>Unlimited evals on Free and Pro</td>
+</tr>
+<tr>
+<td>OpenTelemetry ingest</td>
+<td>Yes (Java, Go, custom listed)</td>
+<td>Yes, OTLP endpoint</td>
+<td>AX described as OTel compliant; Phoenix built on OTel</td>
+<td>Yes, OTLP endpoint (US and EU)</td>
+<td>Yes, via OTel or HTTP API</td>
+</tr>
+<tr>
+<td>Self-host</td>
+<td>Free (MIT core); Enterprise self-host custom</td>
+<td>Enterprise only (self-hosted or hybrid)</td>
+<td>Phoenix free; AX Enterprise only</td>
+<td>Enterprise only (on-prem or hosted)</td>
+<td>Not offered on product page</td>
+</tr>
+<tr>
+<td>Free tier</td>
+<td>50,000 units, 30-day retention</td>
+<td>1 seat, 5,000 base traces</td>
+<td>AX Free: 25,000 spans, 15 days</td>
+<td>1 GB, 10,000 scores, 14 days</td>
+<td>40,000 LLM spans, 15 days</td>
+</tr>
+<tr>
+<td>Entry paid price</td>
+<td>Core $29/mo; Pro $199/mo</td>
+<td>Plus $39 per seat/mo</td>
+<td>AX Pro $50/mo</td>
+<td>Pro $249/mo</td>
+<td>Pro $160/mo</td>
+</tr>
+<tr>
+<td>Retention on paid plan</td>
+<td>90 days (Core); 3 years (Pro)</td>
+<td>14 days base; 180 days extended (extra fee)</td>
+<td>30 days (AX Pro)</td>
+<td>30 days; up to 180 at $0.50/GB/mo</td>
+<td>15 days; add-ons to 30, 60, 90 days</td>
+</tr>
+<tr>
+<td>Date checked</td>
+<td>Nov 28, 2026</td>
+<td>Nov 28, 2026</td>
+<td>Nov 28, 2026</td>
+<td>Nov 28, 2026</td>
+<td>Nov 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a deeper cost breakdown, see <a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a>. For the two most common finalists, see <a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a>.</p>
+<h2 id="the-five-one-by-one">The five, one by one</h2>
+<h3 id="1-langfuse">1. Langfuse</h3>
+<p><strong>Langfuse is our first pick because its core is open source under the MIT license and free to self-host without limits.</strong> ClickHouse acquired Langfuse on January 16, 2026, and said the core stays fully open source, existing deployments are unaffected, and Langfuse Cloud keeps running.</p>
+<p>Cloud overage is graduated: $8 per 100,000 units up to 1 million, $7 to 10 million, $6.50 to 50 million, $6 above. Enterprise ($2,499 a month, yearly) adds audit logs, SCIM and an uptime SLA; a $300 a month Teams add-on gives Pro enterprise SSO.</p>
+<p><strong>The catch:</strong> on self-hosted, audit logs, data retention policies and SCIM are Enterprise features with custom pricing. Free self-host is not the same as audit-ready self-host.</p>
+<h3 id="2-langsmith">2. LangSmith</h3>
+<p><strong>LangSmith is the natural choice if your agents are built on LangChain or LangGraph.</strong> It also accepts OpenTelemetry traces over OTLP, including on self-hosted deployments.</p>
+<p>Plus includes 10,000 base traces, then pay as you go; the pricing page doesn't state the per-trace rate. Only Enterprise offers self-hosted or hybrid deployment.</p>
+<p><strong>The catch:</strong> base traces are kept 14 days. Extended traces last 180 days for an extra fee the page doesn't list. If your audit cycle is quarterly, budget for extended retention.</p>
+<h3 id="3-arize-phoenix-and-ax">3. Arize (Phoenix and AX)</h3>
+<p><strong>Arize gives you two products: Phoenix, open source and self-hosted, and AX, the managed platform.</strong> Phoenix's README says it's built on OpenTelemetry and deploys with Docker or Kubernetes.</p>
+<p>AX Pro includes 50,000 spans and 10 GB, then bills $0.0008 per extra span and $3 per extra GB automatically.</p>
+<p><strong>The catch:</strong> per-span overage adds up fast for agents that make many calls. See the worked example below.</p>
+<h3 id="4-braintrust">4. Braintrust</h3>
+<p><strong>Braintrust is built around evaluation: datasets, scorers and experiments first, tracing second.</strong> It takes OpenTelemetry traces through a US or EU OTLP endpoint.</p>
+<p>Pro includes 5 GB ($3 per extra GB) and 50,000 scores ($1.50 per extra 1,000), with unlimited users on every plan.</p>
+<p><strong>The catch:</strong> scores are billed. If you score every production trace, scores, not data, drive the bill.</p>
+<h3 id="5-datadog-llm-observability">5. Datadog LLM Observability</h3>
+<p><strong>Datadog makes sense when your infrastructure monitoring already lives there.</strong> It bills only LLM spans; tool, workflow, agent, embedding and retrieval spans are free. It accepts spans via OpenTelemetry or its HTTP API.</p>
+<p><strong>The catch:</strong> the product page makes no self-hosting offer, and on-demand rates above 100,000 spans aren't on the page.</p>
+<h2 id="what-does-it-cost-at-volume-a-worked-example">What does it cost at volume? A worked example</h2>
+<p>This example uses illustrative volumes, not a customer's. Assume 20,000 agent runs a day (600,000 a month). Each run is one trace with 10 spans, 3 of them model calls, one quality score, and about 20 KB of data.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool and plan</th>
+<th scope="col">How we counted it</th>
+<th scope="col">List price per month</th>
+<th scope="col">Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse Pro</td>
+<td>12 units per run = 7.2 million units. $199 + 9 × $8 + 62 × $7</td>
+<td>About $705</td>
+<td>3 years</td>
+</tr>
+<tr>
+<td>Braintrust Pro</td>
+<td>12 GB and 600,000 scores. $249 + 7 × $3 + 550 × $1.50</td>
+<td>About $1,095</td>
+<td>30 days</td>
+</tr>
+<tr>
+<td>Arize AX Pro</td>
+<td>6 million spans, 12 GB. $50 + 5.95 million × $0.0008 + 2 × $3</td>
+<td>About $4,816</td>
+<td>30 days</td>
+</tr>
+<tr>
+<td>Datadog Pro</td>
+<td>1.8 million LLM spans; $160 covers 100,000</td>
+<td>Quote needed</td>
+<td>15 days</td>
+</tr>
+<tr>
+<td>LangSmith Plus</td>
+<td>600,000 traces plus $39 per seat</td>
+<td>Quote needed</td>
+<td>14 days</td>
+</tr>
+</tbody>
+</table></div>
+<p>The billing unit matters more than the headline price: Arize's $50 plan becomes the most expensive here because it charges per span. And retention is part of the price: three years versus 14 days is a bigger gap than the dollars show.</p>
+<h2 id="how-do-you-move-off-openais-hosted-evals">How do you move off OpenAI's hosted Evals?</h2>
+<p><strong>OpenAI gave notice on June 3, 2026 that Evals (the dashboard, API and graders for eval workflows) shuts down on November 30, 2026.</strong> Langfuse's migration guide says existing evals went read-only on October 31, 2026. OpenAI's own recommended replacement is Promptfoo. The Reusable Prompts API (<code>/v1/prompts</code>) and Agent Builder shut down the same day.</p>
+<p>The urgent part is export: the export scripts need the API, so once it's gone, so is your history. Then rebuild:</p>
+<ol>
+<li><strong>Datasets.</strong> Each eval row becomes a dataset item. Prompt inputs go to the input field; grader reference values go to the expected output.</li>
+<li><strong>Graders.</strong> String-check and Python graders become code evaluators. Label-model and score-model graders become LLM-as-judge evaluators. Text similarity becomes a library scorer.</li>
+<li><strong>Runs.</strong> The prompt template becomes a managed prompt; runs become experiments you can compare side by side.</li>
+<li><strong>Production.</strong> Replace evals on stored completions with live evaluators on traces, and gate releases in CI on regressions.</li>
+</ol>
+<p>That mapping comes from Langfuse's guide; the same shape works in Braintrust or LangSmith. For a full list of replacements, see <a href="/research/openai-evals-alternatives/">OpenAI Evals alternatives</a>.</p>
+<h2 id="where-does-the-opentelemetry-genai-standard-stand">Where does the OpenTelemetry GenAI standard stand?</h2>
+<p><strong>It's usable but not stable.</strong> OpenTelemetry's GenAI semantic conventions (the agreed attribute names, like <code>gen_ai.*</code>, for model calls) moved to their own repository in v1.42.0 on June 12, 2026. Dash0's September 2026 guide reports every <code>gen_ai.*</code> attribute is still at Development, so names can change between releases without a deprecation window.</p>
+<p>Pin your instrumentation versions, test export to a second backend early, and treat "OTel support" in a sales deck as a question. Many teams also route model calls through a gateway that emits traces; see <a href="/research/best-llm-gateways/">the best LLM gateways</a>.</p>
 <h2 id="gone-folded-in-or-left-out">Gone, folded in, or left out</h2>
-<p><strong>Humanloop.</strong> Its changelog announced &quot;Humanloop joins Anthropic&quot; and the platform was sunset on 8 September 2025, after which its data became permanently inaccessible.</p>
-<p><strong>Helicone.</strong> Acquired by Mintlify, announced 3 March 2026. Helicone says its services &quot;will remain live for the foreseeable future in maintenance mode&quot;, with security fixes and new models still shipping, and Mintlify is helping customers migrate.</p>
-<p><strong>Galileo.</strong> Cisco has completed its acquisition, and Splunk now sells it as &quot;Galileo, now Splunk Agent Observability&quot;.</p>
-<p><strong>W&amp;B Weave.</strong> Now part of CoreWeave, a GPU cloud; its roadmap may follow that business.</p>
-<p><strong>PromptLayer.</strong> Strong on prompt management, narrower on full observability.</p>
-<p>Analysts are catching up. Gartner published its first <em>Market Guide for AI Evaluation and Observability Platforms</em> on 2 February 2026, and, as quoted by Comet, predicted that 60% of software engineering teams will adopt such platforms by 2028, up from 18% in 2025. The Humanloop case is the strongest argument for the export test below: a vendor that closes can take three years of records with it.</p>
-<h2 id="buyer-s-checklist">Buyer&#x27;s checklist</h2>
-<p>Three questions for any vendor. Can we run it entirely inside our own environment, and what features do we lose? If we leave, can we export every trace in OpenTelemetry format? Show us one agent run with its tool calls and the human approval, on one screen.</p>
-<p>The checklist below turns those questions into a test you can run in a two-week trial. Our pieces on <a href="/research/top-5-ai-governance-and-audit-trail-tools/">governance and audit trail tools</a> and on <a href="/research/reviewer-minutes-per-useful-decision/">reviewer minutes per useful decision</a> cover what happens to the record after it leaves the observability layer.</p>
-<section class="lowob-takeaways" aria-labelledby="archive-top-5-llm-observability-and-evaluation-platforms-takeaways"><h2 id="archive-top-5-llm-observability-and-evaluation-platforms-takeaways">lowob takeaways</h2><ul><li><strong>Langfuse ranks first for regulated teams that must self-host.</strong> Check which controls, such as audit logs, sit in the paid self-hosted edition.</li><li><strong>Self-hosting is an Enterprise line item everywhere else.</strong> Datadog does not offer it.</li><li><strong>OpenTelemetry is the exit route, not yet a guarantee.</strong> The GenAI conventions are at Development status; pin versions and test export.</li><li><strong>Price the workload, not the plan.</strong> Units, spans, traces and gigabytes give very different bills for the same agent.</li><li><strong>Retention is a compliance question.</strong> Fourteen days suits debugging; a supervisor needs the review cycle covered.</li></ul></section>
-<aside class="bo-gateway" aria-label="Gateway checklist"><span class="bo-label">Gateway card</span><h3>Before you sign an observability contract</h3><ul><li>A self-hosted or in-region deployment option, with the list of features it lacks</li><li>An OTLP export of a full agent run, re-imported into a second backend, with tool calls intact</li><li>One agent run showing tool calls and the human approval on one screen</li><li>Retention at your plan level that covers your review and audit cycle</li><li>A monthly cost calculated on your own runs, spans and data volume, including overage</li><li>A written answer on data residency, certifications for the deployment you will use, and what happens to your data if the product is sold or closed</li></ul></aside>
-<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is the best LLM observability platform for regulated companies?</h3><p>Langfuse ranks first because its core is open source and free to self-host, it accepts OpenTelemetry traces and records agent and tool steps. Check that audit logs and retention controls are in the paid self-hosted edition.</p><h3>How much does Langfuse cost?</h3><p>Hobby is free; Core is $29, Pro $199 and Enterprise $2,499 a month, each with 100,000 units, then $8 per 100,000 units falling to $6 at volume, as listed in November 2026. Self-hosting the open-source core is free.</p><h3>Is the OpenTelemetry GenAI semantic convention stable?</h3><p>No. As of November 2026 the GenAI conventions are at Development status and moved to a separate repository in June 2026 with no tagged release. Pin your instrumentation version and test export.</p><h3>What happened to Humanloop and Helicone?</h3><p>Humanloop joined Anthropic and its platform was sunset on 8 September 2025. Helicone was acquired by Mintlify, announced 3 March 2026, and runs in maintenance mode.</p></section>
-<!--gc-listing--><section class="gc-listing" aria-labelledby="gc-listing-h"><div><span>LISTED HERE, OR SHOULD BE?</span><h2 id="gc-listing-h">Tell us what is new.</h2><p>Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.</p></div><form class="gc-listing-form" action="https://formspree.io/f/myeyngpb" method="POST"><input type="hidden" name="form_type" value="Listing submission"><input type="hidden" name="_subject" value="New listing submission"><input type="hidden" name="page" value="/research/top-5-llm-observability-and-evaluation-platforms/"><label>Your email<input name="email" type="email" autocomplete="email" required placeholder="you@company.com"></label><label>Company, programme or event<input name="listing" required placeholder="Name"></label><label>What is it<select name="type"><option>Product or tool</option><option>Event</option><option>Grant or programme</option><option>Fundraising date or deadline</option><option>Something else</option></select></label><label>Link<input name="link" type="url" placeholder="https://"></label><label class="wide">What should we know?<textarea name="message" rows="3" required placeholder="What it does, what changed, dates or terms, and where we can verify it"></textarea></label><button type="submit">Send for review</button></form></section><!--/gc-listing--><section class="kol-sources archive-sources" aria-labelledby="archive-top-5-llm-observability-and-evaluation-platforms-sources"><h2 id="archive-top-5-llm-observability-and-evaluation-platforms-sources">Sources and notes</h2><ul><li><a href="https://langfuse.com/pricing.md" target="_blank" rel="noopener noreferrer">Langfuse, Pricing</a>, accessed 16 November 2026. Vendor pricing page.</li><li><a href="https://langfuse.com/pricing-self-host.md" target="_blank" rel="noopener noreferrer">Langfuse, Self-hosted pricing</a>, accessed 16 November 2026. Vendor page; Enterprise and Government prices not published.</li><li><a href="https://langfuse.com/enterprise.md" target="_blank" rel="noopener noreferrer">Langfuse, Enterprise</a>, accessed 16 November 2026. Vendor page; customer testimonials are vendor-selected.</li><li><a href="https://langfuse.com/resources/engineering/opentelemetry-languages.md" target="_blank" rel="noopener noreferrer">Langfuse, OpenTelemetry languages guide</a>, accessed 16 November 2026. Vendor documentation.</li><li><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability" target="_blank" rel="noopener noreferrer">ClickHouse, ClickHouse welcomes Langfuse</a>, 16 January 2026. Acquirer&#x27;s announcement; commitments are statements of intent.</li><li><a href="https://www.langchain.com/pricing" target="_blank" rel="noopener noreferrer">LangChain, Pricing</a>, accessed 16 November 2026. Vendor pricing page; per-trace rates not stated.</li><li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry" target="_blank" rel="noopener noreferrer">LangChain, Trace with OpenTelemetry</a>, accessed 16 November 2026. Vendor documentation.</li><li><a href="https://www.langchain.com/langsmith/observability" target="_blank" rel="noopener noreferrer">LangChain, LangSmith observability</a>, accessed 16 November 2026. Vendor product page.</li><li><a href="https://arize.com/docs/ax/get-started/pricing-and-usage" target="_blank" rel="noopener noreferrer">Arize, AX pricing and usage</a>, accessed 16 November 2026. Vendor documentation; overage rates not clearly assigned to a plan.</li><li><a href="https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/" target="_blank" rel="noopener noreferrer">Arize, Arize AX adds native support for OpenTelemetry GenAI semantic conventions</a>, 11 August 2026. Vendor announcement.</li><li><a href="https://arize.com/docs/phoenix/release-notes/05-2026/05-15-2026-otel-semconv-conversion.md" target="_blank" rel="noopener noreferrer">Arize, Phoenix release note: OTel semconv conversion</a>, 15 May 2026. Vendor release note.</li><li><a href="https://braintrust.dev/pricing" target="_blank" rel="noopener noreferrer">Braintrust, Pricing</a>, accessed 16 November 2026. Vendor pricing page; plan coverage of SOC 2 not clear.</li><li><a href="https://braintrust.dev/docs/integrations/sdk-integrations/opentelemetry" target="_blank" rel="noopener noreferrer">Braintrust, OpenTelemetry integration</a>, accessed 16 November 2026. Vendor documentation.</li><li><a href="https://datadoghq.com/product/llm-observability" target="_blank" rel="noopener noreferrer">Datadog, Agent Observability</a>, accessed 16 November 2026. Vendor product page; on-demand and add-on rates not stated.</li><li><a href="https://github.com/open-telemetry/semantic-conventions-genai" target="_blank" rel="noopener noreferrer">OpenTelemetry, semantic-conventions-genai repository</a>, accessed 16 November 2026. Primary standards repository; no tagged release.</li><li><a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained" target="_blank" rel="noopener noreferrer">Dash0, OpenTelemetry GenAI semantic conventions explained</a>, updated September 2026. Observability vendor&#x27;s guide; source for the stability detail and the 12 June 2026 move.</li><li><a href="https://humanloop.com/docs/changelog" target="_blank" rel="noopener noreferrer">Humanloop, Changelog</a>, 13 August 2025. Vendor sunset notice.</li><li><a href="https://helicone.ai/blog/joining-mintlify" target="_blank" rel="noopener noreferrer">Helicone, Helicone joins Mintlify</a>, 3 March 2026. Vendor announcement.</li><li><a href="https://www.splunk.com/en_us/about-splunk/acquisitions/galileo.html" target="_blank" rel="noopener noreferrer">Splunk, Galileo acquisition</a>, accessed 16 November 2026. Acquirer&#x27;s page; closing date not stated.</li><li><a href="https://www.comet.com/site/blog/gartner-market-guide-february2026/" target="_blank" rel="noopener noreferrer">Comet, Comet recognized in 2026 Gartner Market Guide</a>, February 2026. Vendor blog quoting Gartner; we did not open the Gartner report itself.</li><li>The ranking weights, side-by-side table, worked example and checklist are <strong>lowob</strong>&#x27;s analysis. The example&#x27;s volumes and data sizes are assumptions.</li></ul></section>
-<nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul><li><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a></li><li><a href="/research/llm-observability-vs-apm/">LLM Observability vs Application Monitoring</a></li><li><a href="/research/what-is-an-ai-audit-trail/">What Is an AI Audit Trail?</a></li><li><a href="/research/top-5-ai-governance-and-audit-trail-tools/">Top 5 AI Governance and Audit-Trail Tools</a></li><li><a href="/research/rag-vs-fine-tuning/">RAG vs Fine-Tuning: Which One Your Use Case Needs</a></li></ul></nav>
-<aside class="research-next-action archive-next-action" aria-label="Next move"><h2>Next move</h2><p>Take one week of your own agent runs and count traces, spans, model calls, scores and gigabytes. Price that workload on your two shortlisted vendors at list price, then ask each to export one full run in OpenTelemetry format and load it into the other.</p><a href="/contact/">Start a conversation</a></aside></div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#how-we-ranked">How we ranked</a></li><li><a href="#the-list">The list</a></li><li><a href="#side-by-side">Side by side</a></li><li><a href="#where-the-opentelemetry-genai-standard-stands">Where the OpenTelemetry GenAI standard stands</a></li><li><a href="#what-it-costs-at-volume-a-worked-example">What it costs at volume: a worked example</a></li><li><a href="#gone-folded-in-or-left-out">Gone, folded in, or left out</a></li><li><a href="#buyer-s-checklist">Buyer&#x27;s checklist</a></li><li><a href="#archive-top-5-llm-observability-and-evaluation-platforms-takeaways"><strong>lowob</strong> takeaways</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#archive-top-5-llm-observability-and-evaluation-platforms-sources">Sources and notes</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/llm-observability-vs-apm/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">LLM Observability vs Application Monitoring</span></a><a href="/research/what-is-an-ai-audit-trail/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">What Is an AI Audit Trail?</span></a><a href="/research/what-are-ai-evals/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="toc-featured-title">What Are AI Evals?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-llm-observability/" style="--next-signal:#39FF14"><div><h2>What Is LLM Observability?</h2><p>Read next in lowob research</p></div></a><nav class="detail-system" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/">Services</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=4" defer></script><script src="/assets/scroll-reveal.js?v=6" defer></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer></script></body></html>
+<ul>
+<li><strong>Humanloop</strong> sunset its platform on September 8, 2025.</li>
+<li><strong>Helicone</strong> joined Mintlify on March 3, 2026 and stays live in maintenance mode, with security updates, new model support and fixes.</li>
+<li><strong>Galileo</strong> is now part of Cisco and sold as Splunk Agent Observability.</li>
+</ul>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>We'd run the same agent against all five for two weeks:</p>
+<ul>
+<li>[ ] Instrument once with OpenTelemetry, send to each backend, note what breaks.</li>
+<li>[ ] Check one multi-step run shows tool calls, cost and human approval on one screen.</li>
+<li>[ ] Run 200 eval cases through one LLM-as-judge scorer.</li>
+<li>[ ] Export all traces and re-import to a second tool.</li>
+<li>[ ] Compare the invoice estimate with our own unit count.</li>
+</ul>
+<h2 id="verdict-by-use-case">Verdict by use case</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">If you need</th>
+<th scope="col">Pick</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data in your own cloud on a budget</td>
+<td>Langfuse</td>
+<td>MIT core, free self-host, 3-year retention on Pro cloud</td>
+</tr>
+<tr>
+<td>LangChain or LangGraph agents</td>
+<td>LangSmith</td>
+<td>Native integration; OTLP ingest too</td>
+</tr>
+<tr>
+<td>Free open-source start, ML team</td>
+<td>Arize Phoenix</td>
+<td>Self-hosted, built on OTel; upgrade path to AX</td>
+</tr>
+<tr>
+<td>Evals as the main job</td>
+<td>Braintrust</td>
+<td>Eval-first design, unlimited users</td>
+</tr>
+<tr>
+<td>One pane with your infrastructure</td>
+<td>Datadog</td>
+<td>Only LLM spans billed; existing dashboards and alerts</td>
+</tr>
+</tbody>
+</table></div>
+<p>Not for you: if you make fewer than a few thousand model calls a month, the free tiers of Langfuse or Phoenix are enough, and none of the paid plans earns its keep yet.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>If you use OpenAI Evals, export everything today. The API shuts down November 30, 2026, and the export scripts need it.</li>
+<li>Count your real units: traces, spans, model calls and scores per run, and KB per run.</li>
+<li>Price that volume in two tools' own units, not their headline plan.</li>
+<li>Instrument with OpenTelemetry, pinned, so switching costs a config change.</li>
+<li>Set retention to match your audit or review cycle, then confirm the plan covers it.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What are the best LLM observability tools in 2026?</h3><p>
+Our top five are Langfuse, LangSmith, Arize (Phoenix and AX), Braintrust and Datadog LLM Observability. Langfuse wins if you need to self-host; LangSmith if you build on LangChain or LangGraph; Braintrust if evals are the main job; Datadog if you already run Datadog.</p><h3>Which LLM observability tools can I self-host?</h3><p>
+Langfuse's MIT-licensed core and Arize Phoenix are free to self-host. LangSmith, Arize AX and Braintrust offer self-hosted or on-prem deployment only on their Enterprise plans. Datadog's page makes no self-hosting offer.</p><h3>How much does Langfuse cost?</h3><p>
+Hobby is free with 50,000 units a month. Core is $29, Pro $199 and Enterprise $2,499 a month, each with 100,000 units, then $8 per 100,000 units, falling to $6 at high volume. Self-hosting the open-source core is free.</p><h3>What happens to OpenAI Evals?</h3><p>
+OpenAI gave notice on June 3, 2026 that Evals (dashboard, API and graders) shuts down on November 30, 2026. Export your evals, runs and data while the API still works, then rebuild them as datasets and evaluators elsewhere.</p><h3>Is the OpenTelemetry GenAI standard stable?</h3><p>
+No. The GenAI conventions are still at Development status and moved to their own repository in June 2026, so attribute names can change. Pin your instrumentation versions and test export before you rely on it.</p><h3>What's the difference between LLM observability and evals?</h3><p>
+Observability records what your app actually did: each trace, model call, tool call, cost and latency. Evals score whether the output was good, on test datasets or on live traffic. Every tool here does both; they differ in which they do best.</p><h3>Which LLM observability tool is cheapest at scale?</h3><p>
+In our illustrative example of 600,000 agent runs a month, Langfuse Pro came out cheapest at about $705 a month at list price. Arize AX Pro came out most expensive at about $4,816, because it bills per span. Your result depends on your billing unit, so price your own volume.</p><h3>How long do these tools keep my traces?</h3><p>
+It varies a lot. Langfuse Pro keeps data for 3 years, Braintrust Pro and Arize AX Pro for 30 days, Datadog for 15 days by default, and LangSmith base traces for 14 days. Match retention to your audit cycle before you compare prices.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Count one day of your agent's traffic in traces, spans and scores, then price it in <a href="/research/llm-observability-pricing-compared/">our observability pricing comparison</a>. If you're leaving OpenAI Evals, start with <a href="/research/openai-evals-alternatives/">OpenAI Evals alternatives</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: verified all prices, retention, overage tiers and dates against vendor pages; updated OpenAI Evals wording to reflect read-only status and imminent shutdown; added two FAQs (cheapest at scale, retention) so FAQ and front matter match at 8; added visual direction.</li>
+<li>2026-11-28: New title; comparison table (tracing, evals, OTel, self-host, price, date checked); section on moving off OpenAI hosted Evals; Arize GB charge added to worked example; Galileo status updated; links to pricing comparison, Langfuse vs LangSmith, gateways and Evals alternatives; FAQ expanded from search queries.</li>
+<li>2026-11-16: Prices checked.</li>
+<li>2026-10-20: Published.</li>
+</ul>
+<!--gc-listing--><section class="gc-listing" aria-labelledby="gc-listing-h"><div><span>LISTED HERE, OR SHOULD BE?</span><h2 id="gc-listing-h">Tell us what is new.</h2><p>Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.</p></div><form class="gc-listing-form" action="https://formspree.io/f/myeyngpb" method="POST"><input type="hidden" name="form_type" value="Listing submission"><input type="hidden" name="_subject" value="New listing submission"><input type="hidden" name="page" value="/research/top-5-llm-observability-and-evaluation-platforms/"><label>Your email<input name="email" type="email" autocomplete="email" required placeholder="you@company.com"></label><label>Company, programme or event<input name="listing" required placeholder="Name"></label><label>What is it<select name="type"><option>Product or tool</option><option>Event</option><option>Grant or programme</option><option>Fundraising date or deadline</option><option>Something else</option></select></label><label>Link<input name="link" type="url" placeholder="https://"></label><label class="wide">What should we know?<textarea name="message" rows="3" required placeholder="What it does, what changed, dates or terms, and where we can verify it"></textarea></label><button type="submit">Send for review</button></form></section><!--/gc-listing--><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://langfuse.com/pricing">Langfuse: Pricing</a></li>
+<li><a href="https://langfuse.com/pricing-self-host">Langfuse: Self-hosted pricing</a></li>
+<li><a href="https://langfuse.com/resources/engineering/migrate-from-openai-evals">Langfuse: Migrate from OpenAI Evals</a></li>
+<li><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse: ClickHouse welcomes Langfuse (Jan 16, 2026)</a></li>
+<li><a href="https://www.langchain.com/pricing">LangChain: LangSmith pricing</a></li>
+<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangChain docs: Trace with OpenTelemetry</a></li>
+<li><a href="https://arize.com/pricing/">Arize: Pricing</a></li>
+<li><a href="https://arize.com/docs/ax/get-started/pricing-and-usage">Arize docs: AX pricing and usage</a></li>
+<li><a href="https://github.com/Arize-ai/phoenix">Arize Phoenix on GitHub</a></li>
+<li><a href="https://www.braintrust.dev/pricing">Braintrust: Pricing</a></li>
+<li><a href="https://docs.braintrust.dev/integrations/sdk-integrations/opentelemetry/send-traces-and-logs.md">Braintrust docs: Send traces and logs with OpenTelemetry</a></li>
+<li><a href="https://www.datadoghq.com/product/llm-observability/">Datadog: LLM Observability</a></li>
+<li><a href="https://developers.openai.com/api/docs/deprecations.md">OpenAI: Deprecations</a></li>
+<li><a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/">OpenTelemetry: GenAI semantic conventions</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai">OpenTelemetry: semantic-conventions-genai repository</a></li>
+<li><a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained">Dash0: OpenTelemetry GenAI semantic conventions explained (Sep 2026)</a></li>
+<li><a href="https://humanloop.com/docs/changelog">Humanloop: Changelog</a></li>
+<li><a href="https://helicone.ai/blog/joining-mintlify">Helicone: Helicone joins Mintlify (Mar 3, 2026)</a></li>
+<li><a href="https://www.splunk.com/en_us/about-splunk/acquisitions/galileo.html">Splunk: Galileo acquisition</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-llm-observability-and-why-do-you-need-a-tool-for-it">What is LLM observability, and why do you need a tool for it?</a></li><li><a href="#how-we-ranked-them">How we ranked them</a></li><li><a href="#llm-observability-tools-compared">LLM observability tools compared</a></li><li><a href="#the-five-one-by-one">The five, one by one</a></li><li><a href="#what-does-it-cost-at-volume-a-worked-example">What does it cost at volume? A worked example</a></li><li><a href="#how-do-you-move-off-openais-hosted-evals">How do you move off OpenAI's hosted Evals?</a></li><li><a href="#where-does-the-opentelemetry-genai-standard-stand">Where does the OpenTelemetry GenAI standard stand?</a></li><li><a href="#gone-folded-in-or-left-out">Gone, folded in, or left out</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#verdict-by-use-case">Verdict by use case</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

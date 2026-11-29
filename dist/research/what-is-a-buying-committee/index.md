@@ -1,100 +1,218 @@
-# What Is a Buying Committee?
+# What Is a Buying Committee? Roles, Size and How AI Research Is Changing It
 
 Source: https://lowob.com/research/what-is-a-buying-committee/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-13 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-13
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: A buying committee, also called a buying group or buying centre, is everyone at a customer who takes part in a purchase decision. Academic work since the 1960s and recent analyst surveys agree it is larger and more conflicted than sellers assume: Forrester found 13 people on average in 2024. For a commercial team the practical step is to record the committee on each opportunity, by role, and to sell to its consensus.
+> Summary: A buying committee is everyone who shapes a B2B purchase. The roles, how big it is in 2026 surveys, how AI research changes it, and how to map one.
 
-A buying committee is the group of people at a customer organisation who take part in deciding a business-to-business purchase: those who use, evaluate, fund, approve and contract for it. Researchers call it the buying centre; Gartner and Forrester call it the buying group. Recent surveys put it at 5 to 16 people, and conflict within it is common.
+<section id="answer">
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
+**A buying committee is the group of people at a customer who shape a B2B purchase: the ones who use, evaluate, fund, approve and contract for it.** Forrester's 2026 research puts the typical decision at 13 internal stakeholders plus nine outside influencers. Most members now research with AI before they speak to a seller, so you have to sell to a group you mostly can't see.
 
-## What a buying committee means
+</section>
 
-Few B2B purchases are made by one person. A software tool is used by one team, assessed by IT, paid from another budget, reviewed by legal and approved by an executive. Any of them can stop it.
+**IN SHORT:** Assume a group, not a buyer. Committees are large, they often disagree, and they get bigger when the product touches AI. Map the roles on every opportunity, give the group content that helps it agree, and make sure what AI assistants say about you is accurate, because that's where the committee starts.
 
-The concept comes from organisational buying research. Frederick Webster and Yoram Wind's 1972 paper in the *Journal of Marketing* modelled industrial buying as "an organizational decision-making process". It set out a concept of roles within the buying centre that later researchers extended. In 1982 Wind and Robertson proposed a sixth, "pin" role to manage interaction inside and outside the group. Wesley Johnston and Thomas Bonoma's 1981 study in the same journal measured real buying centres across 31 firms and 62 purchases, using 241 interviews.
+## Key facts
 
-"Buying centre" is the academic term, "buying group" the analysts' and "buying committee" the sellers'. They describe the same thing, though a formal committee is only one form it takes.
+| | |
+| --- | --- |
+| Typical size, Forrester 2026 | 13 internal stakeholders and 9 external influencers per decision |
+| With genAI features in the purchase | 14 on average, against 7 without (Forrester, 2026) |
+| Range, Gartner 2025 | 5 to 16 people across up to four functions (632 buyers) |
+| Buyer teams showing unhealthy conflict | 74% (Gartner, May 2025) |
+| Buyers who used GenAI on a recent purchase | 45% (Gartner, March 2026, 646 buyers) |
+| Buyers who prefer to check AI insights with a rep | 69% (Gartner, May 2026) |
+| Procurement as a decision-maker | 53% of buying cycles (Forrester, 2026) |
+| Average buying cycle | 10.1 months in 2025, down from 11.3 in 2024 (6sense) |
+| Last checked | November 28, 2026 |
 
-## How large it is
+## What does buying committee mean?
+
+A buying committee is everyone at the customer who takes part in deciding a purchase. Not just the person who signs, but the people who use it, test it, fund it, approve it and negotiate the contract.
+
+The idea is old. Webster and Wind's 1972 model described organizational buying as a decision-making process involving many people, not a single purchaser. Johnston and Bonoma measured real buying centers across 31 firms and 62 purchases in 1981. The labels differ by audience:
+
+- **Buying center:** the academic term.
+- **Buying group:** what Gartner and Forrester say.
+- **Buying committee:** what most sales teams say.
+
+They describe the same thing. The committee is rarely a formal body with a member list. It's whoever turns up with an opinion, and part of your job is finding out who that is.
+
+## Who is on a buying committee? The roles
+
+Six roles show up in almost every mid-size B2B purchase. One person can hold two roles, and on large deals one role can be a whole team.
+
+| Role | What they care about | What they ask AI before meeting you | Record in CRM | Warning sign |
+| --- | --- | --- | --- | --- |
+| **Economic buyer** | Return and risk to the budget | "What does this category cost and what's the payback?" | Name, budget, decision date | Never met by the seller |
+| **Champion** | Solving their own problem, and looking good doing it | "Which vendors solve this, and who's best for a team like ours?" | Name, internal case, who they report to | Can't name the approver |
+| **Users** | Workload and fit with how they work | "What do reviewers complain about?" | Name, requirements | No user has seen the product |
+| **IT and security** | Integration, data handling, access | "Does this vendor have SOC 2? Where is data stored?" | Name, review status | Review not started this quarter |
+| **Procurement** | Terms, price, supplier risk | "What's a fair price? What are the alternatives?" | Name, process, timeline | Process discovered at the last minute |
+| **Legal** | Liability and contract terms | "What should we push back on in this contract?" | Name, redline status | Redlines arrive after the close date |
+
+The "ask AI" column is our illustration of the kind of question each role brings, not survey data. The point is that every role now arrives with an answer already formed.
+
+Two roles are getting more weight. Forrester's 2026 research found procurement in a decision-making role in 53% of buying cycles and C-suite leaders in 68%. G2's 2025 survey found departmental leaders and end-user champions both gaining decision power year over year, by 6 and 5 percentage points.
+
+## How big is a buying committee?
+
+Bigger than most pipelines assume. Forrester's latest figure is 13 internal stakeholders and nine external influencers per decision. But surveys disagree, and the reasons matter.
 
 | Source | Year | Finding | Sample |
 | --- | --- | --- | --- |
-| Johnston and Bonoma, *Journal of Marketing* | 1981 | Size grows with purchase importance, complexity and formalisation; services involve fewer people than capital equipment | 31 firms, 62 purchases |
-| Gartner, buyer enablement research | Undated | Typical group of six to ten stakeholders | More than 250 B2B customers |
-| Forrester, State of Business Buying | 2024 | 13 people on average; 89% of purchases involve two or more departments | Not stated in the release |
-| Gartner, sales survey | 2025 | 5 to 16 people across up to four functions | 632 B2B buyers |
+| Johnston and Bonoma | 1981 | Size grows with the purchase's importance, complexity and formality | 31 firms, 62 purchases |
+| Gartner, buyer enablement | Undated | Typically six to ten stakeholders | More than 250 B2B customers |
+| Forrester, State of Business Buying | 2024 | 13 on average; 89% of purchases involve two or more departments | Not stated in the release |
+| Gartner, sales survey | 2025 | 5 to 16 people across up to four functions | 632 buyers, surveyed August to September 2024 |
+| G2, Buyer Behavior Report | 2025 | Software groups of 3 to 4 becoming more prominent; 5 to 8 used to be most common | 1,169 decision-makers, April 2025 |
+| Forrester, State of Business Buying | 2026 | 13 internal plus 9 external; 14 with genAI features vs 7 without | Nearly 18,000 buyers |
 
-Samples and definitions differ, but the direction is consistent: more people than a seller usually meets, from more than one department.
+Why the numbers don't line up:
 
-## Why it matters for a commercial team
+- **Who counts.** Forrester counts everyone who influences the decision, including outsiders. A count of formal approvers will be smaller.
+- **What's being bought.** G2 surveys software buyers, where a single department can often buy on its own. Gartner and Forrester cover wider purchases.
+- **Complexity.** Every source agrees size rises with the stakes. Forrester says both its figures rise for complex or strategic purchases.
 
-**Consensus is the hard part.** Gartner's May 2025 release defines unhealthy conflict as members having "conflicting objectives", disagreeing on the best course of action, or being overruled by external decision-makers. It found that content tailored to the group's shared needs improved consensus by 20%, while content focused only on individual relevance reduced it by 59%. Messaging each person separately can pull the group apart, which is the argument of [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/): give each role a reason to agree to one position.
+If you already know this: don't plan on the average. Plan on your own. Count the people who appeared on your last ten won deals and your last ten lost ones. The gap between the two numbers is usually more useful than any survey.
 
-**Single-threaded deals are fragile.** A deal with one engaged contact depends on that person's influence and tenure. [Revenue intelligence](https://lowob.com/research/what-is-revenue-intelligence/) tools flag it as a risk.
+## How does AI research change the buying committee?
 
-**Scoring should follow the group.** The case for scoring accounts rather than individual leads is set out in [Lead Scoring vs Account Scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/).
+It moves the early work out of your sight. Committee members now ask AI assistants to summarize reviews, compare vendors and draft the shortlist before anyone books a call. By the time a seller meets the group, much of the framing is done.
 
-In **lowob**'s model the committee is data in the store, attached to the opportunity as contact roles. Who approved, who objected hardest and who was never reached also feed win-loss reviews and the deal's decision record.
+![Your company's content and reps on the left, AI assistants in the middle summarizing and shortlisting, and a buying committee of six roles on the right, with 13 internal and 9 external people per Forrester. A dashed line shows 69% of buyers checking AI answers with a sales rep.](https://lowob.com/research/what-is-a-buying-committee/lowob-committee-ai-layer.svg)
 
-## How to map a buying committee
+What the 2025 and 2026 surveys show:
 
-An illustrative role map for a mid-size services purchase. Role names vary by framework; [MEDDICC](https://lowob.com/research/what-is-meddicc/), for example, names an economic buyer and a champion.
+| Finding | Source |
+| --- | --- |
+| 94% of business buyers report using AI during their buying process | Forrester blog, January 2026 |
+| GenAI tools were the most cited meaningful interaction type for researching purchases | Forrester via Digital Commerce 360, January 2026 |
+| 45% used GenAI on a recent purchase, mainly to gather vendor and product information | Gartner, March and May 2026 |
+| 63% used AI during their purchase journey; 94% of those fact-check its answers at least some of the time | TrustRadius 2026, 1,862 technology buyers |
+| 94% of buyers used LLMs to summarize reviews or analyze data | 6sense, November 2025 |
+| 29% start software research on tools like ChatGPT more often than on Google | G2, May 2025 |
 
-| Role | What they care about | What to record in the CRM | Warning sign |
+The headline numbers range from 45% to 94% because the questions differ: "used AI at some point" catches far more people than "used GenAI on a recent purchase." Either way, AI is now a normal part of how committees research.
+
+Four effects matter for sellers:
+
+1. **The shortlist forms earlier.** 6sense found first contact moved from 69% of the way through the journey to 61%, and the vendor buyers favored before first contact won about 80% of the time. If you aren't in the AI answer, you may not be on the list.
+2. **Members arrive with different answers.** Each person asks their own assistant their own question. Procurement gets a price comparison; IT gets a security summary. That can widen disagreement instead of narrowing it.
+3. **Trust in AI answers is limited.** Gartner found 69% of buyers prefer to validate AI-generated insights with sales reps, and 51% said they're more likely to meet misleading information from GenAI. Forrester found 20% felt less confident after hitting inaccurate AI information, and procurement felt it most, at 28%. That's your opening: be the source that checks out.
+4. **AI purchases bring more people.** Forrester found buying groups for purchases with genAI features averaged 14 people, against seven without. When a product touches data and risk, security, legal and compliance all want a seat.
+
+What hasn't changed: Gartner's 2026 survey found buyers used an average of seven information sources, and TrustRadius found 74% still use reviews. AI is one more source the committee consults, not a replacement for the others.
+
+## Why does the committee matter for your pipeline?
+
+Because committees disagree, and disagreement kills deals more often than competitors do. Gartner's 2025 survey found 74% of buyer teams showed unhealthy conflict during the decision.
+
+The same survey shows what helps:
+
+- Content built around the group's shared needs raised consensus by 20%.
+- Content aimed only at individuals had a 59% negative effect on consensus.
+- Groups that reached consensus were 2.5 times as likely to report a high-quality deal.
+
+Three practical consequences:
+
+- **Single-threaded deals are fragile.** If one contact is your only link, the deal dies when they change jobs, lose an argument or go quiet.
+- **Score accounts, not leads.** One engaged person is a signal; three roles engaged is a deal. See [lead scoring vs account scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/).
+- **Sell to agreement.** Your job is less to persuade one champion and more to help the group reach a decision it can defend.
+
+## How do you map a buying committee? A worked example
+
+**Illustrative example.** A 600-person company is evaluating a $120,000-a-year software contract. After the second call, the account executive has three contacts in the CRM.
+
+| Role | Person | Engaged? | Gap |
 | --- | --- | --- | --- |
-| Economic buyer | Return and risk to the budget | Name, confirmed budget, decision date | Never met by the seller |
-| Champion | Solving the problem they own | Name, the case they will make internally | Champion cannot name the approver |
-| User lead | Daily workload and fit | Name, requirements raised | No user has seen the solution |
-| Technical or IT reviewer | Security, integration, data | Name, review status | Review not started inside the quarter |
-| Procurement | Terms, price, supplier risk | Name, process and timeline | Process discovered at the last minute |
-| Legal | Liability and contract terms | Name, redline status | Redlines arrive after the close date |
+| Champion | Head of Operations | Yes, weekly calls | |
+| Users | Two team leads | Yes, attended demo | |
+| Economic buyer | COO | No | Never met |
+| IT and security | Unknown | No | Not identified |
+| Procurement | Unknown | No | Process unknown |
+| Legal | Unknown | No | Not identified |
 
-Ask early who else will be involved, and record every answer as a contact role. Build a [mutual action plan](https://lowob.com/research/what-is-a-mutual-action-plan/) with a named buyer owner for each step. At each pipeline meeting, check which roles are empty on late-stage deals. Agents can draft role-specific follow-ups, but each goes to the account owner before sending, because a message to the wrong member can undo a champion's work.
+Three people, but only two roles filled out of six. The pipeline says "stage 3, 60%." The committee map says single-threaded. The next move isn't another demo; it's asking the champion three questions:
 
-## lowob takeaways
+1. Who else needs to say yes, and who could say no?
+2. What does your security review involve, and how long did the last one take?
+3. When did procurement last get involved in a purchase this size, and what did they ask for?
 
-- **Assume a group.** Most B2B purchases involve people from more than one department.
-- **Sell to agreement.** Consensus predicts deal quality better than any one person's enthusiasm.
-- **Record roles on the opportunity.** Empty roles on late-stage deals are a forecast risk.
-- **Score the account, not the lead.** One contact's activity says little about the committee.
+Then turn the answers into a [mutual action plan](https://lowob.com/research/what-is-a-mutual-action-plan/) with a named buyer owner for each step.
+
+### Mapping checklist
+
+- Ask early who else will be involved, and record each person as a contact role on the opportunity.
+- Fill every role, even with "unknown," so gaps show up in reports.
+- Check for empty roles at every pipeline meeting, starting with late-stage deals.
+- Send the group one shared document that states the problem in their words, not a different deck to each person.
+- Have the account owner approve any AI-drafted follow-ups before they go out.
+
+## What we'd do
+
+1. **This week:** open your five largest deals and count the contacts with a recorded role. Flag any deal with fewer than three roles filled as single-threaded.
+2. **Add the six roles** as required contact roles on opportunities past discovery.
+3. **Ask three AI assistants** the questions your economic buyer and IT reviewer would ask about your category. Fix what's wrong or missing on your own site first.
+4. **Write one consensus document** per deal: the shared problem, the cost of doing nothing, and what each role gets.
+5. **Review lost deals** for roles you never met. That pattern tells you where your process leaks.
 
 ## Common questions
 
-### Who is on a B2B buying committee?
+**What is a buying committee?**
+The group of people at a customer who shape a B2B purchase: the ones who use, evaluate, fund, approve and contract for it. Researchers call it the buying center; Gartner and Forrester call it the buying group.
 
-Typically an economic buyer, a champion, users, technical reviewers, procurement and legal. The mix depends on the purchase.
+**Who is on a B2B buying committee?**
+Usually an economic buyer who owns the budget, a champion, users, IT or security reviewers, procurement and legal. Larger purchases add finance, executives and people outside the company, such as advisers.
 
-### How many people are on a buying committee?
+**How many people are on a buying committee?**
+Forrester's 2026 report puts the typical decision at 13 internal stakeholders plus nine external influencers. Gartner's 2025 survey found 5 to 16 people across up to four functions. For software, G2 reports groups of three to four becoming more common.
 
-Forrester's 2024 research found 13 on average. Gartner's 2025 survey found 5 to 16 people across up to four functions.
+**What's the difference between a buying committee and a buying center?**
+None in substance. Buying center is the academic term from the 1970s and 1980s, buying group is the analyst term, and buying committee is what most sellers say.
 
-### What is the difference between a buying committee and a buying centre?
+**How is AI changing the buying committee?**
+Members now research with AI assistants before they talk to sellers, so the shortlist often forms without you. Gartner found 45% of buyers used GenAI on a recent purchase, and 69% prefer to check AI-generated insights with a sales rep.
 
-None in substance. Buying centre is the academic term from organisational buying research; buying committee and buying group are the sales and analyst terms.
+**Do AI features make buying committees bigger?**
+Forrester says yes: purchases that include genAI features had buying groups of 14 on average, against seven for purchases without them. More people want a say when AI touches data, security and risk.
 
-## Sources and notes
+**Why do buying committees stall deals?**
+Because they disagree. Gartner found 74% of buyer teams showed unhealthy conflict during the decision. Groups that reach consensus are 2.5 times as likely to report a high-quality deal.
 
-- [Johnston and Bonoma, The Buying Center: Structure and Interaction Patterns](https://vc.uni-bamberg.de/pluginfile.php/2929163/mod_folder/content/0/The%20Buying%20Center%20Structure%20and%20Interaction%20Patterns.pdf), *Journal of Marketing* Vol. 45, No. 3, Summer 1981. Academic study; university-hosted copy; small sample of 31 firms.
-- [Webster and Wind, A General Model for Understanding Organizational Buying Behavior](https://scilit.com/publications/83057ca9992eae960e987d45f2af548f), *Journal of Marketing* Vol. 36, No. 2, April 1972. Bibliographic record and abstract only; full text behind a paywall.
-- [Kemmerling and Herbst, A Status Quo of Buying Center Analysis](https://impgroup.org/wp-content/uploads/wpallimport/files/papers/8225.pdf), IMP Group conference paper, undated, references to 2013. Academic literature review; source for the Wind and Robertson pin role.
-- [Forrester, To Master B2B Buying Mayhem, Providers Must Prioritize Buyers' Needs](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), 4 December 2024. Analyst press release; sample size for this study not stated.
-- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict"](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), 7 May 2025. Analyst press release; 632 buyers surveyed August to September 2024.
-- [Gartner, Buyer Enablement](https://gcom.pdo.aws.gartner.com/en/sales/insights/buyer-enablement), undated. Analyst research summary; survey date not given.
-
-## Related research
-
-- [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/)
-- [What Is a Mutual Action Plan?](https://lowob.com/research/what-is-a-mutual-action-plan/)
-- [Lead Scoring vs Account Scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/)
-- [What Is MEDDICC?](https://lowob.com/research/what-is-meddicc/)
-- [What Is Data Enrichment?](https://lowob.com/research/what-is-data-enrichment/)
+**How do you sell to a buying committee?**
+Map every role on the opportunity, build content for the group's shared problem rather than one person's, and agree a mutual action plan with a named buyer owner for each step. Treat a deal with one engaged contact as at risk.
 
 ## Next move
 
-Open your five largest deals and count the contacts with a recorded role. Treat any deal with fewer than three roles filled as single-threaded.
+Run the five-deal role count from step 1 before your next pipeline meeting. For the wider numbers behind it, see our [B2B sales statistics for 2026](https://lowob.com/research/b2b-sales-statistics-2026/), and use [MEDDICC](https://lowob.com/research/what-is-meddicc/) to qualify the deals where the economic buyer is still a blank.
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Added Forrester 2026 committee size (13 internal, 9 external; 14 vs 7 with genAI features), G2, Gartner 2026, 6sense and TrustRadius data; a section on how AI research changes the committee; an expanded roles table; a worked mapping example; a diagram; and five new FAQ.
+- 2026-11-13: First published.
+
+## Sources
+
+- [Johnston and Bonoma: The Buying Center, Structure and Interaction Patterns, Journal of Marketing, 1981](https://vc.uni-bamberg.de/pluginfile.php/2929163/mod_folder/content/0/The%20Buying%20Center%20Structure%20and%20Interaction%20Patterns.pdf)
+- [Webster and Wind: A General Model for Understanding Organizational Buying Behavior, Journal of Marketing, 1972](https://scilit.com/publications/83057ca9992eae960e987d45f2af548f)
+- [Kemmerling and Herbst: A Status Quo of Buying Center Analysis, IMP Group, undated](https://impgroup.org/wp-content/uploads/wpallimport/files/papers/8225.pdf)
+- [Forrester: The State of Business Buying 2024 press release, December 4, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024)
+- [Forrester: The State of Business Buying 2026 press release, January 21, 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/)
+- [Forrester blog: The State of Business Buying, risk-averse buyers demand proof, January 21, 2026](https://www.forrester.com/blogs/state-of-business-buying-2026)
+- [Digital Commerce 360: Forrester on B2B buying and AI in 2026, January 22, 2026](https://www.digitalcommerce360.com/2026/01/22/forrester-b2b-buying-ai-2026/)
+- [Gartner: 74% of B2B buyer teams demonstrate unhealthy conflict, May 7, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process)
+- [Gartner: 67% of B2B buyers prefer a rep-free experience, March 9, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience)
+- [Gartner: 69% of B2B buyers turn to sales reps to validate AI-generated insights, May 20, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-survey-finds-sixty-nine-percent-of-b-two-b-buyers-turn-to-sales-reps-to-validate-ai-generated-insights)
+- [Gartner: Buyer enablement, undated](https://gcom.pdo.aws.gartner.com/en/sales/insights/buyer-enablement)
+- [G2: Buyer behavior in 2025, May 14, 2025](https://company.g2.com/news/buyer-behavior-in-2025)
+- [6sense: 2025 Buyer Experience Report press release, November 12, 2025](https://www.businesswire.com/news/home/20251112018032/en/)
+- [6sense: 2025 B2B Buyer Experience Report](https://6sense.com/report/buyer-experience/)
+- [HG Insights: TrustRadius 2026 B2B Buying Disconnect report, July 15, 2026](https://hginsights.com/news/trustradius-2026-b2b-buying-disconnect-report-reveals-ai-has-changed-how-buyers-research-but-not-what-they-trust/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

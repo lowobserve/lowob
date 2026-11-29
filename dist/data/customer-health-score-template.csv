@@ -1,0 +1,9 @@
+signal,metric,weight_pct,green_100,yellow_50,red_0,your_value,score
+Seat utilization,Active users / licensed seats (last 30 days),20,>=75%,50-74%,<50%,,
+Core feature adoption,Key features used / key features available,15,>=60%,30-59%,<30%,,
+Usage trend,Active users last 30 days vs prior 90-day average,15,flat or up,down 1-19%,down 20%+,,
+Support load,High-priority tickets open longer than 7 days,10,0,1-2,3+,,
+Sentiment,Latest NPS (0-10) or CSM pulse (1-5),15,NPS 9-10 or pulse 4-5,NPS 7-8 or pulse 3,NPS 0-6 or pulse 1-2,,
+Relationship,Champion met in last 60 days; exec sponsor named,15,both,one,neither,,
+Commercial,Invoices in last 2 billing cycles,10,paid on time,one late,any overdue 30+ days,,
+TOTAL,Weighted score = SUMPRODUCT(weights; scores) / SUM(weights of scored rows),100,Green 75-100,Yellow 50-74,Red 0-49,,

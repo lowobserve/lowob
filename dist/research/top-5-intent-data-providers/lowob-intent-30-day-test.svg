@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="A 30-day intent data test in four weeks: backtest against closed-won accounts, split surging accounts into treated and holdout groups, run outreach, then score lift and coverage.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">TEST INTENT DATA IN 30 DAYS</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">Backtest first, then a holdout, then score lift</text>
+    <g font-size="13">
+      <rect x="48" y="140" width="200" height="6" fill="#3dff1f"/>
+      <rect x="260" y="140" width="200" height="6" fill="#3dff1f"/>
+      <rect x="472" y="140" width="200" height="6" fill="#f2f2ee"/>
+      <rect x="684" y="140" width="228" height="6" fill="#3dff1f"/>
+      <text x="48" y="176" fill="#3dff1f" font-size="14">WEEK 1</text>
+      <text x="260" y="176" fill="#3dff1f" font-size="14">WEEK 2</text>
+      <text x="472" y="176" fill="#f2f2ee" font-size="14">WEEKS 2 TO 4</text>
+      <text x="684" y="176" fill="#3dff1f" font-size="14">WEEK 4</text>
+      <text x="48" y="210" fill="#f2f2ee">Backtest</text>
+      <text x="48" y="236" fill="#9a9a94">Send won and lost</text>
+      <text x="48" y="256" fill="#9a9a94">accounts. Did won</text>
+      <text x="48" y="276" fill="#9a9a94">deals show intent</text>
+      <text x="48" y="296" fill="#9a9a94">90 days before?</text>
+      <text x="260" y="210" fill="#f2f2ee">Split</text>
+      <text x="260" y="236" fill="#9a9a94">Randomly halve this</text>
+      <text x="260" y="256" fill="#9a9a94">month's surging</text>
+      <text x="260" y="276" fill="#9a9a94">accounts: treated</text>
+      <text x="260" y="296" fill="#9a9a94">and holdout</text>
+      <text x="472" y="210" fill="#f2f2ee">Act</text>
+      <text x="472" y="236" fill="#9a9a94">Sales and ads work</text>
+      <text x="472" y="256" fill="#9a9a94">the treated half</text>
+      <text x="472" y="276" fill="#9a9a94">only. Keep the</text>
+      <text x="472" y="296" fill="#9a9a94">holdout clean</text>
+      <text x="684" y="210" fill="#f2f2ee">Score</text>
+      <text x="684" y="236" fill="#9a9a94">Compare meetings and</text>
+      <text x="684" y="256" fill="#9a9a94">opportunities across</text>
+      <text x="684" y="276" fill="#9a9a94">treated, holdout and</text>
+      <text x="684" y="296" fill="#9a9a94">non-surging accounts</text>
+    </g>
+    <line x1="48" y1="336" x2="912" y2="336" stroke="#9a9a94" stroke-width="1"/>
+    <g font-size="13">
+      <text x="48" y="372" fill="#3dff1f">COVERAGE</text>
+      <text x="200" y="372" fill="#f2f2ee">won deals with intent first / all won deals</text>
+      <text x="48" y="404" fill="#3dff1f">PREDICTIVE LIFT</text>
+      <text x="200" y="404" fill="#f2f2ee">opp rate, surging / opp rate, non-surging</text>
+      <text x="48" y="436" fill="#3dff1f">ACTION LIFT</text>
+      <text x="200" y="436" fill="#f2f2ee">opp rate, treated / opp rate, holdout</text>
+      <text x="48" y="468" fill="#9a9a94">A lift of 1.0 means the signal tells you nothing.</text>
+    </g>
+    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

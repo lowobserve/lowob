@@ -339,18 +339,6 @@
    "checked": "2026-09-09"
   },
   {
-   "date": "2026-11-20",
-   "name": "ETHDenver 2027, applications expected to open",
-   "org": "ETHDenver · event mid-Feb 2027",
-   "kind": "event",
-   "conf": "estimated",
-   "market": "web3",
-   "detail": "No 2027 dates published. The 2026 cycle opened attendee, BUIDLer and speaker applications on 18 Nov 2025.",
-   "url": "https://www.ethdenver.com/",
-   "id": "2026-11-20-ethdenver-2027-applications-expected-to-open",
-   "checked": "2026-09-09"
-  },
-  {
    "date": "2026-11-30",
    "name": "Filecoin Kernel FY27, intake closes",
    "org": "Filecoin · opens Oct 2026",
@@ -359,8 +347,22 @@
    "market": "web3",
    "detail": "Intake opens October, closes November, awards in December, term from January 2027. Current Kernel grants run $28k to $504k.",
    "url": "https://www.filpgf.io/kernel/",
-   "id": "2026-11-30-filecoin-kernel-fy27-intake-closes",
-   "checked": "2026-09-09"
+   "checked": "2026-11-28",
+   "closes_this_week": true,
+   "id": "2026-11-30-filecoin-kernel-fy27-intake-closes"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "INSEAD AI Founder Sprint 2027 applications close",
+   "org": "INSEAD",
+   "kind": "accel",
+   "market": "ai",
+   "detail": "Apply to the 2027 AI Founder Sprint.",
+   "conf": "confirmed",
+   "url": "https://venture-lab.ai/sprint2027",
+   "checked": "2026-11-28",
+   "closes_this_week": false,
+   "id": "2026-12-01-insead-ai-founder-sprint-2027-applications-close"
   },
   {
    "date": "2026-12-04",
@@ -372,8 +374,48 @@
    "detail": "Event runs 1 to 3 Feb 2027 in Hong Kong. Speaker submissions close 4 Dec 2026.",
    "url": "https://consensus-hongkong.coindesk.com/speaker-application/",
    "status": "open",
-   "checked": "2026-11-16",
+   "checked": "2026-11-28",
+   "closes_this_week": true,
    "id": "2026-12-04-consensus-hong-kong-2027"
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Money20/20 Asia 2027: $600 off Standard passes ends",
+   "org": "Money20/20 Asia",
+   "kind": "event",
+   "market": "fintech",
+   "detail": "The $600 discount on Standard passes ends.",
+   "conf": "confirmed",
+   "url": "https://asia.money2020.com/register-now",
+   "checked": "2026-11-28",
+   "closes_this_week": true,
+   "id": "2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Canada AI Compute Access Fund: statement of interest",
+   "org": "Government of Canada",
+   "kind": "grant",
+   "market": "ai",
+   "detail": "Submit a statement of interest for the AI Compute Access Fund.",
+   "conf": "confirmed",
+   "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund",
+   "checked": "2026-11-28",
+   "closes_this_week": false,
+   "id": "2026-12-17-canada-ai-compute-access-fund-statement-of-interest"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "GSMA Innovation Fund for AI-enabled financial health closes",
+   "org": "GSMA",
+   "kind": "grant",
+   "market": "fintech",
+   "detail": "Apply to the Innovation Fund for AI-enabled financial health.",
+   "conf": "confirmed",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
+   "checked": "2026-11-28",
+   "closes_this_week": false,
+   "id": "2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes"
   },
   {
    "date": "2026-12-29",
@@ -463,6 +505,32 @@
    "checked": "2026-09-09"
   },
   {
+   "date": "2027-02-08",
+   "name": "Y Combinator Spring 2027 (X27) application deadline",
+   "org": "Y Combinator",
+   "kind": "accel",
+   "market": "both",
+   "detail": "Estimated from previous cycles. Use the organizer’s announcement when available.",
+   "conf": "estimated",
+   "url": "https://www.roundfunded.com/en/blogs/yc-application-deadlines-2026-2027",
+   "checked": "2026-11-28",
+   "closes_this_week": false,
+   "id": "2027-02-08-y-combinator-spring-2027-x27-application-deadline"
+  },
+  {
+   "date": "2027-02-28",
+   "name": "UK FCA crypto authorization application window closes",
+   "org": "Financial Conduct Authority",
+   "kind": "event",
+   "market": "web3",
+   "detail": "Application window for crypto authorization under the new UK regime.",
+   "conf": "confirmed",
+   "url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do",
+   "checked": "2026-11-28",
+   "closes_this_week": false,
+   "id": "2027-02-28-uk-fca-crypto-authorization-application-window-closes"
+  },
+  {
    "date": "2027-03-04",
    "name": "NSF SBIR/STTR Phase I, second FY27 window",
    "org": "NSF America's Seed Fund",
@@ -549,18 +617,6 @@
    "id": "2027-04-12-ethcc-10"
   },
   {
-   "date": "2027-04-21",
-   "name": "TOKEN2049 Dubai NEXUS 2027",
-   "org": "TOKEN2049 · Dubai, 21 to 22 Apr",
-   "kind": "pitch",
-   "conf": "tba",
-   "market": "web3",
-   "detail": "Event runs 21 to 22 Apr 2027 at Madinat Jumeirah. NEXUS 2027 deadline not yet posted; the Singapore gate closed about three weeks before its event.",
-   "url": "https://www.token2049.com/dubai",
-   "checked": "2026-11-16",
-   "id": "2027-04-21-token2049-dubai-nexus-2027"
-  },
-  {
    "date": "2027-04-22",
    "name": "Survival and Flourishing Fund 2027 main round",
    "org": "Survival and Flourishing Fund",
@@ -608,18 +664,6 @@
    "status": "open",
    "checked": "2026-11-16",
    "id": "2027-06-22-darpa-ipto-office-wide-baa-abstracts-close"
-  },
-  {
-   "date": "2027-06-30",
-   "name": "AI Engineer World's Fair 2027",
-   "org": "ai.engineer · San Francisco, 29 Jun to 2 Jul",
-   "kind": "event",
-   "conf": "tba",
-   "market": "ai",
-   "detail": "Moscone West. Targeting 10,000 AI engineers, founders and technical leaders, up from 7,500 in 2026. Call for papers not yet open.",
-   "url": "https://ai.engineer/worldsfair/2027",
-   "checked": "2026-11-16",
-   "id": "2027-06-30-ai-engineer-world-s-fair-2027"
   },
   {
    "date": "2027-07-07",
@@ -851,6 +895,54 @@
    "kind": "grant",
    "status": "closed",
    "checked": "2026-11-16"
+  },
+  {
+   "name": "a16z speedrun SR009",
+   "org": "a16z",
+   "kind": "accel",
+   "market": "ai",
+   "amount": "",
+   "detail": "Applications are reviewed on a rolling basis. Residency starts in late July 2027. Demo Day is October 5, 2027.",
+   "url": "https://speedrun.a16z.com/faq",
+   "checked": "2026-11-28"
+  }
+ ],
+ "undated": [
+  {
+   "date": null,
+   "name": "ETHDenver 2027 applications",
+   "org": "ETHDenver",
+   "kind": "event",
+   "conf": "tba",
+   "market": "web3",
+   "detail": "Dates not announced. The 2026 event ran February 17 to 21.",
+   "url": "https://www.ethdenver.com/",
+   "checked": "2026-11-28",
+   "id": "2026-11-20-ethdenver-2027-applications-expected-to-open"
+  },
+  {
+   "date": null,
+   "name": "TOKEN2049 Dubai NEXUS 2027",
+   "org": "TOKEN2049 · Dubai, 21 to 22 Apr",
+   "kind": "pitch",
+   "conf": "tba",
+   "market": "web3",
+   "detail": "The Dubai conference is April 21 to 22, 2027. The NEXUS application deadline has not been published.",
+   "url": "https://www.token2049.com/dubai",
+   "checked": "2026-11-28",
+   "id": "2027-04-21-token2049-dubai-nexus-2027"
+  },
+  {
+   "date": null,
+   "name": "AI Engineer World's Fair 2027",
+   "org": "ai.engineer · San Francisco, June 29 to July 1",
+   "kind": "event",
+   "conf": "tba",
+   "market": "ai",
+   "detail": "Moscone West. The call for papers deadline has not been announced.",
+   "url": "https://ai.engineer/worldsfair/2027",
+   "checked": "2026-11-28",
+   "id": "2027-06-30-ai-engineer-worlds-fair-2027"
   }
  ],
  "events": [
@@ -865,6 +957,7 @@
    "watch": "Niche, and only days away",
    "rank": 9,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
+   "archive": "The IIT Bombay program focused on protocol security and risk during Devcon week.",
    "id": "defi-security-summit"
   },
   {
@@ -878,6 +971,7 @@
    "watch": "Builder crowd, less buying power; long trip from the US",
    "rank": 2,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
+   "archive": "The Mumbai edition brought Ethereum builders, wallet teams and infrastructure operators together.",
    "id": "devcon-8"
   },
   {
@@ -891,6 +985,7 @@
    "watch": "Niche: security, stablecoin risk and regulation",
    "rank": 10,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
+   "archive": "The Vienna event focused on stablecoin ratings, security and regulation.",
    "id": "bluechip26"
   },
   {
@@ -904,6 +999,7 @@
    "watch": "First UK edition; ecosystem-specific",
    "rank": 5,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
+   "archive": "The first UK edition convened Solana payments and consumer app teams at Olympia.",
    "id": "solana-breakpoint"
   },
   {
@@ -917,6 +1013,7 @@
    "watch": "Prices not published on the site",
    "rank": 4,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
+   "archive": "The San Francisco edition focused on Copilot, agent identity and governance.",
    "id": "microsoft-ignite"
   },
   {
@@ -928,7 +1025,7 @@
    "market": "ai",
    "best_for": "Agent infrastructure on AWS, which many data and ratings firms run on",
    "watch": "60,000+ people; plan meetings in advance. Pass $2,499",
-   "rank": 3,
+   "rank": 7,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
    "id": "aws-re-invent"
   },
@@ -941,7 +1038,7 @@
    "market": "web3",
    "best_for": "Asian exchanges and institutions",
    "watch": "Asia-heavy crowd; expo floor only on the last two days",
-   "rank": 6,
+   "rank": 5,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
    "id": "consensus-hong-kong"
   },
@@ -967,22 +1064,54 @@
    "market": "ai",
    "best_for": "Chief AI officers and AI security leaders across industries",
    "watch": "$2,995 early, rising to $3,995; free \"Adopter\" passes by application",
-   "rank": 5,
+   "rank": 4,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
    "id": "humanx"
   },
   {
    "name": "NVIDIA GTC",
    "url": "https://www.nvidia.com/gtc/",
-   "dates": "15 to 18 Mar 2027 (the FAQ says 14 to 18)",
+   "dates": "15 to 18 Mar 2027",
    "start": "2027-03-15",
    "where": "San Jose",
    "market": "ai",
    "best_for": "Infrastructure and on-premises AI for firms that cannot send data out",
-   "watch": "Dates conflict on NVIDIA's own site; confirm before booking",
-   "rank": 7,
+   "watch": "Use NVIDIA’s published conference dates for registration and travel",
+   "rank": 8,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
+   "checked": "2026-11-28",
+   "end": "2027-03-18",
    "id": "nvidia-gtc"
+  },
+  {
+   "name": "DAS NYC (Blockworks)",
+   "dates": "30 Mar to 1 Apr 2027",
+   "start": "2027-03-30",
+   "end": "2027-04-01",
+   "where": "Javits North, New York",
+   "url": "https://blockworks.com/news/ethdenver-plans-to-go-global",
+   "market": "web3",
+   "best_for": "Digital asset market structure and institutional counterparties",
+   "watch": "Confirm details before booking",
+   "rank": 8,
+   "source": "https://blockworks.com/news/ethdenver-plans-to-go-global",
+   "checked": "2026-11-28",
+   "id": "das-nyc-blockworks"
+  },
+  {
+   "name": "RSAC 2027 Conference",
+   "dates": "5 to 8 Apr 2027",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "where": "Moscone Center, San Francisco",
+   "url": "https://moscone.com/events/rsac-2027-conference",
+   "market": "ai",
+   "best_for": "Security teams assessing AI and its deployment risks",
+   "watch": "Confirm details before booking",
+   "rank": 12,
+   "source": "https://moscone.com/events/rsac-2027-conference",
+   "checked": "2026-11-28",
+   "id": "rsac-2027-conference"
   },
   {
    "name": "EthCC[10]",
@@ -993,7 +1122,7 @@
    "market": "web3",
    "best_for": "European Ethereum and DeFi teams",
    "watch": "Earlier editions ran in summer, so confirm the April dates on the official site",
-   "rank": 3,
+   "rank": 2,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
    "id": "ethcc-10"
   },
@@ -1006,7 +1135,7 @@
    "market": "ai",
    "best_for": "Gemini Enterprise and Google's new agent memory design",
    "watch": "Prices not yet published",
-   "rank": 6,
+   "rank": 5,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
    "id": "google-cloud-next"
   },
@@ -1018,10 +1147,27 @@
    "where": "Dubai",
    "market": "web3",
    "best_for": "Exchanges, MENA capital, offshore venue BD teams",
-   "watch": "Postponed from 2026 over regional security; check travel advice nearer the time",
+   "watch": "The NEXUS application deadline has not been published",
    "rank": 4,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
+   "checked": "2026-11-28",
+   "end": "2027-04-22",
    "id": "token2049-dubai"
+  },
+  {
+   "name": "Money20/20 Asia",
+   "dates": "27 to 29 Apr 2027",
+   "start": "2027-04-27",
+   "end": "2027-04-29",
+   "where": "Queen Sirikit National Convention Center, Bangkok",
+   "url": "https://asia.money2020.com/attend/thailand-bkk",
+   "market": "fintech",
+   "best_for": "Payments, banking and fintech partnerships in Asia",
+   "watch": "Confirm details before booking",
+   "rank": null,
+   "source": "https://asia.money2020.com/attend/thailand-bkk",
+   "checked": "2026-11-28",
+   "id": "money20-20-asia"
   },
   {
    "name": "Consensus Miami",
@@ -1037,6 +1183,36 @@
    "id": "consensus-miami"
   },
   {
+   "name": "SaaStr AI Annual",
+   "dates": "11 to 12 May 2027",
+   "start": "2027-05-11",
+   "end": "2027-05-12",
+   "where": "San Mateo County Event Center, CA",
+   "url": "https://www.saastr.com/2027aievents/",
+   "market": "ai",
+   "best_for": "B2B founders and operators building AI products",
+   "watch": "Confirm details before booking",
+   "rank": 2,
+   "source": "https://www.saastr.com/2027aievents/",
+   "checked": "2026-11-28",
+   "id": "saastr-ai-annual"
+  },
+  {
+   "name": "Web Summit Vancouver",
+   "dates": "25 to 28 May 2027",
+   "start": "2027-05-25",
+   "end": "2027-05-28",
+   "where": "Vancouver Convention Centre",
+   "url": "https://innovatebc.ca/websummitvancouver",
+   "market": "ai",
+   "best_for": "Technology founders, investors and commercial teams",
+   "watch": "Confirm details before booking",
+   "rank": 13,
+   "source": "https://innovatebc.ca/websummitvancouver",
+   "checked": "2026-11-28",
+   "id": "web-summit-vancouver"
+  },
+  {
    "name": "Snowflake Summit",
    "url": "https://www.snowflake.com/en/summit/",
    "dates": "7 to 10 Jun 2027",
@@ -1045,7 +1221,7 @@
    "market": "ai",
    "best_for": "Data platform teams on Snowflake",
    "watch": "Platform-specific; save-the-date only",
-   "rank": 9,
+   "rank": 10,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
    "id": "snowflake-summit"
   },
@@ -1058,7 +1234,7 @@
    "market": "ai",
    "best_for": "Banks and payments leaders on AI in fraud, payments and compliance; the organiser says one in three attendees is C-suite",
    "watch": "Fintech-first; AI is a track, not the theme",
-   "rank": 2,
+   "rank": 6,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
    "id": "money20-20-europe"
   },
@@ -1070,9 +1246,11 @@
    "where": "Tobacco Dock, London",
    "market": "ai",
    "best_for": "European enterprise AI leaders and policymakers, during London Tech Week",
-   "watch": "The page title says 10 to 11 June; confirm before booking",
-   "rank": 10,
+   "watch": "Use the organizer’s 2027 dates shown on the event page",
+   "rank": 11,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
+   "checked": "2026-11-28",
+   "end": "2027-06-10",
    "id": "the-ai-summit-london"
   },
   {
@@ -1084,9 +1262,39 @@
    "market": "ai",
    "best_for": "Data platform teams on Databricks",
    "watch": "Platform-specific",
-   "rank": 8,
+   "rank": 9,
    "source": "/research/top-10-applied-ai-events-nov-2026-jun-2027/",
    "id": "databricks-data-ai-summit"
+  },
+  {
+   "name": "AI Engineer World's Fair",
+   "dates": "29 Jun to 1 Jul 2027",
+   "start": "2027-06-29",
+   "end": "2027-07-01",
+   "where": "Moscone West, San Francisco",
+   "url": "https://www.ai.engineer/worldsfair/2027",
+   "market": "ai",
+   "best_for": "AI engineers and founders building agents and AI infrastructure",
+   "watch": "Confirm details before booking",
+   "rank": 3,
+   "source": "https://www.ai.engineer/worldsfair/2027",
+   "checked": "2026-11-28",
+   "id": "ai-engineer-world-s-fair"
+  },
+  {
+   "name": "Signal Week (formerly Paris Blockchain Week)",
+   "dates": "6 to 7 Jul 2027",
+   "start": "2027-07-06",
+   "end": "2027-07-07",
+   "where": "Palais des Congres, Paris",
+   "url": "https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/",
+   "market": "web3",
+   "best_for": "European digital asset and infrastructure teams",
+   "watch": "Confirm details before booking",
+   "rank": 3,
+   "source": "https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/",
+   "checked": "2026-11-28",
+   "id": "signal-week-formerly-paris-blockchain-week"
   },
   {
    "name": "Bitcoin 2027",
@@ -1097,21 +1305,52 @@
    "market": "web3",
    "best_for": "Bitcoin-native companies, miners, treasury companies",
    "watch": "Moved from Las Vegas; very Bitcoin-only",
-   "rank": 8,
+   "rank": 7,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
    "id": "bitcoin-2027"
   },
   {
+   "name": "a16z speedrun SR009 Demo Day",
+   "dates": "5 Oct 2027",
+   "start": "2027-10-05",
+   "end": "2027-10-05",
+   "where": "San Francisco",
+   "url": "https://speedrun.a16z.com/faq",
+   "market": "funding",
+   "best_for": "Founders and investors following the SR009 cohort",
+   "watch": "Confirm details before booking",
+   "rank": null,
+   "source": "https://speedrun.a16z.com/faq",
+   "checked": "2026-11-28",
+   "id": "a16z-speedrun-sr009-demo-day"
+  },
+  {
+   "name": "TOKEN2049 Singapore",
+   "dates": "6 to 7 Oct 2027",
+   "start": "2027-10-06",
+   "end": "2027-10-07",
+   "where": "Marina Bay Sands, Singapore",
+   "url": "https://token2049.com/singapore/faqs",
+   "market": "web3",
+   "best_for": "Crypto operators, exchanges and investors in Asia",
+   "watch": "Confirm details before booking",
+   "rank": 9,
+   "source": "https://token2049.com/singapore/faqs",
+   "checked": "2026-11-28",
+   "id": "token2049-singapore"
+  },
+  {
    "name": "ETHDenver 2027",
-   "url": "",
-   "dates": "Not yet announced (2026 ran 17 to 21 Feb)",
+   "url": "https://www.ethdenver.com/",
+   "dates": "Dates not announced (2026 ran February 17 to 21)",
    "start": null,
    "where": "Denver",
    "market": "web3",
    "best_for": "Hackers, grants teams, early-stage founders",
    "watch": "Dates not yet announced; check the organiser's site.",
-   "rank": 7,
+   "rank": 6,
    "source": "/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/",
+   "checked": "2026-11-28",
    "id": "ethdenver-2027"
   }
  ],
@@ -1119,12 +1358,15 @@
   {
    "when": "2 December 2026",
    "date": "2026-12-02",
-   "what": "Two new EU AI Act prohibitions apply: systems that generate child sexual abuse material or non-consensual intimate imagery. Machine-readable marking of synthetic output under Article 50(2) also applies to generative systems already on the market",
+   "what": "Under Regulation (EU) 2026/1744, Article 50(2) machine-readable marking applies to providers of generative systems already on the EU market before August 2, 2026. Two new AI Act prohibitions also apply.",
    "who": "Any firm offering generative AI in the EU",
    "todo": "Confirm your vendors mark synthetic output and that your own builds do too",
-   "source": "/research/the-10-ai-regulatory-dates-to-watch-through-2027/",
+   "source": "/news/eu-ai-act-ai-content-marking-dec-2026/",
    "title": "EU AI Act: new prohibitions and synthetic-content marking apply",
-   "id": "2-december-2026-two-new-eu-ai-act-prohibitions-apply-sy"
+   "status": "short delay under the Omnibus",
+   "source_url": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes",
+   "checked": "2026-11-28",
+   "id": "2-december-2026-under-regulation-eu-2026-1744-article"
   },
   {
    "when": "December 2026 (expected)",
@@ -1144,6 +1386,9 @@
    "todo": "Identify which automated decisions reach Colorado consumers; deployers keep compliance records for three years after each use",
    "source": "/research/the-10-ai-regulatory-dates-to-watch-through-2027/",
    "title": "Colorado automated decision-making law takes effect",
+   "status": "signed May 14, 2026",
+   "source_url": "https://www.hunton.com/privacy-and-information-security-law/colorado-ai-act-amended-and-effective-date-delayed",
+   "checked": "2026-11-28",
    "id": "1-january-2027-colorado-s-automated-decision-making-tec"
   },
   {
@@ -1204,6 +1449,9 @@
    "todo": "Start conformity and logging work now; deployers must keep logs for at least six months",
    "source": "/research/the-10-ai-regulatory-dates-to-watch-through-2027/",
    "title": "EU AI Act: high-risk obligations for Annex III systems",
+   "status": "in force via Regulation (EU) 2026/1744",
+   "source_url": "https://cdp.cooley.com/digital-ai-omnibus-delays-key-deadlines-introduces-new-rules/",
+   "checked": "2026-11-28",
    "id": "2-december-2027-eu-ai-act-high-risk-obligations-for-anne"
   },
   {
@@ -1214,7 +1462,23 @@
    "todo": "Note it; little action for most financial firms",
    "source": "/research/the-10-ai-regulatory-dates-to-watch-through-2027/",
    "title": "EU AI Act: high-risk obligations for Annex I products",
+   "status": "in force via Regulation (EU) 2026/1744",
+   "source_url": "https://www.hoganlovells.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+   "checked": "2026-11-28",
    "id": "2-august-2028-high-risk-obligations-for-ai-built-into"
+  },
+  {
+   "title": "UK crypto regime starts",
+   "when": "25 October 2027",
+   "date": "2027-10-25",
+   "who": "Firms carrying out regulated UK cryptoasset activities",
+   "what": "The FCA’s new UK cryptoasset regime starts.",
+   "todo": "Review which permissions your activity needs.",
+   "source": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do",
+   "source_url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do",
+   "status": "FCA date",
+   "checked": "2026-11-28",
+   "id": "25-october-2027-the-fca-s-new-uk-cryptoasset-regime-star"
   }
  ],
  "directory": [
@@ -1261,6 +1525,34 @@
    "research": []
   },
   {
+   "name": "a16z speedrun SR009",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://speedrun.a16z.com/faq",
+   "research": []
+  },
+  {
+   "name": "a16z speedrun SR009 Demo Day",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "funding"
+   ],
+   "url": "https://speedrun.a16z.com/faq",
+   "research": []
+  },
+  {
    "name": "Aave",
    "types": [
     "Company"
@@ -1291,15 +1583,17 @@
   {
    "name": "AI Engineer World's Fair",
    "types": [
+    "Event",
     "Event organiser"
    ],
    "categories": [
+    "Event",
     "Event gate"
    ],
    "markets": [
     "ai"
    ],
-   "url": null,
+   "url": "https://www.ai.engineer/worldsfair/2027",
    "research": []
   },
   {
@@ -1722,6 +2016,20 @@
    "research": []
   },
   {
+   "name": "DAS NYC (Blockworks)",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://blockworks.com/news/ethdenver-plans-to-go-global",
+   "research": []
+  },
+  {
    "name": "Databricks Data + AI Summit",
    "types": [
     "Event"
@@ -1900,7 +2208,7 @@
    "markets": [
     "web3"
    ],
-   "url": null,
+   "url": "https://www.ethdenver.com/",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
    ]
@@ -2026,6 +2334,20 @@
    "research": [
     "top-5-ai-customer-service-agents-by-pricing-model"
    ]
+  },
+  {
+   "name": "Financial Conduct Authority",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
   },
   {
    "name": "Fireflies.ai",
@@ -2210,6 +2532,20 @@
    ]
   },
   {
+   "name": "Government of Canada",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
    "name": "Grab",
    "types": [
     "Company"
@@ -2238,6 +2574,20 @@
    "research": [
     "top-5-ai-notetakers-for-decision-capture"
    ]
+  },
+  {
+   "name": "GSMA",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": []
   },
   {
    "name": "Human Rights Foundation",
@@ -2294,6 +2644,20 @@
    ],
    "categories": [
     "Research deadline"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "INSEAD",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
    ],
    "markets": [
     "ai"
@@ -2504,6 +2868,22 @@
    "research": []
   },
   {
+   "name": "Money20/20 Asia",
+   "types": [
+    "Event",
+    "Event organiser"
+   ],
+   "categories": [
+    "Event",
+    "Event gate"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": "https://asia.money2020.com/attend/thailand-bkk",
+   "research": []
+  },
+  {
    "name": "Money20/20 Europe",
    "types": [
     "Event"
@@ -2700,6 +3080,20 @@
    "research": []
   },
   {
+   "name": "RSAC 2027 Conference",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://moscone.com/events/rsac-2027-conference",
+   "research": []
+  },
+  {
    "name": "S&P Global",
    "types": [
     "Vendor"
@@ -2714,6 +3108,20 @@
    "research": [
     "the-financial-data-providers-your-agents-can-call-today"
    ]
+  },
+  {
+   "name": "SaaStr AI Annual",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.saastr.com/2027aievents/",
+   "research": []
   },
   {
    "name": "Salesforce Agentforce",
@@ -2762,6 +3170,20 @@
    "research": [
     "top-5-ai-customer-service-agents-by-pricing-model"
    ]
+  },
+  {
+   "name": "Signal Week (formerly Paris Blockchain Week)",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/",
+   "research": []
   },
   {
    "name": "Slite",
@@ -3018,6 +3440,20 @@
    ]
   },
   {
+   "name": "TOKEN2049 Singapore",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://token2049.com/singapore/faqs",
+   "research": []
+  },
+  {
    "name": "UK Research and Innovation",
    "types": [
     "Funder"
@@ -3088,6 +3524,20 @@
     "both"
    ],
    "url": null,
+   "research": []
+  },
+  {
+   "name": "Web Summit Vancouver",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://innovatebc.ca/websummitvancouver",
    "research": []
   },
   {
@@ -3169,6 +3619,301 @@
  ],
  "news": [
   {
+   "id": "2026-12-02-eu-ai-act-ai-content-marking-dec-2026",
+   "date": "2026-12-02",
+   "headline": "EU AI Act: AI-Generated Content Must Be Marked From December",
+   "source": "ai-act-service-desk.ec.europa.eu",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+   "kind": "Regulation",
+   "topic": "AI regulation",
+   "why": "From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply.",
+   "research": [
+    "what-is-ai-watermarking",
+    "eu-ai-act-after-the-omnibus"
+   ],
+   "article": "/news/eu-ai-act-ai-content-marking-dec-2026/"
+  },
+  {
+   "id": "2026-11-28-ai-model-retirements-nov-2026-jan-2027",
+   "date": "2026-11-28",
+   "headline": "Model Retirements Hit Between Nov 30 and Jan 22: OpenAI, Anthropic and Inception",
+   "source": "developers.openai.com",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception's API stops Dec 28.",
+   "research": [
+    "ai-model-retirement-calendar"
+   ],
+   "article": "/news/ai-model-retirements-nov-2026-jan-2027/"
+  },
+  {
+   "id": "2026-11-28-japan-draft-ai-rules-harm-reporting",
+   "date": "2026-11-28",
+   "headline": "Japan Drafts AI Rules That Would Require Harm Reporting From Foreign Providers Too",
+   "source": "startupfortune.com",
+   "url": "https://startupfortune.com/japans-draft-ai-law-would-fine-foreign-ai-companies-that-defy-its-orders/",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "A Japanese working group draft would require covered AI services to block certain outputs and report serious harm, with a ladder from recommendation to order to fine.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/japan-draft-ai-rules-harm-reporting/"
+  },
+  {
+   "id": "2026-11-27-december-ai-funding-deadlines-canada-gsma-insead",
+   "date": "2026-11-27",
+   "headline": "Three December Deadlines for AI Founders: Canada's Compute Fund, GSMA and INSEAD",
+   "source": "ised-isde.canada.ca",
+   "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "Canada added $700 million to its AI Compute Access Fund (statement of interest Dec 17); GSMA's AI financial health fund closes Dec 17; INSEAD's free sprint closes Dec 1.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/december-ai-funding-deadlines-canada-gsma-insead/"
+  },
+  {
+   "id": "2026-11-27-google-workspace-mcp-servers-feb-2027",
+   "date": "2026-11-27",
+   "headline": "Google Moves AI Agents Onto Its Own Workspace Connectors on February 1",
+   "source": "developers.google.com",
+   "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "From February 1, 2027, AI tools that read Gmail, Calendar or Drive must go through Google's MCP servers or its CLI. Heavier use is billed from April 1.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/google-workspace-mcp-servers-feb-2027/"
+  },
+  {
+   "id": "2026-11-27-uk-fca-defi-crypto-regime",
+   "date": "2026-11-27",
+   "headline": "UK May Pull DeFi Front Ends Into Its Crypto Regime. The Authorization Window Closes Feb 28",
+   "source": "startupfortune.com",
+   "url": "https://startupfortune.com/uks-fca-plans-to-license-defi-and-fence-it-off-from-regulated-retail-trades/",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "Press reports say the FCA plans to require DeFi platforms to be authorized and bar regulated firms from routing retail trades to DeFi. The regime starts Oct 25, 2027.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/uk-fca-defi-crypto-regime/"
+  },
+  {
+   "id": "2026-11-26-hkma-cmu-digital-asset-platform",
+   "date": "2026-11-26",
+   "headline": "Hong Kong's Central Bank Launches 24/7 Tokenized Bond Settlement",
+   "source": "leaprate.com",
+   "url": "https://www.leaprate.com/institutional/hong-kongs-hkma-launches-on-chain-settlement-platform-for-debt-securities/",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "The HKMA's CMU Digital Asset Platform issues and settles tokenized bonds around the clock with cash tokens. Stablecoins and tokenized deposits aren't connected yet.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/hkma-cmu-digital-asset-platform/"
+  },
+  {
+   "id": "2026-11-26-nvidia-southeast-asia-shipment-pause",
+   "date": "2026-11-26",
+   "headline": "Nvidia Reportedly Pauses Server Shipments to Four Southeast Asian Countries",
+   "source": "techcrunch.com",
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "Nvidia reportedly told server makers to hold shipments to Malaysia, Singapore, Thailand and Indonesia while it checks partners' US export compliance.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/nvidia-southeast-asia-shipment-pause/"
+  },
+  {
+   "id": "2026-11-25-amazon-decart-acquisition",
+   "date": "2026-11-25",
+   "headline": "Amazon Agrees to Buy Decart, the AI Model Optimization Startup",
+   "source": "analyticsinsight.net",
+   "url": "https://www.analyticsinsight.net/news/amazon-acquires-israeli-startup-in-reported-usd-75-billion-deal-2",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "Amazon is acquiring the technology and team of Decart, whose software helps models run efficiently across NVIDIA, Amazon and Google chips. Price undisclosed; reports say about $7.5 billion.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/amazon-decart-acquisition/"
+  },
+  {
+   "id": "2026-11-25-eba-stablecoins-defi-report",
+   "date": "2026-11-25",
+   "headline": "EU Banking Regulator Floats Rules for DeFi Lending Built on Unauthorized Stablecoins",
+   "source": "regulationtomorrow.com",
+   "url": "https://www.regulationtomorrow.com/2026/11/eba-report-examines-the-use-of-stablecoins-in-defi/",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "The EBA found stablecoins are DeFi's main source of cash and collateral and listed options including a ban on DeFi lending in non-MiCA stablecoins.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/eba-stablecoins-defi-report/"
+  },
+  {
+   "id": "2026-11-25-governors-un-ai-oversight-calls",
+   "date": "2026-11-25",
+   "headline": "US Governors and the UN Both Call for AI Frameworks. Neither Changes Your Plan Yet",
+   "source": "nga.org",
+   "url": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "The National Governors Association published six bipartisan AI principles asking Congress for a shared framework; the UN Secretary-General asked for a global one within a year.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/governors-un-ai-oversight-calls/"
+  },
+  {
+   "id": "2026-11-25-sec-molecule-no-action-research-tokens",
+   "date": "2026-11-25",
+   "headline": "SEC Staff Clear Molecule's Research Tokens. What the Structure Teaches Token Designers",
+   "source": "theblock.co",
+   "url": "https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "SEC staff issued a no-action letter for Molecule's Project Tokens: advisory votes for holders, with equity behind a separate identity-checked, board-approved gate.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/sec-molecule-no-action-research-tokens/"
+  },
+  {
+   "id": "2026-11-24-cftc-crypto-capital-and-onchain-venues",
+   "date": "2026-11-24",
+   "headline": "The CFTC Lets Derivatives Venues Count Crypto as Capital, and Sets Out How Onchain Venues Get In",
+   "source": "CFTC",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "CFTC staff let registered venues count bitcoin, ether and payment stablecoins toward 12 months of operating costs, with haircuts. The chair says onchain venues must register or partner.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/cftc-crypto-capital-and-onchain-venues/"
+  },
+  {
+   "id": "2026-11-24-fca-agentic-ai-approach",
+   "date": "2026-11-24",
+   "headline": "The FCA's Agentic AI Paper: Calling Yourself a Tech Provider Won't Get You Out of a License",
+   "source": "FCA",
+   "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "The UK regulator says agents that make payments, promote financial products or give advice may need authorization, whoever builds them.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/fca-agentic-ai-approach/"
+  },
+  {
+   "id": "2026-11-24-south-korea-crypto-bill-icos-stablecoins",
+   "date": "2026-11-24",
+   "headline": "South Korea's Crypto Bill Would Bring Back Token Sales and Route Won Stablecoins Through Banks",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-korea-draft-bill-crypto-innovation-user-protection",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "The FSC's draft lifts the 2017 ICO ban with a public white paper and lets bank-majority groups issue won stablecoins with 100% reserves and no interest.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/south-korea-crypto-bill-icos-stablecoins/"
+  },
+  {
+   "id": "2026-11-23-agent-payment-rails-visa-solana",
+   "date": "2026-11-23",
+   "headline": "Visa and Solana Ship Agent Payment Tools in the Same Week",
+   "source": "theblock.co",
+   "url": "https://www.theblock.co/news/business/2026-11-23-visa-launches-experimental-ai-agent-wallet-for-eligible-us-users-to-earn-ousd-from-paid-tasks-444903",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "Visa is testing an agent wallet that ties agents to a verified card holder; Solana launched solana.ai with pay.sh and capped payment channels for USDC.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/agent-payment-rails-visa-solana/"
+  },
+  {
+   "id": "2026-11-23-banks-shift-ai-agent-liability-to-customers",
+   "date": "2026-11-23",
+   "headline": "Banks Are Putting AI Agent Risk on Their Customers. Here's What That Means for Agent Builders",
+   "source": "techcrunch.com",
+   "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "Citi, PNC, Citizens and Wells Fargo changed their terms so customers are liable for what third-party AI agents do in their accounts.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/banks-shift-ai-agent-liability-to-customers/"
+  },
+  {
+   "id": "2026-11-22-openrouter-zero-data-retention-incident",
+   "date": "2026-11-22",
+   "headline": "OpenRouter Drops Three Providers After Prompts Labeled 'Not Stored' Were Kept",
+   "source": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "OpenRouter removed three inference providers and 125 endpoints from its zero data retention list after researchers found compromised or non-compliant hosts.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/openrouter-zero-data-retention-incident/"
+  },
+  {
+   "id": "2026-11-21-aws-marketplace-agents-x402",
+   "date": "2026-11-21",
+   "headline": "AWS Lets AI Agents Buy From Its Marketplace and Pay on the AWS Bill",
+   "source": "AWS",
+   "url": "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "Agents can now buy some AWS Marketplace products per request using x402, with spending limits, approvals and logs, billed on the normal AWS invoice.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/aws-marketplace-agents-x402/"
+  },
+  {
+   "id": "2026-11-21-hong-kong-crypto-services-bill",
+   "date": "2026-11-21",
+   "headline": "Hong Kong's Bill Would License Crypto Dealing, Advice, Asset Management and Custody",
+   "source": "info.gov.hk",
+   "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm",
+   "kind": "Regulation",
+   "topic": "Regulation and policy",
+   "why": "The Virtual Asset Services Legislation (Amendment) Bill 2026 adds four licensed activities and requires HKMA-supervised banks to register with the SFC. First reading Dec 2.",
+   "research": [
+    "ai-regulation-tracker"
+   ],
+   "article": "/news/hong-kong-crypto-services-bill/"
+  },
+  {
+   "id": "2026-11-20-gemini-4-neon-pricing",
+   "date": "2026-11-20",
+   "headline": "Gemini 4 Neon Launches at $3 In and $15 Out, Well Under OpenAI's Top Tier",
+   "source": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "kind": "Markets",
+   "topic": "Markets and technology",
+   "why": "Google's new model costs $3 per million input tokens and $15 per million output tokens with a 1 million token context window and $0.15 cached input.",
+   "research": [
+    "b2b-marketing-statistics-2026"
+   ],
+   "article": "/news/gemini-4-neon-pricing/"
+  },
+  {
    "date": "2026-11-11",
    "headline": "Law firms read the OCC's new AI examiner framework",
    "source": "Arnold & Porter",
@@ -3181,65 +3926,73 @@
     "sr-26-2-vs-sr-11-7",
     "ai-governance-framework-template"
    ],
-   "id": "2026-11-11-law-firms-read-the-occ-s-new-ai-examiner-framework"
+   "id": "2026-11-11-law-firms-read-the-occs-new-ai-examiner-framework"
   },
   {
+   "id": "2026-11-09-zapier-surveys-513-us-leaders-on-ai-agents",
    "date": "2026-11-09",
-   "headline": "Zapier surveys 513 US leaders on AI agents",
+   "headline": "Zapier Survey: How 513 US Leaders Use AI Agents",
    "source": "Zapier",
    "url": "https://zapier.com/blog/ai-agents-survey/",
-   "kind": "Research",
+   "kind": "Markets",
    "topic": "AI agents",
-   "why": "A vendor survey, so read it as direction rather than proof. It is useful for the gap between agents planned and agents running in production.",
+   "why": "Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.",
    "research": [
     "why-ai-agent-projects-fail",
     "ai-agent-statistics-2026"
    ],
-   "id": "2026-11-09-zapier-surveys-513-us-leaders-on-ai-agents"
+   "article": "/news/zapier-ai-agents-survey-2026/"
   },
   {
+   "id": "2026-11-09-edelman-and-linkedin-on-what-executives-do-with-thought-lea",
    "date": "2026-11-09",
-   "headline": "Edelman and LinkedIn on what executives do with thought leadership",
+   "headline": "Edelman and LinkedIn on What Executives Do With Thought Leadership",
    "source": "Edelman",
-   "url": "https://www.edelman.com/insights/thought-leadership-isnt-just-what-you-say-its-what-people-do-it",
-   "kind": "Research",
+   "url": "https://www.edelman.com/expertise/Business-Marketing/2026-b2b-thought-leadership-report",
+   "kind": "Markets",
    "topic": "Marketing, content and brand",
-   "why": "The measure that matters is what a reader does next, not whether they read. That is the bar for every piece we publish.",
+   "why": "The 2026 Edelman-LinkedIn B2B thought leadership report: 1,135 executives, 84% summarize it with AI, 89% share it privately. What B2B teams should change.",
    "research": [
-    "what-thought-leadership-actually-is"
+    "what-thought-leadership-actually-is",
+    "thought-leadership-that-sales-can-use"
    ],
-   "id": "2026-11-09-edelman-and-linkedin-on-what-executives-do-with-thought-lea"
+   "article": "/news/edelman-linkedin-thought-leadership-2026/"
   },
   {
+   "id": "2026-11-04-occ-publishes-bulletin-2026-54-an-examiner-framework-for-ba",
    "date": "2026-11-04",
-   "headline": "OCC publishes Bulletin 2026-54, an examiner framework for bank AI",
+   "headline": "OCC Bulletin 2026-54: The New AI Examiner Framework for Banks",
    "source": "OCC",
-   "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html",
+   "url": "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-54.html",
    "kind": "Regulation",
    "topic": "AI governance and regulation",
-   "why": "It is examiner guidance and sets no new expectations for banks on its own. It still tells you which records an exam will ask to see.",
+   "why": "OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.",
    "research": [
     "regulators-want-the-chain-not-the-model",
     "the-10-ai-regulatory-dates-to-watch-through-2027",
     "how-to-document-an-ai-model-for-regulators",
-    "ai-audit-trail-checklist"
+    "ai-audit-trail-checklist",
+    "what-is-model-risk-management",
+    "sr-26-2-vs-sr-11-7"
    ],
-   "id": "2026-11-04-occ-publishes-bulletin-2026-54-an-examiner-framework-for-ba"
+   "article": "/news/occ-bulletin-2026-54/"
   },
   {
+   "id": "2026-11-04-cmi-and-marketingprofs-publish-the-2026-b2b-content-trends",
    "date": "2026-11-04",
-   "headline": "CMI and MarketingProfs publish the 2026 B2B content trends",
+   "headline": "CMI and MarketingProfs B2B Content Trends Report",
    "source": "Content Marketing Institute",
    "url": "https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research",
-   "kind": "Research",
+   "kind": "Markets",
    "topic": "Marketing, content and brand",
-   "why": "A survey of 1,132 marketers, mostly in North America. Read it for where budgets are moving, not for what works.",
+   "why": "CMI and MarketingProfs' B2B trends survey, released November 2026: 88% use AI, 60% call their content effective, 31% saw traffic fall. What to change.",
    "research": [
     "content-with-a-job",
     "founder-interview-content-engine",
-    "judgment-is-the-moat"
+    "judgment-is-the-moat",
+    "b2b-marketing-statistics-2026"
    ],
-   "id": "2026-11-04-cmi-and-marketingprofs-publish-the-2026-b2b-content-trends"
+   "article": "/news/cmi-b2b-content-trends-2026/"
   },
   {
    "date": "2026-11-03",

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'IBM Plex Mono', monospace">
+  <rect width="960" height="500" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">DEAL DESK PROCESS FLOW</text>
+  <text x="40" y="78" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Most deals should stop at the matrix check</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#f2f2ee"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3dff1f"/></marker>
+  </defs>
+
+  <!-- Row 1 -->
+  <rect x="40" y="130" width="150" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="115" y="158" fill="#f2f2ee" font-size="13" text-anchor="middle">1. REQUEST</text>
+  <text x="115" y="177" fill="#9a9a94" font-size="11" text-anchor="middle">ask + reason</text>
+  <line x1="190" y1="162" x2="236" y2="162" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="240" y="130" width="170" height="64" rx="6" fill="#1a1c1a" stroke="#3dff1f" stroke-width="1.5"/>
+  <text x="325" y="158" fill="#f2f2ee" font-size="13" text-anchor="middle">2. MATRIX CHECK</text>
+  <text x="325" y="177" fill="#9a9a94" font-size="11" text-anchor="middle">within authority?</text>
+
+  <!-- yes branch -->
+  <line x1="410" y1="150" x2="696" y2="150" stroke="#3dff1f" stroke-width="2" marker-end="url(#g)"/>
+  <text x="550" y="140" fill="#3dff1f" font-size="11" text-anchor="middle">YES: pass straight through</text>
+  <rect x="700" y="122" width="220" height="56" rx="6" fill="#3dff1f"/>
+  <text x="810" y="147" fill="#0e0f0e" font-size="13" text-anchor="middle" font-weight="600">QUOTE GOES OUT</text>
+  <text x="810" y="165" fill="#0e0f0e" font-size="11" text-anchor="middle">minutes, not days</text>
+
+  <!-- no branch down -->
+  <line x1="325" y1="194" x2="325" y2="262" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="335" y="234" fill="#9a9a94" font-size="11">NO</text>
+
+  <!-- Row 2 -->
+  <rect x="240" y="266" width="170" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="325" y="294" fill="#f2f2ee" font-size="13" text-anchor="middle">3. ROUTE</text>
+  <text x="325" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">named approver</text>
+  <line x1="410" y1="298" x2="456" y2="298" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="460" y="266" width="170" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="545" y="294" fill="#f2f2ee" font-size="13" text-anchor="middle">4. STRUCTURE</text>
+  <text x="545" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">trade, don't just cut</text>
+  <line x1="630" y1="298" x2="696" y2="298" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="700" y="266" width="220" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="810" y="294" fill="#f2f2ee" font-size="13" text-anchor="middle">6. DECIDE + LOG</text>
+  <text x="810" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">terms, reason, approver</text>
+  <line x1="810" y1="266" x2="810" y2="182" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
+
+  <!-- escalation loop -->
+  <rect x="460" y="372" width="170" height="56" rx="6" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="545" y="397" fill="#f2f2ee" font-size="13" text-anchor="middle">5. ESCALATE</text>
+  <text x="545" y="415" fill="#9a9a94" font-size="11" text-anchor="middle">if silent at deadline</text>
+  <path d="M325 330 L325 400 L456 400" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <path d="M630 400 L760 400 L760 334" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+
+  <!-- quarterly review -->
+  <rect x="40" y="266" width="150" height="64" rx="6" fill="none" stroke="#3dff1f" stroke-width="1.5"/>
+  <text x="115" y="294" fill="#3dff1f" font-size="13" text-anchor="middle">7. REVIEW</text>
+  <text x="115" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">log, quarterly</text>
+  <path d="M860 330 L860 455 L115 455 L115 334" fill="none" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="480" y="448" fill="#9a9a94" font-size="11" text-anchor="middle">repeated exceptions become pricing fixes</text>
+  <path d="M190 298 L215 298 L215 180 L236 180" fill="none" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="208" y="240" fill="#9a9a94" font-size="11" text-anchor="end">update</text>
+  <text x="208" y="254" fill="#9a9a94" font-size="11" text-anchor="end">matrix</text>
+
+  <text x="920" y="485" fill="#f2f2ee" font-size="13" text-anchor="end" font-weight="600">lowob</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="656" viewBox="0 0 960 656" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">
+<rect width="960" height="656" fill="#0e0f0e"/>
+<text x="40" y="52" fill="#f2f2ee" font-size="24" font-weight="bold">The seven parts of a press release</text>
+<text x="40" y="82" fill="#9a9a94" font-size="15">In this order. Journalists cut from the bottom, so the top must carry the story.</text>
+<rect x="40" y="110" width="800" height="58" fill="none" stroke="#3dff1f" stroke-width="2"/>
+<text x="60" y="146" fill="#3dff1f" font-size="16">01</text>
+<text x="110" y="146" fill="#f2f2ee" font-size="16" font-weight="bold">HEADLINE + SUBHEAD</text>
+<text x="340" y="146" fill="#9a9a94" font-size="14">The news in plain words, with the key number</text>
+<rect x="40" y="178" width="800" height="58" fill="none" stroke="#3dff1f" stroke-width="2"/>
+<text x="60" y="214" fill="#3dff1f" font-size="16">02</text>
+<text x="110" y="214" fill="#f2f2ee" font-size="16" font-weight="bold">DATELINE</text>
+<text x="340" y="214" fill="#9a9a94" font-size="14">City, Month Day, Year</text>
+<rect x="40" y="246" width="800" height="58" fill="none" stroke="#3dff1f" stroke-width="2"/>
+<text x="60" y="282" fill="#3dff1f" font-size="16">03</text>
+<text x="110" y="282" fill="#f2f2ee" font-size="16" font-weight="bold">LEAD</text>
+<text x="340" y="282" fill="#9a9a94" font-size="14">Who, what, when, where, why. Stands alone if cut here</text>
+<rect x="40" y="314" width="800" height="58" fill="none" stroke="#9a9a94" stroke-width="1"/>
+<text x="60" y="350" fill="#3dff1f" font-size="16">04</text>
+<text x="110" y="350" fill="#f2f2ee" font-size="16" font-weight="bold">SUPPORTING DETAIL</text>
+<text x="340" y="350" fill="#9a9a94" font-size="14">Amounts, terms, availability, pricing</text>
+<rect x="40" y="382" width="800" height="58" fill="none" stroke="#9a9a94" stroke-width="1"/>
+<text x="60" y="418" fill="#3dff1f" font-size="16">05</text>
+<text x="110" y="418" fill="#f2f2ee" font-size="16" font-weight="bold">QUOTE</text>
+<text x="340" y="418" fill="#9a9a94" font-size="14">One named person on why it matters</text>
+<rect x="40" y="450" width="800" height="58" fill="none" stroke="#9a9a94" stroke-width="1"/>
+<text x="60" y="486" fill="#3dff1f" font-size="16">06</text>
+<text x="110" y="486" fill="#f2f2ee" font-size="16" font-weight="bold">BOILERPLATE</text>
+<text x="340" y="486" fill="#9a9a94" font-size="14">2 to 3 factual sentences about the company</text>
+<rect x="40" y="518" width="800" height="58" fill="none" stroke="#9a9a94" stroke-width="1"/>
+<text x="60" y="554" fill="#3dff1f" font-size="16">07</text>
+<text x="110" y="554" fill="#f2f2ee" font-size="16" font-weight="bold">MEDIA CONTACT</text>
+<text x="340" y="554" fill="#9a9a94" font-size="14">A real name, email and phone</text>
+<line x1="880" y1="124" x2="880" y2="576" stroke="#3dff1f" stroke-width="2"/>
+<polygon points="872,126 888,126 880,110" fill="#3dff1f"/>
+<text x="905" y="170" fill="#9a9a94" font-size="13" transform="rotate(90 905 170)">editors cut from the bottom</text>
+<text x="40" y="628" fill="#9a9a94" font-size="13">Source: lowob guideline. Top three parts should tell the whole story.</text>
+<text x="920" y="628" fill="#f2f2ee" font-size="16" font-weight="bold" text-anchor="end">lowob</text>
+</svg>

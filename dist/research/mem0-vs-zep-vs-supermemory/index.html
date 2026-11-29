@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents</title><link href="https://lowob.com/research/mem0-vs-zep-vs-supermemory/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/mem0-vs-zep-vs-supermemory/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Mem0, Zep and Supermemory compared on storage model, pricing, vendor-reported latency and cost per 1,000 memories, with a verdict for coding and GTM agents." name="description"/><meta content="Chris Wells" name="author"/><meta content="Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents" name="twitter:title"/><meta content="Mem0, Zep and Supermemory compared on storage model, pricing, vendor-reported latency and cost per 1,000 memories, with a verdict for coding and GTM agents." name="twitter:description"/><meta content="https://lowob.com/research/mem0-vs-zep-vs-supermemory/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents" property="og:title"/><meta content="Mem0, Zep and Supermemory compared on storage model, pricing, vendor-reported latency and cost per 1,000 memories, with a verdict for coding and GTM agents." property="og:description"/><meta content="https://lowob.com/research/mem0-vs-zep-vs-supermemory/" property="og:url"/><meta content="https://lowob.com/research/mem0-vs-zep-vs-supermemory/share.png" property="og:image"/><meta content="Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents", "description": "Mem0, Zep and Supermemory compared on storage model, pricing, vendor-reported latency and cost per 1,000 memories, with a verdict for coding and GTM agents.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/mem0-vs-zep-vs-supermemory/", "url": "https://lowob.com/research/mem0-vs-zep-vs-supermemory/", "citation": ["https://mem0.ai/pricing", "https://github.com/mem0ai/mem0", "https://www.getzep.com/pricing", "https://github.com/getzep/graphiti", "https://supermemory.ai/pricing", "https://arxiv.org/abs/2602.08316"], "image": "https://lowob.com/research/mem0-vs-zep-vs-supermemory/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents", "item": "https://lowob.com/research/mem0-vs-zep-vs-supermemory/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between Mem0, Zep and Supermemory?", "acceptedAnswer": {"@type": "Answer", "text": "Mem0 is a memory layer organized around users, sessions and agents, with graph memory on its custom plan. Zep builds a temporal knowledge graph that tracks how facts change. Supermemory extracts facts and builds user profiles, and adds managed retrieval and connectors to Gmail, Drive, Notion and GitHub."}}, {"@type": "Question", "name": "Which agent memory is best for coding agents?", "acceptedAnswer": {"@type": "Answer", "text": "Supermemory, if you want something running this week: it has a GitHub connector, an MIT-licensed MCP server and vendor-reported results on a coding benchmark. Test it against your own repository before trusting the benchmark."}}, {"@type": "Question", "name": "Which is best for sales and GTM agents?", "acceptedAnswer": {"@type": "Answer", "text": "Zep, because accounts, contacts and deals change over time and Zep's graph keeps old facts as invalidated rather than deleted. You can ask what was true last quarter as well as what's true now."}}, {"@type": "Question", "name": "Is Mem0 open source?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Mem0 repository is Apache 2.0. Mem0 says its managed platform's benchmark scores include optimizations that aren't in the open-source SDK, so expect similar direction but not identical numbers."}}, {"@type": "Question", "name": "How much does Zep cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free with 10,000 credits a month, Flex at $125 a month with 50,000 credits, Flex Plus at $375 with 200,000, and custom Enterprise. A credit covers an episode of up to 350 bytes; retrieval and storage are free."}}, {"@type": "Question", "name": "Is graph memory better than vector memory?", "acceptedAnswer": {"@type": "Answer", "text": "For facts about entities that change, usually yes, because a graph stores relationships and when they held. For finding similar passages in documents, plain vector search is simpler and cheaper. Many teams need both."}}, {"@type": "Question", "name": "Can I self-host these tools?", "acceptedAnswer": {"@type": "Answer", "text": "Mem0's open-source code is Apache 2.0. Zep's Graphiti graph framework is Apache 2.0, and Zep itself runs in your cloud only on Enterprise. Supermemory has a free local version up to 10,000 documents, but its memory engine isn't open source."}}, {"@type": "Question", "name": "Are the vendor benchmarks for these tools reliable?", "acceptedAnswer": {"@type": "Answer", "text": "Treat them as marketing until you test. Mem0's scores are for its managed platform, Zep's latency claim has no benchmark behind it in the README, and Supermemory's coding result is its own reading of a paper that doesn't name products in its abstract."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Mem0 vs Zep vs Supermemory: Agent Memory Compared for Coding and GTM Agents</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Mem0, Zep and Supermemory all give AI agents long-term memory: pick by what your agent must remember.</strong> Zep tracks entities whose facts change, like accounts and deals. Supermemory remembers a user and searches their documents and code. Mem0 is an Apache-licensed layer for user and session facts you can run yourself.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> All three store what an agent learns so it doesn't start from zero each session. They differ in shape: Zep is a graph of entities over time, Supermemory is user profiles plus managed retrieval, and Mem0 is a user, session and agent memory layer with graph features on its custom plan. Every benchmark number below is vendor-reported.</p>
+<p>This comparison is based on vendor documentation, public pricing and the vendors' own READMEs as of November 2026. We have not run these three side by side for this page, and we don't present vendor benchmarks as our results. "The test harness we'd use" sets out how we would.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mem0 license</td>
+<td>Apache 2.0 (open-source repo)</td>
+</tr>
+<tr>
+<td>Mem0 free plan</td>
+<td>10,000 adds and 1,000 retrievals in the first 30 days; then 50,000 adds and 10,000 retrievals a month on your own LLM key</td>
+</tr>
+<tr>
+<td>Zep paid plans</td>
+<td>Flex $125 a month (50,000 credits); Flex Plus $375 (200,000)</td>
+</tr>
+<tr>
+<td>Zep credit unit</td>
+<td>1 credit per episode up to 350 bytes; retrieval and storage free</td>
+</tr>
+<tr>
+<td>Graphiti (Zep) license</td>
+<td>Apache 2.0</td>
+</tr>
+<tr>
+<td>Supermemory plans</td>
+<td>Free, Pro $19, Max $100, Scale $399 a month, Enterprise custom</td>
+</tr>
+<tr>
+<td>Supermemory memory rate</td>
+<td>$5 per million tokens, plain text</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-each-tool-actually-store">What does each tool actually store?</h2>
+<p><strong>Zep stores a temporal knowledge graph.</strong> Its open-source engine, Graphiti, builds graphs of entities and the facts linking them, with explicit bi-temporal tracking: each fact has a validity window, and when it changes the old fact is invalidated, not deleted. Retrieval combines semantic embeddings, BM25 keyword search and graph traversal. Graphiti runs on Neo4j, FalkorDB or Amazon Neptune; Kuzu support is deprecated.</p>
+<p><strong>Mem0 stores memory at three levels: user, session and agent state</strong>, with entity linking across memories. Its pricing page reserves graph memory (entity linking) for the custom plan. The README doesn't name a storage model, so we won't guess one.</p>
+<p><strong>Supermemory extracts facts, entities and relationships</strong> from what you send, updates them automatically, and builds a per-user profile. It also offers managed retrieval it calls SuperRAG (chunking, indexing and search over documents) and connectors for Google Drive, Gmail, Notion, OneDrive, S3, Granola, GitHub and a web crawler. Tenants are separated with a container tag.</p>
+<p>For the background on why storage shape matters, see our guide to <a href="/research/vector-database-vs-knowledge-graph/">vector databases vs knowledge graphs</a>.</p>
+<h2 id="how-do-they-compare-head-to-head">How do they compare head to head?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Mem0</th>
+<th scope="col">Zep</th>
+<th scope="col">Supermemory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Core model</strong></td>
+<td>User, session and agent memory; entity linking</td>
+<td>Temporal knowledge graph (Graphiti)</td>
+<td>Facts, entities, relationships; user profiles; managed RAG</td>
+</tr>
+<tr>
+<td><strong>Graph</strong></td>
+<td>Graph memory on Custom plan only</td>
+<td>Native; bi-temporal</td>
+<td>Relationships extracted; no graph engine named</td>
+</tr>
+<tr>
+<td><strong>Retrieval</strong></td>
+<td>Not specified on pages we read</td>
+<td>Semantic, BM25 and graph traversal</td>
+<td>Search, profiles, SuperRAG</td>
+</tr>
+<tr>
+<td><strong>Open source</strong></td>
+<td>Apache 2.0 repo</td>
+<td>Graphiti Apache 2.0; Zep service is managed</td>
+<td>Repo, MCP server and plugins MIT; SDKs Apache 2.0; memory engine closed</td>
+</tr>
+<tr>
+<td><strong>Self-host</strong></td>
+<td>Open-source SDK; on-prem on Custom plan</td>
+<td>Bring your own cloud on Enterprise only</td>
+<td>Free local version up to 10,000 documents; own cloud on Scale and up</td>
+</tr>
+<tr>
+<td><strong>Connectors</strong></td>
+<td>Not listed</td>
+<td>Context MCP Server seats per plan</td>
+<td>Drive, Gmail (Max), Notion, OneDrive, S3 (Scale), GitHub, crawler</td>
+</tr>
+<tr>
+<td><strong>Pricing</strong></td>
+<td>Free; Custom by quote</td>
+<td>Free, $125, $375, Enterprise</td>
+<td>Free, $19, $100, $399, Enterprise</td>
+</tr>
+<tr>
+<td><strong>Compliance</strong></td>
+<td>SSO and audit logs on Custom</td>
+<td>SOC 2 Type II; HIPAA BAA on Enterprise only</td>
+<td>Says SOC 2, HIPAA and GDPR on all plans; HIPAA BAA listed on Scale</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-do-latency-and-cost-per-1-000-memories-look-like">What do latency and cost per 1,000 memories look like?</h2>
+<p>Latency figures are the vendors' own. Treat them as a ceiling on what to expect, not a measurement.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Vendor-reported latency</th>
+<th scope="col">What it measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mem0</td>
+<td>0.88 seconds p50 on LoCoMo; 1.09 seconds on LongMemEval</td>
+<td>Managed platform, per the README</td>
+</tr>
+<tr>
+<td>Zep</td>
+<td>Under 200 ms retrieval at scale</td>
+<td>Managed Zep, per the Graphiti README</td>
+</tr>
+<tr>
+<td>Supermemory</td>
+<td>Search 187 ms server-side, 356 ms end to end</td>
+<td>Production traffic, per its pricing page</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mem0 also reports accuracy of 92.5 on LoCoMo and 94.4 on LongMemEval for its managed platform, and says open-source users should expect directionally similar but not identical results. Supermemory cites a February 2026 coding benchmark paper, SWE Context Bench, and says it performed best overall there. The paper's abstract doesn't name any product, so treat that as Supermemory's claim. None of these numbers come from an independent head-to-head test.</p>
+<p><strong>Cost per 1,000 memories (illustrative).</strong> Illustrative assumptions: each memory is one chat message of about 300 bytes, or roughly 75 tokens.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Math</th>
+<th scope="col">Cost to write 1,000 memories</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zep</td>
+<td>1 credit each (under 350 bytes); Flex overage $25 per 10,000 credits</td>
+<td>About $2.50; reads are free</td>
+</tr>
+<tr>
+<td>Supermemory</td>
+<td>75,000 tokens at $5 per million</td>
+<td>About $0.38, plus $5 per million searches</td>
+</tr>
+<tr>
+<td>Mem0</td>
+<td>Free plan covers 10,000 adds in the first 30 days; usage past the limits is billed with a cap you set, but rates aren't published</td>
+<td>Not published</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two catches. Supermemory bills in its own "SM tokens," which may not equal model tokens, so check your own count. And Supermemory's own page notes that in its 20 million token example, an agent keeping its own files cost $28 in model calls versus $100 for Supermemory, without counting engineering time. Cheap storage isn't the same as good recall.</p>
+<h2 id="graph-or-vector-which-does-your-agent-need">Graph or vector: which does your agent need?</h2>
+<p>Use a graph when the facts are about named things that change. "Acme's champion moved from VP Sales to CRO in March" is a graph fact: two entities, one relationship, a date. A vector store will find text that sounds like it; a temporal graph knows which version is current.</p>
+<p>Use vector retrieval when the question is "find me the passage that's like this one," which is most document search and most code search.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Your agent remembers</th>
+<th scope="col">Better fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preferences and facts about one user</td>
+<td>Mem0 or Supermemory profiles</td>
+</tr>
+<tr>
+<td>Accounts, contacts, deals, org changes</td>
+<td>Zep</td>
+</tr>
+<tr>
+<td>A codebase, docs and tickets</td>
+<td>Supermemory (GitHub connector, SuperRAG)</td>
+</tr>
+<tr>
+<td>Conversation history across sessions</td>
+<td>Any of the three</td>
+</tr>
+<tr>
+<td>What was true at a past date</td>
+<td>Zep</td>
+</tr>
+</tbody>
+</table></div>
+<p>New to the idea? Start with <a href="/research/what-is-agent-memory/">what agent memory is</a>.</p>
+<h2 id="verdict-7">Verdict</h2>
+<div id="verdict">
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Use case</th>
+<th scope="col">Pick</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Coding agents</strong></td>
+<td>Supermemory</td>
+<td>GitHub connector, MIT-licensed MCP server, free local version; vendor-reported coding benchmark</td>
+</tr>
+<tr>
+<td><strong>GTM and sales agents</strong></td>
+<td>Zep</td>
+<td>Entities and relationships with validity windows fit accounts and deals that change</td>
+</tr>
+<tr>
+<td><strong>Consumer or support assistants remembering users</strong></td>
+<td>Mem0</td>
+<td>User, session and agent levels; Apache 2.0 code you can run; free start</td>
+</tr>
+<tr>
+<td><strong>Regulated data</strong></td>
+<td>Zep or Supermemory</td>
+<td>Both publish SOC 2 and offer a HIPAA BAA, on Zep Enterprise or Supermemory Scale</td>
+</tr>
+<tr>
+<td><strong>Lowest cost to start</strong></td>
+<td>Supermemory or Mem0</td>
+<td>Free tiers; Supermemory Pro at $19 a month</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>lowob scores (5 points):</strong> one point each for (1) a storage model that matches a clear use case, (2) a public price, (3) a self-host or open-source exit, (4) published compliance, and (5) documented connectors or MCP access. <strong>Zep 5/5</strong>, <strong>Supermemory 5/5</strong>, <strong>Mem0 3/5</strong> (it loses the price point because paid rates are by quote, and the connectors point because none are listed on the pages we read).</p>
+</div>
+<h2 id="the-test-harness-wed-use">The test harness we'd use</h2>
+<p>We haven't run this yet. Here's the harness we'd build so you can run it on your own data:</p>
+<ol>
+<li><strong>Seed:</strong> 500 real messages from one workflow (a sales thread history, or a repo's issues and pull requests), with 20 facts you know change over time.</li>
+<li><strong>Questions:</strong> 50 questions with known answers: 20 current-state, 15 historical ("what was true in June?"), 15 cross-entity.</li>
+<li><strong>Measure:</strong> accuracy per question type, p50 and p95 retrieval latency from your own region, and the bill for writing and reading.</li>
+<li><strong>Stress:</strong> update 10 facts and rerun; count stale answers.</li>
+<li><strong>Decide:</strong> the tool that answers historical questions correctly at an acceptable latency wins for GTM; the one that answers code questions wins for coding.</li>
+</ol>
+<p>Our wider guide to <a href="/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/">the five agent memory layers worth testing</a> covers more options.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Write down the three questions your agent fails today because it forgot something.</li>
+<li>Classify each: user fact, document passage or changing entity.</li>
+<li>Start a free account with the matching tool this week: Supermemory for code and documents, Zep for entities, Mem0 for user facts.</li>
+<li>Load one week of real data and run the 50-question harness above.</li>
+<li>Price it at your expected monthly volume before you wire it into production.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is the difference between Mem0, Zep and Supermemory?</h3><p>
+Mem0 is a memory layer organized around users, sessions and agents, with graph memory on its custom plan. Zep builds a temporal knowledge graph that tracks how facts change. Supermemory extracts facts and builds user profiles, and adds managed retrieval and connectors to Gmail, Drive, Notion and GitHub.</p><h3>Which agent memory is best for coding agents?</h3><p>
+Supermemory, if you want something running this week: it has a GitHub connector, an MIT-licensed MCP server and vendor-reported results on a coding benchmark. Test it against your own repository before trusting the benchmark.</p><h3>Which is best for sales and GTM agents?</h3><p>
+Zep, because accounts, contacts and deals change over time and Zep's graph keeps old facts as invalidated rather than deleted. You can ask what was true last quarter as well as what's true now.</p><h3>Is Mem0 open source?</h3><p>
+Yes. The Mem0 repository is Apache 2.0. Mem0 says its managed platform's benchmark scores include optimizations that aren't in the open-source SDK, so expect similar direction but not identical numbers.</p><h3>How much does Zep cost?</h3><p>
+Free with 10,000 credits a month, Flex at $125 a month with 50,000 credits, Flex Plus at $375 with 200,000, and custom Enterprise. A credit covers an episode of up to 350 bytes; retrieval and storage are free.</p><h3>Is graph memory better than vector memory?</h3><p>
+For facts about entities that change, usually yes, because a graph stores relationships and when they held. For finding similar passages in documents, plain vector search is simpler and cheaper. Many teams need both.</p><h3>Can I self-host these tools?</h3><p>
+Mem0's open-source code is Apache 2.0. Zep's Graphiti graph framework is Apache 2.0, and Zep itself runs in your cloud only on Enterprise. Supermemory has a free local version up to 10,000 documents, but its memory engine isn't open source.</p><h3>Are the vendor benchmarks for these tools reliable?</h3><p>
+Treat them as marketing until you test. Mem0's scores are for its managed platform, Zep's latency claim has no benchmark behind it in the README, and Supermemory's coding result is its own reading of a paper that doesn't name products in its abstract.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Pick the one question your agent most often gets wrong, and test it on the matching tool's free tier this week. Read <a href="/research/what-is-agent-memory/">what agent memory is</a> first if the terms are new, and <a href="/research/vector-database-vs-knowledge-graph/">vector databases vs knowledge graphs</a> if you're deciding on storage.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked all three pricing pages and both READMEs; corrected Mem0 free-plan limits; noted Zep's HIPAA BAA is Enterprise only and Supermemory's BAA is on Scale; reworded the SWE Context Bench claim as Supermemory's own (the paper's abstract names no products) and added the paper as a source; answer block now names the three tools in its first sentence; added an eighth FAQ and visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://mem0.ai/pricing">Mem0 pricing</a></li>
+<li><a href="https://github.com/mem0ai/mem0">Mem0 on GitHub</a></li>
+<li><a href="https://www.getzep.com/pricing">Zep pricing</a></li>
+<li><a href="https://github.com/getzep/graphiti">Graphiti on GitHub (Zep)</a></li>
+<li><a href="https://supermemory.ai/pricing">Supermemory pricing</a></li>
+<li><a href="https://arxiv.org/abs/2602.08316">Zhu et al.: SWE Context Bench, arXiv 2602.08316 (Feb 2026)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-each-tool-actually-store">What does each tool actually store?</a></li><li><a href="#how-do-they-compare-head-to-head">How do they compare head to head?</a></li><li><a href="#what-do-latency-and-cost-per-1-000-memories-look-like">What do latency and cost per 1,000 memories look like?</a></li><li><a href="#graph-or-vector-which-does-your-agent-need">Graph or vector: which does your agent need?</a></li><li><a href="#verdict-7">Verdict</a></li><li><a href="#the-test-harness-wed-use">The test harness we'd use</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

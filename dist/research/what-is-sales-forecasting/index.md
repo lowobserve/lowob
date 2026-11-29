@@ -1,98 +1,187 @@
-# What Is Sales Forecasting, and Why Is It Usually Wrong?
+# What Is Sales Forecasting? Methods, Accuracy Benchmarks and AI Tools (2026)
 
 Source: https://lowob.com/research/what-is-sales-forecasting/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-03 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-03
 Function: Revenue
+Research checked: 2026-11-28
 
-> Summary: A sales forecast predicts what will close in a period, usually by combining pipeline data with seller and manager judgment. Gartner found fewer than half of sales leaders and sellers have high confidence in their forecast. This explainer covers the main forecasting methods, the structural reasons forecasts miss, and how a mid-size firm can measure and reduce its error.
+> Summary: Sales forecasting estimates what you'll close this period. The five methods compared, sourced accuracy benchmarks, the AI forecasting tools, and how to measure error.
 
-Sales forecasting is the practice of estimating how much revenue a team will close in a given period, usually a month or quarter. Most forecasts combine pipeline data with the judgment of sellers and managers. They are usually wrong for structural reasons: stage probabilities are guesses, close dates slip, data is incomplete, and nobody measures past error, so the same bias repeats.
+<section id="answer">
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
+**Sales forecasting is estimating how much revenue your team will close in a set period, usually a month or a quarter.** Most forecasts combine CRM pipeline data with seller and manager judgment. Most are wrong in the same direction every quarter, and the fix is simple: save each forecast, compare it with what closed, and correct the bias you find.
 
-## What sales forecasting means
+</section>
 
-A sales forecast answers one question: how much will we close in this period? Finance uses it for cash and hiring plans. Leadership uses it to decide whether to act before the quarter ends. Boards and investors use it to judge whether management understands the business.
+**IN SHORT:** Pick one judgment method and one data method, and run them side by side. Freeze the number at fixed points, score it against actuals, and calibrate your stage probabilities against your own history. AI tools can add a useful second opinion, but they won't fix a CRM nobody updates.
 
-Forecasts are built bottom-up, from individual deals, or top-down, from historical patterns. Most mid-size firms use a bottom-up call: each seller places deals into categories, managers adjust, and the totals roll up. Salesforce's standard categories show the typical structure: Pipeline, Best Case, an optional Most Likely, Commit and Closed. Each opportunity stage maps to a category by default, and managers can record a judgment on a deal or adjust the total without changing the deal record itself.
+## Key facts
 
-| Method | How it works | Main weakness |
+| | |
+| --- | --- |
+| What it is | An estimate of revenue closed in a period (month or quarter) |
+| Main methods | Seller and manager call, stage-weighted pipeline, run-rate, driver-based, statistical or machine learning |
+| Leaders who missed at least one quarterly forecast in the past year | 4 in 5 (Xactly survey of 405, March 2024) |
+| Typically off by less than 5% | 20% of respondents (Xactly, 2024) |
+| Leaders with high confidence in their forecast accuracy | 45% (Gartner, Feb 2020) |
+| Enterprises that missed 2025 revenue targets | 87% (Clari Labs survey of 400, fielded Sep to Oct 2025; vendor research) |
+| Forecast accuracy uplift from CSO-led analytics | 2.3 times more likely to achieve higher accuracy (Gartner survey of 303, Feb 2024) |
+| Accuracy formula | 1 minus (absolute gap between forecast and actual, divided by actual) |
+| Last checked | November 28, 2026 |
+
+## What is sales forecasting, and what does it feed?
+
+A sales forecast is your best estimate of what will close in a period. It isn't a target and it isn't a wish. Finance uses it to plan cash and hiring, leadership uses it to set expectations with the board, and sales managers use it to decide where to spend their week.
+
+Most CRMs sort deals into forecast categories, which are buckets for how confident the seller is. In Salesforce, those are Pipeline, Best Case, an optional Most Likely, Commit and Closed. The forecast is the Closed number plus whatever you believe from the buckets above it. See [what a forecast category is](https://lowob.com/research/what-is-a-forecast-category/) for how to define each one.
+
+**If you already know this:** the forecast and the quota should be owned by different conversations. When the forecast meeting is also where quota pressure gets applied, sellers learn to say the number the manager wants.
+
+## What are the main sales forecasting methods?
+
+There are five, and each fails in a predictable way. Most teams should run a judgment method and one data method together, then investigate when they disagree.
+
+| Method | How it works | Best for | Data you need | Main weakness |
+| --- | --- | --- | --- | --- |
+| Seller and manager call | Sellers commit deals, managers adjust | Small teams, large deals, early-stage companies | A clean deal list and written criteria for Commit | Optimism, sandbagging (deliberately understating), recency bias |
+| Stage-weighted pipeline | Deal value multiplied by stage probability | Teams with stable stages and a few quarters of history | Stage history and win rates per stage | Probabilities are rarely calibrated |
+| Historical run-rate | Prior periods projected forward | Steady, high-volume, transactional sales | Two or more years of monthly bookings | Misses changes in market, pricing or team |
+| Driver-based | Pipeline coverage, conversion and cycle time | Planning next quarter, not just this one | Clean stage and date history | Needs disciplined CRM data |
+| Statistical or machine learning | Model trained on past deal outcomes and activity | Teams with hundreds of closed deals a year | Volume of closed deals, plus activity data | Needs volume; can hide its reasoning |
+
+How to pick:
+
+- **Under about 50 closed deals a year:** use the seller and manager call with written Commit criteria. A statistical model won't have enough to learn from.
+- **Steady volume and stable stages:** add stage-weighted pipeline, but calibrate it (see the worked example below).
+- **Planning beyond this quarter:** use a driver model built on [pipeline coverage](https://lowob.com/research/what-is-pipeline-coverage/) and [sales velocity](https://lowob.com/research/what-is-sales-velocity/).
+- **Large team, lots of activity data:** an AI tool is worth trialing as a second opinion.
+
+## How accurate are sales forecasts? Benchmarks
+
+Usually less accurate than leaders think, and the published numbers agree on that. Most of them are surveys that rely on what respondents say, so treat them as a direction, not a measurement.
+
+| Finding | Number | Source and date |
 | --- | --- | --- |
-| Seller and manager call | Sellers commit deals, managers adjust | Optimism, sandbagging, recency bias |
-| Stage-weighted pipeline | Deal value multiplied by stage probability | Probabilities are rarely calibrated |
-| Historical run-rate | Prior periods projected forward | Misses changes in market or team |
-| Driver-based | Pipeline coverage, conversion and cycle time | Needs clean stage and date history |
-| Statistical or machine learning | Model trained on past deal outcomes | Needs volume; can hide its reasoning |
+| Missed at least one quarterly forecast in the past year | 4 in 5 sales and finance leaders; over half missed two or more | Xactly, 405 North American respondents, March 19 to 28, 2024 |
+| Typical size of the miss | 20% off by under 5%; 38% by 5 to 9%; 36% by 10 to 19%; 6% by 20 to 25%; 1% by more than 25% | Xactly, 2024 |
+| Sales leaders off by 10% or more | 52% | Xactly, 2024 |
+| High confidence in forecasting accuracy | 45% | Gartner press release, Feb 12, 2020 (sample size not stated) |
+| Believe their data is high quality | 47%; 13% rate it poor | Gartner, Feb 2020 |
+| Poor data quality as a barrier to analytics | 44% of 303 sales leaders | Gartner, survey fielded July 2023, published Feb 2024 |
+| CSO-led analytics and forecast accuracy | 2.3 times more likely to achieve higher accuracy | Gartner, Feb 2024 |
+| Missed 2025 revenue targets | 87% of enterprises with 1,000+ employees (excluding Clari and Salesloft customers) | Clari Labs with Censuswide, 400 respondents, Sep 19 to Oct 7, 2025 |
+| Recalibrate forecast models only weekly or monthly | 39% | Clari Labs, 2025 |
 
-## Why forecasts are usually wrong
+The Xactly spread is wide: one in five teams is within 5%, and more than four in ten are off by 10% or more. The Clari figure comes from a vendor and excludes its own customers, so read it as marketing that happens to agree with the independent data.
 
-### The probabilities are invented
+> **Our view on a target:** there's no industry standard for "good." A practical bar is inside 5% of actual by the last month of the quarter, with no consistent lean high or low over four quarters. Set your own baseline before you set a target.
 
-A stage-weighted forecast assumes that a deal in "proposal" closes, say, 50% of the time. In many firms that number was set when the CRM was configured and never checked. If proposal-stage deals actually close at 30%, every forecast overstates by the same margin. Written stage definitions with verifiable exit criteria are the precondition for meaningful probabilities.
+## How do you measure sales forecast accuracy?
 
-### The data is incomplete
+Freeze the forecast at fixed points, then score each snapshot against what actually closed. Without stored snapshots you can't measure anything, because the CRM keeps overwriting the number.
 
-Gartner's research found fewer than half of respondents believed their data was high quality, and 13% said it was poor. Missing close dates, stale amounts and deals nobody has touched for 60 days all flow into the total. Gartner's recommendations are practical: build CRM compliance into the culture, define data quality standards based on what the CRM is for, and make data quality a regular topic in manager and seller conversations.
+```
+error    = |actual - forecast| / actual
+accuracy = 1 - error
+bias     = (forecast - actual) / actual   (positive = you ran high)
+```
 
-### The incentives distort the call
+HubSpot uses the same shape for its AI projection: error is the absolute gap divided by the actual, and accuracy is one minus that, floored at zero.
 
-Sellers who are measured on hitting their commit have reasons to understate it. Sellers worried about headcount reviews have reasons to overstate pipeline. Neither is dishonest in intent, but both bias the number. A manager adjustment corrects for the bias only if the manager knows which way each seller leans.
+![A quarter timeline with forecast snapshots frozen at weeks 2, 6 and 10 ($1.30M, $1.18M, $1.12M) against an actual of $1.08M. Error shrinks from 20% to 9% to 4%. Illustrative numbers.](https://lowob.com/research/what-is-sales-forecasting/lowob-forecast-snapshots.svg)
 
-### Nobody measures the error
+**Worked example (illustrative numbers):** you freeze the quarter's forecast at week 2 ($1.30M), week 6 ($1.18M) and week 10 ($1.12M). The quarter closes at $1.08M. Error is 20%, 9% and 4%. All three ran high. If that repeats for three more quarters, you don't have bad luck, you have a bias of about the same size each time, and you can trace it to a stage, a team or a person.
 
-The most common failure is the absence of feedback. Teams produce a forecast every week, but few store each call and compare it with the outcome. Without that record, a team cannot tell whether it is consistently 15% high or randomly wrong, and the two need different fixes. Gartner found that analytics led by the chief sales officer were 2.3 times more likely to achieve higher forecast accuracy than analytics led elsewhere, which suggests ownership matters as much as tooling.
+Over four quarters, track error at each snapshot, its direction (a team that runs 15% high every quarter is easier to fix than one that swings both ways), and who drives it, by manager and by seller.
 
-## How to make a forecast more honest
+## Why are sales forecasts usually wrong?
 
-1. **Freeze the call.** Record the forecast at fixed points, for example week 2, week 6 and week 10 of the quarter, by category and by seller.
-2. **Measure the error.** At quarter end, compare each frozen call with the result. Note whether the miss was high or low, and by how much.
-3. **Calibrate stage probabilities.** Replace configured percentages with actual historical conversion by stage, refreshed each quarter.
-4. **Separate commit from upside.** A deal in Commit should meet written criteria, such as a confirmed decision date and a named signer, not just a seller's confidence.
-5. **Track bias by person.** After two or three quarters, each seller and manager has a measurable tendency. Adjust for it openly.
+They fail for mechanical reasons, not because people are bad at their jobs.
 
-In **lowob**'s terms, a forecast is a decision with an expected outcome. Recording it, then writing the actual result back against it, is the learning loop. Calibration, not a better model, is usually the first gain.
+1. **Stage probabilities nobody checked.** Someone set "Proposal = 50%" in the CRM years ago. If proposal-stage deals really close at 30%, every weighted forecast is overstated.
+2. **Incomplete data.** Fewer than half of respondents in Gartner's 2020 survey rated their data as high quality. Missing close dates and stale amounts flow straight into the number.
+3. **Slipping close dates.** A deal that moves from this quarter to next three times is usually a deal that won't close. A deal untouched for 60 days is the same story.
+4. **Incentives.** Sellers sandbag to look good, or inflate pipeline to avoid scrutiny. Both are rational responses to how the meeting is run.
+5. **No record of error.** If you don't store the forecast, you can't learn from it. This is the cause of the other four persisting.
 
-## lowob takeaways
+**Worked example: calibrating a stage (illustrative numbers).** Over the last four quarters, 40 deals reached Proposal and 12 closed won. Your real Proposal win rate is 30%, not the 50% in the CRM. With $2M sitting in Proposal, the weighted forecast drops from $1M to $600k. That $400k gap is the size of the surprise you'd otherwise get at quarter end.
 
-- **Store every forecast.** A call that is not recorded cannot be checked.
-- **Check the stage probabilities.** Configured percentages are assumptions until compared with history.
-- **Write criteria for Commit.** Confidence is not evidence of a close.
-- **Measure bias, then correct it.** Consistent error is fixable; unmeasured error is not.
+## Do AI sales forecasting tools work?
+
+They help most as a second, independent number and as an early warning on risky deals. They don't fix missing data, and none of the vendors below publish a method for their accuracy claims. This comparison is based on vendor documentation and public pricing as of November 2026, not hands-on testing.
+
+| Tool | What the AI does | Who it's for | Price (public) | What to watch |
+| --- | --- | --- | --- | --- |
+| **Salesforce Sales Cloud** | Pro Suite includes quoting and forecasting; Core adds advanced pipeline management and forecasting; Predictive Forecasting is an extra purchase; Revenue Intelligence is a separate add-on | Teams already on Salesforce | Pro Suite $100, Core $195 per user per month (annual); Revenue Intelligence add-on from $220 per user per month | Edition-by-edition forecasting features aren't clearly stated on the pricing page; confirm in writing |
+| **HubSpot Sales Hub** | Breeze AI projection gives a range (lower, most likely, upper) based on closed won deals from the past three months; refreshed on days 1, 7, 14, 21 and 28 | HubSpot teams on Professional or Enterprise | Included in Sales Hub or Service Hub Professional or Enterprise (beta) | Three months of history is short for seasonal businesses; HubSpot says to use it alongside, not instead of, your forecast |
+| **Gong Forecast** | AI Revenue Predictor and AI Deal Predictor trained on interaction and CRM data; flags at-risk deals | Teams that already record calls in Gong | Not published; two tiers (Forecast Essentials and Gong Forecast) | Claims 95% forecast accuracy with no method shown |
+| **Clari Forecast (Salesloft)** | AI Forecast Agent uses historical deal data and live rep activity to produce an AI projection next to the commit | Enterprise teams with a formal forecast cadence | Not published | Clari and Salesloft merged in December 2025; check the roadmap and contract terms |
+
+How we'd test one: give it the last four quarters of data, have it produce a projection at weeks 2, 6 and 10 for each quarter without seeing the result, and score it against actuals with the formula above. Compare it with your own team's stored calls. If it doesn't beat your call at week 6 by a clear margin, it's a dashboard, not a forecast.
+
+One useful data point on process versus software: Gong's own revenue team reported a 15 percentage point gain in monthly forecast accuracy after ten weeks of a weekly ritual where each rep defended one of their riskiest deals. Gong didn't publish its baseline or method, so treat it as an example of what the ritual can do, not a benchmark.
+
+Who shouldn't buy one yet: teams closing fewer than about 50 deals a year, teams with no stored forecast snapshots, and teams whose CRM stages have no written exit criteria. The model will have too little to learn from, or will learn your inconsistency. For a deeper side-by-side, see [revenue intelligence platforms compared](https://lowob.com/research/revenue-intelligence-platforms-compared/).
+
+## What we'd do
+
+1. **This week:** start saving the forecast. Screenshot or export it at weeks 2, 6 and 10, with the number by manager.
+2. **Write Commit criteria.** For example: a named economic buyer, an agreed close plan, and a procurement path. If a deal doesn't meet them, it can't be Commit.
+3. **Calibrate your stages.** Pull four quarters of stage history and replace the CRM's default probabilities with your real win rates.
+4. **Score the quarter.** At quarter end, compute error and bias for each snapshot and each manager.
+5. **Run a data check alongside the call.** Stage-weighted or driver-based, whichever your data supports.
+6. **Only then trial an AI tool,** on your own history, against your own stored calls.
 
 ## Common questions
 
-### What is sales forecasting?
+**What is sales forecasting?**
+An estimate of how much revenue a sales team will close in a set period, usually a month or quarter. Most forecasts blend pipeline data from the CRM with judgment from sellers and managers.
 
-It is the practice of estimating how much revenue a sales team will close in a set period, usually by combining pipeline data with seller and manager judgment.
+**What are the main sales forecasting methods?**
+Five: seller and manager roll-ups, stage-weighted pipeline, historical run-rate, driver-based models, and statistical or machine learning models trained on past deals. Most teams combine a judgment call with one data-based method as a check.
 
-### Why are sales forecasts inaccurate?
+**How accurate are sales forecasts usually?**
+Less accurate than leaders think. In Xactly's 2024 survey of 405 sales and finance leaders, 4 in 5 missed at least one quarterly forecast in the past year, and only 20% were typically off by less than 5%.
 
-Common causes are uncalibrated stage probabilities, incomplete CRM data, close dates that slip, seller incentives that bias the call, and no record of past forecast error.
+**How do you measure sales forecast accuracy?**
+Save the forecast at fixed points in the period, then compare each one with the actual result. Error is the absolute gap divided by the actual. Track the size and the direction of the error across several periods so you can see bias.
 
-### What are the main sales forecasting methods?
+**Why are sales forecasts inaccurate?**
+Stage probabilities that were never checked, incomplete CRM data, close dates that slip, incentives that skew the seller's call, and no record of past error. The last one matters most, because it stops you from fixing the others.
 
-Seller and manager roll-ups, stage-weighted pipeline, historical run-rate, driver-based models and statistical or machine learning models trained on past deals.
+**Do AI sales forecasting tools work?**
+They can help, mostly by spotting deal risk from activity data and giving you a second number to argue with. Vendor accuracy claims come without public methods, so judge them on your own history before you trust them.
 
-### How do you measure forecast accuracy?
+**What's a good sales forecast accuracy target?**
+There's no universal standard. A practical bar is to be inside 5% of actual by the last month of the quarter, with no consistent lean high or low. Set the target from your own baseline first.
 
-Record the forecast at fixed points in the period, compare each with the actual result, and track both the size and the direction of the error over several periods.
-
-## Sources and notes
-
-- [Gartner, Gartner Says Less Than 50% of Sales Leaders and Sellers Have High Confidence in Their Organization's Forecasting Accuracy](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle), February 2020. Analyst press release from the State of Sales Operations Survey; sample size not stated.
-- [Mi3, Sales analytics disappoints business leaders, Gartner survey reveals](https://mi-3.com.au/07-02-2024/sales-analytics-disappoints-business-leaders-gartner-survey-reveals), 2024. Trade press summary of a Gartner survey of 303 sales leaders.
-- [Salesforce Trailhead, Configure Sales Forecasting in Salesforce](https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce). Vendor training documentation on forecast categories, types and adjustments.
-
-## Related research
-
-- [What Are Pipeline Stage Definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/)
-- [Calibration Is the Honest Learning Signal](https://lowob.com/research/calibration-is-the-honest-learning-signal/)
-- [What Is CRM Data Hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
-- [What Is Revenue Operations (RevOps)?](https://lowob.com/research/what-is-revenue-operations/)
+**What's the difference between a forecast and a quota?**
+A quota is the number you've asked a seller or team to hit. A forecast is your best estimate of what they will hit. Mixing them up is one of the fastest ways to get an optimistic forecast.
 
 ## Next move
 
-Find last quarter's forecast as it stood in week 6 and put it next to the actual result. If nobody saved it, start saving this quarter's call at fixed dates from Monday.
+Save this quarter's forecast at the next fixed point, by manager, and put a reminder in for quarter end to score it. Then read [forecasting that holds](https://lowob.com/research/forecasting-that-holds/) for the meeting cadence, and [revenue intelligence platforms compared](https://lowob.com/research/revenue-intelligence-platforms-compared/) if you're weighing a tool.
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Expanded the methods table (best for, data needed) with guidance on choosing; added sourced accuracy benchmarks from Xactly, Gartner and Clari Labs; added the accuracy and bias formulas with a snapshot diagram; added a stage calibration worked example; added an AI forecasting tools comparison (Salesforce, HubSpot, Gong, Clari) from vendor pages; expanded FAQ to eight questions.
+- 2026-07-03: First published.
+
+## Sources
+
+- [Gartner: less than 50% of sales leaders and sellers have high confidence in their forecasting accuracy (Feb 12, 2020)](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle)
+- [Gartner: sales analytics has less influence on sales performance than leadership expected (Feb 6, 2024)](https://www.gartner.com/en/newsroom/press-releases/2024-02-06-gartner-survey-finds-sales-analytics-has-less-influence-on-sales-performance-than-what-leadership-expected)
+- [Mi-3: Sales analytics disappoints business leaders, Gartner survey reveals](https://mi-3.com.au/07-02-2024/sales-analytics-disappoints-business-leaders-gartner-survey-reveals)
+- [Xactly: 2024 Sales Forecasting Benchmark Report](https://www.xactlycorp.com/sites/default/files/file/2024-07/2024_sales_forecasting_benchmark_report.pdf)
+- [Clari Labs research via Business Wire: 87% of enterprises missed 2025 revenue targets](https://www.businesswire.com/news/home/20260114516767/en/New-Clari-Labs-Research-Reveals-87-of-Enterprises-Missed-Revenue-Targets-in-2025-Despite-Record-AI-Investment)
+- [Salesforce Trailhead: Configure Sales Forecasting in Salesforce](https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce)
+- [Salesforce: Sales Cloud pricing](https://salesforce.com/sales/pricing/?bc=OTH)
+- [HubSpot Knowledge Base: improve forecasting with AI projections](https://knowledge.hubspot.com/forecast/improve-forecasting-with-ai-projections)
+- [HubSpot: forecasting software](https://www.hubspot.com/products/sales/forecasting)
+- [Gong: Forecast product page](https://www.gong.io/forecast/)
+- [Gong blog: how we made our forecast boring and more accurate (Dec 15, 2025)](https://www.gong.io/blog/from-guesswork-to-gospel-how-we-made-our-forecast-boring-and-15-more-accurate)
+- [Salesloft: Clari Forecast sales forecasting software](https://www.salesloft.com/platform/sales-forecasting-software)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

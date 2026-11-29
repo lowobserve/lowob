@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared</title><link href="https://lowob.com/research/best-llm-gateways/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/best-llm-gateways/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway compared on hosting, routing, zero data retention, caching and price, plus how to pin providers." name="description"/><meta content="Chris Wells" name="author"/><meta content="Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared" name="twitter:title"/><meta content="OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway compared on hosting, routing, zero data retention, caching and price, plus how to pin providers." name="twitter:description"/><meta content="https://lowob.com/research/best-llm-gateways/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared" property="og:title"/><meta content="OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway compared on hosting, routing, zero data retention, caching and price, plus how to pin providers." property="og:description"/><meta content="https://lowob.com/research/best-llm-gateways/" property="og:url"/><meta content="https://lowob.com/research/best-llm-gateways/share.png" property="og:image"/><meta content="Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared", "description": "OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway compared on hosting, routing, zero data retention, caching and price, plus how to pin providers.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/best-llm-gateways/", "url": "https://lowob.com/research/best-llm-gateways/", "citation": ["https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/", "https://openrouter.ai/docs/guides/features/zdr.md", "https://openrouter.ai/docs/guides/routing/provider-selection.md", "https://openrouter.ai/pricing", "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/", "https://www.techrepublic.com/article/news-openrouter-ai-prompt-leaks-zero-data-retention/", "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents", "https://www.paloaltonetworks.com/ai-security/ai-gateway", "https://github.com/Portkey-AI/gateway", "https://docs.litellm.ai/docs/simple_proxy", "https://docs.litellm.ai/docs/proxy/caching", "https://www.litellm.ai/enterprise", "https://developers.cloudflare.com/ai-gateway/", "https://developers.cloudflare.com/ai-gateway/reference/pricing/", "https://developers.cloudflare.com/ai-gateway/features/caching/"], "image": "https://lowob.com/research/best-llm-gateways/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared", "item": "https://lowob.com/research/best-llm-gateways/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best LLM gateway?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on who should hold your prompts. OpenRouter is best for trying many models on one bill, LiteLLM for running the gateway inside your own cloud, Cloudflare AI Gateway for cheap caching and logs in front of providers you already pay, and Portkey for enterprise governance now that it sits inside Palo Alto Networks."}}, {"@type": "Question", "name": "What happened with OpenRouter and zero data retention?", "acceptedAnswer": {"@type": "Answer", "text": "On November 22, 2026 OpenRouter said it had off-boarded three inference providers and removed 125 endpoints from zero data retention eligibility after Dragos canary research showed some providers weren't keeping their data policies. OpenRouter said its own systems weren't breached."}}, {"@type": "Question", "name": "How do I pin an OpenRouter request to one provider?", "acceptedAnswer": {"@type": "Answer", "text": "Set provider.order to the exact provider slug and provider.allow_fallbacks to false. Add provider.zdr set to true if the request must only go to zero data retention endpoints."}}, {"@type": "Question", "name": "Is LiteLLM free?", "acceptedAnswer": {"@type": "Answer", "text": "The open-source gateway is MIT licensed and free to run; you pay for your own servers and model usage. LiteLLM Enterprise adds SSO, audit logs and support at a custom price, with a 30-day trial key."}}, {"@type": "Question", "name": "Does Cloudflare AI Gateway charge a markup?", "acceptedAnswer": {"@type": "Answer", "text": "Core features such as analytics, caching and rate limiting are free. If you buy credits through its Unified Billing, Cloudflare charges a 5% fee on the purchase and passes provider inference rates through without markup."}}, {"@type": "Question", "name": "Portkey vs LiteLLM: which should I self-host?", "acceptedAnswer": {"@type": "Answer", "text": "Both have MIT-licensed gateways. LiteLLM has the broader built-in admin layer for keys, budgets and spend by team. Portkey's open-source gateway is strong on fallbacks, retries and guardrails, but its hosted product is now part of Palo Alto Networks' Prisma AIRS and has no public price."}}, {"@type": "Question", "name": "Does a gateway cache make zero data retention impossible?", "acceptedAnswer": {"@type": "Answer", "text": "Not by definition. OpenRouter says implicit in-memory prompt caching at a provider doesn't count as retention under its ZDR routing. A cache you run yourself is your own retention decision, so set its TTL deliberately."}}, {"@type": "Question", "name": "Is OpenRouter still safe to use after the November 2026 incident?", "acceptedAnswer": {"@type": "Answer", "text": "For public or low-sensitivity text, the defaults are fine. For sensitive data, pin providers, turn fallbacks off and enforce ZDR account-wide, then check OpenRouter's live list of provider security notices before you send anything."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Best LLM Gateways 2026: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 11-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The best LLM gateway is the one that puts your prompts where you can defend them.</strong> OpenRouter suits teams that want hundreds of models on one bill. LiteLLM suits teams that must self-host. Cloudflare AI Gateway suits teams that already pay providers directly and want free caching and logs. Portkey suits enterprises buying security governance.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A gateway sits between your app and the model providers and decides which model runs, what it costs and where your prompt goes. After OpenRouter pulled 125 endpoints from zero data retention in November 2026, the first thing to check is not price, it's whether you can pin a request to a provider you trust and stop it falling back to one you don't.</p>
+<p>This review is based on vendor documentation and public pricing as of November 2026. We have not run these gateways under production load; the "How we'd test it" section says how we would.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenRouter platform fee</td>
+<td>5.5% (Standard), 8% (Business), negotiated (Enterprise)</td>
+</tr>
+<tr>
+<td>OpenRouter BYOK</td>
+<td>No platform fee on the first $25,000 of list-price inference a month, then 5%</td>
+</tr>
+<tr>
+<td>OpenRouter ZDR incident</td>
+<td>Nov 22, 2026: 3 providers off-boarded, 125 endpoints removed from ZDR eligibility</td>
+</tr>
+<tr>
+<td>Portkey ownership</td>
+<td>Acquired by Palo Alto Networks; completion dated May 29, 2026 in the press release</td>
+</tr>
+<tr>
+<td>LiteLLM license</td>
+<td>MIT, 100+ providers behind one OpenAI-compatible endpoint</td>
+</tr>
+<tr>
+<td>Cloudflare AI Gateway</td>
+<td>Core features free; 5% fee on Unified Billing credit purchases</td>
+</tr>
+<tr>
+<td>Cloudflare cache TTL</td>
+<td>60 seconds minimum, one month maximum, exact-match only</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-an-llm-gateway-actually-control">What does an LLM gateway actually control?</h2>
+<p>A gateway controls three things: routing (which model and which provider serves a request), cost (caching, budgets, rate limits) and data flow (which companies see the prompt). If you're new to the idea, our explainer on <a href="/research/what-is-an-llm-gateway/">what an LLM gateway is</a> covers the basics.</p>
+<p>The part most teams miss is the difference between a model and a provider. One open-weight model can be served by a dozen inference companies, each with its own data policy. A gateway that load-balances across them is choosing, request by request, who reads your prompt. That's fine for public text. It's not fine for customer records, contracts or code with secrets in it.</p>
+<blockquote>
+<p><strong>If you already know this:</strong> the fallback default is the risk. OpenRouter's <code>allow_fallbacks</code> defaults to true, and its default routing weights providers by price, throughput, latency and reliability. Pinning changes that, and it's one line of JSON.</p>
+</blockquote>
+<h2 id="how-do-the-four-gateways-compare">How do the four gateways compare?</h2>
+<div id="compare">
+<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">OpenRouter</th>
+<th scope="col">Portkey</th>
+<th scope="col">LiteLLM</th>
+<th scope="col">Cloudflare AI Gateway</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hosting</strong></td>
+<td>Hosted marketplace and router</td>
+<td>Hosted (now Prisma AIRS AI Gateway); MIT open-source gateway</td>
+<td>Self-hosted; MIT open source; Enterprise runs in your infrastructure, including air-gapped</td>
+<td>Hosted on Cloudflare's network</td>
+</tr>
+<tr>
+<td><strong>Routing</strong></td>
+<td>Load balancing across providers; <code>order</code>, <code>only</code>, <code>ignore</code>, <code>sort</code> by price, throughput or latency; <code>max_price</code></td>
+<td>Fallbacks on configurable errors, up to 5 retries with backoff, weighted load balancing</td>
+<td>Load balancing, fallbacks and retries across deployments</td>
+<td>Model aliases, fallbacks, dynamic routes; Auto Router in beta</td>
+</tr>
+<tr>
+<td><strong>ZDR controls</strong></td>
+<td>Per-request <code>zdr: true</code>; account-wide toggles per model group; <code>data_collection: "deny"</code>; public ZDR endpoint list</td>
+<td>No provider ZDR list; self-hosting keeps prompts off a third-party gateway</td>
+<td>No provider ZDR list; self-hosting keeps prompts off a third-party gateway; PII masking guardrails</td>
+<td>No provider ZDR list in the docs we read; DLP scanning in beta, free on all plans</td>
+</tr>
+<tr>
+<td><strong>Caching</strong></td>
+<td>Provider prompt caching (not on Free plan)</td>
+<td>Simple cache in open source; semantic cache in hosted and enterprise only</td>
+<td>In-memory, Redis, S3, GCS, disk; semantic via Redis, Valkey or Qdrant</td>
+<td>Exact-match only, TTL 60 seconds to one month</td>
+</tr>
+<tr>
+<td><strong>Budgets and keys</strong></td>
+<td>Budgets on paid plans; workspaces</td>
+<td>Governance, spend rules, access controls (Prisma AIRS)</td>
+<td>Virtual keys per user, team or project with models, budgets and rate limits</td>
+<td>Rate limiting; spend limits in beta</td>
+</tr>
+<tr>
+<td><strong>Pricing</strong></td>
+<td>5.5% or 8% platform fee; BYOK free to $25,000 a month then 5%; Free plan 50 requests a day</td>
+<td>Hosted: no public price, demo only. Open source: free</td>
+<td>Open source: free. Enterprise: custom, 30-day trial key</td>
+<td>Core free; 5% on Unified Billing credits; log storage limited by plan (new gateways since Sep 24, 2026 use Workers Logs pricing)</td>
+</tr>
+<tr>
+<td><strong>Self-host</strong></td>
+<td>No</td>
+<td>Yes (npx, Docker, Node, Workers; enterprise on AWS, Azure, GCP, Kubernetes)</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr class="handoff-highlight-row">
+<td><strong>lowob score</strong></td>
+<td>4/5</td>
+<td>3/5</td>
+<td>4/5</td>
+<td>4/5</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p><strong>How we score (5 points):</strong> one point each for (1) data-flow control you can enforce per request, (2) routing and fallback control, (3) cost controls (caching, budgets), (4) a public, predictable price, and (5) a credible exit, meaning self-hosting or an OpenAI-compatible API you can repoint in an afternoon. OpenRouter loses the exit point because there's no self-host. Portkey loses the price point and, for now, the data-flow point, because its hosted product's terms are in flux after the acquisition. LiteLLM loses the price point on Enterprise. Cloudflare loses the data-flow point because it doesn't publish provider-level retention controls.</p>
+<h2 id="what-did-the-openrouter-incident-change">What did the OpenRouter incident change?</h2>
+<p>It made provider pinning the first setting to check. On November 22, 2026, OpenRouter said security researchers at Dragos, using canary tokens (decoy links and credentials planted in prompts), found that some inference providers had been compromised or weren't upholding their data policies. OpenRouter off-boarded three providers it didn't name and removed 125 endpoints from zero data retention eligibility, some as a precaution. It said there was no breach of OpenRouter itself.</p>
+<p>Press reporting filled in detail. TechRepublic reports Dragos sent nearly 2 million test prompts between July and November 2026, and that tracking links were opened after requests marked for zero data retention. BleepingComputer names Together AI, Phala and Novita as the removed providers, and says Atlas Cloud withdrew its models voluntarily; OpenRouter itself hasn't named the three. OpenRouter's own post lists eight providers with public security notices, including Together (prompt leakage for June and July 2026 requests) and Prime Intellect (a model substitution from November 8 to 10, 2026).</p>
+<p>The lesson is mechanical, not moral. A ZDR label is a policy a provider promises. A router that spreads traffic across many providers multiplies the number of promises you depend on. Fewer providers, chosen on purpose, is the safer default. For the underlying term, see <a href="/research/what-is-zero-data-retention/">what zero data retention means</a>.</p>
+<h2 id="how-do-you-pin-a-provider-on-openrouter">How do you pin a provider on OpenRouter?</h2>
+<p>Set the provider order and turn off fallbacks. OpenRouter's docs give this pattern:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-json">{
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "provider": {
+    "order": ["deepinfra/turbo"],
+    "allow_fallbacks": false,
+    "zdr": true
+  }
+}
+</code></pre></div>
+<p>What each line does:</p>
+<ol>
+<li><strong><code>order</code></strong> lists providers to try first. Use the exact endpoint slug from the model page; a base slug like <code>deepinfra</code> matches all of that provider's endpoints.</li>
+<li><strong><code>allow_fallbacks: false</code></strong> means the request fails rather than going elsewhere. You'd rather see an error than a silent reroute.</li>
+<li><strong><code>zdr: true</code></strong> limits routing to ZDR endpoints. It can only add enforcement, never remove an account-level setting.</li>
+<li><strong><code>only</code></strong> is the stricter alternative to <code>order</code>: an allow-list.</li>
+<li><strong>Account-wide:</strong> set ZDR in your privacy settings per model group (Anthropic, OpenAI, Google and others). Enabling it for Anthropic or OpenAI removes first-party endpoints and leaves Bedrock, Vertex and Azure.</li>
+</ol>
+<p>Two catches in the fine print. ZDR applies to provider routing only, not to plugins or tools like web search. And OpenRouter checks eligible endpoints against a public list at <code>/api/v1/endpoints/zdr</code> that updates when a provider's policy changes, so a request that worked yesterday can fail today. That's the system working.</p>
+<h2 id="what-are-the-common-failure-modes">What are the common failure modes?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Failure</th>
+<th scope="col">What it looks like</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Silent fallback</td>
+<td>Requests served by a provider you never reviewed</td>
+<td>Pin with <code>order</code> or <code>only</code>; set fallbacks off for sensitive traffic</td>
+</tr>
+<tr>
+<td>Policy drift</td>
+<td>A provider loses ZDR eligibility and your pinned requests start failing</td>
+<td>Alert on routing errors; keep a reviewed second provider</td>
+</tr>
+<tr>
+<td>Cache leak</td>
+<td>A shared cache key returns one user's answer to another</td>
+<td>Include tenant or user ID in the key; Cloudflare's <code>cf-aig-cache-key</code> is shared by every request using it</td>
+</tr>
+<tr>
+<td>Semantic cache misfire</td>
+<td>Close-but-wrong answers on agent traffic</td>
+<td>LiteLLM's docs warn semantic caches perform poorly on agentic traffic; use exact-match</td>
+</tr>
+<tr>
+<td>Fee creep</td>
+<td>Platform fee on every credit top-up</td>
+<td>Use BYOK where volume justifies it; compare against direct provider billing</td>
+</tr>
+<tr>
+<td>Vendor change</td>
+<td>Product, pricing or terms move after an acquisition</td>
+<td>Keep an OpenAI-compatible interface so you can repoint</td>
+</tr>
+<tr>
+<td>Self-host supply chain</td>
+<td>A compromised package or image in your gateway</td>
+<td>Pin versions, verify images, keep gateway secrets in a secret manager</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="worked-example-what-the-fee-costs-illustrative">Worked example: what the fee costs (illustrative)</h2>
+<p>Illustrative numbers. A team spends $20,000 a month on inference.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Setup</th>
+<th scope="col">Fee math</th>
+<th scope="col">Monthly fee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenRouter credits, Standard plan</td>
+<td>5.5% of $20,000</td>
+<td>$1,100</td>
+</tr>
+<tr>
+<td>OpenRouter BYOK, Standard plan</td>
+<td>Under the $25,000 free allowance</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Cloudflare Unified Billing credits</td>
+<td>5% of $20,000</td>
+<td>$1,000</td>
+</tr>
+<tr>
+<td>Cloudflare with your own provider keys</td>
+<td>Core features free</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>LiteLLM self-hosted</td>
+<td>No license fee; you pay for servers and the people running them</td>
+<td>Your infrastructure cost</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fee is rarely the deciding number. If a 20% cache hit rate saves $4,000 a month, the gateway that caches well wins even with a fee. Work out <a href="/research/what-is-ai-inference-cost/">your inference cost</a> first.</p>
+<h2 id="who-does-each-gateway-suit">Who does each gateway suit?</h2>
+<ul>
+<li><strong>OpenRouter:</strong> product teams testing many models, startups that want one bill, anyone who needs open-weight models without contracting a dozen providers. Not for regulated data unless you pin providers and enforce ZDR account-wide.</li>
+<li><strong>Portkey:</strong> enterprises that want a gateway bundled with AI security from Palo Alto Networks. The open-source gateway is a solid self-host option for fallbacks and guardrails. Not for teams that need a public price this quarter.</li>
+<li><strong>LiteLLM:</strong> platform teams that must keep prompts in their own cloud and want virtual keys and spend by team. Not for teams with nobody to run and patch it.</li>
+<li><strong>Cloudflare AI Gateway:</strong> teams already billing providers directly that want free analytics, caching and rate limits in front. Not the tool if you need provider-level retention controls across many open-weight hosts.</li>
+</ul>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<ol>
+<li>Send the same 200 prompts through each gateway, half repeated, and record latency overhead and cache hit rate.</li>
+<li>Plant a canary token (a unique URL) in 20 prompts per provider and watch for hits, the same method Dragos used.</li>
+<li>Force a provider failure and confirm pinned requests error instead of rerouting.</li>
+<li>Reconcile one week of gateway cost logs against provider invoices.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List every model call your product makes and tag each as public, internal or sensitive.</li>
+<li>For sensitive calls on OpenRouter, add <code>order</code> or <code>only</code>, set <code>allow_fallbacks</code> to false and <code>zdr</code> to true this week.</li>
+<li>Turn on account-wide ZDR for the model groups you use, then fix whatever breaks.</li>
+<li>Check whether your traffic went through any of the providers OpenRouter's November 22 post lists, and rotate any secrets that may have appeared in prompts.</li>
+<li>Put a cache in front of your top three repeated prompts, exact-match only, with a short TTL.</li>
+<li>Decide your exit: if the gateway disappeared tomorrow, which config line would you change?</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is the best LLM gateway?</h3><p>
+It depends on who should hold your prompts. OpenRouter is best for trying many models on one bill, LiteLLM for running the gateway inside your own cloud, Cloudflare AI Gateway for cheap caching and logs in front of providers you already pay, and Portkey for enterprise governance now that it sits inside Palo Alto Networks.</p><h3>What happened with OpenRouter and zero data retention?</h3><p>
+On November 22, 2026 OpenRouter said it had off-boarded three inference providers and removed 125 endpoints from zero data retention eligibility after Dragos canary research showed some providers weren't keeping their data policies. OpenRouter said its own systems weren't breached.</p><h3>How do I pin an OpenRouter request to one provider?</h3><p>
+Set provider.order to the exact provider slug and provider.allow_fallbacks to false. Add provider.zdr set to true if the request must only go to zero data retention endpoints.</p><h3>Is LiteLLM free?</h3><p>
+The open-source gateway is MIT licensed and free to run; you pay for your own servers and model usage. LiteLLM Enterprise adds SSO, audit logs and support at a custom price, with a 30-day trial key.</p><h3>Does Cloudflare AI Gateway charge a markup?</h3><p>
+Core features such as analytics, caching and rate limiting are free. If you buy credits through its Unified Billing, Cloudflare charges a 5% fee on the purchase and passes provider inference rates through without markup.</p><h3>Portkey vs LiteLLM: which should I self-host?</h3><p>
+Both have MIT-licensed gateways. LiteLLM has the broader built-in admin layer for keys, budgets and spend by team. Portkey's open-source gateway is strong on fallbacks, retries and guardrails, but its hosted product is now part of Palo Alto Networks' Prisma AIRS and has no public price.</p><h3>Does a gateway cache make zero data retention impossible?</h3><p>
+Not by definition. OpenRouter says implicit in-memory prompt caching at a provider doesn't count as retention under its ZDR routing. A cache you run yourself is your own retention decision, so set its TTL deliberately.</p><h3>Is OpenRouter still safe to use after the November 2026 incident?</h3><p>
+For public or low-sensitivity text, the defaults are fine. For sensitive data, pin providers, turn fallbacks off and enforce ZDR account-wide, then check OpenRouter's live list of provider security notices before you send anything.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Open your gateway config today and search for fallbacks. If sensitive calls can reroute, pin them. Then read <a href="/research/what-is-zero-data-retention/">what zero data retention means</a> and <a href="/research/what-is-an-llm-gateway/">what an LLM gateway is</a> before you write your vendor policy.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked OpenRouter fees, BYOK terms, ZDR and routing behavior, the November 22 incident details, Portkey's acquisition, LiteLLM Enterprise and Cloudflare pricing and caching against vendor pages (all confirmed); added that OpenRouter hasn't named the removed providers and that Atlas Cloud withdrew voluntarily; noted Cloudflare's Workers Logs change for new gateways; added an eighth common question.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/">OpenRouter: Data processing incidents on inference providers (Nov 22, 2026)</a></li>
+<li><a href="https://openrouter.ai/docs/guides/features/zdr.md">OpenRouter docs: Zero Data Retention</a></li>
+<li><a href="https://openrouter.ai/docs/guides/routing/provider-selection.md">OpenRouter docs: Provider selection</a></li>
+<li><a href="https://openrouter.ai/pricing">OpenRouter pricing</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/">BleepingComputer: OpenRouter drops AI providers over leaked prompts and secrets</a></li>
+<li><a href="https://www.techrepublic.com/article/news-openrouter-ai-prompt-leaks-zero-data-retention/">TechRepublic: OpenRouter pulls zero data retention from 125 AI endpoints</a></li>
+<li><a href="https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents">Palo Alto Networks: completes acquisition of Portkey</a></li>
+<li><a href="https://www.paloaltonetworks.com/ai-security/ai-gateway">Palo Alto Networks: Prisma AIRS AI Gateway</a></li>
+<li><a href="https://github.com/Portkey-AI/gateway">Portkey AI Gateway (open source) on GitHub</a></li>
+<li><a href="https://docs.litellm.ai/docs/simple_proxy">LiteLLM docs: AI Gateway (proxy)</a></li>
+<li><a href="https://docs.litellm.ai/docs/proxy/caching">LiteLLM docs: Caching</a></li>
+<li><a href="https://www.litellm.ai/enterprise">LiteLLM Enterprise</a></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/">Cloudflare AI Gateway docs</a></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/reference/pricing/">Cloudflare AI Gateway: Pricing</a></li>
+<li><a href="https://developers.cloudflare.com/ai-gateway/features/caching/">Cloudflare AI Gateway: Caching</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-an-llm-gateway-actually-control">What does an LLM gateway actually control?</a></li><li><a href="#how-do-the-four-gateways-compare">How do the four gateways compare?</a></li><li><a href="#what-did-the-openrouter-incident-change">What did the OpenRouter incident change?</a></li><li><a href="#how-do-you-pin-a-provider-on-openrouter">How do you pin a provider on OpenRouter?</a></li><li><a href="#what-are-the-common-failure-modes">What are the common failure modes?</a></li><li><a href="#worked-example-what-the-fee-costs-illustrative">Worked example: what the fee costs (illustrative)</a></li><li><a href="#who-does-each-gateway-suit">Who does each gateway suit?</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

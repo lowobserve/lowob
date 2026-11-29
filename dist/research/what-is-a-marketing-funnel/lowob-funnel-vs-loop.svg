@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Left: the funnel as a straight line of stages. Right: how buyers actually move, looping between exploring and evaluating before they buy.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <text x="48" y="64" fill="#3dff1f" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="2">FIG. 2 · THE MODEL VS THE BUYER</text>
+  <text x="48" y="102" fill="#f2f2f0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="500">Buyers loop. The funnel draws a line.</text>
+  <line x1="480" y1="140" x2="480" y2="480" stroke="#2a2c2a" stroke-width="2"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" fill="#9a9c98" letter-spacing="1">
+    <text x="48" y="150">THE FUNNEL</text><text x="512" y="150">THE MESSY MIDDLE</text>
+  </g>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f0">
+    <rect x="48" y="174" width="380" height="46" fill="#2a2c2a"/><text x="66" y="203">Awareness</text>
+    <rect x="48" y="232" width="380" height="46" fill="#2a2c2a"/><text x="66" y="261">Consideration</text>
+    <rect x="48" y="290" width="380" height="46" fill="#2a2c2a"/><text x="66" y="319">Evaluation</text>
+    <rect x="48" y="348" width="380" height="46" fill="#2a2c2a"/><text x="66" y="377">Purchase</text>
+    <rect x="48" y="406" width="380" height="46" fill="#2a2c2a"/><text x="66" y="435">Retention</text>
+  </g>
+  <g fill="none" stroke="#3dff1f" stroke-width="2">
+    <ellipse cx="640" cy="310" rx="90" ry="90"/>
+    <ellipse cx="800" cy="310" rx="90" ry="90"/>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a9c98"/></marker>
+  <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3dff1f"/></marker></defs>
+  <line x1="720" y1="208" x2="680" y2="228" stroke="#9a9c98" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="760" y1="392" x2="740" y2="418" stroke="#9a9c98" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M690 236 Q720 214 750 236" fill="none" stroke="#3dff1f" stroke-width="2" marker-end="url(#g)"/>
+  <path d="M750 384 Q720 406 690 384" fill="none" stroke="#3dff1f" stroke-width="2" marker-end="url(#g)"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f0" text-anchor="middle">
+    <text x="640" y="316">Explore</text><text x="800" y="316">Evaluate</text>
+    <text x="720" y="200" font-size="15" fill="#9a9c98">Trigger</text>
+    <text x="720" y="440" font-size="15" fill="#9a9c98">Purchase, when they're ready</text>
+  </g>
+  <text x="48" y="508" fill="#6f716d" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">AFTER GOOGLE'S MESSY MIDDLE (2020) AND GARTNER'S B2B BUYING JOBS · lowob RESEARCH</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="A brand and a retailer each send pseudonymized data into a clean room. Inside, records are joined, approved queries run and privacy checks drop small groups. Only aggregate results or an activated audience come out.">
+  <rect width="960" height="540" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">HOW A DATA CLEAN ROOM WORKS</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">Raw data goes in. Only aggregate answers come out.</text>
+    <g font-size="14">
+      <rect x="48" y="150" width="200" height="90" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
+      <text x="148" y="186" fill="#f2f2ee" text-anchor="middle">Brand</text>
+      <text x="148" y="210" fill="#9a9a94" text-anchor="middle" font-size="12">ad exposure, CRM</text>
+      <text x="148" y="226" fill="#9a9a94" text-anchor="middle" font-size="12">(hashed IDs)</text>
+      <rect x="48" y="300" width="200" height="90" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
+      <text x="148" y="336" fill="#f2f2ee" text-anchor="middle">Retailer</text>
+      <text x="148" y="360" fill="#9a9a94" text-anchor="middle" font-size="12">purchases, loyalty</text>
+      <text x="148" y="376" fill="#9a9a94" text-anchor="middle" font-size="12">(hashed IDs)</text>
+      <rect x="330" y="130" width="300" height="280" fill="none" stroke="#3dff1f" stroke-width="2"/>
+      <text x="480" y="162" fill="#3dff1f" text-anchor="middle">CLEAN ROOM</text>
+      <text x="352" y="208" fill="#f2f2ee">1 Join on shared keys</text>
+      <text x="352" y="248" fill="#f2f2ee">2 Run approved queries</text>
+      <text x="352" y="288" fill="#f2f2ee">3 Drop or noise rows</text>
+      <text x="374" y="306" fill="#f2f2ee">under minimum size</text>
+      <text x="352" y="346" fill="#f2f2ee">4 Block row-level export</text>
+      <text x="480" y="392" fill="#9a9a94" text-anchor="middle" font-size="12">rules agreed by both sides</text>
+      <rect x="712" y="150" width="200" height="90" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="812" y="186" fill="#f2f2ee" text-anchor="middle">Aggregate report</text>
+      <text x="812" y="210" fill="#9a9a94" text-anchor="middle" font-size="12">e.g. exposed buyers</text>
+      <text x="812" y="226" fill="#9a9a94" text-anchor="middle" font-size="12">6.0% vs 5.0%</text>
+      <rect x="712" y="300" width="200" height="90" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+      <text x="812" y="336" fill="#f2f2ee" text-anchor="middle">Activated audience</text>
+      <text x="812" y="360" fill="#9a9a94" text-anchor="middle" font-size="12">sent to an ad platform;</text>
+      <text x="812" y="376" fill="#9a9a94" text-anchor="middle" font-size="12">data leaves here</text>
+    </g>
+    <g stroke="#9a9a94" stroke-width="1.5" fill="#9a9a94">
+      <line x1="248" y1="195" x2="322" y2="230"/><polygon points="318,224 330,233 316,234"/>
+      <line x1="248" y1="345" x2="322" y2="310"/><polygon points="316,306 330,307 318,316"/>
+      <line x1="630" y1="230" x2="704" y2="195"/><polygon points="698,192 712,191 702,201"/>
+      <line x1="630" y1="310" x2="704" y2="345"/><polygon points="702,339 712,349 698,348"/>
+    </g>
+    <text x="48" y="460" fill="#9a9a94" font-size="13">The FTC warns many clean rooms default to full access for both sides. Check the settings.</text>
+    <text x="48" y="510" fill="#9a9a94" font-size="12" letter-spacing="1">ILLUSTRATIVE FLOW · BASED ON FTC, AWS, SNOWFLAKE AND GOOGLE DOCS</text>
+    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'IBM Plex Mono', monospace">
+  <rect width="960" height="560" fill="#0e0f0e"/>
+  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">CO-MARKETING LEAD MODELS</text>
+  <text x="40" y="78" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Who gets the sign-ups, four ways</text>
+
+  <text x="40" y="118" fill="#9a9a94" font-size="11" letter-spacing="1">MODEL</text>
+  <text x="330" y="118" fill="#9a9a94" font-size="11" letter-spacing="1">FLOW</text>
+  <text x="920" y="118" fill="#9a9a94" font-size="11" letter-spacing="1" text-anchor="end">BEST FOR</text>
+
+  <!-- row 1 -->
+  <line x1="40" y1="132" x2="920" y2="132" stroke="#2a2c2a"/>
+  <text x="40" y="168" fill="#f2f2ee" font-size="14">1  Shared list</text>
+  <text x="40" y="188" fill="#9a9a94" font-size="11">Consent to both</text>
+  <rect x="330" y="150" width="120" height="44" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="390" y="177" fill="#f2f2ee" font-size="12" text-anchor="middle">Joint form</text>
+  <path d="M450 162 L540 152" stroke="#3dff1f" stroke-width="2"/>
+  <path d="M450 182 L540 192" stroke="#3dff1f" stroke-width="2"/>
+  <rect x="540" y="138" width="110" height="28" rx="5" fill="#3dff1f"/>
+  <text x="595" y="157" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner A</text>
+  <rect x="540" y="178" width="110" height="28" rx="5" fill="#3dff1f"/>
+  <text x="595" y="197" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner B</text>
+  <text x="920" y="168" fill="#f2f2ee" font-size="12" text-anchor="end">Equal partners</text>
+  <text x="920" y="188" fill="#9a9a94" font-size="11" text-anchor="end">Two opt-in boxes</text>
+
+  <!-- row 2 -->
+  <line x1="40" y1="222" x2="920" y2="222" stroke="#2a2c2a"/>
+  <text x="40" y="258" fill="#f2f2ee" font-size="14">2  Host passes</text>
+  <text x="40" y="278" fill="#9a9a94" font-size="11">Opted-in only</text>
+  <rect x="330" y="240" width="120" height="44" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="390" y="267" fill="#f2f2ee" font-size="12" text-anchor="middle">Host form</text>
+  <line x1="450" y1="262" x2="540" y2="262" stroke="#3dff1f" stroke-width="2"/>
+  <rect x="540" y="248" width="110" height="28" rx="5" fill="#3dff1f"/>
+  <text x="595" y="267" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Host</text>
+  <line x1="650" y1="262" x2="690" y2="262" stroke="#f2f2ee" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="690" y="248" width="80" height="28" rx="5" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="730" y="267" fill="#f2f2ee" font-size="11" text-anchor="middle">Partner</text>
+  <text x="920" y="258" fill="#f2f2ee" font-size="12" text-anchor="end">One side hosts</text>
+  <text x="920" y="278" fill="#9a9a94" font-size="11" text-anchor="end">Subset passed</text>
+
+  <!-- row 3 -->
+  <line x1="40" y1="312" x2="920" y2="312" stroke="#2a2c2a"/>
+  <text x="40" y="348" fill="#f2f2ee" font-size="14">3  Each keeps own</text>
+  <text x="40" y="368" fill="#9a9a94" font-size="11">Separate links</text>
+  <rect x="330" y="320" width="120" height="28" rx="5" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="390" y="339" fill="#f2f2ee" font-size="11" text-anchor="middle">Link A</text>
+  <rect x="330" y="358" width="120" height="28" rx="5" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="390" y="377" fill="#f2f2ee" font-size="11" text-anchor="middle">Link B</text>
+  <line x1="450" y1="334" x2="540" y2="334" stroke="#3dff1f" stroke-width="2"/>
+  <line x1="450" y1="372" x2="540" y2="372" stroke="#3dff1f" stroke-width="2"/>
+  <rect x="540" y="320" width="110" height="28" rx="5" fill="#3dff1f"/>
+  <text x="595" y="339" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner A</text>
+  <rect x="540" y="358" width="110" height="28" rx="5" fill="#3dff1f"/>
+  <text x="595" y="377" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner B</text>
+  <text x="920" y="348" fill="#f2f2ee" font-size="12" text-anchor="end">First campaign</text>
+  <text x="920" y="368" fill="#9a9a94" font-size="11" text-anchor="end">No list sharing</text>
+
+  <!-- row 4 -->
+  <line x1="40" y1="402" x2="920" y2="402" stroke="#2a2c2a"/>
+  <text x="40" y="438" fill="#f2f2ee" font-size="14">4  Referral handoff</text>
+  <text x="40" y="458" fill="#9a9a94" font-size="11">Qualified only</text>
+  <rect x="330" y="420" width="120" height="44" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
+  <text x="390" y="447" fill="#f2f2ee" font-size="12" text-anchor="middle">Host form</text>
+  <line x1="450" y1="442" x2="540" y2="442" stroke="#3dff1f" stroke-width="2"/>
+  <rect x="540" y="428" width="110" height="28" rx="5" fill="#3dff1f"/>
+  <text x="595" y="447" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Host</text>
+  <line x1="650" y1="442" x2="680" y2="442" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <rect x="680" y="428" width="90" height="28" rx="5" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
+  <text x="725" y="447" fill="#9a9a94" font-size="11" text-anchor="middle">On request</text>
+  <text x="920" y="438" fill="#f2f2ee" font-size="12" text-anchor="end">Regulated products</text>
+  <text x="920" y="458" fill="#9a9a94" font-size="11" text-anchor="end">Cross-border</text>
+
+  <line x1="40" y1="492" x2="920" y2="492" stroke="#2a2c2a" stroke-width="1"/>
+  <text x="40" y="522" fill="#9a9a94" font-size="11">Whatever the model, the sign-up form must say who gets the data. lowob analysis, November 28, 2026.</text>
+  <text x="920" y="522" fill="#f2f2ee" font-size="12" text-anchor="end" font-weight="700">lowob</text>
+</svg>

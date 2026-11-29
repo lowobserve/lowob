@@ -1,0 +1,47 @@
+id,section,statistic,value,unit,date,source,source_url,checked
+1,Usage,Google AI Mode monthly active users,1 billion+,users,"Jul 22, 2026",Google Q2 2026 remarks,https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/,2026-11-28
+2,Usage,Gemini app monthly active users,950 million,users,"Jul 22, 2026",Google Q2 2026 remarks,https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/,2026-11-28
+3,Usage,Gemini app users,1 billion,users (Google did not say monthly),"Oct 28, 2026",9to5Google,https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/,2026-11-28
+4,Usage,ChatGPT weekly active users,900 million,users,Feb 2026,The Next Web,https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target,2026-11-28
+5,Usage,"ChatGPT weekly active users, reported",About 1 billion,"users (reported, not confirmed by OpenAI)","Jul 29, 2026",The Next Web,https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target,2026-11-28
+6,Usage,Google Search and other revenue growth,17,% year over year,Q2 2026,Google Q2 2026 remarks,https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/,2026-11-28
+7,Usage,Length of AI Mode searches vs traditional searches,3x,longer on average,Q3 2026 call,Digit,https://www.digit.in/news/general/googles-investments-in-ai-are-driving-more-searches-sundar-pichai-reveals-during-q3-2026-earnings-call.html,2026-11-28
+8,Usage,Generative AI average monthly web visits,9.5 billion,visits (up 70% year over year),Jun 2025 to May 2026,Similarweb,https://aisearch.similarweb.com/blog/gen-ai-stats/,2026-11-28
+9,Usage,ChatGPT share of generative AI web traffic,About 53,% (about 76% a year earlier),May 2026,Similarweb,https://aisearch.similarweb.com/blog/gen-ai-stats/,2026-11-28
+10,Usage,Gemini share of generative AI web traffic,About 27-28,% (under 9% a year earlier),May 2026,Similarweb,https://aisearch.similarweb.com/blog/gen-ai-stats/,2026-11-28
+11,Usage,Claude share of generative AI web traffic,Close to 9,% (about 2% a year earlier),May 2026,Similarweb,https://aisearch.similarweb.com/blog/gen-ai-stats/,2026-11-28
+12,Prevalence,Google searches that showed an AI summary,18,% of searches,Mar 2025,Pew Research,https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/,2026-11-28
+13,Prevalence,Google searches that triggered an AI Overview,25.11,% of 21.9M searches,"Sep 15 to Oct 12, 2025",Conductor via Search Engine Land,https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653,2026-11-28
+14,Prevalence,"AI Overview rate, Health Care searches",48.7,% of searches,Sep to Oct 2025,Conductor via Search Engine Land,https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653,2026-11-28
+15,Prevalence,"AI Overview rate, informational queries",36,% of queries,2025 to Feb 2026,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+16,Prevalence,"AI Overview rate, commercial / transactional queries",8 / 5,% of queries,2025 to Feb 2026,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+17,Prevalence,"AI Overview rate, comparison (X vs Y) queries",95.4,% of queries,2025 to Feb 2026,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+18,Prevalence,Searches of 10+ words that produced an AI summary,53,% (8% for 1-2 words),Mar 2025,Pew Research,https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/,2026-11-28
+19,Clicks,Lower CTR for the top-ranking page when an AI Overview shows,58,% reduction,Dec 2025 vs Dec 2023,Ahrefs,https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/,2026-11-28
+20,Clicks,Same measure in Ahrefs' earlier study,34.5,% reduction,Apr 2025,Ahrefs,https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/,2026-11-28
+21,Clicks,CTR reduction at position 2 / position 5,50.8 / 32.6,% reduction,Dec 2025,Ahrefs,https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/,2026-11-28
+22,Clicks,"Visits with a click on a traditional result, AI summary vs none",8 vs 15,% of visits,Mar 2025,Pew Research,https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/,2026-11-28
+23,Clicks,Visits that clicked a link inside the AI summary,1,% of visits,Mar 2025,Pew Research,https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/,2026-11-28
+24,Clicks,"Pages where the session ended, AI summary vs none",26 vs 16,% of pages,Mar 2025,Pew Research,https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/,2026-11-28
+25,Clicks,Organic CTR on queries with an AI Overview,1.3 to 2.4,"%, Dec 2025 to Feb 2026",2026 update,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+26,Clicks,Organic CTR on queries without an AI Overview,3.8,%,Feb 2026,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+27,Clicks,Paid CTR without an AI Overview,26 to 21.8,"%, Jan 2025 to Feb 2026",2026 update,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+28,Clicks,"Organic CTR, informational: cited / not cited / no AI Overview",2.07 / 0.94 / 3.35,% (full-year averages),2025,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+29,Clicks,Clicks for cited brands vs not cited / vs no AI Overview,+120 / -38,%,2025,Seer Interactive,https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,2026-11-28
+30,Referrals,AI referrals as a share of all website traffic,1.08,"% of sessions (13,770 domains)",May to Sep 2025,Conductor via Search Engine Land,https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653,2026-11-28
+31,Referrals,ChatGPT share of AI referral traffic,87.4,% of AI referrals,May to Sep 2025,Conductor via Search Engine Land,https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653,2026-11-28
+32,Referrals,"AI referral share, IT industry",2.8,% of sessions,May to Sep 2025,Conductor via Search Engine Land,https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653,2026-11-28
+33,Referrals,Monthly ChatGPT-referred visits to B2B sites,"645,000 to 2.6 million",visits (+303%),Jun 2025 to Jun 2026,Demandbase,https://www.demandbase.com/press-release/chatgpt-b2b-referrals-growth/,2026-11-28
+34,Referrals,ChatGPT referral visits landing on a homepage,About 62-63,% (about 26-29% before May 2026),Late May 2026,Similarweb,https://aisearch.similarweb.com/blog/gen-ai-stats/,2026-11-28
+35,Referrals,US ChatGPT prompts whose answers carry citations,About 6.8,% (about 1.6% a year earlier),May 2026,Similarweb,https://aisearch.similarweb.com/blog/gen-ai-stats/,2026-11-28
+36,Referrals,Google share of referral traffic on Cloudflare,About 88,% of referrals,Jun 2026,Cloudflare,https://blog.cloudflare.com/agentic-internet-bot-report/,2026-11-28
+37,Referrals,AI training share of crawler requests,52,% (22% in spring 2025),Jun 2026,Cloudflare,https://blog.cloudflare.com/agentic-internet-bot-report/,2026-11-28
+38,Referrals,Crawls per referred visit: Anthropic / OpenAI / Perplexity / Google,"38,066 / 1,091 / 195 / 5.4",crawls per referral,Jul 2025,Cloudflare,https://blog.cloudflare.com/crawlers-click-ai-bots-training/,2026-11-28
+39,Referrals,Retail AI visit share growth / Travel / Financial services,+138 / +194 / +105,% year over year,May 2026,Adobe Digital Insights,https://business.adobe.com/resources/sdk/.q3-ai-traffic-trends-report/q3-2026-ai-sourced-traffic-insights.pdf,2026-11-28
+40,Referrals,AI-referred retail visitors' conversion vs non-AI traffic,+54,%,May 2026,Adobe Digital Insights,https://business.adobe.com/resources/sdk/.q3-ai-traffic-trends-report/q3-2026-ai-sourced-traffic-insights.pdf,2026-11-28
+41,Referrals,AI-referred retail revenue per visit vs non-AI,+53,%,May 2026,Adobe Digital Insights,https://business.adobe.com/resources/sdk/.q3-ai-traffic-trends-report/q3-2026-ai-sourced-traffic-insights.pdf,2026-11-28
+42,Buyers,Software buyers who start research with an AI chatbot more often than Google,51,% (29% in 2025),Mar 2026,G2,https://company.g2.com/news/g2-research-the-answer-economy,2026-11-28
+43,Buyers,Buyers who think more highly of a vendor included in a chatbot answer,85,% of buyers,Mar 2026,G2,https://company.g2.com/news/g2-research-the-answer-economy,2026-11-28
+44,Buyers,Business buyers who use AI in the buying process,94,% of buyers,Published Jan 2026,Forrester,https://www.forrester.com/blogs/b2b_buyers_make_zero_click_buying_number_one/,2026-11-28
+45,Buyers,Decision-makers who researched a company after AI cited its content,78,% of decision-makers,Sep 2026,Edelman-LinkedIn via PPC Land,https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/,2026-11-28
+46,Buyers,B2B marketers with traffic declines who blame AI-powered search,79,% of those with declines,Fielded Jun to Aug 2026,CMI,https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research,2026-11-28

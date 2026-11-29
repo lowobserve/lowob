@@ -1,0 +1,9 @@
+block,field,prompt,example
+snapshot,account summary,"Name, segment, contract value, renewal date, products, health","Alder Freight (fictional), logistics, $180,000, renews 2027-03-31, route analytics, amber"
+customer_goals,top 3 goals,"Their goals this year in their words, with the source","Cut late deliveries from 9% to 5% (CEO, earnings call)"
+relationship_map,buying group,"Name, role, stance, our owner, last contact","VP Operations, champion, AE, 2026-11-12"
+footprint,current use,"What they use, which teams","US operations, 60 seats"
+whitespace,next opportunity,"Teams or regions not using you that tie to a goal","Canada operations, 40 dispatchers"
+plays,growth play,"Offer, team, value, size, target quarter","Extend to Canada, about $70,000 a year, Q1 2027"
+risks,top risk,"What could shrink the account and the early warning","New dispatch director prefers a competitor; watch weekly active users below 40"
+actions,90-day action,"Action, owner, date","CSM usage review with Director of Dispatch, 2026-12-03"

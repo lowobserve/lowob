@@ -1,0 +1,576 @@
+{
+  "name": "lowob News Desk",
+  "url": "https://lowob.com/news/",
+  "items": [
+    {
+      "id": "2026-11-04-cmi-b2b-content-trends-2026",
+      "slug": "cmi-b2b-content-trends-2026",
+      "title": "CMI and MarketingProfs B2B Content Trends Report",
+      "summary": "CMI and MarketingProfs' B2B trends survey, released November 2026: 88% use AI, 60% call their content effective, 31% saw traffic fall. What to change.",
+      "event_date": "2026-11-04",
+      "url": "https://lowob.com/news/cmi-b2b-content-trends-2026/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Content Marketing Institute: What the 2027 B2B Content and Marketing Trends Report reveals (Robert Rose, Nov 4, 2026)",
+          "url": "https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research"
+        },
+        {
+          "title": "Content Marketing Institute: B2B Content and Marketing Trends, Insights for 2027 (full report, registration)",
+          "url": "https://contentmarketinginstitute.com/b2b-research/2027-b2b-content-marketing-trends-insights-download"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-04-cmi-b2b-content-trends-2026.png"
+    },
+    {
+      "id": "2026-11-04-occ-bulletin-2026-54",
+      "slug": "occ-bulletin-2026-54",
+      "title": "OCC Bulletin 2026-54: The New AI Examiner Framework for Banks",
+      "summary": "OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.",
+      "event_date": "2026-11-04",
+      "url": "https://lowob.com/news/occ-bulletin-2026-54/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "OCC Bulletin 2026-54: Super Intelligence: Supervisory Framework (Nov 4, 2026)",
+          "url": "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-54.html"
+        },
+        {
+          "title": "OCC Supervisory Framework on Bank Use of Super Intelligence (PDF)",
+          "url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf"
+        },
+        {
+          "title": "OCC News Release 2026-97 (Nov 4, 2026)",
+          "url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-97.html"
+        },
+        {
+          "title": "OCC Bulletin 2026-13: Model Risk Management: Revised Guidance (Apr 17, 2026)",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html"
+        },
+        {
+          "title": "Wiley: Executive Order 14434 rebrands AI as Super Intelligence",
+          "url": "https://www.wiley.law/alert-Executive-Order-Rebrands-AI-as-Super-Intelligence-and-Signals-Potential-Federal-Legislative-Changes"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-04-occ-bulletin-2026-54.png"
+    },
+    {
+      "id": "2026-11-09-edelman-linkedin-thought-leadership-2026",
+      "slug": "edelman-linkedin-thought-leadership-2026",
+      "title": "Edelman and LinkedIn on What Executives Do With Thought Leadership",
+      "summary": "The 2026 Edelman-LinkedIn B2B thought leadership report: 1,135 executives, 84% summarize it with AI, 89% share it privately. What B2B teams should change.",
+      "event_date": "2026-11-09",
+      "url": "https://lowob.com/news/edelman-linkedin-thought-leadership-2026/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Edelman: 2026 B2B Thought Leadership Impact Report",
+          "url": "https://www.edelman.com/expertise/Business-Marketing/2026-b2b-thought-leadership-report"
+        },
+        {
+          "title": "Edelman: Thought leadership isn't just what you say, it's what people do with it (Nov 9, 2026)",
+          "url": "https://www.edelman.com/insights/thought-leadership-isnt-just-what-you-say-its-what-people-do-it"
+        },
+        {
+          "title": "O'Dwyer's: Thought leadership counts in B2B buying decisions (Nov 13, 2026)",
+          "url": "https://www.odwyerpr.com/story/public/25611/2026-11-13/thought-leadership-counts-b2b-buying-decisions.html"
+        },
+        {
+          "title": "PPC Land: 82% of B2B buyers value thought leadership more as AI spreads (Nov 14, 2026)",
+          "url": "https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-09-edelman-linkedin-thought-leadership-2026.png"
+    },
+    {
+      "id": "2026-11-09-zapier-ai-agents-survey-2026",
+      "slug": "zapier-ai-agents-survey-2026",
+      "title": "Zapier Survey: How 513 US Leaders Use AI Agents",
+      "summary": "Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.",
+      "event_date": "2026-11-09",
+      "url": "https://lowob.com/news/zapier-ai-agents-survey-2026/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Zapier: 88% of enterprises now use or test AI agents, but most still need a human in the loop (Nov 9, 2026)",
+          "url": "https://zapier.com/blog/ai-agents-survey/"
+        },
+        {
+          "title": "Zapier via GlobeNewswire: 2025 survey release (Dec 15, 2025)",
+          "url": "https://www.globenewswire.com/news-release/2025/12/15/3205351/0/en/Zapier-Survey-Finds-84-of-Enterprises-Plan-to-Boost-AI-Agent-Investment.html"
+        },
+        {
+          "title": "CFO Dive: finance teams ramp agentic AI adoption (Nov 17, 2026)",
+          "url": "https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-09-zapier-ai-agents-survey-2026.png"
+    },
+    {
+      "id": "2026-11-20-gemini-4-neon-pricing",
+      "slug": "gemini-4-neon-pricing",
+      "title": "Gemini 4 Neon Launches at $3 In and $15 Out, Well Under OpenAI's Top Tier",
+      "summary": "Google's new model costs $3 per million input tokens and $15 per million output tokens with a 1 million token context window and $0.15 cached input.",
+      "event_date": "2026-11-20",
+      "url": "https://lowob.com/news/gemini-4-neon-pricing/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Google, Nov 18",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-20-gemini-4-neon-pricing.png"
+    },
+    {
+      "id": "2026-11-21-aws-marketplace-agents-x402",
+      "slug": "aws-marketplace-agents-x402",
+      "title": "AWS Lets AI Agents Buy From Its Marketplace and Pay on the AWS Bill",
+      "summary": "Agents can now buy some AWS Marketplace products per request using x402, with spending limits, approvals and logs, billed on the normal AWS invoice.",
+      "event_date": "2026-11-21",
+      "url": "https://lowob.com/news/aws-marketplace-agents-x402/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "AWS Marketplace blog, Nov 19",
+          "url": "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/"
+        },
+        {
+          "title": "AWS Machine Learning blog, Nov 19",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-21-aws-marketplace-agents-x402.png"
+    },
+    {
+      "id": "2026-11-21-hong-kong-crypto-services-bill",
+      "slug": "hong-kong-crypto-services-bill",
+      "title": "Hong Kong's Bill Would License Crypto Dealing, Advice, Asset Management and Custody",
+      "summary": "The Virtual Asset Services Legislation (Amendment) Bill 2026 adds four licensed activities and requires HKMA-supervised banks to register with the SFC. First reading Dec 2.",
+      "event_date": "2026-11-21",
+      "url": "https://lowob.com/news/hong-kong-crypto-services-bill/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Hong Kong Government press release, Nov 20",
+          "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-21-hong-kong-crypto-services-bill.png"
+    },
+    {
+      "id": "2026-11-22-openrouter-zero-data-retention-incident",
+      "slug": "openrouter-zero-data-retention-incident",
+      "title": "OpenRouter Drops Three Providers After Prompts Labeled 'Not Stored' Were Kept",
+      "summary": "OpenRouter removed three inference providers and 125 endpoints from its zero data retention list after researchers found compromised or non-compliant hosts.",
+      "event_date": "2026-11-22",
+      "url": "https://lowob.com/news/openrouter-zero-data-retention-incident/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "OpenRouter blog, Nov 22",
+          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-22-openrouter-zero-data-retention-incident.png"
+    },
+    {
+      "id": "2026-11-23-agent-payment-rails-visa-solana",
+      "slug": "agent-payment-rails-visa-solana",
+      "title": "Visa and Solana Ship Agent Payment Tools in the Same Week",
+      "summary": "Visa is testing an agent wallet that ties agents to a verified card holder; Solana launched solana.ai with pay.sh and capped payment channels for USDC.",
+      "event_date": "2026-11-23",
+      "url": "https://lowob.com/news/agent-payment-rails-visa-solana/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "The Block, Nov 23",
+          "url": "https://www.theblock.co/news/business/2026-11-23-visa-launches-experimental-ai-agent-wallet-for-eligible-us-users-to-earn-ousd-from-paid-tasks-444903"
+        },
+        {
+          "title": "solana.ai",
+          "url": "https://solana.ai/"
+        },
+        {
+          "title": "crypto.news, Nov 23",
+          "url": "https://crypto.news/solana-launches-solana-ai-platform-for-autonomous-ai-agents-and-payments/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-23-agent-payment-rails-visa-solana.png"
+    },
+    {
+      "id": "2026-11-23-banks-shift-ai-agent-liability-to-customers",
+      "slug": "banks-shift-ai-agent-liability-to-customers",
+      "title": "Banks Are Putting AI Agent Risk on Their Customers. Here's What That Means for Agent Builders",
+      "summary": "Citi, PNC, Citizens and Wells Fargo changed their terms so customers are liable for what third-party AI agents do in their accounts.",
+      "event_date": "2026-11-23",
+      "url": "https://lowob.com/news/banks-shift-ai-agent-liability-to-customers/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "TechCrunch, Nov 18",
+          "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/"
+        },
+        {
+          "title": "American Banker",
+          "url": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-23-banks-shift-ai-agent-liability-to-customers.png"
+    },
+    {
+      "id": "2026-11-24-cftc-crypto-capital-and-onchain-venues",
+      "slug": "cftc-crypto-capital-and-onchain-venues",
+      "title": "The CFTC Lets Derivatives Venues Count Crypto as Capital, and Sets Out How Onchain Venues Get In",
+      "summary": "CFTC staff let registered venues count bitcoin, ether and payment stablecoins toward 12 months of operating costs, with haircuts. The chair says onchain venues must register or partner.",
+      "event_date": "2026-11-24",
+      "url": "https://lowob.com/news/cftc-crypto-capital-and-onchain-venues/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "CFTC, Nov 23",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9331-26"
+        },
+        {
+          "title": "The Block, Nov 19",
+          "url": "https://www.theblock.co/news/regulation/2026-11-19-cftc-chair-selig-hyperliquid-onchain-venues-the-us-444106"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-24-cftc-crypto-capital-and-onchain-venues.png"
+    },
+    {
+      "id": "2026-11-24-fca-agentic-ai-approach",
+      "slug": "fca-agentic-ai-approach",
+      "title": "The FCA's Agentic AI Paper: Calling Yourself a Tech Provider Won't Get You Out of a License",
+      "summary": "The UK regulator says agents that make payments, promote financial products or give advice may need authorization, whoever builds them.",
+      "event_date": "2026-11-24",
+      "url": "https://lowob.com/news/fca-agentic-ai-approach/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "FCA: our approach to agentic AI",
+          "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-24-fca-agentic-ai-approach.png"
+    },
+    {
+      "id": "2026-11-24-south-korea-crypto-bill-icos-stablecoins",
+      "slug": "south-korea-crypto-bill-icos-stablecoins",
+      "title": "South Korea's Crypto Bill Would Bring Back Token Sales and Route Won Stablecoins Through Banks",
+      "summary": "The FSC's draft lifts the 2017 ICO ban with a public white paper and lets bank-majority groups issue won stablecoins with 100% reserves and no interest.",
+      "event_date": "2026-11-24",
+      "url": "https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Cointelegraph, Nov 24",
+          "url": "https://cointelegraph.com/news/south-korea-draft-bill-crypto-innovation-user-protection"
+        },
+        {
+          "title": "crypto.news, Nov 24",
+          "url": "https://crypto.news/south-korea-crypto-bill-ico-ban-stablecoin-rules/"
+        },
+        {
+          "title": "The Block, Nov 23",
+          "url": "https://www.theblock.co/news/regulation/2026-11-23-south-korea-to-publish-draft-digital-asset-basic-act-444881"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-24-south-korea-crypto-bill-icos-stablecoins.png"
+    },
+    {
+      "id": "2026-11-25-amazon-decart-acquisition",
+      "slug": "amazon-decart-acquisition",
+      "title": "Amazon Agrees to Buy Decart, the AI Model Optimization Startup",
+      "summary": "Amazon is acquiring the technology and team of Decart, whose software helps models run efficiently across NVIDIA, Amazon and Google chips. Price undisclosed; reports say about $7.5 billion.",
+      "event_date": "2026-11-25",
+      "url": "https://lowob.com/news/amazon-decart-acquisition/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Analytics Insight, Nov 24",
+          "url": "https://www.analyticsinsight.net/news/amazon-acquires-israeli-startup-in-reported-usd-75-billion-deal-2"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-25-amazon-decart-acquisition.png"
+    },
+    {
+      "id": "2026-11-25-eba-stablecoins-defi-report",
+      "slug": "eba-stablecoins-defi-report",
+      "title": "EU Banking Regulator Floats Rules for DeFi Lending Built on Unauthorized Stablecoins",
+      "summary": "The EBA found stablecoins are DeFi's main source of cash and collateral and listed options including a ban on DeFi lending in non-MiCA stablecoins.",
+      "event_date": "2026-11-25",
+      "url": "https://lowob.com/news/eba-stablecoins-defi-report/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Norton Rose Fulbright, Regulation Tomorrow, Nov 25",
+          "url": "https://www.regulationtomorrow.com/2026/11/eba-report-examines-the-use-of-stablecoins-in-defi/"
+        },
+        {
+          "title": "EBA release",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-examines-use-stablecoins-including-emts-decentralised-finance"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-25-eba-stablecoins-defi-report.png"
+    },
+    {
+      "id": "2026-11-25-governors-un-ai-oversight-calls",
+      "slug": "governors-un-ai-oversight-calls",
+      "title": "US Governors and the UN Both Call for AI Frameworks. Neither Changes Your Plan Yet",
+      "summary": "The National Governors Association published six bipartisan AI principles asking Congress for a shared framework; the UN Secretary-General asked for a global one within a year.",
+      "event_date": "2026-11-25",
+      "url": "https://lowob.com/news/governors-un-ai-oversight-calls/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "National Governors Association, Nov 22",
+          "url": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/"
+        },
+        {
+          "title": "Al Jazeera, Nov 24",
+          "url": "https://www.aljazeera.com/news/2026/11/24/un-chief-calls-for-world-to-agree-on-ai-oversight-within-a-year"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-25-governors-un-ai-oversight-calls.png"
+    },
+    {
+      "id": "2026-11-25-sec-molecule-no-action-research-tokens",
+      "slug": "sec-molecule-no-action-research-tokens",
+      "title": "SEC Staff Clear Molecule's Research Tokens. What the Structure Teaches Token Designers",
+      "summary": "SEC staff issued a no-action letter for Molecule's Project Tokens: advisory votes for holders, with equity behind a separate identity-checked, board-approved gate.",
+      "event_date": "2026-11-25",
+      "url": "https://lowob.com/news/sec-molecule-no-action-research-tokens/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "The Block, Nov 24",
+          "url": "https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067"
+        },
+        {
+          "title": "crypto.news, Nov 24",
+          "url": "https://crypto.news/molecule-sec-no-action-letter-biotech-tokens/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-25-sec-molecule-no-action-research-tokens.png"
+    },
+    {
+      "id": "2026-11-26-hkma-cmu-digital-asset-platform",
+      "slug": "hkma-cmu-digital-asset-platform",
+      "title": "Hong Kong's Central Bank Launches 24/7 Tokenized Bond Settlement",
+      "summary": "The HKMA's CMU Digital Asset Platform issues and settles tokenized bonds around the clock with cash tokens. Stablecoins and tokenized deposits aren't connected yet.",
+      "event_date": "2026-11-26",
+      "url": "https://lowob.com/news/hkma-cmu-digital-asset-platform/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "LeapRate, Nov 25",
+          "url": "https://www.leaprate.com/institutional/hong-kongs-hkma-launches-on-chain-settlement-platform-for-debt-securities/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-26-hkma-cmu-digital-asset-platform.png"
+    },
+    {
+      "id": "2026-11-26-nvidia-southeast-asia-shipment-pause",
+      "slug": "nvidia-southeast-asia-shipment-pause",
+      "title": "Nvidia Reportedly Pauses Server Shipments to Four Southeast Asian Countries",
+      "summary": "Nvidia reportedly told server makers to hold shipments to Malaysia, Singapore, Thailand and Indonesia while it checks partners' US export compliance.",
+      "event_date": "2026-11-26",
+      "url": "https://lowob.com/news/nvidia-southeast-asia-shipment-pause/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "TechCrunch, Nov 26, citing the WSJ",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-26-nvidia-southeast-asia-shipment-pause.png"
+    },
+    {
+      "id": "2026-11-27-december-ai-funding-deadlines-canada-gsma-insead",
+      "slug": "december-ai-funding-deadlines-canada-gsma-insead",
+      "title": "Three December Deadlines for AI Founders: Canada's Compute Fund, GSMA and INSEAD",
+      "summary": "Canada added $700 million to its AI Compute Access Fund (statement of interest Dec 17); GSMA's AI financial health fund closes Dec 17; INSEAD's free sprint closes Dec 1.",
+      "event_date": "2026-11-27",
+      "url": "https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "ISED Canada: AI Compute Access Fund",
+          "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund"
+        },
+        {
+          "title": "GSMA Innovation Fund",
+          "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/"
+        },
+        {
+          "title": "INSEAD AI Venture Lab",
+          "url": "https://venture-lab.ai/sprint2027"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-27-december-ai-funding-deadlines-canada-gsma-insead.png"
+    },
+    {
+      "id": "2026-11-27-google-workspace-mcp-servers-feb-2027",
+      "slug": "google-workspace-mcp-servers-feb-2027",
+      "title": "Google Moves AI Agents Onto Its Own Workspace Connectors on February 1",
+      "summary": "From February 1, 2027, AI tools that read Gmail, Calendar or Drive must go through Google's MCP servers or its CLI. Heavier use is billed from April 1.",
+      "event_date": "2026-11-27",
+      "url": "https://lowob.com/news/google-workspace-mcp-servers-feb-2027/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Google Workspace developers: quota and usage tiers",
+          "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-27-google-workspace-mcp-servers-feb-2027.png"
+    },
+    {
+      "id": "2026-11-27-uk-fca-defi-crypto-regime",
+      "slug": "uk-fca-defi-crypto-regime",
+      "title": "UK May Pull DeFi Front Ends Into Its Crypto Regime. The Authorization Window Closes Feb 28",
+      "summary": "Press reports say the FCA plans to require DeFi platforms to be authorized and bar regulated firms from routing retail trades to DeFi. The regime starts Oct 25, 2027.",
+      "event_date": "2026-11-27",
+      "url": "https://lowob.com/news/uk-fca-defi-crypto-regime/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Startup Fortune, Nov 27, citing the FT",
+          "url": "https://startupfortune.com/uks-fca-plans-to-license-defi-and-fence-it-off-from-regulated-retail-trades/"
+        },
+        {
+          "title": "FCA crypto regime page",
+          "url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-27-uk-fca-defi-crypto-regime.png"
+    },
+    {
+      "id": "2026-11-28-ai-model-retirements-nov-2026-jan-2027",
+      "slug": "ai-model-retirements-nov-2026-jan-2027",
+      "title": "Model Retirements Hit Between Nov 30 and Jan 22: OpenAI, Anthropic and Inception",
+      "summary": "OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception's API stops Dec 28.",
+      "event_date": "2026-11-28",
+      "url": "https://lowob.com/news/ai-model-retirements-nov-2026-jan-2027/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "OpenAI API deprecations",
+          "url": "https://developers.openai.com/api/docs/deprecations"
+        },
+        {
+          "title": "Anthropic model deprecations",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+        },
+        {
+          "title": "Inception wind-down notice",
+          "url": "https://docs.inceptionlabs.ai/support/wind-down"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-28-ai-model-retirements-nov-2026-jan-2027.png"
+    },
+    {
+      "id": "2026-11-28-japan-draft-ai-rules-harm-reporting",
+      "slug": "japan-draft-ai-rules-harm-reporting",
+      "title": "Japan Drafts AI Rules That Would Require Harm Reporting From Foreign Providers Too",
+      "summary": "A Japanese working group draft would require covered AI services to block certain outputs and report serious harm, with a ladder from recommendation to order to fine.",
+      "event_date": "2026-11-28",
+      "url": "https://lowob.com/news/japan-draft-ai-rules-harm-reporting/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "Startup Fortune, Nov 28, citing Nikkei and TBS",
+          "url": "https://startupfortune.com/japans-draft-ai-law-would-fine-foreign-ai-companies-that-defy-its-orders/"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-11-28-japan-draft-ai-rules-harm-reporting.png"
+    },
+    {
+      "id": "2026-12-02-eu-ai-act-ai-content-marking-dec-2026",
+      "slug": "eu-ai-act-ai-content-marking-dec-2026",
+      "title": "EU AI Act: AI-Generated Content Must Be Marked From December",
+      "summary": "From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply.",
+      "event_date": "2026-12-02",
+      "url": "https://lowob.com/news/eu-ai-act-ai-content-marking-dec-2026/",
+      "published": null,
+      "checked": "2026-11-28",
+      "author": "Chris Wells",
+      "sources": [
+        {
+          "title": "AI Act Service Desk: Article 50, transparency obligations",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        },
+        {
+          "title": "European Commission FAQ: Code of Practice on Transparency of AI-Generated Content",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+        },
+        {
+          "title": "EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en"
+        },
+        {
+          "title": "Goodwin: EU AI Act transparency obligations are now in force (Aug 2026)",
+          "url": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+        },
+        {
+          "title": "AI Act Service Desk: Article 2, scope",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2"
+        },
+        {
+          "title": "Faegre Drinker: Commission confirms transparency code adequate, final guidelines (Jul 2026)",
+          "url": "https://www.faegredrinker.com/zh/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations"
+        }
+      ],
+      "image": "https://lowob.com/news/cards/2026-12-02-eu-ai-act-ai-content-marking-dec-2026.png"
+    }
+  ]
+}

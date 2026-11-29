@@ -1,0 +1,89 @@
+{
+  "checked": "2026-11-28",
+  "items": [
+    {
+      "term": "Context Graph",
+      "slug": "what-is-a-context-graph",
+      "definition": "A context graph is a connected record of decision traces: the rules applied, exceptions granted, approvals given and precedents used, each linked to the people, accounts and documents involved. A system of record shows what's true now. A context graph shows how and why it got that way, so an AI agent can follow how your company actually decides.",
+      "url": "https://lowob.com/research/what-is-a-context-graph/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Semantic Layer",
+      "slug": "what-is-a-semantic-layer",
+      "definition": "A semantic layer is one agreed set of business definitions and metric calculations that sits between your data and everything that asks questions of it: reports, dashboards and AI agents. Instead of each tool writing its own SQL for \"revenue,\" they all ask the layer for the metric by name, so the same question gets the same answer.",
+      "url": "https://lowob.com/research/what-is-a-semantic-layer/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Organizational Memory",
+      "slug": "what-is-organizational-memory",
+      "definition": "Organizational memory (organisational memory in UK spelling) is the stored information from a company's history that can be brought to bear on present decisions. It lives in people, culture, procedures, roles, workplaces and outside archives. AI makes it cheaper to search, but it can't tell an agent which decision is current, or why, unless someone recorded it.",
+      "url": "https://lowob.com/research/what-is-organizational-memory/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "LLM trace",
+      "slug": "what-are-traces-and-spans-in-llm-apps",
+      "definition": "LLM tracing records the full journey of one request through your AI application: the trace is that journey, and spans are its individual steps, such as a model call, a tool call or a retrieval. Each span carries timing, tokens and errors. Agents need tracing most, because one answer can involve many model and tool calls you didn't script.",
+      "url": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Co-Marketing Agreement",
+      "slug": "what-is-a-co-marketing-agreement",
+      "definition": "A co-marketing agreement is a contract between two companies that market something together, such as a webinar, report or event, setting who pays, who owns the leads and how credit is split. It also covers brand use, approvals, data handling and how the partnership ends. Most fights between partners come from the parts nobody wrote down.",
+      "url": "https://lowob.com/research/what-is-a-co-marketing-agreement/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Customer advisory board",
+      "slug": "what-is-a-customer-advisory-board",
+      "definition": "A customer advisory board is a small, invite-only group of customers, usually 12 to 15 senior people, who meet with your leadership a few times a year to shape your roadmap, strategy and story. Run well, it also becomes your strongest reference program, because members end up believing in what they helped build.",
+      "url": "https://lowob.com/research/what-is-a-customer-advisory-board/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Golden Dataset for AI Evals",
+      "slug": "what-is-a-golden-dataset",
+      "definition": "A golden dataset is a fixed set of real inputs, each paired with a known-good answer or clear pass criteria, that you run against every change to your AI system. It's how you tell whether a new model, prompt or tool actually made things better. Without one, every upgrade is a guess dressed up as a demo.",
+      "url": "https://lowob.com/research/what-is-a-golden-dataset/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Stablecoin",
+      "slug": "what-is-a-stablecoin",
+      "definition": "A stablecoin is a digital token designed to hold a fixed value, usually one US dollar, by keeping reserves of cash and short-term government debt and promising to swap each token back at par. It moves on blockchains like other crypto but isn't meant to rise in value. Laws in the US, EU and Hong Kong, and a draft in Korea, now set who may issue one.",
+      "url": "https://lowob.com/research/what-is-a-stablecoin/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "AI share of voice",
+      "slug": "what-is-ai-share-of-voice",
+      "definition": "AI share of voice is the share of brand mentions you get when AI assistants answer your category's questions, compared with the competitors you track. If ChatGPT, Gemini and Google's AI answers name brands 880 times across your prompt set and 132 of those are you, your AI share of voice is 15%.",
+      "url": "https://lowob.com/research/what-is-ai-share-of-voice/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Confidential computing for AI",
+      "slug": "what-is-confidential-computing-for-ai",
+      "definition": "Confidential computing for AI runs a model inside a hardware-protected area of the processor, so your prompts and outputs stay encrypted even while the model works on them, and the cloud host can't read them. The hardware proves what code it's running before you send data. Applied to AI serving, it's called confidential inference.",
+      "url": "https://lowob.com/research/what-is-confidential-computing-for-ai/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Incrementality Testing",
+      "slug": "what-is-incrementality-testing",
+      "definition": "Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it. The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale, not whether they made it happen.",
+      "url": "https://lowob.com/research/what-is-incrementality-testing/",
+      "checked": "2026-11-28"
+    },
+    {
+      "term": "Real-world asset tokenization",
+      "slug": "what-is-real-world-asset-tokenization",
+      "definition": "Real-world asset tokenization means recording ownership of an off-chain asset, like a treasury fund share, a loan, gold or a building, as a token on a blockchain. The asset stays with a custodian; a legal structure ties the token to it. About $41.6 billion was tokenized this way in late November 2026, per rwa.xyz.",
+      "url": "https://lowob.com/research/what-is-real-world-asset-tokenization/",
+      "checked": "2026-11-28"
+    }
+  ]
+}

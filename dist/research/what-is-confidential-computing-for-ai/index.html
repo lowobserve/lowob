@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Confidential Computing for AI? How Confidential Inference Works</title><link href="https://lowob.com/research/what-is-confidential-computing-for-ai/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-confidential-computing-for-ai/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Confidential Computing for AI? How Confidential Inference Works" name="twitter:title"/><meta content="Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask." name="twitter:description"/><meta content="https://lowob.com/research/what-is-confidential-computing-for-ai/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Confidential Computing for AI? How Confidential Inference Works" property="og:title"/><meta content="Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask." property="og:description"/><meta content="https://lowob.com/research/what-is-confidential-computing-for-ai/" property="og:url"/><meta content="https://lowob.com/research/what-is-confidential-computing-for-ai/share.png" property="og:image"/><meta content="What Is Confidential Computing for AI? How Confidential Inference Works" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Confidential Computing for AI? How Confidential Inference Works", "description": "Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-confidential-computing-for-ai/", "url": "https://lowob.com/research/what-is-confidential-computing-for-ai/", "citation": ["https://learn.microsoft.com/en-us/azure/confidential-computing/overview", "https://techcommunity.microsoft.com/blog/azure-ai-services-blog/azure-ai-confidential-inferencing-technical-deep-dive/4253150", "https://blogs.nvidia.com/blog/azure-confidential-vm-h100-general-availability", "https://cloud.google.com/blog/products/identity-security/verifiable-trust-in-the-ai-era-whats-new-in-confidential-computing", "https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/create-a-confidential-vm-instance-with-gpu", "https://security.apple.com/blog/private-cloud-compute/", "https://www.anthropic.com/research/confidential-inference-trusted-vms", "https://venturebeat.com/data/coheres-model-vault-now-encrypts-ai-inference-so-even-cohere-cannot-see-enterprise-customers-data", "https://venturebeat.com/ai/openais-new-private-intelligence-targets-a-growing-enterprise-concern-who-can-see-your-ai-data/", "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/confidential-computing"], "image": "https://lowob.com/research/what-is-confidential-computing-for-ai/share.png", "articleSection": "Strategy", "additionalType": "https://schema.org/TechArticle"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Confidential Computing for AI? How Confidential Inference Works", "item": "https://lowob.com/research/what-is-confidential-computing-for-ai/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is confidential inference?", "acceptedAnswer": {"@type": "Answer", "text": "Confidential inference is running an AI model inside a trusted execution environment so prompts and outputs stay encrypted everywhere except inside that protected hardware. The client can check a signed attestation before sending data, and the operator can't read what's being processed."}}, {"@type": "Question", "name": "Is confidential computing the same as zero data retention?", "acceptedAnswer": {"@type": "Answer", "text": "No. Zero data retention is a policy promise that a provider won't store your prompts. Confidential computing is a technical control that stops the provider from reading them while they're processed, and it comes with cryptographic proof. For regulated data, you'll often want both."}}, {"@type": "Question", "name": "What is a trusted execution environment?", "acceptedAnswer": {"@type": "Answer", "text": "A trusted execution environment, or TEE, is an isolated area of a processor where memory is encrypted and protected from the operating system, the hypervisor and the cloud operator. It can prove what code it's running through a signed report called an attestation."}}, {"@type": "Question", "name": "Do GPUs support confidential computing?", "acceptedAnswer": {"@type": "Answer", "text": "Some do. NVIDIA's H100 was the first GPU to support it, and Azure made confidential H100 VMs generally available in September 2024. Google Cloud offers confidential VMs with H100 and RTX PRO 6000 GPUs, and limits B200 and GB300 access to eligible customers."}}, {"@type": "Question", "name": "Which AI providers offer confidential inference?", "acceptedAnswer": {"@type": "Answer", "text": "As of November 2026, Cohere offers an Encrypted tier of Model Vault, Microsoft has described Azure AI Confidential Inferencing, and OpenAI announced Private Inference at DevDay 2026. Anthropic has published a research design. Check each vendor's current status before you rely on it."}}, {"@type": "Question", "name": "Does confidential computing stop every attack?", "acceptedAnswer": {"@type": "Answer", "text": "No. The EDPS notes it generally offers weak protection against side-channel, supply-chain and sophisticated physical attacks, and that trust ultimately rests with the chip maker. It narrows who can see your data; it doesn't remove all risk."}}, {"@type": "Question", "name": "Does confidential computing slow AI down or cost more?", "acceptedAnswer": {"@type": "Answer", "text": "It can. The EDPS lists performance overhead and cost as reasons adoption has been limited. Pricing varies: Cohere says its Encrypted tier costs the same as standard Model Vault, while Google charges an NVIDIA license fee on confidential RTX PRO 6000 VMs."}}, {"@type": "Question", "name": "When do buyers ask for confidential computing?", "acceptedAnswer": {"@type": "Answer", "text": "Usually when the data is regulated or highly sensitive, such as health records, financial data, source code or legal documents, and when a policy promise isn't enough. It also comes up when data would be processed in a country the buyer's regulator doesn't consider adequate."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Confidential computing for AI", "description": "Confidential computing for AI runs a model inside a hardware-protected area of the processor, so your prompts and outputs stay encrypted even while the model works on them, and the cloud host can't read them. The hardware proves what code it's running before you send data. Applied to AI serving, it's called confidential inference.", "url": "https://lowob.com/research/what-is-confidential-computing-for-ai/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "lowob glossary", "url": "https://lowob.com/data/glossary.json"}, "alternateName": "Confidential inference"}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Confidential Computing for AI? How Confidential Inference Works</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Confidential computing for AI runs a model inside a hardware-protected area of the processor, so your prompts and outputs stay encrypted even while the model works on them, and the cloud host can't read them.</strong> The hardware proves what code it's running before you send data. Applied to AI serving, it's called confidential inference.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Encryption has always covered data stored on disk and data moving across a network. Confidential computing covers the third state: data being processed. For AI, that means a provider can serve your model without being able to see your prompts, and you get a signed proof instead of a promise.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard definition</td>
+<td>Protecting data in use by computing in a hardware-based, attested trusted execution environment (Confidential Computing Consortium, as quoted by Microsoft)</td>
+</tr>
+<tr>
+<td>First confidential GPU</td>
+<td>NVIDIA H100 (per NVIDIA, September 24, 2024)</td>
+</tr>
+<tr>
+<td>Azure confidential H100 VMs</td>
+<td>Generally available September 24, 2024, in East US2 and West Europe</td>
+</tr>
+<tr>
+<td>Google Cloud confidential GPU VMs</td>
+<td>A3 High with H100 on Intel TDX; G4 with RTX PRO 6000 on AMD SEV (docs updated November 17, 2026)</td>
+</tr>
+<tr>
+<td>Apple Private Cloud Compute</td>
+<td>Announced June 10, 2024; Apple silicon servers, public transparency log</td>
+</tr>
+<tr>
+<td>Cohere Model Vault, Encrypted tier</td>
+<td>Live September 16, 2026, at no added cost (per VentureBeat)</td>
+</tr>
+<tr>
+<td>OpenAI Private Intelligence</td>
+<td>Announced at DevDay 2026; Private Inference described as preview or coming (VentureBeat, September 29, 2026)</td>
+</tr>
+<tr>
+<td>Main limits</td>
+<td>Side-channel, supply-chain and physical attacks; trust rests with the chip maker (EDPS)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-confidential-computing">What is confidential computing?</h2>
+<p>Confidential computing protects data while it's being used. The Confidential Computing Consortium, an industry group, defines it as protecting data in use by computing in a hardware-based, attested trusted execution environment. Microsoft, a founding member, quotes that definition on its overview page and says that with it properly configured, Microsoft can't access unencrypted customer data.</p>
+<p>A trusted execution environment, or TEE, is a sealed-off area of a chip. Its memory is encrypted, debugging is switched off, and the operating system, hypervisor (the software that runs virtual machines) and cloud operator are kept out. The EDPS, the EU's data protection supervisor, lists the three core properties as data confidentiality, data integrity and code integrity.</p>
+<p>The other half is attestation: a signed report from the hardware that says exactly what software is running. You check it before you hand over any data.</p>
+<p>If you already know this: the hard part for AI was the GPU. CPU enclaves have existed for years, but models run on accelerators, so the protected area has to span CPU and GPU and the link between them.</p>
+<h2 id="how-does-confidential-computing-work-for-ai-inference">How does confidential computing work for AI inference?</h2>
+<p>Your prompt is encrypted on your side and can only be decrypted inside a verified TEE. Microsoft's technical write-up of Azure AI Confidential Inferencing is the clearest public example of the full chain:</p>
+<ol>
+<li><strong>Hardware.</strong> Azure confidential GPU VMs combine AMD SEV-SNP on 4th Gen EPYC processors with NVIDIA H100 GPUs in confidential mode, forming one TEE across CPU and GPU.</li>
+<li><strong>Attestation.</strong> The CPU and GPU each produce evidence of what's running. Clients can check it before sending a request.</li>
+<li><strong>Encrypted transport.</strong> Prompts are wrapped using Oblivious HTTP, so load balancers and front-end servers only see ciphertext.</li>
+<li><strong>Key release.</strong> A key management service hands decryption keys only to machines that pass a release policy.</li>
+<li><strong>Transparency ledger.</strong> An append-only log records which containers and models were deployed, so clients and auditors can check what processed their requests.</li>
+</ol><figure class="bo-figure handoff-figure"><img alt="Flow diagram of confidential inference. The client checks an attestation, then encrypts its prompt. Load balancers and the cloud host only see ciphertext. A key service releases the decryption key only to a trusted execution environment spanning CPU and GPU whose measurements match policy. The model runs inside it, and the response is encrypted back to the client." decoding="async" height="540" loading="lazy" src="/research/what-is-confidential-computing-for-ai/lowob-confidential-inference-flow.svg" width="960"/></figure>
+<p>Anthropic's June 2025 research design follows the same principle in its own words: sensitive data should stay encrypted except at the point where it's processed. In its sketch, a small trusted loader decrypts inputs, passes them to the accelerator and returns encrypted results, and a key server releases keys only to environments it can verify. It also protects model weights, which matters to providers as much as prompts matter to customers.</p>
+<h2 id="who-offers-confidential-computing-for-ai">Who offers confidential computing for AI?</h2>
+<p>The clouds sell the hardware; a smaller group of AI providers sell confidential inference on top. This table is built from vendor documentation and press coverage as of November 2026, not hands-on testing.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Provider</th>
+<th scope="col">What's offered</th>
+<th scope="col">Hardware</th>
+<th scope="col">Status (as published)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft Azure</td>
+<td>Confidential GPU VMs (NCC H100 v5); Azure AI Confidential Inferencing</td>
+<td>AMD SEV-SNP + NVIDIA H100</td>
+<td>VMs GA since Sept 2024; inferencing described as preview in Microsoft's write-up</td>
+</tr>
+<tr>
+<td>Google Cloud</td>
+<td>Confidential VMs with GPUs; Confidential Space with H100; open-source prompt encryption SDKs</td>
+<td>Intel TDX + H100 (A3 High); AMD SEV + RTX PRO 6000 (G4)</td>
+<td>Confidential Space with H100 GA; G4 listed as preview in the June 2026 post; B200 and GB300 for eligible customers</td>
+</tr>
+<tr>
+<td>Apple</td>
+<td>Private Cloud Compute for Apple Intelligence</td>
+<td>Apple silicon with Secure Enclave; a Google Cloud collaboration announced June 2026</td>
+<td>Live for Apple's own features, not sold as a cloud service</td>
+</tr>
+<tr>
+<td>Cohere</td>
+<td>Model Vault Encrypted tier for dedicated models</td>
+<td>Intel TDX or AMD SEV-SNP + NVIDIA GPUs in confidential mode</td>
+<td>Live Sept 16, 2026, no added cost (VentureBeat)</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>Private Intelligence: Private Safety Processing now, Private Inference next</td>
+<td>Not named in coverage</td>
+<td>Announced DevDay 2026; Private Inference shown as preview (VentureBeat)</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Confidential inference research design</td>
+<td>Not tied to a named chip</td>
+<td>Research, June 2025; implementation in progress per Anthropic</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things to notice. First, Apple's design makes a useful checklist for any vendor: no privileged runtime access (no remote shell, even during outages), stateless processing, and verifiable transparency, where devices only send requests to servers whose software appears in a public log. Second, Google's G4 docs note an NVIDIA confidential computing license fee on top of the VM, so confidential isn't always free.</p>
+<h2 id="when-do-regulated-buyers-ask-for-it">When do regulated buyers ask for it?</h2>
+<p>When a policy promise stops being enough. Most AI buyers start with contract terms: no training on their data and <a href="/research/what-is-zero-data-retention/">zero data retention</a>. Confidential computing comes up when the buyer's risk team asks a sharper question: not "will you store it?" but "can anyone at your company, or your cloud, read it while it's processed?"</p>
+<p>The cases named in vendor and regulator material:</p>
+<ul>
+<li><strong>Banks and financial services.</strong> NVIDIA's launch post names multiparty clean rooms for financial analytics. Google's June 2026 post cites a provider giving financial institutions on-prem-level security through a SaaS model.</li>
+<li><strong>Hospitals and health data.</strong> Cohere aims its Encrypted tier at banks, hospitals and public-sector teams. The EDPS says it can lower the risk of unlawful access to financial or health data.</li>
+<li><strong>Source code, legal documents and unpublished research.</strong> VentureBeat reports these as the data OpenAI's Private Intelligence is aimed at.</li>
+<li><strong>Cross-border processing.</strong> The EDPS says it can ease compliance with transfer rules when infrastructure sits in countries without an adequacy decision. That makes it a companion to <a href="/research/what-is-data-residency-for-ai/">data residency</a>, not a replacement.</li>
+</ul>
+<h3 id="how-it-compares-with-the-other-answers-to-where-does-our-data-go">How it compares with the other answers to "where does our data go?"</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Control</th>
+<th scope="col">What it promises</th>
+<th scope="col">How you verify it</th>
+<th scope="col">What it doesn't cover</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zero data retention</td>
+<td>Prompts aren't stored after the response</td>
+<td>Contract and audit reports</td>
+<td>Who can see data during processing</td>
+</tr>
+<tr>
+<td>Data residency</td>
+<td>Data is processed and stored in a named region</td>
+<td>Contract, region settings</td>
+<td>Who inside that region can see it</td>
+</tr>
+<tr>
+<td>Confidential computing</td>
+<td>Data can't be read by the host while processed</td>
+<td>Hardware attestation, transparency logs</td>
+<td>Side channels, chip supply chain, the app around the model</td>
+</tr>
+</tbody>
+</table></div>
+<p>Our view: retention promises are only as good as the systems behind them, which is why proof beats policy for sensitive data. For a recent example of a retention promise under pressure, see our write-up of the <a href="/news/openrouter-zero-data-retention-incident/">OpenRouter zero data retention incident</a>.</p>
+<h2 id="what-are-the-limits">What are the limits?</h2>
+<p>It narrows who can see your data; it doesn't make you invulnerable. The EDPS says that depending on the product, TEEs generally offer weak protection against supply-chain attacks, side-channel attacks (leaking data through timing or power use), sophisticated physical attacks and availability attacks. Trust ultimately rests with the hardware manufacturer. It also lists performance overhead and cost as reasons deployment has been limited.</p>
+<p>The vendors flag their own gaps:</p>
+<ul>
+<li><strong>Accelerator support is uneven.</strong> Anthropic's design notes that not all accelerators fully support confidential computing yet, and that until they do, providers still have to secure the physical data center and hypervisor.</li>
+<li><strong>Proprietary code limits transparency.</strong> Microsoft notes that source-level transparency isn't always possible with proprietary inference code, and that some side effects, such as billing based on completion size, remain under research.</li>
+<li><strong>Scope is narrow.</strong> Microsoft's design listed confidential retrieval, fine-tuning and pre-training as future expansions, not current features. The model call can be protected while the rest of your pipeline isn't.</li>
+</ul>
+<h3 id="a-worked-example-illustrative">A worked example (illustrative)</h3>
+<p>Illustrative scenario: a health-tech company wants to summarize patient notes with a hosted model. With zero data retention alone, its security team must trust that nobody at the provider or cloud looks at notes during processing. With confidential inference, the client checks the attestation, encrypts each note to keys only a verified TEE can use, and keeps the attestation reports as audit evidence. What it still has to handle itself: its own retrieval database, logs in its own app, and who inside the company can see the outputs. The model call is sealed; the workflow around it isn't.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Classify the data first.</strong> List which prompts contain regulated or crown-jewel data. If none do, zero data retention and good contract terms are probably enough.</li>
+<li><strong>Ask vendors three questions:</strong> Is inference running in a TEE that spans CPU and GPU? Can we verify the attestation ourselves? Is there a public log of the software that's allowed to receive keys?</li>
+<li><strong>Check the status line, not the launch post.</strong> Several offerings above were announced as preview. Ask for the current availability, regions and models in writing.</li>
+<li><strong>Price it.</strong> Ask whether there's a premium, a license fee or a dedicated-capacity requirement.</li>
+<li><strong>Write it into the security review.</strong> Add attestation evidence to your vendor file, alongside retention and residency terms.</li>
+<li><strong>If you're the vendor,</strong> put a one-page answer on your trust page now. Regulated buyers will ask, and a clear "yes, here's how to verify" or "not yet, here's the date" beats silence.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is confidential inference?</h3><p>
+Confidential inference is running an AI model inside a trusted execution environment so prompts and outputs stay encrypted everywhere except inside that protected hardware. The client can check a signed attestation before sending data, and the operator can't read what's being processed.</p><h3>Is confidential computing the same as zero data retention?</h3><p>
+No. Zero data retention is a policy promise that a provider won't store your prompts. Confidential computing is a technical control that stops the provider from reading them while they're processed, and it comes with cryptographic proof. For regulated data, you'll often want both.</p><h3>What is a trusted execution environment?</h3><p>
+A trusted execution environment, or TEE, is an isolated area of a processor where memory is encrypted and protected from the operating system, the hypervisor and the cloud operator. It can prove what code it's running through a signed report called an attestation.</p><h3>Do GPUs support confidential computing?</h3><p>
+Some do. NVIDIA's H100 was the first GPU to support it, and Azure made confidential H100 VMs generally available in September 2024. Google Cloud offers confidential VMs with H100 and RTX PRO 6000 GPUs, and limits B200 and GB300 access to eligible customers.</p><h3>Which AI providers offer confidential inference?</h3><p>
+As of November 2026, Cohere offers an Encrypted tier of Model Vault, Microsoft has described Azure AI Confidential Inferencing, and OpenAI announced Private Inference at DevDay 2026. Anthropic has published a research design. Check each vendor's current status before you rely on it.</p><h3>Does confidential computing stop every attack?</h3><p>
+No. The EDPS notes it generally offers weak protection against side-channel, supply-chain and sophisticated physical attacks, and that trust ultimately rests with the chip maker. It narrows who can see your data; it doesn't remove all risk.</p><h3>Does confidential computing slow AI down or cost more?</h3><p>
+It can. The EDPS lists performance overhead and cost as reasons adoption has been limited. Pricing varies: Cohere says its Encrypted tier costs the same as standard Model Vault, while Google charges an NVIDIA license fee on confidential RTX PRO 6000 VMs.</p><h3>When do buyers ask for confidential computing?</h3><p>
+Usually when the data is regulated or highly sensitive, such as health records, financial data, source code or legal documents, and when a policy promise isn't enough. It also comes up when data would be processed in a country the buyer's regulator doesn't consider adequate.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Send your AI vendors the three questions in step 2 this week, and file the answers next to your retention terms. Background: <a href="/research/what-is-zero-data-retention/">zero data retention</a> and <a href="/research/what-is-data-residency-for-ai/">data residency for AI</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: First published.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/confidential-computing/overview">Microsoft Learn: What is confidential computing? (updated 2026)</a></li>
+<li><a href="https://techcommunity.microsoft.com/blog/azure-ai-services-blog/azure-ai-confidential-inferencing-technical-deep-dive/4253150">Microsoft Tech Community: Azure AI Confidential Inferencing technical deep dive (September 24, 2024, updated December 16, 2025)</a></li>
+<li><a href="https://blogs.nvidia.com/blog/azure-confidential-vm-h100-general-availability">NVIDIA: H100 GPUs in Azure confidential VMs now generally available (September 24, 2024)</a></li>
+<li><a href="https://cloud.google.com/blog/products/identity-security/verifiable-trust-in-the-ai-era-whats-new-in-confidential-computing">Google Cloud: Verifiable trust in the AI era, what's new in confidential computing (June 23, 2026)</a></li>
+<li><a href="https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/create-a-confidential-vm-instance-with-gpu">Google Cloud docs: Create a Confidential VM instance with GPU (updated November 17, 2026)</a></li>
+<li><a href="https://security.apple.com/blog/private-cloud-compute/">Apple Security Research: Private Cloud Compute (June 10, 2024)</a></li>
+<li><a href="https://www.anthropic.com/research/confidential-inference-trusted-vms">Anthropic: Confidential inference via trusted virtual machines (June 18, 2025)</a></li>
+<li><a href="https://venturebeat.com/data/coheres-model-vault-now-encrypts-ai-inference-so-even-cohere-cannot-see-enterprise-customers-data">VentureBeat: Cohere's Model Vault now encrypts AI inference (September 16, 2026)</a></li>
+<li><a href="https://venturebeat.com/ai/openais-new-private-intelligence-targets-a-growing-enterprise-concern-who-can-see-your-ai-data/">VentureBeat: OpenAI's new Private Intelligence (September 29, 2026)</a></li>
+<li><a href="https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/confidential-computing">EDPS TechSonar: Confidential computing</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-confidential-computing">What is confidential computing?</a></li><li><a href="#how-does-confidential-computing-work-for-ai-inference">How does confidential computing work for AI inference?</a></li><li><a href="#who-offers-confidential-computing-for-ai">Who offers confidential computing for AI?</a></li><li><a href="#when-do-regulated-buyers-ask-for-it">When do regulated buyers ask for it?</a></li><li><a href="#what-are-the-limits">What are the limits?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

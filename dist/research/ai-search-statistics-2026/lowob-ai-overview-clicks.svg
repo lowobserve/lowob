@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="496" viewBox="0 0 960 496">
+<rect width="960" height="496" fill="#0e0f0e"/>
+<g font-family="IBM Plex Mono, monospace">
+<text x="40" y="62" fill="#f2f2ee" font-size="26" font-weight="600">Clicks per 1M informational impressions</text>
+<text x="40" y="96" fill="#9a9a94" font-size="15">Organic clicks, Google, 2025. Source: Seer Interactive, AIO Impact on Google CTR, Apr 2026.</text>
+<text x="40" y="150" fill="#f2f2ee" font-size="16">No AI Overview on the page</text>
+<rect x="40" y="162" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="162" width="688.6" height="22" rx="4" fill="#9a9a94"/>
+<text x="796" y="179" fill="#f2f2ee" font-size="18" font-weight="600">33,500</text>
+<text x="40" y="204" fill="#9a9a94" font-size="12">Baseline</text>
+<text x="40" y="242" fill="#f2f2ee" font-size="16">AI Overview shown, your brand cited</text>
+<rect x="40" y="254" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="254" width="426.4" height="22" rx="4" fill="#3dff1f"/>
+<text x="796" y="271" fill="#f2f2ee" font-size="18" font-weight="600">20,743</text>
+<text x="40" y="296" fill="#9a9a94" font-size="12">-38% vs no AI Overview</text>
+<text x="40" y="334" fill="#f2f2ee" font-size="16">AI Overview shown, your brand not cited</text>
+<rect x="40" y="346" width="740" height="22" rx="4" fill="#1d1f1d"/>
+<rect x="40" y="346" width="194.1" height="22" rx="4" fill="#9a9a94"/>
+<text x="796" y="363" fill="#f2f2ee" font-size="18" font-weight="600">9,445</text>
+<text x="40" y="388" fill="#9a9a94" font-size="12">-72% vs no AI Overview</text>
+<text x="920" y="468" fill="#f2f2ee" font-size="20" font-weight="700" text-anchor="end">lowob</text>
+</g></svg>

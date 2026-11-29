@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK</title><link href="https://lowob.com/research/agent-sdks-compared/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/agent-sdks-compared/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="LangGraph, CrewAI, OpenAI Agents SDK and Claude Agent SDK compared on state, human approval, tracing, MCP, hosting and license. Choose on recovery, not demos." name="description"/><meta content="Chris Wells" name="author"/><meta content="LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK" name="twitter:title"/><meta content="LangGraph, CrewAI, OpenAI Agents SDK and Claude Agent SDK compared on state, human approval, tracing, MCP, hosting and license. Choose on recovery, not demos." name="twitter:description"/><meta content="https://lowob.com/research/agent-sdks-compared/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK" property="og:title"/><meta content="LangGraph, CrewAI, OpenAI Agents SDK and Claude Agent SDK compared on state, human approval, tracing, MCP, hosting and license. Choose on recovery, not demos." property="og:description"/><meta content="https://lowob.com/research/agent-sdks-compared/" property="og:url"/><meta content="https://lowob.com/research/agent-sdks-compared/share.png" property="og:image"/><meta content="LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK", "description": "LangGraph, CrewAI, OpenAI Agents SDK and Claude Agent SDK compared on state, human approval, tracing, MCP, hosting and license. Choose on recovery, not demos.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/agent-sdks-compared/", "url": "https://lowob.com/research/agent-sdks-compared/", "citation": ["https://docs.langchain.com/oss/python/langgraph/persistence", "https://docs.langchain.com/oss/python/langgraph/interrupts", "https://github.com/langchain-ai/langgraph", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://docs.langchain.com/oss/python/langchain/mcp", "https://docs.crewai.com/en/concepts/flows", "https://docs.crewai.com/en/mcp/overview", "https://docs.crewai.com/en/observability/tracing", "https://github.com/crewAIInc/crewAI", "https://openai.github.io/openai-agents-python/", "https://openai.github.io/openai-agents-python/human_in_the_loop/", "https://openai.github.io/openai-agents-python/tracing/", "https://github.com/openai/openai-agents-python", "https://code.claude.com/docs/en/agent-sdk/overview", "https://code.claude.com/docs/en/agent-sdk/sessions", "https://code.claude.com/docs/en/agent-sdk/permissions", "https://code.claude.com/docs/en/agent-sdk/observability"], "image": "https://lowob.com/research/agent-sdks-compared/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK", "item": "https://lowob.com/research/agent-sdks-compared/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LangGraph vs CrewAI: which is better?", "acceptedAnswer": {"@type": "Answer", "text": "LangGraph if you need exact control over state and recovery: it checkpoints the graph per thread and resumes from saved state. CrewAI if you want role-based multi-agent crews quickly, with Flows and @persist for state. For regulated or long-running work, LangGraph's model is easier to reason about."}}, {"@type": "Question", "name": "What's the difference between the Claude Agent SDK and the OpenAI Agents SDK?", "acceptedAnswer": {"@type": "Answer", "text": "The Claude Agent SDK runs Claude Code's agent loop as a library, with built-in file, shell and web tools, permissions and hooks. The OpenAI Agents SDK is a lighter toolkit of agents, handoffs, guardrails and sessions that works with OpenAI and 100+ other models."}}, {"@type": "Question", "name": "Which agent frameworks support MCP?", "acceptedAnswer": {"@type": "Answer", "text": "All four. LangChain has an MCP adapter, CrewAI agents take an mcps field, the OpenAI Agents SDK exposes MCP tools alongside function tools, and the Claude Agent SDK connects MCP servers natively."}}, {"@type": "Question", "name": "Which frameworks support OpenTelemetry?", "acceptedAnswer": {"@type": "Answer", "text": "LangSmith can send LangGraph traces over OpenTelemetry to other backends. The Claude Agent SDK exports OTLP traces (beta), metrics and log events. CrewAI exports OTel spans to its own platform. The OpenAI Agents SDK uses its own tracing with pluggable processors; its tracing page doesn't mention OpenTelemetry."}}, {"@type": "Question", "name": "Are these frameworks open source?", "acceptedAnswer": {"@type": "Answer", "text": "LangGraph, CrewAI and the OpenAI Agents SDK are MIT-licensed. The Claude Agent SDK is governed by Anthropic's Commercial Terms of Service, except components with their own license file."}}, {"@type": "Question", "name": "How do I recover when an agent step fails?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on who owns state. LangGraph and CrewAI resume from saved state. The OpenAI Agents SDK lets you serialize run state and resume. The Claude Agent SDK resumes a session's conversation, but not file changes, which need file checkpointing."}}, {"@type": "Question", "name": "When should I not use an agent framework at all?", "acceptedAnswer": {"@type": "Answer", "text": "When the steps are known in advance. A fixed sequence of API calls with one model call in the middle is a workflow, and plain code or a workflow tool is cheaper to run and easier to debug."}}, {"@type": "Question", "name": "Which agent framework is most popular?", "acceptedAnswer": {"@type": "Answer", "text": "By GitHub stars in November 2026, CrewAI leads with about 60.6k, then LangGraph with about 44.0k and the OpenAI Agents SDK with about 30.4k. Stars measure interest, not production fitness, so test recovery before you pick."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 8-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Choose an agent framework on who owns state and how you recover from a failed step, not on demos.</strong> LangGraph checkpoints a graph and resumes it. CrewAI persists Flow state and is quickest for role-based crews. The OpenAI Agents SDK is a light toolkit with serializable run state. The Claude Agent SDK gives you Claude Code's full agent loop, tools and permissions.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> All four support tool calling, MCP and some form of human approval. They differ in where state lives, what survives a crash, and how much of the agent is decided for you. This comparison is based on vendor documentation as of November 2026, not hands-on testing.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compared</td>
+<td>LangGraph, CrewAI, OpenAI Agents SDK, Claude Agent SDK</td>
+</tr>
+<tr>
+<td>Licenses</td>
+<td>MIT (LangGraph, CrewAI, OpenAI Agents SDK); Anthropic Commercial Terms (Claude Agent SDK)</td>
+</tr>
+<tr>
+<td>GitHub stars (November 2026)</td>
+<td>CrewAI about 60.6k; LangGraph about 44.0k; OpenAI Agents SDK about 30.4k</td>
+</tr>
+<tr>
+<td>MCP support</td>
+<td>All four</td>
+</tr>
+<tr>
+<td>Durable state</td>
+<td>LangGraph checkpointers (Postgres recommended for production); CrewAI @persist (SQLite default)</td>
+</tr>
+<tr>
+<td>Languages</td>
+<td>Claude Agent SDK: Python and TypeScript; the others are compared here on their Python docs</td>
+</tr>
+<tr>
+<td>Basis</td>
+<td>Vendor docs and GitHub pages, checked November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-state-and-recovery-decide-it">Why state and recovery decide it</h2>
+<p>An agent is a loop: the model picks a step, a tool runs, the result goes back to the model. Demos run the loop once and it works. Production runs it thousands of times, and some of those runs fail halfway: a timeout, a rate limit, a human who takes two days to approve a refund.</p>
+<p>The question that matters is what happens next. Can you resume from step four, or do you start again and send the email twice? That depends on who owns state: the framework, a database you pick, or your own code. Read <a href="/research/what-is-an-agent-framework/">what an agent framework is</a> for the basics.</p>
+<h2 id="side-by-side-comparison">Side-by-side comparison</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">LangGraph</th>
+<th scope="col">CrewAI</th>
+<th scope="col">OpenAI Agents SDK</th>
+<th scope="col">Claude Agent SDK</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>State model</strong></td>
+<td>Graph state saved as checkpoints per thread (<code>thread_id</code>); separate stores for long-term memory</td>
+<td>Flow state (dict or Pydantic model) with a UUID; <code>@persist</code> saves it</td>
+<td>Sessions hold conversation history; <code>RunState</code> can be serialized</td>
+<td>Session transcript (prompts, tool calls, results) written to disk as JSONL</td>
+</tr>
+<tr>
+<td><strong>Recovery from a failed step</strong></td>
+<td>Resume from the last checkpoint on the same thread</td>
+<td>Resume with <code>kickoff(inputs={"id": ...})</code>; fork with <code>restore_from_state_id</code></td>
+<td>Restore <code>RunState</code> from JSON and run again; approval isn't exactly-once, so use idempotency keys</td>
+<td><code>resume</code> by session ID; sessions persist the conversation, not files; file checkpointing reverts edits</td>
+</tr>
+<tr>
+<td><strong>Human-in-the-loop</strong></td>
+<td><code>interrupt()</code> pauses; <code>Command(resume=...)</code> continues; needs a checkpointer</td>
+<td><code>@human_feedback</code> (CrewAI 1.8.0+) pauses a Flow</td>
+<td><code>needs_approval</code> on tools; <code>result.interruptions</code>; approve or reject, then resume</td>
+<td>Permission rules, modes and a <code>canUseTool</code> callback; hooks can block any call</td>
+</tr>
+<tr>
+<td><strong>Tracing and OTel</strong></td>
+<td>LangSmith; OTel export to other backends supported</td>
+<td>Built-in tracing to CrewAI AMP; OTel spans to its platform</td>
+<td>Built-in tracing to OpenAI; 30+ third-party processors; OTel not mentioned</td>
+<td>OTLP export of metrics, log events and traces (traces in beta)</td>
+</tr>
+<tr>
+<td><strong>MCP</strong></td>
+<td>MCP adapter (beta <code>langchain.mcp</code>)</td>
+<td><code>mcps</code> field on agents, or <code>MCPServerAdapter</code></td>
+<td>MCP tools alongside function tools</td>
+<td>Native MCP connections</td>
+</tr>
+<tr>
+<td><strong>Hosting</strong></td>
+<td>Self-host, or LangSmith Deployment</td>
+<td>Self-host, or CrewAI AMP (cloud or on-premise)</td>
+<td>Self-host in your own Python app</td>
+<td>Self-host; the SDK runs the Claude Code CLI as a child process. Anthropic's Managed Agents is a separate hosted option</td>
+</tr>
+<tr>
+<td><strong>License</strong></td>
+<td>MIT</td>
+<td>MIT</td>
+<td>MIT</td>
+<td>Anthropic Commercial Terms</td>
+</tr>
+</tbody>
+</table></div>
+<p>The detail fluent readers will care about: in LangGraph, a node restarts from its beginning when you resume after an interrupt. Any code before <code>interrupt()</code> runs again, so side effects there must be idempotent (safe to repeat). The OpenAI docs give the same warning from the other direction: approval doesn't guarantee a tool runs exactly once after a crash.</p>
+<h2 id="the-same-task-built-four-ways">The same task, built four ways</h2>
+<p>The task: a renewal agent reads an account's usage, drafts a renewal email with a discount, waits for a manager to approve the discount, then sends it and logs the result in the CRM. The approval might take two days.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">LangGraph</th>
+<th scope="col">CrewAI</th>
+<th scope="col">OpenAI Agents SDK</th>
+<th scope="col">Claude Agent SDK</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read usage, draft email</td>
+<td>Two nodes in a graph</td>
+<td>A Crew inside a Flow step</td>
+<td>An agent with a usage tool</td>
+<td>One <code>query()</code> with a CRM MCP server</td>
+</tr>
+<tr>
+<td>Pause for approval</td>
+<td><code>interrupt()</code> in the approve node; Postgres checkpointer saves state</td>
+<td><code>@human_feedback</code> on the approve step, with <code>@persist</code></td>
+<td>Mark the send tool <code>needs_approval=True</code>; store <code>RunState</code> as JSON on your server</td>
+<td>A <code>canUseTool</code> callback or ask rule on the send tool; store the session ID</td>
+</tr>
+<tr>
+<td>Two days later</td>
+<td>Invoke with <code>Command(resume=...)</code> and the same <code>thread_id</code></td>
+<td><code>kickoff(inputs={"id": ...})</code></td>
+<td><code>RunState.from_json(...)</code>, approve, <code>Runner.run(...)</code></td>
+<td><code>resume=session_id</code>; across hosts, use a <code>SessionStore</code></td>
+</tr>
+<tr>
+<td>Avoid double-send</td>
+<td>Keep the send after the interrupt; idempotency key on the send</td>
+<td>Idempotency key on the send</td>
+<td>Idempotency key (the docs say so)</td>
+<td>Idempotency key; a hook can block repeat sends</td>
+</tr>
+</tbody>
+</table></div>
+<p>What this shows: LangGraph and CrewAI were built for the "wait two days" case. The OpenAI Agents SDK supports it if you store and protect the run state yourself. The Claude Agent SDK can do it, but its approval model is built around tool permissions in a live session, and session files live on the machine that created them. To resume on another host you add a <code>SessionStore</code>, or, as the docs suggest, capture the results as application state and pass them into a fresh session.</p>
+<h2 id="when-to-use-none-of-them">When to use none of them</h2>
+<p>Don't use an agent framework if you can draw the flowchart in advance. If the renewal email is always "pull usage, fill template, send for approval", that's a workflow with one model call in it. Plain code or a workflow tool is cheaper, faster and easier to audit. See <a href="/research/workflow-automation-vs-ai-agents/">workflow automation vs AI agents</a> and <a href="/research/build-vs-buy-ai-agents/">build vs buy for AI agents</a>.</p>
+<p>Use an agent when the next step genuinely depends on what the last one found.</p>
+<h2 id="verdict-by-use-case">Verdict by use case</h2>
+<section id="verdict">
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Use case</th>
+<th scope="col">Our pick</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long-running, approval-heavy workflows (finance, renewals, regulated)</td>
+<td><strong>LangGraph</strong></td>
+<td>Checkpoints per thread, a documented interrupt and resume pattern, Postgres for production</td>
+</tr>
+<tr>
+<td>Fast multi-agent prototypes with clear roles</td>
+<td><strong>CrewAI</strong></td>
+<td>Crews of role-based agents, Flows for control, persistence in one decorator</td>
+</tr>
+<tr>
+<td>Light agents on OpenAI or mixed models, inside an existing app</td>
+<td><strong>OpenAI Agents SDK</strong></td>
+<td>Few primitives, built-in tracing, tool-level approvals, works with 100+ models</td>
+</tr>
+<tr>
+<td>Agents that work on files, code, documents and shell, with strict tool permissions</td>
+<td><strong>Claude Agent SDK</strong></td>
+<td>Claude Code's built-in tools, layered permissions and hooks, OTLP export</td>
+</tr>
+<tr>
+<td>Fixed, predictable steps</td>
+<td><strong>None</strong></td>
+<td>A workflow is cheaper and easier to debug</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>We haven't run these head to head. Here's the test we'd use, and that we'd suggest you run before committing:</p>
+<ol>
+<li>Build the renewal task above in each framework you're considering.</li>
+<li>Kill the process while it waits for approval. Restart. Check it resumes without redoing the draft.</li>
+<li>Approve twice from two browser tabs. Check only one email goes out.</li>
+<li>Send traces to your existing backend over OpenTelemetry. Check you can find one run by account ID.</li>
+<li>Swap the model. Count the lines of code you change.</li>
+<li>Time how long a new engineer takes to explain the code back to you.</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Write down your top agent use case and whether it needs to wait for a person.</li>
+<li>If it waits for hours or days, shortlist LangGraph and CrewAI first.</li>
+<li>If it works on files or code, add the Claude Agent SDK to the list.</li>
+<li>Run the six-step test above on two frameworks, not four.</li>
+<li>Put idempotency keys on every tool that sends, pays or writes, whatever you pick.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>LangGraph vs CrewAI: which is better?</h3><p>
+LangGraph if you need exact control over state and recovery: it checkpoints the graph per thread and resumes from saved state. CrewAI if you want role-based multi-agent crews quickly, with Flows and @persist for state. For regulated or long-running work, LangGraph's model is easier to reason about.</p><h3>What's the difference between the Claude Agent SDK and the OpenAI Agents SDK?</h3><p>
+The Claude Agent SDK runs Claude Code's agent loop as a library, with built-in file, shell and web tools, permissions and hooks. The OpenAI Agents SDK is a lighter toolkit of agents, handoffs, guardrails and sessions that works with OpenAI and 100+ other models.</p><h3>Which agent frameworks support MCP?</h3><p>
+All four. LangChain has an MCP adapter, CrewAI agents take an mcps field, the OpenAI Agents SDK exposes MCP tools alongside function tools, and the Claude Agent SDK connects MCP servers natively.</p><h3>Which frameworks support OpenTelemetry?</h3><p>
+LangSmith can send LangGraph traces over OpenTelemetry to other backends. The Claude Agent SDK exports OTLP traces (beta), metrics and log events. CrewAI exports OTel spans to its own platform. The OpenAI Agents SDK uses its own tracing with pluggable processors; its tracing page doesn't mention OpenTelemetry.</p><h3>Are these frameworks open source?</h3><p>
+LangGraph, CrewAI and the OpenAI Agents SDK are MIT-licensed. The Claude Agent SDK is governed by Anthropic's Commercial Terms of Service, except components with their own license file.</p><h3>How do I recover when an agent step fails?</h3><p>
+It depends on who owns state. LangGraph and CrewAI resume from saved state. The OpenAI Agents SDK lets you serialize run state and resume. The Claude Agent SDK resumes a session's conversation, but not file changes, which need file checkpointing.</p><h3>When should I not use an agent framework at all?</h3><p>
+When the steps are known in advance. A fixed sequence of API calls with one model call in the middle is a workflow, and plain code or a workflow tool is cheaper to run and easier to debug.</p><h3>Which agent framework is most popular?</h3><p>
+By GitHub stars in November 2026, CrewAI leads with about 60.6k, then LangGraph with about 44.0k and the OpenAI Agents SDK with about 30.4k. Stars measure interest, not production fitness, so test recovery before you pick.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Run the kill-and-resume test on your top two candidates this week. For the wider field, see our <a href="/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/">top 5 agent frameworks for production</a> and <a href="/research/what-is-an-agent-framework/">what an agent framework is</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked licenses, GitHub stars, CrewAI Flow persistence and <code>@human_feedback</code> (1.8.0+), LangGraph interrupt behavior, OpenAI tracing (no OpenTelemetry mention, 30+ processors) and the Claude Agent SDK's sessions, permissions and OTLP export against the docs; corrected the Claude Agent SDK hosting note (it runs the Claude Code CLI as a child process) and noted Managed Agents as Anthropic's hosted option; added an eighth Common question; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.langchain.com/oss/python/langgraph/persistence">LangGraph docs: persistence</a></li>
+<li><a href="https://docs.langchain.com/oss/python/langgraph/interrupts">LangGraph docs: interrupts</a></li>
+<li><a href="https://github.com/langchain-ai/langgraph">LangGraph on GitHub</a></li>
+<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangSmith docs: trace with OpenTelemetry</a></li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/mcp">LangChain docs: MCP</a></li>
+<li><a href="https://docs.crewai.com/en/concepts/flows">CrewAI docs: Flows</a></li>
+<li><a href="https://docs.crewai.com/en/mcp/overview">CrewAI docs: MCP overview</a></li>
+<li><a href="https://docs.crewai.com/en/observability/tracing">CrewAI docs: tracing</a></li>
+<li><a href="https://github.com/crewAIInc/crewAI">CrewAI on GitHub</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/">OpenAI Agents SDK docs</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/human_in_the_loop/">OpenAI Agents SDK docs: human in the loop</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/tracing/">OpenAI Agents SDK docs: tracing</a></li>
+<li><a href="https://github.com/openai/openai-agents-python">OpenAI Agents SDK on GitHub</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/overview">Claude Agent SDK overview</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/sessions">Claude Agent SDK: sessions</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/permissions">Claude Agent SDK: permissions</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/observability">Claude Agent SDK: observability with OpenTelemetry</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-state-and-recovery-decide-it">Why state and recovery decide it</a></li><li><a href="#side-by-side-comparison">Side-by-side comparison</a></li><li><a href="#the-same-task-built-four-ways">The same task, built four ways</a></li><li><a href="#when-to-use-none-of-them">When to use none of them</a></li><li><a href="#verdict-by-use-case">Verdict by use case</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

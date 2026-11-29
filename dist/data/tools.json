@@ -1,0 +1,549 @@
+{
+  "checked": "2026-11-28",
+  "items": [
+    {
+      "name": "Clay",
+      "category": "Data enrichment",
+      "model": "credits + actions",
+      "price": "free; paid from $167/mo (headline, Nov 2026)",
+      "checked": "2026-11-28",
+      "url": "https://www.clay.com/pricing",
+      "article": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/"
+    },
+    {
+      "name": "Apollo",
+      "category": "Contact database + sequencer",
+      "model": "per seat + credits",
+      "price": "free; Basic $49/user/mo billed annually (Apollo walkthrough, Sep 2026)",
+      "checked": "2026-11-28",
+      "url": "https://www.apollo.io/pricing",
+      "article": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/"
+    },
+    {
+      "name": "ZoomInfo",
+      "category": "Contact database + intent",
+      "model": "quoted; credits per export",
+      "price": "not published",
+      "checked": "2026-11-28",
+      "url": "https://www.zoominfo.com/pricing",
+      "article": "https://lowob.com/research/clay-vs-apollo-vs-zoominfo/"
+    },
+    {
+      "name": "Glean",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Microsoft 365 Copilot",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Gemini Enterprise",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Amazon Quick",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Atlassian Rovo",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Coveo",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Onyx",
+      "category": "Enterprise brain and context layer",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/enterprise-search-for-ai-agents/"
+    },
+    {
+      "name": "Google Meridian",
+      "category": "MMM",
+      "model": "open source (Apache 2.0)",
+      "price": "free",
+      "lowob_score": 4.5,
+      "checked": "2026-11-28",
+      "url": "https://developers.google.com/meridian",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Meta Robyn",
+      "category": "MMM",
+      "model": "open source (MIT)",
+      "price": "free",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://facebookexperimental.github.io/Robyn/",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "PyMC-Marketing",
+      "category": "MMM",
+      "model": "open source (Apache 2.0)",
+      "price": "free",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://www.pymc-marketing.io/en/stable/",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Recast",
+      "category": "MMM",
+      "model": "SaaS",
+      "price": "quote only",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://getrecast.com/",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Cassandra",
+      "category": "MMM",
+      "model": "SaaS",
+      "price": "from EUR 3,000/month or 0.6% of media spend",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://cassandra.app/pricing",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Lifesight",
+      "category": "MMM",
+      "model": "SaaS",
+      "price": "quote only",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://lifesight.io/pricing/",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Prescient AI",
+      "category": "MMM",
+      "model": "SaaS",
+      "price": "quote only; for $100K+/month ad spend",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://www.prescientai.com/pricing",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Haus",
+      "category": "MMM + incrementality",
+      "model": "SaaS",
+      "price": "quote only",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://www.haus.io/pricing",
+      "article": "https://lowob.com/research/marketing-mix-modeling-tools/"
+    },
+    {
+      "name": "Gong",
+      "category": "Revenue intelligence",
+      "model": "SaaS",
+      "price": "quote only; per user plus platform fee",
+      "lowob_score": 4.5,
+      "checked": "2026-11-28",
+      "url": "https://www.gong.io/pricing/",
+      "article": "https://lowob.com/research/revenue-intelligence-platforms-compared/"
+    },
+    {
+      "name": "Clari Forecast (Salesloft)",
+      "category": "Revenue intelligence",
+      "model": "SaaS",
+      "price": "quote only",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://www.salesloft.com/pricing",
+      "article": "https://lowob.com/research/revenue-intelligence-platforms-compared/"
+    },
+    {
+      "name": "Outreach",
+      "category": "Revenue intelligence",
+      "model": "SaaS",
+      "price": "quote only; seats plus AI credits, no platform fee",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://www.outreach.ai/pricing",
+      "article": "https://lowob.com/research/revenue-intelligence-platforms-compared/"
+    },
+    {
+      "name": "Salesforce Revenue Intelligence",
+      "category": "Revenue intelligence",
+      "model": "SaaS add-on",
+      "price": "$220 per user per month, billed annually",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://www.salesforce.com/sales/revenue-intelligence/pricing/",
+      "article": "https://lowob.com/research/revenue-intelligence-platforms-compared/"
+    },
+    {
+      "name": "HubSpot Sales Hub",
+      "category": "CRM with conversation intelligence",
+      "model": "SaaS",
+      "price": "Professional $90, Enterprise $150 per seat per month (listed)",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://www.hubspot.com/pricing/sales",
+      "article": "https://lowob.com/research/revenue-intelligence-platforms-compared/"
+    },
+    {
+      "name": "Avoma",
+      "category": "Conversation and revenue intelligence",
+      "model": "SaaS",
+      "price": "$19 to $39 per recorder seat per month, annual; add-ons $29",
+      "lowob_score": 3.5,
+      "checked": "2026-11-28",
+      "url": "https://www.avoma.com/pricing",
+      "article": "https://lowob.com/research/revenue-intelligence-platforms-compared/"
+    },
+    {
+      "name": "StackAdapt",
+      "category": "DSP",
+      "model": "self-serve or managed; no published rate card",
+      "price": "no minimum to start (approval required)",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://www.stackadapt.com/plans-and-packages",
+      "article": "https://lowob.com/research/self-serve-dsps-compared/"
+    },
+    {
+      "name": "The Trade Desk",
+      "category": "DSP",
+      "model": "self-service platform; fees not published",
+      "price": "$20k-$30k commitment for Trading Modes (Digiday, Apr 2026)",
+      "lowob_score": 3.4,
+      "checked": "2026-11-28",
+      "url": "https://www.thetradedesk.com/",
+      "article": "https://lowob.com/research/self-serve-dsps-compared/"
+    },
+    {
+      "name": "Amazon DSP (DVA)",
+      "category": "DSP",
+      "model": "self-service or managed; pricing via account executive",
+      "price": "not published",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "url": "https://advertising.amazon.com/solutions/products/amazon-dsp",
+      "article": "https://lowob.com/research/self-serve-dsps-compared/"
+    },
+    {
+      "name": "AdRoll",
+      "category": "DSP / retargeting",
+      "model": "pay-as-you-go or annual package",
+      "price": "not published",
+      "lowob_score": 2.8,
+      "checked": "2026-11-28",
+      "url": "https://adroll.com/pricing",
+      "article": "https://lowob.com/research/self-serve-dsps-compared/"
+    },
+    {
+      "name": "RollWorks",
+      "category": "Account-based advertising",
+      "model": "packages by target account lists",
+      "price": "not published",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "url": "https://www.rollworks.com/pricing",
+      "article": "https://lowob.com/research/self-serve-dsps-compared/"
+    },
+    {
+      "name": "HubSpot prospecting agent",
+      "vendor": "HubSpot",
+      "category": "AI SDR",
+      "channels": "Email; multichannel sequences",
+      "approval_gate": "yes",
+      "approval_gate_detail": "Yes: review every email, or send without review",
+      "pricing_model": "Credits: 100 per lead, about $1.00; needs a HubSpot plan",
+      "lowob_score": 4.3,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/top-5-ai-sdr-tools/"
+    },
+    {
+      "name": "Artisan (Ava)",
+      "vendor": "Artisan",
+      "category": "AI SDR",
+      "channels": "Email, LinkedIn, ads, dialer",
+      "approval_gate": "yes",
+      "approval_gate_detail": "Yes: per-campaign switch; cancel scheduled sends",
+      "pricing_model": "Not public (\"Talk to sales\")",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/top-5-ai-sdr-tools/"
+    },
+    {
+      "name": "Reply.io (Jason AI)",
+      "vendor": "Reply.io",
+      "category": "AI SDR",
+      "channels": "Email, LinkedIn, calls",
+      "approval_gate": "yes",
+      "approval_gate_detail": "Yes: all steps or first steps only; bulk approve",
+      "pricing_model": "Not public for Jason; Reply Unlimited from $166/mo",
+      "lowob_score": 3.8,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/top-5-ai-sdr-tools/"
+    },
+    {
+      "name": "AiSDR",
+      "vendor": "AiSDR",
+      "category": "AI SDR",
+      "channels": "Email, LinkedIn, voice notes, video, calls",
+      "approval_gate": "partial",
+      "approval_gate_detail": "Partial: pre-launch review; co-pilot for replies",
+      "pricing_model": "$1.50 per person (pay as you go); team plans on a call",
+      "lowob_score": 3.6,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/top-5-ai-sdr-tools/"
+    },
+    {
+      "name": "Agentforce SDR",
+      "vendor": "Salesforce",
+      "category": "AI SDR",
+      "channels": "Email",
+      "approval_gate": null,
+      "approval_gate_detail": "Not documented; draft preview in testing",
+      "pricing_model": "Flex Credits, about $0.10 per action; or $125/user/mo add-on",
+      "lowob_score": 3.3,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/top-5-ai-sdr-tools/"
+    },
+    {
+      "name": "Bombora Company Surge",
+      "vendor": "Bombora",
+      "category": "intent data",
+      "signal": "third-party publisher co-op",
+      "price": "not public; Vendr median $24,750/yr (Feb 2026)",
+      "lowob_score": 4,
+      "checked": "2026-11-28",
+      "url": "https://bombora.com/intent/",
+      "article": "https://lowob.com/research/top-5-intent-data-providers/"
+    },
+    {
+      "name": "6sense",
+      "vendor": "6sense",
+      "category": "intent data",
+      "signal": "own publisher network, ad metadata, web visits, partner data",
+      "price": "custom quote",
+      "lowob_score": 3,
+      "checked": "2026-11-28",
+      "url": "https://6sense.com/platform/intent-data",
+      "article": "https://lowob.com/research/top-5-intent-data-providers/"
+    },
+    {
+      "name": "Demandbase Intent",
+      "vendor": "Demandbase",
+      "category": "intent data",
+      "signal": "bidstream via own DSP, publisher network, web crawl, your site",
+      "price": "not public",
+      "lowob_score": 4,
+      "checked": "2026-11-28",
+      "url": "https://support.demandbase.com/hc/en-us/articles/360056755791",
+      "article": "https://lowob.com/research/top-5-intent-data-providers/"
+    },
+    {
+      "name": "G2 Buyer Intent",
+      "vendor": "G2",
+      "category": "intent data",
+      "signal": "research on G2, Capterra, Software Advice, GetApp",
+      "price": "paid add-on to Professional and Enterprise",
+      "lowob_score": 3,
+      "checked": "2026-11-28",
+      "url": "https://documentation.g2.com/docs/buyer-intent",
+      "article": "https://lowob.com/research/top-5-intent-data-providers/"
+    },
+    {
+      "name": "Priority Engine",
+      "vendor": "Informa TechTarget",
+      "category": "intent data",
+      "signal": "registered members on 150+ tech editorial sites",
+      "price": "not public",
+      "lowob_score": 2,
+      "checked": "2026-11-28",
+      "url": "https://www.informatechtarget.com/PriorityEngine",
+      "article": "https://lowob.com/research/top-5-intent-data-providers/"
+    },
+    {
+      "name": "Stripe Billing",
+      "url": "https://stripe.com/billing/pricing",
+      "price": "0.7% of Billing volume pay as you go; monthly plans from $620",
+      "lowob_score": 2.0,
+      "category": "usage-based billing",
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/usage-based-billing-platforms/"
+    },
+    {
+      "name": "Metronome",
+      "url": "https://metronome.com/pricing",
+      "price": "Starter 0.8% of volume + $0.04 per 1k events; Custom by quote",
+      "lowob_score": 4.0,
+      "category": "usage-based billing",
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/usage-based-billing-platforms/"
+    },
+    {
+      "name": "Orb",
+      "url": "https://www.withorb.com/pricing",
+      "price": "Business $6 per credit; Enterprise custom",
+      "lowob_score": 3.0,
+      "category": "usage-based billing",
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/usage-based-billing-platforms/"
+    },
+    {
+      "name": "Lago",
+      "url": "https://www.getlago.com/pricing",
+      "price": "Self-hosted free (AGPLv3); Launch 0.7% after $100k free once; Scale from $12k/yr",
+      "lowob_score": 4.0,
+      "category": "usage-based billing",
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/usage-based-billing-platforms/"
+    },
+    {
+      "name": "Chargebee Billing",
+      "url": "https://www.chargebee.com/pricing/",
+      "price": "$0 + 0.80% or $99 + 0.65% of volume; Enterprise custom",
+      "lowob_score": 2.0,
+      "category": "usage-based billing",
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/usage-based-billing-platforms/"
+    },
+    {
+      "name": "pgvector",
+      "category": "Vector database",
+      "model": "open source Postgres extension",
+      "price": "free; you pay for Postgres",
+      "lowob_score": 4.5,
+      "checked": "2026-11-28",
+      "url": "https://github.com/pgvector/pgvector",
+      "article": "https://lowob.com/research/vector-databases-compared/"
+    },
+    {
+      "name": "Pinecone",
+      "category": "Vector database",
+      "model": "managed SaaS",
+      "price": "free Starter; Builder $20/month; Standard $50/month minimum; Enterprise $500/month minimum",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://www.pinecone.io/pricing/",
+      "article": "https://lowob.com/research/vector-databases-compared/"
+    },
+    {
+      "name": "Weaviate",
+      "category": "Vector database",
+      "model": "open source (BSD-3-Clause) plus managed cloud",
+      "price": "free tier; Flex from $45/month; Premium from $400/month",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://weaviate.io/pricing",
+      "article": "https://lowob.com/research/vector-databases-compared/"
+    },
+    {
+      "name": "Qdrant",
+      "category": "Vector database",
+      "model": "open source (Apache 2.0) plus managed cloud",
+      "price": "free 1GB cluster; usage-based Standard; rates via calculator",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://qdrant.tech/pricing/",
+      "article": "https://lowob.com/research/vector-databases-compared/"
+    },
+    {
+      "name": "Zealy",
+      "category": "Quest platform",
+      "price": "Free (100 members); $149 to $199 a month Standard; $359 to $549 Plus",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "url": "https://zealy.io/docs/start-guide/billing-and-plans",
+      "what_it_measures": "Quest claims and leaderboard activity",
+      "sybil_controls": "Bot protection listed on the Free plan",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    },
+    {
+      "name": "Collab.Land",
+      "category": "Token gating bot (Discord, Telegram)",
+      "price": "Free to $449 a month by verified members; Enterprise custom",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "url": "https://collab.land/pricing",
+      "what_it_measures": "Which members hold qualifying tokens, checked every 24 hours",
+      "sybil_controls": "None on its pricing page; Human Passport can sit in the join flow (per Human Passport)",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    },
+    {
+      "name": "Guild",
+      "category": "Roles, gating and member CRM",
+      "price": "$29 Starter, $99 Pro, $399 Growth",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://guild.xyz/pricing",
+      "what_it_measures": "Who meets onchain and social requirements; member activity and growth (Pro and up)",
+      "sybil_controls": "None on its pricing page",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    },
+    {
+      "name": "Common Room",
+      "category": "Community CRM and signals",
+      "price": "$2,500 a month (Essential, billed annually)",
+      "lowob_score": 3.0,
+      "checked": "2026-11-28",
+      "url": "https://www.commonroom.io/pricing/",
+      "what_it_measures": "Posts, replies, reactions and members across sources, tied to contacts",
+      "sybil_controls": "None on its pricing page",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    },
+    {
+      "name": "Human Passport",
+      "category": "Sybil resistance",
+      "price": "Free for builders",
+      "lowob_score": 4.0,
+      "checked": "2026-11-28",
+      "url": "https://waap.human.tech/blog/proof-of-humanity-and-sybil-defense-for-web3-communities-when-to-start-verifying-users-and-what-tools-to-use",
+      "what_it_measures": "Whether an account is likely one unique human, as a score",
+      "sybil_controls": "Score built from verification stamps; each project sets its threshold",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    },
+    {
+      "name": "Galxe",
+      "category": "Quest platform",
+      "what_it_measures": "Quest completions",
+      "sybil_controls": "Being retired with Passport",
+      "price": "Closing",
+      "lowob_score": null,
+      "status": "closing",
+      "quest_end": "2026-12-05",
+      "read_only": "2026-12-15",
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    },
+    {
+      "name": "Discord AutoMod",
+      "category": "Built-in moderation",
+      "what_it_measures": "Blocked messages and names",
+      "sybil_controls": "Spam and mention-spam filters, not identity",
+      "price": "Built into Discord",
+      "lowob_score": null,
+      "checked": "2026-11-28",
+      "article": "https://lowob.com/research/web3-community-tools/"
+    }
+  ]
+}

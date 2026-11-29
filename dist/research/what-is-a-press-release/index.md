@@ -1,134 +1,211 @@
-# What Is a Press Release, and When Is It Worth It?
+# What Is a Press Release? Structure, When to Issue One, and When Not To
 
 Source: https://lowob.com/research/what-is-a-press-release/
-Publisher: lowob (https://lowob.com)
-Published: 2026-03-02 · Updated: 2026-11-16
-Function: Growth
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-03-02
+Function: Distribution
+Research checked: 2026-11-28
 
-> Summary: A press release is a canonical record of an announcement, not a marketing channel and not coverage. Journalists still use PR material, but Cision's 2026 survey found 82% reject pitches as irrelevant and only 22% want more press releases. Issue one when the news is material and citable, write it plainly, and do the pitching separately.
+> Summary: A press release is the official written record of an announcement. Its structure, what journalists want in 2026, when to issue one and when not to.
 
-A press release is a short, formal announcement a company issues to the media, and increasingly to the public directly, about something it wants known. It is a canonical record of the facts, not a marketing channel and not coverage. Journalists still rely on PR material, but Cision's 2026 survey of 1,899 journalists found only 22% wanted more press releases, against 47% wanting data or research, and 82% rejected pitches for being irrelevant. Issue a release when the news is material and citable, write it plainly, and do the pitching separately.
+<section id="answer">
 
-The press release has existed for over a century, and it survives because it does one job well: it puts the facts of an announcement in one canonical, quotable place, with a named person to call. Everything else people expect from it is usually misplaced.
+**A press release is a short, factual document a company issues to announce news, written so journalists, partners and investors can quote it accurately.** Think of it as the official record of an announcement, not a way to get coverage. Coverage comes from pitching. Issue a release only when the news is material and citable.
 
-## What a press release is for
+</section>
 
-**It records the facts.** A journalist, partner, investor or customer who wants to know exactly what was announced, by whom, on what date and with what quotations, can find it in one place. That is why releases are structured the way they are.
+**IN SHORT:** The release is the record; the pitch is the work. Journalists still rely on PR material, but Cision's 2026 survey found only 22% want more press releases, while 47% want more data or research. Write the release plainly, publish it on your own site first, and pitch the story separately.
 
-| Part | What it contains | Common mistake |
+## Key facts
+
+| | |
+| --- | --- |
+| What it is | The official written record of an announcement |
+| Typical length | One page, about 300 to 500 words (our guideline) |
+| Journalists who want more press releases | 22%, 7th of 8 content types (Cision, 2026) |
+| What they want more of | Data or research 47%; embargoed or early access 45%; expert access 42% |
+| Pitches seen as relevant | 72% of journalists say fewer than a quarter are (Cision, 2026) |
+| Preferred pitch channel | Email, 97% |
+| Survey base | 1,899 journalists in 19 markets, surveyed January and February 2026; published May 13, 2026 |
+| Listed companies | A release via a widely circulated wire is one recognized way to disclose material news under SEC Regulation FD (effective October 23, 2000) |
+
+## What is a press release for?
+
+A press release does three jobs. It gives journalists accurate facts and a quote they can use. It gives partners, investors and customers one version of the announcement to point to. And for listed companies, it can be part of how material news is made public.
+
+It doesn't do the thing most people hope: get coverage on its own. Cision's 2026 State of the Media survey of 1,899 journalists found 66% rely on content from PR teams for story ideas. But 72% said fewer than a quarter of the pitches they receive are relevant. The release supports the story; it isn't the story.
+
+If you already know this: the release's real long-term reader is often a search engine or AI assistant looking for the canonical fact. That's another reason to publish it on your own newsroom page first, with the exact numbers and dates, and let wire copies link back.
+
+## What is the structure of a press release?
+
+Seven parts, in this order. Each one answers a question a journalist would otherwise have to email you about.
+
+```
+┌─────────────────────────────────────────────┐
+│ HEADLINE: the news in plain words           │
+│ Subhead (optional): the key number or term  │
+├─────────────────────────────────────────────┤
+│ DATELINE: City, Month Day, Year             │
+├─────────────────────────────────────────────┤
+│ LEAD: who, what, when, where, why           │
+│ (one paragraph, stands alone if cut here)   │
+├─────────────────────────────────────────────┤
+│ SUPPORTING DETAIL: numbers, terms,          │
+│ availability, pricing, what changes         │
+├─────────────────────────────────────────────┤
+│ QUOTE: one named person, saying why it      │
+│ matters (not repeating the lead)            │
+├─────────────────────────────────────────────┤
+│ BOILERPLATE: 2 to 3 factual sentences       │
+│ about the company                           │
+├─────────────────────────────────────────────┤
+│ MEDIA CONTACT: name, email, phone           │
+└─────────────────────────────────────────────┘
+```
+
+| Part | What goes in it | Common mistake |
 | --- | --- | --- |
-| Headline | The news, in plain words | A slogan or an adjective |
-| Dateline | City and date of issue | Missing, so the release cannot be placed in time |
-| Lead paragraph | Who, what, when, where and why, in one or two sentences | Background before the news |
-| Supporting detail | Numbers, terms, availability, context | Unsubstantiated superlatives |
-| Quotation | One named executive saying something a person would say | Three quotes of corporate boilerplate |
-| Boilerplate | A short, factual paragraph about the company | A mission statement |
-| Contact | A named person with an email and phone number | A general inbox |
+| Headline | The news, with the company name and the key fact | Adjectives instead of facts ("revolutionary") |
+| Dateline | City and date of release | Missing, so nobody knows when it was true |
+| Lead | Who, what, when, where, why in one paragraph | Starting with company history |
+| Supporting detail | Amounts, dates, terms, availability, where to find more | Burying the number in paragraph five |
+| Quote | One named executive adding the why | Three quotes saying the same thing |
+| Boilerplate | What the company does, where, since when | Mission statements |
+| Contact | A real person who answers within a day | A generic inbox |
 
-**It signals seriousness.** Some announcements (a funding round, a regulated product launch, a senior hire, a partnership with a public company) are expected to have a release, and their absence looks odd.
+Journalists cut from the bottom. If someone reads only the headline and lead, they should still have the story. Our press release template follows this order.
 
-**It can meet a legal disclosure standard.** For US public companies, Regulation FD, adopted by the SEC in August 2000, bars selective disclosure of material information to analysts and investors. Law firm Goodwin's guide notes that filing a Form 8-K is generally the most reliable way to make information public, but that "a press release issued through a widely circulated news or wire service" is a recognised alternative. An executive's personal social post, on its own, does not count. Private companies are not bound by Regulation FD, but investors and partners often hold them to similar expectations.
+## What do journalists actually want in 2026?
 
-**It creates a durable, indexed record.** Releases distributed through wire services are picked up by financial data terminals, news aggregators and search engines, and increasingly by the systems that feed AI answer engines. A release is one of the few pieces of company-authored text that third parties will republish verbatim. Our piece on [how LLMs choose sources](https://lowob.com/research/how-llms-choose-sources/) covers why plain, factual, dated text tends to be cited.
+Data, early access and experts. Releases come near the bottom of the list.
 
-## What a press release is not
-
-**It is not coverage.** Issuing a release does not make anyone write about you. Cision's 2026 State of the Media report found most journalists sort through more than 50 pitches a week, and 72% said fewer than a quarter of the pitches they receive are relevant. Coverage comes from a story a journalist wants, a relationship and a pitch, of which the release is the supporting document.
-
-**It is not a marketing channel.** Nobody's customer acquisition plan should contain "issue press releases". The readers of wire services are journalists, analysts and bots.
-
-**It is not a place for adjectives.** The release that describes the company as a leading, innovative, next-generation platform is signalling to every journalist that it contains no news. In Cision's survey, 53% of journalists said they reject pitches for being too promotional or sales-focused.
-
-## What journalists say they want
-
-Cision's survey asks journalists what they want from PR and why they reject pitches. It is vendor research from a company that sells PR software and wire distribution, so read it as a well-sampled view of journalist preferences rather than neutral measurement.
-
-| What journalists want PR to send more of | Share |
+| Journalists want more of (Cision 2026) | Share |
 | --- | --- |
 | Data or original research | 47% |
 | Embargoed or early access information | 45% |
 | Access to experts or interviews | 42% |
 | Press releases | 22% |
 
-| Why journalists reject a pitch | Share |
+And here's why pitches fail:
+
+| Why journalists reject pitches (Cision 2026) | Share |
 | --- | --- |
 | Not relevant to their audience or coverage | 82% |
 | Too promotional or sales-focused | 53% |
 | No clear news angle or point of view | 34% |
-| Too generic or mass-email feel | 27% |
+| Too generic, mass-email feel | 27% |
+| Insufficient information | 20% |
+| Too long to read quickly | 16% |
 
-Two lessons follow. The release is necessary but not sufficient: it records the news, and the pitch, the data and the expert make the story. And relevance dominates everything else, which is a targeting problem rather than a writing problem. Cision's report puts the pitch sweet spot at around 100 to 200 words, sent by email, which 97% of journalists prefer.
+The same report found 97% of journalists prefer pitches by email, and puts the sweet spot for a pitch at about 100 to 200 words. Cision also reported that 53% of journalists oppose AI-generated pitches. Read that as: write the pitch yourself, to one person, about their beat.
 
-> A release guarantees distribution, not attention.
+## How is a press release distributed?
 
-## How distribution works
+Three routes, each with a different job.
 
-**Wire services** charge a fee to push the release to newsrooms, terminals and aggregators. Prices vary widely with geographic reach, length and multimedia, so get quotes for the specific circuit you need. They guarantee distribution, not attention.
+| Route | What it does | When to use it |
+| --- | --- | --- |
+| Your newsroom page | The canonical version everything else links to | Always, first |
+| Direct pitch by email | Where coverage actually comes from | Any story you want written about |
+| Wire service | Guarantees broad distribution, not attention | Material news, or when you need broad public disclosure |
 
-**Direct pitching** sends a short personal note, with the release attached or linked, to specific journalists who cover the beat. This is where coverage actually comes from, and it is the part PR agencies are paid for.
+For US listed companies, the wire has a legal role. Regulation FD, which took effect October 23, 2000, stops companies from selectively disclosing material nonpublic information to market professionals or certain shareholders without making it public. Goodwin's guide lists a release through a widely circulated news or wire service as one method designed for broad disclosure, and calls filing a Form 8-K generally the most reliable method. A post on a company website counts only if it's an established channel investors were told about in advance. If you're listed, your counsel decides the method, not marketing.
 
-**Owned publication** posts the release on the company's own newsroom page, which is the canonical version everything else should link to. Our guide to [paid, earned, shared and owned media](https://lowob.com/research/paid-earned-shared-owned-media/) explains why that owned copy matters.
+## When should you issue a press release?
 
-## When to issue one, and when not to bother
+When the news is material, citable and specific. A good test: would a journalist, analyst or partner need to quote a fact from it?
 
-| Issue a release | Do not bother |
-| --- | --- |
-| Money raised, with amount and lead investor | Feature updates |
-| A product a regulated audience needs the facts on | Blog-post-sized opinions |
-| A senior appointment | "Momentum" announcements with no number |
-| A partnership with a party whose name carries weight | Anything you would be embarrassed to see quoted in full |
-| A milestone with a verifiable number | Filling a quiet month |
-| A partner, investor or exchange expects one | Announcements nobody outside the company would act on |
+**Issue one for:**
+- A funding round, with the amount and the lead investor
+- A regulated product launch or a new license
+- A senior appointment (C-level, board, general counsel)
+- A partnership with a well-known party, where both sides will confirm it
+- A verifiable milestone with a number and a date
+- Anything a partner, investor or exchange expects a release for
 
-Each item in the right-hand column costs money, trains journalists to ignore the company and produces a search result the company will later wish were something else.
+## When should you not issue a press release?
 
-## The **lowob** rule for releases
+Most of the time. A release for weak news trains journalists to ignore your name.
 
-Write them in the plainest language available, with the news in the first sentence, one quotation a human would actually say, and a number wherever one can be substantiated. Put the canonical version on your own site. Use a wire only when the announcement is material. Bring something journalists ask for (data, early access or an expert) to the pitch. And never confuse the release with the work of getting someone to care. For the positioning the release should express, see [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/).
+**Don't issue one for:**
+- A minor feature update. Put it in your changelog and newsletter.
+- An opinion or point of view. That's a byline or a blog post, pitched to an editor.
+- "Momentum" with no numbers. If you can't give a figure and a date, it isn't news.
+- A quiet month. Silence costs nothing; filler costs credibility.
+- A partnership the other side won't confirm or quote on.
+- News you can't stand behind in a year. The release is permanent and searchable.
 
-## lowob takeaways
+| Situation | Release? | Better move |
+| --- | --- | --- |
+| $8M Series A with a named lead (illustrative) | Yes | Release on your site, plus three targeted pitches |
+| New dashboard feature | No | Changelog, customer email, social post |
+| CEO's view on regulation | No | Pitch a byline to one trade outlet |
+| "Record quarter" without figures | No | Wait until you can share a number |
+| New license from a regulator | Yes | Release, plus a pitch to the sector trade press |
 
-- **The release is the record.** Facts, date, quote and contact in one place.
-- **The pitch is the work.** Coverage comes from relevance to a specific journalist's beat.
-- **Bring what journalists want.** Data, early access and experts beat a longer release.
-- **Use the wire for material news.** Everything else goes on your own newsroom page or nowhere.
+## Worked example: one announcement, release plus pitch
+
+Here's an **illustrative** funding announcement done properly.
+
+**Headline:** "ExampleCo AI raises $8 million Series A led by Example Ventures to automate freight invoicing"
+
+**Lead:** "CHICAGO, November 17, 2026: ExampleCo AI, which builds software that checks freight invoices against contracts, has raised $8 million in Series A funding led by Example Ventures. The company will use the funds to expand from 40 to 120 shipper customers by the end of 2027."
+
+**Pitch (to one logistics reporter, about 120 words):** Open with why it matters to that reporter's readers, offer one piece of data they can't get elsewhere (for example, the share of audited invoices that had errors, if you can share it), offer an interview with the founder and a customer, and link to the release for the facts. Send it before the release goes public, under embargo if the reporter agrees.
+
+The company and numbers above are made up to show the shape. The point is the split: the release holds the facts, the pitch sells the story.
+
+## What we'd do
+
+1. List every announcement you made this year and mark each one material or not. Drop releases for the "not" pile.
+2. Set up a newsroom page on your own site so every release has a canonical home.
+3. Rewrite your boilerplate to two or three factual sentences.
+4. For your next real announcement, draft the release from our template, then write a 100 to 200 word pitch for each of three named journalists.
+5. Bring something they want: a data point, early access or an expert. If you have none of the three, wait.
 
 ## Common questions
 
-### Does a press release get you media coverage?
+**What is a press release?**
+A short, factual document a company issues to announce news, written so journalists, partners and investors can quote it. It's the official record of what was announced, when and by whom.
 
-Not by itself. Journalists receive far more pitches than they can use; in Cision's 2026 survey, 72% said fewer than a quarter of pitches were relevant. Coverage comes from a relevant pitch, a relationship and a story, with the release as the supporting document.
+**Does a press release get media coverage?**
+Not by itself. Coverage comes from a relevant pitch and a real story sent to the right journalist. Cision's 2026 survey found 72% of journalists say fewer than a quarter of the pitches they get are relevant.
 
-### When should a company issue a press release?
+**What should a press release include?**
+A plain headline, a dateline, a lead paragraph covering who, what, when, where and why, supporting facts and numbers, one named quote, a short boilerplate and a media contact.
 
-When the announcement is material, such as money raised, a regulated product launch, a senior appointment, a weighty partnership or a verifiable milestone, or when a partner, investor or exchange expects one.
+**How long should a press release be?**
+Usually one page, about 300 to 500 words. The pitch email that goes with it should be shorter: Cision's 2026 report puts the sweet spot at about 100 to 200 words.
 
-### What should a press release contain?
+**When should a company issue a press release?**
+When the news is material and citable: a funding round with the amount and lead investor, a regulated launch, a senior appointment, a notable partnership or a verifiable milestone. Also when a partner, investor or exchange expects one.
 
-A headline, dateline, a lead paragraph with who, what, when, where and why, supporting detail, one quotation from a named executive, a short boilerplate paragraph about the company, and a named contact.
+**When should you not issue a press release?**
+For minor feature updates, opinion pieces, momentum claims without numbers, or to fill a quiet month. Those belong on your blog or in a pitch, not on a wire.
 
-### Is a press release still relevant in 2026?
+**Are press releases still relevant in 2026?**
+Yes, as the citable record of an announcement and, for US listed companies, as one recognized way to disclose material news broadly. Not as a channel that brings in customers on its own.
 
-Yes, as a canonical, citable record that wires, terminals, search engines and AI answer engines republish, and as a recognised disclosure route for US listed companies. It is not relevant as an acquisition channel.
-
-## Sources and notes
-
-- [Cision, 2026 State of the Media report](https://www.prnewswire.com/content/dam/prnewswire/resources/white-papers/Cision_2026_State_of_the_Media_Report.pdf), May 2026. Vendor research by a PR software and wire distribution company; survey of 1,899 journalists in 19 markets.
-- [Cision, PR emerges as the primary source for journalists in high-pressure newsrooms](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/), 13 May 2026. Vendor press release summarising the survey; fielded January and February 2026.
-- [Goodwin, Regulation FD: off-the-shelf guide](https://www.goodwinlaw.com/en/resource/off-the-shelf/regulation-fd), undated. Law firm guidance, not legal advice; US public companies only.
-- [US Securities and Exchange Commission, Final rule: Selective disclosure and insider trading](https://www.sec.gov/rules/regulations/33-7881.htm), 15 August 2000. Primary regulatory source for Regulation FD.
-- The structure, preference and decision tables are **lowob**'s framework, with figures from the Cision report.
-
-## Related research
-
-- [Paid, Earned, Shared, Owned Media Explained](https://lowob.com/research/paid-earned-shared-owned-media/)
-- [Thought Leadership That Sales Can Use](https://lowob.com/research/thought-leadership-that-sales-can-use/)
-- [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/)
-- [How AI Answer Engines Choose Which Sources to Cite](https://lowob.com/research/how-llms-choose-sources/)
-- [How Marketing Teams Actually Use AI Tools](https://lowob.com/research/how-marketing-teams-use-ai/)
+**Is a wire service worth paying for?**
+Only for material news, or when you need broad public disclosure. A wire guarantees distribution, not attention: journalists still need a pitch.
 
 ## Next move
 
-Before your next announcement, write the first sentence of the release and ask whether a journalist on your beat would act on it. If not, put it on your newsroom page, skip the wire, and spend the budget on one piece of data worth pitching.
+Draft your next announcement in our press release template this week, and write the pitch before you write the boilerplate.
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: One canonical URL (this one, with the trailing slash); the no-slash version should redirect here. Retitled for "press release"; added a structure diagram, a parts-and-mistakes table, a "when not to issue one" section with a decision table, a worked release-plus-pitch example, more Cision 2026 data and a link to the template.
+- 2026-11-28: Edited and fact-checked before launch: verified every Cision 2026 figure against the report and press release, the Goodwin Regulation FD methods and the SEC effective date; cut an unsupported detail on why journalists oppose AI pitches; tightened wording; added an SVG of the release structure and visual direction.
+- 2026-11-16: Updated.
+
+## Sources
+
+- [Cision: 2026 State of the Media report (May 2026)](https://www.prnewswire.com/content/dam/prnewswire/resources/white-papers/Cision_2026_State_of_the_Media_Report.pdf)
+- [Cision: PR emerges as the primary source for journalists in high-pressure newsrooms (May 13, 2026)](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/)
+- [Goodwin: Regulation FD guide](https://www.goodwinlaw.com/en/resource/off-the-shelf/regulation-fd)
+- [SEC: Final rule, Selective Disclosure and Insider Trading (Release 33-7881, effective October 23, 2000)](https://www.sec.gov/rules/regulations/33-7881.htm)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

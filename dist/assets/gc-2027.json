@@ -1,78 +1,168 @@
 {
-  "lastVerified": "2026-11-16",
-  "allDatesUrl": "/research/ground-control/deadlines/",
-  "closing": [
+  "verified": "2026-11-28",
+  "issueDate": null,
+  "deadlines": [
     {
+      "id": "2026-11-30-filecoin-kernel-fy27",
+      "date": "2026-11-30",
+      "name": "Filecoin Kernel FY27",
+      "gate": "Intake closes",
+      "calendar": "/assets/ics/2026-11-30-filecoin-kernel-fy27.ics",
+      "source": "https://www.filpgf.io/kernel/",
+      "url": "/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes"
+    },
+    {
+      "id": "2026-12-01-insead-ai-founder-sprint",
+      "date": "2026-12-01",
+      "name": "INSEAD AI Founder Sprint",
+      "gate": "Applications close",
+      "calendar": "/assets/ics/2026-12-01-insead-ai-founder-sprint.ics",
+      "source": "https://venture-lab.ai/sprint2027",
+      "url": "/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close"
+    },
+    {
+      "id": "2026-12-04-consensus-hong-kong",
       "date": "2026-12-04",
       "name": "Consensus Hong Kong",
       "gate": "Speaker deadline",
-      "market": "web3",
+      "calendar": "/assets/ics/2026-12-04-consensus-hong-kong.ics",
+      "source": "https://consensus-hongkong.coindesk.com/speaker-application/",
       "url": "/research/ground-control/deadlines/#2026-12-04-consensus-hong-kong-2027"
     },
     {
+      "id": "2026-12-04-money20-20-asia",
+      "date": "2026-12-04",
+      "name": "Money20/20 Asia",
+      "gate": "$600 discount ends",
+      "calendar": "/assets/ics/2026-12-04-money20-20-asia.ics",
+      "source": "https://asia.money2020.com/register-now",
+      "url": "/research/ground-control/deadlines/#2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends"
+    },
+    {
+      "id": "2026-12-17-canada-ai-compute-access-fund",
+      "date": "2026-12-17",
+      "name": "Canada AI Compute Access Fund",
+      "gate": "Statement of interest",
+      "calendar": "/assets/ics/2026-12-17-canada-ai-compute-access-fund.ics",
+      "source": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund",
+      "url": "/research/ground-control/deadlines/#2026-12-17-canada-ai-compute-access-fund-statement-of-interest"
+    },
+    {
+      "id": "2026-12-17-gsma-ai-financial-health-fund",
+      "date": "2026-12-17",
+      "name": "GSMA AI financial health fund",
+      "gate": "Applications close",
+      "calendar": "/assets/ics/2026-12-17-gsma-ai-financial-health-fund.ics",
+      "source": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
+      "url": "/research/ground-control/deadlines/#2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes"
+    },
+    {
+      "id": "2026-12-29-prezenti-grants",
       "date": "2026-12-29",
       "name": "Prezenti grants",
       "gate": "Round closes",
-      "market": "web3",
+      "calendar": "/assets/ics/2026-12-29-prezenti-grants.ics",
+      "source": "https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714",
       "url": "/research/ground-control/deadlines/#2026-12-29-prezenti-grants-round-closes"
     },
     {
+      "id": "2027-01-15-humanx",
       "date": "2027-01-15",
       "name": "HumanX",
       "gate": "Pitch applications close",
-      "market": "AI",
+      "calendar": "/assets/ics/2027-01-15-humanx.ics",
+      "source": "https://www.humanx.co/us/pitch-competitions",
       "url": "/research/ground-control/deadlines/#2027-01-15-humanx-2027-pitch-competitions"
     },
     {
+      "id": "2027-01-20-eic-accelerator-2027",
       "date": "2027-01-20",
       "name": "EIC Accelerator 2027",
       "gate": "First cut-off",
-      "market": "deep tech",
+      "calendar": "/assets/ics/2027-01-20-eic-accelerator-2027.ics",
+      "source": "https://eic.ec.europa.eu/eic-accelerator_en",
       "url": "/research/ground-control/deadlines/#2027-01-20-eic-accelerator-first-2027-cut-off"
+    },
+    {
+      "id": "2027-02-28-uk-fca-crypto-authorization",
+      "date": "2027-02-28",
+      "name": "UK FCA crypto authorization",
+      "gate": "Application window closes",
+      "calendar": "/assets/ics/2027-02-28-uk-fca-crypto-authorization.ics",
+      "source": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do",
+      "url": "/research/ground-control/deadlines/#2027-02-28-uk-fca-crypto-authorization-application-window-closes"
+    },
+    {
+      "id": "2027-03-17-eic-accelerator-2027",
+      "date": "2027-03-17",
+      "name": "EIC Accelerator 2027",
+      "gate": "Second cut-off",
+      "calendar": "/assets/ics/2027-03-17-eic-accelerator-2027.ics",
+      "source": "https://eic.ec.europa.eu/eic-accelerator_en",
+      "url": "/research/ground-control/deadlines/#2027-01-20-eic-accelerator-first-2027-cut-off"
+    }
+  ],
+  "markets": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "url": "/research/ai-budgets-2027/"
+    },
+    {
+      "id": "web3",
+      "label": "web3",
+      "url": "/research/crypto-market-structure-2027/"
+    },
+    {
+      "id": "fintech",
+      "label": "Fintech",
+      "url": "/research/stablecoins-2027-genius-act/"
+    },
+    {
+      "id": "infra",
+      "label": "Infrastructure",
+      "url": "/research/ai-compute-power-memory-2027/"
+    },
+    {
+      "id": "gtm",
+      "label": "Go-to-market",
+      "url": "/research/b2b-buying-2027/"
+    },
+    {
+      "id": "ent",
+      "label": "Enterprise systems",
+      "url": "/research/enterprise-context-layer-2027/"
+    },
+    {
+      "id": "ads",
+      "label": "Advertising & media",
+      "url": "/research/advertising-2027-ai-answers/"
+    },
+    {
+      "id": "comm",
+      "label": "Community",
+      "url": "/research/community-owned-audience-2027/"
     }
   ],
   "findings": [
     {
       "tag": "Capital",
-      "title": "Fewer rounds, bigger cheques.",
-      "body": "Deal counts fell hard in 2026 while the average round grew. What that means for a 2027 raise.",
-      "url": "/research/how-to-raise-for-an-emerging-tech-company/"
+      "title": "Fewer rounds, bigger checks.",
+      "url": "/research/fundraising-2027-vc-family-offices/"
     },
     {
       "tag": "Enterprise",
       "title": "Buyers want the record, not another tool.",
-      "body": "Requests are moving from point tools to the context layer underneath them.",
       "url": "/research/the-enterprise-brain-is-a-record-not-a-mind/"
     },
     {
       "tag": "Growth",
-      "title": "Execution is cheap. Judgement is the moat.",
-      "body": "When anyone can ship the campaign, the edge is knowing which one to run.",
-      "url": "/research/judgment-is-the-moat/"
+      "title": "Execution is cheap. Judgment is the moat.",
+      "url": "/research/judgment-is-the-moat/",
+      "body": "When anyone can ship the campaign, the edge is knowing which one to run."
     }
   ],
-  "forecast": {
-    "title": "The 2027 forecast.",
-    "body": "One call for each market we work in, each with what would prove it wrong. Subscribers get it first.",
-    "markets": [
-      "AI",
-      "web3",
-      "fintech",
-      "infrastructure",
-      "go-to-market",
-      "enterprise systems",
-      "advertising & media",
-      "community"
-    ],
-    "marketLinks": {
-      "AI": "/research/ground-control/directory/#nvidia",
-      "web3": "/research/ground-control/directory/#ethereum-foundation",
-      "fintech": "/research/ground-control/directory/#bloomberg",
-      "infrastructure": "/research/ground-control/directory/#amazon-web-services",
-      "go-to-market": "/research/ground-control/directory/#salesforce-agentforce",
-      "enterprise systems": "/research/ground-control/directory/#servicenow-ai-control-tower",
-      "advertising & media": "/research/ground-control/directory/#coindesk",
-      "community": "/research/ground-control/directory/#galxe"
-    }
-  }
+  "allDatesUrl": "/research/ground-control/",
+  "calendarUrl": "/assets/ics/ground-control-2027.ics",
+  "collectionUrl": "/research/2027-outlook/"
 }

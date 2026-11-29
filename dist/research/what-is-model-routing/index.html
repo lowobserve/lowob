@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Model Routing?</title><link href="https://lowob.com/research/what-is-model-routing/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-model-routing/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Model routing sends each AI request to the cheapest model that can handle it. How rule-based and learned routers work, a cost example, and the evals that keep quality honest." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Model Routing?" name="twitter:title"/><meta content="Model routing sends each AI request to the cheapest model that can handle it. How rule-based and learned routers work, a cost example, and the evals that keep quality honest." name="twitter:description"/><meta content="https://lowob.com/research/what-is-model-routing/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Model Routing?" property="og:title"/><meta content="Model routing sends each AI request to the cheapest model that can handle it. How rule-based and learned routers work, a cost example, and the evals that keep quality honest." property="og:description"/><meta content="https://lowob.com/research/what-is-model-routing/" property="og:url"/><meta content="https://lowob.com/research/what-is-model-routing/share.png" property="og:image"/><meta content="What Is Model Routing?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Model Routing?", "description": "Model routing sends each AI request to the cheapest model that can handle it. How rule-based and learned routers work, a cost example, and the evals that keep quality honest.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-is-model-routing/", "url": "https://lowob.com/research/what-is-model-routing/", "citation": ["https://arxiv.org/abs/2406.18665", "https://lmsys.org/blog/2024-07-01-routellm/", "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html", "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-bedrock-intelligent-prompt-routing-generally-available", "https://learn.microsoft.com/azure/foundry/openai/concepts/model-router", "https://openrouter.ai/docs/guides/routing/routers/auto-router", "https://platform.claude.com/docs/en/about-claude/pricing"], "image": "https://lowob.com/research/what-is-model-routing/share.png", "articleSection": "Revenue"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Model Routing?", "item": "https://lowob.com/research/what-is-model-routing/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is model routing?", "acceptedAnswer": {"@type": "Answer", "text": "Sending each AI request to whichever model can handle it at the lowest cost, instead of sending everything to one model. Simple requests go to a small, cheap model and hard ones go to a frontier model."}}, {"@type": "Question", "name": "What is an LLM router?", "acceptedAnswer": {"@type": "Answer", "text": "The component that makes the routing decision. It can be a set of rules you write, a small trained classifier, or a managed service such as Microsoft Foundry's model router, Amazon Bedrock Intelligent Prompt Routing or OpenRouter's Auto Router."}}, {"@type": "Question", "name": "How much can model routing save?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your traffic mix. The RouteLLM paper reports costs cut by more than 2x in some cases at the same quality. AWS and Microsoft don't publish a savings percentage and tell you to measure on your own prompts."}}, {"@type": "Question", "name": "What's the difference between rule-based and learned routing?", "acceptedAnswer": {"@type": "Answer", "text": "Rule-based routers use conditions you write, such as task type, prompt length or customer tier. Learned routers use a model trained to predict which model will answer well. Rules are predictable and easy to audit; learned routers adapt to the prompt but are harder to explain."}}, {"@type": "Question", "name": "Does model routing hurt quality?", "acceptedAnswer": {"@type": "Answer", "text": "It can, quietly. A router that sends too much to the cheap model saves money while answers get worse, and nobody notices without evals. Run a fixed test set through the router and the strong model and compare scores every time you change either."}}, {"@type": "Question", "name": "Is an LLM gateway the same as a router?", "acceptedAnswer": {"@type": "Answer", "text": "No. A gateway is the proxy that sits between your app and model providers, handling keys, logging, retries and limits. Routing is one job a gateway can do, but you can route without a gateway and run a gateway without routing."}}, {"@type": "Question", "name": "Do managed routers charge extra?", "acceptedAnswer": {"@type": "Answer", "text": "Some do. Microsoft charges a routing fee per million input tokens on top of the chosen model's price. OpenRouter says its Auto Router adds no fee; you pay the selected model's rate."}}, {"@type": "Question", "name": "When is model routing not worth it?", "acceptedAnswer": {"@type": "Answer", "text": "When your inference bill is a few hundred dollars a month, when the price gap between your strong and cheap model is under about 3x, or when less than half your traffic is easy. In those cases the engineering and eval work costs more than routing saves."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Model Routing?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 9-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Model routing is sending each AI request to the cheapest model that can handle it well, instead of sending everything to one model.</strong> A router, either rules you write or a small trained model, reads the request and picks. Done well, it cuts inference cost sharply. Done without evals, it hides quality drops behind a lower bill.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Most AI traffic is easy, and frontier models are priced for the hard part. A router matches the request to the model. The savings are real but depend on your mix, so treat any vendor or paper figure as a hypothesis and measure on your own prompts.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it does</td>
+<td>Picks a model per request based on difficulty, cost and rules</td>
+</tr>
+<tr>
+<td>Two kinds</td>
+<td>Rule-based (you write conditions) and learned (a model predicts which model will do well)</td>
+</tr>
+<tr>
+<td>Research benchmark</td>
+<td>RouteLLM (June 2024): costs cut by over 2x in some cases without losing quality</td>
+</tr>
+<tr>
+<td>RouteLLM detail</td>
+<td>95% of GPT-4 quality at over 85% lower cost on MT Bench, versus GPT-4 alone</td>
+</tr>
+<tr>
+<td>Microsoft Foundry model router</td>
+<td>GA version 2025-11-18; 45 models in the pool as of November 18, 2026; Balanced, Quality and Cost modes</td>
+</tr>
+<tr>
+<td>Amazon Bedrock Intelligent Prompt Routing</td>
+<td>GA April 22, 2025; picks between two models in one family; optimized for English only</td>
+</tr>
+<tr>
+<td>OpenRouter Auto Router</td>
+<td>No additional fee; you pay the chosen model's rate</td>
+</tr>
+<tr>
+<td>Price gap that makes it worth it</td>
+<td>Claude Sonnet 5.5 is $2 / $10 per million input / output tokens; Haiku 5.5 is $0.10 / $0.50 (prompts up to 100,000 tokens)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-does-model-routing-work">How does model routing work?</h2>
+<p>The router sits in front of your models and makes one decision per request. It looks at the prompt, sometimes the conversation and the user, and chooses a model. Your app calls one endpoint and gets back an answer plus, usually, the name of the model that produced it.</p>
+<p>Three managed versions show the range:</p>
+<ul>
+<li><strong>Microsoft Foundry model router</strong> judges how demanding each prompt is. Simple prompts go to small, fast models; prompts that need deep reasoning or complex tool use go to frontier models. You pick a mode: Balanced (the default) considers models within a small quality range of the best, for example 1 to 2%, and picks the cheapest; Cost widens that band, for example 5 to 6%; Quality ignores cost.</li>
+<li><strong>Amazon Bedrock Intelligent Prompt Routing</strong> predicts response quality for two models in the same family and sends the request to the better trade-off. You set a fallback model and a "response quality difference" threshold. In AWS's example, with Nova Lite as fallback and a 10% setting, the router uses Nova Pro only if it's predicted to be more than 10% better.</li>
+<li><strong>OpenRouter Auto Router</strong> uses a fast decision model that rates the request, then weighs that against live prices, cache status and benchmark performance. It limits model switching within a session, because a new model has to rebuild the prompt cache, and keeps the session on the same provider.</li>
+</ul>
+<blockquote>
+<p><strong>If you already know this:</strong> routers don't just pick models. OpenRouter's also picks a reasoning effort, and Microsoft's router drops unsupported parameters (such as <code>temperature</code> on reasoning models) unless you require them. Check what the router changes besides the model name.</p>
+</blockquote>
+<h2 id="rule-based-vs-learned-routers-which-should-you-use">Rule-based vs learned routers: which should you use?</h2>
+<p>Start with rules. Move to a learned router when rules stop being enough.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Rule-based router</th>
+<th scope="col">Learned router</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How it decides</td>
+<td>Conditions you write: task type, prompt length, customer tier, tool use</td>
+<td>A trained model predicts which model will answer well</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>"Classification and extraction go to Haiku; anything with more than three tool calls goes to Sonnet"</td>
+<td>RouteLLM's matrix factorization or BERT classifier; Microsoft's and AWS's managed routers</td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>Predictable, auditable, free to run</td>
+<td>Adapts to each prompt, catches hard cases rules miss</td>
+</tr>
+<tr>
+<td>Weakness</td>
+<td>Misses hard prompts hiding in an "easy" category</td>
+<td>Harder to explain; trained on someone else's data</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Apps with clear task types</td>
+<td>Open-ended chat and mixed traffic</td>
+</tr>
+<tr>
+<td>Overhead</td>
+<td>Close to zero</td>
+<td>A classifier call, or a routing fee</td>
+</tr>
+</tbody>
+</table></div>
+<p>RouteLLM tested four learned approaches: similarity-weighted ranking, matrix factorization, a BERT classifier and a causal LLM classifier, all trained on preference data from Chatbot Arena. The routers also generalized to a model pair they weren't trained on (Claude 3 Opus and Llama 3 8B) without retraining.</p>
+<p>AWS is candid about the limits of a general router: it's optimized for English prompts, can't adjust to your app's own performance data, and may not route well for specialized use cases. That's the case for rules, or for training on your own data, in narrow domains.</p>
+<h2 id="what-does-model-routing-save-a-cost-example">What does model routing save? A cost example</h2>
+<p>Routing saves money in proportion to how much of your traffic is easy and how wide the price gap is. Here's an illustrative example using Anthropic's list prices (checked November 28, 2026).</p>
+<p><strong>Assumptions (illustrative):</strong> 1,000,000 requests a month. Each request averages 2,000 input tokens and 500 output tokens.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Scenario</th>
+<th scope="col">How we counted it</th>
+<th scope="col">Monthly cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Everything on Sonnet 5.5</td>
+<td>2B input tokens × $2/M = $4,000; 0.5B output × $10/M = $5,000</td>
+<td><strong>$9,000</strong></td>
+</tr>
+<tr>
+<td>70% routed to Haiku 5.5, 30% Sonnet 5.5</td>
+<td>Haiku: 1.4B × $0.10/M + 0.35B × $0.50/M = $315. Sonnet: 0.6B × $2/M + 0.15B × $10/M = $2,700</td>
+<td><strong>$3,015</strong></td>
+</tr>
+<tr>
+<td>Add a Haiku classifier call per request</td>
+<td>2B input × $0.10/M + 10M output × $0.50/M = $205</td>
+<td><strong>$3,220</strong></td>
+</tr>
+<tr>
+<td>Add retries: 5% of routed requests fail and rerun on Sonnet</td>
+<td>35,000 × $0.009 per Sonnet request = $315</td>
+<td><strong>$3,535</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Per request, Sonnet costs about $0.009 and Haiku about $0.00045 in this example, a 20x gap. Even after the router's own cost and retries, the bill falls about 61%. But look at the last row: the retry line only exists if you detect the failures. If you don't, the bill looks even better and the product gets worse. That's the trap.</p>
+<p>For what drives the per-token bill in the first place, see <a href="/research/what-is-ai-inference-cost/">what AI inference cost is</a>.</p>
+<h2 id="how-do-you-keep-routing-from-hiding-quality-drops">How do you keep routing from hiding quality drops?</h2>
+<p>Treat the router as a model you ship, with its own evals. Here's the checklist we'd use:</p>
+<ul>
+<li>[ ] <strong>A fixed test set</strong> of 200 to 500 real prompts, labeled by task type, with expected answers or a scoring rubric.</li>
+<li>[ ] <strong>Three-way comparison:</strong> router vs always-strong vs always-cheap on the same set. Microsoft recommends comparing its router with your current model on your own prompts before moving production traffic.</li>
+<li>[ ] <strong>Score by segment,</strong> not just overall. A 2% average drop can be a 20% drop on your most valuable task.</li>
+<li>[ ] <strong>Log the chosen model</strong> on every response (all three managed routers return it) and track the routing mix weekly.</li>
+<li>[ ] <strong>Watch downstream signals:</strong> retries, escalations to a human, thumbs-down, resolution rate.</li>
+<li>[ ] <strong>Re-run evals</strong> whenever the router, a model version or your prompts change. For example, Microsoft's preview router versions (2025-05-19 and 2025-08-07) retire January 27, 2027.</li>
+<li>[ ] <strong>Set a quality floor</strong> in writing: the minimum score at which the router stays on.</li>
+</ul>
+<p>If you're new to evals, start with <a href="/research/what-are-ai-evals/">what AI evals are</a> and an <a href="/research/llm-as-a-judge-explained/">LLM-as-a-judge</a> setup for scoring at volume.</p>
+<h2 id="build-buy-or-use-your-gateway">Build, buy, or use your gateway?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Option</th>
+<th scope="col">Good fit</th>
+<th scope="col">Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rules in your own code</strong></td>
+<td>Clear task types, one or two providers</td>
+<td>Rules drifting out of date</td>
+</tr>
+<tr>
+<td><strong>Open source (RouteLLM)</strong></td>
+<td>Teams that want a learned router they control</td>
+<td>You own training data and maintenance</td>
+</tr>
+<tr>
+<td><strong>Cloud router (Microsoft, AWS)</strong></td>
+<td>You already run on that cloud</td>
+<td>Microsoft's routing fee per million input tokens; AWS limits you to two models in one family</td>
+</tr>
+<tr>
+<td><strong>Gateway router (OpenRouter Auto Router)</strong></td>
+<td>Many providers through one API</td>
+<td>Less control over the decision model</td>
+</tr>
+</tbody>
+</table></div>
+<p>Microsoft's router has a practical catch: the effective context window is the smallest in the model pool, so long-context requests only succeed if routed to a model that supports them. Narrow the pool for long documents. If you're choosing a gateway, compare them in our <a href="/research/best-llm-gateways/">best LLM gateways</a> guide.</p>
+<p>Who this isn't for: if you spend a few hundred dollars a month on inference, routing is engineering time you won't earn back. Use one good model and come back when the bill matters.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Export a week of production prompts and tag each by task type.</li>
+<li>Price that week on your current model and on the cheapest model you'd trust, using list prices.</li>
+<li>If the gap is under 3x or easy traffic is under half, stop; routing won't pay.</li>
+<li>Otherwise, write three to five routing rules and build a 200-prompt eval set.</li>
+<li>Run router vs always-strong on the eval set and agree a quality floor.</li>
+<li>Ship to 10% of traffic, log the chosen model, and compare cost and quality for two weeks.</li>
+<li>Only then try a learned or managed router, and judge it against your rules, not against the strong model alone.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is model routing?</h3><p>
+Sending each AI request to whichever model can handle it at the lowest cost, instead of sending everything to one model. Simple requests go to a small, cheap model and hard ones go to a frontier model.</p><h3>What is an LLM router?</h3><p>
+The component that makes the routing decision. It can be a set of rules you write, a small trained classifier, or a managed service such as Microsoft Foundry's model router, Amazon Bedrock Intelligent Prompt Routing or OpenRouter's Auto Router.</p><h3>How much can model routing save?</h3><p>
+It depends on your traffic mix. The RouteLLM paper reports costs cut by more than 2x in some cases at the same quality. AWS and Microsoft don't publish a savings percentage and tell you to measure on your own prompts.</p><h3>What's the difference between rule-based and learned routing?</h3><p>
+Rule-based routers use conditions you write, such as task type, prompt length or customer tier. Learned routers use a model trained to predict which model will answer well. Rules are predictable and easy to audit; learned routers adapt to the prompt but are harder to explain.</p><h3>Does model routing hurt quality?</h3><p>
+It can, quietly. A router that sends too much to the cheap model saves money while answers get worse, and nobody notices without evals. Run a fixed test set through the router and the strong model and compare scores every time you change either.</p><h3>Is an LLM gateway the same as a router?</h3><p>
+No. A gateway is the proxy that sits between your app and model providers, handling keys, logging, retries and limits. Routing is one job a gateway can do, but you can route without a gateway and run a gateway without routing.</p><h3>Do managed routers charge extra?</h3><p>
+Some do. Microsoft charges a routing fee per million input tokens on top of the chosen model's price. OpenRouter says its Auto Router adds no fee; you pay the selected model's rate.</p><h3>When is model routing not worth it?</h3><p>
+When your inference bill is a few hundred dollars a month, when the price gap between your strong and cheap model is under about 3x, or when less than half your traffic is easy. In those cases the engineering and eval work costs more than routing saves.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Price last week's traffic on two models this week. If the gap is big, build the eval set before the router. Start with <a href="/research/what-are-ai-evals/">what AI evals are</a>, then pick a gateway from <a href="/research/best-llm-gateways/">best LLM gateways</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: rechecked Claude list prices, RouteLLM results, Microsoft Foundry, Bedrock and OpenRouter router behavior against their docs (all confirmed) and re-ran the cost example math (correct); dated the Microsoft model count; named the retiring preview versions; made the OpenRouter session behavior more precise; added a common question on when routing isn't worth it.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://arxiv.org/abs/2406.18665">RouteLLM: Learning to Route LLMs with Preference Data (arXiv 2406.18665)</a></li>
+<li><a href="https://lmsys.org/blog/2024-07-01-routellm/">LMSYS: RouteLLM, an open-source framework for cost-effective LLM routing (July 1, 2024)</a></li>
+<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html">AWS Docs: Understanding intelligent prompt routing in Amazon Bedrock</a></li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-bedrock-intelligent-prompt-routing-generally-available">AWS: Bedrock Intelligent Prompt Routing generally available (April 22, 2025)</a></li>
+<li><a href="https://learn.microsoft.com/azure/foundry/openai/concepts/model-router">Microsoft Learn: Model router in Microsoft Foundry</a></li>
+<li><a href="https://openrouter.ai/docs/guides/routing/routers/auto-router">OpenRouter Docs: Auto Router</a></li>
+<li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic: Claude API pricing</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-does-model-routing-work">How does model routing work?</a></li><li><a href="#rule-based-vs-learned-routers-which-should-you-use">Rule-based vs learned routers: which should you use?</a></li><li><a href="#what-does-model-routing-save-a-cost-example">What does model routing save? A cost example</a></li><li><a href="#how-do-you-keep-routing-from-hiding-quality-drops">How do you keep routing from hiding quality drops?</a></li><li><a href="#build-buy-or-use-your-gateway">Build, buy, or use your gateway?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

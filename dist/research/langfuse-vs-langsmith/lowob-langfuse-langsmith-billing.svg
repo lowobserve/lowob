@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="960" height="560" fill="#0e0f0e"/>
+<g font-family="IBM Plex Mono, monospace">
+<text x="48" y="62" fill="#f2f2ee" font-size="26" font-weight="600">What each one bills you for</text>
+<text x="48" y="94" fill="#9a9a94" font-size="15">List prices, November 28, 2026. Same features, different meters.</text>
+
+<rect x="48" y="122" width="420" height="300" rx="8" fill="none" stroke="#3dff1f" stroke-width="2"/>
+<text x="72" y="160" fill="#3dff1f" font-size="22" font-weight="600">Langfuse</text>
+<text x="72" y="196" fill="#f2f2ee" font-size="15">Meter: every data point</text>
+<text x="72" y="218" fill="#9a9a94" font-size="13">trace + each span/generation + each score</text>
+<text x="72" y="254" fill="#f2f2ee" font-size="15">Users: unlimited from Core</text>
+<text x="72" y="290" fill="#f2f2ee" font-size="15">Cloud: $0 / $29 / $199 / $2,499 mo</text>
+<text x="72" y="312" fill="#9a9a94" font-size="13">then $8 per 100k units, falling to $6</text>
+<text x="72" y="348" fill="#f2f2ee" font-size="15">Self-host: free (MIT core)</text>
+<text x="72" y="384" fill="#3dff1f" font-size="14">Cost grows with trace depth</text>
+
+<rect x="492" y="122" width="420" height="300" rx="8" fill="none" stroke="#9a9a94" stroke-width="2"/>
+<text x="516" y="160" fill="#f2f2ee" font-size="22" font-weight="600">LangSmith</text>
+<text x="516" y="196" fill="#f2f2ee" font-size="15">Meter: seats + traces</text>
+<text x="516" y="218" fill="#9a9a94" font-size="13">one trace = one run, however deep</text>
+<text x="516" y="254" fill="#f2f2ee" font-size="15">Users: $39 per seat (Plus)</text>
+<text x="516" y="290" fill="#f2f2ee" font-size="15">Included: 5k / 10k base traces</text>
+<text x="516" y="312" fill="#9a9a94" font-size="13">overage rate not on pricing page</text>
+<text x="516" y="348" fill="#f2f2ee" font-size="15">Self-host: Enterprise add-on</text>
+<text x="516" y="384" fill="#f2f2ee" font-size="14">Cost grows with headcount</text>
+
+<text x="48" y="468" fill="#f2f2ee" font-size="15">Big team, deep agents, must self-host:  lean Langfuse</text>
+<text x="48" y="496" fill="#f2f2ee" font-size="15">Small team on LangChain or LangGraph:   lean LangSmith</text>
+<text x="48" y="536" fill="#9a9a94" font-size="12">Sources: langfuse.com/pricing, langchain.com/pricing</text>
+<text x="912" y="536" fill="#f2f2ee" font-size="16" font-weight="600" text-anchor="end">lowob</text>
+</g>
+</svg>

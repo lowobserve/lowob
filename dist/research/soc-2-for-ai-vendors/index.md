@@ -1,111 +1,199 @@
-# SOC 2 for AI Vendors: What It Covers and What It Does Not
+# SOC 2 for AI Vendors: What It Covers, What It Misses, and an ISO 42001 Crosswalk
 
 Source: https://lowob.com/research/soc-2-for-ai-vendors/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-01 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-01
 Function: Strategy
+Research checked: 2026-11-28
 
-> Summary: SOC 2 is an attestation report on a service organisation's controls against the AICPA Trust Services Criteria. For AI vendors it covers security, access and change management well, and model behaviour poorly. In October 2026 the AICPA proposed revised criteria with AI points of focus, effective for engagements from 31 December 2027 if approved.
+> Summary: What SOC 2 covers for AI vendors, the AI controls it misses, the proposed 2027 criteria, an ISO 42001 crosswalk and a checklist for reading a vendor's report.
 
-SOC 2 is an independent auditor's report on whether a service organisation's controls meet the AICPA Trust Services Criteria for security and, optionally, availability, processing integrity, confidentiality and privacy. For an AI vendor it tells you a good deal about access control, change management and incident handling, and very little about whether the model is accurate, unbiased or well monitored. The current criteria date from 2017; the AICPA proposed a revision with AI-specific points of focus in October 2026.
+<section id="answer">
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
+**SOC 2 for AI is a standard SOC 2 report on a company that sells AI: a CPA firm tests its security, access and change controls against the AICPA Trust Services Criteria.** It doesn't test whether the model is accurate, fair or drifting. AI-specific criteria were proposed in October 2026, for engagements from December 31, 2027.
 
-## What a SOC 2 report is
+</section>
 
-SOC 2 is an attestation, not a certification. A CPA firm examines the vendor's description of its system and tests its controls against criteria set by the AICPA's Assurance Services Executive Committee. The output is a report, generally restricted to customers and prospects under NDA, with the auditor's opinion, the system description and the tests performed with results.
+**IN SHORT:** SOC 2 tests controls, not models. Ask an AI vendor for a Type 2 report with the right scope, read which model providers are carved out, and cover the AI-specific gaps with your own questions or with ISO/IEC 42001 evidence.
 
-| Report | What it says | Use in procurement |
-| --- | --- | --- |
-| SOC 2 Type 1 | Controls were suitably designed at a specified date | Acceptable for a new vendor, with a Type 2 to follow |
-| SOC 2 Type 2 | Controls were suitably designed and operated effectively over a period | The standard ask for any vendor holding client data |
-| SOC 3 | Same subject as SOC 2, without test detail | Public marketing document; not enough for diligence |
+## Key facts
 
-Security is the only mandatory category. Processing integrity is the category closest to asking whether outputs are complete and accurate.
-
-## What it covers and what it does not
-
-| Covered well | Covered only if scoped or chosen by the auditor | Not covered |
-| --- | --- | --- |
-| Logical access, including admin access to customer data | Processing integrity of model outputs | Whether the model is accurate for your use |
-| Change management for code and infrastructure | Model drift detection and accuracy monitoring | Bias and fairness of outputs |
-| Incident response and monitoring | Inference logging and model lineage | Training data provenance, unless chosen |
-| Vendor management of subservice organisations | Controls over AI agents acting without a human request | Compliance with the EU AI Act or other AI law |
-| Encryption and data retention commitments | Unsanctioned AI tools used by vendor staff | Explainability of individual decisions |
-
-Two scoping details matter more for AI vendors than for ordinary SaaS. The first is the model provider. Most AI vendors call a third-party model, and that provider may be a subservice organisation rather than a simple supplier. Reports often carve it out of scope, which means the report covers the vendor's controls over its AI dependency, not the model provider's own controls. The second is the system description: an AI feature launched after the audit period may not appear at all.
-
-A Cloud Security Alliance research note in August 2026 found that auditors were requesting AI evidence ad hoc and inconsistently, and that a clean SOC 2 report could include no tested controls for drift or model accuracy.
-
-## The proposed 2027 criteria
-
-On 28 October 2026 the AICPA published an exposure draft of revised Trust Services Criteria, the first major overhaul since 2017. A summary by the audit firm A-LIGN reports that the common criteria would consolidate from 33 to 20, and that AI appears as points of focus under 17 criteria rather than as a separate AI criterion. Proposed additions include access for AI agents and accounts, unsanctioned AI tools, model drift and data poisoning in risk assessment, and AI models, APIs and plugins as third-party components. If approved, the criteria would apply to engagements beginning on or after 31 December 2027, with early adoption allowed.
-
-Until then, treat a SOC 2 report as evidence of operational hygiene, and ask separately about AI.
-
-## How to read an AI vendor's SOC 2
-
-| Check | What to look for |
+| | |
 | --- | --- |
-| Report type and period | Type 2, period ending within the last 12 months, or a bridge letter |
-| Categories in scope | Security plus confidentiality; processing integrity if outputs drive decisions |
-| System description | The AI features you are buying are named and described |
-| Subservice organisations | Which model providers are carved out, and what the vendor monitors |
-| Exceptions | Any failed tests, and management's response |
-| Complementary user controls | What you must do yourself for the controls to work |
+| What SOC 2 is | A CPA firm's attestation on controls, against the AICPA Trust Services Criteria |
+| Current criteria | 2017 Trust Services Criteria, points of focus revised in 2022 |
+| AI-specific requirements today | None |
+| Proposed revision | Exposure draft published October 28, 2026; comments close January 15, 2027 |
+| Proposed effective date | Engagements beginning on or after December 31, 2027, if approved; early adoption permitted |
+| Proposed structure | Common criteria cut from 33 across nine series to 20 across eight; AI points of focus under 17 criteria (A-LIGN summary) |
+| AI management counterpart | ISO/IEC 42001:2023, first edition December 2023: 9 control objectives, 38 controls |
+| What to ask for | Type 2, period ending within the last 12 months |
 
-Then ask the questions SOC 2 does not answer: how outputs are evaluated, how drift is detected, what is retained, and whether the vendor holds ISO/IEC 42001 certification. **lowob**'s view is that the buyer's own record (which AI uses are approved, at what autonomy level and with what result) is what turns a vendor report into a governed decision.
+## What is a SOC 2 report, and which type do you need?
 
-## lowob takeaways
+A SOC 2 report is an independent CPA firm's opinion on whether a service company's controls meet the Trust Services Criteria. The report covers five categories: Security, Availability, Processing Integrity, Confidentiality and Privacy. Security is the only mandatory one. Its common criteria run CC1 to CC9: control environment, communication and information, risk assessment, monitoring, control activities, logical and physical access, system operations, change management and risk mitigation.
 
-- **SOC 2 tests controls, not models.** It is strong on access and change, weak on accuracy and bias.
-- **Ask for Type 2 with the right scope.** Confidentiality and processing integrity matter for AI vendors.
-- **Read the carve-outs.** The model provider is often outside the report.
-- **Watch the 2027 criteria.** AI points of focus are proposed but not yet final.
+| Report | What it shows | When it's enough |
+| --- | --- | --- |
+| SOC 2 Type 1 | Controls suitably designed at a specified date | A new vendor, with a Type 2 scheduled |
+| SOC 2 Type 2 | Controls designed and operating effectively over a period; AICPA guidance suggests at least six months | The standard ask for any vendor holding your data |
+| SOC 3 | Same subject, no test detail, public | Marketing only, not diligence |
+
+If you already know this: the vendor writes its own controls and system description, then the auditor tests those. Two AI vendors can both hold clean Type 2 reports and have been tested on quite different things. The Cloud Security Alliance makes exactly this point in its August 2026 research note.
+
+## What does SOC 2 cover for an AI product, and what does it miss?
+
+It covers the plumbing well and the model poorly. That's not a flaw in the audit; the criteria were written in 2017 for systems that behave the same way twice.
+
+| Covered well | Covered only if the vendor scoped or chose it | Not covered |
+| --- | --- | --- |
+| Logical access to systems and data | Processing integrity of AI outputs | Whether the model is accurate for your use |
+| Change management for code | Drift detection and accuracy monitoring | Bias and fairness of outputs |
+| Incident response and monitoring | Inference logging and model lineage | Training data provenance, unless chosen |
+| Management of subservice organizations | Controls over agents acting without a human request | Compliance with the EU AI Act or other AI law |
+| Encryption and retention commitments | Staff use of unapproved AI tools | Explainability of individual decisions |
+
+The Cloud Security Alliance lists the AI controls auditors are asking for informally today: training lineage (dataset snapshot, code commit, hyperparameters, production approval), per-inference logging (model version, a redacted prompt or hash, tool calls, outcome), risk from model providers acting as subprocessors, and drift monitoring tied to change tickets. It also flags a quieter gap: autonomous agents break the assumption that every action traces back to a person or a service account. None of these are in the AICPA criteria today, so each audit firm applies them differently.
+
+## What changes in the proposed 2027 criteria?
+
+AI moves from absent to present, as points of focus rather than a separate criterion. The AICPA's October 28, 2026 announcement names AI governance, model monitoring, prompt manipulation, data poisoning, transparency of AI-generated outputs, training data management and automated decision-making risk.
+
+A-LIGN's reading of the exposure draft places those topics in specific criteria:
+
+| Topic | Proposed criteria |
+| --- | --- |
+| AI in system inputs, processing and outputs | PI1.1, PI1.3, PI1.4 |
+| AI risk in risk assessment (adversarial inputs, misuse, bias) | CC3.2, CC3.3 |
+| AI agents and AI accounts in access reviews | CC5.1 |
+| Unsanctioned AI tools and platform restrictions | CC5.3 |
+| Prompt injection, jailbreaks and data poisoning | CC5.6 |
+| Malicious prompt detection, drift and bias monitoring | CC6.1 |
+| Changes to training and fine-tuning data | CC7.2, CC7.3 |
+| Third-party AI models, APIs and plugins | CC8.1 |
+| Resource exhaustion from excessive prompts or API calls | A1.1 |
+| AI-related competency and training | CC1.2 |
+
+The draft may still change. Until it's final and your vendor's auditor adopts it, none of this is in the report you're reading.
+
+## AI-specific controls checklist
+
+Use this alongside the SOC 2 report. Each line is something the current report probably doesn't prove. Our [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/) turns these into questions you can send.
+
+**Data and models**
+- [ ] List of every model provider, with region and data retention setting for each
+- [ ] Written statement on whether your data trains or fine-tunes any model
+- [ ] Training and fine-tuning data provenance for any custom model
+- [ ] Each model provider's own SOC 2 or ISO certificate, if carved out
+
+**Evaluation and monitoring**
+- [ ] Evaluation results before each model or prompt change reaches production
+- [ ] Drift and accuracy monitoring, with thresholds and who gets alerted
+- [ ] Bias testing for any output that affects people
+- [ ] Rollback plan for a bad model release
+
+**Logging and agents**
+- [ ] Per-inference logs: model version, prompt or hash, tool calls, outcome, retention period
+- [ ] Inventory of agents and their permissions, reviewed like user accounts
+- [ ] Human approval steps for actions that send, pay or delete
+- [ ] Prompt injection testing and results
+
+**People and process**
+- [ ] Policy on staff use of unapproved AI tools, and how it's enforced
+- [ ] Incident process covering harmful or wrong AI output, not just breaches
+- [ ] Named owner for AI risk
+
+## ISO 42001 crosswalk: where SOC 2 and ISO/IEC 42001 meet
+
+ISO/IEC 42001:2023 is the management system standard for AI. It applies to any organization that provides or uses AI systems. Its Annex A has 9 control objectives and 38 controls. Where SOC 2 asks "do your controls work?", 42001 asks "do you run AI risk as a managed system?"
+
+This is our working map, not an official AICPA or ISO mapping. Use it to see where one report leaves you without evidence.
+
+| ISO/IEC 42001 Annex A objective | Controls | Closest SOC 2 area today | Proposed 2027 SOC 2 point of focus | Gap if you only have SOC 2 |
+| --- | --- | --- | --- | --- |
+| A.2 Policies related to AI | 3 | CC1 control environment, CC5 policies | CC1.2 competency | No AI policy required |
+| A.3 Internal organization (roles, reporting concerns) | 2 | CC1, CC2 | CC1.2 | No named AI roles required |
+| A.4 Resources (data, tooling, compute, people) | 5 | CC6, CC9 | A1.1 resource exhaustion | Resources not documented per AI system |
+| A.5 Assessing impacts of AI systems | 4 | CC3 risk assessment | CC3.2, CC3.3 | No impact assessment on individuals or society |
+| A.6 AI system life cycle (requirements, verification and validation, deployment, monitoring, event logs) | 9 | CC7 system operations, CC8 change management | CC6.1 drift, CC7.2 and CC7.3 training data | No required evaluation before release |
+| A.7 Data for AI systems (acquisition, quality, provenance, preparation) | 5 | Confidentiality and privacy categories | CC7.2, CC7.3 | Data quality and provenance untested |
+| A.8 Information for interested parties (user documentation, incident communication) | 4 | CC2 communication | PI1 transparency of outputs | No duty to explain AI behavior to users |
+| A.9 Use of AI systems (responsible use, intended use) | 3 | None directly | CC5.3 unsanctioned tools | Intended use not defined |
+| A.10 Third-party and customer relationships | 3 | CC9 vendor management | CC8.1 third-party models | Model providers often carved out |
+
+The pattern: SOC 2 is strongest where 42001 is about security plumbing (A.4, A.10) and weakest on impact, evaluation and data quality (A.5, A.6, A.7). The proposed criteria close part of that gap, not all of it. For more on the standard itself, see [what ISO 42001 is](https://lowob.com/research/what-is-iso-42001/).
+
+## How do you read an AI vendor's SOC 2 report?
+
+Read six things, in this order.
+
+| Check | What good looks like |
+| --- | --- |
+| 1. Report type and period | Type 2, period ending within the last 12 months, or a bridge letter covering the gap |
+| 2. Categories in scope | Security plus Confidentiality; Processing Integrity if outputs drive decisions |
+| 3. System description | The AI features you're buying are named and described |
+| 4. Subservice organizations | You know which model providers are carved out |
+| 5. Exceptions | Failed tests are listed with management's response |
+| 6. Complementary user entity controls | You know what the vendor expects you to do yourself |
+
+**Worked example (illustrative).** A vendor sends a clean Type 2 covering January to December 2025. Its system description covers the core app but not the AI assistant launched in March 2026, and its model provider is carved out. In practice the report says nothing about the feature you're buying. Ask for a bridge letter, the provider's own report, and written answers to the checklist above.
+
+## What we'd do
+
+1. List every AI vendor that touches client data, and note the date and type of each SOC 2.
+2. For each, check whether the AI features you use are in the system description. If not, flag it.
+3. Send the AI-specific checklist to the top five vendors by data exposure this week.
+4. Ask vendors whether they plan to adopt the revised criteria early, and when.
+5. If you're the vendor, map your controls to ISO/IEC 42001 Annex A now; it's the fastest way to be ready for both the 2027 criteria and enterprise questionnaires.
 
 ## Common questions
 
-### Does SOC 2 cover AI?
+**Does SOC 2 cover AI?**
+Only partly. The current Trust Services Criteria date from 2017 and have no AI-specific requirements, so a SOC 2 report tests security, access and change controls around an AI product, not whether the model is accurate, fair or drifting.
 
-Only partly. The current criteria have no AI-specific requirements, so model behaviour is tested only if the auditor includes it. Proposed 2027 criteria add AI points of focus.
+**Is there a SOC 2 for AI?**
+Not yet as a separate report. On October 28, 2026 the AICPA proposed revised criteria with AI points of focus spread across 17 criteria. If approved, they apply to engagements beginning on or after December 31, 2027.
 
-### What is the difference between SOC 2 Type 1 and Type 2?
+**What is the difference between SOC 2 Type 1 and Type 2?**
+Type 1 checks that controls are suitably designed at a point in time. Type 2 also tests that they operated effectively over a period. For an AI vendor holding your data, ask for Type 2.
 
-Type 1 assesses whether controls are suitably designed at a point in time. Type 2 also tests whether they operated effectively over a period, typically six months or more.
+**Should an AI vendor get SOC 2 or ISO 42001?**
+They answer different questions. SOC 2 shows that security controls work; ISO/IEC 42001 shows that the vendor runs a management system for AI risk, with 38 reference controls. Enterprise buyers increasingly ask for both.
 
-### Is SOC 2 or ISO 42001 better for AI vendors?
+**What AI controls should I ask for beyond SOC 2?**
+Model provider list and data retention settings, evaluation results before each release, drift monitoring, per-inference logging, controls on agents acting without a human request, and a policy on staff use of unapproved AI tools.
 
-They answer different questions. SOC 2 attests to security and operational controls; ISO/IEC 42001 certifies an AI management system. Enterprise buyers increasingly ask for both.
+**Are model providers covered in an AI vendor's SOC 2?**
+Usually not directly. Model providers are often carved out as subservice organizations, so the report relies on their own assurance. Check the carve-out list and ask for each provider's report or certificate.
 
-### When do the new SOC 2 Trust Services Criteria take effect?
+**When do the new SOC 2 criteria take effect?**
+If approved in 2027, for engagements beginning on or after December 31, 2027, with early adoption permitted. Comments on the exposure draft close January 15, 2027.
 
-If approved, for engagements beginning on or after 31 December 2027, with early adoption permitted. Comments on the exposure draft close on 15 January 2027.
-
-## In the news
-
-- 28 October 2026 · AICPA and CIMA[AICPA proposes updated SOC 2 trust services criteria](https://lowob.com/news/#2026-10-28-aicpa-proposes-updated-soc-2-trust-services-criteria)An exposure draft, so the criteria can still change. AI vendors in security review should know it is coming.
-
-Tracked on the [**lowob** News Desk](https://lowob.com/news/).
-
-## Sources and notes
-
-- [AICPA, 2017 Trust Services Criteria with revised points of focus 2022](https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022), posted 30 September 2023. Primary criteria source.
-- [AICPA, AICPA proposes update of SOC 2 Trust Services Criteria](https://www.aicpa-cima.com/news/article/aicpa-proposes-update-of-soc-2-r-trust-services-criteria-to-enhance-the-relevance-usability-and-value-of-cpas-reports), 28 October 2026. Primary announcement; exposure draft, not final.
-- [A-LIGN, Proposed SOC 2 Trust Services Criteria updates: what you need to know](https://www.a-lign.com/articles/proposed-soc-2-trust-services-criteria-updates-what-you-need-to-know), October 2026. Audit firm summary of the draft; A-LIGN sells SOC 2 audits.
-- [Cloud Security Alliance, The SOC 2 AI gap: auditors improvise where AICPA has not acted](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/), 30 August 2026. Research note; written before the exposure draft.
-- [Journal of Accountancy, The 3 faces of SOC](https://www.journalofaccountancy.com/newsletters/2016/jun/3-face-of-soc/), June 2016, and [Linford & Co, AI as supply chain risk: what SOC 2 auditors need to know](https://linfordco.com/blog/ai-supply-chain-risk-soc-2/), 15 April 2026. Report types; AI providers as subservice organisations.
-- [Schellman, SOC 2 Type 1 and Type 2 overview](https://www.schellman.com/blog/2015/06/soc-2-type-1-type-2-overview/), 2015. Audit firm explainer on design versus operating effectiveness and typical period length.
-
-## Related research
-
-- [The Pilot That Survives Security Review](https://lowob.com/research/the-pilot-that-survives-security-review/)
-- [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-- [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [What Is an AI Audit Trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
-- [DORA and AI: What the EU Digital Operational Resilience Act Means for AI Systems](https://lowob.com/research/dora-and-ai/)
+**Is a SOC 3 report enough to vet an AI vendor?**
+No. A SOC 3 covers the same subject as a SOC 2 but leaves out the test detail, the exceptions and the carve-outs, which are the parts you need. Treat it as marketing and ask for the Type 2 report under NDA.
 
 ## Next move
 
-Pull the SOC 2 reports for your three most-used AI vendors and check two things: whether the AI features you use appear in the system description, and which model providers are carved out.
+Pick your highest-risk AI vendor and send it our [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/) this week. If you're deciding which assurance to ask for in the first place, read [SOC 2 vs ISO 27001](https://lowob.com/research/soc-2-vs-iso-27001/).
 
-[Start a conversation](https://lowob.com/contact/)
+## Changelog
+
+- 2026-11-28: Added an AI-specific controls checklist, an ISO/IEC 42001 Annex A crosswalk, a table of proposed 2027 AI points of focus by criterion, a worked example, and links to the questionnaire template; rewrote the FAQ from search queries.
+- 2026-11-28: Edited and fact-checked before launch: rechecked the AICPA announcement, A-LIGN criteria mapping, CSA note, ISO/IEC 42001 Annex A counts and Type 1 vs Type 2 definitions (all current); added that informal AI controls vary by audit firm; added an eighth FAQ on SOC 3; added visual direction.
+- 2026-11-16: Updated for the AICPA exposure draft.
+
+## Sources
+
+- [AICPA & CIMA: 2017 Trust Services Criteria with revised points of focus (2022)](https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022)
+- [AICPA & CIMA: AICPA proposes update of SOC 2 Trust Services Criteria, October 28, 2026](https://www.aicpa-cima.com/news/article/aicpa-proposes-update-of-soc-2-r-trust-services-criteria-to-enhance-the-relevance-usability-and-value-of-cpas-reports)
+- [A-LIGN: proposed SOC 2 Trust Services Criteria updates, October 2026](https://www.a-lign.com/articles/proposed-soc-2-trust-services-criteria-updates-what-you-need-to-know)
+- [Cloud Security Alliance: research note on the SOC 2 AI controls gap, August 30, 2026](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/)
+- [Cloud Security Alliance: the 5 SOC 2 Trust Services Criteria explained](https://cloudsecurityalliance.org/articles/the-5-soc-2-trust-services-criteria-explained)
+- [ISO/IEC 42001:2023 preview (VDE Verlag)](https://assets.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf)
+- [Konfirmity: ISO 42001 controls, the 38 Annex A controls explained, July 11, 2026](https://www.konfirmity.com/blog/iso-42001-controls)
+- [Journal of Accountancy: the three faces of SOC, June 2016](https://www.journalofaccountancy.com/newsletters/2016/jun/3-face-of-soc/)
+- [Linford & Co: AI supply chain risk and SOC 2, April 15, 2026](https://linfordco.com/blog/ai-supply-chain-risk-soc-2/)
+- [Schellman: SOC 2 Type 1 and Type 2 overview](https://www.schellman.com/blog/2015/06/soc-2-type-1-type-2-overview/)
+
+*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

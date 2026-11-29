@@ -3,6 +3,13 @@
 Lowob website source migrated from ChatGPT Sites for deployment through the
 existing Cloudflare Worker.
 
+## November 28 handoff preview
+
+The static review build is in `dist/` for a Cloudflare branch preview. It includes
+the 2027 Outlook collection and the new Ground Control homepage module. The
+build uses a site-wide noindex header and simulates form submissions. The new
+articles keep publication dates pending editorial approval.
+
 ## Deployment source
 
 - Deploy the prebuilt static files in `dist/`.

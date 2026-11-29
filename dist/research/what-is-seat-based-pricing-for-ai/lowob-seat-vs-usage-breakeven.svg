@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Illustrative chart: monthly cost per user against tasks per month. A $40 seat is flat; usage at $0.10 a task crosses it at 400 tasks; the hybrid sits between them.">
+  <rect width="960" height="560" fill="#0e0f0e"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
+    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">SEAT VS USAGE · ILLUSTRATIVE</text>
+    <text x="48" y="92" fill="#f2f2ee" font-size="24">A $40 seat beats usage only above 400 tasks</text>
+    <g stroke="#2a2c2a" stroke-width="1">
+      <line x1="110" y1="180" x2="900" y2="180"/><line x1="110" y1="250" x2="900" y2="250"/>
+      <line x1="110" y1="320" x2="900" y2="320"/><line x1="110" y1="390" x2="900" y2="390"/>
+    </g>
+    <line x1="110" y1="460" x2="900" y2="460" stroke="#9a9a94" stroke-width="1"/>
+    <g fill="#9a9a94" font-size="13" text-anchor="end">
+      <text x="98" y="464">$0</text><text x="98" y="394">$25</text><text x="98" y="324">$50</text><text x="98" y="254">$75</text><text x="98" y="184">$100</text>
+    </g>
+    <g fill="#9a9a94" font-size="13" text-anchor="middle">
+      <text x="110" y="484">0</text><text x="268" y="484">200</text><text x="426" y="484">400</text><text x="584" y="484">600</text><text x="742" y="484">800</text><text x="884" y="484">1,000</text>
+      <text x="505" y="512">Tasks per user per month</text>
+    </g>
+    <text x="48" y="140" fill="#9a9a94" font-size="13">Monthly cost per user</text>
+    <line x1="426" y1="348" x2="426" y2="460" stroke="#9a9a94" stroke-dasharray="4 4"/>
+    <polyline points="110,348 900,348" fill="none" stroke="#f2f2ee" stroke-width="3"/>
+    <polyline points="110,404 228.5,404 900,213.6" fill="none" stroke="#9a9a94" stroke-width="3"/>
+    <polyline points="110,460 900,180" fill="none" stroke="#3dff1f" stroke-width="3"/>
+    <circle cx="426" cy="348" r="6" fill="#3dff1f"/>
+    <text x="440" y="378" fill="#3dff1f" font-size="14">Break-even: 400 tasks</text>
+    <g font-size="14">
+      <text x="660" y="172" fill="#3dff1f">Usage: $0.10 a task</text>
+      <text x="700" y="298" fill="#9a9a94">Hybrid: $20 incl. 150,</text>
+      <text x="700" y="316" fill="#9a9a94">then $0.08 a task</text>
+      <text x="700" y="372" fill="#f2f2ee">Seat: $40 flat</text>
+    </g>
+    <text x="48" y="542" fill="#9a9a94" font-size="12" letter-spacing="1">ILLUSTRATIVE NUMBERS, NOT VENDOR PRICES</text>
+    <text x="912" y="542" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+  </g>
+</svg>

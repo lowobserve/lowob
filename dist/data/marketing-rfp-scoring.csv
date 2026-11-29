@@ -1,0 +1,8 @@
+criterion,weight,agency_a_score,agency_a_reason,agency_b_score,agency_b_reason,agency_c_score,agency_c_reason
+Relevant experience,0.25,,,,,,
+Proposed team,0.20,,,,,,
+Approach to our situation,0.20,,,,,,
+Commercial fit,0.15,,,,,,
+Measurement and reporting,0.10,,,,,,
+References and risk,0.10,,,,,,
+Weighted total,1.00,=SUMPRODUCT(B2:B7;C2:C7),,=SUMPRODUCT(B2:B7;E2:E7),,=SUMPRODUCT(B2:B7;G2:G7),

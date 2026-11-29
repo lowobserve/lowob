@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Claude Agent SDK Review: What It Is Good For in Commercial Teams</title><link href="https://lowob.com/research/claude-agent-sdk-review/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/claude-agent-sdk-review/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and our verdict by use case. Based on Anthropic's docs." name="description"/><meta content="Chris Wells" name="author"/><meta content="Claude Agent SDK Review: What It Is Good For in Commercial Teams" name="twitter:title"/><meta content="What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and our verdict by use case. Based on Anthropic's docs." name="twitter:description"/><meta content="https://lowob.com/research/claude-agent-sdk-review/share.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Claude Agent SDK Review: What It Is Good For in Commercial Teams" property="og:title"/><meta content="What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and our verdict by use case. Based on Anthropic's docs." property="og:description"/><meta content="https://lowob.com/research/claude-agent-sdk-review/" property="og:url"/><meta content="https://lowob.com/research/claude-agent-sdk-review/share.png" property="og:image"/><meta content="Claude Agent SDK Review: What It Is Good For in Commercial Teams" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Agent SDK Review: What It Is Good For in Commercial Teams", "description": "What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and our verdict by use case. Based on Anthropic's docs.", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/claude-agent-sdk-review/", "url": "https://lowob.com/research/claude-agent-sdk-review/", "citation": ["https://code.claude.com/docs/en/agent-sdk/overview", "https://code.claude.com/docs/en/agent-sdk/quickstart", "https://code.claude.com/docs/en/agent-sdk/migration-guide", "https://code.claude.com/docs/en/agent-sdk/hosting", "https://code.claude.com/docs/en/agent-sdk/cost-tracking", "https://code.claude.com/docs/en/agent-sdk/mcp", "https://platform.claude.com/docs/en/about-claude/pricing", "https://platform.claude.com/docs/en/managed-agents/overview", "https://openai.github.io/openai-agents-python/", "https://adk.dev/"], "image": "https://lowob.com/research/claude-agent-sdk-review/share.png", "articleSection": "Strategy"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Claude Agent SDK Review: What It Is Good For in Commercial Teams", "item": "https://lowob.com/research/claude-agent-sdk-review/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Claude Agent SDK?", "acceptedAnswer": {"@type": "Answer", "text": "A Python and TypeScript library from Anthropic that gives your own application the agent loop, built-in tools, permissions, sessions and hooks that power Claude Code. You write the task and the guardrails; the SDK runs the loop."}}, {"@type": "Question", "name": "Is the Claude Agent SDK free?", "acceptedAnswer": {"@type": "Answer", "text": "The library itself costs nothing to install. You pay for the model tokens it uses at Claude API rates, plus any paid tools such as web search, plus your own hosting. Anthropic's docs put a minimal container at roughly $0.05 an hour and say tokens usually dominate."}}, {"@type": "Question", "name": "What's the difference between the Claude Agent SDK and the Claude API?", "acceptedAnswer": {"@type": "Answer", "text": "With the Client SDK you call the API directly and write the tool loop yourself. The Agent SDK ships the loop, file and shell tools, context management and permissions, so you start from a working agent instead of a chat call."}}, {"@type": "Question", "name": "Is the Claude Agent SDK the same as the Claude Code SDK?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anthropic renamed the Claude Code SDK to the Claude Agent SDK. The packages changed from @anthropic-ai/claude-code to @anthropic-ai/claude-agent-sdk, and from claude-code-sdk to claude-agent-sdk in Python."}}, {"@type": "Question", "name": "Can I use my Claude.ai subscription to power an Agent SDK product?", "acceptedAnswer": {"@type": "Answer", "text": "No, not unless Anthropic has approved it. The docs say third-party products built on the SDK shouldn't offer claude.ai login or rate limits, and should use API key authentication instead."}}, {"@type": "Question", "name": "Does the Claude Agent SDK work with MCP servers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It connects to MCP servers over stdio, HTTP or SSE, and you can define in-process tools in your own code. MCP tools need explicit permission, usually granted with allowedTools."}}, {"@type": "Question", "name": "Can I run the Claude Agent SDK on Bedrock or Google Cloud?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The quickstart lists Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform and Microsoft Foundry, each switched on with an environment variable and that cloud's credentials."}}, {"@type": "Question", "name": "When should I not use the Claude Agent SDK?", "acceptedAnswer": {"@type": "Answer", "text": "When you need a model-agnostic framework, when your agent is a single API call with one tool, or when you don't want to run long-lived processes. In those cases a client SDK, another framework or Anthropic's hosted Managed Agents may fit better."}}]}</script><link href="/assets/handoff-review.css" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site index"><a href="/strategy/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>Strategy</strong></a><a href="/growth/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>Growth</strong></a><a href="/distribution/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Distribution</strong></a><a href="/revenue/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>Revenue</strong></a><a href="/the-read/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a href="/research/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Research</strong></a><a href="/about/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a href="/contact/" style="--signal:#39FF14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/strategy/" style="--signal:#a879ff"><i></i>Strategy</a><a href="/growth/" style="--signal:#23d8ff"><i></i>Growth</a><a href="/distribution/" style="--signal:#ff42d0"><i></i>Distribution</a><a href="/revenue/" style="--signal:#ff6b35"><i></i>Revenue</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Claude Agent SDK Review: What It Is Good For in Commercial Teams</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · 11-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The Claude Agent SDK is Anthropic's Python and TypeScript library for building agents on the same loop, tools and permissions that run Claude Code.</strong> For commercial teams it's strongest at file-heavy, multi-step work: research briefs, CRM hygiene, proposal drafts. It saves you building an agent loop, but you still own hosting, credentials, state and cost control.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The SDK gives you a working agent in a few lines, with tools, sessions, hooks and MCP built in. What it doesn't give you is a production system: you run a long-lived subprocess per session, persist its state, and watch token spend yourself. Good fit for teams with one engineer who can own that plumbing; poor fit if you want a no-code builder.</p>
+<blockquote>
+<p><strong>How this review was made:</strong> it's based on Anthropic's own documentation and public pricing as of November 2026. We haven't benchmarked it here. See <a href="#how-wed-test-it">How we'd test it</a> for the tests we'd run before committing.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>A library that embeds Claude Code's agent loop in your app</td>
+</tr>
+<tr>
+<td>Languages</td>
+<td>Python 3.10+ and Node.js 18+ (TypeScript)</td>
+</tr>
+<tr>
+<td>Packages</td>
+<td><code>claude-agent-sdk</code> (pip, uv); <code>@anthropic-ai/claude-agent-sdk</code> (npm)</td>
+</tr>
+<tr>
+<td>Former name</td>
+<td>Claude Code SDK (<code>claude-code-sdk</code>, <code>@anthropic-ai/claude-code</code>)</td>
+</tr>
+<tr>
+<td>Model access</td>
+<td>Claude API key, or Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform, Microsoft Foundry</td>
+</tr>
+<tr>
+<td>Price of the library</td>
+<td>No license fee; you pay API token rates plus paid tools</td>
+</tr>
+<tr>
+<td>Example token rates (per million)</td>
+<td>Sonnet 5.5: $2 input, $10 output. Haiku 5.5: $0.10 input, $0.50 output (prompts up to 100,000 tokens)</td>
+</tr>
+<tr>
+<td>Suggested starting resources</td>
+<td>1 GiB RAM, 5 GiB disk, 1 CPU per agent</td>
+</tr>
+<tr>
+<td>Terms</td>
+<td>Anthropic's Commercial Terms of Service</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-the-claude-agent-sdk">What is the Claude Agent SDK?</h2>
+<p>It's Claude Code as a library. An agent, in Anthropic's definition, plans its own steps and calls tools. The SDK hands your program that loop, plus the tools and context management behind it.</p>
+<p>The capabilities come straight from Claude Code:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Capability</th>
+<th scope="col">What it does in practice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Built-in tools</td>
+<td>Read, write and edit files, run shell commands, search the web</td>
+</tr>
+<tr>
+<td>Hooks</td>
+<td>Run your own code at set points, for example before a tool call</td>
+</tr>
+<tr>
+<td>Subagents</td>
+<td>Spin off a focused agent for one subtask</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>Connect outside systems through the Model Context Protocol</td>
+</tr>
+<tr>
+<td>Permissions</td>
+<td>Decide which tools run automatically and which need approval</td>
+</tr>
+<tr>
+<td>Sessions</td>
+<td>Keep context across turns, then resume or fork later</td>
+</tr>
+<tr>
+<td>Skills, commands, memory</td>
+<td>Load from your project's <code>.claude/</code> folder, same as Claude Code</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>If you already know this:</strong> the SDK spawns a <code>claude</code> CLI subprocess over stdio, using a bundled binary pinned to the SDK version. That's why hosting differs from a stateless API wrapper.</p>
+<h2 id="how-does-it-compare-to-anthropics-other-options">How does it compare to Anthropic's other options?</h2>
+<p>Anthropic offers four ways to build, and the choice comes down to who runs the loop.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">You want to</th>
+<th scope="col">Use</th>
+<th scope="col">Who runs the loop</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Embed an agent in your own app, on your own servers</td>
+<td>Agent SDK</td>
+<td>You, in a process you operate</td>
+</tr>
+<tr>
+<td>Work interactively from a terminal</td>
+<td>Claude Code CLI</td>
+<td>You, at a keyboard</td>
+</tr>
+<tr>
+<td>Call the model directly</td>
+<td>Client SDK</td>
+<td>You write the loop (or use the beta tool runner)</td>
+</tr>
+<tr>
+<td>Have Anthropic host the agent</td>
+<td>Managed Agents (beta)</td>
+<td>Anthropic, in a managed or self-hosted sandbox</td>
+</tr>
+</tbody>
+</table></div>
+<p>Managed Agents, in beta, is Anthropic's hosted harness for long-running tasks. It isn't eligible for HIPAA, and it's only eligible for zero data retention if you self-host it, which rules out the hosted version for some regulated teams.</p>
+<h2 id="how-do-you-set-it-up">How do you set it up?</h2>
+<p>Setup is short. For Python:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">python3 -m venv .venv
+source .venv/bin/activate
+pip install claude-agent-sdk
+export ANTHROPIC_API_KEY=your-api-key
+</code></pre></div>
+<p>A minimal agent is then one <code>query()</code> call. The quickstart pre-approves <code>Read</code>, <code>Edit</code> and <code>Glob</code> with <code>allowed_tools</code> and sets <code>permission_mode="acceptEdits"</code>.</p>
+<p>Four things that trip people up:</p>
+<ol>
+<li><strong>No <code>.env</code> loading.</strong> Load the API key into the environment yourself.</li>
+<li><strong>The system prompt changed.</strong> Since v0.1.0 the SDK uses a minimal system prompt by default. Ask for the <code>claude_code</code> preset if you want Claude Code's behavior.</li>
+<li><strong>Settings leak in by default.</strong> Leaving <code>settingSources</code> unset loads user, project and local settings plus CLAUDE.md files, like the CLI. In a deployed or multi-tenant app, pass an empty list.</li>
+<li><strong>No claude.ai login.</strong> Unless Anthropic has approved it, a product built on the SDK can't offer claude.ai login or its rate limits. Use API keys or a cloud provider.</li>
+</ol>
+<h2 id="three-commercial-workflows-it-fits">Three commercial workflows it fits</h2>
+<p>These are designs, not case studies, using only documented features.</p>
+<h3 id="1-account-research-brief-before-a-first-call">1. Account research brief before a first call</h3>
+<p><strong>Job:</strong> take a company name, read the website and recent news, check your CRM, and write a one-page brief to a file.</p>
+<p><strong>How you'd build it:</strong> allow <code>WebSearch</code>, <code>Read</code> and <code>Write</code>; connect your CRM through an MCP server and allow only its read tool (for example <code>mcp__crm__get_account</code>, a placeholder name); set <code>max_turns</code> so the agent can't wander. Use a hook to log every URL it opened, so a rep can check sources.</p>
+<h3 id="2-crm-hygiene-sweep">2. CRM hygiene sweep</h3>
+<p><strong>Job:</strong> each night, find duplicate contacts, missing fields and stale deal stages, and propose fixes.</p>
+<p><strong>How you'd build it:</strong> run an ephemeral container per sweep. Give the agent read access to an export and write access only to a proposals file. Keep CRM write tools out of <code>allowed_tools</code>; a person approves the file before anything goes back.</p>
+<h3 id="3-rfp-and-proposal-first-draft">3. RFP and proposal first draft</h3>
+<p><strong>Job:</strong> read an RFP, pull answers from your past proposals folder, draft a response with gaps flagged.</p>
+<p><strong>How you'd build it:</strong> point <code>cwd</code> at a folder of approved past answers; allow <code>Read</code>, <code>Grep</code>, <code>Glob</code> and <code>Write</code>. Use a subagent per RFP section so each one works in a tighter context. Store the session so the bid manager can resume it after legal comments.</p>
+<p>See our <a href="/research/claude-gtm-operating-system/">Claude GTM operating system</a> for how these sit inside a wider setup.</p>
+<h2 id="what-does-it-cost-to-run">What does it cost to run?</h2>
+<p>Three costs: tokens, paid tools and hosting. Anthropic's hosting docs say token cost usually dominates container cost by an order of magnitude or more, with a minimal container at roughly $0.05 an hour.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Cost line</th>
+<th scope="col">Rate checked November 28, 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Sonnet 5.5</td>
+<td>$2 input, $10 output per million tokens; cache reads $0.10</td>
+</tr>
+<tr>
+<td>Claude Haiku 5.5</td>
+<td>$0.10 input, $0.50 output per million tokens for prompts up to 100,000 tokens; $0.50 and $2.50 above that</td>
+</tr>
+<tr>
+<td>Claude Opus 5.5</td>
+<td>$4 input, $20 output per million tokens</td>
+</tr>
+<tr>
+<td>Web search (Claude API tool)</td>
+<td>$10 per 1,000 searches plus tokens</td>
+</tr>
+<tr>
+<td>Container</td>
+<td>Roughly $0.05 per hour for a minimal one, per Anthropic</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Worked example (illustrative numbers):</strong> one account research brief on Sonnet 5.5 that reads 80,000 input tokens, writes 5,000 output tokens and runs 6 searches.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>input   0.080M × $2   = $0.16
+output  0.005M × $10  = $0.05
+search  6 × $0.01     = $0.06
+total                 ≈ $0.27 per brief
+</code></pre></div>
+<p>At 400 briefs a month that's about $108, before hosting. Long pages and retries push input up fast; the SDK's automatic prompt caching cuts the cost of repeated context.</p>
+<p><strong>The catch in the fine print:</strong> the SDK's <code>total_cost_usd</code> is a client-side estimate; Anthropic says not to bill customers from it. Use the Usage and Cost API or the Console. Set <code>max_budget_usd</code> (Python) or <code>maxBudgetUsd</code> (TypeScript) to cap a call's spend.</p>
+<h2 id="where-you-still-need-your-own-plumbing">Where you still need your own plumbing</h2>
+<p>The SDK saves you the loop. It doesn't save you production. From the hosting docs:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Gap</th>
+<th scope="col">What you have to build</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>State on local disk</td>
+<td>Transcripts, CLAUDE.md files and working files vanish on restart. Add a <code>SessionStore</code> adapter and separate storage for files</td>
+</tr>
+<tr>
+<td>One subprocess per session</td>
+<td>Size hosts by RAM: agents per host = (RAM minus overhead) ÷ peak per-session RAM</td>
+</tr>
+<tr>
+<td>No session timeout</td>
+<td>Set <code>max_turns</code>; there's no top-level timeout</td>
+</tr>
+<tr>
+<td>Subagent fan-out</td>
+<td>Large parallel fan-outs can hit rate limits; batch the work</td>
+</tr>
+<tr>
+<td>Multi-tenant leakage</td>
+<td>Empty <code>settingSources</code>, per-tenant <code>cwd</code> and config directory, auto memory off</td>
+</tr>
+<tr>
+<td>Credentials</td>
+<td>Keep tool keys out of the agent; inject them at an egress proxy</td>
+</tr>
+</tbody>
+</table></div>
+<p>For MCP, note three things: connections time out after 30 seconds by default, the SDK won't run an interactive OAuth flow (you pass a token yourself), and <code>acceptEdits</code> mode doesn't approve MCP tools, so list each one in <code>allowedTools</code>. See <a href="/research/what-is-the-model-context-protocol/">what MCP is</a> if that's new.</p>
+<h2 id="how-does-it-compare-with-other-agent-sdks">How does it compare with other agent SDKs?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Claude Agent SDK</th>
+<th scope="col">OpenAI Agents SDK</th>
+<th scope="col">Google ADK</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Languages</td>
+<td>Python, TypeScript</td>
+<td>Python-first</td>
+<td>Python, TypeScript, Go, Java, Kotlin</td>
+</tr>
+<tr>
+<td>Models</td>
+<td>Claude (API or cloud providers)</td>
+<td>OpenAI by default; other providers via adapters such as LiteLLM</td>
+<td>Gemini plus adapters for other models, including Claude</td>
+</tr>
+<tr>
+<td>Built-in file and shell tools</td>
+<td>Yes</td>
+<td>Through its sandbox agents, which list filesystem and shell capabilities</td>
+<td>Not described on its overview page</td>
+</tr>
+<tr>
+<td>Core ideas</td>
+<td>Loop, tools, hooks, subagents, sessions, permissions</td>
+<td>Agents, handoffs, guardrails, sessions, tracing</td>
+<td>Build, debug and deploy agents; Google Cloud deploy targets</td>
+</tr>
+<tr>
+<td>Hosting</td>
+<td>You run it; or Anthropic's Managed Agents</td>
+<td>You run it</td>
+<td>Your own containers or Google Cloud (Cloud Run, GKE, Agent Runtime)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pick the Claude Agent SDK when you want Claude working through files and tools with little setup; pick a model-agnostic framework when switching models matters more. Our <a href="/research/agent-sdks-compared/">agent SDKs comparison</a> goes deeper.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>We'd run each workflow above for two weeks and measure:</p>
+<ol>
+<li><strong>Completion rate:</strong> share of runs that end with <code>subtype: success</code> within the turn cap.</li>
+<li><strong>Cost per finished task:</strong> from the Usage and Cost API, not the SDK estimate.</li>
+<li><strong>Human edit time:</strong> minutes a rep spends fixing each output.</li>
+<li><strong>Permission misses:</strong> any tool call that should have been blocked.</li>
+</ol>
+<h2 id="our-verdict-by-use-case">Our verdict, by use case</h2>
+<p>We score on five criteria, each worth one point: setup effort, fit for commercial workflows, cost transparency, production readiness, and lock-in risk. A point is awarded when the documentation shows the SDK handles that criterion without major custom work.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Use case</th>
+<th scope="col">Verdict</th>
+<th scope="col"><strong>lowob</strong> score</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Research and briefing agents</td>
+<td>Use it</td>
+<td>4/5</td>
+<td>Web, file and MCP tools are built in; you still own hosting</td>
+</tr>
+<tr>
+<td>Document drafting (RFPs, proposals)</td>
+<td>Use it</td>
+<td>4/5</td>
+<td>Sessions and subagents suit multi-day files</td>
+</tr>
+<tr>
+<td>CRM writes without review</td>
+<td>Not yet</td>
+<td>2/5</td>
+<td>Possible, but permissions and audit are yours to build</td>
+</tr>
+<tr>
+<td>Customer-facing chat at scale</td>
+<td>Consider Managed Agents or a client SDK</td>
+<td>2/5</td>
+<td>One subprocess per session is heavy for high concurrency</td>
+</tr>
+<tr>
+<td>Teams wanting model choice</td>
+<td>Look elsewhere</td>
+<td>1/5</td>
+<td>Claude-only by design</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Overall: 4/5 for internal GTM agents.</strong> It loses a point on production readiness, because state, scaling and multi-tenant isolation are left to you.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Pick one internal workflow whose output is a file, like the research brief.</li>
+<li>Install the SDK, set <code>max_turns</code>, <code>max_budget_usd</code> and an empty <code>settingSources</code> on day one.</li>
+<li>Allow read tools only. Add write tools one at a time, behind a hook that logs each call.</li>
+<li>Run 50 tasks and compare real cost from the Console against the SDK's estimate.</li>
+<li>Decide by week two: keep self-hosting, or move the workflow to Managed Agents.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is the Claude Agent SDK?</h3><p>
+A Python and TypeScript library from Anthropic that gives your own application the agent loop, built-in tools, permissions, sessions and hooks that power Claude Code. You write the task and the guardrails; the SDK runs the loop.</p><h3>Is the Claude Agent SDK free?</h3><p>
+The library itself costs nothing to install. You pay for the model tokens it uses at Claude API rates, plus any paid tools such as web search, plus your own hosting. Anthropic's docs put a minimal container at roughly $0.05 an hour and say tokens usually dominate.</p><h3>What's the difference between the Claude Agent SDK and the Claude API?</h3><p>
+With the Client SDK you call the API directly and write the tool loop yourself. The Agent SDK ships the loop, file and shell tools, context management and permissions, so you start from a working agent instead of a chat call.</p><h3>Is the Claude Agent SDK the same as the Claude Code SDK?</h3><p>
+Yes. Anthropic renamed the Claude Code SDK to the Claude Agent SDK. The packages changed from @anthropic-ai/claude-code to @anthropic-ai/claude-agent-sdk, and from claude-code-sdk to claude-agent-sdk in Python.</p><h3>Can I use my Claude.ai subscription to power an Agent SDK product?</h3><p>
+No, not unless Anthropic has approved it. The docs say third-party products built on the SDK shouldn't offer claude.ai login or rate limits, and should use API key authentication instead.</p><h3>Does the Claude Agent SDK work with MCP servers?</h3><p>
+Yes. It connects to MCP servers over stdio, HTTP or SSE, and you can define in-process tools in your own code. MCP tools need explicit permission, usually granted with allowedTools.</p><h3>Can I run the Claude Agent SDK on Bedrock or Google Cloud?</h3><p>
+Yes. The quickstart lists Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform and Microsoft Foundry, each switched on with an environment variable and that cloud's credentials.</p><h3>When should I not use the Claude Agent SDK?</h3><p>
+When you need a model-agnostic framework, when your agent is a single API call with one tool, or when you don't want to run long-lived processes. In those cases a client SDK, another framework or Anthropic's hosted Managed Agents may fit better.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Build the account research brief agent this week with a 20-turn cap and a $1 budget per run. Then read how it fits into a <a href="/research/claude-gtm-operating-system/">Claude GTM operating system</a> and compare it against the field in <a href="/research/agent-sdks-compared/">agent SDKs compared</a>.</p></section></section>
+
+
+
+
+
+
+
+
+
+
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>2026-11-28: Edited and fact-checked before launch: confirmed token prices, hosting, cost-tracking, quickstart and MCP details against Anthropic's docs; corrected Managed Agents' zero data retention status (eligible when self-hosted); added that acceptEdits doesn't approve MCP tools; updated the OpenAI Agents SDK row for its sandbox agents; added visual direction.</li>
+</ul>
+<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/overview">Claude Code docs: Agent SDK overview</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/quickstart">Claude Code docs: Agent SDK quickstart</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/migration-guide">Claude Code docs: Migrate to Claude Agent SDK</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/hosting">Claude Code docs: Hosting the Agent SDK</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/cost-tracking">Claude Code docs: Track cost and usage</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/mcp">Claude Code docs: Connect to external tools with MCP</a></li>
+<li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude Platform docs: Pricing</a></li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/overview">Claude Platform docs: Managed Agents overview</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/">OpenAI Agents SDK documentation</a></li>
+<li><a href="https://adk.dev/">Google Agent Development Kit (ADK) documentation</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section>
+
+
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-the-claude-agent-sdk">What is the Claude Agent SDK?</a></li><li><a href="#how-does-it-compare-to-anthropics-other-options">How does it compare to Anthropic's other options?</a></li><li><a href="#how-do-you-set-it-up">How do you set it up?</a></li><li><a href="#three-commercial-workflows-it-fits">Three commercial workflows it fits</a></li><li><a href="#what-does-it-cost-to-run">What does it cost to run?</a></li><li><a href="#where-you-still-need-your-own-plumbing">Where you still need your own plumbing</a></li><li><a href="#how-does-it-compare-with-other-agent-sdks">How does it compare with other agent SDKs?</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#our-verdict-by-use-case">Our verdict, by use case</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=4"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>
