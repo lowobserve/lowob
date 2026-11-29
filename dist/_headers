@@ -1,6 +1,3 @@
-/*
-  X-Robots-Tag: noindex, nofollow, noarchive
-
 # Keep machine-readable duplicates accessible, but index the canonical HTML.
 /research/*/index.md
   X-Robots-Tag: noindex
