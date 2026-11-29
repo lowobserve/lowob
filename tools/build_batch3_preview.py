@@ -121,7 +121,7 @@ def outlook(dist, pages, tags):
         meta["content"] = description
     doc.select_one(".research-hero > p").string = "Sixteen market outlooks by Chris Wells. Each gives a forecast for 2027 and the evidence that would change it."
     doc.select_one("#preview-library-status").string = f"Showing {len(existing)} Outlook articles."
-    doc.select_one('link[href^="/assets/handoff-review.css"]')["href"] = "/assets/handoff-review.css?v=batch3-20261129"
+    doc.select_one('link[href^="/assets/handoff-review.css"]')["href"] = "/assets/handoff-review.css?v=batch3-controls-20261129"
     doc.select_one('script[src^="/assets/research-library.js"]')["src"] = "/assets/research-library.js?v=marketing-series-20261129"
     path.write_text(doc.decode())
 

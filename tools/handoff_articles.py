@@ -705,7 +705,7 @@ def render_article(site, dist, page, template, titles, live_dates, additions, im
     set_head(doc, page, schema)
     if page.get("batch3"):
         doc.select_one('meta[name="robots"]')["content"] = "noindex, nofollow, noarchive"
-        doc.select_one('link[href^="/assets/handoff-review.css"]')["href"] = "/assets/handoff-review.css?v=batch3-20261129"
+        doc.select_one('link[href^="/assets/handoff-review.css"]')["href"] = "/assets/handoff-review.css?v=batch3-controls-20261129"
         doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/lowob-actions.css?v=20261129"))
         if cta := page["meta"].get("cta"):
             href = urlsplit(cta["url"]).path
