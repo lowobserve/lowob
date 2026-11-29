@@ -1,0 +1,39 @@
+# Ant International Launches Settlement Protocol Linking Tokenized Deposits and Money Market Funds
+
+Source: https://lowob.com/news/ant-whale-treasury-settlement/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Event: 2026-11-19
+Function: Distribution
+Research checked: 2026-11-29
+
+> Summary: Ant's Whale Orchestration Protocol, built under MAS BLOOM, settles tokenized deposits against tokenized money market funds. Pilots ran with DBS and Franklin Templeton.
+
+**IN SHORT:** Ant International launched the Whale Orchestration Protocol on its WhaleRTP platform under Singapore's MAS BLOOM initiative, with pilot transactions alongside DBS and Franklin Templeton.
+
+## What happened
+
+On November 19, Ant International announced the Whale Orchestration Protocol, an upgrade to its WhaleRTP wholesale settlement platform developed under the Monetary Authority of Singapore's BLOOM initiative. It enables delivery-versus-payment settlement between tokenized deposits and tokenized money market funds. Ant said it completed pilot transactions with DBS and Franklin Templeton, which integrated DBS Treasury Tokens and Franklin Templeton's tokenized fund solution, and the three released a whitepaper on the framework.
+
+## Why it matters
+
+Moving an instruction instantly isn't the same as having usable money. The underlying fund still has its own dealing and redemption terms. Treasury teams care whether they can free the right balance in time to meet a payment. If an instruction completes in 15 minutes but cash is usable the next morning, both times belong in the pitch.
+
+## What we'd do
+
+1. Test a routine bank-to-fund move and a redemption that must fund a payment on deadline.
+2. Agree where the clock starts and what counts as done, and run a case after the cutoff.
+3. List the fund operator, deposit bank and interface owner separately, with who resolves mismatches.
+
+## If you already know this
+
+The pilots show an integration among named participants. Confirm each asset, counterparty and operating window before quoting the workflow to a customer.
+
+Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
+
+## Sources
+
+- [Ant International announcement via The Asian Banker](https://www.theasianbanker.com/press-releases/ant-international-launches-whale-orchestration-protocol-under-mas-bloom-initiative-to-connect-tokenised-money-market-funds-and-tokenised-deposits)
+- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+
+*Written by Chris Wells for **lowob** News Desk.*

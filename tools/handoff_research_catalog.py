@@ -40,6 +40,15 @@ ARROW = ('<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fil
 
 
 def tags_for(page, previous=()):
+    if page.get("batch3"):
+        meta = page["meta"]
+        subjects = [meta.get("hub"), *meta.get("tags", [])]
+        terms = " ".join([page["title"], meta.get("groundControlMarket", ""), *filter(None, subjects)])
+        markets = {"AI": r"\b(?:ai|agents?|llm)\b", "Crypto": r"\b(?:crypto|web3|stablecoins?|tokenized)\b",
+                   "Fintech": r"\b(?:fintech|bank|payments?|stablecoins?)\b",
+                   "Media": r"\b(?:media|ads|advertising|publisher|creators?)\b"}
+        return list(dict.fromkeys([page["function"], *[m for m, pattern in markets.items() if re.search(pattern, terms, re.I)],
+                                   *["topic:" + t for t in subjects if t]]))
     topics = tuple("topic:" + name for name in HUB_TOPICS.get(page["meta"].get("hub"), ()))
     slug = page["slug"]
     headline = page["title"].lower()
@@ -152,6 +161,7 @@ def update_research(dist, articles, topic_path):
         text = re.sub(r'<div[^>]+id="library-all"[^>]*>', lambda m: m[0] + new_markup, text, count=1)
     tags_used = {tag for tags in shelves.values() for tag in ("topic:" + name for name in tags)}
     tags_used.update(t for tags in tags_by_route.values() for t in tags)
+    tags_used.update(t for card in known.values() for t in card["data-tags"].split("|"))
     controls = library_filters(str(library), tags_used)
     text = re.sub(r'<select\b[^>]*id="preview-library-topic"[^>]*>[\s\S]*?</select>', lambda m: controls, text, count=1)
     text = re.sub(r'<script>\s*\(\(\) => \{\s*const root=document.querySelector\(\'.preview-research-library\'\);[\s\S]*?</script>',

@@ -1643,5 +1643,568 @@
   "stablecoins-2027-genius-act": [
     "Crypto and fintech",
     "AI governance and regulation"
+  ],
+  "1000-dollar-media-test": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "30-day-commercial-scorecard": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "account-research-automation-operating-cost": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "agency-project-margin-stack": [
+    "Commercial strategy and services",
+    "Stack design",
+    "Service operations",
+    "Project economics"
+  ],
+  "agent-account-record-exception-handoff": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "agent-governance-mixed-vendor-pilot": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "agent-task-escalation-threshold": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "ai-buying-committee-cost-per-task": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "ai-community-web3-contribution-lessons": [
+    "AI and commercial operations",
+    "Community",
+    "Product feedback"
+  ],
+  "ai-licensing-pilot-commercial-contract": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "ai-licensing-sample-pack": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "ai-licensing-third-party-material-inventory": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "ai-sales-research-correction-loop": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "aws-marketplace-first-private-offer": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Cloud marketplaces"
+  ],
+  "b2b-pitch-treasury-tokenization": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "bank-app-payment-acceptance-pilot": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "buying-media-around-a-launch": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "cfo-questions-tokenized-cash": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "choose-next-20-commercial-accounts": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "choose-product-first-paid-campaign": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "choose-skus-shopping-test": [
+    "Ecommerce and retail",
+    "Product feeds",
+    "Conversion"
+  ],
+  "client-knowledge-stack-before-ai-search": [
+    "Commercial strategy and services",
+    "Stack design",
+    "Service operations",
+    "Knowledge governance"
+  ],
+  "collective-vs-direct-ai-licensing": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "community-feedback-creative-research": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "creative-refresh-calendar-small-catalog": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "creator-asset-licensed-paid-performance": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "creator-paid-usage-agreement-brief": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "creator-recurring-distribution-renewal": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "custodian-onboarding-first-report": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "demo-request-routing-hubspot-salesforce": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Lead routing"
+  ],
+  "distribution-diagnostic-independent-brand": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "ecommerce-channel-reporting-stockout": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "ecommerce-cross-market-test": [
+    "Ecommerce and retail",
+    "Route to market",
+    "Commerce"
+  ],
+  "ecommerce-order-level-margin-stack": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Order contribution"
+  ],
+  "ecommerce-product-page-diagnostic": [
+    "Ecommerce and retail",
+    "Product feeds",
+    "Conversion"
+  ],
+  "ecommerce-repeat-orders-klaviyo-vs-sales": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Lifecycle marketing"
+  ],
+  "ecommerce-returns-stack-exchanges-refunds": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Returns"
+  ],
+  "ecommerce-second-market-stack": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "International commerce"
+  ],
+  "ecommerce-variants-product-feeds": [
+    "Ecommerce and retail",
+    "Product feeds",
+    "Conversion"
+  ],
+  "event-sponsor-lead-capture-crm-workflow": [
+    "Commercial strategy and services",
+    "Stack design",
+    "Service operations",
+    "Event operations"
+  ],
+  "feed-diagnostics-media-plan": [
+    "Ecommerce and retail",
+    "Product feeds",
+    "Conversion"
+  ],
+  "field-services-inquiry-to-dispatch-stack": [
+    "Commercial strategy and services",
+    "Stack design",
+    "Service operations",
+    "Field services"
+  ],
+  "fintech-api-sandbox-to-paid-pilot": [
+    "Fintech and digital assets",
+    "Developer tooling",
+    "Pilot design",
+    "Developer platforms"
+  ],
+  "first-month-creator-pilot-ecommerce": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "first-order-contribution-calculator": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "founder-led-product-ad": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "gifting-creative-without-discounts": [
+    "Ecommerce and retail",
+    "Route to market",
+    "Commerce"
+  ],
+  "google-shopping-readiness-ecommerce": [
+    "Ecommerce and retail",
+    "Product feeds",
+    "Conversion"
+  ],
+  "high-roas-negative-contribution": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "it-revenue-ai-workflow-signoff": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "managed-media-fees-checklist": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "marketplace-seller-onboarding-build-vs-buy": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Seller onboarding"
+  ],
+  "marketplace-versus-direct-small-catalog": [
+    "Ecommerce and retail",
+    "Route to market",
+    "Commerce"
+  ],
+  "measure-brand-event-commerce-campaign": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "move-campaign-to-new-platform": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "multi-location-inquiry-to-booking-crm": [
+    "Commercial strategy and services",
+    "Stack design",
+    "Service operations",
+    "Appointment booking"
+  ],
+  "multichannel-inventory-source-of-truth": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Inventory"
+  ],
+  "niche-newsletter-audience-fit-test": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "one-product-one-audience-launch-sequence": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "package-media-execution-commercial-strategy": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "paid-social-shopping-reconciliation": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "partner-pipeline-signed-experiments": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "pick-sales-workflow-agent-pilot": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "pim-vs-edi-retail-readiness": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "EDI and PIM"
+  ],
+  "post-purchase-survey-attribution": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "price-live-retrieval-feed": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "product-edit-cultural-moment": [
+    "Ecommerce and retail",
+    "Route to market",
+    "Commerce"
+  ],
+  "product-level-paid-media-agency-brief": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "product-usage-signals-enterprise-sales": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Product-led sales"
+  ],
+  "publisher-correction-retraction-feed": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "publisher-distribution-ai-license-rights-map": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "publisher-paid-newsletter-paywall-access-stack": [
+    "Media and distribution",
+    "Publishing",
+    "Monetization",
+    "Paid publishing"
+  ],
+  "publisher-relationship-ai-answer-referrals": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "publisher-sponsorship-inventory-operations-stack": [
+    "Media and distribution",
+    "Publishing",
+    "Monetization",
+    "Sponsorship operations"
+  ],
+  "recruit-five-customer-advisors": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "referral-test-considered-purchase": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "repeat-purchase-acquisition-budget": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "reporting-licensed-ai-content": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "retail-pos-ecommerce-integration-checklist": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Point of sale"
+  ],
+  "roll-back-ai-workflow-keep-learning": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "saas-services-quote-to-cash-stack": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Quote-to-cash"
+  ],
+  "scope-multilingual-corpus-ai-licensing": [
+    "Media and distribution",
+    "AI licensing",
+    "Publishing"
+  ],
+  "seasonal-shipping-promise-audit": [
+    "Ecommerce and retail",
+    "Product feeds",
+    "Conversion"
+  ],
+  "sell-bank-led-stablecoin-partnership": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "settlement-pilot-launch-status": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "shopify-b2b-vs-wholesale-portal": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Wholesale"
+  ],
+  "shopify-server-side-tracking-decision": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Conversion tracking"
+  ],
+  "small-commerce-holdout-design": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "sponsorship-affiliate-paid-creative-choice": [
+    "Media and distribution",
+    "Audience development",
+    "Partnerships"
+  ],
+  "stablecoin-receivables-single-buyer-pilot": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "stablecoin-settlement-corridor-scorecard": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "startup-sales-to-onboarding-handoff": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Customer onboarding"
+  ],
+  "stop-hold-scale-paid-campaign": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "subscription-platform-migration-checklist": [
+    "Ecommerce and retail",
+    "Stack design",
+    "Ecommerce operations",
+    "Subscriptions"
+  ],
+  "tokenized-collateral-partner-checklist": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "tokenized-fund-distributor-pilot": [
+    "Fintech and digital assets",
+    "Tokenization",
+    "Partnerships"
+  ],
+  "two-week-commercial-diagnostic": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "usage-based-billing-meter-design": [
+    "Startup and SaaS operations",
+    "Stack design",
+    "Sales operations",
+    "Usage-based billing"
+  ],
+  "verify-ecommerce-campaign-events": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "weekly-account-review-crm-call-notes": [
+    "AI and commercial operations",
+    "AI operations",
+    "Sales operations"
+  ],
+  "weekly-creative-test-log": [
+    "Ecommerce and retail",
+    "Paid media",
+    "Campaign planning"
+  ],
+  "weekly-ecommerce-spend-report": [
+    "Ecommerce and retail",
+    "Measurement",
+    "Unit economics"
+  ],
+  "weekly-growth-meeting-decision": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "when-to-add-a-studio-service": [
+    "Commercial strategy and services",
+    "Commercial operations",
+    "Go-to-market"
+  ],
+  "marketing-2027-ai-b2b-software": [
+    "AI"
+  ],
+  "marketing-2027-commercial-systems": [
+    "Enterprise systems"
+  ],
+  "marketing-2027-crypto-web3": [
+    "web3"
+  ],
+  "marketing-2027-ecommerce": [
+    "Marketing"
+  ],
+  "marketing-2027-fintech": [
+    "Fintech"
+  ],
+  "marketing-2027-local-services": [
+    "Local services"
   ]
 }

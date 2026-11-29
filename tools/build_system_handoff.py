@@ -10,9 +10,10 @@ from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 ORIGIN = "https://lowob.com"
-CSS = "/assets/system-handoff.css?v=detail-hero-20261129"
+CSS = "/assets/system-handoff.css?v=system-controls-20261129"
 HEADER_CSS = "/assets/read-cta-parity-20261123.css"
-JS = "/assets/system-handoff.js?v=20261129"
+ACTION_CSS = "/assets/lowob-actions.css?v=20261129"
+JS = "/assets/system-handoff.js?v=system-controls-20261129"
 READ = "/the-read/"
 SYNAPSE = "/system/synapse/"
 FUNCTIONS = {
@@ -49,6 +50,12 @@ def anchor(url, label, cls=None):
     return f'<a{attr} href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
+def action(url, label, *, secondary=False):
+    variant = "secondary" if secondary else "primary"
+    text = escape(label).replace("lowob", '<span class="action-brand">lowob</span>')
+    return f'<a class="system-{variant} lowob-action lowob-action-{variant}" href="{escape(url, quote=True)}"><span>{text}</span></a>'
+
+
 def research_links(items, owner, incoming):
     for title, url in items:
         if (owner[0], owner[1]) not in incoming[local(url)]:
@@ -73,14 +80,24 @@ def tiles(grid, offerings, *, verify_order=False):
                     f'<span>{escape(item["Descriptor"])}</span></a></li>')
 
 
-def style(doc, *, map_script=False):
+def style(doc, *, shell=None, map_script=False):
     current = doc.head.select_one('link[href^="/assets/system-handoff.css"]')
     if current:
         current["href"] = CSS
     else:
         doc.head.append(doc.new_tag("link", rel="stylesheet", href=CSS))
-    if map_script and not doc.body.select_one(f'script[src="{JS}"]'):
-        doc.body.append(doc.new_tag("script", src=JS, defer=""))
+    if shell is not None:
+        for selector in (".topbar", "#site-index"):
+            doc.select_one(selector).replace_with(BeautifulSoup(str(shell.select_one(selector)), "html.parser"))
+        for href in (HEADER_CSS, ACTION_CSS):
+            if not doc.head.select_one(f'link[href="{href}"]'):
+                doc.head.append(doc.new_tag("link", rel="stylesheet", href=href))
+    if map_script:
+        existing = doc.body.select_one('script[src^="/assets/system-handoff.js"]')
+        if existing:
+            existing["src"] = JS
+        else:
+            doc.body.append(doc.new_tag("script", src=JS, defer=""))
 
 
 def timeline(items, *, button, secondary=""):
@@ -88,15 +105,15 @@ def timeline(items, *, button, secondary=""):
                     f'<span>{escape(timing)}</span><p>{escape(summary)}</p></li>'
                     for title, timing, summary in items)
     return (f'<ol class="system-timeline">{steps}</ol><div class="system-actions">'
-            f'{anchor(READ, button, "system-primary signal-button")}{secondary}</div>')
+            f'{action(READ, button)}{secondary}</div>')
 
 
-def overview(dist, data, groups, incoming):
+def overview(dist, data, groups, incoming, shell):
     path = dist / "system/index.html"
     doc = BeautifulSoup(path.read_text(), "html.parser")
     if "system-handoff-overview" not in doc.body["class"]:
         doc.body["class"].append("system-handoff-overview")
-    style(doc, map_script=True)
+    style(doc, shell=shell, map_script=True)
     doc.select_one(".preview-system-header > p").string = data["hero"]
     for tag in doc.head.select('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]'):
         tag["content"] = data["hero"]
@@ -126,7 +143,7 @@ def overview(dist, data, groups, incoming):
     insert_html(doc.select_one("#revenue").insert_after,
                 '<section class="system-wrap system-synapse" id="synapse" aria-labelledby="system-synapse-title">'
                 '<div><h2 id="system-synapse-title">Synapse</h2>'
-                f'<p>{escape(data["synapse"]["descriptor"])}</p></div>{anchor(SYNAPSE, "Explore Synapse ↗")}</section>')
+                f'<p>{escape(data["synapse"]["descriptor"])}</p></div>{action(SYNAPSE, "Explore Synapse ↗", secondary=True)}</section>')
     cta = doc.select_one(".system-read-cta")
     cta["class"] = ["system-read-cta", "system-engagement", "system-wrap"]
     cta.clear()
@@ -140,7 +157,6 @@ def detail_shell(template, route, title, description, function, body):
     doc.body["class"] = ["system-handoff-detail"]
     doc.select_one("main.detail-page")["style"] = f"--signal:{FUNCTIONS[function][0]}"
     style(doc)
-    doc.head.append(doc.new_tag("link", rel="stylesheet", href=HEADER_CSS))
     page_title = f"{title} | lowob SYSTEM"
     doc.title.string = page_title
     for tag in doc.head.select('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]'):
@@ -197,8 +213,8 @@ def service_page(template, title, item, related, incoming):
                   '<span>2–3 weeks</span><p>Identify the commercial bottleneck and agree what to scope.</p></li>'
                   f'<li><h3>Illustrative timeline after The Read</h3><span>{escape(range_text)}</span><ol>{ordered}</ol></li></ol>'
                   f'<p class="system-timing-note">{TIMING_NOTE}</p><div class="system-actions">'
-                  f'{anchor(READ, "Start with The Read", "system-primary signal-button")}'
-                  f'{anchor(SYNAPSE, "Explore Synapse ↗")}</div></section>')
+                  f'{action(READ, "Start with The Read")}'
+                  f'{action(SYNAPSE, "Explore Synapse ↗", secondary=True)}</div></section>')
     pairs = list(related)
     index = next(i for i, (candidate, _) in enumerate(pairs) if candidate == title)
     shortlist = (pairs[index + 1:] + pairs[:index])[:3]
@@ -250,7 +266,7 @@ def synapse_page(template, data, incoming):
                         + '<section class="system-wrap system-examples"><h2>How it connects the four functions</h2>'
                         + f'<div class="system-panels">{examples}</div><p>{anchor(local(operating_url), operating_title)}</p></section>'
                         + '<section class="system-wrap system-engagement"><h2>What an engagement can look like</h2>'
-                        + timeline(timing, button="Start with The Read", secondary=anchor("/system/#synapse", "Back to lowob SYSTEM ↗")) + '</section>')
+                        + timeline(timing, button="Start with The Read", secondary=action("/system/#synapse", "Back to lowob SYSTEM ↗", secondary=True)) + '</section>')
 
 
 def link_from_research(dist, incoming):
@@ -286,9 +302,12 @@ def build(dist, data):
     for title, item in data["services"].items():
         groups[item["route"].split("/")[2].title()].append((title, item))
     assert len(data["services"]) == 39 and list(groups) == list(FUNCTIONS)[:-1]
-    template = (dist / "strategy/index.html").read_text()
+    shell = BeautifulSoup((dist / "index.html").read_text(), "html.parser")
+    template = BeautifulSoup((dist / "strategy/index.html").read_text(), "html.parser")
+    style(template, shell=shell)
+    template = str(template)
     incoming = defaultdict(list)
-    overview(dist, data, groups, incoming)
+    overview(dist, data, groups, incoming, shell)
     for function, pairs in groups.items():
         legacy = dist / function.lower() / "index.html"
         doc = BeautifulSoup(legacy.read_text(), "html.parser")

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What an AI Agent Should Hand Off When a CRM Record Is Wrong</title><link href="https://lowob.com/research/agent-account-record-exception-handoff/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/agent-account-record-exception-handoff/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><link href="/assets/handoff-review.css?v=batch3-20261129" rel="stylesheet"/><meta content="When an agent finds a CRM field that contradicts a signed document, it should flag, not fix. The handoff fields to include, permissions and how to close the loop." name="description"/><meta content="Chris Wells" name="author"/><meta content="What an AI Agent Should Hand Off When a CRM Record Is Wrong" name="twitter:title"/><meta content="When an agent finds a CRM field that contradicts a signed document, it should flag, not fix. The handoff fields to include, permissions and how to close the loop." name="twitter:description"/><meta content="https://lowob.com/research/agent-account-record-exception-handoff/share.png" name="twitter:image"/><meta content="noindex, nofollow, noarchive" name="robots"/><meta content="What an AI Agent Should Hand Off When a CRM Record Is Wrong" property="og:title"/><meta content="When an agent finds a CRM field that contradicts a signed document, it should flag, not fix. The handoff fields to include, permissions and how to close the loop." property="og:description"/><meta content="https://lowob.com/research/agent-account-record-exception-handoff/" property="og:url"/><meta content="https://lowob.com/research/agent-account-record-exception-handoff/share.png" property="og:image"/><meta content="What an AI Agent Should Hand Off When a CRM Record Is Wrong" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What an AI Agent Should Hand Off When a CRM Record Is Wrong", "description": "When an agent finds a CRM field that contradicts a signed document, it should flag, not fix. The handoff fields to include, permissions and how to close the loop.", "url": "https://lowob.com/research/agent-account-record-exception-handoff/", "mainEntityOfPage": "https://lowob.com/research/agent-account-record-exception-handoff/", "inLanguage": "en-US", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "image": "https://lowob.com/research/agent-account-record-exception-handoff/share.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What an AI Agent Should Hand Off When a CRM Record Is Wrong", "item": "https://lowob.com/research/agent-account-record-exception-handoff/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should AI agents update CRM records automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Not during a pilot. Let them flag conflicts and require a person to decide what the record should say."}}, {"@type": "Question", "name": "What makes a useful data-quality alert?", "acceptedAnswer": {"@type": "Answer", "text": "Both conflicting values, where each came from, why it matters and who should resolve it."}}, {"@type": "Question", "name": "What if the reviewer dismisses the alert?", "acceptedAnswer": {"@type": "Answer", "text": "They should record why, so the same exception isn't raised again next week."}}, {"@type": "Question", "name": "How do you measure exception handling?", "acceptedAnswer": {"@type": "Answer", "text": "Share of alerts that led to legitimate fixes, time to resolve, and how often the same issue reappears."}}]}]}</script><link href="/assets/lowob-actions.css?v=20261129" rel="stylesheet"/></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong>lowob SYSTEM</strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong>lowob RESEARCH</strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong>Ground Control</strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong>News Desk</strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>The Read</strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/system/" style="--signal:#a879ff"><i></i>lowob SYSTEM</a><a href="/research/" style="--signal:#23d8ff"><i></i>lowob RESEARCH</a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i>Ground Control</a><a href="/news/" style="--signal:#ff6b35"><i></i>News Desk</a><a href="/the-read/" style="--signal:#39ff14"><i></i>The Read</a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article="" data-handoff-batch="3"><header class="research-article-hero"><h1>What an AI Agent Should Hand Off When a CRM Record Is Wrong</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Research</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">From <a href="/research/"><b>lowob</b> RESEARCH</a> · <span class="handoff-review-tag">Publication pending</span> · Checked <time datetime="2026-11-29">29 Nov 2026</time> · 4-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body">
+<section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>When an AI agent finds a CRM record that contradicts a source document, it should flag the conflict, not fix it.</strong> A good handoff shows both values with their sources and times, the decision affected, the owner who must verify, and the response expected. A human updates the system of record.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> "Data may be inaccurate" creates more work; silently replacing a value can corrupt a forecast. A structured exception gets the right person to the right document quickly, and the next brief should show the confirmed value and why.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example conflict</td>
+<td>CRM renewal June 30 vs amendment July 31</td>
+</tr>
+<tr>
+<td>Handoff fields</td>
+<td>Account and field, evidence, decision affected, owner, response</td>
+</tr>
+<tr>
+<td>Agent permission</td>
+<td>Read and draft exceptions, not modify</td>
+</tr>
+<tr>
+<td>Measure</td>
+<td>Valid fixes, time to resolve, repeat problems</td>
+</tr>
+<tr>
+<td>Close the loop</td>
+<td>Next brief shows the confirmed value and source</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure"><a aria-label="Open full-size figure: Key facts: Example conflict: CRM renewal June 30 vs amendment July 31; Handoff fields: Account and field, evidence, decision affected, owner, response; Agent permission: Read and draft exceptions, not modify" href="/assets/research/batch-3/agent-account-record-exception-handoff.png"><svg aria-label="Key facts: Example conflict: CRM renewal June 30 vs amendment July 31; Handoff fields: Account and field, evidence, decision affected, owner, response; Agent permission: Read and draft exceptions, not modify" height="560" role="img" viewbox="0 0 1200 560" width="1200" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0e1110" height="100%" width="100%"></rect>
+<rect fill="#131615" height="480" stroke="#3a3f3c" width="1120" x="40" y="40"></rect>
+<text fill="#aaaaaa" font-family="Instrument Sans, Arial, sans-serif" font-size="18" x="80" y="96"><tspan fill="#f2f3ef" font-family="Instrument Sans SemiBold, Arial, sans-serif" font-weight="600">lowob</tspan> research</text>
+<text fill="#f2f3ef" font-family="Arial, Liberation Sans, sans-serif" font-size="38" font-weight="700" x="80" y="150">What an AI Agent Should Hand Off When a CRM</text>
+<text fill="#f2f3ef" font-family="Arial, Liberation Sans, sans-serif" font-size="38" font-weight="700" x="80" y="198">Record Is Wrong</text>
+<rect fill="#5b625e" height="2" width="242" x="80" y="330"></rect>
+<text fill="#f2f3ef" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-size="21" font-weight="600" x="80" y="368">Example conflict</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="80" y="400">CRM renewal June 30 vs</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="80" y="424">amendment July 31</text>
+<rect fill="#5b625e" height="2" width="242" x="346" y="330"></rect>
+<text fill="#f2f3ef" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-size="21" font-weight="600" x="346" y="368">Handoff fields</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="346" y="400">Account and field,</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="346" y="424">evidence, decision</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="346" y="448">affected, owner,</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="346" y="472">response</text>
+<rect fill="#5b625e" height="2" width="242" x="612" y="330"></rect>
+<text fill="#f2f3ef" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-size="21" font-weight="600" x="612" y="368">Agent permission</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="612" y="400">Read and draft</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="612" y="424">exceptions, not modify</text>
+<rect fill="#c8f08f" height="2" width="242" x="878" y="330"></rect>
+<text fill="#c8f08f" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-size="21" font-weight="600" x="878" y="368">Measure</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="878" y="400">Valid fixes, time to</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="878" y="424">resolve, repeat</text>
+<text fill="#aeb4af" font-family="Arial, Liberation Sans, sans-serif" font-size="18" x="878" y="448">problems</text>
+</svg></a></figure>
+<h2 id="how-should-an-agent-report-bad-data-in-the-crm">How should an agent report bad data in the CRM?</h2>
+<p>A CRM field and a signed document disagree. The useful thing an agent can do is shorten the time between noticing it and someone resolving it. An alert that says "data may be inaccurate" creates a second research task. An alert that replaces the value can send the wrong information into a forecast. There's a better handoff between the two.</p>
+<p>Say a draft brief finds a June 30 renewal date in the CRM and July 31 on the amendment attached to the account. Show both dates, their source references and times, and why the difference matters. Flag any downstream decision that depends on the date. Route it to the person who owns the field, with a practical deadline if there's an upcoming review.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Handoff field</th>
+<th scope="col">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Account and field</td>
+<td>Acme Supply · renewal date</td>
+</tr>
+<tr>
+<td>Conflicting evidence</td>
+<td>CRM: June 30 · uploaded amendment: July 31</td>
+</tr>
+<tr>
+<td>Decision affected</td>
+<td>July forecast and timing of procurement outreach</td>
+</tr>
+<tr>
+<td>Owner</td>
+<td>Account owner verifies the operative document and updates the system</td>
+</tr>
+<tr>
+<td>Expected response</td>
+<td>Confirmed date, source reference and correction timestamp</td>
+</tr>
+</tbody>
+</table></div>
+<p>Set the handoff boundary before launch. Keep ambiguous, expired or inaccessible evidence visibly unresolved. Separate an agent's ability to read a record from permission to modify it. During a pilot, we'd let the agent create a draft exception and require a human to decide what the CRM should say. Then measure how many exceptions led to legitimate fixes, how long they took and how often the same problem reappeared.</p>
+<p>Close the loop in the next brief. It should show the corrected value and the reference used to confirm it. If a reviewer dismissed the alert, they should be able to say why. Otherwise the workflow will recreate the same uncertainty every week with a more polished explanation.</p>
+<h2 id="give-the-operator-a-reproducible-exception">Give the operator a reproducible exception</h2>
+<p>A June-to-July renewal disagreement is only useful if the owner knows which two records differ and which decision depends on them. Require the person who resolves the conflict to record the accepted evidence and effective date.</p>
+<p>Test that the assistant flags the dispute without changing the system of record. Confirm the next brief reflects the approved value and preserves the reason for the change.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Separate the agent's permission to read records from permission to change them.</li>
+<li>Define the exception format: field, both values with sources, decision affected, owner, deadline.</li>
+<li>Route each exception to the field's owner, not a general queue.</li>
+<li>Require the resolver to record the accepted evidence and effective date.</li>
+<li>Track how many exceptions led to real fixes and how often the same problem returns.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>Should AI agents update CRM records automatically?</h3><p>
+Not during a pilot. Let them flag conflicts and require a person to decide what the record should say.</p><h3>What makes a useful data-quality alert?</h3><p>
+Both conflicting values, where each came from, why it matters and who should resolve it.</p><h3>What if the reviewer dismisses the alert?</h3><p>
+They should record why, so the same exception isn't raised again next week.</p><h3>How do you measure exception handling?</h3><p>
+Share of alerts that led to legitimate fixes, time to resolve, and how often the same issue reappears.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Find one field in your CRM that sales and finance often disagree on. Write the exception format for it before any agent touches it.</p><p>Related: <a href="/research/the-commercial-operating-rhythm/">The commercial operating rhythm</a></p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf">NIST Generative AI Risk Management Profile</a></li>
+</ul><p><em>Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+<p class="handoff-end-action"><a class="lowob-action lowob-action-primary" href="/the-read/">Review my revenue workflow</a></p></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-should-an-agent-report-bad-data-in-the-crm">How should an agent report bad data in the CRM?</a></li><li><a href="#give-the-operator-a-reproducible-exception">Give the operator a reproducible exception</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related reading</h3><a class="toc-featured-link" href="/research/the-commercial-operating-rhythm/"><span class="toc-featured-title">The Commercial Operating Rhythm: Weekly, Monthly, Quarterly</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/news/">News Desk</a><a href="/research/ground-control/">Ground Control</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=menu-focus-20261129"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

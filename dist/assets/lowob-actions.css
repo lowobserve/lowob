@@ -1,0 +1,36 @@
+/* The two action styles used together in the homepage hero. */
+a.lowob-action {
+  --button-signal: var(--lime, #39ff14);
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--button-signal);
+  color: #080808;
+  font: 400 12px/1.5 var(--mono);
+  letter-spacing: .06em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform .22s ease, box-shadow .24s ease;
+}
+a.lowob-action-secondary {
+  border-color: var(--button-signal);
+  background: #080808;
+  color: #f7f7f4;
+}
+.lowob-action .action-brand { text-transform: none; }
+a.lowob-action:is(:hover, :focus-visible) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px #0006, 0 0 22px #39ff1445;
+}
+a.lowob-action:focus-visible { outline: 2px solid #f7f7f4; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  a.lowob-action { transition: none; }
+  a.lowob-action:is(:hover, :focus-visible) { transform: none; }
+}

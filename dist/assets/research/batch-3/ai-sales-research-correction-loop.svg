@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="How to Build a Correction Loop Into AI Sales Research">
+<rect width="100%" height="100%" fill="#0e1110"/>
+<rect x="40" y="40" width="1120" height="480" fill="#131615" stroke="#3a3f3c"/>
+<text x="80" y="96" font-family="Instrument Sans, Arial, sans-serif" font-size="18" fill="#aaaaaa"><tspan font-family="Instrument Sans SemiBold, Arial, sans-serif" font-weight="600" fill="#f2f3ef">lowob</tspan> research</text>
+<text x="80" y="150" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="38" fill="#f2f3ef">How to Build a Correction Loop Into AI Sales</text>
+<text x="80" y="198" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="38" fill="#f2f3ef">Research</text>
+<rect x="80" y="330" width="242" height="2" fill="#5b625e"/>
+<text x="80" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">Common causes</text>
+<text x="80" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">Stale sources, entity</text>
+<text x="80" y="424" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">mix-ups, date</text>
+<text x="80" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">misreads, unsupported</text>
+<text x="80" y="472" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">inference</text>
+<rect x="346" y="330" width="242" height="2" fill="#5b625e"/>
+<text x="346" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">Start with</text>
+<text x="346" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">Ten recent</text>
+<text x="346" y="424" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">corrections, grouped</text>
+<rect x="612" y="330" width="242" height="2" fill="#5b625e"/>
+<text x="612" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">Regression set</text>
+<text x="612" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">Two failed examples</text>
+<text x="612" y="424" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">per cause, plus good</text>
+<text x="612" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">cases</text>
+<rect x="878" y="330" width="242" height="2" fill="#c8f08f"/>
+<text x="878" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#c8f08f">Record</text>
+<text x="878" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">Date, rule change,</text>
+<text x="878" y="424" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">before and after</text>
+</svg>

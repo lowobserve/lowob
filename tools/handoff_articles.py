@@ -233,6 +233,14 @@ def add_figures(doc, dist, page, comment):
                 fig.append(caption)
             fig.insert(0, img.extract())
             holder.replace_with(fig)
+        if page["meta"].get("figure") and img["src"].startswith("/assets/research/batch-3/"):
+            target = dist / img["src"].lstrip("/")
+            svg = soup(target.read_text()).svg
+            svg["aria-label"] = img["alt"]
+            link = doc.new_tag("a", href="/" + target.with_suffix(".png").relative_to(dist).as_posix(),
+                               attrs={"aria-label": "Open full-size figure: " + img["alt"]})
+            img.replace_with(link)
+            link.append(svg)
 
     if page["slug"] == "what-is-a-quarterly-business-review":
         comment += '\nqbr-60-minute-agenda.svg. ' + next(
@@ -524,6 +532,14 @@ def first_score(value):
 
 
 def set_schema(doc, page, comment, additions):
+    if isinstance(page["schema"], dict) and "@graph" in page["schema"]:
+        graph = page["schema"]
+        article = next(node for node in graph["@graph"] if node["@type"] in ("Article", "NewsArticle"))
+        for name in ("datePublished", "dateModified"):
+            if not article.get(name):
+                article.pop(name, None)
+        article["image"] = ORIGIN + page["image"]
+        return [graph]
     author = {"@type": "Person", "name": "Chris Wells", "url": ORIGIN + "/about/#chris"}
     publisher = {"@type": "Organization", "name": "lowob", "url": ORIGIN + "/"}
     c = {"@context": "https://schema.org"}
@@ -607,7 +623,7 @@ def set_meta(doc, key, value, prop=False):
 
 
 def set_head(doc, page, schema):
-    doc.title.string = brand(page["meta"].get("seoTitle") or page["title"])
+    doc.title.string = brand(page.get("browser_title") or page["meta"].get("seoTitle") or page["title"])
     doc.select_one('link[rel="canonical"]')["href"] = page["url"]
     for meta, value in {
         "description": page["description"], "author": "Chris Wells", "twitter:title": doc.title.string,
@@ -627,12 +643,16 @@ def set_head(doc, page, schema):
         node = doc.new_tag("script", type="application/ld+json")
         node.string = brand(json.dumps(item, ensure_ascii=False)).replace("<", "\\u003c")
         doc.head.append(node)
-    doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/handoff-review.css?v=citation-wrap-20261129"))
-    doc.body.append(doc.new_tag("script", src="/assets/handoff-article.js", defer=""))
+    if not doc.head.select_one('link[href^="/assets/handoff-review.css"]'):
+        doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/handoff-review.css?v=citation-wrap-20261129"))
+    if not doc.body.select_one('script[src="/assets/handoff-article.js"]'):
+        doc.body.append(doc.new_tag("script", src="/assets/handoff-article.js", defer=""))
 
 
 def social_image(dist, page, img_alts):
     slug = page["slug"]
+    if page.get("image"):
+        return
     if page["group"] == "Outlook 2027":
         page["image"] = f"/assets/social/{slug}.png"
         page["image_alt"] = img_alts.get(page["image"], page["title"])
@@ -646,6 +666,8 @@ def social_image(dist, page, img_alts):
 
 def related_links(article, page, titles, doc):
     for href in page["meta"].get("related", []):
+        if href.startswith(ORIGIN + "/"):
+            href = urlsplit(href).path
         title = titles.get(href)
         if title:
             yield f'<a class="toc-featured-link" href="{escape(href)}"><span class="toc-featured-title">{escape(title)}</span></a>'
@@ -681,10 +703,23 @@ def render_article(site, dist, page, template, titles, live_dates, additions, im
     social_image(dist, page, image_alts)
     schema = set_schema(body, page, comments, additions)
     set_head(doc, page, schema)
+    if page.get("batch3"):
+        doc.select_one('meta[name="robots"]')["content"] = "noindex, nofollow, noarchive"
+        doc.select_one('link[href^="/assets/handoff-review.css"]')["href"] = "/assets/handoff-review.css?v=batch3-20261129"
+        doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/lowob-actions.css?v=20261129"))
+        if cta := page["meta"].get("cta"):
+            href = urlsplit(cta["url"]).path
+            link = doc.new_tag("a", href=href, attrs={"class": "lowob-action lowob-action-primary"})
+            link.string = cta["label"]
+            block = doc.new_tag("p", attrs={"class": "handoff-end-action"})
+            block.append(link)
+            body.append(block)
     article = doc.select_one(".research-article")
     if "bo-article" not in article["class"]:
         article["class"].append("bo-article")
     article["data-handoff-article"] = ""
+    if page.get("batch3"):
+        article["data-handoff-batch"] = "3"
     article.find("h1").string = page["title"]
 
     words = len(re.findall(r"\b[^\W_]+\b", body.get_text(" ", strip=True)))
@@ -698,6 +733,9 @@ def render_article(site, dist, page, template, titles, live_dates, additions, im
     if event:
         day = date.fromisoformat(str(event))
         stamp += f' · Event <time datetime="{day}">{day.strftime("%-d %B %Y")}</time>'
+    if page.get("batch3"):
+        checked = date.fromisoformat(str(page["meta"].get("checked") or page["meta"]["dataAsOf"]))
+        stamp += f' · Checked <time datetime="{checked}">{checked:%-d %b %Y}</time>'
     meta = (f'<p class="bo-series"><span>{escape(label)}</span>{rubrics[page["kind"]]}</p>'
             '<span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span>'
             f'<span class="byline-from">From {rubrics[page["kind"]]} · {stamp} · {max(1, round(words / 220))}-minute read'

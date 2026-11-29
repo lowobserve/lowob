@@ -28,7 +28,7 @@ def article_title(dist, slug):
     p = dist / 'research' / slug / 'index.html'
     if not p.exists(): raise SystemExit(f'news.json links a missing article: {slug}')
     m = re.search(r'<h1[^>]*>(.*?)</h1>', p.read_text(), re.S)
-    return re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else slug
+    return html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip() if m else slug
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--dist', default='dist'); ap.add_argument('--data', required=True)
@@ -105,7 +105,7 @@ def main():
     if 'assets/news.css' not in h: h = h.replace('</head>', css + '</head>', 1)
     else: h = re.sub(r'<link rel="stylesheet" href="/assets/news\.css[^"]*">', css, h)
     lis = ''.join(f'<li><a href="{story_href(it)}"><time datetime="{it["date"]}">{short(it["date"])} · {E(it["kind"])}</time><span><strong>{E(it["headline"])}</strong><em>{E(it["source"])}</em></span></a></li>' for it in items[:5])
-    strip = (f'<!--news-strip--><section class="news-strip" aria-labelledby="home-news-title"><div class="news-strip-head"><div><span><strong>lowob</strong> NEWS DESK</span>'
+    strip = (f'<!--news-strip--><section class="news-strip" aria-labelledby="home-news-title"><div class="news-strip-head"><div><span><a class="news-strip-home-link" href="/news/"><strong>lowob</strong> NEWS DESK</a></span>'
              f'<h2 id="home-news-title">What changed this month.</h2><time datetime="{data["updated"]}">Updated {human(data["updated"])}</time></div><a href="/news/">All news and what it means</a></div><ol>{lis}</ol></section><!--/news-strip-->')
     anchor = '<section class="research-band'
     if anchor not in h: raise SystemExit('homepage research band not found')

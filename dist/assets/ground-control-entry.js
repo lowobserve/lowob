@@ -17,19 +17,21 @@
     }
   }
 
-  const form = document.querySelector("#gc-beta-form");
+  const form = document.querySelector("#gc-beta-form, #gc-form");
   if (form?.hasAttribute("data-staging-preview")) {
     form.addEventListener("submit", (event) => {
       event.preventDefault();
-      const status = document.querySelector("#gc-beta-status");
+      const status = form.querySelector("[role=status]");
       const picked = new FormData(form).get("markets_selected");
       if (!status) return;
       const count = picked ? String(picked).split(",").length : 0;
-      const calendar = form.closest(".gc27").querySelector(".gc27-board-links a[download]").cloneNode(true);
+      const calendar = document.createElement("a");
+      calendar.href = "/assets/ics/ground-control-2027.ics";
+      calendar.download = "ground-control-2027.ics";
       calendar.textContent = "Download your calendar";
       const result = count
         ? `Preview selection confirmed for ${count} ${count === 1 ? "market" : "markets"}.`
-        : "Preview selection confirmed for the full forecast.";
+        : "Preview signup confirmed for the 2027 package.";
       status.replaceChildren(result + " ", calendar);
     });
     return;
@@ -56,7 +58,7 @@
       if (!response.ok) throw new Error("Beta signup failed");
       sent = true;
       form.reset();
-      status.textContent = "Thanks. You’ll receive the 2027 forecast first.";
+      status.textContent = "You’re in. Issue 01 and your 2027 package are on the way.";
       status.classList.add("success");
       button.textContent = "Joined";
     } catch {

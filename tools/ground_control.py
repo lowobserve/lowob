@@ -379,7 +379,19 @@ def main():
             if 'assets/ground-control.css' not in t: t = t.replace('</head>', '<link rel="stylesheet" href="/assets/ground-control.css?v=' + today.isoformat().replace('-', '') + '"></head>', 1)
         p.write_text(t)
 
-    # ---------- research portal navigation: Library · Ground Control (beta) · News Desk on every portal page
+    portal_navigation(dist, today)
+
+    # ---------- sitemap
+    sm = dist / 'sitemap.xml'; s = sm.read_text()
+    s = re.sub(r'\s*<url><loc>https://lowob\.com/research/ground-control/(?:(?:deadlines|events|regulation|directory)/)?</loc>(<lastmod>[^<]*</lastmod>)?</url>', '', s)
+    pages = [BASE, f'{BASE}events/', f'{BASE}regulation/', f'{BASE}directory/'] + ([f'{BASE}deadlines/'] if idx_dead else [])
+    s = s.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{p}</loc><lastmod>{today.isoformat()}</lastmod></url>\n' for p in pages) + '</urlset>')
+    sm.write_text(s)
+    print(f'ground control: {len(upcoming)} upcoming + {len(closed)} closed gates, {len(dl["rolling"])} always open, {len(ev_up)} events, {len(regs)} regulatory dates, '
+          f'{len(entities)} directory entries, listing box on {nlist} ranked lists; deadlines page {"indexed" if idx_dead else "noindex until re-verified"} ({len(fresh_ok)}/{len(fresh_window)} fresh)')
+
+
+def portal_navigation(dist, today):
     _hub = (dist / 'research' / 'index.html').read_text()
     nart = len(re.findall(r'<a class="research-card"[^>]*data-library-card', _hub[_hub.find('id="library-all"'):])) or ''
     def rxnav(cur):
@@ -387,22 +399,15 @@ def main():
         return ('<!--rx-nav--><nav class="rx-nav" aria-label="Research portal">' + ''.join(
             f'<a href="{u}"' + (' aria-current="page"' if u == cur else '') + f'>{n}{x}</a>' for u, n, x in items) + '</nav><!--/rx-nav-->')
     targets = [(dist / 'research' / 'index.html', '/research/'), (dist / 'news' / 'index.html', '/news/')] + \
+              [(dist / 'research/2027-outlook/index.html', '/research/')] + \
               [(q, BASE) for q in (dist / 'research' / 'ground-control').rglob('index.html')]
     for q, cur in targets:
         if not q.exists(): continue
         t = re.sub(r'<!--rx-nav-->.*?<!--/rx-nav-->', '', q.read_text(), flags=re.S)
+        t = re.sub(r'<nav\b(?=[^>]*class="rx-nav")[^>]*>.*?</nav>', '', t, count=1, flags=re.S)
         t = t.replace('<div class="detail-workspace">', '<div class="detail-workspace">' + rxnav(cur), 1)
         if 'assets/ground-control.css' not in t: t = t.replace('</head>', '<link rel="stylesheet" href="/assets/ground-control.css?v=' + today.isoformat().replace('-', '') + '"></head>', 1)
         q.write_text(t)
-
-    # ---------- sitemap
-    sm = dist / 'sitemap.xml'; s = sm.read_text()
-    s = re.sub(r'\s*<url><loc>https://lowob\.com/research/ground-control/[^<]*</loc>(<lastmod>[^<]*</lastmod>)?</url>', '', s)
-    pages = [BASE, f'{BASE}events/', f'{BASE}regulation/', f'{BASE}directory/'] + ([f'{BASE}deadlines/'] if idx_dead else [])
-    s = s.replace('</urlset>', ''.join(f'  <url><loc>{SITE}{p}</loc><lastmod>{today.isoformat()}</lastmod></url>\n' for p in pages) + '</urlset>')
-    sm.write_text(s)
-    print(f'ground control: {len(upcoming)} upcoming + {len(closed)} closed gates, {len(dl["rolling"])} always open, {len(ev_up)} events, {len(regs)} regulatory dates, '
-          f'{len(entities)} directory entries, listing box on {nlist} ranked lists; deadlines page {"indexed" if idx_dead else "noindex until re-verified"} ({len(fresh_ok)}/{len(fresh_window)} fresh)')
 
 
 def listing_box(where, kind='product, program or event'):

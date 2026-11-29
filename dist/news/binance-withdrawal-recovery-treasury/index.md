@@ -1,0 +1,41 @@
+# Binance Says Withdrawal Recovery Is Complete After Its $6.3 Billion Theft. What Treasury Should Check
+
+Source: https://lowob.com/news/binance-withdrawal-recovery-treasury/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Event: 2026-11-26
+Function: Distribution
+Research checked: 2026-11-29
+
+> Summary: Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route, not the exchange-wide status.
+
+**IN SHORT:** Binance said it completed recovery work for withdrawals tied to its October 29 security incident, which Reuters reported as a theft of about $6.3 billion followed by about two days of suspended withdrawals.
+
+## What happened
+
+Binance disclosed a security incident dating to October 29. Reuters reported a theft of about $6.3 billion, followed by about two days of suspended withdrawals. After withdrawals reopened, Binance reported roughly $4.7 billion in net customer outflows as of November 2, a separate measure from the theft. On November 26, Binance said its recovery work was complete and withdrawals were open across nearly all networks, with a small number paused for maintenance unrelated to the hack.
+
+## Why it matters
+
+An exchange-wide recovery notice doesn't tell you whether your asset, network and account route works today. The commercial exposure is the gap between cash you think you have and cash you can use before the next obligation. A marketplace with $500,000 of supplier payouts due Friday and $300,000 in the bank has a $200,000 gap, whatever sits on the exchange.
+
+## What we'd do
+
+1. Confirm your specific asset, network and account route can withdraw today.
+2. Measure time from confirmed withdrawal to usable funds at the destination.
+3. Hold enough liquidity outside the same failure point to cover near-term obligations.
+4. Check that a backup route doesn't depend on the same exchange or off-ramp.
+
+## If you already know this
+
+Recovery of service, customer balances, loss recovery and revised controls each need their own evidence.
+
+Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
+
+## Sources
+
+- [Cointelegraph on the completed recovery](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack)
+- [Binance incident update](https://www.binance.com/en/blog/community/3229153443759566763)
+- [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
+
+*Written by Chris Wells for **lowob** News Desk.*

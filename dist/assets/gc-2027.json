@@ -1,168 +1,218 @@
 {
-  "verified": "2026-11-28",
-  "issueDate": null,
-  "deadlines": [
+  "lastVerified": "2026-11-29",
+  "allDatesUrl": "/research/ground-control/deadlines/",
+  "packageUrl": "/research/ground-control/2027/",
+  "showCalls": 3,
+  "showGates": 2,
+  "series": {
+    "calls": "The 2027 calls",
+    "marketing": "Marketing in 2027"
+  },
+  "pieces": [
     {
-      "id": "2026-11-30-filecoin-kernel-fy27",
+      "series": "calls",
+      "market": "Capital",
+      "key": "capital",
+      "title": "Raising in 2027: What VCs and Family Offices Want",
+      "url": "/research/fundraising-2027-vc-family-offices/",
+      "sources": 27,
+      "charts": 3,
+      "featured": true
+    },
+    {
+      "series": "calls",
+      "market": "AI",
+      "key": "ai",
+      "title": "AI in 2027: The Money Moves From Building to Proving",
+      "url": "/research/ai-budgets-2027/",
+      "sources": 19,
+      "charts": 2,
+      "featured": true
+    },
+    {
+      "series": "calls",
+      "market": "Enterprise systems",
+      "key": "enterprise",
+      "title": "The Enterprise Brain in 2027: Buyers Pay for Context",
+      "url": "/research/enterprise-context-layer-2027/",
+      "sources": 16,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "web3",
+      "key": "web3",
+      "title": "Crypto in 2027: Building Without the CLARITY Act",
+      "url": "/research/crypto-market-structure-2027/",
+      "sources": 22,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "Fintech",
+      "key": "fintech",
+      "title": "Stablecoins in 2027: What Changes on January 18",
+      "url": "/research/stablecoins-2027-genius-act/",
+      "sources": 22,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "Infrastructure",
+      "key": "infra",
+      "title": "Compute in 2027: Power and Memory Set the Pace",
+      "url": "/research/ai-compute-power-memory-2027/",
+      "sources": 22,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "Go-to-market",
+      "key": "gtm",
+      "title": "B2B Buying in 2027: You're Picked Before You're Called",
+      "url": "/research/b2b-buying-2027/",
+      "sources": 18,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "Go-to-market",
+      "key": "gtm",
+      "title": "Being Found in 2027: What AI Answers Actually Cite",
+      "url": "/research/ai-search-citations-2027/",
+      "sources": 25,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "Advertising & media",
+      "key": "ads",
+      "title": "Advertising in 2027: When the Answer Becomes the Ad Slot",
+      "url": "/research/advertising-2027-ai-answers/",
+      "sources": 22,
+      "charts": 2
+    },
+    {
+      "series": "calls",
+      "market": "Community",
+      "key": "community",
+      "title": "Community in 2027: Own the Room, Rent the Feed",
+      "url": "/research/community-owned-audience-2027/",
+      "sources": 18,
+      "charts": 2
+    },
+    {
+      "series": "marketing",
+      "market": "Ecommerce",
+      "key": "ecommerce",
+      "title": "Marketing in 2027 for Ecommerce: What Deserves More Spend",
+      "url": "/research/marketing-2027-ecommerce/",
+      "sources": 19,
+      "charts": 4,
+      "featured": true
+    },
+    {
+      "series": "marketing",
+      "market": "AI",
+      "key": "ai",
+      "title": "AI and B2B Software: Win the Shortlist, Then Prove the Price",
+      "url": "/research/marketing-2027-ai-b2b-software/",
+      "sources": 12,
+      "charts": 3
+    },
+    {
+      "series": "marketing",
+      "market": "web3",
+      "key": "web3",
+      "title": "Crypto and Web3: Licensed Reach, Accountable Creators",
+      "url": "/research/marketing-2027-crypto-web3/",
+      "sources": 16,
+      "charts": 3
+    },
+    {
+      "series": "marketing",
+      "market": "Fintech",
+      "key": "fintech",
+      "title": "Fintech: Trust Is the Channel",
+      "url": "/research/marketing-2027-fintech/",
+      "sources": 11,
+      "charts": 2
+    },
+    {
+      "series": "marketing",
+      "market": "Local services",
+      "key": "local",
+      "title": "Local Services: Answer the Phone, Earn the Recommendation",
+      "url": "/research/marketing-2027-local-services/",
+      "sources": 14,
+      "charts": 3
+    },
+    {
+      "series": "marketing",
+      "market": "Enterprise systems",
+      "key": "enterprise",
+      "title": "Commercial Systems: The Stack Behind the Marketing Plan",
+      "url": "/research/marketing-2027-commercial-systems/",
+      "sources": 13,
+      "charts": 3
+    }
+  ],
+  "closing": [
+    {
       "date": "2026-11-30",
       "name": "Filecoin Kernel FY27",
       "gate": "Intake closes",
-      "calendar": "/assets/ics/2026-11-30-filecoin-kernel-fy27.ics",
-      "source": "https://www.filpgf.io/kernel/",
-      "url": "/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes"
+      "market": "web3",
+      "url": "/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes",
+      "calendar": "/assets/ics/2026-11-30-filecoin-kernel-fy27.ics"
     },
     {
-      "id": "2026-12-01-insead-ai-founder-sprint",
       "date": "2026-12-01",
       "name": "INSEAD AI Founder Sprint",
       "gate": "Applications close",
-      "calendar": "/assets/ics/2026-12-01-insead-ai-founder-sprint.ics",
-      "source": "https://venture-lab.ai/sprint2027",
-      "url": "/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close"
+      "market": "AI",
+      "url": "/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close",
+      "calendar": "/assets/ics/2026-12-01-insead-ai-founder-sprint.ics"
     },
     {
-      "id": "2026-12-04-consensus-hong-kong",
       "date": "2026-12-04",
       "name": "Consensus Hong Kong",
       "gate": "Speaker deadline",
-      "calendar": "/assets/ics/2026-12-04-consensus-hong-kong.ics",
-      "source": "https://consensus-hongkong.coindesk.com/speaker-application/",
-      "url": "/research/ground-control/deadlines/#2026-12-04-consensus-hong-kong-2027"
+      "market": "web3",
+      "url": "/research/ground-control/deadlines/#2026-12-04-consensus-hong-kong-2027",
+      "calendar": "/assets/ics/2026-12-04-consensus-hong-kong.ics"
     },
     {
-      "id": "2026-12-04-money20-20-asia",
       "date": "2026-12-04",
       "name": "Money20/20 Asia",
       "gate": "$600 discount ends",
-      "calendar": "/assets/ics/2026-12-04-money20-20-asia.ics",
-      "source": "https://asia.money2020.com/register-now",
-      "url": "/research/ground-control/deadlines/#2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends"
+      "market": "fintech",
+      "url": "/research/ground-control/deadlines/#2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends",
+      "calendar": "/assets/ics/2026-12-04-money20-20-asia.ics"
     },
     {
-      "id": "2026-12-17-canada-ai-compute-access-fund",
-      "date": "2026-12-17",
-      "name": "Canada AI Compute Access Fund",
-      "gate": "Statement of interest",
-      "calendar": "/assets/ics/2026-12-17-canada-ai-compute-access-fund.ics",
-      "source": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund",
-      "url": "/research/ground-control/deadlines/#2026-12-17-canada-ai-compute-access-fund-statement-of-interest"
-    },
-    {
-      "id": "2026-12-17-gsma-ai-financial-health-fund",
-      "date": "2026-12-17",
-      "name": "GSMA AI financial health fund",
-      "gate": "Applications close",
-      "calendar": "/assets/ics/2026-12-17-gsma-ai-financial-health-fund.ics",
-      "source": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
-      "url": "/research/ground-control/deadlines/#2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes"
-    },
-    {
-      "id": "2026-12-29-prezenti-grants",
       "date": "2026-12-29",
       "name": "Prezenti grants",
       "gate": "Round closes",
-      "calendar": "/assets/ics/2026-12-29-prezenti-grants.ics",
-      "source": "https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714",
-      "url": "/research/ground-control/deadlines/#2026-12-29-prezenti-grants-round-closes"
+      "market": "web3",
+      "url": "/research/ground-control/deadlines/#2026-12-29-prezenti-grants-round-closes",
+      "calendar": "/assets/ics/2026-12-29-prezenti-grants.ics"
     },
     {
-      "id": "2027-01-15-humanx",
       "date": "2027-01-15",
       "name": "HumanX",
       "gate": "Pitch applications close",
-      "calendar": "/assets/ics/2027-01-15-humanx.ics",
-      "source": "https://www.humanx.co/us/pitch-competitions",
-      "url": "/research/ground-control/deadlines/#2027-01-15-humanx-2027-pitch-competitions"
+      "market": "AI",
+      "url": "/research/ground-control/deadlines/#2027-01-15-humanx-2027-pitch-competitions",
+      "calendar": "/assets/ics/2027-01-15-humanx.ics"
     },
     {
-      "id": "2027-01-20-eic-accelerator-2027",
       "date": "2027-01-20",
       "name": "EIC Accelerator 2027",
       "gate": "First cut-off",
-      "calendar": "/assets/ics/2027-01-20-eic-accelerator-2027.ics",
-      "source": "https://eic.ec.europa.eu/eic-accelerator_en",
-      "url": "/research/ground-control/deadlines/#2027-01-20-eic-accelerator-first-2027-cut-off"
-    },
-    {
-      "id": "2027-02-28-uk-fca-crypto-authorization",
-      "date": "2027-02-28",
-      "name": "UK FCA crypto authorization",
-      "gate": "Application window closes",
-      "calendar": "/assets/ics/2027-02-28-uk-fca-crypto-authorization.ics",
-      "source": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do",
-      "url": "/research/ground-control/deadlines/#2027-02-28-uk-fca-crypto-authorization-application-window-closes"
-    },
-    {
-      "id": "2027-03-17-eic-accelerator-2027",
-      "date": "2027-03-17",
-      "name": "EIC Accelerator 2027",
-      "gate": "Second cut-off",
-      "calendar": "/assets/ics/2027-03-17-eic-accelerator-2027.ics",
-      "source": "https://eic.ec.europa.eu/eic-accelerator_en",
-      "url": "/research/ground-control/deadlines/#2027-01-20-eic-accelerator-first-2027-cut-off"
+      "market": "deep tech",
+      "url": "/research/ground-control/deadlines/#2027-01-20-eic-accelerator-first-2027-cut-off",
+      "calendar": "/assets/ics/2027-01-20-eic-accelerator-2027.ics"
     }
-  ],
-  "markets": [
-    {
-      "id": "ai",
-      "label": "AI",
-      "url": "/research/ai-budgets-2027/"
-    },
-    {
-      "id": "web3",
-      "label": "web3",
-      "url": "/research/crypto-market-structure-2027/"
-    },
-    {
-      "id": "fintech",
-      "label": "Fintech",
-      "url": "/research/stablecoins-2027-genius-act/"
-    },
-    {
-      "id": "infra",
-      "label": "Infrastructure",
-      "url": "/research/ai-compute-power-memory-2027/"
-    },
-    {
-      "id": "gtm",
-      "label": "Go-to-market",
-      "url": "/research/b2b-buying-2027/"
-    },
-    {
-      "id": "ent",
-      "label": "Enterprise systems",
-      "url": "/research/enterprise-context-layer-2027/"
-    },
-    {
-      "id": "ads",
-      "label": "Advertising & media",
-      "url": "/research/advertising-2027-ai-answers/"
-    },
-    {
-      "id": "comm",
-      "label": "Community",
-      "url": "/research/community-owned-audience-2027/"
-    }
-  ],
-  "findings": [
-    {
-      "tag": "Capital",
-      "title": "Fewer rounds, bigger checks.",
-      "url": "/research/fundraising-2027-vc-family-offices/"
-    },
-    {
-      "tag": "Enterprise",
-      "title": "Buyers want the record, not another tool.",
-      "url": "/research/the-enterprise-brain-is-a-record-not-a-mind/"
-    },
-    {
-      "tag": "Growth",
-      "title": "Execution is cheap. Judgment is the moat.",
-      "url": "/research/judgment-is-the-moat/",
-      "body": "When anyone can ship the campaign, the edge is knowing which one to run."
-    }
-  ],
-  "allDatesUrl": "/research/ground-control/",
-  "calendarUrl": "/assets/ics/ground-control-2027.ics",
-  "collectionUrl": "/research/2027-outlook/"
+  ]
 }

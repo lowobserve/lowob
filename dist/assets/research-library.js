@@ -40,6 +40,9 @@
         if (accepted) matches++;
         card.hidden = !accepted || matches > limit;
       }
+      for (const heading of panel.querySelectorAll("[data-series-heading]")) {
+        heading.hidden = !cards.get(panel).some((card) => !card.hidden && card.dataset.outlookSeries === heading.dataset.seriesHeading);
+      }
     }
     updateButtons(viewButtons, "libraryView", view);
     updateButtons(functionButtons, "libraryFunction", commercialFunction);

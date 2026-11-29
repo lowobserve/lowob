@@ -1,0 +1,40 @@
+# Microsoft Expands Agent Governance at Ignite 2026. Test Revocation Before You Scale
+
+Source: https://lowob.com/news/microsoft-ignite-agent-governance-rollout/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Event: 2026-11-18
+Function: Strategy
+Research checked: 2026-11-29
+
+> Summary: Microsoft announced agent governance updates across Agent 365, Entra, Intune, Defender and Purview at Ignite. Buyers should test who can see and stop an agent.
+
+**IN SHORT:** At Ignite (November 17 to 20), Microsoft announced agent governance and security updates across Agent 365, Entra, Intune, Defender and Purview, at mixed release stages. Check availability per tenant and feature.
+
+## What happened
+
+At Ignite 2026, held November 17 to 20, Microsoft announced agent governance and security updates spanning Agent 365, Entra, Intune, Defender and Purview. The Book of News lists the features at a mix of release stages, from preview to general availability. Coverage included Agent 365 extending management to more platforms and unsanctioned agents, and new business analytics and cost management for agents.
+
+## Why it matters
+
+Governance dashboards help with visibility, but operations needs proof that controls work across the whole workflow, including third-party systems. Picture a sales agent with access through a shared integration after an employee leaves. The first questions are who can see the connection and stop it, and whether the team can reconstruct what happened.
+
+## What we'd do
+
+1. Pick one agent and map its owner, the tools and data it reaches, and who can stop it.
+2. Have each system's administrator grant, view and revoke access, saving timestamped evidence.
+3. Check what happens to scheduled work and existing outputs after access is removed.
+4. Tie governance acceptance to the first deployment milestone, with business and IT owners.
+
+## If you already know this
+
+Vendors outside Microsoft's stack should show how customer admins see agent activity in their product and withdraw permissions.
+
+Related: [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/) · [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
+
+## Sources
+
+- [Microsoft Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news)
+- [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
+
+*Written by Chris Wells for **lowob** News Desk.*

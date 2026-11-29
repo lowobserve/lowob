@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "announcements": [
     {
       "date": "2026-11-16",
@@ -672,6 +672,282 @@
         "eu-ai-act-after-the-omnibus"
       ],
       "article": "/news/eu-ai-act-ai-content-marking-dec-2026/"
+    },
+    {
+      "id": "2026-11-02-people-inc-publisher-api-licensing",
+      "date": "2026-11-02",
+      "headline": "People Inc. Is Building Custom APIs to Deliver Its Journalism to AI Agents",
+      "source": "Digiday",
+      "url": "https://digiday.com/media/people-inc-is-building-custom-apis-to-make-its-journalism-easier-for-ai-agents-to-use/",
+      "kind": "Markets",
+      "topic": "Media and distribution",
+      "why": "People Inc. is moving from crawling and cloud storage to custom APIs that serve article text in Markdown with author and date metadata. The API is an operating offer.",
+      "research": [
+        "the-build-order-for-media-and-publishing",
+        "sponsorships-events-newsletters-podcasts"
+      ],
+      "article": "/news/people-inc-publisher-api-licensing/"
+    },
+    {
+      "id": "2026-11-03-eu-ai-retrieval-press-publisher-rights",
+      "date": "2026-11-03",
+      "headline": "EU Court Adviser Says AI Chatbots' Real-Time Use of Press Content May Infringe Publishers' Rights",
+      "source": "Court of Justice summary",
+      "url": "https://curia.europa.eu/site/jcms/p1_1000088866/en/",
+      "kind": "Regulation",
+      "topic": "Media and distribution",
+      "why": "An EU Advocate General says real-time AI retrieval of press content may infringe press publishers' rights (Like Company, C-250/25). It's advisory, not a ruling.",
+      "research": [
+        "the-build-order-for-media-and-publishing",
+        "sponsorships-events-newsletters-podcasts"
+      ],
+      "article": "/news/eu-ai-retrieval-press-publisher-rights/"
+    },
+    {
+      "id": "2026-11-06-amazon-shopping-text-ads-measurement",
+      "date": "2026-11-06",
+      "headline": "Amazon's Shopping Agent Now Takes Orders by Text, With Sponsored Products in Replies",
+      "source": "Digiday",
+      "url": "https://digiday.com/media-buying/amazons-shopping-agent-now-takes-orders-by-text-with-sponsored-product-ads-in-the-replies/",
+      "kind": "Markets",
+      "topic": "Media and distribution",
+      "why": "Amazon began invite-only texting for Alexa for Shopping, with Sponsored Products in replies, free to advertisers for now. Agent-completed purchases stay ad-free.",
+      "research": [
+        "programmatic-media-numbers-you-can-trust",
+        "sponsorships-events-newsletters-podcasts"
+      ],
+      "article": "/news/amazon-shopping-text-ads-measurement/"
+    },
+    {
+      "id": "2026-11-09-claude-fable-5-2-escalation-budget",
+      "date": "2026-11-09",
+      "headline": "Anthropic Releases Claude Fable 5.2 at $8 In and $40 Out. Budget Escalation as Its Own Line",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "kind": "Markets",
+      "topic": "AI and commercial operations",
+      "why": "Anthropic launched Claude Fable 5.2 and Mythos 5.2 with $8 input and $40 output per million tokens. Use premium models for hard cases and price the escalation.",
+      "research": [
+        "how-much-does-an-ai-agent-cost",
+        "the-commercial-operating-rhythm"
+      ],
+      "article": "/news/claude-fable-5-2-escalation-budget/"
+    },
+    {
+      "id": "2026-11-09-coinbase-national-trust-custody-diligence",
+      "date": "2026-11-09",
+      "headline": "Coinbase Opens a National Trust Company After OCC Approval",
+      "source": "OCC decision",
+      "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1370.pdf",
+      "kind": "Regulation",
+      "topic": "Fintech and digital assets",
+      "why": "Coinbase National Trust Company opened November 9 after OCC conditional approval. Custody buyers should map which entity holds assets and which signs.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/coinbase-national-trust-custody-diligence/"
+    },
+    {
+      "id": "2026-11-09-pnc-coinbase-usdc-treasury",
+      "date": "2026-11-09",
+      "headline": "PNC Lets Corporate Clients Receive USDC as Dollars in Their Bank Account",
+      "source": "PNC announcement",
+      "url": "https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "PNC clients can now receive USDC on Ethereum via Coinbase, converted one-to-one into dollars in a designated PNC account. Treasury teams should test reconciliation.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/pnc-coinbase-usdc-treasury/"
+    },
+    {
+      "id": "2026-11-12-gemini-4-hydrogen-routine-agent-workflows",
+      "date": "2026-11-12",
+      "headline": "Google Releases Gemini 4 Hydrogen for Everyday and Agentic Work",
+      "source": "Google's introduction to Gemini 4 Hydrogen",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "kind": "Markets",
+      "topic": "AI and commercial operations",
+      "why": "Google introduced Gemini 4 Hydrogen for everyday and agentic workflows. Test it on a high-volume task with exceptions before making it the default.",
+      "research": [
+        "how-to-evaluate-an-ai-agent",
+        "the-commercial-operating-rhythm"
+      ],
+      "article": "/news/gemini-4-hydrogen-routine-agent-workflows/"
+    },
+    {
+      "id": "2026-11-17-mastercard-accept-issuer-distribution",
+      "date": "2026-11-17",
+      "headline": "Mastercard Accept Lets Debit Cardholders Take Payments in Their Banking App",
+      "source": "Mastercard",
+      "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/november/Introducing-Mastercard-Accept.html",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "Mastercard Accept lets participating issuers give debit and prepaid cardholders payment acceptance in apps they already use. Banks should measure repeat use.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/mastercard-accept-issuer-distribution/"
+    },
+    {
+      "id": "2026-11-18-microsoft-ignite-agent-governance-rollout",
+      "date": "2026-11-18",
+      "headline": "Microsoft Expands Agent Governance at Ignite 2026. Test Revocation Before You Scale",
+      "source": "Microsoft Ignite Book of News",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "kind": "Markets",
+      "topic": "AI and commercial operations",
+      "why": "Microsoft announced agent governance updates across Agent 365, Entra, Intune, Defender and Purview at Ignite. Buyers should test who can see and stop an agent.",
+      "research": [
+        "ai-agent-monitoring-checklist",
+        "the-commercial-operating-rhythm"
+      ],
+      "article": "/news/microsoft-ignite-agent-governance-rollout/"
+    },
+    {
+      "id": "2026-11-19-ant-whale-treasury-settlement",
+      "date": "2026-11-19",
+      "headline": "Ant International Launches Settlement Protocol Linking Tokenized Deposits and Money Market Funds",
+      "source": "Ant International announcement via The Asian Banker",
+      "url": "https://www.theasianbanker.com/press-releases/ant-international-launches-whale-orchestration-protocol-under-mas-bloom-initiative-to-connect-tokenised-money-market-funds-and-tokenised-deposits",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "Ant's Whale Orchestration Protocol, built under MAS BLOOM, settles tokenized deposits against tokenized money market funds. Pilots ran with DBS and Franklin Templeton.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/ant-whale-treasury-settlement/"
+    },
+    {
+      "id": "2026-11-19-anthropic-ipo-ai-vendor-diligence",
+      "date": "2026-11-19",
+      "headline": "Anthropic Goes Public at $83 a Share. What AI Buyers Should Check Now",
+      "source": "NBC Bay Area on the first day of trading",
+      "url": "https://www.nbcbayarea.com/news/business/anthropic-ipo-begin-trading-nasdaq/4178595/",
+      "kind": "Markets",
+      "topic": "AI and commercial operations",
+      "why": "Anthropic priced its IPO at $83 and began trading on Nasdaq as ANT. Filings help diligence; buyers still need capacity, pricing and switching terms.",
+      "research": [
+        "how-to-choose-an-ai-agent-platform",
+        "the-commercial-operating-rhythm"
+      ],
+      "article": "/news/anthropic-ipo-ai-vendor-diligence/"
+    },
+    {
+      "id": "2026-11-20-maybank-tokenized-bond-custody",
+      "date": "2026-11-20",
+      "headline": "Maybank and Etiqa Complete Tokenized Malaysian Government Securities Pilot",
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/news.php?id=2637013",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "Maybank and Etiqa ran a pilot trade in tokenized Malaysian Government Securities with delivery versus payment. The next test is an outside institution.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/maybank-tokenized-bond-custody/"
+    },
+    {
+      "id": "2026-11-23-jensen-huang-nvidia-return-ai-buyers",
+      "date": "2026-11-23",
+      "headline": "Nvidia Reinstates Jensen Huang 11 Days After His Resignation. What AI Buyers Should Change",
+      "source": "NVIDIA departure filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "kind": "Markets",
+      "topic": "AI and commercial operations",
+      "why": "Nvidia's board accepted Jensen Huang's resignation on November 11 and reinstated him on November 22. Buyers should test vendor dependencies, not forecast GPU supply.",
+      "research": [
+        "the-commercial-operating-rhythm"
+      ],
+      "article": "/news/jensen-huang-nvidia-return-ai-buyers/"
+    },
+    {
+      "id": "2026-11-23-marlowe-inference-workload-economics",
+      "date": "2026-11-23",
+      "headline": "Marlowe Raises $277 Million Seed Round for Multi-Chip Inference Infrastructure",
+      "source": "Accel",
+      "url": "https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory",
+      "kind": "Markets",
+      "topic": "AI and commercial operations",
+      "why": "Accel led a $277 million seed round in Marlowe, which matches chip types to inference workloads. Buyers should price cost per accepted output, not chip-hours.",
+      "research": [
+        "how-much-does-an-ai-agent-cost",
+        "the-commercial-operating-rhythm"
+      ],
+      "article": "/news/marlowe-inference-workload-economics/"
+    },
+    {
+      "id": "2026-11-24-aave-horizon-hinc-collateral",
+      "date": "2026-11-24",
+      "headline": "Neuberger's Tokenized High-Yield Fund Goes Live as Collateral on Aave Horizon",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-11-24-neuberger-berman-tokenized-hinc-fund-aave-horizon-collateral-445391",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "The Securitize-issued HINC fund can now back stablecoin loans on Aave Horizon. Issuers gain a reason to hold the token; borrowers need an unwind plan.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/aave-horizon-hinc-collateral/"
+    },
+    {
+      "id": "2026-11-24-blackrock-hong-kong-tokenized-fund-distribution",
+      "date": "2026-11-24",
+      "headline": "BlackRock's Tokenized Hong Kong Dollar Fund Gives Distributors Two Routes to Price",
+      "source": "BlackRock conventional class",
+      "url": "https://www.blackrock.com/hk/en/products/352131/blackrock-hkd-digital-liquidity-fund",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "BlackRock's HKD Digital Liquidity Fund has conventional and onchain classes. Distributors need to know which customers each route helps, including the exit.",
+      "research": [
+        "partner-channel-design",
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/blackrock-hong-kong-tokenized-fund-distribution/"
+    },
+    {
+      "id": "2026-11-26-binance-withdrawal-recovery-treasury",
+      "date": "2026-11-26",
+      "headline": "Binance Says Withdrawal Recovery Is Complete After Its $6.3 Billion Theft. What Treasury Should Check",
+      "source": "Cointelegraph on the completed recovery",
+      "url": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack",
+      "kind": "Markets",
+      "topic": "Fintech and digital assets",
+      "why": "Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route, not the exchange-wide status.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/binance-withdrawal-recovery-treasury/"
+    },
+    {
+      "id": "2026-11-27-amazon-chatgpt-ads-retail-media-measurement",
+      "date": "2026-11-27",
+      "headline": "Amazon Ran ChatGPT Ads While Blocking OpenAI's Crawler. The Measurement Question Is Who Gets Credit",
+      "source": "Digiday",
+      "url": "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/",
+      "kind": "Markets",
+      "topic": "Media and distribution",
+      "why": "Digiday reports Amazon bought Black Friday placements in ChatGPT while restricting crawler access. Brands paying for AI discovery and marketplace ads face double credit.",
+      "research": [
+        "programmatic-media-numbers-you-can-trust",
+        "sponsorships-events-newsletters-podcasts"
+      ],
+      "article": "/news/amazon-chatgpt-ads-retail-media-measurement/"
+    },
+    {
+      "id": "2026-11-27-japan-stablecoin-redemption",
+      "date": "2026-11-27",
+      "headline": "Bank of Japan Puts Redemption at Face Value at the Center of Stablecoin Policy",
+      "source": "Bank of Japan keynote",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm",
+      "kind": "Regulation",
+      "topic": "Fintech and digital assets",
+      "why": "A Bank of Japan executive said stablecoins need reserve rules and links to central bank money. For payments teams, the test is what the receiver gets in the bank.",
+      "research": [
+        "fintech-gtm-trust-distribution"
+      ],
+      "article": "/news/japan-stablecoin-redemption/"
     }
   ]
 }

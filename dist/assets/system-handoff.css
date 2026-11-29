@@ -105,18 +105,23 @@ body.preview-only.system-handoff-overview .system-read-cta.system-engagement p {
 .system-timeline p { margin-top: 8px; }
 .system-timeline ol { color: var(--system-muted); list-style: decimal; padding-left: 21px; display: grid; gap: 5px; margin-top: 10px; }
 .system-timing-note { font-size: 14px; margin-top: 18px; }
-.system-actions { display: flex; flex-wrap: wrap; align-items: center; margin-top: 26px; gap: 13px 22px; }
-.system-actions .system-primary {
-  --button-signal: var(--lime);
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  padding: 10px 22px;
-  background: var(--lime);
-  color: #080808 !important;
-  font-weight: 600;
+.system-actions { display: flex; flex-wrap: wrap; align-items: center; margin-top: 26px; gap: 12px; }
+:is(.system-handoff-overview, .system-handoff-detail) .topbar {
+  inset-inline: 0;
+  width: auto;
+  grid-template-columns: minmax(0, 1fr) auto;
 }
-.system-actions .system-primary:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+:is(.system-handoff-overview, .system-handoff-detail) .topbar .brand-lockup { justify-self: start; }
+:is(.system-handoff-overview, .system-handoff-detail) .topbar .index-trigger { min-height: 44px; border-radius: 8px; }
+:is(.system-handoff-overview, .system-handoff-detail) .index-trigger:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 2px;
+}
+:is(.system-handoff-overview, .system-handoff-detail) .index-layer { overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 480px) {
+  .system-actions { align-items: stretch; flex-direction: column; }
+  .system-actions .lowob-action { width: 100%; }
+}
 
 .system-breadcrumb { padding-block: 18px; border-bottom: 1px solid var(--line); }
 .system-breadcrumb ol { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.4; }

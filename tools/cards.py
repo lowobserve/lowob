@@ -65,10 +65,7 @@ def set_og(page, img_url, alt):
     page.write_text(h)
 
 
-def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--dist', default='dist'); ap.add_argument('--news', required=True); ap.add_argument('--gc', required=True)
-    a = ap.parse_args(); dist = Path(a.dist)
-    news = json.loads(Path(a.news).read_text())
+def news_cards(dist, news):
     n = 0
     for it in news['items']:
         sid = it.get('id') or slugify(it['date'] + '-' + it['headline'])
@@ -83,6 +80,14 @@ def main():
         h = re.sub(r'(<li class="news-item" id="([^"]+)".*?<div class="news-links"><span>Our research</span>)',
                    lambda m: m.group(1).replace('<span>Our research</span>', f'<a class="news-card-link" href="/news/cards/{m.group(2)}.png" download>Share card (PNG)</a><span>Our research</span>'), h, flags=re.S)
         p.write_text(h)
+    return n
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument('--dist', default='dist'); ap.add_argument('--news', required=True); ap.add_argument('--gc', required=True)
+    a = ap.parse_args(); dist = Path(a.dist)
+    news = json.loads(Path(a.news).read_text())
+    n = news_cards(dist, news)
     gc = json.loads((Path(a.gc) / 'deadlines.json').read_text())
     t = date.today(); year = str(t.year + 1 if t.month >= 10 else t.year)
     base = dist / 'research' / 'ground-control'

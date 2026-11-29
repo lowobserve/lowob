@@ -1,6 +1,17 @@
 /* Handoff content in the site’s existing research theme. */
 [data-handoff-article] .research-article-body { overflow-wrap: anywhere; }
 .research-article-body .handoff-figure img { display: block; width: 100%; max-width: 100%; height: auto; }
+.research-article-body .handoff-figure svg { display: block; width: 100%; height: auto; }
+.research-article-body .handoff-figure > a { display: block; }
+.research-article-body .handoff-end-action { margin-block: 28px; }
+.handoff-outlook .outlook-series-heading {
+  grid-column: 1 / -1;
+  margin: 24px 0 8px;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 500;
+  letter-spacing: -.035em;
+  scroll-margin-top: 96px;
+}
 .research-article-body .handoff-figure::before { content: none !important; }
 .handoff-in-short, .research-article-body .handoff-answer { padding: 13px 17px; border-left: 2px solid var(--lime,#39ff14); background: #151a14; }
 .handoff-in-short { clear: both; }

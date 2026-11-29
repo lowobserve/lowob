@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Cost Per Task: The Model an AI Buying Committee Needs">
+<rect width="100%" height="100%" fill="#0e1110"/>
+<rect x="40" y="40" width="1120" height="480" fill="#131615" stroke="#3a3f3c"/>
+<text x="80" y="96" font-family="Instrument Sans, Arial, sans-serif" font-size="18" fill="#aaaaaa"><tspan font-family="Instrument Sans SemiBold, Arial, sans-serif" font-weight="600" fill="#f2f3ef">lowob</tspan> research</text>
+<text x="80" y="150" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="38" fill="#f2f3ef">Cost Per Task: The Model an AI Buying</text>
+<text x="80" y="198" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="38" fill="#f2f3ef">Committee Needs</text>
+<rect x="80" y="330" width="242" height="2" fill="#5b625e"/>
+<text x="80" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">Manual baseline</text>
+<text x="80" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">$2,000 for 100</text>
+<text x="80" y="424" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">accepted briefs</text>
+<rect x="346" y="330" width="242" height="2" fill="#5b625e"/>
+<text x="346" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">AI pilot</text>
+<text x="346" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">$350 tools, $500</text>
+<text x="346" y="424" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">review, $250 repair,</text>
+<text x="346" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">$200 support</text>
+<rect x="612" y="330" width="242" height="2" fill="#5b625e"/>
+<text x="612" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">Cost per accepted</text>
+<text x="612" y="394" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#f2f3ef">brief</text>
+<text x="612" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">$13</text>
+<rect x="878" y="330" width="242" height="2" fill="#c8f08f"/>
+<text x="878" y="368" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#c8f08f">Payback on $4,200</text>
+<text x="878" y="394" font-family="Instrument Sans SemiBold, Instrument Sans, Arial, sans-serif" font-weight="600" font-size="21" fill="#c8f08f">setup</text>
+<text x="878" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">6 months at $700 saved</text>
+<text x="878" y="450" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#aeb4af">a month</text>
+</svg>
