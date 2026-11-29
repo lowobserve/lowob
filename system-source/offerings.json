@@ -1,0 +1,817 @@
+{
+  "hero": "The lowob System brings Strategy, Growth, Distribution, and Revenue together to help companies decide where to compete, create demand, reach the right buyers, and turn interest into business. Synapse connects the AI, tools, and workflows that support all four.",
+  "pillar": {
+    "Strategy": [
+      [
+        "How to Choose B2B Target Segments Using CRM Evidence",
+        "https://lowob.com/research/segment-selection-with-evidence/"
+      ],
+      [
+        "B2B Positioning for Complex Sales and Buying Groups",
+        "https://lowob.com/research/positioning-for-complex-markets/"
+      ]
+    ],
+    "Growth": [
+      [
+        "B2B Demand Generation Economics and CAC Payback",
+        "https://lowob.com/research/demand-generation-economics/"
+      ],
+      [
+        "B2B Content Strategy: Give Every Piece a Job",
+        "https://lowob.com/research/content-with-a-job/"
+      ]
+    ],
+    "Distribution": [
+      [
+        "Partner Channel Design: Roles, Economics and Tiers",
+        "https://lowob.com/research/partner-channel-design/"
+      ],
+      [
+        "B2B Event ROI: The Business Case Before Booking",
+        "https://lowob.com/research/events-that-pay-back/"
+      ]
+    ],
+    "Revenue": [
+      [
+        "BANT vs MEDDICC vs SPICED vs CHAMP Compared",
+        "https://lowob.com/research/qualification-frameworks-compared/"
+      ],
+      [
+        "Renewals and Expansion: How to Grow B2B Accounts",
+        "https://lowob.com/research/renewals-and-expansion/"
+      ]
+    ]
+  },
+  "services": {
+    "Commercial strategy": {
+      "Descriptor": "Decide which markets, buyers, and offers deserve the team’s time and budget.",
+      "When to use it": "Your team is pursuing several opportunities and needs a shared basis for deciding where to spend time and money.",
+      "How we work": "Review the business model, customer evidence, and current pipeline. Compare opportunities against their potential, cost, and the team’s ability to deliver.",
+      "What you get": "A set of commercial priorities, investment choices, owners, and a 90-day action plan.",
+      "How to assess progress": "Use the first review to check whether each priority has an owner, a resource commitment, and evidence that would change the decision.",
+      "Illustrative example": "A fintech team is weighing enterprise sales against a channel-led expansion. Compare access to buyers, sales cycle, partner economics, and delivery capacity before assigning budget.",
+      "Related research": "[What Is a Commercial System? Four Parts, One Design](https://lowob.com/research/the-commercial-system-what-it-is/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Review customer and pipeline evidence → rank commercial opportunities → agree owners and a 90-day plan.",
+      "research": [
+        [
+          "What Is a Commercial System? Four Parts, One Design",
+          "https://lowob.com/research/the-commercial-system-what-it-is/"
+        ]
+      ],
+      "route": "/system/strategy/commercial-strategy/"
+    },
+    "Go-to-market": {
+      "Descriptor": "Pick the first buyer, shape the offer, and choose a route to market you can test.",
+      "When to use it": "You have a product or offer and need to decide how to reach the first set of buyers.",
+      "How we work": "Identify the buying trigger and decision-maker, pressure-test the offer, and choose a first channel with a measurable milestone.",
+      "What you get": "A launch plan that names the first buyer, the offer and price to test, the first channel, and the milestones for moving from pilot to paid.",
+      "How to assess progress": "Track qualified buyer conversations, pilot starts, and paid conversions by channel to decide what to expand.",
+      "Illustrative example": "You’re launching a paid API. Start with fintech product teams, test who will pay and why, and define what a design partner must see before signing a paid contract.",
+      "Related research": "[How to Choose B2B Target Segments Using CRM Evidence](https://lowob.com/research/segment-selection-with-evidence/)",
+      "Illustrative timeline after The Read": "3–4 weeks. Validate the buyer and offer → choose the first channel → set pilot and conversion milestones.",
+      "research": [
+        [
+          "How to Choose B2B Target Segments Using CRM Evidence",
+          "https://lowob.com/research/segment-selection-with-evidence/"
+        ]
+      ],
+      "route": "/system/strategy/go-to-market/"
+    },
+    "Positioning and messaging": {
+      "Descriptor": "Give buyers a clear reason to choose you and give sales the proof to back it up.",
+      "When to use it": "You hear different explanations of the product from sales, marketing, and leadership.",
+      "How we work": "Review customer language and competing offers, then test a short set of messages against real objections and use cases.",
+      "What you get": "A positioning statement, messaging hierarchy, and proof points by audience.",
+      "How to assess progress": "Review whether prospects can explain the value in their own words and whether recurring objections change in sales calls.",
+      "Illustrative example": "A data platform serves developers and compliance teams. Create one positioning foundation with separate use cases and proof points for each audience.",
+      "Related research": "[B2B Positioning for Complex Sales and Buying Groups](https://lowob.com/research/positioning-for-complex-markets/)",
+      "Illustrative timeline after The Read": "2–4 weeks. Gather buyer language → draft message variants → validate proof points and hand off the messaging hierarchy.",
+      "research": [
+        [
+          "B2B Positioning for Complex Sales and Buying Groups",
+          "https://lowob.com/research/positioning-for-complex-markets/"
+        ]
+      ],
+      "route": "/system/strategy/positioning-and-messaging/"
+    },
+    "Market intelligence": {
+      "Descriptor": "Track the market changes that could alter your next commercial decision.",
+      "When to use it": "Your team needs a recurring view of the market that helps it make specific decisions.",
+      "How we work": "Choose the decisions worth monitoring, define the sources and signals, and assign owners to turn updates into actions.",
+      "What you get": "A market brief, watchlist, and cadence for reviewing meaningful signals.",
+      "How to assess progress": "Review which tracked signals led to a decision, a new prospect, or a change in the roadmap.",
+      "Illustrative example": "A stablecoin infrastructure team wants to know when a new market or partnership is worth exploring. Monitor product launches, partner announcements, and changes in buyer requirements against a defined set of decisions.",
+      "Related research": "[How to Build a B2B Market Map Sales Teams Use](https://lowob.com/research/market-maps-that-sales-actually-uses/)",
+      "Illustrative timeline after The Read": "2–3 weeks for setup. Define decision triggers → build a watchlist and source map → run the first briefing and set cadence.",
+      "research": [
+        [
+          "How to Build a B2B Market Map Sales Teams Use",
+          "https://lowob.com/research/market-maps-that-sales-actually-uses/"
+        ]
+      ],
+      "route": "/system/strategy/market-intelligence/"
+    },
+    "Competitive analysis": {
+      "Descriptor": "Find out what buyers compare you with and where you can win.",
+      "When to use it": "Deals stall when buyers compare you with another vendor or an internal workaround.",
+      "How we work": "Map direct competitors, substitutes, and the status quo. Compare where they win using buyer evidence and public materials.",
+      "What you get": "A competitor map, comparison criteria, and evidence-backed differentiation.",
+      "How to assess progress": "Check whether sellers can answer the most common build-versus-buy objections with specific proof.",
+      "Illustrative example": "A sales team keeps losing to internal builds. Compare deployment time, ongoing maintenance, and buyer control, then capture evidence that supports the positioning.",
+      "Related research": "[How to Run a Win-Loss Program That Lasts](https://lowob.com/research/win-loss-programmes/)",
+      "Illustrative timeline after The Read": "2–3 weeks. Map direct and substitute competitors → compare buyer criteria → review differentiation with sales and leadership.",
+      "research": [
+        [
+          "How to Run a Win-Loss Program That Lasts",
+          "https://lowob.com/research/win-loss-programmes/"
+        ]
+      ],
+      "route": "/system/strategy/competitive-analysis/"
+    },
+    "ICP and segmentation": {
+      "Descriptor": "Identify the buyers most likely to need, pay for, and adopt your offer.",
+      "When to use it": "Your account list is broad and the team has limited capacity for outreach or onboarding.",
+      "How we work": "Review customer fit, buying triggers, and cost to serve. Rank segments and define what qualifies an account for attention.",
+      "What you get": "An ideal customer profile, segment scorecard, and targeting criteria.",
+      "How to assess progress": "Compare qualification rate and time to first substantive meeting across segments.",
+      "Illustrative example": "An API provider is targeting exchanges, funds, and fintechs with one list. Rank segments by data needs, buying authority, and onboarding burden before assigning account coverage.",
+      "Related research": "[How to Choose B2B Target Segments Using CRM Evidence](https://lowob.com/research/segment-selection-with-evidence/)",
+      "Illustrative timeline after The Read": "2–4 weeks. Review current customers → score segments → validate and hand off targeting criteria.",
+      "research": [
+        [
+          "How to Choose B2B Target Segments Using CRM Evidence",
+          "https://lowob.com/research/segment-selection-with-evidence/"
+        ]
+      ],
+      "route": "/system/strategy/icp-and-segmentation/"
+    },
+    "Market entry and launch planning": {
+      "Descriptor": "Decide whether a new market is worth entering and what your first launch should prove.",
+      "When to use it": "You’re considering a new geography, customer segment, or product category.",
+      "How we work": "Assess demand, access to buyers, channel and partner dependencies, and the evidence needed before committing to launch.",
+      "What you get": "An entry recommendation, launch milestones, and dependencies.",
+      "How to assess progress": "Agree on what the pilot must demonstrate before committing to a wider rollout.",
+      "Illustrative example": "A platform is evaluating entry into a second geography. Map buyer demand, local distribution partners, and operational dependencies before deciding whether to pilot entry.",
+      "Related research": "[Cloud Marketplace Listings for B2B Sellers](https://lowob.com/research/marketplace-listings-for-b2b/)",
+      "Illustrative timeline after The Read": "4–6 weeks. Assess demand and entry constraints → map launch dependencies → review an entry recommendation and pilot plan.",
+      "research": [
+        [
+          "Cloud Marketplace Listings for B2B Sellers",
+          "https://lowob.com/research/marketplace-listings-for-b2b/"
+        ]
+      ],
+      "route": "/system/strategy/market-entry-and-launch-planning/"
+    },
+    "Monetization": {
+      "Descriptor": "Find out what customers will pay for and how to package it.",
+      "When to use it": "You have usage or audience interest but need a clearer basis for charging.",
+      "How we work": "Compare packaging and pricing models, interview target buyers, and specify what a pricing experiment needs to prove.",
+      "What you get": "A comparison of business models and a plan to test willingness to pay.",
+      "How to assess progress": "Use buyer feedback and willingness to commit at a stated price to refine packaging.",
+      "Illustrative example": "A research publisher has an engaged audience and is weighing subscriptions, licensing, and sponsorship. Compare the value each buyer pays for and test distinct offers.",
+      "Related research": "[How to Run Pricing Experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Compare revenue models → test packaging and willingness to pay → review which option merits a pilot.",
+      "research": [
+        [
+          "How to Run Pricing Experiments in B2B",
+          "https://lowob.com/research/pricing-experiments-in-b2b/"
+        ]
+      ],
+      "route": "/system/strategy/monetization/"
+    },
+    "Product-market definition": {
+      "Descriptor": "Choose the first customer problem worth building around.",
+      "When to use it": "The team can describe its features but is still deciding which buyer problem to solve first.",
+      "How we work": "Review the buyer’s current workflow and alternatives, then narrow the offer to a use case that can be tested.",
+      "What you get": "A use-case brief and a plan to validate demand with target buyers.",
+      "How to assess progress": "Look for repeated evidence of the same problem, a current workaround, and willingness to try a pilot.",
+      "Illustrative example": "A workflow startup supports several departments. Interview users and budget owners to identify the job that recurs most often and has a credible business owner.",
+      "Related research": "[B2B Positioning for Complex Sales and Buying Groups](https://lowob.com/research/positioning-for-complex-markets/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Interview users and buyers → narrow to a priority use case → define validation milestones.",
+      "research": [
+        [
+          "B2B Positioning for Complex Sales and Buying Groups",
+          "https://lowob.com/research/positioning-for-complex-markets/"
+        ]
+      ],
+      "route": "/system/strategy/product-market-definition/"
+    },
+    "Fractional commercial leadership": {
+      "Descriptor": "Put a senior commercial lead in charge of priorities, pipeline, and follow-through.",
+      "When to use it": "The business needs experienced commercial leadership to move work forward and make decisions across functions.",
+      "How we work": "Agree on the decisions and outcomes to own, establish the operating cadence, and review priorities and pipeline with the team.",
+      "What you get": "A working cadence for decisions, pipeline, priorities, and team handoffs.",
+      "How to assess progress": "Review decisions closed, opportunities advanced, and responsibilities the internal team can take over.",
+      "Illustrative example": "A founder needs commercial leadership during a transition. Establish weekly decision and pipeline reviews, assign owners to the highest-priority work, and set up the handoff to a future hire.",
+      "Related research": "[Commercial Operating Rhythm: Weekly to Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)",
+      "Illustrative timeline after The Read": "First 30 days, then monthly. Agree ownership → establish decision and pipeline reviews → set the next month’s priorities and handoffs.",
+      "research": [
+        [
+          "Commercial Operating Rhythm: Weekly to Quarterly",
+          "https://lowob.com/research/the-commercial-operating-rhythm/"
+        ]
+      ],
+      "route": "/system/strategy/fractional-commercial-leadership/"
+    },
+    "Growth strategy": {
+      "Descriptor": "Choose where to invest for growth and what evidence earns more budget.",
+      "When to use it": "The team has a growth target but needs to know which channels or ideas deserve investment.",
+      "How we work": "Review current acquisition and conversion, rank hypotheses by upside and effort, and set rules for scaling or stopping tests.",
+      "What you get": "A channel and experiment roadmap with goals, owners, and review criteria.",
+      "How to assess progress": "Compare qualified activation by source and agree when to scale, revise, or stop an experiment.",
+      "Illustrative example": "A developer platform is deciding between community, outbound, and partner-led acquisition. Rank experiments using baseline conversion, audience fit, and execution effort.",
+      "Related research": "[B2B Demand Generation Economics and CAC Payback](https://lowob.com/research/demand-generation-economics/)",
+      "Illustrative timeline after The Read": "3–4 weeks. Review the growth baseline → rank tests → set owners and scale-or-stop criteria.",
+      "research": [
+        [
+          "B2B Demand Generation Economics and CAC Payback",
+          "https://lowob.com/research/demand-generation-economics/"
+        ]
+      ],
+      "route": "/system/growth/growth-strategy/"
+    },
+    "Campaign development": {
+      "Descriptor": "Turn one clear campaign idea into creative, placements, and a measurable next step.",
+      "When to use it": "You have an objective or announcement that needs a coordinated message across several channels.",
+      "How we work": "Translate the objective into an audience, offer, creative brief, and channel plan with explicit ownership and deadlines.",
+      "What you get": "A campaign brief, audience and offer, creative direction, and rollout plan.",
+      "How to assess progress": "Track qualified demos and compare the message and placements that generated them.",
+      "Illustrative example": "A company wants to generate demos from a new research release. Build the campaign around a single buyer problem and coordinate the landing page, email, and partner placements.",
+      "Related research": "[B2B Campaign Testing at Low Volume: Sample Sizes](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Define the audience and brief → review creative and channel readiness → hand off rollout and measurement.",
+      "research": [
+        [
+          "B2B Campaign Testing at Low Volume: Sample Sizes",
+          "https://lowob.com/research/campaign-testing-that-reaches-a-decision/"
+        ]
+      ],
+      "route": "/system/growth/campaign-development/"
+    },
+    "Content strategy": {
+      "Descriptor": "Build content that answers the questions buyers ask before they buy.",
+      "When to use it": "The team publishes regularly but has gaps in coverage or little evidence that content supports sales.",
+      "How we work": "Match buyer questions and objections to themes and formats, then map production and distribution to the stages of the buying process.",
+      "What you get": "An editorial map tied to the buyer journey, formats, and publishing cadence.",
+      "How to assess progress": "Review use in active opportunities and whether the material helps stakeholders advance their evaluation.",
+      "Illustrative example": "A vendor has plenty of awareness content but little material for procurement and internal champions. Build evaluation guides and proof points around the objections sales hears most often.",
+      "Related research": "[B2B Content Strategy: Give Every Piece a Job](https://lowob.com/research/content-with-a-job/)",
+      "Illustrative timeline after The Read": "3–4 weeks. Map buyer questions → identify content gaps → hand off editorial priorities and cadence.",
+      "research": [
+        [
+          "B2B Content Strategy: Give Every Piece a Job",
+          "https://lowob.com/research/content-with-a-job/"
+        ]
+      ],
+      "route": "/system/growth/content-strategy/"
+    },
+    "Social and community": {
+      "Descriptor": "Give people a reason to return and give your team a rhythm it can sustain.",
+      "When to use it": "Your social accounts and community are active but lack a clear role or owner.",
+      "How we work": "Review where the audience already interacts, set participation and moderation guidelines, and define a sustainable publishing rhythm.",
+      "What you get": "A channel playbook, engagement cadence, and moderation responsibilities.",
+      "How to assess progress": "Measure returning contributors, time to answer questions, and feedback that reaches the product team.",
+      "Illustrative example": "A product community is active around launch but quiet afterward. Give members recurring reasons to participate and assign responsibility for answering questions and closing feedback loops.",
+      "Related research": "[B2B Content Strategy: Give Every Piece a Job](https://lowob.com/research/content-with-a-job/)",
+      "Illustrative timeline after The Read": "3–5 weeks for setup. Review channel activity → assign channel and moderation responsibilities → launch the new engagement rhythm.",
+      "research": [
+        [
+          "B2B Content Strategy: Give Every Piece a Job",
+          "https://lowob.com/research/content-with-a-job/"
+        ]
+      ],
+      "route": "/system/growth/social-and-community/"
+    },
+    "Founder content": {
+      "Descriptor": "Turn what your founder knows firsthand into work worth reading.",
+      "When to use it": "Your founder has ideas worth sharing but a limited amount of time for writing and production.",
+      "How we work": "Use short interviews or recorded notes to capture original thinking, then turn it into a publishing and approval routine.",
+      "What you get": "An interview process, editorial themes, and a production calendar.",
+      "How to assess progress": "Review publishing consistency and whether the content sparks useful conversations with target buyers.",
+      "Illustrative example": "A founder wants to publish regularly about lessons from customer deployments. Capture firsthand examples in interviews and adapt them into posts, essays, or newsletter notes.",
+      "Related research": "[B2B Thought Leadership for Sales Conversations](https://lowob.com/research/thought-leadership-that-sales-can-use/)",
+      "Illustrative timeline after The Read": "2–4 weeks for setup. Interview the founder → develop editorial themes → approve the first production cycle.",
+      "research": [
+        [
+          "B2B Thought Leadership for Sales Conversations",
+          "https://lowob.com/research/thought-leadership-that-sales-can-use/"
+        ]
+      ],
+      "route": "/system/growth/founder-content/"
+    },
+    "Creators and KOLs": {
+      "Descriptor": "Find creators your buyers trust and give them a brief they can make their own.",
+      "When to use it": "You need trusted voices in a niche and want a way to evaluate reach, fit, and quality.",
+      "How we work": "Review audience relevance and past work, define the commercial and creative brief, and agree how to assess the partnership.",
+      "What you get": "A creator shortlist, partnership brief, and evaluation criteria.",
+      "How to assess progress": "Assess qualified traffic, engagement from target buyers, and response to each creative format.",
+      "Illustrative example": "A new product needs credible niche creators. Compare audience fit and previous work, then brief creators on the buyer problem and how to demonstrate the product accurately.",
+      "Related research": "[How to Measure Brand in B2B: Share of Search](https://lowob.com/research/measuring-brand-in-b2b/)",
+      "Illustrative timeline after The Read": "3–5 weeks for planning. Shortlist creators → review audience and prior work → agree briefs and evaluation criteria.",
+      "research": [
+        [
+          "How to Measure Brand in B2B: Share of Search",
+          "https://lowob.com/research/measuring-brand-in-b2b/"
+        ]
+      ],
+      "route": "/system/growth/creators-and-kols/"
+    },
+    "Audience development and acquisition": {
+      "Descriptor": "Find acquisition channels that bring in people who come back.",
+      "When to use it": "Traffic or subscriber growth has slowed and the team needs to identify a repeatable acquisition motion.",
+      "How we work": "Review channel performance and retention, identify audience segments with repeat engagement, and prioritize tests by cost and relevance.",
+      "What you get": "An acquisition plan, retention hypotheses, and measurement benchmarks.",
+      "How to assess progress": "Track retained readers and cost per engaged subscriber by acquisition source.",
+      "Illustrative example": "A B2B newsletter gets traffic from several sources but retention varies. Compare subscriber cohorts and test the sources most likely to produce repeat readers.",
+      "Related research": "[B2B Demand Generation Economics and CAC Payback](https://lowob.com/research/demand-generation-economics/)",
+      "Illustrative timeline after The Read": "4–6 weeks for initial tests. Compare acquisition sources → run prioritized tests → review audience quality and early retention.",
+      "research": [
+        [
+          "B2B Demand Generation Economics and CAC Payback",
+          "https://lowob.com/research/demand-generation-economics/"
+        ]
+      ],
+      "route": "/system/growth/audience-development-and-acquisition/"
+    },
+    "Launch campaigns": {
+      "Descriptor": "Get product, marketing, partners, and sales working toward the same launch.",
+      "When to use it": "A launch has a target date but the campaign needs to coordinate product, content, partners, and sales.",
+      "How we work": "Map prelaunch, launch, and follow-through activity. Assign deliverables and define how leads and feedback move between teams.",
+      "What you get": "A phased launch calendar, channel briefs, and readiness checkpoints.",
+      "How to assess progress": "Account for launch readiness, qualified interest, and follow-up completion after the announcement.",
+      "Illustrative example": "A team is launching a product with multiple partners. Coordinate embargoes, assets, demos, and follow-up before the announcement date.",
+      "Related research": "[B2B Campaign Testing at Low Volume: Sample Sizes](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)",
+      "Illustrative timeline after The Read": "4–6 weeks, aligned to launch. Map dependencies → review launch assets and readiness → complete the first post-launch review.",
+      "research": [
+        [
+          "B2B Campaign Testing at Low Volume: Sample Sizes",
+          "https://lowob.com/research/campaign-testing-that-reaches-a-decision/"
+        ]
+      ],
+      "route": "/system/growth/launch-campaigns/"
+    },
+    "Newsletters and educational content": {
+      "Descriptor": "Build a publication people return to when they need to make a decision.",
+      "When to use it": "The team wants to build an owned audience that returns for a specific reason.",
+      "How we work": "Define the reader promise, outline the onboarding and publishing cadence, and identify the metrics that justify continued investment.",
+      "What you get": "A newsletter or education format, editorial calendar, and subscriber journey.",
+      "How to assess progress": "Monitor repeat engagement, replies, and the topics that generate follow-up questions.",
+      "Illustrative example": "A fintech brand wants to educate operators about a complicated category. Build a recurring briefing around the decisions readers face and give new subscribers a clear starting point.",
+      "Related research": "[B2B Content Strategy: Give Every Piece a Job](https://lowob.com/research/content-with-a-job/)",
+      "Illustrative timeline after The Read": "3–5 weeks for setup. Define the reader promise → build editorial and onboarding plans → review the first issue or learning module.",
+      "research": [
+        [
+          "B2B Content Strategy: Give Every Piece a Job",
+          "https://lowob.com/research/content-with-a-job/"
+        ]
+      ],
+      "route": "/system/growth/newsletters-and-educational-content/"
+    },
+    "Events": {
+      "Descriptor": "Turn an event into the right meetings, useful feedback, and clear follow-up.",
+      "When to use it": "You’re considering a conference, dinner, webinar, or workshop and need a commercial outcome to anchor it.",
+      "How we work": "Choose the audience and format, plan outreach and meetings, and define how the team captures and follows up on interest.",
+      "What you get": "An event plan covering audience, format, meeting targets, and follow-up.",
+      "How to assess progress": "Track held meetings, agreed next steps, and opportunities created after the event.",
+      "Illustrative example": "A company is attending a conference with a small team. Build an account shortlist, book priority meetings, and define who follows up once the event ends.",
+      "Related research": "[B2B Event ROI: The Business Case Before Booking](https://lowob.com/research/events-that-pay-back/)",
+      "Illustrative timeline after The Read": "4–8 weeks around the event. Set the event objective → prioritize attendees or meetings → assign and review follow-up.",
+      "research": [
+        [
+          "B2B Event ROI: The Business Case Before Booking",
+          "https://lowob.com/research/events-that-pay-back/"
+        ]
+      ],
+      "route": "/system/growth/events/"
+    },
+    "Conversion optimization": {
+      "Descriptor": "Find where buyers drop off and test what gets more qualified people through.",
+      "When to use it": "The team is attracting interest but too few people reach a meaningful next step.",
+      "How we work": "Review funnel behavior and buyer feedback, identify the likely sources of friction, and specify tests with measurable outcomes.",
+      "What you get": "A funnel baseline and ranked tests for pages, forms, offers, or onboarding.",
+      "How to assess progress": "Judge the test on qualified demo conversion and monitor lead quality alongside volume.",
+      "Illustrative example": "A campaign drives visits but few demo requests. Compare the offer and form by traffic source, then test a change that removes a specific point of friction.",
+      "Related research": "[B2B Campaign Testing at Low Volume: Sample Sizes](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)",
+      "Illustrative timeline after The Read": "4–6 weeks for the first test cycle. Establish a funnel baseline → launch a prioritized test → review conversion and lead quality when data is sufficient.",
+      "research": [
+        [
+          "B2B Campaign Testing at Low Volume: Sample Sizes",
+          "https://lowob.com/research/campaign-testing-that-reaches-a-decision/"
+        ]
+      ],
+      "route": "/system/growth/conversion-optimization/"
+    },
+    "Media strategy": {
+      "Descriptor": "Give every media placement a job and every budget decision a rationale.",
+      "When to use it": "You need to choose where to place media spend or coordinate it with existing channels.",
+      "How we work": "Match audience behavior to available channels, assign a role to each placement, and assess how spend and outcomes can be compared.",
+      "What you get": "A channel plan with audience, budget assumptions, and success measures.",
+      "How to assess progress": "Review reach in the intended audience alongside the downstream signals each channel can credibly explain.",
+      "Illustrative example": "A launch has one budget to cover awareness and consideration. Give each channel a defined role and allocate spend according to audience fit and measurement options.",
+      "Related research": "[B2B Demand Generation Economics and CAC Payback](https://lowob.com/research/demand-generation-economics/)",
+      "Illustrative timeline after The Read": "2–4 weeks. Assess audience and channel roles → propose budget and placements → agree reporting.",
+      "research": [
+        [
+          "B2B Demand Generation Economics and CAC Payback",
+          "https://lowob.com/research/demand-generation-economics/"
+        ]
+      ],
+      "route": "/system/distribution/media-strategy/"
+    },
+    "Programmatic advertising and media buying": {
+      "Descriptor": "Plan and coordinate media buys with clear rules for inventory, spend, and reporting.",
+      "When to use it": "You want to reach defined audiences through paid inventory and need buying and reporting support.",
+      "How we work": "Define audience and inventory criteria, review partner fit, and set parameters for pacing, placement quality, and performance review.",
+      "What you get": "A buying brief, partner shortlist, and controls for pacing and placements.",
+      "How to assess progress": "Monitor pacing, placements, and qualified response against the agreed buying brief.",
+      "Illustrative example": "A niche campaign needs controlled paid reach. Specify acceptable inventory, audience criteria, frequency limits, and reporting before the buying partner starts.",
+      "Related research": "[B2B Campaign Testing at Low Volume: Sample Sizes](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)",
+      "Illustrative timeline after The Read": "2–4 weeks before campaign launch. Approve inventory and audience criteria → confirm buying partner and tracking → align pacing and reporting.",
+      "research": [
+        [
+          "B2B Campaign Testing at Low Volume: Sample Sizes",
+          "https://lowob.com/research/campaign-testing-that-reaches-a-decision/"
+        ]
+      ],
+      "route": "/system/distribution/programmatic-advertising-and-media-buying/"
+    },
+    "CTV, display, video, digital audio, native, DOOH": {
+      "Descriptor": "Choose the media formats that fit your audience, creative, and budget.",
+      "When to use it": "You’re comparing media formats and need to know where the creative and measurement requirements differ.",
+      "How we work": "Compare how each format reaches the audience, what assets are required, and whether it supports the campaign’s intended outcome.",
+      "What you get": "A format mix with inventory criteria, specifications, and measurement needs.",
+      "How to assess progress": "Define the success measure for each format and review its ability to deliver against that role.",
+      "Illustrative example": "A brand is comparing CTV, native, and audio for a launch. Match each format to its creative requirements, buying options, and the behaviors it can help measure.",
+      "Related research": "[How to Measure Brand in B2B: Share of Search](https://lowob.com/research/measuring-brand-in-b2b/)",
+      "Illustrative timeline after The Read": "2–3 weeks. Compare formats and inventory → confirm creative requirements → agree a format mix and measurement plan.",
+      "research": [
+        [
+          "How to Measure Brand in B2B: Share of Search",
+          "https://lowob.com/research/measuring-brand-in-b2b/"
+        ]
+      ],
+      "route": "/system/distribution/ctv-display-video-digital-audio-native-dooh/"
+    },
+    "Publisher and media partnerships": {
+      "Descriptor": "Find publishers whose audiences care about the problem you solve.",
+      "When to use it": "Your product or content could reach a stronger audience through a media partner.",
+      "How we work": "Review editorial and audience fit, outline mutual value and potential formats, and prioritize partners for outreach.",
+      "What you get": "A publisher shortlist, partnership concepts, and outreach priorities.",
+      "How to assess progress": "Review relevant reach, audience engagement, and whether the arrangement merits repeating.",
+      "Illustrative example": "A research team wants to reach buyers through a specialist publisher. Compare a co-produced report, newsletter placement, and syndication by audience fit and obligations.",
+      "Related research": "[Partner Channel Design: Roles, Economics and Tiers](https://lowob.com/research/partner-channel-design/)",
+      "Illustrative timeline after The Read": "3–5 weeks for planning. Shortlist publishers → define partnership concepts → prepare prioritized outreach.",
+      "research": [
+        [
+          "Partner Channel Design: Roles, Economics and Tiers",
+          "https://lowob.com/research/partner-channel-design/"
+        ]
+      ],
+      "route": "/system/distribution/publisher-and-media-partnerships/"
+    },
+    "Platform and creator distribution": {
+      "Descriptor": "Get more reach from existing content by adapting it for the right platforms and creators.",
+      "When to use it": "You need distribution beyond your owned channels and want placements suited to each partner.",
+      "How we work": "Map where the audience already spends time, match assets to each platform, and clarify usage rights and publication windows.",
+      "What you get": "A distribution plan covering placements, formats, rights, and timing.",
+      "How to assess progress": "Track share of placements delivered, engagement by partner, and traffic back to the original resource.",
+      "Illustrative example": "A content team wants to adapt a report for creators and platform partners. Agree which formats can travel, who owns approvals, and how partners can reuse materials.",
+      "Related research": "[Cloud Marketplace Listings for B2B Sellers](https://lowob.com/research/marketplace-listings-for-b2b/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Map partners and formats → agree placement and rights requirements → build a rollout schedule.",
+      "research": [
+        [
+          "Cloud Marketplace Listings for B2B Sellers",
+          "https://lowob.com/research/marketplace-listings-for-b2b/"
+        ]
+      ],
+      "route": "/system/distribution/platform-and-creator-distribution/"
+    },
+    "Audience targeting": {
+      "Descriptor": "Reach the accounts and people you actually want to hear from.",
+      "When to use it": "Your current targeting reaches too broadly, misses priority accounts, or varies across channels.",
+      "How we work": "Translate the audience definition into channel-specific rules and exclusions, then test whether the resulting audience matches the intended buyer.",
+      "What you get": "Targeting criteria, exclusions, and a validation plan for audience quality.",
+      "How to assess progress": "Check match quality and responses from priority accounts before broadening the audience.",
+      "Illustrative example": "A campaign needs to reach operators at priority accounts. Translate the account criteria into usable audience definitions and document exclusions for each channel.",
+      "Related research": "[How to Build a B2B Market Map Sales Teams Use](https://lowob.com/research/market-maps-that-sales-actually-uses/)",
+      "Illustrative timeline after The Read": "2–4 weeks. Define audience criteria → translate them into channel targeting → validate match and exclusions.",
+      "research": [
+        [
+          "How to Build a B2B Market Map Sales Teams Use",
+          "https://lowob.com/research/market-maps-that-sales-actually-uses/"
+        ]
+      ],
+      "route": "/system/distribution/audience-targeting/"
+    },
+    "Campaign optimization": {
+      "Descriptor": "Use live campaign results to decide what to change, keep, or stop.",
+      "When to use it": "A campaign is live and the team needs a repeatable way to decide what to adjust.",
+      "How we work": "Review results by creative, audience, and placement against campaign goals. Set thresholds for reallocating budget or running a new test.",
+      "What you get": "A review cadence and decision rules for creative, budget, and placement shifts.",
+      "How to assess progress": "Record the change and review its effect on the campaign’s primary measure and cost.",
+      "Illustrative example": "A live campaign is pacing to budget but one placement is driving weak engagement. Compare it with the original brief and adjust spend or creative against a predefined threshold.",
+      "Related research": "[B2B Campaign Testing at Low Volume: Sample Sizes](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)",
+      "Illustrative timeline after The Read": "2–4 weeks for an initial cycle. Review campaign performance → make a documented adjustment → assess effect and decide the next change.",
+      "research": [
+        [
+          "B2B Campaign Testing at Low Volume: Sample Sizes",
+          "https://lowob.com/research/campaign-testing-that-reaches-a-decision/"
+        ]
+      ],
+      "route": "/system/distribution/campaign-optimization/"
+    },
+    "Measurement and reporting": {
+      "Descriptor": "Make results comparable across channels so the team can make the next spending decision.",
+      "When to use it": "Several partners or platforms report outcomes differently and the team needs a comparable view.",
+      "How we work": "Define common metrics, document attribution limits, and set up a reporting cadence that supports spending decisions.",
+      "What you get": "A KPI framework, reporting template, and attribution assumptions.",
+      "How to assess progress": "Use the reporting review to surface discrepancies and document which measures inform the next decision.",
+      "Illustrative example": "A team receives differing reports from media partners and its analytics tools. Reconcile naming, attribution windows, and which data source owns each key number.",
+      "Related research": "[Sales and Marketing KPIs for the Board: 8 Measures](https://lowob.com/research/commercial-kpis-a-board-will-trust/)",
+      "Illustrative timeline after The Read": "2–4 weeks. Inventory reporting sources → reconcile naming and metrics → deliver the reporting template and cadence.",
+      "research": [
+        [
+          "Sales and Marketing KPIs for the Board: 8 Measures",
+          "https://lowob.com/research/commercial-kpis-a-board-will-trust/"
+        ]
+      ],
+      "route": "/system/distribution/measurement-and-reporting/"
+    },
+    "Business development": {
+      "Descriptor": "Open conversations with companies that have a concrete reason to work with you.",
+      "When to use it": "You have a defined offer and need to open commercial conversations with relevant organizations.",
+      "How we work": "Build and rank targets, identify warm paths or outreach hooks, and track how conversations progress to concrete next steps.",
+      "What you get": "A target list, outreach angles, and a cadence for advancing opportunities.",
+      "How to assess progress": "Track the movement from introduction to substantive discussion and from discussion to an agreed next step.",
+      "Illustrative example": "A provider wants its first distribution and enterprise conversations in a new category. Prioritize accounts by mutual value, identify warm paths, and prepare a distinct ask for each group.",
+      "Related research": "[How to Build a B2B Market Map Sales Teams Use](https://lowob.com/research/market-maps-that-sales-actually-uses/)",
+      "Illustrative timeline after The Read": "4–6 weeks for initial outreach. Prioritize accounts → open conversations → review accepted next steps.",
+      "research": [
+        [
+          "How to Build a B2B Market Map Sales Teams Use",
+          "https://lowob.com/research/market-maps-that-sales-actually-uses/"
+        ]
+      ],
+      "route": "/system/revenue/business-development/"
+    },
+    "Enterprise sales strategy": {
+      "Descriptor": "Build a sales process around how enterprise buyers evaluate, approve, and buy.",
+      "When to use it": "You are moving toward larger accounts with more stakeholders and longer buying cycles.",
+      "How we work": "Map buyer roles, procurement steps, and qualification criteria. Define the evidence each deal stage needs and how sellers should capture it.",
+      "What you get": "A sales motion covering buying committees, deal stages, and qualification.",
+      "How to assess progress": "Review whether opportunities advance with a named sponsor, identified requirements, and a decision process.",
+      "Illustrative example": "A software company is moving from small teams to enterprise buyers. Define who sponsors, evaluates, funds, and approves the purchase, and build the sales process around those roles.",
+      "Related research": "[BANT vs MEDDICC vs SPICED vs CHAMP Compared](https://lowob.com/research/qualification-frameworks-compared/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Map the buying process → define stages and qualification → align the sales team on required evidence.",
+      "research": [
+        [
+          "BANT vs MEDDICC vs SPICED vs CHAMP Compared",
+          "https://lowob.com/research/qualification-frameworks-compared/"
+        ]
+      ],
+      "route": "/system/revenue/enterprise-sales-strategy/"
+    },
+    "Strategic and channel partnerships": {
+      "Descriptor": "Give both sides a clear reason to invest in a partnership and a way to test it.",
+      "When to use it": "You want partners to help reach customers, deliver the offer, or bring a missing capability.",
+      "How we work": "Assess mutual incentives and operating requirements, then define the joint offer, partner roles, and a first way to test it.",
+      "What you get": "A partner map, joint value proposition, and proposed routes to market.",
+      "How to assess progress": "Agree on milestones for the first partner-sourced opportunity and the obligations each side must meet.",
+      "Illustrative example": "A data provider is considering a reseller or integration partner. Compare commercial incentives, support responsibilities, and access to the end customer before choosing a pilot.",
+      "Related research": "[Partner Channel Design: Roles, Economics and Tiers](https://lowob.com/research/partner-channel-design/)",
+      "Illustrative timeline after The Read": "4–6 weeks for planning. Assess potential partners → define joint value and responsibilities → set pilot milestones.",
+      "research": [
+        [
+          "Partner Channel Design: Roles, Economics and Tiers",
+          "https://lowob.com/research/partner-channel-design/"
+        ]
+      ],
+      "route": "/system/revenue/strategic-and-channel-partnerships/"
+    },
+    "Pipeline and outbound strategy": {
+      "Descriptor": "Know which accounts to pursue, what to say, and what qualifies as a real opportunity.",
+      "When to use it": "Outbound activity is inconsistent or your CRM doesn’t show where opportunities are stalling.",
+      "How we work": "Review pipeline history and account quality, define the outreach motion, and set requirements for CRM stages and handoffs.",
+      "What you get": "Account lists, outreach sequences, qualification criteria, and CRM stages.",
+      "How to assess progress": "Review qualified replies, accepted opportunities, and stage progression by segment and message.",
+      "Illustrative example": "A team runs outbound campaigns but has inconsistent qualification. Tighten target selection, define a qualified reply, and use CRM stages to track follow-through.",
+      "Related research": "[BANT vs MEDDICC vs SPICED vs CHAMP Compared](https://lowob.com/research/qualification-frameworks-compared/)",
+      "Illustrative timeline after The Read": "4–6 weeks for the first cycle. Audit the pipeline → set up targeting and CRM rules → review early replies and qualification.",
+      "research": [
+        [
+          "BANT vs MEDDICC vs SPICED vs CHAMP Compared",
+          "https://lowob.com/research/qualification-frameworks-compared/"
+        ]
+      ],
+      "route": "/system/revenue/pipeline-and-outbound-strategy/"
+    },
+    "Sponsorship and commercial integrations": {
+      "Descriptor": "Package sponsor inventory and product integrations around an outcome buyers value.",
+      "When to use it": "You have an audience, content property, event, or product experience that could support sponsorship.",
+      "How we work": "Inventory the available placements or integrations, define buyer value and delivery requirements, and draft packages for market feedback.",
+      "What you get": "An inventory and packaging plan, buyer shortlist, and pricing assumptions.",
+      "How to assess progress": "Compare packages by buyer interest, fulfillment effort, and the sponsor outcomes the business can report.",
+      "Illustrative example": "A newsletter and events business wants to package inventory for a sponsor. Combine placements and audience touchpoints around one sponsor objective and specify fulfillment.",
+      "Related research": "[B2B Proposal Standards: What Winning Proposals Prove](https://lowob.com/research/proposal-standards/)",
+      "Illustrative timeline after The Read": "3–5 weeks. Inventory assets → price and package the offer → test the proposal with prospective buyers.",
+      "research": [
+        [
+          "B2B Proposal Standards: What Winning Proposals Prove",
+          "https://lowob.com/research/proposal-standards/"
+        ]
+      ],
+      "route": "/system/revenue/sponsorship-and-commercial-integrations/"
+    },
+    "Distribution partnerships": {
+      "Descriptor": "Structure deals that get your product or content in front of more of the right people.",
+      "When to use it": "You want a commercial partner to carry, syndicate, or extend the reach of a product or content asset.",
+      "How we work": "Define scope, territory, rights, economics, delivery responsibilities, and performance measures before entering deal discussions.",
+      "What you get": "A deal framework for rights, economics, rollout, and performance review.",
+      "How to assess progress": "Evaluate expected distribution, delivery obligations, and the terms for expanding or renewing the agreement.",
+      "Illustrative example": "A publisher is considering a syndication agreement. Work through placement commitments, rights, reporting, and payment economics before preparing deal terms.",
+      "Related research": "[Channel Conflict in B2B: Causes, Costs and Fixes](https://lowob.com/research/channel-conflict-and-how-to-manage-it/)",
+      "Illustrative timeline after The Read": "4–6 weeks for planning. Define rights and economics → prepare terms → align on partner outreach and evaluation.",
+      "research": [
+        [
+          "Channel Conflict in B2B: Causes, Costs and Fixes",
+          "https://lowob.com/research/channel-conflict-and-how-to-manage-it/"
+        ]
+      ],
+      "route": "/system/revenue/distribution-partnerships/"
+    },
+    "Ecosystem development": {
+      "Descriptor": "Recruit partners that fill gaps and give people more reasons to use the ecosystem.",
+      "When to use it": "You’re building an ecosystem and need to decide which partners will bring useful capabilities or demand.",
+      "How we work": "Map the gaps in the ecosystem, rank the partner categories, and define a practical onboarding process and incentives.",
+      "What you get": "An ecosystem map, partner priorities, and onboarding plan.",
+      "How to assess progress": "Track activated partners and the capabilities or opportunities that become available as a result.",
+      "Illustrative example": "A network has builders but lacks partners in a critical category. Identify gaps, recruit complementary partners, and define an onboarding milestone for each group.",
+      "Related research": "[Co-Selling With AWS and Microsoft: Earning Referrals](https://lowob.com/research/co-selling-with-platforms/)",
+      "Illustrative timeline after The Read": "4–6 weeks for planning. Map ecosystem gaps → prioritize partner categories → define recruitment and onboarding milestones.",
+      "research": [
+        [
+          "Co-Selling With AWS and Microsoft: Earning Referrals",
+          "https://lowob.com/research/co-selling-with-platforms/"
+        ]
+      ],
+      "route": "/system/revenue/ecosystem-development/"
+    },
+    "Account strategy": {
+      "Descriptor": "Map who matters inside a priority account and agree on the next move.",
+      "When to use it": "A priority account has several stakeholders or possible opportunities and needs coordinated ownership.",
+      "How we work": "Map the buying group and its goals, identify the strongest entry point, and set next steps and responsibilities for the account team.",
+      "What you get": "An account plan with stakeholders, buyer objectives, and next steps.",
+      "How to assess progress": "Review access to decision-makers, evidence of buyer intent, and completion of the mutual next step.",
+      "Illustrative example": "Several teams are pursuing one enterprise account. Build a shared stakeholder map, document priorities, and choose a coordinated next step led by one owner.",
+      "Related research": "[Key Account Planning for Your Top 20 Customers](https://lowob.com/research/account-planning-for-the-top-twenty/)",
+      "Illustrative timeline after The Read": "2–4 weeks. Map stakeholders → identify the best entry point → assign ownership and an agreed next step.",
+      "research": [
+        [
+          "Key Account Planning for Your Top 20 Customers",
+          "https://lowob.com/research/account-planning-for-the-top-twenty/"
+        ]
+      ],
+      "route": "/system/revenue/account-strategy/"
+    },
+    "Commercial negotiations": {
+      "Descriptor": "Know which terms to push for, what you can trade, and when to walk away.",
+      "When to use it": "A deal has reached the point where pricing, rights, obligations, or timelines need to be agreed.",
+      "How we work": "Establish priorities and walk-away conditions, compare term scenarios, and prepare the team for the next conversation.",
+      "What you get": "A negotiation brief, term priorities, and criteria for evaluating offers.",
+      "How to assess progress": "Write down tradeoffs and confirm the final terms meet the commercial priorities agreed before negotiation.",
+      "Illustrative example": "A partner proposal has attractive reach but demanding exclusivity. Compare the economics, delivery risk, and future options before determining acceptable terms.",
+      "Related research": "[Discount Governance: How to Approve Sales Discounts](https://lowob.com/research/discount-governance/)",
+      "Illustrative timeline after The Read": "2–4 weeks for preparation and initial rounds. Set priorities and walk-away terms → compare scenarios → review proposed terms after initial discussions.",
+      "research": [
+        [
+          "Discount Governance: How to Approve Sales Discounts",
+          "https://lowob.com/research/discount-governance/"
+        ]
+      ],
+      "route": "/system/revenue/commercial-negotiations/"
+    },
+    "Revenue architecture and monetization": {
+      "Descriptor": "Connect what you sell, how you price it, and what brings customers back.",
+      "When to use it": "You need to align pricing, packaging, distribution, and sales around a more durable revenue model.",
+      "How we work": "Review who pays for what, how revenue is generated and retained, and which assumptions should be tested before the model scales.",
+      "What you get": "A revenue model, offer structure, and prioritized tests for the commercial motion.",
+      "How to assess progress": "Compare expected revenue quality, renewal behavior, and delivery costs across the proposed offers.",
+      "Illustrative example": "A business wants to reduce dependence on one-off deals. Map recurring customer needs to package tiers and decide which pricing or renewal assumptions to test first.",
+      "Related research": "[Renewals and Expansion: How to Grow B2B Accounts](https://lowob.com/research/renewals-and-expansion/)",
+      "Illustrative timeline after The Read": "4–6 weeks. Review offers and revenue streams → model pricing and renewal assumptions → prioritize commercial tests.",
+      "research": [
+        [
+          "Renewals and Expansion: How to Grow B2B Accounts",
+          "https://lowob.com/research/renewals-and-expansion/"
+        ]
+      ],
+      "route": "/system/revenue/revenue-architecture-and-monetization/"
+    }
+  },
+  "syn_panels": [
+    [
+      "When to bring us in",
+      "Sales takes notes in one tool, deals live in another, and nobody trusts the Friday report. Or your team pays for three AI assistants and still copies the same brief between apps. Bring one workflow that keeps breaking and the people who own it.",
+      []
+    ],
+    [
+      "What we look at",
+      "We map the tools, seats, recurring cost, owners, and permissions behind the work. Then we follow the workflow from input to decision to action. Where does someone retype data? Which record is current? Who can approve an external send? The audit ends with a recommendation for each relevant tool and a short list of changes worth making.\n \nRead how to choose an owner, a suite, and a CRM before buying more tools. [Before You Buy AI Tools: Decide Owner, Suite and CRM](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)",
+      [
+        [
+          "Before You Buy AI Tools: Decide Owner, Suite and CRM",
+          "https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/"
+        ]
+      ]
+    ],
+    [
+      "What we build first",
+      "Pick one frequent, checkable job. For example, connect call notes to a draft CRM update and a follow-up for review. The owner sees what changed and where the data came from. A person approves external communication. Agree on access, logging, and failure handling before the pilot runs.",
+      [
+        [
+          "First AI Sales Agent: A Pipeline Clerk, Not an SDR",
+          "https://lowob.com/research/the-first-ai-agent-should-be-boring/"
+        ],
+        [
+          "Human-in-the-Loop Approval for AI Agents: A Guide",
+          "https://lowob.com/research/nothing-sends-without-a-person/"
+        ]
+      ]
+    ],
+    [
+      "What you get",
+      "A current stack inventory, an annotated workflow map, a keep/connect/consolidate/retire recommendation, and a prioritized roadmap. If we scope a pilot, you also get a working workflow, its owner and operating instructions, and a review of time spent, rework, adoption, and ongoing cost. The pilot review ends with a decision to expand, revise, or stop.",
+      []
+    ]
+  ],
+  "syn_examples": [
+    [
+      "Strategy",
+      "Record a positioning change with its evidence, owner, and review date. Give teams an easy way to find the current decision.",
+      [
+        [
+          "Which Sales and Marketing Decisions to Record for AI",
+          "https://lowob.com/research/the-commercial-decisions-worth-recording/"
+        ]
+      ]
+    ],
+    [
+      "Growth",
+      "Connect campaign briefs, source material, and approvals so every draft points to the current claims and audience.",
+      [
+        [
+          "B2B Content Strategy: Give Every Piece a Job",
+          "https://lowob.com/research/content-with-a-job/"
+        ]
+      ]
+    ],
+    [
+      "Distribution",
+      "Bring channel and partner reporting into a shared view with agreed metric definitions and ownership.",
+      [
+        [
+          "Sales and Marketing KPIs for the Board: 8 Measures",
+          "https://lowob.com/research/commercial-kpis-a-board-will-trust/"
+        ]
+      ]
+    ],
+    [
+      "Revenue",
+      "Draft CRM updates from meetings and give the account owner a queue of notes to review.",
+      [
+        [
+          "Is Your CRM Ready for AI Agents? Fix the Data First",
+          "https://lowob.com/research/your-crm-is-memory-not-a-brain/"
+        ]
+      ]
+    ]
+  ],
+  "synapse": {
+    "descriptor": "See what your team uses, what it costs, and where work gets stuck. Synapse helps you decide which tools to keep, connect, or retire.",
+    "introduction": "Make your existing tools work together. We audit your AI tools, CRM, analytics, and automations, then fix a handoff your team can measure. Think meeting notes that reach the CRM with an owner and a follow-up ready for review.",
+    "workflow": {
+      "Today": "Call notes sit in a transcript, the CRM is updated by hand, and follow-up depends on memory.",
+      "After the pilot": "Call notes produce a draft CRM update, the account owner reviews it, and the approved follow-up is logged."
+    },
+    "audit": [
+      [
+        "Audit the stack",
+        "Inventory AI tools, CRM, analytics, knowledge bases, and automations. Review spend, adoption, data access, ownership, and where work gets stuck.",
+        "Stack inventory, workflow map, and recommendations on what to keep, consolidate, replace, or connect."
+      ],
+      [
+        "Design and connect workflows",
+        "Prioritize the handoffs with the highest payoff. Define source data, permissions, approvals, and integration requirements, then pilot a workflow with its owners.",
+        "Prioritized integration roadmap, workflow specification, and a pilot with success criteria."
+      ],
+      [
+        "Optimize and maintain",
+        "Track adoption, output quality, time saved, and recurring cost. Use the evidence to tune prompts, integrations, and processes, with a named owner for each workflow.",
+        "Measurement baseline, operating playbook, and a review cadence."
+      ]
+    ],
+    "operating_model": [
+      "The Enterprise Brain Is a Record, Not a Mind",
+      "https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/"
+    ]
+  }
+}

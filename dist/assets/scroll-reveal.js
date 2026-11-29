@@ -22,7 +22,7 @@
       [".system-grid", ":scope > *", "panel"],
       [".research-showcase-head", ":scope > div:first-child > span, :scope > div:first-child > .research-lockup, :scope > div:last-child > h2, :scope > div:last-child > .research-view-all"],
       [".home-research-grid", ":scope > *", "panel"],
-      [".gc-entry-copy", ":scope > .gc-entry-brand, :scope > h2, :scope > .gc-entry-lead, :scope > .gc-beta-form"],
+      [".gc-entry:not(.gc27) .gc-entry-copy", ":scope > .gc-entry-brand, :scope > h2, :scope > .gc-entry-lead, :scope > .gc-beta-form"],
       [".closing-layout", ":scope > h2, :scope > .closing-positioning, :scope > .closing-support, :scope > a"],
       [".detail-hero", ":scope > span, :scope > h1, :scope > p"],
       [".service-copy", ":scope > span, :scope > h2, :scope > p, :scope > a"],

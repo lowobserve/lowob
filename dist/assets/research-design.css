@@ -3659,3 +3659,10 @@ body.research-live .mobile-all-research-wrap {display:none;}
 .research-article-meta .byline-from{display:block;margin-top:6px;font-size:14px;color:#858585}
 .research-article-meta .byline-from a{color:#f3f3ef;text-decoration:none}
 .research-article-meta .byline-from b{font-weight:700}
+
+/* Use the existing sidebar placement for service links on mapped articles. */
+body .toc-scroll-region .research-system-links { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+body .toc-scroll-region .research-system-links h3 { margin: 0 0 8px; color: #ddd; font-size: 15px; }
+body .toc-scroll-region .research-system-links ul { display: grid; gap: 6px; grid-column: 1 / -1; }
+body .toc-scroll-region .research-system-links a { color: #b9b9b6; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+body .toc-scroll-region .research-system-links a:hover { color: #fff; }

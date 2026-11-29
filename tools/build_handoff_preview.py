@@ -15,6 +15,8 @@ import xml.etree.ElementTree as ET
 from handoff_articles import (HOLD, ORIGIN, CHECKED, baseline, brand, copy_source_assets,
                               dump, mirror, read_articles, render_article, slugify, soup)
 from handoff_ground_control import SRC, merge_ground_control, module_data, update_regulatory_article
+from build_system_handoff import build as build_system
+from update_site_navigation import update_navigation
 from handoff_layout import OUTLOOK_ROUTE, add_ground_collection, apply_homepage, build_outlook, update_hub
 
 
@@ -247,7 +249,7 @@ def merge_crawler_files(site, dist, handoff, articles):
     mirrors = sorted([*dist.glob("research/*/index.md"), *dist.glob("news/*/index.md")], key=mirror_key, reverse=True)
     (dist / "llms-full.txt").write_text(
         "# lowob research and News Desk: full text\n\n"
-        "> Published articles and publication-pending handoff drafts in the local review build.\n\n"
+        "> Published articles and publication-pending handoff drafts in the hosted review preview.\n\n"
         + "\n\n---\n\n".join(path.read_text().strip() for path in mirrors) + "\n")
     return proposed
 
@@ -346,7 +348,7 @@ def main():
     for name in ("tools", "glossary"):
         dump(dist / f"data/{name}.json", {"checked": CHECKED, "items": rows[name]})
 
-    update_hub(dist, articles)
+    tags_by_route = update_hub(dist, articles, site / "research-release-source/topic-tags.json")
     merge_ground_control(site, handoff)
     subprocess.run([sys.executable, "tools/news.py", "--dist", str(dist), "--data", NEWS_SRC], cwd=site, check=True)
     subprocess.run([sys.executable, "tools/ground_control.py", "--dist", str(dist), "--data", SRC, "--news", NEWS_SRC, "--today", args.today], cwd=site, check=True)
@@ -362,7 +364,7 @@ def main():
     dump(dist / "data/regulations.json", {"checked": CHECKED, "items": ground["regulatory"]})
     (dist / "data/deadlines.json").write_bytes((dist / "research/ground-control/data/deadlines.json").read_bytes())
     update_regulatory_article(dist)
-    build_outlook(dist, articles)
+    build_outlook(dist, articles, tags_by_route)
     add_ground_collection(dist, articles)
     apply_homepage(dist, module_data(dist))
 
@@ -377,6 +379,9 @@ def main():
         (dist / page["route"].strip("/") / "index.md").write_text(normalize_mirror(dist, page, mirror(page)))
     prepare_review_only_files(dist)
     merge_crawler_files(site, dist, handoff, articles)
+    system_source = json.loads((site / "system-source/offerings.json").read_text())
+    build_system(dist, system_source)
+    update_navigation(dist)
     save_review_index(dist, articles)
     write_redirects(dist)
     dump(dist / "_review/held-link-notes.json", suppressions)

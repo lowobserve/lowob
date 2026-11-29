@@ -23,9 +23,14 @@
       event.preventDefault();
       const status = document.querySelector("#gc-beta-status");
       const picked = new FormData(form).get("markets_selected");
-      if (status) status.textContent = picked
-        ? `Preview selection confirmed for ${String(picked).split(",").length} markets.`
+      if (!status) return;
+      const count = picked ? String(picked).split(",").length : 0;
+      const calendar = form.closest(".gc27").querySelector(".gc27-board-links a[download]").cloneNode(true);
+      calendar.textContent = "Download your calendar";
+      const result = count
+        ? `Preview selection confirmed for ${count} ${count === 1 ? "market" : "markets"}.`
         : "Preview selection confirmed for the full forecast.";
+      status.replaceChildren(result + " ", calendar);
     });
     return;
   }

@@ -197,14 +197,14 @@ function mark(large = false) {
 }
 
 function header() {
-  return `<header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home">${mark()}<strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Index</span><i aria-hidden="true"><b></b><b></b></i></button></div></header>${indexLayer()}`;
+  return `<header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home">${mark()}<strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header>${indexLayer()}`;
 }
 
 function indexLayer() {
   const points = [
     [50, 15], [77, 25], [88, 49], [73, 74], [45, 88], [19, 65], [21, 28],
   ];
-  return `<div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site index">${navItems.map((item) => `<a href="${item.href}" style="--signal:${item.color}"><i class="nav-cue" aria-hidden="true"></i><strong>${item.label}</strong>${arrowRight}</a>`).join("")}</nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span>${points.map((point, index) => `<i style="--signal:${navItems[index].color};left:${point[0]}%;top:${point[1]}%"></i>`).join("")}<div class="index-core">${mark(true)}</div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key">${services.map((item) => `<a href="/${item.slug}" style="--signal:${item.color}"><i></i>${item.name}</a>`).join("")}</div></div></aside></div>`;
+  return `<div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu">${navItems.map((item) => `<a href="${item.href}" style="--signal:${item.color}"><i class="nav-cue" aria-hidden="true"></i><strong>${item.label}</strong>${arrowRight}</a>`).join("")}</nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span>${points.map((point, index) => `<i style="--signal:${navItems[index].color};left:${point[0]}%;top:${point[1]}%"></i>`).join("")}<div class="index-core">${mark(true)}</div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key">${services.map((item) => `<a href="/${item.slug}" style="--signal:${item.color}"><i></i>${item.name}</a>`).join("")}</div></div></aside></div>`;
 }
 
 const legalDocuments = [
@@ -250,7 +250,7 @@ function legalDialogs() {
 }
 
 function footer() {
-  return `<footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home">${mark()}<strong>lowob</strong></a><p class="footer-worldwide">DECENTRALIZED / WORLDWIDE</p></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/#services">Services</a><a href="/research">Research</a><a href="/about">About</a><a href="/contact">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer>`;
+  return `<footer class="architecture-footer"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home">${mark()}<strong>lowob</strong></a><p class="footer-worldwide">DECENTRALIZED / WORLDWIDE</p></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/news/">News Desk</a><a href="/research/ground-control/">Ground Control</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer>`;
 }
 
 function systemNav() {

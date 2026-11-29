@@ -61,3 +61,22 @@
   .gc27-gates li { gap: 5px; }
   .gc27-findings { grid-template-columns: 1fr; }
 }
+
+.gc27.gc-entry { min-height: 0; }
+.gc27.gc-entry h2 { max-width: 17ch; margin: 16px 0 22px; font-size: clamp(39px, 4.7vw, 72px); line-height: .98; letter-spacing: -.055em; }
+.gc27 .gc-entry-copy { padding-block: clamp(25px, 4vw, 55px); }
+.gc27 .gc27-board { margin-block: clamp(25px, 4vw, 55px); }
+.gc27 .gc27-forecast-jump { align-self: flex-start; margin-top: 10px; padding-block: 8px; text-decoration: underline; text-underline-offset: 3px; }
+.gc27#ground-control-beta, .gc27 #ground-control-forecast, .gc27 #ground-control-signup { scroll-margin-top: 92px; }
+.gc27 .gc27-forecast { scroll-margin-bottom: 20px; }
+.gc27 .gc27-panel-head h3 { margin: 0; font-weight: 400; }
+.gc27 .gc-beta-status a { text-decoration: underline; }
+@media (max-width: 1120px) {
+  .gc27 .gc27-board { margin-top: 12px; }
+}
+@media (max-width: 780px) {
+  .gc27#ground-control-beta, .gc27 #ground-control-forecast, .gc27 #ground-control-signup { scroll-margin-top: 76px; }
+}
+@media (max-width: 520px) {
+  .gc27 .gc27-calls { grid-template-columns: 1fr; }
+}

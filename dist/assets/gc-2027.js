@@ -85,7 +85,9 @@
       column.append(top, bars, make("p", "+ What would prove it wrong"));
       return column;
     });
+    const activeMarket = document.activeElement?.dataset.market;
     get("chips").replaceChildren(...chips);
+    if (activeMarket) chips.find((button) => button.dataset.market === activeMarket)?.focus({ preventScroll: true });
     get("calls").replaceChildren(...forecasts);
     get("closing").replaceChildren(...data.deadlines.slice().sort((a, b) => a.date.localeCompare(b.date)).map((event) => {
       const row = make("li");
@@ -124,12 +126,6 @@
     }
     refreshSelection();
     refreshDeadlines();
-    const allDates = get("all-dates");
-    try {
-      allDates.hidden = !(await fetch(allDates.href, { method: "HEAD" })).ok;
-    } catch {
-      allDates.hidden = true;
-    }
   }
 
   refreshSelection();

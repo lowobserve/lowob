@@ -1,6 +1,6 @@
 # lowob research and News Desk: full text
 
-> Published articles and publication-pending handoff drafts in the local review build.
+> Published articles and publication-pending handoff drafts in the hosted review preview.
 
 # Zapier Survey: How 513 US Leaders Use AI Agents
 

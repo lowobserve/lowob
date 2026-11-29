@@ -545,3 +545,46 @@ Every research article is also available as Markdown at its URL followed by inde
 - [Zapier Survey: How 513 US Leaders Use AI Agents](https://lowob.com/news/zapier-ai-agents-survey-2026/): Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
 - [CMI and MarketingProfs B2B Content Trends Report](https://lowob.com/news/cmi-b2b-content-trends-2026/): CMI and MarketingProfs' B2B trends survey, released November 2026: 88% use AI, 60% call their content effective, 31% saw traffic fall. What to change.
 - [OCC Bulletin 2026-54: The New AI Examiner Framework for Banks](https://lowob.com/news/occ-bulletin-2026-54/): OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.
+
+## lowob SYSTEM offerings
+
+- [Commercial strategy](https://lowob.com/system/strategy/commercial-strategy/): Decide which markets, buyers, and offers deserve the team’s time and budget.
+- [Go-to-market](https://lowob.com/system/strategy/go-to-market/): Pick the first buyer, shape the offer, and choose a route to market you can test.
+- [Positioning and messaging](https://lowob.com/system/strategy/positioning-and-messaging/): Give buyers a clear reason to choose you and give sales the proof to back it up.
+- [Market intelligence](https://lowob.com/system/strategy/market-intelligence/): Track the market changes that could alter your next commercial decision.
+- [Competitive analysis](https://lowob.com/system/strategy/competitive-analysis/): Find out what buyers compare you with and where you can win.
+- [ICP and segmentation](https://lowob.com/system/strategy/icp-and-segmentation/): Identify the buyers most likely to need, pay for, and adopt your offer.
+- [Market entry and launch planning](https://lowob.com/system/strategy/market-entry-and-launch-planning/): Decide whether a new market is worth entering and what your first launch should prove.
+- [Monetization](https://lowob.com/system/strategy/monetization/): Find out what customers will pay for and how to package it.
+- [Product-market definition](https://lowob.com/system/strategy/product-market-definition/): Choose the first customer problem worth building around.
+- [Fractional commercial leadership](https://lowob.com/system/strategy/fractional-commercial-leadership/): Put a senior commercial lead in charge of priorities, pipeline, and follow-through.
+- [Growth strategy](https://lowob.com/system/growth/growth-strategy/): Choose where to invest for growth and what evidence earns more budget.
+- [Campaign development](https://lowob.com/system/growth/campaign-development/): Turn one clear campaign idea into creative, placements, and a measurable next step.
+- [Content strategy](https://lowob.com/system/growth/content-strategy/): Build content that answers the questions buyers ask before they buy.
+- [Social and community](https://lowob.com/system/growth/social-and-community/): Give people a reason to return and give your team a rhythm it can sustain.
+- [Founder content](https://lowob.com/system/growth/founder-content/): Turn what your founder knows firsthand into work worth reading.
+- [Creators and KOLs](https://lowob.com/system/growth/creators-and-kols/): Find creators your buyers trust and give them a brief they can make their own.
+- [Audience development and acquisition](https://lowob.com/system/growth/audience-development-and-acquisition/): Find acquisition channels that bring in people who come back.
+- [Launch campaigns](https://lowob.com/system/growth/launch-campaigns/): Get product, marketing, partners, and sales working toward the same launch.
+- [Newsletters and educational content](https://lowob.com/system/growth/newsletters-and-educational-content/): Build a publication people return to when they need to make a decision.
+- [Events](https://lowob.com/system/growth/events/): Turn an event into the right meetings, useful feedback, and clear follow-up.
+- [Conversion optimization](https://lowob.com/system/growth/conversion-optimization/): Find where buyers drop off and test what gets more qualified people through.
+- [Media strategy](https://lowob.com/system/distribution/media-strategy/): Give every media placement a job and every budget decision a rationale.
+- [Programmatic advertising and media buying](https://lowob.com/system/distribution/programmatic-advertising-and-media-buying/): Plan and coordinate media buys with clear rules for inventory, spend, and reporting.
+- [CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/): Choose the media formats that fit your audience, creative, and budget.
+- [Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/): Find publishers whose audiences care about the problem you solve.
+- [Platform and creator distribution](https://lowob.com/system/distribution/platform-and-creator-distribution/): Get more reach from existing content by adapting it for the right platforms and creators.
+- [Audience targeting](https://lowob.com/system/distribution/audience-targeting/): Reach the accounts and people you actually want to hear from.
+- [Campaign optimization](https://lowob.com/system/distribution/campaign-optimization/): Use live campaign results to decide what to change, keep, or stop.
+- [Measurement and reporting](https://lowob.com/system/distribution/measurement-and-reporting/): Make results comparable across channels so the team can make the next spending decision.
+- [Business development](https://lowob.com/system/revenue/business-development/): Open conversations with companies that have a concrete reason to work with you.
+- [Enterprise sales strategy](https://lowob.com/system/revenue/enterprise-sales-strategy/): Build a sales process around how enterprise buyers evaluate, approve, and buy.
+- [Strategic and channel partnerships](https://lowob.com/system/revenue/strategic-and-channel-partnerships/): Give both sides a clear reason to invest in a partnership and a way to test it.
+- [Pipeline and outbound strategy](https://lowob.com/system/revenue/pipeline-and-outbound-strategy/): Know which accounts to pursue, what to say, and what qualifies as a real opportunity.
+- [Sponsorship and commercial integrations](https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/): Package sponsor inventory and product integrations around an outcome buyers value.
+- [Distribution partnerships](https://lowob.com/system/revenue/distribution-partnerships/): Structure deals that get your product or content in front of more of the right people.
+- [Ecosystem development](https://lowob.com/system/revenue/ecosystem-development/): Recruit partners that fill gaps and give people more reasons to use the ecosystem.
+- [Account strategy](https://lowob.com/system/revenue/account-strategy/): Map who matters inside a priority account and agree on the next move.
+- [Commercial negotiations](https://lowob.com/system/revenue/commercial-negotiations/): Know which terms to push for, what you can trade, and when to walk away.
+- [Revenue architecture and monetization](https://lowob.com/system/revenue/revenue-architecture-and-monetization/): Connect what you sell, how you price it, and what brings customers back.
+- [Synapse](https://lowob.com/system/synapse/): See what your team uses, what it costs, and where work gets stuck. Synapse helps you decide which tools to keep, connect, or retire.

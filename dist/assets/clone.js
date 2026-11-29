@@ -9,7 +9,7 @@
       layer.classList.toggle("open", open);
       layer.setAttribute("aria-hidden", String(!open));
       trigger.setAttribute("aria-expanded", String(open));
-      if (label) label.textContent = open ? "Close" : "Index";
+      if (label) label.textContent = open ? "Close" : "Menu";
       document.body.style.overflow = open ? "hidden" : "";
     };
 
@@ -22,7 +22,7 @@
     });
   }
 
-  // The four bottom tiles share their destinations and colors with the main Index.
+  // The four bottom tiles share their destinations and colors with the main menu.
   const bottomDestinations = [
     { href: "/system/", label: "lowob SYSTEM", signal: "#a879ff" },
     { href: "/research/", label: "lowob RESEARCH", signal: "#23d8ff" },
@@ -31,7 +31,7 @@
   ];
 
   if (layer) {
-    const nav = layer.querySelector(':scope > nav[aria-label="Site index"]');
+    const nav = layer.querySelector(":scope > nav");
     const destinations = [
       ...bottomDestinations,
       { href: "/the-read/", label: "The Read", signal: "#39FF14" },
@@ -39,6 +39,7 @@
       { href: "/contact/", label: "Contact", signal: "#39FF14" }
     ];
     if (nav) {
+      nav.setAttribute("aria-label", "Site menu");
       const links = destinations.map(({ href, label, signal }) => {
         const link = document.createElement("a");
         link.className = "main-index-destination";
@@ -58,7 +59,7 @@
     const sidebar = layer.querySelector(":scope > aside > div:last-child");
     if (sidebar) {
       const caption = sidebar.querySelector(":scope > span");
-      if (caption) caption.innerHTML = "<strong>lowob</strong> / SITE INDEX";
+      if (caption) caption.innerHTML = "<strong>lowob</strong> / SITE MENU";
       const description = sidebar.querySelector(":scope > p");
       if (description) description.textContent = "Commercial systems, research, deadlines and the news that moves markets.";
       const key = sidebar.querySelector(":scope > .signal-key");
@@ -75,10 +76,11 @@
     }
   }
 
-  // Six consistent footer destinations on all lowob pages, including generated research.
+  // Shared footer destinations on all lowob pages, including generated research.
   document.querySelectorAll('footer.architecture-footer nav[aria-label="Footer navigation"]').forEach((nav) => {
     const destinations = [
-      { href: "/system/", label: "Services" },
+      { href: "/system/", label: "lowob SYSTEM" },
+      { href: "/the-read/", label: "The Read" },
       { href: "/research/", label: "Research" },
       { href: "/news/", label: "News Desk" },
       { href: "/research/ground-control/", label: "Ground Control" },

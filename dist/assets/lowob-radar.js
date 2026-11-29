@@ -95,7 +95,7 @@
     ro.innerHTML = '<span class="lr-ro-meta"></span><b class="lr-ro-title"></b><span class="lr-ro-detail"></span><span class="lr-ro-when"></span>';
 
     var legend = el('div', 'lr-legend');
-    legend.innerHTML = '<span><i class="lr-k-deadline"></i>Deadline</span><span><i class="lr-k-event"></i>Event</span><span><i class="lr-k-research"></i>Research</span><span class="lr-legend-note">Centre is today</span>';
+    legend.innerHTML = '<span><i class="lr-k-deadline"></i>Deadline</span><span><i class="lr-k-event"></i>Event</span><span><i class="lr-k-research"></i>Research</span><span class="lr-legend-note">Center is today</span>';
 
     // accessible list
     var list = el('ol', 'lr-sr');
@@ -177,7 +177,13 @@
     ro.querySelector('.lr-ro-title').textContent = it.raw.title;
     ro.querySelector('.lr-ro-detail').textContent = it.raw.detail;
     ro.querySelector('.lr-ro-when').textContent = this.when(it) + (it.raw.url ? '  →' : '');
-    if (it.raw.url) {{ ro.href = 'https://lowob.com'+it.raw.url; ro.target='_blank'; }} else ro.removeAttribute('href');
+    if (it.raw.url) {
+      ro.href = it.raw.url;
+      ro.target = "_blank";
+      ro.rel = "noopener";
+    } else {
+      ro.removeAttribute("href");
+    }
     this.sectorBtns.forEach(function (b, j) { b.classList.toggle('is-lock', j === it.sector); });
     // retrigger readout animation
     ro.classList.remove('is-flash'); void ro.offsetWidth; ro.classList.add('is-flash');

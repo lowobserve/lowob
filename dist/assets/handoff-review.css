@@ -17,8 +17,20 @@
 .handoff-code { position: relative; min-width: 0; max-width: 100%; }
 .handoff-code pre { white-space: pre; max-width: 100%; overflow: auto; padding: 40px 12px 13px; background: #171917; border: 1px solid #343a33; }
 .handoff-copy { position: absolute; top: 4px; right: 4px; }
-.handoff-outlook-group > h2 { margin: 26px 0 12px; }
-.handoff-outlook-group .research-grid { margin-bottom: 20px; }
+.handoff-forecast-link { display: inline-block; margin-bottom: 18px; text-decoration: underline; text-underline-offset: 3px; }
+body.research-live .handoff-outlook .research-grid > .research-card {
+  min-height: 0 !important;
+  padding-block: clamp(18px, 2vw, 28px) !important;
+}
+body.research-live .handoff-outlook .research-card h2 {
+  font-size: clamp(23px, 2.4vw, 35px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -.04em !important;
+}
+.handoff-outlook .research-card-foot { gap: 8px; }
+.handoff-outlook .research-card-foot p { margin: 0; }
+.handoff-outlook .research-card-foot > span:last-child { margin-top: 1px; }
+.handoff-outlook [hidden], .preview-research-library [data-library-panel][hidden] { display: none !important; }
 [data-handoff-article] :is(#credit-calculator,#tam-calculator) { border: 1px solid #353d33; padding: clamp(12px, 2vw, 24px); min-width: 0; }
 [data-handoff-article] :is(#credit-calculator,#tam-calculator) label { display: grid; gap: 3px; margin-bottom: 8px; }
 [data-handoff-article] :is(#credit-calculator,#tam-calculator) :is(input,select) { max-width: 100%; color: #f2f3f1; border: 1px solid #424941; background: #171a17; padding: 6px 9px; }
