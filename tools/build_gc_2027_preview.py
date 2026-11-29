@@ -80,8 +80,8 @@ def homepage(folder, data):
                         hp.read_text(), count=1, flags=re.S)
     if n != 1:
         raise ValueError("Homepage Ground Control section missing")
-    for js in ("gc-2027.js", "ground-control-entry.js"):
-        source = re.sub(r"/assets/" + re.escape(js) + r'(?:\?v=[^"\s]+)?', "/assets/" + js + "?v=" + VERSION, source)
+    for js, version in (("gc-2027.js", VERSION + "-anchors"), ("ground-control-entry.js", VERSION)):
+        source = re.sub(r"/assets/" + re.escape(js) + r'(?:\?v=[^"\s]+)?', "/assets/" + js + "?v=" + version, source)
     if "/assets/gc-2027-v3.css" not in source:
         source = re.sub(r'<link\b[^>]*href="/assets/gc-2027\.css[^"]*"[^>]*>', lambda m:
                         m[0] + f'<link rel="stylesheet" href="/assets/gc-2027-v3.css?v={VERSION}">', source, count=1)

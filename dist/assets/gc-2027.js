@@ -90,11 +90,23 @@
   function checkAll() { checkLive('all-dates'); checkLive('package-link'); checkLive('all-calls'); }
 
   tick();
-  if (window.GC27_DATA) { render(window.GC27_DATA); tick(); return; } // preview only
-  if (window.fetch) {
-    fetch(DATA_URL, { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw r; return r.json(); })
-      .then(function (d) { render(d); tick(); checkAll(); })
-      .catch(checkAll);
+  if (!window.fetch) return;
+  var dataReady = fetch(DATA_URL, { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw r; return r.json(); })
+    .then(function (d) { render(d); tick(); })
+    .catch(function () { /* Keep the rendered fallback. */ });
+  dataReady.then(checkAll);
+  var fragment = location.hash;
+  if (['#ground-control-beta', '#ground-control-signup', '#ground-control-forecast'].includes(fragment)) {
+    var target = document.getElementById(fragment.slice(1));
+    var pageReady = document.readyState === 'complete' ? Promise.resolve() :
+      new Promise(function (done) { window.addEventListener('load', done, {once: true}); });
+    // A direct visit can start scrolling before the layout above the module settles.
+    Promise.all([pageReady, dataReady]).then(function () {
+      requestAnimationFrame(function () {
+        if (target && location.hash === fragment) target.scrollIntoView({block: 'start', behavior: 'instant'});
+      });
+    });
   }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
 })();
