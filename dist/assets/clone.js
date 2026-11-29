@@ -4,11 +4,17 @@
 
   if (trigger && layer) {
     const label = trigger.querySelector("span");
+    const topbar = trigger.closest(".topbar");
+    const background = [...layer.parentElement.children].filter((element) =>
+      element !== layer && element !== topbar && !element.inert);
+    layer.inert = !layer.classList.contains("open");
 
     const setIndexOpen = (open) => {
       layer.classList.toggle("open", open);
       layer.setAttribute("aria-hidden", String(!open));
       trigger.setAttribute("aria-expanded", String(open));
+      layer.inert = !open;
+      for (const element of background) element.inert = open;
       if (label) label.textContent = open ? "Close" : "Menu";
       document.body.style.overflow = open ? "hidden" : "";
     };
@@ -18,7 +24,10 @@
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setIndexOpen(false);
+      if (event.key === "Escape" && layer.classList.contains("open")) {
+        setIndexOpen(false);
+        trigger.focus();
+      }
     });
   }
 

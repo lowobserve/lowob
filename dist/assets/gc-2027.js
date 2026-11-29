@@ -130,7 +130,16 @@
 
   refreshSelection();
   refreshDeadlines();
-  load();
+  const dataReady = load();
+  const forecastHash = "#ground-control-forecast";
+  if (location.hash === forecastHash) {
+    const pageReady = document.readyState === "complete" ? Promise.resolve() :
+      new Promise((resolve) => window.addEventListener("load", resolve, { once: true }));
+    // Direct links can scroll before the deadline rows and the page above them settle.
+    Promise.all([pageReady, dataReady]).then(() => requestAnimationFrame(() => {
+      if (location.hash === forecastHash) get("forecast").scrollIntoView({ block: "start", behavior: "instant" });
+    }));
+  }
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) refreshDeadlines();
   });

@@ -216,7 +216,7 @@ def build_outlook(dist, pages, tags_by_route):
               + '</div><p class="research-empty" id="preview-library-empty" hidden>No Outlook articles match.</p>'
               '<div class="preview-library-more"><button id="preview-library-more" type="button" hidden>Show more</button></div></section>')
     doc.select_one(".detail-workspace").insert(0, *list(soup(markup).contents))
-    doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/handoff-review.css?v=20261129"))
+    doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/handoff-review.css?v=outlook-cards-20261129"))
     doc.body.append(doc.new_tag("script", src=FILTER_JS, defer=""))
     target = dist / OUTLOOK_ROUTE.strip("/") / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)

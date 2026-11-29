@@ -13,7 +13,7 @@ MENU = (
     ("Contact", "/contact/", "#39ff14"),
 )
 FOOTER = (MENU[0], MENU[4], ("Research", "/research/", ""), MENU[3], MENU[2], *MENU[5:])
-VERSION = "menu-20261129"
+VERSION = "menu-focus-20261129"
 
 
 def update_navigation(dist):

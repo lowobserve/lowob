@@ -69,6 +69,7 @@
 .gc27 .gc27-forecast-jump { align-self: flex-start; margin-top: 10px; padding-block: 8px; text-decoration: underline; text-underline-offset: 3px; }
 .gc27#ground-control-beta, .gc27 #ground-control-forecast, .gc27 #ground-control-signup { scroll-margin-top: 92px; }
 .gc27 .gc27-forecast { scroll-margin-bottom: 20px; }
+.gc27 .gc27-forecast:focus { outline: 1px solid #46633e; outline-offset: -1px; }
 .gc27 .gc27-panel-head h3 { margin: 0; font-weight: 400; }
 .gc27 .gc-beta-status a { text-decoration: underline; }
 @media (max-width: 1120px) {

@@ -4,7 +4,7 @@
   python3 tools/ground_control.py --dist dist --data research-release-source/ground-control \
       --news research-release-source/news/news.json [--today YYYY-MM-DD]
 
-Reads   deadlines.json (dated gates + always-open programmes), events.json, regulatory.json,
+Reads   deadlines.json (dated gates + always-open programs), events.json, regulatory.json,
         directory.json (vendors covered by research) and the News Desk file.
 Writes  /research/ground-control/            overview
         /research/ground-control/deadlines/  grants, accelerators, pitch competitions (the funding tracker)
@@ -208,7 +208,7 @@ def main():
     idx_dead = page(f'{BASE}deadlines/', 'AI and Web3 Funding Deadlines: Grants and Accelerators',
                     f'{len(upcoming)} upcoming grant, accelerator and pitch competition deadlines for AI and Web3 founders, each with a date-confidence flag and source.',
                     'Funding deadlines.<br>Grants, accelerators, pitch competitions.',
-                    f'{len(upcoming)} dated gates ahead and {len(dl["rolling"])} always-open programmes for AI and Web3 founders. Every date shows how sure we are of it and where it came from.',
+                    f'{len(upcoming)} dated gates ahead and {len(dl["rolling"])} always-open programs for AI and Web3 founders. Every date shows how sure we are of it and where it came from.',
                     body, ld, index=deadlines_indexable, crumb='Deadlines and grants', checked=dl.get('update_checked'))
 
     # ---------- events
@@ -250,7 +250,7 @@ def main():
     for e in entities:
         t = 'Company' if 'Company' in e['types'] else 'Vendor' if 'Vendor' in e['types'] else 'Event' if e['types'] == {'Event'} else 'Accelerator' if 'Accelerator' in e['types'] else 'Event organiser' if e['types'] <= {'Event organiser', 'Event'} else 'Funder'
         groups.setdefault(t, []).append(e)
-    order = [('Funder', 'Funders and grant programmes'), ('Accelerator', 'Accelerators and investors'), ('Event organiser', 'Pitch competitions and event gates'), ('Event', 'Events'), ('Vendor', 'Vendors our research ranks'), ('Company', 'Companies and protocols')]
+    order = [('Funder', 'Funders and grant programs'), ('Accelerator', 'Accelerators and investors'), ('Event organiser', 'Pitch competitions and event gates'), ('Event', 'Events'), ('Vendor', 'Vendors our research ranks'), ('Company', 'Companies and protocols')]
     dbody = filters([('type', 'Type', [(slug(k), v) for k, v in order]), ('market', 'Market', [('ai', 'AI'), ('web3', 'Web3'), ('fintech', 'Fintech')])])
     for k, label in order:
         es = groups.get(k, [])
@@ -265,10 +265,10 @@ def main():
                       + (f'<p class="gc-detail">{E(e["desc"])}</p>' if e.get('desc') else '')
                       + (f'<div class="gc-links"><span>Tracked</span>{links}</div>' if links else '') + (f'<div class="gc-links"><span>Our research</span>{res}</div>' if res else '') + '</li>')
         dbody += f'<section class="gc-section gc-dir" data-gc-month><h2 class="gc-h2">{label} <small>{len(es)}</small></h2><ul class="gc-cards">{cards}</ul></section>'
-    dbody += listing_box(f'{BASE}directory/', 'product, programme or event') + downloads(['directory.csv'])
+    dbody += listing_box(f'{BASE}directory/', 'product, program or event') + downloads(['directory.csv'])
     page(f'{BASE}directory/', 'Ground Control Directory: AI and Web3 Funders, Events and Vendors',
          f'{len(entities)} funders, accelerators, events and vendors across AI, Web3 and fintech, each linked to its deadlines, events and lowob research.',
-         'The directory.', f'{len(entities)} organisations, built automatically from every deadline, event and research ranking in Ground Control. Add a record anywhere and it appears here.',
+         'The directory.', f'{len(entities)} organizations, built automatically from every deadline, event and research ranking in Ground Control. Add a record anywhere and it appears here.',
          dbody, [], crumb='Directory')
 
     # ---------- overview
@@ -282,10 +282,10 @@ def main():
     ov = (f'<div class="gc-overview gc-watch">{quarters}</div>'
           f'<section class="gc-stats">'
           f'<a href="{BASE}deadlines/"><strong>{len([g for g in upcoming if d(g["date"]) <= today + timedelta(days=90)])}</strong><span>funding deadlines in the next 90 days</span></a>'
-          f'<a href="{BASE}deadlines/#always-open"><strong>{len(dl["rolling"])}</strong><span>always-open programmes</span></a>'
+          f'<a href="{BASE}deadlines/#always-open"><strong>{len(dl["rolling"])}</strong><span>always-open programs</span></a>'
           f'<a href="{BASE}events/"><strong>{len(ev_up)}</strong><span>events ahead</span></a>'
           f'<a href="{BASE}regulation/"><strong>{len(regs)}</strong><span>regulatory dates</span></a>'
-          f'<a href="{BASE}directory/"><strong>{len(entities)}</strong><span>organisations in the directory</span></a>'
+          f'<a href="{BASE}directory/"><strong>{len(entities)}</strong><span>organizations in the directory</span></a>'
           f'<a href="/news/"><strong>{len(stories)}</strong><span>news stories with our read</span></a></section>'
           f'<div class="gc-overview">'
           f'<section><h2 class="gc-h2">Next deadlines</h2>' + mini(nxt, lambda g: f'<li data-due="{g["date"]}"><time datetime="{g["date"]}">{short(g["date"])}</time><a href="{BASE}deadlines/#{g["id"]}">{E(g["name"])}</a><em class="gc-countdown"></em><b class="c-{g["conf"]}">{CONFS[g["conf"]]}</b></li>') + f'<a class="gc-more" href="{BASE}deadlines/">All deadlines</a></section>'
@@ -361,7 +361,7 @@ def main():
     rh = dist / 'research' / 'index.html'; t = rh.read_text()
     t = re.sub(r'<!--gc-hub-->.*?<!--/gc-hub-->', '', t, flags=re.S)
     card = (f'<!--gc-hub--><a class="gc-hub-card" href="{BASE}"><span><strong>lowob</strong> GROUND CONTROL · BETA</span><strong>Get ahead of {YEAR}: the dates that move {STREAMS}</strong>'
-            f'<em>{n90} deadlines in the next 90 days · {len(ev_up)} events · {len(entities)} organisations</em></a><!--/gc-hub-->')
+            f'<em>{n90} deadlines in the next 90 days · {len(ev_up)} events · {len(entities)} organizations</em></a><!--/gc-hub-->')
     t = t.replace('<section class="research-library preview-research-library">', card + '<section class="research-library preview-research-library">', 1)
     if 'assets/ground-control.css' not in t: t = t.replace('</head>', '<link rel="stylesheet" href="/assets/ground-control.css?v=' + today.isoformat().replace('-', '') + '"></head>', 1)
     rh.write_text(t)
@@ -405,7 +405,7 @@ def main():
           f'{len(entities)} directory entries, listing box on {nlist} ranked lists; deadlines page {"indexed" if idx_dead else "noindex until re-verified"} ({len(fresh_ok)}/{len(fresh_window)} fresh)')
 
 
-def listing_box(where, kind='product, programme or event'):
+def listing_box(where, kind='product, program or event'):
     return ('<!--gc-listing--><section class="gc-listing" aria-labelledby="gc-listing-h"><div><span>LISTED HERE, OR SHOULD BE?</span>'
             f'<h2 id="gc-listing-h">Tell us what is new.</h2><p>Building a {kind} that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. '
             'We check every claim at the source, and listings are never paid for.</p></div>'

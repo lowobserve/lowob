@@ -55,7 +55,7 @@ def render_module(data):
         <a class="gc27-more" href="{data["calendarUrl"]}" download>Download calendar ↓</a>
       </div>
     </div>
-    <div class="gc27-panel gc27-forecast" id="ground-control-forecast" tabindex="-1" role="region" aria-labelledby="gc27-forecast-title">
+    <div class="gc27-panel gc27-forecast" id="ground-control-forecast" data-gc27="forecast" tabindex="-1" role="region" aria-labelledby="gc27-forecast-title">
       <div class="gc27-panel-head"><h3 class="gc27-label" id="gc27-forecast-title">The 2027 forecast · 8 calls</h3><span data-gc27="count" role="status">Pick a market to choose your calls</span></div>
       <ul class="gc27-calls" data-gc27="calls">{forecasts}</ul>
       <div class="gc27-board-links">
@@ -79,7 +79,7 @@ def apply_homepage(dist, data):
         lambda m: render_module(data), text, count=1)
     if not count:
         raise ValueError("Home Ground Control board not found")
-    section = re.sub(r"(gc-2027\.(?:js|css)|lowob-radar\.js|ground-control-entry\.js|scroll-reveal\.js)\?v=[^\" ]+", r"\1?v=handoff-20261129", section)
+    section = re.sub(r"(gc-2027\.(?:js|css)|lowob-radar\.js|ground-control-entry\.js|scroll-reveal\.js)\?v=[^\" ]+", r"\1?v=forecast-scroll-20261129", section)
     section = section.replace("Live view of upcoming deadlines and recent research.", "Upcoming deadlines, checked by hand.")
     section = section.replace(">Browse research<", ">Research<").replace(">Index<", ">Menu<")
     section = re.sub(r'(<a[^>]+class="radar-secondary-action"[^>]*>).*?(</a>)',
