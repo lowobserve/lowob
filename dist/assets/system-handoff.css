@@ -125,6 +125,7 @@ body.preview-only.system-handoff-overview .system-read-cta.system-engagement p {
 .system-handoff-detail .detail-hero.system-offering-hero { min-height: 0; height: auto; padding: var(--system-space) var(--system-inset); }
 .system-handoff-detail .system-offering-hero h1 {
   max-width: 20ch;
+  margin: 0;
   font-size: clamp(40px, 7.3vw, 106px);
   line-height: .98;
   letter-spacing: -.06em;

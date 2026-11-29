@@ -627,7 +627,7 @@ def set_head(doc, page, schema):
         node = doc.new_tag("script", type="application/ld+json")
         node.string = brand(json.dumps(item, ensure_ascii=False)).replace("<", "\\u003c")
         doc.head.append(node)
-    doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/handoff-review.css"))
+    doc.head.append(doc.new_tag("link", rel="stylesheet", href="/assets/handoff-review.css?v=article-wrap-20261129"))
     doc.body.append(doc.new_tag("script", src="/assets/handoff-article.js", defer=""))
 
 

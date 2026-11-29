@@ -1,4 +1,5 @@
 /* Handoff content in the site’s existing research theme. */
+.research-article-body[data-handoff-article] { overflow-wrap: anywhere; }
 .research-article-body .handoff-figure img { display: block; width: 100%; max-width: 100%; height: auto; }
 .research-article-body .handoff-figure::before { content: none !important; }
 .handoff-in-short, .research-article-body .handoff-answer { padding: 13px 17px; border-left: 2px solid var(--lime,#39ff14); background: #151a14; }

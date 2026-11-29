@@ -10,7 +10,8 @@ from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 ORIGIN = "https://lowob.com"
-CSS = "/assets/system-handoff.css?v=20261129"
+CSS = "/assets/system-handoff.css?v=detail-hero-20261129"
+HEADER_CSS = "/assets/read-cta-parity-20261123.css"
 JS = "/assets/system-handoff.js?v=20261129"
 READ = "/the-read/"
 SYNAPSE = "/system/synapse/"
@@ -73,7 +74,10 @@ def tiles(grid, offerings, *, verify_order=False):
 
 
 def style(doc, *, map_script=False):
-    if not doc.head.select_one(f'link[href="{CSS}"]'):
+    current = doc.head.select_one('link[href^="/assets/system-handoff.css"]')
+    if current:
+        current["href"] = CSS
+    else:
         doc.head.append(doc.new_tag("link", rel="stylesheet", href=CSS))
     if map_script and not doc.body.select_one(f'script[src="{JS}"]'):
         doc.body.append(doc.new_tag("script", src=JS, defer=""))
@@ -136,6 +140,7 @@ def detail_shell(template, route, title, description, function, body):
     doc.body["class"] = ["system-handoff-detail"]
     doc.select_one("main.detail-page")["style"] = f"--signal:{FUNCTIONS[function][0]}"
     style(doc)
+    doc.head.append(doc.new_tag("link", rel="stylesheet", href=HEADER_CSS))
     page_title = f"{title} | lowob SYSTEM"
     doc.title.string = page_title
     for tag in doc.head.select('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]'):
