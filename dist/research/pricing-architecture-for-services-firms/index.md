@@ -7,11 +7,11 @@ Function: Strategy
 
 > Summary: Price is the largest profit lever most services firms have and the one they manage least. A pricing architecture is the set of rules that turns a rate card into the fee a firm actually keeps: the fee model, the packages, the discount and exception rules, scope change terms and payment terms. This piece sets out each element, shows where a typical engagement leaks value between list and pocket, and explains why every price exception should be recorded with a reason and an outcome.
 
-A pricing architecture is the set of rules that turns a firm's rate card into the fee it actually keeps: the fee model, the packages, the discount and exception rules, the scope change terms and the payment terms. Most services firms have a rate card and no architecture, so the realised price is set deal by deal. That matters because price is the strongest profit lever available. Marn and Rosiello's classic *Harvard Business Review* analysis found a 1% price improvement, with volume unchanged, lifted operating profit by 11.1%, against 3.3% for a 1% volume gain. Design the architecture once, measure the gap between list and pocket price, and record every exception so the rules can learn.
+A pricing architecture is the set of rules that turns a firm's rate card into the fee it actually keeps: the fee model, the packages, the discount and exception rules, the scope change terms and the payment terms. Most services firms have a rate card and no architecture, so the realized price is set deal by deal. That matters because price is the strongest profit lever available. Marn and Rosiello's classic *Harvard Business Review* analysis found a 1% price improvement, with volume unchanged, lifted operating profit by 11.1%, against 3.3% for a 1% volume gain. Design the architecture once, measure the gap between list and pocket price, and record every exception so the rules can learn.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
-Part 3 of this series covered which segments to pursue. Pricing is the next Strategy decision, and in services firms it is usually the least designed. A rate card exists. Proposals are priced by the partner or founder who writes them. Discounts are agreed in the last week of a deal. Nobody can say, at year end, what the firm realised against what it quoted.
+Part 3 of this series covered which segments to pursue. Pricing is the next Strategy decision, and in services firms it is usually the least designed. A rate card exists. Proposals are priced by the partner or founder who writes them. Discounts are agreed in the last week of a deal. Nobody can say, at year end, what the firm realized against what it quoted.
 
 A pricing architecture fixes that without making every proposal identical. It sets the rules that most deals follow, the limits within which people can use judgment, and the route for exceptions.
 
@@ -34,11 +34,11 @@ More recent work points the same way. McKinsey's 2026 analysis of 140 public dis
 | Payment terms | When the money arrives | Deposit, milestones, days to pay, late-payment terms |
 | Review rhythm | When the rules are checked against results | Quarterly comparison of quoted, invoiced and collected |
 
-Most firms have the rate card and some packages. The elements that protect realised price (discount rules, scope change terms and the review rhythm) are the ones usually missing.
+Most firms have the rate card and some packages. The elements that protect realized price (discount rules, scope change terms and the review rhythm) are the ones usually missing.
 
 ## Choosing the fee model
 
-The fee model decides who carries risk and what behaviour the fee rewards. Our piece on how marketing services are priced makes the point that the clearest guide to a provider's incentive is what makes its fee go up ([How marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/)). The same test applies to a firm pricing its own work.
+The fee model decides who carries risk and what behavior the fee rewards. Our piece on how marketing services are priced makes the point that the clearest guide to a provider's incentive is what makes its fee go up ([How marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/)). The same test applies to a firm pricing its own work.
 
 | Fee model | What it rewards | Who carries estimation risk | Suits |
 | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ The fee model decides who carries risk and what behaviour the fee rewards. Our p
 | Success or outcome fee | The agreed outcome | The firm | Measurable outcomes the firm can influence |
 | Hybrid: fixed base plus variable | Both delivery and outcome | Shared | Engagements with a defined core and uncertain upside |
 
-Time-based pricing deserves particular scrutiny. It ties revenue directly to utilisation, and utilisation is under pressure. SPI Research's 2026 Professional Services Maturity Benchmark, published with Deltek, put billable utilisation at 66.4%, its lowest in nearly two decades, against 75% for high-performing firms. Thomson Reuters' 2026 survey of more than 1,500 professionals recorded growing concern that AI may threaten billing models. If AI shortens the hours a task takes, a firm billing by the hour passes the whole gain to the client. A fixed fee or a value metric lets the firm keep part of it. Our piece on seats, usage and outcomes covers the same choice for software ([Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/)).
+Time-based pricing deserves particular scrutiny. It ties revenue directly to utilization, and utilization is under pressure. SPI Research's 2026 Professional Services Maturity Benchmark, published with Deltek, put billable utilization at 66.4%, its lowest in nearly two decades, against 75% for high-performing firms. Thomson Reuters' 2026 survey of more than 1,500 professionals recorded growing concern that AI may threaten billing models. If AI shortens the hours a task takes, a firm billing by the hour passes the whole gain to the client. A fixed fee or a value metric lets the firm keep part of it. Our piece on seats, usage and outcomes covers the same choice for software ([Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/)).
 
 ## The pocket price: where services firms leak
 
@@ -88,7 +88,7 @@ A pricing architecture improves only if its exceptions are graded. That requires
 
 After two or three quarters the record answers questions that otherwise run on anecdote. Did discounted proposals win more often than standard ones in each segment? Which reasons predicted renewals? Which clients generated the most absorbed overrun? In Part 10 of The Build Order, a composite distributor found its discounts won no more often than standard quotes in some product lines once the outcomes were recorded ([The same build in four industries](https://lowob.com/research/the-same-build-in-four-industries/)). Services firms usually find something similar.
 
-Pricing for AI-assisted work adds a new question. Software vendors are moving to hybrid structures: Metronome's 2026 review of more than 50 AI pricing models, a vendor catalogue, found most combine subscriptions with usage or credits. Services firms delivering AI-assisted work face the same choice between charging for effort and charging for the result ([What is outcome-based pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)). Whatever they choose, the record makes the effect visible.
+Pricing for AI-assisted work adds a new question. Software vendors are moving to hybrid structures: Metronome's 2026 review of more than 50 AI pricing models, a vendor catalog, found most combine subscriptions with usage or credits. Services firms delivering AI-assisted work face the same choice between charging for effort and charging for the result ([What is outcome-based pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)). Whatever they choose, the record makes the effect visible.
 
 Illustrative example: closing the overrun leak
 
@@ -129,7 +129,7 @@ The set of rules that turns a rate card into the fee a firm keeps: fee model, pa
 
 ### How should a professional services firm price its work?
 
-Choose a fee model by who should carry estimation risk and what it rewards, define packages for common scopes, and set discount and change request rules so the realised price stays close to the quoted one.
+Choose a fee model by who should carry estimation risk and what it rewards, define packages for common scopes, and set discount and change request rules so the realized price stays close to the quoted one.
 
 ### What is a pocket price?
 
@@ -137,7 +137,7 @@ The revenue left after every deduction between the list price and payment. For s
 
 ### Should services firms stop billing by the hour?
 
-Not always. Hourly billing suits unclear or exploratory work, but it ties revenue to utilisation and passes efficiency gains to the client, so defined work is usually better priced as a fixed fee or by value.
+Not always. Hourly billing suits unclear or exploratory work, but it ties revenue to utilization and passes efficiency gains to the client, so defined work is usually better priced as a fixed fee or by value.
 
 ## Sources and notes
 

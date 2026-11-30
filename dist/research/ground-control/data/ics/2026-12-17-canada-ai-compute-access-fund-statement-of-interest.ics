@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-17-canada-ai-compute-access-fund-statement-of-interest@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Canada AI Compute Access Fund: statement of interest
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-17-canada-ai-compute-access-fund-statement-of-interest
+DESCRIPTION:Submit a statement of interest for the AI Compute Access Fund.
+END:VEVENT
+END:VCALENDAR

@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-01 · Updated: 2026-11-17
 Function: Distribution
 
-> Summary: A B2B referral programme loses value at six points: paying for deals already in the pipeline, introductions that go cold, fees paid late or disputed, referrals diverted elsewhere, contact data passed without a lawful basis, and payments the buyer never knew about. We set out a referral record and a set of terms that close each leak, and borrow two attribution rules from the largest cloud partner programmes.
+> Summary: A B2B referral program loses value at six points: paying for deals already in the pipeline, introductions that go cold, fees paid late or disputed, referrals diverted elsewhere, contact data passed without a lawful basis, and payments the buyer never knew about. We set out a referral record and a set of terms that close each leak, and borrow two attribution rules from the largest cloud partner programs.
 
-A referral partner is a firm or person who introduces a buyer and steps back: an adviser, a consultant, an accountant, a complementary vendor or a customer. Referral programmes in B2B rarely fail for lack of introductions. They fail because value leaks between the introduction and the payment, in both directions. The vendor pays for deals it already had, the partner sees its introductions go cold or its fees arrive late, and both carry regulatory risk if contact data or payments are handled loosely. Six leaks account for most of the loss, and each is closed by a rule written before the first referral, not after the first dispute.
+A referral partner is a firm or person who introduces a buyer and steps back: an adviser, a consultant, an accountant, a complementary vendor or a customer. Referral programs in B2B rarely fail for lack of introductions. They fail because value leaks between the introduction and the payment, in both directions. The vendor pays for deals it already had, the partner sees its introductions go cold or its fees arrive late, and both carry regulatory risk if contact data or payments are handled loosely. Six leaks account for most of the loss, and each is closed by a rule written before the first referral, not after the first dispute.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -17,9 +17,9 @@ Our piece *Affiliate program: asset or coupon leak?* covers the consumer version
 
 ## Why referral partners are worth protecting
 
-Referral partners reach buyers before vendors can. 6sense's 2025 survey of more than 4,000 buyers found that 94% of buying groups had ranked preferred vendors before first contact, and that the preferred vendor won about 80% of deals. Forrester's 2024 *State of Business Buying* found an average of 13 people involved in a purchase and advised providers to build influencer programmes so buyers trust the vendors their wider network respects. Gartner's March 2026 survey found 67% of B2B buyers prefer a rep-free experience.
+Referral partners reach buyers before vendors can. 6sense's 2025 survey of more than 4,000 buyers found that 94% of buying groups had ranked preferred vendors before first contact, and that the preferred vendor won about 80% of deals. Forrester's 2024 *State of Business Buying* found an average of 13 people involved in a purchase and advised providers to build influencer programs so buyers trust the vendors their wider network respects. Gartner's March 2026 survey found 67% of B2B buyers prefer a rep-free experience.
 
-These are vendor and analyst surveys of self-reported behaviour. Read together, they describe a buyer who forms a shortlist from people they already trust, often without speaking to a seller. A trusted adviser who names you at that stage is worth more than most outbound activity. That is the asset the leaks erode.
+These are vendor and analyst surveys of self-reported behavior. Read together, they describe a buyer who forms a shortlist from people they already trust, often without speaking to a seller. A trusted adviser who names you at that stage is worth more than most outbound activity. That is the asset the leaks erode.
 
 ## The six leaks
 
@@ -34,9 +34,9 @@ These are vendor and analyst surveys of self-reported behaviour. Read together, 
 
 The first four are commercial. The last two are regulatory, and they matter more in B2B than many firms assume.
 
-**Data.** The UK Information Commissioner's Office guidance on buying or receiving leads says the receiving organisation is responsible for compliance with data protection law and PECR, and that "it is not enough to simply accept a third party's assurances." It asks firms to check where the data came from and whether the individual named them when they consented. For a referral programme, the clean route is a warm introduction: the partner emails the buyer and the vendor together, and the buyer replies. The vendor then holds the contact's own message as its starting record.
+**Data.** The UK Information Commissioner's Office guidance on buying or receiving leads says the receiving organization is responsible for compliance with data protection law and PECR, and that "it is not enough to simply accept a third party's assurances." It asks firms to check where the data came from and whether the individual named them when they consented. For a referral program, the clean route is a warm introduction: the partner emails the buyer and the vendor together, and the buyer replies. The vendor then holds the contact's own message as its starting record.
 
-**Disclosure.** The US Federal Trade Commission's guidance on native advertising restates the principle in its Endorsement Guides: a third-party endorsement may be deceptive if there is an undisclosed material connection, and the FTC has acted against operators of affiliate networks as well as advertisers. The Guides themselves, as revised in July 2023, say that where a connection between endorser and seller might materially affect the weight or credibility of the endorsement and is not reasonably expected by the audience, it must be disclosed clearly and conspicuously, and that material connections can include a business relationship. A paid referral from an adviser is such a connection. Many professions also have their own rules on referral payments. In the UK, section 7 of the Bribery Act 2010 makes a commercial organisation guilty of an offence if a person associated with it bribes another person. Section 8 defines an associated person as one who performs services for or on its behalf, and the defence is to have adequate procedures in place. A written referral agreement with disclosure terms is part of those procedures. The safe default is to require partners to tell their clients they are paid, and to say so in the agreement.
+**Disclosure.** The US Federal Trade Commission's guidance on native advertising restates the principle in its Endorsement Guides: a third-party endorsement may be deceptive if there is an undisclosed material connection, and the FTC has acted against operators of affiliate networks as well as advertisers. The Guides themselves, as revised in July 2023, say that where a connection between endorser and seller might materially affect the weight or credibility of the endorsement and is not reasonably expected by the audience, it must be disclosed clearly and conspicuously, and that material connections can include a business relationship. A paid referral from an adviser is such a connection. Many professions also have their own rules on referral payments. In the UK, section 7 of the Bribery Act 2010 makes a commercial organization guilty of an offense if a person associated with it bribes another person. Section 8 defines an associated person as one who performs services for or on its behalf, and the defense is to have adequate procedures in place. A written referral agreement with disclosure terms is part of those procedures. The safe default is to require partners to tell their clients they are paid, and to say so in the agreement.
 
 ## The referral record
 
@@ -45,7 +45,7 @@ Most referral disputes are disputes about facts: who introduced whom, when, and 
 | Field | Why it exists |
 | --- | --- |
 | Partner and named contact at the partner | Who to credit and who to update |
-| Referred organisation and contact | What is being claimed |
+| Referred organization and contact | What is being claimed |
 | Registration date and time | Settles "who was first" |
 | Duplicate check result | Existing customer, open opportunity, or clear |
 | Accepted or declined, with reason | A declined referral with a reason is still useful feedback |
@@ -72,13 +72,13 @@ Higher fees are the instinctive response when referrals slow. They rarely fix th
 | Disclosure | Partner tells its client the fee exists | Removes the regulatory leak |
 | Feedback | Monthly status and closed-lost reasons shared | Improves the next referral |
 
-The fee rate itself depends on deal size, margin and how much work the partner does after the introduction, and is a pricing decision, not a programme default. Part 21 of this series covers discount and fee governance more generally. Whatever the rate, record it, and record any exception with a reason and an owner. Fee exceptions are among the commercial decisions The Build Order recommends recording first (*The commercial decisions worth recording*).
+The fee rate itself depends on deal size, margin and how much work the partner does after the introduction, and is a pricing decision, not a program default. Part 21 of this series covers discount and fee governance more generally. Whatever the rate, record it, and record any exception with a reason and an owner. Fee exceptions are among the commercial decisions The Build Order recommends recording first (*The commercial decisions worth recording*).
 
-## Running the programme monthly
+## Running the program monthly
 
-A referral programme with a dozen active partners needs about an hour a month of review, not a dedicated team. The review answers four questions from the referral record: how many referrals were registered and from whom; how many were duplicates; how long first contact took; and which fees are due and paid. Referral volume by partner over six months is the early warning for a diverted partner.
+A referral program with a dozen active partners needs about an hour a month of review, not a dedicated team. The review answers four questions from the referral record: how many referrals were registered and from whom; how many were duplicates; how long first contact took; and which fees are due and paid. Referral volume by partner over six months is the early warning for a diverted partner.
 
-Our piece *The people who vouch for you* describes how a practitioner network can work as a trust system in fintech. The same logic holds here: a referral partner is lending you its reputation with a client. The programme's job is to make that loan safe to repeat.
+Our piece *The people who vouch for you* describes how a practitioner network can work as a trust system in fintech. The same logic holds here: a referral partner is lending you its reputation with a client. The program's job is to make that loan safe to repeat.
 
 Illustrative example: a security software firm closes its referral leaks
 
@@ -112,7 +112,7 @@ Gateway card
 
 ## Common questions
 
-### How do you run a B2B referral partner programme?
+### How do you run a B2B referral partner program?
 
 Register every referral in the CRM with a timestamp and duplicate check, follow up within a set time, share status and outcomes with the partner, and pay fees on a fixed schedule against revenue actually received.
 

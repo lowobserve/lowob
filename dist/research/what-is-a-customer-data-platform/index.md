@@ -7,13 +7,13 @@ Function: Growth
 
 > Summary: A customer data platform is packaged software that collects customer data from many sources, links it into one persistent profile per customer and makes those profiles available to other systems. The CDP Institute tracked 213 active vendors in July 2026, and Gartner reports that marketers use only about half of the capabilities they buy. For a B2B firm the key questions are account-level support, the warehouse it already has, and who will own the profiles.
 
-A customer data platform (CDP) is packaged software that collects customer data from many sources, links it into one persistent profile per customer and shares those profiles with other systems, mostly for marketing. It differs from a CRM, which people work in, and a data warehouse, which holds history for analysis. Many B2B firms of 20 to 500 people can meet the need with a warehouse; a CDP earns its place when high-volume behavioural data must reach many channels quickly.
+A customer data platform (CDP) is packaged software that collects customer data from many sources, links it into one persistent profile per customer and shares those profiles with other systems, mostly for marketing. It differs from a CRM, which people work in, and a data warehouse, which holds history for analysis. Many B2B firms of 20 to 500 people can meet the need with a warehouse; a CDP earns its place when high-volume behavioral data must reach many channels quickly.
 
 *Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What a customer data platform means
 
-The same customer appears in web analytics, an email platform, a product database and a CRM, each with a different identifier. A CDP collects these records, decides which belong to the same person or account, and keeps one profile that grows over time. Other tools read it to target campaigns or personalise pages.
+The same customer appears in web analytics, an email platform, a product database and a CRM, each with a different identifier. A CDP collects these records, decides which belong to the same person or account, and keeps one profile that grows over time. Other tools read it to target campaigns or personalize pages.
 
 The CDP Institute, the category's industry association, says a CDP "ingests data from any source, captures full detail, builds unified and persistent customer profiles", with the data made available in real time to other systems. Gartner's definition, from senior principal analyst Rachel Smith, is narrower: "software applications that support marketing and customer experience use cases by unifying a company's customer data".
 
@@ -33,7 +33,7 @@ Which data belongs in a CDP, a CRM or a warehouse is covered in [CRM vs CDP vs D
 
 ## How it works
 
-The core job is identity resolution, a form of [entity resolution](https://lowob.com/research/what-is-entity-resolution/). Twilio Segment's documentation describes an identity graph that "merges the complete history of each customer into a single profile", using cookie IDs, device IDs, email addresses and custom IDs. Salesforce's Data 360 uses match rules to group records and reconciliation rules to choose field values. The result is a [golden record](https://lowob.com/research/what-is-a-golden-record/) per customer. Marketers then build audiences from those profiles and send them to advertising, email or personalisation tools.
+The core job is identity resolution, a form of [entity resolution](https://lowob.com/research/what-is-entity-resolution/). Twilio Segment's documentation describes an identity graph that "merges the complete history of each customer into a single profile", using cookie IDs, device IDs, email addresses and custom IDs. Salesforce's Data 360 uses match rules to group records and reconciliation rules to choose field values. The result is a [golden record](https://lowob.com/research/what-is-a-golden-record/) per customer. Marketers then build audiences from those profiles and send them to advertising, email or personalization tools.
 
 The market is crowded. The CDP Institute counted 213 active vendors in July 2026 and $13.5 billion of cumulative disclosed financing. Gartner's critical capabilities cover data collection, profile unification, integrations, segmentation, experimentation, and data science and privacy.
 
@@ -72,7 +72,7 @@ It collects customer data from many sources, links records that belong to the sa
 
 ### What is the difference between a CDP and a CRM?
 
-A CRM is where people manage relationships and deals with data they mostly enter. A CDP gathers behavioural and identity data automatically and shares unified profiles.
+A CRM is where people manage relationships and deals with data they mostly enter. A CDP gathers behavioral and identity data automatically and shares unified profiles.
 
 ### Do B2B companies need a CDP?
 

@@ -55,9 +55,9 @@ Start with the customers who bought fastest, paid the most, expanded, and stayed
 
 This is also the raw material of positioning. April Dunford's method counts best-fit customers as one of the five components of a position, and starts from competitive alternatives: what those customers would do if the product did not exist. An ICP and a position built from the same customer set will agree with each other.
 
-Size and logo appeal are poor substitutes for that evidence. Gartner research reported by *CRM Magazine* in December 2021 found 58% of B2B sales organisations missed quota on key accounts, and that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase it over time. The largest account is not always the best fit.
+Size and logo appeal are poor substitutes for that evidence. Gartner research reported by *CRM Magazine* in December 2021 found 58% of B2B sales organizations missed quota on key accounts, and that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase it over time. The largest account is not always the best fit.
 
-Sales benchmarks point the same way. Ebsta and Pavilion's 2024 analysis of 4.2 million opportunities at 530 companies, which is vendor research, found top performers prioritised the kinds of accounts and personas they had closed before and disqualified poor-fit opportunities early. Successful deals engaged about nine contacts by the solution-presented stage, against about two for lost deals.
+Sales benchmarks point the same way. Ebsta and Pavilion's 2024 analysis of 4.2 million opportunities at 530 companies, which is vendor research, found top performers prioritized the kinds of accounts and personas they had closed before and disqualified poor-fit opportunities early. Successful deals engaged about nine contacts by the solution-presented stage, against about two for lost deals.
 
 If the company has fewer than ten customers, the ICP is a hypothesis, and it should say so. Write it narrowly anyway; a narrow hypothesis can be tested, and a broad one cannot. Our piece on [segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/) shows how to score segments on win rate, deal size, cycle length and retention once the data exists.
 

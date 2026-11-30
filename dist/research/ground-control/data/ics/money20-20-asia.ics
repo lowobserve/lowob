@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:money20-20-asia@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Money20/20 Asia
+URL:https://lowob.com/research/ground-control/events/#money20-20-asia
+DESCRIPTION:Queen Sirikit National Convention Center\, Bangkok
+END:VEVENT
+END:VCALENDAR

@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/pnc-coinbase-usdc-treasury/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-09
 Function: Distribution
 Research checked: 2026-11-29

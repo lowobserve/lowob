@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/edelman-linkedin-thought-leadership-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-09
 Function: Growth
 Research checked: 2026-11-28

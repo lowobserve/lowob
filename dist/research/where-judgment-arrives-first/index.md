@@ -15,7 +15,7 @@ Look at where AI is shaping decisions in 2026, rather than drafting documents ab
 
 ## What the independent evidence shows
 
-The Bank of England's 2024 survey of 118 UK financial firms is one of the few regulator-run views of where AI is actually used. It found 75% of firms already using AI, with a further 10% planning to within three years. Among the most common uses were optimisation of internal processes (41%), cybersecurity (37%) and fraud detection (33%). More telling for this argument: 55% of all AI use cases had some degree of automated decision-making, but only 2% were fully autonomous. Most decision use sits in the middle, where a system prepares or proposes and a person decides the hard cases.
+The Bank of England's 2024 survey of 118 UK financial firms is one of the few regulator-run views of where AI is actually used. It found 75% of firms already using AI, with a further 10% planning to within three years. Among the most common uses were optimization of internal processes (41%), cybersecurity (37%) and fraud detection (33%). More telling for this argument: 55% of all AI use cases had some degree of automated decision-making, but only 2% were fully autonomous. Most decision use sits in the middle, where a system prepares or proposes and a person decides the hard cases.
 
 Customer support is the other clear example. Gartner predicted in March 2025 that by 2029 agentic AI will resolve 80% of common customer service issues without human intervention. That is a forecast, not a result, but it is a forecast about exactly the conditions described below: high volume, similar cases and quick confirmation of whether the issue was resolved.
 
@@ -23,7 +23,7 @@ The firms with the most decision use are also the ones that must defend decision
 
 ## Four conditions
 
-Daniel Kahneman and Gary Klein, who began from opposite views of expert intuition, agreed in a 2009 paper that whether to trust an intuitive judgment depends on "the predictability of the environment in which the judgment is made" and on the judge's opportunity to learn its regularities. In a 2010 interview Klein added feedback as the second condition, and Kahneman said he would be "less trusting of intuition" where problems are unique. A machine learning from an organisation's decisions faces the same constraints.
+Daniel Kahneman and Gary Klein, who began from opposite views of expert intuition, agreed in a 2009 paper that whether to trust an intuitive judgment depends on "the predictability of the environment in which the judgment is made" and on the judge's opportunity to learn its regularities. In a 2010 interview Klein added feedback as the second condition, and Kahneman said he would be "less trusting of intuition" where problems are unique. A machine learning from an organization's decisions faces the same constraints.
 
 **Volume of similar decisions.** Enough cases of the same kind that exceptions recur. At tens of thousands of comparable cases a year, rare variations cluster and patterns surface in weeks.
 
@@ -43,15 +43,15 @@ Daniel Kahneman and Gary Klein, who began from opposite views of expert intuitio
 
 The rows are illustrative; the volumes and lags in your firm will differ.
 
-> Below the floor, the value is not that the system gets smarter. It is that the organisation's own reasoning survives and is argued with before the next call.
+> Below the floor, the value is not that the system gets smarter. It is that the organization's own reasoning survives and is argued with before the next call.
 
 ## Map before you build
 
-Take your organisation's decision classes and place each on two axes: annual volume of comparable decisions, and time until the outcome is known. Mark the ones where someone must later defend the call.
+Take your organization's decision classes and place each on two axes: annual volume of comparable decisions, and time until the outcome is known. Mark the ones where someone must later defend the call.
 
 High volume and short lag, with a defender: that is where a learning system can be built and evidenced now.
 
-High volume and long lag: possible, with care, using leading indicators as interim outcomes. Choose those indicators deliberately, because a system will learn to optimise whatever proxy you give it. A collections model rewarded for promises to pay, rather than payments, will learn to collect promises (an illustrative case).
+High volume and long lag: possible, with care, using leading indicators as interim outcomes. Choose those indicators deliberately, because a system will learn to optimize whatever proxy you give it. A collections model rewarded for promises to pay, rather than payments, will learn to collect promises (an illustrative case).
 
 Low volume and long lag: strategic decisions, partnerships, market entries. Patterns will not form. McKinsey's 2019 survey of 1,228 managers found respondents least familiar with "big bets", the infrequent, high-stakes decisions such as acquisitions, and only 30% familiar with all three decision types it studied. What works here is a disciplined record that a person reads, with AI drafting, checking and surfacing precedent rather than learning.
 
@@ -59,7 +59,7 @@ For most mid-size companies the first qualifying class is on the commercial line
 
 ## Below the floor is a different object
 
-The mistake is to treat the low-volume case as a smaller version of the same product and to promise it the same learning. It is a different object, with different value: not that the system gets smarter, but that the organisation's own reasoning survives and is argued with before the next call. [Below the volume floor](https://lowob.com/research/below-the-volume-floor/) sets out what that practice looks like.
+The mistake is to treat the low-volume case as a smaller version of the same product and to promise it the same learning. It is a different object, with different value: not that the system gets smarter, but that the organization's own reasoning survives and is argued with before the next call. [Below the volume floor](https://lowob.com/research/below-the-volume-floor/) sets out what that practice looks like.
 
 ## In practice
 
@@ -92,7 +92,7 @@ List your top twenty decision classes, estimate annual volume and outcome lag fo
 
 ### What is the risk of using leading indicators to train AI on long-lag decisions?
 
-A system will learn to optimise whatever proxy you give it, so choose the leading indicators deliberately and check them against the real outcome when it arrives.
+A system will learn to optimize whatever proxy you give it, so choose the leading indicators deliberately and check them against the real outcome when it arrives.
 
 ## Sources and notes
 

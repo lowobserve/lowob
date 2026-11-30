@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-04-22-survival-and-flourishing-fund-2027-main-round@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Survival and Flourishing Fund 2027 main round
+URL:https://lowob.com/research/ground-control/deadlines/#2027-04-22-survival-and-flourishing-fund-2027-main-round
+DESCRIPTION:$14M to $28M main round in 2026\, closed 22 Apr. No 2027 round announced. Speculation grants are rolling.
+END:VEVENT
+END:VCALENDAR

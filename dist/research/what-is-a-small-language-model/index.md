@@ -29,7 +29,7 @@ Many SLMs are released as [open-weight models](https://lowob.com/research/what-i
 | Speed | Fast | Slower |
 | General knowledge | Narrower | Broader |
 | Best at | Classification, extraction, routing, short drafts | Open-ended reasoning, synthesis, long writing |
-| Customisation | Practical to fine-tune for one task | Usually used as supplied |
+| Customization | Practical to fine-tune for one task | Usually used as supplied |
 
 ## Why it matters for a commercial team
 
@@ -37,7 +37,7 @@ Most AI calls in a commercial workflow are narrow: tagging an inbound enquiry by
 
 Cost compounds in agents. Each step of an [agent loop](https://lowob.com/research/what-is-an-agent-loop/) is a model call, and many steps are routine. The NVIDIA paper argues that SLMs should be the default in agentic systems, with large models "invoked selectively and sparingly". It cites estimates that serving a 7-billion-parameter model is 10 to 30 times cheaper, in latency, energy and compute, than serving a 70-to-175-billion-parameter one. Those ranges come from cited work and describe serving cost, not list prices; see [AI inference cost](https://lowob.com/research/what-is-ai-inference-cost/).
 
-Gartner's April 2025 prediction points the same way. It expects organisations to implement small, task-specific models with usage at least three times that of general-purpose LLMs by 2027. It pairs the prediction with a condition: tuning depends on company data that has been prepared, quality-checked and versioned.
+Gartner's April 2025 prediction points the same way. It expects organizations to implement small, task-specific models with usage at least three times that of general-purpose LLMs by 2027. It pairs the prediction with a condition: tuning depends on company data that has been prepared, quality-checked and versioned.
 
 Location matters for regulated firms. A small model running on the firm's own servers keeps prompts and records inside its perimeter, which can simplify [data residency](https://lowob.com/research/what-is-data-residency-for-ai/) questions. It also moves patching, monitoring and capacity planning onto the firm.
 
@@ -53,9 +53,9 @@ In **lowob**'s model of the brain, the reasoning layer is rented and replaceable
 | Is the output short and structured? | Labels, fields, yes or no | Long synthesis or argument |
 | Must data stay on your hardware? | Yes | No constraint |
 | Is response time user-facing? | Needs to feel instant | Can wait |
-| Can you test it? | 50 or more labelled examples exist | No test set yet |
+| Can you test it? | 50 or more labeled examples exist | No test set yet |
 
-Run the same labelled set through a small model and your current one, and choose the smallest that meets the accuracy bar. Recheck when either model changes.
+Run the same labeled set through a small model and your current one, and choose the smallest that meets the accuracy bar. Recheck when either model changes.
 
 ## lowob takeaways
 
@@ -80,7 +80,7 @@ Many can. Microsoft designed Phi-3-mini to run on a phone, and Google's Gemma li
 
 ### Are small language models good enough for business use?
 
-For narrow, repeated tasks with clear outputs, often yes, especially after fine-tuning. Test one on your own labelled examples before replacing a larger model.
+For narrow, repeated tasks with clear outputs, often yes, especially after fine-tuning. Test one on your own labeled examples before replacing a larger model.
 
 ## Sources and notes
 
@@ -99,6 +99,6 @@ For narrow, repeated tasks with clear outputs, often yes, especially after fine-
 
 ## Next move
 
-List the AI steps in one commercial workflow and mark each as narrow (label, extract, route) or open-ended. Run 50 labelled examples of one narrow step through a small model and compare cost and accuracy with your current model.
+List the AI steps in one commercial workflow and mark each as narrow (label, extract, route) or open-ended. Run 50 labeled examples of one narrow step through a small model and compare cost and accuracy with your current model.
 
 [Start a conversation](https://lowob.com/contact/)

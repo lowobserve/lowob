@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Agent washing is the practice of marketing existing assistants, chatbots or automation scripts as autonomous AI agents. Gartner estimates only about 130 of the thousands of vendors claiming agentic products offer genuine agentic features. Regulators already act against false AI claims, and buyers can test a vendor in one demo with five questions.
 
-Agent washing is the practice of rebranding existing AI assistants, chatbots or robotic process automation (RPA) tools as "agentic AI" without adding real agent capabilities. Gartner, which uses the term in its agentic AI research, estimates that only about 130 of the thousands of vendors claiming agentic products are genuine. For a buyer, the risk is paying agent prices for assistant behaviour. A short, structured demo usually exposes the difference.
+Agent washing is the practice of rebranding existing AI assistants, chatbots or robotic process automation (RPA) tools as "agentic AI" without adding real agent capabilities. Gartner, which uses the term in its agentic AI research, estimates that only about 130 of the thousands of vendors claiming agentic products are genuine. For a buyer, the risk is paying agent prices for assistant behavior. A short, structured demo usually exposes the difference.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -15,7 +15,7 @@ Agent washing is the practice of rebranding existing AI assistants, chatbots or 
 
 Gartner used the term in its June 2025 forecast on agentic AI. Its analysts observed that many vendors were contributing to market hype by rebranding existing products as agentic: AI assistants, chatbots and RPA tools. By its estimate, only about 130 of the thousands of vendors making agentic claims actually offer genuine agentic features.
 
-The same forecast predicted that more than 40% of agentic AI projects will be cancelled by the end of 2027. Gartner's Anushree Verma said most agentic AI propositions "lack significant value or return on investment". Agent washing feeds that failure rate. A team that buys a relabelled chatbot expecting an agent will find the gap only after deployment.
+The same forecast predicted that more than 40% of agentic AI projects will be canceled by the end of 2027. Gartner's Anushree Verma said most agentic AI propositions "lack significant value or return on investment". Agent washing feeds that failure rate. A team that buys a relabelled chatbot expecting an agent will find the gap only after deployment.
 
 The term borrows from "AI washing", a phrase regulators already use. In March 2024 the SEC settled charges against two investment advisers, Delphia and Global Predictions, for claiming AI capabilities they did not have. Then-chair Gary Gensler said: "Such AI washing hurts investors." In September 2024 the FTC announced Operation AI Comply, a set of actions against deceptive AI claims. Chair Lina Khan said there is "no AI exemption from the laws on the books."
 
@@ -29,7 +29,7 @@ The term borrows from "AI washing", a phrase regulators already use. In March 20
 
 ## Why it matters for a commercial team
 
-Commercial teams are a prime target. "AI SDR" and "autonomous agent" have become common labels on tools that schedule sequences or summarise calls. Those tools may be useful; the problem is the price and expectations the label brings.
+Commercial teams are a prime target. "AI SDR" and "autonomous agent" have become common labels on tools that schedule sequences or summarize calls. Those tools may be useful; the problem is the price and expectations the label brings.
 
 Agent washing creates three specific costs. First, pricing: vendors often charge per agent or per outcome, which only makes sense if the product does the work of a person. Second, risk: a buyer who believes a tool will catch its own mistakes may give it more autonomy than it can handle. Third, opportunity: a team that spends a quarter discovering a product is a chatbot has lost a quarter on its first real agent.
 
@@ -70,7 +70,7 @@ Gartner estimates that only about 130 of the thousands of vendors claiming agent
 
 ### Is agent washing illegal?
 
-The term itself has no legal definition, but false AI claims have been penalised. The SEC fined two advisers for AI washing in 2024, and the FTC has brought actions over deceptive AI claims.
+The term itself has no legal definition, but false AI claims have been penalized. The SEC fined two advisers for AI washing in 2024, and the FTC has brought actions over deceptive AI claims.
 
 ### How can I tell if an AI product is a real agent?
 

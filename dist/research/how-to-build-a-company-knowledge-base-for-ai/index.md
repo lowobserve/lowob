@@ -29,7 +29,7 @@ In seven steps, each with a test for when it is done.
 | 2. Gather the sources | Find the document that answers each question, and its owner | Every question maps to at least one source with an owner |
 | 3. Keep one authoritative copy | Archive duplicates and outdated versions; turn on versioning | A search for each topic returns one current document |
 | 4. Structure for retrieval | Summary first, consistent headings, metadata such as product, segment, owner and review date | A reader can tell the topic, owner and date in the first lines |
-| 5. Fix permissions first | Review who can see what before connecting an assistant | Restricted material is invisible to unauthorised users in ordinary search |
+| 5. Fix permissions first | Review who can see what before connecting an assistant | Restricted material is invisible to unauthorized users in ordinary search |
 | 6. Link the decisions | Point each policy to the decision record that set it | Each policy shows what it replaced, when and why |
 | 7. Test with real questions | Run the step 1 questions; score answers; fix sources, not prompts | An agreed share of answers is correct, current and cited |
 
@@ -94,7 +94,7 @@ Not always. Anthropic noted in September 2024 that a knowledge base under 200,00
 
 ### How do you stop an AI assistant from exposing confidential documents?
 
-Fix access in the source systems before connecting it. Assistants such as Microsoft 365 Copilot answer from data the user already has permission to see, so a folder overshared by mistake becomes visible on request. Review high-risk sites and files, remove broad sharing, label sensitive material, and check that restricted content stays invisible to unauthorised users.
+Fix access in the source systems before connecting it. Assistants such as Microsoft 365 Copilot answer from data the user already has permission to see, so a folder overshared by mistake becomes visible on request. Review high-risk sites and files, remove broad sharing, label sensitive material, and check that restricted content stays invisible to unauthorized users.
 
 ### How often should an AI knowledge base be updated?
 

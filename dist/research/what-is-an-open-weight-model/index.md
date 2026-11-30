@@ -5,15 +5,15 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-11-06 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: An open-weight model publishes its trained parameters so anyone permitted by the licence can run and modify it. That is not the same as open source AI, which the Open Source Initiative's 2024 definition says also requires training code and data information. For a business, open weights trade per-token fees and provider control for hosting, safety and licence work.
+> Summary: An open-weight model publishes its trained parameters so anyone permitted by the license can run and modify it. That is not the same as open source AI, which the Open Source Initiative's 2024 definition says also requires training code and data information. For a business, open weights trade per-token fees and provider control for hosting, safety and license work.
 
-An open-weight model is an AI model whose trained parameters, called weights, are published so that anyone permitted by the licence can download, run and modify it on their own hardware. Open weights are not the same as open source. The Open Source Initiative's definition also requires the training code and detailed information about the training data, and many open-weight licences add conditions on use. For a business, open weights mean control over where the model runs, in exchange for running it.
+An open-weight model is an AI model whose trained parameters, called weights, are published so that anyone permitted by the license can download, run and modify it on their own hardware. Open weights are not the same as open source. The Open Source Initiative's definition also requires the training code and detailed information about the training data, and many open-weight licenses add conditions on use. For a business, open weights mean control over where the model runs, in exchange for running it.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 ## What an open-weight model means
 
-A trained model is, at bottom, a large file of numbers, its parameters or weights. A closed model keeps them on the provider's servers, and customers send requests through an API. An open-weight model publishes the file. Anyone the licence allows can run it on a laptop, a private server or a cloud account they control.
+A trained model is, at bottom, a large file of numbers, its parameters or weights. A closed model keeps them on the provider's servers, and customers send requests through an API. An open-weight model publishes the file. Anyone the license allows can run it on a laptop, a private server or a cloud account they control.
 
 The NTIA, the US Commerce Department agency directed to review the question, described open-weight models as letting developers build on and adapt previous work, widening access for small companies and researchers.
 
@@ -22,11 +22,11 @@ The NTIA, the US Commerce Department agency directed to review the question, des
 | Level | What is published | Example of terms |
 | --- | --- | --- |
 | Closed, API only | Nothing; access through the provider | Provider's terms of service |
-| Open weights, restricted licence | Weights, usually inference code | Custom licence with use or scale limits, such as Llama 2's 700 million user clause |
-| Open weights, permissive licence | Weights under a standard licence | gpt-oss under Apache 2.0 |
+| Open weights, restricted license | Weights, usually inference code | Custom license with use or scale limits, such as Llama 2's 700 million user clause |
+| Open weights, permissive license | Weights under a standard license | gpt-oss under Apache 2.0 |
 | Open source AI, OSI definition | Weights, full training and inference code, detailed training-data information | OSI-approved terms for every component |
 
-The OSI definition grants four freedoms: to use the system "for any purpose and without having to ask for permission", to study it, to modify it and to share it. To exercise them, it requires the preferred form for making modifications. That means data information detailed enough for a skilled person to build a substantially equivalent system, the complete code used to train and run it, and the parameters. Most open-weight releases publish the parameters and stop there. A licence with a user cap or a field-of-use restriction also fails the "any purpose" test.
+The OSI definition grants four freedoms: to use the system "for any purpose and without having to ask for permission", to study it, to modify it and to share it. To exercise them, it requires the preferred form for making modifications. That means data information detailed enough for a skilled person to build a substantially equivalent system, the complete code used to train and run it, and the parameters. Most open-weight releases publish the parameters and stop there. A license with a user cap or a field-of-use restriction also fails the "any purpose" test.
 
 ## Why it matters for a commercial team
 
@@ -36,9 +36,9 @@ The OSI definition grants four freedoms: to use the system "for any purpose and 
 
 **What it costs.** There are no per-token fees to the developer, but there is hosting. OpenAI states gpt-oss-120b runs on a single 80 GB GPU and gpt-oss-20b in about 16 GB of memory. That hardware, engineering time and patching now sit with the buyer, and at low or uneven volume an API is often cheaper; see [AI inference cost](https://lowob.com/research/what-is-ai-inference-cost/).
 
-**Who carries safety work.** A provider's API applies its own filtering and abuse monitoring. With open weights, the controls are whatever you add. OpenAI said that before releasing gpt-oss it fine-tuned a version on specialised biology and cybersecurity data to test misuse, and that version did not reach high capability levels. Few firms will run tests like that, so their own [guardrails](https://lowob.com/research/what-are-ai-guardrails/) and [evals](https://lowob.com/research/what-are-ai-evals/) carry more weight.
+**Who carries safety work.** A provider's API applies its own filtering and abuse monitoring. With open weights, the controls are whatever you add. OpenAI said that before releasing gpt-oss it fine-tuned a version on specialized biology and cybersecurity data to test misuse, and that version did not reach high capability levels. Few firms will run tests like that, so their own [guardrails](https://lowob.com/research/what-are-ai-guardrails/) and [evals](https://lowob.com/research/what-are-ai-evals/) carry more weight.
 
-**What the licence says.** Read it as a contract. The Llama 2 licence, for example, incorporates Meta's acceptable use policy, requires a separate licence above 700 million monthly active users, and bars using outputs to improve other large language models. Later Llama versions have their own licences.
+**What the license says.** Read it as a contract. The Llama 2 license, for example, incorporates Meta's acceptable use policy, requires a separate license above 700 million monthly active users, and bars using outputs to improve other large language models. Later Llama versions have their own licenses.
 
 In **lowob**'s terms, an open-weight model is still rented reasoning, even when the firm hosts it. The weights can be swapped next year. The record of what was decided, and why, is the asset that stays.
 
@@ -46,7 +46,7 @@ In **lowob**'s terms, an open-weight model is still rented reasoning, even when 
 
 | Question | What to check |
 | --- | --- |
-| Licence | Standard (Apache 2.0, MIT) or custom; user or revenue caps; acceptable use policy; limits on use of outputs |
+| License | Standard (Apache 2.0, MIT) or custom; user or revenue caps; acceptable use policy; limits on use of outputs |
 | Openness | Weights only, or code and training-data information too |
 | Hardware | GPU memory needed at the precision you will run |
 | Hosting route | Your own servers, your own cloud account, or a managed host serving the same weights |
@@ -57,7 +57,7 @@ In **lowob**'s terms, an open-weight model is still rented reasoning, even when 
 
 - **Open weights are downloadable parameters.** You run the model, and the prompts stay with you.
 - **Open weights are not open source.** The OSI definition also requires code and training-data information.
-- **Read the licence.** User caps and use restrictions vary by model and version.
+- **Read the license.** User caps and use restrictions vary by model and version.
 - **Control comes with work.** Hosting, safety and evaluation become your job.
 
 ## Common questions
@@ -68,7 +68,7 @@ Open-weight means the trained parameters are published. Open source AI, under th
 
 ### Is Llama open source?
 
-Not by the OSI's test. The Llama 2 licence publishes the weights but requires a separate licence above 700 million monthly active users and binds users to an acceptable use policy, so it does not grant use for any purpose.
+Not by the OSI's test. The Llama 2 license publishes the weights but requires a separate license above 700 million monthly active users and binds users to an acceptable use policy, so it does not grant use for any purpose.
 
 ### Are open-weight models safe for business data?
 
@@ -94,6 +94,6 @@ Not always. You avoid per-token fees but pay for hardware and staff. At steady h
 
 ## Next move
 
-For any open-weight model on your shortlist, have someone read the licence in full and note any user or revenue caps, limits on outputs and the acceptable use policy. Then price one month of hosting against your current API bill.
+For any open-weight model on your shortlist, have someone read the license in full and note any user or revenue caps, limits on outputs and the acceptable use policy. Then price one month of hosting against your current API bill.
 
 [Start a conversation](https://lowob.com/contact/)

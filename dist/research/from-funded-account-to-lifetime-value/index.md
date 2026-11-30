@@ -23,7 +23,7 @@ Fintech revenue per funded account comes from a short list of sources. Which one
 | Subscription | Sell software to businesses | Plan mix | Downgrades hidden by new sales |
 | Interest on balances | Hold customer funds and earn on them | Rates and the share passed to customers | Rate cycle |
 
-Interchange shows why the detail matters. In the US, Regulation II caps debit interchange for issuers with $10 billion or more in assets at 21 cents plus 5 basis points of the transaction, plus a 1 cent fraud-prevention adjustment. Issuers below $10 billion are exempt from the cap. The Federal Reserve proposed in 2023 to lower the cap to 14.4 cents plus 4.0 basis points and a 1.3 cent adjustment; we could not confirm whether a final rule had taken effect at the time of writing. A card programme's revenue per account therefore depends on which bank issues the card, and can change with a rule.
+Interchange shows why the detail matters. In the US, Regulation II caps debit interchange for issuers with $10 billion or more in assets at 21 cents plus 5 basis points of the transaction, plus a 1 cent fraud-prevention adjustment. Issuers below $10 billion are exempt from the cap. The Federal Reserve proposed in 2023 to lower the cap to 14.4 cents plus 4.0 basis points and a 1.3 cent adjustment; we could not confirm whether a final rule had taken effect at the time of writing. A card program's revenue per account therefore depends on which bank issues the card, and can change with a rule.
 
 Most products have one primary line and one or two secondary lines. A deck that says "multiple revenue streams" without a per-account figure is hiding that the lines have not been measured. [Raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/) made the same point to investors. This piece makes it to you.
 
@@ -62,7 +62,7 @@ Activation is the first funded transaction. Habit is the tenth.
 
 Design for both. Activation needs the smallest possible first step: a low minimum, a pre-filled funding route, a clear reason to act now. Habit needs a recurring reason: a payroll date, a monthly transfer, a card used for one specific category of spend.
 
-Find the behaviour that predicts retention in your own data. It is usually a single action done twice within the first month. Build onboarding to get customers to that action, and measure the share who reach it.
+Find the behavior that predicts retention in your own data. It is usually a single action done twice within the first month. Build onboarding to get customers to that action, and measure the share who reach it.
 
 Illustrative example: two channels, one acquisition cost
 

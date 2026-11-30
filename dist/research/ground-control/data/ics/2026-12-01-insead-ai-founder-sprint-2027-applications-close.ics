@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-01-insead-ai-founder-sprint-2027-applications-close@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:INSEAD AI Founder Sprint 2027 applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close
+DESCRIPTION:Apply to the 2027 AI Founder Sprint.
+END:VEVENT
+END:VCALENDAR

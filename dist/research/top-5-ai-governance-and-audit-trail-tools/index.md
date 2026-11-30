@@ -9,7 +9,7 @@ Function: Strategy
 
 AI governance platforms became a real category in 2026: Gartner published its first Magic Quadrant for them on 16 June, assessing 13 vendors. For banks and insurers they differ most on one point. Some map explicitly to model-risk guidance such as SR 26-2; most map to the EU AI Act and the NIST framework and leave bank supervision implicit. We rank IBM watsonx.governance first, ServiceNow AI Control Tower second, then Credo AI, ValidMind and ModelOp.
 
-This list is for heads of AI risk, model risk and compliance at banks and insurers who need an inventory of every AI system, a risk process around it, and evidence an examiner will accept. **Skip it if** you need runtime tracing of agent behaviour; that is covered in [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
+This list is for heads of AI risk, model risk and compliance at banks and insurers who need an inventory of every AI system, a risk process around it, and evidence an examiner will accept. **Skip it if** you need runtime tracing of agent behavior; that is covered in [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
 ## Why the category matters to banks now
 
@@ -34,13 +34,13 @@ A governance platform holds the inventory, the risk assessment, the approvals an
 | Analyst and customer evidence | 25% | Independent placement and named regulated customers. |
 | Fit with existing systems | 20% | A governance tool nobody opens is a filing cabinet. |
 
-We checked each vendor fact on the vendor's own page, an analyst's own publication or named trade press, in November 2026. Vendor claims are labelled as such. Prices are as listed in November 2026.
+We checked each vendor fact on the vendor's own page, an analyst's own publication or named trade press, in November 2026. Vendor claims are labeled as such. Prices are as listed in November 2026.
 
 ## The list
 
 **1. IBM watsonx.governance**
 
-**Best for:** large institutions that want the most recognised name and an on-premises option.
+**Best for:** large institutions that want the most recognized name and an on-premises option.
 
 **Why it ranks first:** it is the only vendor here named a Leader in both Gartner's 2026 Magic Quadrant for AI Governance Platforms and The Forrester Wave: AI Governance Solutions, Q3 2025, according to IBM's own pages. Its pricing page lists AI asset detection, use case onboarding, risk assessment, compliance applicability assessment, model inventory and documentation, evaluation and monitoring. It is sold as SaaS on IBM Cloud and AWS, and as software priced by virtual processor core.
 
@@ -68,7 +68,7 @@ We checked each vendor fact on the vendor's own page, an analyst's own publicati
 
 **Why it ranks here:** a Leader in the Forrester Wave for AI Governance Solutions, Q3 2025, which assessed 10 vendors, and a Visionary in Gartner's 2026 Magic Quadrant. Credo AI's own page lists use case, model and vendor registries, a policy pack and control library, "policy-to-code governance", dynamic risk scoring and audit trails and reporting. Its Mastercard case study describes an AI registry covering internal and third-party tools, risk-based intake, an audit trail of reviewer approvals and a vendor portal for third-party evidence.
 
-**Watch out for:** its AI Agent Registry and Agent Governor are labelled research previews on its own page, so agent coverage is earlier than the registry suggests. Bank model-risk alignment is not explicit on its site.
+**Watch out for:** its AI Agent Registry and Agent Governor are labeled research previews on its own page, so agent coverage is earlier than the registry suggests. Bank model-risk alignment is not explicit on its site.
 
 **Pricing:** through sales.
 
@@ -117,7 +117,7 @@ We checked each vendor fact on the vendor's own page, an analyst's own publicati
 
 **Truyo.** A Leader in Gartner's 2026 Magic Quadrant. We have not yet assessed it against our criteria; its placement means it belongs on any shortlist.
 
-**OneTrust.** A Gartner Visionary. Strongest for buyers coming from privacy programmes; we did not verify its runtime agent controls on its own pages.
+**OneTrust.** A Gartner Visionary. Strongest for buyers coming from privacy programs; we did not verify its runtime agent controls on its own pages.
 
 **Holistic AI.** The only Challenger in Gartner's Magic Quadrant, and by its own account first for the AI risk and compliance use case in Gartner's companion Critical Capabilities report. We did not verify product depth against bank model-risk guidance.
 
@@ -184,9 +184,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

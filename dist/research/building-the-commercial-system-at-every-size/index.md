@@ -13,7 +13,7 @@ The commercial system is the same set of decisions at every size: who to sell to
 
 Thirty parts ago we set out to describe the commercial system as a whole, from positioning to pricing experiments. Read as a list, it looks like a 500-person firm's operating manual.
 
-No firm should build it all at once. A 20-person firm with a revenue operations team, a partner programme and a quarterly business review for every account is not mature. It is spending scarce attention on problems it does not yet have, and missing the one it does.
+No firm should build it all at once. A 20-person firm with a revenue operations team, a partner program and a quarterly business review for every account is not mature. It is spending scarce attention on problems it does not yet have, and missing the one it does.
 
 ## The rule: build for the next size
 
@@ -23,7 +23,7 @@ Its central rule is the one this capstone applies: build the layer the next stag
 
 Each part of the commercial system has a minimum version and a full version. The question at each size is which one, and the honest answer is usually smaller than the plan.
 
-There is outside evidence that the pressures grow with size. The US Census Bureau's Business Trends and Outlook Survey found AI use rising over the six months to May 2026 among firms with 20 or more employees, reaching 32% of firms with 100 to 249 employees and 37% of those with 250 or more, while use among firms under 20 did not change significantly. Bessemer Venture Partners' analysis of cloud companies found general and administrative spending falling from about 70% of revenue at $1 million to $10 million of annual recurring revenue to about 20% beyond $50 million, while sales and marketing stayed at around half of revenue or more. The commercial system is the part of the firm that stays expensive as it grows, which is why it repays being built at the right size. Bain's research on what it calls the founder's mentality adds the organisational side. Its Founder's Mentality score fell from 72.3 out of 100 among companies with revenues of $500 million or less to 56.1 among those of $5 billion or more. In the same work, 85% of executives surveyed said internal obstacles, not external ones, kept their companies from growing profitably. Those are much larger firms than this series addresses, but the direction is the same: growth breaks the way decisions are made before it breaks the market.
+There is outside evidence that the pressures grow with size. The US Census Bureau's Business Trends and Outlook Survey found AI use rising over the six months to May 2026 among firms with 20 or more employees, reaching 32% of firms with 100 to 249 employees and 37% of those with 250 or more, while use among firms under 20 did not change significantly. Bessemer Venture Partners' analysis of cloud companies found general and administrative spending falling from about 70% of revenue at $1 million to $10 million of annual recurring revenue to about 20% beyond $50 million, while sales and marketing stayed at around half of revenue or more. The commercial system is the part of the firm that stays expensive as it grows, which is why it repays being built at the right size. Bain's research on what it calls the founder's mentality adds the organizational side. Its Founder's Mentality score fell from 72.3 out of 100 among companies with revenues of $500 million or less to 56.1 among those of $5 billion or more. In the same work, 85% of executives surveyed said internal obstacles, not external ones, kept their companies from growing profitably. Those are much larger firms than this series addresses, but the direction is the same: growth breaks the way decisions are made before it breaks the market.
 
 ## At around 20 people: write the founder's system down
 
@@ -43,7 +43,7 @@ The job is therefore to write down a small number of things, in a form a newcome
 
 **A simple discount rule.** A standard limit and one person who approves anything beyond it (Part 21).
 
-What to leave: a revenue operations team, a formal partner programme, a key account programme and any tool that needs an administrator. The distribution parts (14 to 19) describe choices a 20-person firm should make once, deliberately, rather than build programmes around.
+What to leave: a revenue operations team, a formal partner program, a key account program and any tool that needs an administrator. The distribution parts (14 to 19) describe choices a 20-person firm should make once, deliberately, rather than build programs around.
 
 ## At around 50 people: make the words mean the same thing
 
@@ -77,7 +77,7 @@ The job is to turn the habits of the 50-person firm into routines that do not de
 
 **A revenue operations function.** Gartner predicted in 2021 that by 2025, 75% of the highest-growth companies would deploy a revenue operations model, to break down silos between sales, marketing and customer success. Forrester's 2024 definition stresses that revenue operations should not become another silo, and can sit within sales or marketing. At 200 people it is usually a small team that owns definitions, data and the planning cycle ([*What is revenue operations?*](https://lowob.com/research/what-is-revenue-operations/)).
 
-**A standing win-loss programme**, a **top-twenty account routine** (Part 28), a **quarterly planning cycle** with capacity built from your own ramp and attainment history, and **pricing experiments** run with a decision rule (Part 29).
+**A standing win-loss program**, a **top-twenty account routine** (Part 28), a **quarterly planning cycle** with capacity built from your own ramp and attainment history, and **pricing experiments** run with a decision rule (Part 29).
 
 **First calibration.** Forecasts and expected outcomes recorded with a probability and checked against results ([*Calibration is the honest learning signal*](https://lowob.com/research/calibration-is-the-honest-learning-signal/)).
 
@@ -95,13 +95,13 @@ The table maps each part of the series to the three sizes. "Minimum" means the s
 | Pricing architecture (Part 4) | One price list, one discount limit | Packages and decision rights | Pricing experiments with a decision rule (Part 29) |
 | Operating rhythm (Part 6) | Weekly meeting | Weekly plus monthly | Weekly, monthly and quarterly |
 | KPIs (Part 7) | Five numbers the founder trusts | Defined KPIs with owners | Board-grade KPIs with a definition log |
-| Demand and content (Parts 8 to 13) | Founder-led, a few channels | First team-led programme with a cost per opportunity | Full demand economics and brand measures |
-| Distribution (Parts 14 to 19) | One deliberate partner or channel choice | First partner programme with rules of engagement | Channel design and conflict rules |
+| Demand and content (Parts 8 to 13) | Founder-led, a few channels | First team-led program with a cost per opportunity | Full demand economics and brand measures |
+| Distribution (Parts 14 to 19) | One deliberate partner or channel choice | First partner program with rules of engagement | Channel design and conflict rules |
 | Qualification and proposals (Parts 20, 22) | A short qualification checklist | One framework, one proposal template | Proposal standards and review |
 | Discount governance (Part 21) | One limit, one approver | Decision rights by size | Deal desk with recorded exceptions |
 | Forecasting and capacity (Parts 23, 26) | Founder's forecast with a written reason | Forecast categories and a first capacity model | Calibrated forecast; capacity from own history |
 | Renewals and handover (Parts 24, 27) | Founder or seller handles both | Handover pack template; renewal dates tracked | Joint handover on large deals; renewal and expansion plays |
-| Win-loss and account planning (Parts 25, 28) | Loss reason with no decision | A few interviews a month; plans for the top eight to ten | Standing programme; monthly top-twenty review |
+| Win-loss and account planning (Parts 25, 28) | Loss reason with no decision | A few interviews a month; plans for the top eight to ten | Standing program; monthly top-twenty review |
 
 ## Own, rent, not yet
 
@@ -173,7 +173,7 @@ A one-page ideal customer profile, one pipeline with written stage definitions, 
 
 ### How should a sales team change between 50 and 200 employees?
 
-It moves from shared definitions to delegated decisions: decision classes and templates, a deal desk for exceptions, a standing win-loss programme, a top-account review and capacity plans built from the firm's own history.
+It moves from shared definitions to delegated decisions: decision classes and templates, a deal desk for exceptions, a standing win-loss program, a top-account review and capacity plans built from the firm's own history.
 
 ### What is the biggest mistake when scaling a commercial team?
 

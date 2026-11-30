@@ -57,7 +57,7 @@ The alternative is to buy for the commercial cohort only: the people in the firs
 
 ## The cost question
 
-Seat prices are visible; the larger costs are not. Microsoft's pricing page listed Microsoft 365 Copilot Business at $21 per user per month on annual billing in November 2026, on top of an existing Microsoft 365 licence, and the other assistants publish similar business tiers. For a cohort of twenty people that is a modest line. The cost that matters is unused seats across a whole company, and the time spent rolling out an assistant nobody was asked to use for anything in particular. Our analysis *Seats, usage or outcomes* covers how AI vendors price, and why usage-based billing is spreading.
+Seat prices are visible; the larger costs are not. Microsoft's pricing page listed Microsoft 365 Copilot Business at $21 per user per month on annual billing in November 2026, on top of an existing Microsoft 365 license, and the other assistants publish similar business tiers. For a cohort of twenty people that is a modest line. The cost that matters is unused seats across a whole company, and the time spent rolling out an assistant nobody was asked to use for anything in particular. Our analysis *Seats, usage or outcomes* covers how AI vendors price, and why usage-based billing is spreading.
 
 Illustrative example: right-sizing the seats
 

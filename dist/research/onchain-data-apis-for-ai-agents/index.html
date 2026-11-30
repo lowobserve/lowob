@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More</title><link href="https://lowob.com/research/onchain-data-apis-for-ai-agents/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/onchain-data-apis-for-ai-agents/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026." name="description"/><meta content="Chris Wells" name="author"/><meta content="Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More" name="twitter:title"/><meta content="Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026." name="twitter:description"/><meta content="https://lowob.com/assets/social-preview.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More" property="og:title"/><meta content="Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026." property="og:description"/><meta content="https://lowob.com/research/onchain-data-apis-for-ai-agents/" property="og:url"/><meta content="https://lowob.com/assets/social-preview.png" property="og:image"/><meta content="Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More", "description": "Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026.", "url": "https://lowob.com/research/onchain-data-apis-for-ai-agents/", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "citation": ["https://docs.dune.com/api-reference/agents/mcp", "https://dune.com/blog/dune-mcp", "https://docs.dune.com/api-reference/overview/billing", "https://docs.dune.com/api-reference/overview/rate-limits", "https://docs.dune.com/resources/credits-billing/overview", "https://docs.dune.com/learning/how-tos/pricing-faqs", "https://community.dune.com/blog/credits-changing", "https://dune.com/terms", "https://docs.allium.so/ai/mcp/overview", "https://docs.allium.so/ai/mcp/tools-reference/overview", "https://docs.allium.so/ai/mcp/tools-reference/billing-and-limits", "https://docs.allium.so/app/organization-management/usage-and-billing", "https://docs.nansen.ai/mcp/overview", "https://docs.nansen.ai/getting-started/credits", "https://docs.nansen.ai/getting-started/agentic-payments", "https://nansen.ai/api", "https://docs.coingecko.com/ai-integration/mcp-server", "https://coingecko.com/api/pricing", "https://www.alchemy.com/blog/alchemy-mcp-server", "https://www.alchemy.com/pricing"]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>lowob SYSTEM</strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>lowob RESEARCH</strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Ground Control</strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>News Desk</strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/system/" style="--signal:#a879ff"><i></i>lowob SYSTEM</a><a href="/research/" style="--signal:#23d8ff"><i></i>lowob RESEARCH</a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i>Ground Control</a><a href="/news/" style="--signal:#ff6b35"><i></i>News Desk</a><a href="/the-read/" style="--signal:#39ff14"><i></i>The Read</a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More</h1><div class="research-article-meta"><span class="byline-by">By <a href="/about/#chris">Chris Wells</a></span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>An onchain data API lets your software, or an AI agent, query blockchain activity without running nodes. As of November 2026, Dune, Allium, Nansen, CoinGecko and Alchemy all offer an official MCP server, so an agent can call them directly.</strong> Pick Dune or Allium for SQL, Nansen for labeled wallets, CoinGecko for prices, Alchemy for raw chain access.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Five major providers now let an agent connect over MCP (Model Context Protocol, the standard way to plug tools into an AI assistant). They differ on what they return, how they bill (credits, compute units, or per-call stablecoin payments) and how clearly they license the data. This review is based on vendor documentation and public pricing as of November 2026, not hands-on testing.</p>
+<h2 id="key-facts">Key facts</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Providers with an official MCP server</td>
+<td>Dune, Allium, Nansen, CoinGecko, Alchemy (checked November 28, 2026)</td>
+</tr>
+<tr>
+<td>Widest stated chain coverage</td>
+<td>Allium, "150+ chains"</td>
+</tr>
+<tr>
+<td>Dune MCP launch</td>
+<td>Blog post dated March 3, 2026, 100+ indexed blockchains</td>
+</tr>
+<tr>
+<td>Lowest entry price with an API</td>
+<td>Free: CoinGecko keyless MCP, Nansen free plan (100 trial credits), Alchemy free tier (30M compute units a month)</td>
+</tr>
+<tr>
+<td>Pay per call, no account</td>
+<td>Nansen: $0.01 (basic) or $0.05 (premium and smart money) per call in USDC via x402 or MPP</td>
+</tr>
+<tr>
+<td>Nansen Pro</td>
+<td>$49 a month billed annually, $69 monthly, 2,000 credits</td>
+</tr>
+<tr>
+<td>Alchemy pay as you go</td>
+<td>$0.52 per 1M compute units</td>
+</tr>
+<tr>
+<td>Latency</td>
+<td>Not published by any of the five in the docs we read</td>
+</tr>
+</tbody>
+</table>
+<h2 id="which-onchain-data-apis-can-an-agent-call-today">Which onchain data APIs can an agent call today?</h2>
+<p>All five below document a hosted MCP server, which means you add one URL to Claude, ChatGPT, Cursor or your own agent and sign in. The real difference is what comes back.</p>
+<ul>
+<li><strong>SQL warehouses (Dune, Allium):</strong> the agent searches tables, writes SQL, runs it and reads the rows. Most flexible, most room for error.</li>
+<li><strong>Labeled intelligence (Nansen):</strong> the agent calls fixed endpoints such as smart money flows, holders or wallet profit and loss. Less flexible, much harder to get wrong.</li>
+<li><strong>Market data (CoinGecko):</strong> prices, market caps, and token and pool data across decentralized exchanges.</li>
+<li><strong>Node and data APIs (Alchemy):</strong> raw reads from the chain (balances, transactions, traces) plus NFT, price and portfolio endpoints.</li>
+</ul>
+<section id="compare">
+<h3 id="comparison-table">Comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Chains (as stated)</th>
+<th>Freshness</th>
+<th>MCP / API</th>
+<th>License for LLM use</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dune</strong></td>
+<td>100+ indexed blockchains</td>
+<td>Indexed tables queried by SQL; no latency figure published</td>
+<td>Official remote MCP at <code>api.dune.com/mcp/v1</code>; OAuth or API key. REST API</td>
+<td>Terms ban scraping and limit-dodging; no LLM-specific clause in the terms we read; Dune doesn't guarantee accuracy</td>
+<td>API needs a trial or paid plan. Trial: 7 days, 2,500 credits. Dune's own post lists Analyst at $75 a month ($65 annual) with 4,000 credits; the post is undated, so confirm on the pricing page</td>
+</tr>
+<tr>
+<td><strong>Allium</strong></td>
+<td>150+ chains</td>
+<td>Separate realtime toolset (prices, balances, transactions, positions, PnL); no latency figure published</td>
+<td>Official remote MCP at <code>mcp.allium.so</code>; OAuth or bearer API key. SQL and realtime APIs</td>
+<td>Not stated in the docs we read; ask</td>
+<td>No public price list. SQL billed in Explorer Units (compute profile times run time); realtime calls 20 to 60 Developer Units each</td>
+</tr>
+<tr>
+<td><strong>Nansen</strong></td>
+<td>25+ or 35+ (the API page states both)</td>
+<td>Described as real-time; no latency figure published</td>
+<td>Official MCP at <code>mcp.nansen.ai</code> (curated and full catalog); OAuth or API key. REST API, CLI</td>
+<td>Not checked: the terms page didn't load for us</td>
+<td>Free: 100 trial credits, then a daily top-up to 10. Pro: $49 a month annual, $69 monthly, 2,000 credits. Or $0.01 to $0.05 per call in USDC</td>
+</tr>
+<tr>
+<td><strong>CoinGecko</strong></td>
+<td>Not listed on the MCP page</td>
+<td>Not published</td>
+<td>Keyless public MCP, plus a keyed Pro MCP and a local npm server</td>
+<td>Paid plans allow commercial use with "Data provided by CoinGecko" and a link; no reselling, sublicensing or redistribution</td>
+<td>Demo: free, 10,000 credits a month. Basic: $29 to $35 a month (two price tables shown), 100,000 credits. Analyst: $129. Pro: $999, 2M credits</td>
+</tr>
+<tr>
+<td><strong>Alchemy</strong></td>
+<td>100+ chains</td>
+<td>Direct node reads</td>
+<td>Official remote MCP at <code>mcp.alchemy.com/mcp</code>, 168 tools; OAuth</td>
+<td>Not stated in the MCP docs we read</td>
+<td>Free: 30M compute units a month. Pay as you go: $0.52 per 1M compute units. Enterprise: custom</td>
+</tr>
+</tbody>
+</table>
+</section>
+<p>Prices and limits checked November 28, 2026. Vendor pages win if they disagree with this table.</p>
+<h2 id="how-do-these-providers-bill-an-agent">How do these providers bill an agent?</h2>
+<p>Each bills in its own unit, so the same question costs differently depending on how your agent asks it.</p>
+<p><strong>Dune</strong> charges credits for the compute a query actually uses, plus export fees: 10 credits per MB on Analyst and 2 credits per MB on Plus. Credits reset each billing cycle and don't roll over. Some failed runs are still charged, including timeouts and runs you cancel after compute started; syntax errors aren't. The MCP server has a <code>getUsage</code> tool, so an agent can check its own spend.</p>
+<p><strong>Allium</strong> charges Explorer Units for SQL, scaled by compute profile and run time, and 20 to 60 Developer Units per realtime or Hyperliquid call. Batched calls multiply: 10 inputs cost 10 times one call. Search, docs, schema lookups and fetching results are free. One detail that matters: running SQL and then saving it as a query bills the compute twice, so Allium recommends creating the saved query with <code>run_on_creation=true</code>.</p>
+<p><strong>Nansen</strong> charges credits per endpoint, from 0 (search, account) to 1 (most profiler and token endpoints), 5 (smart money, historical), 25 (historical top holders, PnL leaderboard) and up to 100 and 400 for its own fast and expert agent endpoints. MCP tool calls bill to your Nansen API credits, not your AI subscription, and one prompt can trigger several calls.</p>
+<p><strong>CoinGecko</strong> counts call credits per month, and each MCP tool call makes one or more API requests against your plan.</p>
+<p><strong>Alchemy</strong> charges compute units, a weighted measure of how heavy each request is.</p>
+<blockquote>
+<p><strong>If you already know this:</strong> an agent that retries a failed SQL query three times pays for three runs on Dune if each one times out. Put a credit cap on queries (Dune supports per-query caps and overage limits) before you hand an agent the keys.</p>
+</blockquote>
+<h2 id="how-does-pay-per-call-work-for-agents">How does pay-per-call work for agents?</h2>
+<p>Nansen is the one provider here that lets an agent pay without an account. Its agentic payments accept USDC over x402 on Base, Solana or Monad, or over MPP (Machine Payments Protocol) on Tempo. An unpaid request returns HTTP 402 Payment Required, with a header describing the price and the shape of the response, so the agent can decide before it pays. Basic endpoints cost $0.01 a call; premium and smart money endpoints cost $0.05.</p>
+<p>There are limits. Wallet label lookups, smart alerts and DeFi holdings need an account, and requests asking for premium labels are rejected before payment. For a production agent you'll still want a key. For a one-off research agent, per-call payment means no signup and a hard cost ceiling. See <a href="/research/what-are-agent-payment-protocols/">what agent payment protocols are</a> for how x402 and MPP compare.</p>
+<h2 id="sample-agent-query">Sample agent query</h2>
+<p>Here's how one question flows through two providers. The tool names come from each vendor's docs; the question and outputs are illustrative.</p>
+<p><strong>Prompt:</strong> "Which tokens did smart money wallets buy most on Base in the last 7 days, and how did DEX volume for the top one change week over week?"</p>
+<ol>
+<li><strong>Nansen MCP:</strong> the agent calls the smart money net flow tool (5 credits per the credits guide, or $0.05 per call over x402) to get the top tokens.</li>
+<li><strong>Dune MCP:</strong> the agent calls <code>searchTables</code> to find DEX trade tables, <code>createDuneQuery</code> with SQL filtered to Base and the token, <code>executeQueryById</code>, then <code>getExecutionResults</code>.</li>
+<li><strong>Check:</strong> the agent calls <code>getUsage</code> to report credits spent.</li>
+</ol>
+<p>Illustrative cost: one Nansen call at $0.05 plus one Dune execution. The Dune cost depends on how much data the query scans, which is why you test with small date ranges first.</p>
+<h2 id="lowob-score-how-we-rated-them">lowob score: how we rated them</h2>
+<p>We scored each provider out of 5 on four documented criteria, weighted equally: <strong>agent readiness</strong> (official MCP, OAuth, clear tool list), <strong>coverage</strong> (stated chains and data types), <strong>price transparency</strong> (public price per unit), and <strong>licensing clarity</strong> (written terms on commercial use and redistribution). We didn't score speed or accuracy, because we haven't tested them.</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Agent readiness</th>
+<th>Coverage</th>
+<th>Price transparency</th>
+<th>Licensing clarity</th>
+<th>lowob score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dune</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td>3.75</td>
+</tr>
+<tr>
+<td>Allium</td>
+<td>5</td>
+<td>5</td>
+<td>2</td>
+<td>2</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Nansen</td>
+<td>5</td>
+<td>3</td>
+<td>5</td>
+<td>2</td>
+<td>3.75</td>
+</tr>
+<tr>
+<td>CoinGecko</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td>Alchemy</td>
+<td>5</td>
+<td>4</td>
+<td>5</td>
+<td>2</td>
+<td>4.0</td>
+</tr>
+</tbody>
+</table>
+<p>Scores reflect documentation as of November 28, 2026. A higher score means easier to evaluate and buy, not better data.</p>
+<h2 id="verdict-by-use-case">Verdict by use case</h2>
+<table>
+<thead>
+<tr>
+<th>Use case</th>
+<th>Our pick</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ad hoc research and dashboards</td>
+<td><strong>Dune</strong></td>
+<td>SQL over 100+ chains, MCP can build visualizations and dashboards, and a large public query base</td>
+</tr>
+<tr>
+<td>Wide chain coverage, realtime wallet data</td>
+<td><strong>Allium</strong></td>
+<td>150+ chains plus a separate realtime toolset; ask for pricing before you build</td>
+</tr>
+<tr>
+<td>"Who is buying" and wallet labels</td>
+<td><strong>Nansen</strong></td>
+<td>Labeled smart money and holder data in fixed endpoints, and pay-per-call for agents</td>
+</tr>
+<tr>
+<td>Prices inside a product you sell</td>
+<td><strong>CoinGecko</strong></td>
+<td>The clearest commercial license of the five, with attribution</td>
+</tr>
+<tr>
+<td>Building an app that reads and writes to chains</td>
+<td><strong>Alchemy</strong></td>
+<td>Node access plus data APIs, and a free tier large enough to prototype</td>
+</tr>
+</tbody>
+</table>
+<p>Who this isn't for: if your agent only needs a token price once a day, a keyless CoinGecko call is enough, and the rest is overkill.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<ol>
+<li><strong>Same question, five providers.</strong> Ask each for 30-day DEX volume on one chain for one token and compare with a block explorer.</li>
+<li><strong>Freshness.</strong> Pull a wallet balance right after a known transaction and time how long until each provider reflects it.</li>
+<li><strong>Cost per answer.</strong> Run 50 realistic agent prompts and record credits or dollars spent per completed answer, including retries.</li>
+<li><strong>Failure behavior.</strong> Ask for a chain or table that doesn't exist and see whether the agent gets a clear error or invents an answer.</li>
+<li><strong>Terms.</strong> Send each vendor the same written question: may we show your data to our users inside an LLM product, and with what attribution?</li>
+</ol>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Connect CoinGecko's keyless MCP and a Nansen free account this week; both cost nothing.</li>
+<li>Start a Dune trial on the day you have 20 real questions ready, because the 7 days and 2,500 credits go fast.</li>
+<li>Set credit caps and overage limits before any agent runs unattended.</li>
+<li>Log cost per answered question, not cost per call.</li>
+<li>Get the data license in writing before the data appears in anything customer-facing.</li>
+<li>Once you're past prototyping, ask Allium and Dune for enterprise quotes side by side.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is an onchain data API?</h3><p>
+A paid service that indexes blockchains and lets your software ask questions of that data, such as balances, trades or wallet history, without running your own nodes. Some return raw chain data; others return cleaned, labeled tables you can query with SQL.</p><h3>Which onchain data providers have an MCP server?</h3><p>
+As of November 2026, Dune, Allium, Nansen, CoinGecko and Alchemy all document an official remote MCP server. Dune and Allium expose SQL querying, Nansen exposes labeled wallet and token data, CoinGecko exposes prices and DEX data, and Alchemy exposes node and data APIs.</p><h3>Is there a free crypto data MCP server?</h3><p>
+CoinGecko runs a keyless public MCP server with shared rate limits, and Nansen's free plan gives 100 trial credits plus a small daily top-up. Dune's API, and so its MCP server, needs a trial or paid plan.</p><h3>Can an AI agent pay for onchain data without an account?</h3><p>
+Yes, with Nansen. Its agentic payments let an agent pay per call in USDC over x402 or MPP, from $0.01 a call, with no API key. Most other providers still need an account and a key or OAuth sign-in.</p><h3>Can I use onchain data from these APIs inside an LLM product?</h3><p>
+Check the terms first. CoinGecko's paid plans allow commercial use with an attribution line but ban redistribution. None of the docs we read grant or restrict LLM use specifically, so get it in writing if your product shows the data to your own users.</p><h3>What's the cheapest way to start?</h3><p>
+Use CoinGecko's keyless server for prices, a Nansen free account for wallet questions, and a Dune trial (7 days, 2,500 credits) for SQL. That's enough to test an agent before you pay for anything.</p><h3>How fresh is the data?</h3><p>
+Vendors describe realtime endpoints but don't publish latency figures in the docs we read. Allium and Nansen separate realtime tools from historical ones. Measure it yourself against a block explorer before you rely on it for trading.</p>
+<aside class="r2-box r2-calendar" data-r2="calendar" aria-label="On the calendar"><p class="r2-eyebrow">On the calendar · <b>groundcontrol</b></p><ul><li><time datetime="2026-11-30">30 Nov 2026</time><a href="/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes">Filecoin Kernel FY27, intake closes</a><span>Deadline</span></li><li><time datetime="2026-11-30">30 Nov 2026</time><a href="/research/ground-control/events/#aws-re-invent">AWS re:Invent</a><span>Event</span></li><li><time datetime="2026-12-01">1 Dec 2026</time><a href="/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close">INSEAD AI Founder Sprint 2027 applications close</a><span>Deadline</span></li></ul><p class="r2-more"><a href="/research/ground-control/">See every date →</a></p></aside>
+<section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Write down the 10 onchain questions your team asks every week, then run them through two of these servers this week. Pair this with our list of <a href="/research/the-financial-data-providers-your-agents-can-call-today/">financial data providers your agents can call today</a>, and if your questions are about protocol economics, read <a href="/research/protocol-revenue-fees-real-yield-and-what-to-report/">protocol revenue, fees and real yield</a> first.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.dune.com/api-reference/agents/mcp">Dune Docs: Dune MCP</a></li>
+<li><a href="https://dune.com/blog/dune-mcp">Dune blog: Dune MCP (March 3, 2026)</a></li>
+<li><a href="https://docs.dune.com/api-reference/overview/billing">Dune Docs: API billing</a></li>
+<li><a href="https://docs.dune.com/api-reference/overview/rate-limits">Dune Docs: API rate limits</a></li>
+<li><a href="https://docs.dune.com/resources/credits-billing/overview">Dune Docs: Credits and billing overview</a></li>
+<li><a href="https://docs.dune.com/learning/how-tos/pricing-faqs">Dune Docs: Pricing FAQs</a></li>
+<li><a href="https://community.dune.com/blog/credits-changing">Dune Community: How you spend credits on Dune is changing</a></li>
+<li><a href="https://dune.com/terms">Dune Terms of Service</a></li>
+<li><a href="https://docs.allium.so/ai/mcp/overview">Allium Docs: MCP overview</a></li>
+<li><a href="https://docs.allium.so/ai/mcp/tools-reference/overview">Allium Docs: MCP tools reference</a></li>
+<li><a href="https://docs.allium.so/ai/mcp/tools-reference/billing-and-limits">Allium Docs: MCP billing and limits</a></li>
+<li><a href="https://docs.allium.so/app/organization-management/usage-and-billing">Allium Docs: Usage and billing</a></li>
+<li><a href="https://docs.nansen.ai/mcp/overview">Nansen Docs: MCP overview</a></li>
+<li><a href="https://docs.nansen.ai/getting-started/credits">Nansen Docs: Credits and pricing guide</a></li>
+<li><a href="https://docs.nansen.ai/getting-started/agentic-payments">Nansen Docs: Agentic payments</a></li>
+<li><a href="https://nansen.ai/api">Nansen API</a></li>
+<li><a href="https://docs.coingecko.com/ai-integration/mcp-server">CoinGecko Docs: MCP server</a></li>
+<li><a href="https://coingecko.com/api/pricing">CoinGecko API pricing</a></li>
+<li><a href="https://www.alchemy.com/blog/alchemy-mcp-server">Alchemy blog: Alchemy MCP server</a></li>
+<li><a href="https://www.alchemy.com/pricing">Alchemy pricing</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/news/">News Desk</a><a href="/research/ground-control/">Ground Control</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=menu-focus-20261129"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

@@ -17,6 +17,9 @@ E = html.escape
 MONTHS = 'January February March April May June July August September October November December'.split()
 def human(d):
     y, m, dd = map(int, d.split('-')); return f'{dd} {MONTHS[m-1]} {y}'
+def effective(d):
+    return "Effective " if d > date.today().isoformat() else ""
+
 def short(d):
     y, m, dd = map(int, d.split('-')); return f'{dd} {MONTHS[m-1][:3]}'
 def slugify(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:70]
@@ -72,7 +75,7 @@ def main():
         title_link = (f'<a href="{E(it["article"])}">{E(it["headline"])}</a>' if it.get('article') else
                       f'<a href="{E(it["url"])}" rel="noopener" target="_blank">{E(it["headline"])}</a>')
         source = (f'<a href="{E(it["url"])}">{E(it["source"])}</a>' if it.get('article') else E(it["source"]))
-        rows.append(f'<li class="news-item" id="{it["id"]}" data-topic="{E(it["topic"])}"><div class="news-meta"><time datetime="{it["date"]}">{human(it["date"])}</time><span class="news-kind">{E(it["kind"])}</span><span>{E(it["topic"])}</span></div>'
+        rows.append(f'<li class="news-item" id="{it["id"]}" data-topic="{E(it["topic"])}"><div class="news-meta"><time datetime="{it["date"]}">{effective(it["date"])}{human(it["date"])}</time><span class="news-kind">{E(it["kind"])}</span><span>{E(it["topic"])}</span></div>'
                     f'<div><h2>{title_link}</h2><p class="news-source">{source}</p><p class="news-why"><strong>Why it matters.</strong> {E(it["why"])}</p></div>'
                     f'<div class="news-links"><span>Our research</span>{links}</div></li>')
     filt = '<button type="button" data-news-topic="" aria-pressed="true">All</button>' + ''.join(f'<button type="button" data-news-topic="{E(t)}" aria-pressed="false">{E(t)}</button>' for t in topics)
@@ -104,7 +107,7 @@ def main():
     h = re.sub(r'<!--news-strip-->.*?<!--/news-strip-->', '', h, flags=re.S)
     if 'assets/news.css' not in h: h = h.replace('</head>', css + '</head>', 1)
     else: h = re.sub(r'<link rel="stylesheet" href="/assets/news\.css[^"]*">', css, h)
-    lis = ''.join(f'<li><a href="{story_href(it)}"><time datetime="{it["date"]}">{short(it["date"])} · {E(it["kind"])}</time><span><strong>{E(it["headline"])}</strong><em>{E(it["source"])}</em></span></a></li>' for it in items[:5])
+    lis = ''.join(f'<li><a href="{story_href(it)}"><time datetime="{it["date"]}">{effective(it["date"])}{short(it["date"])} · {E(it["kind"])}</time><span><strong>{E(it["headline"])}</strong><em>{E(it["source"])}</em></span></a></li>' for it in items[:5])
     strip = (f'<!--news-strip--><section class="news-strip" aria-labelledby="home-news-title"><div class="news-strip-head"><div><span><a class="news-strip-home-link" href="/news/"><strong>lowob</strong> NEWS DESK</a></span>'
              f'<h2 id="home-news-title">What changed this month.</h2><time datetime="{data["updated"]}">Updated {human(data["updated"])}</time></div><a href="/news/">All news and what it means</a></div><ol>{lis}</ol></section><!--/news-strip-->')
     anchor = '<section class="research-band'

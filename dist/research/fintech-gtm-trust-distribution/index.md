@@ -7,7 +7,7 @@ Function: Revenue
 
 > Summary: A fintech can beat an incumbent on price and experience and still struggle to acquire customers, because people are being asked to trust an unfamiliar company with their money. Ad platforms now verify financial advertisers before they run, and regulators hold firms responsible for what partners and influencers say. The channels that work are the people and platforms customers already trust, supplied with approved facts and measured on funded, retained use.
 
-A fintech product can offer a better price and a cleaner experience than an established competitor and still struggle to acquire customers, because people are being asked to trust an unfamiliar company with their money, identity or financial information. Paid channels add their own gate: Google now requires financial services advertisers to prove regulatory authorisation in a growing list of countries, with the US and Canada due in early 2027. The channels that work best are the people and platforms customers already trust, given approved facts to repeat and measured on funded, retained use rather than traffic.
+A fintech product can offer a better price and a cleaner experience than an established competitor and still struggle to acquire customers, because people are being asked to trust an unfamiliar company with their money, identity or financial information. Paid channels add their own gate: Google now requires financial services advertisers to prove regulatory authorization in a growing list of countries, with the US and Canada due in early 2027. The channels that work best are the people and platforms customers already trust, given approved facts to repeat and measured on funded, retained use rather than traffic.
 
 *This is strategic guidance from go-to-market work, not legal or regulatory advice.*
 
@@ -15,9 +15,9 @@ A fintech product can offer a better price and a cleaner experience than an esta
 
 People are asked to hand an unfamiliar company their savings, their payroll or their identity documents. A good website alone does not settle that concern. So the distribution question for a fintech is not only where to buy attention. It is how to help the right customer understand what the product does, who is responsible for it and why its claims should be believed.
 
-Paid channels make the point formally. Google's financial products and services policy requires that disclosures be "clearly and immediately visible without needing to click or hover over anything", and that financial ads provide the business's physical address, all associated fees and links to any accreditation they claim. Some locations add a verification step covering licences and registration numbers. Google's financial services verification page lists 42 countries in its location menu, and in Australia, for example, advertisers must prove they are licensed by ASIC before ads run.
+Paid channels make the point formally. Google's financial products and services policy requires that disclosures be "clearly and immediately visible without needing to click or hover over anything", and that financial ads provide the business's physical address, all associated fees and links to any accreditation they claim. Some locations add a verification step covering licenses and registration numbers. Google's financial services verification page lists 42 countries in its location menu, and in Australia, for example, advertisers must prove they are licensed by ASIC before ads run.
 
-The gate is widening. Google launched verification in the UK in September 2021 and reported "a pronounced decline in reports of ads promoting financial scams" afterwards. In October 2026 it announced that the programme will reach the US and Canada in early 2027, working with the American Bankers Association to verify authorised banks. A fintech that relies on paid search should treat proof of authorisation as a launch dependency, not a later task.
+The gate is widening. Google launched verification in the UK in September 2021 and reported "a pronounced decline in reports of ads promoting financial scams" afterwards. In October 2026 it announced that the program will reach the US and Canada in early 2027, working with the American Bankers Association to verify authorized banks. A fintech that relies on paid search should treat proof of authorization as a launch dependency, not a later task.
 
 An advertising approval is only one obstacle. A prospective customer still asks who holds the money, what happens if something fails, which fees apply and whether a person can be reached. Marketing that promises safety without explaining the protections, or highlights a return while hiding the conditions, may win attention but erodes the trust the business needs. Our piece [Trust is the product](https://lowob.com/research/trust-is-the-product/) sets out the order in which buyers run those checks.
 
@@ -31,13 +31,13 @@ There is evidence that customers who arrive through a trusted route are worth mo
 | --- | --- | --- | --- |
 | Product and distribution partners | Payroll, accounting, wallet or marketplace platforms whose users fit | Integration work, support ownership, a reason to believe the product suits their users | Slow negotiation; the partner's users may not fit |
 | Practitioners and educators | Accountants, advisers, specialist educators and creators | Accurate explanations, approved claims, clear disclosure of any payment | Paid relationships that are not disclosed; unapproved promotions |
-| Owned resources | Product guide, pricing page, help centre, customer emails | Plain answers kept current | They are only believed once something else has earned trust |
+| Owned resources | Product guide, pricing page, help center, customer emails | Plain answers kept current | They are only believed once something else has earned trust |
 
 **Product and distribution partners.** A payroll or accounting platform might introduce a financial service to customers who already rely on its software. A wallet or marketplace can do the same. The partner still has to believe the product is suitable for its users, and its reputation is now attached to yours. Our [Partner channel design](https://lowob.com/research/partner-channel-design/) covers how to set the partner's role and pay before recruiting.
 
 **Practitioners and educators.** Accountants, advisers and specialists can explain a product's purpose and limits. A walkthrough or a carefully written comparison answers questions a short ad cannot. Any paid relationship and the relevant disclosures should be clear.
 
-**Owned resources.** A plain product guide, pricing page, help centre and customer emails answer questions after the first encounter. These channels are under the company's control, though customers still need a reason to trust what they say.
+**Owned resources.** A plain product guide, pricing page, help center and customer emails answer questions after the first encounter. These channels are under the company's control, though customers still need a reason to trust what they say.
 
 None of these routes is guaranteed to be cheap or simple. Partner distribution takes negotiation and integration work, and a creator's audience may be poorly matched. The right channel is the one that reaches suitable customers and produces meaningful product use. [Distribute through whoever already holds the customer](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/) covers the channel economics.
 
@@ -55,7 +55,7 @@ Use the same approved facts in outreach, presentations and product pages. When t
 
 Do not treat legal and compliance review as the last obstacle before publishing. Work with the appropriate advisers to build an approved set of claims, disclosures and examples that the team and its partners can use.
 
-The rules reach partners as well as the firm. The FCA's FG24/1 guidance on financial promotions on social media says firms working with affiliate marketers such as influencers "should take proactive responsibility", and that firms "remain responsible for the compliance of every promotion they make or cause to be made". It expects each promotion to be standalone compliant, judged on its own rather than as part of a wider journey, and notes that a breach of section 21 of FSMA is a criminal offence punishable by up to two years' imprisonment. In the US, the FTC tells advertisers they "need to have reasonable programs in place to train and monitor members of their network", and that delegating to an outside company does not relieve them of responsibility.
+The rules reach partners as well as the firm. The FCA's FG24/1 guidance on financial promotions on social media says firms working with affiliate marketers such as influencers "should take proactive responsibility", and that firms "remain responsible for the compliance of every promotion they make or cause to be made". It expects each promotion to be standalone compliant, judged on its own rather than as part of a wider journey, and notes that a breach of section 21 of FSMA is a criminal offense punishable by up to two years' imprisonment. In the US, the FTC tells advertisers they "need to have reasonable programs in place to train and monitor members of their network", and that delegating to an outside company does not relieve them of responsibility.
 
 An approved set may record which products can be advertised in each market, what evidence supports each claim, how fees must be described and what disclosures a creator or affiliate needs. The requirements depend on the product and jurisdiction, and an internal template is not a substitute for legal review. The benefit is practical: sales, partnerships and marketing can move faster without improvising on sensitive claims.
 
@@ -89,7 +89,7 @@ By working through people and platforms customers already trust, such as payroll
 
 ### Does Google require verification for financial services ads?
 
-In many countries, yes. Google's financial services verification asks advertisers to prove they are authorised by the relevant regulator, and Google announced in October 2026 that the programme will reach the US and Canada in early 2027.
+In many countries, yes. Google's financial services verification asks advertisers to prove they are authorized by the relevant regulator, and Google announced in October 2026 that the program will reach the US and Canada in early 2027.
 
 ### Is a fintech responsible for what influencers and affiliates say about it?
 
@@ -101,7 +101,7 @@ Usually the one whose audience already trusts the source and fits the product, o
 
 ## In the news
 
-- 21 October 2026 · PPC Land[Google to require licence proof from US and Canadian financial advertisers in 2027](https://lowob.com/news/#2026-10-21-google-to-require-licence-proof-from-us-and-canadian-financ)Exact dates and scope are not yet published. Fintechs that rely on paid search should start gathering licence evidence now.
+- 21 October 2026 · PPC Land[Google to require license proof from US and Canadian financial advertisers in 2027](https://lowob.com/news/#2026-10-21-google-to-require-licence-proof-from-us-and-canadian-financ)Exact dates and scope are not yet published. Fintechs that rely on paid search should start gathering license evidence now.
 
 Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 

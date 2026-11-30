@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-09 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Somewhere between the third and tenth hire, a company gains people who were not there when anything was decided. The decision record's job becomes answering 'why do we do it this way?' without a founder in the room. A topic wiki is the trap; a time-ordered ledger readable by strangers, with a few 'why we do it' pages and first definitions, is the defence.
+> Summary: Somewhere between the third and tenth hire, a company gains people who were not there when anything was decided. The decision record's job becomes answering 'why do we do it this way?' without a founder in the room. A topic wiki is the trap; a time-ordered ledger readable by strangers, with a few 'why we do it' pages and first definitions, is the defense.
 
 Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided. The enterprise brain's job becomes answering "why do we do it this way?" without a founder in the room. The founders' ledger stays, rewritten so strangers can read it, with three additions: short "why we do it this way" pages, a handful of first definitions with owners, and onboarding through the record. The trap is a topic wiki.
 
@@ -19,7 +19,7 @@ The arithmetic changes quickly. Brooks's formula for communication paths, n(n-1)
 
 The cost of searching for context is well measured in larger firms. McKinsey Global Institute estimated in 2012 that interaction workers spend nearly 20% of their time looking for internal information or tracking down colleagues who can help with specific tasks, and that a searchable record of knowledge could cut that search time by as much as 35%. At ten people, "tracking down a colleague" usually means interrupting a founder.
 
-The symptom is easy to spot. Count how many questions in a week end with a founder answering them. If that number grows with every hire, the founders have become the organisation's memory, and memory does not scale by working longer hours.
+The symptom is easy to spot. Count how many questions in a week end with a founder answering them. If that number grows with every hire, the founders have become the organization's memory, and memory does not scale by working longer hours.
 
 > If the questions founders answer each week grow with every hire, the founders have become the company's memory.
 
@@ -52,11 +52,11 @@ The mechanism is ordinary retrieval, covered in our explainer [*What is retrieva
 
 ## The trap
 
-The trap at ten people is a wiki. Someone sets up a large knowledge base, populates it enthusiastically for two weeks, and then it decays. Wikis organised by topic go stale because nobody owns keeping them current. A decision record organised by time does not go stale in the same way, because old entries are meant to be old; they are superseded, not updated.
+The trap at ten people is a wiki. Someone sets up a large knowledge base, populates it enthusiastically for two weeks, and then it decays. Wikis organized by topic go stale because nobody owns keeping them current. A decision record organized by time does not go stale in the same way, because old entries are meant to be old; they are superseded, not updated.
 
 |  | Topic wiki | Time-ordered decision record |
 | --- | --- | --- |
-| Organised by | Subject | Date of decision |
+| Organized by | Subject | Date of decision |
 | What "out of date" means | A page that is silently wrong | An entry that has been superseded, with a link to its successor |
 | Who maintains it | Nobody in particular | Whoever made the decision |
 | What a newcomer learns | What someone once wrote about a topic | What was decided, why, and what replaced it |
@@ -86,7 +86,7 @@ Make the founders' decision ledger readable by people who were not there, write 
 
 ### Should a 10-person startup set up a wiki?
 
-Usually not. Topic wikis decay because nobody owns keeping them current. A decision record organised by time does not go stale the same way, because old entries are superseded with a link to the new one.
+Usually not. Topic wikis decay because nobody owns keeping them current. A decision record organized by time does not go stale the same way, because old entries are superseded with a link to the new one.
 
 ### When is an AI assistant over company knowledge worth it?
 

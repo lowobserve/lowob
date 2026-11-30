@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/stablecoin-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-28
 
@@ -112,7 +113,7 @@ Visa's own numbers: it supports more than 160 stablecoin-linked card programs, v
 | United States | OCC rule for permitted issuers | Proposed Feb 25, 2026; final Oct 21, 2026 | Effective Jan 18, 2027 | OCC; The Block |
 | United States | FinCEN guidance on illicit activity (GENIUS §9(d)) | Due three years after enactment | Jul 18, 2028 | Troutman timeline |
 | United Kingdom | FCA PS26/10 stablecoin issuance | Final rules published Jun 30, 2026 | Regime from Oct 25, 2027; application window Sep 30, 2026 to Feb 28, 2027 | FCA |
-| Hong Kong | Stablecoins Ordinance (Cap. 656) | First issuer licences granted | Apr 10, 2026 (HSBC, Anchorpoint Financial) | HKMA |
+| Hong Kong | Stablecoins Ordinance (Cap. 656) | First issuer licenses granted | Apr 10, 2026 (HSBC, Anchorpoint Financial) | HKMA |
 | European Union | MiCA rules for e-money and asset-referenced tokens | In force | Compliance from Jun 30, 2024; PSD2 transition ended Mar 2, 2026 | EBA |
 
 What the US rules require, in short: stablecoins must be fully backed by dollars or similarly liquid assets, issuers need annual audits, and issuers can't pay interest directly. The OCC's final rule covers bank and non-bank issuers, foreign issuers and custody. It dropped the proposal's presumption that some issuer and third-party reward arrangements were unlawful; the OCC will review those case by case. Other US regulators were still working on their parts as of October 21. The broader CLARITY Act has stalled after a failed Senate procedural vote, The Block reported.

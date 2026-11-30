@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Agents are now common in large companies but rarely run alone. Surveys put agents in production at most large US firms, while McKinsey finds about two in ten respondents scaling agents enterprise-wide. Independent measurements show long tasks completed at 50% success and much shorter ones at 80%, and Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027. Every figure here carries its source, sample and date.
+> Summary: Agents are now common in large companies but rarely run alone. Surveys put agents in production at most large US firms, while McKinsey finds about two in ten respondents scaling agents enterprise-wide. Independent measurements show long tasks completed at 50% success and much shorter ones at 80%, and Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. Every figure here carries its source, sample and date.
 
-In 2026, AI agents are common in large companies but rarely run alone: 71% of US enterprise leaders in Zapier's September 2026 survey report agents in production, while McKinsey finds only about two in ten respondents scaling agents enterprise-wide. Spending forecasts run into hundreds of billions of dollars, reliability falls sharply on longer tasks, and Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027.
+In 2026, AI agents are common in large companies but rarely run alone: 71% of US enterprise leaders in Zapier's September 2026 survey report agents in production, while McKinsey finds only about two in ten respondents scaling agents enterprise-wide. Spending forecasts run into hundreds of billions of dollars, reliability falls sharply on longer tasks, and Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -22,10 +22,10 @@ The table below is the reference set. Every figure is quoted as published, with 
 | Statistic | Figure | Source | Date |
 | --- | --- | --- | --- |
 | Enterprise leaders reporting AI agents in production | 71%, up from 40% in 2025 | Zapier survey of 513 US managers and above at firms with 1,000+ employees (vendor) | Fielded 16 to 21 September 2026 |
-| Organisations using or testing AI agents | 88%, up from 72% in 2025 | Zapier (vendor) | September 2026 |
+| Organizations using or testing AI agents | 88%, up from 72% in 2025 | Zapier (vendor) | September 2026 |
 | Leaders saying agents complete more than 60% of assigned tasks without human intervention | 30% | Zapier (vendor) | September 2026 |
 | Leaders saying their most mature agent has paid for itself, or expect it to within 12 months | 46% | Zapier (vendor) | September 2026 |
-| Large organisations scaling agents in at least one function | 40%, up from 27%; smaller organisations 22%, flat | McKinsey, State of AI 2026, 1,719 respondents in 97 countries | Published 25 August 2026 |
+| Large organizations scaling agents in at least one function | 40%, up from 27%; smaller organizations 22%, flat | McKinsey, State of AI 2026, 1,719 respondents in 97 countries | Published 25 August 2026 |
 | Respondents reporting enterprise-wide scaling of AI agents | About two in ten | McKinsey | 25 August 2026 |
 | US leaders at $1bn+ firms building, deploying or developing agents | 62%, up from 53% the previous quarter | KPMG Q3 AI Pulse, 314 leaders (consultancy) | Fielded 24 July to 25 August 2026 |
 | US leaders developing or implementing multi-agent systems | 25% | KPMG (consultancy) | Q3 2026 |
@@ -47,7 +47,7 @@ The table below is the reference set. Every figure is quoted as published, with 
 | 80% time horizon compared with 50% | Roughly five times shorter | METR, Kwa et al., arXiv 2503.14499 | Version 4, 10 July 2026 |
 | OSWorld computer-use benchmark, best score | 66.3% in 2025, against a 72.35% human baseline | Stanford HAI, AI Index 2026 | 13 April 2026 |
 | Leading agents on CRMArena-Pro business tasks | About 58% single-turn success; about 35% multi-turn | Salesforce AI Research (vendor-affiliated benchmark) | May 2025 |
-| Agentic AI projects to be cancelled | Over 40% by the end of 2027 | Gartner, via Reuters | 25 June 2025 |
+| Agentic AI projects to be canceled | Over 40% by the end of 2027 | Gartner, via Reuters | 25 June 2025 |
 | Genuine agentic AI vendors | About 130 of thousands | Gartner, via Reuters | 25 June 2025 |
 | Companies abandoning most AI initiatives before production | 42%, up from 17% | S&P Global Market Intelligence, 451 Research, 1,006 respondents | Fielded 21 October to 25 November 2024 |
 | Average share of AI proofs of concept scrapped before production | 46% | S&P Global, 451 Research | Same survey |
@@ -59,7 +59,7 @@ The table below is the reference set. Every figure is quoted as published, with 
 
 Most large US companies say they run at least one agent, but few run agents at scale. Zapier's 71% and KPMG's 62% describe presence; McKinsey's "about two in ten" enterprise-wide figure describes depth.
 
-The gap is size as much as definition. McKinsey found 40% of large organisations scaling agents in at least one function against 22% of smaller ones, and the smaller group did not move year on year. Gartner's 2025 survey of IT application leaders shows how cautious most deployments are: 75% had some form of agent in pilot or production, but only 15% were even considering fully autonomous agents.
+The gap is size as much as definition. McKinsey found 40% of large organizations scaling agents in at least one function against 22% of smaller ones, and the smaller group did not move year on year. Gartner's 2025 survey of IT application leaders shows how cautious most deployments are: 75% had some form of agent in pilot or production, but only 15% were even considering fully autonomous agents.
 
 Among small firms, the C\_TEC survey found 24% of AI users using agentic AI tools. The Stanford AI Index 2026, drawing on McKinsey's 2025 data, found scaled agent use in single digits for nearly all business functions.
 
@@ -77,7 +77,7 @@ Business-task benchmarks are lower still. Salesforce AI Research's CRMArena-Pro 
 
 ## What share of AI agent projects fail?
 
-No source measures agent project failure directly in 2026. The closest figures are a forecast and a survey of AI projects in general. Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027, citing escalating costs and unclear business value. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives before production, with the average organisation scrapping 46% of proofs of concept.
+No source measures agent project failure directly in 2026. The closest figures are a forecast and a survey of AI projects in general. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027, citing escalating costs and unclear business value. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives before production, with the average organization scrapping 46% of proofs of concept.
 
 Value evidence is thin. McKinsey found 37% of respondents attributing any EBIT impact to AI in 2026, essentially unchanged from the year before. Our analysis in [Why AI Agent Projects Fail](https://lowob.com/research/why-ai-agent-projects-fail/) maps these figures to causes.
 
@@ -118,7 +118,7 @@ METR measured Claude Opus 4.5 at about 320 minutes of expert software work at 50
 
 ### What percentage of AI agent projects fail?
 
-Gartner forecast in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027, citing escalating costs and unclear business value. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives before production. Neither is a measured failure rate for agents specifically, so quote them as a forecast and a general AI figure.
+Gartner forecast in June 2025 that over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs and unclear business value. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives before production. Neither is a measured failure rate for agents specifically, so quote them as a forecast and a general AI figure.
 
 ### Are AI agent statistics from vendors reliable?
 

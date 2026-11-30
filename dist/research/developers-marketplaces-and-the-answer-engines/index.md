@@ -23,13 +23,13 @@ Trying all three at once with one small team is how a seed-stage company spends 
 
 The developer-led case is stronger in AI than in older software. Menlo Ventures' 2025 survey of 495 US enterprise AI decision makers found 27% of AI application spend came through product-led growth, against 7% for traditional software, with adoption often starting among developers and technical teams before any enterprise contract. Our explainer on [product-led growth](https://lowob.com/research/what-is-product-led-growth/) covers when that motion fits and when it stalls.
 
-Developers are also sceptical readers. Stack Overflow's 2025 survey of over 49,000 developers found 84% used or planned to use AI tools, but 46% did not trust the accuracy of their output, and technical documentation was the top learning resource at 68%. Docs that work on the first try are not a nicety. They are the sales process.
+Developers are also skeptical readers. Stack Overflow's 2025 survey of over 49,000 developers found 84% used or planned to use AI tools, but 46% did not trust the accuracy of their output, and technical documentation was the top learning resource at 68%. Docs that work on the first try are not a nicety. They are the sales process.
 
 ## Marketplaces of the platforms you plug into
 
 Most AI products live inside something else. A help desk, a CRM, a document store, a chat tool, a cloud provider, a model provider's app directory. Each has a marketplace, and the marketplace is a channel with trust already built in.
 
-The cloud marketplaces matter most for enterprise deals because they double as procurement routes. AWS Marketplace charges SaaS sellers 3% on public offers and on private offers under $1 million in total contract value, falling to 2% from $1 million and 1.5% from $10 million and on all renewals. On Microsoft's marketplace, when a customer buys an "Azure benefit eligible" offer, 100% of the pre-tax amount counts toward their Microsoft Azure Consumption Commitment. A buyer with unspent committed cloud budget may find it easier to buy you there than through a new vendor contract. Our pieces on [marketplace listings for B2B sellers](https://lowob.com/research/marketplace-listings-for-b2b/) and [co-selling with platforms](https://lowob.com/research/co-selling-with-platforms/) cover private offers and partner programmes in detail.
+The cloud marketplaces matter most for enterprise deals because they double as procurement routes. AWS Marketplace charges SaaS sellers 3% on public offers and on private offers under $1 million in total contract value, falling to 2% from $1 million and 1.5% from $10 million and on all renewals. On Microsoft's marketplace, when a customer buys an "Azure benefit eligible" offer, 100% of the pre-tax amount counts toward their Microsoft Azure Consumption Commitment. A buyer with unspent committed cloud budget may find it easier to buy you there than through a new vendor contract. Our pieces on [marketplace listings for B2B sellers](https://lowob.com/research/marketplace-listings-for-b2b/) and [co-selling with platforms](https://lowob.com/research/co-selling-with-platforms/) cover private offers and partner programs in detail.
 
 Model-provider directories are newer and stricter than most founders expect. OpenAI's submission guidelines for apps in ChatGPT require a clear purpose and reliable function, a published privacy policy, collection of "only the minimum data required", and a fully featured demo account for review. They state that "trial or demo plugins will not be accepted" and reject apps that serve advertisements or use misleading tool descriptions to steer the model toward them.
 
@@ -59,7 +59,7 @@ Then test it. Ask several assistants what your product does and who it is for. F
 
 ## Content that demonstrates
 
-AI buyers have seen enough claims pages. Show the product running on realistic data, end to end, with the mistakes left in. A twelve-minute recording of a real workflow converts better than a polished sixty-second montage, in our experience, because it answers the questions a sceptical buyer would otherwise ask the rep.
+AI buyers have seen enough claims pages. Show the product running on realistic data, end to end, with the mistakes left in. A twelve-minute recording of a real workflow converts better than a polished sixty-second montage, in our experience, because it answers the questions a skeptical buyer would otherwise ask the rep.
 
 Publish the eval. If you claim accuracy, show the test set description, the method and the result, with a date. Those pages get cited by assistants and shared by engineers. They also feed the claims register from [Part 11](https://lowob.com/research/the-model-is-not-the-product/). Our explainer on [AI evals](https://lowob.com/research/what-are-ai-evals/) covers what a readable eval contains.
 

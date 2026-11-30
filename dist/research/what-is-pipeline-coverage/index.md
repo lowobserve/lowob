@@ -47,9 +47,9 @@ A defensible coverage target takes an afternoon with CRM data:
 4. **Measure at fixed points.** Record coverage on day one of the quarter and again at week six. Coverage that drops sharply mid-quarter shows deals with false close dates.
 5. **Clean before counting.** Exclude opportunities with no activity in 30 days, no next step, or a close date already moved twice.
 
-Gartner's finding that fewer than half of sales leaders trust their forecast points to the same root cause. Its 2020 survey also found only 47% of respondents believed their organisation had high-quality data. Coverage inherits that quality.
+Gartner's finding that fewer than half of sales leaders trust their forecast points to the same root cause. Its 2020 survey also found only 47% of respondents believed their organization had high-quality data. Coverage inherits that quality.
 
-For **lowob**, coverage is a reading of the record, not a target to hit. When an agent or assistant summarises pipeline health, it reads the same stages and close dates a person would. If those fields are stale, the agent reports false coverage with confidence. The fix is in the record, not the model.
+For **lowob**, coverage is a reading of the record, not a target to hit. When an agent or assistant summarizes pipeline health, it reads the same stages and close dates a person would. If those fields are stale, the agent reports false coverage with confidence. The fix is in the record, not the model.
 
 ## lowob takeaways
 

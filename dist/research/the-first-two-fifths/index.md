@@ -13,7 +13,7 @@ What has shipped as an "enterprise brain" is the context layer. It is the easy t
 
 ## Five components, and how they map to the build
 
-Take the full promise apart and it has five components. **Knowledge**: the documents, data and definitions the organisation holds. **Memory**: what happened, across sessions and people. **Meaning**: a semantic layer that makes terms consistent across agents. **Governance**: permissions, identities and audit. **Judgment**: how the organisation decides, and whether it decided well.
+Take the full promise apart and it has five components. **Knowledge**: the documents, data and definitions the organization holds. **Memory**: what happened, across sessions and people. **Meaning**: a semantic layer that makes terms consistent across agents. **Governance**: permissions, identities and audit. **Judgment**: how the organization decides, and whether it decided well.
 
 In 2026 the market built the first and the fourth with real money behind them, built the third in a few places, and largely skipped the second and fifth. The second needs a qualification: memory is sold as a feature, but not yet as memory that spans time.
 
@@ -45,7 +45,7 @@ The figures below are the vendors' own, from earnings calls and launches, as dat
 | Meaning | McKinsey Lilli | Aug 2023 onwards | 40+ curated sources, hundreds of human data stewards, an expert finder; 72% of the firm active |
 | Memory | Google Gemini agent | 8 Oct 2026 | Four memory types, including execution history |
 
-**Data owners built knowledge.** The major financial-data incumbents adopted the same agent connection protocol, MCP, in quick succession, and the ones that disclose numbers are monetising distribution of trusted data into other people's AI. FactSet's chief executive said "over 10% of the ASV growth came directly from AI SKUs". S&P Global said customers using Kensho's LLM-ready APIs and MCP-connected solutions exceeded 500, up more than 70% on the prior quarter. [The financial data providers your agents can call today](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) compares them.
+**Data owners built knowledge.** The major financial-data incumbents adopted the same agent connection protocol, MCP, in quick succession, and the ones that disclose numbers are monetizing distribution of trusted data into other people's AI. FactSet's chief executive said "over 10% of the ASV growth came directly from AI SKUs". S&P Global said customers using Kensho's LLM-ready APIs and MCP-connected solutions exceeded 500, up more than 70% on the prior quarter. [The financial data providers your agents can call today](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) compares them.
 
 **Software incumbents built governance.** Microsoft's chief executive described Agent 365 as "a control plane that extends companies' existing governance, identity, security, and management frameworks to agents". ServiceNow, Workday and Google each want to be the registry other vendors' agents must check in with; Google's October launch gives each agent its own Workspace account and routes traffic through an Agent Gateway. The fight is about who holds agent identity, which the new library explains in [What is agent identity](https://lowob.com/research/what-is-agent-identity/).
 
@@ -67,7 +67,7 @@ Three things make that connection rare.
 
 **Outcomes live in other systems.** The credit decision is in one platform; the default shows up in another, eighteen months later, owned by a different team.
 
-**Outcomes are slow.** A pricing call is graded in two quarters, a partnership in two years. Most programme roadmaps are planned in sprints.
+**Outcomes are slow.** A pricing call is graded in two quarters, a partnership in two years. Most program roadmaps are planned in sprints.
 
 **Outcomes are awkward.** A record that links a decision to a bad result names the person who made it. Systems that would surface that link meet quiet resistance.
 
@@ -75,7 +75,7 @@ The adoption research describes the consequence. MIT Project NANDA's 2025 report
 
 So the industry ships what a pilot can demonstrate, and labels the whole thing a brain. The companion piece, [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/), sets out what the missing record holds; [What is outcome write-back](https://lowob.com/research/what-is-outcome-write-back/) covers the step that closes the loop.
 
-## A quick test for your own programme
+## A quick test for your own program
 
 Open your AI roadmap and classify every item into one of the five components. Be strict.
 
@@ -87,14 +87,14 @@ Open your AI roadmap and classify every item into one of the five components. Be
 | A vector index or agent memory | Knowledge | It spans time and marks which version is current, then it is memory |
 | A decision log | Memory | It records a prediction and later compares it with a result, then it is judgment |
 
-Run honestly, a typical roadmap comes out heavy on knowledge and governance, light on meaning, empty on judgment. That is a fine portfolio for a context layer. It is the wrong portfolio for a programme whose sponsor was promised compounding.
+Run honestly, a typical roadmap comes out heavy on knowledge and governance, light on meaning, empty on judgment. That is a fine portfolio for a context layer. It is the wrong portfolio for a program whose sponsor was promised compounding.
 
 The cheapest correction is not a new platform. It is one decision class with outcome write-back: a single field on each record that names what should happen if the decision was right, a date to check, and someone accountable for checking. Start there and the other components acquire a purpose.
 
 Illustrative example: reclassifying a roadmap
 
 Decision
-:   Rename the programme from "enterprise brain" to "context layer" and add one judgment item: discount approvals recorded with expected outcome, check date and owner.
+:   Rename the program from "enterprise brain" to "context layer" and add one judgment item: discount approvals recorded with expected outcome, check date and owner.
 
 Reason and owner
 :   Classified strictly, eleven of the twelve roadmap items were knowledge or governance and none was judgment. Owned by the head of revenue operations.
@@ -106,7 +106,7 @@ Illustrative: a composite of a mid-size B2B services firm, built from patterns a
 
 ## What would prove this wrong
 
-A horizontal product that, without per-client outcome plumbing, measurably improves decisions across unrelated decision classes. If one ships with independent evidence, the judgment layer is a product problem, not an organisational one. We had seen no such evidence by November 2026.
+A horizontal product that, without per-client outcome plumbing, measurably improves decisions across unrelated decision classes. If one ships with independent evidence, the judgment layer is a product problem, not an organizational one. We had seen no such evidence by November 2026.
 
 ## lowob takeaways
 

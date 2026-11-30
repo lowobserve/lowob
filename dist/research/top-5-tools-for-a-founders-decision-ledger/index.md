@@ -66,7 +66,7 @@ A decision ledger is the simplest form of what our explainer on [decision record
 
 **Watch out for:** weak team permissions and no built-in AI, so it suits two founders better than twenty people. Obsidian's pricing page does not state how long Sync keeps version history; check before you rely on it.
 
-**Pricing:** app free; commercial licence $50 per user a year; Sync $4 per user a month billed annually ($5 monthly) (as listed in November 2026).
+**Pricing:** app free; commercial license $50 per user a year; Sync $4 per user a month billed annually ($5 monthly) (as listed in November 2026).
 
 **What would change its rank:** better team sharing.
 
@@ -91,7 +91,7 @@ A decision ledger is the simplest form of what our explainer on [decision record
 | History on free plan | 7 days | No free plan | 2 weeks | Local files only | Not verified |
 | Open export | Not verified this month | API and MCP | Not verified this month | Plain files you hold | Not verified |
 | AI drafting | Custom agents on credits | Slite agent; MCP | Not ranked on AI | None built in | Botless meeting agent |
-| Entry paid price, November 2026 | $10 a member a month, annual | $10 a user a month, annual | $20 a collaborator a month, annual | $50 a user a year licence | $15 a member a month, annual |
+| Entry paid price, November 2026 | $10 a member a month, annual | $10 a user a month, annual | $20 a collaborator a month, annual | $50 a user a year license | $15 a member a month, annual |
 
 > The tool cannot stop someone editing an old entry. Only the rule can: never edit, always supersede.
 
@@ -157,9 +157,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

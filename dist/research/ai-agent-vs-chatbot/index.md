@@ -35,7 +35,7 @@ The line is not the interface. Many agents are reached through a chat window. Th
 
 **Regulated firms have duties a chatbot can break.** The CFPB's June 2023 issue spotlight found that all ten of the largest US commercial banks use chatbots. It warned they can give inaccurate information, miss when a consumer is invoking federal rights, and trap customers in loops with no route to a person. An agent that can act on an account carries the same duties.
 
-**The controls differ in kind.** A chatbot needs content controls: scope limits, grounding in approved sources, a handoff to a human. An agent needs those plus action controls. OpenAI recommends rating each tool's risk and names two triggers for human intervention: exceeding failure thresholds, and high-risk actions such as cancelling orders or authorising large refunds.
+**The controls differ in kind.** A chatbot needs content controls: scope limits, grounding in approved sources, a handoff to a human. An agent needs those plus action controls. OpenAI recommends rating each tool's risk and names two triggers for human intervention: exceeding failure thresholds, and high-risk actions such as canceling orders or authorizing large refunds.
 
 **The price follows the capability.** Chatbots are usually priced per seat or per conversation. Agents are increasingly priced per resolution, which only works if someone defines a resolution and checks it.
 

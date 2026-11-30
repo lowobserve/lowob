@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: "Accepted without edit" rises when an AI system improves, but also when reviewers tire, trust fluent output, see only easy cases, or accept blander work. Clinical alert research and automation-bias studies show why. Report approval rate only beside an independently measured error rate and a seeded-error catch rate.
 
-"Accepted without edit" rises when an AI system improves. It also rises when reviewers get tired, trust fluent text, stop seeing hard cases, or ask for less. Read alone, the number cannot tell these apart, and the people producing it cannot either: experienced developers in a 2025 randomised trial were 19% slower with AI and believed they were 20% faster. A few cheap measures can separate improvement from fatigue. Report approval rate beside them or not at all.
+"Accepted without edit" rises when an AI system improves. It also rises when reviewers get tired, trust fluent text, stop seeing hard cases, or ask for less. Read alone, the number cannot tell these apart, and the people producing it cannot either: experienced developers in a 2025 randomized trial were 19% slower with AI and believed they were 20% faster. A few cheap measures can separate improvement from fatigue. Report approval rate beside them or not at all.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -32,7 +32,7 @@ It is the most popular metric in human-in-the-loop AI: the share of outputs appr
 
 ## The perception problem
 
-Asking reviewers whether they are still paying attention does not work, because people misjudge their own performance with AI. METR's randomised trial in early 2025 followed 16 experienced open-source developers across 246 real tasks in codebases they knew well. Before starting, they predicted AI tools would make them 24% faster. Measured completion time rose by 19%. Afterwards, they estimated AI had made them 20% faster.
+Asking reviewers whether they are still paying attention does not work, because people misjudge their own performance with AI. METR's randomized trial in early 2025 followed 16 experienced open-source developers across 246 real tasks in codebases they knew well. Before starting, they predicted AI tools would make them 24% faster. Measured completion time rose by 19%. Afterwards, they estimated AI had made them 20% faster.
 
 If experienced professionals misjudge their own speed by that margin, reviewers will misjudge their own vigilance. Self-report cannot rescue this metric. Only independent measurement can.
 
@@ -68,7 +68,7 @@ The second row is the one that matters most and the one approval rate alone will
 
 ## What would prove this wrong
 
-Approval rates that track independently sampled error rates closely across systems, reviewers and time. Then approval rate is a sufficient proxy and the extra measures are overhead. The alert-override and automation-bias literature gives good reason to expect they will diverge, but it comes from clinical and laboratory settings, so each organisation should test the relationship on its own queue before relying on either assumption.
+Approval rates that track independently sampled error rates closely across systems, reviewers and time. Then approval rate is a sufficient proxy and the extra measures are overhead. The alert-override and automation-bias literature gives good reason to expect they will diverge, but it comes from clinical and laboratory settings, so each organization should test the relationship on its own queue before relying on either assumption.
 
 ## lowob takeaways
 

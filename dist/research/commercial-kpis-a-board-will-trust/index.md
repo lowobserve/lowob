@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Boards discount commercial numbers because definitions drift, sources disagree and forecasts miss. Gartner found only 45% of sales leaders and sellers have high confidence in their forecast accuracy. A trusted KPI passes four tests: one written definition, a reconciliation to the financials, a stable history with restatements recorded, and a named owner. This piece sets out the tests, an eight-measure pack and how to change a definition without losing the board.
 
-A board trusts a commercial KPI when it has one written definition, reconciles to a number finance already reports, keeps the same meaning from quarter to quarter, and has a named owner who can explain a movement. Most commercial packs fail at least one of those tests. Gartner found only 45% of sales leaders and sellers have high confidence in their organisation's forecasting accuracy, and only 47% believe their organisation has high-quality data. The fix is not more metrics. It is fewer, defined once, with every change of definition recorded like any other commercial decision.
+A board trusts a commercial KPI when it has one written definition, reconciles to a number finance already reports, keeps the same meaning from quarter to quarter, and has a named owner who can explain a movement. Most commercial packs fail at least one of those tests. Gartner found only 45% of sales leaders and sellers have high confidence in their organization's forecasting accuracy, and only 47% believe their organization has high-quality data. The fix is not more metrics. It is fewer, defined once, with every change of definition recorded like any other commercial decision.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -19,7 +19,7 @@ Finance numbers arrive with a reconciliation and an audit trail. Commercial numb
 
 **Definitions drift.** "Qualified pipeline" means one thing in January and another in June, because a new sales leader tightened the stage criteria or marketing started counting webinar sign-ups. Nobody restates the history, so the trend line is two different measures joined together. Our explainer on [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/) covers why stage exit criteria have to be written down for this reason alone.
 
-**Sources disagree.** Marketing reports sourced pipeline from the automation platform, sales reports it from the CRM, and finance reports bookings from the billing system. The three rarely add up, and the board learns to trust none of them. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organisation's CRM data was accurate and complete, and 37% reported revenue lost as a direct result of poor data.
+**Sources disagree.** Marketing reports sourced pipeline from the automation platform, sales reports it from the CRM, and finance reports bookings from the billing system. The three rarely add up, and the board learns to trust none of them. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organization's CRM data was accurate and complete, and 37% reported revenue lost as a direct result of poor data.
 
 **Forecasts miss without explanation.** A missed forecast is survivable. A missed forecast with no account of why is not. Gartner's survey of 303 sales leaders, reported in February 2024, found 84% said sales analytics had influenced sales performance less than they expected, with poor data quality cited by 44% as a top barrier.
 
@@ -42,7 +42,7 @@ The a16z guide to startup metrics shows how often the first test fails in practi
 
 ## The eight measures that hold up
 
-Most 20- to 500-person B2B firms can run a board pack on eight commercial measures. Services firms will substitute backlog and utilisation for some of the recurring-revenue measures; the tests stay the same.
+Most 20- to 500-person B2B firms can run a board pack on eight commercial measures. Services firms will substitute backlog and utilization for some of the recurring-revenue measures; the tests stay the same.
 
 | Measure | Question it answers | Reconciles to | Typical owner | Leading or lagging |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ The practical form of the first test is a metric dictionary: one document or tab
 
 Larger firms, or those already running a data warehouse, can put the definitions into code. The dbt documentation describes MetricFlow as a way to define each metric once, centrally, so that analysts do not each write their own version, noting that ad hoc queries "can lead to confusion, inconsistencies, and a headache for data management." Our explainer on [semantic layers](https://lowob.com/research/what-is-a-semantic-layer/) covers this pattern. The principle is the same at any size: the definition lives in one place, and every report reads from it.
 
-The harder work is agreement. McKinsey's 2021 survey of more than 2,500 B2B respondents found that companies using commercial analytics effectively were 1.5 times more likely to achieve above-average growth, and that the first behaviour separating them was building cross-functional consensus on where analytics would create value. For KPIs, consensus means sales, marketing and finance signing the dictionary before it reaches the board. Gartner's 2024 finding points the same way: analytics led by the chief sales officer were 2.3 times more likely to achieve higher forecast accuracy, which suggests ownership matters as much as method.
+The harder work is agreement. McKinsey's 2021 survey of more than 2,500 B2B respondents found that companies using commercial analytics effectively were 1.5 times more likely to achieve above-average growth, and that the first behavior separating them was building cross-functional consensus on where analytics would create value. For KPIs, consensus means sales, marketing and finance signing the dictionary before it reaches the board. Gartner's 2024 finding points the same way: analytics led by the chief sales officer were 2.3 times more likely to achieve higher forecast accuracy, which suggests ownership matters as much as method.
 
 None of this works on a CRM that cannot be trusted. Stage dates, close dates and amounts have to be maintained as a discipline, not cleaned up the week before the board meeting. Our explainer on [CRM data hygiene](https://lowob.com/research/what-is-crm-data-hygiene/) covers the routine.
 
@@ -93,7 +93,7 @@ The same discipline applies to targets. A target revised mid-year is a decision 
 
 The pack itself should be short. One page of commercial measures, with eight quarters of trend for each, the owner's name beside each line, and two or three sentences of commentary that name decisions rather than describe movements. "Win rate in the mid-market segment fell from 24% to 19% after we raised list prices; we are holding price and will review at the end of next quarter" is commentary. "Win rate decreased this quarter" is not.
 
-Behind the page sits an appendix: the metric dictionary, the change log, and a reconciliation of bookings to recognised revenue. Most board members will never read it. The ones who do are the ones whose trust matters most.
+Behind the page sits an appendix: the metric dictionary, the change log, and a reconciliation of bookings to recognized revenue. Most board members will never read it. The ones who do are the ones whose trust matters most.
 
 Leave out what the board cannot act on. Our piece [Stop reporting reach](https://lowob.com/research/stop-reporting-reach/) argues the same point for early-stage firms: impressions, follower counts and raw lead volumes belong in the marketing team's own review, not in the pack.
 
@@ -124,7 +124,7 @@ Gateway card
 
 - A metric dictionary covering every commercial measure in the pack
 - Each measure signed off by sales, marketing and finance
-- Bookings reconciled to recognised revenue in an appendix
+- Bookings reconciled to recognized revenue in an appendix
 - Pipeline coverage shown with its win rate and cycle length
 - Forecast accuracy shown for at least four quarters
 - A change log listing every definition change in the last year, with restated history

@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/ai-model-retirements-nov-2026-jan-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-28
 Research checked: 2026-11-28
 

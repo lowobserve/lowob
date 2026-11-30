@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/japan-draft-ai-rules-harm-reporting/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-28
 Research checked: 2026-11-28
 

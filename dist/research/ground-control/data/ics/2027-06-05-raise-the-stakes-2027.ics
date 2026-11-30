@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-06-05-raise-the-stakes-2027@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:RAISE the STAKES 2027
+URL:https://lowob.com/research/ground-control/deadlines/#2027-06-05-raise-the-stakes-2027
+DESCRIPTION:RAISE 2027 runs 6 to 8 Jul in Paris. The competition page still shows the prior cycle\; 2027 deadline not yet posted.
+END:VEVENT
+END:VCALENDAR

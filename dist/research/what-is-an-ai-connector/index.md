@@ -42,7 +42,7 @@ This is why [permission-aware retrieval](https://lowob.com/research/what-is-perm
 
 Connectors are what turn a general assistant into a commercial one. A meeting brief that draws on the CRM, the last email thread and the current proposal needs three connectors and no custom code. In **lowob**'s model they sit in the wiring stage, between the store and reasoning. The principle is to rent the wiring and own the record. Vendors maintain connectors for their own systems, and switching assistants should not mean rebuilding them.
 
-Anthropic's documentation also notes that enabling a connector for an organisation "doesn't automatically grant anyone access": each person authenticates. That is the right default. It means access follows people, and leavers lose it when their accounts close.
+Anthropic's documentation also notes that enabling a connector for an organization "doesn't automatically grant anyone access": each person authenticates. That is the right default. It means access follows people, and leavers lose it when their accounts close.
 
 ## What to check before connecting
 

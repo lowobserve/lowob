@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/eu-ai-retrieval-press-publisher-rights/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-03
 Function: Revenue
 Research checked: 2026-11-29

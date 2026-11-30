@@ -19,7 +19,7 @@ Every emerging tech revenue model answers the same question: who carries the cap
 
 **Outcome or usage pricing** charges per inspection, per kWh delivered, per verification, per task completed. It aligns you with the buyer completely. It also requires two things most early companies lack: a measurement the buyer trusts and enough deployment history to price the risk. Use it only when both exist, and expect to start with a floor fee. Our explainer on [outcome-based pricing](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) covers the same trade-off in software.
 
-**Licensing and royalties** suit IP-heavy companies with an OEM route, as [Integrators, OEMs and channel partners](https://lowob.com/research/integrators-oems-and-channel-partners/) described. Low margin per unit, no service tail, wide reach. Pair a licence fee with a per-unit royalty and a minimum commitment.
+**Licensing and royalties** suit IP-heavy companies with an OEM route, as [Integrators, OEMs and channel partners](https://lowob.com/research/integrators-oems-and-channel-partners/) described. Low margin per unit, no service tail, wide reach. Pair a license fee with a per-unit royalty and a minimum commitment.
 
 **Network or token models** apply to DePIN and only if the test in [Token or no token](https://lowob.com/research/token-or-no-token/) is passed: the token must do a job the network cannot do without it. If it fails that test, it is a financing mechanism dressed as a revenue model and will be priced as one.
 
@@ -28,7 +28,7 @@ Every emerging tech revenue model answers the same question: who carries the cap
 | Hardware plus service | Buyer | You, priced in | Clear unit economics |
 | Hardware-as-a-service | You | You | Financing partner |
 | Outcome or usage | You | You | Trusted measurement |
-| Licence and royalty | OEM | OEM | Protected IP, minimums |
+| License and royalty | OEM | OEM | Protected IP, minimums |
 | Network or token | Network | Operators | The token test passed |
 
 ## Gross margin and the service tail
@@ -47,7 +47,7 @@ Equity pays for things that reduce technical and commercial risk: engineering, t
 
 Lenders state the line plainly. Mayer Brown's August 2026 guide to the US Office of Energy Dominance Financing, formerly the Loan Programs Office, says projects must use technically viable and commercially ready technology, with a preferred technology readiness level of 8, and that research, pilot or demonstration projects will be denied. It advises applicants to consider long-term offtake agreements or other contracted cash flows, notes that sponsors must contribute significant equity, and says loans cannot exceed 80% of eligible project costs, with debt typically covering 40% to 60% and direct loans typically $500 million or more. Most startups will never borrow at that scale, but private equipment lenders ask the same questions at smaller sizes.
 
-Public grant programmes draw a similar line earlier. The EU's EIC Accelerator offers grants from technology readiness level 6 to 8 and reserves its equity for market entry at level 9. In the US, the SBIR Strategic Breakthrough awards created in April 2026, worth up to $30 million, go only to companies with a prior Phase II award and must be matched dollar for dollar by new private capital or other funds. Investors are funding the category: Carta's platform data shows hardware capital rising from $8.6 billion to $14.3 billion between the first halves of 2025 and 2026. But each source funds a specific stage of proof.
+Public grant programs draw a similar line earlier. The EU's EIC Accelerator offers grants from technology readiness level 6 to 8 and reserves its equity for market entry at level 9. In the US, the SBIR Strategic Breakthrough awards created in April 2026, worth up to $30 million, go only to companies with a prior Phase II award and must be matched dollar for dollar by new private capital or other funds. Investors are funding the category: Carta's platform data shows hardware capital rising from $8.6 billion to $14.3 billion between the first halves of 2025 and 2026. But each source funds a specific stage of proof.
 
 | Stage of proof | What funds it well | What the revenue contract must show |
 | --- | --- | --- |

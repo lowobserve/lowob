@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: A list of channels and campaigns is not a go-to-market strategy. A strategy makes four connected decisions (market, message, motion and measurement) and every tactic then has a specific job inside them. This playbook sets out the decisions, a coherence test and seven questions to answer before approving another campaign.
 
-A go-to-market plan connects the right buyer, a useful promise, a credible channel and measurable customer behaviour. Most startup plans are lists of tactics instead: launch the site, hire a seller, post, sponsor, build a Discord. A tactic answers what the team will do. A strategy answers why these actions should create an advantage for this company, with this customer, at this moment. The test is coherence: four decisions on market, message, motion and measurement that reinforce one another.
+A go-to-market plan connects the right buyer, a useful promise, a credible channel and measurable customer behavior. Most startup plans are lists of tactics instead: launch the site, hire a seller, post, sponsor, build a Discord. A tactic answers what the team will do. A strategy answers why these actions should create an advantage for this company, with this customer, at this moment. The test is coherence: four decisions on market, message, motion and measurement that reinforce one another.
 
 Most startup go-to-market plans look reassuring in a slide deck.
 
@@ -39,7 +39,7 @@ A credible GTM strategy makes four connected decisions. They are the same four d
 
 **Message:** What must the buyer believe before taking the next step?
 
-Early-stage teams tend to describe the product. Buyers evaluate a change. They want to know what improves, what risk disappears, why the timing matters, and why this team is credible. Good messaging translates technical capability into a change the buyer can recognise.
+Early-stage teams tend to describe the product. Buyers evaluate a change. They want to know what improves, what risk disappears, why the timing matters, and why this team is credible. Good messaging translates technical capability into a change the buyer can recognize.
 
 **Motion:** How will trust move from zero to a commercial decision?
 
@@ -47,7 +47,7 @@ A self-serve product, an enterprise sale, an ecosystem partnership, and a develo
 
 **Measurement:** What evidence will tell the team that the thesis is working?
 
-Impressions and followers can be useful leading indicators, but they are not automatically commercial evidence. A good measurement system connects attention to qualified conversations, product behaviour, pipeline progression, retention, and revenue.
+Impressions and followers can be useful leading indicators, but they are not automatically commercial evidence. A good measurement system connects attention to qualified conversations, product behavior, pipeline progression, retention, and revenue.
 
 ## The GTM coherence test
 
@@ -80,7 +80,7 @@ Before approving another campaign, force the team to answer seven questions. Eac
 | 4. What alternative is the buyer using today? | Message | Win-loss interviews; "what would you do without us" |
 | 5. What must the buyer believe to move forward? | Message | Objections recorded in calls |
 | 6. Which channel can transfer enough trust to earn the next step? | Motion | Source of each customer, and what it cost |
-| 7. What observable behaviour would prove the thesis is working? | Measurement | The one weekly number the team agrees on |
+| 7. What observable behavior would prove the thesis is working? | Measurement | The one weekly number the team agrees on |
 
 Only after those answers are clear should the team select channels, content, events, partners, and campaign tactics. Each tactic then gets a job written against one of the four decisions. Our piece [The commercial system: what it is](https://lowob.com/research/the-commercial-system-what-it-is/) describes how those decisions are recorded so the team keeps them, and [Positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers questions 4 and 5 in depth.
 
@@ -126,7 +126,7 @@ Write one sentence for each of the four decisions and check they reinforce one a
 
 ### What should a startup decide before choosing marketing channels?
 
-Which customer has the most expensive problem, what makes it urgent now, who approves and who blocks, what alternative they use today, what they must believe, which channel can carry enough trust, and what behaviour proves it works.
+Which customer has the most expensive problem, what makes it urgent now, who approves and who blocks, what alternative they use today, what they must believe, which channel can carry enough trust, and what behavior proves it works.
 
 ## Sources and notes
 
@@ -146,6 +146,6 @@ Which customer has the most expensive problem, what makes it urgent now, who app
 
 ## Next move
 
-Take your current GTM plan and label every tactic with the one decision it serves: market, message, motion or measurement. Pause any tactic that cannot be labelled, and write the seven answers before funding it again.
+Take your current GTM plan and label every tactic with the one decision it serves: market, message, motion or measurement. Pause any tactic that cannot be labeled, and write the seven answers before funding it again.
 
 [Start a conversation](https://lowob.com/contact/)

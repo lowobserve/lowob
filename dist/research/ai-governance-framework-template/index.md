@@ -13,7 +13,7 @@ An AI governance framework for a mid-size financial firm is a short written syst
 
 Mid-size financial firms sit in an awkward place on AI. They are too regulated to run AI informally and usually too small for a dedicated AI risk function. The answer is a framework short enough to be used, built on the risk, compliance and vendor processes the firm already has. Our pillar guide [Regulators want the chain, not the model](https://lowob.com/research/regulators-want-the-chain-not-the-model/) explains why the records the framework produces matter most under examination.
 
-This template draws on public supervisory texts and labelled readings. It is not legal advice; adapt it with your compliance function to the rules that apply to you.
+This template draws on public supervisory texts and labeled readings. It is not legal advice; adapt it with your compliance function to the rules that apply to you.
 
 ## What is an AI governance framework?
 

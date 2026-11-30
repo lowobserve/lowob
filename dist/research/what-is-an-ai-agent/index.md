@@ -19,7 +19,7 @@ The confusion matters because the label decides what gets bought, what gets appr
 
 An AI agent is a model working in a loop toward a goal. It decides what to do next, uses tools to act, observes the result, and repeats until the goal is met or a limit stops it.
 
-We wrote in *A loop with good context* that the loop itself is becoming a commodity. The frameworks that run it are converging, and the protocols that connect it to tools are standardising. What separates a useful agent from a risky one is everything around the loop. Five components define it:
+We wrote in *A loop with good context* that the loop itself is becoming a commodity. The frameworks that run it are converging, and the protocols that connect it to tools are standardizing. What separates a useful agent from a risky one is everything around the loop. Five components define it:
 
 1. **Goal.** A statement of what done looks like and when to stop: "a two-page brief for Tuesday's meeting", "every deal with no activity in 30 days flagged", "a draft quote for this request using the current price book".
 2. **Loop.** Reason about the next step, act, observe, decide again. This is the defining feature. A script follows a fixed path; an agent chooses its path.
@@ -37,7 +37,7 @@ We wrote in *A loop with good context* that the loop itself is becoming a commod
 | Best suited to | Questions, drafts, analysis | Stable, repeatable steps | Varied tasks with a clear goal |
 | Main control | Reader judgment | Testing the workflow | Permissions, approval gates, logs |
 
-Gartner's own guidance draws the same line: many use cases positioned as agentic do not need agentic implementations, and automation remains the better tool for routine, stable workflows. A useful test for any product labelled an agent is to ask what it decides for itself. If the answer is nothing, it is automation, and it should be bought, tested and priced as automation.
+Gartner's own guidance draws the same line: many use cases positioned as agentic do not need agentic implementations, and automation remains the better tool for routine, stable workflows. A useful test for any product labeled an agent is to ask what it decides for itself. If the answer is nothing, it is automation, and it should be bought, tested and priced as automation.
 
 ### Autonomy is a dial, not a switch
 
@@ -83,7 +83,7 @@ Surveys agree that agents are now common in large companies and disagree on how 
 | ChapsVision / Sinequa, 2026 | 740 executives at $1bn+ companies | 51% report agents in live production, but most deployments are assistive rather than agentic |
 | Anthropic enterprise survey, 2026 | Enterprises building agents | Nearly 90% use AI in software development; 86% deploy agents for production code |
 | Gartner forecast | Analyst projection | 40% of enterprise applications to include task-specific agents by end of 2026 |
-| Gartner forecast | Analyst projection | Over 40% of agentic AI projects cancelled by end of 2027 on cost, unclear value or weak risk controls |
+| Gartner forecast | Analyst projection | Over 40% of agentic AI projects canceled by end of 2027 on cost, unclear value or weak risk controls |
 
 Read together, these describe agents arriving inside software companies already use, mostly at levels 1 and 2 of the dial, with coding far ahead of every other function. Vendor-run surveys tend to report higher adoption than independent ones, and "in production" is defined differently by each.
 
@@ -96,7 +96,7 @@ For a mid-size commercial team, our working view of the current boundary:
 | Reliable today | Useful with a person in the loop | Not yet, or not wisely |
 | --- | --- | --- |
 | Research an account and write a brief | Draft outbound and follow-up emails | Send client communications unsupervised |
-| Summarise calls and extract next steps | Update CRM stages and fields | Set prices or approve discounts |
+| Summarize calls and extract next steps | Update CRM stages and fields | Set prices or approve discounts |
 | De-duplicate, tag and flag stale records | Draft quotes from a price book | Make low-volume strategic calls |
 | Compare delivery against what was sold | Prepare campaign variants for testing | Track what changed over months without a record |
 | Monitor news and signals for named accounts | Triage and route inbound requests | Act safely on untrusted inbound content |
@@ -105,11 +105,11 @@ For a mid-size commercial team, our working view of the current boundary:
 
 **Memory over time.** Agents struggle to track how things changed over long periods. Patronus AI's MEMTRACK benchmark, built from realistic work spread across Slack, Linear and Git, found current models and memory add-ons struggling with long-horizon state and with conflicting information. Our own reading, in *Retrieval is not the bottleneck*, is that most failures come after search: the right material is found, then weighed badly when facts have changed. A bigger memory does not solve that. A record that marks which decision is current does.
 
-**Untrusted content.** OWASP's 2025 Top 10 for LLM applications ranks prompt injection first and lists "excessive agency" sixth: the risk that a model with too many tools and too much permission turns a small error into a damaging action. An agent that reads inbound email, holds a user's access and can send messages combines all three conditions. OWASP's recommended controls are architectural: minimise tool scope and permissions, require approval for high-risk actions, and log every tool call.
+**Untrusted content.** OWASP's 2025 Top 10 for LLM applications ranks prompt injection first and lists "excessive agency" sixth: the risk that a model with too many tools and too much permission turns a small error into a damaging action. An agent that reads inbound email, holds a user's access and can send messages combines all three conditions. OWASP's recommended controls are architectural: minimize tool scope and permissions, require approval for high-risk actions, and log every tool call.
 
 ## How agents plug into the enterprise brain
 
-This is the centre of the series. We define the brain as a loop, not a product: it connects what a company stores, remembers what it decided and why, reasons across both, and learns when outcomes come back. A CRM, a drive or a search index is the store. Agents are the reasoning layer, the part that connects the dots. They depend on every other layer, and they plug into it at five points.
+This is the center of the series. We define the brain as a loop, not a product: it connects what a company stores, remembers what it decided and why, reasons across both, and learns when outcomes come back. A CRM, a drive or a search index is the store. Agents are the reasoning layer, the part that connects the dots. They depend on every other layer, and they plug into it at five points.
 
 *Figure: Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.*
 
@@ -192,7 +192,7 @@ A chatbot answers questions and leaves actions to the person. Automation follows
 
 ### What can AI agents reliably do in 2026?
 
-They reliably research accounts, summarise calls, clean records and draft work for review. Independent measurements show multi-hour software tasks completed at 50% success, but much shorter tasks at 80%, so most business deployments keep a person in the loop.
+They reliably research accounts, summarize calls, clean records and draft work for review. Independent measurements show multi-hour software tasks completed at 50% success, but much shorter tasks at 80%, so most business deployments keep a person in the loop.
 
 ### How do AI agents connect to an enterprise brain?
 

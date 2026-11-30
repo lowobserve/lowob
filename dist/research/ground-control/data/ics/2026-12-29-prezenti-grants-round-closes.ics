@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-29-prezenti-grants-round-closes@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Prezenti grants round closes
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-29-prezenti-grants-round-closes
+DESCRIPTION:Season 3 pools: Frontier for AI and agent infrastructure (capped at $15k)\, Anchor for products with 5\,000+ daily transactions\, Boost by referral. Frontier funds are running low.
+END:VEVENT
+END:VCALENDAR

@@ -31,7 +31,7 @@ Expect these in the first meeting, not the last.
 4. **Data rights.** Do your contracts let you use customer data to improve the product? Many early contracts do not, because nobody asked. Fix that before the raise, not during it. A clear [data processing agreement](https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/) is where the answer lives.
 5. **Paid or free usage.** Free-tier activity is not evidence of demand. It is acquisition cost. Investors will strip it out, so strip it out first.
 
-The switching question has become sharper in 2026. Menlo Ventures' enterprise survey, published in November 2026, found Anthropic's share of enterprise API spend rose from 40% to 55% in a year, OpenAI's from 27% to 31%, and Google's fell from 21% to 9%. Shares that move that fast mean a company locked to one provider is exposed to that provider's pricing, quality and roadmap. Menlo also found buyers prioritise capability over cost when choosing models, so the cheapest model is rarely the end state.
+The switching question has become sharper in 2026. Menlo Ventures' enterprise survey, published in November 2026, found Anthropic's share of enterprise API spend rose from 40% to 55% in a year, OpenAI's from 27% to 31%, and Google's fell from 21% to 9%. Shares that move that fast mean a company locked to one provider is exposed to that provider's pricing, quality and roadmap. Menlo also found buyers prioritize capability over cost when choosing models, so the cheapest model is rarely the end state.
 
 ## The evidence that counts
 
@@ -58,12 +58,12 @@ An AI raise usually has more than one source of capital, and they do not behave 
 | --- | --- | --- |
 | Equity | Runway, hiring, go-to-market | Cheap, or quick |
 | Cloud and model credits | Reducing inference cost for a period | Revenue, or margin |
-| Startup programmes | Credits, introductions, sometimes distribution | Validation of the business |
+| Startup programs | Credits, introductions, sometimes distribution | Validation of the business |
 | Strategic investors | Distribution or data access | Neutral capital |
 
 Credits are runway, not revenue. Show them in the plan as a cost reduction with an end date. Do not let them flatter the margin line in the pitch. Investors will find the expiry date and ask what margin looks like after it.
 
-Strategic investors from cloud or model providers want something: distribution of their platform, or data from your use case. That can be a good trade. Know what you are giving before you take the cheque, and keep model switching possible in the terms. Corporate investors are now everywhere in large rounds: PitchBook data reported in August 2026 found corporate venture arms involved in 82.6% of US deal value in 2026.
+Strategic investors from cloud or model providers want something: distribution of their platform, or data from your use case. That can be a good trade. Know what you are giving before you take the check, and keep model switching possible in the terms. Corporate investors are now everywhere in large rounds: PitchBook data reported in August 2026 found corporate venture arms involved in 82.6% of US deal value in 2026.
 
 ## Narrative discipline
 

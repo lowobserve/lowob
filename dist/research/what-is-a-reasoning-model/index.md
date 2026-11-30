@@ -17,14 +17,14 @@ A standard model produces its answer directly, one token after another. A reason
 
 OpenAI described o1 as trained with "a large-scale reinforcement learning algorithm" that "teaches the model how to think productively using its chain of thought". It reported that performance improved with more training and with more time spent thinking at the moment of use. That second lever, often called test-time compute, is what buyers now pay for.
 
-DeepSeek's R1 paper reported that pure reinforcement learning produced behaviours such as self-reflection, verification and changing strategy mid-problem. It also showed that reasoning patterns from large models could be used to improve smaller ones, which is part of why reasoning settings spread quickly across providers.
+DeepSeek's R1 paper reported that pure reinforcement learning produced behaviors such as self-reflection, verification and changing strategy mid-problem. It also showed that reasoning patterns from large models could be used to improve smaller ones, which is part of why reasoning settings spread quickly across providers.
 
 |  | Standard model | Reasoning model |
 | --- | --- | --- |
-| How it answers | Directly | After hidden or summarised intermediate steps |
+| How it answers | Directly | After hidden or summarized intermediate steps |
 | Speed | Faster | Slower |
 | Cost | Pay for visible output | Also pay for reasoning tokens |
-| Strong at | Drafting, summarising, lookups, classification | Maths, code, planning, multi-step checks |
+| Strong at | Drafting, summarizing, lookups, classification | Maths, code, planning, multi-step checks |
 | Main control | Prompt and context | Prompt, context and an effort setting |
 | What you see | The answer | The answer, plus a summary of the reasoning on some products |
 

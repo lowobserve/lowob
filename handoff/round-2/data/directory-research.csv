@@ -1,0 +1,60 @@
+directory_name,directory_id,research_url,link_text
+11x,11x,/research/top-5-ai-sdr-tools/,Top 5 AI SDR Tools in 2026
+Airtable,airtable,/research/top-5-tools-for-a-founders-decision-ledger/,Top 5 Tools for a Founders' Decision Ledger
+Arize,arize,/research/top-5-llm-observability-and-evaluation-platforms/,LLM Observability Tools: 5 Platforms Compared
+Arize,arize,/research/llm-observability-pricing-compared/,LLM Observability Pricing Compared
+Bloomberg,bloomberg,/research/the-financial-data-providers-your-agents-can-call-today/,Financial Data APIs AI Agents Can Call
+Braintrust,braintrust,/research/top-5-llm-observability-and-evaluation-platforms/,LLM Observability Tools: 5 Platforms Compared
+Braintrust,braintrust,/research/llm-observability-pricing-compared/,LLM Observability Pricing Compared
+Circleback,circleback,/research/top-5-ai-notetakers-for-decision-capture/,Top 5 AI Notetakers for Decision Capture
+Claude Agent SDK,claude-agent-sdk,/research/claude-agent-sdk-review/,Claude Agent SDK Review
+Claude Agent SDK,claude-agent-sdk,/research/agent-sdks-compared/,LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK
+Claude Agent SDK,claude-agent-sdk,/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/,Top 5 Agent Frameworks for Production
+Credo AI,credo-ai,/research/top-5-ai-governance-and-audit-trail-tools/,Top 5 AI Governance and Audit-Trail Tools
+Datadog LLM Observability,datadog-llm-observability,/research/top-5-llm-observability-and-evaluation-platforms/,LLM Observability Tools: 5 Platforms Compared
+Datadog LLM Observability,datadog-llm-observability,/research/llm-observability-pricing-compared/,LLM Observability Pricing Compared
+Decagon,decagon,/research/top-5-ai-customer-service-agents-by-pricing-model/,Top 5 AI Customer-Service Agents
+Dust,dust,/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/,"The 5 Enterprise Context Platforms, Ranked"
+FactSet,factset,/research/the-financial-data-providers-your-agents-can-call-today/,Financial Data APIs AI Agents Can Call
+Fathom,fathom,/research/top-5-ai-notetakers-for-decision-capture/,Top 5 AI Notetakers for Decision Capture
+Fin,fin,/research/per-resolution-vs-per-outcome-pricing/,Per-Resolution vs Per-Outcome Pricing
+Fin,fin,/research/ai-agent-pricing-teardown-2026/,How 20 AI Companies Price Their Agents (2026 Teardown)
+Fireflies.ai,fireflies-ai,/research/top-5-ai-notetakers-for-decision-capture/,Top 5 AI Notetakers for Decision Capture
+Galxe,galxe,/research/web3-community-tools/,Community Platforms for Web3 Teams
+Glean,glean,/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/,"The 5 Enterprise Context Platforms, Ranked"
+Google Agent Development Kit,google-agent-development-kit,/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/,Top 5 Agent Frameworks for Production
+Google Agent Development Kit,google-agent-development-kit,/research/claude-agent-sdk-review/,Claude Agent SDK Review
+Google Gemini Enterprise,google-gemini-enterprise,/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/,"The 5 Enterprise Context Platforms, Ranked"
+Google Meet with Gemini notes,google-meet-with-gemini-notes,/research/top-5-ai-notetakers-for-decision-capture/,Top 5 AI Notetakers for Decision Capture
+Granola,granola,/research/top-5-ai-notetakers-for-decision-capture/,Top 5 AI Notetakers for Decision Capture
+IBM watsonx.governance,ibm-watsonx-governance,/research/top-5-ai-governance-and-audit-trail-tools/,Top 5 AI Governance and Audit-Trail Tools
+Langfuse,langfuse,/research/langfuse-vs-langsmith/,Langfuse vs LangSmith
+Langfuse,langfuse,/research/llm-observability-pricing-compared/,LLM Observability Pricing Compared
+LangGraph,langgraph,/research/agent-sdks-compared/,LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK
+LangGraph,langgraph,/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/,Top 5 Agent Frameworks for Production
+LangSmith,langsmith,/research/langfuse-vs-langsmith/,Langfuse vs LangSmith
+LangSmith,langsmith,/research/llm-observability-pricing-compared/,LLM Observability Pricing Compared
+LSEG,lseg,/research/the-financial-data-providers-your-agents-can-call-today/,Financial Data APIs AI Agents Can Call
+Mem0,mem0,/research/mem0-vs-zep-vs-supermemory/,Mem0 vs Zep vs Supermemory
+Microsoft Agent Framework,microsoft-agent-framework,/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/,Top 5 Agent Frameworks for Production
+Microsoft Work IQ,microsoft-work-iq,/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/,"The 5 Enterprise Context Platforms, Ranked"
+ModelOp,modelop,/research/top-5-ai-governance-and-audit-trail-tools/,Top 5 AI Governance and Audit-Trail Tools
+Moody's,moody-s,/research/the-financial-data-providers-your-agents-can-call-today/,Financial Data APIs AI Agents Can Call
+Notion,notion,/research/top-5-tools-for-a-founders-decision-ledger/,Top 5 Tools for a Founders' Decision Ledger
+Notion,notion,/research/best-mcp-servers-for-gtm/,The Best MCP Servers for Sales and Marketing Teams
+Obsidian,obsidian,/research/top-5-tools-for-a-founders-decision-ledger/,Top 5 Tools for a Founders' Decision Ledger
+OpenAI Agents SDK,openai-agents-sdk,/research/agent-sdks-compared/,LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK
+OpenAI Agents SDK,openai-agents-sdk,/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/,Top 5 Agent Frameworks for Production
+S&P Global,s-p-global,/research/the-financial-data-providers-your-agents-can-call-today/,Financial Data APIs AI Agents Can Call
+Salesforce Agentforce,salesforce-agentforce,/research/top-5-ai-sdr-tools/,Top 5 AI SDR Tools in 2026
+ServiceNow AI Control Tower,servicenow-ai-control-tower,/research/top-5-ai-governance-and-audit-trail-tools/,Top 5 AI Governance and Audit-Trail Tools
+Sierra,sierra,/research/top-5-ai-customer-service-agents-by-pricing-model/,Top 5 AI Customer-Service Agents
+Sierra,sierra,/research/per-resolution-vs-per-outcome-pricing/,Per-Resolution vs Per-Outcome Pricing
+Slite,slite,/research/top-5-tools-for-a-founders-decision-ledger/,Top 5 Tools for a Founders' Decision Ledger
+Supermemory,supermemory,/research/mem0-vs-zep-vs-supermemory/,Mem0 vs Zep vs Supermemory
+Tana,tana,/research/top-5-tools-for-a-founders-decision-ledger/,Top 5 Tools for a Founders' Decision Ledger
+ValidMind,validmind,/research/top-5-ai-governance-and-audit-trail-tools/,Top 5 AI Governance and Audit-Trail Tools
+Writer,writer,/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/,"The 5 Enterprise Context Platforms, Ranked"
+Zendesk AI agents,zendesk-ai-agents,/research/top-5-ai-customer-service-agents-by-pricing-model/,Top 5 AI Customer-Service Agents
+Zendesk AI agents,zendesk-ai-agents,/research/per-resolution-vs-per-outcome-pricing/,Per-Resolution vs Per-Outcome Pricing
+Zep,zep,/research/mem0-vs-zep-vs-supermemory/,Mem0 vs Zep vs Supermemory

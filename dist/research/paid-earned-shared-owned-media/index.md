@@ -13,7 +13,7 @@ The categories are old, but they remain the clearest way to see where control an
 
 ## The four
 
-**Paid media** is attention you buy. Search and social ads, programmatic display and video, sponsored content, paid creator posts, affiliate commissions, clipping programmes. You control the message and the timing; the platform or partner controls the access and the price.
+**Paid media** is attention you buy. Search and social ads, programmatic display and video, sponsored content, paid creator posts, affiliate commissions, clipping programs. You control the message and the timing; the platform or partner controls the access and the price.
 
 **Earned media** is attention other people give you without payment. Press coverage, reviews, organic mentions, word of mouth, unpaid creator content, podcast invitations. You control none of it directly, which is exactly why it carries trust. It is unpredictable, slow to build, and the cheapest form of credibility available once it arrives.
 

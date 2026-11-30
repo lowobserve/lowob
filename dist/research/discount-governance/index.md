@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-29 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: A 1% change in realised price moves operating profit far more than a 1% change in volume, which makes discounting one of the most consequential decisions a sales team makes every week. Most firms govern it with an approval chain and little else. Good discount governance sets bands, attaches a trade to every concession, rules fast and records the reason, so the pattern of exceptions can be reviewed.
+> Summary: A 1% change in realized price moves operating profit far more than a 1% change in volume, which makes discounting one of the most consequential decisions a sales team makes every week. Most firms govern it with an approval chain and little else. Good discount governance sets bands, attaches a trade to every concession, rules fast and records the reason, so the pattern of exceptions can be reviewed.
 
-Discount governance is the set of rules that decides who may offer what discount, in exchange for what, and how the decision is recorded. It matters because price changes have outsized effects on profit: the classic Harvard Business Review analysis found that a 1% improvement in realised price lifted operating profit by 11.1% for an average large firm, against 3.3% for a 1% rise in volume. Most firms govern discounts with an approval chain and nothing else, which slows deals without teaching anyone anything. A working system sets discount bands, attaches a trade to every concession, rules within a stated time and records the reason, so that the pattern of exceptions can be reviewed and the bands improved.
+Discount governance is the set of rules that decides who may offer what discount, in exchange for what, and how the decision is recorded. It matters because price changes have outsized effects on profit: the classic Harvard Business Review analysis found that a 1% improvement in realized price lifted operating profit by 11.1% for an average large firm, against 3.3% for a 1% rise in volume. Most firms govern discounts with an approval chain and nothing else, which slows deals without teaching anyone anything. A working system sets discount bands, attaches a trade to every concession, rules within a stated time and records the reason, so that the pattern of exceptions can be reviewed and the bands improved.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -71,7 +71,7 @@ The approval chain decides each deal. The record decides whether the policy impr
 
 The field that matters most is the expected outcome. "Approved 18% to beat a competing quote" is a reason. "Approved 18% to beat a competing quote; expect renewal at list in year two" is a prediction, and it can be checked. The piece on [the field that makes a record a judgment](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/) makes the case in general.
 
-A quarterly review then asks four questions of the exception log. Which reason codes appear most often, and do they point to a list price that is wrong for a segment? Which sellers or managers approve most often, and are their deals renewing? Did the trades recorded actually happen: did the case study get written, did the multi-year customer stay? And what is the spread of realised prices for similar deals, the modern version of Marn and Rosiello's pocket price band?
+A quarterly review then asks four questions of the exception log. Which reason codes appear most often, and do they point to a list price that is wrong for a segment? Which sellers or managers approve most often, and are their deals renewing? Did the trades recorded actually happen: did the case study get written, did the multi-year customer stay? And what is the spread of realized prices for similar deals, the modern version of Marn and Rosiello's pocket price band?
 
 If the same exception is granted for the same reason ten times in a quarter, it is no longer an exception. Change the band or the price, and record that decision too.
 
@@ -84,7 +84,7 @@ Reason and owner
 :   A quarter's exception log showed most deals in the segment approved at 8 to 10% against the same competitor, with no difference in renewal rates. Agreed by the revenue leader and finance; owned by the deal desk.
 
 What changed
-:   Approval volume fell and turnaround for the remaining exceptions shortened. The firm set a review for two quarters later to check realised price and renewal rates in the segment.
+:   Approval volume fell and turnaround for the remaining exceptions shortened. The firm set a review for two quarters later to check realized price and renewal rates in the segment.
 
 Illustrative: a composite of a mid-size B2B software and services firm, built from patterns across engagements.
 
@@ -115,7 +115,7 @@ Discount governance is the set of rules that decides who can approve which disco
 
 ### How much does a discount affect profit?
 
-In Marn and Rosiello's analysis of 2,463 companies, a 1% change in realised price changed operating profit by about 11%, so even small average discounts have a large effect on profit.
+In Marn and Rosiello's analysis of 2,463 companies, a 1% change in realized price changed operating profit by about 11%, so even small average discounts have a large effect on profit.
 
 ### Who should approve sales discounts?
 
@@ -145,6 +145,6 @@ A give-get is a rule that every concession, such as a discount or free services,
 
 ## Next move
 
-Export every deal from the last two quarters with list price, realised price and approver. Sort by the gap between them. If the largest gaps have no recorded reason, start by adding a mandatory reason field before changing any band.
+Export every deal from the last two quarters with list price, realized price and approver. Sort by the gap between them. If the largest gaps have no recorded reason, start by adding a mandatory reason field before changing any band.
 
 [Start a conversation](https://lowob.com/contact/)

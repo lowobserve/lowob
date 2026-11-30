@@ -31,11 +31,11 @@ The line moves when a team builds. A company that wires a model API into its own
 
 **Transparency.** Article 50(1) requires providers of systems that interact directly with people to tell those people they are dealing with an AI, unless that is obvious. A website sales assistant or a voice agent qualifies. Article 50(2) requires providers of generative systems to mark output as artificially generated in a machine-readable format. Article 50(4) puts two duties on deployers: disclose deepfake images, audio and video, and disclose AI-generated text published to inform the public on matters of public interest. The text duty does not apply where a person has reviewed the content and someone holds editorial responsibility for it.
 
-**Prohibited practices.** Two are worth checking: manipulative or deceptive techniques that materially distort behaviour and cause significant harm, and inferring emotions in the workplace, which can catch call-coaching tools that score sellers' emotional state.
+**Prohibited practices.** Two are worth checking: manipulative or deceptive techniques that materially distort behavior and cause significant harm, and inferring emotions in the workplace, which can catch call-coaching tools that score sellers' emotional state.
 
 **High-risk uses.** Annex III lists eight areas. The ones a commercial function is most likely to touch are recruitment and worker management, creditworthiness of individuals, and risk assessment and pricing for life and health insurance. Scoring business accounts for sales priority is not on the list. A deployer of a high-risk system must follow the provider's instructions, assign human oversight to competent people, keep logs for at least six months, inform workers before workplace use, and tell individuals when the system is used in decisions about them.
 
-**Standards.** On 14 October 2026 the Commission published EN 18286, a quality management system standard prepared by CEN and CENELEC, as the first harmonised standard under the Act. Providers of high-risk systems that follow it gain a presumption of conformity for the requirements it covers, including the Article 17 quality management system. Its use is voluntary, and it is aimed at providers, so commercial teams acting as deployers will mostly meet it through their vendors.
+**Standards.** On 14 October 2026 the Commission published EN 18286, a quality management system standard prepared by CEN and CENELEC, as the first harmonized standard under the Act. Providers of high-risk systems that follow it gain a presumption of conformity for the requirements it covers, including the Article 17 quality management system. Its use is voluntary, and it is aimed at providers, so commercial teams acting as deployers will mostly meet it through their vendors.
 
 > The Act asks most commercial teams for an inventory, a disclosure and a person who reviewed the output. Few need more before December 2027.
 
@@ -63,7 +63,7 @@ The last line is the **lowob** rule that nothing sends without a person. It is n
 
 ### Does the EU AI Act apply to marketing teams?
 
-Yes, mainly through AI literacy, the prohibitions and Article 50 transparency duties, such as labelling deepfakes. Most marketing uses are not high-risk.
+Yes, mainly through AI literacy, the prohibitions and Article 50 transparency duties, such as labeling deepfakes. Most marketing uses are not high-risk.
 
 ### Do AI chatbots have to disclose that they are AI under the EU AI Act?
 

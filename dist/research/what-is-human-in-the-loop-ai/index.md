@@ -73,7 +73,7 @@ Article 14 requires high-risk AI systems to allow effective human oversight, inc
 
 ### What is automation bias?
 
-The tendency to over-rely on an automated system's output. The EU AI Act names it explicitly as something human overseers must be able to recognise.
+The tendency to over-rely on an automated system's output. The EU AI Act names it explicitly as something human overseers must be able to recognize.
 
 ## Sources and notes
 

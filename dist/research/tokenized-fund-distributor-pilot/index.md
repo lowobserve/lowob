@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/tokenized-fund-distributor-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-29
 

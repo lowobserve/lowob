@@ -21,7 +21,7 @@ A distributor's commercial line is not a pipeline in the CRM sense. It is the qu
 
 The economics make those decisions unusually valuable. McKinsey's July 2026 analysis of pricing in distribution, based on the 10-K filings of 140 public distributors, found that a 1% price increase can lift EBITDA margin by more than 22%. The same piece reports that in one distributor, sales teams overrode system prices in more than half of transactions, and it sets out good practice as 80% to 90% of transactional prices generated automatically, with people concentrating on the exceptions. The exceptions are the decisions worth recording.
 
-Buyers are moving too. Gartner's 2025 survey of 632 B2B buyers found 61% prefer a buying experience without a sales rep. In distribution that preference is served by e-commerce for catalogue items. It leaves the quote desk with the work that cannot be self-served: large orders, project pricing, substitutions and specified items. Those are exactly the decisions where a record of reasons pays back.
+Buyers are moving too. Gartner's 2025 survey of 632 B2B buyers found 61% prefer a buying experience without a sales rep. In distribution that preference is served by e-commerce for catalog items. It leaves the quote desk with the work that cannot be self-served: large orders, project pricing, substitutions and specified items. Those are exactly the decisions where a record of reasons pays back.
 
 | Industry lens | Industrial distribution |
 | --- | --- |
@@ -40,7 +40,7 @@ Buyers are moving too. Gartner's 2025 survey of 632 B2B buyers found 61% prefer 
 | Gateway 0 | An owner with authority over pricing, the suite of record, and the ERP named as the commercial store | Treating the build as an IT project when it is a pricing project |
 | Tooling | Assistant seats for inside sales and pricing analysts | A chat assistant with no access to the price book or stock |
 | Context | Price book, customer tiers, stock and lead times, specification library, quote history | Product codes and "in stock" defined differently by each branch |
-| Record | Every quote with the discount reason, the approver and the outcome | Free-text reasons nobody can analyse |
+| Record | Every quote with the discount reason, the approver and the outcome | Free-text reasons nobody can analyze |
 | Reasoning | A first agent that drafts quotes from the request, the book and the customer's history into a queue | Drafts that quote a price or lead time nobody checked |
 | Gateway 1 | A person approves every quote before it reaches a customer | Approval by habit at the end of a busy day |
 | Gateway 2 | Margin at stake on every quote, outcome written back within days | Numbers that contradict what the sales team believes |
@@ -48,7 +48,7 @@ Buyers are moving too. Gartner's 2025 survey of 632 B2B buyers found 61% prefer 
 
 **Gateway 0 is a pricing decision.** In most sectors the owner sits in operations or revenue. In distribution the owner needs authority over the price book, because within a quarter the record will raise questions only a pricing owner can answer. Part 3 sets out the three decisions; the third, the CRM, usually becomes "the ERP, plus whatever field sales actually update".
 
-**Context is mostly definitions.** The context layer in distribution is less about connecting email and more about agreeing what words mean. A product code that maps to three supplier part numbers, a customer tier that differs by branch, and "in stock" meaning on the shelf in one warehouse and on order in another will all make a quoting agent wrong in ways that look right. McKinsey's distribution research describes a building materials distributor that used generative AI to clean and enrich more than a million catalogue items, processing them six times faster, with manual price overrides falling 80% and margins rising more than 200 basis points. That is consultancy-reported and a single case, but it shows where the work sits: the data before the agent.
+**Context is mostly definitions.** The context layer in distribution is less about connecting email and more about agreeing what words mean. A product code that maps to three supplier part numbers, a customer tier that differs by branch, and "in stock" meaning on the shelf in one warehouse and on order in another will all make a quoting agent wrong in ways that look right. McKinsey's distribution research describes a building materials distributor that used generative AI to clean and enrich more than a million catalog items, processing them six times faster, with manual price overrides falling 80% and margins rising more than 200 basis points. That is consultancy-reported and a single case, but it shows where the work sits: the data before the agent.
 
 > Distribution learns fastest because a quote is graded within days. The first numbers the record produces are usually the uncomfortable ones.
 
@@ -56,9 +56,9 @@ Buyers are moving too. Gartner's 2025 survey of 632 B2B buyers found 61% prefer 
 
 Distribution has three walls rather than one.
 
-**Competitors' non-public prices.** The US Department of Justice announced a proposed settlement with RealPage on 25 November 2025 over algorithmic pricing in rental housing. Under its terms, as summarised by Paul, Weiss, RealPage may not use one user's non-public, competitively sensitive information as an input when generating pricing recommendations for another. Such data may train pricing models only once it is at least 12 months old, and price data and localised data are largely barred from training even then. An "auto accept" feature must be switched on manually by the user rather than by default. The case is about rental housing, but its logic travels. A distributor should not connect non-public competitor pricing to its quoting logic, and should ask any pricing software vendor whether its models pool non-public data across competing distributors.
+**Competitors' non-public prices.** The US Department of Justice announced a proposed settlement with RealPage on 25 November 2025 over algorithmic pricing in rental housing. Under its terms, as summarized by Paul, Weiss, RealPage may not use one user's non-public, competitively sensitive information as an input when generating pricing recommendations for another. Such data may train pricing models only once it is at least 12 months old, and price data and localized data are largely barred from training even then. An "auto accept" feature must be switched on manually by the user rather than by default. The case is about rental housing, but its logic travels. A distributor should not connect non-public competitor pricing to its quoting logic, and should ask any pricing software vendor whether its models pool non-public data across competing distributors.
 
-**Supplier cost and rebate terms.** A quoting agent needs cost to check margin. It must never let cost, rebate levels or supplier programme terms appear in a customer-facing draft. Many supplier agreements treat those terms as confidential. The rule is that cost informs the margin check inside the queue, and the draft the customer sees contains price, lead time and specification only.
+**Supplier cost and rebate terms.** A quoting agent needs cost to check margin. It must never let cost, rebate levels or supplier program terms appear in a customer-facing draft. Many supplier agreements treat those terms as confidential. The rule is that cost informs the margin check inside the queue, and the draft the customer sees contains price, lead time and specification only.
 
 **Export-controlled technical data.** Specification libraries often hold drawings and data sheets. Most are public. Some are not. The US Bureau of Industry and Security defines a deemed export as the release of controlled technology or source code to a foreign person in the United States. A context layer that lets any employee retrieve any document through an assistant can turn a controlled drawing into a release. Controlled items need their own classification and access control, and they should stay out of the general context layer until both exist.
 
@@ -75,7 +75,7 @@ The record in distribution is the quote itself with two fields added: the reason
 
 The first agent drafts quotes. It reads the request, matches items against the specification library, prices them from the book and the customer's tier, checks stock and lead time, and places the draft in a queue with any discount flagged for a reason. A person checks and sends. McKinsey's distribution blog describes a water technologies company whose generative AI assistant for requests for quote produced $1.8m in quotes for 45,000 customers within four weeks of deployment. That is a consultancy case study rather than a measured comparison, but it shows the shape of a first agent that works: narrow, measurable and attached to an existing process. Part 7 explains why the first agent should be this boring.
 
-The store will need work before the agent can rely on it. Validity's 2026 survey of 500 marketers, as reported by MarTech, found 62% said poor CRM data had probably or definitely cost their organisation revenue. In distribution the same problem appears in the ERP's item master, and it costs margin rather than pipeline.
+The store will need work before the agent can rely on it. Validity's 2026 survey of 500 marketers, as reported by MarTech, found 62% said poor CRM data had probably or definitely cost their organization revenue. In distribution the same problem appears in the ERP's item master, and it costs margin rather than pipeline.
 
 Composite example: a fluid power distributor records discount reasons
 
@@ -124,7 +124,7 @@ The most dependable pattern is an agent that drafts quotes from the request, the
 
 ### Is AI pricing software legal for distributors?
 
-Pricing software is lawful in general, but competition authorities are scrutinising tools that use competitors' non-public data. The DOJ's November 2025 settlement with RealPage bars using one user's non-public data to price for another and limits training to data at least 12 months old.
+Pricing software is lawful in general, but competition authorities are scrutinizing tools that use competitors' non-public data. The DOJ's November 2025 settlement with RealPage bars using one user's non-public data to price for another and limits training to data at least 12 months old.
 
 ### What data should an industrial distributor clean before using AI?
 

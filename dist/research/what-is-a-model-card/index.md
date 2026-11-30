@@ -19,7 +19,7 @@ The nine sections the paper proposed are still the core.
 
 | Section (Mitchell et al., 2019) | What it records |
 | --- | --- |
-| Model details | Developer, version, type, training approach, licence, contact |
+| Model details | Developer, version, type, training approach, license, contact |
 | Intended use | Primary uses and users, and uses out of scope |
 | Factors | Groups, instruments and conditions that may affect performance |
 | Metrics | Performance measures, decision thresholds, how uncertainty is handled |
@@ -33,7 +33,7 @@ The nine sections the paper proposed are still the core.
 
 Model hubs made the format routine. Hugging Face's annotated template splits intended use into direct, downstream and out-of-scope use, and gives a section to bias, risks and limitations, which it defines carefully: a bias is "a stereotype or disproportionate performance (skew) for some subpopulations", a limitation "a likely failure mode". It also asks for hardware, hours and estimated carbon emitted.
 
-Regulation has picked up the same idea. Article 53(1)(b) and Annex XII of the EU AI Act require providers of general-purpose AI models to give downstream providers information including the tasks the model is intended for, applicable acceptable use policies, release date, architecture and parameter count, input and output modalities, licence, and information on training, testing and validation data. That is a model card in all but name, and it is owed to firms that build products on the model.
+Regulation has picked up the same idea. Article 53(1)(b) and Annex XII of the EU AI Act require providers of general-purpose AI models to give downstream providers information including the tasks the model is intended for, applicable acceptable use policies, release date, architecture and parameter count, input and output modalities, license, and information on training, testing and validation data. That is a model card in all but name, and it is owed to firms that build products on the model.
 
 Some model providers also publish longer "system cards" for their largest models, which usually add safety testing to performance. They are written by the developer too, and deserve the same reading.
 
@@ -48,7 +48,7 @@ A 20-to-500-person firm rarely chooses a model directly. It chooses a tool that 
 | Disaggregated results | Averages hide weak groups or languages | One headline number |
 | Training data cut-off and sources | Affects freshness and copyright exposure | No information at all |
 | Version and date | Cards describe one version | Card older than the model you are calling |
-| Licence | Governs commercial use, especially for [open-weight models](https://lowob.com/research/what-is-an-open-weight-model/) | Licence differs from the vendor's claim |
+| License | Governs commercial use, especially for [open-weight models](https://lowob.com/research/what-is-an-open-weight-model/) | License differs from the vendor's claim |
 
 Two limits apply to every card. It is written by the developer, so it is a disclosure, not an audit. And it says nothing about your prompts, your data or your process. Testing that is your job; see [What are AI evals?](https://lowob.com/research/what-are-ai-evals/).
 
@@ -81,7 +81,7 @@ A model card describes one model. System cards, published by some large provider
 
 ### Does the EU AI Act require model cards?
 
-Not by that name. Annex XII requires general-purpose AI model providers to give downstream providers similar information, including intended tasks, licence and training data.
+Not by that name. Annex XII requires general-purpose AI model providers to give downstream providers similar information, including intended tasks, license and training data.
 
 ## Sources and notes
 

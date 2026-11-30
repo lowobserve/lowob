@@ -25,11 +25,11 @@ The term has entered the market. WRITER describes its Enterprise Brain as a gove
 | Reasoning | Models and agents that answer, draft and act | Assistants, agent frameworks | Rent |
 | Learning | Outcomes written back against each decision | The record, plus a review routine | Own |
 
-The rule that follows is short. Rent the wiring, own the record. No platform can supply a reason that was never written down, and a company's record of its own judgement should stay portable when it changes vendor.
+The rule that follows is short. Rent the wiring, own the record. No platform can supply a reason that was never written down, and a company's record of its own judgment should stay portable when it changes vendor.
 
 ## Why it matters for a commercial team
 
-Decision quality was a problem before AI arrived. In a McKinsey survey of 1,228 managers, fielded in 2018 and published in 2019, only 20% said their organisation excelled at decision making, and 61% said most of their decision-making time was used ineffectively.
+Decision quality was a problem before AI arrived. In a McKinsey survey of 1,228 managers, fielded in 2018 and published in 2019, only 20% said their organization excelled at decision making, and 61% said most of their decision-making time was used ineffectively.
 
 AI agents raise the stakes because they act on records automatically. In Validity's 2026 survey of 500 marketing professionals, 21% said their CRM data was very well prepared to support AI. Nearly 78% of C-suite respondents said they had acted on an AI recommendation they later suspected was wrong because of bad underlying data. Validity sells data-quality software, so treat the survey as vendor research.
 
@@ -45,7 +45,7 @@ The commercial line is where the build should start. Decisions about discounts, 
 | Governed: nothing sends without a person | An autonomous system acting alone from day one |
 | Measured by fewer repeated mistakes | Measured by documents indexed or prompts sent |
 
-Autonomy inside the brain is a dial, not a switch: level 0 answers, level 1 drafts, level 2 acts with approval, level 3 acts and reports, level 4 acts alone. Most commercial work should start at levels 0 and 1, and move up one notch at a time on evidence. Gartner's forecast that more than 40% of agentic AI projects will be cancelled by the end of 2027 is a reason to move slowly.
+Autonomy inside the brain is a dial, not a switch: level 0 answers, level 1 drafts, level 2 acts with approval, level 3 acts and reports, level 4 acts alone. Most commercial work should start at levels 0 and 1, and move up one notch at a time on evidence. Gartner's forecast that more than 40% of agentic AI projects will be canceled by the end of 2027 is a reason to move slowly.
 
 ## lowob takeaways
 
@@ -62,7 +62,7 @@ It is the system that lets people and AI agents act on what a company knows, has
 
 ### Is an enterprise brain a product I can buy?
 
-Parts of it are. Vendors sell context layers and agent memory under the name. The decision record and the outcomes written back against it have to come from the company's own judgement.
+Parts of it are. Vendors sell context layers and agent memory under the name. The decision record and the outcomes written back against it have to come from the company's own judgment.
 
 ### How is an enterprise brain different from enterprise search?
 

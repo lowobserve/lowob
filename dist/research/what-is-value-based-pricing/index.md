@@ -47,7 +47,7 @@ Value-based pricing sets the list price within a [pricing architecture](https://
 
 Hinterhuber's workshops with executives at nine companies identified six obstacles. Two sit in the commercial team: segmenting customers by need, and sales force management, where unnecessary discounts cause "value leakage". The remedies he describes are clear discount authority, pay, training and monitoring. That is the subject of [Discount Governance](https://lowob.com/research/discount-governance/).
 
-Realisation is the wider problem. Simon-Kucher's 2025 Global Pricing Study, covering 28 countries and 39 industries, found firms keep less than half of the price increases they announce. A value-based list price that sellers discount back to the competitor's level is competition-based pricing with extra work.
+Realization is the wider problem. Simon-Kucher's 2025 Global Pricing Study, covering 28 countries and 39 industries, found firms keep less than half of the price increases they announce. A value-based list price that sellers discount back to the competitor's level is competition-based pricing with extra work.
 
 Value-based pricing also shapes the value metric. If value appears per completed task, a seat price undercharges; [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/) covers that choice.
 
@@ -61,7 +61,7 @@ Value-based pricing also shapes the value metric. If value appears per completed
 | Differences | Which two or three differences matter most to the buyer, in money? | A feature list with no figures |
 | Evidence | Where did each value figure come from? | Only internal estimates |
 | Segment | Does value differ enough by segment to justify different offers? | One price for every buyer |
-| Realisation | What did you actually collect on the last ten deals? | Nobody knows |
+| Realization | What did you actually collect on the last ten deals? | Nobody knows |
 | Record | Who owns the value estimate, and when is it checked? | It lives in one person's head |
 
 In **lowob**'s model a price is a commercial decision like any other. It belongs in the record with its reason, the value estimate behind it, its owner, the expected result and a check date. An agent can draft the value case from call notes and CRM history at autonomy level 1. The price itself stays with a person.
@@ -70,7 +70,7 @@ In **lowob**'s model a price is a commercial decision like any other. It belongs
 
 - **Start from the alternative.** Value is always measured against what the buyer would otherwise do.
 - **Use customer evidence.** Value figures from field interviews hold up in negotiation; internal estimates do not.
-- **Protect realisation.** A value-based list price only matters if discount rules hold it.
+- **Protect realization.** A value-based list price only matters if discount rules hold it.
 - **Record the estimate.** The reason behind a price is what lets the next price improve.
 
 ## Common questions

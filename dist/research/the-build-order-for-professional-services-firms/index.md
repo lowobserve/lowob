@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-09 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Professional services firms run The Build Order almost unchanged, with one addition: confidentiality and conflict walls arrive with the context layer, not after it. The commercial line is the pitch, the fee quote and the go or no-go decision. Utilisation pressure makes Gateway 0 the hardest gate, and fee realisation gives Gateway 2 its dollar figure.
+> Summary: Professional services firms run The Build Order almost unchanged, with one addition: confidentiality and conflict walls arrive with the context layer, not after it. The commercial line is the pitch, the fee quote and the go or no-go decision. Utilization pressure makes Gateway 0 the hardest gate, and fee realization gives Gateway 2 its dollar figure.
 
-Law, accounting and consulting firms can run The Build Order almost as written. The commercial line is real and well defined: which work to pitch for, what fee to quote, and which write-offs to accept. What changes is the wiring. The same partners who win the work also deliver it, so their inboxes hold both pitch context and client confidences, and the conflict walls a regulator already expects must be built into the context layer on day one. The evidence says firms are using AI faster than they can measure it. Thomson Reuters' 2026 survey of more than 1,500 professionals found 40% say their organisation uses generative AI, while only 18% say it tracks return on investment. Billable utilisation fell to 66.4% in 2025 in SPI Research's benchmark, which makes the protected time Gateway 0 requires unusually expensive to give.
+Law, accounting and consulting firms can run The Build Order almost as written. The commercial line is real and well defined: which work to pitch for, what fee to quote, and which write-offs to accept. What changes is the wiring. The same partners who win the work also deliver it, so their inboxes hold both pitch context and client confidences, and the conflict walls a regulator already expects must be built into the context layer on day one. The evidence says firms are using AI faster than they can measure it. Thomson Reuters' 2026 survey of more than 1,500 professionals found 40% say their organization uses generative AI, while only 18% say it tracks return on investment. Billable utilization fell to 66.4% in 2025 in SPI Research's benchmark, which makes the protected time Gateway 0 requires unusually expensive to give.
 
 *Figure: The Build Order, end to end. This piece maps the whole route.*
 
@@ -23,13 +23,13 @@ In a law firm, an accounting practice or a consultancy, revenue arrives through 
 | --- | --- |
 | Commercial line | Pursue-or-pass on pitches, fee estimates, discounts and write-offs |
 | Store | Practice management system, CRM (often thin), proposal library, partner inboxes |
-| Outcome lag | Weeks for a pitch result; one billing cycle for realisation |
+| Outcome lag | Weeks for a pitch result; one billing cycle for realization |
 | Who defends the decision | Practice heads, the managing partner, finance |
 | Main regulator or code | Bar and law society rules, the SRA in England and Wales, accounting ethics codes |
 | The wall | Client confidences and conflicts: one client's matter must never inform another's pitch |
 | Gateway that bites | Gateway 0: protected time and a CRM partners will keep current |
 
-Those decisions pass the test we set out in *Where judgment arrives first*. They are frequent (a mid-size firm makes several pursue-or-pass calls a week), similar to past cases, graded quickly and defended by someone who owns a budget or a practice. They also produce a clean outcome field. A pitch is won or lost. A fee is realised or written down.
+Those decisions pass the test we set out in *Where judgment arrives first*. They are frequent (a mid-size firm makes several pursue-or-pass calls a week), similar to past cases, graded quickly and defended by someone who owns a budget or a practice. They also produce a clean outcome field. A pitch is won or lost. A fee is realized or written down.
 
 The weak spot is the store. Many firms keep their most valuable relationship data in partner inboxes and the practice management system rather than in a CRM. The CRM, where it exists, records contacts and marketing lists but not the reasoning behind a pitch decision. That is the first thing the build has to fix.
 
@@ -37,9 +37,9 @@ The weak spot is the store. Many firms keep their most valuable relationship dat
 
 The sector's own survey data describes firms that have adopted AI faster than they have learned to govern or measure it.
 
-Thomson Reuters' 2026 AI in Professional Services Report surveyed more than 1,500 professionals across legal, tax, accounting, risk, fraud and government. Of those surveyed, 40% said their organisation uses generative AI, up from 22% a year earlier. Only 18% said their organisation tracks return on investment, and 40% did not know whether it was measured at all. Agentic AI was reported in use by 15%, with another 53% planning or considering it. Two-thirds of corporate respondents want their outside firms to use AI, but fewer than 20% require it. Clients are signalling interest, not setting terms, which leaves firms to decide what to build first.
+Thomson Reuters' 2026 AI in Professional Services Report surveyed more than 1,500 professionals across legal, tax, accounting, risk, fraud and government. Of those surveyed, 40% said their organization uses generative AI, up from 22% a year earlier. Only 18% said their organization tracks return on investment, and 40% did not know whether it was measured at all. Agentic AI was reported in use by 15%, with another 53% planning or considering it. Two-thirds of corporate respondents want their outside firms to use AI, but fewer than 20% require it. Clients are signaling interest, not setting terms, which leaves firms to decide what to build first.
 
-The economics add pressure. SPI Research's Professional Services Maturity Benchmark, published with Deltek, put billable utilisation at 66.4% in 2025, which it describes as a near two-decade low, down from 73.2% in 2021. EBITDA averaged 9.9% against a benchmark expectation of 15%. Firms are under pressure to find hours, and the temptation is to buy assistant seats for everyone and hope the hours appear. Part 6, *Which AI assistant, which seats*, makes the case for buying seats only for the people in the first workflow.
+The economics add pressure. SPI Research's Professional Services Maturity Benchmark, published with Deltek, put billable utilization at 66.4% in 2025, which it describes as a near two-decade low, down from 73.2% in 2021. EBITDA averaged 9.9% against a benchmark expectation of 15%. Firms are under pressure to find hours, and the temptation is to buy assistant seats for everyone and hope the hours appear. Part 6, *Which AI assistant, which seats*, makes the case for buying seats only for the people in the first workflow.
 
 The regulators have been specific about responsibility. The American Bar Association's Formal Opinion 512, issued in July 2024, applies the duties of competence, communication, fees, confidentiality and supervision to generative AI. It says informed client consent may be required before client information goes into a self-learning tool, and that fees must reflect time actually worked. In England and Wales, the Divisional Court's June 2025 judgment in *Ayinde* and *Al-Haroun* found that 18 of 45 authorities cited in one case did not exist. The court said managing partners and heads of chambers must take practical and effective measures to make sure everyone providing legal services understands their duties when using AI.
 
@@ -55,10 +55,10 @@ Taken together: clients want AI used, regulators hold leadership accountable for
 | Record | Pursue-or-pass decisions and fee estimates, each with reason, owner, expected fee and check date | Recording only the wins |
 | Reasoning | A first agent that assembles pitch preparation packs from approved credentials and the record | The agent quotes a confidential matter as a credential |
 | Gateway 1 | Nothing reaches a client or prospect without a named partner's approval, logged | Approval becomes a signature on a draft nobody checked |
-| Gateway 2 | Expected fee recorded at pitch; realised fee written back at final bill | Realisation is held in finance and never joined to the pitch |
+| Gateway 2 | Expected fee recorded at pitch; realized fee written back at final bill | Realization is held in finance and never joined to the pitch |
 | Gateway 3 | The record extends to staffing, delivery and finance, with walls intact | Delivery files flood the commercial context |
 
-**Gateway 0.** The three standing decisions apply: an owner, the suite (Google Workspace or Microsoft 365) and the CRM. Professional services firms should add the fourth decision that regulated firms need: a data-access approver who is not the build owner. In a law firm that is usually the general counsel or risk partner. The harder problem is time. If utilisation is the firm's main performance measure, the owner's four protected hours a week will be the first casualty of a busy month. Set the protected time as a non-billable target with a code of its own, so its loss is visible. Part 3, *Gateway 0*, covers the rest.
+**Gateway 0.** The three standing decisions apply: an owner, the suite (Google Workspace or Microsoft 365) and the CRM. Professional services firms should add the fourth decision that regulated firms need: a data-access approver who is not the build owner. In a law firm that is usually the general counsel or risk partner. The harder problem is time. If utilization is the firm's main performance measure, the owner's four protected hours a week will be the first casualty of a busy month. Set the protected time as a non-billable target with a code of its own, so its loss is visible. Part 3, *Gateway 0*, covers the rest.
 
 **Tooling.** Buy seats for the people who pitch and the business development team that supports them. Set up automatic capture of email and meetings into the CRM for those people only, so the store fills without partners typing. A CRM that depends on partner data entry will not survive the first quarter.
 
@@ -93,7 +93,7 @@ In our experience, professional services builds stall in three places, and each 
 
 **Gateway 1: approval as signature.** Partners already sign everything that goes to a client, so "nothing sends without a person" feels like an existing rule. The risk is the opposite of the one most sectors face. The approval exists, but it is a signature on a draft the partner did not read closely. *Ayinde* is the cautionary case: the citations were submitted under a professional's name. For AI-assisted pitch material, the approver confirms three things before anything leaves: every credential is approved for external use, every fee figure matches the estimate in the record, and no client is named without permission. Our piece *Approval rate measures fatigue too* explains why a near-100% approval rate should prompt a check rather than reassurance.
 
-**Gateway 2: the dollar figure.** Professional services firms have an unusually good one: realisation. Record the expected fee when the pursue-or-pass decision is made. When the final bill goes out, write back the fee billed and collected. The gap between the two, by pitch type and discount level, is the first number the brain produces that a managing partner will act on. It often shows that some discounts that won work also lost money on it.
+**Gateway 2: the dollar figure.** Professional services firms have an unusually good one: realization. Record the expected fee when the pursue-or-pass decision is made. When the final bill goes out, write back the fee billed and collected. The gap between the two, by pitch type and discount level, is the first number the brain produces that a managing partner will act on. It often shows that some discounts that won work also lost money on it.
 
 **Gateway 3: extending to delivery.** Only when the commercial record is trusted should the build extend to staffing and delivery. Even then, the walls stay. A staffing agent that sees engagement data must respect the same barriers as the pitch agent, and in a firm with active conflicts that may mean separate context layers for separate teams.
 
@@ -103,10 +103,10 @@ Decision
 :   Record every pursue-or-pass decision on tenders above a set fee threshold, with the reason, the owner, the expected fee and a check date at final bill.
 
 Reason and owner
-:   Partners believed fixed-fee tenders in one sector were profitable; nobody had compared quoted fees with realised fees. Owned by the head of business development, with the risk partner as data-access approver.
+:   Partners believed fixed-fee tenders in one sector were profitable; nobody had compared quoted fees with realized fees. Owned by the head of business development, with the risk partner as data-access approver.
 
 What changed
-:   The first pitch preparation agent reads only the approved credentials library and the record, never engagement files. After two quarters, realisation data showed one tender category consistently realising well below estimate, and the firm raised its floor fee for that category.
+:   The first pitch preparation agent reads only the approved credentials library and the record, never engagement files. After two quarters, realization data showed one tender category consistently realizing well below estimate, and the firm raised its floor fee for that category.
 
 Illustrative: a composite of a mid-size accounting and advisory firm of around 140 people, built from patterns across engagements.
 
@@ -114,8 +114,8 @@ Illustrative: a composite of a mid-size accounting and advisory firm of around 1
 
 - **The order holds, with walls built in early.** Confidentiality and conflict barriers belong in the context layer from day one.
 - **Start at the pitch.** Pursue-or-pass decisions and fee estimates are frequent, gradable and defended by a practice head.
-- **Protect the owner's time explicitly.** In a utilisation-driven firm, unprotected build time disappears first.
-- **Use realisation as the dollar figure.** Expected fee at pitch, realised fee at final bill, joined in one record.
+- **Protect the owner's time explicitly.** In a utilization-driven firm, unprotected build time disappears first.
+- **Use realization as the dollar figure.** Expected fee at pitch, realized fee at final bill, joined in one record.
 - **Treat partner sign-off as a control, not a ritual.** Approval means checking credentials, figures and names.
 
 Gateway card
@@ -145,7 +145,7 @@ ABA Formal Opinion 512 says informed consent may be required before client infor
 
 ### How do professional services firms measure AI ROI?
 
-Join the expected fee recorded at the pitch decision to the fee realised at final bill. Realisation by pitch type and discount level is a money figure a managing partner will act on, unlike hours-saved estimates.
+Join the expected fee recorded at the pitch decision to the fee realized at final bill. Realization by pitch type and discount level is a money figure a managing partner will act on, unlike hours-saved estimates.
 
 ## Sources and notes
 

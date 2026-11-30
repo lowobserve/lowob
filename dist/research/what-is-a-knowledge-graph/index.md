@@ -15,7 +15,7 @@ A knowledge graph stores information as entities, such as companies, people, pro
 
 A knowledge graph is a way of storing facts as a network. Each node is an entity, a thing with an identity. Each edge is a relationship with a name. For example, the sentence "a mid-size logistics client renewed its contract on 1 March" becomes a set of linked facts: the client, the contract, the renewal, the date, and the person who signed it.
 
-The idea is older than the current AI wave. The W3C's Resource Description Framework (RDF) standardises the basic unit; its 1.1 version, a 2014 W3C Recommendation, states that an RDF triple consists of a subject, a predicate and an object, and that a graph is a set of triples. Google's Knowledge Graph, launched in May 2012, made the idea familiar to search users. Its launch post described a graph of more than 500 million objects and over 3.5 billion facts and relationships, designed to understand "real-world entities and their relationships to one another: things, not strings."
+The idea is older than the current AI wave. The W3C's Resource Description Framework (RDF) standardizes the basic unit; its 1.1 version, a 2014 W3C Recommendation, states that an RDF triple consists of a subject, a predicate and an object, and that a graph is a set of triples. Google's Knowledge Graph, launched in May 2012, made the idea familiar to search users. Its launch post described a graph of more than 500 million objects and over 3.5 billion facts and relationships, designed to understand "real-world entities and their relationships to one another: things, not strings."
 
 | Knowledge graph | Vector index | Relational database |
 | --- | --- | --- |

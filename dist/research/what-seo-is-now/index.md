@@ -9,7 +9,7 @@ Function: Distribution
 
 Modern SEO rewards pages that answer the query better than the alternatives, are technically sound and are trusted by other sites; it punishes volume and tricks. Search engines now answer many queries directly, and Ahrefs found an AI Overview correlated with a 58% lower click-through rate for the top result by late 2025. AI assistants are a parallel channel, and both reward clear early answers and checkable claims. Payback is slow, often slower than plans assume, but every company should do the minimum.
 
-Search engine optimisation is the practice of making a website more likely to appear when people search for what it offers. The name has survived twenty-five years. The practice underneath it has changed almost completely, and a great deal of advice still circulating describes a search engine that no longer exists.
+Search engine optimization is the practice of making a website more likely to appear when people search for what it offers. The name has survived twenty-five years. The practice underneath it has changed almost completely, and a great deal of advice still circulating describes a search engine that no longer exists.
 
 ## How ranking works, in outline
 
@@ -35,7 +35,7 @@ The engine's interest is the searcher's satisfaction. Everything that has change
 
 ## What stopped mattering, or became harmful
 
-Keyword density and exact-match repetition. Buying links. Spinning many thin pages around variations of a phrase. Tricks that show the engine something different from what users see. And publishing large volumes of generic content, now easier than ever with AI and more heavily penalised for the same reason.
+Keyword density and exact-match repetition. Buying links. Spinning many thin pages around variations of a phrase. Tricks that show the engine something different from what users see. And publishing large volumes of generic content, now easier than ever with AI and more heavily penalized for the same reason.
 
 Google's helpful content guidance lists warning signs, including "Are you using extensive automation to produce content on many topics?" Its July 2026 guide on AI features states that creating pages primarily "to manipulate rankings or generative AI responses in Google Search" violates its scaled content abuse policy. Independent evidence points the same way for AI answers: in the GEO study (KDD 2024), keyword stuffing lowered a source's visibility in generated answers by about 8%, while adding statistics and quotations raised it.
 
@@ -49,7 +49,7 @@ Google's helpful content guidance lists warning signs, including "Are you using 
 
 ## What changed most recently
 
-Two things. The engines now answer many queries directly, with a summary at the top generated from pages they retrieve, and searchers increasingly do not click through. And AI assistants have become a parallel search channel with their own retrieval and citation behaviour.
+Two things. The engines now answer many queries directly, with a summary at the top generated from pages they retrieve, and searchers increasingly do not click through. And AI assistants have become a parallel search channel with their own retrieval and citation behavior.
 
 The click evidence is consistent across independent and vendor sources:
 
@@ -79,7 +79,7 @@ Even a company that decides not to invest in SEO should do the minimum:
 
 1. A fast, crawlable site with accurate titles and descriptions.
 2. Business information that is consistent everywhere it appears.
-3. Structured data for the organisation.
+3. Structured data for the organization.
 4. A handful of pages that answer the questions buyers actually search for, each with a named author where expertise matters.
 5. No technical mistakes that hide the site, including robots.txt rules that block search crawlers by accident.
 
@@ -108,7 +108,7 @@ The evidence says yes for informational queries. Pew found result clicks fell fr
 
 ### What is the minimum SEO every company should do?
 
-A fast, crawlable site with accurate titles and descriptions, consistent business information, organisation structured data, a few pages answering what buyers search for, and no technical mistakes that hide the site.
+A fast, crawlable site with accurate titles and descriptions, consistent business information, organization structured data, a few pages answering what buyers search for, and no technical mistakes that hide the site.
 
 ## Sources and notes
 

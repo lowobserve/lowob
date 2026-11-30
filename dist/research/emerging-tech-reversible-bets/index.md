@@ -47,7 +47,7 @@ A company that spends its first year testing buyers and channels cheaply, while 
 
 In Web3, the reversibility line is unusually sharp, because so much is literally irreversible. A token, once distributed, cannot be un-distributed. A treasury decision made on-chain is public forever. A regulatory posture, once a product is live in a jurisdiction, is a fact the regulator has already observed.
 
-The EU shows what that last point means in practice. ESMA's June 2026 statement on the end of MiCA's transitional period on 1 July 2026 told unauthorised crypto-asset service providers to stop onboarding new EU clients, stop marketing, restrict services to an orderly exit and tell clients repeatedly about wind-down timelines. A firm that treated its EU posture as something it could settle later found the decision had been made for it. Our piece on [token or no token](https://lowob.com/research/token-or-no-token/) applies the same logic to the launch decision.
+The EU shows what that last point means in practice. ESMA's June 2026 statement on the end of MiCA's transitional period on 1 July 2026 told unauthorized crypto-asset service providers to stop onboarding new EU clients, stop marketing, restrict services to an orderly exit and tell clients repeatedly about wind-down timelines. A firm that treated its EU posture as something it could settle later found the decision had been made for it. Our piece on [token or no token](https://lowob.com/research/token-or-no-token/) applies the same logic to the launch decision.
 
 The reversible decisions (which audience to serve first, which distribution partners to try, which incentives to test at small scale) deserve speed. The irreversible ones deserve the slowest, most expensive process the company can afford, including advice the founders would rather not pay for.
 
@@ -58,7 +58,7 @@ The reversible decisions (which audience to serve first, which distribution part
 | Price point | Mostly | Price experiment with a review date | Not needed |
 | Primary model provider | Becomes less so | Run the core workflow on a second model | Cost, quality and switching time on both |
 | Public accuracy or safety claim | No | None | A dated eval a buyer or regulator could check |
-| Regulated use case or jurisdiction | No | None | Legal opinion, compliance plan, licence route |
+| Regulated use case or jurisdiction | No | None | Legal opinion, compliance plan, license route |
 | Token launch | No | None | User demand without the token, legal review, distribution plan |
 
 ## Timing windows are real, and they are narrower than they look

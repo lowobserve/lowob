@@ -11,7 +11,7 @@ A cloud marketplace listing lets a buyer purchase your software or services thro
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
-Most B2B sellers list on a cloud marketplace for the wrong reason. They expect buyers to browse the catalogue, find the product and buy it. A few do. In the deals we see, most enterprise buyers arrive at the marketplace having already chosen the vendor through the usual process, and use it to buy.
+Most B2B sellers list on a cloud marketplace for the wrong reason. They expect buyers to browse the catalog, find the product and buy it. A few do. In the deals we see, most enterprise buyers arrive at the marketplace having already chosen the vendor through the usual process, and use it to buy.
 
 Our earlier piece *Developers, marketplaces and the answer engines* covers marketplace listings as discovery for AI products: writing the listing as a sales page and building integrations deep enough to rank. This piece covers the other half: marketplaces as a procurement and contracting route for B2B sellers whose deals are negotiated, and the operating work that route requires.
 
@@ -19,11 +19,11 @@ Our earlier piece *Developers, marketplaces and the answer engines* covers marke
 
 The reasons are financial and administrative, which is why they matter to the buyer's procurement and finance teams more than to the person who chose the product.
 
-**One bill, no new vendor.** AWS describes channel partner purchases as appearing as a line item on the customer's AWS bill, with no separate purchase order needed. Microsoft's buyer documentation says customers receive a single consolidated monthly invoice covering Azure charges and marketplace purchases, itemised as separate line items. For a buyer, that can mean skipping supplier onboarding, a new set of payment terms and a new security questionnaire on the commercial side. The product still needs to pass the buyer's technical and security review.
+**One bill, no new vendor.** AWS describes channel partner purchases as appearing as a line item on the customer's AWS bill, with no separate purchase order needed. Microsoft's buyer documentation says customers receive a single consolidated monthly invoice covering Azure charges and marketplace purchases, itemized as separate line items. For a buyer, that can mean skipping supplier onboarding, a new set of payment terms and a new security questionnaire on the commercial side. The product still needs to pass the buyer's technical and security review.
 
 **Committed spend.** Large cloud customers often commit to a level of spend with the platform. AWS states that some marketplace purchases count toward customer spend commitments. Microsoft says purchases of eligible marketplace offers count toward a customer's Microsoft Azure Consumption Commitment (MACC), and eligible solutions carry a badge saying so. Google Cloud states that 100% of spend on Marketplace services, other than listed exclusions such as professional services and services not running on Google Cloud, may count toward commitment obligations. Where that applies, buying your product through the marketplace draws down money the buyer has already committed, which changes the budget conversation. Eligibility rules differ by platform and product, and should be checked for each deal.
 
-**Consolidated billing.** AWS's buyer guide notes that a private offer accepted from an organisation's management account can be shared with member accounts, and that marketplace subscriptions appear in the monthly bill with a line item per kind of usage.
+**Consolidated billing.** AWS's buyer guide notes that a private offer accepted from an organization's management account can be shared with member accounts, and that marketplace subscriptions appear in the monthly bill with a line item per kind of usage.
 
 **Buyers prefer less friction.** Gartner's March 2026 survey of 646 B2B buyers found 67% prefer a rep-free experience. A marketplace does not remove the seller, but it removes much of the paperwork that sits between agreement and signature.
 
@@ -35,15 +35,15 @@ A marketplace offers three ways to sell, and most negotiated B2B deals use the s
 
 | Route | What it is | Who sets the price and terms | Best for | Main watch-out |
 | --- | --- | --- | --- | --- |
-| Public listing | A published product page with public pricing | Seller, publicly | Self-serve or low-touch products; credibility for enterprise buyers who check the catalogue | Public price becomes a reference point in negotiation |
+| Public listing | A published product page with public pricing | Seller, publicly | Self-serve or low-touch products; credibility for enterprise buyers who check the catalog | Public price becomes a reference point in negotiation |
 | Private offer | Custom pricing and terms extended to named buyer accounts | Seller, per deal | Negotiated enterprise deals | Every offer has an expiry date and needs managing like a quote |
-| Reseller (channel partner) private offer | A partner, authorised by the seller, extends the offer at its own price | Partner, from an authorised wholesale price | Deals where a reseller or integrator owns the relationship | Margin and pricing authority must be agreed in advance |
+| Reseller (channel partner) private offer | A partner, authorized by the seller, extends the offer at its own price | Partner, from an authorized wholesale price | Deals where a reseller or integrator owns the relationship | Margin and pricing authority must be agreed in advance |
 
-AWS's documentation sets out the mechanics of private offers. The seller creates a pricing plan for each offer, adds legal terms and sales documents, and extends it to specific buyer accounts, up to 25 per offer. A custom licence agreement can carry up to five documents, upfront payments can be split into an instalment plan, and a buyer can accept only before the offer's expiry date. A buyer can hold only one subscription to a product at a time, public or private. For SaaS contracts, sellers can offer upgrades and renewals on accepted agreements.
+AWS's documentation sets out the mechanics of private offers. The seller creates a pricing plan for each offer, adds legal terms and sales documents, and extends it to specific buyer accounts, up to 25 per offer. A custom license agreement can carry up to five documents, upfront payments can be split into an installment plan, and a buyer can accept only before the offer's expiry date. A buyer can hold only one subscription to a product at a time, public or private. For SaaS contracts, sellers can offer upgrades and renewals on accepted agreements.
 
-For reseller deals, AWS's Channel Partner Private Offers let a software vendor authorise a consulting partner to receive wholesale pricing. The partner can then set the customer price and duration, replace the standard licence with an existing agreement, and add its own services. AWS cites a Forrester study, commissioned by AWS and based on 14 partner interviews, reporting 234% return on investment for partners that build a marketplace practice. That is vendor-commissioned research on a small sample; treat it as an indication of interest, not a benchmark.
+For reseller deals, AWS's Channel Partner Private Offers let a software vendor authorize a consulting partner to receive wholesale pricing. The partner can then set the customer price and duration, replace the standard license with an existing agreement, and add its own services. AWS cites a Forrester study, commissioned by AWS and based on 14 partner interviews, reporting 234% return on investment for partners that build a marketplace practice. That is vendor-commissioned research on a small sample; treat it as an indication of interest, not a benchmark.
 
-The other two platforms have equivalents. Microsoft's multiparty private offers let a software company send a private offer to a channel partner. The partner sets a customer adjustment percentage on the partner price and extends the offer to the customer, and Microsoft invoices the customer and pays both parties. Microsoft's documentation notes that multiparty private offers do not support the sale of professional services. On Google Cloud, a vendor turns on reselling for its published products and creates private offer plans with a fixed reseller discount, so resellers can create their own private offers. Google's drawdown rules exclude services bought through resellers where the vendor has not opted into the resale programme.
+The other two platforms have equivalents. Microsoft's multiparty private offers let a software company send a private offer to a channel partner. The partner sets a customer adjustment percentage on the partner price and extends the offer to the customer, and Microsoft invoices the customer and pays both parties. Microsoft's documentation notes that multiparty private offers do not support the sale of professional services. On Google Cloud, a vendor turns on reselling for its published products and creates private offer plans with a fixed reseller discount, so resellers can create their own private offers. Google's drawdown rules exclude services bought through resellers where the vendor has not opted into the resale program.
 
 > A marketplace listing rarely finds the buyer. It shortens the distance between the buyer saying yes and the money arriving.
 
@@ -77,7 +77,7 @@ A marketplace route is not right for every B2B seller. The test is whether your 
 
 A practical start is to ask the last ten enterprise buyers which cloud they run on, whether they hold a spend commitment, and whether their procurement team has bought through a marketplace before. If most answer yes on the same platform, list there first and run the next suitable deal as a private offer. If few do, the listing can wait.
 
-Listing on a marketplace also opens the platform's co-selling programmes, which are a separate decision with their own costs. Part 18 of this series covers co-selling with platforms. Part 14 covers the partner design that reseller offers depend on.
+Listing on a marketplace also opens the platform's co-selling programs, which are a separate decision with their own costs. Part 18 of this series covers co-selling with platforms. Part 14 covers the partner design that reseller offers depend on.
 
 Illustrative example: an analytics vendor runs its first private offer
 
@@ -96,7 +96,7 @@ Illustrative: a composite of a mid-size analytics software vendor, built from pa
 
 - **Treat the marketplace as procurement, not discovery.** Its value is a faster route from agreement to payment.
 - **Most negotiated deals run as private offers.** Manage each like a quote, with approval, expiry and a recorded outcome.
-- **Keep partners in the deal.** Reseller offers let an integrator sell your product through the marketplace at an authorised price.
+- **Keep partners in the deal.** Reseller offers let an integrator sell your product through the marketplace at an authorized price.
 - **Fix compensation before the first deal.** Sellers paid less on marketplace deals will avoid them.
 
 Gateway card
@@ -113,7 +113,7 @@ Gateway card
 
 ### What is a private offer on a cloud marketplace?
 
-A custom price and set of terms that a seller extends to named buyer accounts through the marketplace. On AWS a private offer can go to up to 25 accounts, carry custom licence terms and use an instalment plan.
+A custom price and set of terms that a seller extends to named buyer accounts through the marketplace. On AWS a private offer can go to up to 25 accounts, carry custom license terms and use an installment plan.
 
 ### Do marketplace purchases count toward cloud spend commitments?
 
@@ -125,7 +125,7 @@ Usually, if your enterprise buyers already run mainly on one cloud and use its m
 
 ### Can resellers sell through a cloud marketplace?
 
-Yes. On AWS, Channel Partner Private Offers let a vendor authorise a reseller to receive wholesale pricing and extend its own offer to the customer through the marketplace.
+Yes. On AWS, Channel Partner Private Offers let a vendor authorize a reseller to receive wholesale pricing and extend its own offer to the customer through the marketplace.
 
 ## Sources and notes
 

@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-24 · Updated: 2026-11-17
 Function: Growth
 
-> Summary: Lead scoring assigns points to leads for fit and engagement so sales can prioritise. Modern CRMs offer rules-based and predictive versions, but Forrester argues that scoring individuals misses how B2B buying groups actually decide. This explainer covers how lead scores are built, what predictive scoring needs, and how to check whether a score works.
+> Summary: Lead scoring assigns points to leads for fit and engagement so sales can prioritize. Modern CRMs offer rules-based and predictive versions, but Forrester argues that scoring individuals misses how B2B buying groups actually decide. This explainer covers how lead scores are built, what predictive scoring needs, and how to check whether a score works.
 
 Lead scoring is a method of ranking leads by how likely they are to become customers, so sales and marketing work the best ones first. Most scores combine fit, meaning how closely the person and company match your ideal customer, with engagement, meaning what they have done recently. Scores work as a queue-ordering tool, provided they are checked against conversions and extended from single people to the buying group.
 
@@ -15,7 +15,7 @@ Lead scoring is a method of ranking leads by how likely they are to become custo
 
 A lead is a person who has shown interest. Most firms get more leads than sellers can follow up properly, so they need a rule for who goes first. Lead scoring is that rule, expressed as points.
 
-There are two dimensions. Fit asks whether this is the kind of buyer you win: industry, company size, region, role, seniority. Engagement asks whether they are active now: pages visited, emails opened, webinars attended, meetings booked. HubSpot's lead scoring tool shows the standard design. Fit scores use property rules, engagement scores use event rules, and combined scores use both. Thresholds turn the numbers into labels: A to C for fit and 1 to 3 for engagement, so a contact labelled C1 is highly engaged but a poor fit.
+There are two dimensions. Fit asks whether this is the kind of buyer you win: industry, company size, region, role, seniority. Engagement asks whether they are active now: pages visited, emails opened, webinars attended, meetings booked. HubSpot's lead scoring tool shows the standard design. Fit scores use property rules, engagement scores use event rules, and combined scores use both. Thresholds turn the numbers into labels: A to C for fit and 1 to 3 for engagement, so a contact labeled C1 is highly engaged but a poor fit.
 
 | Approach | How it works | Needs | Main risk |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Marketing and sales agree a set of rules: for example, 20 points for a target in
 
 ### Predictive scoring
 
-Predictive tools train a model on your conversion history. Salesforce's implementation guide states that Einstein Lead Scoring requires at least 1,000 leads created in the last 200 days, of which at least 120 were converted to an account and contact. Each segment must meet that threshold. Below it, Einstein uses a global model trained on anonymised data from many customers, then switches to your own model once there is enough data and it performs better. A firm with a modest lead volume may not meet that threshold in every segment.
+Predictive tools train a model on your conversion history. Salesforce's implementation guide states that Einstein Lead Scoring requires at least 1,000 leads created in the last 200 days, of which at least 120 were converted to an account and contact. Each segment must meet that threshold. Below it, Einstein uses a global model trained on anonymized data from many customers, then switches to your own model once there is enough data and it performs better. A firm with a modest lead volume may not meet that threshold in every segment.
 
 ## Where lead scoring misleads
 

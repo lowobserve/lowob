@@ -19,16 +19,16 @@ The buy-versus-build question isn't settled for every business. Some teams rent 
 
 The market has largely answered the narrow question. Menlo Ventures' survey of 495 US enterprise AI decision-makers, fielded in November 2025, found 76% of AI use cases were purchased rather than built internally, against 53% a year earlier. Enterprise spend on generative AI reached an estimated $37 billion in 2025, split roughly evenly between applications and infrastructure.
 
-Buying does not guarantee results. McKinsey's 2025 global survey found 88% of organisations using AI in at least one function but only 39% attributing any enterprise-level EBIT impact to it, most of them less than 5%. The high performers were more likely to have redesigned workflows and to have defined processes for when model outputs need human validation. Gartner expects more than 40% of agentic AI projects to be cancelled by the end of 2027. Rented tools are replaced often. That is exactly why the record of decisions should not live only inside them.
+Buying does not guarantee results. McKinsey's 2025 global survey found 88% of organizations using AI in at least one function but only 39% attributing any enterprise-level EBIT impact to it, most of them less than 5%. The high performers were more likely to have redesigned workflows and to have defined processes for when model outputs need human validation. Gartner expects more than 40% of agentic AI projects to be canceled by the end of 2027. Rented tools are replaced often. That is exactly why the record of decisions should not live only inside them.
 
-The question changes as the organisation grows. Buying everything can leave decision history locked into vendor tools; building every system internally can create complexity before anyone knows what is needed.
+The question changes as the organization grows. Buying everything can leave decision history locked into vendor tools; building every system internally can create complexity before anyone knows what is needed.
 
 ## What changes as the company grows
 
 | Size | Buy or rent | Own | Don't build yet |
 | --- | --- | --- | --- |
 | Two | A model, transcription, a shared document | The founders' ledger and the weekly review | Knowledge base, taxonomy, integrations |
-| Ten | An assistant that can read your documents | The ledger, readable by strangers; first definitions | A wiki organised by topic |
+| Ten | An assistant that can read your documents | The ledger, readable by strangers; first definitions | A wiki organized by topic |
 | Fifty | Meeting and writing tools that export | Glossary with owners; decision rights; one home for records | An ontology |
 | Two hundred | Workflow tools that can carry a precedent slot | Decision classes, templates, handover packs, first calibration | A platform team |
 | One thousand | Enterprise search, agent registry, identity and permissions | Trace specification; function-owned records; evidenced review | A single enterprise ontology |
@@ -52,13 +52,13 @@ If any answer is no, either negotiate it into the contract or keep the record el
 
 Regulation sets a floor in the EU. Since 12 September 2025, the Data Act has required providers of data processing services, SaaS included, to support switching within a 30-day transition and to port exportable data "including metadata", with switching charges eliminated from 12 January 2027. It does not cover everything a decision record holds, and it does not apply outside its scope, so the three tests still matter. [Whoever holds the record holds the company](https://lowob.com/research/whoever-holds-the-record-holds-the-company/) sets out the contract clauses.
 
-For governance, the NIST AI Risk Management Framework, released in January 2023 and intended for voluntary use, organises the work into four functions: Govern, Map, Measure and Manage. Its Generative AI Profile followed in July 2024. Neither prescribes the size-based rows above; they are a way to decide how much of that governance a company needs at each stage.
+For governance, the NIST AI Risk Management Framework, released in January 2023 and intended for voluntary use, organizes the work into four functions: Govern, Map, Measure and Manage. Its Generative AI Profile followed in July 2024. Neither prescribes the size-based rows above; they are a way to decide how much of that governance a company needs at each stage.
 
 ## The cost of getting it wrong in each direction
 
-Over-building early costs time, money and, more subtly, accuracy: structures designed before the organisation knows what it needs encode guesses that later have to be unwound. An ontology built at fifty people fixes definitions the company has not yet argued about. Our piece on [what we would cut from the build order](https://lowob.com/research/what-we-would-cut-from-the-build-order/) lists the common cases.
+Over-building early costs time, money and, more subtly, accuracy: structures designed before the organization knows what it needs encode guesses that later have to be unwound. An ontology built at fifty people fixes definitions the company has not yet argued about. Our piece on [what we would cut from the build order](https://lowob.com/research/what-we-would-cut-from-the-build-order/) lists the common cases.
 
-Under-owning late costs more. An organisation that let its decision history accumulate inside several vendors' products discovers, at the first migration or audit, that its judgment is spread across systems it cannot query together and may not be able to export.
+Under-owning late costs more. An organization that let its decision history accumulate inside several vendors' products discovers, at the first migration or audit, that its judgment is spread across systems it cannot query together and may not be able to export.
 
 | Error | When it happens | What it costs |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Under-owning late costs more. An organisation that let its decision history accu
 
 Start with the company-size guide above and check whether you are building something before you need it. Apply the three questions to tools that write important decisions, then review export and retention provisions with procurement, legal and security before the next contract renewal.
 
-**What would prove this wrong:** organisations that rent their entire judgment record inside vendor products, never owning it, and suffer no loss of capability or bargaining power through migrations, audits and renewals.
+**What would prove this wrong:** organizations that rent their entire judgment record inside vendor products, never owning it, and suffer no loss of capability or bargaining power through migrations, audits and renewals.
 
 ## lowob takeaways
 

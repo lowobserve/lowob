@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-2027-fintech/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-29
 

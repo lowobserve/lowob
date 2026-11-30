@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Venture totals hit records in 2026, but the money is concentrated: rounds of $100 million or more took 87.5% of US venture dollars in the first half, and seed capital on Carta's platform fell by 42%. This guide brings together lowob's nine fundraising pieces: what each stage is buying, why evidence beats narrative, how to run the round like a sales process, how to diagnose a stall, and what changes for AI, regulated, long-cycle and media companies.
 
-Raising for an emerging tech company in 2026 means raising in a market with record totals and narrow access. US venture deal value reached $515.8 billion through September, but rounds of $100 million or more took 87.5% of first-half dollars, and seed capital on Carta's platform fell from $6.5 billion to $3.8 billion year on year. The companies that raise normal-sized rounds do four things: they raise against evidence, not narrative; they run the round like a sales process; they read pass reasons when it stalls; and they adjust for what their category changes, whether that is inference cost, a licence, a long sales cycle or a platform-dependent audience.
+Raising for an emerging tech company in 2026 means raising in a market with record totals and narrow access. US venture deal value reached $515.8 billion through September, but rounds of $100 million or more took 87.5% of first-half dollars, and seed capital on Carta's platform fell from $6.5 billion to $3.8 billion year on year. The companies that raise normal-sized rounds do four things: they raise against evidence, not narrative; they run the round like a sales process; they read pass reasons when it stalls; and they adjust for what their category changes, whether that is inference cost, a license, a long sales cycle or a platform-dependent audience.
 
 *This guide is operating and commercial guidance, not investment, legal or regulatory advice. **lowob** advises on narrative and readiness; it doesn't arrange, value or negotiate rounds, act as a placement agent or take a percentage of anything raised.*
 
@@ -46,7 +46,7 @@ Evidence is what a non-founder has done with the product. Keep it in one dated e
 
 Three kinds of activity look like evidence and are not:
 
-- **Paid-for activity.** Points programmes, airdrops and incentive campaigns produce numbers that look like adoption until the incentive stops.
+- **Paid-for activity.** Points programs, airdrops and incentive campaigns produce numbers that look like adoption until the incentive stops.
 - **Demos.** A demo proves a model can do something once. Investors want to see a customer let it do the job every day.
 - **Free usage.** Free-tier activity is acquisition cost, not demand.
 
@@ -89,7 +89,7 @@ Switching has become a live question. Menlo Ventures' November 2026 enterprise s
 
 [Raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/) argues that fintech investors underwrite trust and durability, not growth alone. Four things change the raise.
 
-**The licence is an asset.** A granted licence shows a regulator said yes and sets the time a competitor needs to catch up. Davis Wright Tremaine's August 2026 review traced one de novo US national bank from application in December 2025 to conditional OCC approval in May 2026, and recorded conditional OCC approvals for fintechs including Mercury and Upstart and final approval for Circle's national trust bank in July 2026. In the UK, the FCA reported that new firm and payment services authorisations both missed their service targets in April to June 2026. Show the path with dates, budget and a named owner.
+**The license is an asset.** A granted license shows a regulator said yes and sets the time a competitor needs to catch up. Davis Wright Tremaine's August 2026 review traced one de novo US national bank from application in December 2025 to conditional OCC approval in May 2026, and recorded conditional OCC approvals for fintechs including Mercury and Upstart and final approval for Circle's national trust bank in July 2026. In the UK, the FCA reported that new firm and payment services authorizations both missed their service targets in April to June 2026. Show the path with dates, budget and a named owner.
 
 **The unit is the funded account.** Build acquisition cost, revenue and payback per funded account, and state the sign-up-to-funded ratio.
 
@@ -119,7 +119,7 @@ The capital stack is layered, and each layer carries a different risk. Non-dilut
 | Building the investor list and timeline | Which funds fit, and do they have capital left? | [Run the round like a sales process](https://lowob.com/research/run-the-round-like-a-sales-process/) |
 | Meetings keep happening, nothing closes | Do the pass reasons match? | [The round has stalled](https://lowob.com/research/the-round-has-stalled/) |
 | Raising for an AI application company | What is gross margin after inference, and can you switch models? | [Raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) |
-| Raising for a fintech or licensed business | What is the licence path, and what happens if the partner bank leaves? | [Raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/) |
+| Raising for a fintech or licensed business | What is the license path, and what happens if the partner bank leaves? | [Raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/) |
 | Hardware, energy or deep tech with long pilots | Which milestone does this round fund, and how long is the cycle? | [Raising for long cycles](https://lowob.com/research/raising-for-long-cycles/) |
 | Pricing pilots and production contracts | Who carries the capital and the service tail? | [Revenue models for long cycles](https://lowob.com/research/revenue-models-for-long-cycles/) |
 | Raising for a media or audience business | What share of revenue repeats and survives a platform change? | [What investors fund in media now](https://lowob.com/research/what-investors-fund-in-media-now/) |
@@ -137,7 +137,7 @@ The order matters more than any tactic. Every failure in the series came from do
 - **Know what your round is buying.** Each stage buys a different proof, and the next round is about two years away.
 - **Raise against evidence.** Keep a dated log, strip out paid-for activity and put the best evidence on slide 2 or 3.
 - **Run a pipeline, not a drip.** Fit-first list, warm routes, a two- to three-week window and every pass logged.
-- **Adjust for the category, keep the process.** Inference, licences, long cycles and audiences change the proof, not the method.
+- **Adjust for the category, keep the process.** Inference, licenses, long cycles and audiences change the proof, not the method.
 
 Gateway card
 
@@ -149,7 +149,7 @@ Gateway card
 - A forwardable three-line introduction email
 - First meetings planned inside a two- to three-week window
 - A pipeline tracker with a column for pass reasons in the investor's words
-- A complete data room, including the category-specific shelf: inference margins, licences and partner agreements, or deployment data
+- A complete data room, including the category-specific shelf: inference margins, licenses and partner agreements, or deployment data
 
 ## Common questions
 
@@ -163,7 +163,7 @@ Carta's data puts the median gap at two years in early 2026, and 2.1 years from 
 
 ### What do investors look for in AI, crypto and fintech startups?
 
-For AI applications, retention and gross margin net of inference. For crypto, usage that survives without incentives and audits with names and dates. For fintech, licences, economics per funded account and a partner bank plan.
+For AI applications, retention and gross margin net of inference. For crypto, usage that survives without incentives and audits with names and dates. For fintech, licenses, economics per funded account and a partner bank plan.
 
 ### Is venture funding concentrated in AI in 2026?
 

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2-august-2027-general-purpose-ai-models-placed-on-the@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:EU AI Act: legacy general-purpose AI models must comply
+URL:https://lowob.com/research/ground-control/regulation/#2-august-2027-general-purpose-ai-models-placed-on-the
+DESCRIPTION:Ask your model vendors for their compliance position and documentation
+END:VEVENT
+END:VCALENDAR

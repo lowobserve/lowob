@@ -7,13 +7,13 @@ Function: Strategy
 
 > Summary: SR 26-2 is the Revised Guidance on Model Risk Management issued by the Federal Reserve, OCC and FDIC on 17 April 2026. It supersedes SR 11-7 and SR 21-8, is most relevant to banks above $30 billion in assets, sets no enforceable standards and places generative and agentic AI outside its scope. This explainer sets out what it covers, what it leaves out and what has happened since.
 
-SR 26-2 is the Revised Guidance on Model Risk Management issued on 17 April 2026 by the Federal Reserve, the OCC and the FDIC, replacing SR 11-7 and aimed mainly at banking organisations with over $30 billion in total assets. It is principles-based, states that it sets no enforceable standards, and its footnote 3 places generative and agentic AI models outside its scope. Those tools are still supervised, through broader risk management.
+SR 26-2 is the Revised Guidance on Model Risk Management issued on 17 April 2026 by the Federal Reserve, the OCC and the FDIC, replacing SR 11-7 and aimed mainly at banking organizations with over $30 billion in total assets. It is principles-based, states that it sets no enforceable standards, and its footnote 3 places generative and agentic AI models outside its scope. Those tools are still supervised, through broader risk management.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 SR 26-2 is the reference text for model risk at large US banks, and the first revision of that guidance in 15 years. It matters well beyond banking because SR 11-7, the letter it replaced, was the template many insurers, lenders and fintechs copied. Our pillar guide [Regulators want the chain, not the model](https://lowob.com/research/regulators-want-the-chain-not-the-model/) places it alongside FINRA, FCA and EU AI Act expectations.
 
-This page summarises public supervisory texts and named law-firm readings for orientation. It is not legal advice.
+This page summarizes public supervisory texts and named law-firm readings for orientation. It is not legal advice.
 
 ## What is SR 26-2?
 
@@ -26,7 +26,7 @@ The OCC's News Release 2026-29 of the same day says the OCC acted "in coordinati
 | Full title | Revised Guidance on Model Risk Management |
 | Issued by | Federal Reserve, OCC and FDIC |
 | Supersedes | SR 11-7 (4 April 2011) and SR 21-8 (9 April 2021) |
-| Most relevant to | Banking organisations with over $30 billion in total assets |
+| Most relevant to | Banking organizations with over $30 billion in total assets |
 | Status | No enforceable standards or prescriptive requirements |
 | Model definition | "A complex quantitative method, system, or approach" applying statistical, economic or financial theories |
 | Excluded | Spreadsheet arithmetic, deterministic rule-based processes, generative and agentic AI |
@@ -35,7 +35,7 @@ The OCC's News Release 2026-29 of the same day says the OCC acted "in coordinati
 
 ## Who does SR 26-2 apply to?
 
-It is aimed at banking organisations with more than $30 billion in total assets. The letter says it is "expected to be most relevant" to them, and the OCC adds that it "may also be relevant to smaller institutions with significant model risk exposure."
+It is aimed at banking organizations with more than $30 billion in total assets. The letter says it is "expected to be most relevant" to them, and the OCC adds that it "may also be relevant to smaller institutions with significant model risk exposure."
 
 That is a sharp change. Sullivan & Cromwell's 29 April 2026 memo notes that SR 11-7 itself set no asset threshold, while the FDIC's 2017 adoption of it applied a $1 billion threshold. Banks between those two figures are no longer the main audience, though safety and soundness expectations still apply to their models.
 
@@ -64,9 +64,9 @@ It describes sound practice across the model lifecycle in seven sections: introd
 | Monitoring | Whether a model "is performing as expected" | Drift checks and limits, reviewed periodically |
 | Effective challenge | Critical analysis "by objective experts" | Named challengers and what they changed |
 | Documentation | "Adequate documentation helps to support effective model risk management" | Records that support continuity of operations |
-| Vendor models | Validation of vendor products "by internal or outside parties" | Vendor understanding, monitoring, documented customisations |
+| Vendor models | Validation of vendor products "by internal or outside parties" | Vendor understanding, monitoring, documented customizations |
 
-Effort scales with materiality. Orrick notes that immaterial models with low inherent risk can receive lighter oversight, such as identification and performance monitoring. For customised vendor models, sound practice involves "documenting, justifying, and evaluating adjustments made to customize the model."
+Effort scales with materiality. Orrick notes that immaterial models with low inherent risk can receive lighter oversight, such as identification and performance monitoring. For customized vendor models, sound practice involves "documenting, justifying, and evaluating adjustments made to customize the model."
 
 Our explainer [What is model risk management for AI?](https://lowob.com/research/what-is-model-risk-management/) explains the discipline behind these components.
 
@@ -80,7 +80,7 @@ Our reading: supervisors will judge risk and outcomes, not checklist adherence. 
 
 On 4 November 2026 the OCC issued Bulletin 2026-54, Super Intelligence: Supervisory Framework. The OCC uses "Super Intelligence" for "the technologies and systems previously encompassed by the term 'Artificial Intelligence'", citing Executive Order 14434.
 
-The framework is a resource for OCC examiners, organised into 16 components across six pillars. The bulletin says it "does not establish supervisory expectations for banks" and that banks are not expected to use it for self-assessment. According to Arnold & Porter's 11 November 2026 reading, the OCC treats the model risk guidance as still applying to non-generative, non-agentic models, while the framework addresses generative and agentic systems. It is an OCC document; the Federal Reserve and FDIC are not named as co-issuers.
+The framework is a resource for OCC examiners, organized into 16 components across six pillars. The bulletin says it "does not establish supervisory expectations for banks" and that banks are not expected to use it for self-assessment. According to Arnold & Porter's 11 November 2026 reading, the OCC treats the model risk guidance as still applying to non-generative, non-agentic models, while the framework addresses generative and agentic systems. It is an OCC document; the Federal Reserve and FDIC are not named as co-issuers.
 
 The framework's documentation component lists "decision traceability: inputs, outputs, context, retrieved sources, tool calls, approvals, overrides, and actions." That is close to the record our [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/) sets out.
 
@@ -103,11 +103,11 @@ No. Footnote 3 of SR 26-2 states that generative and agentic AI models are not w
 
 ### Is SR 26-2 legally binding on banks?
 
-No. The guidance says it does not set enforceable standards or prescriptive requirements, and that non-compliance with it will not by itself lead to supervisory criticism. A footnote keeps supervisory action available for violations of law or unsafe or unsound practices, so a weak model risk programme can still draw findings when it causes harm.
+No. The guidance says it does not set enforceable standards or prescriptive requirements, and that non-compliance with it will not by itself lead to supervisory criticism. A footnote keeps supervisory action available for violations of law or unsafe or unsound practices, so a weak model risk program can still draw findings when it causes harm.
 
 ### What asset threshold does SR 26-2 use?
 
-SR 26-2 says it is expected to be most relevant to banking organisations with over $30 billion in total assets. The OCC adds that it may also be relevant to smaller institutions with significant model risk exposure. SR 11-7 set no threshold itself, though the FDIC applied a $1 billion threshold when it adopted SR 11-7 in 2017.
+SR 26-2 says it is expected to be most relevant to banking organizations with over $30 billion in total assets. The OCC adds that it may also be relevant to smaller institutions with significant model risk exposure. SR 11-7 set no threshold itself, though the FDIC applied a $1 billion threshold when it adopted SR 11-7 in 2017.
 
 ## In the news
 

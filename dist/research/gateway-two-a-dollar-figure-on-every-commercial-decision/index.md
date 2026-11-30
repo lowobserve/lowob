@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-10 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: Most firms cannot say what their AI spending returned: 56% of CEOs in PwC's 2026 survey report no significant financial benefit yet. Gateway 2 fixes the measurement rather than the model. Each recorded commercial decision carries a value at stake, the realised value is written back when the outcome lands, and review time is netted off, so the build reports in money rather than activity.
+> Summary: Most firms cannot say what their AI spending returned: 56% of CEOs in PwC's 2026 survey report no significant financial benefit yet. Gateway 2 fixes the measurement rather than the model. Each recorded commercial decision carries a value at stake, the realized value is written back when the outcome lands, and review time is netted off, so the build reports in money rather than activity.
 
-Gateway 2 asks one thing of the commercial record: that every recorded decision carries the money it puts at stake, and that the realised value is written back when the outcome arrives. Without that, a build can only report activity: drafts produced, hours saved, seats active. Finance does not fund activity twice. The evidence says most firms are stuck there. In PwC's 2026 Global CEO Survey, 56% of 4,454 CEOs reported no significant financial benefit from AI to date. The fix is not a better model. It is two fields on the record, a quarterly reconciliation and an honest line for the human time the system consumes.
+Gateway 2 asks one thing of the commercial record: that every recorded decision carries the money it puts at stake, and that the realized value is written back when the outcome arrives. Without that, a build can only report activity: drafts produced, hours saved, seats active. Finance does not fund activity twice. The evidence says most firms are stuck there. In PwC's 2026 Global CEO Survey, 56% of 4,454 CEOs reported no significant financial benefit from AI to date. The fix is not a better model. It is two fields on the record, a quarterly reconciliation and an honest line for the human time the system consumes.
 
 *Figure: The Build Order, end to end. This piece maps the whole route.*
 
@@ -21,7 +21,7 @@ The market's difficulty with that question is well documented. IBM's Institute f
 
 Two readings of those numbers are possible. One is that the tools do not work. The other is that most firms never set up the arithmetic that would show whether they work. The second reading fits what we see in briefs: success measures written as adoption (seats active, prompts sent) or as time saved, with no link to a decision that moved money.
 
-Gartner forecast in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027, citing rising costs and unclear business value. Unclear value is a measurement failure before it is a technology failure. A build that cannot state its value will be cancelled by someone who can state its cost.
+Gartner forecast in June 2025 that over 40% of agentic AI projects will be canceled by the end of 2027, citing rising costs and unclear business value. Unclear value is a measurement failure before it is a technology failure. A build that cannot state its value will be canceled by someone who can state its cost.
 
 ## Value at stake: one number, set at the moment of decision
 
@@ -35,14 +35,14 @@ The rule that makes it workable is one definition per decision class, agreed wit
 | Pursue or pass on a pitch | Expected contract value times historical win rate for the segment | CRM history | One sales cycle |
 | Qualify or drop an inbound lead | Average first-year value for the source, times stage conversion | CRM history | Weeks |
 | Campaign spend and reallocation | Budget committed | Media plan | A quarter |
-| Account prioritisation | Pipeline value of the accounts moved up or down | CRM | A quarter |
+| Account prioritization | Pipeline value of the accounts moved up or down | CRM | A quarter |
 | Closed-lost reason | Value of the lost deal | CRM | Already known |
 
 Three cautions apply. First, use a range where the estimate is soft, and record the midpoint; false precision invites argument about the number rather than the decision. Second, keep the definition stable for at least two quarters, because changing it resets every comparison. Third, the person who sets the value should not be the person graded on the outcome, or estimates drift upwards. Finance or revenue operations usually owns the definitions; the deal owner fills them in.
 
 ## Writing the outcome back without fooling yourself
 
-The outcome field turns a record into evidence ([*What is outcome write-back?*](https://lowob.com/research/what-is-outcome-write-back/)). For Gateway 2 it needs two additions: realised value in money, and a comparison.
+The outcome field turns a record into evidence ([*What is outcome write-back?*](https://lowob.com/research/what-is-outcome-write-back/)). For Gateway 2 it needs two additions: realized value in money, and a comparison.
 
 | Field | Example (discount exception) | Set by | When |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ The outcome field turns a record into evidence ([*What is outcome write-back?*](
 | Check date | 30 days after approval | System | At approval |
 | Outcome | Won, at the discounted price | Deal owner | At check date |
 | Comparison | Win rate of standard-tier quotes in the same segment that quarter | Revenue operations | Quarterly |
-| Realised value | Deal value won, less margin conceded, adjusted for the comparison | Finance | Quarterly |
+| Realized value | Deal value won, less margin conceded, adjusted for the comparison | Finance | Quarterly |
 
 The comparison is the field most firms skip and the one that matters most. A discounted deal that closes looks like a success. If standard-price deals in the same segment closed at the same rate, the discount bought nothing and cost $6,000. Part 10's distributor reached exactly this finding: once outcomes were recorded, discounts in some product lines won no more often than standard quotes.
 
@@ -63,11 +63,11 @@ The comparison need not be an experiment. A matched group from the same quarter,
 
 A gross figure flatters the build. The net figure subtracts what the system costs to run, and for a judgment system the largest cost is usually human.
 
-In [*Reviewer minutes per useful decision*](https://lowob.com/research/reviewer-minutes-per-useful-decision/) we argued that token costs attract the attention while review, adjudication and outcome checks are the bigger expense, and that the honest unit is human minutes divided by the decisions the decision-maker judged were helped. In [*The humans carrying context are the price signal*](https://lowob.com/research/the-humans-carrying-context-are-the-price-signal/) we made the related point that context held in one person's head is a cost the firm pays in labour until it is written down.
+In [*Reviewer minutes per useful decision*](https://lowob.com/research/reviewer-minutes-per-useful-decision/) we argued that token costs attract the attention while review, adjudication and outcome checks are the bigger expense, and that the honest unit is human minutes divided by the decisions the decision-maker judged were helped. In [*The humans carrying context are the price signal*](https://lowob.com/research/the-humans-carrying-context-are-the-price-signal/) we made the related point that context held in one person's head is a cost the firm pays in labor until it is written down.
 
 Gateway 2 puts both into the same sum:
 
-- **Realised value** from the decisions the system prepared or informed, adjusted for the comparison.
+- **Realized value** from the decisions the system prepared or informed, adjusted for the comparison.
 - **Less tool cost:** seats, usage charges and connectors, which [*Seats, usage or outcomes*](https://lowob.com/research/seats-usage-or-outcomes/) explains how to forecast.
 - **Less review time:** minutes spent approving drafts, checking records and writing back outcomes, at a loaded hourly rate.
 - **Less build-owner time:** the protected hours agreed at Gateway 0.
@@ -84,11 +84,11 @@ Once two quarters of records carry values and outcomes, the build can report on 
 | --- | --- |
 | Value at stake recorded this quarter, by decision class | Seats activated |
 | Share of records with outcomes written back on time | Prompts or queries run |
-| Realised value against expected, with the comparison stated | "Hours saved" estimated by users |
+| Realized value against expected, with the comparison stated | "Hours saved" estimated by users |
 | Net value after tool cost and review time | Number of agents deployed |
 | The one decision rule changed because of the record | Satisfaction scores for the assistant |
 
-The fifth line is the most persuasive. A finance director can disagree with an estimate of realised value. It is harder to dismiss a rule the head of sales changed because the record showed the old one was costing margin.
+The fifth line is the most persuasive. A finance director can disagree with an estimate of realized value. It is harder to dismiss a rule the head of sales changed because the record showed the old one was costing margin.
 
 Where the money goes matters here too. The MIT NANDA report *The GenAI Divide*, as reported by The Register in August 2025, found about half of generative AI budgets going to sales and marketing, and its authors pointed buyers towards uses with measurable results such as lead qualification and customer retention. Those are decision classes with a value at stake and an outcome inside a quarter. They are exactly what Gateway 2 is built to count.
 
@@ -96,13 +96,13 @@ Where the money goes matters here too. The MIT NANDA report *The GenAI Divide*, 
 
 The method has limits, and a sponsor should hear them before finance finds them.
 
-**Long cycles.** Where outcomes take a year, report value at stake and leading indicators each quarter and realised value annually. Do not pretend a quarter's figure is final.
+**Long cycles.** Where outcomes take a year, report value at stake and leading indicators each quarter and realized value annually. Do not pretend a quarter's figure is final.
 
 **Attribution creep.** The record shows that a decision was informed by the system's preparation, not that the system caused the result. Credit the decision, not the agent.
 
 **Uncomfortable numbers.** The first finding is often that a practice the team believed in does not pay. That is the record working. It is also the moment the build becomes a pricing or sales-management conversation, and the sponsor needs to be ready to have it.
 
-**Incentive damage.** Do not tie individual pay to realised value from the record in the first year. People will start choosing which decisions to record, and the record will stop being honest.
+**Incentive damage.** Do not tie individual pay to realized value from the record in the first year. People will start choosing which decisions to record, and the record will stop being honest.
 
 **Small volumes.** Below about ten decisions a month in a class, comparison groups are too thin. Record the values anyway and compare against expectations until volume allows more.
 
@@ -142,7 +142,7 @@ Gateway card
 
 ### How do you measure the ROI of AI in sales?
 
-Record the commercial decisions the system informs, attach a value at stake to each when it is made, write back the realised value at a check date against a comparison group, and subtract tool cost and human review time.
+Record the commercial decisions the system informs, attach a value at stake to each when it is made, write back the realized value at a check date against a comparison group, and subtract tool cost and human review time.
 
 ### What is value at stake in a decision record?
 

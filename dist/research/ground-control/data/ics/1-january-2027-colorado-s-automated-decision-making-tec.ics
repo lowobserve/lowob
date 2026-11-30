@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1-january-2027-colorado-s-automated-decision-making-tec@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Colorado automated decision-making law takes effect
+URL:https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec
+DESCRIPTION:Identify which automated decisions reach Colorado consumers\; deployers keep compliance records for three years after each use
+END:VEVENT
+END:VCALENDAR

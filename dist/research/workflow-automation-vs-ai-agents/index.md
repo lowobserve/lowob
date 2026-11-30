@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-30 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Workflow automation follows a path designed in advance; an AI agent decides its next step at run time. Anthropic and OpenAI both advise starting with the simplest option, and Gartner expects over 40% of agentic AI projects to be cancelled by 2027. Most commercial processes need a workflow with a model step inside it, and an agent only where judgment or unstructured input dominates.
+> Summary: Workflow automation follows a path designed in advance; an AI agent decides its next step at run time. Anthropic and OpenAI both advise starting with the simplest option, and Gartner expects over 40% of agentic AI projects to be canceled by 2027. Most commercial processes need a workflow with a model step inside it, and an agent only where judgment or unstructured input dominates.
 
-Workflow automation runs a fixed sequence of steps that a person designed in advance; an AI agent is given a goal and decides its own steps and tool calls as it works. Workflows are predictable, cheap per run and easy to audit. Agents handle judgment, exceptions and unstructured inputs, at higher cost and with less predictable behaviour. Most commercial processes need a workflow with one or two model steps inside it, not an agent.
+Workflow automation runs a fixed sequence of steps that a person designed in advance; an AI agent is given a goal and decides its own steps and tool calls as it works. Workflows are predictable, cheap per run and easy to audit. Agents handle judgment, exceptions and unstructured inputs, at higher cost and with less predictable behavior. Most commercial processes need a workflow with one or two model steps inside it, not an agent.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -50,7 +50,7 @@ The third test is whether the steps themselves change from case to case. Prepari
 
 **Letting autonomy follow capability.** **lowob** treats autonomy as a dial: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. An agent that can send email does not need to. On the commercial line, nothing sends without a person, whether the sender is a workflow or an agent.
 
-**Skipping the record.** A workflow's behaviour is documented in its definition. An agent's is not, so each run needs a trace of what it read, what it decided and why.
+**Skipping the record.** A workflow's behavior is documented in its definition. An agent's is not, so each run needs a trace of what it read, what it decided and why.
 
 **Ignoring cost per run.** Agents call models several times per task, so a high-volume process can cost far more as an agent than as a workflow with one model step.
 

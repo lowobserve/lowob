@@ -28,7 +28,7 @@ NIST's *Artificial Intelligence Risk Management Framework: Generative Artificial
 
 ### What the testers attack
 
-OWASP's GenAI Red Teaming Guide, announced on 22 January 2025, frames coverage as running from model-level vulnerabilities, such as toxicity and bias, to system-level pitfalls, such as API misuse and data exposure. It pairs a threat-modelling step with a blueprint of test categories, including agentic AI, and recommends continuous monitoring with input from security, AI and legal teams.
+OWASP's GenAI Red Teaming Guide, announced on 22 January 2025, frames coverage as running from model-level vulnerabilities, such as toxicity and bias, to system-level pitfalls, such as API misuse and data exposure. It pairs a threat-modeling step with a blueprint of test categories, including agentic AI, and recommends continuous monitoring with input from security, AI and legal teams.
 
 In practice, a red team for an AI application tries prompt injection through documents and emails, attempts to extract other customers' data, pushes the system to exceed its business rules, and checks what happens when tools return unexpected output.
 

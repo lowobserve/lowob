@@ -17,9 +17,9 @@ This guide is for owners of businesses with roughly 2 to 250 staff deciding whet
 
 Some are, mostly as assistants rather than as autonomous workers. The US Chamber of Commerce's 2026 survey of 3,732 small businesses found 24% of AI users using agentic AI tools, against 41% using generative AI chatbots.
 
-Other surveys show the same pattern of broad use and shallow automation. In the Ipsos survey for the Chamber Foundation, half of small-business workers used AI at work, 64% said their primary use was personal productivity such as drafting and summarising, and 6% used it to automate workflows with minimal human involvement. Goldman Sachs's survey of 1,256 participants in its 10,000 Small Businesses programme, fielded in January and February 2026, found 76% using AI but 14% with AI fully embedded in core operations.
+Other surveys show the same pattern of broad use and shallow automation. In the Ipsos survey for the Chamber Foundation, half of small-business workers used AI at work, 64% said their primary use was personal productivity such as drafting and summarizing, and 6% used it to automate workflows with minimal human involvement. Goldman Sachs's survey of 1,256 participants in its 10,000 Small Businesses program, fielded in January and February 2026, found 76% using AI but 14% with AI fully embedded in core operations.
 
-Government data is lower. The Census Bureau's Business Trends and Outlook Survey found under 20% of firms with four or fewer employees using AI in the period to 3 May 2026. The gap reflects who was sampled: programme participants and survey panels on one side, a government sample of all employers on the other. Ramp's October 2026 transaction data, from businesses on its own platform, showed 51.2% of micro-SMB customers and 63.2% of SMB customers paying for AI.
+Government data is lower. The Census Bureau's Business Trends and Outlook Survey found under 20% of firms with four or fewer employees using AI in the period to 3 May 2026. The gap reflects who was sampled: program participants and survey panels on one side, a government sample of all employers on the other. Ramp's October 2026 transaction data, from businesses on its own platform, showed 51.2% of micro-SMB customers and 63.2% of SMB customers paying for AI.
 
 ## What can AI agents do for a small business now?
 
@@ -28,7 +28,7 @@ The work that succeeds is frequent, internal and easy to check. The table draws 
 | Task | Directory rating | Verdict for a small business |
 | --- | --- | --- |
 | Research a client or prospect before a meeting | High reliability; level 1, draft | Works now |
-| Summarise a sales call and extract next steps | High; level 3, act and report | Works now, with the owner reviewing within 48 hours |
+| Summarize a sales call and extract next steps | High; level 3, act and report | Works now, with the owner reviewing within 48 hours |
 | Draft a follow-up email after a meeting | High; level 1, draft | Works now; nothing sends without you |
 | Monitor competitors and market news | High; level 3, act and report | Works now, from named sources |
 | De-duplicate and clean customer records | High; level 3, act and report | Works now, with reversible changes and a nightly report |

@@ -27,7 +27,7 @@ The mechanics are not new. Data teams have used "reverse ETL" for years. Hightou
 
 ## Why it matters for a commercial team
 
-Agents now act on records automatically, which makes stale or ungraded records costly. In Validity's 2026 survey of 500 marketing professionals, nearly 78% of C-suite respondents said they had acted on an AI recommendation they later suspected was wrong because of bad underlying data. Two in three organisations had increased the marketing decisions delegated to autonomous agents in the past year. Validity sells data-quality software, so this is vendor research, but the direction is clear: more decisions are being made by systems that never learn whether the last one worked.
+Agents now act on records automatically, which makes stale or ungraded records costly. In Validity's 2026 survey of 500 marketing professionals, nearly 78% of C-suite respondents said they had acted on an AI recommendation they later suspected was wrong because of bad underlying data. Two in three organizations had increased the marketing decisions delegated to autonomous agents in the past year. Validity sells data-quality software, so this is vendor research, but the direction is clear: more decisions are being made by systems that never learn whether the last one worked.
 
 Regulators and standards bodies point the same way. NIST's AI Risk Management Framework asks that post-deployment monitoring plans are implemented, including mechanisms for capturing and evaluating input from users, and that measurable activities for continual improvement are built into system updates. For a regulated firm, a written-back outcome is part of the evidence chain: what was decided, by whom, on what basis, and what followed.
 
@@ -39,8 +39,8 @@ Pick decisions whose outcomes arrive within a quarter and already land in a syst
 
 | Decision | Outcome to write back | Where it comes from | When |
 | --- | --- | --- | --- |
-| Discount approved | Won or lost; margin realised | CRM and invoice | At close |
-| Account prioritised for the quarter | Pipeline created | CRM | Quarter end |
+| Discount approved | Won or lost; margin realized | CRM and invoice | At close |
+| Account prioritized for the quarter | Pipeline created | CRM | Quarter end |
 | Agent follow-up draft approved | Reply received; edits made | Email and approval log | After 14 days |
 | Deal marked lost | Confirmed loss reason; any return | CRM and call notes | 90 days later |
 | Pricing exception granted | Renewal at or above prior value | Billing | At renewal |

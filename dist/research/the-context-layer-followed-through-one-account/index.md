@@ -35,7 +35,7 @@ Connectors increasingly follow an open standard. The Model Context Protocol (MCP
 
 ### Rent it, then decide the order
 
-The large platforms now sell the context layer directly. Microsoft's Work IQ, generally available since June 2026, is a permission-aware context layer billed on usage. Google's October 2026 Gemini Enterprise launch described a shared knowledge catalogue and connection to MCP servers inside and outside the company. Specialist platforms compete on the same ground, and our list *The 5 enterprise context platforms, ranked for regulated firms* compares them. This is the half of the brain we recommend renting (*Buy context, own judgment*). For a mid-size firm the real decision is not which platform to build. It is what to connect, in what order, and what to keep out.
+The large platforms now sell the context layer directly. Microsoft's Work IQ, generally available since June 2026, is a permission-aware context layer billed on usage. Google's October 2026 Gemini Enterprise launch described a shared knowledge catalog and connection to MCP servers inside and outside the company. Specialist platforms compete on the same ground, and our list *The 5 enterprise context platforms, ranked for regulated firms* compares them. This is the half of the brain we recommend renting (*Buy context, own judgment*). For a mid-size firm the real decision is not which platform to build. It is what to connect, in what order, and what to keep out.
 
 ## Connect in this order
 
@@ -86,7 +86,7 @@ That is the boundary between the wiring and the record, and it is why the contex
 
 ## The risk nobody budgets for
 
-Once the wiring is live, the assistant reads content the firm did not write: inbound email, web pages, attachments. If it can also act (send a message, update a record), untrusted content now sits beside a user's permissions and an outbound channel. OWASP's 2025 Top 10 for LLM applications ranks prompt injection first and excessive agency sixth for this reason. The practical answer for a mid-size firm is not a security programme. It is the gateway in Part 8: nothing sends without a person, and every tool call is logged.
+Once the wiring is live, the assistant reads content the firm did not write: inbound email, web pages, attachments. If it can also act (send a message, update a record), untrusted content now sits beside a user's permissions and an outbound channel. OWASP's 2025 Top 10 for LLM applications ranks prompt injection first and excessive agency sixth for this reason. The practical answer for a mid-size firm is not a security program. It is the gateway in Part 8: nothing sends without a person, and every tool call is logged.
 
 ## Where the order bends
 

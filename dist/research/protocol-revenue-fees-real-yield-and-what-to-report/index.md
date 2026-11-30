@@ -35,7 +35,7 @@ If protocol revenue is zero by design, say so and explain the plan. Zero with a 
 
 Every operating metric gets two columns: with incentives, without.
 
-TVL with and without token rewards. Volume with and without rewards. Active users with and without a campaign running. Fees with and without the subsidised rate.
+TVL with and without token rewards. Volume with and without rewards. Active users with and without a campaign running. Fees with and without the subsidized rate.
 
 The evidence shows how far the columns can diverge. Academic analysis of Arbitrum's airdrop found transactions per address fell after the drop even as total daily fees rose; the same study found up to 66% of claimed tokens across nine airdrops went to exchanges in the first transfer. A fee line inflated by a campaign is real money in the period. It is not evidence of next period.
 
@@ -106,7 +106,7 @@ As three lines: gross fees users paid, the supplier share paid to LPs, lenders a
 
 ### What does incentive-adjusted mean for crypto metrics?
 
-Every operating metric is shown with and without token rewards or subsidised rates. The "without" column is the business; the gap is the cost of appearing bigger.
+Every operating metric is shown with and without token rewards or subsidized rates. The "without" column is the business; the gap is the cost of appearing bigger.
 
 ### Will crypto protocols have to publish financial statements?
 

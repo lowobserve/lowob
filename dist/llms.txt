@@ -29,6 +29,10 @@ Every research article is also available as Markdown at its URL followed by inde
 - [The 2027 Outlook package](https://lowob.com/research/ground-control/2027/): All 16 pieces in the 2027 Outlook are free to read. Subscribers get the full-form edition, a deck for each piece and the complete research package.
 
 ## Research
+- [What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable](https://lowob.com/research/what-is-agentic-commerce/): Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change.
+- [Semantic Layer Tools Compared: dbt, Cube, AtScale and More](https://lowob.com/research/semantic-layer-tools-compared/): dbt, Cube, AtScale, Snowflake, Databricks and Looker compared: where metric definitions live, how you query them, MCP access for agents, hosting and price.
+- [Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More](https://lowob.com/research/onchain-data-apis-for-ai-agents/): Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026.
+- [Colorado's Rewritten AI Act: What Changes on Jan 1, 2027](https://lowob.com/research/colorado-ai-act-2027/): Colorado's SB 26-189 replaced its 2024 AI Act with a notice-and-review law starting Jan 1, 2027. Old vs new, who's covered, what employers do, enforcement.
 
 - ["40,000 Members and Nobody Does Anything"](https://lowob.com/research/40-000-members-and-nobody-does-anything/): A large, silent community was recruited for a payout and never given a job.
 - [A Loop With Good Context](https://lowob.com/research/a-loop-with-good-context/): An agent is a loop, and the context it most needs is prior judgment on comparable cases. How to add a precedent slot, and how to test it blind.
@@ -632,6 +636,9 @@ Every research article is also available as Markdown at its URL followed by inde
 - [Marketing in 2027 for Local Service Businesses: Answer the Phone, Earn the Recommendation](https://lowob.com/research/marketing-2027-local-services/): Nearly half of consumers ask AI for local picks, Local Services Ads moved into Google Ads, and missed calls still lose jobs. How local businesses should plan 2027.
 
 ## News
+- [The Ground Control Weekly: Archive](https://lowob.com/news/weekly/): Every issue of the Ground Control weekly: the week's AI, crypto and fintech changes that affect commercial teams, with dates and what to do.
+- [Google Sets the Date AI Agents Must Change How They Read Gmail](https://lowob.com/news/weekly/2026-11-27/): Week of 27 Nov 2026: Google's Feb 1 Workspace rule, the FCA on agents that move money, OpenAI API shutdowns, and South Korea's crypto draft.
+- [Banks Just Made Your AI Agent Your Customer's Problem](https://lowob.com/news/weekly/2026-11-20/): Week of 20 Nov 2026: banks put AI agent risk on customers, two model price cuts, and January 18 becomes the US stablecoin date to plan around.
 
 - [EU AI Act: AI-Generated Content Must Be Marked From December](https://lowob.com/news/eu-ai-act-ai-content-marking-dec-2026/): From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply.
 - [Model Retirements Hit Between Nov 30 and Jan 22: OpenAI, Anthropic and Inception](https://lowob.com/news/ai-model-retirements-nov-2026-jan-2027/): OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception's API stops Dec 28.

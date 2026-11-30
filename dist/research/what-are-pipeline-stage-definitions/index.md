@@ -30,7 +30,7 @@ HubSpot's documentation shows how CRMs build this in. Its default pipeline runs 
 
 ### The forecast is built on them
 
-A weighted forecast is the sum of deal values times stage probabilities. If one seller moves deals to "Proposal" after a friendly call and another waits for a written request, the same stage carries two different realities and the same probability. Gartner's 2020 research found only 45% of sales leaders and sellers had high confidence in their forecasting accuracy, and only 47% believed their organisation had high-quality data. The 2021 Forrester Consulting study for Clari, a survey of 327 US revenue operations decision-makers, found 55% missed their quarterly forecast by more than 10%, and only 18% landed within 5%.
+A weighted forecast is the sum of deal values times stage probabilities. If one seller moves deals to "Proposal" after a friendly call and another waits for a written request, the same stage carries two different realities and the same probability. Gartner's 2020 research found only 45% of sales leaders and sellers had high confidence in their forecasting accuracy, and only 47% believed their organization had high-quality data. The 2021 Forrester Consulting study for Clari, a survey of 327 US revenue operations decision-makers, found 55% missed their quarterly forecast by more than 10%, and only 18% landed within 5%.
 
 ### Stage and forecast category are different things
 
@@ -38,7 +38,7 @@ Some CRMs separate the stage from a forecast category. Microsoft Dynamics 365 Sa
 
 ### AI reads stage as fact
 
-AI forecasting tools and pipeline agents treat the stage field as data. In **lowob**'s model, stage is one of the eight store fields the brain needs. If the definition is loose, the model learns the habits of individual sellers, not the behaviour of buyers. Tight definitions are the precondition for any agent that flags at-risk deals or drafts next steps.
+AI forecasting tools and pipeline agents treat the stage field as data. In **lowob**'s model, stage is one of the eight store fields the brain needs. If the definition is loose, the model learns the habits of individual sellers, not the behavior of buyers. Tight definitions are the precondition for any agent that flags at-risk deals or drafts next steps.
 
 ## How to write a set in a week
 

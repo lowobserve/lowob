@@ -27,14 +27,14 @@ Residency is not the same as zero data retention, which is about whether data is
 
 ## What vendors offer in 2026
 
-Offerings differ in what they localise and who can use them.
+Offerings differ in what they localize and who can use them.
 
 | Provider | What is offered | Notes |
 | --- | --- | --- |
 | OpenAI ChatGPT Enterprise and Edu | Conversations, files, custom GPTs and image outputs stored at rest in the selected region | New workspaces; announcement covers storage, not inference location |
 | OpenAI API | Region-specific projects with in-region request handling | For enterprise customers approved for advanced data controls |
 | Anthropic Claude API | Inference geo "us" or "global"; workspace geo for storage | Only "us" storage available; US inference at 1.1 times standard price |
-| Microsoft cloud services | EU Data Boundary for customer data, pseudonymised personal data and support data | Core services in EU and EFTA; limited global security transfers |
+| Microsoft cloud services | EU Data Boundary for customer data, pseudonymized personal data and support data | Core services in EU and EFTA; limited global security transfers |
 
 Two points are easy to miss. First, residency usually applies to new workspaces or projects, so an existing account may need migrating. Second, features differ: on Anthropic's API, for example, older models do not support the inference geography setting and return an error if it is set.
 

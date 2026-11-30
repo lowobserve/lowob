@@ -31,7 +31,7 @@ A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) store
 
 The line is blurrier than it looks. dbt's own documentation says MetricFlow works through YAML files "where a semantic graph links language to data," and calls entities the "edges between semantic models." A semantic layer is a small graph of tables and joins.
 
-The Sequeda, Allemang and Jacob benchmark shows the overlap from the other side. Its knowledge graph was "a contextual layer incorporating an ontology and mappings" over an insurance company's SQL database. The data stayed in the database. What the graph added was explicit meaning: what a policy is, how a claim relates to it. That is the job a semantic layer does, written in graph form. GPT-4 accuracy rose from 16% to 54%. The authors work at data.world, a data-catalogue vendor, so treat it as one domain and one vendor's test. The lesson is that explicit meaning beats raw tables, whichever format holds it.
+The Sequeda, Allemang and Jacob benchmark shows the overlap from the other side. Its knowledge graph was "a contextual layer incorporating an ontology and mappings" over an insurance company's SQL database. The data stayed in the database. What the graph added was explicit meaning: what a policy is, how a claim relates to it. That is the job a semantic layer does, written in graph form. GPT-4 accuracy rose from 16% to 54%. The authors work at data.world, a data-catalog vendor, so treat it as one domain and one vendor's test. The lesson is that explicit meaning beats raw tables, whichever format holds it.
 
 The real difference is the kind of question each one is built for.
 

@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: At around fifty people, teams form and vocabularies drift, and AI tools amplify the confusion. The decision record's job becomes meaning: a short glossary with owners, written decision rights, a conflicts list, and one company-owned place where records live, which every new AI tool must write to.
 
-At around fifty people, teams form and vocabularies drift. Sales, product and finance use the same words for different things, and AI tools amplify the confusion. The enterprise brain's job becomes meaning: shared definitions, clear decision rights, and one place where records live. Large organisations eventually build semantic layers and ontologies for this. A fifty-person company does not need either. It needs the lightweight version.
+At around fifty people, teams form and vocabularies drift. Sales, product and finance use the same words for different things, and AI tools amplify the confusion. The enterprise brain's job becomes meaning: shared definitions, clear decision rights, and one place where records live. Large organizations eventually build semantic layers and ontologies for this. A fifty-person company does not need either. It needs the lightweight version.
 
 This is the third rung of [*The scale ladder*](https://lowob.com/research/the-scale-ladder/). The previous rung, [*Ten people: the first stranger*](https://lowob.com/research/ten-people-the-first-stranger/), was about newcomers who cannot see why anything is done. At fifty, the newcomers have formed teams, and the teams have started to speak different dialects.
 
@@ -40,7 +40,7 @@ The glossary is the lightweight version of what larger firms build as a semantic
 
 The second thing that breaks at fifty is knowing who decides what. Write it down for the recurring decision classes: discount approvals, hiring, roadmap priorities, vendor choices, exceptions to policy. One line each: who decides, who must be consulted, who is informed.
 
-It sounds bureaucratic. It removes more friction than almost anything else at this size. Paul Rogers and Marcia Blenko of Bain, writing in *Harvard Business Review* in 2006, reported that a survey of more than 350 global organisations found only about 15% practised effective decision making, and traced much of the problem to unclear roles. Their RAPID framework names five: recommend, agree, perform, input and decide, with a single person holding the "D". A fifty-person firm does not need the full framework. It needs the one line per class that says who holds the D.
+It sounds bureaucratic. It removes more friction than almost anything else at this size. Paul Rogers and Marcia Blenko of Bain, writing in *Harvard Business Review* in 2006, reported that a survey of more than 350 global organizations found only about 15% practised effective decision making, and traced much of the problem to unclear roles. Their RAPID framework names five: recommend, agree, perform, input and decide, with a single person holding the "D". A fifty-person firm does not need the full framework. It needs the one line per class that says who holds the D.
 
 | Decision class | Decides | Consulted | Informed |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Each resolved conflict becomes a ledger entry: what the two records said, which 
 
 ## The tool sprawl problem
 
-Fifty people is when every team adopts its own AI tools: a meeting assistant here, a writing tool there, a research agent somewhere else. Each keeps its own memory. The organisation's reasoning fragments across half a dozen products, none of which talk to each other and none of which the company controls.
+Fifty people is when every team adopts its own AI tools: a meeting assistant here, a writing tool there, a research agent somewhere else. Each keeps its own memory. The organization's reasoning fragments across half a dozen products, none of which talk to each other and none of which the company controls.
 
 The evidence says this happens whether or not leadership chooses tools. Microsoft and LinkedIn's 2024 Work Trend Index, a survey of 31,000 people in 31 countries, found 78% of AI users were bringing their own AI tools to work. Our explainer [*What is shadow AI?*](https://lowob.com/research/what-is-shadow-ai/) covers the risks that follow.
 

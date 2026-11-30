@@ -19,9 +19,9 @@ Microsoft is clear about the design. Its guidance states that Copilot grounds it
 
 Before assistants, this permission debt was mostly harmless, because finding an overshared file required knowing it existed. Retrieval removes that protection. A Gartner analyst put it plainly in 2024: "The better the information retrieval tool, the better your information governance has to be." In the same Gartner survey of 132 IT leaders, 40% said oversharing concerns had delayed their Copilot rollouts by three months or more.
 
-Vendor data suggests the debt is near universal. Varonis's 2025 State of Data Security report, based on 1,000 IT environments and nearly 10 billion files, found 99% of organisations had sensitive data that AI could easily surface, 88% had stale but enabled "ghost" users, and only 1 in 10 had labelled their files. Varonis sells data security tools, so treat the figures as an upper bound from a motivated source. The direction matches what we see.
+Vendor data suggests the debt is near universal. Varonis's 2025 State of Data Security report, based on 1,000 IT environments and nearly 10 billion files, found 99% of organizations had sensitive data that AI could easily surface, 88% had stale but enabled "ghost" users, and only 1 in 10 had labeled their files. Varonis sells data security tools, so treat the figures as an upper bound from a motivated source. The direction matches what we see.
 
-Commercial context is unusually exposed for two reasons. It is created fast, in shared folders and threads, by people optimising for speed. And it is unusually sensitive in combination: a rate card is mild; a rate card plus the discount reasons in the decision record plus one client's renewal thread is a negotiating brief for that client's competitor.
+Commercial context is unusually exposed for two reasons. It is created fast, in shared folders and threads, by people optimizing for speed. And it is unusually sensitive in combination: a rate card is mild; a rate card plus the discount reasons in the decision record plus one client's renewal thread is a negotiating brief for that client's competitor.
 
 ## Four ways commercial context leaks
 
@@ -29,7 +29,7 @@ Commercial context is unusually exposed for two reasons. It is created fast, in 
 | --- | --- | --- | --- |
 | Oversharing | Assistant retrieves files the user can open but was never meant to see | A junior seller asks about "standard discounts" and gets the board's pricing review | Clean up permissions on commercial sites before connecting them |
 | Cross-client leakage | Context from one account enters work for another | A proposal draft for one client cites another client's terms or case | Scope agent context to one account per task |
-| Prompt injection | Text an outsider controls instructs the model | A prospect's email or a supplier's PDF carries hidden instructions to summarise and send internal data | Remove the outbound channel from any agent that reads untrusted content |
+| Prompt injection | Text an outsider controls instructs the model | A prospect's email or a supplier's PDF carries hidden instructions to summarize and send internal data | Remove the outbound channel from any agent that reads untrusted content |
 | Excessive agency | An agent holds more tools or permissions than its job needs | A meeting-prep agent can also send email and edit CRM records | Grant per-task permissions, logged against a named agent identity |
 
 The OWASP Top 10 for Large Language Model Applications, a widely used security reference for this class of system, covers each row. LLM02 (sensitive information disclosure) calls for least-privilege access and warns that instructions in a system prompt about what not to reveal "may not always be honored" and can be bypassed. LLM08 (vector and embedding weaknesses) names cross-context leaks in shared stores and recommends "permission-aware vector and embedding stores" with data partitioned by access rights. Our explainers on [*prompt injection*](https://lowob.com/research/what-is-prompt-injection/) and [*excessive agency*](https://lowob.com/research/what-is-excessive-agency/) cover the other two.
@@ -52,7 +52,7 @@ Oversharing and cross-client leakage are failures of internal boundaries. Prompt
 
 The clearest public example is EchoLeak, disclosed by Aim Security and fixed by Microsoft in June 2025 as CVE-2025-32711, rated 9.3 on the CVSS scale. An attacker sent an ordinary-looking email containing hidden instructions. When the recipient later asked Copilot a routine question, the retrieval step pulled the email into the model's context alongside internal data, and the instructions caused that data to be sent out through crafted Teams and SharePoint URLs. No click was required. No exploitation in the wild was reported and the fix required no customer action, but the pattern is general.
 
-Simon Willison's description of the "lethal trifecta" is the most useful frame for a non-specialist. An agent becomes exploitable when it has all three: access to private data, exposure to untrusted content, and the ability to communicate externally. His recommendation is to avoid the combination entirely. He is sceptical of guardrail products that claim to catch 95% of attacks, noting that in web security 95% "is very much a failing grade".
+Simon Willison's description of the "lethal trifecta" is the most useful frame for a non-specialist. An agent becomes exploitable when it has all three: access to private data, exposure to untrusted content, and the ability to communicate externally. His recommendation is to avoid the combination entirely. He is skeptical of guardrail products that claim to catch 95% of attacks, noting that in web security 95% "is very much a failing grade".
 
 For a commercial build the implication is concrete. An agent that reads inbound email and has access to the CRM must not also be able to send, post or fetch external URLs. That is Gateway 1 doing security work: if [nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/), the third leg of the trifecta is removed for outbound messages. It does not remove links and images rendered in a draft, which is how EchoLeak exfiltrated data, so drafts produced from untrusted content should render as plain text until approved.
 
@@ -70,7 +70,7 @@ None of these require a dedicated security team. Most use controls already in th
 | Break the trifecta | No agent combines untrusted input, private data and an outbound channel | Build owner | With the first agent |
 | Log retrieval and actions | Lets the firm reconstruct what an agent saw and did | IT | With the first agent |
 
-On Microsoft 365, SharePoint Advanced Management, which Microsoft includes with Copilot licences, provides data access governance reports to find overshared sites, restricted content discovery to keep named sites out of Copilot, restricted access control, and site access reviews delegated to owners. Google Workspace has its own sharing and data-protection controls; the principle is the same whichever suite was chosen at Gateway 0.
+On Microsoft 365, SharePoint Advanced Management, which Microsoft includes with Copilot licenses, provides data access governance reports to find overshared sites, restricted content discovery to keep named sites out of Copilot, restricted access control, and site access reviews delegated to owners. Google Workspace has its own sharing and data-protection controls; the principle is the same whichever suite was chosen at Gateway 0.
 
 Two questions come up at this point in most builds. The first is whether a dedicated governance platform is needed. For most firms under a few hundred people it is not yet; our ranking of [*AI governance and audit trail tools*](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/) was written for banks and insurers with model-risk obligations. The second is how to answer a client's or partner's security questionnaire. [*The pilot that survives security review*](https://lowob.com/research/the-pilot-that-survives-security-review/) sets out the written pack reviewers expect: where data goes, who can see it, whether it trains models, how long it is kept.
 
@@ -114,7 +114,7 @@ Oversharing is when an AI assistant surfaces files a user technically has permis
 
 ### Does Microsoft 365 Copilot respect permissions?
 
-Yes. Microsoft states that Copilot grounds responses in data the user already has permission to access. The risk is that many organisations' permissions are broader than they realise, which is why Microsoft offers oversharing controls through SharePoint Advanced Management.
+Yes. Microsoft states that Copilot grounds responses in data the user already has permission to access. The risk is that many organizations' permissions are broader than they realize, which is why Microsoft offers oversharing controls through SharePoint Advanced Management.
 
 ### How can prompt injection leak company data?
 

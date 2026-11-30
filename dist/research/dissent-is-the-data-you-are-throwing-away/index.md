@@ -7,19 +7,19 @@ Function: Strategy
 
 > Summary: When a committee decides, the minority view is smoothed out of the record, and group research shows discussion tends to bury information only some members hold. Capture independent views before discussion in one attributed line with a probability, review them against outcomes, and protect dissenters.
 
-When a committee decides, the minority view is smoothed out of the record. Over time, recorded dissent is often the most predictive signal an organisation has, and it costs one line to keep. Four decades of group research explain why it disappears: discussion favours what everyone already knows, members follow the most senior voice, and role-played objections carry less weight than real ones. Capture views before discussion, attribute them, attach a probability, and check them against outcomes.
+When a committee decides, the minority view is smoothed out of the record. Over time, recorded dissent is often the most predictive signal an organization has, and it costs one line to keep. Four decades of group research explain why it disappears: discussion favors what everyone already knows, members follow the most senior voice, and role-played objections carry less weight than real ones. Capture views before discussion, attribute them, attach a probability, and check them against outcomes.
 
 Decision records usually store the result of a discussion: approved, with conditions. Minutes record consensus because that is what minutes are for. The analyst who argued against it, and the specific risk they named, disappears into the memory of the people who were in the room.
 
 That is a loss twice over.
 
-First, the dissent is frequently where the real falsifier lives. The person who disagreed was usually pointing at the risk that, if anything, would later materialise. When it does, the organisation discovers it was warned only if someone remembers.
+First, the dissent is frequently where the real falsifier lives. The person who disagreed was usually pointing at the risk that, if anything, would later materialise. When it does, the organization discovers it was warned only if someone remembers.
 
 Second, dissent histories are the clearest view you will ever get of who reads a class of situation well. Agreement tells you little about individual judgment. Disagreement that turns out right tells you a lot.
 
 ## Why groups lose the minority view
 
-The mechanism is well studied. Garold Stasser and William Titus gave members of small groups different information about candidates, arranged so that the best candidate only became visible if members pooled what they privately knew. Their 1985 paper in the *Journal of Personality and Social Psychology* found groups discussed the information they already shared, usually chose the candidate a plurality favoured at the start, and that discussion "tended to perpetuate, not to correct" the distorted picture. Unshared information that argued against the winner was rarely raised. This design became known as the hidden profile, and it describes most committees: the member with the inconvenient fact is the one least likely to be heard.
+The mechanism is well studied. Garold Stasser and William Titus gave members of small groups different information about candidates, arranged so that the best candidate only became visible if members pooled what they privately knew. Their 1985 paper in the *Journal of Personality and Social Psychology* found groups discussed the information they already shared, usually chose the candidate a plurality favored at the start, and that discussion "tended to perpetuate, not to correct" the distorted picture. Unshared information that argued against the winner was rarely raised. This design became known as the hidden profile, and it describes most committees: the member with the inconvenient fact is the one least likely to be heard.
 
 Seniority makes it worse. In *Wiser*, Cass Sunstein and Reid Hastie describe groups acting as herds behind their "most senior, most talkative, most authoritative members", and members self-censoring information only they possess. Their advice to leaders is to consider "remaining silent, holding their cards close to their chest" to lower the reputational cost of speaking up.
 
@@ -27,7 +27,7 @@ Daniel Kahneman, Olivier Sibony and Cass Sunstein reach the same conclusion from
 
 | What happens in the room | Research finding | What it does to the record |
 | --- | --- | --- |
-| Discussion centres on shared facts | Stasser and Titus, 1985 | The fact only the dissenter held never reaches the minutes |
+| Discussion centers on shared facts | Stasser and Titus, 1985 | The fact only the dissenter held never reaches the minutes |
 | Members follow the senior voice | Sunstein and Hastie, 2015 | Views captured after discussion are already diluted |
 | Independent judgments converge | Kahneman, Sibony and Sunstein, 2021 | The aggregate looks like agreement, not evidence |
 | Dissent feels risky | Edmondson, 1999 | People stop recording it, or stop holding it |
@@ -55,11 +55,11 @@ At the falsifier check date, review the dissent alongside the outcome. Was the m
 | Owner | The person who held the view | Building each person's record by decision class |
 | Check date | The decision's falsifier date | Triggering the review |
 
-Over several cycles, track each person's dissent hit rate by decision class. After a while you can weight a dissent from someone with a strong record in that class differently from one without. That is the closest thing to institutional wisdom a system can hold: not a rule, but a memory of whose doubts deserve attention. These fields sit naturally in a [decision record](https://lowob.com/research/what-is-a-decision-record/), and they are the same discipline a [win-loss programme](https://lowob.com/research/win-loss-programmes/) applies to deals: compare what people believed with what happened.
+Over several cycles, track each person's dissent hit rate by decision class. After a while you can weight a dissent from someone with a strong record in that class differently from one without. That is the closest thing to institutional wisdom a system can hold: not a rule, but a memory of whose doubts deserve attention. These fields sit naturally in a [decision record](https://lowob.com/research/what-is-a-decision-record/), and they are the same discipline a [win-loss program](https://lowob.com/research/win-loss-programmes/) applies to deals: compare what people believed with what happened.
 
 ## Protecting dissenters
 
-A visible record of who predicted what can feel like exposure, and in some cultures it will suppress candour rather than encourage it. Amy Edmondson's 1999 study of 51 work teams in a manufacturing company defined team psychological safety as "a shared belief held by members of a team that the team is safe for interpersonal risk taking", and found it associated with learning behaviour, which in turn related to performance. A dissent record that punishes the people who disagree will destroy the very behaviour it is trying to capture.
+A visible record of who predicted what can feel like exposure, and in some cultures it will suppress candour rather than encourage it. Amy Edmondson's 1999 study of 51 work teams in a manufacturing company defined team psychological safety as "a shared belief held by members of a team that the team is safe for interpersonal risk taking", and found it associated with learning behavior, which in turn related to performance. A dissent record that punishes the people who disagree will destroy the very behavior it is trying to capture.
 
 So decide deliberately who can see dissent: the panel, the function head, or only the review gate. Do not use dissent records in performance evaluation in the first year. Show people their own hit rate privately before anyone else sees it. The aim is to make disagreement safer, not riskier.
 
@@ -104,7 +104,7 @@ An experimental setup in which the best option only becomes clear if members poo
 ## Related research
 
 - [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/)
-- [Running a Win-Loss Programme](https://lowob.com/research/win-loss-programmes/)
+- [Running a Win-Loss Program](https://lowob.com/research/win-loss-programmes/)
 - [Calibration Is the Honest Learning Signal](https://lowob.com/research/calibration-is-the-honest-learning-signal/)
 - [The Field That Makes a Record a Judgment](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/)
 - [The Build Order for Retail, DTC and Luxury](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/)

@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-11-13 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: AI literacy is the skills and understanding people need to use AI systems in an informed way and to recognise their risks. Article 4 of the EU AI Act makes it a duty for providers and deployers. Regulation (EU) 2026/1744 kept the duty but changed it from ensuring a sufficient level to taking measures that support it, with no set level guaranteed for any individual.
+> Summary: AI literacy is the skills and understanding people need to use AI systems in an informed way and to recognize their risks. Article 4 of the EU AI Act makes it a duty for providers and deployers. Regulation (EU) 2026/1744 kept the duty but changed it from ensuring a sufficient level to taking measures that support it, with no set level guaranteed for any individual.
 
 AI literacy is the skills, knowledge and understanding that let people use AI systems in an informed way and see their opportunities, risks and possible harms. Article 4 of the EU AI Act requires providers and deployers to take measures that support AI literacy among their staff and others using AI on their behalf. Since the Digital Omnibus amendment took effect on 27 July 2026, the duty is one of effort: no specific level has to be guaranteed for any individual.
 
@@ -35,15 +35,15 @@ This is our reading of the published text and guidance. It is not legal advice, 
 
 The Commission's AI literacy Q&A, updated on 20 October 2026 to reflect the amendment, is the most practical guidance.
 
-- **Who is covered.** Staff, and other persons operating or using AI on the organisation's behalf, such as contractors and service providers.
-- **No certificate.** Organisations can keep an internal record of training and other guidance initiatives instead.
+- **Who is covered.** Staff, and other persons operating or using AI on the organization's behalf, such as contractors and service providers.
+- **No certificate.** Organizations can keep an internal record of training and other guidance initiatives instead.
 - **No fixed format.** The approach depends on context and the risk of the systems in use. Relying only on a vendor's instructions for use is often ineffective, the Q&A says.
-- **Suggested minimum content.** A general understanding of AI in the organisation, the organisation's role as provider or deployer, the risks of the systems in use, and actions tailored to staff knowledge and context, including legal and ethical aspects.
+- **Suggested minimum content.** A general understanding of AI in the organization, the organization's role as provider or deployer, the risks of the systems in use, and actions tailored to staff knowledge and context, including legal and ethical aspects.
 - **Enforcement.** National market surveillance authorities supervise from 2 August 2026 and may impose proportionate penalties.
 
-## A proportionate programme for a commercial team
+## A proportionate program for a commercial team
 
-For a firm of 20 to 500 people, literacy is easiest to organise by role and by autonomy level. The table is illustrative; adjust it to the tools in your inventory.
+For a firm of 20 to 500 people, literacy is easiest to organize by role and by autonomy level. The table is illustrative; adjust it to the tools in your inventory.
 
 | Role | What they need to know | Evidence to keep |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ No. The Commission proposed shifting it to public authorities, but the final tex
 
 ### Do employees need an AI literacy certificate?
 
-No. The Commission says no certificate is needed; organisations can keep an internal record of training and guidance.
+No. The Commission says no certificate is needed; organizations can keep an internal record of training and guidance.
 
 ### When is AI literacy enforced?
 

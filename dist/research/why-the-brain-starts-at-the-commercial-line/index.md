@@ -32,7 +32,7 @@ We have published a test for where a decision layer starts to earn its keep. Jud
 | Approve a discount beyond standard | Weekly | Yes | One sales cycle | Finance and sales |
 | Set or shift campaign spend | Monthly | Mostly | A quarter | Budget holder |
 | Record why a deal was lost | Weekly | Yes | Already known | Head of sales |
-| Prioritise accounts for the quarter | Quarterly | Mostly | A quarter | Revenue leader |
+| Prioritize accounts for the quarter | Quarterly | Mostly | A quarter | Revenue leader |
 
 Almost every row passes on all four counts. Now run a typical knowledge-base decision through the same test: "which version of the methodology document is canonical" happens rarely, varies each time, has no clear outcome and no budget holder defending it. It is a worthwhile decision, but it belongs in a disciplined record people read, not in a system expected to learn.
 
@@ -60,7 +60,7 @@ The argument has limits, and we would rather name them than leave a reader to fi
 
 **Regulated firms.** In banking, insurance and healthcare, the first decisions that must be defended are often compliance decisions. A supervisor may ask the firm to reconstruct why a pricing exception was granted or a client communication sent. There, the decision record and audit trail come before any commercial agent. The order bends but the logic holds: start where decisions are defended.
 
-**Long enterprise sales cycles.** If a deal takes eighteen months, the "quickly graded" test fails. The workaround is leading indicators (meetings held, stage progression, stakeholder coverage) chosen with care, because a system optimises whatever proxy it is given.
+**Long enterprise sales cycles.** If a deal takes eighteen months, the "quickly graded" test fails. The workaround is leading indicators (meetings held, stage progression, stakeholder coverage) chosen with care, because a system optimizes whatever proxy it is given.
 
 **Service-led firms.** Where the client relationship lives in delivery rather than in sales, the commercial line may run through account management and renewals. Start there; the reasoning is the same.
 

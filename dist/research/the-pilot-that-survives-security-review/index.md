@@ -31,7 +31,7 @@ The external evidence lines up with that list. Gartner's 2024 prediction on aban
 
 Narrow scope makes the security review smaller, the success test clearer and the owner easier to find. It also makes the result believable. A win on one ticket type is a reference. A vague win on "support" is a slide.
 
-Ask for real data in week one. A sanitised sample proves the demo, not the product. If real data access takes eight weeks, that is the pilot's real timeline. Better to know now than to discover it in week six.
+Ask for real data in week one. A sanitized sample proves the demo, not the product. If real data access takes eight weeks, that is the pilot's real timeline. Better to know now than to discover it in week six.
 
 ## Write the success test before you start
 

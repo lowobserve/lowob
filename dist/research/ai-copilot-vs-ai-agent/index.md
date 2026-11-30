@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-08 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: A copilot assists a person inside their work: it answers, drafts and summarises, and the person decides every step. An agent pursues a goal in a loop, chooses its next step and acts through tools within limits. The difference is a position on the autonomy dial, and most commercial teams should start with copilots and boring, supervised agents.
+> Summary: A copilot assists a person inside their work: it answers, drafts and summarizes, and the person decides every step. An agent pursues a goal in a loop, chooses its next step and acts through tools within limits. The difference is a position on the autonomy dial, and most commercial teams should start with copilots and boring, supervised agents.
 
-An AI copilot assists a person who stays in control of every step: it answers questions, drafts text and summarises, and the person decides what happens next. An AI agent is given a goal and works toward it in a loop, choosing its own next step and acting through tools within set limits. The practical difference is how far up the autonomy dial the system sits, and who is accountable when it acts.
+An AI copilot assists a person who stays in control of every step: it answers questions, drafts text and summarizes, and the person decides what happens next. An AI agent is given a goal and works toward it in a loop, choosing its own next step and acting through tools within set limits. The practical difference is how far up the autonomy dial the system sits, and who is accountable when it acts.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -29,7 +29,7 @@ An agent has a goal and a loop. Anthropic's widely cited guide, *Building effect
 
 ## Why the difference matters for a commercial team
 
-The labels are blurred in the market. Gartner calls the practice "agent washing": rebranding assistants, robotic process automation and chatbots as agentic without substantial agentic capability. It also expects more than 40% of agentic AI projects to be cancelled by the end of 2027, because of rising costs, unclear business value or inadequate risk controls.
+The labels are blurred in the market. Gartner calls the practice "agent washing": rebranding assistants, robotic process automation and chatbots as agentic without substantial agentic capability. It also expects more than 40% of agentic AI projects to be canceled by the end of 2027, because of rising costs, unclear business value or inadequate risk controls.
 
 The distinction decides three things. First, the risk. A copilot can give a wrong answer, which a person may catch. An agent can take a wrong action, such as updating a CRM record or sending an email, before anyone looks. Second, the controls. Anthropic recommends extensive testing in sandboxed environments, appropriate guardrails, human checkpoints and stopping conditions such as a maximum number of iterations. Third, the price. Copilots are usually sold per seat; agents are increasingly billed on usage or outcomes.
 

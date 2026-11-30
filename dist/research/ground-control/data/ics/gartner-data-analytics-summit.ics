@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:gartner-data-analytics-summit@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:Gartner Data & Analytics Summit
+URL:https://lowob.com/research/ground-control/events/#gartner-data-analytics-summit
+DESCRIPTION:Gaylord Palms\, Orlando
+END:VEVENT
+END:VCALENDAR

@@ -26,13 +26,13 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 | Task | Autonomy | Reliability today | Main risk | Control |
 | --- | --- | --- | --- | --- |
 | Research an account before a meeting | 1 Draft | High | Stale or wrong facts in the brief | Sources attached; current-or-superseded marking |
-| Summarise a sales call and extract next steps | 3 Act and report | High | Missed commitment or misheard figure | Recording consent; owner reviews within 48 hours |
+| Summarize a sales call and extract next steps | 3 Act and report | High | Missed commitment or misheard figure | Recording consent; owner reviews within 48 hours |
 | Draft a follow-up email after a meeting | 1 Draft | High | Wrong figure or tone sent to a client | Queue to account owner; nothing sends |
 | Update deal stage from email and calendar evidence | 2 Act with approval | Medium | Forecast distorted by wrong stage | Suggested change accepted by owner |
 | Flag stale opportunities | 3 Act and report | High | Noise if definitions are loose | Agreed stale rule (for example 30 days) |
 | Tag lead source from a fixed list | 3 Act and report | High | Misattributed channel spend | Fixed list; weekly spot-check |
 | Qualify an inbound lead | 2 Act with approval | Medium | Good leads dropped | Owner approves drops; record the reason |
-| Prioritise accounts for the quarter | 1 Draft | Medium | Bias toward accounts with more data | Leadership decides; record the reasoning |
+| Prioritize accounts for the quarter | 1 Draft | Medium | Bias toward accounts with more data | Leadership decides; record the reasoning |
 | Draft a proposal from approved templates | 1 Draft | Medium | Unapproved claims or terms | Template library; proposal approver |
 | Price a proposal | 1 Draft | Low | Margin loss; inconsistent pricing | Pricing rules; finance approval for exceptions |
 | Approve a discount | 0 Answer | Low | Commits money without accountability | Human decision with recorded reason |
@@ -57,9 +57,9 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 | Draft long-form research | 1 Draft | Medium | Invented sources or statistics | Every figure opened and cited by a person |
 | Score leads | 3 Act and report | Medium | Scores that encode old bias | Quarterly calibration against outcomes |
 | Produce a monthly marketing report | 3 Act and report | High | Activity reported as impact | Report against agreed outcome measures |
-| Personalise website content | 2 Act with approval | Medium | Wrong message to the wrong audience | Approved variants only |
+| Personalize website content | 2 Act with approval | Medium | Wrong message to the wrong audience | Approved variants only |
 | Reply to community questions | 1 Draft | Medium | Wrong or market-moving statements | Named communications owner approves |
-| Translate and localise approved content | 2 Act with approval | Medium | Mistranslated claims in regulated markets | Native reviewer for regulated content |
+| Translate and localize approved content | 2 Act with approval | Medium | Mistranslated claims in regulated markets | Native reviewer for regulated content |
 
 ## Partners and distribution
 
@@ -82,7 +82,7 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 | Prepare a renewal brief from usage and delivery data | 1 Draft | High | Missing a known issue | Account owner review |
 | Flag at-risk accounts | 3 Act and report | Medium | False alarms or missed churn | Health score calibrated against outcomes |
 | Draft a renewal or expansion proposal | 1 Draft | Medium | Wrong pricing or terms | Proposal approver |
-| Summarise support tickets for an account | 3 Act and report | High | Misread sentiment | Linked to source tickets |
+| Summarize support tickets for an account | 3 Act and report | High | Misread sentiment | Linked to source tickets |
 | Answer routine customer questions | 2 Act with approval | Medium | Wrong answer stated as fact | Approved knowledge base; escalation path |
 | Resolve support cases end to end | 3 Act and report | Medium | Incorrect resolution | Outcome-priced tools allow measurement; sampling |
 | Remind advisers of client moments (clienteling) | 3 Act and report | High | Relationship feels automated | Adviser writes every client message |
@@ -112,7 +112,7 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 
 Three things make a task safe to delegate further: it is internal, it is checkable within minutes, and it is reversible. Research, summaries, tagging and record hygiene meet all three, which is why they cluster at level 3 and at High reliability. Three things hold a task back: it reaches a client or the public, it commits money or terms, or it reads untrusted content while holding permissions. Outbound, pricing, discounts, public posts and access changes all fall here.
 
-The evidence on adoption supports this pattern. Zapier's 2026 survey of enterprise leaders found most production agents still need a person to finish the job, and Gartner expects over 40% of agentic projects to be cancelled by 2027, citing costs, unclear value and weak risk controls. Our earlier piece [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) sets out how to choose from the left-hand side of this directory first.
+The evidence on adoption supports this pattern. Zapier's 2026 survey of enterprise leaders found most production agents still need a person to finish the job, and Gartner expects over 40% of agentic projects to be canceled by 2027, citing costs, unclear value and weak risk controls. Our earlier piece [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) sets out how to choose from the left-hand side of this directory first.
 
 Illustrative example: using the directory to scope a pilot
 

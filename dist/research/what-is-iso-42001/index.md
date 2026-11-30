@@ -7,18 +7,18 @@ Function: Strategy
 
 > Summary: ISO/IEC 42001, published in December 2023, sets requirements for an AI management system and can be certified by an accredited body. It follows the familiar ISO clause structure and adds 38 reference controls in Annex A. A companion standard for certification bodies, ISO/IEC 42006, followed in July 2025, and UKAS accredited its first certifier in January 2026.
 
-ISO/IEC 42001 is the international standard that specifies requirements for an AI management system: the policies, roles, risk processes and records through which an organisation governs the AI it builds or uses. Unlike the NIST AI RMF, it can be certified by an accredited third party. For a mid-size company it matters most when enterprise buyers start asking for proof that AI is governed, in the way they already ask for ISO 27001 or SOC 2.
+ISO/IEC 42001 is the international standard that specifies requirements for an AI management system: the policies, roles, risk processes and records through which an organization governs the AI it builds or uses. Unlike the NIST AI RMF, it can be certified by an accredited third party. For a mid-size company it matters most when enterprise buyers start asking for proof that AI is governed, in the way they already ask for ISO 27001 or SOC 2.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 ## What ISO/IEC 42001 means
 
-A management system standard does not tell an organisation which AI to use or how to build it. It requires a working system for deciding, checking and improving: a defined scope, an AI policy, assigned responsibilities, a risk and impact assessment process, controls chosen in response, internal audit and management review. The certificate says that system exists and operates, not that any individual AI output is correct.
+A management system standard does not tell an organization which AI to use or how to build it. It requires a working system for deciding, checking and improving: a defined scope, an AI policy, assigned responsibilities, a risk and impact assessment process, controls chosen in response, internal audit and management review. The certificate says that system exists and operates, not that any individual AI output is correct.
 
 | ISO/IEC 42001 is | ISO/IEC 42001 is not |
 | --- | --- |
 | Requirements for an AI management system | A technical test of model accuracy or safety |
-| Certifiable by an accredited body | A legal licence to operate AI |
+| Certifiable by an accredited body | A legal license to operate AI |
 | Applicable to AI users as well as builders | Only for companies that train models |
 | Compatible with ISO 27001 and ISO 9001 | A substitute for EU AI Act compliance |
 
@@ -28,7 +28,7 @@ The body follows the high-level structure shared by ISO management system standa
 
 | Clause | Topic | What an auditor looks for |
 | --- | --- | --- |
-| 4 | Context of the organisation | Scope of the AI management system, interested parties |
+| 4 | Context of the organization | Scope of the AI management system, interested parties |
 | 5 | Leadership | AI policy, roles and authorities |
 | 6 | Planning | AI risk assessment, risk treatment, AI system impact assessment, objectives |
 | 7 | Support | Resources, competence, awareness, documented information |
@@ -36,15 +36,15 @@ The body follows the high-level structure shared by ISO management system standa
 | 9 | Performance evaluation | Monitoring, internal audit, management review |
 | 10 | Improvement | Nonconformities, corrective action, continual improvement |
 
-Annex A lists 38 reference controls in nine sections, and Annex B gives implementation guidance for each. Annex C lists AI-related objectives and risk sources, and Annex D covers use across sectors and integration with other management system standards. As with ISO 27001, an organisation documents which controls apply and why in a statement of applicability.
+Annex A lists 38 reference controls in nine sections, and Annex B gives implementation guidance for each. Annex C lists AI-related objectives and risk sources, and Annex D covers use across sectors and integration with other management system standards. As with ISO 27001, an organization documents which controls apply and why in a statement of applicability.
 
-The AI system impact assessment is the clause that most distinguishes 42001 from a security standard. It asks the organisation to consider consequences for individuals and groups affected by an AI system, not only risks to the organisation itself.
+The AI system impact assessment is the clause that most distinguishes 42001 from a security standard. It asks the organization to consider consequences for individuals and groups affected by an AI system, not only risks to the organization itself.
 
 ## How certification works
 
 Certification is carried out by a certification body accredited by a national accreditation body, such as UKAS in the UK. The infrastructure is still young: ISO/IEC 42006, which sets the extra competence and audit requirements for those bodies, was published in July 2025, and UKAS granted its first 42001 accreditation, to BSI, in January 2026. Buyers should check that a certificate comes from an accredited body, not only from a firm that offers audits.
 
-ISO/IEC 42001 is also the base for the EU's first harmonised AI standard. EN 18286, a quality management system standard for providers of high-risk AI, was published by the Commission on 14 October 2026 and uses the same management system structure, designed to be layered on top of 42001. Orrick notes that conforming to ISO/IEC 42001 alone does not give the presumption of conformity under the EU AI Act; EN 18286 does, for the requirements it covers.
+ISO/IEC 42001 is also the base for the EU's first harmonized AI standard. EN 18286, a quality management system standard for providers of high-risk AI, was published by the Commission on 14 October 2026 and uses the same management system structure, designed to be layered on top of 42001. Orrick notes that conforming to ISO/IEC 42001 alone does not give the presumption of conformity under the EU AI Act; EN 18286 does, for the requirements it covers.
 
 | Stage | What happens | Typical duration (CSA guidance) |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ This is the **lowob** position on governance generally. The standard describes a
 
 ### What is ISO 42001 in simple terms?
 
-An international standard for running an AI management system: policies, roles, risk and impact assessments and reviews that govern how an organisation builds or uses AI.
+An international standard for running an AI management system: policies, roles, risk and impact assessments and reviews that govern how an organization builds or uses AI.
 
 ### Is ISO 42001 certification mandatory?
 
@@ -88,7 +88,7 @@ The audit itself runs in two stages over several weeks to months, after preparat
 
 ## In the news
 
-- 27 October 2026 · Orrick[First harmonised standard published under the EU AI Act](https://lowob.com/news/#2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act)EN 18286 turns parts of the Act into something an auditor can check. Firms working towards ISO 42001 should map the overlap.
+- 27 October 2026 · Orrick[First harmonized standard published under the EU AI Act](https://lowob.com/news/#2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act)EN 18286 turns parts of the Act into something an auditor can check. Firms working towards ISO 42001 should map the overlap.
 
 Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 

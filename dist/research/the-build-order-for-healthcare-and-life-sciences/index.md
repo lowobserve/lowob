@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Healthcare and life sciences is one of two sectors where The Build Order bends. HIPAA's marketing rules, state consumer health data laws, FDA promotional enforcement and Open Payments reporting mean the walls, the review gate and the record must exist before any commercial agent. The first agent works for the review committee, not the field team, and patient data never reaches the commercial build.
 
-Healthcare and life sciences is one of the two sectors where The Build Order bends. Here compliance comes first: privacy and promotional review precede any commercial agent. HIPAA requires written authorisation before protected health information is used for most marketing. Washington's My Health My Data Act requires affirmative consent before consumer health data is even collected. FDA's promotion office sent nearly 100 enforcement letters in a single week in September 2025, against five in each of 2023 and 2024. So the walls, the review gate and the record are built before the first agent, and the first agent works for the review committee rather than the field team. Patient data never reaches the commercial build.
+Healthcare and life sciences is one of the two sectors where The Build Order bends. Here compliance comes first: privacy and promotional review precede any commercial agent. HIPAA requires written authorization before protected health information is used for most marketing. Washington's My Health My Data Act requires affirmative consent before consumer health data is even collected. FDA's promotion office sent nearly 100 enforcement letters in a single week in September 2025, against five in each of 2023 and 2024. So the walls, the review gate and the record are built before the first agent, and the first agent works for the review committee rather than the field team. Patient data never reaches the commercial build.
 
 *Figure: Gateway 0 is three decisions. Nothing gets bought until all three are answered.*
 
@@ -21,9 +21,9 @@ Part 1 listed eight industries and noted that the order holds in most and bends 
 
 The rules that drive this are specific.
 
-**HIPAA's marketing rules.** HHS guidance states that a covered entity generally needs an individual's written authorisation before using or disclosing protected health information for marketing. Communications about treatment, care coordination and the entity's own health-related services are excluded from the definition. But where a third party pays the covered entity to promote its product, the communication is marketing with no exceptions, and the authorisation must state that payment is involved. A covered entity may not sell patient lists without each person's authorisation.
+**HIPAA's marketing rules.** HHS guidance states that a covered entity generally needs an individual's written authorization before using or disclosing protected health information for marketing. Communications about treatment, care coordination and the entity's own health-related services are excluded from the definition. But where a third party pays the covered entity to promote its product, the communication is marketing with no exceptions, and the authorization must state that payment is involved. A covered entity may not sell patient lists without each person's authorization.
 
-**Consumer health data outside HIPAA.** Many digital health firms are not covered entities. The FTC's amended Health Breach Notification Rule, effective since 29 July 2024, clarifies that it reaches many health apps and connected devices, and that a breach includes an unauthorised disclosure, such as sharing health data with third parties in ways that conflict with the company's own promises. Washington's My Health My Data Act, in effect since 31 March 2024, requires affirmative consent before consumer health data is collected or shared and a separate authorisation before it is sold, and it gives consumers a private right of action.
+**Consumer health data outside HIPAA.** Many digital health firms are not covered entities. The FTC's amended Health Breach Notification Rule, effective since 29 July 2024, clarifies that it reaches many health apps and connected devices, and that a breach includes an unauthorized disclosure, such as sharing health data with third parties in ways that conflict with the company's own promises. Washington's My Health My Data Act, in effect since 31 March 2024, requires affirmative consent before consumer health data is collected or shared and a separate authorization before it is sold, and it gives consumers a private right of action.
 
 **Tracking and the website.** HHS guidance on online tracking technologies was partly vacated by a federal court in Texas on 20 June 2024 in *American Hospital Association v. Becerra*, which held that metadata from unauthenticated public web pages is not individually identifiable health information. The court left in place HHS's position that tracking on authenticated pages, such as patient portals, can involve protected health information.
 
@@ -36,7 +36,7 @@ The rules that drive this are specific.
 | What makes it harder | Patient data is regulated wherever it sits, and promotional claims need review before use |
 | Outcome lag | Months for referrals, prescriptions and contracts |
 | Who defends the decision | Privacy officer, MLR committee, compliance, commercial lead |
-| The sector's wall | Patient data from care, portals and patient support programmes; medical information kept apart from sales |
+| The sector's wall | Patient data from care, portals and patient support programs; medical information kept apart from sales |
 | Regulatory pressure | HIPAA, FTC Health Breach Notification Rule, state consumer health data laws, FDA promotion rules, Open Payments |
 
 ## The bent order, stage by stage
@@ -50,7 +50,7 @@ The rules that drive this are specific.
 | Context | CRM, approved materials, claims library and references, field call notes | Free-text call notes that contain patient details |
 | Record | MLR decisions with claim, reference, approver and expiry; transfers of value; marketing communications with their legal basis | A record of approvals with no link to where the material was used |
 | Reasoning | A first agent that checks drafts against approved claims before MLR review | A field-facing agent that paraphrases approved content into unapproved claims |
-| Gateway 2 | Value at stake and outcomes on commercial decisions, using leading indicators chosen with care | Optimising for call volume because prescriptions lag |
+| Gateway 2 | Value at stake and outcomes on commercial decisions, using leading indicators chosen with care | Optimizing for call volume because prescriptions lag |
 | Gateway 3 | The record extends to market access and finance; medical affairs stays separate | Commercial reasoning reaching medical information responses |
 
 **Compliance first means classification first.** Before any assistant is connected, each source is classified: does it contain patient data, and under which regime? A vendor that creates, receives, maintains or transmits protected health information for a covered entity is a business associate and needs a business associate agreement. Many general-purpose assistants are not configured for that by default. The simplest design keeps patient data out of the commercial suite entirely, so the question never arises for the commercial build. *The pilot that survives security review* covers the vendor questions to ask.
@@ -61,7 +61,7 @@ The rules that drive this are specific.
 
 Three walls apply across the sector.
 
-**Patient data and the commercial build.** Clinical records, portal activity and patient lists stay out of the commercial context layer unless a specific authorisation covers the use. In life sciences the same applies to patient support programmes, which often hold names, conditions and insurance details collected to help patients start therapy. Field teams may need to know that a clinic's patients are enrolling. They must never see who.
+**Patient data and the commercial build.** Clinical records, portal activity and patient lists stay out of the commercial context layer unless a specific authorization covers the use. In life sciences the same applies to patient support programs, which often hold names, conditions and insurance details collected to help patients start therapy. Field teams may need to know that a clinic's patients are enrolling. They must never see who.
 
 **Medical information and sales.** Most life sciences firms already separate medical affairs from commercial teams, so that answers to clinicians' scientific questions are not shaped by sales goals. An assistant that reads both a field rep's call notes and the medical information database erases that line, whatever the permissions technically allow. The two context layers should never meet.
 
@@ -69,10 +69,10 @@ Three walls apply across the sector.
 
 | What the commercial context layer can hold | What it must never hold |
 | --- | --- |
-| CRM accounts, clinicians' public professional details, call logs without patient details | Clinical records, portal activity or patient lists without authorisation |
+| CRM accounts, clinicians' public professional details, call logs without patient details | Clinical records, portal activity or patient lists without authorization |
 | Approved materials, the claims library and references | Draft claims that have not passed MLR review |
-| Transfers of value to clinicians, for reporting | Patient support programme data about individuals |
-| Aggregate enrolment or referral counts | Medical information requests and responses |
+| Transfers of value to clinicians, for reporting | Patient support program data about individuals |
+| Aggregate enrollment or referral counts | Medical information requests and responses |
 
 ## Promotional review is the commercial line's gate
 
@@ -90,14 +90,14 @@ Once the walls and the gate exist, the commercial build resumes. The record carr
 
 1. **MLR decisions**: the material, each claim, its reference, the approvers, the approval date and the expiry or withdrawal date.
 2. **Transfers of value**: meals, fees and other payments to clinicians, which manufacturers already report. CMS's Open Payments data published in 2026 covers $14.67bn across 17.07 million records. A record that links each payment to the engagement that caused it makes reporting a by-product rather than a project.
-3. **Marketing communications that use patient data**: for providers and digital health firms, each campaign with its legal basis (authorisation, or an exception such as treatment or care coordination), and the opt-in status of the audience.
+3. **Marketing communications that use patient data**: for providers and digital health firms, each campaign with its legal basis (authorization, or an exception such as treatment or care coordination), and the opt-in status of the audience.
 
-Commercial decisions then follow the pattern in Part 9: which accounts to prioritise, which referral relationships to develop, which contracts to pursue. Outcomes lag by months. Part 2 warned that long cycles fail the "quickly graded" test, and the workaround is leading indicators chosen with care. In this sector, call volume is the wrong one, because a system optimises whatever proxy it is given.
+Commercial decisions then follow the pattern in Part 9: which accounts to prioritize, which referral relationships to develop, which contracts to pursue. Outcomes lag by months. Part 2 warned that long cycles fail the "quickly graded" test, and the workaround is leading indicators chosen with care. In this sector, call volume is the wrong one, because a system optimizes whatever proxy it is given.
 
 Composite example: a specialty pharma firm builds the gate first
 
 Decision
-:   Build the approved claims library and an MLR pre-check agent before giving the field team any assistant; keep the patient support programme and medical information on separate systems with no commercial connector.
+:   Build the approved claims library and an MLR pre-check agent before giving the field team any assistant; keep the patient support program and medical information on separate systems with no commercial connector.
 
 Reason and owner
 :   Review cycle times had doubled as the marketing team began drafting with general-purpose AI. Owned by the head of commercial operations, with the MLR chair and privacy officer as named approvers.
@@ -122,14 +122,14 @@ Gateway card
 - Every source classified for patient data and the regime that applies
 - Business associate agreements in place, or patient data excluded from the commercial suite
 - An approved claims library with references and expiry dates
-- Medical information and patient support programmes on systems with no commercial connector
+- Medical information and patient support programs on systems with no commercial connector
 - A written rule that no agent drafts content for clinicians or patients
 
 ## Common questions
 
 ### Can healthcare marketers use AI with patient data under HIPAA?
 
-Only within HIPAA's rules. Most uses of protected health information for marketing need the patient's written authorisation, and any marketing paid for by a third party needs authorisation that discloses the payment. Any AI vendor handling the data for a covered entity needs a business associate agreement.
+Only within HIPAA's rules. Most uses of protected health information for marketing need the patient's written authorization, and any marketing paid for by a third party needs authorization that discloses the payment. Any AI vendor handling the data for a covered entity needs a business associate agreement.
 
 ### What is MLR review in pharma?
 
@@ -137,7 +137,7 @@ Medical, legal and regulatory review is the process by which promotional materia
 
 ### Does HIPAA apply to health apps?
 
-Often not, but other rules do. The FTC's Health Breach Notification Rule covers many health apps outside HIPAA, and treats unauthorised sharing as a breach. Washington's My Health My Data Act requires affirmative consent before consumer health data is collected or shared.
+Often not, but other rules do. The FTC's Health Breach Notification Rule covers many health apps outside HIPAA, and treats unauthorized sharing as a breach. Washington's My Health My Data Act requires affirmative consent before consumer health data is collected or shared.
 
 ### When will the new HIPAA Security Rule be final?
 

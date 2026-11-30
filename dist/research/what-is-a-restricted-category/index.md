@@ -25,10 +25,10 @@ The conditions are not secret. They are published, and they are more mechanical 
 
 | Platform | Financial services | Crypto | Health |
 | --- | --- | --- | --- |
-| Google Ads | Verification required in some locations, with licences and registration numbers; physical address and fees must be disclosed | Exchanges and software wallets need approval and local registration, such as FCA registration in the UK or MiCA authorisation in the EU; DeFi protocols and ICOs banned | Online pharmacies, prescription drug services and addiction services need certification; prescription opioid ads banned with limited exceptions |
-| Meta | US financial ads must run in a special ad category: fixed age range, no gender targeting, no lookalike audiences | Permission, or one of Meta's accepted regulatory licences, which Meta expanded from three to 27 in December 2021 | Not reviewed here |
+| Google Ads | Verification required in some locations, with licenses and registration numbers; physical address and fees must be disclosed | Exchanges and software wallets need approval and local registration, such as FCA registration in the UK or MiCA authorization in the EU; DeFi protocols and ICOs banned | Online pharmacies, prescription drug services and addiction services need certification; prescription opioid ads banned with limited exceptions |
+| Meta | US financial ads must run in a special ad category: fixed age range, no gender targeting, no lookalike audiences | Permission, or one of Meta's accepted regulatory licenses, which Meta expanded from three to 27 in December 2021 | Not reviewed here |
 | TikTok | Local licensing, disclosures and 18+ targeting in most markets | Prohibited in some markets; permitted with licensing and an application through a sales representative in others | Not reviewed here |
-| Apple App Store | Apps in banking and financial services must be submitted by the legal entity providing the service | Exchanges only in countries where the app holds the licences; ICO and crypto futures apps only from approved financial institutions | Healthcare apps must be submitted by the legal entity providing the service |
+| Apple App Store | Apps in banking and financial services must be submitted by the legal entity providing the service | Exchanges only in countries where the app holds the licenses; ICO and crypto futures apps only from approved financial institutions | Healthcare apps must be submitted by the legal entity providing the service |
 
 *Policies checked on each platform's own pages on 16 November 2026, except where noted.*
 
@@ -46,9 +46,9 @@ Appeals exist, and sometimes succeed. They are slow, opaque and decided by the s
 
 The platform's cost of a wrong approval is high: regulatory action, press coverage, advertiser boycotts. The platform's cost of a wrong refusal is one lost small advertiser. The policy is written accordingly. Companies in reviewed categories are not being judged; they are being sorted, by a system designed to prefer refusing a legitimate business over approving a harmful one.
 
-Regulators reinforce the asymmetry. The UK Financial Conduct Authority reported that in 2024 it had 19,766 promotions by authorised firms amended or withdrawn, interviewed 20 finfluencers under caution and issued 38 alerts against finfluencer social media accounts. A platform that carries an illegal promotion is part of that story. One that refuses a lawful one rarely is.
+Regulators reinforce the asymmetry. The UK Financial Conduct Authority reported that in 2024 it had 19,766 promotions by authorized firms amended or withdrawn, interviewed 20 finfluencers under caution and issued 38 alerts against finfluencer social media accounts. A platform that carries an illegal promotion is part of that story. One that refuses a lawful one rarely is.
 
-Recognising that is useful. It means the rejection is not personal, is not evidence the product is wrong, and is not likely to be overturned by better copy.
+Recognizing that is useful. It means the rejection is not personal, is not evidence the product is wrong, and is not likely to be overturned by better copy.
 
 > Companies in reviewed categories are not being judged. They are being sorted.
 
@@ -58,7 +58,7 @@ A company that learns it is in a restricted category has learned something valua
 
 The practical response is a map. For each platform and geography that matters, record whether the category is prohibited, restricted or open, what documentation a restricted approval requires, and whether the company can supply it. Then plan in three bands:
 
-1. **Build first** in the channels that carry the category without approval: affiliate and partner programmes, creator distribution with disclosure, clipping, owned email and content, and much of programmatic.
+1. **Build first** in the channels that carry the category without approval: affiliate and partner programs, creator distribution with disclosure, clipping, owned email and content, and much of programmatic.
 2. **File the restricted-band paperwork** with nothing forecast against it.
 3. **Write the prohibited channels down as closed,** so nobody proposes them in the next planning cycle.
 
@@ -68,11 +68,11 @@ The open band is usually built on partners. [Partner channel design](https://low
 
 It does not mean finding a way around the review. Accounts created to disguise a category, landing pages that show reviewers one thing and users another, and vendors who promise approvals are all routes to permanent bans, lost account history and, in regulated categories, worse.
 
-Google's circumventing systems policy names cloaking, new accounts after a suspension and false information in verification programmes. It treats them as egregious: the account is suspended upon detection and without prior warning, and the advertiser cannot advertise with Google Ads again. A restricted classification is a fact about where to look for distribution. It is not a puzzle to be solved.
+Google's circumventing systems policy names cloaking, new accounts after a suspension and false information in verification programs. It treats them as egregious: the account is suspended upon detection and without prior warning, and the advertiser cannot advertise with Google Ads again. A restricted classification is a fact about where to look for distribution. It is not a puzzle to be solved.
 
 ## lowob takeaways
 
-- **Restricted means conditions, not refusal.** Licences, certification, geography, age and disclaimers decide it.
+- **Restricted means conditions, not refusal.** Licenses, certification, geography, age and disclaimers decide it.
 - **The conditions are published and dated.** Read them on the platform's own page and record the date.
 - **A wrong approval costs the platform far more than a wrong refusal.** Policy is written to refuse.
 - **Map, then build in the open band.** File restricted paperwork with nothing forecast against it.

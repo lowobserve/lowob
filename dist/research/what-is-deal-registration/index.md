@@ -31,11 +31,11 @@ The protection is often commercial as well as territorial. Cisco describes its d
 
 ## Why it matters for a commercial team
 
-Registration exists because partner and vendor incentives collide at the account. Without it, two partners pursue the same buyer, or a direct seller discounts against a partner. The buyer sees the vendor competing with itself. The cost and causes of that conflict, and survey evidence on how partners judge registration programmes, are covered in [Channel Conflict, and How to Manage It](https://lowob.com/research/channel-conflict-and-how-to-manage-it/).
+Registration exists because partner and vendor incentives collide at the account. Without it, two partners pursue the same buyer, or a direct seller discounts against a partner. The buyer sees the vendor competing with itself. The cost and causes of that conflict, and survey evidence on how partners judge registration programs, are covered in [Channel Conflict, and How to Manage It](https://lowob.com/research/channel-conflict-and-how-to-manage-it/).
 
 Speed is the factor partners notice most. A registration that waits days for an answer leaves the partner exposed. Cisco's 2020 redesign targeted average approval in four hours, alongside a 50% cut in the clicks needed to enter a deal.
 
-Large platforms add conditions that shape behaviour. Microsoft's Partner Center allows Azure IP co-sell registration only where "the annual contract value is greater than USD25,000". Registration is "applicable only for solutions deployed on Azure". A partner working with several platforms has to track several rule sets.
+Large platforms add conditions that shape behavior. Microsoft's Partner Center allows Azure IP co-sell registration only where "the annual contract value is greater than USD25,000". Registration is "applicable only for solutions deployed on Azure". A partner working with several platforms has to track several rule sets.
 
 Registrations also feed the forecast. Oracle notes that once a registration is approved, "an opportunity is automatically created to track it in the pipeline", and channel managers decide when it enters the forecast.
 
@@ -70,11 +70,11 @@ Protection from other partners and from the vendor's direct team on that deal, a
 
 ### How long does deal registration last?
 
-It varies by vendor. Oracle's model sets the period case by case. Many programmes use a fixed window that can be extended with evidence of progress.
+It varies by vendor. Oracle's model sets the period case by case. Many programs use a fixed window that can be extended with evidence of progress.
 
 ### What happens when two partners register the same deal?
 
-Most programmes give the claim to the first valid registration, which is why a timestamp and a duplicate check matter.
+Most programs give the claim to the first valid registration, which is why a timestamp and a duplicate check matter.
 
 ## Sources and notes
 

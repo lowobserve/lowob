@@ -5,24 +5,24 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-17 · Updated: 2026-11-16
 Function: Distribution
 
-> Summary: Co-selling means working joint opportunities with a platform's own sales team. Most mid-size vendors join the programmes, share a few deals and hear nothing back. The reason is incentive: platform sellers prioritise partners that grow the platform's consumption and customer outcomes. We explain how the AWS and Microsoft mechanics work, what co-selling costs in time and data, a four-stage path from listed to joint planning, and how to measure whether it pays.
+> Summary: Co-selling means working joint opportunities with a platform's own sales team. Most mid-size vendors join the programs, share a few deals and hear nothing back. The reason is incentive: platform sellers prioritize partners that grow the platform's consumption and customer outcomes. We explain how the AWS and Microsoft mechanics work, what co-selling costs in time and data, a four-stage path from listed to joint planning, and how to measure whether it pays.
 
-Co-selling is a structured arrangement in which a vendor and a platform's sales team work the same customer opportunity: the vendor shares deals with the platform, the platform's account team supports them, and, once the vendor has earned it, the platform refers opportunities back. The large cloud programmes, including AWS's ACE programme and Microsoft's partner programme, provide the mechanics. Whether they produce anything depends on one question: does your product grow the platform's own number? Platform sellers are measured on their platform's revenue, consumption and customer outcomes, and they spend time on partners that move those. A vendor that cannot show how it does will share pipeline and receive little back.
+Co-selling is a structured arrangement in which a vendor and a platform's sales team work the same customer opportunity: the vendor shares deals with the platform, the platform's account team supports them, and, once the vendor has earned it, the platform refers opportunities back. The large cloud programs, including AWS's ACE program and Microsoft's partner program, provide the mechanics. Whether they produce anything depends on one question: does your product grow the platform's own number? Platform sellers are measured on their platform's revenue, consumption and customer outcomes, and they spend time on partners that move those. A vendor that cannot show how it does will share pipeline and receive little back.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
-The usual experience runs like this. A vendor joins a cloud partner programme, lists on the marketplace, and shares a handful of opportunities through the partner portal. Months pass. The platform's account managers do not call. The partner manager concludes co-selling does not work.
+The usual experience runs like this. A vendor joins a cloud partner program, lists on the marketplace, and shares a handful of opportunities through the partner portal. Months pass. The platform's account managers do not call. The partner manager concludes co-selling does not work.
 
 It can work, but the arrangement has a logic that many vendors miss. Part 14 of this series covers partner channels where the vendor recruits partners to sell its product. Co-selling reverses the direction: the vendor is the partner, and the platform decides whether to spend its sellers' time on it. Part 16 covers marketplace listings, the transaction route that co-selling often depends on.
 
 ## What platform sellers want
 
-A platform's account manager has a target, a set of accounts and too many partners asking for attention. The partners who get time are those who help the account manager hit the target. The design of the partner programmes makes that explicit.
+A platform's account manager has a target, a set of accounts and too many partners asking for attention. The partners who get time are those who help the account manager hit the target. The design of the partner programs makes that explicit.
 
-| Programme feature | What it rewards | Source |
+| Program feature | What it rewards | Source |
 | --- | --- | --- |
 | AWS services tiers: Select, Advanced, Premier | Certified people, and launched customer opportunities with minimum monthly revenue (3 opportunities at Select, 20 at Advanced, 50 at Premier) | AWS Services Partner Tiers |
-| AWS ACE programme | Sharing and updating opportunities; discounts for originating new customer opportunities; eligibility to receive AWS referrals | AWS ACE programme page |
+| AWS ACE program | Sharing and updating opportunities; discounts for originating new customer opportunities; eligibility to receive AWS referrals | AWS ACE program page |
 | Microsoft partner capability score | Net customer adds, certifications, customers' usage growth and deployments; 70 of 100 points to qualify for a designation | Microsoft Learn |
 | Microsoft Partner Admin Link | Automatic attribution of influenced and Azure-consumed revenue to the partner's access in the customer's environment | Microsoft Learn |
 | Microsoft Azure IP co-sell eligible status | At least $100,000 of Azure consumed revenue over a trailing 12 months, or $100,000 of cumulative marketplace billed revenue; a transactable offer primarily platformed on Azure | Microsoft Learn |
@@ -30,11 +30,11 @@ A platform's account manager has a target, a set of accounts and too many partne
 
 Every row measures customer outcomes on the platform: launched workloads, usage growth, deployments, consumed or marketplace-billed revenue, closed opportunities. None measures the vendor's revenue outside the platform. A vendor whose product increases the customer's cloud consumption, or speeds up a migration, or brings a new workload onto the platform, has something to offer the account manager. A vendor whose product runs anywhere and consumes little has a weaker case, however good the product.
 
-The scale explains why platforms invest in this. Canalys forecast that 70% of customer spending on technology, IT services and telecom services would go through partners in 2025. Platforms rely on partners to reach and serve customers, and their programmes are built to direct partner effort toward the platform's growth.
+The scale explains why platforms invest in this. Canalys forecast that 70% of customer spending on technology, IT services and telecom services would go through partners in 2025. Platforms rely on partners to reach and serve customers, and their programs are built to direct partner effort toward the platform's growth.
 
 ## How the mechanics work
 
-The programmes differ in detail but share a structure: register, share pipeline, attribute influence, and transact.
+The programs differ in detail but share a structure: register, share pipeline, attribute influence, and transact.
 
 | Step | On AWS | On Microsoft | What the vendor should do |
 | --- | --- | --- | --- |
@@ -44,9 +44,9 @@ The programmes differ in detail but share a structure: register, share pipeline,
 | Transact | Marketplace private offers; some purchases count toward customer spend commitments | Microsoft Marketplace; sales of Azure IP co-sell eligible offers count toward customers' Azure consumption commitments (MACC) | Route suitable deals through the marketplace (Part 16) |
 | Receive | Become ACE-eligible to receive AWS referrals | Microsoft sales teams can identify and share opportunities with co-sell partners | Respond fast; a slow reply to a platform referral is rarely forgiven |
 
-Two details are easy to miss. On Microsoft, Digital Partner of Record can be set only by the customer, one partner per subscription, while Partner Admin Link requires the partner's user or service principal to have access in the customer's environment. If the vendor does not set these up, its influence on the customer's consumption may never be credited. On AWS, funding programmes such as marketing development funds are available only from the Advanced tier, and partner opportunity acceleration funding for proofs of concept from Select, so tier progress affects what support a vendor can request.
+Two details are easy to miss. On Microsoft, Digital Partner of Record can be set only by the customer, one partner per subscription, while Partner Admin Link requires the partner's user or service principal to have access in the customer's environment. If the vendor does not set these up, its influence on the customer's consumption may never be credited. On AWS, funding programs such as marketing development funds are available only from the Advanced tier, and partner opportunity acceleration funding for proofs of concept from Select, so tier progress affects what support a vendor can request.
 
-Google Cloud is changing its structure. It announced the Google Cloud Partner Network in December 2025 for rollout in the first quarter of 2026, applying to ISVs and services partners alike. Tiers are based on customer outcomes, and engagements are applied automatically toward a partner's tier and competency progress. Its announcement says the programme rewards successful co-sell efforts but does not set out the co-sell mechanics.
+Google Cloud is changing its structure. It announced the Google Cloud Partner Network in December 2025 for rollout in the first quarter of 2026, applying to ISVs and services partners alike. Tiers are based on customer outcomes, and engagements are applied automatically toward a partner's tier and competency progress. Its announcement says the program rewards successful co-sell efforts but does not set out the co-sell mechanics.
 
 These descriptions come from each platform's own documentation and change regularly. Check the current terms before building a plan around any benefit.
 
@@ -70,7 +70,7 @@ Most vendors move through co-selling in four stages. Each needs the one before i
 
 | Stage | What happens | Evidence the vendor needs | Signal to move on |
 | --- | --- | --- | --- |
-| 1. Listed | Marketplace listing live; partner programme joined | A product that runs on the platform and a clear description of the workload it brings | First deals transacted through the marketplace |
+| 1. Listed | Marketplace listing live; partner program joined | A product that runs on the platform and a clear description of the workload it brings | First deals transacted through the marketplace |
 | 2. Sharing | Vendor shares qualified opportunities and keeps them updated | Accurate pipeline; attribution set up with customers | Platform account managers start responding on shared deals |
 | 3. Receiving | Platform sellers refer opportunities to the vendor | Launched customers, tier requirements met, a short case for how the product grows consumption | Referrals arrive without being chased |
 | 4. Joint planning | Vendor and platform agree target accounts and plans together | A record of co-sold wins and their effect on platform consumption | Named contacts on both sides and a shared account list |
@@ -107,7 +107,7 @@ Illustrative: a composite of a mid-size observability software vendor, built fro
 
 ## lowob takeaways
 
-- **Show how you grow the platform's number.** Platform programmes reward customer consumption and outcomes, not your revenue.
+- **Show how you grow the platform's number.** Platform programs reward customer consumption and outcomes, not your revenue.
 - **Set up attribution with every customer.** On Microsoft, influence that is not linked may never be credited.
 - **Count the real costs.** Certified staff, a partner manager's time, pipeline data and the risk of dependence.
 - **Move through the stages in order.** Listed, sharing, receiving, joint planning; evidence at each one earns the next.
@@ -126,11 +126,11 @@ Gateway card
 
 ### What is co-selling with AWS?
 
-Working joint customer opportunities with AWS sellers through the APN Customer Engagements (ACE) programme. Partners share and update opportunities in Partner Central and, once eligible, can receive referrals from AWS.
+Working joint customer opportunities with AWS sellers through the APN Customer Engagements (ACE) program. Partners share and update opportunities in Partner Central and, once eligible, can receive referrals from AWS.
 
 ### How do you get referrals from Microsoft or AWS sellers?
 
-Show that your product increases customer consumption on the platform, meet the programme's tier or designation requirements, keep shared opportunities accurate, and set up partner attribution with your customers.
+Show that your product increases customer consumption on the platform, meet the program's tier or designation requirements, keep shared opportunities accurate, and set up partner attribution with your customers.
 
 ### Is co-selling with cloud providers worth it for a small software company?
 

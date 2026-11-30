@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: The layer that encodes how a business decides is becoming the deepest lock-in in enterprise software, and analysts now tell vendors to capture customer-specific knowledge rather than data. Models are rented and switched; the decision record is not. The enterprise should own that record, and the contract should say so before the first workflow moves in.
 
-The layer that encodes how a business decides is the deepest lock-in in enterprise software. It is also where the strongest growth is: Gartner now advises software vendors to "capture and retain customer-specific knowledge, not just data" as agents erode the value of their interfaces. Data can be exported and models are rented and switched. The accumulated record of how the organisation decides is the asset at stake. The enterprise should own it, and the contract should say so before the first workflow moves in.
+The layer that encodes how a business decides is the deepest lock-in in enterprise software. It is also where the strongest growth is: Gartner now advises software vendors to "capture and retain customer-specific knowledge, not just data" as agents erode the value of their interfaces. Data can be exported and models are rented and switched. The accumulated record of how the organization decides is the asset at stake. The enterprise should own it, and the contract should say so before the first workflow moves in.
 
 *Figure: No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.*
 
@@ -19,7 +19,7 @@ The critics make the mirror argument. Once workflows, permissions and decision l
 
 Gartner's July 2026 analysis puts the pressure in numbers. It estimates up to $234 billion of enterprise application spending, about 20% of SaaS application spend by 2030, is exposed to agentic arbitrage: agents completing tasks across systems so that users need fewer traditional interfaces. Its analysts say "the user interface is no longer a differentiation", that seat-based pricing breaks for many vendors, and that better outcomes depend on systems that keep institutional memory and customer context over time.
 
-Read from the buyer's side, that is a warning. If the interface no longer holds the customer, the vendor's retention strategy moves to whatever does. Gartner's own advice to vendors is to "capture and retain customer-specific knowledge, not just data". The knowledge in question is your organisation's.
+Read from the buyer's side, that is a warning. If the interface no longer holds the customer, the vendor's retention strategy moves to whatever does. Gartner's own advice to vendors is to "capture and retain customer-specific knowledge, not just data". The knowledge in question is your organization's.
 
 The model layer shows what portability looks like when it exists. Menlo Ventures' survey of 495 US enterprise AI decision-makers estimates that Anthropic's share of enterprise LLM API spend rose from 12% in 2023 to 40% in 2025, while OpenAI's fell from 50% to 27%. Spend shifted that fast because changing model provider is comparatively easy. The same survey found 76% of AI use cases were purchased rather than built in 2025, up from 53% in 2024. Most firms are renting, which makes the terms of the rental the main control they have.
 
@@ -28,15 +28,15 @@ The model layer shows what portability looks like when it exists. Menlo Ventures
 | Model | Model providers | High: buyers switch provider routinely | Low |
 | Raw data | The business, often in licensed tools | Usually exportable; Data Act rights in the EU | Medium |
 | Connectors and retrieval | Context platforms | Rebuildable with effort | Medium |
-| Definitions, exceptions, precedents, outcomes | The organisation's own people, through use | Often trapped in proprietary structures | High |
+| Definitions, exceptions, precedents, outcomes | The organization's own people, through use | Often trapped in proprietary structures | High |
 
 ## What is actually at stake
 
-It is not the data. Data can usually be exported, and much of it is licensed from others anyway. It is not the model, which is rented and replaceable. It is the accumulated record of **how the organisation decides**: the definitions, the exceptions, the precedents, the conflicts resolved, the outcomes linked to decisions.
+It is not the data. Data can usually be exported, and much of it is licensed from others anyway. It is not the model, which is rented and replaceable. It is the accumulated record of **how the organization decides**: the definitions, the exceptions, the precedents, the conflicts resolved, the outcomes linked to decisions.
 
-That record is built slowly, through use, by the organisation's own people. If it lives only inside a vendor's proprietary structure, the organisation's institutional judgment has become a line item the vendor can reprice at renewal. Our piece [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/) sets out why the record, not the model, is the brain.
+That record is built slowly, through use, by the organization's own people. If it lives only inside a vendor's proprietary structure, the organization's institutional judgment has become a line item the vendor can reprice at renewal. Our piece [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/) sets out why the record, not the model, is the brain.
 
-> If the record lives only inside a vendor's structure, the organisation's judgment has become a line item the vendor can reprice at renewal.
+> If the record lives only inside a vendor's structure, the organization's judgment has become a line item the vendor can reprice at renewal.
 
 ## Three tests for any platform
 
@@ -68,11 +68,11 @@ Run the three tests on every platform that holds decision records today. Add exp
 
 Assign ownership of the record to the accountable function, with risk oversight.
 
-**What would prove this wrong:** organisations switching platforms without material loss of decision history or capability, even where no export rights were negotiated. Then the lock-in risk is overstated.
+**What would prove this wrong:** organizations switching platforms without material loss of decision history or capability, even where no export rights were negotiated. Then the lock-in risk is overstated.
 
 ## lowob takeaways
 
-- **The record is the asset.** Not the data, not the model: how the organisation decides.
+- **The record is the asset.** Not the data, not the model: how the organization decides.
 - **Run three tests.** Export, model independence and control of retention.
 - **Contract before migration.** Tested export schema, fixed-rate exit help, ownership of derived records, no training on your records.
 - **Own it in the function.** The team whose decisions it records, with risk oversight.

@@ -41,7 +41,7 @@ Anthropic's guidance describes several techniques for agents working on long tas
 | Technique | What it does | Commercial example |
 | --- | --- | --- |
 | Just-in-time retrieval | Keeps references, such as record IDs or links, and loads data only when needed | An assistant fetches the contract only when asked about terms |
-| Compaction | Summarises a long session and restarts with the summary | A multi-day deal review carries forward a short summary, not every message |
+| Compaction | Summarizes a long session and restarts with the summary | A multi-day deal review carries forward a short summary, not every message |
 | Structured notes | The agent writes notes to a file outside its context and reads them later | A running account note of decisions and open questions |
 | Sub-agents | Focused agents work in clean context and return condensed results | One agent reads support tickets and returns a five-line summary for the brief |
 

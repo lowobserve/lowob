@@ -24,7 +24,7 @@ The last row is the one almost nobody keeps, and the one that saves the most mon
 
 ## Why the reasons row matters most
 
-Software teams formalised this problem fifteen years ago. In 2011 Michael Nygard proposed the architecture decision record: a short, numbered note per significant decision, with its context, the decision, its status and its consequences. His argument was that a newcomer who does not know why a decision was made has two bad options: to accept it blindly or to reverse it blindly. Superseded records are kept, not deleted, so the history stays readable.
+Software teams formalized this problem fifteen years ago. In 2011 Michael Nygard proposed the architecture decision record: a short, numbered note per significant decision, with its context, the decision, its status and its consequences. His argument was that a newcomer who does not know why a decision was made has two bad options: to accept it blindly or to reverse it blindly. Superseded records are kept, not deleted, so the history stays readable.
 
 Commercial teams face the same choice every time someone leaves. Panopto's 2018 survey of 1,000 workers estimated that 42% of institutional knowledge is unique to the individual in the role, and that knowledge workers spent 5.3 hours a week waiting for information from colleagues or recreating it. In a small GTM team, the person who knows why the paid channel was cut, or why a partner was dropped, is often the founder or the agency. Our explainer on [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) sets out the fields and how to write one well.
 
@@ -61,7 +61,7 @@ Score each question 0 to 5. Zero means "not at all"; five means "done, with evid
 | --- | --- | --- |
 | 1 | Do fundraising, community and customer work run off one calendar with one owner? | 1 |
 | 2 | Is there a one-sentence product truth, and a belief statement per audience? | 2 |
-| 3 | Is there a dated evidence log with incentivised and organic activity separated? | 3 |
+| 3 | Is there a dated evidence log with incentivized and organic activity separated? | 3 |
 | 4 | Is the raise run from a researched list, tracked like a pipeline? | 4 |
 | 5 | Does the community have a named job, measured by contribution? | 5 |
 | 6 | Can you name the first hundred people who'd notice if you disappeared? | 6 |

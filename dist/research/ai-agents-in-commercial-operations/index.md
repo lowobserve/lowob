@@ -55,7 +55,7 @@ The brain is a loop: the **store** of records, the **context** layer of definiti
 
 Read the "start at" column as a rule of thumb. Tasks that change the store start one level below the directory rating until the change can be undone. Tasks that only read and report can start at the directory level once their links to source records work.
 
-## The five tasks that decide the programme
+## The five tasks that decide the program
 
 ### De-duplication and enrichment
 
@@ -75,7 +75,7 @@ Commission is rule-based and checkable, which suits an agent, and it is the fast
 
 ### Access, definitions and agent monitoring
 
-Granting access and maintaining definitions are level 0. OWASP's 2025 guidance on excessive agency names excessive functionality, permissions and autonomy as its root causes. It recommends that agents act in the user's own context with minimal privileges, and that authorisation is enforced by downstream systems, not by the model's judgment. An agent that can change its own permissions has no meaningful limits. Definitions drift the same way: a "qualified opportunity" changes meaning one edit at a time. Each definition has a named owner, and the agent may only answer questions about it.
+Granting access and maintaining definitions are level 0. OWASP's 2025 guidance on excessive agency names excessive functionality, permissions and autonomy as its root causes. It recommends that agents act in the user's own context with minimal privileges, and that authorization is enforced by downstream systems, not by the model's judgment. An agent that can change its own permissions has no meaningful limits. Definitions drift the same way: a "qualified opportunity" changes meaning one edit at a time. Each definition has a named owner, and the agent may only answer questions about it.
 
 Monitoring is the opposite: level 3 from day one. Anthropic's guidance on building agents notes that autonomy brings "higher costs, and the potential for compounding errors", and recommends stopping conditions such as a maximum number of iterations. In operations terms that means a spend cap per agent, a loop limit, a log of every tool call and a [kill switch](https://lowob.com/research/what-is-an-ai-kill-switch/) a named person can use without asking.
 

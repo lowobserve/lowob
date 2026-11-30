@@ -4,5 +4,6 @@
   "assets": {
     "directory": "./dist"
   },
+  "build": { "command": "python3 handoff/round-2/tools/enrich_build.py dist" },
   "previews": {}
 }

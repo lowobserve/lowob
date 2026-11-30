@@ -7,17 +7,17 @@ Function: Strategy
 
 > Summary: AI has made marketing output fast and cheap, and most B2B teams now use it to create content under pressure to produce more. Volume is no longer a differentiator. The advantage moves to judgment: choosing the problem, checking the claims, keeping an accountable person on consequential decisions, and measuring what changed rather than what shipped.
 
-A team can now produce a month's worth of posts, landing-page drafts and campaign ideas in an afternoon. If nobody has decided who the work is for or what it needs to accomplish, faster production does not solve much. In the Content Marketing Institute's 2026 survey, 88% of B2B marketers said their organisation uses AI content tools and 65% faced more pressure to produce content faster. When everyone can produce, knowing what is worth publishing, and checking whether it worked, is the advantage.
+A team can now produce a month's worth of posts, landing-page drafts and campaign ideas in an afternoon. If nobody has decided who the work is for or what it needs to accomplish, faster production does not solve much. In the Content Marketing Institute's 2026 survey, 88% of B2B marketers said their organization uses AI content tools and 65% faced more pressure to produce content faster. When everyone can produce, knowing what is worth publishing, and checking whether it worked, is the advantage.
 
 This is a useful distinction for companies buying AI marketing tools or hiring people to use them. Producing the material is getting easier. Knowing *what is worth publishing* remains difficult. Our task-by-task review of [AI agents in marketing](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/) covers what the tools can do; this piece is about what they cannot decide.
 
 ## More output isn't the same as better marketing
 
-AI can turn a founder interview into a blog post, a newsletter, a series of social updates and a set of sales messages. It can summarise competitors, suggest headlines and help a small team do work that previously required several specialists. Those are real advantages.
+AI can turn a founder interview into a blog post, a newsletter, a series of social updates and a set of sales messages. It can summarize competitors, suggest headlines and help a small team do work that previously required several specialists. Those are real advantages.
 
-But they only help when the underlying idea is worth communicating. The Content Marketing Institute and MarketingProfs surveyed 861 B2B marketers between June and August 2026. 88% said their organisation uses AI-powered content creation tools, and 60% of those had expanded their use in the past year. 65% said they faced more pressure to produce content faster. The most cited AI content problems were ensuring accuracy and maintaining quality control, each at 54%, and maintaining brand voice at 52%. This is a self-reported survey, not proof that more content made those businesses more successful.
+But they only help when the underlying idea is worth communicating. The Content Marketing Institute and MarketingProfs surveyed 861 B2B marketers between June and August 2026. 88% said their organization uses AI-powered content creation tools, and 60% of those had expanded their use in the past year. 65% said they faced more pressure to produce content faster. The most cited AI content problems were ensuring accuracy and maintaining quality control, each at 54%, and maintaining brand voice at 52%. This is a self-reported survey, not proof that more content made those businesses more successful.
 
-The wider evidence on AI value points the same way. McKinsey's 2025 global survey found 88% of organisations using AI in at least one function, but only 39% attributing any enterprise-level EBIT impact to it, mostly under 5%. The minority that reported significant value were nearly three times as likely to have redesigned workflows, and more likely to have defined when model outputs need human validation. Adoption is common. Results follow from how the work is organised.
+The wider evidence on AI value points the same way. McKinsey's 2025 global survey found 88% of organizations using AI in at least one function, but only 39% attributing any enterprise-level EBIT impact to it, mostly under 5%. The minority that reported significant value were nearly three times as likely to have redesigned workflows, and more likely to have defined when model outputs need human validation. Adoption is common. Results follow from how the work is organized.
 
 When so many teams can produce the same kinds of material, the number of articles or social posts published is a poor measure of whether the marketing is doing its job. Our piece [AI made average marketing cheaper](https://lowob.com/research/ai-made-average-marketing-cheaper/) makes the same point about quality.
 
@@ -39,18 +39,18 @@ AI is most useful when a team can tell whether its work is right. Those tasks ar
 
 | Task | Can the team check it? | Who decides |
 | --- | --- | --- |
-| Organise interview notes or call transcripts | Yes, against the source | AI prepares, a person reviews |
+| Organize interview notes or call transcripts | Yes, against the source | AI prepares, a person reviews |
 | Compare drafts with approved product facts | Yes, against the fact sheet | AI flags, a person corrects |
-| Summarise objections from sales calls | Yes, against the calls | AI drafts, a person confirms |
+| Summarize objections from sales calls | Yes, against the calls | AI drafts, a person confirms |
 | Prepare variants of a message already chosen for testing | Yes, against the brief | AI drafts, a person approves |
 | Make claims about safety, reliability or performance | Only with specialist knowledge | A named expert, before publication |
 | Choose the audience, the budget or the position | Not by the model | An accountable person |
 
 It is less sensible to let a polished draft quietly become the company's position. A model can produce convincing claims about a protocol's safety, an AI product's reliability or a fintech service's advantages without knowing whether the company can substantiate them. Even specialist tools built on retrieval get this wrong: Stanford researchers found leading legal research products gave incorrect information in more than 17% of benchmark queries in 2024. Someone with the relevant knowledge still needs to check the claims before they are published.
 
-The stakes have risen because buyers increasingly read without a seller present. Gartner's March 2026 survey of 646 B2B buyers found 67% preferred a rep-free buying experience and 45% had used AI during a recent purchase. Its analyst noted that sellers "can't rely on static collateral to carry influence in those moments". A wrong claim in published content now travels further, and gets summarised by someone else's model.
+The stakes have risen because buyers increasingly read without a seller present. Gartner's March 2026 survey of 646 B2B buyers found 67% preferred a rep-free buying experience and 45% had used AI during a recent purchase. Its analyst noted that sellers "can't rely on static collateral to carry influence in those moments". A wrong claim in published content now travels further, and gets summarized by someone else's model.
 
-**Use AI to prepare.** Gather notes, organise information, explore possible explanations and make first drafts that people can inspect.
+**Use AI to prepare.** Gather notes, organize information, explore possible explanations and make first drafts that people can inspect.
 
 **Use evidence to choose.** Look at customer questions, product use, sales objections and campaign results before deciding what deserves attention.
 
@@ -81,11 +81,11 @@ More AI-assisted work can be good. More unnecessary work is still unnecessary. A
 
 ### How many marketers use AI to create content?
 
-Most. In the Content Marketing Institute's 2026 survey of 861 B2B marketers, 88% said their organisation uses AI-powered content creation tools, and 65% reported more pressure to produce content faster.
+Most. In the Content Marketing Institute's 2026 survey of 861 B2B marketers, 88% said their organization uses AI-powered content creation tools, and 65% reported more pressure to produce content faster.
 
 ### What marketing work should AI do, and what should people do?
 
-Give AI work the team can check: organising notes, comparing drafts with approved facts, summarising objections and preparing variants. Keep claims, audience choice, budget and final approval with a named person.
+Give AI work the team can check: organizing notes, comparing drafts with approved facts, summarizing objections and preparing variants. Keep claims, audience choice, budget and final approval with a named person.
 
 ### Does publishing more AI content improve marketing results?
 

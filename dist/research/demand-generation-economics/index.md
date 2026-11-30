@@ -7,7 +7,7 @@ Function: Growth
 
 > Summary: Lead counts are the wrong unit for B2B demand: Forrester finds fewer than 1% of leads become closed deals. The useful chain runs from spend to qualified opportunities, wins, gross margin and payback. Worked back from a payback target, that chain gives every channel a maximum cost per opportunity. This piece sets out the arithmetic, the benchmarks and their limits, and why demand capture always looks cheaper than demand creation.
 
-Demand generation should be managed on the cost of a qualified opportunity and the time it takes a won customer to pay that cost back, not on lead volume. Forrester's research finds fewer than 1% of leads convert to closed deals, so a programme optimised for leads is optimised for the wrong thing. Work backwards from a payback target and every channel gets a ceiling: the most it can spend to produce one qualified opportunity. The harder part is that buyers are, by 6sense's estimate, nearly 70% through their process before they speak to a seller, so the spend that creates demand is the spend that is hardest to measure.
+Demand generation should be managed on the cost of a qualified opportunity and the time it takes a won customer to pay that cost back, not on lead volume. Forrester's research finds fewer than 1% of leads convert to closed deals, so a program optimized for leads is optimized for the wrong thing. Work backwards from a payback target and every channel gets a ceiling: the most it can spend to produce one qualified opportunity. The harder part is that buyers are, by 6sense's estimate, nearly 70% through their process before they speak to a seller, so the spend that creates demand is the spend that is hardest to measure.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -29,7 +29,7 @@ A worked quarter shows how the links combine.
 
 | Link | Illustrative figure | How it is calculated |
 | --- | --- | --- |
-| Programme spend | £60,000 | Media, events, content and tools for the quarter |
+| Program spend | £60,000 | Media, events, content and tools for the quarter |
 | Qualified opportunities | 40 | Opportunities meeting the written definition |
 | Cost per qualified opportunity | £1,500 | £60,000 ÷ 40 |
 | Win rate | 25% | Won ÷ qualified, for this cohort |
@@ -50,7 +50,7 @@ The same chain run in reverse gives each channel a spending limit. Suppose the b
 2. **Subtract sales cost per win.** At £90,000 a quarter and ten wins, that is £9,000, leaving £12,000 for marketing.
 3. **Multiply by win rate.** At 25%, the maximum marketing cost per qualified opportunity is £12,000 × 25% = £3,000.
 
-Any channel producing qualified opportunities below £3,000 is inside the target; any channel above it is either subsidised by cheaper channels or losing money. The ceiling moves with win rate, which is why a segment where the firm wins one deal in eight can afford far less marketing per opportunity than one where it wins one in three. That is the economic case for the segment choices in Part 3.
+Any channel producing qualified opportunities below £3,000 is inside the target; any channel above it is either subsidized by cheaper channels or losing money. The ceiling moves with win rate, which is why a segment where the firm wins one deal in eight can afford far less marketing per opportunity than one where it wins one in three. That is the economic case for the segment choices in Part 3.
 
 > A payback target is a budget rule in disguise. Work it backwards and every channel gets a price it must beat.
 
@@ -74,7 +74,7 @@ The pool being captured is also small at any one time. John Dawes of the Ehrenbe
 
 |  | Demand capture | Demand creation |
 | --- | --- | --- |
-| Examples | Brand search, retargeting, review sites, inbound follow-up | Research, events, partner programmes, thought leadership, outbound to new segments |
+| Examples | Brand search, retargeting, review sites, inbound follow-up | Research, events, partner programs, thought leadership, outbound to new segments |
 | Time to effect | Days to weeks | Months to quarters |
 | How it looks in attribution | Cheap, because it sits next to the conversion | Expensive, because credit is diluted or lost |
 | What it actually tells you | How efficiently existing demand is harvested | Whether the pool of future buyers is growing |

@@ -142,7 +142,7 @@ def main():
         nav = ''.join(f'<a href="{BASE}{p}"{" aria-current=\"page\"" if BASE + p == path else ""}>{n}</a>' for p, n in tabs)
         banner = (f'<div class="gc-banner"><span class="gc-chip-beta">BETA</span><p>Dates are checked against each funder\'s or organiser\'s own page and carry a flag: '
                   f'<b class="c-confirmed">confirmed</b>, <b class="c-estimated">estimated</b> from the last cycle, or <b class="c-tba">date not published</b>. '
-                  f'Check the source before you apply. {n_fresh} of {len(gates) + len(dl["rolling"])} records checked on {human(last_checked)}; each row shows its own check date.</p>'
+                  f'Check the source before you apply. Each row shows the date we last checked it at the source.</p>'
                   f'<a class="gc-banner-cta" href="/#ground-control-beta">Get alerts: join the beta</a></div>')
         checked_label = date.fromisoformat(checked).strftime('%B %-d, %Y') if checked else ''
         checked_line = f'<p class="gc-sub">Checked <time datetime="{checked}">{checked_label}</time></p>' if checked else ''

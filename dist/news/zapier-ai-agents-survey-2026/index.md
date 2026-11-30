@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/zapier-ai-agents-survey-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-09
 Function: Strategy
 Research checked: 2026-11-28

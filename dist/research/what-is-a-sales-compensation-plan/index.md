@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-28 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: A sales compensation plan is the written set of rules that turns a seller's results into pay. Its main parts are target pay, the split between base and incentive, the upside for over-performance, the measures, the quota and the payout curve. Survey data from WorldatWork and the Alexander Group shows typical choices, and field research shows that design changes behaviour in predictable ways.
+> Summary: A sales compensation plan is the written set of rules that turns a seller's results into pay. Its main parts are target pay, the split between base and incentive, the upside for over-performance, the measures, the quota and the payout curve. Survey data from WorldatWork and the Alexander Group shows typical choices, and field research shows that design changes behavior in predictable ways.
 
 A sales compensation plan is the written set of rules that decides how a seller's results turn into pay. It fixes target earnings, the split between base salary and incentive, the upside available for over-performance, which results count, the quota, and how payout rises or falls with attainment. Sellers read the plan more closely than any strategy document, so the plan is where strategy either reaches the field or does not.
 
@@ -17,7 +17,7 @@ Every plan answers the same questions.
 
 | Component | Question it answers | Common practice in the survey data |
 | --- | --- | --- |
-| Target total compensation | What does a seller earn at 100% of quota? | Set from the labour market for the role |
+| Target total compensation | What does a seller earn at 100% of quota? | Set from the labor market for the role |
 | Pay mix | How much is base, how much at risk? | 54/46 for field new-account sellers; 66/34 for first-line managers (WorldatWork, 2022) |
 | Upside (leverage ratio) | What can a top performer earn? | Often three times the target incentive (Alexander Group) |
 | Measures | Which results count? | Two or three measures in 71% of plans |
@@ -45,7 +45,7 @@ Mix follows the sale. The Alexander Group describes higher-base plans for comple
 
 ## Why it matters for a commercial team
 
-### The plan changes behaviour
+### The plan changes behavior
 
 Thomas Steenburgh and Michael Ahearne's research divides sales forces into laggards, core performers and stars. In field data from a Fortune 500 company, replacing quarterly bonuses with annual ones cut laggards' revenue by about 10%. Ahearne's experiment found tiered targets pushed core performers to sell more. Caps led stars to stop selling once they hit target, and Steenburgh recommends higher commission rates that apply only above target.
 
@@ -55,7 +55,7 @@ The 2023 Alexander Group survey, reported by WorldatWork, found a gap of 18 poin
 
 ### Profit and price belong in the plan
 
-The same survey found 71% of respondents included profitability in sales manager or seller plans, mostly as a modifier. A plan that pays on bookings alone rewards discounting. Linking pay to realised price is one of the controls set out in [Discount Governance](https://lowob.com/research/discount-governance/).
+The same survey found 71% of respondents included profitability in sales manager or seller plans, mostly as a modifier. A plan that pays on bookings alone rewards discounting. Linking pay to realized price is one of the controls set out in [Discount Governance](https://lowob.com/research/discount-governance/).
 
 > Sellers follow the plan, not the strategy deck. If the two disagree, the plan wins.
 
@@ -90,11 +90,11 @@ A 70% base and 30% target incentive, with up to three times the target incentive
 
 ### Should sales commissions be capped?
 
-Half of organisations cap, but Steenburgh and Ahearne's research found caps lead top sellers to stop selling once they hit target. Many firms use windfall rules for unusual deals instead.
+Half of organizations cap, but Steenburgh and Ahearne's research found caps lead top sellers to stop selling once they hit target. Many firms use windfall rules for unusual deals instead.
 
 ### How many measures should a sales compensation plan have?
 
-Two or three is the norm: 71% of organisations in WorldatWork's 2022 survey used that many. More dilutes attention.
+Two or three is the norm: 71% of organizations in WorldatWork's 2022 survey used that many. More dilutes attention.
 
 ## Sources and notes
 

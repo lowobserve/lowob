@@ -27,7 +27,7 @@ The case for retention goes beyond software. Frederick Reichheld's work at Bain,
 
 Most renewals are not lost in the renewal conversation. They are lost months earlier, and the firm finds out at the end.
 
-Size is a poor guide to who will grow. Gartner's 2021 survey of 69 chief sales officers found that 58% of B2B sales organisations missed quota on key accounts, and that customers elevated to key-account status mainly because of large spend were 51% less likely to increase that spend over time. Key-account managers reporting high cross-functional collaboration saw about three times the spend from their key customers. The accounts that grow are the ones the whole firm works with, not simply the largest.
+Size is a poor guide to who will grow. Gartner's 2021 survey of 69 chief sales officers found that 58% of B2B sales organizations missed quota on key accounts, and that customers elevated to key-account status mainly because of large spend were 51% less likely to increase that spend over time. Key-account managers reporting high cross-functional collaboration saw about three times the spend from their key customers. The accounts that grow are the ones the whole firm works with, not simply the largest.
 
 Experience is a reason to leave. McKinsey's 2024 research on B2B buyers found that more than half said they were likely to switch suppliers if they did not have a smooth experience across channels. Among those likely to switch, 54% cited poor digital experiences and 51% cited not being connected to the right person for help. Both show up in support tickets and account conversations long before the renewal date.
 

@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/fca-agentic-ai-approach/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-24
 Research checked: 2026-11-28
 

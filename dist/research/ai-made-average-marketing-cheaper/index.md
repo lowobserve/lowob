@@ -13,7 +13,7 @@ More posts. More emails. More landing pages. More summaries. More variations of 
 
 When every company has access to capable models, production speed stops being a meaningful advantage. The scarce inputs become judgment, access, taste, evidence and a point of view worth remembering. AI can lower the cost of expression. It cannot manufacture a reason for an audience to care.
 
-This is why many AI-enabled content programmes feel strangely lifeless. The sentences are clean. The structure is competent. The output is technically correct. Yet nothing in the piece could only have come from that company.
+This is why many AI-enabled content programs feel strangely lifeless. The sentences are clean. The structure is competent. The output is technically correct. Yet nothing in the piece could only have come from that company.
 
 ## Why AI content converges
 
@@ -32,9 +32,9 @@ The market pressure runs in the same direction. In the 2026 Content Marketing In
 
 ## The five symptoms of AI-mediated sameness
 
-You can usually recognise average AI content before finishing the first paragraph.
+You can usually recognize average AI content before finishing the first paragraph.
 
-It begins with an inflated statement about a changing landscape. It explains obvious background to an audience that already understands it. It presents five interchangeable best practices. It avoids a defensible opinion. It concludes that the future is exciting and organisations should adapt.
+It begins with an inflated statement about a changing landscape. It explains obvious background to an audience that already understands it. It presents five interchangeable best practices. It avoids a defensible opinion. It concludes that the future is exciting and organizations should adapt.
 
 The problem is not that a model wrote the sentences. The problem is that the company supplied no proprietary material.
 
@@ -53,7 +53,7 @@ The strongest content systems begin with assets that cannot be generated from th
 - a repeatable analytical framework
 - a clear belief about where the market is wrong.
 
-AI can then help organise, compare, challenge, adapt and distribute those assets. That is a meaningful division of labour. It preserves the part that creates value and accelerates the work surrounding it.
+AI can then help organize, compare, challenge, adapt and distribute those assets. That is a meaningful division of labor. It preserves the part that creates value and accelerates the work surrounding it.
 
 | Humans should own | AI can accelerate |
 | --- | --- |
@@ -126,7 +126,7 @@ AI is an extraordinary production and analysis layer. But when it is used to avo
 
 Models produce the most likely text from the input they are given. If the input is public consensus, the output converges. A 2024 study found AI ideas made stories 10.7% more similar to each other.
 
-### Does Google penalise AI-generated content?
+### Does Google penalize AI-generated content?
 
 Google targets content made primarily to manipulate rankings, including mass-produced pages, whoever or whatever wrote it. Its guidance rewards original information, research or analysis and flags extensive automation across many topics.
 

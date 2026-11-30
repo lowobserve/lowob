@@ -34,11 +34,11 @@ Thresholds are the first thing to check, because they decide whether a pilot can
 
 Security is the second. Institutions will expect the same questionnaires a large company sends, and often more. Our playbook on [the pilot that survives security review](https://lowob.com/research/the-pilot-that-survives-security-review/) sets out the pack, and our explainer on [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) covers what a report does and does not prove.
 
-The lesson is to sell the pilot as a project the institution can approve, not as a trial it can tolerate. That means a budget, a sponsor, a procurement route and an end date. Pilots without those are favours, and favours do not convert.
+The lesson is to sell the pilot as a project the institution can approve, not as a trial it can tolerate. That means a budget, a sponsor, a procurement route and an end date. Pilots without those are favors, and favors do not convert.
 
 [Part 4](https://lowob.com/research/run-the-round-like-a-sales-process/) said run the round like a sales process. Run institutional pilots the same way: stages, owners, exit criteria.
 
-> Pilots without a budget, a sponsor, a procurement route and an end date are favours, and favours do not convert.
+> Pilots without a budget, a sponsor, a procurement route and an end date are favors, and favors do not convert.
 
 ## Consortia and standards bodies as distribution
 
@@ -46,7 +46,7 @@ The lesson is to sell the pilot as a project the institution can approve, not as
 
 They are slow and unglamorous. They are also where the buyers sit when they are deciding what the category means. A company in the working group that writes the standard is a company every member has met.
 
-AI is a live example. The European Commission asked CEN and CENELEC to develop harmonised standards for the AI Act in ten areas, from risk management and data governance to human oversight and quality management, and the work sits in their Joint Technical Committee 21. The first, EN 18286 on quality management systems for AI Act purposes, was published on 14 October 2026 and referenced in the Official Journal by Commission Implementing Decision (EU) 2026/2274. Applying harmonised standards is voluntary, but it gives a presumption of conformity, which is why buyers' compliance teams follow the committee's work closely. Our guide to [the EU AI Act for commercial teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) covers what applies and when.
+AI is a live example. The European Commission asked CEN and CENELEC to develop harmonized standards for the AI Act in ten areas, from risk management and data governance to human oversight and quality management, and the work sits in their Joint Technical Committee 21. The first, EN 18286 on quality management systems for AI Act purposes, was published on 14 October 2026 and referenced in the Official Journal by Commission Implementing Decision (EU) 2026/2274. Applying harmonized standards is voluntary, but it gives a presumption of conformity, which is why buyers' compliance teams follow the committee's work closely. Our guide to [the EU AI Act for commercial teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) covers what applies and when.
 
 Treat these bodies as distribution, not PR. Pick the one where your buyers are, not the one with the best logo. Send the person who can speak to the technical detail. Show up for the whole cycle, not the launch.
 

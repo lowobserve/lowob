@@ -7,7 +7,7 @@ Function: Growth
 
 > Summary: B2B brand work is cut first because attribution cannot see it, yet most buying groups have ranked their vendors before first contact. We set out five measures that hold up in B2B, how to adapt them to small markets with few buyers, and how to turn brand spend into a recorded decision with an expected outcome and a check date.
 
-Measuring brand in B2B means tracking whether buyers think of you, and rank you, before they contact anyone. That ranking now happens early: 6sense's 2025 survey of more than 4,000 buyers found 94% of buying groups had ranked preferred vendors before first contact, and the favourite usually won. Attribution systems see only what happens after that moment, which is why brand budgets are cut first and defended worst. Five measures hold up in B2B: share of search, shortlist rate, mental availability against buying situations, branded demand, and win rate and price when the buyer already knew you. Each needs adapting when a market has a few hundred buyers rather than millions.
+Measuring brand in B2B means tracking whether buyers think of you, and rank you, before they contact anyone. That ranking now happens early: 6sense's 2025 survey of more than 4,000 buyers found 94% of buying groups had ranked preferred vendors before first contact, and the favorite usually won. Attribution systems see only what happens after that moment, which is why brand budgets are cut first and defended worst. Five measures hold up in B2B: share of search, shortlist rate, mental availability against buying situations, branded demand, and win rate and price when the buyer already knew you. Each needs adapting when a market has a few hundred buyers rather than millions.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -30,10 +30,10 @@ The case for measuring brand rests on where B2B decisions are now made.
 | Finding | Source | What it implies |
 | --- | --- | --- |
 | 94% of buying groups ranked preferred vendors before first contact | 6sense, 2025 Buyer Experience Report, 4,000+ buyers | The shortlist is set before sales can influence it |
-| The preferred vendor chosen before seller contact wins about 80% of deals; buyers bought from the favourite 77% of the time | 6sense, 2025 | Being the favourite matters more than being on the list |
+| The preferred vendor chosen before seller contact wins about 80% of deals; buyers bought from the favorite 77% of the time | 6sense, 2025 | Being the favorite matters more than being on the list |
 | 67% of B2B buyers prefer a rep-free experience; 45% used AI in a recent purchase | Gartner, March 2026, 646 buyers | More of the early research happens where you cannot see it |
 | Brands whose share of voice exceeds their share of market tend to grow | Binet and Field, IPA Databank B2B cases | Brand spend relative to competitors is a growth input |
-| Campaigns aimed at fame and mental availability outperform others | Binet and Field | Brand objectives should be measured as mental, not only behavioural |
+| Campaigns aimed at fame and mental availability outperform others | Binet and Field | Brand objectives should be measured as mental, not only behavioral |
 
 The 6sense and Gartner figures are self-reported surveys, so read them as direction rather than precision. The direction is consistent: a buyer forms a preference from memory, peers, reviews and AI assistants, and arrives at the first sales conversation with a ranking. Brand decides your place in it.
 
@@ -84,7 +84,7 @@ A brand decision record has five fields:
 
 | Field | Example entry |
 | --- | --- |
-| Decision | Hold brand spend at 35% of programme budget for four quarters |
+| Decision | Hold brand spend at 35% of program budget for four quarters |
 | Reason | Shortlist rate fell from roughly half to roughly a third of first meetings over the past year |
 | Owner | Head of marketing; reviewed with the revenue leader |
 | Expected outcome | Shortlist rate recovers; share of search stops falling against the two nearest rivals |

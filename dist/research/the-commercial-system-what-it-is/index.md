@@ -32,7 +32,7 @@ We divide the commercial system into four parts. The division follows decisions,
 | Strategy | Where do we compete, and on what terms? | Segment, ideal customer, position, price architecture, account priorities | The chosen segment and its disqualifiers, the position, the price rules | Win rate and margin in the chosen segment over two to four quarters |
 | Growth | How do the right buyers come to know and prefer us? | Campaign spend, content priorities, tests, brand investment | Each test with its hypothesis, budget and result | Qualified pipeline created, cost per qualified opportunity |
 | Distribution | Through whom and where do we reach buyers? | Partner selection, channel terms, events, marketplaces | Each partner or channel with its expected and actual contribution | Partner-sourced and partner-influenced revenue, channel cost |
-| Revenue | How do we win, price and keep the deal? | Qualification, discount exceptions, proposals, forecast calls, renewals | Every exception and loss with a reason and an owner | Forecast accuracy, realised price, retention |
+| Revenue | How do we win, price and keep the deal? | Qualification, discount exceptions, proposals, forecast calls, renewals | Every exception and loss with a reason and an owner | Forecast accuracy, realized price, retention |
 
 Two features matter more than the rows. Each part produces something another consumes: Strategy produces the ideal customer profile that Growth targets and Revenue qualifies against ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)), and Revenue produces the loss reasons that should change Strategy's position. And every part has decisions that recur, which is what makes the commercial line the right place for a learning system to start.
 
@@ -59,7 +59,7 @@ Marketing usually runs campaigns competently, and sales usually runs deals compe
 
 The Growth-to-Revenue seam is the best documented. Forrester research cited in its 2023 analysis of marketing-qualified leads found fewer than 1% of leads convert to closed deals, partly because several leads contribute to one opportunity and attributing a deal to any one of them is meaningless. Firms that pass buying groups rather than leads do better: Forrester found clients who delivered three or more buying-group members to sales saw a 50% increase in conversion from meeting to closed-won.
 
-The Revenue-to-Strategy seam is the least visible. Without recorded loss reasons, positioning and pricing follow the loudest anecdote. Validity's 2025 survey of 602 CRM users found 37% reported revenue lost as a direct result of poor data quality, and 76% said less than half of their organisation's CRM data was accurate and complete.
+The Revenue-to-Strategy seam is the least visible. Without recorded loss reasons, positioning and pricing follow the loudest anecdote. Validity's 2025 survey of 602 CRM users found 37% reported revenue lost as a direct result of poor data quality, and 76% said less than half of their organization's CRM data was accurate and complete.
 
 > The losses rarely sit inside a function. They sit where one function hands to another.
 
@@ -79,7 +79,7 @@ The order matters. A brain wired onto a commercial line with no shared definitio
 
 This series takes the four parts in order. Parts 2 to 6 cover Strategy: positioning, segment selection, pricing architecture, market maps and the operating rhythm that holds the system together.
 
-## Building one without a reorganisation
+## Building one without a reorganization
 
 A commercial system does not require a new department. In firms of 20 to 500 people it usually requires four things, most of which cost time rather than money.
 

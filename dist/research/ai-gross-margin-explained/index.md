@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: AI gross margin is revenue less the direct cost of serving AI features, chiefly inference, compute and human review, divided by revenue. Investor surveys put AI product margins between about 25% and 60%, against 80% to 85% for SaaS licence revenue. The gap comes from a real cost per use, and it is widest on heavy users of flat-priced seats.
+> Summary: AI gross margin is revenue less the direct cost of serving AI features, chiefly inference, compute and human review, divided by revenue. Investor surveys put AI product margins between about 25% and 60%, against 80% to 85% for SaaS license revenue. The gap comes from a real cost per use, and it is widest on heavy users of flat-priced seats.
 
-AI gross margin is revenue minus the direct cost of delivering AI features, mainly inference, compute and human review, divided by revenue; ICONIQ put the average for AI products at 45% in 2025, against the 80% to 85% SaaS Capital cites for SaaS licence revenue. The gap exists because every AI request has a cost. It is widest where heavy users sit on flat-priced seats.
+AI gross margin is revenue minus the direct cost of delivering AI features, mainly inference, compute and human review, divided by revenue; ICONIQ put the average for AI products at 45% in 2025, against the 80% to 85% SaaS Capital cites for SaaS license revenue. The gap exists because every AI request has a cost. It is widest where heavy users sit on flat-priced seats.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -38,7 +38,7 @@ Usage is also uneven. Poyar estimates, from his own experience rather than his s
 
 ## What gross margins do AI companies actually earn?
 
-Investor surveys put AI product margins between about 25% and 60%, against 80% to 85% for SaaS licence revenue. Each figure below is self-reported or estimated by its publisher.
+Investor surveys put AI product margins between about 25% and 60%, against 80% to 85% for SaaS license revenue. Each figure below is self-reported or estimated by its publisher.
 
 | Group | Gross margin | Source | Date |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Investor surveys put AI product margins between about 25% and 60%, against 80% t
 | Fastest-growing AI start-ups ("Supernovas") | About 25%, often negative | Bessemer Venture Partners, State of AI | August 2025 |
 | Fast-growing AI start-ups ("Shooting Stars") | About 60% | Bessemer Venture Partners, State of AI | August 2025 |
 | AI margin targets, median | About 50%; 12% target 80% or more | Kyle Poyar, Growth Unhinged, 230+ companies | May 2026 |
-| SaaS licence revenue | Generally 80% to 85% | SaaS Capital | October 2024 |
+| SaaS license revenue | Generally 80% to 85% | SaaS Capital | October 2024 |
 
 Bessemer describes the Supernovas as "often trading distribution for profit in the short term". A low margin can be a growth choice. It cannot be a permanent one.
 
@@ -88,7 +88,7 @@ On the price side, move heavy use into a metered or credit component. [AI credit
 
 ### What is a typical gross margin for an AI company?
 
-Investor surveys put AI product margins well below SaaS. ICONIQ's July 2026 report found an average of 45% in 2025, projected at 53% for 2026. Bessemer's August 2025 report put its fastest-growing AI start-ups at about 25% and other fast growers at about 60%. SaaS Capital says SaaS licence revenue typically earns 80% to 85%.
+Investor surveys put AI product margins well below SaaS. ICONIQ's July 2026 report found an average of 45% in 2025, projected at 53% for 2026. Bessemer's August 2025 report put its fastest-growing AI start-ups at about 25% and other fast growers at about 60%. SaaS Capital says SaaS license revenue typically earns 80% to 85%.
 
 ### Why are AI gross margins lower than SaaS?
 

@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-03-23 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: Pick the few numbers that show attention turning into money that comes back: activation, retention, revenue, efficiency and source. Report incentivised and organic activity separately, instrument every channel before spending on it, send every audience the same core numbers, and drop vanity metrics from the top of the page.
+> Summary: Pick the few numbers that show attention turning into money that comes back: activation, retention, revenue, efficiency and source. Report incentivized and organic activity separately, instrument every channel before spending on it, send every audience the same core numbers, and drop vanity metrics from the top of the page.
 
 Pick the few numbers that show attention turning into money that comes back: activation, retention, revenue, efficiency and source. Instrument them before you spend on growth, report them to everyone who matters, and drop the vanity metrics from the top of the page. Reach is the easiest number to grow and the weakest evidence: a display impression counts as viewable when half the ad is on screen for one second, and in Keyrock's study of 62 airdrops in 2024, 88% of tokens lost value, most within 15 days.
 
@@ -29,7 +29,7 @@ Two definitions need care. "Active" means whatever the company decides it means,
 
 ## The incentive adjustment
 
-In web3, separate what you paid for from what you earned. Report TVL, volume and users both with and without incentivised activity. If 80% disappears when incentives end, the honest number is the 20%, and investors will compute it whether you do or not.
+In web3, separate what you paid for from what you earned. Report TVL, volume and users both with and without incentivized activity. If 80% disappears when incentives end, the honest number is the 20%, and investors will compute it whether you do or not.
 
 The evidence on airdrops shows why. Keyrock's analysis of 62 airdrops across several chains in 2024 found 88% of tokens declined in value, most within 15 days of distribution, and only 8 of the 62 showed positive returns after 90 days. Its successful cases had an existing user base, rewarded actual usage and released tokens in stages; one failure attracted reward hunters because it had little prior product traction. Activity bought with incentives behaves like rented activity. Our piece on [community that survives the airdrop](https://lowob.com/research/community-that-survives-the-airdrop/) covers how to design for the people who stay.
 
@@ -55,8 +55,8 @@ The monthly report you send investors should contain the same core numbers your 
 | Audience | Detail | Same core numbers |
 | --- | --- | --- |
 | Team | Weekly, by channel and cohort | Activation, retention, revenue, efficiency, source |
-| Investors | Monthly, with trend and commentary | The same five, incentivised and organic split |
-| Community | Monthly or quarterly, summarised | The same five, without commercially sensitive detail |
+| Investors | Monthly, with trend and commentary | The same five, incentivized and organic split |
+| Community | Monthly or quarterly, summarized | The same five, without commercially sensitive detail |
 
 ## What to stop reporting
 
@@ -64,7 +64,7 @@ The monthly report you send investors should contain the same core numbers your 
 - Follower counts as progress.
 - Waitlist size without a conversion rate.
 - Cumulative totals in place of monthly figures.
-- Incentivised volume without the unincentivised number next to it.
+- Incentivized volume without the unincentivised number next to it.
 - "Partnerships announced" without what each one produced.
 
 Gateway card
@@ -73,7 +73,7 @@ Gateway card
 
 - Five numbers: activation, retention, revenue, efficiency, source
 - A written definition of "active" and of revenue net of incentives
-- Incentivised and organic reported separately
+- Incentivized and organic reported separately
 - Every channel tagged before money goes in
 - A double-or-stop rule for each channel
 - One monthly report, the same core numbers for every audience
@@ -93,11 +93,11 @@ Five numbers: activation, retention, revenue, efficiency and source. For web3 th
 
 ### How should a crypto project report TVL that includes incentives?
 
-Report TVL, volume and users both with and without incentivised activity. If 80% disappears when incentives end, the honest number is the 20%, and investors will compute it whether you do or not.
+Report TVL, volume and users both with and without incentivized activity. If 80% disappears when incentives end, the honest number is the 20%, and investors will compute it whether you do or not.
 
 ### Which vanity metrics should founders stop reporting?
 
-Impressions and reach at the top of anything, follower counts as progress, waitlist size without a conversion rate, cumulative totals, incentivised volume without the unincentivised number, and partnerships announced without what each produced.
+Impressions and reach at the top of anything, follower counts as progress, waitlist size without a conversion rate, cumulative totals, incentivized volume without the unincentivised number, and partnerships announced without what each produced.
 
 ### What is the difference between protocol fees and protocol revenue?
 

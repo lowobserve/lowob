@@ -13,7 +13,7 @@ DORA, the EU Digital Operational Resilience Act, reaches AI systems because they
 
 AI governance in EU finance is usually discussed through the AI Act. For most AI systems a bank or insurer uses, DORA bites first: it already applies, it is not limited to high-risk uses, and its supervisors already examine against it. Our pillar guide [Regulators want the chain, not the model](https://lowob.com/research/regulators-want-the-chain-not-the-model/) shows how DORA's logging duty sits beside the AI Act, FINRA and FCA expectations.
 
-This page reads the DORA text, its logging standard and 2026 supervisory and law-firm commentary, each labelled. It is not legal advice.
+This page reads the DORA text, its logging standard and 2026 supervisory and law-firm commentary, each labeled. It is not legal advice.
 
 ## Does DORA apply to AI systems?
 
@@ -31,7 +31,7 @@ The same as for any ICT system, applied to the features AI adds: changing models
 | ICT risk framework | 6(1), 6(5) | "Sound, comprehensive and well-documented", reviewed "at least once a year" | AI systems belong in the documented framework and its annual review |
 | Identification and inventory | 8(1), 8(4), 8(6) | Identify and document ICT-supported functions and assets; "maintain relevant inventories" | Every model, agent and AI feature is inventoried with the function it supports |
 | Change management | 9(4)(e) | "Documented policies, procedures and controls for ICT change management" | Model, prompt and permission changes are recorded, tested and approved |
-| Logging | RTS 2024/1774 Art. 12 | Logging procedures; tamper protection; clock synchronisation; risk-based retention | Agent actions and access events logged in protected storage with reliable timestamps |
+| Logging | RTS 2024/1774 Art. 12 | Logging procedures; tamper protection; clock synchronization; risk-based retention | Agent actions and access events logged in protected storage with reliable timestamps |
 | Incident management | 17(1), 17(2) | "Record all ICT-related incidents and significant cyber threats" | AI malfunctions that disrupt services are recorded as ICT incidents |
 | Major incident reporting | 18(1), 19(1) | Classify incidents by impact; report major ones "to the relevant competent authority" | An AI failure that meets the thresholds is reported like any other |
 | Third-party risk | 28(1), 28(3) | Entity stays "fully responsible"; keeps "a register of information" on all ICT contracts | AI vendors and model APIs appear in the register |
@@ -55,7 +55,7 @@ Goodwin reads the statement as encouraging three strategies. Prevention includes
 
 ## How does DORA logging fit with AI Act logging?
 
-They stack. Article 12 of Delegated Regulation 2024/1774 requires financial entities to "develop, document, and implement logging procedures, protocols and tools." They must log access, change management, ICT operations and network traffic. Logs must be protected "against tampering, deletion, and unauthorised access", a "failure of logging systems" must be detectable, and clocks must be synchronised to a reliable reference. Retention is set from business and information security objectives and the ICT risk assessment.
+They stack. Article 12 of Delegated Regulation 2024/1774 requires financial entities to "develop, document, and implement logging procedures, protocols and tools." They must log access, change management, ICT operations and network traffic. Logs must be protected "against tampering, deletion, and unauthorised access", a "failure of logging systems" must be detectable, and clocks must be synchronized to a reliable reference. Retention is set from business and information security objectives and the ICT risk assessment.
 
 The AI Act's Articles 19(2) and 26(6) send high-risk system logs into the documentation kept under financial services law. In our reading, a bank's AI logs should therefore meet DORA's protection and timing rules even where the AI Act's six-month floor is the only explicit period. Our explainer [EU AI Act logging requirements](https://lowob.com/research/eu-ai-act-logging-requirements/) covers the AI Act side.
 
@@ -73,7 +73,7 @@ Our ranking of [AI governance and audit-trail tools](https://lowob.com/research/
 
 - **DORA already covers AI.** AI systems are ICT assets and services, so the Act has applied to them since 17 January 2025.
 - **Responsibility does not transfer.** Article 28(1) keeps the financial entity fully responsible when it buys AI from vendors.
-- **Logs need integrity, not just content.** The logging standard demands tamper protection, failure detection and synchronised clocks.
+- **Logs need integrity, not just content.** The logging standard demands tamper protection, failure detection and synchronized clocks.
 - **Start with the inventory.** Article 8 inventories and the Article 28 register decide what the rest of DORA reaches.
 
 ## Common questions
@@ -88,11 +88,11 @@ Usually. A vendor that provides digital and data services through ICT systems on
 
 ### How long must logs be kept under DORA?
 
-DORA's logging standard, Article 12 of Delegated Regulation (EU) 2024/1774, sets no fixed period. Financial entities set retention from their business and information security objectives and ICT risk assessment. Logs must be protected against tampering, deletion and unauthorised access, logging failures must be detectable, and system clocks must be synchronised to a documented reliable time source.
+DORA's logging standard, Article 12 of Delegated Regulation (EU) 2024/1774, sets no fixed period. Financial entities set retention from their business and information security objectives and ICT risk assessment. Logs must be protected against tampering, deletion and unauthorized access, logging failures must be detectable, and system clocks must be synchronized to a documented reliable time source.
 
 ### What did the ESAs say about frontier AI and DORA in 2026?
 
-On 31 July 2026 the EBA, EIOPA and ESMA issued a joint statement calling for a cross-sectoral, risk-based and consistent supervisory approach to ICT risks from frontier AI models, and for sound governance and risk management at financial entities. Goodwin reads it as creating no new legal obligations but signalling how supervisors expect AI-related ICT risk to be assessed.
+On 31 July 2026 the EBA, EIOPA and ESMA issued a joint statement calling for a cross-sectoral, risk-based and consistent supervisory approach to ICT risks from frontier AI models, and for sound governance and risk management at financial entities. Goodwin reads it as creating no new legal obligations but signaling how supervisors expect AI-related ICT risk to be assessed.
 
 ## Sources and notes
 

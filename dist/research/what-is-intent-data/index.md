@@ -5,15 +5,15 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-07 · Updated: 2026-11-17
 Function: Growth
 
-> Summary: Intent data records research behaviour, such as content consumption on publisher networks or visits to your own site, and infers which companies may be in market. Forrester finds most users report benefits but fall short of expectations, especially in sales. This explainer covers the types of intent data, how third-party signals are built, and how to test a provider before trusting it.
+> Summary: Intent data records research behavior, such as content consumption on publisher networks or visits to your own site, and infers which companies may be in market. Forrester finds most users report benefits but fall short of expectations, especially in sales. This explainer covers the types of intent data, how third-party signals are built, and how to test a provider before trusting it.
 
-Intent data is behavioural evidence that an organisation is researching a topic, used to infer that it may be preparing to buy. It comes from your own channels, from partner sites and from third-party publisher networks. It is a useful timing signal at account level and a weak one at person level, so it should prioritise attention, not replace qualification.
+Intent data is behavioral evidence that an organization is researching a topic, used to infer that it may be preparing to buy. It comes from your own channels, from partner sites and from third-party publisher networks. It is a useful timing signal at account level and a weak one at person level, so it should prioritize attention, not replace qualification.
 
 *Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What intent data means
 
-Intent data is a record of research behaviour attributed to an organisation.
+Intent data is a record of research behavior attributed to an organization.
 
 There are three common sources. First-party intent comes from your own properties: website visits, content downloads, pricing page views, product usage and email engagement. Second-party intent is another company's first-party data shared with you, typically a review site or marketplace reporting which accounts viewed your category. Third-party intent is aggregated from networks of publishers you have no relationship with, then resolved to companies and sold as a feed.
 
@@ -29,11 +29,11 @@ The mechanics explain most of the reliability questions, so they are worth under
 
 ### Collection
 
-Bombora, a third-party intent provider, collects through a data co-op of publishers, most specialising in B2B content. In a 2021 post it said the co-op captures "over 1 billion visits worth of data per day", uses consented data, mainly first-party cookies, and does not use bidstream data. Topics are assigned by analysing the content and metadata of the pages consumed.
+Bombora, a third-party intent provider, collects through a data co-op of publishers, most specializing in B2B content. In a 2021 post it said the co-op captures "over 1 billion visits worth of data per day", uses consented data, mainly first-party cookies, and does not use bidstream data. Topics are assigned by analyzing the content and metadata of the pages consumed.
 
 ### Identity resolution
 
-Each visit then has to be attributed to a company. Bombora describes matching consented IP addresses, publisher logins with business email, partner identity graphs and behavioural modelling. Bombora itself acknowledged that the shift to remote work from spring 2020 made identity resolution harder across the industry, because home connections do not map to employers.
+Each visit then has to be attributed to a company. Bombora describes matching consented IP addresses, publisher logins with business email, partner identity graphs and behavioral modeling. Bombora itself acknowledged that the shift to remote work from spring 2020 made identity resolution harder across the industry, because home connections do not map to employers.
 
 ### Scoring
 
@@ -41,7 +41,7 @@ Most feeds report a change against a baseline rather than an absolute count. Doc
 
 ## How reliable it is
 
-Forrester's survey, summarised by principal analyst Brett Kahnke in October 2023, gives a balanced picture. Adoption is high and most users report gains, most often higher outbound response rates and better prospecting. But expectations outran results, particularly for sales and overall revenue growth. Only half used intent data for pipeline acceleration and fewer than a third for any customer-focused use. Many lacked reporting that tied intent to revenue.
+Forrester's survey, summarized by principal analyst Brett Kahnke in October 2023, gives a balanced picture. Adoption is high and most users report gains, most often higher outbound response rates and better prospecting. But expectations outran results, particularly for sales and overall revenue growth. Only half used intent data for pipeline acceleration and fewer than a third for any customer-focused use. Many lacked reporting that tied intent to revenue.
 
 The practical limits follow from the mechanics:
 
@@ -73,7 +73,7 @@ In **lowob**'s terms, intent data belongs in the context layer: rented wiring th
 
 ### What is intent data in B2B marketing?
 
-It is behavioural evidence, such as content consumption or site visits, that an organisation is researching a topic, used to infer which accounts may be in market.
+It is behavioral evidence, such as content consumption or site visits, that an organization is researching a topic, used to infer which accounts may be in market.
 
 ### What is the difference between first-party and third-party intent data?
 

@@ -39,7 +39,7 @@ Regulation now points to it as well. Article 4a of the EU AI Act, added by the D
 
 ### It can still identify people
 
-Generating synthetic data from a customer database "may involve processing personal information", as the ICO puts it, and the output may still be personal data. The ICO says the answer "depends on whether the personal information on which you model the synthetic data can be inferred from the synthetic data itself". Outliers are the weak point: a customer with an unusual profile can be reproduced closely enough to be recognised. The ICO suggests suppressing outliers or combining synthesis with differential privacy, and notes a trade-off: the more useful the data, the more likely it is to reveal someone. For some tasks, such as fraud detection that depends on outliers, no acceptable balance may exist.
+Generating synthetic data from a customer database "may involve processing personal information", as the ICO puts it, and the output may still be personal data. The ICO says the answer "depends on whether the personal information on which you model the synthetic data can be inferred from the synthetic data itself". Outliers are the weak point: a customer with an unusual profile can be reproduced closely enough to be recognized. The ICO suggests suppressing outliers or combining synthesis with differential privacy, and notes a trade-off: the more useful the data, the more likely it is to reveal someone. For some tasks, such as fraud detection that depends on outliers, no acceptable balance may exist.
 
 ### It can degrade models
 

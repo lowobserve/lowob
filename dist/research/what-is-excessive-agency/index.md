@@ -25,7 +25,7 @@ OWASP breaks it into three root causes.
 
 ## Why it matters for a commercial team
 
-OWASP's own attack scenario is a commercial one. An assistant reads a user's email in order to summarise it, but the mail plug-in it uses can also send. An attacker emails hidden instructions; the model searches the inbox for sensitive information and forwards it. OWASP's three fixes are a read-only extension, a read-only OAuth scope, and requiring the user to review and send every draft.
+OWASP's own attack scenario is a commercial one. An assistant reads a user's email in order to summarize it, but the mail plug-in it uses can also send. An attacker emails hidden instructions; the model searches the inbox for sensitive information and forwards it. OWASP's three fixes are a read-only extension, a read-only OAuth scope, and requiring the user to review and send every draft.
 
 The same pattern is easy to reproduce in sales and account work. A CRM connector installed by an admin can inherit that admin's rights. An email integration approved for reading may also be able to send. A shared service account can let one agent see every user's files, which is OWASP's own example of excessive permissions. None of this is visible from the agent's interface, which is why OWASP treats it as a design flaw rather than a model flaw.
 
@@ -44,7 +44,7 @@ The agentic list published in December 2025 extends the concern. It includes ASI
 | Permissions | Downstream systems grant the least access, enforced by those systems |
 | User context | The agent acts as a specific user with narrow scopes, not a shared admin account |
 | Approval | A person approves high-impact actions such as sending, paying or deleting |
-| Complete mediation | Authorisation is checked in the downstream system, not left to the model |
+| Complete mediation | Authorization is checked in the downstream system, not left to the model |
 | Monitoring | Tool calls are logged and rate-limited, to contain damage if the rest fails |
 
 A practical test is to read the agent's job description aloud and then list what its credentials allow. If the job is "summarise inbound requests" and the credentials allow sending, editing contacts and exporting the CRM, the difference is the exposure. Close it before raising the dial.

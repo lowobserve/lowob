@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-04-12-ethcc-10@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:EthCC[10]
+URL:https://lowob.com/research/ground-control/deadlines/#2027-04-12-ethcc-10
+DESCRIPTION:Tenth edition\, 12 to 15 Apr 2027 at the Palais des Festivals. Speaker application form is on the site\; no deadline published.
+END:VEVENT
+END:VCALENDAR

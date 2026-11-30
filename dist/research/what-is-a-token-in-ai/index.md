@@ -13,9 +13,9 @@ A token is the unit of text a language model reads and writes, usually a word or
 
 ## What a token means
 
-A model does not read letters or whole words. A component called a tokeniser splits text into pieces from a fixed vocabulary. Common words are often one token. Rare words, names and numbers are split into several. Spaces and punctuation count too.
+A model does not read letters or whole words. A component called a tokenizer splits text into pieces from a fixed vocabulary. Common words are often one token. Rare words, names and numbers are split into several. Spaces and punctuation count too.
 
-OpenAI's help documentation gives the working ratios for English: one token is about four characters, one to two sentences is about 30 tokens, and a paragraph is about 100. It also notes that tokenisation varies by language. Its example is the Spanish phrase "Cómo estás", which is 5 tokens for 10 characters. Each model family has its own tokeniser, so the same text can produce different counts on different providers.
+OpenAI's help documentation gives the working ratios for English: one token is about four characters, one to two sentences is about 30 tokens, and a paragraph is about 100. It also notes that tokenization varies by language. Its example is the Spanish phrase "Cómo estás", which is 5 tokens for 10 characters. Each model family has its own tokenizer, so the same text can produce different counts on different providers.
 
 Tokens also cover more than the visible prompt and reply. Anthropic's documentation states that the system prompt, every message, tool results, documents and tool definitions all count. When a model "thinks" before answering, those thinking tokens are billed as output.
 
@@ -34,7 +34,7 @@ A worked example, illustrative. A meeting-brief assistant reads 20,000 tokens of
 
 Agents change the arithmetic. An agent that takes ten steps, each re-reading the same 20,000 tokens of context, consumes 200,000 input tokens for one task. On the same prices that is $0.40 before it writes anything. Token use grows with the number of steps, not just the size of the answer. This is why per-seat chat plans and usage-based API bills can differ by an order of magnitude for similar work.
 
-Prices are also falling fast. Stanford's 2025 AI Index found that querying a model at GPT-3.5's level dropped from $20 to $0.07 per million tokens in about 18 months. A budget built on today's per-token price will be wrong within a year, usually in the buyer's favour, while volume tends to rise.
+Prices are also falling fast. Stanford's 2025 AI Index found that querying a model at GPT-3.5's level dropped from $20 to $0.07 per million tokens in about 18 months. A budget built on today's per-token price will be wrong within a year, usually in the buyer's favor, while volume tends to rise.
 
 ## How to estimate and control token cost
 
@@ -46,7 +46,7 @@ Prices are also falling fast. Stanford's 2025 AI Index found that querying a mod
 | Trimmed context | Sends the relevant records, not the whole account history | Cuts input tokens on every step |
 | Shorter outputs | Asks for structured fields rather than prose | Cuts the most expensive token type |
 
-Start by measuring. Log input and output tokens per task for two weeks, not per user. Then set a cost-per-task figure next to the value of the task: a qualified meeting, a completed renewal brief, an answered questionnaire. A $0.05 brief that saves a seller 20 minutes needs no optimisation. An agent loop that costs $2 per attempt and succeeds half the time does.
+Start by measuring. Log input and output tokens per task for two weeks, not per user. Then set a cost-per-task figure next to the value of the task: a qualified meeting, a completed renewal brief, an answered questionnaire. A $0.05 brief that saves a seller 20 minutes needs no optimization. An agent loop that costs $2 per attempt and succeeds half the time does.
 
 ## lowob takeaways
 

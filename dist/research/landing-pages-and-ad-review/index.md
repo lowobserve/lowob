@@ -30,13 +30,13 @@ Every major platform reviews the landing page as well as the ad, and rejects the
 | Real content, not a shell | Destination requirements on pages "designed for the primary purpose of showing ads" or with insufficient original content | A complete page with original material |
 | Who is behind it | Misrepresentation rules on "obscuring, or omitting material information about your identity" | Legal name, address, contact and registration details |
 | What it costs | Misrepresentation rules on failing to disclose "the payment model or full expense" | Fees and pricing stated plainly |
-| Category disclosures | Financial services policy: physical address, fees and accreditation links, visible immediately | Required disclaimers, licences and registration numbers on the page itself |
+| Category disclosures | Financial services policy: physical address, fees and accreditation links, visible immediately | Required disclaimers, licenses and registration numbers on the page itself |
 | Claims | Misrepresentation rules on "unreliable claims" that promise "an improbable result", and on clickbait | Claims the company can evidence, with no manufactured urgency |
 | Same page for everyone | Circumventing systems policy on cloaking | One page, shown identically to reviewers and users |
 
 *Google policies checked on 16 November 2026.*
 
-Pages fail review most often for missing business information, unsupported claims, and category signals the reviewer treats as restricted regardless of the copy. The financial services rule is stricter than many teams realise: Google says disclosures "can't be posted as roll-over text or made available through another link or tab". A fee table in a collapsed accordion can fail on that alone.
+Pages fail review most often for missing business information, unsupported claims, and category signals the reviewer treats as restricted regardless of the copy. The financial services rule is stricter than many teams realize: Google says disclosures "can't be posted as roll-over text or made available through another link or tab". A fee table in a collapsed accordion can fail on that alone.
 
 Other platforms push the same disclosures onto the page. TikTok's financial services policy requires advertisers of loans and credit cards in several European markets to disclose rates, fees and repayment terms on their landing pages.
 
@@ -46,7 +46,7 @@ The categories the platforms review (financial products, crypto, health, supplem
 
 That is worth knowing, but it is not an invitation to disguise the page. Pages that hide the category, swap content after review, or route reviewers differently from users are the fastest way to a permanent account ban and, in regulated categories, to a regulator's attention. Google's circumventing systems policy treats cloaking as egregious: the account is suspended upon detection, without prior warning, and the advertiser cannot advertise with Google Ads again.
 
-A page in a restricted category should be visibly and compliantly in that category, with the licences, disclaimers and disclosures the platform requires, and the company should know from its band map whether that platform will run it at all. Our explainer on [what a restricted category is](https://lowob.com/research/what-is-a-restricted-category/) covers the map.
+A page in a restricted category should be visibly and compliantly in that category, with the licenses, disclaimers and disclosures the platform requires, and the company should know from its band map whether that platform will run it at all. Our explainer on [what a restricted category is](https://lowob.com/research/what-is-a-restricted-category/) covers the map.
 
 > A page in a restricted category should be visibly and compliantly in that category.
 
@@ -58,7 +58,7 @@ A page in a restricted category should be visibly and compliantly in that catego
 | One or two sentences on what changes for them | States the offer without inflating it |
 | The action, visible without scrolling, with a label that says what happens next | One page, one action |
 | The two or three most common doubts answered briefly: is my money safe, what does it cost, how long does it take | Removes the questions that stop people |
-| Proof matched to those doubts: the custodian, the licence, the review, the number | Turns claims into evidence |
+| Proof matched to those doubts: the custodian, the license, the review, the number | Turns claims into evidence |
 | Business identity in the footer: legal name, address, contact, registration | Satisfies identity and category disclosure rules |
 | Required disclaimers and a privacy policy, linked, with category disclosures on the page itself | Meets the "visible immediately" standard where it applies |
 | Speed on mobile | Most reviewed-category traffic is mobile |

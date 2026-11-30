@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-18 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: The NIST AI Risk Management Framework is voluntary US guidance organised around govern, map, measure and manage. ISO/IEC 42001 is an international standard for an AI management system that a third party can certify. They overlap heavily, NIST publishes a crosswalk, and neither on its own gives presumption of conformity under the EU AI Act.
+> Summary: The NIST AI Risk Management Framework is voluntary US guidance organized around govern, map, measure and manage. ISO/IEC 42001 is an international standard for an AI management system that a third party can certify. They overlap heavily, NIST publishes a crosswalk, and neither on its own gives presumption of conformity under the EU AI Act.
 
 The NIST AI Risk Management Framework (AI RMF) is free, voluntary guidance from the US National Institute of Standards and Technology on identifying and managing AI risk. ISO/IEC 42001 is an international standard that sets requirements for an AI management system, which an accredited auditor can certify. In practice, firms use the NIST framework as a vocabulary and checklist, and ISO/IEC 42001 when a customer or regulator wants proof.
 
@@ -38,7 +38,7 @@ The differences are about obligation and evidence. NIST describes what good look
 
 ## How regulation changes the choice
 
-Neither framework is a legal requirement in itself. For firms selling into the EU, the AI Act's high-risk obligations now apply to Annex III systems from 2 December 2027, after Regulation (EU) 2026/1744 amended the timetable. The route to presumption of conformity is harmonised European standards. The first, EN 18286 for quality management systems, was published by the Commission on 14 October 2026. Orrick notes it uses the same management system structure as ISO/IEC 42001 and is designed to sit on top of it, but that 42001 alone does not confer the presumption.
+Neither framework is a legal requirement in itself. For firms selling into the EU, the AI Act's high-risk obligations now apply to Annex III systems from 2 December 2027, after Regulation (EU) 2026/1744 amended the timetable. The route to presumption of conformity is harmonized European standards. The first, EN 18286 for quality management systems, was published by the Commission on 14 October 2026. Orrick notes it uses the same management system structure as ISO/IEC 42001 and is designed to sit on top of it, but that 42001 alone does not confer the presumption.
 
 US banks have a separate line. SR 26-2, issued by the Federal Reserve, OCC and FDIC on 17 April 2026, replaced SR 11-7 as model risk guidance. Neither NIST nor ISO substitutes for it; see [What is model risk management?](https://lowob.com/research/what-is-model-risk-management/).
 
@@ -63,7 +63,7 @@ So build one record and map it to both. Keep a register of each AI use with owne
 
 - **NIST is guidance; ISO is evidence.** One gives the vocabulary, the other a certificate a buyer can check.
 - **They map closely.** NIST's crosswalk pairs AI RMF subcategories with ISO clauses.
-- **Neither is EU compliance alone.** Harmonised standards such as EN 18286 carry the presumption of conformity.
+- **Neither is EU compliance alone.** Harmonized standards such as EN 18286 carry the presumption of conformity.
 - **Both need a record.** An AI register and a decision log serve either framework.
 
 ## Common questions
@@ -78,7 +78,7 @@ No. NIST publishes it for voluntary use, and there is no certification scheme. F
 
 ### Does ISO 42001 make you compliant with the EU AI Act?
 
-Not on its own. It does not give presumption of conformity; harmonised standards such as EN 18286 do. It is a sound base for the management system the Act expects.
+Not on its own. It does not give presumption of conformity; harmonized standards such as EN 18286 do. It is a sound base for the management system the Act expects.
 
 ## Sources and notes
 
@@ -99,6 +99,6 @@ Not on its own. It does not give presumption of conformity; harmonised standards
 
 ## Next move
 
-Write a one-page register of every AI tool your firm uses, with an owner, purpose, data touched and autonomy level for each. It is the first artefact both frameworks ask for.
+Write a one-page register of every AI tool your firm uses, with an owner, purpose, data touched and autonomy level for each. It is the first artifact both frameworks ask for.
 
 [Start a conversation](https://lowob.com/contact/)

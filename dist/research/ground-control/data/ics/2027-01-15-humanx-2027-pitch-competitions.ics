@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-humanx-2027-pitch-competitions@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:HumanX 2027 pitch competitions
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-humanx-2027-pitch-competitions
+DESCRIPTION:Live pitch at HumanX Las Vegas\, 8 to 10 Mar 2027. Pre-seed to Series A\, founded 2021 or later\, under $10M raised. Semi-finalists must exhibit.
+END:VEVENT
+END:VCALENDAR

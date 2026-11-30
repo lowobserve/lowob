@@ -43,7 +43,7 @@ Crossbeam's ELG page also quotes larger figures, such as deals 53% more likely t
 
 ## How to start
 
-A mid-size firm does not need a large partner programme to test ELG. It needs a few partners with real customer overlap and a way to record what happens.
+A mid-size firm does not need a large partner program to test ELG. It needs a few partners with real customer overlap and a way to record what happens.
 
 | Step | What to do | What to record |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ A mid-size firm does not need a large partner programme to test ELG. It needs a 
 | Run one play | Ask for introductions on ten shared prospects | Each request, its owner and its expected outcome |
 | Compare | After a quarter, compare win rate and cycle length with similar deals without a partner touch | The outcome, written back to each deal |
 
-The comparison is the step most programmes skip. Without it, partner influence becomes a field sellers fill in after the deal closes.
+The comparison is the step most programs skip. Without it, partner influence becomes a field sellers fill in after the deal closes.
 
 In **lowob**'s model the mapping tool is wiring: rent it. The record of which introduction was asked for, by whom, with what expected result, is yours to own. An agent can scan overlap and draft introduction requests at autonomy level 2. A person approves each one, because the partner relationship is the asset at risk.
 

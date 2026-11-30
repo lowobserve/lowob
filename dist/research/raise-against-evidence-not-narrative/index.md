@@ -27,7 +27,7 @@ Datasets differ. PitchBook expects a record number of US first financings this y
 | Seed | Design partners or pilots with usage, early retention, a few paying users | Testnet activity driven by points or airdrops |
 | Series A | Repeatable acquisition, revenue or fees that recur, a channel that scales | One big logo with no expansion |
 
-In web3, the trap is activity that was paid for. Points programmes and incentive campaigns produce numbers that look like adoption until the incentive stops. Sophisticated investors now strip them out, so you should strip them out first and show what's left. Our piece on [airdrops, points and community incentives](https://lowob.com/research/airdrops-points-community-incentives/) covers how to separate the two.
+In web3, the trap is activity that was paid for. Points programs and incentive campaigns produce numbers that look like adoption until the incentive stops. Sophisticated investors now strip them out, so you should strip them out first and show what's left. Our piece on [airdrops, points and community incentives](https://lowob.com/research/airdrops-points-community-incentives/) covers how to separate the two.
 
 In AI, the trap is the demo. A good demo proves the model can do something once. Investors want to see that a customer let it do the job every day.
 
@@ -70,7 +70,7 @@ The vision slide gets shorter. Evidence does the work vision was doing.
 
 Then the honest move is to raise less, from people who back founders at the idea stage, or to spend four to six weeks getting the first evidence before you go out. One design partner using the product weekly is worth more than another month of deck revisions. Our piece on [making your first ten customers design partners](https://lowob.com/research/your-first-ten-customers-are-design-partners/) sets out how to recruit them.
 
-Market conditions reinforce the point. PitchBook found AI companies posted a median valuation step-up of 2.2x in 2026 against 1.6x for non-AI companies. The gap rewards companies whose evidence is already strong and penalises those still selling a story, in either category.
+Market conditions reinforce the point. PitchBook found AI companies posted a median valuation step-up of 2.2x in 2026 against 1.6x for non-AI companies. The gap rewards companies whose evidence is already strong and penalizes those still selling a story, in either category.
 
 ## lowob takeaways
 

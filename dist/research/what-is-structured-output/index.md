@@ -44,7 +44,7 @@ In **lowob**'s model of the brain, structured output is how the [decision record
 
 | Practice | Why |
 | --- | --- |
-| Use enums for fixed lists such as stages, segments and loss reasons | Keeps values aligned with your [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/); Anthropic notes enum values can differ in capitalisation, so compare without case |
+| Use enums for fixed lists such as stages, segments and loss reasons | Keeps values aligned with your [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/); Anthropic notes enum values can differ in capitalization, so compare without case |
 | Make the reason field required | Blank reasons are the most common gap in commercial records |
 | Validate values in code after parsing | Schema compliance is not accuracy |
 | Handle refusal and token-limit stops explicitly | Both can break the schema |

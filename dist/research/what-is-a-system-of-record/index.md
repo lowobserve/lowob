@@ -13,7 +13,7 @@ A system of record is the one system a business treats as authoritative for a gi
 
 ## What a system of record means
 
-The term describes a role, not a product category. TechTarget's definition is an information storage and retrieval system that holds valuable data about an organisational system or process. Its key condition is that, "to ensure data integrity and validity, there must be only one SOR for a given piece of information."
+The term describes a role, not a product category. TechTarget's definition is an information storage and retrieval system that holds valuable data about an organizational system or process. Its key condition is that, "to ensure data integrity and validity, there must be only one SOR for a given piece of information."
 
 Most firms already have several systems of record without having named them. Trouble starts when a second copy of the same data is treated as equally true.
 

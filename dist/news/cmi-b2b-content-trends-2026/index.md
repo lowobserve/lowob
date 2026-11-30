@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/cmi-b2b-content-trends-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-04
 Function: Growth
 Research checked: 2026-11-28

@@ -27,7 +27,7 @@ Bidding thins for three reasons, and only one of them is that a channel is bad.
 
 | Why bidding thins | Typical channels | What it asks of the buyer | How to read it |
 | --- | --- | --- | --- |
-| The channel is unglamorous | Affiliate programmes, comparison sites, maintained email lists, niche newsletters, mid-sized creators with buying audiences | Patience with small volumes and plain reporting | Cost per outcome in your own systems |
+| The channel is unglamorous | Affiliate programs, comparison sites, maintained email lists, niche newsletters, mid-sized creators with buying audiences | Patience with small volumes and plain reporting | Cost per outcome in your own systems |
 | The channel is inconvenient | Anything that requires recruiting people rather than uploading a file, or six weeks to stand up rather than six minutes | Operational work most competitors will not do | Outcome per hour of setup, as well as per dollar |
 | The platforms said no to the category | Affiliate and creator networks, programmatic inventory and publishers that carry restricted categories | Compliance work and a claims library | Delivery and outcome by source, against the platform you cannot use |
 
@@ -93,7 +93,7 @@ Mostly because more advertisers bid for the same audiences in the same few aucti
 
 ### What are underpriced marketing channels?
 
-Channels where few competitors bid: affiliate programmes, comparison sites, niche newsletters, mid-sized creators and, for restricted categories, publishers and networks the large platforms do not replace. Each has to be measured on outcomes before it is scaled.
+Channels where few competitors bid: affiliate programs, comparison sites, niche newsletters, mid-sized creators and, for restricted categories, publishers and networks the large platforms do not replace. Each has to be measured on outcomes before it is scaled.
 
 ### Where can crypto and fintech companies advertise if platforms restrict them?
 

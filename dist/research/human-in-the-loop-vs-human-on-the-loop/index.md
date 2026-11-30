@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-18 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Human-in-the-loop means a person approves each AI output before it takes effect; human-on-the-loop means the system acts while a person monitors and can intervene. The terms come from defence and EU ethics guidance, and the EU AI Act asks for oversight in proportion to risk and autonomy. The right choice is per task, set by reversibility and who is affected.
+> Summary: Human-in-the-loop means a person approves each AI output before it takes effect; human-on-the-loop means the system acts while a person monitors and can intervene. The terms come from defense and EU ethics guidance, and the EU AI Act asks for oversight in proportion to risk and autonomy. The right choice is per task, set by reversibility and who is affected.
 
 Human-in-the-loop means a person approves each AI output before it takes effect. Human-on-the-loop means the system acts on its own while a person monitors, reviews afterwards and can intervene or stop it. In the loop is safer and slower; on the loop is faster and depends on the monitoring being real. The choice should be made task by task, based on whether the action can be undone and who it reaches.
 
@@ -15,7 +15,7 @@ Human-in-the-loop means a person approves each AI output before it takes effect.
 
 Our explainer on [human-in-the-loop AI](https://lowob.com/research/what-is-human-in-the-loop-ai/) covers the in-the-loop pattern and what regulators expect of it. This page compares it with the on-the-loop alternative.
 
-The vocabulary comes from two places. In defence, the US Department of Defense's Directive 3000.09, updated in January 2023, distinguishes a semi-autonomous weapon system, which engages only targets "selected by an operator", from an autonomous one that, once activated, selects and engages targets "without further intervention by an operator." Within the autonomous class it names operator-supervised systems, designed so that operators can override them. That is the original in-the-loop and on-the-loop split: a person chooses each action, or a person watches and can halt.
+The vocabulary comes from two places. In defense, the US Department of Defense's Directive 3000.09, updated in January 2023, distinguishes a semi-autonomous weapon system, which engages only targets "selected by an operator", from an autonomous one that, once activated, selects and engages targets "without further intervention by an operator." Within the autonomous class it names operator-supervised systems, designed so that operators can override them. That is the original in-the-loop and on-the-loop split: a person chooses each action, or a person watches and can halt.
 
 In civilian AI policy, the European Commission's High-Level Expert Group on AI set out three models in its Ethics Guidelines for Trustworthy AI, presented on 8 April 2019. Human-in-the-loop (HITL) is the "capability for human intervention in every decision cycle of the system." Human-on-the-loop (HOTL) is intervention during the design cycle and "monitoring the system's operation." Human-in-command (HIC) is the capability to oversee the system's overall activity and "decide when and how to use the system in any particular situation."
 

@@ -464,3 +464,18 @@ a.service-next:is(:hover,:focus,:focus-visible,:active) :is(h2,p,span,svg) {
   vertical-align: -.05em;
   background: var(--lime, #39FF14);
 }
+/* Round 2 boxes: series, calendar, directory. Append to the main site stylesheet (no extra request). */
+.r2-box{margin:2.5rem 0;padding:1.25rem 1.25rem 1rem;border:1px solid var(--line,#2c2c2c);border-left:2px solid var(--lime,#39FF14);border-radius:8px;background:var(--panel,#101010)}
+.r2-eyebrow{margin:0 0 .75rem;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#858585)}
+.r2-eyebrow b{color:var(--white,#f3f3ef);text-transform:none;letter-spacing:0}
+.r2-box ul{list-style:none;margin:0;padding:0}
+.r2-box li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .75rem;padding:.45rem 0;border-top:1px solid var(--line,#2c2c2c)}
+.r2-box li:first-child{border-top:0}
+.r2-box li a{color:var(--white,#f3f3ef);text-decoration:none;flex:1 1 16rem}
+.r2-box li a:hover{text-decoration:underline}
+.r2-box li span{font-family:var(--mono);font-size:11px;color:var(--muted,#858585);text-transform:uppercase;letter-spacing:.06em}
+.r2-series li.r2-hub a{font-weight:700}
+.r2-calendar time{font-family:var(--mono);font-size:12px;color:var(--lime,#39FF14);min-width:6.5rem}
+.r2-more{margin:.75rem 0 0;font-size:.85rem}.r2-more a{color:var(--white,#f3f3ef)}
+.r2-directory p{margin:0}.r2-directory p a{color:var(--white,#f3f3ef)}
+.gc-side a[data-r2="ics"]{margin-right:.75rem}

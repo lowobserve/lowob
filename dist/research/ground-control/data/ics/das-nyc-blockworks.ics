@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:das-nyc-blockworks@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:DAS NYC (Blockworks)
+URL:https://lowob.com/research/ground-control/events/#das-nyc-blockworks
+DESCRIPTION:Javits North\, New York
+END:VEVENT
+END:VCALENDAR

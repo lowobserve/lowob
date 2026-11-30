@@ -46,7 +46,7 @@ The universe should be finite and countable. If it holds 1,200 accounts, everyon
 
 Tiers decide where effort goes. They should combine fit (how closely the account resembles customers who won, stayed and grew) with potential (the realistic value if it buys). Current spend is a weak proxy for either.
 
-Gartner research reported in 2021 found that customers elevated to key-account status mainly for their large spend were 51% less likely to increase it over time, and that 58% of B2B sales organisations missed key-account quota. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities, found top performers prioritised accounts and personas they had successfully closed before. Fit, in other words, predicts better than size.
+Gartner research reported in 2021 found that customers elevated to key-account status mainly for their large spend were 51% less likely to increase it over time, and that 58% of B2B sales organizations missed key-account quota. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities, found top performers prioritized accounts and personas they had successfully closed before. Fit, in other words, predicts better than size.
 
 | Tier | Typical share of the universe | Criteria | Coverage | Motion |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Record the trigger on the account with its date. A trigger older than its decay 
 
 Most market maps show only prospects. The installed base often holds faster revenue. A whitespace view lists each current customer against the offers the firm sells, and marks what each has bought, what it could buy and what it has declined.
 
-McKinsey's 2021 analysis of B2B commercial analytics described a distributor that was losing customers representing up to 30% of its yearly sales and, by focusing analytics on churn first, added $5 million to $10 million in run-rate revenue within eight months. Gartner's account-growth research found organisations that frequently update account plans are three times more likely to build customer decision confidence.
+McKinsey's 2021 analysis of B2B commercial analytics described a distributor that was losing customers representing up to 30% of its yearly sales and, by focusing analytics on churn first, added $5 million to $10 million in run-rate revenue within eight months. Gartner's account-growth research found organizations that frequently update account plans are three times more likely to build customer decision confidence.
 
 | Customer (illustrative) | Core offer | Offer B | Offer C | Renewal date | Next step |
 | --- | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Recording why an offer was declined, and when, is what lets the firm return at t
 
 ## Keeping the map alive
 
-Maps decay. People change jobs, companies are acquired and triggers expire. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organisation's CRM data was accurate and complete. A map built on that data will mislead unless it is maintained ([What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)).
+Maps decay. People change jobs, companies are acquired and triggers expire. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organization's CRM data was accurate and complete. A map built on that data will mislead unless it is maintained ([What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)).
 
 The maintenance rhythm is modest and fits the operating rhythm in Part 6.
 
@@ -141,7 +141,7 @@ Gateway card
 
 ### What is a market map in sales?
 
-A list of named accounts in a target market, organised by segment and tier, with the trigger, owner and status for each, held in the CRM so sellers can work from it.
+A list of named accounts in a target market, organized by segment and tier, with the trigger, owner and status for each, held in the CRM so sellers can work from it.
 
 ### How do you tier accounts for sales?
 

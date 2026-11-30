@@ -27,15 +27,15 @@ Gartner's 2026 survey of 646 B2B buyers found that buyers with high decision con
 
 | Failure at handover | What delivery experiences | Typical cost |
 | --- | --- | --- |
-| Promise not passed on | Client cites a commitment nobody in delivery recognises | Unplanned scope, or a credibility loss in week one |
+| Promise not passed on | Client cites a commitment nobody in delivery recognizes | Unplanned scope, or a credibility loss in week one |
 | Concession without its reason | Delivery treats a discounted line as standard | Margin given away twice |
-| Stakeholder map missing | The sceptic in the buying group is not engaged | Late objections, slower sign-off |
+| Stakeholder map missing | The skeptic in the buying group is not engaged | Late objections, slower sign-off |
 | Success criteria vague | Delivery measures outputs; client expected outcomes | Dispute at the first review |
 | Known risk not flagged | Risk surfaces as a surprise | Rework, escalation, early churn |
 
 ## The cost shows up in delivery and renewal
 
-For services firms the cost of a weak handover appears first in utilisation. SPI Research's 2026 benchmark, published with Deltek, put average billable utilisation at 66.4%, the lowest in nearly two decades, against 75% for high performers. SPI's report page adds that top firms achieved 82% on-time delivery in the prior year, which sets a delivery standard a handover either supports or undermines. Not all of the utilisation gap is handovers. But hours spent rediscovering what the client was promised are hours nobody can bill, and they cluster at the start of an engagement.
+For services firms the cost of a weak handover appears first in utilization. SPI Research's 2026 benchmark, published with Deltek, put average billable utilization at 66.4%, the lowest in nearly two decades, against 75% for high performers. SPI's report page adds that top firms achieved 82% on-time delivery in the prior year, which sets a delivery standard a handover either supports or undermines. Not all of the utilization gap is handovers. But hours spent rediscovering what the client was promised are hours nobody can bill, and they cluster at the start of an engagement.
 
 For recurring-revenue firms the cost appears at renewal. SaaS Capital's 2025 benchmarks put median net revenue retention at 102% for companies with annual contract values of $25,000 to $50,000. A customer whose first 90 days were a series of surprises is less likely to be one who expands. Part 24 of this series covered renewals and expansion; the handover is where the renewal conversation starts.
 
@@ -52,7 +52,7 @@ A handover pack is short. Its value comes from containing the things that are in
 | What we sold | Scope, exclusions, and the reason for each exclusion | Deal lead | Prevents excluded work drifting back in |
 | What we promised | Every commitment made in meetings or emails, verbatim where possible | Deal lead | These are the client's expectations, whatever the contract says |
 | What success means | The buyer's own measure, in their words | Deal lead, confirmed with the buyer | Lets delivery report against the right outcome |
-| The buying group | Who decided, who influenced, who was sceptical and why | Deal lead | Delivery needs to win the sceptic, not only the sponsor |
+| The buying group | Who decided, who influenced, who was skeptical and why | Deal lead | Delivery needs to win the skeptic, not only the sponsor |
 | Concessions | Every discount or term beyond standard, with the reason and the approver | Deal desk or revenue lead | Stops delivery treating a concession as a precedent |
 | Risks | Known doubts, competing priorities, dependencies on the client | Deal lead and delivery lead together | Turns surprises into managed risks |
 | Open questions | What nobody knows yet | Both | Gives the kickoff an agenda |

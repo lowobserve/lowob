@@ -25,7 +25,7 @@ Ten clauses carry most of the cost risk. The table gives an opening ask, a fallb
 
 | Clause | Opening ask | Fallback | Published precedent |
 | --- | --- | --- | --- |
-| Billable unit | Definition in the order form, fixed for the term | Old unit honoured until renewal | Intercom moved to outcomes on 12 March 2026 |
+| Billable unit | Definition in the order form, fixed for the term | Old unit honored until renewal | Intercom moved to outcomes on 12 March 2026 |
 | Change notice | 90 days' written notice of any unit or rate change | 30 days, with a right to exit | Zendesk gives 30 days' notice before moving accounts to resolution tiers |
 | Spend cap | Hard monthly cap per agent and per account | Pause at the limit, with alerts before it | Zendesk lets accounts pause AI features or pay overages as they go |
 | Overage rate | Same rate as committed usage | A capped premium over the committed rate | Salesforce: "no overage penalty", billed monthly in arrears at the contracted rate |
@@ -38,7 +38,7 @@ Ten clauses carry most of the cost risk. The table gives an opening ask, a fallb
 
 ## How do you cap AI spend in a contract?
 
-Ask for a hard cap that stops spend, not just an alert. Zendesk's help centre already offers the choice to "automatically pause features" at the limit or "pay for overages as you go". Microsoft's pricing page says administrators manage spending for usage-based Copilot features in Cost Management in the "Microsoft 365 admin center".
+Ask for a hard cap that stops spend, not just an alert. Zendesk's help center already offers the choice to "automatically pause features" at the limit or "pay for overages as you go". Microsoft's pricing page says administrators manage spending for usage-based Copilot features in Cost Management in the "Microsoft 365 admin center".
 
 Agents need their own caps, because one looping agent can spend a team's budget. Ask whether caps can be set per agent, and route agent calls you build yourself through an [LLM gateway](https://lowob.com/research/what-is-an-llm-gateway/) that enforces them.
 
@@ -71,7 +71,7 @@ Bring three months of usage by user or agent, the cost per completed task for ea
 
 ### What should be in an AI software contract?
 
-A written definition of the billable unit, the rate for each unit, a spend cap or pause option, the overage rate, rollover or true-up terms for prepaid credits, notice before any unit or price change, a renewal cap, data residency terms and the right to export the events behind each charge. Vendors' published defaults favour the seller on most of these.
+A written definition of the billable unit, the rate for each unit, a spend cap or pause option, the overage rate, rollover or true-up terms for prepaid credits, notice before any unit or price change, a renewal cap, data residency terms and the right to export the events behind each charge. Vendors' published defaults favor the seller on most of these.
 
 ### Can you negotiate AI credit rollover?
 
@@ -79,7 +79,7 @@ You can ask, but published defaults usually refuse it. Salesforce's pricing page
 
 ### How do you avoid surprise AI bills?
 
-Negotiate a hard spend cap that pauses usage at a limit, with alerts before it, and set caps per agent as well as per account. Zendesk already lets accounts pause AI features or pay overages as they go. Recalculate cost per completed task each month, because burn rates, units and agent behaviour can all change mid-term.
+Negotiate a hard spend cap that pauses usage at a limit, with alerts before it, and set caps per agent as well as per account. Zendesk already lets accounts pause AI features or pay overages as they go. Recalculate cost per completed task each month, because burn rates, units and agent behavior can all change mid-term.
 
 ### Should you sign an annual or monthly AI contract?
 

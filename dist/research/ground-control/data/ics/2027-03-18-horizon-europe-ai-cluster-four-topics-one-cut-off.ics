@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-18-horizon-europe-ai-cluster-four-topics-one-cut-off@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Horizon Europe AI cluster\, four topics\, one cut-off
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-18-horizon-europe-ai-cluster-four-topics-one-cut-off
+DESCRIPTION:About €139M across four topics: Frontier AI (€44M)\, Apply-AI (€42M)\, AI robotics (€18M)\, federated AI data processing (€35M). Call opens 17 Nov 2026.
+END:VEVENT
+END:VCALENDAR

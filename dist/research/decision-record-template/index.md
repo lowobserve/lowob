@@ -33,7 +33,7 @@ Ten fields are required on every material decision; the other eight are recommen
 | 6 | Alternatives considered | Each serious option rejected, and why | Recommended | MADR 4.0: considered options |
 | 7 | Owner | One named person accountable for the decision | Yes | **lowob**: accountability needs a name |
 | 8 | Approver and consulted | Who signed off; who was asked | Recommended | GOV.UK 2025: stakeholders consulted |
-| 9 | Date decided (as-at) | When the organisation took this view | Yes | GOV.UK 2025; Fowler 2021: record time |
+| 9 | Date decided (as-at) | When the organization took this view | Yes | GOV.UK 2025; Fowler 2021: record time |
 | 10 | Effective from (as-of) | When the decision starts to apply, if different | Recommended | Fowler 2021: actual time |
 | 11 | Status | Proposed, accepted, superseded or closed | Yes | Nygard 2011; Fowler 2026 |
 | 12 | Decision class and tags | Fixed values, such as pricing, segment, size band | Recommended | **lowob**: lets records be grouped |

@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-05-20 · Updated: 2026-11-17
 Function: Distribution
 
-> Summary: Prompt injection is the leading risk in OWASP's 2025 list for LLM applications. The UK's National Cyber Security Centre warns it may never be fully mitigated, because language models do not separate instructions from data. The practical answer is design: limit what an agent can reach and require a person before anything leaves the company.
+> Summary: Prompt injection is the leading risk in OWASP's 2025 list for LLM applications. The UK's National Cyber Security Center warns it may never be fully mitigated, because language models do not separate instructions from data. The practical answer is design: limit what an agent can reach and require a person before anything leaves the company.
 
 Prompt injection is an attack in which instructions hidden in text an AI model reads cause it to do what the attacker wants instead of what its owner intended. It ranks first in OWASP's 2025 list of risks for LLM applications. Because language models do not reliably separate instructions from data, it cannot be patched away; it has to be contained by limiting what an agent can reach and do.
 
@@ -13,9 +13,9 @@ Prompt injection is an attack in which instructions hidden in text an AI model r
 
 ## What prompt injection means
 
-OWASP defines a prompt injection vulnerability as one where input alters a model's behaviour or output in unintended ways. The input does not need to be visible to a person, only parseable by the model. OWASP separates it from jailbreaking, which aims to make the model abandon its safety rules altogether.
+OWASP defines a prompt injection vulnerability as one where input alters a model's behavior or output in unintended ways. The input does not need to be visible to a person, only parseable by the model. OWASP separates it from jailbreaking, which aims to make the model abandon its safety rules altogether.
 
-There are two forms. **Direct injection** is typed by the user, deliberately or by accident. **Indirect injection** reaches the model through content it ingests: a web page it summarises, a PDF in a shared drive, an inbound email. Kai Greshake and colleagues described the indirect form in a February 2023 paper, arguing that LLM-integrated applications "blur the line between data and instructions".
+There are two forms. **Direct injection** is typed by the user, deliberately or by accident. **Indirect injection** reaches the model through content it ingests: a web page it summarizes, a PDF in a shared drive, an inbound email. Kai Greshake and colleagues described the indirect form in a February 2023 paper, arguing that LLM-integrated applications "blur the line between data and instructions".
 
 | Prompt injection is | Prompt injection is not |
 | --- | --- |

@@ -44,7 +44,7 @@ The money involved is no longer small. The IAB estimated US advertisers spent $3
 
 Audience overlap with other creators the company is considering. Share of audience in the geographies the product serves. Evidence that the audience has adopted products the creator recommended before. Retention: how many people who came through this creator last time are still customers. Whether the creator will accept cost-per-outcome terms, which reveals more about their confidence in their audience than any slide.
 
-And the creator's other commercial relationships, including competitors and, in crypto, tokens they hold. The cost of missing this is documented. In October 2022 the US Securities and Exchange Commission settled with a celebrity who had been paid $250,000 to post about a crypto token without disclosing the payment; the settlement totalled $1.26 million. The SEC chair's statement was direct: promoters must disclose "when and how much they are paid to promote investing in securities." A brand that pays a creator who is also paid by, or invested in, a competing token inherits a disclosure problem.
+And the creator's other commercial relationships, including competitors and, in crypto, tokens they hold. The cost of missing this is documented. In October 2022 the US Securities and Exchange Commission settled with a celebrity who had been paid $250,000 to post about a crypto token without disclosing the payment; the settlement totaled $1.26 million. The SEC chair's statement was direct: promoters must disclose "when and how much they are paid to promote investing in securities." A brand that pays a creator who is also paid by, or invested in, a competing token inherits a disclosure problem.
 
 ## The questions to ask
 

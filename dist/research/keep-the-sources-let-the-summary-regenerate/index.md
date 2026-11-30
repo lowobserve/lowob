@@ -29,11 +29,11 @@ The older problem is content that was never there. Maynez and colleagues reporte
 | Who said what | Accountability and a person to ask |
 | What was left undecided | Open questions read as settled |
 
-> When a decision is challenged, the organisation should not be left defending what a model once wrote about what happened.
+> When a decision is challenged, the organization should not be left defending what a model once wrote about what happened.
 
 ## Summaries of summaries drift further
 
-Summaries are often summarised again: a meeting summary feeds a weekly digest, which feeds a quarterly review. Each step compresses the last. A related effect is documented in model training. Shumailov and colleagues showed in *Nature* in 2024 that models trained on model-generated data lose the rare, low-probability parts of the original distribution and produce a narrower range of output, which they called model collapse. A chain of summaries is not model training, but the mechanism rhymes: each pass keeps the typical and drops the unusual, and the unusual is often what mattered.
+Summaries are often summarized again: a meeting summary feeds a weekly digest, which feeds a quarterly review. Each step compresses the last. A related effect is documented in model training. Shumailov and colleagues showed in *Nature* in 2024 that models trained on model-generated data lose the rare, low-probability parts of the original distribution and produce a narrower range of output, which they called model collapse. A chain of summaries is not model training, but the mechanism rhymes: each pass keeps the typical and drops the unusual, and the unusual is often what mattered.
 
 When a decision is challenged eighteen months later, by a regulator, an auditor, a counterparty or a new owner, there is nothing to go back to. And models change. The summary written in 2026 reflects a 2026 model's sense of salience. In 2028 you will have a better one and nothing for it to read.
 

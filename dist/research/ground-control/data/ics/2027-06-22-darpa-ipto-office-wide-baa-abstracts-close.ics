@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-06-22-darpa-ipto-office-wide-baa-abstracts-close@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:DARPA IPTO office-wide BAA\, abstracts close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-06-22-darpa-ipto-office-wide-baa-abstracts-close
+DESCRIPTION:Rolling abstracts to 22 Jun 2027\; full proposals by invitation only. Needs SAM.gov registration before any award.
+END:VEVENT
+END:VCALENDAR

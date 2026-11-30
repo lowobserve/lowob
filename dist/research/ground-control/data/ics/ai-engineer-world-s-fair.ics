@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ai-engineer-world-s-fair@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:AI Engineer World's Fair
+URL:https://lowob.com/research/ground-control/events/#ai-engineer-world-s-fair
+DESCRIPTION:Moscone West\, San Francisco
+END:VEVENT
+END:VCALENDAR

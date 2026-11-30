@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-11 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: The Agent2Agent protocol is an open standard, launched by Google in April 2025 and now hosted by the Linux Foundation, that lets AI agents built on different platforms delegate tasks to each other. It complements MCP, which connects an agent to tools and data. By April 2026 more than 150 organisations supported it, but cross-vendor delegation raises questions of accountability that the protocol alone does not answer.
+> Summary: The Agent2Agent protocol is an open standard, launched by Google in April 2025 and now hosted by the Linux Foundation, that lets AI agents built on different platforms delegate tasks to each other. It complements MCP, which connects an agent to tools and data. By April 2026 more than 150 organizations supported it, but cross-vendor delegation raises questions of accountability that the protocol alone does not answer.
 
 The Agent2Agent (A2A) protocol is an open standard that lets AI agents built by different vendors find each other, hand off tasks and report progress. Google launched it in April 2025 and transferred it to the Linux Foundation two months later. Where MCP connects one agent to tools and data, A2A connects agents to other agents. For most mid-size firms it matters first as a buying criterion, not something to build on.
 
@@ -15,7 +15,7 @@ The Agent2Agent (A2A) protocol is an open standard that lets AI agents built by 
 
 As companies adopt agents from several vendors, those agents need a way to cooperate. A CRM vendor's agent, an HR platform's agent and a custom-built internal agent each see only their own system. Without a shared protocol, connecting them means custom code for every pair.
 
-A2A defines that shared protocol. Google introduced it at Cloud Next in April 2025, describing it as a complement to Anthropic's Model Context Protocol rather than a replacement. In June 2025 Google handed it to the Linux Foundation, which launched the Agent2Agent project as "an open protocol for secure agent-to-agent communication and collaboration." Supporters named in the Linux Foundation's April 2026 update include AWS, Cisco, Google, IBM, Microsoft, Salesforce, SAP and ServiceNow. In August 2026, after version 1.0 was finalised, the project moved into the Agentic AI Foundation, the Linux Foundation fund that has hosted MCP since December 2025.
+A2A defines that shared protocol. Google introduced it at Cloud Next in April 2025, describing it as a complement to Anthropic's Model Context Protocol rather than a replacement. In June 2025 Google handed it to the Linux Foundation, which launched the Agent2Agent project as "an open protocol for secure agent-to-agent communication and collaboration." Supporters named in the Linux Foundation's April 2026 update include AWS, Cisco, Google, IBM, Microsoft, Salesforce, SAP and ServiceNow. In August 2026, after version 1.0 was finalized, the project moved into the Agentic AI Foundation, the Linux Foundation fund that has hosted MCP since December 2025.
 
 The same update reported a first stable version, 1.0, with signed Agent Cards for cryptographic identity checks and SDKs in Python, JavaScript, Java, Go and .NET.
 
@@ -70,7 +70,7 @@ MCP connects an AI agent to tools and data sources. A2A connects one agent to an
 
 ### Who supports the Agent2Agent protocol?
 
-More than 150 organisations by April 2026, according to the Linux Foundation, including AWS, Cisco, Google, IBM, Microsoft, Salesforce, SAP and ServiceNow.
+More than 150 organizations by April 2026, according to the Linux Foundation, including AWS, Cisco, Google, IBM, Microsoft, Salesforce, SAP and ServiceNow.
 
 ### Do small businesses need A2A?
 

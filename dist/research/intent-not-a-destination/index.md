@@ -24,7 +24,7 @@ The resolution is a distinction that is easy to state and surprisingly easy to l
 | Decide whether to renew this account | Find reasons to expand this account | That expansion is right |
 | Assess this counterparty's exposure to the sector downturn | Identify the risks in this counterparty | That material risks exist |
 | Should we enter this market this year? | Build the case for entering this market | That entry is the answer |
-| Which of these three segments should we prioritise? | Why is segment A our best opportunity? | The ranking |
+| Which of these three segments should we prioritize? | Why is segment A our best opportunity? | The ranking |
 | What explains the drop in win rate this quarter? | Show that pricing caused the drop | The cause |
 
 The second version in each pair produces a more confident, more coherent and less trustworthy answer. Anthropic's own prompting guidance says that explaining why an instruction matters "can give Claude more information about your goals and help it deliver more targeted responses". That is the case for intent. Giving the goal helps. Giving the answer is a different act.
@@ -61,7 +61,7 @@ The schema also fits how models are best instructed. Anthropic's guidance recomm
 
 ## When you genuinely want the case for something
 
-Sometimes you do want advocacy: a pitch, a board paper, a response to a sceptic. Fine. Make it an explicit, separate step, and run the case against in the same schema at the same time. Record both. The decision record then shows that advocacy happened, which is very different from advocacy dressed as analysis.
+Sometimes you do want advocacy: a pitch, a board paper, a response to a skeptic. Fine. Make it an explicit, separate step, and run the case against in the same schema at the same time. Record both. The decision record then shows that advocacy happened, which is very different from advocacy dressed as analysis.
 
 The paired case against has a human precedent. Gary Klein's premortem asks a team to assume a project has already failed and list why; he cites research finding this kind of "prospective hindsight" improves the identification of reasons for future outcomes by 30%. Asking a model for the strongest case against a proposal applies the same reframing, and costs one more call.
 
@@ -84,7 +84,7 @@ A blind comparison in which destination-framed prompts produce outputs no more o
 - **Name the decision, not the answer.** Intent improves output; a stated conclusion bends it.
 - **Expect fluent rationalisation.** Models justify the framing they are given and do not flag it.
 - **Use the five-field schema.** "What would change this" is the field that catches one-sided cases.
-- **Pair every case for with a case against.** Record both, labelled as advocacy.
+- **Pair every case for with a case against.** Record both, labeled as advocacy.
 
 ## Common questions
 

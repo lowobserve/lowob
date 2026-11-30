@@ -67,7 +67,7 @@ The UK Information Commissioner's Office is clear about what that means. A proce
 The practical rule for the build:
 
 - **Connect usage aggregates.** Active seats, feature adoption and usage against plan, defined once and refreshed on a schedule.
-- **Connect support metadata, not support content.** Ticket counts, categories and resolution times are context. Ticket bodies often contain the customer's own data and should be summarised into fields by the support team, or left out.
+- **Connect support metadata, not support content.** Ticket counts, categories and resolution times are context. Ticket bodies often contain the customer's own data and should be summarized into fields by the support team, or left out.
 - **Never connect tenant content.** The commercial assistant should have no path to what customers store in the product, whatever the technical permissions allow.
 
 Regulation in the EU raises the stakes on the renewal record. The EU Data Act's switching rules have applied since 12 September 2025 and cover SaaS, including productivity suites and CRM platforms. Customers can give a maximum of two months' notice, providers must support moving exportable data within a 30-day transition period, and switching and egress charges must be eliminated from 12 January 2027. The cost of leaving is falling. A record of why customers renewed, contracted or left becomes more valuable as that cost falls, because the firm can no longer rely on friction to hold the base.
@@ -84,7 +84,7 @@ These decisions pass the test in *Where judgment arrives first*. They are freque
 
 The first agent drafts a renewal brief 90 days before each contract ends. It reads the CRM, the billing status, the usage measures and the record of past decisions on the account, and places the brief in a queue for the customer success manager. It does not email the customer. That is deliberately unglamorous, and Part 7 explains why.
 
-The store will need work first. Validity's 2026 survey of 500 marketers, as reported by MarTech, found only 21% considered their CRM data very well prepared for the AI tools they use or plan to use, and 62% said poor CRM data had probably or definitely cost their organisation revenue. The same survey found 45% already use agentic AI that can act without human review. In SaaS that combination is the one to avoid: an agent acting on usage thresholds and a CRM nobody fully trusts.
+The store will need work first. Validity's 2026 survey of 500 marketers, as reported by MarTech, found only 21% considered their CRM data very well prepared for the AI tools they use or plan to use, and 62% said poor CRM data had probably or definitely cost their organization revenue. The same survey found 45% already use agentic AI that can act without human review. In SaaS that combination is the one to avoid: an agent acting on usage thresholds and a CRM nobody fully trusts.
 
 Composite example: a vertical SaaS company walls off the product
 

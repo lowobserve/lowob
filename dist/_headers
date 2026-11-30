@@ -1,3 +1,7 @@
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Content-Security-Policy: form-action 'none'; connect-src 'self'
+
 # Keep machine-readable duplicates accessible, but index the canonical HTML.
 /research/*/index.md
   X-Robots-Tag: noindex

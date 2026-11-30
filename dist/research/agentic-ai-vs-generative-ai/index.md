@@ -35,11 +35,11 @@ So the terms are not rivals. Almost every agent has a generative model inside it
 
 **Errors compound.** Anthropic warns that the autonomous nature of agents means "higher costs, and the potential for compounding errors." A wrong early step becomes the input to every later one. Anthropic recommends sandboxed testing and stopping conditions, such as a maximum number of iterations.
 
-**The controls change in kind.** Generative AI needs content controls, such as approved sources and review before use. Agents need action controls as well. OWASP's mitigations are concrete: limit the tools an agent can call to the minimum necessary, limit each tool's permissions, and "require a human to approve high-impact actions before they are taken." OpenAI's guide names two triggers for human intervention: exceeding failure thresholds, and high-risk actions such as cancelling orders or authorising large refunds.
+**The controls change in kind.** Generative AI needs content controls, such as approved sources and review before use. Agents need action controls as well. OWASP's mitigations are concrete: limit the tools an agent can call to the minimum necessary, limit each tool's permissions, and "require a human to approve high-impact actions before they are taken." OpenAI's guide names two triggers for human intervention: exceeding failure thresholds, and high-risk actions such as canceling orders or authorizing large refunds.
 
 **Cost and speed change.** One prompt is one model call; an agent may make dozens. Anthropic notes that agentic systems "often trade latency and cost for better task performance."
 
-**Adoption lags the talk.** McKinsey's self-reported survey, fielded in May and June 2026, found about two in ten respondents scaling agents across their organisation. Most firms are still at the generative stage.
+**Adoption lags the talk.** McKinsey's self-reported survey, fielded in May and June 2026, found about two in ten respondents scaling agents across their organization. Most firms are still at the generative stage.
 
 ## Which to choose
 

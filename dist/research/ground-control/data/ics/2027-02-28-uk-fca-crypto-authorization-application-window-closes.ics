@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-28-uk-fca-crypto-authorization-application-window-closes@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:UK FCA crypto authorization application window closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-28-uk-fca-crypto-authorization-application-window-closes
+DESCRIPTION:Application window for crypto authorization under the new UK regime.
+END:VEVENT
+END:VCALENDAR

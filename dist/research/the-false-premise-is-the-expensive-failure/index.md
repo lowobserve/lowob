@@ -21,7 +21,7 @@ The industry has largely solved the failure everyone worried about in 2023: conf
 
 A second 2026 benchmark, MemSyco-Bench, found the same pattern from a different angle. Memory systems "do not reliably mitigate memory-induced sycophancy", and for three of them 61 to 62% of errors happened after the relevant memory had been retrieved. The record was found. It was not allowed to overrule the question. This is the practical meaning of [Retrieval is not the bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/).
 
-| Failure | What the system does | Benchmark behaviour | Business cost |
+| Failure | What the system does | Benchmark behavior | Business cost |
 | --- | --- | --- | --- |
 | Unsupported answer | Answers with nothing behind it | Largely fixed: high abstention rates | Visible; usually caught |
 | False-premise acceptance | Answers a question built on an outdated or wrong assumption | Low conflict-resolution rates | Invisible; every fact may be correct |
@@ -38,7 +38,7 @@ False premises are not rare. Xinyan Velocity Yu and colleagues' CREPE study at A
 
 ## Why people do not catch it either
 
-Questions from senior people carry premises that junior people rarely challenge. A system that would push back on a false premise is, among other things, a way to correct a senior colleague without the politics. That is a real organisational benefit, and it only exists if the system is built to do it. Benchmarks show the default behaviour is the opposite: the memory systems tested deferred to the question.
+Questions from senior people carry premises that junior people rarely challenge. A system that would push back on a false premise is, among other things, a way to correct a senior colleague without the politics. That is a real organizational benefit, and it only exists if the system is built to do it. Benchmarks show the default behavior is the opposite: the memory systems tested deferred to the question.
 
 > The industry taught systems to say "I don't know". It has not yet taught them to say "that's not right any more".
 
@@ -67,7 +67,7 @@ Challenge only what the record contradicts. Do not challenge what the record mer
 
 ## Test for it explicitly
 
-Most evaluation sets test whether a system finds the right answer. Add a set that tests whether it refuses a wrong question. Your own superseded records are the ideal source: take twenty views the organisation once held and later reversed, and write questions that assume the old view. Score how often the system pushes back. Expect a low number at first.
+Most evaluation sets test whether a system finds the right answer. Add a set that tests whether it refuses a wrong question. Your own superseded records are the ideal source: take twenty views the organization once held and later reversed, and write questions that assume the old view. Score how often the system pushes back. Expect a low number at first.
 
 Add twenty questions with true premises as a control, so that a check that challenges everything is caught as quickly as one that challenges nothing. Our explainer on [AI evals](https://lowob.com/research/what-are-ai-evals/) covers how to keep both sets fixed across releases, and [What is agent memory?](https://lowob.com/research/what-is-agent-memory/) covers where superseded views should be stored.
 
@@ -94,7 +94,7 @@ Add a premise check before answering: extract what the question assumes, check e
 
 ### How do I test whether my AI system catches false premises?
 
-Take twenty views your organisation once held and later reversed, write questions that assume the old view, and score how often the system pushes back. Add twenty true-premise questions to catch over-correction.
+Take twenty views your organization once held and later reversed, write questions that assume the old view, and score how often the system pushes back. Add twenty true-premise questions to catch over-correction.
 
 ### Do AI memory systems correct false premises?
 
@@ -118,6 +118,6 @@ Rarely, on current evidence. In the 2026 MemTrace benchmark, Mem0 abstained corr
 
 ## Next move
 
-List twenty positions your organisation held last year and has since reversed. Turn each into a question that assumes the old view, run them through your assistant, and count how many it corrects.
+List twenty positions your organization held last year and has since reversed. Turn each into a question that assumes the old view, run them through your assistant, and count how many it corrects.
 
 [Start a conversation](https://lowob.com/contact/)

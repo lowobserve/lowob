@@ -13,7 +13,7 @@ Under the EU AI Act, Article 12 requires high-risk AI systems to record events a
 
 The EU AI Act's logging rules are short, and most of the work they create is design work. The Act says what logs are for and how long to keep them; it leaves most of the content to the provider. This explainer reads the three articles closely and shows what they mean for a bank or insurer. Our pillar guide [Regulators want the chain, not the model](https://lowob.com/research/regulators-want-the-chain-not-the-model/) sets these duties against FINRA, SEC, FCA and DORA expectations.
 
-This page quotes the Commission's consolidated text and labelled secondary readings. It is not legal advice.
+This page quotes the Commission's consolidated text and labeled secondary readings. It is not legal advice.
 
 ## Which EU AI Act articles cover logging?
 
@@ -45,13 +45,13 @@ For most financial uses, the Act sets no field list. Article 12(3) lists minimum
 
 A creditworthiness system under Annex III point 5(b) gets the purposes in Article 12(2) and nothing more specific. The provider has to decide which events show a risk situation, support post-market monitoring and let the deployer monitor operation. In our reading, that usually means each run's inputs, model version, output, the human who acted on it and any override.
 
-Standards may fill the gap later. The only harmonised standard published so far, EN 18286 on 14 October 2026, covers quality management, according to Orrick's 27 October reading; record-keeping and logging is one of ten areas in the Commission's standardisation request. VDE described ISO/IEC 24970, AI system logging, as a draft standard under development in December 2025. Our [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/) gives a field list that covers the Article 12 purposes.
+Standards may fill the gap later. The only harmonized standard published so far, EN 18286 on 14 October 2026, covers quality management, according to Orrick's 27 October reading; record-keeping and logging is one of ten areas in the Commission's standardization request. VDE described ISO/IEC 24970, AI system logging, as a draft standard under development in December 2025. Our [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/) gives a field list that covers the Article 12 purposes.
 
 ## How long must AI Act logs be kept?
 
 At least six months, and often longer. Articles 19(1) and 26(6) both set a period "appropriate to the intended purpose of the high-risk AI system, of at least six months, unless provided otherwise in the applicable Union or national law, in particular in Union law on the protection of personal data."
 
-That clause cuts both ways. Sector rules may require longer retention, and data protection law may require deletion or minimisation. A log that stores full customer inputs needs a retention rule and a deletion rule, agreed with the data protection officer.
+That clause cuts both ways. Sector rules may require longer retention, and data protection law may require deletion or minimization. A log that stores full customer inputs needs a retention rule and a deletion rule, agreed with the data protection officer.
 
 ## What changes for banks and insurers?
 

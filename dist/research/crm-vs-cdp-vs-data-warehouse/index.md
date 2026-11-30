@@ -15,13 +15,13 @@ A CRM (customer relationship management system) is where a commercial team works
 
 A **CRM** is an operational system. Sellers, account managers and customer success staff use it every day to log calls, move deals through stages and see who owns an account. Salesforce's own description lists contact details, "all previous interactions with your company" and visibility into "every opportunity or lead". Most of its data is typed in by people or captured from their email and calendars.
 
-A **CDP** is a marketing data system. The CDP Institute's definition has three parts. It is packaged software rather than a custom build. It creates a persistent, unified database, linking records that belong to the same customer and tracking behaviour over time. And it is accessible to other systems, which use the profiles for analysis and to manage interactions. The Institute's RealCDP certification requires a product to accept data from any source, capture full detail, retain it, build unified profiles, share data with any destination, respond within one second and govern customer data.
+A **CDP** is a marketing data system. The CDP Institute's definition has three parts. It is packaged software rather than a custom build. It creates a persistent, unified database, linking records that belong to the same customer and tracking behavior over time. And it is accessible to other systems, which use the profiles for analysis and to manage interactions. The Institute's RealCDP certification requires a product to accept data from any source, capture full detail, retain it, build unified profiles, share data with any destination, respond within one second and govern customer data.
 
 A **data warehouse** is an analytical system. Google Cloud's definition describes it as an enterprise system for analysis and reporting of structured and semi-structured data from many sources, naming customer relationship management among them. It keeps history, and it runs separately from operational systems so that heavy queries do not slow them down.
 
 | Dimension | CRM | CDP | Data warehouse |
 | --- | --- | --- | --- |
-| Main job | Run relationships and deals | Unify customer profiles and send them to tools | Analyse and report across systems |
+| Main job | Run relationships and deals | Unify customer profiles and send them to tools | Analyze and report across systems |
 | Main users | Sellers, account managers, sales managers | Marketing and growth teams | Analysts, finance, RevOps |
 | Typical data | Accounts, contacts, activities, opportunities | Web and app events, email engagement, identities | Copies of every system's data, with history |
 | How data arrives | People entering it, email and calendar capture | Event streams and connectors | Scheduled loads and streams |
@@ -48,7 +48,7 @@ The last row is the gap. Illustratively, a CRM records that a deal closed at a 1
 
 ## Which to choose
 
-For most business-to-business firms in this size range, the sequence is CRM first, warehouse when history across systems matters, and a CDP only when behavioural data and real-time personalisation become central.
+For most business-to-business firms in this size range, the sequence is CRM first, warehouse when history across systems matters, and a CDP only when behavioral data and real-time personalization become central.
 
 | Situation | What you need |
 | --- | --- |
@@ -86,7 +86,7 @@ Rent the CRM, the warehouse and, if needed, the CDP. Own the definitions and the
 
 ### What is the difference between a CRM and a CDP?
 
-A CRM is where people manage relationships and deals, mostly with data they enter. A CDP collects behavioural and identity data from many sources, unifies it into customer profiles and shares them with other tools.
+A CRM is where people manage relationships and deals, mostly with data they enter. A CDP collects behavioral and identity data from many sources, unifies it into customer profiles and shares them with other tools.
 
 ### Is a data warehouse the same as a CDP?
 
@@ -94,7 +94,7 @@ No. A warehouse stores data from all systems for analysis. A CDP is packaged sof
 
 ### Does a small B2B company need a CDP?
 
-Usually not at first. A clean CRM and, once reporting spans several systems, a data warehouse cover most needs. A CDP matters more with high-volume behavioural data.
+Usually not at first. A clean CRM and, once reporting spans several systems, a data warehouse cover most needs. A CDP matters more with high-volume behavioral data.
 
 ## Sources and notes
 

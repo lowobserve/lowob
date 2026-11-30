@@ -37,7 +37,7 @@ The single most useful discipline is to write five numbers before committing to 
 
 | Number | Question | Example entry |
 | --- | --- | --- |
-| Target accounts attending | How many accounts on our target list will be there? | 25, from the organiser's attendee list or past years |
+| Target accounts attending | How many accounts on our target list will be there? | 25, from the organizer's attendee list or past years |
 | Meetings set in advance | How many will we book before we arrive? | 12 meetings, at least half with stakeholders we have not met |
 | Full cost per meeting | Total cost, including travel and staff time, divided by meetings held | Compared with the cost of a meeting from outbound or paid channels |
 | Expected pipeline at two quarters | What pipeline do we expect from met accounts, beyond what they would have produced anyway? | A figure the revenue leader will sign |
@@ -45,7 +45,7 @@ The single most useful discipline is to write five numbers before committing to 
 
 The academic evidence supports booking ahead. Dekimpe, Gopalakrishna, Lilien and colleagues, studying trade shows in the US and UK for the *Journal of Marketing* in 1997, found pre-show promotion was a significant predictor in both countries of how much of a firm's target audience visited its stand. Their measure was stand attraction, not sales, but it is the step meetings depend on.
 
-The attendee list is the hinge. Our sponsorship piece recommends asking for it before signing; for attended events, past speaker lists, sponsor lists and the organiser's audience data are a reasonable proxy. If fewer than a handful of target accounts will attend, the meeting target cannot be met, and the event fails the case before it starts.
+The attendee list is the hinge. Our sponsorship piece recommends asking for it before signing; for attended events, past speaker lists, sponsor lists and the organizer's audience data are a reasonable proxy. If fewer than a handful of target accounts will attend, the meeting target cannot be met, and the event fails the case before it starts.
 
 Staff time belongs in the cost. A team of four spending three days at a conference, plus travel, often costs more than the sponsorship. Leaving it out flatters every event.
 

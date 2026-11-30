@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:databricks-data-ai-summit@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Databricks Data + AI Summit
+URL:https://lowob.com/research/ground-control/events/#databricks-data-ai-summit
+DESCRIPTION:Moscone Center\, San Francisco
+END:VEVENT
+END:VCALENDAR

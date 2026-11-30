@@ -15,7 +15,7 @@ Customer success sits between the sale and the renewal. Its records are richer t
 
 ## Where customer work stands
 
-The forecasts point in two directions at once. In March 2025 Gartner predicted that by 2029 agentic AI would autonomously resolve 80% of common customer service issues without human intervention, with a 30% reduction in operational costs. Three months later it predicted that by 2027, 50% of organisations that expected to significantly reduce their customer service workforce would abandon those plans. That second forecast drew on a March 2025 poll of 163 service leaders, 95% of whom planned to keep human agents.
+The forecasts point in two directions at once. In March 2025 Gartner predicted that by 2029 agentic AI would autonomously resolve 80% of common customer service issues without human intervention, with a 30% reduction in operational costs. Three months later it predicted that by 2027, 50% of organizations that expected to significantly reduce their customer service workforce would abandon those plans. That second forecast drew on a March 2025 poll of 163 service leaders, 95% of whom planned to keep human agents.
 
 Customers lean the same way. A Gartner survey of 5,728 customers, run in December 2023, found 64% would prefer companies did not use AI for customer service, and 53% would consider switching to a competitor if they learned a company was going to. The top concern was that it would become harder to reach a person.
 
@@ -30,7 +30,7 @@ Every customer success and account management task in the [**lowob** Agent Task 
 | Prepare a renewal brief from usage and delivery data | 1 Draft | High | Missing a known issue | Account owner review | Store |
 | Flag at-risk accounts | 3 Act and report | Medium | False alarms or missed churn | Health score calibrated against outcomes | Learning |
 | Draft a renewal or expansion proposal | 1 Draft | Medium | Wrong pricing or terms | Proposal approver | Record |
-| Summarise support tickets for an account | 3 Act and report | High | Misread sentiment | Linked to source tickets | Store |
+| Summarize support tickets for an account | 3 Act and report | High | Misread sentiment | Linked to source tickets | Store |
 | Answer routine customer questions | 2 Act with approval | Medium | Wrong answer stated as fact | Approved knowledge base; escalation path | Context |
 | Resolve support cases end to end | 3 Act and report | Medium | Incorrect resolution | Outcome-priced tools allow measurement; sampling | Reasoning |
 | Remind advisers of client moments (clienteling) | 3 Act and report | High | Relationship feels automated | Adviser writes every client message | Context |
@@ -79,7 +79,7 @@ The store row is the precondition for most of the table. In [From funded account
 
 | Order | Task | Level | Why it goes here | What to measure for four weeks |
 | --- | --- | --- | --- | --- |
-| 1 | Summarise support tickets for an account | 3 Act and report | Internal, frequent, every summary links back to its tickets | Account owner time to prepare; summaries that misread sentiment on spot-check |
+| 1 | Summarize support tickets for an account | 3 Act and report | Internal, frequent, every summary links back to its tickets | Account owner time to prepare; summaries that misread sentiment on spot-check |
 | 2 | Prepare a renewal brief from usage and delivery data | 1 Draft | Tests whether the store is joined; uses step 1's summaries | Known issues the brief missed; owner edit time |
 | 3 | Draft a quarterly business review deck | 1 Draft | Builds on steps 1 and 2; forces figures to come from live sources | Figures corrected on review; time to prepare a review |
 

@@ -17,9 +17,9 @@ The difference shows up after the decision. A firm with templates has a folder o
 
 ## Who actually reads the proposal
 
-The seller writes for the person they met. The proposal is read by everyone else. Forrester's *State of Business Buying 2024*, a survey of more than 16,000 buyers, found an average of 13 people inside the buying organisation involved in a decision, with 89% of purchases involving two or more departments. Finance, procurement, IT and the eventual users each read for something different, and most of them will form their view from the document.
+The seller writes for the person they met. The proposal is read by everyone else. Forrester's *State of Business Buying 2024*, a survey of more than 16,000 buyers, found an average of 13 people inside the buying organization involved in a decision, with 89% of purchases involving two or more departments. Finance, procurement, IT and the eventual users each read for something different, and most of them will form their view from the document.
 
-Buyers also do more of their evaluation alone. Gartner's March 2026 survey of 646 B2B buyers found 67% preferred a rep-free buying experience and 45% had used AI during a recent purchase. Its 2025 survey of 632 buyers found that buyers turned to sellers mainly for tasks needing contextual judgment, such as whether a product fits their needs, and that 69% had found mismatches between what a supplier's website said and what its sellers told them. A proposal that contradicts the website, or that cannot be summarised accurately by a buyer's AI assistant, loses ground before anyone reads it closely.
+Buyers also do more of their evaluation alone. Gartner's March 2026 survey of 646 B2B buyers found 67% preferred a rep-free buying experience and 45% had used AI during a recent purchase. Its 2025 survey of 632 buyers found that buyers turned to sellers mainly for tasks needing contextual judgment, such as whether a product fits their needs, and that 69% had found mismatches between what a supplier's website said and what its sellers told them. A proposal that contradicts the website, or that cannot be summarized accurately by a buyer's AI assistant, loses ground before anyone reads it closely.
 
 The third fact is indecision. Matt Dixon and Ted McKenna's research on about 2.5 million recorded sales conversations found that 40 to 60% of lost deals were lost to indecision, and that calls with high buyer indecision were won about 6% of the time. Forrester reported that 86% of purchases stall. Many proposals are written as if the buyer's only choice is between suppliers. More often the choice is between acting and waiting.
 
@@ -65,7 +65,7 @@ Forrester's analysts have reported that sellers have access to about 1,400 sales
 
 ## How each proposal teaches
 
-The second half of the standard happens after the buyer decides. Every proposal should be tagged with four things: the outcome (won, lost, no decision), the buyer's stated reasons, the price offered against the price realised, and the date of the decision.
+The second half of the standard happens after the buyer decides. Every proposal should be tagged with four things: the outcome (won, lost, no decision), the buyer's stated reasons, the price offered against the price realized, and the date of the decision.
 
 The buyer's reasons are the hard part, and the seller's own account is not enough. Clozd, a win-loss research vendor, reports that buyer and seller explanations of lost deals align only about 15% of the time in its interview data. The explainer on [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) covers how to get the buyer's view, and [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/) covers how to code it.
 
@@ -100,7 +100,7 @@ Gateway card
 - Four review gates with named owners and timing
 - A recorded pursue-or-pass decision before drafting starts
 - Approved sources named for evidence and commercials
-- An outcome tag on every proposal: result, buyer's reasons, price offered and realised, decision date
+- An outcome tag on every proposal: result, buyer's reasons, price offered and realized, decision date
 
 ## Common questions
 
@@ -118,7 +118,7 @@ Typically a sales manager at qualification, a delivery lead on the approach, fin
 
 ### How can a company learn from its past proposals?
 
-Tag each proposal with its outcome, the buyer's stated reasons from a win-loss interview, the price offered and realised, and the decision date, then compare won and lost proposals each quarter.
+Tag each proposal with its outcome, the buyer's stated reasons from a win-loss interview, the price offered and realized, and the decision date, then compare won and lost proposals each quarter.
 
 ## Sources and notes
 

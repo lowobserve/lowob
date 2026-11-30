@@ -9,9 +9,9 @@ Function: Strategy
 
 Starting from a blank AI chat every day creates a lot of disconnected drafts. The better use is to give Claude maintained product facts, named commercial workflows and a clear human review rule. As documented in November 2026, Claude's Projects hold shared knowledge and instructions, Skills package repeatable procedures, and connectors reach company systems with per-tool approval settings. Those features make the model a context-aware operating layer. The durable advantage is the company-specific context and procedures, because competitors have the same model.
 
-Most teams use Claude like a talented intern with amnesia. They open a blank chat, paste a vague request, receive a competent answer and start again the next day. The model never receives a durable picture of the company, the market, the customer, the sales process or the standard by which good work should be judged. The result is helpful output without organisational advantage.
+Most teams use Claude like a talented intern with amnesia. They open a blank chat, paste a vague request, receive a competent answer and start again the next day. The model never receives a durable picture of the company, the market, the customer, the sales process or the standard by which good work should be judged. The result is helpful output without organizational advantage.
 
-Claude becomes substantially more useful when it is treated as a context-aware operating layer: a system that works from the same commercial source material, follows repeatable procedures, produces standard outputs and knows when human approval is required. This is not specific to Claude. McKinsey's 2025 State of AI survey found the organisations getting most value from AI were nearly three times as likely as others to have redesigned individual workflows, and more likely to have defined when outputs need human validation. The features below are how one assistant supports that work. Our piece [Which AI assistant, which seats](https://lowob.com/research/which-ai-assistant-which-seats/) covers the choice of tool.
+Claude becomes substantially more useful when it is treated as a context-aware operating layer: a system that works from the same commercial source material, follows repeatable procedures, produces standard outputs and knows when human approval is required. This is not specific to Claude. McKinsey's 2025 State of AI survey found the organizations getting most value from AI were nearly three times as likely as others to have redesigned individual workflows, and more likely to have defined when outputs need human validation. The features below are how one assistant supports that work. Our piece [Which AI assistant, which seats](https://lowob.com/research/which-ai-assistant-which-seats/) covers the choice of tool.
 
 ## Start with a GTM context pack
 
@@ -25,7 +25,7 @@ The foundation is not a clever prompt. It is a maintained set of company knowled
 
 Keep each component short enough to maintain. A stale 80-page brand book is less useful than eight precise documents that reflect the current business. Our explainer on [context engineering](https://lowob.com/research/what-is-context-engineering/) covers why the selection matters more than the volume.
 
-In Claude, this pack lives in a Project. Anthropic's help centre describes Projects as "self-contained workspaces with their own chat histories and knowledge bases", each with its own instructions. On paid plans, retrieval expands project knowledge "by up to 10x" when content nears the context limit. On Team and Enterprise plans, a project can be shared with named people or the whole organisation, with "can view" or "can edit" rights. That last point matters: only the people who own the facts should be able to change them.
+In Claude, this pack lives in a Project. Anthropic's help center describes Projects as "self-contained workspaces with their own chat histories and knowledge bases", each with its own instructions. On paid plans, retrieval expands project knowledge "by up to 10x" when content nears the context limit. On Team and Enterprise plans, a project can be shared with named people or the whole organization, with "can view" or "can edit" rights. That last point matters: only the people who own the facts should be able to change them.
 
 | Context pack component | Where it lives in Claude | Owner | Review cadence |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ In Claude, this pack lives in a Project. Anthropic's help centre describes Proje
 | Voice, source rules, approval rules | Project instructions | Marketing lead | Quarterly |
 | Named workflows | Skills | Workflow owner | When the output changes |
 
-Feature descriptions are as documented by Anthropic in November 2026; plan availability changes, so check the current help centre before rollout.
+Feature descriptions are as documented by Anthropic in November 2026; plan availability changes, so check the current help center before rollout.
 
 ## Turn repeated work into named workflows
 
@@ -50,7 +50,7 @@ For a priority account dossier, Claude should not merely "research the account".
 | Company priorities | Stated goals from filings, results or leadership statements | Source link required |
 | Current initiatives | Projects, launches, hiring patterns | Source link required |
 | Relevant executives | Names and roles tied to the likely problem | Checked against the company's own site |
-| Likely problem and buying trigger | The hypothesis, labelled as one | Marked "inference" |
+| Likely problem and buying trigger | The hypothesis, labeled as one | Marked "inference" |
 | Existing stack and partner overlap | Known tools and shared partners | Source or "unknown" |
 | Risk factors | Reasons the account may not buy | Required, even if short |
 | Opening thesis | One sentence the account owner could test | Approved by the account owner |
@@ -66,7 +66,7 @@ An operating system needs boundaries.
 
 | Claude can | A person decides |
 | --- | --- |
-| Propose priority accounts | A commercial lead approves the prioritisation |
+| Propose priority accounts | A commercial lead approves the prioritization |
 | Draft outbound language | The account owner verifies the premise and sends it |
 | Identify patterns in calls | The team decides whether they justify repositioning |
 | Produce a campaign brief | A person approves claims, budget and audience |
@@ -113,7 +113,7 @@ That alone can improve the quality and continuity of a small GTM team without pr
 
 ### How do I use Claude for go-to-market work?
 
-Put a maintained context pack of product facts, positioning and commercial rules in a Claude Project, package recurring tasks such as account dossiers as Skills, and keep claims, prioritisation, spend and outreach approvals with people.
+Put a maintained context pack of product facts, positioning and commercial rules in a Claude Project, package recurring tasks such as account dossiers as Skills, and keep claims, prioritization, spend and outreach approvals with people.
 
 ### What is the difference between Claude Projects and Skills?
 

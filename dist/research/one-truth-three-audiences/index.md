@@ -17,7 +17,7 @@ Bad: *"The intelligence layer for the future of work."* No buyer, no reason, no 
 
 Better: *"An AI agent that answers support tickets inside the help desk your team already uses, for B2B software companies whose ticket volume grew faster than their headcount."*
 
-The second one is less exciting and much more useful. An investor can size it. A customer can recognise themselves in it. A community member can explain it to a friend.
+The second one is less exciting and much more useful. An investor can size it. A customer can recognize themselves in it. A community member can explain it to a friend.
 
 Each of the three parts does a specific job. "What it is" places the product in a frame the reader already understands. April Dunford, whose positioning method is widely used in B2B software, describes the job of a market category as taking a prospect who knows little about the product and pointing them towards its differentiated value. She adds that a category "doesn't replace your messaging or your sales pitch", and that choosing the category first is "the tail wagging the dog". "Who buys it" stops the sentence from serving everyone. "Why now" is the trend that makes the problem urgent; Dunford treats relevant trends as a layer on top of a clear category, not a substitute for one. The full method sits in our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/).
 
@@ -102,7 +102,7 @@ Gateway card
 
 ### How do I write a product positioning statement for a startup?
 
-Write one sentence with three parts: what it is, who buys it, and what changed that makes it necessary now. It should be specific enough for an investor to size and a customer to recognise themselves in.
+Write one sentence with three parts: what it is, who buys it, and what changed that makes it necessary now. It should be specific enough for an investor to size and a customer to recognize themselves in.
 
 ### What is a claims register?
 

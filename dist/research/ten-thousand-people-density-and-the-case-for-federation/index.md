@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: At ten thousand people, an enterprise has enough volume across decision classes for a learning layer to earn its keep. A single unified enterprise brain tends to stall; the workable design is federated: central invariants and one export format, records and local definitions kept by functions, and a map between them. Data architecture reached the same design under the name data mesh.
 
-At ten thousand people, there is finally enough volume in enough decision classes for a learning layer to earn its keep. The challenge is no longer whether to record judgment, but how one organisation runs many records without forcing them into one. The tempting answer is a single enterprise brain with one ontology. The workable design is federated: invariants set centrally, records kept locally by the functions, and a map between local and enterprise definitions. Map, do not unify.
+At ten thousand people, there is finally enough volume in enough decision classes for a learning layer to earn its keep. The challenge is no longer whether to record judgment, but how one organization runs many records without forcing them into one. The tempting answer is a single enterprise brain with one ontology. The workable design is federated: invariants set centrally, records kept locally by the functions, and a map between local and enterprise definitions. Map, do not unify.
 
 This is the sixth rung of [*The scale ladder*](https://lowob.com/research/the-scale-ladder/). The previous rung, [*One thousand people: governance arrives*](https://lowob.com/research/one-thousand-people-governance-arrives/), made decisions defensible. At ten thousand, there are enough defensible decisions to learn from.
 
@@ -21,7 +21,7 @@ Below this scale, as our piece [*Below the volume floor*](https://lowob.com/rese
 
 ## What becomes possible
 
-**Calibration at scale.** Enough outcomes per class to see, within a quarter or two, where judgment is overconfident and who reads which situations well. The forecasting research shows how much value sits in recorded probabilities. Mellers, Tetlock and colleagues, summarising the Good Judgment Project, report that teams beat individuals and that the best aggregation of forecasts beat the simple mean by as much as 60%. Our piece [*Calibration is the honest learning signal*](https://lowob.com/research/calibration-is-the-honest-learning-signal/) sets out the method.
+**Calibration at scale.** Enough outcomes per class to see, within a quarter or two, where judgment is overconfident and who reads which situations well. The forecasting research shows how much value sits in recorded probabilities. Mellers, Tetlock and colleagues, summarizing the Good Judgment Project, report that teams beat individuals and that the best aggregation of forecasts beat the simple mean by as much as 60%. Our piece [*Calibration is the honest learning signal*](https://lowob.com/research/calibration-is-the-honest-learning-signal/) sets out the method.
 
 **Staggered rollouts as standard.** Every change to a decision workflow deployed in waves, so each wave is the control for the next.
 
@@ -41,9 +41,9 @@ Below this scale, as our piece [*Below the volume floor*](https://lowob.com/rese
 
 ## The federation problem
 
-The tempting response is one enterprise brain: a single ontology, a single definition of every term, a single store. These programmes tend to stall. Divisions have legitimately different meanings for some terms, different regulators, different data, and different speeds. Forcing them into one model takes years and produces a compromise nobody uses.
+The tempting response is one enterprise brain: a single ontology, a single definition of every term, a single store. These programs tend to stall. Divisions have legitimately different meanings for some terms, different regulators, different data, and different speeds. Forcing them into one model takes years and produces a compromise nobody uses.
 
-That is **lowob**'s observation from practice rather than a measured failure rate, and we know of no reliable study of how often such programmes fail. The supporting evidence is that data architecture reached the same conclusion independently. Zhamak Dehghani's 2020 statement of data mesh, published on martinfowler.com, rests on four principles: domain-oriented ownership, data as a product, a self-serve platform, and federated computational governance. In her account, domains keep autonomy over local decisions, such as their own data models, while a federation sets the global rules needed for interoperability, such as how a customer who spans several domains is identified.
+That is **lowob**'s observation from practice rather than a measured failure rate, and we know of no reliable study of how often such programs fail. The supporting evidence is that data architecture reached the same conclusion independently. Zhamak Dehghani's 2020 statement of data mesh, published on martinfowler.com, rests on four principles: domain-oriented ownership, data as a product, a self-serve platform, and federated computational governance. In her account, domains keep autonomy over local decisions, such as their own data models, while a federation sets the global rules needed for interoperability, such as how a customer who spans several domains is identified.
 
 > Map, do not unify. Local definitions are mapped to the enterprise terms rather than replaced by them.
 
@@ -83,9 +83,9 @@ One nuance applies to firms whose product is itself data and analytics. They run
 
 ### Should a large enterprise build one unified knowledge graph or ontology?
 
-Usually not. Single-ontology programmes tend to stall and produce a compromise nobody uses. A federated design, with central invariants and local records mapped to a short enterprise glossary, is more workable.
+Usually not. Single-ontology programs tend to stall and produce a compromise nobody uses. A federated design, with central invariants and local records mapped to a short enterprise glossary, is more workable.
 
-### What should be standardised centrally in an enterprise decision record system?
+### What should be standardized centrally in an enterprise decision record system?
 
 The invariants: every record has a decision, reason, falsifier, sources and outcome; records are superseded, never overwritten; one trace specification, one export format and a short glossary for cross-division terms.
 

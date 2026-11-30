@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-11 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: The Model Context Protocol standardises how an AI application reaches tools and data; the Agent2Agent protocol standardises how one agent delegates a task to another. They sit at different layers and are designed to be used together. Both now sit under the Linux Foundation's Agentic AI Foundation, and neither keeps the record of what was decided.
+> Summary: The Model Context Protocol standardizes how an AI application reaches tools and data; the Agent2Agent protocol standardizes how one agent delegates a task to another. They sit at different layers and are designed to be used together. Both now sit under the Linux Foundation's Agentic AI Foundation, and neither keeps the record of what was decided.
 
 The Model Context Protocol (MCP) is a standard for connecting an AI application to tools and data, such as a CRM search or a document store. The Agent2Agent protocol (A2A) is a standard for one agent to hand a task to another agent, often from a different vendor, and follow its progress. MCP is how an agent uses a tool; A2A is how an agent delegates work. Most multi-agent systems will use both, and neither keeps the record of who decided what.
 
@@ -15,7 +15,7 @@ The Model Context Protocol (MCP) is a standard for connecting an AI application 
 
 Our explainers on the [Model Context Protocol](https://lowob.com/research/what-is-the-model-context-protocol/) and the [Agent2Agent protocol](https://lowob.com/research/what-is-the-agent2agent-protocol/) cover each in full.
 
-**MCP connects a model to capabilities.** The current specification, dated 28 July 2026, describes three roles that exchange JSON-RPC 2.0 messages. Hosts are the AI applications, clients are the connectors inside them, and servers are services that provide context and capabilities. Servers offer resources (data), prompts (templates) and tools ("functions for the AI model to execute"). The model reads a tool's description and decides when to call it: [function calling](https://lowob.com/research/what-is-function-calling/), standardised across vendors.
+**MCP connects a model to capabilities.** The current specification, dated 28 July 2026, describes three roles that exchange JSON-RPC 2.0 messages. Hosts are the AI applications, clients are the connectors inside them, and servers are services that provide context and capabilities. Servers offer resources (data), prompts (templates) and tools ("functions for the AI model to execute"). The model reads a tool's description and decides when to call it: [function calling](https://lowob.com/research/what-is-function-calling/), standardized across vendors.
 
 **A2A connects an agent to another agent.** Google's April 2025 launch post describes a client agent that formulates a task and a remote agent that acts on it. Agents advertise what they can do in an Agent Card in JSON. A task has a lifecycle and its output is an "artifact". Agents collaborate without sharing memory, tools or context, so the remote agent stays opaque: the caller sees the task and the result, not the internals.
 
@@ -37,7 +37,7 @@ The two work at different layers of one system. A worked example, illustrative o
 
 The Agentic AI Foundation's builder's guide to A2A 1.0 notes that one server can do both, and an A2A agent may call MCP servers to do its work.
 
-The boundary is blurring. MCP now has an optional Tasks extension for "asynchronous execution of long-running operations", which overlaps with what A2A tasks do. The useful test for a buyer is what sits on the other side. If it is a function with predictable behaviour, it is a tool, and MCP fits. If it is a system that plans its own steps and may ask for more input, it is an agent, and A2A fits.
+The boundary is blurring. MCP now has an optional Tasks extension for "asynchronous execution of long-running operations", which overlaps with what A2A tasks do. The useful test for a buyer is what sits on the other side. If it is a function with predictable behavior, it is a tool, and MCP fits. If it is a system that plans its own steps and may ask for more input, it is an agent, and A2A fits.
 
 Governance has converged. Anthropic donated MCP to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI, in December 2025. At that point Anthropic reported more than 10,000 active public MCP servers. The foundation's blog reports that A2A moved into it on 17 August 2026, after version 1.0 froze in March. Both protocols are now vendor-neutral, which lowers lock-in risk.
 
@@ -75,7 +75,7 @@ Start with MCP, read-only, on one system. Add A2A only when there is a real task
 
 ### What is the difference between MCP and A2A?
 
-MCP standardises how an AI application connects to tools and data. A2A standardises how one agent delegates a task to another agent and receives status updates and results.
+MCP standardizes how an AI application connects to tools and data. A2A standardizes how one agent delegates a task to another agent and receives status updates and results.
 
 ### Are MCP and A2A competitors?
 

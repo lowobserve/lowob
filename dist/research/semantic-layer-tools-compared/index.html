@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Semantic Layer Tools Compared: dbt, Cube, AtScale and More</title><link href="https://lowob.com/research/semantic-layer-tools-compared/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/semantic-layer-tools-compared/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="dbt, Cube, AtScale, Snowflake, Databricks and Looker compared: where metric definitions live, how you query them, MCP access for agents, hosting and price." name="description"/><meta content="Chris Wells" name="author"/><meta content="Semantic Layer Tools Compared: dbt, Cube, AtScale and More" name="twitter:title"/><meta content="dbt, Cube, AtScale, Snowflake, Databricks and Looker compared: where metric definitions live, how you query them, MCP access for agents, hosting and price." name="twitter:description"/><meta content="https://lowob.com/assets/social-preview.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="Semantic Layer Tools Compared: dbt, Cube, AtScale and More" property="og:title"/><meta content="dbt, Cube, AtScale, Snowflake, Databricks and Looker compared: where metric definitions live, how you query them, MCP access for agents, hosting and price." property="og:description"/><meta content="https://lowob.com/research/semantic-layer-tools-compared/" property="og:url"/><meta content="https://lowob.com/assets/social-preview.png" property="og:image"/><meta content="Semantic Layer Tools Compared: dbt, Cube, AtScale and More" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Semantic Layer Tools Compared: dbt, Cube, AtScale and More", "description": "dbt, Cube, AtScale, Snowflake, Databricks and Looker compared: where metric definitions live, how you query them, MCP access for agents, hosting and price.", "url": "https://lowob.com/research/semantic-layer-tools-compared/", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "citation": ["https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl", "https://docs.getdbt.com/docs/build/about-metricflow", "https://docs.getdbt.com/docs/dbt-cloud-apis/sl-api-overview", "https://docs.getdbt.com/docs/cloud-integrations/avail-sl-integrations", "https://docs.getdbt.com/docs/dbt-ai/about-mcp", "https://www.getdbt.com/pricing", "https://cube.dev/pricing", "https://docs.cube.dev/reference/core-data-apis.md", "https://docs.cube.dev/docs/data-modeling/concepts/syntax.md", "https://docs.cube.dev/docs/integrations/mcp-server", "https://github.com/cube-js/cube", "https://www.atscale.com/pricing/", "https://atscale.com/use-cases/semantic-context-ai-mcp", "https://www.atscale.com/blog/enterprise-ai-mcp-semantic-layer/", "https://www.businesswire.com/news/home/20240910415282/en/AtScale-Announces-the-Open-Source-Release-of-SML-A-Standard-Semantic-Modeling-Language", "https://docs.snowflake.com/en/user-guide/views-semantic/overview", "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp", "https://docs.databricks.com/aws/en/metric-views/", "https://docs.cloud.google.com/looker/docs/mcp"]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>lowob SYSTEM</strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>lowob RESEARCH</strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Ground Control</strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>News Desk</strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/system/" style="--signal:#a879ff"><i></i>lowob SYSTEM</a><a href="/research/" style="--signal:#23d8ff"><i></i>lowob RESEARCH</a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i>Ground Control</a><a href="/news/" style="--signal:#ff6b35"><i></i>News Desk</a><a href="/the-read/" style="--signal:#39ff14"><i></i>The Read</a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Semantic Layer Tools Compared: dbt, Cube, AtScale and More</h1><div class="research-article-meta"><span class="byline-by">By <a href="/about/#chris">Chris Wells</a></span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Semantic layer tools define each business metric once, so every dashboard, spreadsheet and AI agent gets the same answer.</strong> The main options in November 2026 are dbt Semantic Layer, Cube, AtScale, Snowflake semantic views, Databricks metric views and Looker. They differ in where definitions live, which APIs can query them, whether agents can reach them through MCP, and price.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> If your models live in dbt, start with dbt. If you build apps or need an open-source core, start with Cube. If you run one warehouse and want nothing extra, use its native semantic objects. AtScale suits large Excel and Power BI estates. Whatever you pick, give agents metric names, not raw tables.</p>
+<blockquote>
+<p><strong>How this comparison was made:</strong> from each vendor's documentation and public pricing pages as of November 2026. We haven't run benchmarks here. See <a href="#how-wed-test-it">How we'd test it</a>.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What a semantic layer does</td>
+<td>Stores metric, dimension and join definitions once; serves them to every tool</td>
+</tr>
+<tr>
+<td>Tools compared</td>
+<td>6 (dbt, Cube, AtScale, Snowflake, Databricks, Looker)</td>
+</tr>
+<tr>
+<td>Open definition formats</td>
+<td>MetricFlow (Apache 2.0), Cube Core (Apache 2.0 backend, MIT client), AtScale SML (Apache)</td>
+</tr>
+<tr>
+<td>Lowest public paid price</td>
+<td>Cube Starter, $40 per developer per month plus compute</td>
+</tr>
+<tr>
+<td>dbt Semantic Layer entry plan</td>
+<td>Starter, $100 per user per month, 5,000 queried metrics a month</td>
+</tr>
+<tr>
+<td>Tools with a documented MCP server</td>
+<td>5 of 6</td>
+</tr>
+<tr>
+<td>Last checked</td>
+<td>November 28, 2026</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-is-a-semantic-layer-in-one-paragraph">What is a semantic layer, in one paragraph?</h2>
+<p>It's a translation layer between your tables and your questions. You write down, once, that "net revenue" means a sum of one column minus refunds, joined to customers on a key, sliced by month. Every tool then asks the layer for "net revenue by month" and the layer writes the SQL. Without one, each dashboard writes its own logic and the numbers drift. Our explainer on <a href="/research/what-is-a-semantic-layer/">what a semantic layer is</a> goes slower.</p>
+<p>For AI, this matters more. An agent writing SQL against raw tables guesses at business rules. An agent asking a semantic layer for a named metric can't redefine it.</p>
+<h2 id="semantic-layer-tools-compared">Semantic layer tools compared</h2>
+<div id="compare">
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Where definitions live</th>
+<th>Query APIs</th>
+<th>BI and agent integrations</th>
+<th>Hosting</th>
+<th>Price (public)</th>
+<th>MCP access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>dbt Semantic Layer</strong></td>
+<td>YAML in your dbt project (MetricFlow); Apache Ossie documents from dbt v1.12</td>
+<td>JDBC, GraphQL, Python SDK; ADBC also listed</td>
+<td>Google Sheets, Excel, Power BI, Tableau, Omni, Mode, Hex, Sigma (preview), Klipfolio PowerMetrics, Push.ai, Steep, Dot</td>
+<td>dbt platform (multi- or single-tenant)</td>
+<td>Starter $100/user/month (5 seats, 5,000 queried metrics/month); Enterprise custom (20,000)</td>
+<td>dbt MCP server, self-hosted (<code>uvx dbt-mcp</code>) or remote; Semantic Layer tools on both</td>
+</tr>
+<tr>
+<td><strong>Cube</strong></td>
+<td>YAML or JavaScript model files</td>
+<td>SQL, REST, GraphQL, DAX, MDX</td>
+<td>Cube for Excel, Cube for Sheets; generic SQL clients and BI</td>
+<td>Cube Cloud, or self-host Cube Core</td>
+<td>Free (1,000 daily requests); Starter $40/dev/month; Premium $80/dev/month; compute billed hourly; Enterprise custom</td>
+<td>Hosted at <code>cubecloud.dev/mcp</code>, all plans, OAuth</td>
+</tr>
+<tr>
+<td><strong>AtScale</strong></td>
+<td>SML, a YAML-based open modeling language</td>
+<td>SQL and MDX for BI; Python and REST</td>
+<td>Power BI, Excel, Tableau, Looker listed on site</td>
+<td>Computes on Snowflake, Databricks, BigQuery, Redshift, Azure</td>
+<td>Standard and Enterprise; priced per deployed semantic object; no public rates</td>
+<td>MCP server with read-only tools, OAuth per agent</td>
+</tr>
+<tr>
+<td><strong>Snowflake semantic views</strong></td>
+<td>Schema objects via <code>CREATE SEMANTIC VIEW</code> SQL or a YAML spec</td>
+<td>SQL <code>SELECT</code>; Cortex Analyst REST API; Cortex Agents</td>
+<td>Tableau and Power BI ingestion; Marketplace listings</td>
+<td>Inside Snowflake</td>
+<td>Billed through Snowflake use; no separate list price found</td>
+<td>Snowflake-managed MCP server with a Cortex Analyst tool</td>
+</tr>
+<tr>
+<td><strong>Databricks metric views</strong></td>
+<td>YAML via SQL DDL or Catalog Explorer, in Unity Catalog</td>
+<td>SQL editors, notebooks, dashboards, Genie, alerts</td>
+<td>Power BI, Tableau, Sigma</td>
+<td>Inside Databricks</td>
+<td>Billed through Databricks use; no separate list price found</td>
+<td>Not covered in the docs we checked</td>
+</tr>
+<tr>
+<td><strong>Looker (LookML)</strong></td>
+<td>LookML models in Looker</td>
+<td>Looker APIs and Explores</td>
+<td>Looker; MCP clients and IDEs</td>
+<td>Looker-hosted instances</td>
+<td>Not verified</td>
+<td>Looker-managed MCP server, OAuth 2.1, tools off by default</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Rates and features checked November 28, 2026. Vendor pages win if they disagree.</p>
+<h2 id="where-do-the-definitions-live-and-why-does-it-matter">Where do the definitions live, and why does it matter?</h2>
+<p>It decides who owns the metric. There are three patterns.</p>
+<ol>
+<li><strong>In your transformation project (dbt).</strong> Analytics engineers define metrics next to the models that feed them, in Git, with code review. Good for teams already in dbt; awkward if your BI team doesn't use Git.</li>
+<li><strong>In a standalone layer (Cube, AtScale).</strong> The layer sits between warehouse and tools and serves many protocols. Good when you have several warehouses or many consumer apps. You run one more system.</li>
+<li><strong>In the warehouse (Snowflake, Databricks).</strong> Definitions are database objects with the warehouse's own permissions. Least moving parts; harder to move if you change warehouses.</li>
+</ol>
+<p><strong>If you already know this:</strong> open formats reduce lock-in. MetricFlow is Apache 2.0, AtScale's SML is Apache-licensed, and dbt's docs say MetricFlow now works with the Apache Ossie format. A definition you can export as YAML is easier to move than one locked in a UI.</p>
+<h2 id="a-worked-metric-example-net-revenue-by-month">A worked metric example: net revenue by month</h2>
+<p>Here's the same metric in two of the tools. These follow each vendor's documented syntax; table and column names are illustrative.</p>
+<p><strong>dbt (MetricFlow, v1.12 style):</strong></p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-yaml">models:
+  - name: orders
+    semantic_model:
+      enabled: true
+      name: orders_semantic_model
+    agg_time_dimension: ordered_at
+    columns:
+      - name: order_id
+        entity:
+          type: primary
+          name: order_id
+      - name: customer_id
+        entity:
+          type: foreign
+          name: customer
+      - name: ordered_at
+        granularity: day
+        dimension:
+          type: time
+    metrics:
+      - name: net_revenue
+        type: simple
+        agg: sum
+        expr: net_amount
+</code></pre></div>
+<p><strong>Cube (YAML):</strong></p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-yaml">cubes:
+  - name: orders
+    sql_table: analytics.orders
+    measures:
+      - name: net_revenue
+        sql: net_amount
+        type: sum
+    dimensions:
+      - name: ordered_at
+        sql: ordered_at
+        type: time
+</code></pre></div>
+<p>Now the illustration. Suppose the orders table has three rows for March: $1,200, $800 and a $300 refund stored as a negative <code>net_amount</code> of -$300. Both definitions sum <code>net_amount</code>, so both return <strong>$1,700 for March</strong>. A dashboard that summed a gross <code>amount</code> column instead would show $2,000. That $300 gap is the whole reason the layer exists: the definition, not the dashboard builder, decides whether refunds count.</p>
+<p>MetricFlow also supports ratio, cumulative, derived and conversion metrics, so "revenue per customer" can be built from two simple metrics rather than rewritten in every tool.</p>
+<h2 id="how-do-agents-reach-a-semantic-layer-through-mcp">How do agents reach a semantic layer through MCP?</h2>
+<p>Through an MCP server that exposes "list metrics" and "run query" tools. The agent never writes raw SQL against your tables; it asks for a metric by name. If MCP is new, start with <a href="/research/what-is-the-model-context-protocol/">what the Model Context Protocol is</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>MCP setup</th>
+<th>What agents can do</th>
+<th>Limits worth knowing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dbt</td>
+<td>Self-hosted or remote; remote needs no install</td>
+<td>Semantic Layer queries, SQL, metadata discovery, lineage</td>
+<td>Remote tools depend on your plan; 5,000 requests per minute per IP</td>
+</tr>
+<tr>
+<td>Cube</td>
+<td>Hosted endpoint; OAuth with PKCE or API key</td>
+<td><code>searchDataModel</code>, <code>runQuery</code>, chat, dashboard and model editing tools</td>
+<td>Editing tools need edit permission; the <code>chat</code> tool is marked read-only but its agent can write</td>
+</tr>
+<tr>
+<td>AtScale</td>
+<td>Remote MCP; OAuth per agent</td>
+<td><code>list_models</code>, <code>run_query</code>, <code>get_outbound_queries</code> for the SQL behind an answer</td>
+<td>Read-only tools; row and column security applies</td>
+</tr>
+<tr>
+<td>Snowflake</td>
+<td>Managed server; Snowflake OAuth, external OAuth or access token</td>
+<td>Cortex Analyst over a semantic view, Cortex Search, SQL, custom tools</td>
+<td>50 tools per server; 15-minute call timeout; 250 KB response cap on some tools</td>
+</tr>
+<tr>
+<td>Looker</td>
+<td>Managed server at your instance's <code>/mcp</code></td>
+<td>Query data and work with LookML models</td>
+<td>Tools off until an admin enables them; appears to be in preview</td>
+</tr>
+</tbody>
+</table>
+<p>The safest pattern we've seen documented is AtScale's <code>get_outbound_queries</code> and Cube's tool-level token scopes: you can see the SQL behind an answer and restrict what an agent may touch. Whatever you pick, start agents on read-only tools.</p>
+<h2 id="how-wed-test-it">How we'd test it</h2>
+<p>Run the same five checks on your top two candidates for two weeks:</p>
+<ol>
+<li><strong>Definition parity:</strong> define your three most argued-about metrics and confirm every connected tool returns the same number.</li>
+<li><strong>Agent accuracy:</strong> ask 30 real business questions through MCP; count correct answers against a finance-approved key.</li>
+<li><strong>Latency:</strong> time a typical dashboard query, cold and cached.</li>
+<li><strong>Change cost:</strong> change one metric definition and count the hours until every consumer reflects it.</li>
+<li><strong>Exit cost:</strong> export the definitions and check you could rebuild them elsewhere.</li>
+</ol>
+<h2 id="our-verdict-by-use-case">Our verdict, by use case</h2>
+<p>We score each tool on five criteria, one point each: open or exportable definitions, breadth of query APIs, documented MCP access, public pricing, and hosting flexibility. A point is awarded only where the vendor's own documentation shows it.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th><strong>lowob</strong> score</th>
+<th>Best for</th>
+<th>Not for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dbt Semantic Layer</td>
+<td>4/5</td>
+<td>Teams already modeling in dbt</td>
+<td>Teams without dbt; free-tier projects (Developer plan excludes it)</td>
+</tr>
+<tr>
+<td>Cube</td>
+<td>5/5</td>
+<td>Apps, embedded analytics, self-hosting</td>
+<td>Teams that want definitions inside the warehouse</td>
+</tr>
+<tr>
+<td>AtScale</td>
+<td>3/5</td>
+<td>Large Excel and Power BI estates that need MDX</td>
+<td>Small teams; anyone who needs public pricing</td>
+</tr>
+<tr>
+<td>Snowflake semantic views</td>
+<td>3/5</td>
+<td>Snowflake-only shops using Cortex</td>
+<td>Multi-warehouse estates</td>
+</tr>
+<tr>
+<td>Databricks metric views</td>
+<td>2/5</td>
+<td>Databricks-only shops using Genie</td>
+<td>Agent access outside Databricks (MCP not documented in what we checked)</td>
+</tr>
+<tr>
+<td>Looker</td>
+<td>2/5</td>
+<td>Existing Looker customers</td>
+<td>New buyers wanting open formats</td>
+</tr>
+</tbody>
+</table>
+<p>Our read: <strong>for most commercial teams with a modern stack, it's dbt versus Cube.</strong> Pick dbt if your analysts already live in a dbt project. Pick Cube if you need APIs for products, or a self-hosted open core.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>List your five most disputed metrics and who currently defines each.</li>
+<li>Check where your models live today. If it's dbt, trial the dbt Semantic Layer first.</li>
+<li>Define the five metrics in one tool and connect one BI tool and one agent through MCP.</li>
+<li>Ask the agent ten questions finance already knows the answers to.</li>
+<li>Only then decide whether to retire the metric logic inside your dashboards.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What are semantic layer tools?</h3><p>
+Software that stores metric definitions, like revenue or active customers, in one place and serves them to dashboards, spreadsheets and AI agents. Every tool that asks gets the same number, because they all query the same definition.</p><h3>dbt Semantic Layer vs Cube: which should I pick?</h3><p>
+Pick dbt if your models already live in dbt and your team writes YAML in that project. Pick Cube if you need fast APIs for apps and embedded analytics, or an open-source core you can self-host. Both now offer MCP access for agents.</p><h3>Is there a free semantic layer?</h3><p>
+Yes, with limits. Cube Core is open source, and Cube Cloud has a free tier with 1,000 daily requests. dbt's MetricFlow engine is Apache 2.0, but defining and querying metrics through the hosted dbt Semantic Layer needs a Starter or Enterprise plan.</p><h3>Do I need a separate semantic layer if I use Snowflake or Databricks?</h3><p>
+Not always. Snowflake semantic views and Databricks metric views keep definitions inside the warehouse. A separate layer earns its place when you run more than one warehouse or need many BI tools and APIs served the same way.</p><h3>How do AI agents use a semantic layer?</h3><p>
+Through an API or an MCP server. The agent asks for a named metric with dimensions and filters, and the layer writes the SQL. That's safer than letting a model write SQL against raw tables, because the business logic is fixed.</p><h3>Which semantic layer tools have an MCP server?</h3><p>
+dbt (self-hosted and remote), Cube (hosted, all plans), AtScale, Snowflake (managed server with a Cortex Analyst tool) and Looker (managed server). We didn't find an MCP server for Databricks metric views in the docs we checked.</p><h3>What does a semantic layer cost?</h3><p>
+dbt Starter is $100 per user per month with 5,000 queried metrics. Cube Cloud runs from free to $80 per developer per month before compute. AtScale prices per deployed semantic object and doesn't publish rates. Warehouse-native options bill through warehouse use.</p><section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Write down your five most disputed metrics this week and define one of them in dbt or Cube. Then read how a semantic layer differs from a <a href="/research/semantic-layer-vs-knowledge-graph/">knowledge graph</a> and where both fit in a <a href="/research/what-is-a-context-graph/">context graph</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl">dbt docs: About the dbt Semantic Layer</a></li>
+<li><a href="https://docs.getdbt.com/docs/build/about-metricflow">dbt docs: About MetricFlow</a></li>
+<li><a href="https://docs.getdbt.com/docs/dbt-cloud-apis/sl-api-overview">dbt docs: Semantic Layer APIs</a></li>
+<li><a href="https://docs.getdbt.com/docs/cloud-integrations/avail-sl-integrations">dbt docs: Available Semantic Layer integrations</a></li>
+<li><a href="https://docs.getdbt.com/docs/dbt-ai/about-mcp">dbt docs: About the dbt MCP server</a></li>
+<li><a href="https://www.getdbt.com/pricing">dbt pricing</a></li>
+<li><a href="https://cube.dev/pricing">Cube pricing</a></li>
+<li><a href="https://docs.cube.dev/reference/core-data-apis.md">Cube docs: Core Data APIs</a></li>
+<li><a href="https://docs.cube.dev/docs/data-modeling/concepts/syntax.md">Cube docs: Data model syntax</a></li>
+<li><a href="https://docs.cube.dev/docs/integrations/mcp-server">Cube docs: MCP server</a></li>
+<li><a href="https://github.com/cube-js/cube">Cube Core on GitHub</a></li>
+<li><a href="https://www.atscale.com/pricing/">AtScale pricing</a></li>
+<li><a href="https://atscale.com/use-cases/semantic-context-ai-mcp">AtScale: semantic context for AI with MCP</a></li>
+<li><a href="https://www.atscale.com/blog/enterprise-ai-mcp-semantic-layer/">AtScale blog: MCP integration and the semantic layer</a></li>
+<li><a href="https://www.businesswire.com/news/home/20240910415282/en/AtScale-Announces-the-Open-Source-Release-of-SML-A-Standard-Semantic-Modeling-Language">Business Wire: AtScale open-sources SML</a></li>
+<li><a href="https://docs.snowflake.com/en/user-guide/views-semantic/overview">Snowflake docs: Overview of semantic views</a></li>
+<li><a href="https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp">Snowflake docs: Snowflake-managed MCP server</a></li>
+<li><a href="https://docs.databricks.com/aws/en/metric-views/">Databricks docs: Metric views</a></li>
+<li><a href="https://docs.cloud.google.com/looker/docs/mcp">Google Cloud docs: Looker-managed MCP server</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/news/">News Desk</a><a href="/research/ground-control/">Ground Control</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=menu-focus-20261129"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

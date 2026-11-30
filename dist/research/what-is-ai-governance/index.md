@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-07-30 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: AI governance is how an organisation decides which AI uses are allowed, who owns them and how risk is checked. Three reference points dominate: the voluntary NIST AI RMF, the certifiable ISO/IEC 42001 management system standard, and the EU AI Act, whose high-risk obligations now apply from December 2027.
+> Summary: AI governance is how an organization decides which AI uses are allowed, who owns them and how risk is checked. Three reference points dominate: the voluntary NIST AI RMF, the certifiable ISO/IEC 42001 management system standard, and the EU AI Act, whose high-risk obligations now apply from December 2027.
 
-AI governance is the set of roles, policies, records and controls through which an organisation decides how it uses AI, who is accountable for each use and how risks are found and managed. Three frameworks shape most programmes: NIST's voluntary AI Risk Management Framework, the ISO/IEC 42001 management system standard, and the EU AI Act. For a company of 20 to 500 people, governance starts with an inventory, named owners and a record of decisions, not a committee.
+AI governance is the set of roles, policies, records and controls through which an organization decides how it uses AI, who is accountable for each use and how risks are found and managed. Three frameworks shape most programs: NIST's voluntary AI Risk Management Framework, the ISO/IEC 42001 management system standard, and the EU AI Act. For a company of 20 to 500 people, governance starts with an inventory, named owners and a record of decisions, not a committee.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
@@ -24,9 +24,9 @@ Governance answers four questions for every AI use: is it allowed, who owns it, 
 
 ## The three reference frameworks
 
-**NIST AI RMF.** NIST describes the framework as guidance for voluntary use by organisations designing, developing, deploying or using AI. Its core has four functions: govern (culture, roles and policy), map (context and risks of each use), measure (assessment and tracking) and manage (prioritising and acting on risks). A companion Playbook suggests actions for each. The Generative AI Profile, NIST AI 600-1, applies the framework to generative systems.
+**NIST AI RMF.** NIST describes the framework as guidance for voluntary use by organizations designing, developing, deploying or using AI. Its core has four functions: govern (culture, roles and policy), map (context and risks of each use), measure (assessment and tracking) and manage (prioritizing and acting on risks). A companion Playbook suggests actions for each. The Generative AI Profile, NIST AI 600-1, applies the framework to generative systems.
 
-**ISO/IEC 42001.** The standard "specifies the requirements and provides guidance for establishing, implementing, maintaining and continually improving" an AI management system. It is intended for any organisation providing or using AI-based products or services. Like ISO 27001 for information security, it can be certified by an accredited body: BSI announced Dutch accreditation in December 2024, and UKAS granted its first UK accreditation for 42001 certification in January 2026.
+**ISO/IEC 42001.** The standard "specifies the requirements and provides guidance for establishing, implementing, maintaining and continually improving" an AI management system. It is intended for any organization providing or using AI-based products or services. Like ISO 27001 for information security, it can be certified by an accredited body: BSI announced Dutch accreditation in December 2024, and UKAS granted its first UK accreditation for 42001 certification in January 2026.
 
 **EU AI Act.** The Act is law, not guidance, and classifies AI uses by risk. Prohibited practices and AI literacy duties applied from 2 February 2025, and general-purpose AI model rules from 2 August 2025. Article 50 transparency duties generally apply from 2 August 2026. The Digital Omnibus, in force since 27 July 2026, moved Annex III high-risk obligations to 2 December 2027 and product-embedded high-risk systems to 2 August 2028.
 
@@ -40,7 +40,7 @@ Governance answers four questions for every AI use: is it allowed, who owns it, 
 
 ## How a mid-size company starts
 
-Large-enterprise programmes do not scale down well. **lowob**'s Gateway 0 asks for three decisions before any AI tool is bought, and the same logic gives a proportionate starting set.
+Large-enterprise programs do not scale down well. **lowob**'s Gateway 0 asks for three decisions before any AI tool is bought, and the same logic gives a proportionate starting set.
 
 | Step | What it produces | Framework link |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ For many mid-size firms, customer due diligence will ask for this list before an
 
 ### What is AI governance?
 
-The roles, policies, records and controls an organisation uses to decide how it uses AI, who is accountable for each use, and how risks are managed.
+The roles, policies, records and controls an organization uses to decide how it uses AI, who is accountable for each use, and how risks are managed.
 
 ### What is the difference between NIST AI RMF and ISO 42001?
 

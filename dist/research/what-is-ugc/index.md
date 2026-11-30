@@ -29,9 +29,9 @@ The term has since been adopted by the advertising industry to describe somethin
 
 ## Why brands pay for it
 
-Paid social platforms reward content that looks native to the feed. Studio-produced ads are identified and skipped; a person holding a phone is watched. Commissioned UGC-style content is cheap to produce in volume, fast to iterate, and allows dozens of variations to be tested against one another. For a performance programme that needs new creative every few weeks, it has become the default.
+Paid social platforms reward content that looks native to the feed. Studio-produced ads are identified and skipped; a person holding a phone is watched. Commissioned UGC-style content is cheap to produce in volume, fast to iterate, and allows dozens of variations to be tested against one another. For a performance program that needs new creative every few weeks, it has become the default.
 
-The platforms have built products around it. TikTok's Spark Ads let an advertiser promote an organic post from its own account or from a creator's account that has authorised it, with the creator choosing an authorisation period of 7, 30, 60 or 365 days when generating the code. That choice is a usage-rights decision made in an app, and it should match the contract.
+The platforms have built products around it. TikTok's Spark Ads let an advertiser promote an organic post from its own account or from a creator's account that has authorized it, with the creator choosing an authorization period of 7, 30, 60 or 365 days when generating the code. That choice is a usage-rights decision made in an app, and it should match the contract.
 
 The spend behind creator content is growing. The IAB put US creator ad spend at $37 billion in 2025 and projected $44 billion in 2026.
 
@@ -39,7 +39,7 @@ The spend behind creator content is growing. The IAB put US creator ad spend at 
 
 Commissioned content is priced per piece, from a modest fee for a short video from a newer creator to considerably more from experienced UGC creators with a track record of producing ads that convert. Platforms and marketplaces exist to source and manage creators at scale. Usage rights, how long and where the brand may run the content, are priced separately and are often the larger cost.
 
-A usage-rights clause should name four things: the channels (organic, paid social, website, connected TV), the territories, the term, and whether the brand may edit or cut the footage. A thirty-day paid social licence and a perpetual all-media licence for the same video are different purchases.
+A usage-rights clause should name four things: the channels (organic, paid social, website, connected TV), the territories, the term, and whether the brand may edit or cut the footage. A thirty-day paid social license and a perpetual all-media license for the same video are different purchases.
 
 > The "it looks organic" quality that makes the format effective is precisely what the disclosure rules exist to address.
 
@@ -64,7 +64,7 @@ Apply the compliance library to every piece, because a creator saying "I earned 
 ## lowob takeaways
 
 - **Keep the two kinds apart.** Organic UGC is earned proof; commissioned UGC-style content is advertising.
-- **Buy the rights explicitly.** Channels, territories, term and edit rights, matched to any platform authorisation.
+- **Buy the rights explicitly.** Channels, territories, term and edit rights, matched to any platform authorization.
 - **Do not present actors as customers.** Use real customers or disclose that they are not.
 - **Review every claim.** Results must be typical or qualified, and yield claims are yield claims whoever says them.
 

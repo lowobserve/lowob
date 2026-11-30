@@ -9,7 +9,7 @@ Function: Strategy
 
 Every notetaker now transcribes well. The difference is what happens next: whether it helps you pull out what was decided and why, whether you own and can export the record, and whether everyone on the call knew they were being recorded. Granola ranks first because it drafts notes you correct, deletes audio after transcription and exposes notes through MCP on every plan. Fireflies.ai, Fathom, Circleback and Google Meet with Gemini notes follow.
 
-A notetaker is the capture end of what our explainer on [conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) describes: software that records, transcribes and summarises calls. For decision capture the summary is not the point. What matters is getting three things out of the call and into a [decision record](https://lowob.com/research/what-is-a-decision-record/) the same day: what was decided, why, and what would change your mind. **lowob**'s piece on [the reason nobody types](https://lowob.com/research/the-reason-nobody-types/) explains why the reason is the field that goes missing.
+A notetaker is the capture end of what our explainer on [conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) describes: software that records, transcribes and summarizes calls. For decision capture the summary is not the point. What matters is getting three things out of the call and into a [decision record](https://lowob.com/research/what-is-a-decision-record/) the same day: what was decided, why, and what would change your mind. **lowob**'s piece on [the reason nobody types](https://lowob.com/research/the-reason-nobody-types/) explains why the reason is the field that goes missing.
 
 ## How we ranked
 
@@ -20,7 +20,7 @@ A notetaker is the capture end of what our explainer on [conversation intelligen
 | Consent and security | 25% | Recording without clear consent is now a legal risk, not just a manners question. |
 | Price for a small team | 20% | Most useful features sit behind the first paid tier. |
 
-Consent carries a quarter of the weight for a legal reason. Several US states, including California, require the consent of every party to record a confidential conversation. California's section 632 applies to anyone who records "without the consent of all parties to a confidential communication", with fines of up to $2,500 per violation for a first offence. A notetaker that joins a call without everyone knowing is a liability for the person who invited it, whatever the vendor's terms say. This is not legal advice; check the rules where your participants are.
+Consent carries a quarter of the weight for a legal reason. Several US states, including California, require the consent of every party to record a confidential conversation. California's section 632 applies to anyone who records "without the consent of all parties to a confidential communication", with fines of up to $2,500 per violation for a first offense. A notetaker that joins a call without everyone knowing is a liability for the person who invited it, whatever the vendor's terms say. This is not legal advice; check the rules where your participants are.
 
 ## The list
 
@@ -40,7 +40,7 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 **Best for:** teams that want summaries and action items pushed into a CRM.
 
-**Why it ranks here:** broad integrations, annual independent SOC 2 Type II audits, and a clear statement that "Fireflies does not use your meeting data to train AI models", with its AI vendors contractually barred from doing so. Admins can manage retention, and Enterprise adds organisation-wide retention rules and a HIPAA option with private storage.
+**Why it ranks here:** broad integrations, annual independent SOC 2 Type II audits, and a clear statement that "Fireflies does not use your meeting data to train AI models", with its AI vendors contractually barred from doing so. Admins can manage retention, and Enterprise adds organization-wide retention rules and a HIPAA option with private storage.
 
 **Watch out for:** the free tier's shared pool of AI credits covers only a handful of summaries, and the meeting bot is visible, which is good for consent and sometimes awkward with external guests.
 
@@ -140,7 +140,7 @@ This list ranks Granola first for bot-free, draft-and-correct notes that you edi
 
 ### Is it legal to use an AI notetaker without telling people?
 
-Not everywhere. California and several other US states require the consent of all parties to record a confidential conversation, and California's fines run up to $2,500 per violation for a first offence. Tell everyone on the call. This is not legal advice.
+Not everywhere. California and several other US states require the consent of all parties to record a confidential conversation, and California's fines run up to $2,500 per violation for a first offense. Tell everyone on the call. This is not legal advice.
 
 ### How much do AI notetakers cost?
 
@@ -154,9 +154,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

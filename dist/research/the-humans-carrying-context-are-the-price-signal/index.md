@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-24 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Enterprises are paying forward-deployed engineers to carry the context their software cannot hold, and that spending is the clearest market price for a missing organisational record. Spend data shows the context layer underfunded relative to models. The fix is not removing the people but making their context a client-owned deliverable.
+> Summary: Enterprises are paying forward-deployed engineers to carry the context their software cannot hold, and that spending is the clearest market price for a missing organizational record. Spend data shows the context layer underfunded relative to models. The fix is not removing the people but making their context a client-owned deliverable.
 
 Enterprises are paying expensive people to carry the context their software cannot hold. Forward-deployed engineers, embedded consultants and integration teams spend most of their time on how a particular client's world works, not on models. That spending is the clearest market price for the missing layer, and the clearest specification of what it should contain. The practical move is not to remove the people but to make sure their context does not leave with them.
 
@@ -13,13 +13,13 @@ Enterprises are paying expensive people to carry the context their software cann
 
 ## Read the role as a price
 
-In our reading of the market, the forward-deployed engineer has become a standard part of how many AI vendors and integrators deliver. An engineer sits with the client, learns how the work is actually done, and makes the product function inside it. The role is expensive, and organisations keep paying for it.
+In our reading of the market, the forward-deployed engineer has become a standard part of how many AI vendors and integrators deliver. An engineer sits with the client, learns how the work is actually done, and makes the product function inside it. The role is expensive, and organizations keep paying for it.
 
-Read that as a price. Organisations are paying, at high rates, for people whose job is to understand how a particular client's world works. Ashu Garg's December 2025 essay on context graphs makes the general point about every such role: "The org chart creates a role to carry the context that software doesn't capture." His examples are the support lead whose cross-system synthesis happens in their head, and the vice-president's approval given on a call or in a direct message. Neither reaches a system of record. "Salesforce knows what happened. It doesn't know why."
+Read that as a price. Organizations are paying, at high rates, for people whose job is to understand how a particular client's world works. Ashu Garg's December 2025 essay on context graphs makes the general point about every such role: "The org chart creates a role to carry the context that software doesn't capture." His examples are the support lead whose cross-system synthesis happens in their head, and the vice-president's approval given on a call or in a direct message. Neither reaches a system of record. "Salesforce knows what happened. It doesn't know why."
 
 ## What these people actually carry
 
-Watch what a forward-deployed engineer spends their time on, and very little of it is model work. It is context. That list is a specification: it is what a durable organisational record would hold, if one existed. The engineer is, functionally, a walking judgment layer.
+Watch what a forward-deployed engineer spends their time on, and very little of it is model work. It is context. That list is a specification: it is what a durable organizational record would hold, if one existed. The engineer is, functionally, a walking judgment layer.
 
 | What the engineer carries | Where it should live | Example entry |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Martin Fowler's description of an architecture decision record is a useful model
 
 Menlo Ventures' bottom-up estimate of 2025 enterprise generative AI spend put $12.5 billion on foundation model APIs, and $1.5 billion on the infrastructure that "manages the storage, retrieval, and orchestration of data that connects LLMs to enterprise systems". Another $4.0 billion went on model training infrastructure. The estimate excludes chips, cloud inference and AI features built into existing software, and it reflects one investor's model of a US survey of 495 decision-makers, so the precise ratio should not be leaned on.
 
-The direction is the point. The layer that holds context is funded at roughly an eighth of the models it feeds, and labour is filling the gap. Our walkthrough of [the context layer through one account](https://lowob.com/research/the-context-layer-followed-through-one-account/) shows what that layer does when it is built.
+The direction is the point. The layer that holds context is funded at roughly an eighth of the models it feeds, and labor is filling the gap. Our walkthrough of [the context layer through one account](https://lowob.com/research/the-context-layer-followed-through-one-account/) shows what that layer does when it is built.
 
 ## Why this context is so hard to keep
 
@@ -63,7 +63,7 @@ And it cannot simply be poured into a model. Anthropic's engineering guidance tr
 
 ## What would prove this wrong
 
-Forward-deployed demand falling sharply as products mature, without any durable context record being built. Then the labour was transitional integration, not a missing layer.
+Forward-deployed demand falling sharply as products mature, without any durable context record being built. Then the labor was transitional integration, not a missing layer.
 
 ## lowob takeaways
 
@@ -80,7 +80,7 @@ Works inside the client to make a product function there. Most of the time goes 
 
 ### Why are companies paying for forward-deployed engineers?
 
-Because their software cannot hold the organisation's context, so people carry it instead. That spend is effectively the price of a missing organisational record.
+Because their software cannot hold the organization's context, so people carry it instead. That spend is effectively the price of a missing organizational record.
 
 ### How do I keep knowledge when a consultant or deployment engineer leaves?
 

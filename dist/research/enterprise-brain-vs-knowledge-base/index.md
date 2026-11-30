@@ -15,11 +15,11 @@ The two are often sold as one; **lowob**'s position, argued in [The enterprise b
 
 ## What is a knowledge base?
 
-A knowledge base is a curated collection of documented answers, such as how-to articles, policies, product facts and FAQs, organised so people and AI tools can find them. It answers "how do we do this?" and "what is true about this?"
+A knowledge base is a curated collection of documented answers, such as how-to articles, policies, product facts and FAQs, organized so people and AI tools can find them. It answers "how do we do this?" and "what is true about this?"
 
-The most developed practice comes from customer service. The Consortium for Service Innovation's Knowledge-Centered Service (KCS) v6 guide organises the work in two loops. The Solve Loop, "the reactive process," has four practices: capture, structure, reuse and improve. The Evolve Loop, "the reflective and continuous improvement process," covers content health, process integration, performance assessment, and leadership and communication. Its core idea is that articles improve through use: "reuse is review."
+The most developed practice comes from customer service. The Consortium for Service Innovation's Knowledge-Centered Service (KCS) v6 guide organizes the work in two loops. The Solve Loop, "the reactive process," has four practices: capture, structure, reuse and improve. The Evolve Loop, "the reflective and continuous improvement process," covers content health, process integration, performance assessment, and leadership and communication. Its core idea is that articles improve through use: "reuse is review."
 
-AI assistants now read knowledge bases directly. Microsoft's guidance on optimising SharePoint content for its Employee Self-Service agents, last updated 3 November 2026, asks for versioning so that "only the latest approved version is visible to end users," and asks teams to archive duplicates so "only one authoritative copy exists." That is the knowledge base model at its best: one current answer per question.
+AI assistants now read knowledge bases directly. Microsoft's guidance on optimizing SharePoint content for its Employee Self-Service agents, last updated 3 November 2026, asks for versioning so that "only the latest approved version is visible to end users," and asks teams to archive duplicates so "only one authoritative copy exists." That is the knowledge base model at its best: one current answer per question.
 
 ## What is an enterprise brain?
 
@@ -69,7 +69,7 @@ The brain becomes necessary where decisions recur, change and carry money: disco
 
 Because agents fail more often by misreading what they find than by failing to find it. A knowledge base improves finding; a decision record improves reading.
 
-The MemTrace benchmark, posted to arXiv on 15 June 2026, tested 13 memory-system configurations and found that "the dominant bottleneck is evidence use, not retrieval." When an agent finds an old product deck, a meeting summary and a new FAQ, it needs a status field to know which one stands. Gartner's survey of 1,203 data management leaders, fielded in July 2024 and published on 26 February 2025, found 63% of organisations either did not have or were unsure they had the right data management practices for AI. It predicted that through 2026 organisations would abandon 60% of AI projects unsupported by AI-ready data. That is an analyst forecast, not a measured outcome.
+The MemTrace benchmark, posted to arXiv on 15 June 2026, tested 13 memory-system configurations and found that "the dominant bottleneck is evidence use, not retrieval." When an agent finds an old product deck, a meeting summary and a new FAQ, it needs a status field to know which one stands. Gartner's survey of 1,203 data management leaders, fielded in July 2024 and published on 26 February 2025, found 63% of organizations either did not have or were unsure they had the right data management practices for AI. It predicted that through 2026 organizations would abandon 60% of AI projects unsupported by AI-ready data. That is an analyst forecast, not a measured outcome.
 
 ## lowob takeaways
 

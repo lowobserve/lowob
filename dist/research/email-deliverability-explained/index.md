@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-16 · Updated: 2026-11-17
 Function: Distribution
 
-> Summary: Deliverability rests on three layers: authentication, reputation, and content and behaviour. Gmail and Yahoo now require SPF, DKIM, DMARC, one-click unsubscribe and spam rates below 0.3% from bulk senders, Outlook requires the same authentication, and all three enforce it by rejecting mail. Set up the records, warm the domain, send only to people who asked, clean the list and watch the reports.
+> Summary: Deliverability rests on three layers: authentication, reputation, and content and behavior. Gmail and Yahoo now require SPF, DKIM, DMARC, one-click unsubscribe and spam rates below 0.3% from bulk senders, Outlook requires the same authentication, and all three enforce it by rejecting mail. Set up the records, warm the domain, send only to people who asked, clean the list and watch the reports.
 
-Deliverability is whether your email reaches the inbox, and it rests on three layers: authentication, reputation, and content and behaviour. Since February 2024, Gmail and Yahoo have required bulk senders to authenticate with SPF, DKIM and DMARC, offer one-click unsubscribe and keep spam complaints below 0.3%. Outlook began rejecting non-compliant bulk mail in May 2025, and Gmail ramped up enforcement from November 2025. Set up the records once, warm the domain, send only to people who asked, clean the list and monitor the reports.
+Deliverability is whether your email reaches the inbox, and it rests on three layers: authentication, reputation, and content and behavior. Since February 2024, Gmail and Yahoo have required bulk senders to authenticate with SPF, DKIM and DMARC, offer one-click unsubscribe and keep spam complaints below 0.3%. Outlook began rejecting non-compliant bulk mail in May 2025, and Gmail ramped up enforcement from November 2025. Set up the records once, warm the domain, send only to people who asked, clean the list and monitor the reports.
 
 An email list is the most durable channel a company owns, and it is worth nothing if the messages do not arrive. Deliverability has become more technical in the last three years, and the largest mailbox providers now enforce it with rejections rather than warnings.
 
@@ -18,7 +18,7 @@ An email list is the most durable channel a company owns, and it is worth nothin
 | Standard | What it does | Current specification |
 | --- | --- | --- |
 | SPF | Publishes which servers may send mail for your domain | RFC 7208 |
-| DKIM | Signs each message so the receiver can verify it came from an authorised source and was not altered | RFC 6376; Google requires keys of at least 1024 bits and recommends 2048 |
+| DKIM | Signs each message so the receiver can verify it came from an authorized source and was not altered | RFC 6376; Google requires keys of at least 1024 bits and recommends 2048 |
 | DMARC | Tells receivers what to do with mail that fails SPF and DKIM alignment, and sends you reports on who is sending as your domain | RFC 9989 (May 2026), with reporting in RFC 9990 and 9991 |
 
 DMARC changed this year. The IETF published RFC 9989 in May 2026 as a Proposed Standard on the Internet Standards Track, obsoleting the 2015 specification, RFC 7489. Existing records still begin `v=DMARC1` and keep working. The practical changes are small: updated receivers ignore the `pct` tag, and a new `np` tag sets policy for non-existent subdomains. There is no migration to run.
@@ -27,7 +27,7 @@ Setting up the three records is a few hours of work, once. Skipping it means the
 
 **Reputation.** Mailbox providers score sending domains and IP addresses on how recipients respond: opens, replies, deletions without reading, spam complaints, bounces from dead addresses, and whether people move messages out of spam. A new domain has no reputation and has to build one gradually. A domain that sends a large blast to a cold list on day one earns a bad reputation that takes months to repair.
 
-**Content and behaviour.** Link shorteners, image-only emails, deceptive subject lines and mismatched sender names hurt. So does sending to people who did not ask, sending to addresses that bounce, and ignoring unsubscribe requests, which is also illegal in most places.
+**Content and behavior.** Link shorteners, image-only emails, deceptive subject lines and mismatched sender names hurt. So does sending to people who did not ask, sending to addresses that bounce, and ignoring unsubscribe requests, which is also illegal in most places.
 
 ## What the major providers now require
 
@@ -71,7 +71,7 @@ DMARC aggregate reports find the first cause quickly: they list every source sen
 | Warm | Start with small volumes to engaged recipients and increase over several weeks | Every new domain or IP |
 | Consent | Double opt-in, or at minimum clear consent | Every sign-up |
 | Clean | Remove hard bounces immediately and unengaged addresses after a defined period | Every send and quarterly |
-| Unsubscribe | One-click headers and a visible link, honoured within two days | Every marketing message |
+| Unsubscribe | One-click headers and a visible link, honored within two days | Every marketing message |
 | Monitor | DMARC reports, bounce rate, complaint rate in Google Postmaster Tools, inbox placement | Weekly |
 
 Outbound sales email is not exempt: a sequence tool sending from the company domain counts towards the same reputation. Our piece on [signal-based outbound](https://lowob.com/research/signal-based-outbound/) argues for lower volume on relevance grounds; the 0.3% ceiling makes the same argument on technical ones. If your sellers use a [sales engagement platform](https://lowob.com/research/what-is-a-sales-engagement-platform/), check which domain it sends from and whether it is authenticated.
@@ -88,7 +88,7 @@ Email is the layer that keeps working when every rented channel changes its rule
 
 - **Authenticate everything that sends as you.** SPF, DKIM and DMARC, including every third-party tool.
 - **Stay well under 0.3%.** Aim for Google's 0.1% guideline, and treat complaints as an early warning.
-- **Make leaving easy.** One-click unsubscribe, honoured within two days.
+- **Make leaving easy.** One-click unsubscribe, honored within two days.
 - **Watch the reports.** DMARC aggregates and Postmaster Tools show problems before customers do.
 
 ## Common questions
@@ -99,7 +99,7 @@ Usually one of six things: missing or misconfigured authentication, a purchased 
 
 ### What are the Gmail and Yahoo bulk sender requirements?
 
-Senders of more than about 5,000 messages a day must use SPF and DKIM, publish a DMARC record (p=none is allowed), keep spam complaints below 0.3%, and offer one-click unsubscribe. Yahoo requires unsubscribes to be honoured within two days.
+Senders of more than about 5,000 messages a day must use SPF and DKIM, publish a DMARC record (p=none is allowed), keep spam complaints below 0.3%, and offer one-click unsubscribe. Yahoo requires unsubscribes to be honored within two days.
 
 ### What is RFC 8058 one-click unsubscribe?
 

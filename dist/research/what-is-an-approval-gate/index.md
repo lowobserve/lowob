@@ -30,7 +30,7 @@ LangChain's middleware takes the same approach, with three outcomes. Approve run
 
 ## Why it matters for a commercial team
 
-The security case comes first. OWASP lists excessive agency sixth in its 2025 Top 10 for LLM applications. Its mitigations include requiring approval for high-impact actions and "complete mediation": authorisation should sit in the downstream system "rather than relying on an LLM to decide if an action is allowed". In plain terms, the gate must be enforced by software, not requested in a prompt.
+The security case comes first. OWASP lists excessive agency sixth in its 2025 Top 10 for LLM applications. Its mitigations include requiring approval for high-impact actions and "complete mediation": authorization should sit in the downstream system "rather than relying on an LLM to decide if an action is allowed". In plain terms, the gate must be enforced by software, not requested in a prompt.
 
 The regulatory case follows. Article 14 of the EU AI Act requires that overseers of high-risk systems can "disregard, override or reverse the output". Most commercial uses are not high-risk under the Act, but the ability to override is a sensible baseline for any agent that acts.
 
@@ -44,7 +44,7 @@ Gate by action type, not by agent. The autonomy level on **lowob**'s dial (0 ans
 
 | Action | Reversible? | Suggested level | Gate |
 | --- | --- | --- | --- |
-| Summarise an account for a seller | Yes | 0 or 1 | None; output stays internal |
+| Summarize an account for a seller | Yes | 0 or 1 | None; output stays internal |
 | Draft a follow-up email | Yes, until sent | 2 | Approve, edit or reject before sending |
 | Update CRM stage or close date | Yes, with history | 2, then 3 on evidence | Approve until error rate is known |
 | Send a quote or price | Hard to reverse | 2 | Approver from the discount matrix |

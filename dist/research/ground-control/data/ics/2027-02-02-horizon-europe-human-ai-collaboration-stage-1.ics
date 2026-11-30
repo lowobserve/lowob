@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-02-horizon-europe-human-ai-collaboration-stage-1@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Horizon Europe Human/AI collaboration\, stage 1
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-02-horizon-europe-human-ai-collaboration-stage-1
+DESCRIPTION:Research and innovation action\, €30M across roughly five projects\, two-stage.
+END:VEVENT
+END:VCALENDAR

@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/amazon-chatgpt-ads-retail-media-measurement/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-27
 Function: Growth
 Research checked: 2026-11-29

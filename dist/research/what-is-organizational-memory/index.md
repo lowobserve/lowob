@@ -7,11 +7,11 @@ Published: 2026-11-16
 Function: Strategy
 Research checked: 2026-11-28
 
-> Summary: Organizational memory (organisational memory in UK spelling) is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.
+> Summary: Organizational memory (organizational memory in UK spelling) is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.
 
 <section id="answer">
 
-**Organizational memory (organisational memory in UK spelling) is the stored information from a company's history that can be brought to bear on present decisions.** It lives in people, culture, procedures, roles, workplaces and outside archives. AI makes it cheaper to search, but it can't tell an agent which decision is current, or why, unless someone recorded it.
+**Organizational memory (organizational memory in UK spelling) is the stored information from a company's history that can be brought to bear on present decisions.** It lives in people, culture, procedures, roles, workplaces and outside archives. AI makes it cheaper to search, but it can't tell an agent which decision is current, or why, unless someone recorded it.
 
 </section>
 
@@ -28,7 +28,7 @@ Research checked: 2026-11-28
 | AI assistant effect, one study | About 14% more issues resolved per hour across 5,179 support agents; about 34% for novices (NBER, April 2023) |
 | Memory benchmark finding | Relevant evidence was retrievable about 10 times more often than missing when systems failed (MemTrace, June 2026) |
 | Cost of poor knowledge sharing | About $47 million a year per large US business, per a 2018 Panopto report (vendor survey) |
-| Spelling | Organizational (US), organisational (UK) |
+| Spelling | Organizational (US), organizational (UK) |
 
 ## What is organizational memory?
 
@@ -36,7 +36,7 @@ It's what a company keeps from its past that it can use for a decision today. Th
 
 The authors describe memory as something an organization acquires, retains and retrieves. Information gets stored through decisions being carried out, through what individuals recall, and through shared interpretations. That last one matters: a lot of what a company "knows" is agreement about what things mean, not a document.
 
-**If you already know this:** the term organisational memory (with an s) is the same concept in UK spelling. The research literature uses both.
+**If you already know this:** the term organizational memory (with an s) is the same concept in UK spelling. The research literature uses both.
 
 ## Where does organizational memory live? Six retention bins, with examples
 
@@ -109,8 +109,8 @@ Our view: an enterprise brain should be a record, not a mind. We make that case 
 **What is organizational memory?**
 Stored information from a company's history that can be brought to bear on present decisions, in Walsh and Ungson's 1991 definition. It's spread across people, culture, procedures, roles, the workplace and outside archives, so no single system holds all of it.
 
-**Is organisational memory the same as organizational memory?**
-Yes. Organisational memory is the UK and Commonwealth spelling, organizational memory the US spelling. The concept, the research and the retention bins are the same either way.
+**Is organizational memory the same as organizational memory?**
+Yes. Organizational memory is the UK and Commonwealth spelling, organizational memory the US spelling. The concept, the research and the retention bins are the same either way.
 
 **What are the retention bins of organizational memory?**
 Walsh and Ungson's framework names six places memory is kept: individuals, culture, transformations (procedures), structures (roles), ecology (the physical and digital workplace) and external archives. We'd add agent memory as a newer, seventh bin.

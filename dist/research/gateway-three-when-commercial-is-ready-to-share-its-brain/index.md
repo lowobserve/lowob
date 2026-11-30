@@ -56,7 +56,7 @@ Finance teams are cautious adopters, with reason. Gartner's 2025 survey of 183 f
 
 **What changes.** Decision classes such as credit terms for new clients, payment-term exceptions, write-offs and collections priority. These sit inside the firm's financial controls, so segregation of duties applies: the person who records a payment-term exception should not be the one who approves it. The record becomes evidence for auditors, which raises the standard for status and supersession fields ([*Supersede, never overwrite*](https://lowob.com/research/supersede-never-overwrite/)).
 
-**The dial.** Agents prepare and reconcile; they do not approve. A collections agent can draft a prioritised list with reasons. A person decides who is chased.
+**The dial.** Agents prepare and reconcile; they do not approve. A collections agent can draft a prioritized list with reasons. A person decides who is chased.
 
 ## People: the step that changes the legal footing
 
@@ -87,7 +87,7 @@ Enforcement has been patchy. New York State's Comptroller found in December 2025
 
 The order bends where the business does. In a firm where delivery and sales are the same people, as in many small consultancies, delivery is not a separate extension; it is part of the commercial record from the start. In a regulated lender, finance controls may arrive with the first commercial record, as [Part 10](https://lowob.com/research/the-same-build-in-four-industries/) found.
 
-Gateway 3 is also not passed once. In [*The transitions that break the brain*](https://lowob.com/research/the-transitions-that-break-the-brain/) we listed the moments when firms lose their reasoning: a reorganisation that orphans record ownership, an acquisition that brings a second set of definitions, a platform migration that drops supersession links. Any of these should send the firm back through the six tests before the record extends further.
+Gateway 3 is also not passed once. In [*The transitions that break the brain*](https://lowob.com/research/the-transitions-that-break-the-brain/) we listed the moments when firms lose their reasoning: a reorganization that orphans record ownership, an acquisition that brings a second set of definitions, a platform migration that drops supersession links. Any of these should send the firm back through the six tests before the record extends further.
 
 Illustrative example: the handover record that delivery asked for
 
@@ -108,7 +108,7 @@ Illustrative: a composite of a mid-size consultancy, built from patterns across 
 - **Wait for the pull.** The best signal is a named owner in another function asking for the record.
 - **Delivery, then finance, then people.** Each step lengthens the outcome lag and lowers the autonomy ceiling.
 - **People decisions change the law that applies.** Record them; do not automate them.
-- **Re-test after every transition.** Reorganisations, acquisitions and migrations reset the gateway.
+- **Re-test after every transition.** Reorganizations, acquisitions and migrations reset the gateway.
 
 Gateway card
 

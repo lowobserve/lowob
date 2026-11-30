@@ -13,9 +13,9 @@ The fee structure in a marketing proposal is the most reliable predictor of the 
 
 ## The five models
 
-**Retainer.** A fixed monthly fee for an ongoing scope of work. Rewards the provider for keeping the relationship. Good for continuous work, running programmes, managing channels, producing a regular cadence of content, and for predictability on both sides. The risk is scope drift: the work quietly shrinks while the fee does not, or expands while the fee does not, depending on who is paying less attention.
+**Retainer.** A fixed monthly fee for an ongoing scope of work. Rewards the provider for keeping the relationship. Good for continuous work, running programs, managing channels, producing a regular cadence of content, and for predictability on both sides. The risk is scope drift: the work quietly shrinks while the fee does not, or expands while the fee does not, depending on who is paying less attention.
 
-**Project fee.** A fixed price for a defined deliverable with a defined end. Rewards the provider for finishing. Good for work with a clear scope: a diagnostic, a positioning exercise, a programme built and handed over, a launch. The risk is the scope document: a vague one produces disputes about what "done" meant.
+**Project fee.** A fixed price for a defined deliverable with a defined end. Rewards the provider for finishing. Good for work with a clear scope: a diagnostic, a positioning exercise, a program built and handed over, a launch. The risk is the scope document: a vague one produces disputes about what "done" meant.
 
 **Hourly or daily.** Payment for time. Rewards the provider for spending time. Good for truly unpredictable work where neither side can scope in advance, and for very short engagements. The risk is obvious: the model pays for slowness, and the client carries all the estimation risk.
 
@@ -25,7 +25,7 @@ The fee structure in a marketing proposal is the most reliable predictor of the 
 
 | Model | What you pay for | Fee goes up when | Fits | Main risk |
 | --- | --- | --- | --- | --- |
-| Retainer | Ongoing capacity | The relationship lasts | Continuous programmes and channels | Scope drift in either direction |
+| Retainer | Ongoing capacity | The relationship lasts | Continuous programs and channels | Scope drift in either direction |
 | Project fee | A defined deliverable | It does not, unless scope changes | Work with a clear end | A vague definition of "done" |
 | Hourly or daily | Time | More time is spent | Genuinely unscoped or very short work | Pays for slowness; client carries estimation risk |
 | Percent of spend | A share of media managed | The budget grows | Large media budgets, with audit rights | Advice biased toward "more" |
@@ -33,9 +33,9 @@ The fee structure in a marketing proposal is the most reliable predictor of the 
 
 ## What the market data shows
 
-The ANA's 18th Trends in Agency Compensation survey, published in December 2022, covered 101 US marketers and 336 agency relationships. It found 82% used fee-based compensation, up from 68% in 2016, and that labour-based fees, essentially paying for agency time, remained dominant, at 76% among smaller advertisers. Fixed or output-based fees had risen sharply among the largest spenders.
+The ANA's 18th Trends in Agency Compensation survey, published in December 2022, covered 101 US marketers and 336 agency relationships. It found 82% used fee-based compensation, up from 68% in 2016, and that labor-based fees, essentially paying for agency time, remained dominant, at 76% among smaller advertisers. Fixed or output-based fees had risen sharply among the largest spenders.
 
-Outside the US the move away from time is further along. The World Federation of Advertisers and Agency Mania Solutions surveyed 69 multinationals with a combined $147 billion in marketing spend; trade press reported the results in September and October 2026. Labour-based pay as the main model had fallen from 54% of companies in 2011 to under a fifth. Fixed-fee and output models had grown to about a third. AI is a stated reason: agencies can now produce more in less time, which makes paying by the hour harder to defend. Only 20% of respondents had already changed their commercial model in response to AI, and 61% intended to.
+Outside the US the move away from time is further along. The World Federation of Advertisers and Agency Mania Solutions surveyed 69 multinationals with a combined $147 billion in marketing spend; trade press reported the results in September and October 2026. Labor-based pay as the main model had fallen from 54% of companies in 2011 to under a fifth. Fixed-fee and output models had grown to about a third. AI is a stated reason: agencies can now produce more in less time, which makes paying by the hour harder to defend. Only 20% of respondents had already changed their commercial model in response to AI, and 61% intended to.
 
 Performance pay is talked about more than it is used. In the ANA data, 41% of advertisers used performance incentives in 2022, down from 48% in 2016 and 61% in 2013, and most said they did not know whether incentives improved agency performance. In the WFA study, performance pay made up less than 20% of total agency compensation for most respondents, and financial incentives scored 3.9 out of 6 as a driver of agency performance, against 5.6 for a good brief. Our piece [Performance marketing is not a channel, it is a way of paying](https://lowob.com/research/performance-marketing-way-of-paying/) makes the same point from the buyer's side.
 
@@ -69,7 +69,7 @@ Retainers pay for relationships, project fees for finishing, hourly for time, pe
 
 ## lowob takeaways
 
-- **Read the fee for the incentive.** Each model pays for a different behaviour, and the advice follows the pay.
+- **Read the fee for the incentive.** Each model pays for a different behavior, and the advice follows the pay.
 - **Treat percent of spend with care.** State media fees in dollars and secure audit rights.
 - **Define performance in writing.** Measure it in your own systems, or do not pay on it.
 - **Price the next step now.** A provider who will not is pricing on dependency.

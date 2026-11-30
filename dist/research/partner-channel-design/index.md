@@ -5,15 +5,15 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-28 · Updated: 2026-11-17
 Function: Distribution
 
-> Summary: Most partner programmes are written after the first partners sign, which is why so many partners do nothing. We set out five design decisions to make first: the role partners play in the sale, the partner types that fit it, the economics each needs, what tiers should reward, and the rules of engagement. We draw on how the largest cloud programmes tier partners and on where partner-delivered spend actually sits.
+> Summary: Most partner programs are written after the first partners sign, which is why so many partners do nothing. We set out five design decisions to make first: the role partners play in the sale, the partner types that fit it, the economics each needs, what tiers should reward, and the rules of engagement. We draw on how the largest cloud programs tier partners and on where partner-delivered spend actually sits.
 
-Partner channel design is the set of decisions a firm makes before recruiting partners: what job partners do in the sale, which partner types fit that job, how each is paid, what earns a higher tier, and who owns the customer when two parties touch the same deal. The stakes are large in technology markets: Canalys estimated that 70% of worldwide IT spending in 2025 flowed through partners. Most mid-size programmes skip the design and start with a partner agreement and a logo page. The result is a long list of signed partners and a short list of partner-sourced revenue.
+Partner channel design is the set of decisions a firm makes before recruiting partners: what job partners do in the sale, which partner types fit that job, how each is paid, what earns a higher tier, and who owns the customer when two parties touch the same deal. The stakes are large in technology markets: Canalys estimated that 70% of worldwide IT spending in 2025 flowed through partners. Most mid-size programs skip the design and start with a partner agreement and a logo page. The result is a long list of signed partners and a short list of partner-sourced revenue.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
 The usual sequence in a 50- to 500-person firm runs backwards. A few partners appear, often through a founder's network. A partner agreement is drafted from a template. A partner page goes up. Only when partners fail to produce pipeline does anyone ask what they were meant to do.
 
-Our earlier piece *Integrators, OEMs and channel partners* covers the partner's side of this: what a partner must believe before it will carry a product, and the stages from recruited to scaling. This piece covers the vendor's side: the five design decisions that should precede recruitment, and how the largest programmes make them.
+Our earlier piece *Integrators, OEMs and channel partners* covers the partner's side of this: what a partner must believe before it will carry a product, and the stages from recruited to scaling. This piece covers the vendor's side: the five design decisions that should precede recruitment, and how the largest programs make them.
 
 ## Where partners sit in the buying process
 
@@ -32,7 +32,7 @@ The Ehrenberg-Bass report *Easy to Find* offers a useful check. If a channel car
 
 ## Decision one: the role partners play in the sale
 
-The first design decision is the partner's job. Five roles cover most technology programmes, and each implies a different contract.
+The first design decision is the partner's job. Five roles cover most technology programs, and each implies a different contract.
 
 | Role | What the partner does | Who holds the customer contract | Typical payment | What the vendor must supply | First measure |
 | --- | --- | --- | --- | --- | --- |
@@ -42,27 +42,27 @@ The first design decision is the partner's job. Five roles cover most technology
 | Deliver | Implements, integrates or manages the product | Usually vendor, with partner services contract | Services revenue the partner bills itself | Training, certification, a support path | Time to go-live; customer retention |
 | Embed | Builds the product into its own offering | Partner | Royalty or per-unit fee | Technical integration and roadmap visibility | Units shipped; attach rate |
 
-Most mid-size firms need two of these, not five. A software firm selling to regulated mid-market buyers might pair deliver partners, who implement, with influence partners, the consultants who write the buyer's requirements. Choosing roles first prevents the common mistake of signing resellers in a market where buyers want to contract directly. Our explainer *Affiliate vs partner vs referral* covers where referral schemes and affiliate programmes fit alongside these roles, and Part 15 covers referral partners in detail.
+Most mid-size firms need two of these, not five. A software firm selling to regulated mid-market buyers might pair deliver partners, who implement, with influence partners, the consultants who write the buyer's requirements. Choosing roles first prevents the common mistake of signing resellers in a market where buyers want to contract directly. Our explainer *Affiliate vs partner vs referral* covers where referral schemes and affiliate programs fit alongside these roles, and Part 15 covers referral partners in detail.
 
 ## Decision two: economics that cover the partner's cost of sale
 
-A partner programme is a margin structure before it is a relationship. The test is simple: does the partner make enough from your product to justify the time it takes to sell, implement and support?
+A partner program is a margin structure before it is a relationship. The test is simple: does the partner make enough from your product to justify the time it takes to sell, implement and support?
 
-Partners count their own costs: the seller's time, presales engineering, certification, the risk of a failed implementation. A reseller margin that looks generous against the vendor's list price may be thin against those costs, especially on a first deal. That is why programmes often reward origination more than fulfilment (AWS's ACE programme, for example, offers discounts to partners for originating new customer opportunities), and why services revenue often matters more to a deliver partner than any fee from the vendor.
+Partners count their own costs: the seller's time, presales engineering, certification, the risk of a failed implementation. A reseller margin that looks generous against the vendor's list price may be thin against those costs, especially on a first deal. That is why programs often reward origination more than fulfillment (AWS's ACE program, for example, offers discounts to partners for originating new customer opportunities), and why services revenue often matters more to a deliver partner than any fee from the vendor.
 
-An illustrative check, labelled as such: if a deliver partner needs about ten days of consultant time to implement your product and its services rate covers that, the product earns its place. If implementation takes thirty days and customers will only pay for ten, no fee you offer will keep that partner selling. The fix is in the product and the playbook, not the margin.
+An illustrative check, labeled as such: if a deliver partner needs about ten days of consultant time to implement your product and its services rate covers that, the product earns its place. If implementation takes thirty days and customers will only pay for ten, no fee you offer will keep that partner selling. The fix is in the product and the playbook, not the margin.
 
 ## Decision three: what tiers should reward
 
-Tiers exist to decide who gets scarce vendor resources: leads, funding, technical support and executive time. The largest cloud programmes show what a tier can reward when it is designed around customer outcomes.
+Tiers exist to decide who gets scarce vendor resources: leads, funding, technical support and executive time. The largest cloud programs show what a tier can reward when it is designed around customer outcomes.
 
-| Programme | Tier structure | What qualifies a partner | What the higher tier opens up |
+| Program | Tier structure | What qualifies a partner | What the higher tier opens up |
 | --- | --- | --- | --- |
 | AWS Partner Network, services path | Select, Advanced, Premier | Accredited and certified individuals, and launched customer opportunities: 3 at Select (combined monthly revenue of at least $1,500), 20 at Advanced, 50 at Premier | Marketing development funds from Advanced; Premier requires a partner business plan and executive review, and adds early access to sponsorship packages |
 | Microsoft AI Cloud Partner Program, Solutions Partner designations | Designation per solution area | A partner capability score of at least 70 of 100 points, with every metric above zero, across performance, skilling and customer success | Designation benefits; separate enterprise and SMB tracks with different thresholds |
 | Google Cloud Partner Network, announced December 2025 for rollout in early 2026 | Select, Premier and a new Diamond tier, for all partner types | Joint customer outcomes for tiers; competencies measured on certifications and sales credentials, and on contributions to validated closed/won opportunities | Higher designations; engagements applied automatically toward tier and competency progress |
 
-Two design choices stand out. All three programmes count certified people, which measures whether the partner can deliver. And all three count customer outcomes: launched opportunities at AWS, net customer adds, usage growth and deployments at Microsoft, validated closed/won opportunities at Google Cloud. None tiers on revenue alone.
+Two design choices stand out. All three programs count certified people, which measures whether the partner can deliver. And all three count customer outcomes: launched opportunities at AWS, net customer adds, usage growth and deployments at Microsoft, validated closed/won opportunities at Google Cloud. None tiers on revenue alone.
 
 A mid-size vendor does not need three tiers. Two are usually enough: a registered tier with access to training and deal registration, and a committed tier with joint planning, named support and any marketing funds. The qualifying criteria should be things the vendor can verify from its own records, such as certified staff, customers live and renewed, and partner-sourced pipeline, rather than self-reported revenue.
 
@@ -72,13 +72,13 @@ Rules of engagement decide what happens when the vendor's sellers and a partner 
 
 The minimum set covers four things. **Deal registration:** how a partner claims an opportunity, what evidence is required, and how long the claim lasts. **Account ownership:** which accounts the direct team keeps, and whether partners may work them. **Pricing authority:** who may discount, and how far. **Hand-offs:** what happens to a partner-registered deal the partner cannot progress.
 
-Competition law sets limits on some of these choices. In the EU, Regulation 2022/720, the Vertical Block Exemption Regulation, has applied since 1 June 2022 and runs to 31 May 2034. It decides which restrictions a supplier may place on its distributors and resellers without falling foul of EU competition rules. The Commission's accompanying Guidelines on vertical restraints describe the safe harbour as applying where neither party's market share exceeds 30%. They confirm that resale price maintenance is a hardcore restriction. They also give separate guidance on information exchange where a supplier sells directly in competition with its distributors, which is the position of any vendor running a direct team alongside resellers. Programmes that set partner pricing, allocate territories or run a direct team alongside resellers should have counsel review the rules once, early. Part 19 of this series covers channel conflict in practice.
+Competition law sets limits on some of these choices. In the EU, Regulation 2022/720, the Vertical Block Exemption Regulation, has applied since 1 June 2022 and runs to 31 May 2034. It decides which restrictions a supplier may place on its distributors and resellers without falling foul of EU competition rules. The Commission's accompanying Guidelines on vertical restraints describe the safe harbor as applying where neither party's market share exceeds 30%. They confirm that resale price maintenance is a hardcore restriction. They also give separate guidance on information exchange where a supplier sells directly in competition with its distributors, which is the position of any vendor running a direct team alongside resellers. Programs that set partner pricing, allocate territories or run a direct team alongside resellers should have counsel review the rules once, early. Part 19 of this series covers channel conflict in practice.
 
 ## Decision five: what gets recorded
 
-Every partner programme generates decisions that later need defending: why a partner was moved up a tier, why a margin changed, why a registered deal was given to the direct team. These belong in the decision record The Build Order describes, with a reason, an owner and an expected outcome (*The commercial decisions worth recording*).
+Every partner program generates decisions that later need defending: why a partner was moved up a tier, why a margin changed, why a registered deal was given to the direct team. These belong in the decision record The Build Order describes, with a reason, an owner and an expected outcome (*The commercial decisions worth recording*).
 
-The single measure that matters most is the one our earlier piece recommends: partner-sourced pipeline that reaches a paid outcome, reported monthly beside the direct equivalent. A programme that cannot report it does not yet know whether it works. Our explainer *What is a distribution diagnostic?* describes how to test a partner route before committing a team to it.
+The single measure that matters most is the one our earlier piece recommends: partner-sourced pipeline that reaches a paid outcome, reported monthly beside the direct equivalent. A program that cannot report it does not yet know whether it works. Our explainer *What is a distribution diagnostic?* describes how to test a partner route before committing a team to it.
 
 > Design the partner's job, pay and rules before you sign the first partner. Otherwise the first partner designs them for you.
 
@@ -114,7 +114,7 @@ Gateway card
 
 ## Common questions
 
-### How do you design a partner programme?
+### How do you design a partner program?
 
 Decide the role partners play in the sale, the partner types that fit it, how each is paid, what earns a higher tier and the rules on shared accounts, then recruit partners who fit that design.
 
@@ -122,9 +122,9 @@ Decide the role partners play in the sale, the partner types that fit it, how ea
 
 In technology markets, partners usually refer, influence, resell, deliver (implement or manage) or embed the product. Each role implies a different contract, payment and support model.
 
-### How many tiers should a partner programme have?
+### How many tiers should a partner program have?
 
-A mid-size vendor usually needs two: a registered tier with training and deal registration, and a committed tier with joint planning and named support. More tiers add administration without changing behaviour.
+A mid-size vendor usually needs two: a registered tier with training and deal registration, and a committed tier with joint planning and named support. More tiers add administration without changing behavior.
 
 ### What share of IT spending goes through partners?
 

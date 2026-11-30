@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Retrieval-augmented generation changes what a model reads when it answers; fine-tuning changes how the model behaves. OpenAI's own guidance treats them as two separate levers, and published comparisons find retrieval better at adding knowledge. For a commercial team, facts belong in the store and the record, not in model weights.
 
-Retrieval-augmented generation (RAG) gives a model relevant passages from your own documents at the moment it answers. Fine-tuning further trains the model on your examples so that it behaves differently every time. RAG is the tool for knowledge: facts, prices, policies and anything that changes. Fine-tuning is the tool for behaviour: format, tone and consistency on a narrow, repeated task. Most commercial use cases need RAG first, and many never need fine-tuning at all.
+Retrieval-augmented generation (RAG) gives a model relevant passages from your own documents at the moment it answers. Fine-tuning further trains the model on your examples so that it behaves differently every time. RAG is the tool for knowledge: facts, prices, policies and anything that changes. Fine-tuning is the tool for behavior: format, tone and consistency on a narrow, repeated task. Most commercial use cases need RAG first, and many never need fine-tuning at all.
 
 *Figure: Where this piece sits in The Build Order: the context layer.*
 
@@ -15,9 +15,9 @@ Retrieval-augmented generation (RAG) gives a model relevant passages from your o
 
 RAG is a retrieval step placed in front of the model. A question arrives, a search system finds the most relevant passages in an approved set of documents, and those passages go into the prompt alongside the question. The model answers from what it was handed and can point to the source. Our explainer on [retrieval-augmented generation](https://lowob.com/research/what-is-retrieval-augmented-generation/) covers the mechanics.
 
-Fine-tuning is further training. You give the model hundreds or thousands of example inputs with the outputs you want, and the training run adjusts its weights. OpenAI's documentation lists supervised fine-tuning, which learns from examples of correct responses, and direct preference optimisation, which learns from pairs of better and worse responses. The result is a new model version that behaves differently without being told to in every prompt.
+Fine-tuning is further training. You give the model hundreds or thousands of example inputs with the outputs you want, and the training run adjusts its weights. OpenAI's documentation lists supervised fine-tuning, which learns from examples of correct responses, and direct preference optimization, which learns from pairs of better and worse responses. The result is a new model version that behaves differently without being told to in every prompt.
 
-The cleanest statement of the difference comes from OpenAI's guide to optimising accuracy. It says you optimise context when the model lacks knowledge, because it is out of date or the information is proprietary. You optimise the model when results are inconsistent, the formatting is wrong, or the tone and reasoning drift. The guide also notes that the two "stack" rather than compete.
+The cleanest statement of the difference comes from OpenAI's guide to optimizing accuracy. It says you optimize context when the model lacks knowledge, because it is out of date or the information is proprietary. You optimize the model when results are inconsistent, the formatting is wrong, or the tone and reasoning drift. The guide also notes that the two "stack" rather than compete.
 
 | Dimension | RAG | Fine-tuning |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ The research points in one direction on knowledge. Ovadia, Brief, Mishaeli and E
 
 The agriculture study by Balaguer and colleagues is the strongest case for using both. Testing Llama 2 13B, GPT-3.5 and GPT-4, they reported that fine-tuning raised accuracy by over 6 percentage points and RAG added about 5 more. Farming is a domain with stable knowledge and a large, curated question set. Few commercial teams have either.
 
-Vendor guidance adds the practical case for fine-tuning: more consistent formatting, shorter prompts that save tokens at scale, and the option to train "a smaller, cheaper, faster model" for one task. OpenAI's model optimisation page now also says its fine-tuning platform is closed to new users, with existing fine-tuned models available until their base models are retired. The technique remains available elsewhere, such as on open-weight models, but the change shows where one large provider sees value.
+Vendor guidance adds the practical case for fine-tuning: more consistent formatting, shorter prompts that save tokens at scale, and the option to train "a smaller, cheaper, faster model" for one task. OpenAI's model optimization page now also says its fine-tuning platform is closed to new users, with existing fine-tuned models available until their base models are retired. The technique remains available elsewhere, such as on open-weight models, but the change shows where one large provider sees value.
 
 ## Which to choose
 
@@ -48,13 +48,13 @@ If the answer depends on facts in your documents or systems, use retrieval. If o
 | Draft proposals in the house structure | Prompt and template | A good template usually fixes format without training |
 | Classify thousands of inbound emails into a fixed taxonomy | Fine-tune a smaller model, if prompting is too slow or costly | Narrow, stable, high volume |
 | Answer with current prices, discounts or terms | RAG from the system of record | Never put a price list in model weights |
-| Match the firm's written tone across all outputs | Prompt with examples; fine-tune only if inconsistency persists | Behaviour, not knowledge |
+| Match the firm's written tone across all outputs | Prompt with examples; fine-tune only if inconsistency persists | Behavior, not knowledge |
 
 A short checklist before anyone commissions a fine-tuning project:
 
-- **Is the gap knowledge or behaviour?** If the model gives wrong facts, fine-tuning is the wrong tool.
+- **Is the gap knowledge or behavior?** If the model gives wrong facts, fine-tuning is the wrong tool.
 - **Has prompting been tried properly?** OpenAI notes that prompt engineering "may be all you need".
-- **Is there a labelled set of good examples?** Without hundreds of them, there is nothing to train on.
+- **Is there a labeled set of good examples?** Without hundreds of them, there is nothing to train on.
 - **Will the facts change within a year?** If so, they belong in retrieval, where an update is a re-index.
 - **Is there an evaluation set?** Both approaches need one, and the [long context vs RAG](https://lowob.com/research/long-context-vs-rag/) choice depends on it too.
 
@@ -69,8 +69,8 @@ Rent the model and the retrieval tooling. Own the documents, the record and the 
 ## lowob takeaways
 
 - **Knowledge goes to retrieval.** Facts that change belong in documents and records the model reads at answer time.
-- **Behaviour goes to prompts first.** Fine-tune only when a narrow task stays inconsistent after good prompting.
-- **The evidence favours RAG for facts.** Published comparisons find fine-tuning a weak way to add new knowledge.
+- **Behavior goes to prompts first.** Fine-tune only when a narrow task stays inconsistent after good prompting.
+- **The evidence favors RAG for facts.** Published comparisons find fine-tuning a weak way to add new knowledge.
 - **Neither is the record.** Decisions, owners and outcomes need a home that both approaches can read.
 
 ## Common questions
@@ -105,6 +105,6 @@ Yes. OpenAI describes the two as stacking, and a 2024 agriculture study found ac
 
 ## Next move
 
-Take the AI use case your team most wants and write one line for it: is the model missing knowledge or getting the behaviour wrong? If it is knowledge, list the documents and records it should read, and who owns each one.
+Take the AI use case your team most wants and write one line for it: is the model missing knowledge or getting the behavior wrong? If it is knowledge, list the documents and records it should read, and who owns each one.
 
 [Start a conversation](https://lowob.com/contact/)

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-07-07-nsf-sbir-sttr-phase-i-third-fy27-window@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:NSF SBIR/STTR Phase I\, third FY27 window
+URL:https://lowob.com/research/ground-control/deadlines/#2027-07-07-nsf-sbir-sttr-phase-i-third-fy27-window
+DESCRIPTION:Final published FY27 window.
+END:VEVENT
+END:VCALENDAR

@@ -17,15 +17,15 @@ The answer depends on three things: how much you spend, how much time you have, 
 
 Self-serve works when the budget is small, the product is in a category the platforms welcome, and someone on the team has the time to learn the interface and check the numbers daily.
 
-The advantages are obvious. No fee. Full control. Direct access to the data. The disadvantages are less visible. The interface is designed by the platform to maximise the platform's revenue, and its defaults (broad audiences, automated placements and optimisation toward cheap events) serve that purpose. A self-serve buyer who accepts the defaults is spending efficiently for the platform.
+The advantages are obvious. No fee. Full control. Direct access to the data. The disadvantages are less visible. The interface is designed by the platform to maximize the platform's revenue, and its defaults (broad audiences, automated placements and optimization toward cheap events) serve that purpose. A self-serve buyer who accepts the defaults is spending efficiently for the platform.
 
-The defaults are documented. Google's auto-apply recommendations, once switched on, can add broad match keywords, add audiences, turn on Display Expansion and change CPA and ROAS targets without a person approving each change. Google's own page says auto-apply does not raise budgets. Until October 2026, Search campaigns with Display Expansion used unspent search budget on the Display Network with a backend 50% allocation that advertisers could neither see nor change; Google has since added a visible priority setting and will move these campaigns to channel prioritisation automatically from February 2027. A self-serve buyer has to know these settings exist to refuse them.
+The defaults are documented. Google's auto-apply recommendations, once switched on, can add broad match keywords, add audiences, turn on Display Expansion and change CPA and ROAS targets without a person approving each change. Google's own page says auto-apply does not raise budgets. Until October 2026, Search campaigns with Display Expansion used unspent search budget on the Display Network with a backend 50% allocation that advertisers could neither see nor change; Google has since added a visible priority setting and will move these campaigns to channel prioritization automatically from February 2027. A self-serve buyer has to know these settings exist to refuse them.
 
-Self-serve also stops at the platform's edge. Programmatic buying at any scale, creator programmes, affiliate networks and cross-channel measurement are not self-serve products. And if the category is restricted, the self-serve interface is where you will find that out, usually after building an account you cannot use. Our explainer on [restricted categories](https://lowob.com/research/what-is-a-restricted-category/) covers how platforms review them.
+Self-serve also stops at the platform's edge. Programmatic buying at any scale, creator programs, affiliate networks and cross-channel measurement are not self-serve products. And if the category is restricted, the self-serve interface is where you will find that out, usually after building an account you cannot use. Our explainer on [restricted categories](https://lowob.com/research/what-is-a-restricted-category/) covers how platforms review them.
 
 ## Option two: a managed desk at a flat fee
 
-A desk is a small team that runs the accounts on your behalf, in your name, for a fixed monthly fee per account. It sets inventory standards, manages verification, refreshes creative, optimises toward the outcome you care about, and reports the numbers that matter: real cost per impression after verification, rejection rate, cost per outcome your own tracking confirms.
+A desk is a small team that runs the accounts on your behalf, in your name, for a fixed monthly fee per account. It sets inventory standards, manages verification, refreshes creative, optimizes toward the outcome you care about, and reports the numbers that matter: real cost per impression after verification, rejection rate, cost per outcome your own tracking confirms.
 
 The fee does not change with spend, which means the desk earns nothing extra by spending more. That is the point. It also means there is a floor: below a certain monthly budget, the fee is a large share of the total and the arrangement stops making sense.
 
@@ -42,7 +42,7 @@ The largest advertisers have been moving the other way. The ANA's 2023 in-house 
 |  | Self-serve | Managed desk, flat fee | Agency, percentage |
 | --- | --- | --- | --- |
 | Cost structure | No fee; your time | Fixed monthly fee per account | Share of media spend |
-| Incentive | Platform defaults favour platform revenue | Fee unchanged by spend | Fee rises with spend |
+| Incentive | Platform defaults favor platform revenue | Fee unchanged by spend | Fee rises with spend |
 | Channels | Platform's own inventory | Platforms, programmatic, creators, affiliates | Full multi-channel |
 | Restricted categories | Found out after setup | Plans around the band map | Varies |
 | Account ownership | Yours | Yours, by contract | Often agency-held unless contracted |

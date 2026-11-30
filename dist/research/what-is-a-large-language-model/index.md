@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: A large language model is a neural network trained on very large amounts of text to predict the next token. Most use the Transformer architecture published in 2017. Costs have fallen sharply, with GPT-3.5-level performance dropping more than 280-fold in price in about two years, which makes the model the cheapest and most replaceable part of any AI system.
 
-A large language model (LLM) is a neural network trained on very large amounts of text to predict the next token, which lets it write, summarise, classify and answer questions in plain language. Most current LLMs use the Transformer architecture, first published in 2017. An LLM is the reasoning engine inside assistants and agents, not the whole product. It knows what it was trained on and what you put in front of it, nothing more.
+A large language model (LLM) is a neural network trained on very large amounts of text to predict the next token, which lets it write, summarize, classify and answer questions in plain language. Most current LLMs use the Transformer architecture, first published in 2017. An LLM is the reasoning engine inside assistants and agents, not the whole product. It knows what it was trained on and what you put in front of it, nothing more.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
@@ -32,9 +32,9 @@ Text goes in and is split into tokens. The model calculates the probability of e
 
 Three practical consequences follow. First, an LLM does not check sources unless it is connected to them, through retrieval or a protocol such as MCP. Second, it can produce fluent text that is wrong; NIST's July 2024 generative AI profile calls this confabulation. Third, the same prompt can give different answers, so quality has to be measured over many runs, not judged from one.
 
-For a revenue or operations team, the useful tasks are bounded ones: summarising a call, drafting an account brief, classifying inbound enquiries, or producing a first-pass answer to a questionnaire for a person to check. The model does the language work. The data, the permissions and the decision stay with the business.
+For a revenue or operations team, the useful tasks are bounded ones: summarizing a call, drafting an account brief, classifying inbound enquiries, or producing a first-pass answer to a questionnaire for a person to check. The model does the language work. The data, the permissions and the decision stay with the business.
 
-Cost is moving in the buyer's favour. Stanford's 2025 AI Index reports that querying a model at GPT-3.5's level (64.8% on the MMLU benchmark) fell from $20 to $0.07 per million tokens in about 18 months, a more than 280-fold drop. Depending on the task, it found inference prices falling between 9 and 900 times a year.
+Cost is moving in the buyer's favor. Stanford's 2025 AI Index reports that querying a model at GPT-3.5's level (64.8% on the MMLU benchmark) fell from $20 to $0.07 per million tokens in about 18 months, a more than 280-fold drop. Depending on the task, it found inference prices falling between 9 and 900 times a year.
 
 In **lowob**'s model of the enterprise brain, the LLM sits in the reasoning stage of the loop: store, wiring, record, reasoning, learning. It is the part most likely to be swapped as prices fall and models improve. That is the argument for renting the model and owning the record of what was decided and why.
 
@@ -63,7 +63,7 @@ The common mistakes are predictable. Teams treat the model as a source of facts 
 
 ### What is a large language model in simple terms?
 
-It is an AI system trained on a very large amount of text to predict the next word or word fragment. That one skill lets it draft, summarise, translate and answer questions.
+It is an AI system trained on a very large amount of text to predict the next word or word fragment. That one skill lets it draft, summarize, translate and answer questions.
 
 ### How is an LLM different from ChatGPT or Claude?
 

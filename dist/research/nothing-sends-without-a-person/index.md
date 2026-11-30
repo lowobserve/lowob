@@ -11,17 +11,17 @@ Gateway 1 is a single rule: nothing an agent produces leaves the company until a
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
-Every commercial agent eventually produces something meant for someone outside the company: a follow-up email, a proposal, a quote, a reply to a community question. The first time one goes out with the wrong figure, the wrong name or a claim the company cannot support, the programme loses the trust it needs to continue.
+Every commercial agent eventually produces something meant for someone outside the company: a follow-up email, a proposal, a quote, a reply to a community question. The first time one goes out with the wrong figure, the wrong name or a claim the company cannot support, the program loses the trust it needs to continue.
 
 The control that prevents this is not new or sophisticated. It is a person who approves outbound work before it leaves, and a log that records the approval. It is also the one design choice that every credible agent architecture we reviewed for this series shares.
 
 ## Why the gate is the industry's answer
 
-**Security.** OWASP's 2025 Top 10 for LLM applications ranks prompt injection as the leading risk and lists excessive agency (a model with too many tools and too much permission) sixth. The two combine dangerously in a commercial agent that reads inbound email, holds a user's access and can send messages. OWASP's recommended mitigations are architectural: minimise tool scope and permissions, require explicit approval for high-risk actions such as sending or deleting, and log every tool call with its parameters. A human gate before anything outbound implements the middle control directly.
+**Security.** OWASP's 2025 Top 10 for LLM applications ranks prompt injection as the leading risk and lists excessive agency (a model with too many tools and too much permission) sixth. The two combine dangerously in a commercial agent that reads inbound email, holds a user's access and can send messages. OWASP's recommended mitigations are architectural: minimize tool scope and permissions, require explicit approval for high-risk actions such as sending or deleting, and log every tool call with its parameters. A human gate before anything outbound implements the middle control directly.
 
 **Supervision.** In financial services, supervisors increasingly expect firms to reconstruct the full chain of automated activity behind a client outcome. In *Regulators want the chain, not the model* we argued that what gets inspected is the sequence of evidence, approval and outcome, not the model's internals. A logged approval is the anchor of that chain.
 
-**Trust.** Gartner's forecast that over 40% of agentic projects will be cancelled by 2027 cites inadequate risk controls among the causes. A visible gate is how a sponsor shows the board that the first mistakes will be caught internally.
+**Trust.** Gartner's forecast that over 40% of agentic projects will be canceled by 2027 cites inadequate risk controls among the causes. A visible gate is how a sponsor shows the board that the first mistakes will be caught internally.
 
 > The gate is not a lack of nerve. It is how autonomy is earned.
 
@@ -46,7 +46,7 @@ The edits and the return reasons are the most valuable data the gate produces. T
 | Output | Approver | Notes |
 | --- | --- | --- |
 | Routine follow-up to an existing client | Account owner | Fast path; spot-checked weekly |
-| First contact with a new prospect | Account owner | Check claims and personalisation |
+| First contact with a new prospect | Account owner | Check claims and personalization |
 | Proposal or pricing | Account owner plus a second approver for non-standard terms | Discounts beyond standard need finance |
 | Public post or community reply | Named communications owner | Strictest in crypto and fintech |
 | Anything regulated (financial promotion, health claim) | Compliance reviewer | Existing review rules apply unchanged |

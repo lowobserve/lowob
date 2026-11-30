@@ -19,7 +19,7 @@ Standard business seats cost $20 to $21 per user per month on annual billing at 
 
 | Plan | Annual billing, per user per month | Monthly billing | Seat rules | Metered beside the seat |
 | --- | --- | --- | --- | --- |
-| Microsoft 365 Copilot Business (add-on) | $21; $18 first-year promotion | $25.20 | Requires an eligible Microsoft 365 Business plan | Copilot Credits for usage-based features; organisation-built custom agents |
+| Microsoft 365 Copilot Business (add-on) | $21; $18 first-year promotion | $25.20 | Requires an eligible Microsoft 365 Business plan | Copilot Credits for usage-based features; organization-built custom agents |
 | Microsoft 365 Business Standard with Copilot | $23.50 | $28.20 | Up to 300 users | As above |
 | Microsoft 365 Business Premium with Copilot | $32.00 | $38.40 | Up to 300 users | As above |
 | ChatGPT Business, standard seat | $20 | $25 | At least 2 seats in total | Workspace credits beyond included rate limits |
@@ -33,7 +33,7 @@ Standard business seats cost $20 to $21 per user per month on annual billing at 
 
 Sources: Microsoft 365 Copilot pricing page; OpenAI Help Center, ChatGPT Business; Anthropic Claude pricing page; Google Workspace Help, Business editions. All checked 16 November 2026.
 
-For larger firms, Microsoft's October 2025 announcement of its Copilot Credit pre-purchase plan listed the Microsoft 365 Copilot user licence at $30 per user per month. That figure is a year old, so confirm it on a current quote.
+For larger firms, Microsoft's October 2025 announcement of its Copilot Credit pre-purchase plan listed the Microsoft 365 Copilot user license at $30 per user per month. That figure is a year old, so confirm it on a current quote.
 
 ## Which AI assistant is cheapest for a business?
 
@@ -53,7 +53,7 @@ Yes, in Business and Enterprise plans, since January 2025. Google's announcement
 
 Usage beyond the seat's limits, and agents.
 
-Microsoft says usage-based features, including Copilot Cowork and Copilot Autopilot, "use Copilot Credits", and that charges apply only when they are used. OpenAI's help centre says Business workspaces can buy credits that "extend usage beyond the included rate limits". Anthropic's footnote says how fast a user reaches a limit "depends on the model you use, how long your chats are, and how large your files are", and its Enterprise plan bills usage at API rates on top of the seat.
+Microsoft says usage-based features, including Copilot Cowork and Copilot Autopilot, "use Copilot Credits", and that charges apply only when they are used. OpenAI's help center says Business workspaces can buy credits that "extend usage beyond the included rate limits". Anthropic's footnote says how fast a user reaches a limit "depends on the model you use, how long your chats are, and how large your files are", and its Enterprise plan bills usage at API rates on top of the seat.
 
 OpenAI said on 2 April 2026 that it was cutting the ChatGPT Business annual price from $25 to $20 per seat and adding pay-as-you-go Codex seats billed on token consumption. A 24 June 2026 update said new pay-as-you-go Codex seats were no longer available on Business plans.
 
@@ -67,7 +67,7 @@ Between $3,360 and $5,040 a year for standard seats on list prices, before any m
 | ChatGPT Business, standard seats | $4,800 | The assistant only |
 | Claude Team, standard seats | $4,800 | The assistant only |
 | Claude Enterprise, 20-seat minimum | $4,800 plus usage at API rates | The assistant; usage billed separately |
-| Microsoft 365 Copilot Business add-on | $5,040; $4,320 in the promotional first year | Copilot only, on top of Microsoft 365 licences |
+| Microsoft 365 Copilot Business add-on | $5,040; $4,320 in the promotional first year | Copilot only, on top of Microsoft 365 licenses |
 | ChatGPT Business, 5 premium and 15 standard seats | $9,600 | The assistant, with more usage for 5 heavy users |
 
 Monthly billing raises each seat line by 20% to 25%. Buy annual seats only for people with a defined task, and keep pilots monthly until weekly use is known.
@@ -87,7 +87,7 @@ Microsoft's pricing page, checked on 16 November 2026, lists Microsoft 365 Copil
 
 ### How much does ChatGPT Business cost per user?
 
-OpenAI's help centre, checked on 16 November 2026, lists ChatGPT Business standard seats at $20 per user per month billed annually or $25 monthly, and premium seats at $100 annually or $125 monthly. A workspace needs at least two seats. Workspaces can buy credits to extend usage beyond the included rate limits.
+OpenAI's help center, checked on 16 November 2026, lists ChatGPT Business standard seats at $20 per user per month billed annually or $25 monthly, and premium seats at $100 annually or $125 monthly. A workspace needs at least two seats. Workspaces can buy credits to extend usage beyond the included rate limits.
 
 ### How much does Claude Team cost?
 
@@ -95,11 +95,11 @@ Anthropic's pricing page, checked on 16 November 2026, lists Claude Team standar
 
 ### Is Gemini free with Google Workspace?
 
-Gemini is included in Google Workspace Business and Enterprise plans at no extra charge, a change Google announced on 15 January 2025. Google's help centre, updated 10 November 2026, lists Business Standard at $14 per user per month on an annual plan. The Starter plan, at $7, includes the Gemini app but only limited Gemini features inside Workspace apps.
+Gemini is included in Google Workspace Business and Enterprise plans at no extra charge, a change Google announced on 15 January 2025. Google's help center, updated 10 November 2026, lists Business Standard at $14 per user per month on an annual plan. The Starter plan, at $7, includes the Gemini app but only limited Gemini features inside Workspace apps.
 
 ### Which is cheaper, Copilot or ChatGPT for business?
 
-On list prices checked in November 2026, ChatGPT Business standard seats cost $20 per user per month annually, against $21 for Microsoft 365 Copilot Business. During Microsoft's first-year promotion, Copilot is $18. Copilot also requires a Microsoft 365 Business licence, while ChatGPT does not, so compare total cost for the people who will actually use it.
+On list prices checked in November 2026, ChatGPT Business standard seats cost $20 per user per month annually, against $21 for Microsoft 365 Copilot Business. During Microsoft's first-year promotion, Copilot is $18. Copilot also requires a Microsoft 365 Business license, while ChatGPT does not, so compare total cost for the people who will actually use it.
 
 ## Sources and notes
 

@@ -29,7 +29,7 @@ Both failures have the same cause: decision rights were never made explicit, so 
 
 The case for a structured handover rests on three findings.
 
-**Delegated decisions are where quality drops.** McKinsey's survey of 1,228 executives found 65% rated their organisation's big-bet decisions as high quality, but only 46% said the same of delegated decisions. Delegation without context, criteria and a record of past choices produces worse decisions. The answer is not to stop delegating. It is to hand over the reasoning with the right.
+**Delegated decisions are where quality drops.** McKinsey's survey of 1,228 executives found 65% rated their organization's big-bet decisions as high quality, but only 46% said the same of delegated decisions. Delegation without context, criteria and a record of past choices produces worse decisions. The answer is not to stop delegating. It is to hand over the reasoning with the right.
 
 **Inconsistency costs trust.** Gartner's 2025 survey of 632 buyers found 69% reported inconsistencies between a supplier's website and what its sellers said. A founder speaking, a marketing team writing and sellers selling from three different mental models produce exactly that.
 
@@ -90,7 +90,7 @@ The founder should not disappear from marketing. Two things argue against it.
 
 The first is distribution. Search sends fewer clicks than it did: Pew found Google users clicked a traditional result on 8% of visits when an AI summary appeared, against 15% without one, and the Reuters Institute's 2026 report cites Chartbeat data showing publisher search traffic down 33% globally in a year. When owned and search channels lose reach, a founder's personal audience and network become relatively more valuable, not less.
 
-The second is cost. Bessemer's analysis of its cloud portfolio found sales and marketing to be the largest cost centre, averaging about half of revenue even at $100m of recurring revenue. Outside software the line is still large: Gartner's 2025 CMO Spend Survey of 402 marketing leaders put marketing budgets at 7.7% of company revenue. A function of that size cannot be run on one person's intuition, but it also benefits from one person's judgment at the points where judgment matters most.
+The second is cost. Bessemer's analysis of its cloud portfolio found sales and marketing to be the largest cost center, averaging about half of revenue even at $100m of recurring revenue. Outside software the line is still large: Gartner's 2025 CMO Spend Survey of 402 marketing leaders put marketing budgets at 7.7% of company revenue. A function of that size cannot be run on one person's intuition, but it also benefits from one person's judgment at the points where judgment matters most.
 
 So the founder keeps three things: a public voice, fed by the same interview process and checked against the same ledger as everything else; sign-off on new positions; and a small number of relationships, such as key analysts, partners and design customers, where the founder's presence is the asset. Everything else moves.
 

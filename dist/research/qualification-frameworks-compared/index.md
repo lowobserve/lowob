@@ -7,7 +7,7 @@ Function: Revenue
 
 > Summary: Qualification frameworks are lists of questions a seller must answer before a deal is worth forecasting. They differ in what they test: the buyer's capacity to buy, the buying process or the urgency of the problem. Benchmark data suggests the framework matters less than whether it is used consistently and tied to stage rules. The choice should follow the shape of the deal.
 
-A sales qualification framework is a fixed set of questions a seller must answer, with evidence from the buyer, before a deal is treated as real. The common ones test different things. BANT checks whether the buyer can buy now. CHAMP starts from the buyer's problem. MEDDICC maps how the buying organisation will decide. SPICED tests whether the problem is urgent enough to act on. Benchmark data suggests that teams which apply any framework consistently outperform those which do not, and that the framework matters less than whether its answers decide stage movement. Pick the one that matches the deal you sell, then make every letter a field.
+A sales qualification framework is a fixed set of questions a seller must answer, with evidence from the buyer, before a deal is treated as real. The common ones test different things. BANT checks whether the buyer can buy now. CHAMP starts from the buyer's problem. MEDDICC maps how the buying organization will decide. SPICED tests whether the problem is urgent enough to act on. Benchmark data suggests that teams which apply any framework consistently outperform those which do not, and that the framework matters less than whether its answers decide stage movement. Pick the one that matches the deal you sell, then make every letter a field.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -32,13 +32,13 @@ The frameworks are not competing answers to one question. Each was built for a d
 | Framework | Elements | What it tests | Fits best | Main gap |
 | --- | --- | --- | --- | --- |
 | BANT | Budget, Authority, Need, Timeline | Whether this buyer can buy now | Transactional and mid-market deals with one or two decision makers | Assumes a known budget and a single authority; weak on buying groups |
-| CHAMP | Challenges, Authority, Money, Prioritisation | Whether the problem is real and ranked, before money is discussed | Solution sales where budget is created after the problem is agreed | Light on how the buyer will decide |
-| MEDDICC and MEDDPICC | Metrics, Economic buyer, Decision criteria, Decision process, (Paper process), Identify or implicate pain, Champion, Competition | How the buying organisation will decide and sign | Complex enterprise deals with several functions and procurement | Slower to complete; can become a form-filling exercise |
+| CHAMP | Challenges, Authority, Money, Prioritization | Whether the problem is real and ranked, before money is discussed | Solution sales where budget is created after the problem is agreed | Light on how the buyer will decide |
+| MEDDICC and MEDDPICC | Metrics, Economic buyer, Decision criteria, Decision process, (Paper process), Identify or implicate pain, Champion, Competition | How the buying organization will decide and sign | Complex enterprise deals with several functions and procurement | Slower to complete; can become a form-filling exercise |
 | SPICED | Situation, Pain, Impact, Critical event, Decision | Whether the problem is urgent enough to act on now | Recurring-revenue sales where the case for change is the hard part | Less explicit about procurement and competition |
 
 MEDDIC was developed at PTC in 1996, according to the training firm that now teaches it, and later gained Competition and Paper Process to become MEDDPICC. Its own definition of Paper Process, the steps from decision to signature, describes it as where many deals are lost, usually in legal and procurement. That is the clearest sign of the framework's purpose: it was built to make a forecast survive contact with a buyer's contracting process.
 
-SPICED, associated with the consultancy Winning by Design, puts the critical event, the date by which the buyer must act, at the centre. BANT's Timeline element asks a similar question, but SPICED asks why the date exists, which is the better test of whether it will hold.
+SPICED, associated with the consultancy Winning by Design, puts the critical event, the date by which the buyer must act, at the center. BANT's Timeline element asks a similar question, but SPICED asks why the date exists, which is the better test of whether it will hold.
 
 ## What the evidence says about using them
 
@@ -73,7 +73,7 @@ Some firms run two: a light framework for smaller deals and a full one above a d
 
 ## Make every letter a field
 
-A framework changes outcomes only when it governs stage movement. The practical build has four parts, and each one is a small change to the CRM rather than a training programme.
+A framework changes outcomes only when it governs stage movement. The practical build has four parts, and each one is a small change to the CRM rather than a training program.
 
 Each element becomes a field with a short evidence note, not a tick box. "Economic buyer: identified" says little; "Economic buyer: CFO, met 12 March, confirmed budget owner" can be checked.
 
@@ -118,7 +118,7 @@ Gateway card
 
 ### What is the difference between BANT and MEDDICC?
 
-BANT checks whether a buyer has the budget, authority, need and timeline to buy now. MEDDICC maps how the buying organisation will decide, including its metrics, economic buyer, criteria, process, pain, champion and competitors, and suits complex deals with several decision makers.
+BANT checks whether a buyer has the budget, authority, need and timeline to buy now. MEDDICC maps how the buying organization will decide, including its metrics, economic buyer, criteria, process, pain, champion and competitors, and suits complex deals with several decision makers.
 
 ### Which sales qualification framework is best?
 

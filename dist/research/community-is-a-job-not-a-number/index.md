@@ -19,7 +19,7 @@ The field still leads with it. CMX's 2025 Community Industry Report, a survey of
 
 Counts also hide how participation actually works. Jakob Nielsen's 2006 analysis of participation inequality described the 90-9-1 pattern: in most online communities about 90% of people read without contributing, 9% contribute occasionally and 1% produce most of the content. A 2014 observational study in the Journal of Medical Internet Research tested this across four digital health networks with 63,990 members. The top 1% wrote 74.7% of all posts, the next 9% wrote 24.0% and the remaining 90% wrote 1.3%. Doubling membership mostly doubles the readers.
 
-Incentive-driven growth adds platform risk. On 15 January 2026, X's product lead announced that X had revoked API access for apps that paid users to post, citing "AI slop & reply spam". The Block reported that the KAITO token, tied to the best known of these programmes, fell more than 10% within minutes and was down 14.5% at publication. Kaito said it would wind down its incentivised leaderboards. Any community strategy that depends on one platform's API can be switched off by that platform.
+Incentive-driven growth adds platform risk. On 15 January 2026, X's product lead announced that X had revoked API access for apps that paid users to post, citing "AI slop & reply spam". The Block reported that the KAITO token, tied to the best known of these programs, fell more than 10% within minutes and was down 14.5% at publication. Kaito said it would wind down its incentivized leaderboards. Any community strategy that depends on one platform's API can be switched off by that platform.
 
 ## The five jobs
 
@@ -100,7 +100,7 @@ Member counts are easy to inflate and impossible to verify, and they hide partic
 
 ### What are the risks of incentive-driven community growth?
 
-It selects for people who want the reward and depends on platforms you do not control. When X revoked API access for pay-to-post apps in January 2026, those programmes shut down and the KAITO token fell sharply.
+It selects for people who want the reward and depends on platforms you do not control. When X revoked API access for pay-to-post apps in January 2026, those programs shut down and the KAITO token fell sharply.
 
 ### What is the 90-9-1 rule in online communities?
 

@@ -5,20 +5,20 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-10 · Updated: 2026-11-17
 Function: Growth
 
-> Summary: Intent data, as usually sold, is a third-party feed inferring which companies are researching a topic across publisher networks. First-party data is information a firm collects directly from its own customers and prospects, with consent. Intent sees research before buyers arrive; first-party data is more accurate, owned and specific to people. Most B2B firms should organise their first-party data before adding a feed.
+> Summary: Intent data, as usually sold, is a third-party feed inferring which companies are researching a topic across publisher networks. First-party data is information a firm collects directly from its own customers and prospects, with consent. Intent sees research before buyers arrive; first-party data is more accurate, owned and specific to people. Most B2B firms should organize their first-party data before adding a feed.
 
-Intent data, in the sense most vendors sell it, is a third-party feed that infers which companies are researching a topic, based on content consumed across publisher networks. First-party data is information a firm collects directly from its own customers and prospects: CRM records, website and product behaviour, email engagement, support tickets and billing. Intent sees research before a buyer reaches you, at company level and with uncertainty. First-party data sees less of the market but is owned, more accurate and often tied to named people. For most B2B firms, first-party data is the cheaper and more reliable place to start.
+Intent data, in the sense most vendors sell it, is a third-party feed that infers which companies are researching a topic, based on content consumed across publisher networks. First-party data is information a firm collects directly from its own customers and prospects: CRM records, website and product behavior, email engagement, support tickets and billing. Intent sees research before a buyer reaches you, at company level and with uncertainty. First-party data sees less of the market but is owned, more accurate and often tied to named people. For most B2B firms, first-party data is the cheaper and more reliable place to start.
 
 *Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What the two terms mean
 
-The terms overlap, so it helps to be precise. **First-party data** is everything you collect directly. Some of it signals intent, such as a pricing page visit or a trial sign-up, which is why practitioners talk about first-party intent. **Intent data** as a product category means third-party intent: research behaviour captured on sites you have no relationship with, resolved to companies by a provider and sold as a feed. Our explainer on [intent data](https://lowob.com/research/what-is-intent-data/) covers how those feeds are collected, resolved and scored.
+The terms overlap, so it helps to be precise. **First-party data** is everything you collect directly. Some of it signals intent, such as a pricing page visit or a trial sign-up, which is why practitioners talk about first-party intent. **Intent data** as a product category means third-party intent: research behavior captured on sites you have no relationship with, resolved to companies by a provider and sold as a feed. Our explainer on [intent data](https://lowob.com/research/what-is-intent-data/) covers how those feeds are collected, resolved and scored.
 
 | Dimension | Third-party intent data | First-party data |
 | --- | --- | --- |
 | Where it comes from | Publisher networks and co-ops | Your site, product, CRM, email, support, billing |
-| What it sees | Research on topics, before buyers find you | Behaviour of buyers already aware of you |
+| What it sees | Research on topics, before buyers find you | Behavior of buyers already aware of you |
 | Unit | Usually the company | Often a named person, linked to an account |
 | Accuracy | Inferred through identity resolution | Observed directly, subject to your data quality |
 | Ownership | Licensed; ends when the contract ends | Owned, if collected lawfully |
@@ -63,7 +63,7 @@ A practical sequence for a firm of 20 to 500 people:
 
 The enterprise brain is a loop: store, wiring, record, reasoning, learning. First-party data is the store, and it is yours. Third-party intent is rented context, one more input to the wiring that tells a person or an agent where to look. Neither is a decision.
 
-The decision to prioritise an account, the reason and the owner belong in the record. The learning step closes the loop: write back whether accounts flagged by each signal turned into opportunities, so next quarter's spend follows evidence. That write-back is itself first-party data, and over time it becomes the most valuable signal a firm holds. In outbound, a signal earns its place when it gives a seller a real reason to get in touch; see [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/).
+The decision to prioritize an account, the reason and the owner belong in the record. The learning step closes the loop: write back whether accounts flagged by each signal turned into opportunities, so next quarter's spend follows evidence. That write-back is itself first-party data, and over time it becomes the most valuable signal a firm holds. In outbound, a signal earns its place when it gives a seller a real reason to get in touch; see [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/).
 
 ## lowob takeaways
 
@@ -80,7 +80,7 @@ Intent data, as usually sold, is inferred from research on third-party sites and
 
 ### Is first-party data better than intent data?
 
-It is more accurate and owned, but it only sees buyers already aware of you. Third-party intent adds reach. Most B2B firms get more from organising first-party data first.
+It is more accurate and owned, but it only sees buyers already aware of you. Third-party intent adds reach. Most B2B firms get more from organizing first-party data first.
 
 ### Is first-party intent data the same as first-party data?
 
@@ -108,6 +108,6 @@ No. In April 2025 Google said it would keep its current approach to third-party 
 
 ## Next move
 
-List every first-party source that records buyer behaviour and mark whether it links to an account in your CRM. Fix the largest unlinked source before renewing or buying any intent feed.
+List every first-party source that records buyer behavior and mark whether it links to an account in your CRM. Fix the largest unlinked source before renewing or buying any intent feed.
 
 [Start a conversation](https://lowob.com/contact/)

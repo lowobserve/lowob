@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-06 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: When no budget line exists, sell against the cost of what the buyer does today, through a category they already recognise, to the person who owns the pain. The real competitor is the status quo: research on 2.5 million sales calls found 40% to 60% of lost deals end in no decision. The category story is for investors; customers buy a specific problem solved this quarter.
+> Summary: When no budget line exists, sell against the cost of what the buyer does today, through a category they already recognize, to the person who owns the pain. The real competitor is the status quo: research on 2.5 million sales calls found 40% to 60% of lost deals end in no decision. The category story is for investors; customers buy a specific problem solved this quarter.
 
-When no budget line exists, you sell against the cost of what the buyer does today, through a category they already recognise, to the person who owns the pain. The category story is for investors. The evidence on lost deals supports this: Matthew Dixon and Ted McKenna's analysis of 2.5 million recorded sales conversations found 40% to 60% of lost deals ended in no decision. In emerging technology, the status quo is the competitor you lose to most.
+When no budget line exists, you sell against the cost of what the buyer does today, through a category they already recognize, to the person who owns the pain. The category story is for investors. The evidence on lost deals supports this: Matthew Dixon and Ted McKenna's analysis of 2.5 million recorded sales conversations found 40% to 60% of lost deals ended in no decision. In emerging technology, the status quo is the competitor you lose to most.
 
 ## The buyer has no budget, no title and no comparison set
 
@@ -17,7 +17,7 @@ That changes the job. You are not winning a comparison. You are creating a purch
 
 Each audience needs one belief (see [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/)). In emerging tech the customer's belief is narrow and concrete. It is "this costs me money now and that can stop". Anything wider belongs in the investor deck.
 
-The money for new technology does exist, but it moves quickly out of experimental pots. Andreessen Horowitz's 2025 survey of 100 enterprise CIOs found innovation budgets had fallen from about a quarter of AI model spend to 7%, as spend moved into centralised IT and business-unit budgets. Menlo Ventures' 2026 survey found new budgets funded 55% of incremental enterprise AI spend, with existing software budgets funding 22%. Both are investor surveys about AI, not every emerging category, but the pattern is the one that matters: once a technology proves a saving, an owner creates a permanent line for it. Until then, you are competing for money that is already allocated to the current way of doing things.
+The money for new technology does exist, but it moves quickly out of experimental pots. Andreessen Horowitz's 2025 survey of 100 enterprise CIOs found innovation budgets had fallen from about a quarter of AI model spend to 7%, as spend moved into centralized IT and business-unit budgets. Menlo Ventures' 2026 survey found new budgets funded 55% of incremental enterprise AI spend, with existing software budgets funding 22%. Both are investor surveys about AI, not every emerging category, but the pattern is the one that matters: once a technology proves a saving, an owner creates a permanent line for it. Until then, you are competing for money that is already allocated to the current way of doing things.
 
 ## Position against the status quo, not against competitors
 
@@ -33,7 +33,7 @@ Be specific about where the cost sits. "Inefficiency" is not a line item. "Four 
 
 | Status quo cost | Where it sits | Who owns it | Evidence to ask for |
 | --- | --- | --- | --- |
-| Labour on manual checks | Operations headcount | Head of operations | Hours per week, loaded cost per hour |
+| Labor on manual checks | Operations headcount | Head of operations | Hours per week, loaded cost per hour |
 | Unplanned downtime | Maintenance and lost output | Plant or service lead | Incidents per year, cost per incident |
 | Compliance effort and fines | Risk and audit budget | Compliance or risk lead | Audit hours, findings, penalties paid |
 | Losses the current checks miss | Fraud or write-off line | Risk or finance lead | Loss rate and the sample it comes from |
@@ -56,7 +56,7 @@ Founders resist this because the borrowed category undersells the product. That 
 
 ## Sell to the person who feels the pain today
 
-The visionary in the organisation will love your product. They will take every meeting. They rarely sign.
+The visionary in the organization will love your product. They will take every meeting. They rarely sign.
 
 Find the person with a hard cost on their own budget: the head of operations with a maintenance bill, the risk lead with a loss number, the compliance manager with an audit deadline. They have a reason to act this quarter. The visionary has a reason to talk.
 
@@ -106,7 +106,7 @@ Write down what the current way of doing things costs in the buyer's own numbers
 
 Buyers stall when they fear making the wrong choice and when the buying group disagrees. Dixon and McKenna's analysis of 2.5 million sales calls found 40% to 60% of lost deals ended in no decision, and Gartner found 74% of buyer teams showed unhealthy conflict.
 
-### Who should I sell emerging tech to inside a large organisation?
+### Who should I sell emerging tech to inside a large organization?
 
 The person with a hard cost on their own budget, such as a head of operations or risk lead. The visionary rarely signs, so use them to open the door.
 

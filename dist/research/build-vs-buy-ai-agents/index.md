@@ -64,7 +64,7 @@ Whatever the choice, set the autonomy dial separately from the purchase: 0 answe
 ## lowob takeaways
 
 - **There are three options, not two.** Buy a packaged agent, configure one on your platform, or build on a framework.
-- **Most mid-size firms should buy or configure.** Survey evidence favours vendor and partner routes over internal builds.
+- **Most mid-size firms should buy or configure.** Survey evidence favors vendor and partner routes over internal builds.
 - **Own the record whichever you choose.** Decisions, approvals and outcomes must be exportable and yours.
 - **Autonomy is a separate decision.** Start every agent at draft level until the record shows it can go further.
 

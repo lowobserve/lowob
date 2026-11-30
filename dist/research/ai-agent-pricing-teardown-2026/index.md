@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/ai-agent-pricing-teardown-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-28
 

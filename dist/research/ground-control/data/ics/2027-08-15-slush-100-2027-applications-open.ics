@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-08-15-slush-100-2027-applications-open@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Slush 100 2027\, applications open
+URL:https://lowob.com/research/ground-control/deadlines/#2027-08-15-slush-100-2027-applications-open
+DESCRIPTION:€500\,000 at 0% equity. The 2026 cycle opened 12 Aug and closed 7 Sep.
+END:VEVENT
+END:VCALENDAR

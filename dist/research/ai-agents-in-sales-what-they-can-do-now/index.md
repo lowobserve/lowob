@@ -18,13 +18,13 @@ The common brief for a first sales agent researches prospects, writes sequences 
 | Task | Autonomy | Reliability today | Main risk | Control |
 | --- | --- | --- | --- | --- |
 | Research an account before a meeting | 1 Draft | High | Stale or wrong facts in the brief | Sources attached; current-or-superseded marking |
-| Summarise a sales call and extract next steps | 3 Act and report | High | Missed commitment or misheard figure | Recording consent; owner reviews within 48 hours |
+| Summarize a sales call and extract next steps | 3 Act and report | High | Missed commitment or misheard figure | Recording consent; owner reviews within 48 hours |
 | Draft a follow-up email after a meeting | 1 Draft | High | Wrong figure or tone sent to a client | Queue to account owner; nothing sends |
 | Update deal stage from email and calendar evidence | 2 Act with approval | Medium | Forecast distorted by wrong stage | Suggested change accepted by owner |
 | Flag stale opportunities | 3 Act and report | High | Noise if definitions are loose | Agreed stale rule (for example 30 days) |
 | Tag lead source from a fixed list | 3 Act and report | High | Misattributed channel spend | Fixed list; weekly spot-check |
 | Qualify an inbound lead | 2 Act with approval | Medium | Good leads dropped | Owner approves drops; record the reason |
-| Prioritise accounts for the quarter | 1 Draft | Medium | Bias toward accounts with more data | Leadership decides; record the reasoning |
+| Prioritize accounts for the quarter | 1 Draft | Medium | Bias toward accounts with more data | Leadership decides; record the reasoning |
 | Draft a proposal from approved templates | 1 Draft | Medium | Unapproved claims or terms | Template library; proposal approver |
 | Price a proposal | 1 Draft | Low | Margin loss; inconsistent pricing | Pricing rules; finance approval for exceptions |
 | Approve a discount | 0 Answer | Low | Commits money without accountability | Human decision with recorded reason |
@@ -50,7 +50,7 @@ METR's study of long tasks found model success falls as the human time a task ne
 | Stale-opportunity flags | Context | 3 | Stale rule agreed first |
 | Lead-source tags | Store | 3 | Fixed list agreed first |
 | Inbound qualification | Record | 1, then 2 | Every drop has a recorded reason |
-| Account prioritisation | Reasoning | 1 | Stays at 1 |
+| Account prioritization | Reasoning | 1 | Stays at 1 |
 | Proposal from templates | Context | 1 | Stays at 1 |
 | Proposal pricing | Record | 0, then 1 | Pricing rules written and current |
 | Discount approval | Record | 0 | Never |
@@ -63,17 +63,17 @@ METR's study of long tasks found model success falls as the human time a task ne
 
 Tasks on the store or context layers (tags, flags, summaries, research) are reliable once the data is clean and the definitions are written. Tasks on the record or learning layers (stage, qualification, pricing, win-loss, forecast) depend on reasons people have rarely written down, and an agent cannot reconstruct a reason that was never recorded. That is why [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) comes before most of these tasks can move up.
 
-## The five tasks that decide the programme
+## The five tasks that decide the program
 
-Five rows carry the weight: the best early win, and the common ways a programme ends badly.
+Five rows carry the weight: the best early win, and the common ways a program ends badly.
 
 ### Call summaries and next steps
 
-The strongest level 3 task in sales: the transcript is the source and the output is checkable against it. The control has two parts. The first is consent. California Penal Code section 632 makes it an offence to record a confidential communication without the consent of all parties, with fines of up to $2,500 per violation, and several other jurisdictions have similar all-party rules. Recording consent belongs in the meeting invite and the opening of the call. The second is review within 48 hours, because a misheard figure in a summary becomes a wrong figure in a follow-up.
+The strongest level 3 task in sales: the transcript is the source and the output is checkable against it. The control has two parts. The first is consent. California Penal Code section 632 makes it an offense to record a confidential communication without the consent of all parties, with fines of up to $2,500 per violation, and several other jurisdictions have similar all-party rules. Recording consent belongs in the meeting invite and the opening of the call. The second is review within 48 hours, because a misheard figure in a summary becomes a wrong figure in a follow-up.
 
 ### Deal stage updates
 
-An agent can read an email that says "we signed" or a cancelled steering meeting and suggest a stage change. It should not make it. Stage drives the forecast, so the control is a suggestion the owner accepts, with the evidence attached. Read acceptance rates with care: our piece on [approval rate and fatigue](https://lowob.com/research/approval-rate-measures-fatigue-too/) shows how approval climbs as reviewers tire, so pair it with a weekly random sample.
+An agent can read an email that says "we signed" or a canceled steering meeting and suggest a stage change. It should not make it. Stage drives the forecast, so the control is a suggestion the owner accepts, with the evidence attached. Read acceptance rates with care: our piece on [approval rate and fatigue](https://lowob.com/research/approval-rate-measures-fatigue-too/) shows how approval climbs as reviewers tire, so pair it with a weekly random sample.
 
 ### Inbound qualification
 
@@ -85,7 +85,7 @@ Pricing is level 1, Low; discount approval is level 0. A price stated to a clien
 
 ### Autonomous outbound
 
-The most requested sales agent is rated lowest. Writing sequences is level 1, Medium; sending them without review is rated Low. The constraints are external. Gmail's sender guidelines require anyone sending more than 5,000 messages a day to Gmail to authenticate with SPF, DKIM and DMARC, offer one-click unsubscribe on marketing mail and keep the spam rate reported in Postmaster Tools below 0.30%, with 0.10% recommended. The FTC states that CAN-SPAM "makes no exception for business-to-business email", that opt-outs must be honoured within 10 business days, that a firm cannot contract its liability away to a vendor, and that each violating email can draw a penalty of up to $53,088. An agent sending at volume can breach all of these in an afternoon. The controls are approval per sequence, hard volume caps and a quarter of gated drafts before any send is automated.
+The most requested sales agent is rated lowest. Writing sequences is level 1, Medium; sending them without review is rated Low. The constraints are external. Gmail's sender guidelines require anyone sending more than 5,000 messages a day to Gmail to authenticate with SPF, DKIM and DMARC, offer one-click unsubscribe on marketing mail and keep the spam rate reported in Postmaster Tools below 0.30%, with 0.10% recommended. The FTC states that CAN-SPAM "makes no exception for business-to-business email", that opt-outs must be honored within 10 business days, that a firm cannot contract its liability away to a vendor, and that each violating email can draw a penalty of up to $53,088. An agent sending at volume can breach all of these in an afternoon. The controls are approval per sequence, hard volume caps and a quarter of gated drafts before any send is automated.
 
 > An agent that drafts a bad email costs a seller a minute. An agent that sends one costs the domain.
 
@@ -95,9 +95,9 @@ Sales agents read the most untrusted content in the firm. OWASP's 2025 Top 10 fo
 
 ## Start here: the first three tasks
 
-Gartner expects more than 40% of agentic AI projects to be cancelled by the end of 2027, citing rising costs and unclear business value. The defence is a measurable first-quarter gain on low-risk work.
+Gartner expects more than 40% of agentic AI projects to be canceled by the end of 2027, citing rising costs and unclear business value. The defense is a measurable first-quarter gain on low-risk work.
 
-1. **Summarise sales calls and extract next steps.** Level 2 for four weeks (seller confirms), then level 3. Baseline: meetings with no logged next step. Control: consent wording in every invite.
+1. **Summarize sales calls and extract next steps.** Level 2 for four weeks (seller confirms), then level 3. Baseline: meetings with no logged next step. Control: consent wording in every invite.
 2. **Flag stale opportunities and tag lead source.** Level 3 from the start, once the stale rule (for example, 30 days without activity) and source list are agreed. Baseline: open deals with no recent activity. Control: nightly report, weekly spot-check.
 3. **Research the account before each meeting.** Level 1. The brief lands in the calendar with sources attached and old facts marked superseded. Baseline: seller-reported preparation time.
 

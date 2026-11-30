@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-09 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Win-loss analysis asks buyers, not just sellers, why a deal went the way it did. Research suggests seller-recorded reasons often differ from what buyers report, and that many losses are to no decision rather than a competitor. This explainer covers what win-loss analysis is, how a programme works, and how a mid-size firm can run a first round.
+> Summary: Win-loss analysis asks buyers, not just sellers, why a deal went the way it did. Research suggests seller-recorded reasons often differ from what buyers report, and that many losses are to no decision rather than a competitor. This explainer covers what win-loss analysis is, how a program works, and how a mid-size firm can run a first round.
 
 Win-loss analysis is the structured study of why deals are won or lost, based mainly on interviews with the buyers who made the decision. It compares what buyers say with what the CRM recorded, finds patterns across deals, and feeds them back into positioning, sales process, pricing and product. Done well, it turns closed deals from outcomes into evidence.
 
@@ -15,7 +15,7 @@ Win-loss analysis is the structured study of why deals are won or lost, based ma
 
 Every CRM records whether a deal was won or lost. Few record why with any reliability. Win-loss analysis fills that gap by going to the source: the buyer.
 
-A programme has three parts. First, it collects evidence from buyers after a decision, usually in a 20- to 30-minute interview, sometimes supplemented by a short survey. Second, it codes the answers into themes and compares them with seller-recorded reasons and deal data. Third, it routes the findings to the people who can act: marketing for positioning, sales leadership for process, product for the roadmap, and finance for pricing.
+A program has three parts. First, it collects evidence from buyers after a decision, usually in a 20- to 30-minute interview, sometimes supplemented by a short survey. Second, it codes the answers into themes and compares them with seller-recorded reasons and deal data. Third, it routes the findings to the people who can act: marketing for positioning, sales leadership for process, product for the roadmap, and finance for pricing.
 
 | Win-loss analysis is | Win-loss analysis is not |
 | --- | --- |
@@ -32,11 +32,11 @@ Sellers are asked for a loss reason at the moment they least want to give one, a
 
 ### Many losses are not to a competitor
 
-Matt Dixon and Ted McKenna's research, published in *The JOLT Effect*, analysed about 2.5 million recorded sales conversations and found that 40% to 60% of lost deals ended in no decision. A programme that only interviews competitive losses misses the largest category. Berkowitz makes the same point: interview wins and losses, and do not ignore buyers who chose to do nothing.
+Matt Dixon and Ted McKenna's research, published in *The JOLT Effect*, analyzed about 2.5 million recorded sales conversations and found that 40% to 60% of lost deals ended in no decision. A program that only interviews competitive losses misses the largest category. Berkowitz makes the same point: interview wins and losses, and do not ignore buyers who chose to do nothing.
 
 ### Rigour is what produces the gain
 
-The Gartner work, as summarised by Berkowitz, sets out the conditions. Interviews should be run by an independent party with no stake in the outcome. They should cover the whole decision process, because early-stage issues often surface later as closing failures. Findings should feed segmentation, sales process and product roadmap. Gartner research cited by Clozd associates rigorous, ongoing programmes with up to a 50% improvement in win rates and a 15% to 30% increase in revenue. Those are upper bounds from organisations already committed to the practice, not a typical result.
+The Gartner work, as summarized by Berkowitz, sets out the conditions. Interviews should be run by an independent party with no stake in the outcome. They should cover the whole decision process, because early-stage issues often surface later as closing failures. Findings should feed segmentation, sales process and product roadmap. Gartner research cited by Clozd associates rigorous, ongoing programs with up to a 50% improvement in win rates and a 15% to 30% increase in revenue. Those are upper bounds from organizations already committed to the practice, not a typical result.
 
 ## How to run a first round
 
@@ -70,7 +70,7 @@ It is the structured study of why deals are won or lost, mainly through intervie
 
 ### How many win-loss interviews do you need?
 
-A first round of 12 to 20 gives direction. Clozd suggests themes stabilise at around 25 to 30 interviews per segment.
+A first round of 12 to 20 gives direction. Clozd suggests themes stabilize at around 25 to 30 interviews per segment.
 
 ### Who should conduct win-loss interviews?
 
@@ -78,7 +78,7 @@ Someone with no stake in the deal. Gartner's guidance is that an independent par
 
 ### Should you interview won deals as well as lost ones?
 
-Yes. Wins show what to repeat, and Gartner's guidance treats them as among the most instructive interviews in a programme.
+Yes. Wins show what to repeat, and Gartner's guidance treats them as among the most instructive interviews in a program.
 
 ## Sources and notes
 

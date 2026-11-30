@@ -15,7 +15,7 @@ The previous article, [How AI answer engines choose which sources to cite](https
 
 Each important page should exist to answer a question a buyer actually asks, and should answer it near the top. Put the question, or a close paraphrase, in the page title and the first heading. State the answer plainly, then explain. A reader should find the central answer quickly, without wading through paragraphs of marketing language.
 
-This is good practice for people, and it fits how retrieval works. Google says AI Overviews and AI Mode may issue "multiple related searches across subtopics" to build one response, so a page that answers one sub-question cleanly can be cited for a question nobody typed. Google's own optimisation guide, updated in July 2026, asks for "a unique viewpoint that stands out" and "unique expert or experienced takes that go beyond common knowledge".
+This is good practice for people, and it fits how retrieval works. Google says AI Overviews and AI Mode may issue "multiple related searches across subtopics" to build one response, so a page that answers one sub-question cleanly can be cited for a question nobody typed. Google's own optimization guide, updated in July 2026, asks for "a unique viewpoint that stands out" and "unique expert or experienced takes that go beyond common knowledge".
 
 Audit the current site for pages that do this. Most companies find that their highest-traffic pages describe the company and their most useful pages are buried three clicks down. Our piece on [content with a job](https://lowob.com/research/content-with-a-job/) gives a one-page brief for each page: reader, stage, decision and next action.
 

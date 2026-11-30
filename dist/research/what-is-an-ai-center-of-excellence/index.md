@@ -5,15 +5,15 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-11-14 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: An AI centre of excellence is an internal team that sets standards for AI use, prioritises requests, runs pilots and spreads skills, so adoption is neither fragmented nor ungoverned. Guidance suggests starting centralised and moving to an advisory role as adoption matures. For a mid-size firm it can be two or three people with a clear mandate.
+> Summary: An AI center of excellence is an internal team that sets standards for AI use, prioritizes requests, runs pilots and spreads skills, so adoption is neither fragmented nor ungoverned. Guidance suggests starting centralized and moving to an advisory role as adoption matures. For a mid-size firm it can be two or three people with a clear mandate.
 
-An AI centre of excellence (CoE) is an internal team that sets the standards for how a company uses AI, decides which requests get built or bought first, runs pilots, and helps other teams build skills. Its purpose is to stop AI adoption from becoming either fragmented or ungoverned. Large firms staff it with data scientists, engineers and governance specialists; a firm of 20 to 500 people can run one with two or three people, provided someone owns it and it has a written mandate.
+An AI center of excellence (CoE) is an internal team that sets the standards for how a company uses AI, decides which requests get built or bought first, runs pilots, and helps other teams build skills. Its purpose is to stop AI adoption from becoming either fragmented or ungoverned. Large firms staff it with data scientists, engineers and governance specialists; a firm of 20 to 500 people can run one with two or three people, provided someone owns it and it has a written mandate.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
-## What an AI centre of excellence means
+## What an AI center of excellence means
 
-The term borrows from older centres of excellence for cloud or analytics: a small group concentrates expertise, writes the rules and helps everyone else adopt. Unlike a governance committee, it also does work, running pilots and publishing reusable assets. Unlike a central build team, a CoE done well does not build everything itself.
+The term borrows from older centers of excellence for cloud or analytics: a small group concentrates expertise, writes the rules and helps everyone else adopt. Unlike a governance committee, it also does work, running pilots and publishing reusable assets. Unlike a central build team, a CoE done well does not build everything itself.
 
 | An AI CoE is | It is not |
 | --- | --- |
@@ -29,26 +29,26 @@ Microsoft's guidance lists eight responsibilities. They map well onto what a mid
 | --- | --- | --- |
 | AI strategy | Align AI with business goals; responsible AI policy | One page: where AI is used first and why |
 | Skills | Learning pathways and hands-on labs | Role-based briefings and a literacy record |
-| Pilots | Prioritised proofs of concept | One pilot at a time on the commercial line |
+| Pilots | Prioritized proofs of concept | One pilot at a time on the commercial line |
 | Standards | Governance, security, bias and transparency reviews | [Acceptable use policy](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/), data rule, approval rules |
-| Intake and prioritisation | Structured intake and an AI backlog | A shared list of requests with a monthly decision |
+| Intake and prioritization | Structured intake and an AI backlog | A shared list of requests with a monthly decision |
 | Reusable assets | Checklists, templates, code libraries | Approved prompts, vendor question set, impact assessment template |
 | Measure and report | Adoption, compliance and cycle-time KPIs | Quarterly note to leadership on uses, outcomes and incidents |
 | Manage AI services (optional) | Model monitoring and lifecycle management | Usually left to vendors |
 
 The skills row now carries a legal dimension for firms with EU exposure. Article 4 of the EU AI Act requires measures to support staff AI literacy; see [What is AI literacy?](https://lowob.com/research/what-is-ai-literacy/). A CoE is the natural owner of that record.
 
-## How it is organised and how it evolves
+## How it is organized and how it evolves
 
 Microsoft recommends a named CoE leader, executive sponsorship through a steering group with monthly reviews, and building on existing teams rather than creating a standalone one. Without sponsorship, it says, "the AI CoE can't enforce standards or drive organizational change."
 
-Its guidance on evolution is the most useful part. Centralisation "at the onset accelerates AI adoption", but the CoE should move to an advisory role once governance can be built into platforms and daily operations. The warning signs it lists are approval delays, knowledge bottlenecks, and product teams and the CoE debating priorities instead of delivering value. The aim is to "replace the CoE gatekeeper model that blocks work with an advisory group that sets guardrails."
+Its guidance on evolution is the most useful part. Centralization "at the onset accelerates AI adoption", but the CoE should move to an advisory role once governance can be built into platforms and daily operations. The warning signs it lists are approval delays, knowledge bottlenecks, and product teams and the CoE debating priorities instead of delivering value. The aim is to "replace the CoE gatekeeper model that blocks work with an advisory group that sets guardrails."
 
-McKinsey's data points the same way. Risk, compliance and data governance are usually centralised; talent and adoption are more often hybrid, with some resources central and others in functions. Firms with under $500 million in revenue were more likely to centralise talent and adoption fully, which fits a small firm's reality: there are not enough specialists to distribute.
+McKinsey's data points the same way. Risk, compliance and data governance are usually centralized; talent and adoption are more often hybrid, with some resources central and others in functions. Firms with under $500 million in revenue were more likely to centralize talent and adoption fully, which fits a small firm's reality: there are not enough specialists to distribute.
 
 | Stage | Typical model | Sign it is time to move on |
 | --- | --- | --- |
-| Starting | Centralised: the CoE approves and often delivers | Requests queue for weeks |
+| Starting | Centralized: the CoE approves and often delivers | Requests queue for weeks |
 | Scaling | Hybrid: standards central, delivery in teams | Teams have their own capable owners |
 | Mature | Advisory: CoE sets guardrails and reviews exceptions | Governance runs inside normal approval routes |
 
@@ -72,11 +72,11 @@ In **lowob**'s terms, a CoE's lasting job is to own the record, not the tools: t
 
 ## Common questions
 
-### What is an AI centre of excellence?
+### What is an AI center of excellence?
 
-An internal team that sets AI standards, prioritises requests, runs pilots and builds skills, so that AI adoption is neither fragmented nor ungoverned.
+An internal team that sets AI standards, prioritizes requests, runs pilots and builds skills, so that AI adoption is neither fragmented nor ungoverned.
 
-### Who should be in an AI centre of excellence?
+### Who should be in an AI center of excellence?
 
 An executive sponsor, a named leader, business leads who know the use cases, and technical, security and governance expertise, drawn from existing teams where possible.
 

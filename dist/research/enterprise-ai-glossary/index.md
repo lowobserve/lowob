@@ -71,7 +71,7 @@ Numerical representations of text that place similar meanings close together; th
 
 ### Fine-tuning
 
-Further training a model on specific examples to change its behaviour. Usually less useful for business knowledge than better context. See [What Is Fine-Tuning?](https://lowob.com/research/what-is-fine-tuning/).
+Further training a model on specific examples to change its behavior. Usually less useful for business knowledge than better context. See [What Is Fine-Tuning?](https://lowob.com/research/what-is-fine-tuning/).
 
 ### Hallucination
 
@@ -217,11 +217,11 @@ The EU's risk-based AI law. Several high-risk obligations were deferred in 2026;
 
 ### NIST AI Risk Management Framework
 
-A voluntary US framework for managing AI risk, organised around govern, map, measure and manage. See [What Is the NIST AI RMF?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/).
+A voluntary US framework for managing AI risk, organized around govern, map, measure and manage. See [What Is the NIST AI RMF?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/).
 
 ### ISO/IEC 42001
 
-An international standard for an AI management system that organisations can be certified against. See [What Is ISO/IEC 42001?](https://lowob.com/research/what-is-iso-42001/).
+An international standard for an AI management system that organizations can be certified against. See [What Is ISO/IEC 42001?](https://lowob.com/research/what-is-iso-42001/).
 
 ### Model risk management
 
@@ -237,7 +237,7 @@ A vendor commitment not to store prompts and outputs beyond processing them. See
 
 ### SOC 2
 
-An audit report on a service provider's security and related controls. Useful for AI vendors, and limited in what it says about model behaviour. See [SOC 2 for AI Vendors](https://lowob.com/research/soc-2-for-ai-vendors/).
+An audit report on a service provider's security and related controls. Useful for AI vendors, and limited in what it says about model behavior. See [SOC 2 for AI Vendors](https://lowob.com/research/soc-2-for-ai-vendors/).
 
 ## Pricing
 
@@ -357,7 +357,7 @@ Competition between a company's own sellers and its partners, or between partner
 
 ### Deal registration
 
-A partner programme rule that gives the partner who registers an opportunity first protection or better terms. See [Channel Conflict](https://lowob.com/research/channel-conflict-and-how-to-manage-it/). See [What Is Deal Registration?](https://lowob.com/research/what-is-deal-registration/).
+A partner program rule that gives the partner who registers an opportunity first protection or better terms. See [Channel Conflict](https://lowob.com/research/channel-conflict-and-how-to-manage-it/). See [What Is Deal Registration?](https://lowob.com/research/what-is-deal-registration/).
 
 ### Qualification framework
 
@@ -379,9 +379,9 @@ A seller's judgment of a deal's likelihood (for example commit, best case, pipel
 
 Keeping existing customers and growing what they buy; often the largest source of revenue growth. See [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/).
 
-### Win-loss programme
+### Win-loss program
 
-A recurring process of interviewing buyers about won and lost deals and acting on the findings. See [Running a Win-Loss Programme](https://lowob.com/research/win-loss-programmes/).
+A recurring process of interviewing buyers about won and lost deals and acting on the findings. See [Running a Win-Loss Program](https://lowob.com/research/win-loss-programmes/).
 
 ### Sales capacity
 
@@ -445,7 +445,7 @@ A structured plan for growing and protecting a priority account. See [What Is Ac
 
 ### Intent data
 
-Signals suggesting an organisation is researching a topic or category, of varying reliability. See [What Is Intent Data?](https://lowob.com/research/what-is-intent-data/).
+Signals suggesting an organization is researching a topic or category, of varying reliability. See [What Is Intent Data?](https://lowob.com/research/what-is-intent-data/).
 
 ### Data enrichment
 
@@ -459,13 +459,13 @@ Predicting revenue for a period from pipeline and history. See [What Is Sales Fo
 
 A composite measure of how likely a customer is to renew or expand. See [What Is Customer Health Scoring?](https://lowob.com/research/what-is-customer-health-scoring/).
 
-### Partner programme
+### Partner program
 
 A structured way of recruiting, enabling and rewarding companies that sell or refer your services. See [What Is a Partner Program?](https://lowob.com/research/what-is-a-partner-program/).
 
 ### Lead scoring
 
-Ranking leads by likelihood to buy using fit and behaviour. See [What Is Lead Scoring?](https://lowob.com/research/what-is-lead-scoring/).
+Ranking leads by likelihood to buy using fit and behavior. See [What Is Lead Scoring?](https://lowob.com/research/what-is-lead-scoring/).
 
 ### Sales playbook
 

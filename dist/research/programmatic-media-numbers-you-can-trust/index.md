@@ -13,7 +13,7 @@ The programmatic report arrives on the first of the month, and it is beautiful: 
 
 An impression is a record that an ad was served. It says nothing about whether a human was present, whether the page had any reason to exist beyond hosting ads, or whether the placement was one the company would ever have chosen on purpose.
 
-The Association of National Advertisers' 2023 study of programmatic supply chains analysed 35.5 billion impressions from 21 advertisers. It found that made-for-advertising (MFA) sites, pages built to be filled with ads and visited by arbitraged traffic, took about 21% of impressions and 15% of spend. The average campaign ran across more than 40,000 websites. Those impressions are cheap. They lower the average CPM. They also do nothing.
+The Association of National Advertisers' 2023 study of programmatic supply chains analyzed 35.5 billion impressions from 21 advertisers. It found that made-for-advertising (MFA) sites, pages built to be filled with ads and visited by arbitraged traffic, took about 21% of impressions and 15% of spend. The average campaign ran across more than 40,000 websites. Those impressions are cheap. They lower the average CPM. They also do nothing.
 
 A low CPM, in other words, can be a symptom rather than a result.
 
@@ -36,7 +36,7 @@ Take the media cost. Remove the impressions that failed verification: invalid tr
 
 That number is the real CPM, and it is often two to three times the reported one. The ANA's figures support the range: if only 36 cents of a dollar reaches a consumer, the effective price of a useful impression is nearly three times the headline. Its quarterly benchmark, built with TAG TrustNet and Fiducia, found that in the fourth quarter of 2025 the stronger advertisers had 56.7% of programmatic spend meet its quality criteria (fraud-free, measurable, viewable and MFA-free), against 37.5% for the weaker ones. That is a multiple of about 1.8 for the first group and 2.7 for the second.
 
-It is the only CPM worth comparing across partners, months or channels, because it is the price of impressions that could conceivably have mattered. A desk that cannot produce this figure is reporting the price of a bag of impressions without opening the bag. The ANA benchmark also reported advertiser cases in which cost per conversion fell by nearly 40% after optimising on quality-adjusted measures instead of CPM, even though nominal CPMs rose.
+It is the only CPM worth comparing across partners, months or channels, because it is the price of impressions that could conceivably have mattered. A desk that cannot produce this figure is reporting the price of a bag of impressions without opening the bag. The ANA benchmark also reported advertiser cases in which cost per conversion fell by nearly 40% after optimizing on quality-adjusted measures instead of CPM, even though nominal CPMs rose.
 
 > Reported CPM, impressions and viewability describe a bag of inventory. Real CPM, verification and rejection rate describe what was inside it.
 

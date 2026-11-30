@@ -21,7 +21,7 @@ The "room in the fund" test matters more this year. The Q3 2026 PitchBook-NVCA V
 | --- | --- | --- |
 | Crypto-native fund | Protocol and token fit, ecosystem fluency | Recent deals at your stage, token allocation terms |
 | Generalist with a crypto practice | A business that would work without the token cycle | Which partner leads crypto, and how often they lead |
-| Ecosystem fund or foundation | Deployment on their chain | Whether the chain is the right GTM choice, not just the right cheque |
+| Ecosystem fund or foundation | Deployment on their chain | Whether the chain is the right GTM choice, not just the right check |
 | AI infrastructure fund | Compute, tooling, model-layer economics | Whether it has backed applications at all |
 | AI application fund | Workflow ownership, retention, margin | Recent application deals in your buyer's category |
 

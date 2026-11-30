@@ -38,7 +38,7 @@ One document, append-only, that both founders can see. Each material decision ge
 | Where the founders disagreed | Who held which view, and what was agreed | Defuses the argument before it becomes a grievance |
 | Link to the evidence | The call note, email or numbers | Keeps the source alive behind the summary |
 
-The disagreement line is the one most founders skip and most need. "We disagreed on the price; A wanted higher; we went with B's view and agreed to review after twenty deals" is a far better artefact than two memories of the same argument. It also corrects for the bias above: writing down the other founder's view at the time is, in effect, the "consider the other person's contribution" step that reduced overclaiming in Caruso's study, from 140% to about 123% on average.
+The disagreement line is the one most founders skip and most need. "We disagreed on the price; A wanted higher; we went with B's view and agreed to review after twenty deals" is a far better artifact than two memories of the same argument. It also corrects for the bias above: writing down the other founder's view at the time is, in effect, the "consider the other person's contribution" step that reduced overclaiming in Caruso's study, from 140% to about 123% on average.
 
 The falsifier line matters for a different reason. A decision with no stated test cannot be learned from, at any size. Our piece [*The field that makes a record a judgment*](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/) sets out why this one field separates judgment from a press release. Our explainer [*What is a decision record?*](https://lowob.com/research/what-is-a-decision-record/) covers the basic structure.
 
@@ -74,7 +74,7 @@ Founding teams with no written decision record experiencing no more disputes abo
 
 ## lowob takeaways
 
-- **Assume your memories differ.** Founders remember decisions differently because memory favours their own view, not because of a trust problem.
+- **Assume your memories differ.** Founders remember decisions differently because memory favors their own view, not because of a trust problem.
 - **Write the disagreement down.** Recording who held which view, at the time, defuses the argument later.
 - **Add a falsifier.** What would prove the decision wrong, and when to check.
 - **Keep the habit small.** One document, 30 minutes a week, AI drafting with human acceptance.
@@ -88,7 +88,7 @@ Keep one shared, append-only document with an entry per material decision: date,
 
 ### Why do co-founders remember decisions differently?
 
-Memory is reconstructive and favours each person's own contribution. Studies of couples and co-authors find that individual estimates of their share of joint work routinely sum to more than 100%.
+Memory is reconstructive and favors each person's own contribution. Studies of couples and co-authors find that individual estimates of their share of joint work routinely sum to more than 100%.
 
 ### Can AI help founders keep a decision log?
 

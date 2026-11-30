@@ -48,9 +48,9 @@ Check what "impressions" means. The Media Rating Council's viewability standard 
 
 Programmatic lines deserve a separate look, because the supply chain between the advertiser's money and the publisher is long. ISBA and PwC's 2020 UK study traced spend through matched supply chains and found publishers received about 51% of advertiser spend, with about 15% unattributable. The ANA's 2023 US study, covering $123 million of spend, found the average campaign ran on about 44,000 top-level domains, and made-for-advertising sites took 21% of impressions and 15% of spend. The top 500 domains had a 50% lower fraud rate than the long tail.
 
-The ANA's recommendations translate directly into plan questions: favour inclusion lists over exclusion lists, buy the fewest properties through the most direct path, and work only with sites where viewability, fraud and brand safety can be measured.
+The ANA's recommendations translate directly into plan questions: favor inclusion lists over exclusion lists, buy the fewest properties through the most direct path, and work only with sites where viewability, fraud and brand safety can be measured.
 
-IAB Tech Lab's supply-chain standards give a way to investigate the seller path. ads.txt lets a publisher list who is authorised to sell its inventory. sellers.json, published by each ad system, discloses the legal entity paid under each seller ID and whether it is a publisher or an intermediary. The SupplyChain object lists every node that touched a bid request. Together they let a buyer ask who is in the path and why. They do not replace independent outcome measurement. Our piece on [programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) covers the verification side.
+IAB Tech Lab's supply-chain standards give a way to investigate the seller path. ads.txt lets a publisher list who is authorized to sell its inventory. sellers.json, published by each ad system, discloses the legal entity paid under each seller ID and whether it is a publisher or an intermediary. The SupplyChain object lists every node that touched a bid request. Together they let a buyer ask who is in the path and why. They do not replace independent outcome measurement. Our piece on [programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) covers the verification side.
 
 > A channel bought on CPM with an expected number of customers attached has done a conversion calculation somewhere. The assumptions in that calculation are the plan's real content.
 
@@ -105,7 +105,7 @@ The schedule of when each channel runs and at what weight across the plan period
 
 ### What are ads.txt and sellers.json?
 
-IAB Tech Lab standards. ads.txt lists who a publisher authorises to sell its inventory; sellers.json discloses who each ad system pays under each seller ID. They show the supply path, not whether the ads worked.
+IAB Tech Lab standards. ads.txt lists who a publisher authorizes to sell its inventory; sellers.json discloses who each ad system pays under each seller ID. They show the supply path, not whether the ads worked.
 
 ## Sources and notes
 

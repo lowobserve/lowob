@@ -13,7 +13,7 @@ Retargeting, also called remarketing, is advertising shown to people who have al
 
 A visitor arrives. A pixel or server-side event records the visit and adds the visitor to an audience. Ad platforms then show that audience the company's ads as they move around the web and social platforms. Audiences can be segmented: everyone who visited, people who viewed pricing, people who started an application and stopped, existing customers to be excluded or upsold.
 
-The identity layer underneath has been shifting. Other browsers had already moved away from third-party cookies, and Google spent years planning to remove them from Chrome. In April 2025 Google announced it would keep its current approach to third-party cookies in Chrome and would not introduce a standalone prompt, and the wider Privacy Sandbox effort was later wound down. Retargeting has moved toward audiences built from first-party data anyway: email lists matched to platforms, logged-in users and platform-internal signals, and toward the walled gardens where the platform can recognise its own users without cookies. Our explainer on [intent data versus first-party data](https://lowob.com/research/intent-data-vs-first-party-data/) covers why the first-party route is more reliable regardless of what browsers do.
+The identity layer underneath has been shifting. Other browsers had already moved away from third-party cookies, and Google spent years planning to remove them from Chrome. In April 2025 Google announced it would keep its current approach to third-party cookies in Chrome and would not introduce a standalone prompt, and the wider Privacy Sandbox effort was later wound down. Retargeting has moved toward audiences built from first-party data anyway: email lists matched to platforms, logged-in users and platform-internal signals, and toward the walled gardens where the platform can recognize its own users without cookies. Our explainer on [intent data versus first-party data](https://lowob.com/research/intent-data-vs-first-party-data/) covers why the first-party route is more reliable regardless of what browsers do.
 
 ## What it is good for
 
@@ -29,7 +29,7 @@ The experimental evidence is consistent: the true contribution is real, and a fr
 
 | Study | Setting | Finding |
 | --- | --- | --- |
-| Johnson, Lewis and Nubbemeyer, Journal of Marketing Research, 2017 | Randomised test of an online retailer's display retargeting | Site visits up about 17%, purchases up about 11% |
+| Johnson, Lewis and Nubbemeyer, Journal of Marketing Research, 2017 | Randomized test of an online retailer's display retargeting | Site visits up about 17%, purchases up about 11% |
 | Lambrecht and Tucker, Journal of Marketing Research, 2013 | Field experiment at an online travel firm | Product-specific retargeting less effective on average than generic ads |
 | Blake, Nosko and Tadelis, Econometrica, 2015 | Large-scale paid search experiments at eBay | Returns a fraction of non-experimental estimates; frequent buyers largely unaffected yet received most spend |
 
@@ -71,7 +71,7 @@ Illustrative: a composite of a mid-size consumer lending company, built from pat
 ## lowob takeaways
 
 - **Retargeting stands closest to the checkout.** That is why its dashboard looks best.
-- **Its real effect is positive and modest.** One randomised study found about 11% more purchases, not all of them.
+- **Its real effect is positive and modest.** One randomized study found about 11% more purchases, not all of them.
 - **Match the message to the stage.** Product-specific ads work better once preferences have narrowed.
 - **Exclude, cap and shorten.** Converters, frequency and windows are where the waste sits.
 - **Test with a holdout.** It is the cheapest honest measure available.
@@ -84,7 +84,7 @@ Advertising shown to people who have already visited a website, used an app or o
 
 ### Why does retargeting look so effective in reports?
 
-It reaches people already likely to convert, so attribution models credit it with conversions that would have happened anyway. A randomised study of one retailer's retargeting found purchases rose about 11%, far less than attribution would claim.
+It reaches people already likely to convert, so attribution models credit it with conversions that would have happened anyway. A randomized study of one retailer's retargeting found purchases rose about 11%, far less than attribution would claim.
 
 ### How do I test whether retargeting actually works?
 

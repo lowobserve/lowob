@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: An AI audit trail lets a firm rebuild any AI-assisted decision: what the system was asked, what it saw, what it did, who checked it and what happened. This checklist sets out the system-level and decision-level fields to log, the regulatory text behind each, the retention rules that apply and a test that shows whether the trail works.
 
-For every AI decision, log a run ID, the request, the inputs, the retrieved context with versions, the model and prompt versions, each tool call, the output, the reviewer and their action, the final action, the outcome and synchronised timestamps, in tamper-evident storage. Behind those sit system-level records: inventory entry, owner, permissions and change history.
+For every AI decision, log a run ID, the request, the inputs, the retrieved context with versions, the model and prompt versions, each tool call, the output, the reviewer and their action, the final action, the outcome and synchronized timestamps, in tamper-evident storage. Behind those sit system-level records: inventory entry, owner, permissions and change history.
 
 *Figure: The Build Order, end to end. This piece maps the whole route.*
 
@@ -33,7 +33,7 @@ Fourteen fields, joined by one run ID. The table is the decision-level record; e
 | 10 | Reviewer action | Approved, edited (with diff), rejected, escalated or overridden, with reason | OCC: override "authority, reasons, patterns" logged; FCA rationale and escalation |
 | 11 | Final action | What was sent, executed or filed, by whom and when | SEA Rule 17a-4(b)(4) for communications sent |
 | 12 | Outcome | Complaint, reversal, default, correction or confirmation, with date, written back | SR 26-2 outcomes analysis compares outputs with "real-world outcomes" |
-| 13 | Timestamps | Synchronised time for every event above | DORA RTS 2024/1774 Art. 12: clock synchronisation |
+| 13 | Timestamps | Synchronized time for every event above | DORA RTS 2024/1774 Art. 12: clock synchronization |
 | 14 | Retention and integrity | Retention class, legal hold flag, storage type, access log | SEA Rule 17a-4(f); DORA tamper protection; AI Act retention floor |
 
 Fields 1 to 8 usually come from tracing and observability tools. Fields 9 to 12 live in the firm's own workflow, and that is where most trails break. **lowob**'s rule of thumb: rent the wiring, own the record.
@@ -120,7 +120,7 @@ Tools help with parts of this. Our rankings of [LLM observability and evaluation
 
 ### What should an AI audit trail include?
 
-A linked record of each AI-assisted decision: a run ID, the request, inputs, retrieved context with versions, the model and prompt versions, tool calls, the output, the reviewer and their action, the final action, the outcome, synchronised timestamps and retention metadata. Behind it sits a system record with inventory entry, owner, risk tier, permissions and change history.
+A linked record of each AI-assisted decision: a run ID, the request, inputs, retrieved context with versions, the model and prompt versions, tool calls, the output, the reviewer and their action, the final action, the outcome, synchronized timestamps and retention metadata. Behind it sits a system record with inventory entry, owner, risk tier, permissions and change history.
 
 ### Does FINRA require firms to log AI prompts and outputs?
 
@@ -136,7 +136,7 @@ Decision traceability means a firm can follow an AI-assisted decision from input
 
 ### Can AI audit logs be stored in a normal database?
 
-Only if the system meets the applicable format rules. SEA Rule 17a-4(f) requires electronic records to be kept either with a complete, time-stamped audit trail of changes and deletions or in non-rewriteable, non-erasable form. DORA's logging standard requires protection against tampering, deletion and unauthorised access. A table the operating team can edit meets neither.
+Only if the system meets the applicable format rules. SEA Rule 17a-4(f) requires electronic records to be kept either with a complete, time-stamped audit trail of changes and deletions or in non-rewriteable, non-erasable form. DORA's logging standard requires protection against tampering, deletion and unauthorized access. A table the operating team can edit meets neither.
 
 ## In the news
 

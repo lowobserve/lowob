@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-05 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Shadow AI is the use of AI tools at work without the organisation's approval or oversight. Surveys suggest it is the norm rather than the exception, and IBM-sponsored research links it to costlier breaches. Bans rarely work; an approved alternative, a short policy and an inventory do.
+> Summary: Shadow AI is the use of AI tools at work without the organization's approval or oversight. Surveys suggest it is the norm rather than the exception, and IBM-sponsored research links it to costlier breaches. Bans rarely work; an approved alternative, a short policy and an inventory do.
 
-Shadow AI is the use of AI tools at work without the organisation's knowledge, approval or oversight: a personal chatbot account used for client emails, a free notetaker joining sales calls, a browser extension reading the CRM. It is usually well-meant. The risk is that company and client data flows to services nobody has assessed, and that decisions get made with tools nobody can audit.
+Shadow AI is the use of AI tools at work without the organization's knowledge, approval or oversight: a personal chatbot account used for client emails, a free notetaker joining sales calls, a browser extension reading the CRM. It is usually well-meant. The risk is that company and client data flows to services nobody has assessed, and that decisions get made with tools nobody can audit.
 
 *Figure: Where this piece sits in The Build Order: Gateway 0.*
 
@@ -31,11 +31,11 @@ It differs from shadow IT in one respect that matters. Most AI tools work by rec
 
 Microsoft and LinkedIn's 2024 Work Trend Index, a survey of 31,000 people in 31 countries, found 75% of knowledge workers used AI at work and 78% of AI users brought their own tools. The same report found 60% of leaders worried their company lacked a plan and vision for AI. When the firm has no approved option, staff find their own.
 
-Gartner's survey of 302 cybersecurity leaders, run between March and May 2025, found 69% suspected or had evidence of employees using prohibited public generative AI. Gartner predicts that by 2030 more than 40% of enterprises will experience security or compliance incidents linked to unauthorised shadow AI.
+Gartner's survey of 302 cybersecurity leaders, run between March and May 2025, found 69% suspected or had evidence of employees using prohibited public generative AI. Gartner predicts that by 2030 more than 40% of enterprises will experience security or compliance incidents linked to unauthorized shadow AI.
 
 ### Breaches cost more
 
-IBM's Cost of a Data Breach 2025, researched by the Ponemon Institute across 600 breached organisations, found one in five reported a breach due to shadow AI. Organisations with high levels of shadow AI saw breach costs an average of $670,000 higher than those with low or none. Among breached organisations, 63% had no AI governance policy or were still writing one.
+IBM's Cost of a Data Breach 2025, researched by the Ponemon Institute across 600 breached organizations, found one in five reported a breach due to shadow AI. Organizations with high levels of shadow AI saw breach costs an average of $670,000 higher than those with low or none. Among breached organizations, 63% had no AI governance policy or were still writing one.
 
 ### Commercial teams are exposed
 
@@ -45,7 +45,7 @@ Sales and account teams handle exactly the data that should not leave: client li
 
 ## How to bring it into the open
 
-Gartner's recommendations are to set enterprise-wide policies for AI tool use, audit regularly for shadow AI activity, and add generative AI risk to SaaS assessments. NIST's generative AI profile adds the inventory: enumerate the organisation's AI systems (action GV-1.6-001). For a mid-size firm, that becomes five steps.
+Gartner's recommendations are to set enterprise-wide policies for AI tool use, audit regularly for shadow AI activity, and add generative AI risk to SaaS assessments. NIST's generative AI profile adds the inventory: enumerate the organization's AI systems (action GV-1.6-001). For a mid-size firm, that becomes five steps.
 
 | Step | What to do |
 | --- | --- |
@@ -76,7 +76,7 @@ Shadow IT is any technology used without IT approval. Shadow AI is the AI subset
 
 ### Should companies ban generative AI tools?
 
-Bans tend to push use out of sight. Most guidance favours providing an approved tool, a clear policy on data use and regular audits.
+Bans tend to push use out of sight. Most guidance favors providing an approved tool, a clear policy on data use and regular audits.
 
 ### How do you detect shadow AI?
 

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:saastr-ai-annual@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:SaaStr AI Annual
+URL:https://lowob.com/research/ground-control/events/#saastr-ai-annual
+DESCRIPTION:San Mateo County Event Center\, CA
+END:VEVENT
+END:VCALENDAR

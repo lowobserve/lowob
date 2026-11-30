@@ -60,7 +60,7 @@ The first gains come from process, not tools. AI then helps with the remainder, 
 | Shorter internal reviews | Status meetings | Review exceptions only, from CRM data |
 | Drafting assistance | Writing first drafts of emails and summaries | An assistant at autonomy level 1, drafts only |
 
-Salesforce's 2026 research found 54% of sellers had used AI agents, with nearly nine in ten planning to by 2027. The useful early applications are the boring ones: summarising calls into the CRM, drafting follow-ups and assembling account briefings. In **lowob**'s model, these sit at autonomy level 1, drafting only, and nothing sends without a person. That keeps the time saving without handing judgment to a tool reading imperfect data.
+Salesforce's 2026 research found 54% of sellers had used AI agents, with nearly nine in ten planning to by 2027. The useful early applications are the boring ones: summarizing calls into the CRM, drafting follow-ups and assembling account briefings. In **lowob**'s model, these sit at autonomy level 1, drafting only, and nothing sends without a person. That keeps the time saving without handing judgment to a tool reading imperfect data.
 
 Measure before and after. A two-week time diary for three or four sellers, split into the categories above, gives a baseline that any change can be judged against.
 
@@ -83,7 +83,7 @@ Administration, data entry, internal meetings, searching for information and coo
 
 ### How do you increase selling time?
 
-Automate activity capture, require fewer fields, centralise content, disqualify weak deals earlier and use AI assistants for drafts and summaries.
+Automate activity capture, require fewer fields, centralize content, disqualify weak deals earlier and use AI assistants for drafts and summaries.
 
 ### Can AI agents give sellers more time to sell?
 

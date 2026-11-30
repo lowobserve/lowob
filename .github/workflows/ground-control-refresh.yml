@@ -27,6 +27,7 @@ jobs:
           python3 tools/cards.py --dist dist --news research-release-source/news/news.json --gc research-release-source/ground-control
           python3 tools/hub_topics.py --dist dist --topics research-release-source/topic-tags.json
           node scripts/site-meta.mjs --site dist --fix
+          python3 handoff/round-2/tools/enrich_build.py dist
       - name: Check
         run: |
           node scripts/test-site-meta.mjs

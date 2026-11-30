@@ -5,27 +5,27 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-21 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Human-in-the-loop is a design pattern, not a defence. Courts, regulators and clients now look for evidence that the human actually checked, and the human factors research shows that instructions alone do not make people check. Design the review gate so that it produces verification evidence as a by-product.
+> Summary: Human-in-the-loop is a design pattern, not a defense. Courts, regulators and clients now look for evidence that the human actually checked, and the human factors research shows that instructions alone do not make people check. Design the review gate so that it produces verification evidence as a by-product.
 
-Human-in-the-loop is a design pattern, not a defence. Courts, regulators and clients now look for evidence that the human actually checked, and a review box on a process diagram is not that evidence. By late July 2026 one tracked database held 1,240 reported US court filings with AI-fabricated content, hundreds of them signed by lawyers. Design the review gate so that proof of verification is a by-product: sources one click away, a log of what the reviewer opened, edit classes, blind second looks and seeded errors.
+Human-in-the-loop is a design pattern, not a defense. Courts, regulators and clients now look for evidence that the human actually checked, and a review box on a process diagram is not that evidence. By late July 2026 one tracked database held 1,240 reported US court filings with AI-fabricated content, hundreds of them signed by lawyers. Design the review gate so that proof of verification is a by-product: sources one click away, a log of what the reviewer opened, edit classes, blind second looks and seeded errors.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## Review happened on paper
 
-US courts are the clearest public record of what nominal review looks like. Damien Charlotin's AI Hallucination Cases database, as summarised by the Maryland State Bar Association in July 2026, counted 11 reported US instances in 2023, 37 in 2024, 524 in 2025 and 668 in 2026 up to 27 July. In 2025, 208 of the 524 involved lawyers rather than self-represented litigants, 97 led to monetary sanctions and 59 to disciplinary referrals. The MSBA describes courts responding with "less patience, fewer warnings" and referrals to disciplinary bodies.
+US courts are the clearest public record of what nominal review looks like. Damien Charlotin's AI Hallucination Cases database, as summarized by the Maryland State Bar Association in July 2026, counted 11 reported US instances in 2023, 37 in 2024, 524 in 2025 and 668 in 2026 up to 27 July. In 2025, 208 of the 524 involved lawyers rather than self-represented litigants, 97 led to monetary sanctions and 59 to disciplinary referrals. The MSBA describes courts responding with "less patience, fewer warnings" and referrals to disciplinary bodies.
 
 In every one of the lawyer cases, a qualified professional signed the filing. A person was in the loop. The loop did not include verification.
 
-The same pattern has reached advisory work. In October 2025 Deloitte agreed to repay the final instalment of an AU$440,000 contract with Australia's Department of Employment and Workplace Relations. A published report had been found to contain phantom footnotes, citations to reports that did not exist and a fabricated quote attributed to a judge. The firm had used a GPT-4o tool licensed by the department. The report passed through delivery review before publication.
+The same pattern has reached advisory work. In October 2025 Deloitte agreed to repay the final installment of an AU$440,000 contract with Australia's Department of Employment and Workplace Relations. A published report had been found to contain phantom footnotes, citations to reports that did not exist and a fabricated quote attributed to a judge. The firm had used a GPT-4o tool licensed by the department. The report passed through delivery review before publication.
 
-Liability follows the organisation, not the tool. In *Moffatt v Air Canada* (2024 BCCRT 149), British Columbia's Civil Resolution Tribunal held the airline liable for negligent misrepresentation by its website chatbot. It rejected the argument that the airline could not be responsible for information given by its agents, including a chatbot. Our explainer on [AI hallucination](https://lowob.com/research/what-is-ai-hallucination/) covers why fluent, wrong output is a structural feature of these systems rather than a passing bug.
+Liability follows the organization, not the tool. In *Moffatt v Air Canada* (2024 BCCRT 149), British Columbia's Civil Resolution Tribunal held the airline liable for negligent misrepresentation by its website chatbot. It rejected the argument that the airline could not be responsible for information given by its agents, including a chatbot. Our explainer on [AI hallucination](https://lowob.com/research/what-is-ai-hallucination/) covers why fluent, wrong output is a structural feature of these systems rather than a passing bug.
 
 The lesson is not that review is useless. It is that a review step on a process diagram is not evidence that review happened.
 
 ## Why people in the loop stop checking
 
-Raja Parasuraman and Dietrich Manzey's 2010 review in *Human Factors* is still the most useful map of the problem. They treat complacency and automation bias as overlapping effects with attention at their centre. Complacency appears under multiple-task load, when manual work competes with automated work for attention, and it persists with practice. Automation bias produces two kinds of error when an aid is imperfect: omissions, where the person misses a problem the aid did not flag, and commissions, where the person follows the aid's wrong advice. The finding that matters most for operators is that automation bias was not prevented by training or instructions.
+Raja Parasuraman and Dietrich Manzey's 2010 review in *Human Factors* is still the most useful map of the problem. They treat complacency and automation bias as overlapping effects with attention at their center. Complacency appears under multiple-task load, when manual work competes with automated work for attention, and it persists with practice. Automation bias produces two kinds of error when an aid is imperfect: omissions, where the person misses a problem the aid did not flag, and commissions, where the person follows the aid's wrong advice. The finding that matters most for operators is that automation bias was not prevented by training or instructions.
 
 That rules out the usual fix. Telling reviewers to be careful does not work reliably. The gate has to be designed so that checking is the path of least resistance and so that not checking is visible.
 
@@ -48,7 +48,7 @@ The EU AI Act puts the same idea into law for high-risk systems. Article 14(4)(b
 
 **Edit classes.** When a reviewer changes something, record what kind of change it was: factual correction, tone, structure or scope. Factual corrections are the signal that the gate is catching real errors. A month with none is either a very good month or a gate that has stopped looking.
 
-**Second looks.** Sample a small share of approved items for blind second review, and seed a few known-flawed items into queues to measure catch rates. This is an established practice in other inspection work. The US Transportation Security Administration projects fictional threat images onto X-ray scans of real bags, and screeners who fall below a target identification rate are sent to remedial training. The GAO's 2016 review also carries a warning: up to 14% of airports reported no such data in one year, and the agency had not analysed results nationally. Seeded tests only work if someone collects and reads the results.
+**Second looks.** Sample a small share of approved items for blind second review, and seed a few known-flawed items into queues to measure catch rates. This is an established practice in other inspection work. The US Transportation Security Administration projects fictional threat images onto X-ray scans of real bags, and screeners who fall below a target identification rate are sent to remedial training. The GAO's 2016 review also carries a warning: up to 14% of airports reported no such data in one year, and the agency had not analyzed results nationally. Seeded tests only work if someone collects and reads the results.
 
 **Queue limits.** Cap the number of items per reviewer per session. Parasuraman and Manzey's finding that complacency rises under competing load is the reason: a reviewer clearing forty items between meetings is the condition the research describes.
 
@@ -70,7 +70,7 @@ None of this needs to slow good reviewers down. Logging what they opened costs t
 
 ## What would prove this wrong
 
-Organisations with nominal review and no verification evidence experiencing no more incidents, sanctions or disputes than those with evidenced review, over a meaningful period. Then the evidence is overhead. The court record so far points the other way, but it records failures, not the firms that avoided them, so it cannot settle the question alone.
+Organizations with nominal review and no verification evidence experiencing no more incidents, sanctions or disputes than those with evidenced review, over a meaningful period. Then the evidence is overhead. The court record so far points the other way, but it records failures, not the firms that avoided them, so it cannot settle the question alone.
 
 ## lowob takeaways
 

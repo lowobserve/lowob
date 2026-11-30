@@ -13,7 +13,7 @@ Fintech cannot buy its way to customers. Trust moves through partners who alread
 
 Ad platforms treat financial products as a category needing review. You submit licensing, business documentation, sometimes the landing pages themselves. Approval can take weeks and can be withdrawn. Certain product types are restricted outright in certain markets.
 
-The rules are specific and they move. Google's financial products and services policy requires verification in some locations, asks for licences and registration numbers, and requires the physical address and fees to be visible on the page. In June 2026 it extended verification to 24 more European markets, with rolling enforcement from 23 July 2026. Meta has required financial ads to US audiences to run in a special ad category since January 2025, with fixed age ranges, no gender targeting and no lookalike audiences.
+The rules are specific and they move. Google's financial products and services policy requires verification in some locations, asks for licenses and registration numbers, and requires the physical address and fees to be visible on the page. In June 2026 it extended verification to 24 more European markets, with rolling enforcement from 23 July 2026. Meta has required financial ads to US audiences to run in a special ad category since January 2025, with fixed age ranges, no gender targeting and no lookalike audiences.
 
 When approved, you enter an auction shared with incumbent banks, large lenders and insurers. The incumbent next to you in the auction already has the trust you are trying to build.
 
@@ -23,7 +23,7 @@ So paid goes last, as in [Part 8](https://lowob.com/research/distribution-when-t
 
 ## Partners who hold the relationship
 
-The customer already trusts someone with their money or their work. Employers run payroll. Accounting and payroll software holds the business's books. Marketplaces hold the seller's payouts. Community organisations hold membership and trust. Each of these can carry you to the customer inside a relationship that already exists.
+The customer already trusts someone with their money or their work. Employers run payroll. Accounting and payroll software holds the business's books. Marketplaces hold the seller's payouts. Community organizations hold membership and trust. Each of these can carry you to the customer inside a relationship that already exists.
 
 This is embedded distribution, and it has a specific shape. It is slow to establish. Expect months of integration work, security review, and legal and compliance review on both sides. The partner's compliance team will read your claims register before their marketing team does.
 
@@ -41,7 +41,7 @@ These people are trusted because they are independent. Pay them as if they will 
 
 Brief them from the claims register. Give them the approved answers on safety, fees, protection and what happens when something goes wrong. Their audience will ask. If the practitioner improvises, the regulator will not blame only the practitioner.
 
-The rules are explicit in the main markets. The UK Financial Conduct Authority's 2024 guidance on social media promotions says influencers who promote a regulated product without approval from an authorised firm may be committing a criminal offence; in 2024 it interviewed 20 finfluencers under caution. The US Federal Trade Commission's 2023 Endorsement Guides set out the potential liability of advertisers as well as endorsers, and require disclosure that is clear and conspicuous. [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers how to register, pay and disclose.
+The rules are explicit in the main markets. The UK Financial Conduct Authority's 2024 guidance on social media promotions says influencers who promote a regulated product without approval from an authorized firm may be committing a criminal offense; in 2024 it interviewed 20 finfluencers under caution. The US Federal Trade Commission's 2023 Endorsement Guides set out the potential liability of advertisers as well as endorsers, and require disclosure that is clear and conspicuous. [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers how to register, pay and disclose.
 
 ## Comparison and affiliate publishers
 

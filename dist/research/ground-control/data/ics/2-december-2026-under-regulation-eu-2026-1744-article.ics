@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2-december-2026-under-regulation-eu-2026-1744-article@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:EU AI Act: new prohibitions and synthetic-content marking apply
+URL:https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article
+DESCRIPTION:Confirm your vendors mark synthetic output and that your own builds do too
+END:VEVENT
+END:VCALENDAR

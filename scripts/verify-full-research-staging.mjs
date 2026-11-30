@@ -28,7 +28,7 @@ const all=extract(hub.slice(a,z));
 const unique=cards=>new Set(cards.map(c=>c.slug));
 const featuredSlugs=unique(featured),allSlugs=unique(all);
 check(featured.length===266&&featuredSlugs.size===266,'Featured should contain 235 new and 31 previously curated articles');
-check(all.length===597&&allSlugs.size===597,'All should contain 597 unique articles');
+check(all.length===601&&allSlugs.size===601,'All should contain 601 unique articles');
 check(all.filter(c=>c.rank>166&&c.rank<=401).length===235,'Expected 235 new article cards');
 check(all.filter(c=>c.rank<=166).length===166,'Expected 166 prior article cards');
 for(const card of featured)check(allSlugs.has(card.slug),'Featured article missing from All: '+card.slug);
@@ -50,4 +50,4 @@ for(const {slug} of all){
 }
 check(existsSync(join(dist,'llms-full.txt')),'Full AI text missing');
 check(existsSync(join(dist,'assets','build-order.css')),'Release CSS missing');
-console.log('PASS: 266 Featured (235 new + 31 curated), 597 unique All, 235 new + 166 existing, FAQ on every release article, indexable pages, canonicals, H1, sitemap, AI text, CSS.');
+console.log('PASS: 266 Featured (235 new + 31 curated), 601 unique All, 235 new + 166 existing, FAQ on every release article, indexable pages, canonicals, H1, sitemap, AI text, CSS.');

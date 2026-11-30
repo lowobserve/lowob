@@ -1,0 +1,74 @@
+cluster,url,role,intent
+Enterprise brain,/research/what-is-an-enterprise-brain/,hub,Definition hub
+Enterprise brain,/research/the-enterprise-brain-is-a-record-not-a-mind/,spoke,"Argument: record, not mind"
+Enterprise brain,/research/enterprise-brain-vs-knowledge-base/,spoke,Comparison
+Enterprise brain,/research/enterprise-brain-rfp-guide/,spoke,Buyer guide: the RFP
+Enterprise brain,/research/the-rfp-nobody-can-answer-yet/,spoke,Analysis of current RFPs
+Enterprise brain,/research/why-the-brain-starts-at-the-commercial-line/,spoke,Where to start
+Decision records,/research/what-is-a-decision-record/,hub,Definition hub
+Decision records,/research/decision-record-template/,spoke,Template
+Decision records,/research/what-is-decision-precedent-in-ai/,spoke,Definition: precedent
+Decision records,/research/the-commercial-decisions-worth-recording/,spoke,Which decisions
+Decision records,/research/top-5-tools-for-a-founders-decision-ledger/,spoke,Tools
+Decision records,/research/built-to-be-kept-without-us/,spoke,Avoiding lock-in
+Decision records,/research/five-invariants-from-two-people-to-ten-thousand/,spoke,Principles
+LLM observability,/research/what-is-llm-observability/,hub,Definition hub
+LLM observability,/research/what-are-traces-and-spans-in-llm-apps/,spoke,Concepts
+LLM observability,/research/llm-observability-vs-apm/,spoke,Comparison with APM
+LLM observability,/research/top-5-llm-observability-and-evaluation-platforms/,spoke,Tools ranked
+LLM observability,/research/llm-observability-pricing-compared/,spoke,Pricing
+LLM observability,/research/langfuse-vs-langsmith/,spoke,Head-to-head
+LLM observability,/research/opentelemetry-genai-semantic-conventions-explained/,spoke,Standard reference
+LLM observability,/research/openai-evals-alternatives/,spoke,Eval alternatives
+QBR,/research/what-is-a-quarterly-business-review/,hub,Definition and agenda hub
+QBR,/research/qbr-template/,spoke,Template
+QBR,/research/the-qbr-that-sells-the-renewal/,spoke,Strategy
+Incrementality,/research/what-is-incrementality-testing/,hub,Definition hub
+Incrementality,/research/attribution-vs-incrementality/,spoke,Comparison
+Incrementality,/research/b2b-incrementality-test-guide/,spoke,How-to on a B2B budget
+Incrementality,/research/what-is-a-geo-lift-test/,spoke,Method: geo-lift
+Model retirement,/research/ai-model-retirement-calendar/,hub,Calendar hub
+Model retirement,/research/what-is-model-deprecation/,spoke,Definition
+Model retirement,/research/model-retirement-playbook/,spoke,Migration playbook
+AI agents,/research/what-is-an-ai-agent/,hub,Definition hub
+AI agents,/research/what-ai-agents-can-do-task-directory/,spoke,Task directory
+AI agents,/research/ai-agent-statistics-2026/,spoke,Statistics
+AI agents,/research/ai-agent-vs-chatbot/,spoke,Comparison
+AI agents,/research/ai-copilot-vs-ai-agent/,spoke,Comparison
+AI agents,/research/agentic-ai-vs-generative-ai/,spoke,Comparison
+AI agents,/research/ai-agent-monitoring-checklist/,spoke,Checklist
+AI agents,/research/ai-agents-in-sales-what-they-can-do-now/,spoke,By function: sales
+AI agents,/research/ai-agents-in-marketing-what-they-can-do-now/,spoke,By function: marketing
+AI agents,/research/ai-agents-in-customer-success-and-account-management/,spoke,By function: customer success
+AI agents,/research/ai-agents-in-partners-and-distribution/,spoke,By function: partners
+AI agents,/research/ai-agents-in-commercial-operations/,spoke,By function: RevOps
+AI governance,/research/what-is-ai-governance/,hub,Definition hub
+AI governance,/research/ai-governance-framework-template/,spoke,Template
+AI governance,/research/what-is-an-ai-audit-trail/,spoke,Definition: audit trail
+AI governance,/research/ai-audit-trail-checklist/,spoke,Checklist
+AI governance,/research/top-5-ai-governance-and-audit-trail-tools/,spoke,Tools
+AI governance,/research/what-is-an-ai-impact-assessment/,spoke,Impact assessment
+AI governance,/research/what-is-the-nist-ai-risk-management-framework/,spoke,NIST AI RMF
+EU AI Act,/research/the-eu-ai-act-for-commercial-teams/,hub,Hub
+EU AI Act,/research/eu-ai-act-after-the-omnibus/,spoke,After the Omnibus
+EU AI Act,/research/eu-ai-act-logging-requirements/,spoke,Logging rules
+EU AI Act,/research/what-is-ai-literacy/,spoke,AI literacy duty
+EU AI Act,/research/ai-regulation-tracker/,spoke,Dates tracker
+Human in the loop,/research/what-is-human-in-the-loop-ai/,hub,Definition hub
+Human in the loop,/research/human-in-the-loop-vs-human-on-the-loop/,spoke,Comparison
+Human in the loop,/research/a-reviewer-who-does-not-verify-is-not-a-control/,spoke,Why review alone fails
+Human in the loop,/research/approval-rate-measures-fatigue-too/,spoke,Measuring reviewers
+Human in the loop,/research/nothing-sends-without-a-person/,spoke,Gateway 1
+AI pricing,/research/seats-usage-or-outcomes/,hub,Choosing a model: hub
+AI pricing,/research/how-to-price-an-ai-product/,spoke,How-to
+AI pricing,/research/what-is-usage-based-pricing-for-ai/,spoke,Usage-based
+AI pricing,/research/what-is-seat-based-pricing-for-ai/,spoke,Seat-based
+AI pricing,/research/what-is-outcome-based-pricing-for-ai/,spoke,Outcome-based
+AI pricing,/research/what-is-hybrid-pricing-for-ai/,spoke,Hybrid
+AI pricing,/research/what-is-a-value-metric/,spoke,Value metric
+AI pricing,/research/per-resolution-vs-per-outcome-pricing/,spoke,Per-resolution vs per-outcome
+AI pricing,/research/ai-credits-explained/,spoke,Credits
+AI pricing,/research/ai-credit-cost-calculator/,spoke,Calculator
+AI pricing,/research/what-are-ai-credit-overages/,spoke,Overages
+AI pricing,/research/ai-pricing-statistics-2026/,spoke,Statistics
+AI pricing,/research/ai-agent-pricing-teardown-2026/,spoke,Teardown of 20 companies

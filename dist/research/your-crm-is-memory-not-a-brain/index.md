@@ -62,11 +62,11 @@ Most firms do not need a migration. They need a time-boxed clean-up with clear r
 4. **Day 4: switch on capture.** Turn on email and calendar sync so meetings and correspondence are recorded without typing. Confirm which mailboxes are excluded.
 5. **Day 5: set the rules.** Make the loss reason required. Agree what counts as an active client and a qualified opportunity (Part 5 covers these definitions). Rerun the four counts.
 
-The before-and-after counts are the first measurable return of the build, and they are worth reporting. Validity's 2025 survey found over half of organisations still rely on manual clean-up efforts; the aim here is one deliberate clean-up followed by rules and capture that keep it clean.
+The before-and-after counts are the first measurable return of the build, and they are worth reporting. Validity's 2025 survey found over half of organizations still rely on manual clean-up efforts; the aim here is one deliberate clean-up followed by rules and capture that keep it clean.
 
 ## Choosing or keeping a CRM
 
-If the firm already has a CRM, the default is to keep it and clean it. Migration is expensive, and the problems above are behavioural rather than technical. If the firm has no CRM, or one nobody opens, choose by how people will use it.
+If the firm already has a CRM, the default is to keep it and clean it. Migration is expensive, and the problems above are behavioral rather than technical. If the firm has no CRM, or one nobody opens, choose by how people will use it.
 
 | Test | What to check | Why it matters for the brain |
 | --- | --- | --- |
@@ -128,7 +128,7 @@ Account, contacts and roles, stage, owner, source, next step and date, value, an
 
 ### Should we migrate CRMs before adding AI?
 
-Usually not. Most CRM problems are behavioural. A one-week clean-up, required loss reasons and automatic email and calendar capture recover most of the value without a migration.
+Usually not. Most CRM problems are behavioral. A one-week clean-up, required loss reasons and automatic email and calendar capture recover most of the value without a migration.
 
 ## Sources and notes
 

@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-26 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: The operative reason for many decisions is political, personal, embarrassing or legally sensitive, so a system that records only the sayable reason produces clean, coherent and quietly false records. Research on organisational silence, psychological safety and premortems explains why, and AI-drafted rationales make it worse. No design fully fixes this, but a completeness flag, scoped visibility, a cynic's question and outcome write-back make it much better.
+> Summary: The operative reason for many decisions is political, personal, embarrassing or legally sensitive, so a system that records only the sayable reason produces clean, coherent and quietly false records. Research on organizational silence, psychological safety and premortems explains why, and AI-drafted rationales make it worse. No design fully fixes this, but a completeness flag, scoped visibility, a cynic's question and outcome write-back make it much better.
 
-The operative reason for many decisions is political, personal, embarrassing or legally sensitive. A system that only records the sayable reason produces clean, coherent and quietly false records, and precedent built on them misleads. Research on organisational silence and psychological safety explains why people withhold, and Gary Klein's premortem shows that changing the frame of a question changes what people will say. No design fully fixes this, but a completeness flag, scoped visibility, a cynic's question and outcome write-back make it much better.
+The operative reason for many decisions is political, personal, embarrassing or legally sensitive. A system that only records the sayable reason produces clean, coherent and quietly false records, and precedent built on them misleads. Research on organizational silence and psychological safety explains why people withhold, and Gary Klein's premortem shows that changing the frame of a question changes what people will say. No design fully fixes this, but a completeness flag, scoped visibility, a cynic's question and outcome write-back make it much better.
 
 Ask anyone who has run decision reviews: the stated reason and the operative reason often differ. The deal was approved partly because the sponsor is leaving and wanted a win. The vendor was chosen because the alternative's team burned someone two years ago. The launch slipped because nobody had the capacity, not because of the market conditions in the memo. None of that gets typed into a shared system.
 
@@ -15,9 +15,9 @@ This matters more for judgment systems than for any other kind of record. A [dec
 
 ## Why the sayable reason wins
 
-Organisational research has described this for a quarter of a century. Elizabeth Morrison and Frances Milliken's 2000 paper in the Academy of Management Review introduced "organisational silence": the collective withholding of concerns, information and opinions, made the default by managerial beliefs and organisational structures. A decision log does not escape those forces. It inherits them, and adds permanence.
+Organizational research has described this for a quarter of a century. Elizabeth Morrison and Frances Milliken's 2000 paper in the Academy of Management Review introduced "organisational silence": the collective withholding of concerns, information and opinions, made the default by managerial beliefs and organizational structures. A decision log does not escape those forces. It inherits them, and adds permanence.
 
-Amy Edmondson's 1999 study of 51 work teams in a manufacturing company defined team psychological safety as "a shared belief held by members of a team that the team is safe for interpersonal risk taking". Teams with more of it showed more learning behaviour: seeking feedback, discussing errors, experimenting. Writing the real reason for a decision into a system colleagues can read is interpersonal risk taking of a very direct kind.
+Amy Edmondson's 1999 study of 51 work teams in a manufacturing company defined team psychological safety as "a shared belief held by members of a team that the team is safe for interpersonal risk taking". Teams with more of it showed more learning behavior: seeking feedback, discussing errors, experimenting. Writing the real reason for a decision into a system colleagues can read is interpersonal risk taking of a very direct kind.
 
 A new problem arrives with AI. Teams increasingly ask a model to draft the rationale from meeting notes or an email thread. The model will produce the reason that reads best from the material it was given, which is the sayable one. Miles Turpin and colleagues showed in 2023 that model explanations can "systematically misrepresent the true reason for a model's prediction", producing plausible justifications that omit what actually drove the answer. A drafted rationale is fluent by construction. Fluency is not evidence that it is the reason.
 
@@ -55,7 +55,7 @@ The last category deserves a direct statement. Some reasons genuinely should not
 
 ## The builders go first
 
-The first test of any judgment system is whether its own builders record their unflattering reasons. If the team running the programme writes only polished rationales, everyone else will too. Model the behaviour publicly, in your own records, before asking it of anyone else. Edmondson's finding cuts both ways: psychological safety is a property of the team, and the team learns what is safe from what its leaders do. Our piece [Dissent is the data you are throwing away](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) covers the related problem of recording the views that lost.
+The first test of any judgment system is whether its own builders record their unflattering reasons. If the team running the program writes only polished rationales, everyone else will too. Model the behavior publicly, in your own records, before asking it of anyone else. Edmondson's finding cuts both ways: psychological safety is a property of the team, and the team learns what is safe from what its leaders do. Our piece [Dissent is the data you are throwing away](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) covers the related problem of recording the views that lost.
 
 ## In practice
 

@@ -20,16 +20,16 @@ The industry has moved, but less for media than for anything else. The ANA's 18t
 | Model | How the partner earns more | What it rewards | Who holds the risk |
 | --- | --- | --- | --- |
 | Percentage of spend | The client spends more | Volume | The client |
-| Hourly or labour-based fee | More hours are billed | Time | The client |
+| Hourly or labor-based fee | More hours are billed | Time | The client |
 | Fronted spend with a margin | More media passes through the partner | Credit and control | Split, with the partner controlling the account |
 | Principal-based (resold) media | The markup on inventory | Inventory the partner owns | The client, often without seeing the markup |
 | Flat fee per account against written scope | The client hires them for the next account | Finishing the defined work | Shared, and visible |
 
 ## What the incentive produces
 
-Percentage fees shape behaviour in ways that are easy to see once named.
+Percentage fees shape behavior in ways that are easy to see once named.
 
-Budgets rarely come down. When a channel is underperforming, the recommendation is to test more creative, not to pause. Cheap inventory is attractive because it inflates volume at the same fee rate. "Always-on" spending is defended on principle. Reports emphasise scale over outcomes. And the agency has little reason to tell a client that a channel is closed to their category, because a closed channel is budget that cannot be placed.
+Budgets rarely come down. When a channel is underperforming, the recommendation is to test more creative, not to pause. Cheap inventory is attractive because it inflates volume at the same fee rate. "Always-on" spending is defended on principle. Reports emphasize scale over outcomes. And the agency has little reason to tell a client that a channel is closed to their category, because a closed channel is budget that cannot be placed.
 
 The evidence shows the incentive extends beyond the headline fee. In 2016 the ANA commissioned K2 Intelligence to investigate media buying in the US. From 150 sources, the report found cash rebates paid to agencies by media sellers based on spend, often without the advertiser knowing; rebates disguised as research or consulting fees; and principal-based buying, where the agency buys inventory for itself and resells it to the client, at markups ranging from about 30% to 90%. Some media buyers reported pressure to steer client spend toward that inventory. The study was not an audit, named no companies, and five of six major holding companies declined to make executives available. It is still the most detailed public account of how volume incentives travel through the system.
 
@@ -45,7 +45,7 @@ None of that requires anyone to be dishonest. It only requires people to respond
 
 We run media on three rules, and we publish them because they are the answer to the question every media buyer should be asking.
 
-**A flat fee per account, never a percentage of spend.** The fee is for the work of running the account: setup, inventory standards, verification, optimisation, reporting. It is the same whether the client spends thirty thousand or three hundred thousand. The only way to earn more is to earn the next account, which happens when this one works.
+**A flat fee per account, never a percentage of spend.** The fee is for the work of running the account: setup, inventory standards, verification, optimization, reporting. It is the same whether the client spends thirty thousand or three hundred thousand. The only way to earn more is to earn the next account, which happens when this one works.
 
 **We never front media spend.** The client pays the platforms and partners directly, or funds a media account in their own name. The moment an agency lends money to buy media, it becomes a creditor with an interest in volume, and it gains control of the account history, pixel data and platform relationships that should belong to the client. On Google Ads, for example, if a manager account holds ownership of a client's account, its admins can change who has access to it.
 
@@ -80,7 +80,7 @@ Flat fees also move a risk to the client: a partner paid the same regardless of 
 
 ### How are media agencies paid?
 
-By a percentage of media spend, labour-based or fixed fees, performance incentives, or a mix. ANA data from 2022 shows fees dominate overall, but media is the service where commissions persist most, at 19% of marketers.
+By a percentage of media spend, labor-based or fixed fees, performance incentives, or a mix. ANA data from 2022 shows fees dominate overall, but media is the service where commissions persist most, at 19% of marketers.
 
 ### What is wrong with paying an agency a percentage of ad spend?
 

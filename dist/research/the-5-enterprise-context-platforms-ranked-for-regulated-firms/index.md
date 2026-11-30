@@ -30,7 +30,7 @@ The permissions criterion carries the most weight because of how these products 
 
 **Best for:** firms running more than one productivity suite, or that want a context layer independent of their suite vendor.
 
-**Why it ranks first:** the strongest evidence of real use among independents. Glean announced $300 million in annual recurring revenue on 28 May 2026, 15 months after reaching $100 million. It says more than 85% of customers use it across five or more departments and that it holds a 45% ratio of weekly daily active to weekly monthly active users. Its site lists more than 275 connectors, and its platform now centres on a model hub and an MCP gateway, so it sits across vendors rather than inside one. Its developer documentation is specific on permissions: a document "is only returned to a user who is allowed to see it", checked at query time against allowed users and groups that should mirror the source system.
+**Why it ranks first:** the strongest evidence of real use among independents. Glean announced $300 million in annual recurring revenue on 28 May 2026, 15 months after reaching $100 million. It says more than 85% of customers use it across five or more departments and that it holds a 45% ratio of weekly daily active to weekly monthly active users. Its site lists more than 275 connectors, and its platform now centers on a model hub and an MCP gateway, so it sits across vendors rather than inside one. Its developer documentation is specific on permissions: a document "is only returned to a user who is allowed to see it", checked at query time against allowed users and groups that should mirror the source system.
 
 **Watch out for:** its claim that its context beats raw MCP tool access comes from its own benchmark, in which Glean says it was preferred about 2.5 times as often as off-the-shelf MCP tools, which used about 30% more tokens. A reported $7.2 billion valuation was not confirmed from a primary source.
 
@@ -40,9 +40,9 @@ The permissions criterion carries the most weight because of how these products 
 
 **2. Microsoft Work IQ (with Agent 365)**
 
-**Best for:** firms standardised on Microsoft 365.
+**Best for:** firms standardized on Microsoft 365.
 
-**Why it ranks here:** Microsoft announced the Work IQ API on 2 June 2026 with general availability on 16 June. It ships a REST API, A2A for agent-to-agent work and a redesigned remote MCP server that consolidates hundreds of operations into ten generic tools. Microsoft says "every request runs in the context of a specific user", with a policy engine enforcing finer rules on each request. API access does not require a Copilot licence; custom and third-party agents are billed on consumption. Agent 365 is the most developed agent registry on the market.
+**Why it ranks here:** Microsoft announced the Work IQ API on 2 June 2026 with general availability on 16 June. It ships a REST API, A2A for agent-to-agent work and a redesigned remote MCP server that consolidates hundreds of operations into ten generic tools. Microsoft says "every request runs in the context of a specific user", with a policy engine enforcing finer rules on each request. API access does not require a Copilot license; custom and third-party agents are billed on consumption. Agent 365 is the most developed agent registry on the market.
 
 **Watch out for:** usage depth and inherited permissions. Microsoft has said there are 40 million agents deployed in its ecosystem, against about 30 million Copilot seats sold, according to an August 2026 report; neither figure measures weekly use, and the agent count was not defined. Because Work IQ runs as the user, it inherits every over-shared SharePoint permission that user holds. Audit the permissions before you connect agents, not after.
 
@@ -58,7 +58,7 @@ The permissions criterion carries the most weight because of how these products 
 
 **Watch out for:** it is weeks old. Futurum's analyst noted that "Google gave few general availability dates", and no independent production evaluation exists yet. The Fortune 100 figure is Google's own.
 
-**Pricing:** not disclosed for most announcements. Google said it does not plan a per-seat licence for coworker agents in Workspace.
+**Pricing:** not disclosed for most announcements. Google said it does not plan a per-seat license for coworker agents in Workspace.
 
 **What would change its rank:** published pricing and the first independent production reviews.
 
@@ -78,7 +78,7 @@ The permissions criterion carries the most weight because of how these products 
 
 **Best for:** mid-sized firms wanting shared, multiplayer agents quickly.
 
-**Why it ranks here:** Dust has built its position on shared agents that teams create and use together, and reports high engagement among mid-sized customers. It suits firms that want agents in use within weeks rather than a platform programme.
+**Why it ranks here:** Dust has built its position on shared agents that teams create and use together, and reports high engagement among mid-sized customers. It suits firms that want agents in use within weeks rather than a platform program.
 
 **Watch out for:** fewer of the governance and audit features a large regulated firm will need. Dust's usage and funding figures are self-reported, and we could not re-verify them this month, so treat this placement as provisional.
 
@@ -93,7 +93,7 @@ The permissions criterion carries the most weight because of how these products 
 | Position | Independent, cross-suite | Inside Microsoft 365 | Inside Google Workspace and Cloud | Single-vendor governed AI | Mid-market shared agents |
 | Permissions | Checked at query time against source ACLs | Every request runs as a named user | Agent Gateway; coworker agents with own identity | Governed layer, details not public | Not verified this month |
 | Agent protocols | MCP gateway | MCP and A2A | Gateway for agents | Not verified | Not verified |
-| Evidence of use | $300m ARR; 45% weekly active ratio | 40m agents deployed, undefined | "Nearly 90%" of Fortune 100, Google's figure | Early access | Self-reported |
+| Evidence of use | $300m ARR; 45% weekly active ratio | 40m agents claimed; "agent" not defined | "Nearly 90%" of Fortune 100, Google's figure | Early access | Self-reported |
 | Availability | Generally available | Generally available since 16 June 2026 | Few dates given | Early access; Agent Memory GA | Generally available |
 | Public pricing, November 2026 | No | Consumption, variable | Not disclosed | No | Not verified |
 
@@ -129,13 +129,13 @@ Gateway card
 - One agent task can be traced end to end: retrieval, permissions, human edits
 - Definitions, decisions and history export in a documented format and read back elsewhere
 - The vendor states last week's active-user share, not seats sold
-- Pricing is modelled at ten times today's agent volume
+- Pricing is modeled at ten times today's agent volume
 
 ## Common questions
 
 ### What is the best enterprise context platform for a regulated firm?
 
-This list ranks Glean first for evidence of real use across vendors, followed by Microsoft Work IQ with Agent 365, Google Gemini Enterprise, Writer's Enterprise Brain and Dust. Firms standardised on one suite should test that suite's native layer first.
+This list ranks Glean first for evidence of real use across vendors, followed by Microsoft Work IQ with Agent 365, Google Gemini Enterprise, Writer's Enterprise Brain and Dust. Firms standardized on one suite should test that suite's native layer first.
 
 ### What should regulated firms look for in an enterprise AI context layer?
 
@@ -159,9 +159,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

@@ -7,11 +7,11 @@ Function: Growth
 
 > Summary: AI tools in marketing have settled into research, drafting, extraction, analysis and quality control, ideally working from shared context and named workflows with a human review rule. Surveys show near-universal use but gains mostly in speed, not quality, and few teams with rules on when not to use AI. The tools do not supply judgment, verified claims or contact with the market.
 
-AI works best in marketing when it helps people read, organise, draft and check real work. The problem starts when teams mistake more output for more customer understanding. Surveys now show near-universal use: 88% of B2B marketers in the 2026 CMI and MarketingProfs survey said their organisation uses AI content tools. But 78% credited AI with speed and only 17% with quality, and 37% had no guidelines on when AI should not be used. The jobs that work are specific, repeatable and reviewed.
+AI works best in marketing when it helps people read, organize, draft and check real work. The problem starts when teams mistake more output for more customer understanding. Surveys now show near-universal use: 88% of B2B marketers in the 2026 CMI and MarketingProfs survey said their organization uses AI content tools. But 78% credited AI with speed and only 17% with quality, and 37% had no guidelines on when AI should not be used. The jobs that work are specific, repeatable and reviewed.
 
 A few years into widespread use, AI tools in marketing teams have stopped being a novelty and become a set of habits. The habits are more specific and less dramatic than the early demonstrations suggested.
 
-The surveys agree on breadth. McKinsey's State of AI survey of 1,993 respondents, fielded in mid-2025, found 88% of organisations using AI in at least one function, with marketing and sales consistently among the most common. The Content Marketing Institute and MarketingProfs' survey of 861 B2B marketers, fielded June to August 2026, found 88% of organisations using AI content tools and AI agent use up to 59% from 28% a year earlier. Breadth is not depth. Only 39% of McKinsey's respondents attributed any EBIT impact to AI, and most of those said less than 5%.
+The surveys agree on breadth. McKinsey's State of AI survey of 1,993 respondents, fielded in mid-2025, found 88% of organizations using AI in at least one function, with marketing and sales consistently among the most common. The Content Marketing Institute and MarketingProfs' survey of 861 B2B marketers, fielded June to August 2026, found 88% of organizations using AI content tools and AI agent use up to 59% from 28% a year earlier. Breadth is not depth. Only 39% of McKinsey's respondents attributed any EBIT impact to AI, and most of those said less than 5%.
 
 ## The jobs AI does well
 
@@ -37,17 +37,17 @@ The research row deserves a caution from the evidence. Elisabeth Kirsten and col
 
 ## What this looks like in practice
 
-The deployments that report clear gains are narrow. DEPT, an agency, described AI quality-control agents in April 2025 that check brand assets for logos, colours, fonts, image relevance and template alignment. It reported that for a global online marketplace, content approval times fell by 75%, and that for a retail media platform running over 100 campaigns a month, assets were reviewed in about 20 seconds with roughly 91% accuracy. These are the agency's own figures, not an independent audit.
+The deployments that report clear gains are narrow. DEPT, an agency, described AI quality-control agents in April 2025 that check brand assets for logos, colors, fonts, image relevance and template alignment. It reported that for a global online marketplace, content approval times fell by 75%, and that for a retail media platform running over 100 campaigns a month, assets were reviewed in about 20 seconds with roughly 91% accuracy. These are the agency's own figures, not an independent audit.
 
 The useful lesson is in the accuracy figure. At 91%, roughly nine assets in every hundred are judged wrongly. That is a good first pass and a poor final word. The agent removes the routine checking so a person can look at the exceptions; it does not remove the person. This is the pattern our piece [The first AI agent should be boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) argues for: a repetitive task with clear rules, measured outputs and a human at the end.
 
-McKinsey's data points the same way. Organisations it classed as AI high performers, about 6% of respondents, were nearly three times as likely as others to have fundamentally redesigned individual workflows. They were also more likely to have defined when model outputs need human validation. Our task-by-task guide to [AI agents in marketing](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/) maps which jobs are ready.
+McKinsey's data points the same way. Organizations it classed as AI high performers, about 6% of respondents, were nearly three times as likely as others to have fundamentally redesigned individual workflows. They were also more likely to have defined when model outputs need human validation. Our task-by-task guide to [AI agents in marketing](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/) maps which jobs are ready.
 
 ## Where AI needs human judgment
 
 AI can produce a polished argument without knowing which position a company should actually take. Original points of view still require people who understand the market, can weigh evidence and are prepared to be accountable for their conclusions. The same goes for facts and public claims: every important number, product capability and regulatory statement needs verification before it is published.
 
-The surveys suggest many teams have not drawn these lines. In the CMI survey, 54% cited ensuring accuracy as a challenge, 54% maintaining quality control and 52% maintaining brand voice. 37% said their organisation had no guidelines for when AI should not be used, and 52% had no policy on disclosing AI use. Of the contributions marketers credited to AI, speed led at 78%; quality came last at 17%.
+The surveys suggest many teams have not drawn these lines. In the CMI survey, 54% cited ensuring accuracy as a challenge, 54% maintaining quality control and 52% maintaining brand voice. 37% said their organization had no guidelines for when AI should not be used, and 52% had no policy on disclosing AI use. Of the contributions marketers credited to AI, speed led at 78%; quality came last at 17%.
 
 Automated outreach and public replies create a different risk. A plausible but incorrect message can reach a customer or regulator before anyone notices. And a team that replaces real customer conversations with AI summaries may lose the direct observations that make its strategy useful. The best role for AI is to prepare and test material, not replace the decisions or relationships behind it. Our piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the approval rule.
 
@@ -57,7 +57,7 @@ Automated outreach and public replies create a different risk. A plausible but i
 
 Start with a shared, maintained source of truth: the company's products, approved claims, customer language, competitors and editorial standards. Then choose a few recurring tasks with clear inputs and outputs, such as turning customer calls into CRM notes or reviewing copy against an approved claims library.
 
-Package each task so it runs the same way every time. Anthropic's Skills feature is one example of the format: it describes skills as "folders of instructions, scripts, and resources that Claude loads dynamically", and on Team and Enterprise plans an organisation owner can provision them for every member. Other tools have equivalents. The tool matters less than writing the procedure down once.
+Package each task so it runs the same way every time. Anthropic's Skills feature is one example of the format: it describes skills as "folders of instructions, scripts, and resources that Claude loads dynamically", and on Team and Enterprise plans an organization owner can provision them for every member. Other tools have equivalents. The tool matters less than writing the procedure down once.
 
 Set a review rule before automating publication. Routine formatting might need a light check, while public claims or sensitive material may require an owner or legal reviewer. Store approved outputs so each new task builds on what the team already learned. Our piece on [building a repeatable GTM workflow in Claude](https://lowob.com/research/claude-gtm-operating-system/) gives a weekly version.
 
@@ -76,13 +76,13 @@ The potential gains are meaningful: a small team can prepare research, drafts an
 
 ### How are marketing teams using AI in 2026?
 
-Mainly for research and synthesis, first drafts and variants, structured extraction from notes, analysis assistance and quality control. In the 2026 CMI survey, 88% of B2B marketers said their organisation uses AI content tools.
+Mainly for research and synthesis, first drafts and variants, structured extraction from notes, analysis assistance and quality control. In the 2026 CMI survey, 88% of B2B marketers said their organization uses AI content tools.
 
 ### What are the biggest risks of AI in marketing?
 
 Inaccurate claims, loss of quality control and brand voice, and automated messages reaching customers unchecked. Accuracy and quality control were each cited by 54% of marketers as their top AI content problems.
 
-### Can AI analyse customer interviews accurately?
+### Can AI analyze customer interviews accurately?
 
 For explicit, descriptive themes, often yes. A 2024 study found GPT-4 matched human coders on descriptive codes but fell well short on interpretive ones, so every theme should carry quoted evidence a person can check.
 

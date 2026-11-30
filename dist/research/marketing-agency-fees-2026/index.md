@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-agency-fees-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
@@ -141,7 +142,7 @@ Every figure on this page, one row each. Dates are the publication or update dat
 | Marketers using commissions for media | 19 | % of marketers | Dec 2022 | [MediaPost on ANA](https://www.mediapost.com/publications/article/380651/ana-finds-commissions-persist-more-for-media-than.html) |
 | Marketers using fee-based compensation | 82 | % of marketers | Dec 13, 2022 | [ANA](https://ana.net/content/show/id/76981) |
 | Global brands on fixed fee or output model | 33 (from 20) | % of brands | Oct 1, 2026 | [VideoWeek on WFA](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/) |
-| Global brands on labour-based model | 19 | % of brands | Oct 1, 2026 | [VideoWeek on WFA](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/) |
+| Global brands on labor-based model | 19 | % of brands | Oct 1, 2026 | [VideoWeek on WFA](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/) |
 | Marketers ranking outcome-based fees in top 3 | 66 | % of marketers | Jan 2026 survey | [Google and BCG](https://www.bcg.com/assets/2026/the-new-era-of-marketing-partnerships.pdf) |
 | Agency fees, share of marketing budgets | 24.5 now, 15 by 2030 (forecast) | % of budget | Nov 16, 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-predicts-that-by-2030-agency-fees-will-represent-15-percent-of-marketing-budgets-down-from-24-point-5-percent-at-the-start-of-the-decade) |
 | Marketers using principal media | 58 (from 47) | % of marketers | Mar 19, 2026 | [ANA](https://www.ana.net/content/show/id/pr-2026-03-principalmedia) |

@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/marlowe-inference-workload-economics/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-23
 Function: Revenue
 Research checked: 2026-11-29

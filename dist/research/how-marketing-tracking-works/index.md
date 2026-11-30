@@ -5,15 +5,15 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-04-03 · Updated: 2026-11-17
 Function: Distribution
 
-> Summary: Pixels see less every year and platforms fill the gaps with modelled estimates. Safari blocks third-party cookies by default, Apple requires permission to track across apps, and Chrome kept third-party cookies but behind user choice. First-party data, server-side tracking, tagged links and consent are the measurement layer that survives, and the company should own it, not whoever runs its media.
+> Summary: Pixels see less every year and platforms fill the gaps with modeled estimates. Safari blocks third-party cookies by default, Apple requires permission to track across apps, and Chrome kept third-party cookies but behind user choice. First-party data, server-side tracking, tagged links and consent are the measurement layer that survives, and the company should own it, not whoever runs its media.
 
-Every marketing number depends on tracking: connecting a person who saw or clicked something with a person who later did something. Pixels see less every year, because Safari blocks third-party cookies by default, Apple requires permission before apps track users, and consent rules cover much of the rest. Platforms fill the gaps with modelled estimates. First-party data, server-side tracking, tagged links and consent are the measurement layer that survives, and the company should own it, not whoever runs its media.
+Every marketing number depends on tracking: connecting a person who saw or clicked something with a person who later did something. Pixels see less every year, because Safari blocks third-party cookies by default, Apple requires permission before apps track users, and consent rules cover much of the rest. Platforms fill the gaps with modeled estimates. First-party data, server-side tracking, tagged links and consent are the measurement layer that survives, and the company should own it, not whoever runs its media.
 
 The mechanics of tracking have changed a great deal in six years, and the changes explain why numbers that used to agree no longer do. A finance lead looking at three platform dashboards that each claim the same customers is not looking at an error. They are looking at how the system was built.
 
 ## The old model: pixels and third-party cookies
 
-A pixel is a small piece of code on a website that reports back to a platform when a page loads or an event happens. Each ad platform issues its own. The pixel sets or reads a cookie, a small file in the visitor's browser that lets the platform recognise the same browser later.
+A pixel is a small piece of code on a website that reports back to a platform when a page loads or an event happens. Each ad platform issues its own. The pixel sets or reads a cookie, a small file in the visitor's browser that lets the platform recognize the same browser later.
 
 For a decade this worked well enough. A person clicked an ad, the platform's cookie followed them to the purchase, and the platform reported a conversion. Every platform did this independently, which is why the sum of all platforms' reported conversions has always exceeded the number of actual customers. A buyer who saw a social ad, clicked a search ad and opened an affiliate email can be claimed three times.
 
@@ -25,14 +25,14 @@ Four changes, in roughly this order.
 | --- | --- | --- | --- |
 | Safari full third-party cookie blocking | March 2020 (iOS 13.4, macOS 10.15.4) | Blocked cross-site cookies by default | Cross-site pixels lost Safari users |
 | Apple App Tracking Transparency | iOS 14.5 and later | Apps need permission to track or read the advertising identifier | Declined users show an identifier of all zeros |
-| Consent regimes and consent mode | Ongoing; EU, UK, several US states | Consent needed for non-essential tracking | Unconsented conversions are modelled, not measured |
+| Consent regimes and consent mode | Ongoing; EU, UK, several US states | Consent needed for non-essential tracking | Unconsented conversions are modeled, not measured |
 | Chrome keeps third-party cookies | April 2025 decision; October 2025 Sandbox retirement | Users keep a choice; most Sandbox ad APIs retired | No industry replacement; fragmentation persists |
 
 Apple's developer guidance is explicit. Tracking means linking data from your app with data from other companies' apps, websites or offline properties for advertising or measurement. Without permission, "the device's advertising identifier value will be all zeros", and developers may not use a hashed email or phone number to track a user who declined.
 
 Chrome went the other way. Google spent years planning to phase out third-party cookies, then announced in 2025 that Chrome would keep its current approach, which leaves the choice with users. In October 2025 its Privacy Sandbox lead announced the retirement of most of the replacement advertising technologies, including the Attribution Reporting API, Topics and Protected Audience, citing low adoption. CHIPS, FedCM and Private State Tokens remain.
 
-The result is not a cookieless world. It is a fragmented one. Pixels see a shrinking and uneven fraction of what happens, and platforms fill the gaps with modelled estimates. Google's guide to conversion modelling describes estimating conversions for users who decline consent, and says the modelling recovers, on average, more than half of the click-to-conversion journeys that would otherwise be lost. Reported conversions became partly measured and partly inferred, and the inference is done by the party being measured.
+The result is not a cookieless world. It is a fragmented one. Pixels see a shrinking and uneven fraction of what happens, and platforms fill the gaps with modeled estimates. Google's guide to conversion modeling describes estimating conversions for users who decline consent, and says the modeling recovers, on average, more than half of the click-to-conversion journeys that would otherwise be lost. Reported conversions became partly measured and partly inferred, and the inference is done by the party being measured.
 
 ## First-party data
 
@@ -52,9 +52,9 @@ Server-side tracking is more work to set up and requires care about consent and 
 
 ## Tagged links, codes and consent
 
-The oldest tools still work. Parameters appended to URLs identify the source, medium and campaign of a visit in the company's own analytics. Unique codes and landing pages per partner or creator attribute outcomes without any cookie at all. For affiliate, creator and clipping programmes, these are the primary tracking method, and they should be in the company's analytics, not only in the partner's.
+The oldest tools still work. Parameters appended to URLs identify the source, medium and campaign of a visit in the company's own analytics. Unique codes and landing pages per partner or creator attribute outcomes without any cookie at all. For affiliate, creator and clipping programs, these are the primary tracking method, and they should be in the company's analytics, not only in the partner's.
 
-Consent is not a formality. In most jurisdictions where a company sells, some form of it is required before tracking beyond what is strictly necessary. A consent management platform, a clear policy and tracking that respects the visitor's choice are the minimum. Google's conversion modelling, for example, requires consent mode or the IAB Transparency and Consent Framework to be implemented correctly. Numbers gathered without consent are a liability, not an asset.
+Consent is not a formality. In most jurisdictions where a company sells, some form of it is required before tracking beyond what is strictly necessary. A consent management platform, a clear policy and tracking that respects the visitor's choice are the minimum. Google's conversion modeling, for example, requires consent mode or the IAB Transparency and Consent Framework to be implemented correctly. Numbers gathered without consent are a liability, not an asset.
 
 Where individual tracking fails entirely, aggregate methods take over. A [marketing mix model](https://lowob.com/research/what-is-marketing-mix-modeling/) works from weekly spend and outcomes, and a geographic holdout needs no cookie at all.
 
@@ -74,7 +74,7 @@ A media partner can and should run the accounts on the company's behalf. The mea
 
 ## lowob takeaways
 
-- **Platform totals always exceed customers.** Each platform counts independently, and modelled conversions now fill the gaps.
+- **Platform totals always exceed customers.** Each platform counts independently, and modeled conversions now fill the gaps.
 - **Cookies were not abolished; they fragmented.** Safari blocks them, Apple gates app tracking, Chrome leaves the choice to users.
 - **Server-side tracking needs deduplication.** Same event ID from browser and server, or the numbers double.
 - **Own the measurement layer.** Analytics, tag manager, server-side setup, consent platform, first-party data and the tracking plan.
@@ -83,7 +83,7 @@ A media partner can and should run the accounts on the company's behalf. The mea
 
 ### Why don't my ad platform conversion numbers match my actual sales?
 
-Each platform counts conversions independently and credits itself, and as browser tracking degrades, platforms fill gaps with modelled estimates. Reported conversions are partly measured and partly inferred by the party being measured.
+Each platform counts conversions independently and credits itself, and as browser tracking degrades, platforms fill gaps with modeled estimates. Reported conversions are partly measured and partly inferred by the party being measured.
 
 ### Is Google still getting rid of third-party cookies?
 

@@ -36,7 +36,7 @@ Timing is a second gap. AWS notes that pull-based syncs leave permissions out of
 
 ## Why it matters for a commercial team
 
-Commercial content is exposed in a particular way. Rate cards, discount reasons and client renewal threads are created quickly, in shared folders, by people optimising for speed. Each is mild alone and sensitive in combination.
+Commercial content is exposed in a particular way. Rate cards, discount reasons and client renewal threads are created quickly, in shared folders, by people optimizing for speed. Each is mild alone and sensitive in combination.
 
 There is also a gap that user permissions cannot close. A senior seller may legitimately open files for two competing clients. An agent drafting for one of them should still not retrieve the other's terms. Permission-aware retrieval answers "may this person see this?" It does not answer "should this task use this?" For agents, scope retrieval to the account in hand as well as to the user. OWASP's guidance on cross-context leaks in shared stores points the same way.
 
@@ -65,7 +65,7 @@ That results are filtered so each user only receives content they already have p
 
 ### Can Microsoft Copilot see files I don't have access to?
 
-Microsoft states Copilot only surfaces organisational data the user has at least view permission for. The risk is files you have access to but were never meant to see, because of broad sharing.
+Microsoft states Copilot only surfaces organizational data the user has at least view permission for. The risk is files you have access to but were never meant to see, because of broad sharing.
 
 ### How do you test permission-aware retrieval?
 

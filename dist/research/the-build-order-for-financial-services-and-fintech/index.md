@@ -17,11 +17,11 @@ The bend is narrow. The commercial line still comes first, the wiring is still r
 
 ## Where the commercial line sits
 
-Fintech and financial services firms grow through a small set of repeated commercial decisions. Which partner or referral channel to prioritise. Which pricing exception to approve for a merchant, borrower or institutional client. Which campaign to run, and to whom. Which accounts to expand or let lapse. Each is frequent and similar enough to learn from, and each has an owner who must defend it, often to a compliance function as well as a budget holder.
+Fintech and financial services firms grow through a small set of repeated commercial decisions. Which partner or referral channel to prioritize. Which pricing exception to approve for a merchant, borrower or institutional client. Which campaign to run, and to whom. Which accounts to expand or let lapse. Each is frequent and similar enough to learn from, and each has an owner who must defend it, often to a compliance function as well as a budget holder.
 
 | Lens | What it looks like in financial services and fintech |
 | --- | --- |
-| Commercial line | Partner and referral prioritisation, pricing exceptions, campaigns, account expansion |
+| Commercial line | Partner and referral prioritization, pricing exceptions, campaigns, account expansion |
 | Store | CRM, partner portal, pricing approvals, marketing automation |
 | Outcome lag | Months: a loan funds, an account is funded, a merchant processes volume |
 | Who defends the decision | Commercial head, finance, compliance, and in the end the supervisor |
@@ -35,9 +35,9 @@ The difference from other sectors is not the shape of the decisions. It is that 
 
 The supervisory picture changed during 2026, and several older references in vendor material are now out of date.
 
-**FINRA.** The 2026 Annual Regulatory Oversight Report, published in December 2025, has a standalone generative AI section that covers AI agents for the first time. It defines agents as "systems or programs that are capable of autonomously performing and completing tasks on behalf of a user". The risks it names include agents acting without human validation and approval, acting beyond the user's actual or intended authority, and multi-step reasoning that makes outcomes hard to trace. Among the considerations it lists: where to have human-in-the-loop oversight, how to track agent actions and decisions, and guardrails on agent behaviour. Its monitoring guidance points to storing prompt and output logs and tracking which model version was used and when. It notes that generative AI can implicate rules on supervision, communications, recordkeeping and fair dealing.
+**FINRA.** The 2026 Annual Regulatory Oversight Report, published in December 2025, has a standalone generative AI section that covers AI agents for the first time. It defines agents as "systems or programs that are capable of autonomously performing and completing tasks on behalf of a user". The risks it names include agents acting without human validation and approval, acting beyond the user's actual or intended authority, and multi-step reasoning that makes outcomes hard to trace. Among the considerations it lists: where to have human-in-the-loop oversight, how to track agent actions and decisions, and guardrails on agent behavior. Its monitoring guidance points to storing prompt and output logs and tracking which model version was used and when. It notes that generative AI can implicate rules on supervision, communications, recordkeeping and fair dealing.
 
-**US banking agencies.** On 17 April 2026 the OCC, Federal Reserve and FDIC jointly issued revised model risk management guidance (SR 26-2 at the Fed), rescinding SR 11-7, OCC Bulletin 2011-12 and the FDIC's 2017 adoption of them. The new guidance is shorter and principles-based, narrows the definition of a model, and is described as most relevant to organisations with more than $30bn in assets. A footnote excludes generative and agentic AI from its scope and directs banks to their broader risk management and governance practices instead. The agencies said they plan a request for information on AI use.
+**US banking agencies.** On 17 April 2026 the OCC, Federal Reserve and FDIC jointly issued revised model risk management guidance (SR 26-2 at the Fed), rescinding SR 11-7, OCC Bulletin 2011-12 and the FDIC's 2017 adoption of them. The new guidance is shorter and principles-based, narrows the definition of a model, and is described as most relevant to organizations with more than $30bn in assets. A footnote excludes generative and agentic AI from its scope and directs banks to their broader risk management and governance practices instead. The agencies said they plan a request for information on AI use.
 
 That exclusion matters more than it first appears. There is no longer a model risk framework that a bank can point to for an assistant or an agent. The bank's own governance record has to carry the weight.
 

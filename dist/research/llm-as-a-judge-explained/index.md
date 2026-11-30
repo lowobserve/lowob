@@ -33,8 +33,8 @@ Four are well documented: position, length, self-preference and leniency. Each h
 
 | Bias | What happens | Evidence | Mitigation |
 | --- | --- | --- | --- |
-| Position | The judge favours the answer shown first, or second | Wang et al., May 2023: order changes let Vicuna-13B beat ChatGPT on 66 of 80 queries | Run both orders and combine the results |
-| Verbosity | The judge favours longer answers | Zheng et al., 2023; OpenAI's guide, read November 2026 | Control for length; prefer pass or fail criteria |
+| Position | The judge favors the answer shown first, or second | Wang et al., May 2023: order changes let Vicuna-13B beat ChatGPT on 66 of 80 queries | Run both orders and combine the results |
+| Verbosity | The judge favors longer answers | Zheng et al., 2023; OpenAI's guide, read November 2026 | Control for length; prefer pass or fail criteria |
 | Self-preference | The judge scores its own model's outputs higher | Panickssery et al., April 2024 | Use a judge from a different model family |
 | Leniency and prompt sensitivity | Scores lean generous and shift with prompt complexity and length | Thakur et al., June 2024 | Fix the rubric, add worked examples, recheck after any prompt edit |
 
@@ -88,7 +88,7 @@ In a 2023 study by Zheng and colleagues, GPT-4 as a judge agreed with human pref
 
 ### What are the biases of LLM judges?
 
-Documented biases include position bias, favouring an answer because of where it appears; verbosity bias, favouring longer answers; self-preference, rating the judge's own model's outputs higher; and leniency. Mitigations include swapping answer order, pass or fail rubrics, a judge from a different model family and regular human sampling.
+Documented biases include position bias, favoring an answer because of where it appears; verbosity bias, favoring longer answers; self-preference, rating the judge's own model's outputs higher; and leniency. Mitigations include swapping answer order, pass or fail rubrics, a judge from a different model family and regular human sampling.
 
 ### How do you validate an LLM judge?
 
@@ -96,7 +96,7 @@ Label a set of real outputs by hand, run the judge on the same set and measure a
 
 ### Should an LLM judge use the same model as the application?
 
-It is safer not to. Panickssery and colleagues found in 2024 that models can recognise their own outputs and tend to score them higher than human raters would. Using a judge from a different model family reduces that self-preference bias, though it does not remove the need for human checks.
+It is safer not to. Panickssery and colleagues found in 2024 that models can recognize their own outputs and tend to score them higher than human raters would. Using a judge from a different model family reduces that self-preference bias, though it does not remove the need for human checks.
 
 ## Sources and notes
 

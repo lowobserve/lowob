@@ -24,14 +24,14 @@ HubSpot works differently. A deal's Original Traffic Source comes from the assoc
 | Lead source field (first touch) | The first recorded origin | Simple, complete, cheap | Ignores everything after first touch |
 | Last touch | The final interaction before conversion | Easy to track online | Overcredits search and direct traffic |
 | Multi-touch (rules-based) | Several touches by fixed weights | Shows the journey | Weights are arbitrary |
-| Data-driven (algorithmic) | Touches by modelled contribution | Adapts to data | Opaque, needs volume |
+| Data-driven (algorithmic) | Touches by modeled contribution | Adapts to data | Opaque, needs volume |
 | Self-reported | What the buyer says | Captures untracked channels | Memory is imperfect |
 
 ## Why it matters for a commercial team
 
 ### Budget follows the field
 
-Whatever the source field says gets funded. If referrals are recorded as "Web" because the buyer filled in a form after a colleague recommended the firm, the referral programme looks worthless and the website looks brilliant. The field is a decision input, so its definitions need the same care as stage definitions.
+Whatever the source field says gets funded. If referrals are recorded as "Web" because the buyer filled in a form after a colleague recommended the firm, the referral program looks worthless and the website looks brilliant. The field is a decision input, so its definitions need the same care as stage definitions.
 
 ### Most of the journey is invisible
 

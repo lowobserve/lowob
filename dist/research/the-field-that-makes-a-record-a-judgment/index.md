@@ -21,7 +21,7 @@ The strongest evidence that explicit, graded predictions improve judgment comes 
 
 None of that is possible with a rationale. A business decision is not a geopolitical forecast, and most firms will never score themselves the way a tournament does. The transferable lesson is narrower: judgment improves when a claim is stated in a form that the world can contradict, and when someone checks.
 
-Daniel Kahneman and Gary Klein reached a related conclusion from opposite directions. In their 2009 paper on intuitive expertise they argued that judging whether to trust an expert's intuition depends on how predictable the environment is and whether the expert has had the chance to learn its regularities. In a 2010 interview with *McKinsey Quarterly*, Klein added feedback as the second condition. A falsifier is how an organisation manufactures feedback for decisions that would otherwise never get any.
+Daniel Kahneman and Gary Klein reached a related conclusion from opposite directions. In their 2009 paper on intuitive expertise they argued that judging whether to trust an expert's intuition depends on how predictable the environment is and whether the expert has had the chance to learn its regularities. In a 2010 interview with *McKinsey Quarterly*, Klein added feedback as the second condition. A falsifier is how an organization manufactures feedback for decisions that would otherwise never get any.
 
 ## Anatomy of a good falsifier
 

@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-15 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: The most valuable thing an organisation knows is what it tried and abandoned, and why, and it is the first thing lost when people move. Research on organisational forgetting and on lessons-learned systems shows both the loss and why most archives go unread. A judgment system should make the graveyard first-class, distinguish what was disproven from what was merely under-tried, and surface the closest record when a new proposal is made.
+> Summary: The most valuable thing an organization knows is what it tried and abandoned, and why, and it is the first thing lost when people move. Research on organizational forgetting and on lessons-learned systems shows both the loss and why most archives go unread. A judgment system should make the graveyard first-class, distinguish what was disproven from what was merely under-tried, and surface the closest record when a new proposal is made.
 
-The most valuable thing an organisation knows is what it tried and abandoned, and why. It is also the first thing lost when people move. A judgment system should make the graveyard first-class, and distinguish what was disproven from what was merely under-tried. The research supports both halves: knowledge built through work depreciates quickly, and NASA's own inspector general found that only 57% of project managers surveyed used the agency's lessons-learned system at all.
+The most valuable thing an organization knows is what it tried and abandoned, and why. It is also the first thing lost when people move. A judgment system should make the graveyard first-class, and distinguish what was disproven from what was merely under-tried. The research supports both halves: knowledge built through work depreciates quickly, and NASA's own inspector general found that only 57% of project managers surveyed used the agency's lessons-learned system at all.
 
 Every function has a graveyard. The channel that did not work. The pricing model withdrawn after a quarter. The partnership that looked perfect and was quietly ended. The analytics vendor dropped after the pilot. The reasons live in the heads of whoever was there.
 
@@ -17,11 +17,11 @@ When those people move on, a new owner arrives with fresh eyes and, very often, 
 
 Three findings explain why the reasons disappear.
 
-**Knowledge depreciates.** Argote, Beckman and Epple studied learning across multiple industrial organisations in a 1990 *Management Science* paper. They found that knowledge acquired through production depreciates rapidly, and that cumulative experience overstates how much an organisation still knows. What a team learned three years ago is not what it knows today.
+**Knowledge depreciates.** Argote, Beckman and Epple studied learning across multiple industrial organizations in a 1990 *Management Science* paper. They found that knowledge acquired through production depreciates rapidly, and that cumulative experience overstates how much an organization still knows. What a team learned three years ago is not what it knows today.
 
 **Knowledge sits with individuals.** Panopto, a video platform vendor, surveyed 1,000 workers in 2018 and reported that 42% of the institutional knowledge in a role was unique to the person in it. The figure is self-reported and vendor-run, so read it as direction. It matches the experience of anyone who has inherited a function: the shared drive holds the decks, not the reasons.
 
-**Failures go unreported.** Amy Edmondson, writing in *Harvard Business Review* in 2011, asked executives how many of the failures in their organisations were truly blameworthy. They answered 2% to 5%. Asked how many were treated as blameworthy, they said 70% to 90%. Her conclusion was that many failures are never reported and their lessons are lost. An organisation that punishes failure will not write down why things died.
+**Failures go unreported.** Amy Edmondson, writing in *Harvard Business Review* in 2011, asked executives how many of the failures in their organizations were truly blameworthy. They answered 2% to 5%. Asked how many were treated as blameworthy, they said 70% to 90%. Her conclusion was that many failures are never reported and their lessons are lost. An organization that punishes failure will not write down why things died.
 
 ## Not every death is the same
 
@@ -35,7 +35,7 @@ The most useful thing a graveyard record can do is say why something died, becau
 
 **Political**: stopped because of who sponsored it or who opposed it, not because of its merits.
 
-Many ideas that organisations believe were disproven were actually under-tried. That distinction alone can save a promising idea from permanent burial, and save the organisation from repeating a genuine failure. Edmondson's work gives one reason the confusion is common: her spectrum of failure runs from deliberate deviation at one end to thoughtful experimentation at the other, and she warns that pilots are too often run under optimal conditions rather than representative ones. A pilot that was under-resourced, or run in the wrong conditions, did not disprove anything.
+Many ideas that organizations believe were disproven were actually under-tried. That distinction alone can save a promising idea from permanent burial, and save the organization from repeating a genuine failure. Edmondson's work gives one reason the confusion is common: her spectrum of failure runs from deliberate deviation at one end to thoughtful experimentation at the other, and she warns that pilots are too often run under optimal conditions rather than representative ones. A pilot that was under-resourced, or run in the wrong conditions, did not disprove anything.
 
 | Classification | Test for it | What revival requires |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Many ideas that organisations believe were disproven were actually under-tried. 
 | Overtaken | Worked, then replaced or made redundant | The replacement failing, or the event reversing |
 | Political | Stopped by sponsorship or opposition, not results | A sponsor and a fair test |
 
-> Many ideas that organisations believe were disproven were actually under-tried.
+> Many ideas that organizations believe were disproven were actually under-tried.
 
 ## The record
 
@@ -52,7 +52,7 @@ For each abandoned approach: what was tried, for how long, with what resources; 
 
 | Field | Example entry (illustrative) |
 | --- | --- |
-| What was tried | Partner referral programme for mid-market accounts |
+| What was tried | Partner referral program for mid-market accounts |
 | Duration and resources | Two quarters, one part-time owner, no budget for partner enablement |
 | What happened | Four referrals, one closed |
 | Why stopped | Under-tried: owner reassigned in month four |
@@ -81,7 +81,7 @@ Backfill the graveyard for one function: the ten most significant abandoned init
 
 Report repeat failures and successful revivals once a year.
 
-**What would prove this wrong:** organisations with a maintained graveyard showing no fewer repeat failures, and no more successful revivals, than those without. Then the past is less informative than this piece assumes. We know of no controlled study of graveyard records specifically; the evidence above is on forgetting and on archives, not on this format.
+**What would prove this wrong:** organizations with a maintained graveyard showing no fewer repeat failures, and no more successful revivals, than those without. Then the past is less informative than this piece assumes. We know of no controlled study of graveyard records specifically; the evidence above is on forgetting and on archives, not on this format.
 
 ## lowob takeaways
 

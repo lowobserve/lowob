@@ -29,7 +29,7 @@ On those patterns, a 40,000-member group should have hundreds of regular contrib
 
 The number is not the problem. The number is the symptom. When forty thousand people are present and nobody acts, three things are usually true at once.
 
-**They were recruited for a payout.** An airdrop, a points programme, a giveaway, a quest. The incentive did its job and brought people in. It also selected for people who wanted the incentive. When it ended, their reason for being there ended with it. They did not leave. They just stopped. The on-chain record is consistent with this: a study of nine major airdrops by Messias, Yaish and Livshits found a large share of tokens were sold soon after claiming, up to 66% in some cases, and concluded airdrops "may be necessary to attract users initially, but insufficient on their own". Two years after the Uniswap airdrop, Dune data showed about 98% of recipients had never voted in governance.
+**They were recruited for a payout.** An airdrop, a points program, a giveaway, a quest. The incentive did its job and brought people in. It also selected for people who wanted the incentive. When it ended, their reason for being there ended with it. They did not leave. They just stopped. The on-chain record is consistent with this: a study of nine major airdrops by Messias, Yaish and Livshits found a large share of tokens were sold soon after claiming, up to 66% in some cases, and concluded airdrops "may be necessary to attract users initially, but insufficient on their own". Two years after the Uniswap airdrop, Dune data showed about 98% of recipients had never voted in governance.
 
 **They live on a rented platform.** The record of who they are, what they said and what they did sits in a server or group you do not control. You can broadcast to them. You cannot really reach them, and you cannot take them with you.
 
@@ -43,7 +43,7 @@ A community is a group of people doing a job together. This group was never give
 
 [The first hundred](https://lowob.com/research/the-first-hundred/) said the first hundred are recruited by name, asked for judgment, given a job and shown what happened to their input. The forty thousand skipped the first hundred. The foundation was never laid.
 
-[Community that survives the airdrop](https://lowob.com/research/community-that-survives-the-airdrop/) explains, for crypto teams, why a token or points programme produced a list rather than a group, and what to do about it.
+[Community that survives the airdrop](https://lowob.com/research/community-that-survives-the-airdrop/) explains, for crypto teams, why a token or points program produced a list rather than a group, and what to do about it.
 
 There is also a newcomer problem. Kraut and colleagues' study of online groups found 69% of newcomers left after their first day, and those whose first post got no reply were far less likely to stay. In a large server where questions go unanswered, the people who might have become the active core left early.
 
@@ -78,7 +78,7 @@ Two signs. First, the thirty are still active thirty days after the incentives s
 Illustrative example: from 40,000 to 30
 
 Decision
-:   A DeFi protocol with a large, quiet Discord paused its points programme for a month and invited 30 members, chosen from the channel history, to judge the order of two planned features.
+:   A DeFi protocol with a large, quiet Discord paused its points program for a month and invited 30 members, chosen from the channel history, to judge the order of two planned features.
 
 Reason and owner
 :   The server had grown after a points campaign, but almost every question was about token dates. The head of growth owned the change.

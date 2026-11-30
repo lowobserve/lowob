@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/weekly-creative-test-log/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Growth
 Research checked: 2026-11-29
 

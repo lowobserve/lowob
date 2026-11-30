@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-13 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Fine-tuning is further training of an existing model on a set of your own examples, so it behaves more consistently on a narrow task. Vendor guidance is to start with evaluations and prompting, use retrieval for knowledge, and fine-tune only for behaviour such as format or tone. For most commercial teams it is a later step, not a first one.
+> Summary: Fine-tuning is further training of an existing model on a set of your own examples, so it behaves more consistently on a narrow task. Vendor guidance is to start with evaluations and prompting, use retrieval for knowledge, and fine-tune only for behavior such as format or tone. For most commercial teams it is a later step, not a first one.
 
 Fine-tuning is further training of an existing AI model on a set of your own examples, so it behaves more consistently on a specific task. It changes how a model responds, such as its format, tone or classification choices, more reliably than it adds new facts. Vendor guidance is to write evaluations and try prompting first, use retrieval for knowledge, and fine-tune only when those fall short. For most commercial teams it is a later step.
 
@@ -15,13 +15,13 @@ Fine-tuning is further training of an existing AI model on a set of your own exa
 
 A general model is trained once by its provider on a broad body of text. Fine-tuning takes that trained model and continues training it on a much smaller, task-specific dataset. The result is a variant that has absorbed patterns from your examples.
 
-OpenAI's model optimisation guide describes the main methods. Supervised fine-tuning provides examples of correct responses to prompts and suits classification, nuanced translation and fixed output formats. Direct preference optimisation provides a better and a worse response for each prompt and suits tone and summary focus. Vision fine-tuning applies the same idea to image inputs.
+OpenAI's model optimization guide describes the main methods. Supervised fine-tuning provides examples of correct responses to prompts and suits classification, nuanced translation and fixed output formats. Direct preference optimization provides a better and a worse response for each prompt and suits tone and summary focus. Vision fine-tuning applies the same idea to image inputs.
 
 Full fine-tuning updates every parameter, which is expensive at scale. The LoRA method, published by Hu and colleagues in 2021, trains a small set of added parameters instead. Its authors reported 10,000 times fewer trainable parameters and a third of the GPU memory compared with full fine-tuning of the 175-billion-parameter GPT-3.
 
 | Fine-tuning is | Fine-tuning is not |
 | --- | --- |
-| Training on examples to change behaviour | A reliable way to load changing facts |
+| Training on examples to change behavior | A reliable way to load changing facts |
 | Useful for format, tone and narrow classification | A substitute for retrieval from current records |
 | A new model version you must test and maintain | A one-off setting that stays correct |
 | Worth it at volume on a stable task | The first step for a new use case |
@@ -42,20 +42,20 @@ There is also a supplier question. Fine-tuned models are tied to the provider an
 | --- | --- | --- |
 | Problem type | Inconsistent format, tone or labels | Missing or out-of-date facts |
 | Volume | Thousands of calls a month on one task | Occasional or varied tasks |
-| Data | Hundreds of reviewed, labelled examples | A few examples or none |
+| Data | Hundreds of reviewed, labeled examples | A few examples or none |
 | Stability | Task definition unlikely to change | Rules or products change often |
 | Measurement | An evaluation set with a baseline score | No agreed way to score outputs |
 
 Start with the evaluation. OpenAI's loop begins by writing evals that measure output and set a baseline. Without that baseline there is no way to show a tuned model is better. Then improve the prompt and add retrieval, scoring each change. Fine-tune only if the score plateaus below the level the task needs.
 
-The common mistake is fine-tuning to teach facts: product catalogues, pricing or account histories. Those change, and a model trained on last quarter's prices will repeat them confidently. Keep facts in the record and retrieve them at run time.
+The common mistake is fine-tuning to teach facts: product catalogs, pricing or account histories. Those change, and a model trained on last quarter's prices will repeat them confidently. Keep facts in the record and retrieve them at run time.
 
 ## lowob takeaways
 
-- **Fine-tuning changes behaviour.** Use it for format, tone and narrow labels, not for facts.
+- **Fine-tuning changes behavior.** Use it for format, tone and narrow labels, not for facts.
 - **Evals come first.** Without a baseline score, a tuned model cannot be shown to be better.
 - **Prompting and retrieval usually win.** Vendor guidance treats them as the starting point.
-- **Own the examples.** Tuned models are tied to a provider; your labelled data is portable.
+- **Own the examples.** Tuned models are tied to a provider; your labeled data is portable.
 
 ## Common questions
 
@@ -65,7 +65,7 @@ It is further training of an existing model on a smaller set of task-specific ex
 
 ### Is fine-tuning better than RAG?
 
-They solve different problems. Retrieval supplies current or proprietary facts at run time. Fine-tuning changes behaviour. Many teams need retrieval first and never need fine-tuning.
+They solve different problems. Retrieval supplies current or proprietary facts at run time. Fine-tuning changes behavior. Many teams need retrieval first and never need fine-tuning.
 
 ### How many examples do you need to fine-tune a model?
 

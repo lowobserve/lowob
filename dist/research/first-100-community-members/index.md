@@ -5,17 +5,17 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-12 · Updated: 2026-11-17
 Function: Growth
 
-> Summary: The first meaningful community milestone is 100 people who understand why the project matters and repeatedly choose to participate. This piece covers running that first group: defining caring as behaviour, a narrow member thesis, one recurring ritual, consequential roles, a weekly member-health review and growth through density.
+> Summary: The first meaningful community milestone is 100 people who understand why the project matters and repeatedly choose to participate. This piece covers running that first group: defining caring as behavior, a narrow member thesis, one recurring ritual, consequential roles, a weekly member-health review and growth through density.
 
 The first meaningful community milestone is not 10,000 followers, 5,000 Discord members or a trending announcement. It is 100 people who understand why the project matters and repeatedly choose to participate. Our piece [The first hundred](https://lowob.com/research/the-first-hundred/) covers recruiting them; this one covers running them: what counts as caring, the one ritual to start with, the roles to give, the weekly review and when to grow.
 
 A hundred is small enough for a team to know many members directly and large enough for useful patterns, peer relationships and early culture to emerge. It forces the company to learn why people return before paying to acquire thousands who do not. This is the operating stage of our [guide to building a community that lasts](https://lowob.com/research/building-a-community-that-lasts/).
 
-## Define "cares" as behaviour
+## Define "cares" as behavior
 
-Do not define an active member as someone who joined a server or reacted to an announcement. For the first 100, require one or more meaningful behaviours:
+Do not define an active member as someone who joined a server or reacted to an announcement. For the first 100, require one or more meaningful behaviors:
 
-| Behaviour | What it shows | How to record it |
+| Behavior | What it shows | How to record it |
 | --- | --- | --- |
 | Attended two sessions | Returning, not sampling | Attendance list |
 | Answered another member's question | Peer value exists | Thread or channel log |
@@ -29,7 +29,7 @@ The definition should reflect what makes the product or network stronger. Platfo
 
 ## Recruit from a narrow shared problem
 
-Broad communities struggle because members have little reason to recognise one another. "People interested in Web3" is not a useful initial group. "Treasury leaders at crypto companies evaluating stablecoin yield and counterparty risk" is. Narrowness increases the probability that one member's question is valuable to another.
+Broad communities struggle because members have little reason to recognize one another. "People interested in Web3" is not a useful initial group. "Treasury leaders at crypto companies evaluating stablecoin yield and counterparty risk" is. Narrowness increases the probability that one member's question is valuable to another.
 
 Begin with a member thesis:
 
@@ -86,11 +86,11 @@ Invite the next cohort only when the first group is receiving consistent value. 
 
 This creates density: a higher probability that any member can find a relevant conversation, collaborator or answer. Common Room's 2022 analysis of 141 communities (vendor research) found average engagement rates of 2% to 12% across surfaces, with smaller communities engaging at higher rates and real-time chat declining fastest as communities grew. Density matters more than raw size because it produces the experiences people describe to others. In-person sessions can raise it further; [events that pay back](https://lowob.com/research/events-that-pay-back/) covers how to judge whether they do.
 
-The first 100 members establish norms the next 1,000 will inherit. If the initial culture rewards speculation, extraction and staff dependence, scale will amplify those behaviours. If it rewards useful contribution, informed disagreement and peer support, growth has something worth multiplying.
+The first 100 members establish norms the next 1,000 will inherit. If the initial culture rewards speculation, extraction and staff dependence, scale will amplify those behaviors. If it rewards useful contribution, informed disagreement and peer support, growth has something worth multiplying.
 
 ## lowob takeaways
 
-- **Define caring as behaviour.** Count answers, tests, resources and returns, not joins and reactions.
+- **Define caring as behavior.** Count answers, tests, resources and returns, not joins and reactions.
 - **Keep the group narrow.** A shared, specific problem makes members useful to one another.
 - **Answer every first question.** Newcomers who get replies are far more likely to stay.
 - **Set the norms early.** The first 100 establish what the next 1,000 will inherit.

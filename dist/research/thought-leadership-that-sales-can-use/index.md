@@ -44,7 +44,7 @@ A single published position, if it meets the standard above, contains everything
 | The claim | A discovery question that tests whether the claim applies to this buyer | First and second meetings | The buyer answers with specifics, not a polite yes |
 | The evidence | A diagnostic the buyer can run on their own numbers | Between meetings, often shared internally | The buyer comes back with a result |
 | The consequence | One line for the business case, with the cost of inaction | Proposal and sponsor's internal pitch | The line appears in the buyer's own documents |
-| The disagreement | An answer to the most likely objection | Whenever a sceptic joins the buying group | The objection stops recurring |
+| The disagreement | An answer to the most likely objection | Whenever a skeptic joins the buying group | The objection stops recurring |
 | The Monday action | A first step for the mutual plan | Commit stage | The step is agreed and dated |
 
 Take an illustrative position from a firm that sells commercial advisory work: "most mid-size firms report pipeline coverage without the win rate behind it, so their boards cannot tell whether the pipeline is enough." Converted:

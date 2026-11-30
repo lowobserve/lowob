@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-05-nih-sbir-sttr-omnibus@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:NIH SBIR/STTR omnibus
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-05-nih-sbir-sttr-omnibus
+DESCRIPTION:Health-related small-business R&D including AI and ML diagnostics. Next window 5 Apr 2027.
+END:VEVENT
+END:VCALENDAR

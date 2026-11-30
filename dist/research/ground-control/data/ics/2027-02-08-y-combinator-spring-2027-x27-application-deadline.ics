@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-08-y-combinator-spring-2027-x27-application-deadline@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Y Combinator Spring 2027 (X27) application deadline
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-08-y-combinator-spring-2027-x27-application-deadline
+DESCRIPTION:Estimated from previous cycles. Use the organizer’s announcement when available.
+END:VEVENT
+END:VCALENDAR

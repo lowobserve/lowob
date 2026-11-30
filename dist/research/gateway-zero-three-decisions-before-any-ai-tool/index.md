@@ -13,7 +13,7 @@ Before buying any AI tool, answer three questions. Who owns the build, with prot
 
 *Figure: Gateway 0 is three decisions. Nothing gets bought until all three are answered.*
 
-The commonest pattern in a stalled AI build is not a bad tool. It is a good tool bought before anyone decided who would make it work. Licences arrive, a launch email goes out, and usage settles at a small fraction of seats within weeks.
+The commonest pattern in a stalled AI build is not a bad tool. It is a good tool bought before anyone decided who would make it work. Licenses arrive, a launch email goes out, and usage settles at a small fraction of seats within weeks.
 
 The pattern is visible at the largest scale. Fewer than 4.5% of Microsoft 365's commercial customers pay for Copilot, and only 20% to 30% of those who pay use it in a given week, according to figures reported by Windows Latest in July 2026. Seats are a purchase. Use is a project, and projects need an owner.
 
@@ -56,7 +56,7 @@ Not the best CRM. The one your least patient senior person will open.
 
 The brain needs a store for the commercial line to read from and write outcomes into. That store is only as good as the people who keep it, and in many firms the people closest to the client are the least willing to type. Validity's 2025 survey of CRM users found 37% reporting revenue lost as a direct consequence of poor data quality, and its 2026 survey found only 21% of marketers considered their CRM data very well prepared for AI.
 
-So choose by behaviour rather than features:
+So choose by behavior rather than features:
 
 - **Automatic capture.** Does it sync email and calendar so activity is recorded without typing?
 - **Speed of update.** Can a senior person move a deal or add a next step in under a minute, from a phone?
@@ -73,7 +73,7 @@ In financial services, healthcare, and any firm with client-confidentiality or c
 
 ## What skipping the gateway costs
 
-Builds that skip Gateway 0 tend to fail in one of three recognisable ways:
+Builds that skip Gateway 0 tend to fail in one of three recognizable ways:
 
 | Skipped decision | What it looks like six months later | Cost to unwind |
 | --- | --- | --- |
@@ -100,7 +100,7 @@ Illustrative: a composite of a mid-size advisory firm, built from patterns acros
 
 - **Name an owner before you name a vendor.** One person, protected time, authority over how work is logged.
 - **Let the suite anchor the build.** Pick the one your email lives in; the assistant follows.
-- **Choose the CRM by behaviour.** The one people keep current beats the one with more features.
+- **Choose the CRM by behavior.** The one people keep current beats the one with more features.
 - **Regulated firms add a data-access approver.** Decide what stays out before the first connector goes live.
 
 Gateway card
@@ -129,7 +129,7 @@ One named person who understands the commercial workflow, has authority to chang
 
 ### How do I choose a CRM for AI?
 
-Choose by behaviour: automatic capture of email and calendar activity, quick updates from a phone, a required reason for lost deals, and full export of records and history.
+Choose by behavior: automatic capture of email and calendar activity, quick updates from a phone, a required reason for lost deals, and full export of records and history.
 
 ## Sources and notes
 

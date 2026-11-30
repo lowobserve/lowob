@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:consensus-hong-kong@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:Consensus Hong Kong
+URL:https://lowob.com/research/ground-control/events/#consensus-hong-kong
+DESCRIPTION:Hong Kong Convention and Exhibition Centre
+END:VEVENT
+END:VCALENDAR

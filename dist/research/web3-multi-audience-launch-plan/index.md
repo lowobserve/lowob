@@ -30,7 +30,7 @@ Write down the role each group plays. That is more useful than treating everyone
 
 ## Launch in the order your product actually needs
 
-Consider a hypothetical tokenised-asset platform. A broad marketing campaign might create awareness, but it would not replace custody arrangements, onboarding requirements or a way for investors to access the product.
+Consider a hypothetical tokenized-asset platform. A broad marketing campaign might create awareness, but it would not replace custody arrangements, onboarding requirements or a way for investors to access the product.
 
 A sensible sequence might be: confirm the legal and custody model; secure an anchor distribution or liquidity partner; test onboarding with a limited group; document the issues; and only then expand public promotion. The exact order depends on the business. The principle is to identify what must be true before the next audience can act.
 
@@ -38,7 +38,7 @@ A sensible sequence might be: confirm the legal and custody model; secure an anc
 - **Next, proof:** which successful integration, product action or operating result would make another group comfortable.
 - **Then, distribution:** who can bring more of the right participants once that proof exists.
 
-Regulation has made the readiness step more concrete in 2026. In the EU, MiCA's transitional period ended on 1 July 2026, and ESMA told unauthorised service providers to stop onboarding EU clients and stop marketing to them immediately. For a platform that depends on an exchange, custodian or broker to reach EU users, the partner's authorisation status is now a launch dependency, not a detail. In the US, the SEC's March 2026 interpretation clarified which tokens fall outside securities law, while its proposed Regulation Crypto Assets, published in August 2026, is still a proposal. Institutions will ask where a product sits under both. Get counsel; this is not legal advice.
+Regulation has made the readiness step more concrete in 2026. In the EU, MiCA's transitional period ended on 1 July 2026, and ESMA told unauthorized service providers to stop onboarding EU clients and stop marketing to them immediately. For a platform that depends on an exchange, custodian or broker to reach EU users, the partner's authorization status is now a launch dependency, not a detail. In the US, the SEC's March 2026 interpretation clarified which tokens fall outside securities law, while its proposed Regulation Crypto Assets, published in August 2026, is still a proposal. Institutions will ask where a product sits under both. Get counsel; this is not legal advice.
 
 > A launch is not coordinated because every account posted on the same day. It is coordinated when one group's participation makes the next group's more likely.
 

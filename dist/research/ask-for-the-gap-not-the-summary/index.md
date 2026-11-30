@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-25 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: A good judgment system does not ask people to summarise everything. It compares each live decision record against a template of what that decision class needs, finds the most important missing item, and asks one specific question of the person most likely to know. Alert-fatigue and context research explain why one question beats five.
+> Summary: A good judgment system does not ask people to summarize everything. It compares each live decision record against a template of what that decision class needs, finds the most important missing item, and asks one specific question of the person most likely to know. Alert-fatigue and context research explain why one question beats five.
 
 A good judgment system does not ask people to tell it everything. It knows what the next decision will need, notices what it is missing, and asks for exactly that, of the person most likely to know. The method is simple: write a needs template for each decision class, compare the live record against it, rank the gaps, and ask only the top one. One sharp question is answered in seconds. Five are an interrogation, and the research on alert fatigue shows what people do with too many prompts.
 
@@ -21,7 +21,7 @@ Summaries fail for two reasons, one about machines and one about people.
 
 For the machine, more text is not more context. Anthropic's engineering guidance treats context as "a finite resource with diminishing marginal returns", cites research showing recall falls as context grows, and advises finding "the smallest set of high-signal tokens that maximize the likelihood of your desired outcome." A long meeting summary is the opposite: many tokens, little signal, and the critical fact somewhere in the middle. Our explainer on [context engineering](https://lowob.com/research/what-is-context-engineering/) covers the mechanics.
 
-For people, a summary records what was discussed, and what was discussed is mostly what everyone already knew. Stasser and Titus's 1985 experiments found group discussion centres on shared information, while facts held by only one member are rarely raised. A summary of that discussion inherits the bias. The item that would change the next decision is often the one nobody said aloud. [Conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) tools can transcribe everything; they cannot record what was never said.
+For people, a summary records what was discussed, and what was discussed is mostly what everyone already knew. Stasser and Titus's 1985 experiments found group discussion centers on shared information, while facts held by only one member are rarely raised. A summary of that discussion inherits the bias. The item that would change the next decision is often the one nobody said aloud. [Conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) tools can transcribe everything; they cannot record what was never said.
 
 ## How to compute a gap
 
@@ -42,7 +42,7 @@ Rank gaps by three things: how much the next decision depends on the item, how s
 
 | Gap in a renewal record | Decision depends on it | Staleness | Cost to answer | Ask now |
 | --- | --- | --- | --- | --- |
-| Budget holder after the reorganisation | High | Six months old | One sentence | Yes |
+| Budget holder after the reorganization | High | Six months old | One sentence | Yes |
 | Competitor in the account | High | Three months old | One sentence, may be unknown | Next time |
 | Usage trend | Medium | Available from product data | Zero, fetch it | Fetch, do not ask |
 | Relationship temperature | Medium | Two weeks old | One word | No |
@@ -57,7 +57,7 @@ The discipline of one question is not politeness. It is what keeps the questions
 
 Each can be answered in a few words. "I don't know" is a valid answer and itself useful: it marks an item the next person should verify, not assume.
 
-**Route the question to whoever knows.** Gap-seeking does not have to ask the person who just finished the interaction. The system often knows who touched the account last, who owns the relationship, or who analysed the sector. Route the question to the person most likely to answer it well. Given what the group research shows about knowledge held by one person, this is often the only way that knowledge reaches the record. It turns the system from a form into something closer to a well-informed colleague who knows who to ask.
+**Route the question to whoever knows.** Gap-seeking does not have to ask the person who just finished the interaction. The system often knows who touched the account last, who owns the relationship, or who analyzed the sector. Route the question to the person most likely to answer it well. Given what the group research shows about knowledge held by one person, this is often the only way that knowledge reaches the record. It turns the system from a form into something closer to a well-informed colleague who knows who to ask.
 
 ## Gaps that recur are schema problems
 
@@ -88,7 +88,7 @@ One. A single sharp question is answered in seconds, while several feel like an 
 
 ### Who should a gap question go to?
 
-The person most likely to answer it well, such as whoever last touched the account, owns the relationship or analysed the sector, not necessarily the person who just finished the interaction.
+The person most likely to answer it well, such as whoever last touched the account, owns the relationship or analyzed the sector, not necessarily the person who just finished the interaction.
 
 ### Why are AI meeting summaries often useless?
 

@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/mastercard-accept-issuer-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-17
 Function: Distribution
 Research checked: 2026-11-29

@@ -7,7 +7,7 @@ Function: Revenue
 
 > Summary: Surveys find that fewer than half of sales leaders trust their forecasts and that most miss by more than 10% a quarter. The cause is rarely the method. It is that stage probabilities are borrowed, close dates slip without consequence and nobody scores past calls. A forecast holds when each call is recorded with its basis, compared with what happened, and used to correct the next one.
 
-A forecast holds when the firm can say, before the period ends, how far off its last ten forecasts were and why. Most cannot. Gartner found that only 45% of sales leaders and sellers had high confidence in their organisation's forecast accuracy, and a Forrester Consulting study found that 55% of revenue teams missed their quarterly forecast by more than 10% on average. The method is rarely the main problem. Stage probabilities are borrowed from software defaults, close dates slip without consequence and past calls are overwritten instead of scored. The fix is to record each forecast call with its basis, compare it with the outcome and use the error to correct the next call.
+A forecast holds when the firm can say, before the period ends, how far off its last ten forecasts were and why. Most cannot. Gartner found that only 45% of sales leaders and sellers had high confidence in their organization's forecast accuracy, and a Forrester Consulting study found that 55% of revenue teams missed their quarterly forecast by more than 10% on average. The method is rarely the main problem. Stage probabilities are borrowed from software defaults, close dates slip without consequence and past calls are overwritten instead of scored. The fix is to record each forecast call with its basis, compare it with the outcome and use the error to correct the next call.
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
@@ -17,7 +17,7 @@ The explainer on [sales forecasting](https://lowob.com/research/what-is-sales-fo
 
 ## How far off forecasts usually are
 
-The best public evidence points the same way. Gartner's 2020 research on sales operations found that fewer than half of sales leaders and sellers, 45%, had high confidence in their organisation's forecast accuracy. Only 47% believed their organisation had high-quality data, and 13% said their data quality was poor. Gartner warned that low confidence pushes leaders towards decisions based on intuition rather than evidence, including approving discounts they would normally reject.
+The best public evidence points the same way. Gartner's 2020 research on sales operations found that fewer than half of sales leaders and sellers, 45%, had high confidence in their organization's forecast accuracy. Only 47% believed their organization had high-quality data, and 13% said their data quality was poor. Gartner warned that low confidence pushes leaders towards decisions based on intuition rather than evidence, including approving discounts they would normally reject.
 
 The size of the miss is larger than most boards assume. A 2021 Forrester Consulting study commissioned by Clari surveyed 327 US software-industry revenue operations decision-makers. Of the 303 who measured forecast accuracy, only 18% said their quarterly forecast was within 5% of actual revenue. More than half, 55%, said they missed their quarterly forecast by more than 10% on average, and more firms were off by 20% or more than were within 5%. The study was vendor-commissioned and self-reported, so it may understate the problem among firms that do not measure at all.
 

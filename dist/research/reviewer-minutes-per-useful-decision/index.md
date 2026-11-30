@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: The number that decides whether an AI judgment system pays for itself is human review time per decision that actually helped, not token cost. Productivity research predicts that metric will rise before it falls. Put the crossover date in writing at the start, and treat a miss as a decision to redesign, narrow or reprice.
 
-Token costs get the attention. The number that decides whether a judgment system pays for itself is human review time per decision that actually helped. Expect it to rise before it falls: economists call the pattern a productivity J-curve, and it is where most programmes lose their sponsor. Measure the baseline, predict the peak, put the crossover date in writing, and treat a miss as a decision.
+Token costs get the attention. The number that decides whether a judgment system pays for itself is human review time per decision that actually helped. Expect it to rise before it falls: economists call the pattern a productivity J-curve, and it is where most programs lose their sponsor. Measure the baseline, predict the peak, put the crossover date in writing, and treat a miss as a decision.
 
 ## Tokens are the visible cost
 
@@ -54,7 +54,7 @@ The "did it help?" question has to be asked at the moment of decision, not in a 
 
 Erik Brynjolfsson, Daniel Rock and Chad Syverson describe a "productivity J-curve" for general-purpose technologies such as AI. Getting value requires heavy investment in complementary intangibles: new processes, new skills, new ways of working. That investment is real but poorly measured, so measured productivity looks worse in the early years and better once the intangibles pay off.
 
-A gated judgment system goes through the same curve in miniature. In its early weeks it adds review. Precedent does not yet exist, the schema is being tuned, reviewers are learning the tool. The metric will rise before it falls. That is normal, and it is also where most programmes lose their sponsor, because nobody said it would happen.
+A gated judgment system goes through the same curve in miniature. In its early weeks it adds review. Precedent does not yet exist, the schema is being tuned, reviewers are learning the tool. The metric will rise before it falls. That is normal, and it is also where most programs lose their sponsor, because nobody said it would happen.
 
 So say it, in writing, at the start.
 
@@ -69,11 +69,11 @@ If the crossover is missed, treat the miss as a decision point, not a reason to 
 
 ## What this means for margins
 
-In our own modelling of an operator-run desk, the economics only work once review time per client falls to under half of what the first month requires. Above that, margins are thin. Below it, they are healthy. The ratio will differ for every organisation. The existence of a threshold will not. For the wider method of measuring returns, see [how to measure AI ROI](https://lowob.com/research/how-to-measure-ai-roi/).
+In our own modeling of an operator-run desk, the economics only work once review time per client falls to under half of what the first month requires. Above that, margins are thin. Below it, they are healthy. The ratio will differ for every organization. The existence of a threshold will not. For the wider method of measuring returns, see [how to measure AI ROI](https://lowob.com/research/how-to-measure-ai-roi/).
 
 ## What would prove this wrong
 
-Judgment systems in which review time per useful decision stays flat or rises indefinitely while the organisation still captures clear net value. Then the metric is measuring the wrong thing, perhaps because the value lies in better decisions rather than cheaper ones. If that happens, the remedy is to add an outcome measure beside the time measure, not to stop counting minutes.
+Judgment systems in which review time per useful decision stays flat or rises indefinitely while the organization still captures clear net value. Then the metric is measuring the wrong thing, perhaps because the value lies in better decisions rather than cheaper ones. If that happens, the remedy is to add an outcome measure beside the time measure, not to stop counting minutes.
 
 ## lowob takeaways
 

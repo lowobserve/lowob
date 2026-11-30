@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/openrouter-zero-data-retention-incident/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-22
 Research checked: 2026-11-28
 

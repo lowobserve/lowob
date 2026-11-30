@@ -7,7 +7,7 @@ Function: Revenue
 
 > Summary: Reverse ETL moves data out of the warehouse and into operational tools such as the CRM, so scores and usage figures appear where sellers and agents work. The category is consolidating into wider data movement platforms. The main risk is not technical: it is a sync overwriting fields that people own.
 
-Reverse ETL is the process of copying modelled data from a data warehouse back into the operational tools a team uses, such as the CRM, the marketing platform or the support desk. It runs in the opposite direction to ordinary ETL, which loads data into the warehouse. For a commercial team it is how product usage, health scores and finance figures reach the account record where sellers, and now agents, actually read.
+Reverse ETL is the process of copying modeled data from a data warehouse back into the operational tools a team uses, such as the CRM, the marketing platform or the support desk. It runs in the opposite direction to ordinary ETL, which loads data into the warehouse. For a commercial team it is how product usage, health scores and finance figures reach the account record where sellers, and now agents, actually read.
 
 *Figure: Where this piece sits in The Build Order: the context layer.*
 
@@ -20,7 +20,7 @@ The point is location. Analysts may hold a churn score or usage summary in the w
 | Pattern | Direction | Where the logic lives | Typical output |
 | --- | --- | --- | --- |
 | ETL | Apps to warehouse | Before loading | Reporting tables |
-| ELT | Apps to warehouse | Inside the warehouse | Modelled tables |
+| ELT | Apps to warehouse | Inside the warehouse | Modeled tables |
 | Reverse ETL | Warehouse to apps | Inside the warehouse | Fields in the CRM, audiences, support context |
 | Native integration | App to app | Inside each vendor | Point-to-point copies |
 
@@ -55,7 +55,7 @@ Most problems come from unclear authority, not from the tooling. Before any sync
 | Schedule | How fresh does the value need to be? | Hourly syncs burn API limits for values that change monthly |
 | Change log | Can you see what the sync changed, and when? | Needed to trace an agent's output back to its input |
 
-Three practical rules follow. First, write computed values into dedicated, read-only fields, labelled as system-maintained, rather than into fields people edit. Second, sync definitions that already exist in a semantic layer, so the CRM and the board report agree. Third, do not delete history: when a value changes, keep the previous one, in line with **lowob**'s rule to supersede, never overwrite.
+Three practical rules follow. First, write computed values into dedicated, read-only fields, labeled as system-maintained, rather than into fields people edit. Second, sync definitions that already exist in a semantic layer, so the CRM and the board report agree. Third, do not delete history: when a value changes, keep the previous one, in line with **lowob**'s rule to supersede, never overwrite.
 
 Reverse ETL is wiring, so rent it. The real decision is which fields deserve a sync at all. Start with two or three a seller would use on a call this week.
 
@@ -70,7 +70,7 @@ Reverse ETL is wiring, so rent it. The real decision is which fields deserve a s
 
 ### What is the difference between ETL and reverse ETL?
 
-ETL moves data from operational systems into a warehouse for analysis. Reverse ETL moves modelled data from the warehouse back into operational tools such as the CRM.
+ETL moves data from operational systems into a warehouse for analysis. Reverse ETL moves modeled data from the warehouse back into operational tools such as the CRM.
 
 ### Is reverse ETL the same as a customer data platform?
 

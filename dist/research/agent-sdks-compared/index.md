@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/agent-sdks-compared/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 

@@ -11,7 +11,7 @@ Marketing ties with sales, partners and customer success for the most tasks rate
 
 *Figure: Where this piece sits: the commercial line, where the build starts.*
 
-Marketing teams adopted generative tools earlier than most functions, and the pressure to go further is real. Gartner's 2025 CMO Spend Survey of 402 marketing leaders found budgets flat at 7.7% of company revenue, with 59% saying they lack the funds to deliver their strategy and 22% saying generative AI has reduced their reliance on external agencies. That pressure pushes teams toward agents that publish and optimise on their own. The ratings below explain why the drafting tasks should be automated first and the publishing tasks last.
+Marketing teams adopted generative tools earlier than most functions, and the pressure to go further is real. Gartner's 2025 CMO Spend Survey of 402 marketing leaders found budgets flat at 7.7% of company revenue, with 59% saying they lack the funds to deliver their strategy and 22% saying generative AI has reduced their reliance on external agencies. That pressure pushes teams toward agents that publish and optimize on their own. The ratings below explain why the drafting tasks should be automated first and the publishing tasks last.
 
 The ratings are **lowob**'s working framework for 20- to 500-person teams, from the [Agent Task Directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/), reviewed quarterly. They assume the listed control is in place. Without it, drop the task one level.
 
@@ -29,9 +29,9 @@ The ratings are **lowob**'s working framework for 20- to 500-person teams, from 
 | Draft long-form research | 1 Draft | Medium | Invented sources or statistics | Every figure opened and cited by a person |
 | Score leads | 3 Act and report | Medium | Scores that encode old bias | Quarterly calibration against outcomes |
 | Produce a monthly marketing report | 3 Act and report | High | Activity reported as impact | Report against agreed outcome measures |
-| Personalise website content | 2 Act with approval | Medium | Wrong message to the wrong audience | Approved variants only |
+| Personalize website content | 2 Act with approval | Medium | Wrong message to the wrong audience | Approved variants only |
 | Reply to community questions | 1 Draft | Medium | Wrong or market-moving statements | Named communications owner approves |
-| Translate and localise approved content | 2 Act with approval | Medium | Mistranslated claims in regulated markets | Native reviewer for regulated content |
+| Translate and localize approved content | 2 Act with approval | Medium | Mistranslated claims in regulated markets | Native reviewer for regulated content |
 
 The split between reliability and autonomy is the main lesson of this table. Drafting campaign variants is High reliability and still level 1, because a variant goes in front of the public once approved. Lead scoring is Medium reliability and level 3, because a score is internal, reversible and can be calibrated against closed deals. Autonomy follows the consequence of an error, not the quality of the average output.
 
@@ -51,33 +51,33 @@ The brain is a loop: the **store** (CRM, analytics, ad platforms, content librar
 | Long-form research drafts | Reasoning | 1 | Stays at 1 |
 | Lead scoring | Learning | 2, then 3 | One quarter of calibration against outcomes |
 | Monthly marketing report | Learning | 2, then 3 | Outcome measures agreed with finance |
-| Website personalisation | Context | 1, then 2 | Variant library approved |
+| Website personalization | Context | 1, then 2 | Variant library approved |
 | Community replies | Record | 1 | Stays at 1 |
-| Translation and localisation | Context | 1, then 2 | Glossary of approved claims per market |
+| Translation and localization | Context | 1, then 2 | Glossary of approved claims per market |
 
 Seven of thirteen tasks stay at level 1 for the foreseeable future. That is not a verdict on the technology. It reflects that the output is public, and that public statements carry legal weight regardless of who drafted them.
 
-## The five tasks that decide the programme
+## The five tasks that decide the program
 
 ### Publishing and community replies
 
 These two are rated level 1 for the same reason: they are the company speaking. Regulators treat AI-drafted statements like any other. In September 2024 the FTC announced Operation AI Comply, five actions including one against a writing tool used to generate fake consumer reviews, with the chair stating there is "no AI exemption from the laws on the books". The FTC's 2024 rule on fake reviews and testimonials covers reviews attributed to people who do not exist, which includes AI-generated ones, and allows civil penalties against knowing violators.
 
-In finance and crypto the stakes rise. The FCA's FG24/1 guidance on social media promotions says the rules are technology neutral, that firms remain responsible for every promotion they make or cause to be made, and that an unapproved promotion by an unauthorised person may be a criminal offence under section 21 of FSMA. It notes that memes are common in cryptoasset promotion and can fall within the regime. A community agent that answers a token question in a public channel is making a statement the firm owns. The *Moffatt v. Air Canada* tribunal reached the same conclusion about a chatbot in 2024. The control is a named communications owner who approves every public reply. [Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the gate.
+In finance and crypto the stakes rise. The FCA's FG24/1 guidance on social media promotions says the rules are technology neutral, that firms remain responsible for every promotion they make or cause to be made, and that an unapproved promotion by an unauthorized person may be a criminal offense under section 21 of FSMA. It notes that memes are common in cryptoasset promotion and can fall within the regime. A community agent that answers a token question in a public channel is making a statement the firm owns. The *Moffatt v. Air Canada* tribunal reached the same conclusion about a chatbot in 2024. The control is a named communications owner who approves every public reply. [Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the gate.
 
 ### Long-form research and content briefs
 
 Agents are good at structuring a brief, checking what the site already says and drafting a first pass. They also confabulate. NIST's Generative AI Profile (AI 600-1, July 2024) defines confabulation as "the production of confidently stated but erroneous or false content". In research content this shows up as invented statistics and plausible but wrong citations. The control is non-negotiable: a person opens every source and checks every figure before publication.
 
-Search engines do not penalise AI drafting as such. Google's guidance on AI-generated content says its focus is "on the quality of content, rather than how content is produced", while using automation primarily to manipulate rankings breaches its spam policies. The real risk with briefs is duplication: a site that publishes ten near-identical answers to one question. That is why the control is to check existing pages first. See our [LLM optimisation checklist](https://lowob.com/research/llm-optimization-checklist/) for the editorial test.
+Search engines do not penalize AI drafting as such. Google's guidance on AI-generated content says its focus is "on the quality of content, rather than how content is produced", while using automation primarily to manipulate rankings breaches its spam policies. The real risk with briefs is duplication: a site that publishes ten near-identical answers to one question. That is why the control is to check existing pages first. See our [LLM optimization checklist](https://lowob.com/research/llm-optimization-checklist/) for the editorial test.
 
 ### Audience segments from CRM data
 
-Segmentation is level 2 because the failure is a privacy breach, not a bad open rate. The UK ICO's guidance on electronic mail marketing says organisations normally must have consent before sending unsolicited marketing email to individual subscribers. It applies the same rule to sole traders and ordinary partnerships, and states there is no third-party list that is compliant with the soft opt-in. Corporate subscribers can be emailed without consent, but the identity rules still apply. An agent building segments must read consent fields as hard filters, and a privacy reviewer approves any segment that crosses jurisdictions or data sources. This is the context layer's permission job, done before the reasoning starts.
+Segmentation is level 2 because the failure is a privacy breach, not a bad open rate. The UK ICO's guidance on electronic mail marketing says organizations normally must have consent before sending unsolicited marketing email to individual subscribers. It applies the same rule to sole traders and ordinary partnerships, and states there is no third-party list that is compliant with the soft opt-in. Corporate subscribers can be emailed without consent, but the identity rules still apply. An agent building segments must read consent fields as hard filters, and a privacy reviewer approves any segment that crosses jurisdictions or data sources. This is the context layer's permission job, done before the reasoning starts.
 
 ### Budget reallocation
 
-Moving spend is rated level 1 and Low reliability. Platform dashboards report attributed conversions that may not reflect incremental effect, and an agent that optimises toward the dashboard can move money confidently in the wrong direction. Our piece on [attribution versus incrementality](https://lowob.com/research/attribution-vs-incrementality/) covers the measurement problem. The control is a budget holder who approves each move and records the expected outcome: the metric, the size of the change and the date to check. Without that entry, the learning layer has nothing to grade.
+Moving spend is rated level 1 and Low reliability. Platform dashboards report attributed conversions that may not reflect incremental effect, and an agent that optimizes toward the dashboard can move money confidently in the wrong direction. Our piece on [attribution versus incrementality](https://lowob.com/research/attribution-vs-incrementality/) covers the measurement problem. The control is a budget holder who approves each move and records the expected outcome: the metric, the size of the change and the date to check. Without that entry, the learning layer has nothing to grade.
 
 ### Lead scoring
 
@@ -93,7 +93,7 @@ The best first marketing tasks are internal, frequent and quick to check.
 2. **Turn founder and customer interviews into draft posts.** Level 1. The agent drafts from the transcript; a subject owner checks every claim; a person publishes. Baseline: drafts produced per interview and time to first draft. See the [founder interview content engine](https://lowob.com/research/founder-interview-content-engine/) for the workflow.
 3. **Produce the monthly marketing report.** Level 2 for the first two cycles, then level 3. The agent pulls the figures and drafts the commentary; the marketing lead checks it against agreed outcome measures, not activity counts. Baseline: hours spent assembling the report.
 
-Campaign variants and content briefs are the natural next pair. Segments, personalisation and translation follow once consent fields and approved libraries are in place. Publishing, community replies and budget moves stay with a person.
+Campaign variants and content briefs are the natural next pair. Segments, personalization and translation follow once consent fields and approved libraries are in place. Publishing, community replies and budget moves stay with a person.
 
 Illustrative example: re-scoping a marketing agent request
 
@@ -140,13 +140,13 @@ Competitor monitoring, lead scoring with quarterly calibration and the monthly r
 
 Technically yes, but it should not post without a person's approval. Regulators hold the company responsible for what it publishes, and finance and crypto promotions carry specific rules.
 
-### Does Google penalise AI-written content?
+### Does Google penalize AI-written content?
 
 Google says it rewards quality regardless of how content is produced, but using automation mainly to manipulate rankings breaches its spam policies. Thin or duplicative pages are the practical risk.
 
 ### Should an AI agent manage the marketing budget?
 
-It can propose moves with the evidence. A budget holder should approve each one and record the expected outcome, because dashboards often overstate the effect of the channel being optimised.
+It can propose moves with the evidence. A budget holder should approve each one and record the expected outcome, because dashboards often overstate the effect of the channel being optimized.
 
 ## Sources and notes
 

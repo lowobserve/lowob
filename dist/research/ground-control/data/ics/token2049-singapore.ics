@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:token2049-singapore@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:TOKEN2049 Singapore
+URL:https://lowob.com/research/ground-control/events/#token2049-singapore
+DESCRIPTION:Marina Bay Sands\, Singapore
+END:VEVENT
+END:VCALENDAR

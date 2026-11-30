@@ -76,7 +76,7 @@ No. Response caching returns a stored answer without calling the model. Prompt c
 
 ### Can other customers see my cached prompts?
 
-Anthropic and OpenAI both state that caches are isolated between organisations, even when prompts are identical.
+Anthropic and OpenAI both state that caches are isolated between organizations, even when prompts are identical.
 
 ## Sources and notes
 

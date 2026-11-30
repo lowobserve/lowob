@@ -30,9 +30,9 @@ Write the four beliefs down. If two of them are the same sentence, you have not 
 
 Reach is easy to state and easy to discount. Everyone has a number, most of them are platform-reported, and buyers have learned to divide them by something.
 
-Buyers have reason to be sceptical. The IAB's 2025 creator economy study, a trade body survey of US ad buyers, listed standards for audience authentication and fraud prevention among the main gaps buyers want closed. In August 2024 the US Federal Trade Commission finalised a rule that bans buying or selling fake indicators of social media influence, such as bot-generated followers or views, where the buyer knew or should have known they were fake and used them to misrepresent influence for a commercial purpose. An inflated follower count is no longer only a credibility problem.
+Buyers have reason to be skeptical. The IAB's 2025 creator economy study, a trade body survey of US ad buyers, listed standards for audience authentication and fraud prevention among the main gaps buyers want closed. In August 2024 the US Federal Trade Commission finalized a rule that bans buying or selling fake indicators of social media influence, such as bot-generated followers or views, where the buyer knew or should have known they were fake and used them to misrepresent influence for a commercial purpose. An inflated follower count is no longer only a credibility problem.
 
-The stronger claim is about composition and behaviour. Who are these people, and what do they do? Three verbs matter most to the people who pay you:
+The stronger claim is about composition and behavior. Who are these people, and what do they do? Three verbs matter most to the people who pay you:
 
 | Verb | What it means for the audience | Who pays for it |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Every media business has two audiences and only one of them is yours.
 
 The owned audience is the list you can email, the members you can bill, the subscribers whose details sit in your systems. You set the rules, you can move platforms, and nobody can throttle you.
 
-The rented audience is everyone who follows you on a platform. The platform owns the relationship, the algorithm, the data, and the right to change the terms tomorrow. That last right is exercised often. X closed new enrolments to its Creator Revenue Sharing programme on 7 August 2026 and ended its earnings on 7 September 2026, moving creators to a new Original Content Rewards programme with its own eligibility tests.
+The rented audience is everyone who follows you on a platform. The platform owns the relationship, the algorithm, the data, and the right to change the terms tomorrow. That last right is exercised often. X closed new enrolments to its Creator Revenue Sharing program on 7 August 2026 and ended its earnings on 7 September 2026, moving creators to a new Original Content Rewards program with its own eligibility tests.
 
 The rented side is growing. The Reuters Institute found 54% of people now use social and video networks to get news online, against 51% for news websites and apps, and that publishers' own sites and apps have lost 12 percentage points of reach since 2021. Its 2026 trends survey of 280 media leaders found 70% concerned about competition from creators and influencers.
 
@@ -82,7 +82,7 @@ Keep one sheet with every number you use externally. For each, record the source
 | --- | --- | --- |
 | Verified | Email list size, paid subscribers, renewal counts; from your own systems, exportable, auditable | Investor and sponsor materials without a label |
 | Platform-reported | Followers, impressions, listens; from a dashboard you do not control | Anywhere, with a label every time |
-| Estimated | Household reach, pass-along, total audience; derived or modelled | Out of the deck unless you can show the method |
+| Estimated | Household reach, pass-along, total audience; derived or modeled | Out of the deck unless you can show the method |
 
 The register also protects the founder. Goldman Sachs Research estimated in 2023 that about 4% of the world's roughly 50 million creators earn more than $100,000 a year, and that brand deals make up about 70% of creator revenue. When most income comes from selling access to an audience, buyers check the numbers. A register answers before they ask. The same discipline runs through our piece on [commercial KPIs a board will trust](https://lowob.com/research/commercial-kpis-a-board-will-trust/).
 
@@ -91,7 +91,7 @@ This register is usually the first document we build with a media client, becaus
 ## lowob takeaways
 
 - **Write four beliefs.** One each for the reader, the sponsor, the licensee and the investor, and no two the same.
-- **Position on behaviour.** State what the audience decides, buys or builds, not how many there are.
+- **Position on behavior.** State what the audience decides, buys or builds, not how many there are.
 - **Owned first, rented second.** Report the owned audience separately; give rented reach the job of feeding it.
 - **Register every number.** Verified, platform-reported or estimated, with estimates kept out of the deck without a method.
 

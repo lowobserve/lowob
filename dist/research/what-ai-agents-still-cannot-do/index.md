@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-23 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Across sixty commercial tasks in the lowob directory, none is rated for an agent acting alone and six are rated low reliability. Five failure patterns explain the limits: long horizons, changed facts, prompt injection, excessive agency and judgement calls with no graded precedent. Benchmarks confirm fast progress on well-specified tasks and much weaker reliability on messy, repeated work. A seven-question buyer test separates genuine agents from rebadged automation.
+> Summary: Across sixty commercial tasks in the lowob directory, none is rated for an agent acting alone and six are rated low reliability. Five failure patterns explain the limits: long horizons, changed facts, prompt injection, excessive agency and judgment calls with no graded precedent. Benchmarks confirm fast progress on well-specified tasks and much weaker reliability on messy, repeated work. A seven-question buyer test separates genuine agents from rebadged automation.
 
-AI agents can now complete multi-hour software tasks half the time, and they still cannot be trusted alone with most commercial work. Across the sixty tasks in the **lowob** directory, none is rated for level 4 (act alone), and six are rated low reliability: pricing, discounts, autonomous outbound, budget moves, shared definitions and access changes. Five failure patterns explain why: long horizons, changed facts, prompt injection, excessive agency, and judgement calls with no graded precedent. Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027. A buyer who asks seven plain questions before signing can avoid being one of them.
+AI agents can now complete multi-hour software tasks half the time, and they still cannot be trusted alone with most commercial work. Across the sixty tasks in the **lowob** directory, none is rated for level 4 (act alone), and six are rated low reliability: pricing, discounts, autonomous outbound, budget moves, shared definitions and access changes. Five failure patterns explain why: long horizons, changed facts, prompt injection, excessive agency, and judgment calls with no graded precedent. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. A buyer who asks seven plain questions before signing can avoid being one of them.
 
 *Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
 
@@ -39,7 +39,7 @@ The ratings describe a clear boundary. Agents are rated highly on internal, freq
 | Commercial operations | Maintain shared definitions | 0 Answer | Definitions drift silently | Changed facts |
 | Commercial operations | Grant or change system access | 0 Answer | Excessive agency; data exposure | Excessive agency; prompt injection |
 
-Three of the six are commercial judgement calls on money. Two are about control of the system itself. One, autonomous outbound, is the most requested first agent in commercial teams and the one we most often advise against, for the reasons set out in [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/).
+Three of the six are commercial judgment calls on money. Two are about control of the system itself. One, autonomous outbound, is the most requested first agent in commercial teams and the one we most often advise against, for the reasons set out in [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/).
 
 ## Five failure patterns
 
@@ -51,7 +51,7 @@ Every low rating and most medium ratings trace back to one of five patterns. Non
 | Changed facts | The agent weighs an outdated fact as current | MEMTRACK; directory risks marked "stale" | Account research; shared definitions; QBR decks | Mark records current or superseded |
 | Prompt injection | Instructions hidden in inbound content steer the agent | OWASP LLM01:2025 | Marketplace leads; community replies; inbound email | Read-only agents for untrusted input |
 | Excessive agency | Too many tools or permissions turn an error into damage | OWASP LLM06:2025 | Access changes; outbound sending; budget moves | Least privilege; approval for high-impact actions |
-| No graded precedent | The agent has no record of similar past calls and how they turned out | **lowob** directory; Gartner on maturity | Pricing; discounts; budget; account prioritisation | Record decisions and write outcomes back |
+| No graded precedent | The agent has no record of similar past calls and how they turned out | **lowob** directory; Gartner on maturity | Pricing; discounts; budget; account prioritization | Record decisions and write outcomes back |
 
 ### Long horizons
 
@@ -67,13 +67,13 @@ An agent reads instructions wherever they appear. OWASP's LLM01:2025 entry disti
 
 ### Excessive agency
 
-OWASP's LLM06:2025 defines excessive agency as a system taking damaging actions in response to unexpected, ambiguous or manipulated outputs. It names three root causes: excessive functionality, excessive permissions and excessive autonomy. Its mitigations are architectural: grant the minimum tools and permissions, enforce authorisation in downstream systems rather than trusting the model, and require human approval for high-impact actions. This is why "grant or change system access" sits at level 0 in the directory and is never delegated.
+OWASP's LLM06:2025 defines excessive agency as a system taking damaging actions in response to unexpected, ambiguous or manipulated outputs. It names three root causes: excessive functionality, excessive permissions and excessive autonomy. Its mitigations are architectural: grant the minimum tools and permissions, enforce authorization in downstream systems rather than trusting the model, and require human approval for high-impact actions. This is why "grant or change system access" sits at level 0 in the directory and is never delegated.
 
 ### Judgment calls with no graded precedent
 
-Pricing an unusual deal, approving a discount, moving budget between channels and choosing which accounts to prioritise are low-volume calls whose outcomes arrive months later. The agent has nothing to learn from unless the company recorded similar past decisions with their reasons and what happened next. Most companies have not. Gartner's analyst Anushree Verma made a related point when explaining the cancellation forecast: current models lack the maturity to pursue complex goals autonomously. A record with graded outcomes does not make the model wiser. It gives the person approving the call better evidence.
+Pricing an unusual deal, approving a discount, moving budget between channels and choosing which accounts to prioritize are low-volume calls whose outcomes arrive months later. The agent has nothing to learn from unless the company recorded similar past decisions with their reasons and what happened next. Most companies have not. Gartner's analyst Anushree Verma made a related point when explaining the cancellation forecast: current models lack the maturity to pursue complex goals autonomously. A record with graded outcomes does not make the model wiser. It gives the person approving the call better evidence.
 
-> An agent that has never seen how your last ten discounts turned out is not making a judgement. It is making a guess with good grammar.
+> An agent that has never seen how your last ten discounts turned out is not making a judgment. It is making a guess with good grammar.
 
 ## What benchmarks and time horizons show
 
@@ -93,9 +93,9 @@ Three readings matter for a buyer. First, the 50% figure describes a coin toss, 
 
 The trend is real and fast. That is why the directory is re-rated quarterly. But the gap between benchmark progress and commercial reliability closes more slowly than headlines suggest. Our explainer [What Is an AI Time Horizon?](https://lowob.com/research/what-is-an-ai-time-horizon/) covers the method in more depth.
 
-## Why so many projects will be cancelled
+## Why so many projects will be canceled
 
-Gartner's June 2025 forecast was that over 40% of agentic AI projects will be cancelled by the end of 2027, because of escalating costs, unclear business value or inadequate risk controls. In a January 2025 Gartner poll of 3,412 webinar attendees, 19% reported significant investment in agentic AI and 42% conservative investment. Gartner also named "agent washing": vendors relabelling assistants, robotic process automation and chatbots as agentic without substantial agentic capability. It estimated that only about 130 of the thousands of agentic vendors were genuine, and noted that many use cases positioned as agentic do not need agentic implementations at all.
+Gartner's June 2025 forecast was that over 40% of agentic AI projects will be canceled by the end of 2027, because of escalating costs, unclear business value or inadequate risk controls. In a January 2025 Gartner poll of 3,412 webinar attendees, 19% reported significant investment in agentic AI and 42% conservative investment. Gartner also named "agent washing": vendors relabelling assistants, robotic process automation and chatbots as agentic without substantial agentic capability. It estimated that only about 130 of the thousands of agentic vendors were genuine, and noted that many use cases positioned as agentic do not need agentic implementations at all.
 
 The three cancellation causes map onto the five failure patterns. Cost escalates when long-horizon tasks loop and retry. Value stays unclear when nobody records the decision and writes back the outcome. Risk controls fail when excessive agency meets untrusted content.
 
@@ -160,9 +160,9 @@ Errors compound across steps. METR's research found agents complete far shorter 
 
 Gartner's term for vendors relabelling chatbots, assistants or automation as agentic without real agentic capability. Gartner estimated only about 130 of thousands of agentic vendors were genuine.
 
-### Why will so many agentic AI projects be cancelled?
+### Why will so many agentic AI projects be canceled?
 
-Gartner expects over 40% to be cancelled by the end of 2027 because of escalating costs, unclear business value or inadequate risk controls. Choosing client-facing, long-horizon tasks first makes all three more likely.
+Gartner expects over 40% to be canceled by the end of 2027 because of escalating costs, unclear business value or inadequate risk controls. Choosing client-facing, long-horizon tasks first makes all three more likely.
 
 ## Sources and notes
 

@@ -33,7 +33,7 @@ A commercial decision record needs fewer words than an architecture one, and one
 | Expected outcome | Measure, threshold, date | Renewal signed at or above the prior year's value by quarter end |
 | Check date and links | When to review; links to the quote and thread | Quarter end; CRM opportunity and email |
 
-The expected outcome is what makes the record a judgement rather than a press release. "If it does not work out" leaves the meaning to be decided later. A measure, a threshold and a date can be checked by someone other than the author. When the check date arrives, the outcome is written back to the same record.
+The expected outcome is what makes the record a judgment rather than a press release. "If it does not work out" leaves the meaning to be decided later. A measure, a threshold and a date can be checked by someone other than the author. When the check date arrives, the outcome is written back to the same record.
 
 For AI agents, the record does a second job. An agent preparing a renewal can read the last three comparable discount decisions, their reasons and what happened. Documents tell an agent what is true. Decisions tell it what the company does.
 

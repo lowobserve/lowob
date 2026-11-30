@@ -22,7 +22,7 @@ Two large CRM vendors show the range. Salesforce's Agentforce SDR agent has thre
 | Task | What the AI SDR does | Suggested autonomy level |
 | --- | --- | --- |
 | Account and contact research | Finds fitting accounts and people from signals and CRM data | 0 or 1 |
-| First-touch email | Drafts personalised outreach | 1 (draft) or 2 (send on approval) |
+| First-touch email | Drafts personalized outreach | 1 (draft) or 2 (send on approval) |
 | Follow-ups in a sequence | Writes and schedules later steps | 2 |
 | Replies to prospects | Answers questions, handles opt-outs | 2; opt-outs can run at 3 |
 | Meeting booking | Offers times and books calendars | 2 or 3 once error rates are known |
@@ -44,7 +44,7 @@ Outbound volume is cheap to raise and expensive to repair. Three constraints dec
 | Sending controls | Can every message require approval, and can that be set per task? |
 | Limits | Are there daily caps on new contacts and emails, set by the buyer? |
 | Domain and authentication | Which domain sends, and are SPF, DKIM and DMARC in place? |
-| Opt-outs | Are unsubscribes honoured across all tools and written back to the CRM? |
+| Opt-outs | Are unsubscribes honored across all tools and written back to the CRM? |
 | Sources | Does each message show the signals and data it relied on? |
 | Write-back | Are activities and outcomes recorded in the CRM as the system of record? |
 | Pricing | Is it per seat, per lead, per credit or per meeting? |

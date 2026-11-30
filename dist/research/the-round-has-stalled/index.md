@@ -27,7 +27,7 @@ The first four are process. The fifth is evidence. The honest answer to the fift
 
 ## Why stalls are common in 2026
 
-The headline numbers are records. Crunchbase data summarised by Foley & Lardner shows $159 billion invested globally in the third quarter of 2026, up 53% year on year, with roughly a third going to 27 companies raising rounds of $1 billion or more. The PitchBook-NVCA Venture Monitor found megadeals took 87.5% of the $412.7 billion deployed in the US in the first half, and deals under $100 million fell to 12.5% of value, from 43.8% in 2024.
+The headline numbers are records. Crunchbase data summarized by Foley & Lardner shows $159 billion invested globally in the third quarter of 2026, up 53% year on year, with roughly a third going to 27 companies raising rounds of $1 billion or more. The PitchBook-NVCA Venture Monitor found megadeals took 87.5% of the $412.7 billion deployed in the US in the first half, and deals under $100 million fell to 12.5% of value, from 43.8% in 2024.
 
 For a company raising a normal-sized round, the pool is smaller than it looks. Carta's first-half data shows seed capital on its platform falling from $6.5 billion to $3.8 billion, and Series B from $13.5 billion to $10.4 billion. PitchBook's midyear outlook noted that companies struggling to keep growing quickly faced difficulty raising follow-on rounds. A stall in this market is not proof the company is weak. It is proof that the bar for a normal round moved, and that the process has to work harder to clear it.
 
@@ -57,7 +57,7 @@ If no reason repeats, the fault is process. Compress. Take every live conversati
 
 Finish the data room before the window opens. Then hold a rule: every homework answer goes back within 48 hours. Diligence should never wait on you.
 
-The same discipline runs a [win-loss programme](https://lowob.com/research/win-loss-programmes/) in sales: the value is in the pattern across losses, which only appears once each loss is written down the same way.
+The same discipline runs a [win-loss program](https://lowob.com/research/win-loss-programmes/) in sales: the value is in the pattern across losses, which only appears once each loss is written down the same way.
 
 ## What not to do
 
@@ -121,7 +121,7 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 - [How to Raise for an Emerging Tech Company: The Complete Guide](https://lowob.com/research/how-to-raise-for-an-emerging-tech-company/)
 - [Run the Round Like a Sales Process](https://lowob.com/research/run-the-round-like-a-sales-process/)
 - [What Is a Closed-Lost Reason, and Why Does It Matter for AI?](https://lowob.com/research/what-is-a-closed-lost-reason/)
-- [Running a Win-Loss Programme](https://lowob.com/research/win-loss-programmes/)
+- [Running a Win-Loss Program](https://lowob.com/research/win-loss-programmes/)
 - [Raise Against Evidence, Not Narrative](https://lowob.com/research/raise-against-evidence-not-narrative/)
 
 ## Next move

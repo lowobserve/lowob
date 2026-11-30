@@ -31,7 +31,7 @@ Anthropic's documentation for its Claude Agent SDK walks through a four-turn exa
 
 OpenAI's Agents SDK describes the same cycle with one addition: a handoff, where control passes to a different agent. If the run exceeds its `max\_turns` setting, the SDK raises a `MaxTurnsExceeded` error.
 
-Two details matter for business use. First, context accumulates. Every tool result stays in the conversation, and when the window fills, Anthropic's SDK summarises older history. Its documentation warns that instructions from early in a session may not survive, so standing rules belong in a file reloaded on every request. Second, both SDKs let code intervene between deciding and acting. Anthropic's "hooks" can block a tool call before it runs, and its permission modes range from asking before each tool to running without approval.
+Two details matter for business use. First, context accumulates. Every tool result stays in the conversation, and when the window fills, Anthropic's SDK summarizes older history. Its documentation warns that instructions from early in a session may not survive, so standing rules belong in a file reloaded on every request. Second, both SDKs let code intervene between deciding and acting. Anthropic's "hooks" can block a tool call before it runs, and its permission modes range from asking before each tool to running without approval.
 
 An illustrative commercial loop: a meeting-prep agent searches the CRM for the account, reads the last email thread, opens the current proposal, drafts a brief and stops. Four or five turns, all read-only except one draft. Nothing in that loop needs to send.
 

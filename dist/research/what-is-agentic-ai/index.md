@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-08-05 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Agentic AI describes systems where a language model decides its own steps and uses tools to reach a goal, rather than answering a single prompt. Gartner expects a third of enterprise applications to include it by 2028, and also expects over 40% of current projects to be cancelled. The safe path is to treat autonomy as a dial and start with low-risk internal work.
+> Summary: Agentic AI describes systems where a language model decides its own steps and uses tools to reach a goal, rather than answering a single prompt. Gartner expects a third of enterprise applications to include it by 2028, and also expects over 40% of current projects to be canceled. The safe path is to treat autonomy as a dial and start with low-risk internal work.
 
 Agentic AI is software that pursues a goal by planning its own steps, calling tools and acting on the results, with limited human supervision. It differs from a chatbot, which answers one prompt, and from a fixed workflow, which follows steps written in advance. The category is growing fast and failing often. Teams that succeed set the level of autonomy per task and start with work that is cheap to get wrong.
 
@@ -62,7 +62,7 @@ Agents are also only the reasoning stage of what **lowob** calls the enterprise 
 
 ## lowob takeaways
 
-- **Define it by behaviour.** An agent chooses its own steps and tools; a workflow follows steps you wrote.
+- **Define it by behavior.** An agent chooses its own steps and tools; a workflow follows steps you wrote.
 - **Prefer the simpler option.** Use a workflow unless the task really needs the model to decide the path.
 - **Set autonomy per task.** Reversible internal changes can run and report; client-facing work stays a draft.
 - **Start boring.** Pick a first job whose worst day is an internal annoyance.

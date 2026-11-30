@@ -39,7 +39,7 @@ In practice, an MCP server for a CRM is usually a thin wrapper around the CRM's 
 
 ## What does not change
 
-**The API's permissions.** An MCP server can do only what its credentials allow. If the service account can delete records, so can the model. The authorisation rules, based on OAuth 2.1 for HTTP connections, forbid passing a client's token through to downstream APIs, but they do not decide which scopes you grant. That remains your call.
+**The API's permissions.** An MCP server can do only what its credentials allow. If the service account can delete records, so can the model. The authorization rules, based on OAuth 2.1 for HTTP connections, forbid passing a client's token through to downstream APIs, but they do not decide which scopes you grant. That remains your call.
 
 **Data quality.** MCP gives a model faster access to the same fields. If stage definitions are loose or owner fields are stale, the model reads loose, stale data more quickly.
 
@@ -75,7 +75,7 @@ The part to own is what happens around each call: which tools an agent may use, 
 
 ## lowob takeaways
 
-- **MCP standardises the plug, not the system.** The API, its permissions and its data stay the same.
+- **MCP standardizes the plug, not the system.** The API, its permissions and its data stay the same.
 - **The model chooses the call.** That flexibility is useful and is also the main new risk.
 - **Use direct APIs for fixed paths.** Syncs and form handlers do not need a model deciding.
 - **Gate the write tools.** Start read-only, add write access behind approval, and log every call.

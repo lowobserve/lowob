@@ -30,7 +30,7 @@ McKinsey's 2026 analysis of 10-K filings from 140 listed distribution companies 
 | Volume | 3.3% |
 | Fixed cost | 2.3% |
 
-These are averages across very different firms, and the exact multiplier depends on margin. The ranking is what matters. For most firms, a small, durable improvement in realised price is worth more than a large effort on volume.
+These are averages across very different firms, and the exact multiplier depends on margin. The ranking is what matters. For most firms, a small, durable improvement in realized price is worth more than a large effort on volume.
 
 ## Where the money actually leaks
 
@@ -40,7 +40,7 @@ McKinsey's 2026 distribution research describes the same pattern in modern form.
 
 Most mid-size firms can draw their own waterfall from data they already hold: list price from the price book, invoice price from billing, and the deductions in between from contracts and credit notes. The first version is usually rough, but even a rough waterfall shows which deductions are largest and which are granted most inconsistently.
 
-That points to where a mid-size firm should start. The first experiments are rarely about list price. They are about the discount rules, approval thresholds and packaging decisions that determine how far realised price falls below it. Part 21 of this series covered discount governance; this piece is about testing whether those rules are right.
+That points to where a mid-size firm should start. The first experiments are rarely about list price. They are about the discount rules, approval thresholds and packaging decisions that determine how far realized price falls below it. Part 21 of this series covered discount governance; this piece is about testing whether those rules are right.
 
 > The alternative to testing price is not stability. It is a price set by every seller's last discount.
 
@@ -60,17 +60,17 @@ Four rules make any of these readable.
 
 **Decide the decision first.** Write down what result would lead you to keep, extend or reverse the change, before the test starts. In [*Tests that close questions*](https://lowob.com/research/tests-that-close-questions/) we argued that a test without a pre-stated decision rule rarely ends; it gets reinterpreted.
 
-**Pick a comparison.** A hold-out segment, an earlier cohort, or a matched set of deals from the same quarter. A B2B test seldom needs statistical perfection, but it does need a reasonable answer to "compared with what?". The answer matters more than it looks: Gordon, Zettelmeyer and colleagues compared common observational measurement methods with 15 randomised advertising experiments at Facebook and found the observational methods generally overestimated the effect, though sometimes they underestimated it. A before-and-after reading of a price change carries the same risk.
+**Pick a comparison.** A hold-out segment, an earlier cohort, or a matched set of deals from the same quarter. A B2B test seldom needs statistical perfection, but it does need a reasonable answer to "compared with what?". The answer matters more than it looks: Gordon, Zettelmeyer and colleagues compared common observational measurement methods with 15 randomized advertising experiments at Facebook and found the observational methods generally overestimated the effect, though sometimes they underestimated it. A before-and-after reading of a price change carries the same risk.
 
-**Do not read the result early.** Fix the check date and hold to it. Johari, Pekelis and Walsh showed that repeatedly checking a test and stopping at the first favourable reading can raise the false positive rate fivefold, even at 10,000 observations. Price tests run on far fewer, so an early reading is even less reliable.
+**Do not read the result early.** Fix the check date and hold to it. Johari, Pekelis and Walsh showed that repeatedly checking a test and stopping at the first favorable reading can raise the false positive rate fivefold, even at 10,000 observations. Price tests run on far fewer, so an early reading is even less reliable.
 
-**Measure realised price, not only win rate.** A test that raises win rate while lowering average realised price may have found a discount, not a better price. Track win rate, average discount, realised price and, where the cycle allows, early retention.
+**Measure realized price, not only win rate.** A test that raises win rate while lowering average realized price may have found a discount, not a better price. Track win rate, average discount, realized price and, where the cycle allows, early retention.
 
 ## Reading the evidence you already have
 
 Many firms already hold the data for a first experiment. They have simply not read it as one.
 
-Ebsta and Pavilion's 2024 benchmarks, built from 4.2 million opportunities, found that offering a discount early in the cycle was associated with a 39% drop in win rates. That is a vendor correlation, not a controlled result: deals that need early discounts may be weaker deals. It is a hypothesis, and a cheap one to test. Hold the discount back until a defined stage in one segment for a quarter, and compare win rate and realised price with a segment that kept the old rule.
+Ebsta and Pavilion's 2024 benchmarks, built from 4.2 million opportunities, found that offering a discount early in the cycle was associated with a 39% drop in win rates. That is a vendor correlation, not a controlled result: deals that need early discounts may be weaker deals. It is a hypothesis, and a cheap one to test. Hold the discount back until a defined stage in one segment for a quarter, and compare win rate and realized price with a segment that kept the old rule.
 
 Everstage's 2026 survey of 195 North American revenue leaders found 47% took three or more days to approve a pricing exception. Approval delay is itself a pricing variable. A faster route for exceptions within a band, and a slower one outside it, can be tested like any other rule.
 
@@ -98,16 +98,16 @@ Decision
 :   For one quarter, require approval for any discount offered before the proposal stage in the mid-market segment; leave the enterprise segment on the existing rule.
 
 Reason and owner
-:   Recorded deals showed early discounts were common in mid-market and win rates were no higher where they were given. Owned by the revenue lead, with finance agreeing the decision rule in advance: keep the change if win rate falls by less than three points and average realised price rises.
+:   Recorded deals showed early discounts were common in mid-market and win rates were no higher where they were given. Owned by the revenue lead, with finance agreeing the decision rule in advance: keep the change if win rate falls by less than three points and average realized price rises.
 
 What changed
-:   Win rate, average discount and realised price are compared across the two segments at quarter end, and the result is written to the record.
+:   Win rate, average discount and realized price are compared across the two segments at quarter end, and the result is written to the record.
 
 Illustrative: a composite of a mid-size B2B technology firm, built from patterns across engagements.
 
 ## lowob takeaways
 
-- **Price is the strongest lever.** A 1% improvement in realised price beats a 1% gain in volume by a wide margin.
+- **Price is the strongest lever.** A 1% improvement in realized price beats a 1% gain in volume by a wide margin.
 - **Start with leakage.** Discount rules, overrides and packaging usually matter more than list price.
 - **Design for B2B constraints.** New cohorts, packaging, guardrails and staggered renewals avoid the fairness problem of random price tests.
 - **Stay on your own data.** Never feed competitors' non-public prices into a pricing decision.
@@ -118,7 +118,7 @@ Gateway card
 
 - The change, the group affected and the comparison group written down
 - A decision rule agreed with finance before the test starts
-- Realised price and discount tracked, not only win rate
+- Realized price and discount tracked, not only win rate
 - Existing contracts and competing resellers checked for legal or fairness exposure
 - Inputs limited to your own data and public information
 - A check date and an outcome field in the record
@@ -135,7 +135,7 @@ In Marn and Rosiello's 1992 analysis of 2,463 companies, a 1% price improvement 
 
 ### What is a pocket price waterfall?
 
-The sequence of discounts, rebates, payment terms and allowances between list price and the revenue a firm actually keeps from a transaction. Marn and Rosiello introduced it to show where realised price leaks.
+The sequence of discounts, rebates, payment terms and allowances between list price and the revenue a firm actually keeps from a transaction. Marn and Rosiello introduced it to show where realized price leaks.
 
 ### Is it legal to charge B2B customers different prices?
 
@@ -164,6 +164,6 @@ Generally yes, but some rules apply, such as the US Robinson-Patman Act for comp
 
 ## Next move
 
-Pull last quarter's closed deals and compare list price with realised price for each. Find the segment with the widest band, and write a one-line decision rule for a guardrail test there.
+Pull last quarter's closed deals and compare list price with realized price for each. Find the segment with the widest band, and write a one-line decision rule for a guardrail test there.
 
 [Start a conversation](https://lowob.com/contact/)

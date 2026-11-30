@@ -19,7 +19,7 @@ Our earlier piece [Tests that close questions](https://lowob.com/research/tests-
 
 The usual campaign test runs for a few weeks, compares two versions, shows one ahead, and is reported as promising. Nothing is decided because nothing was set in advance. There was no agreed metric, no agreed size of effect that would justify a change, and no agreed action for a win, a loss or a tie.
 
-This is a decision problem before it is a statistics problem. McKinsey's survey of 1,228 executives found only 20% said their organisations excel at decision making, and 61% said most of the time they spent on decisions was used ineffectively. A test without a pre-written decision adds to that time. It produces a number, a meeting about the number and, usually, a second test.
+This is a decision problem before it is a statistics problem. McKinsey's survey of 1,228 executives found only 20% said their organizations excel at decision making, and 61% said most of the time they spent on decisions was used ineffectively. A test without a pre-written decision adds to that time. It produces a number, a meeting about the number and, usually, a second test.
 
 ## The arithmetic of B2B volumes
 
@@ -56,12 +56,12 @@ Three traps are common.
 
 The design matters as much as the size. Before-and-after comparisons are the most common and the least reliable, because the baseline moves on its own. Ebsta and Pavilion's 2024 benchmarks, drawn from 4.2 million opportunities across 530 companies, recorded win rates 18% lower than in 2022 and found 44% of deals delayed or pushed back. A campaign launched into that environment will look worse than last year whatever it does. A concurrent comparison, where the test and control run at the same time, removes most of that drift.
 
-Non-randomised methods can mislead even at very large volumes. Gordon, Zettelmeyer and colleagues compared common observational measurement methods against 15 randomised advertising experiments at Facebook, published in *Marketing Science* in 2019, and found the observational methods generally overestimated ad effectiveness, and in some cases underestimated it.
+Non-randomized methods can mislead even at very large volumes. Gordon, Zettelmeyer and colleagues compared common observational measurement methods against 15 randomized advertising experiments at Facebook, published in *Marketing Science* in 2019, and found the observational methods generally overestimated ad effectiveness, and in some cases underestimated it.
 
 | Design | How it works | When it is valid | Main weakness |
 | --- | --- | --- | --- |
 | Random split | Visitors or contacts randomly assigned to version A or B | High volume, short feedback loop | Needs the sample sizes above |
-| Account holdout | A random set of target accounts receives nothing for a period | Account-based programmes, outbound, events | Fewer units; needs accounts of similar size and fit |
+| Account holdout | A random set of target accounts receives nothing for a period | Account-based programs, outbound, events | Fewer units; needs accounts of similar size and fit |
 | Geographic or time holdout | A region or period without the campaign | Paid media with clear geographic targeting | Regions and periods differ in other ways |
 | Before and after | Compare the period after a change with the period before | Rarely; only for very large, abrupt effects | Baselines move; seasonality and market shifts dominate |
 | Platform lift study | The ad platform runs its own holdout | Paid social and search, with enough spend | The seller of the media designs and reports the test |
@@ -79,7 +79,7 @@ Every test should start with a decision card, completed and agreed before launch
 5. **The decision for each result.** If B wins by at least the minimum effect: switch and scale. If B loses: stop B. If neither: keep A, record the null and do not extend more than once.
 6. **The owner.** The person who will make the call on the stop date.
 
-Two rules make the card work. Do not stop early when the result looks good: checking repeatedly and stopping at the first favourable reading makes false positives far more likely than the significance level suggests. Johari, Pekelis and Walsh showed that with continuous monitoring, even at 10,000 samples, the false positive rate can easily rise fivefold above the nominal level. And treat a null result as a result. "We could not detect a difference of 20% or more" is useful; it means the cheaper option is fine.
+Two rules make the card work. Do not stop early when the result looks good: checking repeatedly and stopping at the first favorable reading makes false positives far more likely than the significance level suggests. Johari, Pekelis and Walsh showed that with continuous monitoring, even at 10,000 samples, the false positive rate can easily rise fivefold above the nominal level. And treat a null result as a result. "We could not detect a difference of 20% or more" is useful; it means the cheaper option is fine.
 
 Tests on real buyers also have a cost beyond budget. Gartner's 2025 survey of 632 buyers found 73% actively avoid suppliers who send irrelevant outreach. A badly targeted outbound variant does not just lose the test. It can lose the account.
 

@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/openai-evals-alternatives/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Operations
 Research checked: 2026-11-28
 

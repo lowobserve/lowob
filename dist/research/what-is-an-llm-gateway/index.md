@@ -76,7 +76,7 @@ Rent, do not build. Open-source and hosted gateways already cover the common nee
 
 ### What is the difference between an LLM gateway and an API gateway?
 
-An API gateway manages traffic to any web service. An LLM gateway is specialised for model calls, adding token-based cost tracking, model routing, fallbacks and AI-specific filtering.
+An API gateway manages traffic to any web service. An LLM gateway is specialized for model calls, adding token-based cost tracking, model routing, fallbacks and AI-specific filtering.
 
 ### Do small companies need an LLM gateway?
 

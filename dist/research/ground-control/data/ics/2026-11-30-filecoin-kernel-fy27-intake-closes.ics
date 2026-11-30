@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-11-30-filecoin-kernel-fy27-intake-closes@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Filecoin Kernel FY27\, intake closes
+URL:https://lowob.com/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes
+DESCRIPTION:Intake opens October\, closes November\, awards in December\, term from January 2027. Current Kernel grants run $28k to $504k.
+END:VEVENT
+END:VCALENDAR

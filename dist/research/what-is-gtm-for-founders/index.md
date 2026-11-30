@@ -19,13 +19,13 @@ Go-to-market, GTM, is the plan for how a company will find its customers, convin
 
 It is not marketing, though it includes marketing. It is not sales, though it includes sales. It is the whole route from a stranger to a paying customer, including the parts nobody owns.
 
-Analyst definitions point the same way. Gartner describes a GTM strategy as "a plan that details how an organization can engage with customers," and its framework for sales leaders starts with identifying the target market, then mapping how customers enter and move through their buying process. That framework is written for large sales organisations and adds compensation and investment planning. For a founder, the four decisions below are the part that has to be right first. Our explainer [What is a go-to-market strategy?](https://lowob.com/research/what-is-a-go-to-market-strategy/) covers the strategy level in more detail.
+Analyst definitions point the same way. Gartner describes a GTM strategy as "a plan that details how an organization can engage with customers," and its framework for sales leaders starts with identifying the target market, then mapping how customers enter and move through their buying process. That framework is written for large sales organizations and adds compensation and investment planning. For a founder, the four decisions below are the part that has to be right first. Our explainer [What is a go-to-market strategy?](https://lowob.com/research/what-is-a-go-to-market-strategy/) covers the strategy level in more detail.
 
 ## The four decisions inside it
 
 **Who, exactly.** Which narrowly defined group of buyers has the most expensive version of the problem, the authority to fix it, the budget to pay, and a reason to act now. "Fintech companies" is not an answer. "Compliance leads at U.S. consumer lenders preparing for a new disclosure rule in the next two quarters" is.
 
-**What they must believe.** Buyers do not buy features. They buy a change they can recognise: less risk, less time, more revenue, a problem gone. The message is the translation from what the product does to the change the buyer wants, in language the buyer already uses.
+**What they must believe.** Buyers do not buy features. They buy a change they can recognize: less risk, less time, more revenue, a problem gone. The message is the translation from what the product does to the change the buyer wants, in language the buyer already uses.
 
 **How trust moves.** The path from first contact to a signed contract or a funded account. A self-serve product, an enterprise sale, a partner-led distribution, and a community-driven adoption are different paths with different economics. The path determines which channels can carry the product: which of them the buyer trusts, and, for reviewed categories, which of them will carry the product at all.
 
@@ -40,7 +40,7 @@ A company has a GTM when it can write one sentence for each of the four and the 
 | How trust moves | "They find us through [path] and decide via [process]." | Most customers arrived by the path the team planned | Customers arrive by accident and nobody knows why |
 | What evidence proves it | "We track [measure] weekly, against [cost per customer]." | One number moves when the route works and stalls when it does not | Reports show activity, not customers |
 
-The first decision is where most young companies fail. CB Insights analysed 101 startup post-mortems and found 42% cited no market need as a reason for failure, ahead of running out of cash at 29%. The analysis is old and based on founders' own accounts, but the pattern is consistent: a product can work and still have no buyer with enough reason to act now. Choosing the buyer from evidence is covered in [segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/).
+The first decision is where most young companies fail. CB Insights analyzed 101 startup post-mortems and found 42% cited no market need as a reason for failure, ahead of running out of cash at 29%. The analysis is old and based on founders' own accounts, but the pattern is consistent: a product can work and still have no buyer with enough reason to act now. Choosing the buyer from evidence is covered in [segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/).
 
 The third decision has changed most in recent years. Gartner's March 2026 survey of 646 B2B buyers found 67% preferred a rep-free buying experience and 45% had used AI during a recent purchase. Forrester's State of Business Buying 2024 found an average of 13 people involved in a purchase decision. Trust now has to move through a website, a forwarded document and a buying group the founder never meets, as well as through the founder's own calls.
 
@@ -56,7 +56,7 @@ A list of channels. A launch plan. A hire. A slide. A brand. Companies routinely
 | A launch plan | A single event on the calendar | All four |
 | A sales or marketing hire | Capacity to run a route | All four, already written down |
 | A positioning slide | One input to the message | Who, exactly, and what they must believe |
-| A brand | How the company is recognised | What they must believe |
+| A brand | How the company is recognized | What they must believe |
 
 McKinsey's 2024 survey of nearly 4,000 B2B decision makers found buyers used an average of ten interaction channels, up from five in 2016. With that many channels available, a list of them is not a plan. The plan is the choice of which ones carry trust to this buyer. Our piece [Your startup needs a GTM strategy, not just a list of tactics](https://lowob.com/research/gtm-strategy-vs-tactics/) applies the same four decisions as a coherence test.
 

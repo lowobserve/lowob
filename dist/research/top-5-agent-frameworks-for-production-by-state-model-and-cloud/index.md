@@ -22,7 +22,7 @@ A framework is the code that runs an agent's loop: it calls the model, executes 
 | Model and cloud neutrality | 25% | Locking orchestration to one model vendor is the hardest dependency to unwind later. |
 | Cost transparency | 20% | Multi-agent patterns multiply model calls quietly. |
 
-Tool connection is not on the list because it no longer separates the field. The Model Context Protocol is the shared standard for connecting agents to tools and data, covered in our explainer on [what MCP is](https://lowob.com/research/what-is-the-model-context-protocol/). Microsoft restated MCP support in its 1.0 release, and Anthropic lists MCP as a built-in SDK capability. Agent-to-agent traffic has its own standard, A2A, which shipped its first stable specification in March 2026 and became a hosted project of the Agentic AI Foundation on 17 August 2026, with more than 150 supporting organisations. Our comparison of [MCP and A2A](https://lowob.com/research/mcp-vs-a2a/) explains how the two fit together.
+Tool connection is not on the list because it no longer separates the field. The Model Context Protocol is the shared standard for connecting agents to tools and data, covered in our explainer on [what MCP is](https://lowob.com/research/what-is-the-model-context-protocol/). Microsoft restated MCP support in its 1.0 release, and Anthropic lists MCP as a built-in SDK capability. Agent-to-agent traffic has its own standard, A2A, which shipped its first stable specification in March 2026 and became a hosted project of the Agentic AI Foundation on 17 August 2026, with more than 150 supporting organizations. Our comparison of [MCP and A2A](https://lowob.com/research/mcp-vs-a2a/) explains how the two fit together.
 
 ## The list
 
@@ -40,7 +40,7 @@ Tool connection is not on the list because it no longer separates the field. The
 
 **2. Microsoft Agent Framework**
 
-**Best for:** firms standardised on Azure and Microsoft 365.
+**Best for:** firms standardized on Azure and Microsoft 365.
 
 **Why it ranks here:** version 1.0 reached general availability on 3 April 2026 with "stable APIs, and a commitment to long-term support", unifying Semantic Kernel and AutoGen. Its workflow checkpoints capture the state of every executor, pending messages, pending requests and responses, and shared state, and are written at the end of each superstep. A checkpoint can be restored into the same run or rehydrated into a new workflow instance, and Cosmos DB storage is the documented production option. It is also more model-neutral than its parentage suggests: the 1.0 release lists first-party connectors for Microsoft Foundry, Azure OpenAI, OpenAI, Anthropic Claude, Amazon Bedrock, Google Gemini and Ollama.
 
@@ -66,7 +66,7 @@ Tool connection is not on the list because it no longer separates the field. The
 
 **Best for:** teams on Google Cloud that need agents to talk to other agents.
 
-**Why it ranks here:** native support for A2A. ADK can expose an agent as an A2A server, and its `RemoteA2aAgent` client lets a local agent call a remote one as if it were a tool. Google's documentation is specific about when to use it: A2A for a separate service, an agent maintained by another team or one written in another language, and local sub-agents for internal code organisation or anything that needs shared memory. ADK is open source and available in Python, TypeScript, Go and Java.
+**Why it ranks here:** native support for A2A. ADK can expose an agent as an A2A server, and its `RemoteA2aAgent` client lets a local agent call a remote one as if it were a tool. Google's documentation is specific about when to use it: A2A for a separate service, an agent maintained by another team or one written in another language, and local sub-agents for internal code organization or anything that needs shared memory. ADK is open source and available in Python, TypeScript, Go and Java.
 
 **Watch out for:** the documented production routes are Google's own: Runtime, Cloud Run and Google Kubernetes Engine. If your firm does not run on Google Cloud, budget for the deployment work yourself.
 
@@ -140,7 +140,7 @@ Gateway card
 
 ### What is the best AI agent framework for production in a regulated industry?
 
-LangGraph ranks first on this list, because its checkpointer saves state at every step, so runs can recover from failures and pause for human approval at any node. Microsoft Agent Framework is the stronger fit for firms standardised on Azure.
+LangGraph ranks first on this list, because its checkpointer saves state at every step, so runs can recover from failures and pause for human approval at any node. Microsoft Agent Framework is the stronger fit for firms standardized on Azure.
 
 ### Does the OpenAI Agents SDK support human-in-the-loop and state persistence?
 
@@ -158,9 +158,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

@@ -43,7 +43,7 @@ Activation is the step that decides the rest. OpenView's 2022 report found 87% o
 
 ## Why it matters for a commercial team
 
-Buyer behaviour supports the motion. Gartner's survey of 646 B2B buyers, run in August and September 2025, found 67% prefer a rep-free experience, up from 61% in its 2024 survey. The same research found 45% had used AI during a recent purchase.
+Buyer behavior supports the motion. Gartner's survey of 646 B2B buyers, run in August and September 2025, found 67% prefer a rep-free experience, up from 61% in its 2024 survey. The same research found 45% had used AI during a recent purchase.
 
 The growth figures need care. OpenView's 2022 finding that product-led companies were twice as likely to double revenue came from a survey of founders who chose to respond, and fast-growing firms may adopt PLG rather than PLG causing fast growth.
 

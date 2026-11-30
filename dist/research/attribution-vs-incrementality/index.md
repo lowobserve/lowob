@@ -23,15 +23,15 @@ For a company whose ad accounts get suspended, attribution has a second weakness
 
 ## The evidence that models cannot fix it
 
-The obvious response is a better model. Gordon, Zettelmeyer, Bhargava and Chapsky tested that directly. Working with 15 US advertising experiments at Facebook, covering 1.6 billion impressions, they compared the lift measured by randomised trials with the lift that standard observational methods estimated from the same data, including matching and regression on detailed demographic and behavioural variables.
+The obvious response is a better model. Gordon, Zettelmeyer, Bhargava and Chapsky tested that directly. Working with 15 US advertising experiments at Facebook, covering 1.6 billion impressions, they compared the lift measured by randomized trials with the lift that standard observational methods estimated from the same data, including matching and regression on detailed demographic and behavioral variables.
 
-| Study (checkout outcome) | Lift from the randomised test | Naive exposed vs unexposed | Best or closest observational estimate |
+| Study (checkout outcome) | Lift from the randomized test | Naive exposed vs unexposed | Best or closest observational estimate |
 | --- | --- | --- | --- |
 | Study 1 | 30% | 217% | Statistically indistinguishable from the test |
 | Study 4 | 73% | 316% | 222% on age and gender matching; richest variables came close |
 | Study 9 | 2.4% | Not reported here | 1,306% |
 
-Across the studies, the authors found that in half of them the estimated increase in purchases was off by a factor of three, whichever method was used, and that the error went in both directions. Their conclusion, in the publisher's summary, was that even fairly comprehensive individual-level data were inadequate for reliable estimates, and that large randomised trials should be used wherever possible. These were consumer campaigns at a platform with unusually good data. A smaller company's attribution model has less to work with.
+Across the studies, the authors found that in half of them the estimated increase in purchases was off by a factor of three, whichever method was used, and that the error went in both directions. Their conclusion, in the publisher's summary, was that even fairly comprehensive individual-level data were inadequate for reliable estimates, and that large randomized trials should be used wherever possible. These were consumer campaigns at a platform with unusually good data. A smaller company's attribution model has less to work with.
 
 > Attribution tells you who was present at the sale. Incrementality tells you who caused it. Budgets should follow the second.
 
@@ -41,11 +41,11 @@ Take a group who could have been reached. Reach some of them; do not reach the r
 
 That is the whole idea, and it is available to companies far smaller than the ones that usually run it.
 
-**Geographic holdouts.** Run a channel in some regions and not in comparable others. Compare outcomes across the two sets over the same weeks. Works for programmatic, creator and affiliate programmes, and does not require the platform's cooperation.
+**Geographic holdouts.** Run a channel in some regions and not in comparable others. Compare outcomes across the two sets over the same weeks. Works for programmatic, creator and affiliate programs, and does not require the platform's cooperation.
 
 **Time-based holdouts.** Pause a channel for a defined window and watch what happens to outcomes, brand search and direct traffic. Crude, but clarifying, particularly for retargeting and brand search, which often turn out to have been observing rather than causing.
 
-**Partner-level holdouts.** In an affiliate or creator programme, hold a matched set of partners inactive for a period. Compare the outcomes of active and inactive partners' audiences where the tracking allows.
+**Partner-level holdouts.** In an affiliate or creator program, hold a matched set of partners inactive for a period. Compare the outcomes of active and inactive partners' audiences where the tracking allows.
 
 **Lift studies where the platform offers them.** Google's Conversion Lift splits users or geographies into treatment and control and reports incremental conversions and incremental cost per action; it is not available to every account and needs enough conversion volume. Meta and others run similar studies. Platform designs have improved: the "ghost ads" method developed by Johnson, Lewis and Nubbemeyer logs the ads a control user would have seen without showing them, which in their retail case cut the cost of a test from about $45,000 to about $5,000 for similar precision. The caution remains that the platform is grading its own work.
 
@@ -89,7 +89,7 @@ Attribution assigns credit for a conversion among the touches that preceded it. 
 
 ### How do you measure incrementality without a platform lift study?
 
-Run a geographic holdout, switching a channel off in comparable regions; a time-based pause; or a partner-level holdout in affiliate and creator programmes. Compare outcomes against the reached group over the same weeks.
+Run a geographic holdout, switching a channel off in comparable regions; a time-based pause; or a partner-level holdout in affiliate and creator programs. Compare outcomes against the reached group over the same weeks.
 
 ### Is data-driven attribution accurate?
 

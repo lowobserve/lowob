@@ -51,18 +51,18 @@ Three things follow. Review costs about 25 times the Sonnet token bill, so cutti
 
 Build cost is mostly engineering time, and it repeats. Model choice, prompts, tool connections, guardrails, logging and evaluation all need maintenance as models and vendor APIs change. **lowob** does not publish a build figure because it depends on your team's rates and scope. Ask instead how many hours a month the agent will need after launch, and price those hours alongside tokens.
 
-The evidence on build versus buy favours buying or configuring for most mid-size firms; our [build vs buy guide](https://lowob.com/research/build-vs-buy-ai-agents/) sets out the options. Whichever route you take, Gartner's June 2025 prediction, reported by Reuters, that more than 40% of agentic AI projects will be cancelled by the end of 2027 because of "escalating costs and unclear business value" is a warning to budget the whole cost, not the token line.
+The evidence on build versus buy favors buying or configuring for most mid-size firms; our [build vs buy guide](https://lowob.com/research/build-vs-buy-ai-agents/) sets out the options. Whichever route you take, Gartner's June 2025 prediction, reported by Reuters, that more than 40% of agentic AI projects will be canceled by the end of 2027 because of "escalating costs and unclear business value" is a warning to budget the whole cost, not the token line.
 
 ## What hidden costs should you budget for?
 
-The costs that surprise buyers are the ones that scale with agent behaviour rather than with headcount.
+The costs that surprise buyers are the ones that scale with agent behavior rather than with headcount.
 
 | Hidden cost | Why it grows | Evidence, with date |
 | --- | --- | --- |
 | Token growth from agent loops | Each step re-reads instructions, tools and history | Anthropic, June 2025: agents about 4 times the tokens of chat, multi-agent systems about 15 times |
 | Tool charges | Search and runtime are billed beside tokens | Anthropic lists web search at $10 per 1,000 searches, 16 November 2026 |
 | Unused prepaid credits | Commitments sized before usage is known | Salesforce: unused Flex Credits do not roll over, 16 November 2026 |
-| Metered custom agents | Agents billed outside the seat | Microsoft lists organisation-built custom agents as metered, 16 November 2026 |
+| Metered custom agents | Agents billed outside the seat | Microsoft lists organization-built custom agents as metered, 16 November 2026 |
 | Human review | Every unchecked error costs more later | **lowob**'s illustrative example above: 96% of monthly cost |
 | Failed runs | You pay for attempts, not results | Divide by successful runs, not total runs |
 

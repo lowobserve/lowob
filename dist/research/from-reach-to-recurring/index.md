@@ -37,7 +37,7 @@ Three decisions drive it: what is behind the wall, how you ask, and what happens
 
 Behind the wall should sit the thing your point of view produces: analysis, access, data, or community. Not the news everyone has. The ask should be specific and tied to a moment of value, not a generic banner. After payment, onboarding and the first renewal matter more than acquisition.
 
-The research on retention supports that order. Northwestern University's Medill researchers analysed about 13 terabytes of subscriber data from three US metro newspapers and found that how often people read was the single biggest predictor of whether they kept paying, ahead of the number of stories or time spent. Habit, not volume, keeps a subscriber.
+The research on retention supports that order. Northwestern University's Medill researchers analyzed about 13 terabytes of subscriber data from three US metro newspapers and found that how often people read was the single biggest predictor of whether they kept paying, ahead of the number of stories or time spent. Habit, not volume, keeps a subscriber.
 
 Membership adds a second layer: belonging, access to people, and influence over what gets made. [Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) covers community as a job, and our [guide to building a community that lasts](https://lowob.com/research/building-a-community-that-lasts/) covers how members are recruited and kept. Membership is where that job gets paid for.
 
@@ -47,7 +47,7 @@ Business audiences pay for things that reduce their risk or save them time. A pu
 
 Data products: benchmarks, pricing, deal flow, rankings, directories. Research products: reports, briefings, surveys, advisory calls. Both sell on annual contracts with renewal, and both are priced on usefulness, not on audience size.
 
-Sponsorship changes with the same logic. Stop selling CPM. Sell access to a defined audience with a defined behaviour, and price on that. Buyers are asking for it: the IAB's 2025 creator economy study, a trade-body survey of US ad buyers, found 40% ranked overall return on investment as their top measure for creator campaigns, and listed tools that link activity to business outcomes among their main gaps.
+Sponsorship changes with the same logic. Stop selling CPM. Sell access to a defined audience with a defined behavior, and price on that. Buyers are asking for it: the IAB's 2025 creator economy study, a trade-body survey of US ad buyers, found 40% ranked overall return on investment as their top measure for creator campaigns, and listed tools that link activity to business outcomes among their main gaps.
 
 | Old sponsorship | Quality sponsorship |
 | --- | --- |
@@ -97,7 +97,7 @@ Gateway card
 
 ### Before the next quarterly plan
 
-- Traffic-dependent revenue identified and labelled as exposed
+- Traffic-dependent revenue identified and labeled as exposed
 - Owned channel growth tracked separately from platform growth
 - Paid product defined around the point of view, not around general news
 - Sponsorship priced on audience definition and results, not CPM

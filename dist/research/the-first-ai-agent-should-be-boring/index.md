@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-07-20 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: Gartner expects over 40% of agentic AI projects to be cancelled by 2027, and the riskiest first agents are the most visible ones. A good first job is frequent, checkable, low in blast radius and disliked by people. On the commercial line that is a pipeline clerk that keeps the CRM current and drafts follow-ups into a queue, measured for four weeks before it is given anything else.
+> Summary: Gartner expects over 40% of agentic AI projects to be canceled by 2027, and the riskiest first agents are the most visible ones. A good first job is frequent, checkable, low in blast radius and disliked by people. On the commercial line that is a pipeline clerk that keeps the CRM current and drafts follow-ups into a queue, measured for four weeks before it is given anything else.
 
 The first agent on the commercial line should be boring: a job that happens often, can be checked quickly, does little damage if it goes wrong, and that people dislike doing. Autonomous outbound, the most requested first agent, fails three of the four tests. A pipeline clerk passes them: it keeps the CRM current, flags stale deals and drafts follow-ups into a queue, and it never sends anything itself. Measure it for four weeks before giving it anything else.
 
@@ -13,7 +13,7 @@ The first agent on the commercial line should be boring: a job that happens ofte
 
 When a commercial team decides to deploy its first agent, the request is usually ambitious: an AI sales development rep that researches prospects, writes sequences and sends them, or an agent that runs campaigns end to end. These are the most visible jobs and the most likely to fail first.
 
-Gartner's mid-2025 forecast was blunt: more than 40% of agentic AI projects will be cancelled by the end of 2027, because of escalating costs, unclear business value or inadequate risk controls. Its analysts also observed that many use cases positioned as agentic do not need agents at all. The first agent should be chosen to avoid all three failure modes, which means choosing something unglamorous.
+Gartner's mid-2025 forecast was blunt: more than 40% of agentic AI projects will be canceled by the end of 2027, because of escalating costs, unclear business value or inadequate risk controls. Its analysts also observed that many use cases positioned as agentic do not need agents at all. The first agent should be chosen to avoid all three failure modes, which means choosing something unglamorous.
 
 ## Four tests for a first job
 
@@ -21,7 +21,7 @@ Gartner's mid-2025 forecast was blunt: more than 40% of agentic AI projects will
 | --- | --- | --- |
 | Frequent | Does it happen daily or weekly? | Enough runs to measure within a month |
 | Checkable | Can a person verify the output in under a minute? | Errors are caught before they compound |
-| Low blast radius | If it is wrong, who notices and what does it cost? | A bad first incident ends the programme |
+| Low blast radius | If it is wrong, who notices and what does it cost? | A bad first incident ends the program |
 | Disliked | Do people avoid doing it today? | Adoption follows relief, not mandate |
 
 ### How the common candidates score
@@ -83,7 +83,7 @@ Draft acceptance on its own is a weak measure. In *Approval rate measures fatigu
 
 ## What comes after the clerk
 
-Once the clerk has four good weeks, the next steps are natural extensions of the same pattern: meeting preparation briefs, then draft proposals from approved templates, then prioritised account lists for the quarter. Each one moves only one notch up the autonomy dial, on evidence. Autonomous outbound may come eventually; it should not come first.
+Once the clerk has four good weeks, the next steps are natural extensions of the same pattern: meeting preparation briefs, then draft proposals from approved templates, then prioritized account lists for the quarter. Each one moves only one notch up the autonomy dial, on evidence. Autonomous outbound may come eventually; it should not come first.
 
 Illustrative example: replacing an "AI SDR" pilot
 

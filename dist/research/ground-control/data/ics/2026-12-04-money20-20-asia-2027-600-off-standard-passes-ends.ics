@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Money20/20 Asia 2027: $600 off Standard passes ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends
+DESCRIPTION:The $600 discount on Standard passes ends.
+END:VEVENT
+END:VCALENDAR

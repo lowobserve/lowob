@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-15-nvidia-gtc-2027@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:NVIDIA GTC 2027
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-15-nvidia-gtc-2027
+DESCRIPTION:Event runs 15 to 18 Mar 2027 in San Jose. The poster call for submissions closed 10 Nov 2026.
+END:VEVENT
+END:VCALENDAR

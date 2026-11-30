@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a16z-speedrun-sr009-demo-day@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:a16z speedrun SR009 Demo Day
+URL:https://lowob.com/research/ground-control/events/#a16z-speedrun-sr009-demo-day
+DESCRIPTION:San Francisco
+END:VEVENT
+END:VCALENDAR

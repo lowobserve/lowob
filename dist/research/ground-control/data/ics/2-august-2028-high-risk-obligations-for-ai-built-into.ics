@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2-august-2028-high-risk-obligations-for-ai-built-into@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:EU AI Act: high-risk obligations for Annex I products
+URL:https://lowob.com/research/ground-control/regulation/#2-august-2028-high-risk-obligations-for-ai-built-into
+DESCRIPTION:Note it\; little action for most financial firms
+END:VEVENT
+END:VCALENDAR

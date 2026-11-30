@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:web-summit-vancouver@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:Web Summit Vancouver
+URL:https://lowob.com/research/ground-control/events/#web-summit-vancouver
+DESCRIPTION:Vancouver Convention Centre
+END:VEVENT
+END:VCALENDAR

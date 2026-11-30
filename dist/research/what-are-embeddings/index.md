@@ -17,7 +17,7 @@ Computers compare numbers easily and meaning poorly. An embedding model bridges 
 
 The model is trained so that position carries meaning. Google's machine learning crash course uses food as its example. In a simple illustrative space, hot dog and shawarma sit near each other, while apple strudel sits further away. Real embeddings have far more dimensions; Google notes that word embeddings often use 256, 512 or 1,024, and that the individual dimensions are rarely as readable as "sandwich-ness".
 
-The same course makes a point that matters for buyers: embeddings reflect the task they were trained for. Cereal and breakfast sausage might sit close together in a model organised by time of day and far apart in one organised by vegetarian or not.
+The same course makes a point that matters for buyers: embeddings reflect the task they were trained for. Cereal and breakfast sausage might sit close together in a model organized by time of day and far apart in one organized by vegetarian or not.
 
 | Embeddings are | Embeddings are not |
 | --- | --- |

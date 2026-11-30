@@ -30,7 +30,7 @@ Logo is a trap. A well-known name that does not fit will not renew, and you will
 | Signal | Strong design partner | Weak design partner |
 | --- | --- | --- |
 | Customer match | Sells to the exact roles in your membership | Sells to an adjacent or general audience |
-| Budget | Quarterly pipeline target, recurring programme budget | One launch, one-off fund |
+| Budget | Quarterly pipeline target, recurring program budget | One launch, one-off fund |
 | Buyer | Marketing or sales leader who owns a number | Media buyer or agency with a cost-per-unit brief |
 | Success test | Can name a result they would act on | Wants impressions or "awareness" |
 | Reporting | Will share what happened to the leads | Will not report back |

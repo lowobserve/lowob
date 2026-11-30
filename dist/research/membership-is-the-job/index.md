@@ -84,7 +84,7 @@ The last one matters most. If a growing share of paid revenue comes from members
 
 ### How do you turn a newsletter audience into a paid community?
 
-Decide what goes behind the wall, set fixed rituals where members meet each other, recognise contributors, and run a rotating members' council. Recruit the first hundred personally, by name and job title.
+Decide what goes behind the wall, set fixed rituals where members meet each other, recognize contributors, and run a rotating members' council. Recruit the first hundred personally, by name and job title.
 
 ### What is the difference between a subscription and a membership?
 

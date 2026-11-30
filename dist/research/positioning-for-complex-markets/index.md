@@ -27,7 +27,7 @@ The position is formed before the first meeting, from material the seller did no
 
 Most positioning work defines the competition as other vendors. In complex markets the more common rival is the buyer's current way of working.
 
-Dixon and McKenna's research for *The JOLT Effect*, which analysed about 2.5 million recorded sales conversations, found 40% to 60% of lost deals ended in no decision, and that some level of buyer indecision was present in roughly nine of ten sales calls. Forrester's 2024 finding that 91% of purchases stall at some point is the same pattern seen from the buyer's side.
+Dixon and McKenna's research for *The JOLT Effect*, which analyzed about 2.5 million recorded sales conversations, found 40% to 60% of lost deals ended in no decision, and that some level of buyer indecision was present in roughly nine of ten sales calls. Forrester's 2024 finding that 91% of purchases stall at some point is the same pattern seen from the buyer's side.
 
 | Alternative the buyer weighs | What the position must answer | Typical weak answer | Stronger answer |
 | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ A position can be written as one sentence: we help a named buyer solve a named p
 | Difference | What changes if they choose you | A feature list | One outcome the alternative cannot produce |
 | Proof | Why they should believe it | Logos | A checkable result from a buyer like them |
 
-The buyer component should come from the ideal customer profile, not from a separate workshop ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)). Proof is the component most often missing in emerging technology firms, because there are few customers yet. In that case the honest proof is a design partner's measured result, or a clearly labelled pilot. Our piece on believable case studies sets out what buyers accept ([What makes a case study believable](https://lowob.com/research/what-makes-a-case-study-believable/)).
+The buyer component should come from the ideal customer profile, not from a separate workshop ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)). Proof is the component most often missing in emerging technology firms, because there are few customers yet. In that case the honest proof is a design partner's measured result, or a clearly labeled pilot. Our piece on believable case studies sets out what buyers accept ([What makes a case study believable](https://lowob.com/research/what-makes-a-case-study-believable/)).
 
 > In a complex market the competitor you most often lose to is the buyer's current way of working.
 

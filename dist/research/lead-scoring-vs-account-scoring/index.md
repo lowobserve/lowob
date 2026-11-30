@@ -51,7 +51,7 @@ The second choice is data volume. Predictive account models need history. Salesf
 | High-volume, low-price sales to individuals or very small firms | Lead scoring alone |
 | Several people per deal and named target accounts | Account scoring for priority, lead scoring for contact choice |
 | Fewer than about 200 won and 200 lost accounts in two years | Rules-based account scoring |
-| Account-based marketing programme | Account scoring, tied to the [ABM](https://lowob.com/research/what-is-account-based-marketing/) tiers |
+| Account-based marketing program | Account scoring, tied to the [ABM](https://lowob.com/research/what-is-account-based-marketing/) tiers |
 | Sellers complain that high-scoring leads are students or competitors | Add account fit as a gate before lead engagement counts |
 
 A working combination for most B2B firms:
@@ -59,21 +59,21 @@ A working combination for most B2B firms:
 1. **Score account fit first.** Only accounts that match the ICP enter the engaged queue.
 2. **Roll up engagement by sum, with caps.** Limit points per contact, and count contacts in buying roles more heavily.
 3. **Count engaged people.** Track the number of distinct contacts active in the last 30 days as its own field.
-4. **Use lead scores inside the account.** Once an account is prioritised, the lead score suggests who to contact first.
+4. **Use lead scores inside the account.** Once an account is prioritized, the lead score suggests who to contact first.
 5. **Test against opportunities.** Compare opportunity creation for the top and bottom thirds of account scores each quarter.
 
 ## The **lowob** view
 
 In the brain loop of store, wiring, record, reasoning and learning, a score is a piece of context. It is computed from the store, often in a warehouse, and synced to where sellers work. It is not a decision. An agent can calculate account scores, draft the account brief and suggest the first contact. A person decides to commit sales time to the account.
 
-That decision, the reason and the expected outcome belong in the record, alongside the score at the time. The learning step then checks whether prioritised accounts produced opportunities and writes the result back, which is how the weights improve. Without that write-back, scoring rules set in a workshop stay unchanged for years. Our piece on [the commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) treats account prioritisation as one of them.
+That decision, the reason and the expected outcome belong in the record, alongside the score at the time. The learning step then checks whether prioritized accounts produced opportunities and writes the result back, which is how the weights improve. Without that write-back, scoring rules set in a workshop stay unchanged for years. Our piece on [the commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) treats account prioritization as one of them.
 
 ## lowob takeaways
 
 - **Choose the unit deliberately.** Lead scores pick people; account scores pick companies.
-- **The roll-up rule decides the ranking.** Sum favours buying groups; average and maximum favour single enthusiasts.
+- **The roll-up rule decides the ranking.** Sum favors buying groups; average and maximum favor single enthusiasts.
 - **Predictive needs history.** Below a few hundred won and lost accounts, start with rules.
-- **Record the prioritisation.** The score is context; the decision to pursue is yours to record and test.
+- **Record the prioritization.** The score is context; the decision to pursue is yours to record and test.
 
 ## Common questions
 
@@ -83,7 +83,7 @@ Lead scoring ranks individual people by fit and engagement. Account scoring rank
 
 ### Should B2B companies replace lead scoring with account scoring?
 
-Usually they should combine them. The account score decides which companies get attention; the lead score decides which person inside a prioritised account to contact first.
+Usually they should combine them. The account score decides which companies get attention; the lead score decides which person inside a prioritized account to contact first.
 
 ### How do you calculate an account score?
 

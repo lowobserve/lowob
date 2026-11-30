@@ -35,9 +35,9 @@ It is less suitable when the product is cheap, self-serve and bought spontaneous
 
 ## What the evidence says, and what it does not
 
-Most ABM research comes from people who practise it, so read it as direction rather than proof. Momentum ITSMA's benchmark study, run with the ABM Leadership Alliance and published in March 2023, surveyed 279 ABM heads and practitioners. It found 72% said ABM delivers higher ROI than other types of marketing, and ABM accounted for 28% of their 2022 marketing budgets. It also found only 17% of programmes were fully embedded in go-to-market strategy. Most programmes, in other words, are still bolted on.
+Most ABM research comes from people who practise it, so read it as direction rather than proof. Momentum ITSMA's benchmark study, run with the ABM Leadership Alliance and published in March 2023, surveyed 279 ABM heads and practitioners. It found 72% said ABM delivers higher ROI than other types of marketing, and ABM accounted for 28% of their 2022 marketing budgets. It also found only 17% of programs were fully embedded in go-to-market strategy. Most programs, in other words, are still bolted on.
 
-Forrester's 2022 State of ABM survey found the most common reason for adopting account-based strategies was sourcing new pipeline, and Forrester advised against over-relying on sourcing metrics. It also found average ABM budgets of $590,000 excluding headcount, a figure far above what a small team will spend, and that 39% of programmes were still pilots.
+Forrester's 2022 State of ABM survey found the most common reason for adopting account-based strategies was sourcing new pipeline, and Forrester advised against over-relying on sourcing metrics. It also found average ABM budgets of $590,000 excluding headcount, a figure far above what a small team will spend, and that 39% of programs were still pilots.
 
 The fair reading: ABM works for the people who choose it and run it well, which is a self-selected group. It is not automatically cheaper than other channels. It works when the value of winning a fitting account justifies the research and follow-up time.
 
@@ -58,7 +58,7 @@ For each account, record four things:
 
 Verify the signal rather than inventing a problem from a job title. A company launching a new payment product, hiring for treasury operations or expanding internationally may have a specific need. Our piece on [signal-based outbound](https://lowob.com/research/signal-based-outbound/) covers how to score those signals.
 
-## Run a small programme before buying a platform
+## Run a small program before buying a platform
 
 Prepare a short research note for each account. Write a message based on the business problem, not biographical trivia. Support it with material that does a job for that reader: a relevant product explanation, technical documentation or a properly evidenced case study.
 
@@ -80,7 +80,7 @@ Include the team's research and follow-up hours in the economics. ABM is often m
 ## lowob takeaways
 
 - **Start with identifiable, high-fit buyers.** A short, worked list beats a large, unworked one.
-- **Research the business need.** Personalise the reason to talk, not the greeting.
+- **Research the business need.** Personalize the reason to talk, not the greeting.
 - **One owner per account.** Coordinated sales and marketing, one coherent approach.
 - **Read the ROI surveys carefully.** They are self-reported by practitioners; measure your own account movement.
 
@@ -94,7 +94,7 @@ It is focusing sales and marketing effort on a named list of companies that fit 
 
 It can be, when deals are valuable, buyers can be identified in advance and purchases involve several people. A small team can run it with 20 to 50 accounts, a CRM and disciplined research. It rarely pays for cheap, self-serve products.
 
-### How many accounts should an ABM programme target?
+### How many accounts should an ABM program target?
 
 As many as the team can research properly and assign an owner to. For a small team that is often 20 to 50. The constraint is research and follow-up time, not the size of the database.
 

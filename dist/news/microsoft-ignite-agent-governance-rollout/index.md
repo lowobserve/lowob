@@ -3,6 +3,7 @@
 Source: https://lowob.com/news/microsoft-ignite-agent-governance-rollout/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Event: 2026-11-18
 Function: Strategy
 Research checked: 2026-11-29

@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Agent identity treats each AI agent as a distinct, accountable actor with its own credentials, scoped permissions and a human sponsor. An agent registry is the inventory of those agents. NIST, the OpenID Foundation and OWASP all flag identity as a gap in current agent deployments.
 
-Agent identity means giving each AI agent its own identity, separate from the people who use it, with its own credentials, scoped permissions and a named human owner, so that every action can be traced to the agent and to the person who authorised it. An agent registry is the inventory of those agents: what exists, who owns it, what it can reach and whether it is still in use. Together they answer the question a security team or auditor will ask first: which agents act for this company, and on whose authority.
+Agent identity means giving each AI agent its own identity, separate from the people who use it, with its own credentials, scoped permissions and a named human owner, so that every action can be traced to the agent and to the person who authorized it. An agent registry is the inventory of those agents: what exists, who owns it, what it can reach and whether it is still in use. Together they answer the question a security team or auditor will ask first: which agents act for this company, and on whose authority.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
@@ -21,7 +21,7 @@ An agent identity separates the two. NIST's concept paper names the building blo
 | --- | --- | --- |
 | Identification | Is this an agent or a person, and which agent? | SPIFFE/SPIRE for workload identity |
 | Authentication | Is it really that agent? | OpenID Connect |
-| Authorisation | What may it do, on which data? | OAuth 2.0 and 2.1 |
+| Authorization | What may it do, on which data? | OAuth 2.0 and 2.1 |
 | Delegation | On whose behalf is it acting? | Open question in the paper |
 | Lifecycle | When was it created, changed or revoked? | SCIM |
 | Audit and non-repudiation | Can its actions be proven and tied to a human approval? | Open question in the paper |
@@ -34,7 +34,7 @@ Commercial agents act across many systems: CRM, email, calendar, document stores
 
 **Excess privilege.** OWASP's ASI03 describes agents that reuse, escalate or expose inherited credentials. An agent that runs as a sales director inherits the director's access to every account.
 
-**Broken delegation.** The OpenID Foundation's October 2025 paper notes that today's authentication frameworks work for simple, single-organisation agents but "weren't designed for recursive delegation chains", where one agent calls another on a user's behalf. The NCCoE paper puts "on behalf of" delegation on its list of open questions.
+**Broken delegation.** The OpenID Foundation's October 2025 paper notes that today's authentication frameworks work for simple, single-organization agents but "weren't designed for recursive delegation chains", where one agent calls another on a user's behalf. The NCCoE paper puts "on behalf of" delegation on its list of open questions.
 
 **No accountability.** If the logs cannot separate the agent from its user, an audit trail cannot show who decided what. **lowob**'s rule that nothing sends without a person depends on knowing which agent drafted and which person approved.
 
@@ -59,7 +59,7 @@ The registry is also the starting point for AI governance. An inventory of model
 ## lowob takeaways
 
 - **Give agents their own identity.** Borrowed logins make actions untraceable and access too broad.
-- **Name a human owner.** Every agent needs a sponsor who answers for its behaviour.
+- **Name a human owner.** Every agent needs a sponsor who answers for its behavior.
 - **Keep a registry.** List every agent, its scopes and autonomy level, and review it on a schedule.
 - **Use existing standards first.** OAuth, OpenID Connect, SPIFFE and SCIM cover much of the need today.
 
@@ -71,7 +71,7 @@ A distinct digital identity for an AI agent, with its own credentials, permissio
 
 ### What is an agent registry?
 
-An inventory of every AI agent an organisation runs, with its owner, purpose, systems accessed, permissions, autonomy level and status.
+An inventory of every AI agent an organization runs, with its owner, purpose, systems accessed, permissions, autonomy level and status.
 
 ### Why should AI agents not use a person's login?
 
@@ -79,7 +79,7 @@ Because the agent inherits all of that person's access, and the logs cannot show
 
 ### What standards apply to AI agent identity?
 
-NIST's NCCoE is examining OAuth 2.0 and 2.1, OpenID Connect, SPIFFE/SPIRE and SCIM for agent identity and authorisation.
+NIST's NCCoE is examining OAuth 2.0 and 2.1, OpenID Connect, SPIFFE/SPIRE and SCIM for agent identity and authorization.
 
 ## Sources and notes
 

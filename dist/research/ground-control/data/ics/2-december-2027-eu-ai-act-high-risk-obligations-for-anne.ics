@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2-december-2027-eu-ai-act-high-risk-obligations-for-anne@lowob.com
+DTSTAMP:20261130T020411Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:EU AI Act: high-risk obligations for Annex III systems
+URL:https://lowob.com/research/ground-control/regulation/#2-december-2027-eu-ai-act-high-risk-obligations-for-anne
+DESCRIPTION:Start conformity and logging work now\; deployers must keep logs for at least six months
+END:VEVENT
+END:VCALENDAR

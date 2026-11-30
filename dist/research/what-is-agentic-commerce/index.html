@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable</title><link href="https://lowob.com/research/what-is-agentic-commerce/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/research-design.css?v=sidebar-scroll-only-20261112" rel="stylesheet"/><link href="/assets/build-order.css?v=final-20261116" rel="stylesheet"/><link href="/research/what-is-agentic-commerce/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta content="Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change." name="description"/><meta content="Chris Wells" name="author"/><meta content="What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable" name="twitter:title"/><meta content="Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change." name="twitter:description"/><meta content="https://lowob.com/assets/social-preview.png" name="twitter:image"/><meta content="index, follow" name="robots"/><meta content="What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable" property="og:title"/><meta content="Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change." property="og:description"/><meta content="https://lowob.com/research/what-is-agentic-commerce/" property="og:url"/><meta content="https://lowob.com/assets/social-preview.png" property="og:image"/><meta content="What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable", "description": "Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change.", "url": "https://lowob.com/research/what-is-agentic-commerce/", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "citation": ["https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai", "https://www.fca.org.uk/consumers/using-ai-agents", "https://agenticcommerce.dev", "https://docs.stripe.com/agentic-commerce/protocols/acp", "https://stripe.com/newsroom/news/stripe-openai-instant-checkout", "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/", "https://developers.google.com/universal-commerce-protocol", "https://corporate.visa.com/en/sites/visa-perspectives/press-releases/visa-unveils-trusted-agent-protocol-for-ai-commerce.html", "https://www.mastercard.com/global/en/news-and-trends/press/2025/september/mastercard-unveils-new-tools-and-collaborations-to-power-smarter%2C-safer-agentic-commerce.html", "https://docs.cdp.coinbase.com/x402/welcome", "https://www.pinsentmasons.com/out-law/analysis/what-new-rules-agentic-ai-payments-look-like"]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation" href="/contact/">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i aria-hidden="true" class="nav-cue"></i><strong>lowob SYSTEM</strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i aria-hidden="true" class="nav-cue"></i><strong>lowob RESEARCH</strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i aria-hidden="true" class="nav-cue"></i><strong>Ground Control</strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i aria-hidden="true" class="nav-cue"></i><strong>News Desk</strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>The Read</strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/" style="--signal:#39ff14"><i aria-hidden="true" class="nav-cue"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SYSTEM INDEX</span><p>Four connected commercial functions. One operating point of view.</p><div class="signal-key"><a href="/system/" style="--signal:#a879ff"><i></i>lowob SYSTEM</a><a href="/research/" style="--signal:#23d8ff"><i></i>lowob RESEARCH</a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i>Ground Control</a><a href="/news/" style="--signal:#ff6b35"><i></i>News Desk</a><a href="/the-read/" style="--signal:#39ff14"><i></i>The Read</a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable</h1><div class="research-article-meta"><span class="byline-by">By <a href="/about/#chris">Chris Wells</a></span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Agentic commerce is when an AI agent finds, compares and pays for something on a person's behalf, inside limits that person sets.</strong> Instead of you clicking through a store, the agent talks to the merchant through a protocol and pays with a scoped token. The payment plumbing exists; the rules on who's liable when it goes wrong are still being written.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Agentic commerce moves checkout from a web page to a conversation between software. Stripe and OpenAI, Google, Visa and Mastercard have each published protocols for it since September 2025. In the UK, the FCA's November 2026 guidance says the usual rules still apply, and nobody has yet settled who pays when an agent gets it wrong.</p>
+<h2 id="key-facts">Key facts</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>AI agents discovering, comparing and buying on a person's behalf</td>
+</tr>
+<tr>
+<td>First mainstream checkout</td>
+<td>ChatGPT Instant Checkout with US Etsy sellers, announced September 29, 2025</td>
+</tr>
+<tr>
+<td>Main protocols</td>
+<td>ACP (Stripe, OpenAI), AP2 (Google), UCP (Google), Visa Trusted Agent Protocol, Mastercard Agent Pay, x402</td>
+</tr>
+<tr>
+<td>AP2 collaborators</td>
+<td>More than 60 organizations at launch, September 16, 2025</td>
+</tr>
+<tr>
+<td>How payment usually works</td>
+<td>A scoped token limited to a merchant and amount, not the raw card number</td>
+</tr>
+<tr>
+<td>UK regulator view</td>
+<td>FCA "approach to agentic AI" page, updated November 24, 2026</td>
+</tr>
+<tr>
+<td>Liability for agent mistakes</td>
+<td>Unsettled in the UK (as of November 2026)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-is-agentic-commerce-different-from-online-shopping">How is agentic commerce different from online shopping?</h2>
+<p>The difference is who does the work and who sees the page. In normal e-commerce, you browse, compare and click buy. Every system behind checkout assumes a human pressed that button.</p>
+<p>In agentic commerce, you give an instruction ("find me white running shoes under $120") and the agent does the rest. Google's AP2 announcement frames the core problem well: payment systems assume a human authorizes each purchase, so agents raise three new questions. Was this purchase authorized? Is this agent who it says it is? And who's accountable if it's wrong?</p>
+<p>There are two modes worth knowing:</p>
+<ul>
+<li><strong>Human present.</strong> You ask, the agent assembles a cart, you approve it, it pays.</li>
+<li><strong>Human not present.</strong> You set the rules in advance ("buy the concert tickets the moment they go on sale, up to $200"), and the agent buys when conditions are met.</li>
+</ul>
+<p>The second mode is where the hard legal questions sit.</p>
+<h2 id="how-do-payment-flows-work">How do payment flows work?</h2>
+<p>Most designs avoid giving the agent your card number. Here's the ACP flow used for ChatGPT Instant Checkout, based on Stripe's description:</p>
+<ol>
+<li>You tell the agent what you want. It searches merchants' product feeds.</li>
+<li>The agent starts a checkout session through the merchant's ACP endpoint.</li>
+<li>You confirm and pay. Stripe issues a Shared Payment Token, scoped to that merchant and that cart total.</li>
+<li>The merchant receives the order and the token, decides whether to accept it, charges the payment, and handles tax, fulfillment and returns.</li>
+<li>The merchant stays the merchant of record (the business legally selling to you), according to the ACP spec.</li>
+</ol>
+<p>AP2 adds a proof layer on top. It uses mandates: cryptographically signed records of what you asked for. An <strong>Intent Mandate</strong> captures your instruction and its limits (price, timing, conditions). A <strong>Cart Mandate</strong> records the exact items and price you approved. In human-not-present flows, the agent generates the Cart Mandate once your conditions are met. The chain from intent to cart to payment gives an audit trail that's hard to dispute.</p>
+<blockquote>
+<p><strong>If you already know this:</strong> ACP is about the merchant interface (checkout, cart, feed, delegated payment, OAuth-based delegated authentication, order webhooks). AP2 is about evidence of user authorization, and is payment-agnostic: cards, real-time bank transfers and stablecoins, plus an A2A x402 extension for crypto payments.</p>
+</blockquote>
+<h2 id="which-protocols-matter">Which protocols matter?</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Who's behind it</th>
+<th>What it does</th>
+<th>Status (as published)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Agentic Commerce Protocol (ACP)</strong></td>
+<td>Stripe and OpenAI; Stripe's docs also name Meta</td>
+<td>Agent-to-merchant checkout, product feed, delegated payment tokens</td>
+<td>Apache 2.0; first implemented in ChatGPT</td>
+</tr>
+<tr>
+<td><strong>Agent Payments Protocol (AP2)</strong></td>
+<td>Google, with 60+ organizations</td>
+<td>Signed Intent and Cart Mandates proving what the user approved</td>
+<td>Spec and reference code on GitHub; announced September 16, 2025</td>
+</tr>
+<tr>
+<td><strong>Universal Commerce Protocol (UCP)</strong></td>
+<td>Google</td>
+<td>Shopping journey on Google surfaces: cart, checkout, orders, discounts, identity linking, loyalty</td>
+<td>Live in AI Mode in Search and Gemini web; works with AP2, A2A and MCP</td>
+</tr>
+<tr>
+<td><strong>Visa Trusted Agent Protocol</strong></td>
+<td>Visa, with Cloudflare</td>
+<td>Signed messages so merchants can tell approved agents from bad bots, plus intent and shopper recognition</td>
+<td>Announced October 14, 2025; built on HTTP Message Signatures, aligned with Web Bot Auth</td>
+</tr>
+<tr>
+<td><strong>Mastercard Agent Pay</strong></td>
+<td>Mastercard</td>
+<td>Program for agent-initiated card payments</td>
+<td>US cardholders enabled by holiday season 2025, per Mastercard's September 2025 release</td>
+</tr>
+<tr>
+<td><strong>x402</strong></td>
+<td>Documented and settled by Coinbase Developer Platform; joined to AP2 through the A2A x402 extension</td>
+<td>Pay-per-request payments for APIs and digital services, including agents paying for tool calls</td>
+<td>Coinbase reports over 100 million x402 payments across Base and Solana</td>
+</tr>
+</tbody>
+</table>
+<p>These protocols mostly stack rather than compete. Visa's protocol is about trusting the agent at the door. ACP and UCP are about the checkout conversation. AP2 is about proving the user agreed. x402 is about machines paying machines for small digital purchases.</p>
+<p>We cover the protocol layer in more depth in <a href="/research/what-are-agent-payment-protocols/">what agent payment protocols are</a>.</p>
+<h2 id="whos-liable-when-an-agent-gets-it-wrong">Who's liable when an agent gets it wrong?</h2>
+<p>Nobody knows for certain yet, at least in the UK. That's the honest answer.</p>
+<p>Under existing UK payment rules, a payment service provider generally bears liability for unauthorized transactions. But when you set an agent a budget, you haven't authorized each individual purchase, so it's unclear whether a bad purchase within that budget counts as "unauthorized." Pinsent Masons' July 2026 analysis sets out options being discussed, none of them law yet:</p>
+<ul>
+<li>A two-stage authorization: you approve the agent's limits, then each transaction is checked against them.</li>
+<li>The AI deployer bearing responsibility for purchases outside those limits.</li>
+<li>A regulated category for payment firms that initiate agent payments.</li>
+<li>Time-limited, scope-limited credentials, or new strong customer authentication standards for delegated authority. Strong customer authentication needs two of three factors (something you know, have or are), and an agent can't supply a fingerprint.</li>
+<li>Extending fraud reimbursement to cover manipulation such as prompt injection, where hidden instructions in a web page hijack the agent.</li>
+</ul>
+<p>The protocols are partly an answer to this. A signed Cart Mandate is evidence of what you approved. A token scoped to one merchant and one amount limits the damage.</p>
+<h2 id="what-does-the-uk-fca-say">What does the UK FCA say?</h2>
+<p>The FCA's <a href="/news/fca-agentic-ai-approach/">approach to agentic AI</a> page, updated November 24, 2026, is the most direct UK statement so far. The main points:</p>
+<table>
+<thead>
+<tr>
+<th>FCA point</th>
+<th>What it means in practice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Firms are moving from experimenting with agents to deploying them</td>
+<td>The FCA expects real products, not pilots</td>
+</tr>
+<tr>
+<td>Calling yourself a technology provider doesn't exempt you from authorization</td>
+<td>If your agent does payment services, credit broking, financial promotions or advice, you may need permission</td>
+</tr>
+<tr>
+<td>Regulated firms should consider whether to accept payments instructed by an agent, or from an agent-controlled wallet</td>
+<td>Banks and payment firms need an explicit policy</td>
+</tr>
+<tr>
+<td>Consumer Duty applies, including handling customers' AI agents in chat and complaints</td>
+<td>Your service channels must work when the "customer" is software</td>
+</tr>
+<tr>
+<td>Responsibility stays with the firm and its senior managers, even with third-party AI</td>
+<td>Accountability can't be outsourced to a vendor</td>
+</tr>
+<tr>
+<td>Firms should think about operational resilience, including partners'</td>
+<td>An agent platform outage is your problem too</td>
+</tr>
+</tbody>
+</table>
+<p>The FCA also plans an Agentic Policy Sprint with firms and tech providers. Its consumer page, published the same day, tells people to understand a tool before letting it transact, to decide whether to approve every purchase or set spending limits, and to check what protection they have if something goes wrong. It doesn't say who refunds a bad agent purchase, which tells you where things stand.</p>
+<h2 id="what-do-sellers-need-to-change">What do sellers need to change?</h2>
+<p>If you want agents to buy from you, you need to be readable and trustworthy to software. Here's the checklist we'd work through:</p>
+<ul>
+<li>[ ] <strong>Product feed.</strong> Clean, complete product data an agent can compare: price, stock, shipping, returns.</li>
+<li>[ ] <strong>Agent checkout.</strong> An ACP endpoint, a UCP integration for Google surfaces, or both, depending on where your buyers' agents live.</li>
+<li>[ ] <strong>Agent recognition.</strong> A way to tell a trusted agent from a scraper. Visa's protocol and Web Bot Auth signatures are designed for this.</li>
+<li>[ ] <strong>Acceptance rules.</strong> ACP lets the merchant accept or decline each agent transaction; decide your rules (order value, new customers, high-fraud categories).</li>
+<li>[ ] <strong>Refunds and disputes.</strong> A process for "my agent bought the wrong size" that doesn't depend on the customer having seen your page.</li>
+<li>[ ] <strong>Identity.</strong> Who is the agent acting for, and can it prove it? See <a href="/research/what-is-agent-identity/">what agent identity is</a>.</li>
+<li>[ ] <strong>Regulated firms only:</strong> a written policy on agent-instructed payments, per the FCA.</li>
+</ul>
+<h2 id="worked-example-illustrative">Worked example (illustrative)</h2>
+<p>This is an illustration, not a real merchant. A UK online retailer sells 40,000 orders a year, average order £60. It decides to accept agent checkout through ACP and caps agent orders at £150 until it has data.</p>
+<table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Choice</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Channel</td>
+<td>ACP first</td>
+<td>Its customers already use ChatGPT</td>
+</tr>
+<tr>
+<td>Limit</td>
+<td>Decline agent orders over £150</td>
+<td>Limits exposure while liability is unsettled</td>
+</tr>
+<tr>
+<td>Returns</td>
+<td>Same policy as web, but logged by agent</td>
+<td>Lets it see if agent orders return more often</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>After 90 days</td>
+<td>Compare agent return and dispute rates with web</td>
+</tr>
+</tbody>
+</table>
+<p>The point: start narrow, measure returns and disputes by channel, then widen.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Check whether your product feed is complete enough for an agent to compare you fairly on price, stock and delivery.</li>
+<li>Pick one protocol that matches where your buyers' agents are (ChatGPT means ACP; Google surfaces mean UCP) and scope an integration.</li>
+<li>Write down your acceptance rules for agent orders, including a value cap.</li>
+<li>If you're FCA-regulated, read the November 24 page and draft a policy on agent-instructed payments.</li>
+<li>If you're building an agent that buys, map each action it takes against the FCA's list of regulated activities before launch.</li>
+</ol>
+<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is agentic commerce?</h3><p>
+Shopping where an AI agent does the finding, comparing and paying for a person, within limits that person sets. The agent talks to merchants through protocols instead of clicking through web pages.</p><h3>How does an AI agent pay for something?</h3><p>
+Usually with a scoped token rather than your card number. In ChatGPT's Instant Checkout, Stripe issues a Shared Payment Token limited to one merchant and one cart total, and the merchant charges it.</p><h3>Who is liable if an AI agent buys the wrong thing?</h3><p>
+In the UK, it isn't settled. Payment providers generally bear liability for unauthorized transactions, but a budget you set for an agent isn't the same as authorizing each purchase. Lawyers at Pinsent Masons describe the question as open.</p><h3>What's the difference between ACP, AP2 and UCP?</h3><p>
+ACP (Stripe and OpenAI) standardizes checkout between an agent and a merchant. AP2 (Google) adds signed mandates that prove what the user approved. UCP (Google) covers the wider shopping journey on Google surfaces and works with AP2.</p><h3>What does the FCA say about agentic commerce?</h3><p>
+Its November 24, 2026 page says calling yourself a technology provider doesn't exempt you from authorization, regulated firms should think about whether to accept payments instructed by an agent, and accountability stays with the firm and its senior managers.</p><h3>Do merchants need to change anything for AI agents?</h3><p>
+Yes, if they want agent sales. Expect to publish a clean product feed, expose an agent-ready checkout, decide how to recognize trusted agents versus bots, and update refund and dispute handling.</p><h3>Is agentic commerce live today?</h3><p>
+In parts. ChatGPT launched Instant Checkout with US Etsy sellers in September 2025, and Google says UCP-powered checkout is live in AI Mode in Search and on Gemini web. Coverage is still narrow.</p>
+<aside class="r2-box r2-calendar" data-r2="calendar" aria-label="On the calendar"><p class="r2-eyebrow">On the calendar · <b>groundcontrol</b></p><ul><li><time datetime="2026-11-30">30 Nov 2026</time><a href="/research/ground-control/events/#aws-re-invent">AWS re:Invent</a><span>Event</span></li></ul><p class="r2-more"><a href="/research/ground-control/">See every date →</a></p></aside>
+<section class="research-next-action archive-next-action"><h2 id="next-move">Next move</h2><p>Open your product feed this week and check that price, stock, shipping and returns are complete for your top 20 products. For the basics, start with <a href="/research/what-is-an-ai-agent/">what an AI agent is</a>, then the FCA detail in <a href="/news/fca-agentic-ai-approach/">the FCA's approach to agentic AI</a>.</p></section><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai">FCA: Our approach to agentic AI (updated Nov 24, 2026)</a></li>
+<li><a href="https://www.fca.org.uk/consumers/using-ai-agents">FCA: Using AI agents (consumer guidance, Nov 24, 2026)</a></li>
+<li><a href="https://agenticcommerce.dev">Agentic Commerce Protocol specification</a></li>
+<li><a href="https://docs.stripe.com/agentic-commerce/protocols/acp">Stripe Docs: Agentic Commerce Protocol</a></li>
+<li><a href="https://stripe.com/newsroom/news/stripe-openai-instant-checkout">Stripe newsroom: Instant Checkout in ChatGPT and ACP (Sep 29, 2025)</a></li>
+<li><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/">Google Cloud: Agent Payments Protocol (AP2) (Sep 16, 2025)</a></li>
+<li><a href="https://developers.google.com/universal-commerce-protocol">Google for Developers: Universal Commerce Protocol</a></li>
+<li><a href="https://corporate.visa.com/en/sites/visa-perspectives/press-releases/visa-unveils-trusted-agent-protocol-for-ai-commerce.html">Visa: Trusted Agent Protocol (Oct 14, 2025)</a></li>
+<li><a href="https://www.mastercard.com/global/en/news-and-trends/press/2025/september/mastercard-unveils-new-tools-and-collaborations-to-power-smarter%2C-safer-agentic-commerce.html">Mastercard: new tools for agentic commerce (Sep 10, 2025)</a></li>
+<li><a href="https://docs.cdp.coinbase.com/x402/welcome">Coinbase Developer Platform: x402</a></li>
+<li><a href="https://www.pinsentmasons.com/out-law/analysis/what-new-rules-agentic-ai-payments-look-like">Pinsent Masons Out-Law: what new rules for agentic AI payments could look like (Jul 8, 2026)</a></li>
+</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p></section></section>
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div></article><a class="service-next research-article-next" href="/research/#all" style="--next-signal:#39FF14"><div><h2>Explore more research</h2></div></a><nav aria-label="Commercial system" class="detail-system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label">lowob SYSTEM</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#39FF14"><span>02</span><span class="preview-footer-label">lowob RESEARCH</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/about/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label">About</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/contact/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label">Contact</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer"><div class="footer-identity"><a aria-label="lowob home" class="footer-studio-lockup" href="/"><div aria-hidden="true" class="lowob-mark"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/">lowob SYSTEM</a><a href="/the-read/">The Read</a><a href="/research/">Research</a><a href="/news/">News Desk</a><a href="/research/ground-control/">Ground Control</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" rel="noreferrer" target="_blank">X</a><a href="https://www.linkedin.com/company/lowob" rel="noreferrer" target="_blank">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=menu-focus-20261129"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script></body></html>

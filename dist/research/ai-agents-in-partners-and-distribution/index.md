@@ -7,13 +7,13 @@ Function: Distribution
 
 > Summary: Partner work runs across two companies' records, which is why agents leak value here faster than anywhere else on the commercial line. Of nine partner and distribution tasks in the lowob directory, five are rated high reliability, all internal drafting or monitoring. The tasks that touch credit, conflict and terms need written rules first. Start with marketplace monitoring, enablement packs and quarterly review preparation.
 
-Partner and distribution work is a good place for AI agents to draft and monitor, and a poor place for them to decide. Of the nine partner tasks in the **lowob** directory, five are rated high reliability, and every one of those is internal drafting or monitoring. The tasks that settle who gets credit, which partner owns a deal, or what terms are on offer depend on rules that most partner programmes have never written down. An agent cannot apply a rule that does not exist. Start with marketplace monitoring, enablement packs and quarterly review preparation, and write the rules of engagement before you automate attribution or conflict.
+Partner and distribution work is a good place for AI agents to draft and monitor, and a poor place for them to decide. Of the nine partner tasks in the **lowob** directory, five are rated high reliability, and every one of those is internal drafting or monitoring. The tasks that settle who gets credit, which partner owns a deal, or what terms are on offer depend on rules that most partner programs have never written down. An agent cannot apply a rule that does not exist. Start with marketplace monitoring, enablement packs and quarterly review preparation, and write the rules of engagement before you automate attribution or conflict.
 
 *Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
-Partner programmes are growing in both size and weight. Forrester's July 2025 analysis of its Partner Ecosystem Marketing Survey found 67% of respondents expected indirect revenue, meaning revenue transacted by partners, to grow above or significantly above the prior year. Canalys forecast in August 2024 that software sold through hyperscaler cloud marketplaces would rise from US$16 billion in 2023 to US$85 billion by 2028, with more than half flowing through the channel by 2027.
+Partner programs are growing in both size and weight. Forrester's July 2025 analysis of its Partner Ecosystem Marketing Survey found 67% of respondents expected indirect revenue, meaning revenue transacted by partners, to grow above or significantly above the prior year. Canalys forecast in August 2024 that software sold through hyperscaler cloud marketplaces would rise from US$16 billion in 2023 to US$85 billion by 2028, with more than half flowing through the channel by 2027.
 
-That growth arrives with a measurement problem. Forrester's September 2025 note on partner attribution argued that attribution is broken in most B2B organisations, because legacy models count sourced revenue and miss the influence of alliances, integrators and technical partners. Agents are being offered as the fix. In most programmes they will make the problem faster rather than smaller, unless the rules come first.
+That growth arrives with a measurement problem. Forrester's September 2025 note on partner attribution argued that attribution is broken in most B2B organizations, because legacy models count sourced revenue and miss the influence of alliances, integrators and technical partners. Agents are being offered as the fix. In most programs they will make the problem faster rather than smaller, unless the rules come first.
 
 ## Why partner work leaks
 
@@ -23,7 +23,7 @@ Three things leak across that boundary.
 
 **Credit.** When two partners touch the same account, or a partner and a direct seller both claim a deal, the answer depends on rules of engagement. Where those rules are verbal, the agent will apply whatever pattern it finds in past records, which usually means the pattern of whoever complained loudest last quarter.
 
-**Terms.** Partner economics are specific. On AWS Marketplace, for example, a channel partner private offer starts with a selling authorisation in which the software vendor sets the wholesale cost as a discount from list, and the channel partner then sets the buyer's price by marking it up. An agent drafting partner outreach that invents or rounds those terms creates a commitment nobody approved.
+**Terms.** Partner economics are specific. On AWS Marketplace, for example, a channel partner private offer starts with a selling authorization in which the software vendor sets the wholesale cost as a discount from list, and the channel partner then sets the buyer's price by marking it up. An agent drafting partner outreach that invents or rounds those terms creates a commitment nobody approved.
 
 **Context.** Partner managers carry the relationship in their heads: who is frustrated, which co-sell promise slipped, what the partner's own leadership cares about this year. None of it is in the CRM. An agent preparing a quarterly review from records alone produces something accurate and slightly wrong.
 
@@ -45,11 +45,11 @@ The table walks every partner and distribution task in the [**lowob** Agent Task
 | Detect channel conflict on a deal | 3 Act and report | Medium | Two partners claim the same deal | Rules of engagement written down | Record |
 | Prepare partner onboarding and enablement packs | 1 Draft | High | Inconsistent messaging across partners | Approved enablement kit as the only source | Store |
 
-The pattern is clean. The five high-reliability tasks are drafts or monitoring, built from material the company already controls: approved terms, an enablement kit, marketplace pages, partner performance data. The four medium tasks share a dependency on something outside the agent's reach: a selection judgement, a credit rule, a conflict rule, or a fast response to a stranger. Three of the four map to the record layer, which is the layer partner programmes most often lack.
+The pattern is clean. The five high-reliability tasks are drafts or monitoring, built from material the company already controls: approved terms, an enablement kit, marketplace pages, partner performance data. The four medium tasks share a dependency on something outside the agent's reach: a selection judgment, a credit rule, a conflict rule, or a fast response to a stranger. Three of the four map to the record layer, which is the layer partner programs most often lack.
 
 ## Five tasks that decide whether it works
 
-Not every row carries the same weight. These five decide whether an agent makes the partner programme more trusted or less.
+Not every row carries the same weight. These five decide whether an agent makes the partner program more trusted or less.
 
 ### Track referrals and attribute partner-sourced deals
 
@@ -69,7 +69,7 @@ Rated high reliability because the drafting is easy. The risk is the content of 
 
 ### Monitor marketplace listings and reviews
 
-A good level 3 task: frequent, internal and checkable. The agent watches your listings, competitors' listings and reviews, and reports changes weekly. The main risk is a missed negative signal, which the weekly human read covers. One boundary matters. The agent monitors and summarises reviews; it does not write them or solicit them on its own. The US Federal Trade Commission's final rule on consumer reviews, announced in August 2024, bans fake and AI-generated reviews, insider reviews without clear disclosure, and conditioning compensation on positive sentiment, and lets the FTC seek civil penalties against knowing violators.
+A good level 3 task: frequent, internal and checkable. The agent watches your listings, competitors' listings and reviews, and reports changes weekly. The main risk is a missed negative signal, which the weekly human read covers. One boundary matters. The agent monitors and summarizes reviews; it does not write them or solicit them on its own. The US Federal Trade Commission's final rule on consumer reviews, announced in August 2024, bans fake and AI-generated reviews, insider reviews without clear disclosure, and conditioning compensation on positive sentiment, and lets the FTC seek civil penalties against knowing violators.
 
 ## Where each task plugs into the brain
 
@@ -131,7 +131,7 @@ Gateway card
 
 ## Common questions
 
-### Can AI agents manage a partner programme?
+### Can AI agents manage a partner program?
 
 Not end to end. Agents reliably draft outreach, enablement packs, co-marketing and quarterly reviews, and they monitor marketplace listings well. Partner selection, credit disputes and terms stay with people.
 
