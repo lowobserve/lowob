@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 export const ORIGIN = 'https://lowob.com';
+const HOME_SOCIAL_IMAGE = `${ORIGIN}/assets/lowob-social-preview-2026-12.jpg`;
+const HOME_SOCIAL_IMAGE_ALT = 'Commercial growth for complex markets';
 export const decode = s => String(s).replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 export const escape = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const textOnly = s => decode(String(s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
@@ -46,10 +48,17 @@ export function normalizeSite(site, {fix=false, modifiedAt, reportPath} = {}) {
     let canonicalFound = false;
     h = h.replace(/<link\b[^>]*>/gi, tag => { if (attributes(tag).rel !== 'canonical') return tag; if (canonicalFound) return ''; canonicalFound=true; return `<link rel="canonical" href="${r.url}">`; });
     if (!canonicalFound) h=h.replace(/<\/head>/i,`<link rel="canonical" href="${r.url}"></head>`);
+    const isHome = r.p==='/';
     const ownImage = r.article && fs.existsSync(path.join(path.dirname(r.file),'share.png'));
-    const image = ownImage ? r.url+'share.png' : meta(h,'og:image') || ORIGIN+'/share.png';
-    for (const [k,v] of Object.entries({'og:title':socialTitle,'og:description':description,'og:url':r.url,'og:type':r.article?'article':'website','og:site_name':'lowob','og:image':image,'og:image:width':'1200','og:image:height':'630','og:image:alt':headline})) h=setMeta(h,k,v,true);
+    const pageImage = ownImage ? r.url+'share.png' : meta(h,'og:image') || ORIGIN+'/share.png';
+    const image = isHome ? HOME_SOCIAL_IMAGE : pageImage;
+    const imageAlt = isHome ? HOME_SOCIAL_IMAGE_ALT : headline;
+    for (const [k,v] of Object.entries({'og:title':socialTitle,'og:description':description,'og:url':r.url,'og:type':r.article?'article':'website','og:site_name':'lowob','og:image':image,'og:image:width':'1200','og:image:height':'630','og:image:alt':imageAlt})) h=setMeta(h,k,v,true);
     for (const [k,v] of Object.entries({'twitter:card':'summary_large_image','twitter:title':socialTitle,'twitter:description':description,'twitter:image':image})) h=setMeta(h,k,v);
+    if (isHome) {
+      h=setMeta(h,'og:image:type','image/jpeg',true);
+      h=setMeta(h,'twitter:image:alt',imageAlt);
+    }
     let ld;
     try { ld=schemas(h); } catch { errors.push(`${r.p}: invalid JSON-LD`); continue; }
     if (r.article) {
@@ -63,7 +72,7 @@ export function normalizeSite(site, {fix=false, modifiedAt, reportPath} = {}) {
       if (article.dateModified) h=setMeta(h,'article:modified_time',article.dateModified,true);
       r.modified=article.dateModified;
     }
-    if (r.p==='/') {
+    if (isHome) {
       if (!ld.some(j=>j['@type']==='Organization')) ld.push({'@context':'https://schema.org','@type':'Organization',name:'lowob',url:ORIGIN});
       if (!ld.some(j=>j['@type']==='WebSite')) ld.push({'@context':'https://schema.org','@type':'WebSite',name:'lowob',url:ORIGIN});
     }
