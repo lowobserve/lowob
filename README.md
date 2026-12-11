@@ -21,6 +21,13 @@ articles keep publication dates pending editorial approval.
 The source-generation and validation utilities are stored in `scripts/`. Run
 `node scripts/validate-refined-site.mjs` before deployment.
 
+After a successful production Workers Build from `main`, GitHub Actions verifies
+the live changes, submits the eligible URLs to IndexNow, and records a receipt on
+the deployed commit. [Production IndexNow runbook](docs/indexnow-production.md)
+
+The WebMCP runbook records the production probe results and the requirements for
+the Content Credentials and Site MCP Server packs. [WebMCP production readiness](docs/webmcp-production.md)
+
 ## October 2026 research release
 
 The release branch contains 133 new articles alongside the original 33. The

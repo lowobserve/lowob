@@ -1,0 +1,54 @@
+name: IndexNow after production deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Catch successful builds when GitHub suppresses a bot push or a run is missed.
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: read
+  statuses: write
+
+concurrency:
+  group: lowob-production-indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'lowobserve/lowob' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check the current main receipt
+        id: main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          receipt=$(gh api --paginate "repos/$GITHUB_REPOSITORY/commits/$sha/statuses?per_page=100" \
+            --jq '.[] | select(.context == "indexnow/production" and .state == "success") | .id')
+          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
+          if [[ -z "$receipt" ]]; then
+            printf 'pending=true\n' >> "$GITHUB_OUTPUT"
+          else
+            printf 'Main %s already has an IndexNow receipt.\n' "$sha"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.main.outputs.pending == 'true'
+        with:
+          ref: ${{ steps.main.outputs.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        if: steps.main.outputs.pending == 'true'
+        with:
+          python-version: '3.12'
+      - name: Verify the production build and submit changed URLs
+        if: steps.main.outputs.pending == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/indexnow_after_build.py
