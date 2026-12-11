@@ -21,6 +21,14 @@ articles keep publication dates pending editorial approval.
 The source-generation and validation utilities are stored in `scripts/`. Run
 `node scripts/validate-refined-site.mjs` before deployment.
 
+For an approved manual production release, use `tools/deploy_production.py publish`
+with the staged Wrangler config and the persistent IndexNow state. The wrapper
+submits the changed URLs after it confirms Cloudflare has promoted the version
+and the corresponding responses are live. [Production IndexNow runbook](docs/indexnow-production.md)
+
+The WebMCP runbook records the production probe results and the requirements for
+the Content Credentials and Site MCP Server packs. [WebMCP production readiness](docs/webmcp-production.md)
+
 ## October 2026 research release
 
 The release branch contains 133 new articles alongside the original 33. The
