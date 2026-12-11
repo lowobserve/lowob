@@ -30,6 +30,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Verify production IndexNow deployment
+        run: python3 -m unittest discover -s tools -p 'test_deploy_production.py'
+
       - name: Verify metadata safeguards
         run: node scripts/test-site-meta.mjs
 
