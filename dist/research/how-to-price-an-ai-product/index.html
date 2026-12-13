@@ -1,172 +1,269 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How to Price an AI Product: Decision Tree and Margins</title><link href="https://lowob.com/research/how-to-price-an-ai-product/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/how-to-price-an-ai-product/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="How to price an AI product in seven steps: cost per task, a seat, usage, outcome or hybrid decision tree, a gross-margin worked example and real pricing pages."/><meta content="Chris Wells" name="author"/><meta content="How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages" name="twitter:title"/><meta content="How to price an AI product in seven steps: cost per task, a seat, usage, outcome or hybrid decision tree, a gross-margin worked example and real pricing pages." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--how-to-price-an-ai-product.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="How to Price an AI Product: Decision Tree and Margins" property="og:title"/><meta content="How to price an AI product in seven steps: cost per task, a seat, usage, outcome or hybrid decision tree, a gross-margin worked example and real pricing pages." property="og:description"/><meta content="https://lowob.com/research/how-to-price-an-ai-product/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--how-to-price-an-ai-product.jpg" property="og:image"/><meta content="How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages", "description": "How to price an AI product in seven steps: cost per task, a seat, usage, outcome or hybrid decision tree, a gross-margin worked example and real pricing pages.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/how-to-price-an-ai-product/", "url": "https://lowob.com/research/how-to-price-an-ai-product/", "citation": ["https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026", "https://iconiq.com/growth/reports/state-of-ai-2026", "https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models", "https://www.intercom.com/pricing", "https://www.salesforce.com/agentforce/pricing/", "https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/", "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/", "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing", "https://claude.com/pricing", "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI"], "datePublished": "2026-11-16", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--how-to-price-an-ai-product.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "dateModified": "2026-12-08", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages", "item": "https://lowob.com/research/how-to-price-an-ai-product/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you price an AI product?", "acceptedAnswer": {"@type": "Answer", "text": "Measure what one finished task costs you to serve, pick a billing unit that grows with the customer's value, price between your cost floor and the buyer's next best alternative, check margin on your heaviest users, then test on new customers with a written stop rule."}}, {"@type": "Question", "name": "What is a good gross margin for an AI product?", "acceptedAnswer": {"@type": "Answer", "text": "There's no fixed number, but the benchmarks cluster around 45 to 55%. ICONIQ reports AI product gross margins averaged 45% in 2025 and are projected at 53% for 2026, and Kyle Poyar's 2026 survey found a median target of about 50%."}}, {"@type": "Question", "name": "Should AI features be priced separately?", "acceptedAnswer": {"@type": "Answer", "text": "Charge separately when the AI does work a customer would otherwise pay a person or another tool to do, and when its cost varies a lot by customer. Include it when it mainly protects the core product. Microsoft and Google have both moved basic AI into the base plan while selling heavier AI on top."}}, {"@type": "Question", "name": "What is hybrid pricing for AI?", "acceptedAnswer": {"@type": "Answer", "text": "A price with a fixed part and a variable part, such as a seat with a usage allowance, a platform fee with credits, or a platform fee with a per-outcome charge. Poyar's survey found 37% of companies use hybrid models, up from 25% a year earlier."}}, {"@type": "Question", "name": "Should I use seat, usage or outcome pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Use seats when a person uses the product daily and usage is fairly even. Use usage or credits when cost per customer swings widely. Use outcomes when you can count a finished result the buyer trusts. Most AI products end up combining two of these."}}, {"@type": "Question", "name": "How do I calculate cost per task for an AI product?", "acceptedAnswer": {"@type": "Answer", "text": "Add model and token costs, retrieval and tool calls, infrastructure, and the human time spent reviewing or fixing output, then divide by the number of tasks completed. Human review is often the biggest line, so don't leave it out."}}, {"@type": "Question", "name": "What does outcome pricing for AI cost today?", "acceptedAnswer": {"@type": "Answer", "text": "Public examples sit around $1 to $2 per result. Fin charges $0.99 per outcome and $1.99 per voice outcome, at most once per conversation. Salesforce Agentforce lists $2 per conversation."}}, {"@type": "Question", "name": "Will falling model prices fix my AI margins?", "acceptedAnswer": {"@type": "Answer", "text": "Not on their own. ICONIQ found two thirds of companies saw per-query unit economics improve, but agentic features can multiply the work behind each request. Model your margin at today's costs and treat price drops as upside."}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/how-to-price-an-ai-product/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/how-to-price-an-ai-product/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-price-an-ai-product" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-price-an-ai-product" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--how-to-price-an-ai-product.svg" alt="" width="420" height="201" decoding="async"/><h1>How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-16">16 Nov 2026</time> · <a href="#changelog">What changed</a> · 12-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-to-price-an-ai-product" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>To price an AI product, measure what one finished task costs you to serve, pick a billing unit that grows with customer value, and set the price between that cost and the buyer's next best alternative.</strong> Then choose seat, usage, outcome or hybrid pricing with the decision tree below, check margin on your heaviest users, and test on new customers first.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>AI Pricing: How AI Products Are Priced and How to Price | lowob</title><link href="https://lowob.com/research/how-to-price-an-ai-product/" rel="canonical"/><link href="/research/how-to-price-an-ai-product/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="AI pricing in 2027: 11 of 26 tracked AI products charge a seat plus a meter. See what seats, usage, credits and outcomes cost, then how to price your own."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="AI Pricing: How AI Products Are Priced and How to Price" property="og:title"/><meta content="11 of 26 AI products charge a seat plus a meter. Here is what seats, usage, credits and outcomes cost in December 2026, and a method for pricing your own." property="og:description"/><meta content="https://lowob.com/research/how-to-price-an-ai-product/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--how-to-price-an-ai-product.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="AI Pricing: How AI Products Are Priced and How to Price One" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="AI Pricing: How AI Products Are Priced and How to Price" name="twitter:title"/><meta content="11 of 26 AI products charge a seat plus a meter. Here is what seats, usage, credits and outcomes cost in December 2026, and a method for pricing your own." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--how-to-price-an-ai-product.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Pricing: How AI Products Are Priced and How to Price One", "description": "AI pricing in 2027: 11 of 26 tracked AI products charge a seat plus a meter. See what seats, usage, credits and outcomes cost, then how to price your own.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/how-to-price-an-ai-product/", "url": "https://lowob.com/research/how-to-price-an-ai-product/", "citation": ["https://www.iconiq.com/growth/insights/state-of-ai-2026", "https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026", "https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/", "https://claude.com/pricing", "https://developers.openai.com/api/docs/pricing", "https://www.intercom.com/pricing", "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/", "https://www.salesforce.com/agentforce/pricing/", "https://www.zendesk.com/pricing/", "https://www.hubspot.com/products/artificial-intelligence/credits", "https://www.datadoghq.com/pricing/?product=llm-observability", "https://docs.github.com/en/copilot/get-started/plans", "https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/", "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise", "https://www.microsoft.com/en-us/copilot/pricing/business", "https://workspace.google.com/pricing", "https://www.notion.com/pricing"], "datePublished": "2026-11-16", "dateModified": "2026-12-13", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--how-to-price-an-ai-product.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI Pricing: How AI Products Are Priced and How to Price One", "item": "https://lowob.com/research/how-to-price-an-ai-product/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI pricing?", "acceptedAnswer": {"@type": "Answer", "text": "How vendors charge for software that runs on AI models. The main units are seats (per user), usage (tokens or runs), credits (a vendor's own unit) and outcomes (a finished result). Most products combine a seat with one of the others."}}, {"@type": "Question", "name": "How are AI products priced today?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly as a seat plus a meter. In the 26-product AI Pricing Index, recounted December 13, 2026, 11 charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone."}}, {"@type": "Question", "name": "How much does AI cost per user?", "acceptedAnswer": {"@type": "Answer", "text": "A standard workplace assistant seat lists at $20 to $30 per user a month at Anthropic, OpenAI, Notion, Microsoft and xAI, as checked on December 12 and 13, 2026. Premium seats at Anthropic, OpenAI and xAI list at $100. Most of those seats carry usage limits or a credit pool."}}, {"@type": "Question", "name": "Is usage-based pricing the most common AI pricing model?", "acceptedAnswer": {"@type": "Answer", "text": "No source read for this page says so. ICONIQ found 42% of surveyed AI builders use consumption pricing as one of an average 1.7 models, and says subscription or platform pricing remains the most common. Bain's review of about 200 price pages found most vendors adding AI pricing sell prepaid capacity."}}, {"@type": "Question", "name": "How do you price an AI product?", "acceptedAnswer": {"@type": "Answer", "text": "Measure what one finished task costs to serve, pick a billing unit that grows with the customer's value, set the price between your cost floor and the buyer's next best alternative, check margin on your heaviest users, then test on new customers with a written stop rule."}}, {"@type": "Question", "name": "What is a good gross margin for an AI product?", "acceptedAnswer": {"@type": "Answer", "text": "Published targets sit near 50%. ICONIQ's respondents report an average of 45% in 2025 and project 53% for 2026. Kyle Poyar's 2026 poll found a median target of about 50%. Both are self-reported."}}, {"@type": "Question", "name": "How do I calculate the cost of one AI task?", "acceptedAnswer": {"@type": "Answer", "text": "Add model tokens with retries, retrieval and tool calls, infrastructure and human review time, then divide by tasks finished. At API list prices a 20,000-token-in, 2,000-token-out call runs from $0.003 to $0.24 depending on the model."}}, {"@type": "Question", "name": "What does outcome-based AI pricing cost?", "acceptedAnswer": {"@type": "Answer", "text": "Public prices for one resolved support conversation run from $0.50 at HubSpot to $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). Salesforce charges $2 per conversation whether or not it's resolved."}}, {"@type": "Question", "name": "Should AI features be priced separately or included?", "acceptedAnswer": {"@type": "Answer", "text": "Charge separately when the AI replaces paid work and its cost varies by customer. Include it when it keeps the core product competitive. Microsoft, Google, Notion and GitHub all include a base level of AI and meter or sell the heavier use."}}, {"@type": "Question", "name": "Will falling model prices fix AI margins?", "acceptedAnswer": {"@type": "Answer", "text": "Not by themselves. Two-thirds of ICONIQ's respondents report better per-query economics, but a task that takes 10 model calls costs 10 times one call. Model your margin at today's costs and treat price cuts as upside."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-price-an-ai-product" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-price-an-ai-product" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--how-to-price-an-ai-product.svg" alt="" width="420" height="201" decoding="async"/><h1>AI Pricing: How AI Products Are Priced and How to Price One</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-16">16 Nov 2026</time> · <a href="#changelog">What changed</a> · 14-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-to-price-an-ai-product" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Most AI products are priced as a seat with a meter attached. In the 26-product <a href="/research/ai-pricing-index/">AI Pricing Index</a>, recounted on December 13, 2026, 11 products charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone. To price your own AI product, measure what one finished task costs to serve, pick the unit your buyer already counts, set a margin floor, and test the price on new customers first.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> AI pricing breaks the old software habit of near-zero cost per user, because every task burns model time and often human review. Start from cost per task. A competitor's price tells you little about your costs. Most teams land on a hybrid of a fixed fee plus a variable part, and the hard work is making that one sentence a buyer can repeat.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> AI pricing is mostly hybrid. The seat survives, with a pool of credits or a usage charge bolted on, because every AI task has a real cost and usage varies widely from one user to the next. If you're setting a price, start from cost per finished task and work up to the price. A competitor's price page tells you what buyers will compare you with, and nothing about whether you'll make money. Two 2026 surveys agree on the direction: 42% of the AI builders ICONIQ surveyed use consumption pricing as one of their models, and 37% of the companies Kyle Poyar polled run a hybrid.</p>
+<p>This page covers how AI software is priced and how to price it. Software that uses AI to set prices for other goods is a different subject and isn't covered here.</p>
 <p class="research-data-link">How do other AI products charge? The <a href="/research/ai-pricing-index/">AI Pricing Index</a> tracks 26 of them, including where the meter price is missing.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col"></th>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
 </tr>
 </thead>
 <tbody>
 <tr id="fact-1">
-<td>Companies using hybrid pricing</td>
-<td>37%, up from 25% a year earlier (Poyar, 230+ companies, May 2026)</td>
+<td>Most common model in the index</td>
+<td>Seat plus a meter: 11 of 26 products, 42.3% (<a href="/research/ai-pricing-index/">AI Pricing Index</a>, Q1 2027, recounted December 13, 2026)</td>
 </tr>
 <tr id="fact-2">
-<td>Median AI gross margin target</td>
-<td>About 50% (Poyar, May 2026); 12% of companies aim for 80% or more</td>
+<td>Seat only</td>
+<td>3 of 26; another 4 publish no price (same source)</td>
 </tr>
 <tr id="fact-3">
-<td>Average AI product gross margin</td>
-<td>45% in 2025, projected 53% in 2026 (ICONIQ, July 2026)</td>
+<td>Consumption pricing</td>
+<td>Used by 42% of surveyed AI builders as one of an average 1.7 models, up from 35% six months earlier (<a href="https://www.iconiq.com/growth/insights/state-of-ai-2026">ICONIQ</a>, July 2026)</td>
 </tr>
 <tr id="fact-4">
-<td>Pricing models blended per AI company</td>
-<td>1.7 on average (ICONIQ, July 2026)</td>
+<td>Hybrid pricing</td>
+<td>37% of 230 B2B software and AI companies, up from 25% twelve months earlier (<a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Kyle Poyar</a>, May 2026; newsletter sponsored by Metronome)</td>
 </tr>
 <tr id="fact-5">
-<td>Companies that changed pricing or packaging</td>
-<td>Three in four, in the year to May 2026 (Poyar)</td>
+<td>Standard assistant seat</td>
+<td>$20 to $30 per user a month list at Anthropic, OpenAI, Notion, Microsoft and xAI, checked December 12 and 13, 2026</td>
 </tr>
 <tr id="fact-6">
-<td>Top factor in AI pricing decisions</td>
-<td>Internal costs and margins, ranked first by 54% (Poyar)</td>
+<td>Public outcome prices</td>
+<td><a href="https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/">Fin (formerly Intercom, now part of Salesforce)</a> $0.99 per outcome; Zendesk $1.50 committed or $2.00 pay-as-you-go per automated resolution (<a href="https://www.intercom.com/pricing">Intercom pricing page</a>, <a href="https://www.zendesk.com/pricing/">Zendesk</a>)</td>
 </tr>
 <tr id="fact-7">
-<td>Public outcome prices</td>
-<td>Fin $0.99 per outcome ($1.99 voice); Agentforce $2 per conversation</td>
+<td>Cost of one task at API list price</td>
+<td>$0.003 to $0.24 for a 20,000-token-in, 2,000-token-out call, depending on the model (worked example, <a href="https://claude.com/pricing">Anthropic list prices</a> checked December 12, 2026)</td>
 </tr>
 <tr id="fact-8">
-<td>Last checked</td>
-<td>November 28, 2026</td>
+<td>AI product gross margin</td>
+<td>Average 45% in 2025, projected 53% for 2026 and 59% for 2027; self-reported (<a href="https://www.iconiq.com/growth/insights/state-of-ai-2026">ICONIQ</a>)</td>
+</tr>
+<tr id="fact-9">
+<td>Median margin target</td>
+<td>About 50% (<a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Kyle Poyar</a>)</td>
 </tr>
 </tbody>
 </table></div>
-<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Key numbers: 37% 37%, up from 25% a year earlier (Poyar, 230+ companies, May 2026); 50% About 50% (Poyar, May 2026); 12% of companies aim for 80% or more; 45% 45% in 2025, projected 53% in 2026 (ICONIQ, July 2026); 54% Internal costs and margins, ranked first by 54% (Poyar)" decoding="async" loading="lazy" src="/assets/research/visuals/how-to-price-an-ai-product-at-a-glance.svg" width="1200" height="546"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: the key facts in this piece.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
-
-<h2 id="what-are-the-steps-to-price-an-ai-product">What are the steps to price an AI product?</h2>
-<p>There are seven steps, and the order matters: a price set before you know the cost is a guess.</p>
+<h2 id="what-changed-since-november-28">What changed since November 28</h2>
+<ul>
+<li><strong>The page now answers how AI is priced today.</strong> It opens with a recount of the index and two surveys before the how-to.</li>
+<li><strong>Salesforce raised its unmetered add-on.</strong> Agentforce add-ons are $150 per user a month, up from the $125 shown here on November 28. The bundle then listed as "Agentforce 1 Editions" is now a Max Edition from $550.</li>
+<li><strong>Three claims came out.</strong> A Microsoft monthly-billing price, a Google "$32 became $14" comparison and a vendor review of 50 pricing models could not be confirmed on December 13, so they're gone. So are the reported price and signing date of the Fin acquisition.</li>
+<li><strong>Two charts and a cost-per-task example were added</strong>, with the arithmetic shown.</li>
+</ul>
+<h2 id="how-are-ai-products-priced-in-2027">How are AI products priced in 2027?</h2>
+<p>Mostly as a seat with a meter on top. That's the finding from the one dataset on this site that counts products one by one, and the 2026 surveys agree on the direction even though they measure different things.</p>
+<p><strong>lowob</strong> tracks 26 AI products in its <a href="/research/ai-pricing-index/">AI Pricing Index</a>. The first edition came out on December 9, 2026, and the model labels in its <a href="https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv">data file</a> were recounted for this page on December 13.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Seat plus a meter is the most common model: 11 of 26 products. Bar chart of the 26 indexed AI products by pricing model: seat plus a meter 11, tiered plan 5, no public price 4, seat only 3, credits, usage and outcome 1 each." decoding="async" height="502" loading="lazy" src="/assets/research/batch-b/how-to-price-an-ai-product-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> AI Pricing Index data file, Q1 2027, recounted Dec 13, 2026. The index counts 26 products the site chose to track and does not measure the market</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Step</th>
-<th scope="col">What you do</th>
+<th scope="col">Pricing model</th>
+<th scope="col">Products</th>
+<th scope="col">Share of 26</th>
+<th scope="col">Examples from the index</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1. Cost per task</td>
-<td>Measure what one completed task costs to serve, including human review</td>
+<td>Seat plus a meter (credits, usage or outcomes)</td>
+<td>11</td>
+<td>42.3%</td>
+<td>ChatGPT Business, Claude Team, Notion Business, Microsoft 365 Copilot Business, Zendesk AI agents</td>
 </tr>
 <tr>
-<td>2. Value metric</td>
-<td>Pick one billing unit that grows as the customer gets more value</td>
+<td>Tiered plan by credits, usage or volume</td>
+<td>5</td>
+<td>19.2%</td>
+<td>Clay, Lovable Pro, Devin Pro</td>
 </tr>
 <tr>
-<td>3. Next best alternative</td>
-<td>Put a dollar value on what the buyer would do without you</td>
+<td>No public price</td>
+<td>4</td>
+<td>15.4%</td>
+<td>Sierra, Decagon, Artisan, Gong</td>
 </tr>
 <tr>
-<td>4. Price band</td>
-<td>Set a list price between cost floor and value ceiling, with a margin floor</td>
+<td>Seat only, including AI bundled in the seat</td>
+<td>3</td>
+<td>11.5%</td>
+<td>Granola Business, Otter Business, Google Workspace Business Standard</td>
 </tr>
 <tr>
-<td>5. Packaging</td>
-<td>Decide what's fixed, what's variable and what's included</td>
+<td>Credits only</td>
+<td>1</td>
+<td>3.8%</td>
+<td>Salesforce Agentforce</td>
 </tr>
 <tr>
-<td>6. Margin check</td>
-<td>Run the price against your real usage distribution, by segment</td>
+<td>Usage only</td>
+<td>1</td>
+<td>3.8%</td>
+<td>AiSDR</td>
 </tr>
 <tr>
-<td>7. Test</td>
-<td>Write a hypothesis and a stop rule, then try it on new customers</td>
+<td>Outcome only</td>
+<td>1</td>
+<td>3.8%</td>
+<td>Fin AI Agent</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="why-start-with-cost-per-task">Why start with cost per task?</h2>
-<p>Because AI has a real cost every time it runs, and that cost is uneven across customers. Classic software costs almost nothing to serve one more user. An AI product pays for tokens, tool calls, retrieval and, very often, a person checking the output.</p>
-<p>Cost per task is model tokens (with retries), tools and retrieval, infrastructure, and human review or correction, divided by tasks completed. Human time is the line teams forget, and it's often the largest. Count completed tasks, not attempts: a task retried three times costs four runs.</p>
-<p><strong>If you already know this:</strong> the tail breaks your model. The average hides it. Poyar's own estimate (from experience, not survey data) is that the top 10% of power users drive more than 70% of token consumption. Price on the median and the tail will eat your margin.</p>
-<h2 id="seat-usage-outcome-or-hybrid-a-decision-tree">Seat, usage, outcome or hybrid? A decision tree</h2>
-<p>Answer three questions in order and stop at the first yes.</p>
-<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code>1. Can you count a finished result that the buyer agrees is worth paying for,
-   and can you prove your product produced it?
-      Yes -> Outcome pricing (usually with a platform fee: hybrid)
-      No  -> go to 2
-
-2. Does your cost per customer swing widely with how much they use it,
-   or does value come from volume (documents, calls, runs)?
-      Yes -> Usage or credit pricing (usually with a platform fee: hybrid)
-      No  -> go to 3
-
-3. Is the value tied to a named person using the product most days,
-   with usage fairly even across people?
-      Yes -> Seat pricing, with a usage allowance and a fair-use cap
-      No  -> Platform fee plus usage: the default hybrid
-</code></pre></div>
+<p>Add the rows up and 19 of the 26 meter something. Only 3 sell a plain seat. The same file marks 12 products as publishing their price in full, 10 in part and 4 as publishing none. One caution on the index itself: a few price cells have aged since December 9 (it still shows the Salesforce add-on at $125, for one). The model labels counted here aren't affected.</p>
+<p>Twenty-six hand-picked products can't stand in for a market. Two named surveys and one pricing-page study fill in the wider picture, and each needs its sample read before its headline.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Who or what was counted</th>
+<th scope="col">What it found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.iconiq.com/growth/insights/state-of-ai-2026">ICONIQ, 2026 State of AI Report</a>, July 2026</td>
+<td>ICONIQ's proprietary Q2 2026 survey of over 300 executives (about 300, per its FAQ) at software companies building AI products; 87% North America, 13% Europe</td>
+<td>42% use consumption pricing, up from 35% six months earlier. 23% use outcome pricing, up from 18%. Companies blend 1.7 models on average, and subscription or platform pricing stays the most common (no share given)</td>
+</tr>
+<tr>
+<td><a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Kyle Poyar, Growth Unhinged</a>, May 13, 2026</td>
+<td>Poll of 230 B2B software and AI companies, fielded April to May 2026. The newsletter is sponsored by Metronome, a billing vendor now owned by Stripe</td>
+<td>37% run hybrid pricing, up from 25% twelve months earlier. 29% use AI credits and 33% more plan to within 6 to 12 months. 29% let customers choose between models, up from 21%</td>
+</tr>
+<tr>
+<td><a href="https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/">Bain &amp; Company</a>, August 10, 2026</td>
+<td>Bain's analysis of publicly available pricing across about 200 B2B SaaS companies, June 2026. Not a survey</td>
+<td>About one in five AI-native software companies still relies mostly on per-seat licensing, often with usage entitlements. About four in five vendors introducing AI pricing choose capacity models</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read the 42% carefully. It is the share of ICONIQ's respondents who use consumption pricing as one of their models. With 1.7 models per company the shares overlap, so they don't add to 100, and ICONIQ publishes no seat share to set beside it. The site's <a href="/research/ai-pricing-statistics-2026/">AI pricing statistics page</a> carries the same figure and the same caveat applies there. These four sources count different populations, so don't average them.</p>
+<p>Bain adds the detail that matters most to a buyer. Much of what gets called usage pricing is prepaid <strong>capacity</strong>: the customer commits to a fixed amount, and unused capacity is neither rolled over nor refunded. In Bain's words, "Capacity, rather than consumption, is emerging as the preferred model."</p>
+<p>Price pages don't sit still either. In Poyar's poll, three in four software companies changed either pricing or packaging in the last year (the year to May 2026).</p>
+<h2 id="what-do-seats-usage-credits-and-outcomes-each-charge-for">What do seats, usage, credits and outcomes each charge for?</h2>
+<p>Each model charges for a different unit, and no standards body defines the terms. These are working definitions, each tied to a price a vendor published in December 2026.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Model</th>
-<th scope="col">Bill on</th>
-<th scope="col">Works when</th>
-<th scope="col">Breaks when</th>
+<th scope="col">What you pay for</th>
+<th scope="col">Published example</th>
+<th scope="col">Checked</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="/research/what-is-seat-based-pricing-for-ai/">Seat</a></td>
-<td>Users per month</td>
-<td>People use it daily, usage is even, buyers budget per head</td>
-<td>A few heavy users cost more than their seat; agents replace the people you charge for</td>
+<td>Seat</td>
+<td>A named user per month, whatever they use</td>
+<td>Salesforce Agentforce unmetered add-on, $150 per user a month (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>)</td>
+<td>Dec 12</td>
 </tr>
 <tr>
-<td><a href="/research/what-is-usage-based-pricing-for-ai/">Usage or credits</a></td>
-<td>Tokens, runs, documents, credits</td>
-<td>Cost and value both scale with volume</td>
-<td>Buyers can't forecast the bill and slow adoption to control it</td>
+<td>Seat plus allowance</td>
+<td>A named user, an included pool, and a price beyond it</td>
+<td>GitHub Copilot Business, $19 per seat with 1,900 AI Credits, then $0.01 a credit (<a href="https://docs.github.com/en/copilot/get-started/plans">GitHub</a>)</td>
+<td>Dec 13</td>
 </tr>
 <tr>
-<td><a href="/research/what-is-outcome-based-pricing-for-ai/">Outcome</a></td>
-<td>Resolved tickets, booked meetings, finished tasks</td>
-<td>The result is countable, attributable and trusted by both sides</td>
-<td>You and the buyer disagree on what counts</td>
+<td>Seat plus usage</td>
+<td>A seat fee for access, with all usage billed on top</td>
+<td>Claude Enterprise, $20 per seat plus usage at API rates (<a href="https://claude.com/pricing">Anthropic</a>)</td>
+<td>Dec 12</td>
 </tr>
 <tr>
-<td><a href="/research/what-is-hybrid-pricing-for-ai/">Hybrid</a></td>
-<td>A fixed fee plus one variable unit</td>
-<td>Most AI products past their first customers</td>
-<td>It takes more than one sentence to explain</td>
+<td>Usage (tokens)</td>
+<td>Each million tokens in and out. A <strong>token</strong> is a chunk of text, the unit model makers bill in</td>
+<td>Sonnet 5.5 and GPT-6.2 Sol both list $2 in and $10 out per million (<a href="https://claude.com/pricing">Anthropic</a>, <a href="https://developers.openai.com/api/docs/pricing">OpenAI</a>)</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Credits</td>
+<td>A vendor's own unit, burned at a set rate per action</td>
+<td>Salesforce Flex Credit $0.005, 20 per standard action, so $0.10 an action</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>A finished result</td>
+<td>Fin $0.99 per outcome; Zendesk $1.50 committed or $2.00 pay-as-you-go per automated resolution</td>
+<td>Dec 12 and 13</td>
+</tr>
+<tr>
+<td>Per conversation</td>
+<td>Each conversation started, resolved or not</td>
+<td>Salesforce Agentforce, $2 per conversation</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td>A fixed fee plus one of the units above</td>
+<td>Datadog Agent Observability Pro, $160 a month with 100,000 spans, then $3.50 per 10,000 (<a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog</a>)</td>
+<td>Dec 12</td>
 </tr>
 </tbody>
 </table></div>
-<p>The data says hybrid is where most people end up. Poyar found 37% of companies on hybrid models, up from 25% the year before, and 29% now let customers choose among models (up from 21%). ICONIQ found the average AI company blends 1.7 pricing models. Metronome's review of 50+ AI pricing models describes single-track pricing as the minority.</p>
-<p>The three common hybrid shapes, each as the one sentence a buyer should be able to repeat:</p>
-<ul>
-<li><strong>Seat plus usage allowance:</strong> "$X per user per month, including Y tasks; extra tasks at $Z each." Fits daily human use with occasional heavy work.</li>
-<li><strong>Platform fee plus credits:</strong> "$X per month, plus credits at $Z per thousand." Fits agents whose volume changes month to month.</li>
-<li><strong>Platform fee plus outcome fee:</strong> "$X per month, plus $Z per resolved conversation." Fits countable results the buyer trusts.</li>
-</ul>
-<h2 id="what-does-the-gross-margin-look-like-a-worked-example">What does the gross margin look like? A worked example</h2>
-<p>Gross margin is revenue minus the cost of serving it, divided by revenue. Here's how a seat price and a hybrid price behave on the same product. <strong>All numbers below are illustrative and come from no real company.</strong></p>
-<p>A product drafts research memos. Per completed memo:</p>
+<p>Two things in that table are easy to miss. Per-conversation pricing looks like outcome pricing and isn't, because Salesforce counts the conversation when the customer sends a first message. And a seat with an allowance is often prepaid usage under another name. GitHub's $19 seat includes 1,900 credits that cost $0.01 each beyond the pool, and 1,900 x $0.01 is $19.</p>
+<p>On naming: Salesforce's September 10, 2026 release calls the company "Fin, formerly Intercom" and states no purchase price. Fin's pricing page is still branded Intercom, at intercom.com, and that page is where the $0.99 figure was read on December 13.</p>
+<p>Seat prices themselves have converged. A standard workplace assistant seat lists at $20 to $30 per user a month at Anthropic, OpenAI, Notion, Microsoft and xAI, and three of those vendors sell a premium seat at $100. The full list, with limits, is in <a href="/research/what-is-seat-based-pricing-for-ai/">Seat-Based Pricing: How It Works and Where AI Breaks It</a>. For how credits burn and what one costs, see <a href="/research/ai-credits-explained/">AI credits explained</a>. Longer treatments of the other models: <a href="/research/what-is-usage-based-pricing-for-ai/">usage-based</a>, <a href="/research/what-is-outcome-based-pricing-for-ai/">outcome-based</a> and <a href="/research/what-is-hybrid-pricing-for-ai/">hybrid</a>.</p>
+<h2 id="what-does-it-cost-to-serve-one-ai-task">What does it cost to serve one AI task?</h2>
+<p>Somewhere between a fraction of a cent and a few dollars, and you have to work it out yourself. No vendor publishes its real cost to serve. The only primary data is API list price, which is what a product built on someone else's model pays before discounts, caching or batching.</p>
+<p>Here is that proxy as a worked example. It is illustrative: the task size is an assumption and no real product is behind it.</p>
+<p><strong>One task = one model call with 20,000 input tokens and 2,000 output tokens.</strong> No caching, no batch discount, no retries.</p>
+<p><strong>Cost = (20,000 / 1,000,000 x input price) + (2,000 / 1,000,000 x output price).</strong></p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Cost line</th>
+<th scope="col">Model tier (Anthropic list price per million tokens)</th>
+<th scope="col">Arithmetic</th>
+<th scope="col">Cost per task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Haiku 5.5 ($0.10 in, $0.50 out)</td>
+<td>0.02 x $0.10 + 0.002 x $0.50 = $0.002 + $0.001</td>
+<td>$0.003</td>
+</tr>
+<tr>
+<td>Sonnet 5.5 ($2 in, $10 out)</td>
+<td>0.02 x $2 + 0.002 x $10 = $0.04 + $0.02</td>
+<td>$0.06</td>
+</tr>
+<tr>
+<td>Opus 5.5 ($4 in, $20 out)</td>
+<td>0.02 x $4 + 0.002 x $20 = $0.08 + $0.04</td>
+<td>$0.12</td>
+</tr>
+<tr>
+<td>Fable 5.2 ($8 in, $40 out)</td>
+<td>0.02 x $8 + 0.002 x $40 = $0.16 + $0.08</td>
+<td>$0.24</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="The top model tier costs 80 times the low tier for one task. Illustrative bar chart of the cost of one 20,000-token-in, 2,000-token-out call at Anthropic API list prices: Haiku 5.5 $0.003, Sonnet 5.5 $0.06, Fable 5.2 $0.24." decoding="async" height="326" loading="lazy" src="/assets/research/batch-b/how-to-price-an-ai-product-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Anthropic list prices checked Dec 12, 2026; </em><em>lowob</em><em> worked example. List price is a proxy for cost to serve, which no vendor publishes</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>The top tier costs 80 times the low tier for the same task ($0.24 / $0.003). OpenAI's list prices, checked the same day, give the same range: $0.003 on GPT-6 Luna, $0.03 on GPT-6.1 Terra, $0.06 on GPT-6.2 Sol and $0.24 on GPT-6.3 Astra. Model choice is the first pricing decision, made before anyone opens a spreadsheet.</p>
+<p>Agents multiply it. A task that takes 10 calls of that size costs 10 times as much, so $0.03, $0.60 or $2.40. ICONIQ's report tells one story of this kind, an anecdote and no more: an agentic workflow budgeted at ten cents a run drifted past a dollar fifty.</p>
+<p>Tokens are rarely the whole cost. Count retrieval, tool calls and any person who checks the output. An illustrative product that drafts research memos might look like this.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Cost line (illustrative)</th>
 <th scope="col">Per memo</th>
 </tr>
 </thead>
@@ -180,176 +277,260 @@
 <td>$0.02</td>
 </tr>
 <tr>
-<td>Human review: 10% of memos, 4 minutes each at a $60 an hour loaded cost ($4.00 per reviewed memo)</td>
+<td>Human review: 10% of memos, 4 minutes each at a $60 an hour loaded cost (0.10 x $4.00)</td>
 <td>$0.40</td>
 </tr>
 <tr>
-<td><strong>Cost per task</strong></td>
+<td><strong>Cost per finished task</strong></td>
 <td><strong>$0.50</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p>Review costs five times the model here, which is why cost per task beats token cost as a starting point.</p>
-<p>Option A is a flat seat at $50 per user per month. Option B is a hybrid: $40 per user per month including 50 memos, then $1.00 per extra memo.</p>
+<p>Review costs five times the model in that example. Divide by finished tasks and leave attempts out of it, because a task retried three times costs four runs.</p>
+<p>An average also hides the tail, so pull your own usage distribution before trusting one. Kyle Poyar writes that, in his experience, "the top 10% of power users drive 70%+ of token consumption." He offers it as his own estimate, and no survey sits behind it.</p>
+<h2 id="seat-usage-outcome-or-hybrid-which-model-fits-your-product">Seat, usage, outcome or hybrid: which model fits your product?</h2>
+<p>For most AI products the answer is a hybrid, and the useful question is which variable part to attach. This decision tree is <strong>lowob</strong>'s method. It has no dataset behind it. Answer in order and stop at the first yes.</p>
+<ol>
+<li><strong>Can you count a finished result the buyer agrees is worth paying for, and prove your product produced it?</strong> Yes: outcome pricing, usually with a platform fee. No: go to 2.</li>
+<li><strong>Does cost per customer swing widely with use, or does the value come from volume such as documents, calls or runs?</strong> Yes: usage or credits, usually with a platform fee. No: go to 3.</li>
+<li><strong>Is the value tied to a named person using the product most days, with usage fairly even across people?</strong> Yes: a seat with a usage allowance and a fair-use cap. No: a platform fee plus usage, the default hybrid.</li>
+</ol>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">User type</th>
-<th scope="col">Memos a month</th>
-<th scope="col">Cost to serve</th>
-<th scope="col">A: revenue</th>
-<th scope="col">A: margin</th>
-<th scope="col">B: revenue</th>
-<th scope="col">B: margin</th>
+<th scope="col">Model</th>
+<th scope="col">Works when</th>
+<th scope="col">Breaks when</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Light</td>
+<td>Seat</td>
+<td>People use it daily, usage is even, buyers budget per head</td>
+<td>A few heavy users cost more than their seat, or agents replace the people you charge for</td>
+</tr>
+<tr>
+<td>Usage or credits</td>
+<td>Cost and value both rise with volume</td>
+<td>Buyers can't forecast the bill and slow adoption to control it</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The result is countable, attributable and trusted by both sides</td>
+<td>You and the buyer disagree on what counts</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td>Most AI products past their first customers</td>
+<td>It takes more than one sentence to explain</td>
+</tr>
+</tbody>
+</table></div>
+<p>The evidence above backs the hybrid default: 11 of 26 index products, 37% of Poyar's sample, 1.7 models per company at ICONIQ. Large vendors go further and sell one capability several ways. Salesforce offers Agentforce at $0.10 an action through Flex Credits, at $2 per conversation, or as a $150 per user unmetered add-on. The seat and the credits cross at 1,500 standard actions per user a month ($150 / $0.10). Below that the buyer should want credits. Above it the seat costs the buyer less, and Salesforce earns less than credits would have brought in.</p>
+<p>Whatever you pick, write it as one sentence a buyer can repeat:</p>
+<ul>
+<li><strong>Seat plus allowance.</strong> "$X per user a month, including Y tasks; extra tasks at $Z each."</li>
+<li><strong>Platform fee plus credits.</strong> "$X a month, plus credits at $Z per thousand."</li>
+<li><strong>Platform fee plus outcome fee.</strong> "$X a month, plus $Z per resolved conversation."</li>
+</ul>
+<p><strong>lowob</strong>'s view is that the tree doesn't apply to a developer API, where a seat only gets in the way. Anthropic and OpenAI both publish per-token price lists for theirs. The buyer's side of the same choice is in <a href="/research/seat-vs-consumption-pricing-budget-predictability/">flat seat vs consumption pricing</a>, and the longer seller's guide is <a href="/research/seats-usage-or-outcomes/">seats, usage or outcomes</a>.</p>
+<h2 id="what-gross-margin-should-an-ai-product-target">What gross margin should an AI product target?</h2>
+<p>About 50% is where the published targets sit, and a price is sound when your heaviest users still clear the floor you set. <strong>Gross margin</strong> is revenue minus the cost of serving it, divided by revenue.</p>
+<p>Two sources give numbers. ICONIQ's respondents report an average AI product gross margin of 45% in 2025 and project 53% for 2026 and 59% for 2027. Those are self-reported averages and forecasts, and ICONIQ's own disclaimer says its figures are for illustration. Poyar's poll found a median target of about 50%, with 12% of companies aiming for 80% or more and a similar number aiming for 20% or lower. No primary source for a traditional software margin was read for this page, so no SaaS comparison figure appears here. The background is in <a href="/research/ai-gross-margin-explained/">AI gross margin explained</a>.</p>
+<p>Benchmarks tell you less than your own usage curve does. Take the memo product at $0.50 a memo and price it three ways. Every number below is illustrative and comes from no real company.</p>
+<ul>
+<li><strong>Seat.</strong> $50 per user a month, flat.</li>
+<li><strong>Hybrid.</strong> $40 per user a month including 50 memos, then $1.00 per extra memo.</li>
+<li><strong>Usage.</strong> $1.00 per memo, no fee.</li>
+</ul>
+<p><strong>Margin = (revenue - cost) / revenue, with cost = $0.50 x memos.</strong></p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Memos per user a month</th>
+<th scope="col">Cost</th>
+<th scope="col">Seat margin</th>
+<th scope="col">Hybrid revenue</th>
+<th scope="col">Hybrid margin</th>
+<th scope="col">Usage margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>$5</td>
+<td>(50 - 5) / 50 = 90%</td>
+<td>$40</td>
+<td>(40 - 5) / 40 = 87.5%</td>
+<td>50%</td>
+</tr>
+<tr>
 <td>20</td>
 <td>$10</td>
-<td>$50</td>
 <td>80%</td>
 <td>$40</td>
 <td>75%</td>
+<td>50%</td>
 </tr>
 <tr>
-<td>Typical</td>
+<td>50</td>
+<td>$25</td>
+<td>50%</td>
+<td>$40</td>
+<td>(40 - 25) / 40 = 37.5%</td>
+<td>50%</td>
+</tr>
+<tr>
 <td>60</td>
 <td>$30</td>
-<td>$50</td>
 <td>40%</td>
 <td>$50</td>
-<td>40%</td>
+<td>(50 - 30) / 50 = 40%</td>
+<td>50%</td>
 </tr>
 <tr>
-<td>Heavy</td>
+<td>100</td>
+<td>$50</td>
+<td>0%</td>
+<td>$90</td>
+<td>(90 - 50) / 90 = 44.4%</td>
+<td>50%</td>
+</tr>
+<tr>
 <td>200</td>
 <td>$100</td>
-<td>$50</td>
-<td>-100%</td>
+<td>(50 - 100) / 50 = -100%</td>
 <td>$190</td>
-<td>47%</td>
+<td>(190 - 100) / 190 = 47.4%</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>400</td>
+<td>$200</td>
+<td>-300%</td>
+<td>$390</td>
+<td>(390 - 200) / 390 = 48.7%</td>
+<td>50%</td>
 </tr>
 </tbody>
 </table></div>
-<p>The light and typical users barely notice the change. The heavy user goes from losing you $50 a month to earning you $90. Now blend it: if your customer base is 50% light, 40% typical and 10% heavy, Option A earns $50 per user against $27 of cost (46% margin), and Option B earns $59 against the same $27 (about 54%). Same product, same costs, different packaging.</p>
-<p>Before you trust a model like this, run it on 90 days of your real task counts per account. And don't bank on falling model prices: ICONIQ reports two thirds of companies saw per-query unit economics improve, but agentic features can multiply tasks per request.</p>
-<h2 id="what-do-real-ai-pricing-pages-look-like">What do real AI pricing pages look like?</h2>
-<p>Public pricing pages are the best free research you'll get. From the vendors' own pages, as of November 28, 2026:</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="A flat seat's margin hits zero at 100 memos a month. Illustrative line chart of margin per user from 10 to 200 memos: the seat falls from 90% to minus 100%, the hybrid dips to 37.5% at 50 memos then nears 50%, usage stays at 50%." decoding="async" height="533" loading="lazy" src="/assets/research/batch-b/how-to-price-an-ai-product-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example; illustrative inputs from no real company</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>The seat breaks even at 100 memos ($50 / $0.50) and loses money on every user past that. The hybrid's worst point is the edge of its allowance, 37.5% at 50 memos, and it climbs toward 50% as usage grows. Usage pricing holds 50% at any volume and gives up the 90% a seat earns on light users.</p>
+<p>Now blend it. Suppose half your users are light (20 memos), 40% are typical (60) and 10% are heavy (200). Cost per user is 0.5 x $10 + 0.4 x $30 + 0.1 x $100 = $27. The seat earns $50, a 46% margin. The hybrid earns 0.5 x $40 + 0.4 x $50 + 0.1 x $190 = $59, a margin of (59 - 27) / 59 = 54.2%. The product and its costs are identical in both cases. The gap of about 8 points comes from packaging alone.</p>
+<p>Don't count on falling model prices to do this work for you. Two-thirds of ICONIQ's respondents report better per-query unit economics, which they credit to managing inference cost, better model routing and revenue growth. A task that takes 10 model calls still costs 10 times one call.</p>
+<h2 id="how-do-you-set-the-price-level">How do you set the price level?</h2>
+<p>Set it between your cost floor and what the buyer's next best alternative costs, nearer the alternative when you can prove the value.</p>
+<p><strong>Floor = cost per task / (1 - margin floor).</strong> At $0.50 a task and a 50% floor, that's $0.50 / 0.5 = $1.00.</p>
+<p>The ceiling is whatever the buyer would pay without you. In support, public prices give you a band to check against. One AI-resolved conversation lists at $0.50 at HubSpot (50 credits at $0.010), $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). A human-handled ticket costs about $9 in the worked example on <a href="/research/per-resolution-vs-per-seat-ai-support-pricing/">per-resolution vs per-seat support pricing</a>, which divides a $4,500 loaded monthly agent cost by 500 tickets. Those inputs are that page's assumptions, so swap in your own. Even so, the gap between $2 and $9 shows how far below the human alternative today's outcome prices sit.</p>
+<p>Sellers lean on cost more than on value. In Poyar's poll, 54% of respondents rank internal costs and margins as the single most important factor in AI pricing decisions, and 36% rank market or competitor pricing first. He also found 70% say AI spend comes out of the customer's technology or software budget, so your price usually competes with other software lines before it competes with headcount.</p>
+<p>If the floor sits above the ceiling, pricing can't fix it. Lower the cost first by caching more, routing easy tasks to a cheaper model tier, or cutting review time. Anthropic's list terms, checked December 12, 2026, show how much room there is: batch processing is 50% off, and a cached read on Sonnet 5.5 costs $0.10 per million tokens against $2 for fresh input.</p>
+<h2 id="should-ai-be-priced-separately-or-included">Should AI be priced separately or included?</h2>
+<p>Charge separately when the AI does work a customer would otherwise pay a person or another tool to do, and when its cost varies a lot by customer. Include it when it mainly keeps the core product competitive. The large vendors do both at once, and how each one splits it is instructive.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Vendor and product</th>
-<th scope="col">Model</th>
-<th scope="col">Published price</th>
-<th scope="col">What it teaches</th>
+<th scope="col">Vendor</th>
+<th scope="col">What's included</th>
+<th scope="col">What's sold on top</th>
+<th scope="col">Checked</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Fin AI Agent</td>
-<td>Outcome</td>
-<td>$0.99 per outcome; Fin Voice $1.99. At most once per conversation; nothing if Fin can't answer or act</td>
-<td>Outcome pricing needs a sharp definition and a no-charge rule</td>
+<td>Microsoft</td>
+<td>Copilot Chat, at no additional cost with eligible Microsoft 365 plans</td>
+<td>Microsoft 365 Copilot at $30 per user a month (enterprise) or $21 list (Business add-on), paid yearly. Microsoft's page, read December 13, 2026, showed the Business add-on at $18 for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026; outside that window, and from year two, the list price is $21</td>
+<td>Dec 13; the enterprise page read was a stored copy dated Sep 23, 2026</td>
 </tr>
 <tr>
-<td>Salesforce Agentforce</td>
-<td>Conversation, credits or user</td>
-<td>$2 per conversation; Flex Credits $500 per 100,000; add-ons $125 per user per month; Agentforce 1 Editions from $550 per user per month</td>
-<td>Offer several models and let the buyer choose; unused Flex Credits don't roll over</td>
+<td>Google</td>
+<td>Gemini, bundled into Workspace Business Standard at $14 list ($7 introductory from November 10, 2026 to February 10, 2027)</td>
+<td>An "AI Expanded Access" add-on with no price on the page</td>
+<td>Dec 13, from a stored copy dated Oct 27, 2026; re-check before relying on it</td>
 </tr>
 <tr>
-<td>Microsoft 365 Copilot Business</td>
-<td>Seat add-on</td>
-<td>$21 per user per month list on a yearly plan; $18 as a first-year promotion that ends December 31, 2026; $25.20 on monthly billing</td>
-<td>Basic Copilot Chat is included; heavier AI is sold on top</td>
+<td>Notion</td>
+<td>AI inside the $20 Business seat, with 1,500 Standard and 500 Select credits per seat a month</td>
+<td>Extra credits, price not shown. The $10 Plus plan gets a trial only</td>
+<td>Dec 13</td>
 </tr>
 <tr>
-<td>Claude Team (Anthropic)</td>
-<td>Seat with usage tiers</td>
-<td>Standard $20 per seat per month annually ($25 monthly); Premium $100 annually ($125 monthly) with 5x the usage of standard</td>
-<td>Two seat prices separated by usage, with the same features</td>
-</tr>
-<tr>
-<td>Google Workspace</td>
-<td>Bundled</td>
-<td>Gemini included in Business and Enterprise plans from January 15, 2025; Google's example: $32 per user with the add-on became $14</td>
-<td>When AI is table stakes, the add-on folds into the base price</td>
+<td>GitHub</td>
+<td>Seat prices unchanged; since June 1, 2026 each seat's included usage is a metered pool of AI Credits</td>
+<td>Credits beyond the pool at $0.01 each</td>
+<td>Dec 13</td>
 </tr>
 </tbody>
 </table></div>
-<p>A note on Fin: it's the company formerly called Intercom. Salesforce agreed on June 15, 2026 to buy it for about $3.6 billion and completed the deal on September 10, 2026. Fin now sits inside Salesforce's AI Labs. The prices above are still the ones on Intercom's pricing page, but expect them to move as Salesforce folds Fin into its own packaging.</p>
-<p>For a deeper read of how agent vendors package all this, see our <a href="/research/ai-agent-pricing-teardown-2026/">AI agent pricing teardown</a> and the numbers in <a href="/research/ai-pricing-statistics-2026/">AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage</a>.</p>
-<h2 id="how-do-you-set-the-price-level">How do you set the price level?</h2>
-<p>Set it between your cost floor and the buyer's next best alternative, closer to the alternative when you can prove the value. The alternative is whatever the buyer would do without you: hire a contractor, use a cheaper tool, or do nothing.</p>
-<ul>
-<li><strong>Floor:</strong> cost per task divided by (1 minus your margin floor). At $0.50 and a 50% floor, that's $1.00.</li>
-<li><strong>Ceiling:</strong> what the alternative costs per task. If a contractor charges $15 a memo (illustrative), you have room.</li>
-<li><strong>List price:</strong> in between, well below the ceiling so the saving is obvious.</li>
-</ul>
-<p>If the floor sits above the ceiling, pricing can't save you. Fix cost first: cache more, route easy tasks to cheaper models, or cut review time.</p>
-<h2 id="should-you-charge-for-ai-separately-or-include-it">Should you charge for AI separately or include it?</h2>
-<p>Charge separately when the AI does work the customer would otherwise pay a person or another tool to do, and when cost varies a lot by customer. Include it when it mainly keeps the core product competitive. Microsoft includes Copilot Chat with eligible plans but sells Copilot Business on top; Google folded Gemini into Workspace and nudged the base price up instead. And since Poyar found 70% of companies say AI spend comes from technology or software budgets, you're usually competing for the same software line.</p>
+<p>Sources: <a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise">Microsoft 365 Copilot enterprise pricing</a>, <a href="https://www.microsoft.com/en-us/copilot/pricing/business">Microsoft Copilot Business pricing</a>, <a href="https://workspace.google.com/pricing">Google Workspace pricing</a>, <a href="https://www.notion.com/pricing">Notion pricing</a>, <a href="https://docs.github.com/en/copilot/get-started/plans">GitHub Copilot plans</a>.</p>
+<p>The pattern is a floor of included AI with a meter above it. Basic AI goes into the base plan so the product doesn't look dated, and the expensive work (agents, premium models, heavy use) gets a line of its own. GitHub is the clearest case. In its <a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">April 27, 2026 announcement</a> it kept every seat price where it was and gave as its reason that agentic usage brings much higher compute costs.</p>
 <h2 id="how-do-you-test-a-new-ai-price">How do you test a new AI price?</h2>
-<p>Test on new customers first, with a written hypothesis and a stop rule; existing customers on a working contract are not your lab.</p>
+<p>Test on new customers first, with a written hypothesis and a stop rule. Existing customers on a working contract make a poor test group, since a failed experiment there costs you revenue you already had.</p>
+<p>This is method. No outside data sits behind it, and the example targets are placeholders, so set your own.</p>
 <ul>
-<li>[ ] Hypothesis with a target, for example win rate within 5 points and new-account margin above 50% (set your own)</li>
-<li>[ ] New deals only, for a fixed window</li>
-<li>[ ] Track win rate, time to close, first-90-day usage and margin by account</li>
-<li>[ ] Stop rule and review date written down before you start</li>
+<li>A hypothesis with a target, for example a win rate within 5 points of today's and new-account margin above 50%.</li>
+<li>New deals only, for a fixed window.</li>
+<li>Win rate, time to close, first-90-day usage and margin tracked by account.</li>
+<li>A stop rule and a review date, written down before the first quote goes out.</li>
 </ul>
-<p>See <a href="/research/pricing-experiments-in-b2b/">pricing experiments in B2B</a> for test designs.</p>
+<p>Run the candidate price through 90 days of real task counts per account before any customer sees it. The free <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> compares seat, usage, hybrid and outcome pricing from your cost per task, and <a href="/research/pricing-experiments-in-b2b/">pricing experiments in B2B</a> covers test designs. If the price needs credits, commits or metering to work, check what your billing system can do first. The options are compared in <a href="/research/usage-based-billing-platforms/">Usage-Based Billing Platforms Compared for AI Products</a>.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
-<li>This week, calculate cost per completed task for your top three use cases, including human review time.</li>
+<li>This week, calculate cost per finished task for your top three use cases, with human review time in it.</li>
 <li>Pull 90 days of usage per account and find what your top 10% of users cost to serve.</li>
-<li>Run your product through the decision tree and write your price as one sentence.</li>
-<li>Rebuild the margin table above with your own numbers for light, typical and heavy users.</li>
-<li>Launch the new price to new customers only, with a stop rule and a review date.</li>
+<li>Run the product through the decision tree and write the price as one sentence.</li>
+<li>Rebuild the margin table with your own numbers for light, typical and heavy users, and find the usage level where each option drops under your floor.</li>
+<li>Launch to new customers only, with a stop rule and a review date.</li>
 </ol>
-<section class="bo-faq"><p class="tool-inline">Test a price before you publish it with the free <a href="/research/ai-pricing-calculator/">AI pricing calculator</a>. It compares seat, usage, hybrid and outcome pricing from your cost per task. <a href="/tools/">More free tools</a>.</p>
-<h2 id="common-questions">Common questions</h2><h3>How do you price an AI product?</h3><p>
-Measure what one finished task costs you to serve, pick a billing unit that grows with the customer's value, price between your cost floor and the buyer's next best alternative, check margin on your heaviest users, then test on new customers with a written stop rule.</p><h3>What is a good gross margin for an AI product?</h3><p>
-There's no fixed number, but the benchmarks cluster around 45 to 55%. ICONIQ reports AI product gross margins averaged 45% in 2025 and are projected at 53% for 2026, and Kyle Poyar's 2026 survey found a median target of about 50%.</p><h3>Should AI features be priced separately?</h3><p>
-Charge separately when the AI does work a customer would otherwise pay a person or another tool to do, and when its cost varies a lot by customer. Include it when it mainly protects the core product. Microsoft and Google have both moved basic AI into the base plan while selling heavier AI on top.</p><h3>What is hybrid pricing for AI?</h3><p>
-A price with a fixed part and a variable part, such as a seat with a usage allowance, a platform fee with credits, or a platform fee with a per-outcome charge. Poyar's survey found 37% of companies use hybrid models, up from 25% a year earlier.</p><h3>Should I use seat, usage or outcome pricing?</h3><p>
-Use seats when a person uses the product daily and usage is fairly even. Use usage or credits when cost per customer swings widely. Use outcomes when you can count a finished result the buyer trusts. Most AI products end up combining two of these.</p><h3>How do I calculate cost per task for an AI product?</h3><p>
-Add model and token costs, retrieval and tool calls, infrastructure, and the human time spent reviewing or fixing output, then divide by the number of tasks completed. Human review is often the biggest line, so don't leave it out.</p><h3>What does outcome pricing for AI cost today?</h3><p>
-Public examples sit around $1 to $2 per result. Fin charges $0.99 per outcome and $1.99 per voice outcome, at most once per conversation. Salesforce Agentforce lists $2 per conversation.</p><h3>Will falling model prices fix my AI margins?</h3><p>
-Not on their own. ICONIQ found two thirds of companies saw per-query unit economics improve, but agentic features can multiply the work behind each request. Model your margin at today's costs and treat price drops as upside.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI pricing</p><ul><li class="r2-hub"><a href="/research/seats-usage-or-outcomes/">Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</a><span>Choosing a model: hub</span></li><li><a href="/research/what-is-usage-based-pricing-for-ai/">Usage-Based Pricing for AI</a><span>Usage-based</span></li><li><a href="/research/what-is-seat-based-pricing-for-ai/">Seat-Based Pricing for AI</a><span>Seat-based</span></li><li><a href="/research/what-is-outcome-based-pricing-for-ai/">What Is Outcome-Based Pricing for AI?</a><span>Outcome-based</span></li><li><a href="/research/what-is-hybrid-pricing-for-ai/">What Is Hybrid Pricing for AI Products?</a><span>Hybrid</span></li><li><a href="/research/what-is-a-value-metric/">What Is a Value Metric in Pricing? Examples, Tests and AI Metrics</a><span>Value metric</span></li><li><a href="/research/per-resolution-vs-per-outcome-pricing/">Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check</a><span>Per-resolution vs per-outcome</span></li><li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a><span>Credits</span></li><li><a href="/research/ai-credit-cost-calculator/">AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</a><span>Calculator</span></li><li><a href="/research/what-are-ai-credit-overages/">What Are AI Credit Overages? What Happens When Credits Run Out</a><span>Overages</span></li><li><a href="/research/ai-pricing-statistics-2026/">AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage</a><span>Statistics</span></li><li><a href="/research/ai-agent-pricing-teardown-2026/">How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)</a><span>Teardown of 20 companies</span></li></ul></aside>
-<aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Work out your cost per completed task this week, then read <a href="/research/what-is-hybrid-pricing-for-ai/">what hybrid pricing for AI looks like</a> and compare your sentence to the vendors in our <a href="/research/ai-agent-pricing-teardown-2026/">AI agent pricing teardown</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026)</a></li>
-<li><a href="https://iconiq.com/growth/reports/state-of-ai-2026">ICONIQ: 2026 State of AI Report (July 2026)</a></li>
-<li><a href="https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models">Metronome: 2026 trends from cataloging 50+ AI pricing models (April 2, 2026)</a></li>
-<li><a href="https://www.intercom.com/pricing">Intercom: Pricing</a></li>
-<li><a href="https://www.salesforce.com/agentforce/pricing/">Salesforce: Agentforce pricing</a></li>
-<li><a href="https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/">Salesforce: Salesforce signs definitive agreement to acquire Fin (June 15, 2026)</a></li>
-<li><a href="https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/">Salesforce: Salesforce completes acquisition of Fin (September 10, 2026)</a></li>
-<li><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing">Microsoft 365 Copilot plans and pricing</a></li>
-<li><a href="https://claude.com/pricing">Anthropic: Claude pricing</a></li>
-<li><a href="https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI">Google Workspace blog: The future of AI-powered work for every business (January 15, 2025)</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<section class="bo-faq" aria-labelledby="common-questions"><p class="tool-inline">Test a price before you publish it with the free <a href="/research/ai-pricing-calculator/">AI pricing calculator</a>. It compares seat, usage, hybrid and outcome pricing from your cost per task. <a href="/tools/">More free tools</a>.</p><h2 id="common-questions">Common questions</h2><h3>What is AI pricing?</h3><p>How vendors charge for software that runs on AI models. The main units are seats (per user), usage (tokens or runs), credits (a vendor's own unit) and outcomes (a finished result). Most products combine a seat with one of the others.</p><h3>How are AI products priced today?</h3><p>Mostly as a seat plus a meter. In the 26-product AI Pricing Index, recounted December 13, 2026, 11 charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone.</p><h3>How much does AI cost per user?</h3><p>A standard workplace assistant seat lists at $20 to $30 per user a month at Anthropic, OpenAI, Notion, Microsoft and xAI, as checked on December 12 and 13, 2026. Premium seats at Anthropic, OpenAI and xAI list at $100. Most of those seats carry usage limits or a credit pool.</p><h3>Is usage-based pricing the most common AI pricing model?</h3><p>No source read for this page says so. ICONIQ found 42% of surveyed AI builders use consumption pricing as one of an average 1.7 models, and says subscription or platform pricing remains the most common. Bain's review of about 200 price pages found most vendors adding AI pricing sell prepaid capacity.</p><h3>How do you price an AI product?</h3><p>Measure what one finished task costs to serve, pick a billing unit that grows with the customer's value, set the price between your cost floor and the buyer's next best alternative, check margin on your heaviest users, then test on new customers with a written stop rule.</p><h3>What is a good gross margin for an AI product?</h3><p>Published targets sit near 50%. ICONIQ's respondents report an average of 45% in 2025 and project 53% for 2026. Kyle Poyar's 2026 poll found a median target of about 50%. Both are self-reported.</p><h3>How do I calculate the cost of one AI task?</h3><p>Add model tokens with retries, retrieval and tool calls, infrastructure and human review time, then divide by tasks finished. At API list prices a 20,000-token-in, 2,000-token-out call runs from $0.003 to $0.24 depending on the model.</p><h3>What does outcome-based AI pricing cost?</h3><p>Public prices for one resolved support conversation run from $0.50 at HubSpot to $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). Salesforce charges $2 per conversation whether or not it's resolved.</p><h3>Should AI features be priced separately or included?</h3><p>Charge separately when the AI replaces paid work and its cost varies by customer. Include it when it keeps the core product competitive. Microsoft, Google, Notion and GitHub all include a base level of AI and meter or sell the heavier use.</p><h3>Will falling model prices fix AI margins?</h3><p>Not by themselves. Two-thirds of ICONIQ's respondents report better per-query economics, but a task that takes 10 model calls costs 10 times one call. Model your margin at today's costs and treat price cuts as upside.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI pricing</p><ul><li class="r2-hub"><a href="/research/seats-usage-or-outcomes/">Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</a><span>Choosing a model: hub</span></li><li><a href="/research/what-is-usage-based-pricing-for-ai/">Usage-Based Pricing for AI</a><span>Usage-based</span></li><li><a href="/research/what-is-seat-based-pricing-for-ai/">Seat-Based Pricing for AI</a><span>Seat-based</span></li><li><a href="/research/what-is-outcome-based-pricing-for-ai/">What Is Outcome-Based Pricing for AI?</a><span>Outcome-based</span></li><li><a href="/research/what-is-hybrid-pricing-for-ai/">What Is Hybrid Pricing for AI Products?</a><span>Hybrid</span></li><li><a href="/research/what-is-a-value-metric/">What Is a Value Metric in Pricing? Examples, Tests and AI Metrics</a><span>Value metric</span></li><li><a href="/research/per-resolution-vs-per-outcome-pricing/">Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check</a><span>Per-resolution vs per-outcome</span></li><li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a><span>Credits</span></li><li><a href="/research/ai-credit-cost-calculator/">AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</a><span>Calculator</span></li><li><a href="/research/what-are-ai-credit-overages/">What Are AI Credit Overages? What Happens When Credits Run Out</a><span>Overages</span></li><li><a href="/research/ai-pricing-statistics-2026/">AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage</a><span>Statistics</span></li><li><a href="/research/ai-agent-pricing-teardown-2026/">How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)</a><span>Teardown of 20 companies</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Work out your cost per finished task this week and write your price as one sentence. If the sentence needs a second clause to explain the meter, the packaging needs another pass.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchb-bb-r04"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchb-bb-r04">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchb-bb-r04">Book <strong>lowob</strong> READ</a> for a one-hour look at your pricing, margins and packaging, or <a href="/contact/?offer=synapse&amp;source=batchb-bb-r04">Book <strong>lowob</strong> SYNAPSE</a> to connect your tools. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchb-bb-r04">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="/research/ai-pricing-index/"><strong>lowob</strong> AI Pricing Index, Q1 2027</a> and its <a href="https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv">data file</a>, recounted December 13, 2026</li>
+<li><a href="https://www.iconiq.com/growth/insights/state-of-ai-2026" rel="noopener noreferrer" target="_blank">ICONIQ: 2026 State of AI Report, The Builder's Economy (July 2026)</a></li>
+<li><a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026" rel="noopener noreferrer" target="_blank">Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026)</a></li>
+<li><a href="https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/" rel="noopener noreferrer" target="_blank">Bain &amp; Company: AI Pricing: A Reality Check on Effort, Usage and Outcomes (August 10, 2026)</a></li>
+<li><a href="https://claude.com/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Claude pricing</a></li>
+<li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI: API pricing</a></li>
+<li><a href="https://www.intercom.com/pricing" rel="noopener noreferrer" target="_blank">Intercom: Pricing (Fin AI Agent)</a></li>
+<li><a href="https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/" rel="noopener noreferrer" target="_blank">Salesforce: Salesforce completes acquisition of Fin (September 10, 2026)</a></li>
+<li><a href="https://www.salesforce.com/agentforce/pricing/" rel="noopener noreferrer" target="_blank">Salesforce: Agentforce pricing</a></li>
+<li><a href="https://www.zendesk.com/pricing/" rel="noopener noreferrer" target="_blank">Zendesk: Pricing</a></li>
+<li><a href="https://www.hubspot.com/products/artificial-intelligence/credits" rel="noopener noreferrer" target="_blank">HubSpot: HubSpot Credits</a></li>
+<li><a href="https://www.datadoghq.com/pricing/?product=llm-observability" rel="noopener noreferrer" target="_blank">Datadog: Pricing, LLM observability</a></li>
+<li><a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener noreferrer" target="_blank">GitHub: Plans for GitHub Copilot</a></li>
+<li><a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener noreferrer" target="_blank">GitHub blog: GitHub Copilot is moving to usage-based billing (April 27, 2026)</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise" rel="noopener noreferrer" target="_blank">Microsoft 365 Copilot enterprise pricing (stored copy dated September 23, 2026)</a></li>
+<li><a href="https://www.microsoft.com/en-us/copilot/pricing/business" rel="noopener noreferrer" target="_blank">Microsoft Copilot Business pricing</a></li>
+<li><a href="https://workspace.google.com/pricing" rel="noopener noreferrer" target="_blank">Google Workspace pricing (stored copy dated October 27, 2026)</a></li>
+<li><a href="https://www.notion.com/pricing" rel="noopener noreferrer" target="_blank">Notion: Pricing</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages</cite>. <b>lowob</b> RESEARCH. Published 16 November 2026, updated 28 November 2026. <a href="/research/how-to-price-an-ai-product/">https://lowob.com/research/how-to-price-an-ai-product/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>AI Pricing: How AI Products Are Priced and How to Price One</cite>. <b>lowob</b> RESEARCH. Published 16 November 2026, updated 13 December 2026. <a href="/research/how-to-price-an-ai-product/">https://lowob.com/research/how-to-price-an-ai-product/</a></p>
 <details>
 <summary>BibTeX</summary>
 <pre><code>@online{lowob2026howtopriceanaiproduct,
   author  = {Wells, Chris},
-  title   = {How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages},
-  organization = {lowob},
-  date    = {2026-11-16},
-  urldate = {2026-11-28},
+  title   = {AI Pricing: How AI Products Are Priced and How to Price One},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/how-to-price-an-ai-product/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>28 Nov 2026: Edited and fact-checked before launch: rechecked all vendor prices and survey figures against sources; updated the Fin note (Salesforce completed the acquisition on September 10, 2026) and added the completion release as a source; flagged that the Microsoft Copilot Business promotion ends December 31, 2026; added Fin Voice pricing; added two Common questions to reach eight; added visual direction.</li>
-<li>28 Nov 2026: Added a seat, usage, outcome and hybrid decision tree; a gross-margin worked example comparing seat and hybrid packaging; a pricing-page table (Fin, Intercom seats, Agentforce, Microsoft, Claude, Google); updated Microsoft Copilot Business to show the 2026 promotional price; added ICONIQ and Poyar figures on pricing-model mix; expanded Common questions; linked the pricing statistics page and agent pricing teardown.</li>
-<li>16 Nov 2026: Prices checked.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-are-the-steps-to-price-an-ai-product">What are the steps to price an AI product?</a></li><li><a href="#why-start-with-cost-per-task">Why start with cost per task?</a></li><li><a href="#seat-usage-outcome-or-hybrid-a-decision-tree">Seat, usage, outcome or hybrid? A decision tree</a></li><li><a href="#what-does-the-gross-margin-look-like-a-worked-example">What does the gross margin look like? A worked example</a></li><li><a href="#what-do-real-ai-pricing-pages-look-like">What do real AI pricing pages look like?</a></li><li><a href="#how-do-you-set-the-price-level">How do you set the price level?</a></li><li><a href="#should-you-charge-for-ai-separately-or-include-it">Should you charge for AI separately or include it?</a></li><li><a href="#how-do-you-test-a-new-ai-price">How do you test a new AI price?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-seat-based-pricing-for-ai/" style="--next-signal:#39FF14"><div><h2>Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-price-an-ai-product">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+<li>December 13, 2026: Rebuilt around how AI products are priced today. Added the 26-product index recount, a survey table with samples and sponsors, a cost-per-task example at API list prices, a pure-usage line in the margin example and three charts. Salesforce add-on corrected from $125 to $150 and "Agentforce 1 Editions" to Max Edition. Removed a Microsoft monthly-billing price, a Google price comparison from January 2025 and a vendor review of 50 pricing models, none of which could be confirmed on December 13. Removed the reported price and signing date of the Fin acquisition; the completion date and the name come from Salesforce's own release. Survey table now describes each source's sample as the source does; the developer-API line is labeled as <strong>lowob</strong>'s view; the Microsoft offer note is worded to stay correct after December 31, 2026.</li>
+<li>November 28, 2026: Added a decision tree, a gross-margin worked example, a pricing-page table and survey figures on pricing-model mix.</li>
+<li>November 16, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/ai-pricing-index/">AI Pricing Index, Q1 2027: how 26 AI products charge</a></li>
+<li><a href="/research/ai-pricing-2027/">AI pricing 2027: seats, usage, credits and outcomes</a></li>
+<li><a href="/research/ai-pricing-statistics-2026/">AI pricing statistics for 2027 planning</a></li>
+<li><a href="/research/what-is-seat-based-pricing-for-ai/">Seat-Based Pricing: How It Works and Where AI Breaks It</a></li>
+<li><a href="/research/usage-based-billing-platforms/">Usage-Based Billing Platforms Compared for AI Products</a></li>
+<li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a></li>
+<li><a href="/research/seat-vs-consumption-pricing-budget-predictability/">Flat seat vs consumption pricing for AI tools: which is easier to budget?</a></li>
+<li><a href="/research/ai-gross-margin-explained/">AI gross margin explained</a></li>
+<li><a href="/research/ai-pricing-calculator/">AI pricing calculator</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-changed-since-november-28">What changed since November 28</a></li><li><a href="#how-are-ai-products-priced-in-2027">How are AI products priced in 2027?</a></li><li><a href="#what-do-seats-usage-credits-and-outcomes-each-charge-for">What do seats, usage, credits and outcomes each charge for?</a></li><li><a href="#what-does-it-cost-to-serve-one-ai-task">What does it cost to serve one AI task?</a></li><li><a href="#seat-usage-outcome-or-hybrid-which-model-fits-your-product">Seat, usage, outcome or hybrid: which model fits your product?</a></li><li><a href="#what-gross-margin-should-an-ai-product-target">What gross margin should an AI product target?</a></li><li><a href="#how-do-you-set-the-price-level">How do you set the price level?</a></li><li><a href="#should-ai-be-priced-separately-or-included">Should AI be priced separately or included?</a></li><li><a href="#how-do-you-test-a-new-ai-price">How do you test a new AI price?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-seat-based-pricing-for-ai/" style="--next-signal:#39FF14"><div><h2>Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-price-an-ai-product">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
 </body></html>

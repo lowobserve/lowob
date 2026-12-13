@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="citation_title" content="When a Cheaper AI Model Costs More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/"/><meta name="citation_language" content="en"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><title>Grok Plans Explained: What Replaced SuperGrok (Dec 2026) | lowob</title><link href="https://lowob.com/research/grok-plans-explained/" rel="canonical"/><link href="/research/grok-plans-explained/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="The X Subscription replaced SuperGrok for new buyers on October 12, 2026: Plus $8, Premium $30, Super $100, Ultra $200. xAI publishes no old-to-new mapping."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Grok Plans Explained: What Replaced SuperGrok (Dec 2026)" property="og:title"/><meta content="SuperGrok is gone for new buyers. The X Subscription has four paid tiers from $8 to $200, one shared weekly pool, and no official map from the old names to the new." property="og:description"/><meta content="https://lowob.com/research/grok-plans-explained/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Grok Plans Explained: What Replaced SuperGrok (December 2026)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Grok Plans Explained: What Replaced SuperGrok (Dec 2026)" name="twitter:title"/><meta content="SuperGrok is gone for new buyers. The X Subscription has four paid tiers from $8 to $200, one shared weekly pool, and no official map from the old names to the new." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Grok Plans Explained: What Replaced SuperGrok (December 2026)", "description": "The X Subscription replaced SuperGrok for new buyers on October 12, 2026: Plus $8, Premium $30, Super $100, Ultra $200. xAI publishes no old-to-new mapping.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/grok-plans-explained/", "url": "https://lowob.com/research/grok-plans-explained/", "citation": ["https://grok.com/pricing", "https://docs.grok.com/x-subscription/pricing", "https://grok.com/news/x-subscription", "https://docs.grok.com/grok/faq", "https://docs.grok.com/x-subscription/usage-limits", "https://docs.grok.com/build/agents-window/account/teams/pricing", "https://docs.grok.com/developers/pricing.md", "https://help.x.com/en/using-x/x-premium", "https://spacexsi.com/legal/faq", "https://thenewstack.io/x-subscription-cursor-pricing/", "https://www.businesstoday.in/technology/story/xai-makes-grok-affordable-with-new-supergrok-lite-plan-check-price-and-what-it-offers-522462-2026-03-26", "https://www.roborhythms.com/grok-pricing/", "https://www.roborhythms.com/grok-weekly-usage-limits/", "https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-xai-added-a-100-month-supergrok-plus-tier"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Grok Plans Explained: What Replaced SuperGrok (December 2026)", "item": "https://lowob.com/research/grok-plans-explained/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What replaced SuperGrok?", "acceptedAnswer": {"@type": "Answer", "text": "The X Subscription, launched October 12, 2026, with paid tiers called Plus ($8), Premium ($30), Super ($100) and Ultra ($200). xAI publishes no table matching old plans to new ones."}}, {"@type": "Question", "name": "Is SuperGrok still available?", "acceptedAnswer": {"@type": "Answer", "text": "Not to new customers. Existing SuperGrok plans keep running unless the subscriber switches or cancels, and xAI's docs still refer to SuperGrok and SuperGrok Heavy as existing subscriptions."}}, {"@type": "Question", "name": "How much is Grok a month?", "acceptedAnswer": {"@type": "Answer", "text": "$0, $8, $30, $100 or $200 for an individual, as of December 13, 2026. Annual plans cost ten months' price: $80, $300, $1,000 and $2,000."}}, {"@type": "Question", "name": "What is the difference between Grok Plus and Premium?", "acceptedAnswer": {"@type": "Answer", "text": "Premium has four times the Plus usage pool and adds video generation, Grok Bot, cloud agents, code hosting, AI code review and paid access to third-party models in Grok Build. Plus has chat, image generation, Grok Build and the X benefits."}}, {"@type": "Question", "name": "Does X Premium include Grok?", "acceptedAnswer": {"@type": "Answer", "text": "X's help page lists \"increased Grok usage limits\" on legacy X Premium and SuperGrok access plus Grok Bot on Premium+. Basic lists no Grok benefit. Every paid tier of The X Subscription includes X Premium benefits."}}, {"@type": "Question", "name": "How much usage does Grok Premium include?", "acceptedAnswer": {"@type": "Answer", "text": "Four times the Plus pool. Super is 15x and Ultra is 50x. The Plus pool's size is not published, so the percentage meter is the only way to see it."}}, {"@type": "Question", "name": "Does Grok have a daily limit?", "acceptedAnswer": {"@type": "Answer", "text": "Paid plans run on one weekly pool, with the reset date shown in Settings > Usage. Free chat and voice limits run on their own schedule, and their size isn't published."}}, {"@type": "Question", "name": "What happens when you hit the Grok weekly limit?", "acceptedAnswer": {"@type": "Answer", "text": "Paid features pause until the reset unless you buy Extra Usage Credits (from $5, web only), turn on Auto Top-up, or upgrade."}}, {"@type": "Question", "name": "Do I have to switch from SuperGrok to The X Subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. xAI says switching is optional with no deadline. The New Stack reported a support engineer saying non-switchers will be migrated later with notice; no date is published."}}, {"@type": "Question", "name": "Is there a Grok plan for teams?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Teams seats cost $30, $100 or $200 per user per month, can be mixed, and each has its own weekly pool. Plus isn't sold to teams."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-grok-plans-explained" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-grok-plans-explained" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>Grok Plans Explained: What Replaced SuperGrok (December 2026)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">13 Dec 2026</time> · 13-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="grok-plans-explained" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The X Subscription replaced SuperGrok for new customers on October 12, 2026. It has five tiers: Free, Plus at $8 a month, Premium at $30, Super at $100 and Ultra at $200. xAI publishes no table that maps an old plan to a new one. Its launch post says one thing on the subject: Premium bundles what SuperGrok, Cursor Pro and X Premium+ gave, "previously $90/month combined". If you already pay for SuperGrok, Cursor or X Premium, your plan, price and features continue until you switch or cancel. Prices and terms were checked December 13, 2026.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> One subscription now covers three products that used to be sold apart: Grok (the chatbot), Grok Build (the coding agent the launch post still calls Cursor) and the paid benefits on X. Every paid tier gets one weekly usage pool that all of those draw on. The pool is stated only as a multiple of the Plus pool (4x on Premium, 15x on Super, 50x on Ultra), and the size of the Plus pool isn't published. Old plans don't convert on their own, so the first thing to check is which of the three routes you're already paying through.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>What replaced SuperGrok</td>
+<td>The X Subscription, launched October 12, 2026 (<a href="https://grok.com/news/x-subscription">launch post</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Individual tiers</td>
+<td>Free $0, Plus $8, Premium $30, Super $100, Ultra $200 a month (<a href="https://grok.com/pricing">Grok pricing</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Annual prices</td>
+<td>$80, $300, $1,000 and $2,000 a year, printed in the docs only (<a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Usage as stated</td>
+<td>Plus is the base pool; Premium 4x, Super 15x, Ultra 50x. The Plus pool has no published size (<a href="https://grok.com/pricing">Grok pricing</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Usage window</td>
+<td>One weekly pool per paid seat, shared across Grok and Grok Build (<a href="https://docs.grok.com/x-subscription/usage-limits">usage limits</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Old-to-new mapping</td>
+<td>Not published. The launch post names no SuperGrok Lite, Plus or Heavy successor</td>
+</tr>
+<tr id="fact-7">
+<td>Existing subscribers</td>
+<td>SuperGrok, Grok Build and X Premium plans continue unless changed or cancelled; switching is optional with no deadline (<a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Top-ups</td>
+<td>Extra Usage Credits from $5, web only, expiring one year after purchase (<a href="https://docs.grok.com/grok/faq">Grok FAQ</a>)</td>
+</tr>
+<tr id="fact-9">
+<td>Team seats</td>
+<td>$30, $100 or $200 per user per month; Plus isn't offered to teams (<a href="https://docs.grok.com/build/agents-window/account/teams/pricing">team pricing</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>xAI's docs now carry the SpaceXSI name, and x.ai/pricing redirects to grok.com/pricing. This page keeps the name xAI.</p>
+<h2 id="what-replaced-supergrok">What replaced SuperGrok?</h2>
+<p>The X Subscription did, on October 12, 2026, and existing SuperGrok plans keep running unless the subscriber switches. There is no official conversion chart. The <a href="https://grok.com/news/x-subscription">launch post</a> gives no old-name-to-new-name table and doesn't mention SuperGrok Lite, SuperGrok Plus or SuperGrok Heavy at all. Its one statement about the old lineup is that Premium, at $30, bundles what SuperGrok, Cursor Pro and X Premium+ gave, "previously $90/month combined".</p>
+<p>No current xAI page prints legacy SuperGrok prices, so the figures below are third-party. The site <a href="https://www.roborhythms.com/grok-pricing/">Roborhythms</a> says it found them on Grok's US App Store listing on November 26, 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Legacy plan</th>
+<th scope="col">Price a month</th>
+<th scope="col">Where the figure comes from</th>
+<th scope="col">Nearest new tier by price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SuperGrok Lite</td>
+<td>$10</td>
+<td>Roborhythms, App Store listing (third-party); <a href="https://www.businesstoday.in/technology/story/xai-makes-grok-affordable-with-new-supergrok-lite-plan-check-price-and-what-it-offers-522462-2026-03-26">Business Today</a> reported $10 in March 2026</td>
+<td>Plus, $8</td>
+</tr>
+<tr>
+<td>SuperGrok</td>
+<td>$30</td>
+<td>Roborhythms (third-party); Business Today reported $30</td>
+<td>Premium, $30</td>
+</tr>
+<tr>
+<td>SuperGrok Plus</td>
+<td>$100</td>
+<td>Roborhythms (third-party); a tracker post relayed by <a href="https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-xai-added-a-100-month-supergrok-plus-tier">Enterprise DNA</a> on August 2, 2026</td>
+<td>Super, $100</td>
+</tr>
+<tr>
+<td>SuperGrok Heavy</td>
+<td>$300</td>
+<td>Roborhythms (third-party)</td>
+<td>Ultra, $200</td>
+</tr>
+</tbody>
+</table></div>
+<p>The right-hand column is <strong>lowob</strong>'s pairing, made on price alone. Only the $30 row has a vendor statement behind it. Pairing SuperGrok Heavy with Ultra is top tier to top tier and nothing more.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Slope chart pairing each legacy SuperGrok plan with the nearest X Subscription tier by monthly price: Lite $10 to Plus $8, SuperGrok $30 to Premium $30, SuperGrok Plus $100 to Super $100, Heavy $300 to Ultra $200." decoding="async" height="591" loading="lazy" src="/assets/research/batch-b/grok-plans-explained-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://grok.com/pricing">Grok pricing</a> and <a href="https://grok.com/news/x-subscription">launch post</a> (Dec 13, 2026); legacy prices from <a href="https://www.roborhythms.com/grok-pricing/">Roborhythms</a> (third-party, App Store listing checked Nov 26, 2026). Pairs are the nearest new tier by price, chosen by </em><em>lowob</em><em>; xAI publishes no mapping</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>The vendor's $90 figure can be rebuilt from parts with different sources. SuperGrok at $30 (third-party), Cursor Pro at $20 before the change (reported by <a href="https://thenewstack.io/x-subscription-cursor-pricing/">The New Stack</a>) and X Premium+ at $40 (on <a href="https://help.x.com/en/using-x/x-premium">X's help center</a>) add up as $30 + $20 + $40 = $90. The sum matches the launch post. It doesn't follow that a SuperGrok subscriber "becomes" a Premium subscriber, because nothing converts automatically.</p>
+<h2 id="what-are-the-grok-plans-in-december-2026-and-what-does-each-cost">What are the Grok plans in December 2026, and what does each cost?</h2>
+<p>There are five individual tiers, a per-seat Teams plan and an Enterprise contract. Monthly prices are on <a href="https://grok.com/pricing">Grok's pricing page</a>; annual prices appear only in the <a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a>.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Monthly</th>
+<th scope="col">Annual</th>
+<th scope="col">Usage as stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free</td>
+<td>$0</td>
+<td>$0</td>
+<td>"Limited"</td>
+</tr>
+<tr>
+<td>Plus</td>
+<td>$8</td>
+<td>$80 a year (shown as $7 a month)</td>
+<td>The base pool</td>
+</tr>
+<tr>
+<td>Premium, marked "Most popular"</td>
+<td>$30</td>
+<td>$300 a year ($25 a month)</td>
+<td>4x Plus</td>
+</tr>
+<tr>
+<td>Super</td>
+<td>$100</td>
+<td>$1,000 a year ($84 a month)</td>
+<td>15x Plus</td>
+</tr>
+<tr>
+<td>Ultra</td>
+<td>$200</td>
+<td>$2,000 a year ($167 a month)</td>
+<td>50x Plus</td>
+</tr>
+<tr>
+<td>Teams</td>
+<td>$30, $100 or $200 per seat</td>
+<td>Not stated</td>
+<td>The matching individual tier's pool, per seat</td>
+</tr>
+<tr>
+<td>Enterprise</td>
+<td>Contact sales</td>
+<td>Not stated</td>
+<td>Pooled, per contract</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://grok.com/pricing">Grok pricing</a> and <a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a>, checked Dec 13, 2026. US dollars, before tax.</em></p>
+<p>Each annual price is ten months of the monthly one ($8 × 10 = $80, $30 × 10 = $300, and so on), so a year paid upfront saves two months: $16 on Plus, $60 on Premium, $200 on Super and $400 on Ultra. Prices exclude tax and fees such as VAT. The pricing page says to cancel at least 24 hours before renewal and that prices may change. No student or regional price for The X Subscription appears on the vendor pages read.</p>
+<p>What changes from tier to tier, from the plan cards and the visible part of the comparison table:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">Free</th>
+<th scope="col">Plus</th>
+<th scope="col">Premium</th>
+<th scope="col">Super</th>
+<th scope="col">Ultra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grok chat</td>
+<td>Limited</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Image generation</td>
+<td>Limited</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Video generation</td>
+<td>No</td>
+<td>No</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Grok API access</td>
+<td>No</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Grok Build agent</td>
+<td>Limited</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Cloud agents and automations</td>
+<td>No</td>
+<td>No</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Code hosting (Origin)</td>
+<td>No</td>
+<td>No</td>
+<td>Included</td>
+<td>Included</td>
+<td>Included</td>
+</tr>
+<tr>
+<td>Grok Bot</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Ads on X</td>
+<td>Normal</td>
+<td>Fewer timeline ads</td>
+<td>Fewer on most surfaces</td>
+<td>Reduced on most surfaces</td>
+<td>Ad-free scrolling on most surfaces</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://grok.com/pricing">Grok pricing</a>, checked Dec 13, 2026.</em></p>
+<p>The pricing page's full comparison has 38 rows and only eight were readable on December 13, so this is a partial view, and per-plan model names weren't among them. On December 12 the Premium card listed "latest Grok models" as a Premium-and-up feature without naming them.</p>
+<p>The line that matters most sits between Plus and Premium. Plus buys the X benefits (the checkmark, creator tools, analytics), chat, image generation and Grok Build on the base pool. Video, Grok Bot (xAI's agent teammate), cloud agents, code hosting and AI code review all start at Premium, which also adds a preferred handle and a higher reply boost on X.</p>
+<h2 id="do-you-get-grok-with-an-x-subscription">Do you get Grok with an X subscription?</h2>
+<p>Yes, in both directions. Every paid tier of The X Subscription includes X Premium benefits on the connected X account, and the older X tiers carry some Grok access of their own. <a href="https://help.x.com/en/using-x/x-premium">X's help page</a> says X Premium is now part of The X Subscription, one plan covering X, Grok and Cursor.</p>
+<p>There are three ways to pay for Grok.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Route</th>
+<th scope="col">What it is</th>
+<th scope="col">How it's billed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The X Subscription</td>
+<td>Plus, Premium, Super, Ultra. Grok, Grok Build and X benefits on one plan</td>
+<td>Flat monthly or annual fee with a weekly usage pool</td>
+</tr>
+<tr>
+<td>A legacy plan still running</td>
+<td>SuperGrok, Grok Build / Cursor, or X Basic, Premium and Premium+</td>
+<td>Whatever you signed up at, until you change or cancel</td>
+</tr>
+<tr>
+<td>The API</td>
+<td>Grok models called from your own code</td>
+<td>Per token</td>
+</tr>
+</tbody>
+</table></div>
+<p>X's help page still lists the old X tiers with US web prices: Basic at $3 a month ($32 a year), Premium at $8 ($84 a year) and Premium+ at $40 ($395 a year). For Grok, it lists nothing on Basic, "increased Grok usage limits" on Premium, and SuperGrok access plus Grok Bot on Premium+. To get those benefits inside Grok you link your X account in Grok's settings; xAI then reads your X subscription status and grants the matching benefits (<a href="https://docs.grok.com/grok/faq">Grok FAQ</a>).</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Dot plot of US web prices per month: legacy X Basic $3, X Premium $8 and X Premium+ $40 from X's help center, against The X Subscription Plus $8, Premium $30, Super $100 and Ultra $200 from Grok's pricing page." decoding="async" height="591" loading="lazy" src="/assets/research/batch-b/grok-plans-explained-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://help.x.com/en/using-x/x-premium">X help center</a> and <a href="https://grok.com/pricing">Grok pricing</a> (Dec 13, 2026)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Three things stay unsettled on this route. X's help page lists Basic, Premium and Premium+ with prices, while xAI's docs say new customers start on The X Subscription, so whether the old X tiers can still be bought new is not resolved by the pages read. X prices also vary by country: the help page gives local prices for about 170 countries, for example EUR 3, 8 and 38 a month in the euro area and JPY 368, 980 and 6,080 in Japan for Basic, Premium and Premium+. Those are prices for the X tiers and say nothing about The X Subscription abroad. And Roborhythms reports higher app-store prices for the X tiers, $11 for Premium and $50 for Premium+ on iOS, which is a third-party figure.</p>
+<p>The pricing table lists "Grok API access" as included from Plus up, and the pages read don't say whether API calls draw on the weekly pool or bill separately, so check the usage view before building on it.</p>
+<h2 id="how-much-usage-does-each-grok-plan-include">How much usage does each Grok plan include?</h2>
+<p>Only multiples are published. Plus is the base pool, Premium is 4x, Super is 15x and Ultra is 50x. The Plus pool itself has no published size in messages, tokens or credits, and Free is described only as "Limited" (<a href="https://grok.com/pricing">Grok pricing</a>, <a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a>).</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Horizontal bar chart of stated weekly usage as a multiple of the Plus pool: Plus 1x, Premium 4x, Super 15x, Ultra 50x. The size of the Plus pool is not published." decoding="async" height="360" loading="lazy" src="/assets/research/batch-b/grok-plans-explained-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://grok.com/pricing">Grok pricing</a> and <a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a> (Dec 13, 2026); </em><em>lowob</em><em> arithmetic (illustrative)</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Illustrative arithmetic: price divided by multiple gives $8.00 per unit of pool on Plus ($8 ÷ 1), $7.50 on Premium ($30 ÷ 4), $6.67 on Super ($100 ÷ 15) and $4.00 on Ultra ($200 ÷ 50), a discount only for someone who would use 50 units.</p>
+<p>A <strong>shared pool</strong> means several features drain the same allowance. There's one weekly pool per paid seat, shared across Grok and Grok Build, since June 2026 (<a href="https://docs.grok.com/x-subscription/usage-limits">usage limits</a>, <a href="https://docs.grok.com/grok/faq">Grok FAQ</a>):</p>
+<ul>
+<li><strong>What draws on it.</strong> Chat, voice, image and video generation, Grok Build coding with Grok models, and Grok Bot on the tiers that have it.</li>
+<li><strong>The rates.</strong> Different activities draw different amounts, and xAI doesn't publish how much. The meter is a percentage.</li>
+<li><strong>The window.</strong> Weekly. As read on December 12, paid plans have no five-hour or daily window. Your reset date is in Settings &gt; Usage.</li>
+<li><strong>What's outside it.</strong> The pool covers first-party usage only. Claude and GPT models in the coding agent never draw on it, and Free chat and voice limits run on their own schedule.</li>
+</ul>
+<p>So a few video clips on Monday can leave less for code on Friday. How much less is unknown from vendor pages. User reports collected by the third-party site <a href="https://www.roborhythms.com/grok-weekly-usage-limits/">Roborhythms</a> put one 10-second 720p video anywhere from about 2% to about 10% of a weekly pool, with the high figure on a legacy SuperGrok plan. Those reports conflict, and xAI publishes no per-tier 720p cap either.</p>
+<p>A second test puts a floor under each plan: divide the monthly fee by xAI's pay-as-you-go price for top-model output, grok-4.7 at $6 per million tokens on prompts under 200,000 tokens on the <a href="https://docs.grok.com/developers/pricing.md">API pricing page</a> as read December 12, and count the result in 90,000-word books at 750 words per 1,000 tokens. The arithmetic is illustrative.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Fee</th>
+<th scope="col">Fee ÷ $6 per million output tokens</th>
+<th scope="col">In 90,000-word books</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plus</td>
+<td>$8</td>
+<td>1.33M tokens</td>
+<td>about 11</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>$30</td>
+<td>5M tokens</td>
+<td>about 42</td>
+</tr>
+<tr>
+<td>Super</td>
+<td>$100</td>
+<td>16.7M tokens</td>
+<td>about 139</td>
+</tr>
+<tr>
+<td>Ultra</td>
+<td>$200</td>
+<td>33.3M tokens</td>
+<td>about 278</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: xAI plan and API prices; </em><em>lowob</em><em> arithmetic (illustrative). Books = tokens × 0.75 words ÷ 90,000.</em></p>
+<p>A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the pool; <a href="/research/how-much-ai-usage-do-you-get/">How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</a> sets it beside outside measurements.</p>
+<h2 id="what-happens-when-the-weekly-pool-runs-out">What happens when the weekly pool runs out?</h2>
+<p>Paid features pause until the weekly reset, unless you have Extra Usage Credits, have turned on Auto Top-up, or upgrade (<a href="https://docs.grok.com/grok/faq">Grok FAQ</a>, <a href="https://docs.grok.com/x-subscription/usage-limits">usage limits</a>).</p>
+<p><strong>Extra Usage Credits</strong> are prepaid dollars you spend after the pool is empty. They're sold on the web only, with a $5 minimum, and expire one year after purchase unless stated otherwise. The FAQ says credits cost more per action than included usage. As read on December 12, they're billed at API list rates.</p>
+<p>Illustrative, on the minimum top-up: $5 ÷ $6 = about 833,000 grok-4.7 output tokens, about 625,000 words at 750 words per 1,000 tokens. That counts output only, and input is billed too, so real work buys less.</p>
+<p><strong>Auto Top-up</strong> buys more credit for you: you choose an amount and a monthly cap. On December 12, xAI's docs showed Auto Top-up off by default and the monthly cap for additional usage unset by default, and noted that a cap can stop usage even when credit remains. Set both on purpose before a heavy week. For how prepaid credit systems work in general, see <a href="/research/ai-credits-explained/">AI credits explained</a>.</p>
+<p>Refunds depend on where you bought. Web and Google Play purchases go through a company form, with approved refunds typically paid in 5 to 10 business days. Apple handles App Store refunds. API credits are non-refundable.</p>
+<h2 id="what-do-the-100-and-200-plans-add">What do the $100 and $200 plans add?</h2>
+<p>More pool, mostly. Super is 15x the Plus pool and Ultra is 50x. The feature lists above Premium are short (<a href="https://grok.com/pricing">Grok pricing</a>).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">Price change</th>
+<th scope="col">Usage change</th>
+<th scope="col">Other additions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plus to Premium</td>
+<td>$8 to $30, 3.75x</td>
+<td>1x to 4x, 4x</td>
+<td>Video, Grok Bot, cloud agents, code hosting, AI code review, third-party models in Grok Build</td>
+</tr>
+<tr>
+<td>Premium to Super</td>
+<td>$30 to $100, 3.33x</td>
+<td>4x to 15x, 3.75x</td>
+<td>Higher limits, early access to new features, faster responses at peak, reduced X ads</td>
+</tr>
+<tr>
+<td>Super to Ultra</td>
+<td>$100 to $200, 2x</td>
+<td>15x to 50x, 3.33x</td>
+<td>Highest limits, earliest access, priority at peak, an expert multi-agent mode, ad-free scrolling on most X surfaces</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Multiples from <a href="https://grok.com/pricing">Grok pricing</a>, checked Dec 13, 2026; ratios are </em><em>lowob</em><em> arithmetic ($30 ÷ $8, $100 ÷ $30, $200 ÷ $100; 4 ÷ 1, 15 ÷ 4, 50 ÷ 15).</em></p>
+<p>Every step up buys a bit more usage than it costs, and the last step most of all: Ultra more than triples Super's pool for double the price. <strong>lowob</strong>'s view is that this matters only to someone whose meter already hits 100% before reset day, since the multiples describe an unpublished quantity.</p>
+<h2 id="are-there-grok-plans-for-teams-and-enterprises">Are there Grok plans for teams and enterprises?</h2>
+<p>Yes. Teams is sold by the seat, with seats named after the individual tiers, and Enterprise is a sales conversation (<a href="https://docs.grok.com/build/agents-window/account/teams/pricing">team pricing</a>, updated December 9, 2026).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Seat</th>
+<th scope="col">Price per user per month</th>
+<th scope="col">Weekly pool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free seat</td>
+<td>$0</td>
+<td>No team allowance</td>
+</tr>
+<tr>
+<td>Premium seat</td>
+<td>$30</td>
+<td>The Premium pool</td>
+</tr>
+<tr>
+<td>Super seat</td>
+<td>$100</td>
+<td>3.75x the Premium pool</td>
+</tr>
+<tr>
+<td>Ultra seat</td>
+<td>$200</td>
+<td>12.5x the Premium pool</td>
+</tr>
+</tbody>
+</table></div>
+<p>Those two ratios are the same as the individual ones (15 ÷ 4 and 50 ÷ 4). Plus isn't available to teams, and seat tiers can be mixed inside one team. Illustrative example: a five-person team with three Premium seats, one Super and one Ultra pays 3 × $30 + $100 + $200 = $390 a month.</p>
+<p>How the pooling works is easy to get wrong. Each paid seat has its own weekly pool for first-party models, which the docs name as Grok 4.7, 4.6, 4.5 and Composer 2.5. Pools are not shared between seats. What the team does share is one prepaid balance for additional usage, with a team monthly limit and per-member limits that admins set. Third-party models are charged at list API price plus a token rate of $0.25 per million tokens on eligible requests.</p>
+<p>Billing is per active paid seat. A member added mid-cycle is prorated, upgrades apply at once with a prorated charge, downgrades take effect at period end, and the renewal date doesn't move. Teams includes central billing, an Admin API, usage analytics, team-wide privacy mode enforcement, custom chat retention and SAML/OIDC SSO (single sign-on). The launch post adds SOC 2. A minimum seat count and annual team billing aren't stated.</p>
+<p>Enterprise adds pooled usage, SCIM (automated user provisioning), invoicing, priority support, data residency, custom rate limits and volume pricing, at a price you get from sales. Teams that predate October are on legacy plans at $40 (Standard) or $120 (Premium) per user per month, billed in arrears with on-demand usage on by default, and can move over from the team's Unify page.</p>
+<h2 id="how-does-grok-build-pricing-relate-to-the-consumer-plans">How does Grok Build pricing relate to the consumer plans?</h2>
+<p>It's the same plan. Grok Build, the coding agent, is inside every tier of The X Subscription and limited on Free (<a href="https://grok.com/pricing">Grok pricing</a>). Three rules decide what coding costs you:</p>
+<ol>
+<li><strong>Grok-model coding draws on the same weekly pool as chat.</strong> Heavy coding and heavy video compete for one allowance.</li>
+<li><strong>Third-party models never do.</strong> Claude and GPT models are available in Grok Build from Premium up and bill from prepaid credit at API list price from the first request.</li>
+<li><strong>Cloud agents, code hosting and AI code review start at Premium.</strong> Plus gets the agent itself on the base pool.</li>
+</ol>
+<p>The launch post makes two claims without numbers: each paid plan includes at least twice the coding usage of the comparable Cursor plan, and each new tier gives more usage per dollar than the plan it replaces. It also says Teams gets 3x the coding usage of older Cursor Teams. No figures are published behind those vendor claims.</p>
+<p>The full coding-side breakdown is in <a href="/research/grok-build-pricing/">Grok Build pricing</a>, and the corporate background is in <a href="/research/spacex-xai-cursor-explained/">SpaceX, xAI and Cursor explained</a>.</p>
+<h2 id="what-should-existing-supergrok-cursor-and-x-premium-subscribers-know">What should existing SuperGrok, Cursor and X Premium subscribers know?</h2>
+<p>xAI's docs, the launch post and X's help page all say existing SuperGrok, Grok Build / Cursor and X Premium subscribers keep their plan, price and features unless they change or cancel. Switching is optional, offered gradually in billing settings with limited-time offers, and has no deadline.</p>
+<p>If you do switch, the <a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a> describe the mechanics:</p>
+<ul>
+<li>The old plan is cancelled with a prorated refund to the original payment method. Refunds can take a few days.</li>
+<li>The new plan is charged in full and starts at once.</li>
+<li>Grok Build bought through Apple is not cancelled automatically. Cancel it yourself or you'll pay twice.</li>
+</ul>
+<p><strong>SuperGrok subscribers.</strong> The docs FAQ, last updated November 23, still refers to SuperGrok and SuperGrok Heavy (a yearly plan) as existing subscriptions. No vendor page says what the new equivalent of your plan is, apart from the Premium statement above. Compare what you pay now with the tier that has the features you use, and check the usage meter before assuming a like-for-like swap.</p>
+<p><strong>Cursor subscribers.</strong> Before the change, Cursor Pro, Pro+ and Ultra cost $20, $60 and $200 on the web, according to The New Stack. The new tiers that include the agent run $8, $30, $100 and $200, and third-party models are billed separately at Premium and above. If most of your coding runs on Claude or GPT models, price that usage at API rates before you move.</p>
+<p><strong>X Premium subscribers.</strong> X's help page says X Premium is now part of The X Subscription. If you pay $8 for legacy X Premium, the new Plus costs the same $8 on the web, and the pages read don't compare the two side by side.</p>
+<p>Two outside reports: Roborhythms describes a switch as permanent and web-only (third-party). A support engineer told <a href="https://thenewstack.io/x-subscription-cursor-pricing/">The New Stack</a> that subscribers who don't switch will be migrated later, with notice and no timeline (press report). Neither appears on a vendor page, and no forced-migration date was found.</p>
+<h2 id="what-does-grok-do-with-your-data">What does Grok do with your data?</h2>
+<p>On consumer plans, your content and interactions may be used to train models, and you control that with a setting called "Improve the model". It's under Settings &gt; Data Controls in the app and Settings &gt; Data on the web. The <a href="https://spacexsi.com/legal/faq">consumer FAQ</a>, dated May 12, 2025, does not say whether the setting starts on or off.</p>
+<p>The same page says Private Chat keeps a conversation out of training and deletes it within 30 days, and that feedback you volunteer may be used even after you opt out. Business and enterprise customer content is not used to improve models. On Teams, privacy mode can be enforced team-wide; its default isn't stated.</p>
+<p>On X posts, the FAQ says pre-training used publicly available information, and X posts aren't named there as a training source. The page adds that Grok can search public X posts for answers and that a separate "Personalize Grok using X" control governs use of X data for personalization. X's own training setting lives in X's help center, which wasn't read for this page, so whether public X posts train Grok is not verified here.</p>
+<h2 id="which-grok-plan-fits-which-user-and-who-should-not-upgrade">Which Grok plan fits which user, and who should not upgrade?</h2>
+<p>Pick by the feature line first and the multiple second.</p>
+<ul>
+<li><strong>Free</strong> fits trying Grok. Chat, image generation and Grok Build are all limited, and the limits have no published numbers.</li>
+<li><strong>Plus ($8)</strong> fits someone who mainly wants the X benefits and light Grok use, with image generation and the coding agent on the base pool. It has no video and no Grok Bot.</li>
+<li><strong>Premium ($30)</strong> is the first tier with the whole product: video, Grok Bot, cloud agents, code hosting, and the option to pay for Claude or GPT models in Grok Build. It carries 4x the Plus pool.</li>
+<li><strong>Super ($100)</strong> fits a Premium subscriber whose meter reaches 100% before reset in most weeks. The step buys 3.75x the pool for 3.33x the price, plus faster responses at peak.</li>
+<li><strong>Ultra ($200)</strong> fits someone who exhausts Super, or who wants the expert multi-agent mode and ad-free scrolling on most X surfaces.</li>
+<li><strong>Teams</strong> fits a group that needs central billing, SSO and admin limits. Put most people on Premium seats and move individuals up when their own meter shows it.</li>
+</ul>
+<p>Who should not upgrade or switch:</p>
+<ul>
+<li><strong>A legacy subscriber who is content.</strong> There's no deadline, and a third party reports the switch can't be undone. Waiting costs nothing today.</li>
+<li><strong>Anyone who needs a known quantity.</strong> No tier comes with a count of messages, tokens or videos. If your work needs a guaranteed volume, a percentage meter won't give you one.</li>
+<li><strong>A developer who mostly wants Claude or GPT models in the coding agent.</strong> Those are billed at API list price on every tier that offers them, so a bigger tier buys nothing for that workload.</li>
+<li><strong>A Premium subscriber who has never hit the limit.</strong> Super and Ultra mostly sell more pool.</li>
+</ul>
+<p>How Grok's ladder sits next to the other three vendors is in <a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)</a>.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Find out which route you're on today. Check billing in Grok, in X, in the coding agent and in your app store account, since Apple purchases aren't cancelled for you.</li>
+<li>If you're new, start on Premium only if you need video, Grok Bot or cloud agents. Otherwise start on Plus and watch the meter.</li>
+<li>Read the percentage in Settings &gt; Usage on the same day each week for two weeks before changing tier.</li>
+<li>Before a heavy week, decide on purpose whether Auto Top-up is on and what the monthly cap is.</li>
+<li>If you're on a legacy plan, write down your current price and features before accepting any switch offer, because a third-party report says there's no way back.</li>
+<li>Buy annual only after a month on the tier. Two months free is poor value on a tier you outgrow or don't fill.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What replaced SuperGrok?</h3><p>The X Subscription, launched October 12, 2026, with paid tiers called Plus ($8), Premium ($30), Super ($100) and Ultra ($200). xAI publishes no table matching old plans to new ones.</p><h3>Is SuperGrok still available?</h3><p>Not to new customers. Existing SuperGrok plans keep running unless the subscriber switches or cancels, and xAI's docs still refer to SuperGrok and SuperGrok Heavy as existing subscriptions.</p><h3>How much is Grok a month?</h3><p>$0, $8, $30, $100 or $200 for an individual, as of December 13, 2026. Annual plans cost ten months' price: $80, $300, $1,000 and $2,000.</p><h3>What is the difference between Grok Plus and Premium?</h3><p>Premium has four times the Plus usage pool and adds video generation, Grok Bot, cloud agents, code hosting, AI code review and paid access to third-party models in Grok Build. Plus has chat, image generation, Grok Build and the X benefits.</p><h3>Does X Premium include Grok?</h3><p>X's help page lists "increased Grok usage limits" on legacy X Premium and SuperGrok access plus Grok Bot on Premium+. Basic lists no Grok benefit. Every paid tier of The X Subscription includes X Premium benefits.</p><h3>How much usage does Grok Premium include?</h3><p>Four times the Plus pool. Super is 15x and Ultra is 50x. The Plus pool's size is not published, so the percentage meter is the only way to see it.</p><h3>Does Grok have a daily limit?</h3><p>Paid plans run on one weekly pool, with the reset date shown in Settings &gt; Usage. Free chat and voice limits run on their own schedule, and their size isn't published.</p><h3>What happens when you hit the Grok weekly limit?</h3><p>Paid features pause until the reset unless you buy Extra Usage Credits (from $5, web only), turn on Auto Top-up, or upgrade.</p><h3>Do I have to switch from SuperGrok to The X Subscription?</h3><p>No. xAI says switching is optional with no deadline. The New Stack reported a support engineer saying non-switchers will be migrated later with notice; no date is published.</p><h3>Is there a Grok plan for teams?</h3><p>Yes. Teams seats cost $30, $100 or $200 per user per month, can be mixed, and each has its own weekly pool. Plus isn't sold to teams.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Open Settings &gt; Usage today and note the percentage and the reset date. Do it again next week. That one number tells you more about your tier than anything xAI publishes.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchb-bb-n03"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchb-bb-n03">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchb-bb-n03">Book <strong>lowob</strong> READ</a> for a one-hour look at your AI spend and plan mix, or <a href="/contact/?offer=synapse&amp;source=batchb-bb-n03">Book <strong>lowob</strong> SYNAPSE</a> to connect your tools. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchb-bb-n03">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://grok.com/pricing" rel="noopener noreferrer" target="_blank">xAI: Grok pricing</a> (read Dec 13, 2026)</li>
+<li><a href="https://docs.grok.com/x-subscription/pricing" rel="noopener noreferrer" target="_blank">xAI docs: X Subscription pricing (updated Dec 8, 2026)</a></li>
+<li><a href="https://grok.com/news/x-subscription" rel="noopener noreferrer" target="_blank">xAI: The X Subscription launch post (Oct 12, 2026)</a></li>
+<li><a href="https://docs.grok.com/grok/faq" rel="noopener noreferrer" target="_blank">xAI docs: Grok FAQ (updated Nov 23, 2026)</a></li>
+<li><a href="https://docs.grok.com/x-subscription/usage-limits" rel="noopener noreferrer" target="_blank">xAI docs: Usage limits (updated Dec 8, 2026)</a></li>
+<li><a href="https://docs.grok.com/build/agents-window/account/teams/pricing" rel="noopener noreferrer" target="_blank">xAI docs: Teams pricing (updated Dec 9, 2026)</a></li>
+<li><a href="https://docs.grok.com/developers/pricing.md" rel="noopener noreferrer" target="_blank">xAI docs: API pricing (read Dec 12, 2026)</a></li>
+<li><a href="https://help.x.com/en/using-x/x-premium" rel="noopener noreferrer" target="_blank">X help center: About X Premium</a></li>
+<li><a href="https://spacexsi.com/legal/faq" rel="noopener noreferrer" target="_blank">SpaceXSI: consumer FAQ (dated May 12, 2025)</a></li>
+<li>Press and third parties, attributed in the text: <a href="https://thenewstack.io/x-subscription-cursor-pricing/" rel="noopener noreferrer" target="_blank">The New Stack on The X Subscription (Oct 13, 2026)</a>, <a href="https://www.businesstoday.in/technology/story/xai-makes-grok-affordable-with-new-supergrok-lite-plan-check-price-and-what-it-offers-522462-2026-03-26" rel="noopener noreferrer" target="_blank">Business Today on SuperGrok Lite (Mar 26, 2026)</a>, <a href="https://www.roborhythms.com/grok-pricing/" rel="noopener noreferrer" target="_blank">Roborhythms on Grok pricing (updated Nov 27, 2026)</a> and <a href="https://www.roborhythms.com/grok-weekly-usage-limits/" rel="noopener noreferrer" target="_blank">on weekly usage limits</a>, <a href="https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-xai-added-a-100-month-supergrok-plus-tier" rel="noopener noreferrer" target="_blank">Enterprise DNA on SuperGrok Plus (Aug 2, 2026)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Grok Plans Explained: What Replaced SuperGrok (December 2026)</cite>. <b>lowob</b> RESEARCH. Published 13 December 2026. <a href="/research/grok-plans-explained/">https://lowob.com/research/grok-plans-explained/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026grokplansexplained,
+  author  = {Wells, Chris},
+  title   = {Grok Plans Explained: What Replaced SuperGrok (December 2026)},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/grok-plans-explained/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published. Prices, multiples and terms checked on vendor pages December 13, 2026; API price, top-up defaults and the list of what draws on the pool carried over from the December 12 read.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)</a></li>
+<li><a href="/research/how-much-ai-usage-do-you-get/">How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</a></li>
+<li><a href="/research/grok-build-pricing/">Grok Build pricing: what Cursor users pay now</a></li>
+<li><a href="/research/spacex-xai-cursor-explained/">SpaceX, xAI and Cursor: the deals and what changed</a></li>
+<li><a href="/research/ai-assistant-pricing-compared-2026/">AI assistant pricing 2027</a></li>
+<li><a href="/research/claude-plans-explained/">Claude plans explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)</a></li>
+<li><a href="/research/chatgpt-plans-explained/">ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)</a></li>
+<li><a href="/research/muse-vs-muse-code-vs-meta-one/">Muse vs Muse Code vs Meta One: which plan is which? (December 2026)</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-replaced-supergrok">What replaced SuperGrok?</a></li><li><a href="#what-are-the-grok-plans-in-december-2026-and-what-does-each-cost">What are the Grok plans in December 2026, and what does each cost?</a></li><li><a href="#do-you-get-grok-with-an-x-subscription">Do you get Grok with an X subscription?</a></li><li><a href="#how-much-usage-does-each-grok-plan-include">How much usage does each Grok plan include?</a></li><li><a href="#what-happens-when-the-weekly-pool-runs-out">What happens when the weekly pool runs out?</a></li><li><a href="#what-do-the-100-and-200-plans-add">What do the $100 and $200 plans add?</a></li><li><a href="#are-there-grok-plans-for-teams-and-enterprises">Are there Grok plans for teams and enterprises?</a></li><li><a href="#how-does-grok-build-pricing-relate-to-the-consumer-plans">How does Grok Build pricing relate to the consumer plans?</a></li><li><a href="#what-should-existing-supergrok-cursor-and-x-premium-subscribers-know">What should existing SuperGrok, Cursor and X Premium subscribers know?</a></li><li><a href="#what-does-grok-do-with-your-data">What does Grok do with your data?</a></li><li><a href="#which-grok-plan-fits-which-user-and-who-should-not-upgrade">Which Grok plan fits which user, and who should not upgrade?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this"><p class="r2-eyebrow">Tools for this</p><ul><li><a href="/synapse/stack/model-gateways-and-inference/">Model gateways</a></li><li><a href="/synapse/stack/observability-and-evals/">Observability and evals</a></li><li><a href="/synapse/builder/">Build your stack with <span class="lk"><b>lowob</b> SYNAPSE</span></a></li><li><a href="/research/ground-control/directory/">Browse all 296 in the directory</a></li><li><a href="/contact/?offer=review&amp;source=dec-tools">Suggest a tool</a></li></ul></aside><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/" style="--next-signal:#39FF14"><div><h2>Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-grok-plans-explained">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script defer="" src="/assets/handoff-article.js"></script>
+</body></html>

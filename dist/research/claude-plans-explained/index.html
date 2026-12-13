@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="citation_title" content="When a Cheaper AI Model Costs More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/"/><meta name="citation_language" content="en"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><title>Claude Plans Explained: Free, Pro, Max, Ultra, Team (2026) | lowob</title><link href="https://lowob.com/research/claude-plans-explained/" rel="canonical"/><link href="/research/claude-plans-explained/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Every Claude plan in December 2026: Free, Pro $20, Max $100, Ultra $200, Team and Enterprise. What changes at each step, what 5x and 10x mean, who should wait."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Claude Plans Explained: Free, Pro, Max, Ultra, Team (2026)" property="og:title"/><meta content="Claude Max is 5x and Ultra is 10x of a Pro allowance Anthropic doesn&#x27;t publish. Every plan, what changes at each step, and who shouldn&#x27;t upgrade." property="og:description"/><meta content="https://lowob.com/research/claude-plans-explained/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Claude Plans Explained: Free, Pro, Max, Ultra, Team (2026)" name="twitter:title"/><meta content="Claude Max is 5x and Ultra is 10x of a Pro allowance Anthropic doesn&#x27;t publish. Every plan, what changes at each step, and who shouldn&#x27;t upgrade." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)", "description": "Every Claude plan in December 2026: Free, Pro $20, Max $100, Ultra $200, Team and Enterprise. What changes at each step, what 5x and 10x mean, who should wait.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/claude-plans-explained/", "url": "https://lowob.com/research/claude-plans-explained/", "citation": ["https://claude.com/pricing", "https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage", "https://privacy.claude.com/en/articles/12109829", "https://www.anthropic.com/news/updates-to-our-consumer-terms", "https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices", "https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription", "https://claude.com/changelog", "https://claude.com/solutions/education", "https://support.claude.com/en/articles/17728952", "https://claude.com/changelog/ultra-plan", "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan", "https://support.claude.com/en/articles/12429409", "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans", "https://claude.com/changelog/monthly-api-credits-max-team", "https://support.claude.com/en/articles/9266767-what-is-the-team-plan", "https://support.claude.com/en/articles/11526368", "https://support.claude.com/en/articles/8602283-about-free-claude-usage", "https://www.notebookcheck.net/Anthropic-announces-a-25-increase-to-Claude-Code-limits-but-there-s-a-17-catch.1382735.0.html", "https://techtimes.com/articles/317625/20260602/anthropic-ends-subscription-subsidy-agents-june-15-credit-pool-replaces-flat-rate-access.htm", "https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/", "https://pricingsaas.com/news/article/anthropic-splits-max-into-max-100-and-ultra-200-dropping-the-20x-label"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)", "item": "https://lowob.com/research/claude-plans-explained/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is Claude Pro?", "acceptedAnswer": {"@type": "Answer", "text": "$20 a month billed monthly, or $200 paid up front for a year, which the pricing page shows as $17 a month. US price before tax, checked December 13, 2026."}}, {"@type": "Question", "name": "What is the difference between Claude Pro and Max?", "acceptedAnswer": {"@type": "Answer", "text": "Max costs $100 a month and gives 5x Pro's usage per five hours and per week. It also includes Fable for up to half the weekly limit, $100 of monthly API credits and priority at busy times. The tools are the same on both."}}, {"@type": "Question", "name": "What is the difference between Claude Max and Ultra?", "acceptedAnswer": {"@type": "Answer", "text": "Ultra costs $200 against $100 and gives 10x Pro per week against 5x. It has no five-hour limit once Anthropic has verified the account, and $200 of monthly API credits. The cost per unit of weekly usage is the same."}}, {"@type": "Question", "name": "Is Claude Ultra the old Max 20x?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts."}}, {"@type": "Question", "name": "How many messages do you get with Claude Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic doesn't publish a count and says there is no fixed number. A help article gives an example of about 45 short messages per five hours on a lighter model, as an illustration only. The copy read was undated."}}, {"@type": "Question", "name": "Does Claude Pro include Claude Code?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Code is on Pro, Max, Ultra, both Team seat types and Enterprise. Free has no Claude Code. The coding agent draws on the same limits as chat."}}, {"@type": "Question", "name": "Does Claude Pro include Fable?", "acceptedAnswer": {"@type": "Answer", "text": "Only by paying. On Pro and Team Standard, each Fable message is billed through usage credits at API rates. Max, Ultra and Team Premium include Fable for up to 50% of the weekly limit."}}, {"@type": "Question", "name": "What happens when you hit the Claude usage limit?", "acceptedAnswer": {"@type": "Answer", "text": "You wait for the reset, upgrade, or turn on usage credits, which bill at standard API rates. Credits are off by default and a monthly spend cap can be set."}}, {"@type": "Question", "name": "Is there a Claude student discount?", "acceptedAnswer": {"@type": "Answer", "text": "None was found on the vendor pages read. Anthropic sells a university-wide Education plan to institutions and publishes no price for it."}}, {"@type": "Question", "name": "Is Claude Team cheaper than Pro?", "acceptedAnswer": {"@type": "Answer", "text": "On annual billing a Standard seat is $20 per month, the same as monthly Pro, with a two-seat minimum. On monthly billing it is $25. It adds SSO, admin controls and a no-training default."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-claude-plans-explained" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-claude-plans-explained" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">13 Dec 2026</time> · 15-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="claude-plans-explained" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Anthropic sells Claude to individuals in four plans: Free, Pro at $20 a month ($200 a year), Max at $100 and Ultra at $200. Team seats cost $25 or $125 a month, and an Enterprise seat is $20 a month on annual billing with all usage charged on top at API rates. Pro, Max and Ultra carry the same tools, so a step up mostly buys volume: Max is 5x Pro's usage and Ultra is 10x Pro per week. Pro's own allowance isn't published. Start on Pro, read the usage meter for a week, and move up only when ordinary work reaches the weekly limit. Prices and limits were checked December 13, 2026.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Free runs Sonnet and Haiku with no Claude Code. Pro is the first plan with the coding agent, Research and the Opus models, and the tools stay the same from there up. Max and Ultra add usage, the top model Fable inside the plan for up to half the week, and monthly API credits. Every multiple Anthropic prints is a multiple of a Pro allowance it keeps to itself. Team adds admin controls and a no-training default; Enterprise adds compliance features and swaps the allowance for a meter. All figures are US dollars before tax, checked December 13, 2026.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Individual plans</td>
+<td>Free $0; Pro $20 a month or $200 a year; Max $100; Ultra $200. Max and Ultra are monthly only (<a href="https://claude.com/pricing">Claude pricing</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Stated usage</td>
+<td>Pro is 1x. Max is 5x Pro per five hours and per week. Ultra is 10x Pro per week with no five-hour limit for verified accounts (<a href="https://claude.com/pricing">Claude pricing</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Size of 1x</td>
+<td>Not published in tokens, messages or hours. The pricing page says there is no fixed message count</td>
+</tr>
+<tr id="fact-4">
+<td>Top model</td>
+<td>Fable is billed at API rates on Pro and Team Standard. Max, Ultra and Team Premium include it for up to 50% of the weekly limit (<a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan">Fable article</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Team</td>
+<td>2 to 150 seats. Standard $25 per seat ($20 on annual), Premium $125 ($100 on annual). Limits are per member (<a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan">Team article</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Enterprise</td>
+<td>$20 per seat per month on annual billing, 20-seat minimum, plus all usage at API rates. No included allowance (<a href="https://claude.com/pricing">Claude pricing</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>At the limit</td>
+<td>Wait for the reset, upgrade, or turn on usage credits billed at standard API rates. Credits are off by default (<a href="https://support.claude.com/en/articles/12429409">usage credits article</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Latest rename</td>
+<td>"Max 5x" became Max and "Max 20x" became Ultra on October 30, 2026, at the same prices (<a href="https://claude.com/changelog/ultra-plan">Anthropic changelog</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-are-the-claude-plans-in-december-2026">What are the Claude plans in December 2026?</h2>
+<p>There are eight ways to buy Claude's apps: four individual plans, two Team seat types, one Enterprise seat and a university-wide Education plan. The usage column is Anthropic's own wording. "Not published" means the pages read give no figure.</p>
+<p>A <strong>token</strong> is the unit a model reads and writes in, a piece of a word. A <strong>context window</strong> is how much text a model can hold in view at once. A <strong>usage window</strong> is the period a limit is counted over before it resets, at Claude five hours and a week. The <strong>API</strong> is the pay-per-token route developers use, and its price list is what Anthropic charges once a plan's allowance runs out.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Price</th>
+<th scope="col">Usage as Anthropic states it</th>
+<th scope="col">Built for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free</td>
+<td>$0</td>
+<td>Limited usage per five-hour window and per week; sizes not published</td>
+<td>No vendor label read; Sonnet and Haiku only</td>
+</tr>
+<tr>
+<td>Pro</td>
+<td>$20 a month, or $200 a year</td>
+<td>1x, the baseline every other multiple refers to</td>
+<td>"Everyday work"</td>
+</tr>
+<tr>
+<td>Max</td>
+<td>$100 a month, monthly only</td>
+<td>5x Pro, per five hours and per week</td>
+<td>"All-day work"</td>
+</tr>
+<tr>
+<td>Ultra</td>
+<td>$200 a month, monthly only</td>
+<td>10x Pro per week; no five-hour limit once the account is verified</td>
+<td>"The longest tasks"</td>
+</tr>
+<tr>
+<td>Team, Standard seat</td>
+<td>$25 per seat a month ($20 on annual)</td>
+<td>"More usage than Pro"; 1.25x Pro per session per the Team article</td>
+<td>Teams of 2 to 150 seats</td>
+</tr>
+<tr>
+<td>Team, Premium seat</td>
+<td>$125 per seat a month ($100 on annual)</td>
+<td>5x a Standard seat; 6.25x Pro per session</td>
+<td>Heavier users in the same team</td>
+</tr>
+<tr>
+<td>Enterprise</td>
+<td>$20 per seat a month, annual billing, 20-seat minimum, plus usage</td>
+<td>No allowance. All usage billed at API rates</td>
+<td>Larger organizations; required above 150 seats</td>
+</tr>
+<tr>
+<td>Education</td>
+<td>Not published</td>
+<td>University-wide plan sold to institutions</td>
+<td>Higher education; contact sales</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Claude pricing</a> and <a href="https://claude.com/solutions/education">Education page</a>, checked December 13, 2026; per-session Team multiples and the quoted plan labels from the <a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan">Team article</a> and pricing page as read December 12, 2026</em></p>
+<p>Until October 30, 2026 the two upper plans were "Max 5x" and "Max 20x". The first is now plain Max and the second is Ultra, with subscribers moved over at the same price (<a href="https://claude.com/changelog/ultra-plan">Anthropic changelog</a>).</p>
+<p><strong>lowob</strong>'s view: one decision separates Free from Pro (tools), one separates Pro from Max (volume and the top model), and one separates Max from Ultra (the five-hour limit). Team and Enterprise are decisions about administration and data terms, with seat usage a secondary question.</p>
+<h2 id="what-does-each-claude-plan-cost-per-month-and-per-year">What does each Claude plan cost per month and per year?</h2>
+<p>Pro is the only individual plan with an annual price. It costs $20 billed monthly or $200 paid up front for a year, which the pricing page displays as $17 a month. Twelve monthly payments come to $240, so the annual plan saves $40 a year (12 × $20 = $240; $240 − $200 = $40). Max and Ultra are billed monthly and have no annual option.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Dot chart of Claude plan prices per month, December 2026. Free $0. Pro $20 on monthly billing, $16.67 on annual. Max $100 and Ultra $200, monthly only. Team Standard $25 or $20, Team Premium $125 or $100. Enterprise $20 a seat plus usage." decoding="async" height="624" loading="lazy" src="/assets/research/batch-b/claude-plans-explained-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Claude pricing</a> (Dec 13, 2026)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>Team seats drop by a fifth on annual billing, and Enterprise is annual only.</p>
+<p>These are US web prices before tax, and tax follows the billing address of the payment method (<a href="https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices">invoice article</a>). The pricing page prints no regional prices and no mobile price list. App-store subscriptions are managed by Apple or Google, and Anthropic's <a href="https://support.claude.com/en/articles/17728952">Ultra article</a>, read December 12, says the mobile price may differ. Changing currency means cancelling, waiting out the term and buying again. Anthropic reserves the right to change prices and plans.</p>
+<p>The pages read don't say what happens to a prepaid Pro year on a move up to Max, which has no annual price, so annual Pro suits someone already settled on Pro.</p>
+<h2 id="what-do-you-get-on-free-and-where-does-it-stop">What do you get on Free, and where does it stop?</h2>
+<p>Free is a working chat assistant on the Sonnet and Haiku models, and it stops at the tools that make Claude an agent. Memory, connectors, skills, web search, voice mode and incognito chats are listed on every tier including Free, along with up to five projects (<a href="https://claude.com/pricing">Claude pricing</a>).</p>
+<p>Claude Code (the coding agent), Research, Claude in Chrome, the Microsoft 365 integration and the Opus models all start at Pro. Fable, the top model, isn't available on Free at all.</p>
+<p>The pricing page lists a five-hour session window and a weekly limit for Free, with no size for either; the Free usage help article, read December 12, says the session amount "varies with demand" and mentions no weekly limit. The pricing page also says Pro gives at least five times Free's usage per five-hour session, a claim the <a href="https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage">Pro usage article</a> limits to peak hours.</p>
+<p>Free suits light chat, and it's the wrong place to judge Claude for coding or long research, since neither tool is there.</p>
+<h2 id="what-changes-when-you-move-from-pro-to-max-to-ultra">What changes when you move from Pro to Max to Ultra?</h2>
+<p>Volume, the top model and API credits change; the tools don't. Claude Code, Projects, Research, Claude in Chrome, Microsoft 365 and Duet are all on Pro, the maximum context window is 1 million tokens on every paid tier depending on the model, and every surface draws on one shared pool of usage.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Pro</th>
+<th scope="col">Max</th>
+<th scope="col">Ultra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price per month</td>
+<td>$20 ($200 a year)</td>
+<td>$100</td>
+<td>$200</td>
+</tr>
+<tr>
+<td>Five-hour allowance</td>
+<td>1x</td>
+<td>5x Pro</td>
+<td>No five-hour limit once the account is verified</td>
+</tr>
+<tr>
+<td>Weekly allowance</td>
+<td>1x</td>
+<td>5x Pro</td>
+<td>10x Pro</td>
+</tr>
+<tr>
+<td>Fable, the top model</td>
+<td>Only through usage credits at API rates</td>
+<td>Included, up to 50% of the weekly limit</td>
+<td>Same as Max</td>
+</tr>
+<tr>
+<td>Opus models</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Monthly API credits</td>
+<td>None</td>
+<td>$100</td>
+<td>$200</td>
+</tr>
+<tr>
+<td>Priority at busy times, early access</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Annual billing</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Claude pricing</a> (Dec 13, 2026)</em></p>
+<p><strong>The top-model cap.</strong> Since July 20, Anthropic's top model, Fable, sits outside the Pro plan: Pro and Team Standard users pay for each Fable message at API rates ($8 per million input tokens and $40 per million output tokens for Fable 5.2, as read December 12), while Max, Ultra and Team Premium can spend up to half their weekly limit on it (<a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan">Fable article</a>). Fable also drains that limit faster than other models, and past the 50% mark the choices are a different model or usage credits.</p>
+<p><strong>The API credits.</strong> Since October 7, Max, Ultra and Team carry monthly API credits ($100 on Max, $200 on Ultra) that can't be spent on interactive Claude Code or on extra usage in the apps (<a href="https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans">API credits article</a>). They cover the API, the Console, Managed Agents and the Agent SDK used with an API key, and they expire at the end of each billing cycle.</p>
+<p><strong>Ultra's missing session limit.</strong> Ultra's weekly allowance is twice Max's for twice the price, so the extra $100 buys the removal of the five-hour limit and $100 more API credit. The removal has a condition. Per the <a href="https://support.claude.com/en/articles/17728952">Ultra article</a>, verification is automatic, based on things like account and payment history; a phone check at checkout doesn't count, and a subscriber can't request it. Until then the account has a temporary five-hour limit of unstated size. A verified account shows no "Current session" bar under Settings &gt; Usage.</p>
+<h2 id="what-do-5x-and-10x-usage-actually-mean">What do 5x and 10x usage actually mean?</h2>
+<p>Five and ten times the Pro allowance, and Anthropic doesn't publish the Pro allowance. The pricing page says there is no fixed message count and that usage depends on conversation length, model, file size and features. In the glass-of-water picture the comparison pieces use, Pro is one glass, Max five and Ultra ten, and no volume is printed on the glass.</p>
+<p>Max is 5x on both windows. Ultra's 10x is a weekly figure only, and its answer on the five-hour window is "no limit" once verified. The old name for the $200 plan, Max 20x, was a per-session figure. Anthropic hasn't said whether the real weekly allowance changed when the label did, and PricingSaaS, which tracked the rename, reported that it couldn't tell either.</p>
+<p>One number does exist. The <a href="https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage">Pro usage help article</a> still gives an example of about 45 messages per five hours, for short conversations on a less compute-intensive model, and says it can be more depending on capacity. The copy read on December 13 was undated ("Updated over a week ago"). It's an illustration, and multiplying it by 5 or 10 would produce a figure Anthropic doesn't state. An older Max usage article with message counts for the pre-rename tiers is stale and isn't used here.</p>
+<p>Plan price divided by stated multiple gives the price per glass without knowing the glass's size.</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Bar chart, illustrative: plan price divided by Anthropic's stated weekly multiple of Pro. Pro monthly $20.00, Pro annual $16.67, Max $20.00 ($100 ÷ 5), Ultra $20.00 ($200 ÷ 10). The size of 1x is not published." decoding="async" height="354" loading="lazy" src="/assets/research/batch-b/claude-plans-explained-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Claude pricing</a> (Dec 13, 2026); </em><em>lowob</em><em> arithmetic (illustrative)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>On monthly billing every tier costs $20 a glass: $20 ÷ 1, $100 ÷ 5 and $200 ÷ 10. There is no volume discount. The same holds for Team seats on the per-session multiples from the Team article, where $25 ÷ 1.25 and $125 ÷ 6.25 are both $20.00. Only annual billing lowers the unit price, to $16.67 on Pro ($200 ÷ 12) and $16.00 on Team seats ($20 ÷ 1.25).</p>
+<p>A second test puts a floor under each plan: divide the monthly fee by Anthropic's pay-as-you-go price for top-model output, Fable 5.2 at $40 per million tokens as read December 12, and count the result in 90,000-word books at 750 words per 1,000 tokens. The arithmetic is illustrative.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Monthly fee</th>
+<th scope="col">Fee ÷ $40 per 1M output tokens</th>
+<th scope="col">In books</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pro</td>
+<td>$20</td>
+<td>0.5M tokens</td>
+<td>about 4</td>
+</tr>
+<tr>
+<td>Max</td>
+<td>$100</td>
+<td>2.5M tokens</td>
+<td>about 21</td>
+</tr>
+<tr>
+<td>Ultra</td>
+<td>$200</td>
+<td>5M tokens</td>
+<td>about 42</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Claude pricing</a>, plan and API prices; </em><em>lowob</em><em> arithmetic (illustrative). Books = tokens × 0.75 words ÷ 90,000.</em></p>
+<p>A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the allowance; <a href="/research/how-much-ai-usage-do-you-get/">How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</a> sets it beside outside measurements.</p>
+<p>Heavier models drain the same limit faster, so a week of Opus is shorter than a week of Sonnet, and both the pricing page and the Pro usage article say Anthropic may add other caps (weekly, monthly, by model or by feature) at its discretion.</p>
+<h2 id="what-happens-when-you-hit-a-claude-limit">What happens when you hit a Claude limit?</h2>
+<p>The pricing page gives three options: wait for the reset, move to a bigger plan, or turn on usage credits.</p>
+<p><strong>Usage credits</strong> let requests continue past a limit at standard API rates. They are off by default, with an optional monthly spend cap (<a href="https://support.claude.com/en/articles/12429409">usage credits article</a>, read December 12). Credits bought on or after December 7, 2026 expire 12 months after purchase, and purchases are non-refundable with narrow exceptions. Cancelling doesn't refund them; they stay on the account and need an active paid plan to be spent (<a href="https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription">cancellation article</a>).</p>
+<p>Illustrative, at the API prices read December 12: $20 ÷ $10 per million Sonnet 5.5 output tokens is 2 million tokens, about 1.5 million words at 750 words per 1,000 tokens. On Fable 5.2, $20 ÷ $40 is 0.5 million tokens, about 375,000 words. Those count output only, and input is billed too, so real work buys less.</p>
+<p>Monthly API credits on Max, Ultra and Team can't be spent as usage credits, so a Max subscriber at the weekly limit with $100 of unused API credit still waits or pays. The cancellation article also mentions "limit resets" to use before a plan ends; how one is obtained or priced was not found on the pages read.</p>
+<p>Pay-as-you-go attached to a coding agent is the riskiest setting in the product, and the monthly cap is its only guard, so set the cap before the first top-up. Prepaid AI credit in general is covered in <a href="/research/ai-credits-explained/">AI credits explained</a> and <a href="/research/what-are-ai-credit-overages/">AI credit overages explained</a>.</p>
+<h2 id="which-claude-plans-include-claude-code-and-other-agent-tools">Which Claude plans include Claude Code and other agent tools?</h2>
+<p>Every paid plan includes Claude Code and Free doesn't, and the same line divides most agent tools.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">Free</th>
+<th scope="col">Pro</th>
+<th scope="col">Max and Ultra</th>
+<th scope="col">Team</th>
+<th scope="col">Enterprise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code (coding agent)</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes, both seat types</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Cowork (desktop agent)</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Research</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Projects</td>
+<td>Up to 5</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Claude in Chrome, Microsoft 365</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes (Microsoft 365 listed)</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Claude Duet</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Private beta on request</td>
+</tr>
+<tr>
+<td>Claude Tag in Slack</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Memory, connectors, skills, web search, voice, incognito</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Monthly API credits</td>
+<td>No</td>
+<td>No</td>
+<td>$100 and $200</td>
+<td>$20 per Standard seat, $100 per Premium seat, pooled, capped at $500 a month</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Claude pricing</a> and <a href="https://claude.com/changelog">changelog</a> (Dec 13, 2026); Cowork from the Team and Enterprise billing articles (Dec 12, 2026)</em></p>
+<p>Duet left research preview on December 10, 2026 and is on Pro, Max, Ultra and Team, with availability that depends on billing country. Tag in Slack became generally available on Team and Enterprise on December 8.</p>
+<p>For sizing, the shared pool matters most. Web, desktop, mobile, Claude Code and Duet all draw on the same limits, so a morning of agent work in the terminal leaves less for chat in the afternoon.</p>
+<p>Tech Times and The New Stack reported that Anthropic announced in May 2026 that Agent SDK and scripted use would move to a separate monthly credit from June 15, then paused the change by email on June 15 with the words "nothing has changed". Whether Agent SDK use with a subscription login still draws on plan limits today could not be verified, so check the usage meter after a scripted run. Product notes are in the <strong>lowob</strong> reviews of <a href="/cortex/tools/claude/">Claude</a> and <a href="/synapse/tools/claude-code/">Claude Code</a>.</p>
+<h2 id="how-do-team-and-enterprise-seats-differ-from-individual-plans">How do Team and Enterprise seats differ from individual plans?</h2>
+<p>Team is Pro with a little more usage plus administration. Enterprise is a different billing model.</p>
+<p><strong>Team</strong> takes 2 to 150 seats; seat types can be mixed and seats added mid-term. The plan card lists central billing, SSO (single sign-on), admin controls, enterprise search and "no training on your content by default". The Team article, read December 12, puts a Standard seat at 1.25x Pro per session and a Premium seat at 6.25x. Weekly multiples aren't published.</p>
+<p>Limits are per member, not pooled and not transferable. The only pooled item is the monthly API credit, capped at $500 a month for the team. A Standard seat has the same Fable rule as Pro: API rates for every message.</p>
+<p>The pricing page lists what Team lacks: SCIM (automated user provisioning), audit logs, role-based access, the Compliance API, custom data retention and HIPAA. The Team help article does list "role-based permissions", so the two vendor pages may describe different features under similar names.</p>
+<p><strong>Enterprise</strong> costs $20 per seat per month on annual billing with a 20-seat minimum, with every token of usage billed on top at API rates. It adds spend limits, role-based access, SCIM, audit logs, the Compliance API, custom retention, network access control, IP allowlisting, a HIPAA-ready option and Claude Security in beta. It can be bought self-serve with ACH payment; going through sales adds AWS Marketplace, invoicing and net terms, trials, and incentives on committed spend. Volume discount rates aren't published. Older seat types are no longer sold and convert to the single seat at renewal (<a href="https://support.claude.com/en/articles/11526368">Enterprise billing article</a>). Fable 5.2 is off on Enterprise until an admin enables it.</p>
+<p>The Register reported in April 2026, citing a company spokesperson, that the usage-based model began with renewals in November 2025 and that the single $20 seat arrived in February 2026.</p>
+<p>The 20-seat minimum comes to $400 a month before anyone sends a message (20 × $20), billed annually. That trade is examined in <a href="/research/seat-vs-consumption-pricing-budget-predictability/">seat vs consumption pricing and budget predictability</a>, the seat-level comparison is in <a href="/research/chatgpt-business-vs-claude-team/">ChatGPT Business vs Claude Team</a>, and the <strong>lowob</strong> review of <a href="/synapse/tools/claude-enterprise/">Claude Enterprise</a> covers the product.</p>
+<p><strong>Education</strong> is sold to institutions with discounted rates and API credits, at no published price; no individual student discount on Pro or Max was found on the vendor pages read.</p>
+<h2 id="does-claude-train-on-your-chats-and-does-the-plan-change-that">Does Claude train on your chats, and does the plan change that?</h2>
+<p>The plan decides which terms apply. On Free, Pro and Max, including Claude Code used from those plans, a model-improvement setting controls whether chats are used for training. Per Anthropic's <a href="https://privacy.claude.com/en/articles/12109829">privacy article</a> and its <a href="https://www.anthropic.com/news/updates-to-our-consumer-terms">consumer terms update</a>, data is retained for five years if the user allows training and for 30 days if not. New users are asked to choose at signup, and existing users had to choose by October 8, 2025. The setting can be changed at any time under Settings &gt; Privacy.</p>
+<p>Neither page states whether the toggle starts on or off, so open the setting and look. Switching it off doesn't pull data out of training that has already run, and chats flagged by safety systems may still be used for safety work. Neither page names Ultra; as the renamed top Max tier it presumably falls under the consumer terms, an inference Anthropic's pages don't confirm.</p>
+<p>Team's plan card says no training on your content by default. Team, Enterprise, the API, Education and government and cloud-platform access sit under Anthropic's Commercial Terms, outside the consumer setting. For a business handling client material, that line is a better reason to buy Team than the extra 0.25x of session usage.</p>
+<h2 id="which-plan-fits-a-solo-user-a-small-team-and-a-regulated-company">Which plan fits a solo user, a small team and a regulated company?</h2>
+<p><strong>Solo, light use.</strong> Free if chat is all you need; Pro the day you want Claude Code, Research or Opus, since none exists below it.</p>
+<p><strong>Solo, heavy use.</strong> Pro first, then Max when a measured week keeps reaching the weekly limit. The unit price doesn't fall above Pro, so paying more buys volume, Fable inside the plan and API credits. Ultra fits someone interrupted by the five-hour window on Max, once the account is verified.</p>
+<p><strong>Small team.</strong> Team needs two seats. A Standard seat is $5 more than Pro on monthly billing and the same $20 on annual, with 1.25x session usage and the admin features; Premium seats can go only to people whose meters show the need.</p>
+<p><strong>Regulated company.</strong> SCIM, audit logs, the Compliance API, custom retention and the HIPAA-ready option are Enterprise only, and Enterprise is a seat fee plus a usage bill.</p>
+<p>Who shouldn't upgrade:</p>
+<ul>
+<li>A Pro subscriber whose meter has never reached the weekly limit.</li>
+<li>A Pro subscriber who wants more Fable and little else. Max caps Fable at half the week and costs $80 a month more than Pro ($100 − $20); compare a month of real Fable spend on usage credits first.</li>
+<li>A Max subscriber who mostly chats. Ultra's draw is the missing session limit, which matters for long agent runs.</li>
+<li>Anyone counting the API credit as a discount who has no API use.</li>
+<li>A company that wants a fixed bill, or a team hoping to share one allowance. Enterprise has no allowance, and Team limits are per person.</li>
+</ul>
+<p>How Claude's ladder sits next to the other three vendors is in <a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)</a>.</p>
+<h2 id="how-do-upgrades-cancellations-and-refunds-work">How do upgrades, cancellations and refunds work?</h2>
+<p>An upgrade between paid plans on the web takes effect immediately and resets the billing cycle. Anthropic bills one full cycle of the new plan minus the unused value of the old one, and any excess becomes account credit (<a href="https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices">invoice article</a>).</p>
+<p>Cancelling works at any time through the platform used to subscribe, takes effect at the end of the billing period, and needs at least 24 hours before renewal. Pro, Max and Ultra accounts then revert to Free (<a href="https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription">cancellation article</a>).</p>
+<p>Refunds are generally not given except under the consumer terms or local law. Users in the EEA and UK have a 14-day withdrawal right in the app, and Apple and Google handle refunds for purchases made in their stores.</p>
+<p>The billing articles read don't describe a downgrade path from Ultra to Max or from Max to Pro, so the only documented way down is to cancel and let the plan lapse.</p>
+<h2 id="what-has-changed-in-claudes-plans-over-the-past-year">What has changed in Claude's plans over the past year?</h2>
+<p>Names, limits and Fable rules moved in 2026, though no change to individual list prices was found in the sources read.</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Timeline of dated changes to Claude plans, November 2025 to December 2026. Filled markers were read on an Anthropic page, open markers are press reports only. Highlighted: October 30, 2026, Max 5x renamed Max and Max 20x renamed Ultra." decoding="async" height="646" loading="lazy" src="/assets/research/batch-b/claude-plans-explained-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Anthropic changelog and help pages (Dec 12 and 13, 2026); press reports as named in the chart</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Date</th>
+<th scope="col">Change</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nov 2025</td>
+<td>Enterprise customers begin renewing onto a usage-based plan</td>
+<td>Press: The Register, citing a spokesperson</td>
+</tr>
+<tr>
+<td>Feb 2026</td>
+<td>Single $20 Enterprise seat introduced; legacy seat-based plan withdrawn for new contracts by March 8</td>
+<td>Press: The Register</td>
+</tr>
+<tr>
+<td>May 13, 2026</td>
+<td>Temporary 50% boost to Claude Code weekly limits starts; extended four times over the summer</td>
+<td>Press: <a href="https://www.notebookcheck.net/Anthropic-announces-a-25-increase-to-Claude-Code-limits-but-there-s-a-17-catch.1382735.0.html">Notebookcheck</a></td>
+</tr>
+<tr>
+<td>May 13 to 14, 2026</td>
+<td>Agent SDK change announced for June 15</td>
+<td>Press: <a href="https://techtimes.com/articles/317625/20260602/anthropic-ends-subscription-subsidy-agents-june-15-credit-pool-replaces-flat-rate-access.htm">Tech Times</a>, The New Stack</td>
+</tr>
+<tr>
+<td>Jun 15, 2026</td>
+<td>Agent SDK change paused by email before taking effect</td>
+<td>Press: The New Stack</td>
+</tr>
+<tr>
+<td>Jul 19 to 20, 2026</td>
+<td>Fable promotion ends; Fable becomes pay-as-you-go on Pro and Team Standard, stays included on Max and Team Premium</td>
+<td>Anthropic help</td>
+</tr>
+<tr>
+<td>Jul 20, 2026</td>
+<td>Max and Team Premium regular limits reported down 33%</td>
+<td>Press: <a href="https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/">The Decoder</a></td>
+</tr>
+<tr>
+<td>Sep 14, 2026</td>
+<td>Baseline weekly limits reported up 25%; the 50% summer boost removed</td>
+<td>Press: Notebookcheck, citing a vendor post that was not read</td>
+</tr>
+<tr>
+<td>Oct 7, 2026</td>
+<td>Monthly API credits added to Max and Team</td>
+<td><a href="https://claude.com/changelog/monthly-api-credits-max-team">Anthropic changelog</a></td>
+</tr>
+<tr>
+<td>Oct 29, 2026</td>
+<td>Haiku 4.5 removed from the model picker on Free, Pro and Max</td>
+<td>Anthropic changelog</td>
+</tr>
+<tr>
+<td>Oct 30, 2026</td>
+<td>Max 5x renamed Max; Max 20x renamed Ultra; prices unchanged</td>
+<td><a href="https://claude.com/changelog/ultra-plan">Anthropic changelog</a></td>
+</tr>
+<tr>
+<td>Dec 7, 2026</td>
+<td>New usage credits expire after 12 months</td>
+<td>Anthropic help</td>
+</tr>
+<tr>
+<td>Dec 8, 2026</td>
+<td>Tag in Slack generally available on Team and Enterprise</td>
+<td><a href="https://claude.com/changelog">Anthropic changelog</a></td>
+</tr>
+<tr>
+<td>Dec 10, 2026</td>
+<td>Duet out of research preview on Pro, Max, Ultra and Team</td>
+<td>Anthropic changelog</td>
+</tr>
+</tbody>
+</table></div>
+<p>Notebookcheck reported the 25% rise in baseline weekly limits on the same day the 50% summer boost ended, which against the boosted level is a fall of about 17% (125 ÷ 150 = 0.833). Neither that change nor the reported 33% cut in July could be confirmed on an Anthropic page. Seven of the fourteen rows are press only, and only the first page of Anthropic's changelog (December 8 to 11) loaded for this check, so earlier vendor entries may be missing.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Buy Pro monthly and open Settings &gt; Usage at the same time each day for a week, noting the percentage and what you did.</li>
+<li>Move to Max when ordinary work reaches the weekly limit, or when Fable at API rates on Pro adds up.</li>
+<li>Buy Ultra for the session limit, and check for the missing "Current session" bar before planning long runs around it.</li>
+<li>Set a monthly cap before turning on usage credits; credits bought since December 7 expire after 12 months.</li>
+<li>For a team, read the data line first. For Enterprise, forecast usage before signing and set spend limits by group on day one.</li>
+<li>Re-read the pricing page on the day you buy. Anthropic added API credits, renamed two plans and put an expiry on usage credits between October 7 and December 7, 2026.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>How much is Claude Pro?</h3><p>$20 a month billed monthly, or $200 paid up front for a year, which the pricing page shows as $17 a month. US price before tax, checked December 13, 2026.</p><h3>What is the difference between Claude Pro and Max?</h3><p>Max costs $100 a month and gives 5x Pro's usage per five hours and per week. It also includes Fable for up to half the weekly limit, $100 of monthly API credits and priority at busy times. The tools are the same on both.</p><h3>What is the difference between Claude Max and Ultra?</h3><p>Ultra costs $200 against $100 and gives 10x Pro per week against 5x. It has no five-hour limit once Anthropic has verified the account, and $200 of monthly API credits. The cost per unit of weekly usage is the same.</p><h3>Is Claude Ultra the old Max 20x?</h3><p>Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts.</p><h3>How many messages do you get with Claude Pro?</h3><p>Anthropic doesn't publish a count and says there is no fixed number. A help article gives an example of about 45 short messages per five hours on a lighter model, as an illustration only. The copy read was undated.</p><h3>Does Claude Pro include Claude Code?</h3><p>Yes. Claude Code is on Pro, Max, Ultra, both Team seat types and Enterprise. Free has no Claude Code. The coding agent draws on the same limits as chat.</p><h3>Does Claude Pro include Fable?</h3><p>Only by paying. On Pro and Team Standard, each Fable message is billed through usage credits at API rates. Max, Ultra and Team Premium include Fable for up to 50% of the weekly limit.</p><h3>What happens when you hit the Claude usage limit?</h3><p>You wait for the reset, upgrade, or turn on usage credits, which bill at standard API rates. Credits are off by default and a monthly spend cap can be set.</p><h3>Is there a Claude student discount?</h3><p>None was found on the vendor pages read. Anthropic sells a university-wide Education plan to institutions and publishes no price for it.</p><h3>Is Claude Team cheaper than Pro?</h3><p>On annual billing a Standard seat is $20 per month, the same as monthly Pro, with a two-seat minimum. On monthly billing it is $25. It adds SSO, admin controls and a no-training default.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Open Settings &gt; Usage today and note the two percentages, session and week. Check again in seven days. If the weekly figure never passed 50%, the plan you're on is big enough.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchb-bb-n01"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchb-bb-n01">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchb-bb-n01">Book <strong>lowob</strong> READ</a> for a one-hour look at which AI plans and seats your team is paying for, or <a href="/contact/?offer=synapse&amp;source=batchb-bb-n01">Book <strong>lowob</strong> SYNAPSE</a> to connect the tools you keep. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchb-bb-n01">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://claude.com/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Claude pricing</a> (read Dec 13, 2026)</li>
+<li><a href="https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage" rel="noopener noreferrer" target="_blank">Anthropic help: About Claude's Pro plan usage (stored copy, undated)</a></li>
+<li><a href="https://privacy.claude.com/en/articles/12109829" rel="noopener noreferrer" target="_blank">Anthropic privacy center: model improvement privacy settings (dated Aug 3, 2026)</a></li>
+<li><a href="https://www.anthropic.com/news/updates-to-our-consumer-terms" rel="noopener noreferrer" target="_blank">Anthropic: consumer terms update (published Aug 28, 2025; modified Oct 14, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices" rel="noopener noreferrer" target="_blank">Anthropic help: Understanding your Pro or Max plan invoices (Nov 6, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription" rel="noopener noreferrer" target="_blank">Anthropic help: Cancel your Pro or Max subscription</a></li>
+<li><a href="https://claude.com/changelog" rel="noopener noreferrer" target="_blank">Anthropic: changelog (entries Dec 8 to 11, 2026)</a></li>
+<li><a href="https://claude.com/solutions/education" rel="noopener noreferrer" target="_blank">Anthropic: Claude for Education</a></li>
+<li><a href="https://support.claude.com/en/articles/17728952" rel="noopener noreferrer" target="_blank">Anthropic help: Ultra plan (read Dec 12, 2026)</a></li>
+<li><a href="https://claude.com/changelog/ultra-plan" rel="noopener noreferrer" target="_blank">Anthropic changelog: Ultra plan (Oct 30, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan" rel="noopener noreferrer" target="_blank">Anthropic help: Claude Fable models on your plan (read Dec 12, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/12429409" rel="noopener noreferrer" target="_blank">Anthropic help: usage credits (read Dec 12, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans" rel="noopener noreferrer" target="_blank">Anthropic help: Monthly API credits for Max, Ultra and Team plans (read Dec 12, 2026)</a></li>
+<li><a href="https://claude.com/changelog/monthly-api-credits-max-team" rel="noopener noreferrer" target="_blank">Anthropic changelog: monthly API credits (Oct 7, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan" rel="noopener noreferrer" target="_blank">Anthropic help: What is the Team plan? (read Dec 12, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/11526368" rel="noopener noreferrer" target="_blank">Anthropic help: How Enterprise is billed (read Dec 12, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/8602283-about-free-claude-usage" rel="noopener noreferrer" target="_blank">Anthropic help: About free Claude usage (stored copy, undated)</a></li>
+<li>Press, attributed in the text: The Register (Thomas Claburn, Apr 16, 2026); <a href="https://www.notebookcheck.net/Anthropic-announces-a-25-increase-to-Claude-Code-limits-but-there-s-a-17-catch.1382735.0.html" rel="noopener noreferrer" target="_blank">Notebookcheck (Aug 29, 2026)</a>; <a href="https://techtimes.com/articles/317625/20260602/anthropic-ends-subscription-subsidy-agents-june-15-credit-pool-replaces-flat-rate-access.htm" rel="noopener noreferrer" target="_blank">Tech Times (Jun 2, 2026)</a>; The New Stack (Paul Sawers, Jun 16, 2026); <a href="https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/" rel="noopener noreferrer" target="_blank">The Decoder (Jul 18, 2026)</a>; <a href="https://pricingsaas.com/news/article/anthropic-splits-max-into-max-100-and-ultra-200-dropping-the-20x-label" rel="noopener noreferrer" target="_blank">PricingSaaS (Oct 31, 2026)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)</cite>. <b>lowob</b> RESEARCH. Published 13 December 2026. <a href="/research/claude-plans-explained/">https://lowob.com/research/claude-plans-explained/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026claudeplansexplained,
+  author  = {Wells, Chris},
+  title   = {Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/claude-plans-explained/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published. Prices and limits checked December 13, 2026; help articles marked "read December 12" were not re-read on the 13th.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)</a></li>
+<li><a href="/research/how-much-ai-usage-do-you-get/">How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</a></li>
+<li><a href="/research/chatgpt-plans-explained/">ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)</a></li>
+<li><a href="/research/grok-plans-explained/">Grok plans explained: what replaced SuperGrok (December 2026)</a></li>
+<li><a href="/research/muse-vs-muse-code-vs-meta-one/">Muse vs Muse Code vs Meta One: which plan is which? (December 2026)</a></li>
+<li><a href="/research/ai-assistant-pricing-compared-2026/">AI assistant pricing 2027</a></li>
+<li><a href="/research/chatgpt-business-vs-claude-team/">ChatGPT Business vs Claude Team</a></li>
+<li><a href="/research/ai-credits-explained/">AI credits explained</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-are-the-claude-plans-in-december-2026">What are the Claude plans in December 2026?</a></li><li><a href="#what-does-each-claude-plan-cost-per-month-and-per-year">What does each Claude plan cost per month and per year?</a></li><li><a href="#what-do-you-get-on-free-and-where-does-it-stop">What do you get on Free, and where does it stop?</a></li><li><a href="#what-changes-when-you-move-from-pro-to-max-to-ultra">What changes when you move from Pro to Max to Ultra?</a></li><li><a href="#what-do-5x-and-10x-usage-actually-mean">What do 5x and 10x usage actually mean?</a></li><li><a href="#what-happens-when-you-hit-a-claude-limit">What happens when you hit a Claude limit?</a></li><li><a href="#which-claude-plans-include-claude-code-and-other-agent-tools">Which Claude plans include Claude Code and other agent tools?</a></li><li><a href="#how-do-team-and-enterprise-seats-differ-from-individual-plans">How do Team and Enterprise seats differ from individual plans?</a></li><li><a href="#does-claude-train-on-your-chats-and-does-the-plan-change-that">Does Claude train on your chats, and does the plan change that?</a></li><li><a href="#which-plan-fits-a-solo-user-a-small-team-and-a-regulated-company">Which plan fits a solo user, a small team and a regulated company?</a></li><li><a href="#how-do-upgrades-cancellations-and-refunds-work">How do upgrades, cancellations and refunds work?</a></li><li><a href="#what-has-changed-in-claudes-plans-over-the-past-year">What has changed in Claude's plans over the past year?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this"><p class="r2-eyebrow">Tools for this</p><ul><li><a href="/synapse/stack/model-gateways-and-inference/">Model gateways</a></li><li><a href="/synapse/stack/observability-and-evals/">Observability and evals</a></li><li><a href="/synapse/builder/">Build your stack with <span class="lk"><b>lowob</b> SYNAPSE</span></a></li><li><a href="/research/ground-control/directory/">Browse all 296 in the directory</a></li><li><a href="/contact/?offer=review&amp;source=dec-tools">Suggest a tool</a></li></ul></aside><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/" style="--next-signal:#39FF14"><div><h2>Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-claude-plans-explained">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script defer="" src="/assets/handoff-article.js"></script>
+</body></html>

@@ -1,244 +1,543 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Customer Health Scoring: Build a Score That Predicts Churn</title><link href="https://lowob.com/research/what-is-customer-health-scoring/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/what-is-customer-health-scoring/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A customer health score turns usage, support, relationship and payment signals into one number per account. How to build, weight, test and use it."/><meta content="Chris Wells" name="author"/><meta content="What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn" name="twitter:title"/><meta content="A customer health score turns usage, support, relationship and payment signals into one number per account. How to build, weight, test and use it." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-customer-health-scoring.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Customer Health Scoring: Build a Score That Predicts Churn" property="og:title"/><meta content="A customer health score turns usage, support, relationship and payment signals into one number per account. How to build, weight, test and use it." property="og:description"/><meta content="https://lowob.com/research/what-is-customer-health-scoring/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-customer-health-scoring.jpg" property="og:image"/><meta content="What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-18" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn", "description": "A customer health score combines usage, support, relationship and payment signals into one number per account. How to build one, weight it, test it and act on it.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-customer-health-scoring/", "url": "https://lowob.com/research/what-is-customer-health-scoring/", "citation": ["https://support.gainsight.com/Gainsight_NXT/05Scorecards/01About/Scorecards_Overview", "https://support.gainsight.com/Gainsight_NXT/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards", "https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs", "https://www.gainsight.com/blog/creating-a-balanced-scorecard-in-gainsight/", "https://www.gainsight.com/blog/3-ways-to-structure-your-customer-health-score-no-usage-data-required/", "https://support.gainsight.com/Staircase_AI/Configurations/Staircase_AI_Health_Score", "https://handbook.gitlab.com/handbook/customer-success/customer-health-scoring/", "https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/", "https://www.media.bain.com/Images/BB_Prescription_cutting_costs.pdf", "https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g"], "datePublished": "2026-09-18", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-customer-health-scoring.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "dateModified": "2026-12-08", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn", "item": "https://lowob.com/research/what-is-customer-health-scoring/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a customer health score?", "acceptedAnswer": {"@type": "Answer", "text": "A single score or color per account, built from weighted signals such as product usage, support history, relationship strength and payment status, that indicates renewal risk or growth potential."}}, {"@type": "Question", "name": "What metrics go into a customer health score?", "acceptedAnswer": {"@type": "Answer", "text": "Common inputs are product usage or consumption, support ticket patterns, executive sponsor and champion status, survey sentiment, and commercial signals such as payment history or contraction."}}, {"@type": "Question", "name": "How do you calculate a customer health score?", "acceptedAnswer": {"@type": "Answer", "text": "Score each measure (for example 0 to 100), multiply by its weight, and add them up. Group related measures, weight the groups, and map the total to bands such as red, yellow and green."}}, {"@type": "Question", "name": "What is a good customer health score?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your scale and your thresholds. In GitLab's published setup, which uses Gainsight, green is 75 to 100, yellow 50 to 74 and red 0 to 49. Set your own bands where churn rates actually change."}}, {"@type": "Question", "name": "Can you build a health score without product usage data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Gainsight documents scores built from consumption, support cases, finance metrics and CSM judgment when usage data isn't available."}}, {"@type": "Question", "name": "How do you know if a health score works?", "acceptedAnswer": {"@type": "Answer", "text": "Back-test it. Work out what the score would have shown for past accounts 90 days before renewal, then check whether churned accounts scored lower than renewed ones."}}, {"@type": "Question", "name": "How often should a health score update?", "acceptedAnswer": {"@type": "Answer", "text": "As often as its inputs change and someone acts on it. Usage-driven measures can update daily or weekly; manual measures like CSM sentiment are usually set weekly."}}, {"@type": "Question", "name": "Do I need software like Gainsight to run a health score?", "acceptedAnswer": {"@type": "Answer", "text": "No. A first score with five to seven measures runs fine in a spreadsheet or your CRM. Buy a platform once you have more accounts than people can review by hand and a score you've proven predicts churn."}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/18"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-customer-health-scoring/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/18"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-customer-health-scoring/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-customer-health-scoring" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-customer-health-scoring" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-customer-health-scoring.svg" alt="" width="420" height="201" decoding="async"/><h1>What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-18">18 Sep 2026</time> · <a href="#changelog">What changed</a> · 10-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-customer-health-scoring" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>Customer health scoring combines signals such as product usage, support activity, relationship strength and payment history into one score per account, so you can see which customers are at risk of leaving and which are ready to grow.</strong> A score is only useful once you've checked it against what happened to past customers, and once every color triggers an action.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Customer Health Score: Formula, Weights and an Example | lowob</title><link href="https://lowob.com/research/what-is-customer-health-scoring/" rel="canonical"/><link href="/research/what-is-customer-health-scoring/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A customer health score is a weighted average of 0 to 100 measures. See the formula, a real set of weights, a fully scored account and how to test your own."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Customer Health Score: Formula, Weights and an Example" property="og:title"/><meta content="The health score formula, a real published set of weights, one account scored step by step, and an illustrative back-test where the Red band caught only 11 of 33 churned accounts." property="og:description"/><meta content="https://lowob.com/research/what-is-customer-health-scoring/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-customer-health-scoring.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Customer Health Score: Formula, Weights and an Example" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-18" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Customer Health Score: Formula, Weights and an Example" name="twitter:title"/><meta content="The health score formula, a real published set of weights, one account scored step by step, and an illustrative back-test where the Red band caught only 11 of 33 churned accounts." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-customer-health-scoring.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Customer Health Score: Formula, Weights and an Example", "description": "A customer health score is a weighted average of 0 to 100 measures. See the formula, a real set of weights, a fully scored account and how to test your own.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-customer-health-scoring/", "url": "https://lowob.com/research/what-is-customer-health-scoring/", "citation": ["https://support.gainsight.com/Gainsight_NXT/05Scorecards/01About/Scorecards_Overview", "https://support.gainsight.com/gainsight_nxt/05Scorecards/02Admin_Guides/Calculation_of_Group_Scores_and_Overall_Scores", "https://support.gainsight.com/Gainsight_NXT/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards", "https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs", "https://support.gainsight.com/Staircase_AI/Configurations/Staircase_AI_Health_Score", "https://www.gainsight.com/blog/3-ways-to-structure-your-customer-health-score-no-usage-data-required/", "https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace", "https://handbook.gitlab.com/handbook/customer-success/customer-health-scoring/", "https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/", "https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/", "https://www.saas-capital.com/wp-content/uploads/2025/09/RB32WS1-2025-B2B-SaaS-Retention-Benchmarks.pdf", "https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g"], "datePublished": "2026-09-18", "dateModified": "2026-12-13", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-customer-health-scoring.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Customer Health Score: Formula, Weights and an Example", "item": "https://lowob.com/research/what-is-customer-health-scoring/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a customer health score?", "acceptedAnswer": {"@type": "Answer", "text": "One number, letter or color per account, calculated from weighted measures such as product usage, support history, sponsor engagement and payment record. It tells an account team where to spend time first."}}, {"@type": "Question", "name": "What is the customer health score formula?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply each measure's score by its weight, add the results, and divide by the sum of the weights. Gainsight's documented example is (20 × 47 + 15 × 59 + 22 × 21) / 57 = 40.12."}}, {"@type": "Question", "name": "How do you calculate a customer health score, with an example?", "acceptedAnswer": {"@type": "Answer", "text": "Score each measure 0 to 100, roll measures into groups, then weight the groups. In the illustrative account above, 61 × 0.40 + 75 × 0.25 + 40 × 0.20 + 100 × 0.15 = 66.15, which is Yellow on a 50 to 74 band."}}, {"@type": "Question", "name": "What weights should a customer health score use?", "acceptedAnswer": {"@type": "Answer", "text": "No public study says. GitLab publishes its own: Product 50%, Risk 25%, Outcomes 10%, Engagement 10%, Voice of customer 5%. Treat any set of weights as a starting guess and test it against your past renewals."}}, {"@type": "Question", "name": "What is a good customer health score?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your bands. In GitLab's published setup, Green is 75 to 100, Yellow 50 to 74 and Red 0 to 49. No public benchmark defines a good score across companies."}}, {"@type": "Question", "name": "Does a customer health score predict churn?", "acceptedAnswer": {"@type": "Answer", "text": "No public study with a named sample shows that it does, or how accurately. In the illustrative back-test above, built on 200 invented accounts, Red accounts renewed at 45.0% (95% interval 25.8% to 65.8%) against 83.5% overall, yet the Red band caught only 11 of 33 churned accounts. Test your own score before claiming anything."}}, {"@type": "Question", "name": "What is a customer health scorecard?", "acceptedAnswer": {"@type": "Answer", "text": "The configuration behind the score: the measures, their groups, the weights, the grading scheme and the rules for setting each measure. Gainsight defines a scorecard as a collection of measures and measure groups."}}, {"@type": "Question", "name": "Can you build a health score without product usage data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A 2019 Gainsight post describes an on-premise business scoring on CSM score, partner score, finance metrics, support cases, product requests, product status and software version, and a consumption business using credit drawdown as a stand-in for usage."}}, {"@type": "Question", "name": "How often should a health score update?", "acceptedAnswer": {"@type": "Answer", "text": "As often as its inputs change. Gainsight snapshots scores daily by default. Hand-set measures need a staleness rule; GitLab flags CSM sentiment as stale after 90 days and drops it after 120."}}, {"@type": "Question", "name": "Do you need software like Gainsight to run a health score?", "acceptedAnswer": {"@type": "Answer", "text": "No. The weighted average runs in a spreadsheet or in CRM fields. A platform adds automatic rules, daily history and tasks triggered by band changes, which matter once manual updates start slipping."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-customer-health-scoring" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-customer-health-scoring" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-customer-health-scoring.svg" alt="" width="420" height="201" decoding="async"/><h1>Customer Health Score: Formula, Weights and an Example</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-18">18 Sep 2026</time> · <a href="#changelog">What changed</a> · 14-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-customer-health-scoring" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A customer health score is one number or color per account, calculated as a weighted average. Score each measure from 0 to 100, multiply it by its weight, add the results and divide by the sum of the weights. In the illustrative account on this page, group scores of 61 for usage, 75 for relationship, 40 for support and 100 for commercial, at weights of 40%, 25%, 20% and 15%, give 24.40 + 18.75 + 8.00 + 15.00 = 66.15, which is Yellow on a 50 to 74 band. No public benchmark shows how accurately a health score anticipates churn, so you have to test your own.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> A health score tells a small team where to spend scarce time before renewals are decided. Start with five to seven measures you already have, weight them, and back-test the result against last year's renewals. If churned accounts mostly showed red 90 days before, the score works. If not, change it before anyone trusts it.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The arithmetic takes ten minutes and is documented by the vendors. The weights are a judgment call, and nobody publishes evidence that one set beats another. What earns a score any trust is a back-test: rebuild last year's scores as they stood 90 days before each renewal and count what happened in each band. In the illustrative back-test below, on 200 invented accounts, the score passes, and its Red band still catches only a third of the accounts that churned.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col"></th>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
 </tr>
 </thead>
 <tbody>
 <tr id="fact-1">
-<td>What it is</td>
-<td>One score or color per account, from weighted signals</td>
+<td>Formula</td>
+<td>Sum of (measure score × weight), divided by the sum of the weights (<a href="https://support.gainsight.com/gainsight_nxt/05Scorecards/02Admin_Guides/Calculation_of_Group_Scores_and_Overall_Scores">Gainsight documentation</a>)</td>
 </tr>
 <tr id="fact-2">
-<td>What it predicts</td>
-<td>Renewal risk, churn and expansion potential</td>
+<td>Gainsight's own example</td>
+<td>Weights 20, 15, 22 and scores 47, 59, 21 give (940 + 885 + 462) / 57 = 40.12, shown as 40</td>
 </tr>
 <tr id="fact-3">
-<td>Typical input groups</td>
-<td>Usage, support, relationship, sentiment, commercial</td>
+<td>Two designs in vendor documentation</td>
+<td>A weighted average of measure scores (Gainsight); points added and subtracted, with caps and decay (<a href="https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace">HubSpot</a>)</td>
 </tr>
 <tr id="fact-4">
-<td>Suggested first score</td>
-<td>5 to 7 measures in 3 or 4 groups</td>
+<td>A real published set of weights</td>
+<td>GitLab: Product 50%, Risk 25%, Outcomes 10%, Voice of customer 5%, Engagement 10% (<a href="https://handbook.gitlab.com/handbook/customer-success/customer-health-scoring/">GitLab handbook</a>, page last modified September 24, 2026)</td>
 </tr>
 <tr id="fact-5">
-<td>Common scales</td>
-<td>0 to 100, letter grades (A to F), or red, yellow, green</td>
+<td>GitLab's bands</td>
+<td>Green 75 to 100, Yellow 50 to 74, Red 0 to 49</td>
 </tr>
 <tr id="fact-6">
-<td>Example bands (GitLab on Gainsight)</td>
-<td>Green 75 to 100, yellow 50 to 74, red 0 to 49</td>
+<td>GitLab's override</td>
+<td>A Red CSM sentiment forces the overall score to Red</td>
 </tr>
 <tr id="fact-7">
-<td>How to test it</td>
-<td>Rebuild the score 90 days before past renewals and compare with outcomes</td>
+<td>Missing data</td>
+<td>Gainsight and GitLab both redistribute the weight of a measure that has no score</td>
 </tr>
 <tr id="fact-8">
-<td>Ways to set a measure</td>
-<td>Manually by a CSM, by rules on data, or by an AI model</td>
+<td>Worked example on this page (illustrative)</td>
+<td>66.15, Yellow; the same account scores 72.69 if its support data is missing</td>
 </tr>
 <tr id="fact-9">
+<td>Accuracy benchmark</td>
+<td>None found. No public study with a named sample shows how well health scores anticipate churn</td>
+</tr>
+<tr id="fact-10">
+<td>Retention context</td>
+<td>Median net revenue retention 101%, median gross revenue retention 91% (<a href="https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/">SaaS Capital</a>, 2025 survey)</td>
+</tr>
+<tr id="fact-11">
 <td>Last checked</td>
-<td>November 28, 2026</td>
+<td>December 13, 2026</td>
 </tr>
 </tbody>
 </table></div>
-<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Key numbers: One score or color per account, from weighted signals; Renewal risk, churn and expansion potential; Usage, support, relationship, sentiment, commercial; 5 to 7 measures in 3 or 4 groups" decoding="async" loading="lazy" src="/assets/research/visuals/what-is-customer-health-scoring-at-a-glance.svg" width="1200" height="490"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: the key facts in this piece.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
-
-<h2 id="why-does-a-health-score-matter">Why does a health score matter?</h2>
-<p><strong>Retention compounds.</strong> Keeping a customer avoids the cost of replacing them, and keeps the expansion revenue they'd have brought. The best-known figure comes from Frederick Reichheld's 2001 Bain work: a 5% increase in retention produced more than 25% more profit in financial services. It's an old, sector-specific number, but the direction holds across subscription businesses.</p>
-<p><strong>Renewals are decided early.</strong> By the time a customer says no at renewal, the decision was made months before: a champion left, usage fell, a bad quarter of support. A health score is a way to see those signals while you can still act.</p>
-<p><strong>It focuses scarce time.</strong> A customer success manager (CSM) with 60 accounts can't check in on everyone every week. A score says where to look first. Gartner reported in October 2021 that 95% of chief sales officers expected higher growth from key accounts, and recommended monitoring account health to get it.</p>
-<h2 id="what-goes-into-a-health-score">What goes into a health score?</h2>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Input group</th>
-<th scope="col">Example measures</th>
-<th scope="col">Watch out for</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Usage or adoption</td>
-<td>Active users, breadth of features used, consumption against contract</td>
-<td>High usage can sit alongside an unhappy buyer</td>
-</tr>
-<tr>
-<td>Support</td>
-<td>Ticket volume, severity, time to resolve</td>
-<td>Some tickets signal engagement</td>
-</tr>
-<tr>
-<td>Relationship</td>
-<td>Executive sponsor in place, meeting cadence, champion changes</td>
-<td>Subjective; needs a written definition</td>
-</tr>
-<tr>
-<td>Sentiment</td>
-<td>Survey scores, CSM assessment</td>
-<td>Low response rates; recency bias</td>
-</tr>
-<tr>
-<td>Commercial</td>
-<td>Payment status, contraction, open expansion</td>
-<td>Lags behind the real cause</td>
-</tr>
-</tbody>
-</table></div>
-<p>If you already know this: weight leading signals (champion change, usage drop) above lagging ones (late payment). By the time an invoice is late, the decision is often made.</p>
+<h2 id="what-is-a-customer-health-score">What is a customer health score?</h2>
+<p>A customer health score is a single number, letter or color per account that summarizes how the relationship is going. It combines measures such as product usage, support history, sponsor engagement and payment record. You'll also see it called an account health score or a customer health index.</p>
+<p>The job of the score is to tell a customer success manager (CSM), the person who looks after accounts once the sale closes, where to look first. Someone with a large book of accounts can't review each one every week. A score sorts the book.</p>
+<p>The reason to bother is retention. SaaS Capital's 2025 survey of more than 1,000 private B2B software companies put median <strong>net revenue retention</strong> at 101% and median <strong>gross revenue retention</strong> at 91% (<a href="https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/">SaaS Capital</a>). Net revenue retention (NRR) is this year's recurring revenue from last year's customers, divided by last year's recurring revenue from them. Gross revenue retention (GRR) is the same calculation with upsell, cross-sell and price increases taken out. In that sample the median company grew 24%, and companies with NRR of 110% or more grew faster than the median. The full definition is in <a href="/research/what-is-net-revenue-retention/">what net revenue retention is</a>.</p>
+<p>Gartner made a similar point about large accounts in an <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g">October 26, 2021 release</a>. In its survey, 95% of chief sales officers expected a higher growth rate from key accounts relative to other accounts, and 58% of B2B sales organizations reported missing quota for key accounts. Gartner recommended systematically monitoring key-account relationship health. Read that with its sample in mind, which was 69 sales chiefs, five years ago.</p>
+<p>One thing a health score has not been shown to be is a forecast. This page uses "signal" for what a tested score carries and never says a score "predicts" churn, because the research for this rebuild found no published accuracy figures. More on that in the testing section.</p>
 <h2 id="how-do-you-calculate-a-customer-health-score">How do you calculate a customer health score?</h2>
-<p>The math is a weighted average. Score each measure on the same scale, multiply by its weight, and add them up. Most tools group related measures first, then weight the groups.</p>
-<p>Gainsight, the best-known customer success platform, works this way: a scorecard is made of measures, which can sit in measure groups, and each group's score is set automatically from its measures. Weights within a group add up to 100%, and so do the group weights in the overall score. When a measure has no data, its weight is spread proportionally across the others, so a new customer isn't marked red just because some data is missing.</p>
-<h3 id="a-worked-example-illustrative">A worked example (illustrative)</h3>
-<p>A B2B software company scores accounts 0 to 100. These weights and values are invented to show the method.</p>
+<p>Use a weighted average. Gainsight's documentation gives the formula for a group of measures on a numeric scale: multiply each measure's score by its weight, add the results, and divide by the sum of the weights (<a href="https://support.gainsight.com/gainsight_nxt/05Scorecards/02Admin_Guides/Calculation_of_Group_Scores_and_Overall_Scores">Gainsight</a>).</p>
+<p><strong>Group score = sum of (measure score × measure weight) ÷ sum of the measure weights</strong></p>
+<p>Gainsight's own example uses three measures with weights of 20, 15 and 22 and scores of 47, 59 and 21. That is (940 + 885 + 462) / 57 = 40.12, which the product shows as 40.</p>
+<p>The overall score repeats the step one level up. Each group, or each measure that sits outside a group, has a percentage contribution to the overall score. Multiply each score by its percentage, add up, and divide by 100.</p>
+<p><strong>Overall score = sum of (group score × group percentage) ÷ 100</strong></p>
+<p>Two details in the documentation are easy to get wrong. Gainsight says each set of weights can total at most 100%, so they don't have to reach it, and the group formula divides by whatever the weights sum to (<a href="https://support.gainsight.com/Gainsight_NXT/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards">Gainsight measure weights</a>). And a measure with a weight of 0%, or no weight, is left out of the overall score but keeps its own score, which is a handy way to trial a new measure without letting it move anything.</p>
+<p>HubSpot documents a different design. Its health score is built from groups of events or properties whose criteria add or subtract points. Each group has a maximum-points cap so one category can't dominate, and score decay lowers the score as events age (<a href="https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace">HubSpot</a>, page last updated June 15, 2026; checked December 13, 2026). In <strong>lowob</strong>'s view the weighted average is easier to explain to a sales leader in one sentence, and points with decay handle "nothing has happened lately" better, because silence lowers the score by itself. The rest of this page uses the weighted average.</p>
+<h2 id="what-does-a-scored-account-look-like">What does a scored account look like?</h2>
+<p>Here is one account scored from raw measures to a band. Everything in it is illustrative: the measures, weights and scores are invented to show the method.</p>
+<p>The setup has four groups whose weights add to 100%, and every measure is scored 0 to 100.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Group (weight)</th>
 <th scope="col">Measure (weight in group)</th>
-<th scope="col">Account A score</th>
-<th scope="col">Account B score</th>
+<th scope="col">Measure score</th>
+<th scope="col">Group score</th>
+<th scope="col">Points toward total</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Usage (40%)</td>
-<td>Weekly active users vs licensed (60%)</td>
-<td>85</td>
-<td>40</td>
+<td>Weekly active users vs licensed seats (60%)</td>
+<td>55</td>
+<td>55 × 0.6 + 70 × 0.4 = 61</td>
+<td>61 × 0.40 = 24.40</td>
 </tr>
 <tr>
 <td></td>
 <td>Core features used (40%)</td>
 <td>70</td>
-<td>55</td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Relationship (25%)</td>
 <td>Executive sponsor engaged (50%)</td>
-<td>80</td>
-<td>20</td>
+<td>50</td>
+<td>50 × 0.5 + 100 × 0.5 = 75</td>
+<td>75 × 0.25 = 18.75</td>
 </tr>
 <tr>
 <td></td>
 <td>Champion still in role (50%)</td>
 <td>100</td>
-<td>0</td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Support (20%)</td>
-<td>Severity-1 tickets last 90 days (100%)</td>
-<td>90</td>
-<td>60</td>
+<td>Severity-1 tickets, last 90 days (100%)</td>
+<td>40</td>
+<td>40</td>
+<td>40 × 0.20 = 8.00</td>
 </tr>
 <tr>
 <td>Commercial (15%)</td>
 <td>Invoices paid on time (100%)</td>
 <td>100</td>
 <td>100</td>
+<td>100 × 0.15 = 15.00</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>66.15</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Account A:</strong> Usage = 85×0.6 + 70×0.4 = 79. Relationship = 90. Support = 90. Commercial = 100. Overall = 79×0.40 + 90×0.25 + 90×0.20 + 100×0.15 = <strong>87.1, green</strong>.</p>
-<p><strong>Account B:</strong> Usage = 40×0.6 + 55×0.4 = 46. Relationship = 10. Support = 60. Commercial = 100. Overall = 46×0.40 + 10×0.25 + 60×0.20 + 100×0.15 = <strong>47.9, red</strong>.</p>
-<p>Account B pays on time, which would hide the problem in a finance report. The champion has gone and usage has halved. That's the case a health score exists to catch.</p>
+<p>24.40 + 18.75 + 8.00 + 15.00 = 66.15. On the bands GitLab publishes (Green 75 to 100, Yellow 50 to 74, Red 0 to 49), that is Yellow.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Usage is the biggest gap in this account's 66.15 score. Illustrative bars of points earned against points available per group: usage 24.40 of 40, relationship 18.75 of 25, support 8 of 20, commercial 15 of 15." decoding="async" height="434" loading="lazy" src="/assets/research/batch-b/what-is-customer-health-scoring-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example (illustrative); bands as published in GitLab's handbook</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>The total tells you less than the breakdown does. Usage earned 24.40 of a possible 40 points, so it lost 15.6. Support earned 8 of 20 and lost 12. Relationship lost 6.25 and commercial lost nothing. A CSM reading this account should start with seat adoption, then the severity-1 tickets. A report that shows 66 and a yellow dot hides both.</p>
+<h3>What happens when a measure has no data?</h3>
+<p>The weight of the missing measure is spread across the others. Gainsight's documentation says that when measures have no score, the percentage is redistributed in proportion to the existing percentages. The page words this at the level of groups and doesn't spell out what happens between measures inside one group. GitLab's handbook says the same of its own setup, where a missing measure's weight goes to the completed measures.</p>
+<p>Take the support measure out of the example account. Its 20% is shared across the remaining 80%, so usage becomes 0.40 / 0.80 = 50%, relationship 0.25 / 0.80 = 31.25% and commercial 0.15 / 0.80 = 18.75%. The score is 61 × 0.50 + 75 × 0.3125 + 100 × 0.1875 = 30.5 + 23.44 + 18.75 = 72.69.</p>
+<p>So the account went from 66.15 to 72.69 because data disappeared, and it disappeared from the weakest group. <strong>lowob</strong> treats redistribution as the right default, since it stops a new customer from scoring badly for having no history. It also means a broken data feed can improve a score. Show the count of missing measures next to every score.</p>
+<h3>Two more accounts on the same weights</h3>
+<p>The same four weights separate a healthy account from one in trouble. These two are also illustrative.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Group (weight)</th>
+<th scope="col">Account A</th>
+<th scope="col">Account B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Usage (40%)</td>
+<td>85 × 0.6 + 70 × 0.4 = 79</td>
+<td>40 × 0.6 + 55 × 0.4 = 46</td>
+</tr>
+<tr>
+<td>Relationship (25%)</td>
+<td>80 × 0.5 + 100 × 0.5 = 90</td>
+<td>20 × 0.5 + 0 × 0.5 = 10</td>
+</tr>
+<tr>
+<td>Support (20%)</td>
+<td>90</td>
+<td>60</td>
+</tr>
+<tr>
+<td>Commercial (15%)</td>
+<td>100</td>
+<td>100</td>
+</tr>
+<tr>
+<td><strong>Overall</strong></td>
+<td>79 × 0.40 + 90 × 0.25 + 90 × 0.20 + 100 × 0.15 = <strong>87.1, Green</strong></td>
+<td>46 × 0.40 + 10 × 0.25 + 60 × 0.20 + 100 × 0.15 = <strong>47.9, Red</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Account B pays every invoice on time, so a finance report shows nothing wrong with it. Its champion has gone and its usage score is 46.</p>
+<h2 id="which-signals-belong-in-the-score-and-with-what-weights">Which signals belong in the score, and with what weights?</h2>
+<p>Start from the signals you can collect for every account, group them, and give the most weight to the groups that move first. No public study with a named sample says what the weights should be. What exists is vendor documentation and one company that publishes its full configuration.</p>
+<p>That company is GitLab, which runs its score on Gainsight and documents it in a <a href="https://handbook.gitlab.com/handbook/customer-success/customer-health-scoring/">public handbook</a> (page last modified September 24, 2026; checked December 13, 2026). It is a real configuration and should be read as one company's choices. It is not a benchmark.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">GitLab group</th>
+<th scope="col">Weight</th>
+<th scope="col">What is in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Product</td>
+<td>50%</td>
+<td>Use-case adoption, license utilization, user engagement</td>
+</tr>
+<tr>
+<td>Risk</td>
+<td>25%</td>
+<td>CSM sentiment, set by hand</td>
+</tr>
+<tr>
+<td>Outcomes</td>
+<td>10%</td>
+<td>Success-plan return on investment (not applied to scale and tech-touch accounts)</td>
+</tr>
+<tr>
+<td>Engagement</td>
+<td>10%</td>
+<td>Meeting cadence 50%, persona engagement 50%</td>
+</tr>
+<tr>
+<td>Voice of customer</td>
+<td>5%</td>
+<td>Support issues</td>
+</tr>
+</tbody>
+</table></div>
+<p>Half the score is product data and a quarter is one human judgment. The measures have written thresholds. Support tickets per month are Green at 1 to 5, Yellow at 5 to 15 and Red above 15, and an open emergency ticket turns the measure Red. Meeting cadence for top-priority accounts is Green within 35 days, Yellow at 36 to 60 and Red beyond 60.</p>
+<p>Usage is scored against tenure. In GitLab's <a href="https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/">usage scoring page</a> (page modified August 27, 2026; read from a stored copy dated September 24, 2026), license utilization is billable users divided by licensed users. Above 75% is Green at any age and below 10% is Red. The middle tightens as the customer ages, so 51% to 75% is Green at two to six months, Yellow at six to nine and Red after nine. User engagement is unique active users over 28 days divided by billable users, with Red under 50%, Yellow from 50% to under 80% and Green at 80% or more.</p>
+<p>Other documented signals, for comparison:</p>
+<ul>
+<li><strong>HubSpot's five pre-defined groups</strong> are 1:1 engagement, 1:1 call engagement, support tickets, CSM sentiment and NPS (Net Promoter Score, a survey measure).</li>
+<li><strong>Gainsight's Staircase AI score</strong> runs 0 to 100 from four components, which are sentiment, engagement, open items and response time. Each inbound customer message is labeled green, yellow or red, and recent ones count more. Gainsight doesn't publish the component weights. Its documentation says the default is a statistical model it recommends keeping (<a href="https://support.gainsight.com/Staircase_AI/Configurations/Staircase_AI_Health_Score">Gainsight Staircase AI</a>).</li>
+<li><strong>Staircase lifecycle modifiers</strong> are published: a renewal adds 40, a churn-risk flag subtracts 30, a churn notification subtracts 100 and multi-threading adds 10, decaying over 90 days.</li>
+</ul>
+<p>You don't need product usage data to start. A <a href="https://www.gainsight.com/blog/3-ways-to-structure-your-customer-health-score-no-usage-data-required/">Gainsight blog post from March 20, 2019</a> describes three of its customers. An on-premise business with no usage data scored on CSM score, partner score, finance metrics, support cases, product requests, product status and software version. A consumption business used credit drawdown as a stand-in for usage, plus a 1-to-10 happiness survey. A third ran one score for high-touch accounts and an automated one for everyone else. It's a vendor writing about its own customers, and the article contains no statistics.</p>
+<p><strong>lowob</strong>'s advice for a first score is five to seven measures in three or four groups, with more weight on signals that move early (a champion leaving, seats going unused) than on ones that move late (an unpaid invoice). That range is a recommendation. Gainsight's FAQ gives no number and says only that too many measures dilute the important ones.</p>
+<h2 id="what-does-a-health-score-look-like-over-a-year">What does a health score look like over a year?</h2>
+<p>A score earns its keep as a trend. Here is one illustrative account over twelve months on the same 40/25/20/15 weights, where overall = 0.40 × usage + 0.25 × relationship + 0.20 × support + 0.15 × commercial. Scores in the chart and table are rounded to one decimal, with halves rounded up: November's exact 84.25 shows as 84.3 and August's 62.45 as 62.5.</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="A champion leaving moved this account from Green to Yellow in May. Illustrative line chart of one account's monthly score: 88.3 in January, 73.9 in May, a low of 62.5 in August and 87.5 at renewal in December." decoding="async" height="474" loading="lazy" src="/assets/research/batch-b/what-is-customer-health-scoring-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example (illustrative); bands as published in GitLab's handbook</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Month</th>
+<th scope="col">Usage</th>
+<th scope="col">Relationship</th>
+<th scope="col">Support</th>
+<th scope="col">Commercial</th>
+<th scope="col">Overall</th>
+<th scope="col">Band</th>
+<th scope="col">Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jan</td>
+<td>82</td>
+<td>90</td>
+<td>90</td>
+<td>100</td>
+<td>88.3</td>
+<td>Green</td>
+<td></td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>82</td>
+<td>90</td>
+<td>90</td>
+<td>100</td>
+<td>88.3</td>
+<td>Green</td>
+<td></td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>80</td>
+<td>90</td>
+<td>70</td>
+<td>100</td>
+<td>83.5</td>
+<td>Green</td>
+<td>Severity-1 outage ticket opened</td>
+</tr>
+<tr>
+<td>Apr</td>
+<td>78</td>
+<td>90</td>
+<td>60</td>
+<td>100</td>
+<td>80.7</td>
+<td>Green</td>
+<td>Second severity-1 ticket</td>
+</tr>
+<tr>
+<td>May</td>
+<td>76</td>
+<td>50</td>
+<td>80</td>
+<td>100</td>
+<td>73.9</td>
+<td>Yellow</td>
+<td>Champion leaves; sponsor still engaged</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>70</td>
+<td>50</td>
+<td>90</td>
+<td>100</td>
+<td>73.5</td>
+<td>Yellow</td>
+<td>Usage slides without the champion</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>61</td>
+<td>50</td>
+<td>90</td>
+<td>100</td>
+<td>69.9</td>
+<td>Yellow</td>
+<td>Seats unused after team change</td>
+</tr>
+<tr>
+<td>Aug</td>
+<td>58</td>
+<td>25</td>
+<td>90</td>
+<td>100</td>
+<td>62.5</td>
+<td>Yellow</td>
+<td>Sponsor misses the business review</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>60</td>
+<td>60</td>
+<td>90</td>
+<td>100</td>
+<td>72.0</td>
+<td>Yellow</td>
+<td>New champion named; recovery plan agreed</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>68</td>
+<td>75</td>
+<td>90</td>
+<td>100</td>
+<td>79.0</td>
+<td>Green</td>
+<td>Training for new users</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>75</td>
+<td>85</td>
+<td>90</td>
+<td>100</td>
+<td>84.3</td>
+<td>Green</td>
+<td>Usage back above 70</td>
+</tr>
+<tr>
+<td>Dec</td>
+<td>80</td>
+<td>90</td>
+<td>90</td>
+<td>100</td>
+<td>87.5</td>
+<td>Green</td>
+<td>Renewal signed</td>
+</tr>
+</tbody>
+</table></div>
+<p>Check May by hand: 76 × 0.40 + 50 × 0.25 + 80 × 0.20 + 100 × 0.15 = 30.4 + 12.5 + 16 + 15 = 73.9.</p>
+<p>Commercial sat at 100 all year, so anyone watching invoices saw nothing. By April, two severity-1 tickets had pulled support from 90 to 60, which at a 20% weight is 6 points, and the account was still Green at 80.7. The champion leaving in May cut the relationship score from 90 to 50. That is 10 points at a 25% weight, enough to move the account to Yellow. The low came three months later, in August, at 62.5, after usage had slid and the sponsor had missed a review.</p>
+<p>A sponsor who skips the <a href="/research/what-is-a-quarterly-business-review/">quarterly business review</a> is a signal the score should carry. In this example it took the relationship score to 25, the lowest reading of the year.</p>
 <h2 id="which-scale-and-bands-should-you-use">Which scale and bands should you use?</h2>
-<p>Gainsight supports three schemes: a number from 0 to 100, a letter grade such as A to F, or red, yellow and green. Most teams show colors and calculate in numbers.</p>
-<p>GitLab publishes its own setup in its public handbook, which is a useful real-world reference:</p>
+<p>Calculate in numbers and display in colors. Gainsight's <a href="https://support.gainsight.com/Gainsight_NXT/05Scorecards/01About/Scorecards_Overview">scorecard overview</a> says an admin chooses a numeric, letter or color grading scheme. Its calculation page shows how a color scheme works underneath: in the example there, Red covers 0 to 50 and Yellow 50 to 80, a color displays the midpoint of its range, and the calculated number still drives the overall score.</p>
+<p>GitLab's published bands for the overall score are below.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Band</th>
-<th scope="col">Points</th>
-<th scope="col">What GitLab does</th>
+<th scope="col">Overall score</th>
+<th scope="col">Documented behavior</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Green</td>
 <td>75 to 100</td>
-<td>Normal cadence</td>
+<td></td>
 </tr>
 <tr>
 <td>Yellow</td>
 <td>50 to 74</td>
-<td>Watch; a drop into yellow creates a task</td>
+<td>A drop from Green to Yellow creates a follow-up task for the CSM</td>
 </tr>
 <tr>
 <td>Red</td>
 <td>0 to 49</td>
-<td>A drop into red creates a task for the account team</td>
+<td>A drop to Red creates a follow-up task; a Red CSM sentiment forces the overall score to Red until sentiment returns to Yellow or Green</td>
 </tr>
 </tbody>
 </table></div>
-<p>Two details from GitLab's setup are worth copying. Most measures stay empty for a customer's first 30 days, because there isn't enough data to judge yet. And a drop from green to yellow or red automatically creates a call to action, so the score always leads to a person doing something.</p>
-<p>Don't copy the bands blindly. Set yours where your own churn rates change, which is what the back-test is for.</p>
-<h2 id="how-are-measures-set-by-people-rules-or-ai">How are measures set: by people, rules or AI?</h2>
+<p>The override is the detail worth copying. A weighted average can average away the one thing a person knows, such as a sponsor who has said the contract is under review. GitLab lets a Red human judgment overrule the math.</p>
+<p>GitLab's handbook also shows that cut points are choices. Its measure groups use Red 0 to 50, Yellow 51 to 75 and Green 76 to 100, which differ by a point from the bands for the overall score. Neither set comes with evidence that churn changes at those lines, and the handbook admits the follow-up tasks include some false positives.</p>
+<p>Staleness needs rules too. In GitLab's setup most measures are empty for the first 30 days of onboarding, with CSM sentiment the exception. Usage measures become "not applicable" after 60 days without data and support measures after 30. CSM sentiment is flagged stale after 90 days and drops out after 120. HubSpot leaves the bands to you: its page says you set the threshold, color and label for each band, and lists no defaults.</p>
+<p>Copy GitLab's structure if you like. Its thresholds belong to GitLab, and yours should sit where your own renewal rates change, which the next section shows how to find.</p>
+<h2 id="how-do-you-check-whether-the-score-predicts-churn">How do you check whether the score predicts churn?</h2>
+<p>Back-test it against renewals that have already happened. You have to do this yourself, because the research for this page found no public study with a named sample that reports how accurately health scores anticipate churn, what a "good" score is, or what typical weights are. GitLab's handbook pages report no validation of its score against renewal or churn outcomes. The usage page says only that engagement "should prove" useful for renewal risk.</p>
+<p>The method below is <strong>lowob</strong>'s. No source prescribes the 90-day mark; it's a choice that leaves time to act.</p>
+<ol>
+<li>List every account that came up for renewal in the last 12 months, with the outcome.</li>
+<li>Rebuild each account's score as it stood 90 days before its renewal date, using only data that existed then.</li>
+<li>Put each account in a band.</li>
+<li>Count renewals and churn per band, and calculate an interval around each rate.</li>
+</ol>
+<p>Here is what that produces on an illustrative dataset of 200 invented accounts. It is a demonstration of the method and must not be quoted as a benchmark.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Method</th>
-<th scope="col">How it works</th>
-<th scope="col">Example</th>
-<th scope="col">Use it for</th>
+<th scope="col">Band 90 days before renewal</th>
+<th scope="col">Accounts</th>
+<th scope="col">Renewed</th>
+<th scope="col">Churned</th>
+<th scope="col">Renewal rate</th>
+<th scope="col">95% interval (Wilson)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Manual</td>
-<td>A CSM sets the score, ideally weekly</td>
-<td>"Sponsor engaged: yes, no, at risk"</td>
-<td>Relationship and sentiment</td>
+<td>Green (75 to 100)</td>
+<td>120</td>
+<td>111</td>
+<td>9</td>
+<td>92.5%</td>
+<td>86.4% to 96.0%</td>
 </tr>
 <tr>
-<td>Rules-based</td>
-<td>Data sets the score when a condition is met</td>
-<td>Zero logins in two weeks sets Engagement to red</td>
-<td>Usage, support, billing</td>
+<td>Yellow (50 to 74)</td>
+<td>60</td>
+<td>47</td>
+<td>13</td>
+<td>78.3%</td>
+<td>66.4% to 86.9%</td>
 </tr>
 <tr>
-<td>AI-driven</td>
-<td>A model reads emails, calls and tickets</td>
-<td>Gainsight's Staircase AI scores sentiment, engagement, open items and response time</td>
-<td>Large books of accounts with lots of communication</td>
+<td>Red (0 to 49)</td>
+<td>20</td>
+<td>9</td>
+<td>11</td>
+<td>45.0%</td>
+<td>25.8% to 65.8%</td>
+</tr>
+<tr>
+<td>All</td>
+<td>200</td>
+<td>167</td>
+<td>33</td>
+<td>83.5%</td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>A balanced score mixes all three. Manual-only scores drift with each CSM's mood; data-only scores miss the champion who just resigned.</p>
-<h2 id="how-do-you-build-and-test-a-first-score">How do you build and test a first score?</h2>
-<h3 id="1-start-small">1. Start small</h3>
-<p>Pick five to seven measures in three or four groups. Include only measures that are meaningful, that someone can act on, and that you can collect for every account. Don't wait for perfect data.</p>
-<h3 id="2-use-what-you-have">2. Use what you have</h3>
-<p>You don't need product usage data to start. Gainsight describes one on-premise business with no usage data that built its score from CSM judgment, a partner score, finance metrics, support cases, product requests and the software version customers ran. Another used credit drawdown as a stand-in for usage.</p>
-<h3 id="3-back-test-before-anyone-trusts-it">3. Back-test before anyone trusts it</h3>
-<ol>
-<li>List last year's renewal outcomes: renewed, expanded, contracted, churned.</li>
-<li>Rebuild the score as it would have looked 90 days before each renewal.</li>
-<li>Compare. If churned accounts mostly show red and expanded accounts mostly show green, the score has signal.</li>
-<li>If not, change the measures or weights and test again.</li>
-<li>Set the band thresholds where churn rates actually change.</li>
-<li>Re-test every year, because products and customers change.</li>
-</ol>
-<h3 id="4-attach-an-action-to-each-color">4. Attach an action to each color</h3>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Illustrative back-test: Red caught 11 of 33 churned accounts. Two panels from 200 invented accounts: renewal rate of 92.5% Green, 78.3% Yellow and 45.0% Red with 95% intervals; churned accounts were 9 Green, 13 Yellow, 11 Red." decoding="async" height="410" loading="lazy" src="/assets/research/batch-b/what-is-customer-health-scoring-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> illustrative dataset, not a benchmark</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>The good news comes first, and like every number in this table it comes from invented data. The bands separate, at 92.5%, 78.3% and 45.0%. Red accounts churned at 55% (11 of 20), which is 3.3 times the overall churn rate of 16.5% (33 of 200). The lowest plausible Green rate, 86.4%, sits above the highest plausible Red rate, 65.8%. That gives a workable pass rule: the score has signal if the renewal rate falls band by band and the Green and Red intervals don't overlap.</p>
+<p>Now the uncomfortable part. Red caught 11 of the 33 churned accounts, which is 33%. Two thirds of the churn came from accounts that were not Red 90 days out. Red and Yellow together caught 24 of 33, or 73%. Nine churned accounts, 27% of the total, were Green.</p>
+<p>The flags are noisy in the other direction as well. Of the 80 accounts flagged Red or Yellow, 24 churned. That's 30%, so 70% of flags landed on accounts that renewed.</p>
+<p>And the sample is thin where it matters. With 20 Red accounts, the Red renewal rate could plausibly be anywhere from about 26% to 66%. A small book of accounts can't prove much in one year.</p>
+<p>A score can pass the test, then, and still miss most churn in its top-risk band. Passing makes the score useful for ranking attention. It doesn't make it a forecast, and a board slide claiming the health score predicts churn needs this table behind it.</p>
+<p>Three checks keep the back-test honest:</p>
+<ul>
+<li><strong>No hindsight.</strong> Use only information that existed at the 90-day mark.</li>
+<li><strong>Manual scores.</strong> If CSMs set sentiment by hand, confirm it wasn't updated after the outcome was known.</li>
+<li><strong>Rescues.</strong> If the team intervened on Red accounts, the Red renewal rate is the rate after rescue attempts, so it understates how risky Red was.</li>
+</ul>
+<h2 id="what-is-a-customer-health-scorecard">What is a customer health scorecard?</h2>
+<p>A scorecard is the configuration and the score is its output. In Gainsight's words, a scorecard is a collection of measures and measure groups, with each measure tracking one dimension of customer health. The scorecard also holds the grading scheme and the weights.</p>
+<p>It records how each measure gets its value. Gainsight sets scores manually or automatically through its Rules Engine, and end users can change only the measures configured as manual. So a scorecard has three kinds of input: a person's judgment, a rule on data, and in products like Staircase AI a model reading messages.</p>
+<p>One scorecard rarely fits every customer. GitLab leaves the Outcomes group out for scale and tech-touch accounts, and one of the companies in Gainsight's 2019 post ran a separate automated score for its lower-touch customers. HubSpot allows up to 50 health scores, each applied to up to five segments.</p>
+<p>If you are writing one down for the first time, start from the <a href="/research/customer-health-score-template/">customer health score template</a>.</p>
+<h2 id="spreadsheet-or-software-when-do-you-need-a-platform">Spreadsheet or software: when do you need a platform?</h2>
+<p>Prove the score in a spreadsheet, and buy software when keeping it current by hand has become the problem. The formula on this page is a SUMPRODUCT. A spreadsheet is also quicker to change, and you'll change the weights more than once while you learn. A platform is the wrong purchase for a team that hasn't yet agreed what Red means or who acts on it.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Color</th>
+<th scope="col"></th>
+<th scope="col">Spreadsheet or CRM fields</th>
+<th scope="col">Customer success platform</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fits</td>
+<td>A first score; a book one person can review</td>
+<td>Many data sources; scores that must refresh without anyone remembering</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Your time</td>
+<td>Subscription plus setup</td>
+</tr>
+<tr>
+<td>What you get</td>
+<td>Weights you can change in a minute</td>
+<td>Automatic rules, history, tasks triggered by a band change</td>
+</tr>
+<tr>
+<td>What goes wrong</td>
+<td>Manual updates slip</td>
+<td>Buying the tool before the score has passed a back-test</td>
+</tr>
+</tbody>
+</table></div>
+<p>What the platforms add is documented. Gainsight snapshots scores daily, at 11:30 PM UTC by default, which gives you the history a back-test needs (<a href="https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs">Gainsight scorecard FAQ</a>). HubSpot's health scores sit in its customer success workspace, which requires Service Hub Professional or Enterprise and a Service seat (checked December 13, 2026). Other vendors' scoring was not reviewed for this page. The tools are compared in <a href="/research/customer-success-platforms-compared/">customer success platforms compared</a>, and <a href="/research/ai-agents-in-customer-success-and-account-management/">AI agents in customer success and account management</a> is the related read on AI in the account team.</p>
+<h2 id="what-goes-wrong-with-health-scores">What goes wrong with health scores?</h2>
+<p>In <strong>lowob</strong>'s view most failures are about upkeep and ownership, and the arithmetic is rarely the problem.</p>
+<ul>
+<li><strong>Nobody acts on a color.</strong> A list of Red accounts with no owner and no deadline changes nothing. GitLab's setup creates a task for the CSM when a score drops a band.</li>
+<li><strong>Too many measures.</strong> Gainsight's FAQ says too many dilute the important ones.</li>
+<li><strong>Weights nobody tested.</strong> Weights chosen in a workshop are a guess until a back-test says otherwise.</li>
+<li><strong>Stale manual inputs.</strong> A sentiment score set in spring and never touched still counts in autumn unless you add a staleness rule like GitLab's 90 and 120 days.</li>
+<li><strong>Missing data that flatters.</strong> The example account gained 6.54 points when its support data vanished.</li>
+<li><strong>One score for every segment.</strong> A self-serve account and a large enterprise account generate different signals.</li>
+<li><strong>Pay tied to the score.</strong> If CSMs are paid on Green, expect hand-set measures to drift Green.</li>
+</ul>
+<p>Gainsight's FAQ lists the repairs for an inaccurate score: adjust measures, thresholds or weights, check automated measures for data problems, confirm manual measures are being updated, remove inaccurate measures, and tie calls to action to scores.</p>
+<p>A suggested set of plays, which is <strong>lowob</strong>'s and not any vendor's default:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Band</th>
 <th scope="col">Play</th>
 <th scope="col">Owner</th>
 <th scope="col">Deadline</th>
@@ -247,8 +546,8 @@
 <tbody>
 <tr>
 <td>Red</td>
-<td>Executive call, recovery plan, check the champion</td>
-<td>Account owner plus a manager</td>
+<td>Executive call, recovery plan, confirm who the champion is</td>
+<td>Account owner and a manager</td>
 <td>Within 5 working days</td>
 </tr>
 <tr>
@@ -259,104 +558,65 @@
 </tr>
 <tr>
 <td>Green</td>
-<td>Expansion conversation, reference or case study ask</td>
+<td>Expansion conversation, reference request</td>
 <td>CSM or account executive</td>
 <td>Next quarterly review</td>
 </tr>
 </tbody>
 </table></div>
-<p>Record each intervention and the renewal result. That's what makes next year's back-test better.</p>
-<h2 id="what-goes-wrong-with-health-scores">What goes wrong with health scores?</h2>
-<ul>
-<li><strong>Nobody acts on them.</strong> A dashboard of red accounts with no owner is worse than no score.</li>
-<li><strong>Too many measures.</strong> Twenty inputs make the score impossible to explain and easy to ignore.</li>
-<li><strong>Untested weights.</strong> Weights picked in a workshop and never checked against outcomes.</li>
-<li><strong>Stale manual scores.</strong> CSM sentiment last updated in the spring.</li>
-<li><strong>One score for all segments.</strong> A self-serve account and a six-figure enterprise account need different measures.</li>
-<li><strong>Gaming.</strong> If CSMs are paid on green scores, scores turn green.</li>
-</ul>
-<p>Gainsight's own FAQ gives the fix for an inaccurate score: adjust measures, thresholds or weights, check for data issues in automated measures, make sure manual measures are being updated, and remove measures that don't predict anything.</p>
-<h2 id="spreadsheet-or-software">Spreadsheet or software?</h2>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col"></th>
-<th scope="col">Spreadsheet or CRM</th>
-<th scope="col">Customer success platform</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Best for</td>
-<td>Up to a few hundred accounts; first score</td>
-<td>Large books; many data sources; automated plays</td>
-</tr>
-<tr>
-<td>Cost</td>
-<td>Your time</td>
-<td>Subscription plus setup</td>
-</tr>
-<tr>
-<td>Strength</td>
-<td>Fast to change while you learn</td>
-<td>Automation, alerts, playbooks, history</td>
-</tr>
-<tr>
-<td>Risk</td>
-<td>Manual updates slip</td>
-<td>Buying the tool before proving the score</td>
-</tr>
-</tbody>
-</table></div>
-<p>Prove the score in a spreadsheet first. Buy software when the score works and there are more accounts than people can review. Our <a href="/research/customer-health-score-template/">customer health score template</a> is a starting point, and our <a href="/research/customer-success-platforms-compared/">comparison of customer success platforms</a> covers the tools.</p>
+<p>Record each intervention and the renewal outcome. Next year's back-test needs both, and the <a href="/research/what-is-account-planning/">account plan</a> is a sensible place to keep them.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
-<li>List every account that churned or contracted in the last 12 months.</li>
-<li>For each, note what your current score showed 90 days before. Count how many it flagged.</li>
-<li>If it flagged fewer than half, rebuild with five to seven measures, weighting champion and usage changes highest.</li>
-<li>Write a one-line play for each color, with an owner and a deadline.</li>
-<li>Review the score against outcomes at every quarterly business review.</li>
+<li>Write the scorecard on one page: five to seven measures, three or four groups, weights, a scoring rule for each measure and a staleness rule.</li>
+<li>Score ten accounts by hand with the formula above, and show the breakdown next to the total.</li>
+<li>Run the back-test on every renewal from the last 12 months, with scores rebuilt as of 90 days before each date.</li>
+<li>Keep the score if renewal rates fall band by band and the Green and Red intervals don't overlap. If they overlap, change the measures or weights and run it again.</li>
+<li>Report two numbers with the score every quarter: the share of churned accounts each band caught, and the share of flagged accounts that renewed anyway.</li>
+<li>Add a human override for Red, and a play with an owner and a deadline for each band.</li>
 </ol>
-<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is a customer health score?</h3><p>
-A single score or color per account, built from weighted signals such as product usage, support history, relationship strength and payment status, that indicates renewal risk or growth potential.</p><h3>What metrics go into a customer health score?</h3><p>
-Common inputs are product usage or consumption, support ticket patterns, executive sponsor and champion status, survey sentiment, and commercial signals such as payment history or contraction.</p><h3>How do you calculate a customer health score?</h3><p>
-Score each measure (for example 0 to 100), multiply by its weight, and add them up. Group related measures, weight the groups, and map the total to bands such as red, yellow and green.</p><h3>What is a good customer health score?</h3><p>
-It depends on your scale and your thresholds. In GitLab's published setup, which uses Gainsight, green is 75 to 100, yellow 50 to 74 and red 0 to 49. Set your own bands where churn rates actually change.</p><h3>Can you build a health score without product usage data?</h3><p>
-Yes. Gainsight documents scores built from consumption, support cases, finance metrics and CSM judgment when usage data isn't available.</p><h3>How do you know if a health score works?</h3><p>
-Back-test it. Work out what the score would have shown for past accounts 90 days before renewal, then check whether churned accounts scored lower than renewed ones.</p><h3>How often should a health score update?</h3><p>
-As often as its inputs change and someone acts on it. Usage-driven measures can update daily or weekly; manual measures like CSM sentiment are usually set weekly.</p><h3>Do I need software like Gainsight to run a health score?</h3><p>
-No. A first score with five to seven measures runs fine in a spreadsheet or your CRM. Buy a platform once you have more accounts than people can review by hand and a score you've proven predicts churn.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>List the accounts that churned or contracted in the last 12 months and check what your score said 90 days before each one. Then read <a href="/research/renewals-and-expansion/">renewals and expansion</a> and <a href="/research/what-is-customer-churn/">what customer churn is</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://support.gainsight.com/Gainsight_NXT/05Scorecards/01About/Scorecards_Overview">Gainsight: Scorecards overview</a></li>
-<li><a href="https://support.gainsight.com/Gainsight_NXT/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards">Gainsight: Measure weights in scorecards</a></li>
-<li><a href="https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs">Gainsight: Scorecard FAQs</a></li>
-<li><a href="https://www.gainsight.com/blog/creating-a-balanced-scorecard-in-gainsight/">Gainsight: Creating a balanced scorecard</a></li>
-<li><a href="https://www.gainsight.com/blog/3-ways-to-structure-your-customer-health-score-no-usage-data-required/">Gainsight: 3 ways to structure your customer health score (no usage data required), March 2019</a></li>
-<li><a href="https://support.gainsight.com/Staircase_AI/Configurations/Staircase_AI_Health_Score">Gainsight: Staircase AI health score</a></li>
-<li><a href="https://handbook.gitlab.com/handbook/customer-success/customer-health-scoring/">GitLab Handbook: Customer health scoring</a></li>
-<li><a href="https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/">GitLab Handbook: Health scoring calculations and methodology</a></li>
-<li><a href="https://www.media.bain.com/Images/BB_Prescription_cutting_costs.pdf">Bain & Company: Prescription for cutting costs (Frederick Reichheld, 2001)</a></li>
-<li><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g">Gartner: survey shows 95% of chief sales officers expect higher growth from key accounts, October 2021</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is a customer health score?</h3><p>One number, letter or color per account, calculated from weighted measures such as product usage, support history, sponsor engagement and payment record. It tells an account team where to spend time first.</p><h3>What is the customer health score formula?</h3><p>Multiply each measure's score by its weight, add the results, and divide by the sum of the weights. Gainsight's documented example is (20 × 47 + 15 × 59 + 22 × 21) / 57 = 40.12.</p><h3>How do you calculate a customer health score, with an example?</h3><p>Score each measure 0 to 100, roll measures into groups, then weight the groups. In the illustrative account above, 61 × 0.40 + 75 × 0.25 + 40 × 0.20 + 100 × 0.15 = 66.15, which is Yellow on a 50 to 74 band.</p><h3>What weights should a customer health score use?</h3><p>No public study says. GitLab publishes its own: Product 50%, Risk 25%, Outcomes 10%, Engagement 10%, Voice of customer 5%. Treat any set of weights as a starting guess and test it against your past renewals.</p><h3>What is a good customer health score?</h3><p>It depends on your bands. In GitLab's published setup, Green is 75 to 100, Yellow 50 to 74 and Red 0 to 49. No public benchmark defines a good score across companies.</p><h3>Does a customer health score predict churn?</h3><p>No public study with a named sample shows that it does, or how accurately. In the illustrative back-test above, built on 200 invented accounts, Red accounts renewed at 45.0% (95% interval 25.8% to 65.8%) against 83.5% overall, yet the Red band caught only 11 of 33 churned accounts. Test your own score before claiming anything.</p><h3>What is a customer health scorecard?</h3><p>The configuration behind the score: the measures, their groups, the weights, the grading scheme and the rules for setting each measure. Gainsight defines a scorecard as a collection of measures and measure groups.</p><h3>Can you build a health score without product usage data?</h3><p>Yes. A 2019 Gainsight post describes an on-premise business scoring on CSM score, partner score, finance metrics, support cases, product requests, product status and software version, and a consumption business using credit drawdown as a stand-in for usage.</p><h3>How often should a health score update?</h3><p>As often as its inputs change. Gainsight snapshots scores daily by default. Hand-set measures need a staleness rule; GitLab flags CSM sentiment as stale after 90 days and drops it after 120.</p><h3>Do you need software like Gainsight to run a health score?</h3><p>No. The weighted average runs in a spreadsheet or in CRM fields. A platform adds automatic rules, daily history and tasks triggered by band changes, which matter once manual updates start slipping.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pull last year's renewals and rebuild your score as of 90 days before each one. Count how many churned accounts each band caught. If the answer is awkward, that is the most useful thing the score has told you so far.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchb-bb-r09"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchb-bb-r09">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchb-bb-r09">Book <strong>lowob</strong> READ</a> for a one-hour look at your score, your weights and your back-test, or <a href="/contact/?offer=synapse&amp;source=batchb-bb-r09">Book <strong>lowob</strong> SYNAPSE</a> to connect the tools that feed it. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchb-bb-r09">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://support.gainsight.com/Gainsight_NXT/05Scorecards/01About/Scorecards_Overview" rel="noopener noreferrer" target="_blank">Gainsight: Scorecards overview</a></li>
+<li><a href="https://support.gainsight.com/gainsight_nxt/05Scorecards/02Admin_Guides/Calculation_of_Group_Scores_and_Overall_Scores" rel="noopener noreferrer" target="_blank">Gainsight: Calculation of group scores and overall scores</a></li>
+<li><a href="https://support.gainsight.com/Gainsight_NXT/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards" rel="noopener noreferrer" target="_blank">Gainsight: Measure weights in scorecards</a></li>
+<li><a href="https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs" rel="noopener noreferrer" target="_blank">Gainsight: Scorecard FAQs</a></li>
+<li><a href="https://support.gainsight.com/Staircase_AI/Configurations/Staircase_AI_Health_Score" rel="noopener noreferrer" target="_blank">Gainsight: Staircase AI health score</a></li>
+<li><a href="https://www.gainsight.com/blog/3-ways-to-structure-your-customer-health-score-no-usage-data-required/" rel="noopener noreferrer" target="_blank">Gainsight blog: 3 ways to structure your customer health score, no usage data required (March 20, 2019)</a></li>
+<li><a href="https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace" rel="noopener noreferrer" target="_blank">HubSpot Knowledge Base: Customize a health score in the customer success workspace (updated June 15, 2026)</a></li>
+<li><a href="https://handbook.gitlab.com/handbook/customer-success/customer-health-scoring/" rel="noopener noreferrer" target="_blank">GitLab Handbook: Customer health scoring (modified September 24, 2026)</a></li>
+<li><a href="https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/" rel="noopener noreferrer" target="_blank">GitLab Handbook: Use case adoption and usage scoring (modified August 27, 2026)</a></li>
+<li><a href="https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/" rel="noopener noreferrer" target="_blank">SaaS Capital: 2025 B2B SaaS retention benchmarks (September 18, 2025)</a></li>
+<li><a href="https://www.saas-capital.com/wp-content/uploads/2025/09/RB32WS1-2025-B2B-SaaS-Retention-Benchmarks.pdf" rel="noopener noreferrer" target="_blank">SaaS Capital: 2025 B2B SaaS Retention Benchmarks, full report (PDF)</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g" rel="noopener noreferrer" target="_blank">Gartner: Survey shows 95% of chief sales officers expect higher growth from key accounts (October 26, 2021)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn</cite>. <b>lowob</b> RESEARCH. Published 18 September 2026, updated 28 November 2026. <a href="/research/what-is-customer-health-scoring/">https://lowob.com/research/what-is-customer-health-scoring/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Customer Health Score: Formula, Weights and an Example</cite>. <b>lowob</b> RESEARCH. Published 18 September 2026, updated 13 December 2026. <a href="/research/what-is-customer-health-scoring/">https://lowob.com/research/what-is-customer-health-scoring/</a></p>
 <details>
 <summary>BibTeX</summary>
-<pre><code>@online{lowob2026whatiscustomerhealthscor,
+<pre><code>@online{lowob2026whatiscustomerhealthscoring,
   author  = {Wells, Chris},
-  title   = {What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn},
-  organization = {lowob},
-  date    = {2026-09-18},
-  urldate = {2026-11-28},
+  title   = {Customer Health Score: Formula, Weights and an Example},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/what-is-customer-health-scoring/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>28 Nov 2026: Added a worked weighted-score example, scales and bands with GitLab's published thresholds, the three ways to set a measure (manual, rules, AI), a play for each color, common failure modes, a spreadsheet-versus-software comparison and four more common questions.</li>
-<li>17 Nov 2026: Updated.</li>
-<li>18 Sep 2026: Published.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-does-a-health-score-matter">Why does a health score matter?</a></li><li><a href="#what-goes-into-a-health-score">What goes into a health score?</a></li><li><a href="#how-do-you-calculate-a-customer-health-score">How do you calculate a customer health score?</a></li><li><a href="#which-scale-and-bands-should-you-use">Which scale and bands should you use?</a></li><li><a href="#how-are-measures-set-by-people-rules-or-ai">How are measures set: by people, rules or AI?</a></li><li><a href="#how-do-you-build-and-test-a-first-score">How do you build and test a first score?</a></li><li><a href="#what-goes-wrong-with-health-scores">What goes wrong with health scores?</a></li><li><a href="#spreadsheet-or-software">Spreadsheet or software?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/customer-health-score-template/" style="--next-signal:#39FF14"><div><h2>Customer Health Score Template: Weights, Thresholds and Formulas</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-customer-health-scoring">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+<li>December 13, 2026: Rebuilt around the formula and a fully scored account. Retitled from "Build a Score That Predicts Churn" because no public evidence was found that health scores predict churn. Added Gainsight's documented formula and example, HubSpot's points design, GitLab's group weights, thresholds, override and staleness rules, a missing-data example, a 12-month account, an illustrative back-test with intervals, a scorecard section and three charts. Removed the Reichheld profit figure, which its source does not support with data. Added the sample size to the Gartner survey and replaced an unsourced retention claim with SaaS Capital's 2025 medians. Corrected the weights rule (each set totals at most 100%) and the grading-scheme description, and removed a table column that attributed wording to GitLab.</li>
+<li>November 28, 2026: Added a worked weighted-score example, scales and bands with GitLab's published thresholds, the three ways to set a measure, a play for each color, common failure modes, a spreadsheet-versus-software comparison and four more common questions.</li>
+<li>November 17, 2026: Updated.</li>
+<li>September 18, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/customer-health-score-template/">Customer health score template</a></li>
+<li><a href="/research/customer-success-platforms-compared/">Customer success platforms compared</a></li>
+<li><a href="/research/what-is-a-quarterly-business-review/">What is a quarterly business review?</a></li>
+<li><a href="/research/what-is-net-revenue-retention/">What is net revenue retention?</a></li>
+<li><a href="/research/what-is-account-planning/">What is account planning?</a></li>
+<li><a href="/research/ai-agents-in-customer-success-and-account-management/">AI agents in customer success and account management</a></li>
+<li><a href="/research/what-is-customer-churn/">What is customer churn?</a></li>
+<li><a href="/research/what-is-a-marketing-funnel/">Marketing Funnel: Stages, Metrics and B2B Benchmarks</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-a-customer-health-score">What is a customer health score?</a></li><li><a href="#how-do-you-calculate-a-customer-health-score">How do you calculate a customer health score?</a></li><li><a href="#what-does-a-scored-account-look-like">What does a scored account look like?</a></li><li><a href="#which-signals-belong-in-the-score-and-with-what-weights">Which signals belong in the score, and with what weights?</a></li><li><a href="#what-does-a-health-score-look-like-over-a-year">What does a health score look like over a year?</a></li><li><a href="#which-scale-and-bands-should-you-use">Which scale and bands should you use?</a></li><li><a href="#how-do-you-check-whether-the-score-predicts-churn">How do you check whether the score predicts churn?</a></li><li><a href="#what-is-a-customer-health-scorecard">What is a customer health scorecard?</a></li><li><a href="#spreadsheet-or-software-when-do-you-need-a-platform">Spreadsheet or software: when do you need a platform?</a></li><li><a href="#what-goes-wrong-with-health-scores">What goes wrong with health scores?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/customer-health-score-template/" style="--next-signal:#39FF14"><div><h2>Customer Health Score Template: Weights, Thresholds and Formulas</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-customer-health-scoring">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
 </body></html>

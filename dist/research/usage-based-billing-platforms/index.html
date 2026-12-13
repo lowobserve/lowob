@@ -1,282 +1,463 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Usage-Based Billing Platforms: Metronome, Orb, Stripe</title><link href="https://lowob.com/research/usage-based-billing-platforms/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/usage-based-billing-platforms/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Metronome, Orb, Stripe Billing, Lago and Chargebee compared on credits, commits, real-time metering, revenue recognition and price. November 2026."/><meta content="Chris Wells" name="author"/><meta content="Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More" name="twitter:title"/><meta content="Metronome, Orb, Stripe Billing, Lago and Chargebee compared on credits, commits, real-time metering, revenue recognition and price. November 2026." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--usage-based-billing-platforms.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Usage-Based Billing Platforms: Metronome, Orb, Stripe" property="og:title"/><meta content="Metronome, Orb, Stripe Billing, Lago and Chargebee compared on credits, commits, real-time metering, revenue recognition and price. November 2026." property="og:description"/><meta content="https://lowob.com/research/usage-based-billing-platforms/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--usage-based-billing-platforms.jpg" property="og:image"/><meta content="Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More", "description": "Metronome, Orb, Stripe Billing, Lago and Chargebee compared on credits, commits, real-time metering, revenue recognition and price, from vendor docs, November 2026.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/usage-based-billing-platforms/", "url": "https://lowob.com/research/usage-based-billing-platforms/", "citation": ["https://stripe.com/billing/pricing", "https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome", "https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits", "https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api", "https://stripe.com/revenue-recognition/pricing", "https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition", "https://docs.stripe.com/payments/checkout/metronome-credit-purchases", "https://docs.stripe.com/billing/subscriptions/usage-based/migrate-to-metronome", "https://metronome.com/pricing", "https://docs.metronome.com/pricing-packaging/apply-credits-commits/", "https://www.withorb.com/pricing", "https://www.withorb.com/case-studies/vercel", "https://www.businesswire.com/news/home/20260105778835/en/Orb-Unveils-New-Brand-Reflecting-the-Rise-of-Revenue-Design-in-the-AI-Economy", "https://www.getlago.com/pricing", "https://getlago.com/blog/billing-system-migration", "https://www.chargebee.com/pricing/", "https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026"], "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--usage-based-billing-platforms.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "datePublished": "2026-11-29", "dateModified": "2026-12-08", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More", "item": "https://lowob.com/research/usage-based-billing-platforms/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is usage-based billing software?", "acceptedAnswer": {"@type": "Answer", "text": "Software that takes raw usage events, such as API calls or tokens, totals them, prices them and turns them into invoices. The better platforms also track prepaid credit balances in real time and handle enterprise contracts with commitments."}}, {"@type": "Question", "name": "Metronome vs Orb: what's the difference?", "acceptedAnswer": {"@type": "Answer", "text": "Both meter usage in real time and handle credits and commits. Metronome is now owned by Stripe and is Stripe's recommended route for usage billing; Orb is independent and publishes a self-serve Business tier, but keeps commitments and revenue reports for Enterprise."}}, {"@type": "Question", "name": "Can Stripe Billing handle prepaid AI credits?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Stripe's basic usage billing supports credit grants, but its own docs say credits are only reconciled at invoice time, so customers can overspend during the cycle. For real-time drawdown Stripe points you to Metronome."}}, {"@type": "Question", "name": "How much does usage-based billing software cost?", "acceptedAnswer": {"@type": "Answer", "text": "Most charge a percentage of billed volume. List prices in November 2026: Stripe Billing 0.7%, Metronome Starter 0.8% plus $0.04 per 1,000 events, Lago Launch 0.7% after a one-time free allowance, and Chargebee from 0.65% plus $99 a month."}}, {"@type": "Question", "name": "How long does it take to implement a billing platform?", "acceptedAnswer": {"@type": "Answer", "text": "Vendor figures range from about three weeks (Orb's Vercel case study) to 8 to 12 weeks for a company with under 500 customers and 6 to 12 months for a complex enterprise (Lago's migration guide). Budget for a parallel run."}}, {"@type": "Question", "name": "Do I need revenue recognition in my billing tool?", "acceptedAnswer": {"@type": "Answer", "text": "You need it somewhere once usage and prepaid credits make up real revenue, because prepaid credits are a liability until they're used. It can live in the billing tool, an add-on like Stripe Revenue Recognition, or your ERP."}}, {"@type": "Question", "name": "Is there an open-source usage-based billing platform?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lago publishes an AGPLv3 open-source edition you can self-host for free, alongside paid cloud plans."}}, {"@type": "Question", "name": "When should I switch from Stripe Billing to a dedicated platform?", "acceptedAnswer": {"@type": "Answer", "text": "When you sell prepaid credits that must stop or alert at zero, sign enterprise deals with commitments or ramps, or price on several dimensions such as model and region. Stripe's own docs list those as the reasons to move to Metronome."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More", "numberOfItems": 5, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "Stripe Billing", "url": "https://stripe.com/billing/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 2.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "Metronome", "url": "https://metronome.com/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "Orb", "url": "https://www.withorb.com/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 3.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "Lago", "url": "https://www.getlago.com/pricing", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 4.0, "bestRating": 5, "worstRating": 1}}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "Chargebee Billing", "url": "https://www.chargebee.com/pricing/", "review": {"@type": "Review", "author": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "reviewRating": {"@type": "Rating", "ratingValue": 2.0, "bestRating": 5, "worstRating": 1}}}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/29"/><meta name="citation_online_date" content="2026/11/29"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/usage-based-billing-platforms/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/29"/><meta name="citation_online_date" content="2026/11/29"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/usage-based-billing-platforms/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-usage-based-billing-platforms" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-usage-based-billing-platforms" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--usage-based-billing-platforms.svg" alt="" width="420" height="201" decoding="async"/><h1>Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More</h1><div class="research-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-29">29 Nov 2026</time> · 11-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>Usage-based billing software turns usage events, like tokens or API calls, into priced invoices, and the good ones keep a live balance of prepaid credits and enterprise commitments.</strong> If you sell AI on credits, pick on one question first: does the balance drop in real time, or only when the invoice closes? Metronome, Orb and Lago do real time; basic Stripe Billing does not.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Usage-Based Billing Platforms Compared for AI (2027) | lowob</title><link href="https://lowob.com/research/usage-based-billing-platforms/" rel="canonical"/><link href="/research/usage-based-billing-platforms/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Stripe Billing, Metronome, Orb, m3ter, Lago and Chargebee compared on prepaid credits, real-time metering, price changes, list cost and who owns each one now."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Usage-Based Billing Platforms Compared for AI (2027)" property="og:title"/><meta content="Metronome, Orb and m3ter were all bought in 2026. Here is who owns each usage-based billing platform, what their documentation says about credits and metering, and what one workload costs at list price." property="og:description"/><meta content="https://lowob.com/research/usage-based-billing-platforms/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--usage-based-billing-platforms.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Usage-Based Billing Platforms Compared for AI Products" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-29" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Usage-Based Billing Platforms Compared for AI (2027)" name="twitter:title"/><meta content="Metronome, Orb and m3ter were all bought in 2026. Here is who owns each usage-based billing platform, what their documentation says about credits and metering, and what one workload costs at list price." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--usage-based-billing-platforms.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Usage-Based Billing Platforms Compared for AI Products", "description": "Stripe Billing, Metronome, Orb, m3ter, Lago and Chargebee compared on prepaid credits, real-time metering, price changes, list cost and who owns each one now.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/usage-based-billing-platforms/", "url": "https://lowob.com/research/usage-based-billing-platforms/", "citation": ["https://stripe.com/billing/pricing", "https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome", "https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits", "https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api", "https://stripe.com/revenue-recognition/pricing", "https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition", "https://metronome.com/pricing", "https://docs.metronome.com/", "https://metronome.com/customer-stories/salad", "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates", "https://www.adyen.com/knowledge-hub/why-adyen-acquired-orb", "https://www.withorb.com/pricing", "https://www.withorb.com/blog/usage-billing-software-adyen-users", "https://docs.withorb.com/product-catalog/prepurchase", "https://docs.withorb.com/product-catalog/subscription-plan-change", "https://www.withorb.com/case-studies/vercel", "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/", "https://www.m3ter.com/pricing", "https://docs.m3ter.com/", "https://www.m3ter.com/blog/from-product-to-cash-in-just-six-weeks", "https://www.getlago.com/pricing", "https://getlago.com/docs/guide/wallet-and-prepaid-credits/overview", "https://getlago.com/docs/guide/plans/overview", "https://getlago.com/blog/billing-system-migration", "https://www.chargebee.com/pricing/", "https://www.maxio.com/pricing", "https://www.zuora.com/pricing/", "https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026"], "datePublished": "2026-11-29", "dateModified": "2026-12-13", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--usage-based-billing-platforms.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Usage-Based Billing Platforms Compared for AI Products", "item": "https://lowob.com/research/usage-based-billing-platforms/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a usage-based billing platform?", "acceptedAnswer": {"@type": "Answer", "text": "Software that takes raw usage events, such as API calls or tokens, totals them per customer, prices them and produces invoices. Platforms built for AI products also track prepaid credit balances and enterprise commitments."}}, {"@type": "Question", "name": "Who owns Metronome, Orb and m3ter?", "acceptedAnswer": {"@type": "Answer", "text": "Stripe owns Metronome (completed January 14, 2026). Adyen owns Orb (closed July 1, 2026). Salesforce owns m3ter (completed July 1, 2026). All three are still sold under their own names as of December 13, 2026."}}, {"@type": "Question", "name": "Is Orb still independent?", "acceptedAnswer": {"@type": "Answer", "text": "No. Adyen closed its acquisition on July 1, 2026. Orb says it continues as a stand-alone product and supports other payment processors, and its pricing page lists both Adyen and Stripe integrations. Adyen says it will integrate Orb's billing into its own offering."}}, {"@type": "Question", "name": "Metronome vs Orb vs m3ter: what's the difference?", "acceptedAnswer": {"@type": "Answer", "text": "Metronome and Orb both document real-time credit burn-down and publish a self-serve price. Orb keeps commitments and revenue reports on Enterprise. m3ter publishes no prices and says its pricing is designed for mid-size and large B2B SaaS. Too little m3ter documentation was read to compare its credit features."}}, {"@type": "Question", "name": "Stripe Billing with Metronome vs m3ter vs Orb: which fits a growing AI company?", "acceptedAnswer": {"@type": "Answer", "text": "If payments already run on Stripe and you need prepaid credits, Metronome is Stripe's recommended starting point for new integrations. Orb fits a self-serve start at $6.00 per credit once you know its event rate. m3ter is quote-only. All prices here are US list prices in USD; local tax and currency terms were not checked."}}, {"@type": "Question", "name": "Can Stripe Billing handle prepaid AI credits?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Basic usage-based billing supports credit grants, but Stripe's documentation says credits are reconciled only at invoice time, so a customer can exceed the balance during the cycle. Stripe points to Metronome for real-time burndown."}}, {"@type": "Question", "name": "How much does a usage-based billing platform cost?", "acceptedAnswer": {"@type": "Answer", "text": "Most charge a percentage of billed volume, and some add a fee per event. List prices on December 13, 2026: Stripe Billing 0.7%, Metronome Starter 0.8% plus $0.04 per 1,000 events, Lago Launch 0.7% plus $20 per million events after one-time free allowances, and Chargebee 0.80% or $99 plus 0.65%."}}, {"@type": "Question", "name": "Does m3ter publish its pricing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Its pricing page names a monthly core platform fee, add-ons, a support package and implementation services, with no amounts, and asks you to talk to sales."}}, {"@type": "Question", "name": "Is there an open-source usage-based billing tool?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lago publishes a self-hosted edition under the AGPLv3 license with no license fee, alongside paid cloud plans."}}, {"@type": "Question", "name": "How long does it take to implement a billing platform?", "acceptedAnswer": {"@type": "Answer", "text": "Vendor-reported figures run from two weeks (a Metronome customer story) and three weeks (Orb's Vercel case study) for new builds to 8 to 12 weeks, or as long as 6 to 12 months, for migrations in Lago's guide. None is independently measured."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-usage-based-billing-platforms" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-usage-based-billing-platforms" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--usage-based-billing-platforms.svg" alt="" width="420" height="201" decoding="async"/><h1>Usage-Based Billing Platforms Compared for AI Products</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Tool review / comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-29">29 Nov 2026</time> · <a href="#changelog">What changed</a> · 14-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="usage-based-billing-platforms" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A usage-based billing platform turns usage events, such as tokens or API calls, into priced invoices. The ones built for AI also keep a running balance of prepaid credits. All three specialist platforms changed hands in 2026 and are still sold under their own names: Stripe bought Metronome, Adyen bought Orb and Salesforce bought m3ter. On one worked scenario, list prices run from $16,788 to $43,200 a year for the plans that publish every rate. Orb doesn't publish its event charge and m3ter publishes no prices at all.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> If you sell AI on credits or usage, billing is part of the product, because the balance a customer sees is the thing they're buying. Stripe Billing is fine for simple postpaid usage, Metronome (now Stripe's own) and Orb are built for credits and enterprise commits, Lago is the open-source route, and Chargebee suits subscription-first companies adding usage. This comparison is based on vendor documentation and public pricing as of November 2026. We didn't test the tools hands-on.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Shortlist on three questions before price. Does the credit balance drop as usage arrives, or only when the invoice closes? Can you see usage in real time? Can you change a price mid-cycle without a rebuild? Documentation read on December 13, 2026 answers those for Stripe Billing, Metronome, Orb and Lago. Too little of m3ter's and Chargebee's documentation was read to answer for them, so this page marks them "not checked" and gives no platform a score. Nothing here was tested hands-on.</p>
 <p class="research-data-link">For list prices across 26 AI products, see the <a href="/research/ai-pricing-index/">AI Pricing Index</a>, updated quarterly with a free CSV.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col"></th>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
 </tr>
 </thead>
 <tbody>
 <tr id="fact-1">
-<td>Stripe Billing list price</td>
-<td>0.7% of Billing volume, pay as you go (Nov 2026)</td>
+<td>Metronome ownership</td>
+<td>Stripe completed the acquisition on January 14, 2026; still sold as Metronome (<a href="https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition">Stripe newsroom</a>)</td>
 </tr>
 <tr id="fact-2">
-<td>Stripe Meters allowance</td>
-<td>Up to 100M events a month included in Billing pricing</td>
+<td>Orb ownership</td>
+<td>Adyen closed the acquisition on July 1, 2026; Orb keeps its own site and pricing page (<a href="https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates">Adyen</a>)</td>
 </tr>
 <tr id="fact-3">
-<td>Metronome ownership</td>
-<td>Acquired by Stripe, completed January 14, 2026</td>
+<td>m3ter ownership</td>
+<td>Salesforce announced the deal on June 8, 2026; an editor's note on the release says it completed on July 1, 2026 (<a href="https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/">Salesforce</a>)</td>
 </tr>
 <tr id="fact-4">
-<td>Metronome Starter</td>
-<td>0.8% of billing volume plus $0.04 per 1,000 events</td>
+<td>Stripe Billing list price</td>
+<td>0.7% of Billing volume, pay as you go (<a href="https://stripe.com/billing/pricing">Stripe</a>)</td>
 </tr>
 <tr id="fact-5">
-<td>Orb Business</td>
-<td>$6 per credit; commits and revenue reports on Enterprise only</td>
+<td>Metronome Starter</td>
+<td>0.8% of billing volume plus $0.04 per 1,000 ingest events (<a href="https://metronome.com/pricing">Metronome</a>)</td>
 </tr>
 <tr id="fact-6">
-<td>Lago</td>
-<td>Free AGPLv3 self-hosted; cloud Launch at 0.7% after $100,000 free once</td>
+<td>Orb Business</td>
+<td>$6.00 per credit, about 0.60% of billing volume per Orb's FAQ, plus event ingestion at a rate the page doesn't print (<a href="https://www.withorb.com/pricing">Orb</a>)</td>
 </tr>
 <tr id="fact-7">
-<td>Chargebee Billing</td>
-<td>$0 + 0.80% or $99 + 0.65% of monthly invoicing volume</td>
+<td>m3ter</td>
+<td>No prices published; four fee components named without amounts (<a href="https://www.m3ter.com/pricing">m3ter</a>)</td>
 </tr>
 <tr id="fact-8">
-<td>AI credits adoption</td>
-<td>29% of 230+ B2B and AI companies use AI credits; 33% more plan to (survey, Apr to May 2026)</td>
+<td>Lago</td>
+<td>Free self-hosted under AGPLv3; cloud Launch plan 0.7% of billings plus $20 per million events after one-time free allowances (<a href="https://www.getlago.com/pricing">Lago</a>)</td>
+</tr>
+<tr id="fact-9">
+<td>Chargebee Billing</td>
+<td>Two formulas on a slider, "$0 + 0.80%" and "$99 + 0.65%" of monthly invoicing volume (<a href="https://www.chargebee.com/pricing/">Chargebee</a>)</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="why-does-billing-matter-more-when-you-sell-ai">Why does billing matter more when you sell AI?</h2>
-<p>Because with AI, the price changes with every request, and the customer is watching the meter. A seat price is set once a year; a credit balance moves every time an agent runs. If the balance is wrong or late, customers stop trusting the product and finance can't close the month.</p>
-<p>The shift is real. In a 2026 survey of more than 230 B2B software and AI companies run by the newsletter Growth Unhinged (which Metronome sponsors), hybrid pricing was the most common model at 37%, up from 25% a year earlier. 29% already use AI credits and another 33% plan to introduce them within 6 to 12 months. Three in four changed pricing in the past year, so your billing system has to absorb price changes without an engineering sprint.</p>
-<p>Still deciding the model? Start with <a href="/research/what-is-usage-based-pricing-for-ai/">what usage-based pricing for AI is</a> and <a href="/research/how-to-price-an-ai-product/">how to price an AI product</a>. This page is about the system that bills it.</p>
-<h2 id="how-does-usage-based-billing-actually-work">How does usage-based billing actually work?</h2>
-<figure class="bo-figure handoff-figure"><img alt="Six steps of usage-based billing, from usage event to meter, rate, credit balance, invoice and revenue recognition, contrasting invoice-time credits with real-time drawdown." decoding="async" height="540" loading="lazy" src="/research/usage-based-billing-platforms/lowob-billing-pipeline.svg" width="960"/></figure>
-<p>Every platform does the same six jobs:</p>
+<p>All prices are US list prices in USD before tax, checked December 13, 2026.</p>
+<h2 id="what-changed-since-november-29">What changed since November 29</h2>
+<ul>
+<li><strong>Orb's ownership was wrong on this page.</strong> The first version called Orb independent. Adyen closed its acquisition of Orb on July 1, 2026. The correction runs through every section below.</li>
+<li><strong>m3ter is now in the comparison.</strong> The first version left it out. Salesforce owns it, and its pricing is by quote.</li>
+<li><strong>The old five-point score is gone.</strong> Part of it rewarded an "exit path" and treated Orb as independent, and m3ter was never scored. The page now reports what each vendor's documentation says and stops there.</li>
+<li><strong>Stripe's "100 million events included" line is removed.</strong> Stripe's Billing pricing page, as read on December 13, mentions no meter event allowance.</li>
+<li><strong>Costs are now annual</strong>, and Orb's figure is shown as partial because its event charge is unpublished.</li>
+<li><strong>A sentence on how prepaid credits are treated in the accounts is removed.</strong> No accounting source was read for it.</li>
+</ul>
+<h2 id="what-does-a-usage-based-billing-platform-do">What does a usage-based billing platform do?</h2>
+<p>It does six jobs between your product and your bank account. Every platform on this page covers the first three. They differ on the fourth.</p>
 <ol>
-<li><strong>Usage event.</strong> Your app records each billable action: 1,200 tokens, one agent run.</li>
-<li><strong>Meter.</strong> The platform totals events per customer: sum, count or maximum.</li>
-<li><strong>Rate.</strong> It applies a price, which may vary by dimension (model, region, tier).</li>
-<li><strong>Balance.</strong> It draws down prepaid credits or commitments and tracks overage.</li>
+<li><strong>Usage event.</strong> Your application records each billable action, such as 1,200 tokens or one agent run.</li>
+<li><strong>Meter.</strong> The platform totals events per customer.</li>
+<li><strong>Rate.</strong> It applies a price to the total. This step is called rating.</li>
+<li><strong>Balance.</strong> It draws down any prepaid credits or commitment and tracks what's left. A falling balance is a burn-down. Usage past the balance is overage.</li>
 <li><strong>Invoice and payment.</strong> It bills the remainder and collects.</li>
-<li><strong>Revenue recognition.</strong> It tells accounting what's earned. Prepaid credits are a liability until used.</li>
+<li><strong>Revenue reporting.</strong> It hands finance the data to book what was earned.</li>
 </ol>
-<p>Step 4 is where platforms split. Stripe's own comparison page says that in its basic usage billing, credits are only reconciled at invoice time and customers can exceed their balance during the cycle. Metronome's docs say balances update in real time as customers use the product. If you promise "buy 10,000 credits and we'll stop at zero," you need the second kind.</p>
-<p>If you already know this: the fine print on credits is in the priority rules. Metronome burns prepaid commits and credits before postpaid commits, and lower priority numbers first. Stripe applies grants by priority, then earliest expiry, then promotional before paid. Decide your own rules before you configure either.</p>
-<h2 id="how-do-the-platforms-compare">How do the platforms compare?</h2>
-<div id="compare">
-<div aria-label="Scrollable table" class="article-table-scroll handoff-compare" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col"></th>
-<th scope="col">Stripe Billing (basic usage)</th>
-<th scope="col">Metronome</th>
-<th scope="col">Orb</th>
-<th scope="col">Lago</th>
-<th scope="col">Chargebee Billing</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Credits and prepaid</strong></td>
-<td>Credit grants; reconciled at invoice time</td>
-<td>Credits (free grants) and prepaid commits; real-time drawdown</td>
-<td>Credits and allocations on Business</td>
-<td>Prepaid wallets; balance typically updates within a second</td>
-<td>Credits and prepaid listed; behavior not detailed publicly</td>
-</tr>
-<tr>
-<td><strong>Commits and contracts</strong></td>
-<td>Not supported</td>
-<td>Prepaid and postpaid commits, true-ups, ramps, rollover</td>
-<td>Commitments on Enterprise only</td>
-<td>Custom minimum commitments on Enterprise</td>
-<td>Contract terms on Enterprise</td>
-</tr>
-<tr>
-<td><strong>Real-time metering</strong></td>
-<td>Asynchronous; usage may lag on upcoming invoices</td>
-<td>Yes, with low-latency alerts</td>
-<td>Yes, real-time ingestion and alerting</td>
-<td>Yes, metered on arrival</td>
-<td>Near real-time aggregation</td>
-</tr>
-<tr>
-<td><strong>Event limits</strong></td>
-<td>1,000 calls/sec; 10,000 events/sec via streams; 100M events/month included</td>
-<td>Priced per event: $0.04 per 1,000</td>
-<td>Not published</td>
-<td>5M events free once, then $20 per million (Launch)</td>
-<td>100M events/month on Flow</td>
-</tr>
-<tr>
-<td><strong>Revenue recognition</strong></td>
-<td>Stripe Revenue Recognition, from $25/month + 0.25%</td>
-<td>Through Stripe; NetSuite and Salesforce on Custom</td>
-<td>Revenue reports on Enterprise</td>
-<td>Accrual-basis revenue from billing data</td>
-<td>RevRec add-on; usage and contract recognition on Enterprise</td>
-</tr>
-<tr>
-<td><strong>List price</strong></td>
-<td>0.7% of volume, or monthly plans from $620</td>
-<td>Starter 0.8% + events; Custom by quote</td>
-<td>$6 per credit; Enterprise custom</td>
-<td>Free self-hosted; Launch 0.7%; Scale from $12,000/yr</td>
-<td>$0 + 0.80% or $99 + 0.65%; Enterprise custom</td>
-</tr>
-<tr>
-<td><strong>Self-host</strong></td>
-<td>No</td>
-<td>No</td>
-<td>No</td>
-<td>Yes (AGPLv3)</td>
-<td>No</td>
-</tr>
-<tr class="handoff-highlight-row">
-<td><strong>lowob score</strong></td>
-<td>2/5</td>
-<td>4/5</td>
-<td>3/5</td>
-<td>4/5</td>
-<td>2/5</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-<p><strong>How we score (5 points):</strong> one point each for (1) real-time prepaid credit drawdown, (2) enterprise commitments with true-ups, (3) revenue recognition and ERP sync available, (4) a published price you can model before a sales call, and (5) an exit path, meaning self-hosting or open source. Stripe Billing gets price and revenue recognition only. Metronome misses the exit point. Orb misses price (event ingestion isn't priced publicly) and exit. Lago misses revenue recognition because we couldn't confirm ASC 606 schedules or general-ledger posting from its pages. Chargebee gets price and revenue recognition; we couldn't confirm real-time credit drawdown or commits from its public pages. The score is about fit for selling AI on credits. Overall product quality is a separate question.</p>
-<h2 id="what-does-each-platform-do-best">What does each platform do best?</h2>
-<p><strong>Stripe Billing</strong> is the default if you already take payments on Stripe and bill postpaid usage. Meters are included up to 100M events a month. The limits are the ones Stripe itself lists: no real-time credit burndown, no commits or ramps, no dimensional pricing. Stripe now calls Metronome its primary usage billing platform and the recommended starting point for new integrations, though existing basic integrations stay fully supported.</p>
-<p><strong>Metronome</strong> is the enterprise contract engine. Commits can be prepaid or postpaid, with a true-up invoice if spend falls short, and recurring grants can expire or roll over for a set number of periods. Stripe completed the acquisition on January 14, 2026, and Patrick Collison said its metering already powers OpenAI, Anthropic and NVIDIA. The catch: Stripe's compatibility table lists gaps with Metronome, including no Connect, Adaptive Pricing or Workflows support, and Checkout only through custom work. A Checkout flow for buying Metronome credits exists but is in private preview.</p>
-<p><strong>Orb</strong> is the strongest independent option for product-led AI companies. Its January 2026 release names Replit, Glean, Vercel and Supabase as customers. The Business tier is self-serve and includes credits, simulations and threshold billing, but commitments, NetSuite and Salesforce sync, and revenue reports are Enterprise only. If you sign enterprise deals, price Enterprise from day one.</p>
-<p><strong>Lago</strong> suits teams that want to own the billing code or keep data in their own environment. The self-hosted edition is free under AGPLv3; cloud runs in the US or EU. Wallets support balance alerts and automatic top-ups.</p>
-<p><strong>Chargebee</strong> fits companies whose revenue is mostly subscriptions, adding usage or AI on top. Flow includes 100M usage events a month, and the page lists token, credit and agent-based pricing. Its pricing slider puts the breakeven between the two rates at about $66,000 a month.</p>
-<h2 id="what-will-it-cost-a-worked-example-illustrative">What will it cost? A worked example (illustrative)</h2>
-<p>Take an AI company billing $200,000 a month across 50 million usage events. These are list prices from public pages in November 2026, before payment processing, tax and negotiation. Illustrative only.</p>
+<p>The vendors describe themselves the same way. Stripe says Metronome handles metering, rating and billing while Stripe handles payment collection, tax calculation and revenue recognition (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome">Stripe Docs</a>). Salesforce describes m3ter's capabilities as high-volume mediation, metering and rating (<a href="https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/">Salesforce</a>).</p>
+<p>Step 4 is where an AI product gets into trouble. Stripe's documentation says that in its basic usage-based billing, credits are reconciled only at invoice time, and it puts the consequence in eight words: "Customers can exceed their balance during the cycle." If you sell a wallet of 10,000 credits and promise it stops at zero, a platform that settles the balance once a month can't keep that promise for you.</p>
+<p>More sellers are heading into that problem. In a poll of 230 B2B software and AI companies fielded in April and May 2026, Kyle Poyar's <a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Growth Unhinged</a> found 29% use AI credits and 33% more plan to within 6 to 12 months. Hybrid pricing reached 37%, up from 25% twelve months earlier, and three in four software companies changed either pricing or packaging in the last year (the year to May 2026). One disclosure belongs next to those numbers: the newsletter is sponsored by Metronome, a vendor on this page, now owned by Stripe.</p>
+<p>This page covers the system that sends the bill. Choosing the pricing model comes first, and that work is in <a href="/research/how-to-price-an-ai-product/">AI Pricing: How AI Products Are Priced and How to Price One</a>, <a href="/research/what-is-usage-based-pricing-for-ai/">usage-based pricing for AI</a>, <a href="/research/what-is-hybrid-pricing-for-ai/">hybrid pricing</a> and <a href="/research/what-is-seat-based-pricing-for-ai/">Seat-Based Pricing: How It Works and Where AI Breaks It</a>.</p>
+<h2 id="which-platforms-are-worth-shortlisting-in-2027">Which platforms are worth shortlisting in 2027?</h2>
+<p>Six, for different reasons: Stripe Billing, Metronome, Orb, m3ter, Lago and Chargebee. Before features, read the owner column. The three specialists that buyers name together were all bought within six months of each other, two by payment processors and one by a CRM vendor.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Platform</th>
-<th scope="col">Volume fee</th>
-<th scope="col">Event fee</th>
-<th scope="col">Monthly total (list)</th>
+<th scope="col">Owner, as read December 13, 2026</th>
+<th scope="col">Still sold under its own name?</th>
+<th scope="col">Published pricing basis</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Stripe Billing, pay as you go</td>
-<td>0.7% = $1,400</td>
-<td>Included (under 100M)</td>
-<td>$1,400</td>
+<td>Stripe Billing</td>
+<td>Stripe</td>
+<td>Yes</td>
+<td>0.7% of Billing volume pay as you go; contract plans through sales</td>
 </tr>
 <tr>
-<td>Metronome Starter</td>
-<td>0.8% = $1,600</td>
-<td>50M × $0.04/1k = $2,000</td>
-<td>$3,600</td>
+<td>Metronome</td>
+<td>Stripe, since January 14, 2026</td>
+<td>Yes. Its pricing page says "Metronome is now part of Stripe"</td>
+<td>Starter 0.8% plus $0.04 per 1,000 ingest events; Custom by quote</td>
 </tr>
 <tr>
-<td>Orb Business</td>
-<td>about 0.60% = $1,200</td>
-<td>Not published</td>
-<td>$1,200 + events</td>
+<td>Orb</td>
+<td>Adyen, since July 1, 2026</td>
+<td>Yes, with its own site and pricing page</td>
+<td>Business $6.00 per credit plus unpriced event ingestion; Enterprise by quote</td>
 </tr>
 <tr>
-<td>Lago Launch (after free allowances)</td>
-<td>0.7% = $1,400</td>
-<td>50 × $20 = $1,000</td>
-<td>$2,400</td>
+<td>m3ter</td>
+<td>Salesforce, completed July 1, 2026</td>
+<td>Yes. Its site says "m3ter is now part of Salesforce"</td>
+<td>By quote only</td>
 </tr>
 <tr>
-<td>Chargebee Flow, $99 rate</td>
-<td>0.65% = $1,300 + $99</td>
-<td>Included (under 100M)</td>
-<td>$1,399</td>
+<td>Lago</td>
+<td>No ownership statement on its pricing page; no acquisition found</td>
+<td>Yes</td>
+<td>Free self-hosted; Launch 0.7% plus events; Scale from $12,000 a year; Enterprise by quote</td>
+</tr>
+<tr>
+<td>Chargebee</td>
+<td>Not checked</td>
+<td>Yes</td>
+<td>"$0 + 0.80%" or "$99 + 0.65%" of monthly invoicing volume; Enterprise by quote</td>
 </tr>
 </tbody>
 </table></div>
-<p>Two lessons. Event pricing moves the total more than the headline percentage, so pre-aggregate (one event per request, not per token) before you compare. And the cheapest line isn't the cheapest system if it can't stop a customer at zero credits.</p>
+<p><strong>Metronome</strong> sits inside Stripe. Stripe now calls it its primary usage-based billing platform and the recommended starting point for all new integrations, and says existing basic integrations stay fully supported and need not migrate (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome">Stripe Docs</a>). Stripe stated no purchase price.</p>
+<p><strong>Orb</strong> has two statements on record, and both can be true. Adyen's release gives the July 1 closing date, no price, and nothing on whether Orb stays a separate product. <a href="https://www.withorb.com/blog/usage-billing-software-adyen-users">Orb's own blog</a> puts the price at $335 million and says Orb continues as a stand-alone product that supports customers' preferred payment processors. Orb's pricing page lists both Adyen and Stripe payment integrations on both plans. Adyen, in a <a href="https://www.adyen.com/knowledge-hub/why-adyen-acquired-orb">September 29, 2026 article</a>, says it will integrate Orb's billing into its own offering and that a unified Adyen and Orb experience is coming, with no further roadmap detail.</p>
+<p><strong>m3ter</strong> is headed into a larger product. Salesforce says m3ter's capabilities come to Agentforce Revenue Management. Neither Salesforce's release nor m3ter's site says whether the m3ter brand will be kept, and Salesforce disclosed no price.</p>
+<p><strong>Lago</strong> is the open-source option. No acquirer turned up in this research, and its pricing page carries only Lago's own name. Read that as "nothing found" and ask the vendor if ownership matters to you.</p>
+<p>Two more names come up in searches. Maxio lists Grow at $599 a month for up to $100,000 in monthly billings, with larger volumes on a quoted Scale plan (<a href="https://www.maxio.com/pricing">Maxio</a>). Zuora's <a href="https://www.zuora.com/pricing/">pricing page</a> carries no list prices; Orb's blog reports that Silver Lake and GIC took Zuora private in February 2025, a claim not confirmed here against Zuora's own releases.</p>
+<p>Who this shortlist is not for: a company with one flat subscription and no meter. You don't need any of these yet.</p>
+<h2 id="how-do-they-compare-on-credits-commits-and-metering">How do they compare on credits, commits and metering?</h2>
+<p>On the three things AI pricing needs most, the documentation read gives answers for four platforms and too little for two. Orb documents all three as supported. Metronome and Lago each document two and part of the third. Stripe's own comparison table marks real-time credit burn-down and real-time usage visibility as not supported in basic Stripe Billing. m3ter and Chargebee are not checked.</p>
+<p>"Not checked" is a statement about this research. For m3ter only two documentation pages were read, and for Chargebee only the pricing page. Neither label says a feature is missing.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Platform</th>
+<th scope="col">Prepaid credits with real-time burn-down</th>
+<th scope="col">Real-time metering</th>
+<th scope="col">Mid-cycle price changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stripe Billing (basic usage-based billing)</td>
+<td>Partial. Credit grants exist, but they apply to invoices only at finalization. Stripe's table marks real-time credit burndown as not supported</td>
+<td>Stripe says no. Meter events are processed asynchronously, so recent events may not show at once</td>
+<td>Not checked</td>
+</tr>
+<tr>
+<td>Metronome</td>
+<td>Supported, in real time, per Stripe's comparison table</td>
+<td>Supported</td>
+<td>Partial. Rate changes can be scheduled for all customers from a start time on the rate card, and per-customer overrides exist. The page read doesn't cover mid-period or retroactive changes</td>
+</tr>
+<tr>
+<td>Orb</td>
+<td>Supported. Credits are deducted as usage is ingested and recorded in an append-only ledger (<a href="https://docs.withorb.com/product-catalog/prepurchase">Orb Docs</a>)</td>
+<td>Supported, with real-time usage and spend alerts</td>
+<td>Supported. A plan change can take effect immediately, on a future date or at end of term. Orb invoices usage accrued on the old plan and prorates unused in-advance fees by day (<a href="https://docs.withorb.com/product-catalog/subscription-plan-change">Orb Docs</a>)</td>
+</tr>
+<tr>
+<td>m3ter</td>
+<td>Not checked. The pages read describe balances drawn down against bills, with optional rollover or a grace period, and don't say when the drawdown happens</td>
+<td>Not checked</td>
+<td>Not checked</td>
+</tr>
+<tr>
+<td>Lago</td>
+<td>Supported, with a condition. The balance that counts current usage typically refreshes in under a second, and Lago marks it a premium feature (<a href="https://getlago.com/docs/guide/wallet-and-prepaid-credits/overview">Lago Docs</a>)</td>
+<td>Supported, per the pricing FAQ</td>
+<td>Partial. Prices on a plan with active subscriptions can be edited, and some edits may trigger invoices for every subscription on the plan. The page doesn't say whether an edit reprices usage already recorded (<a href="https://getlago.com/docs/guide/plans/overview">Lago Docs</a>)</td>
+</tr>
+<tr>
+<td>Chargebee</td>
+<td>Not checked. The pricing page mentions credits and prepaid models without detail</td>
+<td>Not checked. The pricing page lists "near real-time aggregation"</td>
+<td>Not checked</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two details in that table change designs. On Orb, hitting zero doesn't stop usage by default: excess usage is charged as overage on the end-of-month invoice unless your own application blocks it when Orb's depletion webhook fires. On Lago, the real-time balance needs a premium license, and which plan includes it was not confirmed.</p>
+<p>Commits matter once you sign enterprise deals. A commit is an amount the customer agrees to spend over a term, and a ramp is a commit that steps up over time.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Platform</th>
+<th scope="col">Commits, minimums and ramps</th>
+<th scope="col">Balance alerts and automatic top-ups</th>
+<th scope="col">Revenue recognition data and tax</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stripe Billing (basic)</td>
+<td>Stripe's table says no to all three</td>
+<td>Usage alerts and thresholds supported. Top-ups not checked</td>
+<td>Stripe Revenue Recognition, a separately priced product; Stripe Automatic Tax</td>
+</tr>
+<tr>
+<td>Metronome</td>
+<td>Prepaid and post-paid commits, minimums and ramp schedules, per Stripe's table. Whether Starter includes commits was not confirmed</td>
+<td>Real-time alerting on the pricing page. Auto-recharge appears only in a customer story</td>
+<td>Stores deferred, accrued and recognized revenue data daily but creates no journal entries. Tax through Stripe Automatic Tax, per Stripe's table</td>
+</tr>
+<tr>
+<td>Orb</td>
+<td>Enterprise plan only</td>
+<td>Webhooks at zero or below a custom threshold. Top-ups add a fixed amount below a threshold and have no maximum</td>
+<td>Recognized and deferred revenue reports and period locks on Enterprise. "Tax integrations" on both plans</td>
+</tr>
+<tr>
+<td>m3ter</td>
+<td>Documented: commitments paid in advance and payable regardless of usage, with definable overage rates</td>
+<td>Not checked</td>
+<td>Not checked</td>
+</tr>
+<tr>
+<td>Lago</td>
+<td>Partial. Minimum commitments can be set per customer subscription. Ramps not seen</td>
+<td>Low-balance alerts. Recurring top-up rules per wallet with minimum and maximum limits</td>
+<td>Not confirmed from the pages read</td>
+</tr>
+<tr>
+<td>Chargebee</td>
+<td>"Contract terms" listed on Enterprise</td>
+<td>Usage limits and alerts listed on the pricing page. Top-ups not checked</td>
+<td>RevRec is a separate product priced by demo or quote</td>
+</tr>
+</tbody>
+</table></div>
+<p>One more thing to read before you configure anything is burn order, meaning which credit gets spent first when a customer holds several. Every platform has a default. Stripe applies grants by priority, then earlier expiry, then promotional before paid (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe Docs</a>). Metronome burns rollover commits first, then prepaid commits and credits, then post-paid commits, and the commit type outranks the priority field. Orb starts with license allocations, then blocks scoped to specific items, then the blocks soonest to expire. m3ter draws down the balance with the earlier end date first, and its documentation says balances with identical end dates draw down in an unpredictable order. Lago runs wallet priority from 1 to 50. For how buyers experience these rules, see <a href="/research/ai-credits-explained/">AI credits explained</a>.</p>
+<h2 id="what-does-each-platform-cost-at-the-same-volume">What does each platform cost at the same volume?</h2>
+<p>At list price, between $16,788 and $43,200 a year for the plans that publish every rate, on the workload below. Per-event fees drive most of the gap.</p>
+<p>The scenario is illustrative: an AI company billing $200,000 a month ($2.4 million a year) across 50 million usage events a month. Annual cost is the monthly figure times 12, before payment processing, tax, add-ons, implementation and any negotiated discount.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Where every rate is published, annual list cost runs from $16,788 (Chargebee) to $43,200 (Metronome Starter); Stripe Billing's $16,800 assumes no event fee because its page states none. Orb and Lago Scale are partial bars and are left unranked." decoding="async" height="554" loading="lazy" src="/assets/research/batch-b/usage-based-billing-platforms-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: vendor pricing pages read Dec 13, 2026; </em><em>lowob</em><em> worked example</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Monthly arithmetic</th>
+<th scope="col">Annual list cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chargebee, "$99 + 0.65%" formula</td>
+<td>$99 + 0.65% × $200,000 = $1,399. Chargebee includes 100 million usage events a month on Flow, above this workload's 50 million; the page doesn't say which formula is Flow</td>
+<td>$16,788</td>
+</tr>
+<tr>
+<td>Stripe Billing, pay as you go</td>
+<td>0.7% × $200,000 = $1,400. The pricing page states no event fee or allowance</td>
+<td>$16,800, billing fee only; assumes no event fee because the pricing page states none</td>
+</tr>
+<tr>
+<td>Chargebee, "$0 + 0.80%" formula</td>
+<td>0.80% × $200,000 = $1,600</td>
+<td>$19,200</td>
+</tr>
+<tr>
+<td>Lago Launch (cloud)</td>
+<td>0.7% × $200,000 = $1,400, plus 50 × $20 = $1,000 for events. Total $2,400</td>
+<td>$28,800 ($28,000 in year one after the one-time free allowances)</td>
+</tr>
+<tr>
+<td>Metronome Starter</td>
+<td>0.8% × $200,000 = $1,600, plus 50,000,000 ÷ 1,000 × $0.04 = $2,000 for events. Total $3,600</td>
+<td>$43,200</td>
+</tr>
+<tr>
+<td>Orb Business</td>
+<td>About 0.60% × $200,000 = $1,200, plus event ingestion at a rate Orb doesn't publish</td>
+<td>$14,400 plus unpublished event charges</td>
+</tr>
+<tr>
+<td>Lago Scale</td>
+<td>From 0.6% × $200,000 = $1,200, above the $12,000 annual minimum. Event rates are set in the agreement</td>
+<td>$14,400 plus events by agreement</td>
+</tr>
+<tr>
+<td>Lago self-hosted</td>
+<td>No license fee under AGPLv3. You pay for your own infrastructure and staff time</td>
+<td>$0 license</td>
+</tr>
+<tr>
+<td>m3ter</td>
+<td>Not published</td>
+<td>By quote</td>
+</tr>
+<tr>
+<td>Metronome Custom, Orb Enterprise, Chargebee Enterprise, Lago Enterprise, Zuora</td>
+<td>Not published</td>
+<td>By quote</td>
+</tr>
+</tbody>
+</table></div>
+<p>Orb's $14,400 is the lowest number in the table, and it would be wrong to call Orb the cheapest. Orb's FAQ says a credit is about 0.60% of billing volume, with event ingestion and other metered dimensions charged on top, and prints no rate for them. The Orb and Lago Scale rows are a known base with an unknown added. Chargebee's page doesn't label which formula belongs to which plan, so both are shown. Maxio isn't in the table because its $599 Grow plan stops at $100,000 in monthly billings and this workload lands on its quoted Scale plan.</p>
+<p>Events move the total more than the percentage does. Of Metronome Starter's $3,600 a month, $2,000 is event fees, which is $24,000 of the $43,200 a year. Of Lago Launch's $2,400 a month, $1,000 is event fees, which is $12,000 of the $28,800 a year. On Metronome the event fee equals the volume fee at 40 million events a month for this billing level (40,000,000 ÷ 1,000 × $0.04 = $1,600), and above that the events cost more than the percentage.</p>
+<p>That makes pre-aggregation the largest cost lever in the published prices. Send one event per request instead of one per token and the count drops. If this workload were aggregated to 5 million events a month, Metronome Starter would cost $1,600 + $200 = $1,800 a month, or $21,600 a year. The design choices behind that are in <a href="/research/usage-based-billing-meter-design/">usage-based billing meter design</a>.</p>
+<p>Enterprise needs change the picture again. On Orb, commitments, NetSuite and Salesforce sync and revenue reports are Enterprise only. On Metronome, NetSuite, Salesforce and cloud marketplace integrations sit on Custom. Both are by quote, so the public plan prices above describe a self-serve company. Chargebee's two formulas cross at $66,000 of monthly invoicing (99 ÷ 0.0015), which matches the breakeven its page states.</p>
+<h2 id="which-platform-fits-which-stage-of-company">Which platform fits which stage of company?</h2>
+<p>Match the platform to the deals you'll sign in the next 12 months, then to the stack you already run. These are <strong>lowob</strong>'s views, and each one names the published feature it rests on.</p>
+<p><strong>Postpaid usage, already on Stripe.</strong> Basic Stripe Billing at 0.7% is enough if customers pay in arrears and nobody holds a prepaid wallet. Stripe says these integrations stay supported. It's the wrong choice the day you sell credits that must stop at zero.</p>
+<p><strong>Self-serve product with prepaid credits.</strong> Metronome Starter, Orb Business and Lago Launch all publish a price with no stated minimum and document real-time credit burn-down. Orb gives 100 free credits at signup and has no free plan. Lago Launch access is "by request", with self-signup marked "coming soon". Check Orb's event rate and Lago's premium balance feature before you compare totals.</p>
+<p><strong>Enterprise contracts with commits and ramps.</strong> Metronome documents prepaid and post-paid commits, minimums and ramps. Orb keeps commitments on its Enterprise plan. m3ter documents commitments with definable overage rates and states that its pricing is designed for mid-size and large B2B SaaS companies. All three end in a sales conversation, so budget for a quote.</p>
+<p><strong>A need to run billing in your own environment.</strong> Lago is the only one of the six with a self-hosted edition, free under AGPLv3, and its Enterprise plan can run in a VPC or on premises.</p>
+<p><strong>Subscription-first company adding usage.</strong> Chargebee Flow includes 100 million usage events a month. That allowance is the reason to look, and the usage and credit features need checking in its documentation, which this research didn't read.</p>
+<p>Ownership is now part of fit. If you collect payments on Stripe, Metronome is where Stripe is pointing new work, though Stripe lists gaps: Metronome doesn't support Connect, Adaptive Pricing, Workflows or the Stripe Dashboard, and Checkout needs custom API calls and webhooks. If Salesforce runs your quoting and revenue operations, m3ter is being built into that stack. If Adyen processes your payments, Orb is the one Adyen plans to integrate. A company on none of the three should ask each vendor, in writing, which outside processors and CRMs stay supported.</p>
 <h2 id="how-long-does-implementation-take">How long does implementation take?</h2>
-<p>Expect weeks for a clean start and months for a migration. Orb's case study says Vercel was running in about three weeks. Lago's migration guide gives 8 to 12 weeks for companies under 500 customers, 3 to 6 months for mid-market and 6 to 12 months for complex enterprises, and its six-step plan includes a 4 to 8 week parallel run. Both are vendor numbers, so treat them as best cases.</p>
-<p>Most of the work is defining a billable event, mapping every live contract, and reconciling old and new invoices line by line; Lago names proration, tax timing, time zones and rounding as the usual mismatches.</p>
-<h2 id="what-goes-wrong-pitfalls-to-check">What goes wrong? Pitfalls to check</h2>
+<p>Vendors report two to three weeks for a new build at a single customer and 8 weeks to 12 months for a migration. Every figure below is vendor-reported, and the rows measure different things, so they can't be ranked against each other.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Reported time</th>
+<th scope="col">What it measures</th>
+<th scope="col">Source and type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metronome</td>
+<td>2 weeks</td>
+<td>One customer, Salad, replacing spreadsheet invoicing with automated usage tracking, invoicing and trial credits</td>
+<td><a href="https://metronome.com/customer-stories/salad">Metronome customer story</a>, vendor's narration</td>
+</tr>
+<tr>
+<td>Orb</td>
+<td>3 weeks</td>
+<td>Vercel "up and running" after a load test. Invoicing and revenue recognition were listed as future plans</td>
+<td><a href="https://www.withorb.com/case-studies/vercel">Orb case study</a>, vendor's narration</td>
+</tr>
+<tr>
+<td>m3ter</td>
+<td>6 weeks</td>
+<td>A proposed plan for pay-as-you-go billing with m3ter, Salesforce CPQ and Stripe, with committed-spend deals at about 10 weeks. Dated May 2, 2023, before the Salesforce acquisition</td>
+<td><a href="https://www.m3ter.com/blog/from-product-to-cash-in-just-six-weeks">m3ter blog</a>, a plan with no customer result attached</td>
+</tr>
+<tr>
+<td>Lago</td>
+<td>8 to 12 weeks</td>
+<td>Migration from another billing system, under 500 customers</td>
+<td><a href="https://getlago.com/blog/billing-system-migration">Lago migration guide</a>, vendor guidance with no method or sample</td>
+</tr>
+<tr>
+<td>Lago</td>
+<td>3 to 6 months</td>
+<td>Mid-market migration</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Lago</td>
+<td>6 to 12 months</td>
+<td>Complex enterprise migration</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Stripe Billing, Chargebee, Zuora, Maxio</td>
+<td>No figure found</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The two shortest rows are best cases chosen by the vendor. Lago's guide is the most useful for planning because it describes the slow part: a parallel run of 4 to 8 weeks with both systems billing side by side. It names proration, tax timing, time zones and rounding as the usual causes of mismatched invoices.</p>
+<h2 id="what-goes-wrong-in-a-usage-billing-rollout">What goes wrong in a usage-billing rollout?</h2>
+<p>Most failures trace to a default nobody chose. Each item below is a documented platform behavior, read on December 13, 2026. None is an incident report.</p>
 <ul>
-<li><strong>Credits that only settle at invoice time.</strong> Customers overspend, then dispute the bill. Confirm real-time drawdown if you sell prepaid credits.</li>
-<li><strong>Event volume pricing.</strong> Metering every token multiplies event fees. Aggregate per request or per minute.</li>
-<li><strong>Rate limits.</strong> Stripe's standard meter endpoint takes 1,000 calls a second per account, and one concurrent call per customer per meter; high volume needs meter event streams.</li>
-<li><strong>Late events.</strong> Stripe accepts events up to 35 days old, but usage arriving after an invoice finalizes may not be billed. Set a grace period.</li>
-<li><strong>Dimension limits.</strong> Stripe caps unique dimension combinations at 10,000 per meter per hour and 100 per customer. Price by model and region and you can hit this.</li>
-<li><strong>Credit rules you didn't choose.</strong> Default burn order may spend paid credits before promotional ones. Set priority explicitly.</li>
-<li><strong>Stored value.</strong> Stripe prohibits using billing credits as gift cards, stored value or for third-party purchases. Check this before you design a credits wallet.</li>
+<li><strong>Credits that settle at invoice time.</strong> Basic Stripe Billing applies credit grants at finalization, so a customer can pass zero mid-cycle.</li>
+<li><strong>Zero that doesn't stop usage.</strong> Orb bills overage at month end unless your application enforces a block, and Orb notes its automatic top-ups have no maximum. A spend cap is your code's job. The buyer's side of this is in <a href="/research/what-are-ai-credit-overages/">AI credit overages explained</a>.</li>
+<li><strong>A real-time balance behind a paywall.</strong> Lago marks its ongoing balance as a premium feature.</li>
+<li><strong>Per-event pricing.</strong> At $0.04 per 1,000 events on Metronome Starter and $20 per million on Lago Launch, metering every token multiplies the bill.</li>
+<li><strong>Rate and cardinality limits.</strong> Stripe's meter events API takes 1,000 calls a second per account and one concurrent call per customer per meter. Its API v2 streams take up to 10,000 requests a second with up to 100 events each. Dimension limits are 10,000 unique combinations per meter per hour and 100 per customer (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api">Stripe Docs</a>).</li>
+<li><strong>Late events.</strong> Stripe accepts events up to 35 calendar days old. An event that arrives after an invoice finalizes may appear in meter summaries without updating that invoice or the next one.</li>
+<li><strong>Credit notes that don't restore credits.</strong> On Stripe, voiding an invoice reinstates applied credits and a credit note does not.</li>
+<li><strong>Stored-value rules.</strong> Stripe prohibits using billing credits as gift cards, stored value, payments to third parties or wallet balances.</li>
+<li><strong>Burn order you inherited.</strong> See the defaults above, including m3ter's note that recalculating bills can change the drawdown order.</li>
 </ul>
-<h2 id="how-wed-test-it">How we'd test it</h2>
-<p>We haven't run these platforms ourselves for this review. Here's the test we'd run before signing:</p>
-<ol>
-<li>Send a week of real production events (anonymized) into each sandbox.</li>
-<li>Configure your actual price book, including one enterprise contract with a commit and a ramp.</li>
-<li>Grant 1,000 prepaid credits and burn them past zero. Time how fast the balance and alert update.</li>
-<li>Change a price mid-cycle and check the invoice.</li>
-<li>Void an invoice and issue a credit note; check what happens to credits.</li>
-<li>Export the month to your accounting system and reconcile.</li>
-</ol>
+<h2 id="should-you-build-it-on-your-existing-billing-system">Should you build it on your existing billing system?</h2>
+<p>Yes, if you bill usage in arrears and don't sell prepaid credits or signed commitments. Move when one of five things shows up.</p>
+<p>Stripe publishes the list. It says basic usage-based integrations stay fully supported, and it names the reasons to move to Metronome: prepaid credits or burndown, enterprise contracts with commits or ramps, dimensional or composite pricing, real-time usage visibility, and high-volume ingestion. That list works as a test for any existing system, whoever sells it.</p>
+<p>Subscription platforms have moved toward usage too. Chargebee Flow includes 100 million usage events a month. Maxio lists usage-based billing under "all plans include" and event-based billing as an optional module. No independent data on build-versus-buy cost was found for this page, so it offers no number.</p>
+<p>Revenue recognition deserves its own line in the decision because it's often a separate purchase. Stripe Revenue Recognition is priced apart from Billing, starting at $25 a month for up to $10,000 of monthly volume and then 0.25% (<a href="https://stripe.com/revenue-recognition/pricing">Stripe</a>). Metronome holds the revenue data and leaves journal entries to your ERP. Orb puts revenue reports on Enterprise. Chargebee sells RevRec by quote. Those are product features. No source read for this page covers how prepaid credits and commitments should be treated in your accounts, so this page says nothing on it; ask your accountant.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
-<li>Write down your billable event in one sentence, and the three dimensions you price on. This week.</li>
-<li>Decide whether credits are prepaid (balance must stop at zero) or postpaid (reconcile at month end). That single answer narrows the list.</li>
-<li>List your next 12 months of deal types: self-serve, enterprise commit, marketplace. Check which tier of each vendor covers all three.</li>
-<li>Run the worked example above with your real volume and event count.</li>
-<li>Ask each vendor for a sandbox and run steps 3 to 5 from "How we'd test it."</li>
+<li>Write the billable event in one sentence, and count how many events a month it produces at one per request.</li>
+<li>Decide whether a customer's balance must stop at zero. If yes, cross off any platform that settles credits at invoice time.</li>
+<li>List the deal types for the next 12 months: self-serve, enterprise commit, marketplace. Check which plan of each vendor covers all of them, and get the quoted plans priced now.</li>
+<li>Rerun the cost table with your own billings and event count, and ask Orb and m3ter for the missing rates in writing.</li>
+<li>In each sandbox, grant 1,000 credits and burn past zero, change a price mid-cycle, then void an invoice and issue a credit note. Record what the balance does each time.</li>
+<li>Ask each vendor what its new owner has committed to on outside payment processors, and for how long.</li>
 <li>Plan a parallel run of at least one full billing cycle before cutover.</li>
 </ol>
-<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is usage-based billing software?</h3><p>
-Software that takes raw usage events, such as API calls or tokens, totals them, prices them and turns them into invoices. The better platforms also track prepaid credit balances in real time and handle enterprise contracts with commitments.</p><h3>Metronome vs Orb: what's the difference?</h3><p>
-Both meter usage in real time and handle credits and commits. Metronome is now owned by Stripe and is Stripe's recommended route for usage billing; Orb is independent and publishes a self-serve Business tier, but keeps commitments and revenue reports for Enterprise.</p><h3>Can Stripe Billing handle prepaid AI credits?</h3><p>
-Partly. Stripe's basic usage billing supports credit grants, but its own docs say credits are only reconciled at invoice time, so customers can overspend during the cycle. For real-time drawdown Stripe points you to Metronome.</p><h3>How much does usage-based billing software cost?</h3><p>
-Most charge a percentage of billed volume. List prices in November 2026: Stripe Billing 0.7%, Metronome Starter 0.8% plus $0.04 per 1,000 events, Lago Launch 0.7% after a one-time free allowance, and Chargebee from 0.65% plus $99 a month.</p><h3>How long does it take to implement a billing platform?</h3><p>
-Vendor figures range from about three weeks (Orb's Vercel case study) to 8 to 12 weeks for a company with under 500 customers and 6 to 12 months for a complex enterprise (Lago's migration guide). Budget for a parallel run.</p><h3>Do I need revenue recognition in my billing tool?</h3><p>
-You need it somewhere once usage and prepaid credits make up real revenue, because prepaid credits are a liability until they're used. It can live in the billing tool, an add-on like Stripe Revenue Recognition, or your ERP.</p><h3>Is there an open-source usage-based billing platform?</h3><p>
-Yes. Lago publishes an AGPLv3 open-source edition you can self-host for free, alongside paid cloud plans.</p><h3>When should I switch from Stripe Billing to a dedicated platform?</h3><p>
-When you sell prepaid credits that must stop or alert at zero, sign enterprise deals with commitments or ramps, or price on several dimensions such as model and region. Stripe's own docs list those as the reasons to move to Metronome.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Before you book a single demo, write the credit rules your customer will see: what a credit buys, when it expires, and what happens at zero. Our guide to <a href="/research/ai-credits-explained/">AI credits explained</a> shows how the big vendors set those rules, and <a href="/research/what-are-ai-credit-overages/">what AI credit overages are</a> covers the part customers argue about.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://stripe.com/billing/pricing">Stripe: Billing pricing</a></li>
-<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome">Stripe Docs: Compare basic usage-based billing and Metronome</a></li>
-<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe Docs: Billing credits</a></li>
-<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api">Stripe Docs: Record usage for billing with the API</a></li>
-<li><a href="https://stripe.com/revenue-recognition/pricing">Stripe: Revenue Recognition pricing</a></li>
-<li><a href="https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition">Stripe newsroom: Stripe completes Metronome acquisition (Jan 14, 2026)</a></li>
-<li><a href="https://docs.stripe.com/payments/checkout/metronome-credit-purchases">Stripe Docs: Sell prepaid usage credits with Checkout (private preview)</a></li>
-<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/migrate-to-metronome">Stripe Docs: Migrate to Metronome</a></li>
-<li><a href="https://metronome.com/pricing">Metronome: Pricing</a></li>
-<li><a href="https://docs.metronome.com/pricing-packaging/apply-credits-commits/">Metronome Docs: Apply credits and commits</a></li>
-<li><a href="https://www.withorb.com/pricing">Orb: Pricing</a></li>
-<li><a href="https://www.withorb.com/case-studies/vercel">Orb: Vercel case study</a></li>
-<li><a href="https://www.businesswire.com/news/home/20260105778835/en/Orb-Unveils-New-Brand-Reflecting-the-Rise-of-Revenue-Design-in-the-AI-Economy">Orb press release: new brand (Business Wire, Jan 2026)</a></li>
-<li><a href="https://www.getlago.com/pricing">Lago: Pricing</a></li>
-<li><a href="https://getlago.com/blog/billing-system-migration">Lago: Billing system migration guide</a></li>
-<li><a href="https://www.chargebee.com/pricing/">Chargebee: Pricing</a></li>
-<li><a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Growth Unhinged: The state of B2B monetization in 2026</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is a usage-based billing platform?</h3><p>Software that takes raw usage events, such as API calls or tokens, totals them per customer, prices them and produces invoices. Platforms built for AI products also track prepaid credit balances and enterprise commitments.</p><h3>Who owns Metronome, Orb and m3ter?</h3><p>Stripe owns Metronome (completed January 14, 2026). Adyen owns Orb (closed July 1, 2026). Salesforce owns m3ter (completed July 1, 2026). All three are still sold under their own names as of December 13, 2026.</p><h3>Is Orb still independent?</h3><p>No. Adyen closed its acquisition on July 1, 2026. Orb says it continues as a stand-alone product and supports other payment processors, and its pricing page lists both Adyen and Stripe integrations. Adyen says it will integrate Orb's billing into its own offering.</p><h3>Metronome vs Orb vs m3ter: what's the difference?</h3><p>Metronome and Orb both document real-time credit burn-down and publish a self-serve price. Orb keeps commitments and revenue reports on Enterprise. m3ter publishes no prices and says its pricing is designed for mid-size and large B2B SaaS. Too little m3ter documentation was read to compare its credit features.</p><h3>Stripe Billing with Metronome vs m3ter vs Orb: which fits a growing AI company?</h3><p>If payments already run on Stripe and you need prepaid credits, Metronome is Stripe's recommended starting point for new integrations. Orb fits a self-serve start at $6.00 per credit once you know its event rate. m3ter is quote-only. All prices here are US list prices in USD; local tax and currency terms were not checked.</p><h3>Can Stripe Billing handle prepaid AI credits?</h3><p>Partly. Basic usage-based billing supports credit grants, but Stripe's documentation says credits are reconciled only at invoice time, so a customer can exceed the balance during the cycle. Stripe points to Metronome for real-time burndown.</p><h3>How much does a usage-based billing platform cost?</h3><p>Most charge a percentage of billed volume, and some add a fee per event. List prices on December 13, 2026: Stripe Billing 0.7%, Metronome Starter 0.8% plus $0.04 per 1,000 events, Lago Launch 0.7% plus $20 per million events after one-time free allowances, and Chargebee 0.80% or $99 plus 0.65%.</p><h3>Does m3ter publish its pricing?</h3><p>No. Its pricing page names a monthly core platform fee, add-ons, a support package and implementation services, with no amounts, and asks you to talk to sales.</p><h3>Is there an open-source usage-based billing tool?</h3><p>Yes. Lago publishes a self-hosted edition under the AGPLv3 license with no license fee, alongside paid cloud plans.</p><h3>How long does it take to implement a billing platform?</h3><p>Vendor-reported figures run from two weeks (a Metronome customer story) and three weeks (Orb's Vercel case study) for new builds to 8 to 12 weeks, or as long as 6 to 12 months, for migrations in Lago's guide. None is independently measured.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Before you book a demo, write the credit rules your customer will see: what a credit buys, when it expires and what happens at zero. Then run step 5 above in two vendors' sandboxes.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchb-bb-r06"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchb-bb-r06">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchb-bb-r06">Book <strong>lowob</strong> READ</a> for a one-hour look at your pricing model and billing setup, or <a href="/contact/?offer=synapse&amp;source=batchb-bb-r06">Book <strong>lowob</strong> SYNAPSE</a> to connect your tools. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchb-bb-r06">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://stripe.com/billing/pricing" rel="noopener noreferrer" target="_blank">Stripe: Billing pricing</a></li>
+<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome" rel="noopener noreferrer" target="_blank">Stripe Docs: Compare basic usage-based billing and Metronome</a></li>
+<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits" rel="noopener noreferrer" target="_blank">Stripe Docs: Billing credits</a></li>
+<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api" rel="noopener noreferrer" target="_blank">Stripe Docs: Record usage for billing with the API</a></li>
+<li><a href="https://stripe.com/revenue-recognition/pricing" rel="noopener noreferrer" target="_blank">Stripe: Revenue Recognition pricing</a></li>
+<li><a href="https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition" rel="noopener noreferrer" target="_blank">Stripe newsroom: Stripe completes Metronome acquisition (January 14, 2026)</a></li>
+<li><a href="https://metronome.com/pricing" rel="noopener noreferrer" target="_blank">Metronome: Pricing</a></li>
+<li><a href="https://docs.metronome.com/" rel="noopener noreferrer" target="_blank">Metronome Docs: prioritization rules, pricing changes and revenue recognition pages</a></li>
+<li><a href="https://metronome.com/customer-stories/salad" rel="noopener noreferrer" target="_blank">Metronome: Salad customer story</a></li>
+<li><a href="https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates" rel="noopener noreferrer" target="_blank">Adyen: Adyen closes Talon.One and Orb acquisitions (July 1, 2026)</a></li>
+<li><a href="https://www.adyen.com/knowledge-hub/why-adyen-acquired-orb" rel="noopener noreferrer" target="_blank">Adyen: Why Adyen acquired Orb (September 29, 2026)</a></li>
+<li><a href="https://www.withorb.com/pricing" rel="noopener noreferrer" target="_blank">Orb: Pricing</a></li>
+<li><a href="https://www.withorb.com/blog/usage-billing-software-adyen-users" rel="noopener noreferrer" target="_blank">Orb blog: Usage billing software for Adyen users (vendor's own statement on price and stand-alone status)</a></li>
+<li><a href="https://docs.withorb.com/product-catalog/prepurchase" rel="noopener noreferrer" target="_blank">Orb Docs: Prepurchase</a></li>
+<li><a href="https://docs.withorb.com/product-catalog/subscription-plan-change" rel="noopener noreferrer" target="_blank">Orb Docs: Subscription plan change</a></li>
+<li><a href="https://www.withorb.com/case-studies/vercel" rel="noopener noreferrer" target="_blank">Orb: Vercel case study</a></li>
+<li><a href="https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/" rel="noopener noreferrer" target="_blank">Salesforce: Salesforce signs definitive agreement to acquire m3ter (June 8, 2026; editor's note on completion July 1, 2026)</a></li>
+<li><a href="https://www.m3ter.com/pricing" rel="noopener noreferrer" target="_blank">m3ter: Pricing</a></li>
+<li><a href="https://docs.m3ter.com/" rel="noopener noreferrer" target="_blank">m3ter Docs: billing for balances; configuration, rating and billing FAQs</a></li>
+<li><a href="https://www.m3ter.com/blog/from-product-to-cash-in-just-six-weeks" rel="noopener noreferrer" target="_blank">m3ter blog: From product to cash in just six weeks (May 2, 2023)</a></li>
+<li><a href="https://www.getlago.com/pricing" rel="noopener noreferrer" target="_blank">Lago: Pricing</a></li>
+<li><a href="https://getlago.com/docs/guide/wallet-and-prepaid-credits/overview" rel="noopener noreferrer" target="_blank">Lago Docs: Wallet and prepaid credits</a></li>
+<li><a href="https://getlago.com/docs/guide/plans/overview" rel="noopener noreferrer" target="_blank">Lago Docs: Plans</a></li>
+<li><a href="https://getlago.com/blog/billing-system-migration" rel="noopener noreferrer" target="_blank">Lago: Billing system migration guide</a></li>
+<li><a href="https://www.chargebee.com/pricing/" rel="noopener noreferrer" target="_blank">Chargebee: Pricing</a></li>
+<li><a href="https://www.maxio.com/pricing" rel="noopener noreferrer" target="_blank">Maxio: Pricing</a></li>
+<li><a href="https://www.zuora.com/pricing/" rel="noopener noreferrer" target="_blank">Zuora: Pricing</a></li>
+<li><a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026" rel="noopener noreferrer" target="_blank">Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026; sponsored by Metronome)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More</cite>. <b>lowob</b> RESEARCH. Published 29 November 2026, updated 29 November 2026. <a href="/research/usage-based-billing-platforms/">https://lowob.com/research/usage-based-billing-platforms/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Usage-Based Billing Platforms Compared for AI Products</cite>. <b>lowob</b> RESEARCH. Published 29 November 2026, updated 13 December 2026. <a href="/research/usage-based-billing-platforms/">https://lowob.com/research/usage-based-billing-platforms/</a></p>
 <details>
 <summary>BibTeX</summary>
-<pre><code>@online{lowob2026usagebasedbillingplatfor,
+<pre><code>@online{lowob2026usagebasedbillingplatforms,
   author  = {Wells, Chris},
-  title   = {Usage-Based Billing Platforms Compared: Metronome, Orb, Stripe Billing and More},
-  organization = {lowob},
-  date    = {2026-11-29},
-  urldate = {2026-11-29},
+  title   = {Usage-Based Billing Platforms Compared for AI Products},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/usage-based-billing-platforms/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
-</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><p>29 Nov 2026: First published.</p></details></section></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-does-billing-matter-more-when-you-sell-ai">Why does billing matter more when you sell AI?</a></li><li><a href="#how-does-usage-based-billing-actually-work">How does usage-based billing actually work?</a></li><li><a href="#how-do-the-platforms-compare">How do the platforms compare?</a></li><li><a href="#what-does-each-platform-do-best">What does each platform do best?</a></li><li><a href="#what-will-it-cost-a-worked-example-illustrative">What will it cost? A worked example (illustrative)</a></li><li><a href="#how-long-does-implementation-take">How long does implementation take?</a></li><li><a href="#what-goes-wrong-pitfalls-to-check">What goes wrong? Pitfalls to check</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-usage-based-pricing-for-ai/" style="--next-signal:#39FF14"><div><h2>Usage-Based Pricing for AI: How It Works, Real Examples and Overage Rules (2027 Guide)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-usage-based-billing-platforms">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: Rebuilt. Corrected Orb's ownership (Adyen, since July 1, 2026) and removed every "independent" label. Added m3ter (Salesforce). Removed the five-point score, the Stripe "100 million events included" line, the "from $620" Stripe plan price and an unsourced accounting sentence. Costs restated as annual, with Orb shown as partial. Implementation times moved to a table labeled vendor-reported. Folded in the ownership notes from the AI pricing and billing tools page. The cost chart is retitled to the spread of fully published list costs, with no vendor highlighted; the capability grid is now a table instead of a picture.</li>
+<li>November 29, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/how-to-price-an-ai-product/">AI Pricing: How AI Products Are Priced and How to Price One</a></li>
+<li><a href="/research/what-is-seat-based-pricing-for-ai/">Seat-based pricing: how it works and where AI breaks it</a></li>
+<li><a href="/research/what-is-usage-based-pricing-for-ai/">Usage-based pricing for AI</a></li>
+<li><a href="/research/usage-based-billing-meter-design/">Usage-based billing meter design</a></li>
+<li><a href="/research/what-is-hybrid-pricing-for-ai/">Hybrid pricing for AI</a></li>
+<li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a></li>
+<li><a href="/research/what-are-ai-credit-overages/">AI Credit Overages Explained: What Happens When You Run Out</a></li>
+<li><a href="/research/ai-credit-cost-benchmarks-2027/">How much does an AI credit cost? 2027 benchmarks</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-changed-since-november-29">What changed since November 29</a></li><li><a href="#what-does-a-usage-based-billing-platform-do">What does a usage-based billing platform do?</a></li><li><a href="#which-platforms-are-worth-shortlisting-in-2027">Which platforms are worth shortlisting in 2027?</a></li><li><a href="#how-do-they-compare-on-credits-commits-and-metering">How do they compare on credits, commits and metering?</a></li><li><a href="#what-does-each-platform-cost-at-the-same-volume">What does each platform cost at the same volume?</a></li><li><a href="#which-platform-fits-which-stage-of-company">Which platform fits which stage of company?</a></li><li><a href="#how-long-does-implementation-take">How long does implementation take?</a></li><li><a href="#what-goes-wrong-in-a-usage-billing-rollout">What goes wrong in a usage-billing rollout?</a></li><li><a href="#should-you-build-it-on-your-existing-billing-system">Should you build it on your existing billing system?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-usage-based-pricing-for-ai/" style="--next-signal:#39FF14"><div><h2>Usage-Based Pricing for AI: How It Works, Real Examples and Overage Rules (2027 Guide)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-usage-based-billing-platforms">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>
