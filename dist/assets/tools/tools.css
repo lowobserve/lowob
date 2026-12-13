@@ -98,3 +98,65 @@ body.research-live .tool-body .tool-shell{max-width:none!important;grid-template
 .tool-band.hub-band > h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 1rem;font-weight:500}
 .tool-band.hub-band .tool-next{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:760px){.tool-band.hub-band{padding:28px 18px 4px}.tool-band.hub-band .tool-next{grid-template-columns:1fr}}
+/* ===== v4, 13 Dec 2026: shared usability fixes ===== */
+/* Start over / example states */
+.tool-results.is-empty > :not(h2):not(.tool-empty){display:none!important}
+.tool-results:not(.is-empty) .tool-empty{display:none}
+.tool-empty{color:var(--mute,#a7ada6);font-size:1.02rem;margin:.4rem 0 .2rem}
+.tool-linkbtn{font:inherit;font-size:inherit;background:none;border:0;padding:0;margin-left:.35rem;color:#3dff1f;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.tool-keep-example{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.4rem 0 .6rem;color:var(--mute,#a7ada6)}
+.tool-hint{display:block;font-size:.8rem;color:#ffb547;margin-top:.25rem;line-height:1.35}
+.tool-err{display:block;color:#ff6b6b;font-size:.84rem;margin-top:.25rem;line-height:1.35}
+.tool-err[hidden]{display:none}
+.tool-page [aria-invalid="true"]{border-color:#ff6b6b!important}
+.tool-page :focus-visible{outline:2px solid #3dff1f;outline-offset:2px}
+/* 16px inputs everywhere, so phones don't zoom on tap */
+.tool-page input,.tool-page select,.tool-page textarea{font-size:16px!important}
+body.research-live .research-article-body.tool-body table.tool-table :is(input,select){font-size:16px!important}
+/* Phone input and results tables become cards (add data-cards to the table) */
+@media (max-width:600px){
+  .tool-page .article-table-scroll:has(> table[data-cards]),.article-table-scroll:has(> table[data-cards]){overflow:visible!important}
+  body.research-live .research-article-body.tool-body table.tool-table[data-cards],
+  body.research-live .research-article-body.tool-body table.tool-table.wide[data-cards],
+  table[data-cards]{display:block!important;width:100%!important;min-width:0!important;table-layout:auto!important;border:0!important}
+  table[data-cards] :is(thead,.tool-card-head){display:none!important}
+  table[data-cards] tbody{display:block!important}
+  body.research-live .research-article-body.tool-body table.tool-table[data-cards] tr,
+  table[data-cards] tr{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.7rem .8rem;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:.9rem 1rem;margin:0 0 .8rem;background:rgba(255,255,255,.02);box-sizing:border-box;width:100%}
+  body.research-live .research-article-body.tool-body table.tool-table[data-cards] :is(td,th),
+  table[data-cards] td{display:block!important;grid-column:1/-1;border:0!important;padding:0!important;min-width:0!important;width:auto!important;text-align:left!important;font-size:.95rem}
+  table[data-cards] td[data-short]{grid-column:auto}
+  table[data-cards] td::before{content:attr(data-label);display:block;font-size:.82rem;color:var(--mute,#a7ada6);margin:0 0 .25rem;font-weight:500}
+  table[data-cards] td[data-label=""]::before{display:none}
+  table[data-cards] td:first-child{order:-2;font-weight:600;font-size:1.02rem}
+  table[data-cards] td[data-primary]{order:-1;font-size:1.5rem;font-weight:600;letter-spacing:-.02em}
+  table[data-cards] td[data-primary]::before{font-size:.82rem;font-weight:500;letter-spacing:0}
+  table[data-cards] td.tool-chk{display:flex!important;flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:.6rem}
+  table[data-cards] td.tool-chk::before{margin:0;font-size:.92rem;color:inherit}
+  table[data-cards] td.tool-chk input{flex:0 0 auto;width:22px!important;height:22px!important;min-width:22px!important}
+  table[data-cards] td.tool-del{order:99;justify-self:end}
+  body.research-live .research-article-body.tool-body table.tool-table[data-cards] :is(input,select,textarea),
+  table[data-cards] :is(input,select,textarea){width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box}
+  body.research-live .research-article-body.tool-body table.tool-table.wide[data-cards] td:first-child,
+  body.research-live .research-article-body.tool-body table.tool-table.wide[data-cards] td:first-child input[type=text]{min-width:0!important}
+  .tool-panel{padding:1rem 18px!important;margin-left:0;margin-right:0}
+  .tool-page select{max-width:100%!important;width:100%!important}
+  .tool-btn{min-height:44px}
+}
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* v4 card fixes: beat the article table rules on .tool-body and plain article pages */
+@media (max-width:600px){
+  body.research-live .research-article-body table.tool-table[data-cards]{display:block!important;min-width:0!important;width:100%!important}
+  body.research-live .research-article-body table.tool-table[data-cards] tr.tool-card-head{display:none!important}
+  body.research-live .research-article-body table.tool-table[data-cards] td[data-short]{grid-column:auto!important}
+  body.research-live .research-article-body table.tool-table[data-cards] td.tool-chk{display:flex!important;flex-direction:row!important;justify-content:flex-start;align-items:center;gap:.6rem}
+  body.research-live .research-article-body table.tool-table[data-cards] td.tool-chk::before{margin:0!important;flex:1 1 auto;min-width:0;order:2}
+  body.research-live .research-article-body table.tool-table[data-cards] td.tool-chk input{order:1;flex:0 0 22px;width:22px!important;height:22px!important;min-width:22px!important}
+  body.research-live .research-article-body table.tool-table[data-cards] td[data-label=""]::before{display:none}
+  body.research-live .research-article-body table.tool-table[data-cards] td.tool-del{justify-self:end}
+}
+@media (max-width:600px){body.research-live .research-article-layout:has(> .tool-body){width:100%!important;max-width:100%!important;box-sizing:border-box!important}}
+
+/* Primary button text: keep dark on lime against site-wide link colors */
+html body a.tool-btn.primary,html body a.tool-btn.primary:hover,html body a.tool-btn.primary:visited,html body a.tool-btn.primary b,html body button.tool-btn.primary,html body button.tool-btn.primary b{color:#061006!important;text-decoration:none!important}
