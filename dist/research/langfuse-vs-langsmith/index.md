@@ -1,211 +1,208 @@
-# Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict
+# Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict
 
 Source: https://lowob.com/research/langfuse-vs-langsmith/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Function: Product
-Research checked: 2026-11-28
+Updated: 2026-12-12
+Function: Strategy
 
-> Summary: Langfuse vs LangSmith, November 2026: prices, billing units, retention, self-hosting, evals and OpenTelemetry side by side, with worked costs and a verdict by team.
+> Summary: Choose Langfuse if you need free self-hosting, long retention or a team of more than one person, because Core ($29) and Pro ($199) are flat with unlimited users. Choose LangSmith if you build on LangChain or LangGraph and want its agent hosting and evaluators, budgeting $39 per seat plus pay-as-you-go traces. Both accept OpenTelemetry, so test one real agent trace in each before committing.
 
 <section id="answer">
 
-**Langfuse and LangSmith both trace, evaluate and review LLM apps, and both ingest OpenTelemetry, so features are close.** The real differences are hosting and billing. Langfuse's core is MIT-licensed and free to self-host, with unlimited users from $29 a month. LangSmith charges $39 per seat, keeps base traces 14 days and self-hosts only on Enterprise.
+**Choose Langfuse if you want free self-hosting, long retention or a flat price for a growing team: Core is $29 a month and Pro is $199, both with unlimited users. Choose LangSmith if you build on LangChain or LangGraph and want its agent hosting and evaluators, and budget $39 per seat plus pay-as-you-go traces.**
 
 </section>
 
-**IN SHORT:** Pick Langfuse if you must self-host without an enterprise contract, have a big team, or need long retention. Pick LangSmith if you build on LangChain or LangGraph and want its pairwise evals and deployment tools. Before you sign either, export one full agent run over OpenTelemetry and load it into the other tool.
+**IN SHORT:** Both tools trace LLM apps, run evals and accept OpenTelemetry. They differ on hosting, pricing model and retention. Langfuse is open source, flat-priced and keeps data up to 3 years on Pro. LangSmith is proprietary, priced per seat, keeps base traces 14 days and is the native choice if you build on LangChain or LangGraph. Prices checked December 12, 2026.
 
 ## Key facts
 
-| | Langfuse | LangSmith |
-| --- | --- | --- |
-| License | Core MIT; some enterprise features separately licensed | Platform proprietary; SDK MIT |
-| Free cloud tier | Hobby: 50,000 units a month, 2 users, 30 days | Developer: 1 seat, 5,000 base traces a month |
-| Paid cloud entry | Core: $29 a month, unlimited users | Plus: $39 per seat a month, 10,000 base traces |
-| Billing unit | Every trace, observation and score | Seats plus traces |
-| Retention at list price | 30 days (Hobby), 90 days (Core), 3 years (Pro, Enterprise) | 14 days (base), 180 days (extended, extra fee) |
-| Self-hosting | Free open-source edition; Enterprise and Government editions custom-priced | Enterprise add-on with a license key |
-| Startup offer | US$2,000 in credits for the first year | Discounted rates and up to $10,000 in credits for VC-backed startups |
-| Ownership | Acquired by ClickHouse, January 16, 2026 | LangChain |
-| Last checked | November 28, 2026 | November 28, 2026 |
+| Fact | Langfuse | LangSmith |
+|---|---|---|
+| License | MIT core, free to self-host ([Langfuse](https://langfuse.com/pricing-self-host)) | Proprietary; self-hosting needs Enterprise ([LangChain](https://www.langchain.com/pricing)) |
+| Free plan | Hobby: 50k units, 2 users, 30 days ([Langfuse](https://langfuse.com/pricing)) | Developer: 1 seat, 5k base traces, 14 days ([LangChain](https://www.langchain.com/pricing)) |
+| Entry paid plan | Core $29 a month, unlimited users ([Langfuse](https://langfuse.com/pricing)) | Plus $39 per seat a month ([LangChain](https://www.langchain.com/pricing)) |
+| Included usage | 100k units | 10k base traces |
+| Overage | $8 per 100k units, lower with volume ([Langfuse](https://langfuse.com/pricing)) | Pay as you go; $5 per 1k traces reported, unconfirmed ([UsagePricing](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)) |
+| Longest retention | 3 years on Pro ($199) | 180 days extended, extra fee not stated |
+| OpenTelemetry | OTLP over HTTP ([Langfuse](https://langfuse.com/integrations/native/opentelemetry)) | Supported ([LangSmith docs](https://docs.langchain.com/langsmith/trace-with-opentelemetry)) |
+| Owner | ClickHouse, since January 16, 2026 ([Langfuse](https://langfuse.com/blog/joining-clickhouse)) | LangChain |
 
-This comparison is based on each vendor's own pricing pages and documentation as of November 28, 2026. We didn't run a hands-on benchmark; see "How we'd test it" below.
+## What changed since November 28
 
-## What's the difference between Langfuse and LangSmith?
+- **LangSmith Developer is free for new users through December 31.** The pricing page doesn't say what changes after that.
+- **LangSmith added the LSU.** One LangChain Standard Unit costs $1.00 and prices Agent Server compute (0.0675 LSU per vCPU-hour), sandboxes, Tuned Evaluators (0.015 LSU per successful run) and Fleet (7 LSUs per org a month on Developer, 37 on Plus) ([LangChain](https://www.langchain.com/pricing)).
+- **Langfuse plan cards no longer show volume tiers.** They say "$8/100k units. Lower with volume." The FAQ on the same page still lists graduated bands down to $6 per 100k.
+- **Langfuse launched trace evaluations (beta) on December 4.** LLM-as-a-judge, decision-model and code evaluators can now score a whole trace. They replace the legacy trace evaluators that stopped producing results on Langfuse Cloud at the v4 cutover on November 16 ([Langfuse](https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta)).
+- **LangSmith added controls over who can see trace inputs and outputs** on November 17, 2026, on Enterprise plans ([LangChain](https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith)).
 
-Both tools record what your LLM app did (each call, retrieval and tool use, stitched into a trace), let you score outputs with people, code or a model acting as judge, and turn real traffic into test datasets. If traces and spans are new to you, start with [what traces and spans are in LLM apps](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/).
+## What is the difference between Langfuse and LangSmith?
 
-The differences that change your decision:
+Langfuse is an open-source LLM engineering platform: tracing, prompt management, evals and datasets. You can run it on your own servers for free or use Langfuse Cloud. LangSmith is LangChain's hosted platform for tracing, evaluating and now deploying agents. It works with any framework, but it's built first for LangChain and LangGraph.
 
-| Area | Langfuse | LangSmith |
-| --- | --- | --- |
-| **Who it's built around** | Framework-neutral | LangChain and LangGraph, with OpenTelemetry for everything else |
-| **How you pay** | Per data point, users unlimited from Core | Per seat, plus per trace |
-| **Where it runs** | Cloud (EU, US, Japan, HIPAA regions) or self-hosted for free | Cloud (US, EU, APAC regions), or self-hosted or hybrid on Enterprise |
-| **Retention** | Up to 3 years at list price on Pro | 14 days base; 180 days extended at an extra fee |
-| **Evaluation** | Datasets, experiments, LLM-as-a-judge, code evaluators, annotation queues, a GitHub Action for CI | Datasets, experiments, LLM-as-judge, code, pairwise evaluators and pairwise annotation queues, Tuned Evaluators (beta) |
-| **Bigger stack** | AI Gateway (beta) in self-hosted architecture | Agent Server deployments, Fleet, sandboxes, metered in LSUs |
+Commercially, Langfuse sells a flat-priced platform. LangSmith sells seats plus usage, and increasingly a place to run your agents.
 
-## How do the prices compare?
+## How much do Langfuse and LangSmith cost by team size?
 
-![Side-by-side cards: Langfuse bills every data point with unlimited users from Core and free MIT self-hosting, so cost grows with trace depth; LangSmith bills $39 per seat plus traces with self-hosting as an Enterprise add-on, so cost grows with headcount.](https://lowob.com/research/langfuse-vs-langsmith/lowob-langfuse-langsmith-billing.svg)
+![At 25 people LangSmith Plus costs $975 and Langfuse Core $29. Grouped bar chart of monthly base cost for 1, 5, 10 and 25 people: LangSmith Plus $39 to $975, Langfuse Core flat $29, Langfuse Pro flat $199](/assets/research/batch-a/langfuse-vs-langsmith-1.svg)
+*Chart: **lowob** RESEARCH. Source: LangChain and Langfuse pricing pages, December 12, 2026. Plan fee only, before usage.*
 
-They meter different things, so list prices alone mislead. Langfuse counts every data point: one trace with 12 spans and a score is 14 units. LangSmith counts one trace per run however deep it goes, but every invited user is a paid seat.
+LangSmith Plus is $39 per seat. Five people cost $195 a month, ten cost $390 and 25 cost $975. Langfuse Core stays $29 and Pro stays $199 at any headcount. Langfuse Core is cheaper from the first seat, and Pro becomes cheaper than LangSmith Plus at six people ($234 vs $199). A seat is any distinct user, including invited users, and LangSmith gives no credit for seats removed mid-month.
 
-### Langfuse Cloud plans
+For one person, both have a free plan: Langfuse Hobby (50k units, 2 users) and LangSmith Developer (1 seat, 5k base traces).
 
-| Plan | Price | Included | Overage | Users | Data access | Annotation queues |
-| --- | --- | --- | --- | --- | --- | --- |
-| Hobby | Free | 50,000 units a month | Not available | 2 | 30 days | 1 |
-| Core | $29 a month | 100,000 units | $8 per 100,000 (100k to 1M), $7 (1M to 10M), $6.50 (10M to 50M), $6 (50M+) | Unlimited | 90 days | 3 |
-| Pro | $199 a month | 100,000 units | Same as Core | Unlimited | 3 years | Unlimited |
-| Pro + Teams add-on | +$300 a month | | | Unlimited | 3 years | Unlimited |
-| Enterprise | $2,499 a month | 100,000 units | Same as Core; custom volume pricing on yearly commitment | Unlimited | 3 years | Unlimited |
+Seats are only part of the bill. The rest is usage, and the two tools count it in different units. Langfuse counts each trace, observation (a span, event or model call) and score as one unit. LangSmith counts one trace per run, however many steps it has. A deep agent run is cheap in LangSmith traces and expensive in Langfuse units.
 
-Pro adds SOC 2 and ISO 27001 reports and a HIPAA business associate agreement on request. The Teams add-on brings enterprise SSO (Okta, for example), SSO enforcement and fine-grained role-based access. Enterprise adds audit logs, a SCIM API for user provisioning, an uptime SLA and a named support engineer.
+## What do they cost on real workloads?
 
-### LangSmith plans
+Both examples are illustrative and use list prices. LangSmith overage uses the reported $5 per 1,000 traces.
 
-| Plan | Price | Seats | Included traces | Retention | Self-hosting |
-| --- | --- | --- | --- | --- | --- |
-| Developer | $0, then pay as you go | 1 | 5,000 base traces a month | 14 days base, 180 extended | No |
-| Plus | $39 per seat a month, then pay as you go | Unlimited, each paid | 10,000 base traces a month | 14 days base, 180 extended | No |
-| Enterprise | Custom, invoiced annually | Custom | Custom | Custom | Self-hosted or hybrid in your VPC |
+**Example A: five-person team, simple app.** 20,000 runs a month. Each run is 1 trace, 3 observations and 1 score: 5 Langfuse units.
 
-The catch in the fine print: LangSmith's pricing page lists included traces and says "pay as you go" after that, but doesn't show the per-trace rate or the fee to upgrade base traces to extended retention. usagepricing.com reports that a July 2026 reprice set overage traces at $5.00 per 1,000, double the $2.50 previously listed. We couldn't confirm that on LangChain's own pages, so ask for the rate in writing.
+- Langfuse Core: 100k units, inside the allowance. **$29**, 90 days.
+- LangSmith Plus: 5 x $39 = $195, plus 10k extra traces x $5 per 1k = $50. **About $245**, 14 days.
 
-The second catch: LangSmith upgrades traces to extended retention automatically in some cases. Its billing docs say online evaluators and automation rules extend retention by default, and an automation rule that matches any run upgrades the whole trace. Feedback sent from the UI and manual annotation-queue adds don't. If you run online evaluators across all production traffic, expect to pay extended rates on those traces unless you opt out.
+**Example B: twelve-person team, production agent.** 100,000 runs a month. Each run is 1 trace, 15 observations and 2 scores: 18 units, 1.8M a month.
 
-## Worked example: what would each cost?
+- Langfuse Core: $29 + 17 x $8 = **about $165**, 90 days.
+- Langfuse Pro: $199 + 17 x $8 = **about $335**, 3 years.
+- LangSmith Plus: 12 x $39 = $468, plus 90k extra traces x $5 per 1k = $450. **About $918**, 14 days.
 
-These are illustrative workloads priced at list rates. The LangSmith overage uses the reported $5.00 per 1,000 traces, which LangChain hasn't published on its pricing page.
+The gap narrows when runs get very deep, because LangSmith charges per trace and Langfuse per step. At 50 units per run, Example B's Langfuse Core bill would be about $421 (4.9M extra units at $8 per 100k, plus $29). LangSmith's stays the same. In Example B the two bills meet at about 112 units per run: 11.2M units cost $29 + 111 x $8 = $917 on Langfuse Core. Below that depth Langfuse lists lower. Above it LangSmith does, if the reported $5 rate holds.
 
-| Workload | Langfuse | LangSmith |
-| --- | --- | --- |
-| **Small team, shallow app:** 2 people, 20,000 runs a month, 5 units each (100,000 units) | Core: $29 (all included) | Plus: 2 × $39 = $78, plus 10,000 extra traces ≈ $50, about $128 |
-| **Mid team, agent app:** 8 people, 50,000 runs, 12 spans plus 1 score each (650,000 units) | Core: $29 + 5.5 × $8 = $73. Pro with 3-year retention: $243 | Plus: 8 × $39 = $312, plus 40,000 extra traces ≈ $200, about $512 |
-| **Deep agents, few people:** 3 people, 10,000 runs, 60 units each (600,000 units) | Core: $29 + 5 × $8 = $69 | Plus: 3 × $39 = $117, all traces included |
+## How do the features compare?
 
-What this shows: at list price Langfuse is usually cheaper on the cloud, and the gap widens with headcount. LangSmith closes the gap when runs are very deep and the team is small, because depth is free on a per-trace meter. Neither number includes extended retention on LangSmith or Langfuse's Teams add-on, and enterprise deals are negotiated. For more vendors on the same basis, see [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/).
+**Langfuse vs LangSmith: feature and plan matrix.** From each vendor's pricing page and docs, checked Dec 12, 2026.
 
-## How does self-hosting compare?
+| Feature | Langfuse | LangSmith |
+|---|---|---|
+| Open-source core | MIT | No |
+| Free self-hosting | Yes, you run the infra | Enterprise only |
+| OpenTelemetry ingest | OTLP over HTTP | Yes |
+| Flat team price | Unlimited users | $39 per seat |
+| Included usage (paid) | 100k units | 10k base traces |
+| Published overage | $8 per 100k units | Pay as you go, rate not shown |
+| Longest retention | 3 years (Pro) | 180 days, extra fee |
+| Whole-trace evals | Trace evaluations (beta) | Traces and threads |
+| Agent hosting | No | Agent Server (LSU) |
+| Input/output masking | Client-side; server on self-host | Env vars and rules |
 
-Self-hosting is the sharpest difference. Langfuse's open-source edition is free under the MIT license and includes organization-level access control and enterprise SSO. LangSmith self-hosting is an add-on to the Enterprise plan, and you contact sales for a license key even to trial it.
+*Table: **lowob** RESEARCH. Source: Langfuse and LangChain pricing pages and docs, December 12, 2026.*
 
-| | Langfuse | LangSmith |
-| --- | --- | --- |
-| Free self-hosted edition | Yes (MIT core) | No |
-| Paid self-hosted editions | Enterprise (custom price; adds project-level access control, audit logs, SCIM, retention management) and Government (adds FIPS 140-3 modules, hardened images, air-gapped deployment) | Enterprise add-on |
-| How you deploy | Docker Compose for testing on a single VM (no high availability or backups); Kubernetes with Helm, or AWS, Azure and GCP guides for production | Kubernetes with Helm; Terraform can provision the cluster, datastores and Helm release together |
-| Data stores | PostgreSQL, ClickHouse, Redis or Valkey, S3-compatible blob storage | ClickHouse (or SmithDB on version 0.17 and later), PostgreSQL, Redis or Valkey, blob storage (required from version 0.18) |
+**Tracing.** Both capture nested runs with inputs, outputs, tokens and latency. Langfuse accepts OpenTelemetry over HTTP and maps the GenAI semantic conventions to its data model; its own attributes win when both are set. gRPC is not supported yet ([Langfuse](https://langfuse.com/integrations/native/opentelemetry)). LangSmith also accepts OpenTelemetry ([LangSmith docs](https://docs.langchain.com/langsmith/trace-with-opentelemetry)).
 
-If you already know this: Langfuse's paid self-hosted pricing is on top of any ClickHouse commercial plan you hold, and is billed through AWS Marketplace or invoice. On LangSmith, the newer SmithDB store needs its own PostgreSQL 18+ metastore and a dedicated object storage bucket.
+**Evals.** LangSmith online evaluators can trigger on traces, on any run or on threads (multi-turn), with a sampling rate to control cost ([LangSmith docs](https://docs.langchain.com/langsmith/online-evaluations)). Langfuse now runs observation-level evaluators in real time plus trace evaluations in beta. If you're migrating legacy Langfuse trace evaluators, scores move from one per trace to one per matching observation ([Langfuse](https://langfuse.com/faq/all/llm-as-a-judge-migration)).
 
-## How do evaluation features compare?
+**Retention.** Langfuse Core keeps 90 days, Pro 3 years. LangSmith base traces keep 14 days; extended traces keep 180 days at an extra fee the pricing page does not state. LangSmith online evaluators extend retention by default, which you can switch off per evaluator.
 
-Both cover the core workflow: offline evaluation on datasets before you ship, online evaluation on live traffic, and human, code and model graders. The differences sit at the edges. For the basics, see [what AI evals are](https://lowob.com/research/what-are-ai-evals/) and [LLM-as-a-judge explained](https://lowob.com/research/llm-as-a-judge-explained/).
+**Agent hosting.** LangSmith Plus includes one small serverless Agent Server, with more compute billed in LSUs. Langfuse doesn't host agents, though it now lists an AI Gateway for routing model calls and tracking spend.
 
-- **LangSmith** has pairwise evaluators that compare outputs from two versions of your app, and pairwise annotation queues built for quick A/B review. Its docs make the case plainly: picking the better of two summaries is often easier than giving one an absolute score. Tuned Evaluators are in public beta on Plus and Cloud Enterprise in the US, at 0.015 LSU ($0.015) per successful evaluation run.
-- **Langfuse** has a GitHub Action (`langfuse/experiment-action`) that runs an experiment on each pull request and fails the build when a score crosses your threshold. Annotation queues support handoff to a QA team, and Score Analytics shows how human and model scores agree.
+**Privacy.** Langfuse masks data with a client-side function. Self-hosted deployments with an Enterprise license can also mask at ingestion ([Langfuse docs](https://langfuse.com/docs/observability/features/masking), [self-hosted masking](https://langfuse.com/self-hosting/security/data-masking)). LangSmith supports `LANGSMITH_HIDE_INPUTS`, `LANGSMITH_HIDE_OUTPUTS` and rule-based masking ([LangSmith docs](https://docs.langchain.com/langsmith/mask-inputs-outputs)). Its controls over who can see trace inputs and outputs are on Enterprise plans. The guide to [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers both tools' masking in detail.
 
-**A change Langfuse Cloud users need to check:** trace-level LLM-as-a-judge evaluators are deprecated in Langfuse v4. On Langfuse Cloud they stopped producing results at the v4 cutover on November 16, 2026. Self-hosted v4 stops them once you run in `events_only` mode. The replacement is observation-level evaluators, which score individual LLM calls, retrievals and tool calls. Langfuse publishes a migration guide.
+## Should you self-host or use the cloud?
 
-## How does OpenTelemetry support compare?
+![Four-step decision path: data must stay in, who runs it, compare the bill, test a real trace](/assets/research/batch-a/langfuse-vs-langsmith-3.svg)
+*Chart: **lowob** RESEARCH. Source: **lowob** analysis of Langfuse and LangChain pricing and self-hosting pages, December 12, 2026.*
 
-Both accept OpenTelemetry traces over OTLP/HTTP, which is your exit route if you switch later.
+1. **Must traces stay inside your network?** If yes, self-host. Langfuse's core is free to run. LangSmith offers hybrid and self-hosted deployment only on Enterprise.
 
-| | Langfuse | LangSmith |
-| --- | --- | --- |
-| Endpoint | `https://cloud.langfuse.com/api/public/otel` (EU), `https://us.cloud.langfuse.com/api/public/otel` (US) | `https://api.smith.langchain.com/otel`, plus EU, APAC and AWS US hosts; self-hosted at `/api/v1/otel` |
-| Auth | HTTP Basic with public and secret key | `x-api-key` header; optional project header |
-| Protocol | HTTP/JSON or HTTP/protobuf; no gRPC yet | OTLP/HTTP |
-| GenAI conventions | Aims to follow OpenTelemetry GenAI semantic conventions; `langfuse.*` attributes take precedence | Standard OTel clients work; LangChain apps can set `LANGSMITH_OTEL_ENABLED=true` |
+   Self-hosted Langfuse is not the same product as Langfuse Cloud Pro. Project-level access control, data retention policies, audit logs and ingestion masking need a self-hosted Enterprise license, which is custom-priced ([Langfuse](https://langfuse.com/pricing-self-host)). Without a retention policy, self-hosted Langfuse keeps data indefinitely ([Langfuse](https://langfuse.com/docs/administration/data-retention)).
+2. **Who will run it?** Self-hosting means you own the database, storage, upgrades and on-call. If no one on your team will take that on, use the cloud.
+3. **Compare the bill.** Price the cloud plan at today's volume and at 10x, then set that against infrastructure plus staff time.
+4. **Test a real trace.** Send one real agent run over OpenTelemetry to both tools before you commit.
 
-## Verdict: which should you choose?
+## What's the verdict?
 
-Based on vendor documentation and public pricing as of November 2026:
-
-1. **You must self-host and don't want an enterprise contract: Langfuse.** It's the only one of the two with a free, production-capable self-hosted edition.
-2. **You have more than five or so people who need access: Langfuse.** Unlimited users from Core beats $39 per seat as headcount grows.
-3. **You need long retention for audits or regression history: Langfuse Pro.** Three years at $199 a month versus 180 days at an unpublished fee.
-4. **You build on LangChain or LangGraph: LangSmith.** The integration is built in, and you'll likely use its deployment products too.
-5. **You compare model or prompt versions head to head: LangSmith.** Pairwise evaluators and pairwise queues are first-class.
-6. **You're a solo developer: either free tier.** Langfuse Hobby gives more volume (50,000 units, 2 users); LangSmith Developer gives one seat and 5,000 traces.
-
-The risks to weigh: Langfuse is now owned by ClickHouse, which promised to keep the core MIT-licensed and the cloud standalone, but roadmap priorities can shift after any acquisition. LangSmith's risks are seat costs climbing with team size, 14-day base retention and an overage rate you have to ask for.
-
-## How we'd test it
-
-1. Instrument one real agent workflow with OpenTelemetry and send the same traffic to both for two weeks.
-2. Count units in Langfuse and traces in LangSmith, and price each month at list rates.
-3. Build one dataset from production traces in each and run the same LLM-as-a-judge evaluator.
-4. Time how long a reviewer takes to clear 50 items in each annotation queue.
-5. Export a full trace and a dataset from each and import them into the other.
-6. For self-hosting, stand up each on Kubernetes and log the hours spent.
+- **Pick Langfuse** if you need self-hosting, have more than one or two people who need access, or want 90 days to 3 years of history without add-ons.
+- **Pick LangSmith** if your stack is LangChain or LangGraph, you want to deploy agents on the same platform, or your runs are very deep (past about 100 steps each) and few people need seats.
+- **Either way,** instrument with OpenTelemetry so the choice is reversible. For deep agent tracing, see [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/).
 
 ## What we'd do
 
-1. Write down your three constraints: self-hosting, number of users, and retention days.
-2. Estimate units per run: count spans in one typical trace and add your scores.
-3. Price both with the worked-example formula above, and ask LangChain for its per-trace and extended-retention rates in writing.
-4. If you're on Langfuse Cloud, check today for trace-level evaluators that stopped after November 16, 2026, and migrate them.
-5. Run the two-week side-by-side above before you sign an annual contract.
+1. Count who needs access. Above five people, per-seat pricing becomes the main cost.
+2. Measure one real run: how many observations and scores it creates.
+3. Price both at today's volume and at 10x, with the retention you need.
+4. Ask LangChain for the trace overage rate in writing, and what Developer costs after December 31.
+5. Run both on the same traces for two weeks, then decide.
 
 ## Common questions
 
-**Is Langfuse better than LangSmith?**
-Neither is better in general. Langfuse wins if you need free self-hosting, many users or long retention at list price. LangSmith wins if you build on LangChain or LangGraph, want pairwise evaluation, or plan to use LangChain's deployment products.
+### Is Langfuse cheaper than LangSmith?
 
-**Is LangSmith open source?**
-No. Only its client SDK is MIT-licensed. The platform is proprietary, and self-hosting is an Enterprise add-on that needs a license key from LangChain sales.
+For teams of two or more, usually yes, because Langfuse Core ($29) and Pro ($199) are flat with unlimited users. LangSmith Plus is $39 per seat. Very deep runs at high volume can narrow the gap.
 
-**Is Langfuse free?**
-The self-hosted core is free under the MIT license. Langfuse Cloud has a free Hobby plan with 50,000 units a month, 2 users and 30 days of data access; paid cloud plans start at $29 a month.
+### Is there an open-source alternative to LangSmith?
 
-**How do Langfuse and LangSmith prices compare?**
-Langfuse Cloud costs $29, $199 or $2,499 a month with 100,000 units included, then $8 per 100,000 units at first. LangSmith Developer is free for one seat and Plus is $39 per seat a month with 10,000 base traces; its overage rate isn't on the pricing page.
+Yes. Langfuse is the closest: its core is MIT-licensed, free to self-host and covers tracing, prompt management, evals and datasets. Arize Phoenix and Comet Opik are also open source. See the comparison of [LLM observability tools](/research/top-5-llm-observability-and-evaluation-platforms/).
 
-**Can I use LangSmith without LangChain?**
-Yes. LangSmith accepts OpenTelemetry traces over OTLP from any standard client at its /otel endpoint, with your API key in a header. LangChain and LangGraph just have a built-in shortcut.
+### Is Langfuse self-hosted or cloud better?
 
-**How long do Langfuse and LangSmith keep data?**
-Langfuse keeps 30 days on Hobby, 90 days on Core and 3 years on Pro and Enterprise. LangSmith keeps base traces 14 days and extended traces 180 days, and extended costs more.
+Self-host when traces must stay in your network and someone owns the database, storage and upgrades. Use Langfuse Cloud otherwise: Core is $29 a month with 90 days of history, and Pro is $199 with 3 years.
 
-**Who owns Langfuse now?**
-ClickHouse acquired Langfuse on January 16, 2026. ClickHouse said the core stays MIT-licensed, self-hosting stays allowed and Langfuse Cloud keeps running as a standalone service.
+### Can you self-host LangSmith?
 
-**Can I switch from LangSmith to Langfuse later?**
-Mostly, because both ingest OpenTelemetry. Traces move more easily than datasets, evaluators and prompts, so export one full agent run and a dataset and load them into the other tool before you commit.
+Only on Enterprise, which is custom-priced and invoiced annually. Langfuse's MIT-licensed core is free to self-host.
+
+### Does Langfuse work with LangChain?
+
+Yes. Langfuse is framework-agnostic and accepts OpenTelemetry traces, so LangChain and LangGraph apps can send traces to it.
+
+### What is LangSmith's overage price?
+
+The pricing page says "pay as you go" without a rate. A third-party tracker reported $5.00 per 1,000 traces after July 2026. LangChain hasn't confirmed it.
+
+### How long do Langfuse and LangSmith keep traces?
+
+Langfuse: 30 days on Hobby, 90 days on Core, 3 years on Pro and Enterprise. LangSmith: 14 days for base traces, 180 days for extended traces at an extra fee.
+
+### Who owns Langfuse now?
+
+ClickHouse acquired Langfuse on January 16, 2026. Langfuse said it stays open source and self-hostable with no planned license change, and its self-hosting page still lists the MIT license.
+
+### Is LangSmith free?
+
+LangSmith Developer is $0 for one seat and 5k base traces, and the page says it is free for new users until December 31. Usage beyond that is pay as you go.
 
 ## Next move
 
-Count the units in one real trace this week and price both tools with the table above. If evaluation is the bigger question than tracing, compare [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/), and for the wider field see our [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
+This choice is one part of a bigger stack decision that also covers models, a gateway and evals. **lowob** SYNAPSE maps it and prices it at your volume. [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-r13), or try the free [stack builder](/synapse/stack/).
 
-## Changelog
+Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-r13).
 
-- 2026-11-28: New title, description and answer block. Refreshed both price tables (Langfuse graduated overage, Teams add-on, startup credits; LangSmith startup credits, Tuned Evaluator rate, reported July 2026 trace reprice). Added LangSmith's default retention auto-upgrades, the Langfuse v4 evaluator cutover date, SmithDB and blob storage changes in self-hosted LangSmith, three worked cost examples, a verdict by use case, "How we'd test it" and eight FAQs.
-- 2026-11-17: Updated.
-- 2026-11-16: Published.
+## Related research
+
+- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
+- [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
+- [OpenTelemetry GenAI semantic conventions explained](/research/opentelemetry-genai-semantic-conventions-explained/)
+- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
+- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
 
 ## Sources
 
-- [Langfuse: Pricing](https://langfuse.com/pricing.md)
-- [Langfuse: Self-hosted pricing](https://langfuse.com/pricing-self-host.md)
-- [Langfuse: Self-host Langfuse](https://langfuse.com/docs/self-hosting)
-- [Langfuse: Evaluation overview](https://langfuse.com/docs/evaluation/overview.md)
-- [Langfuse: LLM-as-a-Judge](https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge)
-- [Langfuse: OpenTelemetry integration](https://langfuse.com/integrations/native/opentelemetry)
-- [Langfuse: OpenTelemetry languages guide](https://langfuse.com/resources/engineering/opentelemetry-languages.md)
-- [Langfuse repository license](https://raw.githubusercontent.com/langfuse/langfuse/main/LICENSE)
-- [ClickHouse: ClickHouse welcomes Langfuse (Jan 16, 2026)](https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability)
-- [LangChain: Pricing](https://www.langchain.com/pricing)
-- [LangChain docs: LangSmith usage and billing](https://docs.langchain.com/langsmith/usage-and-billing.md)
-- [LangChain docs: Self-hosted LangSmith](https://docs.langchain.com/langsmith/self-hosted)
-- [LangChain docs: LangSmith evaluation concepts](https://docs.langchain.com/langsmith/evaluation-concepts)
-- [LangChain docs: Trace with OpenTelemetry](https://docs.langchain.com/langsmith/trace-with-opentelemetry)
-- [LangSmith SDK license](https://raw.githubusercontent.com/langchain-ai/langsmith-sdk/main/LICENSE)
-- [usagepricing.com: LangSmith July 2026 reprice (reported per-trace rate)](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)
+- [Langfuse pricing](https://langfuse.com/pricing)
+- [Langfuse self-hosting pricing](https://langfuse.com/pricing-self-host)
+- [Langfuse OpenTelemetry integration](https://langfuse.com/integrations/native/opentelemetry)
+- [Langfuse changelog: trace evaluations beta](https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta)
+- [Langfuse: upgrade trace-level evaluators](https://langfuse.com/faq/all/llm-as-a-judge-migration)
+- [Langfuse masking docs](https://langfuse.com/docs/observability/features/masking)
+- [Langfuse self-hosted data masking](https://langfuse.com/self-hosting/security/data-masking)
+- [Langfuse: joining ClickHouse](https://langfuse.com/blog/joining-clickhouse)
+- [Langfuse: data retention](https://langfuse.com/docs/administration/data-retention)
+- [LangChain pricing (LangSmith)](https://www.langchain.com/pricing)
+- [LangSmith: trace with OpenTelemetry](https://docs.langchain.com/langsmith/trace-with-opentelemetry)
+- [LangSmith: online evaluations](https://docs.langchain.com/langsmith/online-evaluations)
+- [LangSmith: mask inputs and outputs](https://docs.langchain.com/langsmith/mask-inputs-outputs)
+- [LangChain: new controls for sensitive data in traces](https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith)
+- [UsagePricing: LangSmith reprice, July 21, 2026](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+## Changelog
+
+- December 12, 2026: Verdict moved to the top. Rechecked all prices. Added "What changed since November 28" (LangSmith Developer free through December 31, LSU pricing, Langfuse plan cards without volume tiers, Langfuse trace evaluations beta, LangSmith trace-visibility controls). Added a cost-by-team-size chart, a feature matrix, a self-host vs cloud decision path and two new worked examples. Added the break-even run depth, the self-hosted Enterprise license limits and two questions on open-source alternatives and self-hosting.
+- December 9, 2026: Reframed for 2027 planning; figures unchanged.
+- November 28, 2026: Refreshed pricing; added the Langfuse v4 evaluator note, LangSmith retention behavior, worked examples and FAQs.
+- November 17, 2026: Minor update.
+- November 16, 2026: First published.
+
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*

@@ -1,184 +1,190 @@
-# What Are AI Credit Overages? What Happens When Credits Run Out
+# AI Credit Overages Explained: What Happens When You Run Out
 
 Source: https://lowob.com/research/what-are-ai-credit-overages/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-12
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: An AI credit overage is what you pay when usage passes what you bought. How Salesforce, Microsoft, HubSpot, Zendesk and others handle it, and what to ask for.
+> Summary: AI credit overage is any usage beyond the credits, resolutions or units you bought or were given. Depending on the vendor it is billed at the committed rate (Salesforce), billed at a pay-as-you-go premium of 20% to 43% (Microsoft, Zendesk, Datadog), or stopped by a hard limit (Microsoft at 125% of prepaid capacity, HubSpot at its account credit limit). Unused credits rarely roll over, so the safest plan is to commit below forecast and cap the overage rate.
 
 <section id="answer">
 
-**An AI credit overage is usage beyond the credits, resolutions or requests you paid for, and the charge that follows.** When credits run out, vendors either pause the feature, keep it running and bill you, move you to a bigger tier, or top up a prepaid balance. The overage rate and the default setting, not the list price, are what to negotiate.
+**AI credit overage is any usage past the credits, resolutions or units you bought or were given. Vendors handle it in three ways: bill it at your contract rate, bill it at a pay-as-you-go premium (20% to 43% at the vendors below), or stop the feature at a hard limit. Unused credits rarely roll over, so overage risk runs both ways.**
 
 </section>
 
-**IN SHORT:** Every AI credit plan has a cliff edge, and vendors handle it differently. Some stop your agent mid-conversation, some bill you more per unit than you paid for the bundle, and some quietly upgrade you for the rest of the term. Find out which one you're on before your busiest month, not after.
+**IN SHORT:** Overage is the price of being wrong about your usage. Be wrong on the high side and you pay a premium or hit a wall. Be wrong on the low side and you lose credits that expire. Know your vendor's rule for each case before you sign, and forecast weekly once you go live.
 
 ## Key facts
 
-| | |
-| --- | --- |
-| What an overage is | Usage beyond your purchased or included allowance |
-| Most common billing timing | Monthly, in arrears (HubSpot, Salesforce, Zendesk) |
-| Microsoft Copilot Studio enforcement point | 125% of prepaid Copilot Credit capacity, then agents are blocked |
-| HubSpot default account spend limit | 50% above your total monthly credits |
-| HubSpot alert thresholds | 75%, 85% and 90% of credits used, plus on exceeding the limit |
-| Example of a premium overage rate | Clay: extra data credits at a 30% premium (Launch and Growth) |
-| Example of same-rate overage | Salesforce: usage past entitlement billed at your contracted rate |
-| Zendesk automated overage billing (non-standard contracts) | From January 1, 2026 |
-| Last checked | November 28, 2026 |
+| Fact | Detail |
+|---|---|
+| Salesforce | "No overage penalty": extra Flex Credits billed at your contracted rate, monthly in arrears; no rollover ([Salesforce](https://www.salesforce.com/agentforce/pricing/)) |
+| Microsoft | Agents blocked at 125% of prepaid capacity unless overage bills to pay-as-you-go ([Microsoft Learn](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management)) |
+| Microsoft rates | $200 per 25,000-credit pack (~$0.008); $0.01 pay-as-you-go; unused pack credits don't roll over ([Microsoft](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)) |
+| HubSpot | $0.010 per credit; $10 per 1,000-credit pack; limit up to 50% above monthly credits; features pause at the limit ([HubSpot](https://www.hubspot.com/products/artificial-intelligence/credits), [HubSpot KB](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)) |
+| Zendesk | Automated resolutions $1.50 committed, $2.00 pay-as-you-go; at the limit an account either allows overage or pauses the AI agent ([Zendesk](https://www.zendesk.com/pricing/), [Zendesk help center](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents)) |
+| Datadog Agent Observability | Extra spans per 10,000: $3.50 annual, $4.20 monthly, $5 on-demand ([Datadog](https://www.datadoghq.com/pricing/?product=llm-observability)) |
+| Braintrust and Langfuse | Braintrust overage credits $1 each; Langfuse $8 per 100,000 units ([Braintrust](https://www.braintrust.dev/pricing), [Langfuse](https://langfuse.com/pricing)) |
 
-## How do AI credit overages work?
+## What is AI credit overage?
 
-An overage starts the moment your usage passes your allowance. The allowance might be credits (Salesforce, Microsoft, HubSpot), resolutions (Zendesk), outcomes (Fin) or a prepaid dollar balance (OpenAI's API). What happens next is set by the vendor's default and by any setting your admin changed.
+**Overage** is usage beyond your allowance. The allowance can be credits included in a plan, credits you prepaid, or a commitment you signed. Three related terms:
 
-There are four basic behaviors:
+- **Included credits:** what comes with the plan at no extra charge.
+- **Committed usage:** what you agreed to buy, usually at a discount, whether you use it or not.
+- **Pay-as-you-go (PAYG):** usage billed after the fact with no commitment, often at a higher unit price.
 
-1. **Hard stop.** The feature pauses until the allowance resets or you buy more. You pay nothing extra, but customers or staff lose the agent.
-2. **Keep running, bill the extra.** The agent stays on, and you get an invoice for the usage past your allowance. The rate may be your normal rate or a premium.
-3. **Auto-upgrade.** Your plan moves up to the next capacity level and often stays there for the rest of the term.
-4. **Auto-recharge.** A prepaid balance tops itself up when it drops below a threshold.
+Overage usually means one of two things. You run past included credits and start paying per unit. Or you run past a commitment and start paying the PAYG rate, which is where the premiums hide.
 
-If you already know this: the trap is rarely the overage rate on its own. It's the combination of a default you didn't choose, an allowance that resets monthly with no rollover, and billing in arrears, so you find out a month late.
+The **overage rate** is the price of each unit past the allowance. Find that number first, because it can equal the committed rate, exceed it, or not exist at all if the vendor stops the feature instead.
 
-## What happens when AI credits run out? Vendor by vendor
+## What happens when AI credits run out?
 
-| Vendor | Allowance unit | What happens at the limit | Overage rate | Billed |
-| --- | --- | --- | --- | --- |
-| **HubSpot** | HubSpot Credits | Without extra capacity packs, credit features pause until the reset date. With packs, either auto-upgrade to the next pack or pay as you go, depending on your setting | Per credit beyond the monthly limit (HubSpot's linked rate is $0.010 per credit) | Monthly in arrears, in increments of 10 credits, rounding down, on a separate invoice |
-| **Salesforce Agentforce** | Flex Credits ($500 per 100,000) | Usage continues; Salesforce says there's no overage penalty | Your contracted rate | Monthly in arrears |
-| **Microsoft Copilot Studio** | Copilot Credits ($200 per 25,000-credit pack per month) | Some grace usage, then at 125% of prepaid capacity the environment's agents are blocked, including mid-conversation, unless overage goes to a pay-as-you-go meter | Pay-as-you-go meter rate | Pay as you go billed monthly |
-| **Zendesk AI agents** | Resolution allowance | Default is to allow overage and bill pay-as-you-go resolutions; or set "don't allow" and the AI agent pauses, routing requests to human agents | Not published in the help article; Zendesk says buying allowance ahead costs less per resolution than overage | Monthly, regardless of subscription terms |
-| **Fin (Intercom)** | Outcomes, $0.99 each | Intercom says spending limits and alerts are available; behavior at the limit isn't described on the pricing page | $0.99 per outcome | Per outcome |
-| **GitHub Copilot** | GitHub AI Credits (since June 1, 2026) | Keep going only if you set an additional spending budget; GitHub may cap extra credits on individual plans | Not stated in the changelog. Pro and Pro+ users still on legacy annual plans: $0.04 per extra premium request, or fall back to included models | End of month |
-| **OpenAI API (prepaid)** | Dollar balance | Requests return a billing error; a short delay can leave a negative balance taken from your next purchase | Your normal API rates | Prepaid; auto recharge optional |
-| **Clay** | Data credits and Actions | Buy more data credits, or move to a higher Action tier | 30% premium on extra data credits (Launch, Growth) | With purchase |
-| **Zapier** | Tasks | With pay-per-task on, you switch to it at your limit; with it off, Zaps pause | Higher per-task rate than base tasks (rate not on the pricing page) | With your bill |
-| **Lindy** | Credits | Credit-using actions pause until the next cycle | Top-ups at $10 per 1,000 credits | Top-ups prepaid |
+Each vendor publishes a different rule. Here is what their own pages said on December 12, 2026.
 
-Sources are each vendor's own pricing or help pages, checked November 28, 2026. Where a cell says "not stated," the vendor's page didn't say.
+**What happens when the credits run out.** Published behavior as of Dec 12, 2026; Zendesk hard stop and expiry are from its help center.
 
-## Why the overage rate matters more than the list price
+| Vendor | Past the allowance | Hard stop | Unused credits roll over |
+|---|---|---|---|
+| Salesforce Flex | Billed at contract rate | None stated | No |
+| Microsoft Copilot | PAYG meter, if set up | Agents blocked at 125% | No |
+| HubSpot Credits | Billed per credit | Pause at limit (+50%) | No, monthly reset |
+| Zendesk ARs | $2.00 pay-as-you-go | Optional: pause AI agent | No, expires at term end |
 
-The list price is what you pay for usage you planned. The overage rate is what you pay for usage you didn't, and AI usage is hard to plan. A new workflow, a seasonal spike or a retry loop can double your burn in a week.
+*Table: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot and Zendesk pricing and help pages (Dec 12, 2026)*
 
-Three things make overage expensive:
+**Salesforce Agentforce.** Flex Credits cost $500 per 100,000. Salesforce states there is no overage penalty: usage above your entitlement is billed at your contracted rate, monthly in arrears. It recommends Digital Wallet alerts to stay ahead of it. Unused Flex Credits do not roll over into later subscription terms. Customers on the $2 per conversation option buy conversations instead, and Salesforce's [rate card](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/agentforce/Rate-Card-Agentforce.pdf) says those do not roll over either.
 
-- **Premium rates.** Clay's 30% premium is published. Zapier says its pay-per-task rate is higher than base, without giving the number on the pricing page. Zendesk says buying allowance in advance is cheaper per resolution than paying overage.
-- **No rollover.** HubSpot Credits reset monthly and unused credits expire. Salesforce Flex Credits don't roll into later subscription terms. So you can underuse in March, overuse in April, and pay for both.
-- **Ratchets.** HubSpot's auto-upgrade moves you to the next capacity pack and keeps you there for the rest of the commitment term; you can only downgrade at the end of the term.
+**Microsoft Copilot Studio.** Credit packs are 25,000 credits for $200 a month. If an environment bills overage to a pay-as-you-go plan, agents keep running and the extra is billed at $0.01 per credit. If not, enforcement starts when the tenant reaches 125% of prepaid capacity: the environment's agents are blocked, including in a conversation already in progress. Microsoft notes that users with a Microsoft 365 Copilot license might not be blocked. Unused pack credits do not roll over to the next month.
 
-> **The question to ask every vendor:** "If we use 150% of our allowance next month, what exactly happens, what does it cost per unit, and when do we find out?"
+**HubSpot Credits.** Usage beyond your monthly credits is charged per credit at $0.010. HubSpot sets an account-level limit up to 50% above your total monthly credits, sends notices at 75%, 85% and 90% of credits used, and pauses features that use credits once the limit is hit, until the next reset. Unused credits expire at the end of each month.
 
-## Worked example: one busy month, three outcomes
+**Zendesk.** The priced plans include 5 or 10 automated resolutions (ARs) per agent per month. Beyond that you buy committed ARs at $1.50 or pay $2.00 each as you go. Zendesk's help center says you choose how the account responds at the limit: allow overage, which is billed monthly whatever your subscription term, or pause the AI agent ([Zendesk help center](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents)). There is no setting in between. A third-party guide from eesel puts it this way: "the only kill switch is pausing AI entirely" ([eesel](https://www.eesel.ai/blog/zendesk-ai-pricing)).
 
-These numbers are illustrative. Say you've committed to 100,000 credits a month at $0.005 each ($500), and a product launch pushes you to 150,000.
+**Developer tools work the same way.** Datadog bills extra LLM spans at $3.50 per 10,000 on an annual plan, $4.20 monthly and $5 on-demand. Braintrust charges $1 per credit past the plan's allowance on both Starter and Pro. Langfuse bills $8 per 100,000 units past the plan, "lower with volume."
 
-| Overage behavior | What you'd pay that month | What else happens |
-| --- | --- | --- |
-| Same-rate overage (the Salesforce model) | $500 + 50,000 × $0.005 = $750 | Nothing; the agent keeps running |
-| 30% premium overage (the Clay model applied to these numbers) | $500 + 50,000 × $0.0065 = $825 | Nothing; the agent keeps running |
-| Hard stop at 100% | $500 | The agent stops for the rest of the month; customers go to humans or get nothing |
-| Auto-upgrade to a 150,000 tier for 11 remaining months | $750 a month, about $8,250 for the rest of the term | You keep paying for 150,000 even when usage falls back |
+## How much more does overage cost?
 
-The auto-upgrade row is the one that hurts. A one-off spike becomes a year of higher spend. That's why the default setting belongs in your order form.
+The premium is the gap between the committed rate and the rate you pay without a commitment.
 
-## What should you negotiate?
+![Skipping the commitment costs up to 43% more per unit. The premium for not committing: HubSpot 0%, Datadog monthly +20%, Microsoft pay-as-you-go +25%, Zendesk pay-as-you-go +33%, Datadog on-demand +43%](/assets/research/batch-a/ai-credit-overages-explained-1.svg)
+*Chart: **lowob** RESEARCH. Source: HubSpot Credits, Microsoft Copilot Studio licensing guidance, Zendesk pricing, Datadog pricing (Dec 12, 2026)*
 
-Treat overage terms as a separate line in the deal. Our [AI software contract guide](https://lowob.com/research/how-to-negotiate-an-ai-software-contract/) covers the rest of the contract; these are the clauses that matter for overage.
+The math, from published prices:
 
-| Clause | What to ask for | Why |
-| --- | --- | --- |
-| Overage rate | Same as your committed rate, or a fixed premium written down | Avoids an undisclosed higher rate |
-| Monthly cap | A dollar cap on overage per month, after which the feature pauses or you get a call | Turns open-ended risk into a known number |
-| Default behavior | Your choice of pause, bill or upgrade, in writing | Defaults can change; HubSpot changed its default for packs bought on or after September 16, 2026 |
-| Conversion | Overage in the first quarter can be converted into committed volume at the committed rate | Rewards you for growing, rather than penalizing you |
-| No ratchet | Any auto-upgrade can be reversed at the next month, not the end of the term | Stops one spike setting the price for a year |
-| Rollover | Unused credits carry forward at least one quarter | Lets quiet months offset busy ones |
-| Burn-rate notice | 90 days' notice before credits per action change | A burn-rate change is a price change |
-| Alerts | Alerts at set percentages to named people, plus a usage API | So you find out this week, not on next month's invoice |
+- **HubSpot:** $10 per 1,000-credit pack vs $0.010 per credit PAYG. **0%.** A pack buys you a fixed budget line and no discount.
+- **Datadog spans, monthly vs annual:** $4.20 vs $3.50 per 10,000. **+20%.**
+- **Microsoft:** $0.01 PAYG vs $200 / 25,000 = $0.008 in a pack. **+25%.**
+- **Zendesk ARs:** $2.00 PAYG vs $1.50 committed. **+33.3%.**
+- **Datadog spans, on-demand vs annual:** $5.00 vs $3.50 per 10,000. **+42.9%.**
 
-## How to set up overage alerts
+Salesforce's page says overage is billed at the contracted rate, so it carries no premium once you have a contract. The same page says upfront Pre-Purchase saves the most, without publishing the gap.
 
-Most vendors give you some alerting, but you have to switch it on and point it at the right people.
+Here is what that does to a busy month.
 
-- **HubSpot** emails billing contacts (or Super Admins and Billing Admins if none are set) at 75%, 85% and 90% of credits used and when the limit is exceeded. It also lets you set feature-level monthly limits, and only Super Admins or Billing Admins can turn on overages.
-- **Microsoft** emails the tenant's designated administrator and shows a notice in the Power Platform admin center when enforcement starts. You can allocate capacity per environment so one busy environment doesn't block another.
-- **Salesforce** offers Digital Wallet with threshold alerts and usage trends; its pricing page describes alerts, not a hard cap.
-- **Zendesk** lets admins set email notifications for resolution usage and choose whether overage is allowed.
-- **GitHub** sends admins emails as users approach their budgets, and user-level budgets cap total AI Credit usage.
-- **OpenAI** lets you set a monthly limit on automatic recharges, and warns you not to treat the prepaid balance as an instant spending cutoff.
+![At 160% usage a $1,000 commitment costs up to $1,857. Illustrative cost of a busy month at three overage rates on a $1,000 monthly commitment, reaching $1,600, $1,800 and $1,857 at 160% usage](/assets/research/batch-a/ai-credit-overages-explained-2.svg)
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example*
 
-Checklist for week one:
+In this illustrative case, a team commits $1,000 a month. At 160% of planned usage it pays $1,600 if overage bills at the committed rate, $1,800 at a 33% premium and $1,857 at 43%. The flat left side of the chart costs money too. At 60% usage the team still pays $1,000.
 
-- [ ] Find the overage setting in each AI tool's admin panel and write down what it's set to.
-- [ ] Add a finance contact, not just an admin, to every alert.
-- [ ] Set a feature-level limit on anything that runs on a schedule.
-- [ ] Put a recurring check on the calendar a week before each reset date.
+## Do AI credits roll over?
 
-## Who should choose a hard stop, and who shouldn't
+Rarely, by default. Salesforce, Microsoft and HubSpot all state that unused credits expire at the end of the term or month. Zendesk's pricing page does not say, but its help center says the allocation of automated resolutions expires annually or at the end of the subscription term.
 
-A hard stop suits internal tools: a sales research agent or a coding assistant can pause for a few days without hurting customers. It doesn't suit customer-facing agents. An agent blocked mid-conversation, which Microsoft says can happen, is worse than paying overage. For customer-facing work, choose "keep running" with a monthly cap and alerts, and negotiate the rate.
+No rollover turns an overcommitment into a straight loss. A team that commits 100,000 credits a month and uses 70,000 throws away 30% of the spend, every month. So negotiate commit level and rollover together. A quarter of rollover makes a higher commitment much safer.
+
+## Can you cap AI credit overages?
+
+Sometimes, and the cap has a cost.
+
+- **Hard stop.** Microsoft without PAYG, and HubSpot at its account limit, stop the feature. That protects the budget and breaks the customer experience. Microsoft notes a blocked agent stops responding mid-conversation.
+- **Soft cap with alerts.** Salesforce's Digital Wallet alerts and HubSpot's 75%, 85% and 90% notices warn you but do not stop spend.
+- **All or nothing.** Zendesk offers two settings: allow overage and pay for every extra resolution, or pause the AI agent at the limit. Neither is a dollar cap.
+
+For a customer-facing agent, a hard stop is usually worse than paying overage, so allow overage and rely on alerts. For an internal agent or a batch job, a hard stop is often the right default.
+
+## How do you forecast AI credit use?
+
+A run-rate check tells you where the month will end while there's still time to act.
+
+**Projected month-end use = credits used so far ÷ days elapsed × days in the month.**
+
+Worked example: 62,000 credits used by day 12 of a 30-day month projects to 155,000. Against a 120,000 allowance, that is 35,000 credits over, with 18 days to act.
+
+The formula is only as good as what you feed it.
+
+1. **Forecast by feature.** An account total hides the one scheduled workflow that can burn more than every chat combined.
+2. **Watch the slope.** A 5% weekly rise in usage can cross a quarterly pool weeks before anyone sees a big monthly number.
+3. **Recheck burn rates every quarter.** Vendors can change how many credits an action costs. Ask for 90 days' notice in the contract.
 
 ## What we'd do
 
-1. List every AI tool with an allowance and record its unit, allowance, reset date and current overage setting.
-2. Ask each vendor in writing for the overage rate per unit and the behavior at 100%, 125% and 150% of allowance.
-3. Model your busiest month from the last year at that rate, using the [AI credit cost calculator](https://lowob.com/research/ai-credit-cost-calculator/) or a spreadsheet.
-4. Set alerts at 75% and 90% to an admin and a finance owner.
-5. At renewal, ask for same-rate overage, a monthly cap, no ratchet and quarterly rollover.
+1. Write down each vendor's three rules: overage rate, hard stop or not, rollover or not.
+2. Run one month on pay-as-you-go to learn real usage, with alerts at 75% and 90%.
+3. Commit to about 70% of that month, so normal growth lands in overage rather than in expired credits.
+4. Negotiate overage at the committed rate, a monthly cap, and at least one quarter of rollover.
+5. Put the run-rate formula in a weekly report for the first quarter.
 
 ## Common questions
 
-**What is an AI credit overage?**
-It's usage beyond the credits, resolutions or requests you bought or were given, and the charge for it. Some vendors bill it at your normal rate, some at a premium, and some stop the feature instead of billing.
+### What is AI credit overage?
+Usage past the credits, resolutions or units included in your plan or covered by your commitment. It's billed per unit or, at some vendors, blocked.
 
-**What happens when AI credits run out?**
-One of four things: the feature pauses, it keeps running and you're billed for the extra, your plan moves up a tier, or a prepaid balance tops itself up. Which one depends on the vendor and on a setting your admin may never have looked at.
+### What happens when AI credits run out?
+Salesforce bills at your contracted rate. Microsoft blocks agents at 125% of prepaid capacity unless pay-as-you-go is on. HubSpot pauses features at the account limit. Zendesk bills $2.00 per extra resolution or pauses the AI agent, whichever you set.
 
-**Are overages charged at a higher rate?**
-Sometimes. Clay sells extra data credits at a 30% premium on its Launch and Growth plans, and Zapier says pay-per-task billing costs more per task than your base tasks. Salesforce says it bills usage past your Flex Credit entitlement at your contracted rate.
+### Is overage more expensive than committed usage?
+Often. Pay-as-you-go costs 25% more than packs at Microsoft, 33% more at Zendesk and 20% to 43% more at Datadog. HubSpot packs and pay-as-you-go cost the same, and Salesforce bills overage at your contracted rate.
 
-**Can I stop AI overages completely?**
-Usually, if you set it up. Zendesk lets admins choose not to allow overage, which pauses the AI agent and sends requests to human agents. HubSpot pauses credit features when you hit its account spend limit.
+### What is a typical AI credit overage rate?
+From published prices: $0.005 per Flex Credit at Salesforce list price (overage bills at your contracted rate), $0.01 per Copilot Credit at Microsoft, $0.010 per credit at HubSpot and $2.00 per automated resolution at Zendesk. Against the committed or pack rate, that is a premium of 0% at Salesforce and HubSpot, 25% at Microsoft and 33% at Zendesk.
 
-**When are overages billed?**
-Mostly monthly, in arrears. HubSpot, Salesforce and Zendesk all bill overage monthly after the usage happens, and Zendesk says it does so regardless of your subscription terms.
+### Do unused AI credits roll over?
+Usually not. Salesforce, Microsoft and HubSpot all say unused credits expire.
 
-**What should I negotiate on AI credit overages?**
-The overage rate, a monthly cap, the default setting when you run out, alert thresholds, and whether overage can be converted into committed volume at the committed rate. The overage rate often matters more than the headline credit price.
+### Can you set a hard cap on AI spending?
+At Microsoft (by not enabling pay-as-you-go), HubSpot (account credit limit) and Zendesk (pause the AI agent at the limit), yes. A hard cap stops the feature, which can cut off customers mid-conversation.
 
-**Do unused AI credits roll over to cover later overages?**
-Usually not. HubSpot Credits reset monthly and Salesforce Flex Credits don't roll into later terms, so a quiet month doesn't offset a busy one unless you negotiate it.
-
-**What happens to a Copilot Studio agent when credits run out?**
-Microsoft allows some overage, then blocks the environment's agents at 125% of prepaid capacity, even mid-conversation. Environments that bill overage to a pay-as-you-go meter aren't blocked; the extra usage is billed to that plan instead.
+### Can overage terms be negotiated?
+Yes. Ask for overage at the committed rate, a monthly cap, rollover and notice before burn-rate changes.
 
 ## Next move
 
-Open the admin panel of your highest-spend AI tool today and find its overage setting. Then read [AI credits explained](https://lowob.com/research/ai-credits-explained/) to price your top task, and, if you sell AI yourself, see how [usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/) handle overage for your own customers.
+Pull last month's AI usage, apply the run-rate formula to this month, and check which of the three overage rules each vendor uses.
 
-## Changelog
+[Book **lowob** READ](/contact/?offer=read&source=batcha-ba-n09) for a look at your AI contracts and usage, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n09) to wire usage alerts into your stack. Planning tools for 2027? Try the free [stack builder](/synapse/stack/).
 
-- 2026-11-28: Edited and fact-checked before launch: verified HubSpot, Salesforce, Microsoft, Zendesk, Intercom, GitHub, Clay and Lindy terms against their own pages; clarified which GitHub plans keep $0.04 premium requests; added an eighth FAQ on Copilot Studio blocking; shortened the description; added visual direction.
+Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n09).
+
+## Related research
+
+- [AI credits explained: what one costs, how they burn, and how to budget](/research/ai-credits-explained/)
+- [How much does an AI credit cost? 2027 benchmarks](/research/ai-credit-cost-benchmarks-2027/)
+- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
+- [Per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/)
+- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
 
 ## Sources
 
-- [HubSpot Knowledge Base: understand HubSpot Credits and billing](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
 - [Salesforce: Agentforce pricing](https://www.salesforce.com/agentforce/pricing/)
+- [Salesforce: Agentforce rate card](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/agentforce/Rate-Card-Agentforce.pdf)
 - [Microsoft Learn: Copilot Studio billing rates and management](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management)
-- [Microsoft: Copilot Studio pricing](https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio)
-- [Zendesk Help: managing resolution allowances](https://support.zendesk.com/hc/en-us/articles/10479587390106-Managing-resolution-allowances)
-- [Zendesk: automated overage billing for non-standard contracts, Nov 11, 2025](https://support.zendesk.com/hc/en-us/articles/9908811576858-Announcing-automated-resolution-allowance-visibility-and-automated-overage-billing-for-customers-on-non-standard-contracts)
-- [Intercom: pricing (Fin AI Agent)](https://www.intercom.com/pricing)
-- [GitHub changelog: updates to Copilot billing and plans, June 1, 2026](https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/)
-- [GitHub Docs: Copilot requests (legacy premium requests)](https://docs.github.com/en/copilot/concepts/billing/copilot-requests)
-- [OpenAI Help: how prepaid billing works](https://help.openai.com/en/articles/8264644-how-does-prepaid-billing-work)
-- [Clay: pricing](https://www.clay.com/pricing)
-- [Zapier: pricing](https://zapier.com/pricing)
-- [Lindy: pricing](https://www.lindy.ai/pricing)
+- [Microsoft: Copilot Studio licensing guidance](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)
+- [HubSpot: HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits)
+- [HubSpot Knowledge Base: Understand HubSpot Credits and billing](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
+- [Zendesk: Pricing](https://www.zendesk.com/pricing/)
+- [Zendesk help center: About the automated resolutions platform (prior to resolution tiers)](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents)
+- [eesel: Zendesk AI pricing (third-party)](https://www.eesel.ai/blog/zendesk-ai-pricing)
+- [Datadog: Agent Observability pricing](https://www.datadoghq.com/pricing/?product=llm-observability)
+- [Braintrust: Pricing](https://www.braintrust.dev/pricing)
+- [Langfuse: Pricing](https://langfuse.com/pricing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+## Changelog
+
+- December 12, 2026: Rewritten with vendor-by-vendor rules for running out (Salesforce, Microsoft, HubSpot, Zendesk, Datadog, Braintrust, Langfuse), the premium for not committing, rollover and forecasting. Prices checked December 12.
+- November 29, 2026: First published.
+
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*

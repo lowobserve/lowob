@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="citation_title" content="When a Cheaper AI Model Costs More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/"/><meta name="citation_language" content="en"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><title>Claude vs ChatGPT vs Grok vs Muse: Plans Compared (Dec 2026) | lowob</title><link href="https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/" rel="canonical"/><link href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Every Claude, ChatGPT, Grok and Muse plan in one table: price, usage as the vendor states it, and who it fits. Checked December 12, 2026."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Claude vs ChatGPT vs Grok vs Muse: Plans Compared (Dec 2026)" property="og:title"/><meta content="Four vendors, 20-plus plans, and names that repeat: Pro, Plus, Ultra, Premium, Max. One table, one view per vendor, and a starting plan for five kinds of buyer." property="og:description"/><meta content="https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It&#x27;s For (December 2026)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-12" property="article:published_time"/><meta content="2026-12-12" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Claude vs ChatGPT vs Grok vs Muse: Plans Compared (Dec 2026)" name="twitter:title"/><meta content="Four vendors, 20-plus plans, and names that repeat: Pro, Plus, Ultra, Premium, Max. One table, one view per vendor, and a starting plan for five kinds of buyer." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It's For (December 2026)", "description": "Every Claude, ChatGPT, Grok and Muse plan in one table: price, usage as the vendor states it, and who it fits. Checked December 12, 2026.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/", "url": "https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/", "citation": ["https://claude.com/pricing", "https://support.claude.com/en/articles/17728952", "https://claude.com/changelog/ultra-plan", "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan", "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans", "https://support.claude.com/en/articles/9266767-what-is-the-team-plan", "https://support.claude.com/en/articles/11526368", "https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy", "https://chatgpt.com/pricing", "https://learn.chatgpt.com/docs/pricing", "https://help.openai.com/articles/9793128", "https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits", "https://openai.com/index/premium-seats-chatgpt-business/", "https://help-lb.openai.com/en/articles/20001047", "https://openai.com/business-data/", "https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions", "https://help.openai.com/en/articles/20001354-gpt-56-and-gpt-6-pro-in-chatgpt", "https://grok.com/pricing", "https://docs.grok.com/x-subscription/pricing", "https://grok.com/news/x-subscription", "https://docs.grok.com/x-subscription/usage-limits", "https://www.meta.com/help/subscriptions/1021145227643680/", "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/", "https://dev.meta.ai/products/muse-code", "https://dev.meta.ai/docs/muse-code/subscriptions", "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/", "https://www.meta.com/help/artificial-intelligence/1864308977565149/", "https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/", "https://thenewstack.io/openai-halves-200-plan/", "https://forklog.com/en/news/openai-to-unify-chatgpt-and-codex-limits-in-december", "https://thenewstack.io/x-subscription-cursor-pricing/", "https://thenewstack.io/muse-code-sdk-pricing/", "https://www.roborhythms.com/grok-weekly-usage-limits/", "https://www.roborhythms.com/is-supergrok-worth-it/"], "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It's For (December 2026)", "item": "https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Claude Pro or ChatGPT Plus: what differs at $20?", "acceptedAnswer": {"@type": "Answer", "text": "They cost the same and both include a coding agent and an agent product. Claude Pro lists a larger context window and bills its top model, Fable, separately. ChatGPT Plus includes GPT-6.3 Astra within its limits and keeps the Pro models for the Pro tiers. Neither vendor publishes the size of the allowance."}}, {"@type": "Question", "name": "Is the free version enough?", "acceptedAnswer": {"@type": "Answer", "text": "For occasional chat it is the place to start at all four, though Anthropic, xAI and Meta give no number for the free allowance on the pages read. You give up Claude Code and Research at Claude, Grok Bot at Grok, and ad-free use at ChatGPT unless you accept its lower-limit ads-free mode."}}, {"@type": "Question", "name": "What happened to SuperGrok?", "acceptedAnswer": {"@type": "Answer", "text": "xAI stopped selling the SuperGrok names on October 12, 2026 and replaced them with The X Subscription: Plus, Premium, Super and Ultra. Existing SuperGrok plans keep running unless the subscriber switches."}}, {"@type": "Question", "name": "What is Claude Ultra? Is it the old Max 20x?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts."}}, {"@type": "Question", "name": "What is the difference between ChatGPT Pro 100, Pro 200 and Pro 500?", "acceptedAnswer": {"@type": "Answer", "text": "Mainly the size of the Work and Codex allowance, which OpenAI doesn't publish. None has a five-hour limit, and Ultrafast speed is fully included only on Pro 500."}}, {"@type": "Question", "name": "Does Meta One include Muse?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing on Meta's pages says so. Meta One Core ($7.99) and Premium ($19.99) raise AI allowances inside Meta's social apps. Muse Power ($20) is a separate subscription."}}, {"@type": "Question", "name": "Which plans include a coding agent?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code comes with Claude Pro and up. Codex is included from ChatGPT Plus, with limited access on Free and Go. Grok Build is on every Grok plan, limited on Free. Muse Code is a separate subscription from $5 a month."}}, {"@type": "Question", "name": "Do these plans train on my chats?", "acceptedAnswer": {"@type": "Answer", "text": "On consumer ChatGPT plans, yes, unless you opt out. Anthropic says consumer chats may be used if the user allows it and doesn't state the default on the page read. Meta offers an opt-out for Muse. No default was found on Grok's pages. ChatGPT Business and Enterprise aren't used for training by default."}}, {"@type": "Question", "name": "Which plans show ads?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT Free and Go may show ads; Plus and above don't. Grok's plans reduce ads on X by tier, with Ultra ad-free on most surfaces. No ads are mentioned on any Claude or Muse plan in the pages read. That's an absence of mention on those pages and no promise."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-claude-vs-chatgpt-vs-grok-vs-muse-plans" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-claude-vs-chatgpt-vs-grok-vs-muse-plans" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It&#x27;s For (December 2026)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-12">12 Dec 2026</time> · 16-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="claude-vs-chatgpt-vs-grok-vs-muse-plans" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>All four lineups share a skeleton: a free tier, a plan at $20 or $30 a month, and a $100 plan. Claude, ChatGPT and Grok add a $200 plan, ChatGPT adds $500, and Grok has an $8 entry plan below its $30 one. Claude, ChatGPT and Grok also sell team seats and enterprise contracts; no team or enterprise Muse plan was found. The bigger plans are sold as larger helpings of a base plan, usually as a multiple, and only Meta prints a weekly quantity for its base. So start on the roughly $20 plan from the vendor whose bundled tools you'll use, watch the usage meter for a week, and move up one step only when the meter says so. Prices and limits were checked December 12, 2026.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Anthropic sells Claude as Free, Pro, Max and Ultra. OpenAI sells ChatGPT as Free, Go, Plus and three Pro tiers. xAI sells Grok inside "The X Subscription" as Free, Plus, Premium, Super and Ultra. Meta sells the Muse agent as Free, Power and Maximum, and its coding agent separately. The prices line up; the contents don't. Plans differ in what's bundled (a coding agent, an agent product, image and video, ads, admin controls) and in how much usage comes along. Anthropic and xAI state that only as "5x" or "15x" of a quantity they keep to themselves, and OpenAI prints no multiple for its Pro tiers. Everything here was checked December 12, 2026, in US dollars before tax.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>The roughly $20 plans</td>
+<td>Claude Pro $20, ChatGPT Plus $20, Muse Power $20, Grok Premium $30 (<a href="https://claude.com/pricing">Claude</a>, <a href="https://learn.chatgpt.com/docs/pricing">OpenAI</a>, <a href="https://www.meta.com/help/subscriptions/1021145227643680/">Meta</a>, <a href="https://grok.com/pricing">Grok</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Above the $20 tier</td>
+<td>$100 and $200 at Claude, ChatGPT and Grok; $100 at Muse; $500 at ChatGPT only (<a href="https://help.openai.com/articles/9793128">OpenAI help</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Usage multiples in print</td>
+<td>Claude 5x and 10x of Pro; Grok 4x, 15x and 50x of Plus; Muse Code 5x, 20x and 80x of Everyday. Muse Maximum works out to 6x Power (3 billion ÷ 500 million). OpenAI's current pages print no multiple for any Pro tier</td>
+</tr>
+<tr id="fact-4">
+<td>The only printed weekly quantity</td>
+<td>Muse Power, 500 million "Muse tokens" a week; Maximum, 3 billion. Meta doesn't define the unit</td>
+</tr>
+<tr id="fact-5">
+<td>Team seats</td>
+<td>Claude Team and ChatGPT Business both charge $25 (Standard) and $125 (Premium) per seat monthly; Grok Teams charges $30, $100 or $200 per seat (<a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan">Claude</a>, <a href="https://openai.com/index/premium-seats-chatgpt-business/">OpenAI</a>, <a href="https://docs.grok.com/x-subscription/pricing">Grok docs</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Renames in 2026</td>
+<td>Claude "Max 20x" became Ultra on October 30; the SuperGrok names stopped being sold to new customers on October 12 (<a href="https://claude.com/changelog/ultra-plan">Anthropic changelog</a>, <a href="https://grok.com/news/x-subscription">Grok launch post</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-every-plan-cost-and-what-usage-comes-with-it">What does every plan cost, and what usage comes with it?</h2>
+<p>Three terms first. A <strong>token</strong> is the unit a model reads and writes in, a piece of a word; the rule of thumb on this page is about 750 English words per 1,000 tokens for typical model tokens. A <strong>context window</strong> is how much text a model can hold in view at once. A <strong>usage window</strong> is the period a limit is counted over before it resets, usually five hours or a week.</p>
+<p>The usage column repeats each vendor's own wording. "Not published" means the pages read give no figure.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Price per month</th>
+<th scope="col">Usage as the vendor states it</th>
+<th scope="col">Meant for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Free</td>
+<td>$0</td>
+<td>A five-hour session limit whose size "varies with demand"</td>
+<td>No vendor label read; Sonnet and Haiku only</td>
+</tr>
+<tr>
+<td>Claude Pro</td>
+<td>$20, or $200 a year</td>
+<td>1x, the base. Five-hour and weekly limits; no absolute figure</td>
+<td>"Everyday work"</td>
+</tr>
+<tr>
+<td>Claude Max</td>
+<td>$100, monthly only</td>
+<td>5x Pro per five hours and per week</td>
+<td>"All-day work"</td>
+</tr>
+<tr>
+<td>Claude Ultra</td>
+<td>$200, monthly only</td>
+<td>10x Pro per week; no five-hour limit once the account is verified</td>
+<td>"The longest tasks"</td>
+</tr>
+<tr>
+<td>Claude Team, Standard seat</td>
+<td>$25 per seat ($20 on annual)</td>
+<td>1.25x Pro per session; weekly multiple not published</td>
+<td>Teams of 2 to 150 seats</td>
+</tr>
+<tr>
+<td>Claude Team, Premium seat</td>
+<td>$125 per seat ($100 on annual)</td>
+<td>6.25x Pro per session; weekly multiple not published</td>
+<td>Heavier users in the same team</td>
+</tr>
+<tr>
+<td>Claude Enterprise</td>
+<td>$20 per seat on annual, 20-seat minimum, plus usage</td>
+<td>No allowance. All usage billed at API rates</td>
+<td>Larger organizations; required above 150 seats</td>
+</tr>
+<tr>
+<td>ChatGPT Free</td>
+<td>$0</td>
+<td>"Unlimited" text chat within abuse guardrails; other limits unnumbered</td>
+<td>Individuals; may show ads</td>
+</tr>
+<tr>
+<td>ChatGPT Go</td>
+<td>$8</td>
+<td>"More" than Free; no numbers on current pages</td>
+<td>More than Free at low cost; may show ads</td>
+</tr>
+<tr>
+<td>ChatGPT Plus</td>
+<td>$20</td>
+<td>Five-hour and weekly limits on Work and Codex; weekly size not published</td>
+<td>Reasoning models, Work and Codex</td>
+</tr>
+<tr>
+<td>ChatGPT Pro 100</td>
+<td>$100, monthly only</td>
+<td>No five-hour limit; a weekly allowance of unpublished size</td>
+<td>Heavier Work and Codex use</td>
+</tr>
+<tr>
+<td>ChatGPT Pro 200</td>
+<td>$200, monthly only</td>
+<td>Same structure; allowance size not published</td>
+<td>Demanding, continuous, parallel work</td>
+</tr>
+<tr>
+<td>ChatGPT Pro 500</td>
+<td>$500, monthly only</td>
+<td>"Highest included usage"; size not published</td>
+<td>The top allowance, plus Ultrafast speed</td>
+</tr>
+<tr>
+<td>ChatGPT Business, Standard seat</td>
+<td>$25 per user ($20 on annual)</td>
+<td>Five-hour limit and possible weekly limits; 15 Pro-model messages a month</td>
+<td>Teams</td>
+</tr>
+<tr>
+<td>ChatGPT Business, Premium seat</td>
+<td>$125 per user ($100 on annual)</td>
+<td>No five-hour limit; 5x a Standard seat per the August 2026 launch post; 50 Pro-model messages a week</td>
+<td>Heavier users in a team</td>
+</tr>
+<tr>
+<td>ChatGPT Enterprise</td>
+<td>Not published</td>
+<td>A shared credit pool or token billing, per contract</td>
+<td>Large organizations</td>
+</tr>
+<tr>
+<td>Grok Free</td>
+<td>$0</td>
+<td>"Limited"</td>
+<td>Trying it</td>
+</tr>
+<tr>
+<td>Grok Plus</td>
+<td>$8, or $80 a year</td>
+<td>1x, the base weekly pool. Size not published</td>
+<td>X benefits plus Grok chat and Grok Build; no Grok Bot</td>
+</tr>
+<tr>
+<td>Grok Premium</td>
+<td>$30, or $300 a year</td>
+<td>4x Plus</td>
+<td>The full bundle; marked "Most popular"</td>
+</tr>
+<tr>
+<td>Grok Super</td>
+<td>$100, or $1,000 a year</td>
+<td>15x Plus</td>
+<td>Higher limits, faster at peak times</td>
+</tr>
+<tr>
+<td>Grok Ultra</td>
+<td>$200, or $2,000 a year</td>
+<td>50x Plus</td>
+<td>Highest limits, expert multi-agent mode</td>
+</tr>
+<tr>
+<td>Grok Teams</td>
+<td>$30, $100 or $200 per seat</td>
+<td>The matching individual tier's weekly pool, per seat</td>
+<td>Teams; no minimum seat count stated</td>
+</tr>
+<tr>
+<td>Grok Enterprise</td>
+<td>Contact sales</td>
+<td>Pooled across the team, per contract</td>
+<td>Large organizations</td>
+</tr>
+<tr>
+<td>Muse Free</td>
+<td>$0</td>
+<td>Not on Meta's help page</td>
+<td>Most people, according to Meta</td>
+</tr>
+<tr>
+<td>Muse Power</td>
+<td>$20</td>
+<td>500 million Muse tokens a week; 10 phone calls a day</td>
+<td>Heavier use of the agent</td>
+</tr>
+<tr>
+<td>Muse Maximum</td>
+<td>$100</td>
+<td>3 billion Muse tokens a week; 20 phone calls a day</td>
+<td>The heaviest agent use</td>
+</tr>
+<tr>
+<td>Muse team or enterprise</td>
+<td>None found</td>
+<td>Not published</td>
+<td>Not applicable</td>
+</tr>
+<tr>
+<td>Muse Code Everyday</td>
+<td>$5</td>
+<td>10 to 50 prompts every five hours</td>
+<td>Coding in the terminal at the base allowance</td>
+</tr>
+<tr>
+<td>Muse Code High, Power, Maximum</td>
+<td>$15, $50, $200</td>
+<td>5x, 20x and 80x Everyday</td>
+<td>Heavier coding</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources, checked December 12, 2026: <a href="https://claude.com/pricing">Claude pricing</a> and <a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan">Team article</a>; OpenAI's <a href="https://learn.chatgpt.com/docs/pricing">Codex pricing doc</a>, <a href="https://help.openai.com/articles/9793128">Pro tiers article</a> and <a href="https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits">Business limits article</a>; <a href="https://grok.com/pricing">Grok pricing</a> and <a href="https://docs.grok.com/x-subscription/pricing">docs</a>; Meta's <a href="https://www.meta.com/help/subscriptions/1021145227643680/">Muse help page</a> and <a href="https://dev.meta.ai/products/muse-code">Muse Code page</a>. Dollar prices did not load on chatgpt.com/pricing, so ChatGPT prices come from OpenAI's other pages. Grok's annual prices appear only in its docs.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Dot chart of monthly prices for individual plans in December 2026: Claude $0, $20, $100, $200; ChatGPT $0, $8, $20, $100, $200, $500; Grok $0, $8, $30, $100, $200; Muse $0, $20, $100; Muse Code $5, $15, $50, $200" decoding="async" height="557" loading="lazy" src="/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: vendor pricing pages and docs (Dec 12, 2026)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="what-are-the-claude-plans-and-who-do-they-fit">What are the Claude plans, and who do they fit?</h2>
+<p>Claude's individual ladder has four steps: Free, Pro at $20, Max at $100 and Ultra at $200, with every paid step defined as a multiple of Pro (<a href="https://claude.com/pricing">Claude pricing</a>).</p>
+<p>The names are new. On October 30, 2026, "Max 5x" became plain Max and "Max 20x" became Ultra, with subscribers moved over at the same price (<a href="https://claude.com/changelog/ultra-plan">Anthropic changelog</a>). The old label promised 20x Pro per session. The new one promises 10x Pro per week and, for accounts Anthropic has verified, no five-hour limit at all (<a href="https://support.claude.com/en/articles/17728952">Ultra article</a>). Anthropic hasn't said whether the weekly allowance itself changed, and verification is automatic: you can't request it.</p>
+<p>Since July 20, Anthropic's top model, Fable, sits outside the Pro plan: Pro and Team Standard users pay for each Fable message at API rates ($8 per million input tokens and $40 per million output tokens for Fable 5.2), while Max, Ultra and Team Premium can spend up to half their weekly limit on it (<a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan">Fable article</a>). Since October 7, Max, Ultra and Team carry monthly API credits ($100 on Max, $200 on Ultra) that can't be spent on interactive Claude Code or on extra usage in the apps (<a href="https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans">API credits article</a>).</p>
+<p>Pro includes Claude Code (the coding agent), Cowork (the desktop agent), Research, Projects and a context window of up to 1 million tokens depending on the model. Chat, Claude Code and Cowork drain the same limits. Team adds SSO (single sign-on) and spend caps; SCIM (automated user provisioning) and audit logs are Enterprise features. Anthropic's <a href="https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy">privacy update</a> says consumer chats may be used for training if the user allows it; the page doesn't say what the default setting is. The pages read mention no ads and list no image, video or voice features by plan.</p>
+<p><strong>lowob</strong>'s view: Claude Pro fits people whose day is long documents or code, because the coding agent, the desktop agent and the large context window all arrive at $20. Pro is the wrong plan for someone who expects the top model inside the subscription, since every Fable message there is metered. Ultra's weekly allowance is twice Max's for twice the price, so the real purchase is the missing five-hour limit and the larger API credit. Enterprise is no flat fee: $20 a seat buys access, and all usage is billed on top at API rates (<a href="https://support.claude.com/en/articles/11526368">Enterprise billing</a>).</p>
+<h2 id="what-are-the-chatgpt-plans-and-who-do-they-fit">What are the ChatGPT plans, and who do they fit?</h2>
+<p>ChatGPT's individual ladder has six steps: Free, Go at $8, Plus at $20, then Pro 100, Pro 200 and Pro 500 at $100, $200 and $500. OpenAI sells Pro as one plan with "a choice of 3 usage tiers" (<a href="https://learn.chatgpt.com/docs/pricing">Codex pricing doc</a>, <a href="https://help.openai.com/articles/9793128">Pro tiers article</a>).</p>
+<p>Each plan runs several meters at once. Everyday "Instant" chat is described as unlimited on Free and Pro, within abuse guardrails. Reasoning and Pro-model messages have their own caps. Work (the agent product) and Codex (the coding agent) share one allowance, with a five-hour limit and a weekly limit on Plus and a weekly allowance only on Pro. For Plus, OpenAI publishes ranges of "local messages" per five hours by model, for example 18 to 150 on GPT-6.3 Astra. No weekly size is published for any plan, and OpenAI's current pages print no multiple of Plus for any Pro tier.</p>
+<p>Go launched in January 2026, and ad testing on Free and Go began February 9 in the US (<a href="https://help-lb.openai.com/en/articles/20001047">OpenAI help</a>). <a href="https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/">TechCrunch</a> reported the $100 Pro tier in April at 5x Plus's Codex usage, with the $200 tier at 20x. <a href="https://thenewstack.io/openai-halves-200-plan/">The New Stack</a> reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI cancelled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. <a href="https://forklog.com/en/news/openai-to-unify-chatgpt-and-codex-limits-in-december">ForkLog</a> reports another restructuring for December that would merge ChatGPT and Codex limits into one pool; no vendor page confirms it yet.</p>
+<p>Plus is ad-free and includes Work, Codex, expanded deep research, memory, projects and scheduled tasks. Pro adds the Pro models, unlimited voice and a monthly API credit equal to the plan price, which doesn't cover Codex through an API key and doesn't raise ChatGPT limits (<a href="https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions">API credits article</a>). Free and Go may show ads. Consumer plans train on your chats unless you opt out; Business and Enterprise are excluded by default (<a href="https://openai.com/business-data/">OpenAI business data page</a>). Business has SAML SSO; SCIM and role-based access need Enterprise.</p>
+<p>For <strong>lowob</strong>, Plus fits the generalist who wants Work, Codex, deep research and scheduled tasks on one $20 plan without ads. The Pro tiers are a harder sell to anyone who has to justify a number, because the thing that separates $100 from $200 from $500 is an allowance OpenAI doesn't publish and has changed repeatedly this year. Business Standard is a poor fit for teams that want the Pro models: a seat gets 15 Pro-model messages a month, against 50 a week on Premium. Business seats also have promotions running through December 31, 2026, so December's limits are a poor basis for sizing a team.</p>
+<h2 id="what-are-the-grok-plans-and-who-do-they-fit">What are the Grok plans, and who do they fit?</h2>
+<p>Grok is now sold inside "The X Subscription" in five steps: Free, Plus at $8, Premium at $30, Super at $100 and Ultra at $200, each a multiple of the Plus usage pool (<a href="https://grok.com/pricing">Grok pricing</a>, <a href="https://docs.grok.com/x-subscription/pricing">pricing docs</a>).</p>
+<p>This lineup dates from October 12, 2026. The SuperGrok names are no longer sold to new customers, and Premium is described as the old SuperGrok, Cursor Pro and X Premium+ in one, previously $90 together (<a href="https://grok.com/news/x-subscription">launch post</a>). <a href="https://thenewstack.io/x-subscription-cursor-pricing/">The New Stack</a> reports that SpaceX bought xAI in February and closed its purchase of the coding tool Cursor in mid-August, so one subscription now covers a chatbot, a coding agent and fewer ads on a social feed. Existing plans continue unless the subscriber changes or cancels.</p>
+<p>There's one weekly pool per paid seat and no five-hour or daily window (<a href="https://docs.grok.com/x-subscription/usage-limits">usage limits</a>). Chat, voice, image and video generation, Grok Build coding and Grok Bot all draw on it at different, unpublished rates, and the meter is a percentage. xAI publishes no message, token or credit count for any plan, including the Plus base. Illustrative arithmetic: price divided by multiple gives $8.00 per unit of pool on Plus ($8 ÷ 1), $7.50 on Premium ($30 ÷ 4), $6.67 on Super ($100 ÷ 15) and $4.00 on Ultra ($200 ÷ 50).</p>
+<p>The bundle changes at Premium. Plus pairs X benefits (checkmark, fewer timeline ads) with Grok chat, Grok Build and API access on the base pool. Premium adds Grok Bot (an agent teammate), "latest Grok models", image and video generation and cloud agents. Claude and GPT models inside the coding agent are available from Premium up and are never part of included usage: they're paid from prepaid credit at API list price from the first request. Teams seats add SSO and admin controls; SCIM is Enterprise. No data-training default was found on the pages read.</p>
+<p><strong>lowob</strong>'s view: Grok Premium fits someone already on X who wants chat, image, video and a coding agent on one meter with one weekly reset. It's a weak fit for developers who mainly want other vendors' models in that coding agent, because those are billed separately on every tier. It's also hard to plan around for anyone who needs predictable video capacity. User reports collected by the third-party site <a href="https://www.roborhythms.com/grok-weekly-usage-limits/">Roborhythms</a> conflict, putting one 10-second 720p clip anywhere from about 2% to about 10% of a weekly pool (the high figure on a legacy SuperGrok plan), and xAI doesn't publish the rate.</p>
+<h2 id="what-are-the-muse-plans-and-who-do-they-fit">What are the Muse plans, and who do they fit?</h2>
+<p>Meta's Muse is a personal agent sold in three tiers: Free, Power at $20 and Maximum at $100, with monthly billing only and no team or enterprise version found (<a href="https://www.meta.com/help/subscriptions/1021145227643680/">Muse subscriptions help page</a>).</p>
+<p>All of it dates from 2026. Muse Code, the terminal coding agent, left beta around September 1 according to <a href="https://thenewstack.io/muse-code-sdk-pricing/">The New Stack</a>. The Muse agent launched in the US on September 8 (<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">launch post</a>), and Meta One, a subscription for Meta's social apps, was announced on September 15. These are three separate purchases.</p>
+<p>Muse is the one product here with a printed weekly volume. Power comes with 500 million Muse tokens a week and Maximum with 3 billion, which is six times as much for five times the price. The free allowance isn't on Meta's help page; press reports attribute 100 million tokens a week to Mark Zuckerberg at launch and disagree about where he said it. Meta doesn't define a Muse token or convert it into messages, tasks or hours. The weekly allowance doesn't roll over, and pack prices for extra tokens aren't on the page.</p>
+<p>Muse works on a dedicated cloud machine with its own browser, runs inside WhatsApp, and asks before sending email or buying anything. Power includes 10 phone calls a day and Maximum 20. Meta says users can opt out of training on their interactions and that conversations stay out of its ad systems. The default isn't stated outright, though an opt-out suggests training starts switched on. There's no SSO, admin console or seat model. Muse Code is sold separately from $5 to $200 a month, and its subscriptions default to "Contributor mode", which gives more usage in exchange for letting Meta train on prompts and code (<a href="https://dev.meta.ai/docs/muse-code/subscriptions">Muse Code subscriptions</a>).</p>
+<p><strong>lowob</strong> would put Muse Power with one person who wants errands and background tasks done by an agent and likes a number on the box. Teams should skip it, because nothing in it is built for more than one user. Developers shouldn't assume coding is included, and anyone who buys Muse Code for client work should switch Contributor mode off and accept less usage. Meta describes Muse as limited testing, offered only in some countries.</p>
+<h2 id="whats-in-the-box-at-about-20">What's in the box at about $20?</h2>
+<p>At this price the four plans differ more in contents than in cost. Grok Premium is shown at $30 because the $8 Plus plan leaves out Grok Bot and the "latest Grok models".</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">Claude Pro, $20</th>
+<th scope="col">ChatGPT Plus, $20</th>
+<th scope="col">Grok Premium, $30</th>
+<th scope="col">Muse Power, $20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Usage as stated</td>
+<td>1x, the base; size not published</td>
+<td>No multiple; size not published</td>
+<td>4x the $8 Plus pool; size not published</td>
+<td>500M Muse tokens a week</td>
+</tr>
+<tr>
+<td>Limit windows</td>
+<td>5 hours and weekly</td>
+<td>5 hours and weekly (Work and Codex)</td>
+<td>Weekly only</td>
+<td>Weekly only</td>
+</tr>
+<tr>
+<td>Coding agent</td>
+<td>Claude Code included</td>
+<td>Codex included</td>
+<td>Grok Build included</td>
+<td>Muse Code is sold separately, from $5</td>
+</tr>
+<tr>
+<td>Agent product</td>
+<td>Cowork desktop agent included</td>
+<td>ChatGPT Work included</td>
+<td>Grok Bot included</td>
+<td>The plan is the agent, on a cloud machine</td>
+</tr>
+<tr>
+<td>Top models</td>
+<td>Opus included; Fable billed at API rates</td>
+<td>GPT-6.3 Astra in; Pro models not in</td>
+<td>"Latest Grok models"</td>
+<td>Muse Spark; no plan difference published</td>
+</tr>
+<tr>
+<td>Images and video</td>
+<td>not published</td>
+<td>Images, count not published; video: not published</td>
+<td>Both included; 720p cap not published</td>
+<td>not published</td>
+</tr>
+<tr>
+<td>Ads</td>
+<td>None mentioned</td>
+<td>Ad-free</td>
+<td>Fewer ads on most X surfaces</td>
+<td>None mentioned</td>
+</tr>
+<tr>
+<td>Training on chats</td>
+<td>If you allow it; default not stated</td>
+<td>On unless you opt out</td>
+<td>not published</td>
+<td>Opt-out offered; default not stated</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: vendor pricing, help and launch pages (Dec 12, 2026)</em></p>
+<p>Three of the four include a coding agent at this tier, and Meta charges for its coding agent separately. At this tier, ChatGPT Plus is the one plan whose pages call it ad-free in so many words, and OpenAI's are the only pages read that put consumer training as on unless you opt out. Where a cell reads "not published", the pages read on December 12 gave nothing to put there.</p>
+<h2 id="which-names-sound-alike-but-are-different-products">Which names sound alike but are different products?</h2>
+<p>The same few words get reused across these lineups, and some mean different things inside one vendor.</p>
+<p><strong>Muse, Muse Code and Meta One.</strong> Muse Power ($20) is the agent. Meta One Premium ($19.99) is a social-app subscription whose AI features run on Muse models; neither Meta's announcement nor its help page says it includes Muse agent tokens. Tubefilter described Meta One as buying more Muse chatbot usage, which conflicts with Meta's own pages. Muse Code "Power Usage" ($50) is a third product again.</p>
+<p><strong>The X Subscription and legacy SuperGrok.</strong> Old SuperGrok plans still run for existing subscribers. The third-party site <a href="https://www.roborhythms.com/is-supergrok-worth-it/">Roborhythms</a> found them in the US App Store in November at $10, $30, $100 and $300, with the $100 one called SuperGrok Plus. The new Plus costs $8. Third-party sites, Roborhythms among them, describe a switch to the new plans as irreversible.</p>
+<p><strong>A Pro plan and a Pro model.</strong> Claude Pro is the $20 plan. ChatGPT Pro starts at $100. Inside ChatGPT, "Pro" is also a class of model (GPT-6 Pro, GPT-5.6 Sol Pro) with its own cap. Plus has no Pro models at all.</p>
+<p><strong>Ultra, Plus, Premium, Max.</strong> Claude Ultra and Grok Ultra both cost $200, at 10x and 50x of bases that have nothing to do with each other. ChatGPT Plus is $20 and Grok Plus is $8. Premium is a $30 individual plan at Grok and a $125 seat type at Claude and ChatGPT. Max is Claude's $100 plan, and a $499 creator tier in Meta One.</p>
+<p>Team seats repeat the pattern. Claude Team and ChatGPT Business both sell Standard and Premium seats at $25 and $125, and both have described Premium as 5x Standard (OpenAI in its August 2026 launch post). On Claude that's 6.25x versus 1.25x of Pro per session, with limits per person and never pooled. Grok names its seats after the individual tiers.</p>
+<p>Credits come in two pots. "Monthly API credits" on Claude and ChatGPT plans are for developers calling the API and expire each cycle. Usage credits are what you buy to keep working past a limit, and the first can't be spent as the second.</p>
+<h2 id="which-plan-fits-your-situation">Which plan fits your situation?</h2>
+<p><strong>Casual user.</strong> Start on a free tier if you chat a few times a day. Claude Free has Sonnet and Haiku only, with no Claude Code or Research; ChatGPT Free may show ads; Grok Free is described only as "limited"; Meta says its free tier covers most of what people need. Anthropic, xAI and Meta give no number for the free allowance on the pages read, and OpenAI calls everyday text chat "unlimited" within abuse guardrails.</p>
+<p><strong>Solo writer or analyst.</strong> Start on Claude Pro or ChatGPT Plus. The supported difference is context: Claude lists up to 1 million tokens depending on the model, and OpenAI lists about 320 pages of input and 256K tokens total on Plus. For Grok the starting plan is Premium, since "latest Grok models" begin there. For Muse it is Power, an agent that works on its own cloud machine, which fits delegated tasks.</p>
+<p><strong>Developer living in a coding agent.</strong> Claude Max, ChatGPT Pro 100, Grok Premium, or Muse Code High. Max carries 5x Pro and includes Fable for up to half the week. Pro 100 removes the five-hour limit that Plus has. Grok has no five-hour window on any paid tier, and cloud agents and AI code review start at Premium. Muse Code High is 5x the Everyday allowance. All four list a monthly price, so stepping up later is a one-month decision.</p>
+<p><strong>Small team needing admin and SSO.</strong> Claude Team (2 to 150 seats), ChatGPT Business or Grok Teams. All three include SSO, and all three keep SCIM for Enterprise. Seat types can be mixed, so only the heaviest users need the larger seat. No Muse team product was found.</p>
+<p><strong>Heavy daily agent user.</strong> Claude Ultra, ChatGPT Pro 200, Grok Super or Muse Maximum. Ultra's draw is the missing five-hour limit on a verified account. OpenAI describes Pro 200 as the tier for demanding, continuous, parallel work, with no five-hour limit. Grok Super is 15x the Plus pool at $6.67 per unit ($100 ÷ 15), with Ultra the next step at $4.00 ($200 ÷ 50). Muse Maximum is six times Power's tokens for five times the price.</p>
+<h2 id="how-much-usage-is-in-a-plan-the-glass-of-water-picture">How much usage is in a plan? The glass-of-water picture</h2>
+<p>The base plan is one glass of water, and the bigger plans are more glasses. Claude Pro is one glass, Max five and Ultra ten. Grok Plus is one glass, Premium four, Super fifteen and Ultra fifty, which is more of a bucket. Each vendor pours into a different glass, and three of the four print no volume on the side.</p>
+<p>One test does compare across vendors. Divide the monthly fee by the vendor's own pay-as-you-go price for top-model output, and count the result in 90,000-word books at 750 words per 1,000 tokens. At about $20, the fee buys about 4 books from Claude or ChatGPT, about 8 from Muse and about 42 from Grok's $30 Premium. At $100 it buys about 21 from Claude or ChatGPT, 42 from Muse and 139 from Grok.</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Eight plans drawn as glasses on one scale: the monthly fee divided by the vendor's own API price for top-model output, in 90,000-word books. About $20 a month: Claude Pro about 4 books, ChatGPT Plus about 4, Grok Premium at $30 about 42, Muse Power about 8. At $100 a month: Claude Max about 21, ChatGPT Pro 100 about 21, Grok Super about 139, Muse Maximum about 42." decoding="async" height="530" loading="lazy" src="/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://claude.com/pricing">Anthropic</a>, <a href="https://developers.openai.com/api/docs/pricing">OpenAI</a>, <a href="https://docs.grok.com/developers/pricing.md">xAI</a> and <a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta</a> plan and API price pages, checked Dec 12, 2026; </em><em>lowob</em><em> arithmetic (illustrative)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Each glass is a break-even floor for its plan: one that gives you less costs more than paying as you go. The test compares cost only. grok-4.7 is the cheapest top model per token ($6 per million output tokens, against $20 for Muse Wonder and $40 for Fable 5.2 and GPT-6.3 Astra), which says nothing about quality or about the size of any allowance.</p>
+<p>Meta alone prints a volume on the side, in a unit it doesn't define. As an illustration only: if a Muse token behaved like an ordinary model token, which Meta doesn't say, 500 million tokens × 750 words per 1,000 tokens would be 375 million words a week. That is no count of written words: Meta's help text, as relayed by the third-party sites SmartScope and ToolColumn, says consumption varies with the request, model, tools, context length and output. In Gizmodo's launch-day test, two small games, a website, 50 music variations and 50 animations, among other things, moved Muse's own meter to about 6% of the free weekly allowance.</p>
+<p>OpenAI's Pro allowances can't be sized at all, because its current pages print no multiple. <a href="/research/how-much-ai-usage-do-you-get/">How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</a> takes the picture further, with the price per glass, Muse's allowance counted in books, and the third-party measurements.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Pick the vendor by what's bundled, since the prices are close.</li>
+<li>Buy the roughly $20 plan monthly. Skip annual billing until the plan has survived a month of real work.</li>
+<li>Open the usage meter on day one and note the percentage after a normal week.</li>
+<li>Move up one step only if you hit the limit in ordinary use, and check what the bigger plan changes besides size.</li>
+<li>Before turning on pay-as-you-go credits at any vendor, set a monthly spend cap. Extra usage is billed at API list rates at Anthropic and xAI.</li>
+<li>For a team, check the training default and the SSO line before the seat price, and re-read the pricing page on the day you buy. All four vendors launched or changed plans between September and December 2026.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Claude Pro or ChatGPT Plus: what differs at $20?</h3><p>They cost the same and both include a coding agent and an agent product. Claude Pro lists a larger context window and bills its top model, Fable, separately. ChatGPT Plus includes GPT-6.3 Astra within its limits and keeps the Pro models for the Pro tiers. Neither vendor publishes the size of the allowance.</p><h3>Is the free version enough?</h3><p>For occasional chat it is the place to start at all four, though Anthropic, xAI and Meta give no number for the free allowance on the pages read. You give up Claude Code and Research at Claude, Grok Bot at Grok, and ad-free use at ChatGPT unless you accept its lower-limit ads-free mode.</p><h3>What happened to SuperGrok?</h3><p>xAI stopped selling the SuperGrok names on October 12, 2026 and replaced them with The X Subscription: Plus, Premium, Super and Ultra. Existing SuperGrok plans keep running unless the subscriber switches.</p><h3>What is Claude Ultra? Is it the old Max 20x?</h3><p>Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts.</p><h3>What is the difference between ChatGPT Pro 100, Pro 200 and Pro 500?</h3><p>Mainly the size of the Work and Codex allowance, which OpenAI doesn't publish. None has a five-hour limit, and Ultrafast speed is fully included only on Pro 500.</p><h3>Does Meta One include Muse?</h3><p>Nothing on Meta's pages says so. Meta One Core ($7.99) and Premium ($19.99) raise AI allowances inside Meta's social apps. Muse Power ($20) is a separate subscription.</p><h3>Which plans include a coding agent?</h3><p>Claude Code comes with Claude Pro and up. Codex is included from ChatGPT Plus, with limited access on Free and Go. Grok Build is on every Grok plan, limited on Free. Muse Code is a separate subscription from $5 a month.</p><h3>Do these plans train on my chats?</h3><p>On consumer ChatGPT plans, yes, unless you opt out. Anthropic says consumer chats may be used if the user allows it and doesn't state the default on the page read. Meta offers an opt-out for Muse. No default was found on Grok's pages. ChatGPT Business and Enterprise aren't used for training by default.</p><h3>Which plans show ads?</h3><p>ChatGPT Free and Go may show ads; Plus and above don't. Grok's plans reduce ads on X by tier, with Ultra ad-free on most surfaces. No ads are mentioned on any Claude or Muse plan in the pages read. That's an absence of mention on those pages and no promise.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Write down the three things you'd use every week (a coding agent, an agent that runs errands, image and video, a team console) and find them in the tables above before you look at a price.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batcha-ba-n13"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batcha-ba-n13">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batcha-ba-n13">Book <strong>lowob</strong> READ</a> for a one-hour look at which AI plans and seats your team is paying for, or <a href="/contact/?offer=synapse&amp;source=batcha-ba-n13">Book <strong>lowob</strong> SYNAPSE</a> to connect the tools you keep. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batcha-ba-n13">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://claude.com/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Claude pricing</a></li>
+<li><a href="https://support.claude.com/en/articles/17728952" rel="noopener noreferrer" target="_blank">Anthropic help: Ultra plan</a></li>
+<li><a href="https://claude.com/changelog/ultra-plan" rel="noopener noreferrer" target="_blank">Anthropic changelog: Ultra plan (Oct 30, 2026)</a></li>
+<li><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan" rel="noopener noreferrer" target="_blank">Anthropic help: Fable models on your plan</a></li>
+<li><a href="https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans" rel="noopener noreferrer" target="_blank">Anthropic help: Monthly API credits for Max, Ultra and Team</a></li>
+<li><a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan" rel="noopener noreferrer" target="_blank">Anthropic help: What is the Team plan?</a></li>
+<li><a href="https://support.claude.com/en/articles/11526368" rel="noopener noreferrer" target="_blank">Anthropic help: How Enterprise is billed</a></li>
+<li><a href="https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy" rel="noopener noreferrer" target="_blank">Anthropic: privacy policy update</a></li>
+<li><a href="https://chatgpt.com/pricing" rel="noopener noreferrer" target="_blank">OpenAI: ChatGPT pricing</a></li>
+<li><a href="https://learn.chatgpt.com/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI: Codex pricing doc</a></li>
+<li><a href="https://help.openai.com/articles/9793128" rel="noopener noreferrer" target="_blank">OpenAI help: About ChatGPT Pro tiers</a></li>
+<li><a href="https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits" rel="noopener noreferrer" target="_blank">OpenAI help: ChatGPT Business models and limits</a></li>
+<li><a href="https://openai.com/index/premium-seats-chatgpt-business/" rel="noopener noreferrer" target="_blank">OpenAI: Premium seats in ChatGPT Business (Aug 2026)</a></li>
+<li><a href="https://help-lb.openai.com/en/articles/20001047" rel="noopener noreferrer" target="_blank">OpenAI help: Ads and privacy controls in ChatGPT</a></li>
+<li><a href="https://openai.com/business-data/" rel="noopener noreferrer" target="_blank">OpenAI: Business data</a></li>
+<li><a href="https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions" rel="noopener noreferrer" target="_blank">OpenAI help: API credits benefit</a></li>
+<li><a href="https://help.openai.com/en/articles/20001354-gpt-56-and-gpt-6-pro-in-chatgpt" rel="noopener noreferrer" target="_blank">OpenAI help: GPT-5.6 and GPT-6 Pro in ChatGPT</a></li>
+<li><a href="https://grok.com/pricing" rel="noopener noreferrer" target="_blank">xAI: Grok pricing</a></li>
+<li><a href="https://docs.grok.com/x-subscription/pricing" rel="noopener noreferrer" target="_blank">xAI docs: X Subscription pricing (updated Dec 8, 2026)</a></li>
+<li><a href="https://grok.com/news/x-subscription" rel="noopener noreferrer" target="_blank">xAI: The X Subscription launch post (Oct 12, 2026)</a></li>
+<li><a href="https://docs.grok.com/x-subscription/usage-limits" rel="noopener noreferrer" target="_blank">xAI docs: Usage limits</a></li>
+<li><a href="https://www.meta.com/help/subscriptions/1021145227643680/" rel="noopener noreferrer" target="_blank">Meta help: About Muse subscriptions</a></li>
+<li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" rel="noopener noreferrer" target="_blank">Meta: Introducing Muse (Sep 8, 2026)</a></li>
+<li><a href="https://dev.meta.ai/products/muse-code" rel="noopener noreferrer" target="_blank">Meta: Muse Code</a> and <a href="https://dev.meta.ai/docs/muse-code/subscriptions" rel="noopener noreferrer" target="_blank">Muse Code subscriptions</a></li>
+<li><a href="https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/" rel="noopener noreferrer" target="_blank">Meta: Introducing Meta One (Sep 15, 2026)</a></li>
+<li><a href="https://www.meta.com/help/artificial-intelligence/1864308977565149/" rel="noopener noreferrer" target="_blank">Meta help: About Meta One Premium plans</a></li>
+<li>Press and third parties, attributed in the text: <a href="https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/" rel="noopener noreferrer" target="_blank">TechCrunch on the $100 Pro tier</a>, <a href="https://thenewstack.io/openai-halves-200-plan/" rel="noopener noreferrer" target="_blank">The New Stack on Pro 500</a>, <a href="https://forklog.com/en/news/openai-to-unify-chatgpt-and-codex-limits-in-december" rel="noopener noreferrer" target="_blank">ForkLog</a>, <a href="https://thenewstack.io/x-subscription-cursor-pricing/" rel="noopener noreferrer" target="_blank">The New Stack on The X Subscription</a>, <a href="https://thenewstack.io/muse-code-sdk-pricing/" rel="noopener noreferrer" target="_blank">The New Stack on Muse Code</a>, <a href="https://www.roborhythms.com/grok-weekly-usage-limits/" rel="noopener noreferrer" target="_blank">Roborhythms on Grok weekly limits</a> and <a href="https://www.roborhythms.com/is-supergrok-worth-it/" rel="noopener noreferrer" target="_blank">on legacy SuperGrok prices</a>, SmartScope and ToolColumn (relaying Meta help text), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)</li>
+</ul><p><em>Last checked December 12, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It&#x27;s For (December 2026)</cite>. <b>lowob</b> RESEARCH. Published 12 December 2026. <a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026claudevschatgptvsgrokvsmuseplans,
+  author  = {Wells, Chris},
+  title   = {Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It&#x27;s For (December 2026)},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 12, 2026: First published. All prices and limits checked December 12, 2026.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/how-much-ai-usage-do-you-get/">How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</a></li>
+<li><a href="/research/ai-credits-explained/">AI credits explained</a></li>
+<li><a href="/research/seat-vs-consumption-pricing-budget-predictability/">Seat vs consumption pricing and budget predictability</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-every-plan-cost-and-what-usage-comes-with-it">What does every plan cost, and what usage comes with it?</a></li><li><a href="#what-are-the-claude-plans-and-who-do-they-fit">What are the Claude plans, and who do they fit?</a></li><li><a href="#what-are-the-chatgpt-plans-and-who-do-they-fit">What are the ChatGPT plans, and who do they fit?</a></li><li><a href="#what-are-the-grok-plans-and-who-do-they-fit">What are the Grok plans, and who do they fit?</a></li><li><a href="#what-are-the-muse-plans-and-who-do-they-fit">What are the Muse plans, and who do they fit?</a></li><li><a href="#whats-in-the-box-at-about-20">What's in the box at about $20?</a></li><li><a href="#which-names-sound-alike-but-are-different-products">Which names sound alike but are different products?</a></li><li><a href="#which-plan-fits-your-situation">Which plan fits your situation?</a></li><li><a href="#how-much-usage-is-in-a-plan-the-glass-of-water-picture">How much usage is in a plan? The glass-of-water picture</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this"><p class="r2-eyebrow">Tools for this</p><ul><li><a href="/synapse/stack/model-gateways-and-inference/">Model gateways</a></li><li><a href="/synapse/stack/observability-and-evals/">Observability and evals</a></li><li><a href="/synapse/builder/">Build your stack with <span class="lk"><b>lowob</b> SYNAPSE</span></a></li><li><a href="/research/ground-control/directory/">Browse all 296 in the directory</a></li><li><a href="/contact/?offer=review&amp;source=dec-tools">Suggest a tool</a></li></ul></aside><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/how-much-ai-usage-do-you-get/" style="--next-signal:#39FF14"><div><h2>How much AI do you actually get for $20, $100 and $200 a month? (December 2026)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-claude-vs-chatgpt-vs-grok-vs-muse-plans">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script defer="" src="/assets/handoff-article.js"></script>
+</body></html>

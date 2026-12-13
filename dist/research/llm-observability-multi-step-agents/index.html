@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="citation_title" content="When a Cheaper AI Model Costs More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/"/><meta name="citation_language" content="en"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><title>LLM Observability for Multi-Step Agents: What to Trace | lowob</title><link href="https://lowob.com/research/llm-observability-multi-step-agents/" rel="canonical"/><link href="/research/llm-observability-multi-step-agents/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Langfuse, LangSmith, Datadog and Arize AX all show multi-step agent runs as nested traces. What to record per step, how to total cost and how to catch loops."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="LLM Observability for Multi-Step Agents: What to Trace" property="og:title"/><meta content="What to record at each step of an AI agent run, how to roll up cost per run, how to catch loops, and which platforms show nested agent traces." property="og:description"/><meta content="https://lowob.com/research/llm-observability-multi-step-agents/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="LLM observability for multi-step agents: what to trace and why" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-12" property="article:published_time"/><meta content="2026-12-12" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="LLM Observability for Multi-Step Agents: What to Trace" name="twitter:title"/><meta content="What to record at each step of an AI agent run, how to roll up cost per run, how to catch loops, and which platforms show nested agent traces." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM observability for multi-step agents: what to trace and why", "description": "Langfuse, LangSmith, Datadog and Arize AX all show multi-step agent runs as nested traces. What to record per step, how to total cost and how to catch loops.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/llm-observability-multi-step-agents/", "url": "https://lowob.com/research/llm-observability-multi-step-agents/", "citation": ["https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md", "https://opentelemetry.io/docs/specs/otel/maturity-levels/", "https://langfuse.com/docs/observability/features/agent-graphs", "https://langfuse.com/docs/observability/features/observation-types", "https://langfuse.com/docs/observability/features/token-and-cost-tracking", "https://docs.langchain.com/langsmith/threads", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://docs.datadoghq.com/llm_observability/quickstart/terms/", "https://docs.datadoghq.com/llm_observability/", "https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/", "https://www.datadoghq.com/pricing/?product=llm-observability", "https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/"], "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM observability for multi-step agents: what to trace and why", "item": "https://lowob.com/research/llm-observability-multi-step-agents/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a multi-step agent trace?", "acceptedAnswer": {"@type": "Answer", "text": "One trace per agent run, with a root agent span and child spans for each plan, model call and tool call, so you can see the order and cause of every step."}}, {"@type": "Question", "name": "Which LLM observability platforms support multi-step workflows?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse, LangSmith, Datadog Agent Observability and Arize AX all document nested agent traces and read OpenTelemetry gen_ai.* spans. This is based on vendor documentation as of December 12, 2026, not hands-on tests."}}, {"@type": "Question", "name": "How do you trace multi-step AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "Open one agent span per run, wrap every tool call in its own span, and let model calls nest under the step that made them. Use the OpenTelemetry gen_ai.* names so any of the four platforms can read the result."}}, {"@type": "Question", "name": "Should I sum tokens on agent spans and model spans?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sum model (inference) spans only. The spec says usage on different span types is not additive."}}, {"@type": "Question", "name": "How do I spot an agent stuck in a loop?", "acceptedAnswer": {"@type": "Answer", "text": "Watch tool calls per run, repeated tool names in a row and run duration. Add a hard step limit in the agent."}}, {"@type": "Question", "name": "Do I need prompt content to debug agents?", "acceptedAnswer": {"@type": "Answer", "text": "Not for most problems. Structure, tokens, finish reasons and errors find the step that failed. You need content to replay a step."}}, {"@type": "Question", "name": "What is the difference between invoke_agent and invoke_workflow?", "acceptedAnswer": {"@type": "Answer", "text": "invoke_agent means the model drives the steps through tool calls. invoke_workflow means your code defines the steps. Both are recorded on the same internal agent span type."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-llm-observability-multi-step-agents" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-llm-observability-multi-step-agents" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>LLM observability for multi-step agents: what to trace and why</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-12">12 Dec 2026</time> · 8-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="llm-observability-multi-step-agents" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Langfuse, LangSmith, Datadog Agent Observability and Arize AX all support multi-step workflows: each documents nested agent traces and reads OpenTelemetry gen_ai.* spans. Trace each agent run as one tree, with an agent span at the root and plan, model and tool spans nested under it. Roll cost and tokens up from the model spans only, and alert when tool calls per run jump, which is how loops show up. Picking the wrong tool is a smaller risk than your own instrumentation leaving steps out.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A single model call is easy to log. A multi-step agent is harder, because it plans, calls tools, retries and calls the model again, and any step can fail quietly. For each run, tracing has to tell you what the agent did and in what order, what it cost and whether it got stuck. The OpenTelemetry GenAI conventions give you standard names for each step, so those answers carry over between tools.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Standard span types for agents</td>
+<td>Internal invoke agent, client invoke agent, create agent, plan, execute tool, plus inference spans for model calls (<a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md">OpenTelemetry agent spans</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Status</td>
+<td>Development: names may still change (<a href="https://opentelemetry.io/docs/specs/otel/maturity-levels/">OpenTelemetry maturity levels</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Per-run metrics</td>
+<td>gen_ai.invoke_agent.duration, .inference_calls and .tool_calls, new in v0.1.0; calls are counted once regardless of retries (<a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md">CHANGELOG</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Token rollups</td>
+<td>Span usage attributes are not additive across span types (<a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md">CHANGELOG</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Langfuse</td>
+<td>Builds an agent graph from observation timing and nesting (<a href="https://langfuse.com/docs/observability/features/agent-graphs">Langfuse</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Datadog</td>
+<td>An agent trace is a root agent span with nested LLM, task, tool, embedding, retrieval and workflow spans (<a href="https://docs.datadoghq.com/llm_observability/quickstart/terms/">Datadog</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>LangSmith</td>
+<td>Threads need session_id or thread_id metadata on every run, or child runs drop out of token and cost totals (<a href="https://docs.langchain.com/langsmith/threads">LangSmith</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-do-multi-step-agents-need-different-tracing">Why do multi-step agents need different tracing?</h2>
+<p>Because the failure is rarely in one call. An agent can return a confident answer after a tool silently failed, or call the same tool five times. It can pick a bad plan in step one and spend the next ten steps on it. A log of model calls shows none of that. A trace does, because it keeps the parent-child structure: which step caused which.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Two repeated tool calls add 2.4 seconds to an 11.6-second run. Illustrative trace waterfall of one 11.6-second agent run: a plan step, a knowledge-base search, two model calls, three identical lookup_order tool calls in a row (the last two highlighted as a loop), and a final answer." decoding="async" height="500" loading="lazy" src="/assets/research/batch-a/llm-observability-multi-step-agents-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example (illustrative timings, not measured)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>In this illustrative run, the agent called lookup_order three times in a row. Each call succeeded on its own. Only the trace shows that the second and third were wasted, adding 2.4 seconds and two tool calls to a run that should have taken about 9 seconds.</p>
+<h2 id="what-should-you-record-at-each-step">What should you record at each step?</h2>
+<p>Use one span per step, named with the gen_ai.* conventions, and record the following on each.</p>
+<p><strong>What to record per step in a multi-step agent.</strong> Span types from OpenTelemetry semantic-conventions-genai v0.1.0.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Span</th>
+<th scope="col">Record</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent (invoke_agent)</td>
+<td>Agent name, conversation ID</td>
+<td>Group and filter runs</td>
+</tr>
+<tr>
+<td>Plan</td>
+<td>Agent name, child inference span</td>
+<td>See the plan the agent chose</td>
+</tr>
+<tr>
+<td>Inference (chat)</td>
+<td>Model, input/output tokens, finish reason</td>
+<td>Cost and quality per call</td>
+</tr>
+<tr>
+<td>Tool (execute_tool)</td>
+<td>Tool name, call ID, error type</td>
+<td>Find failing or repeated tools</td>
+</tr>
+<tr>
+<td>Run totals</td>
+<td>Inference calls, tool calls, duration</td>
+<td>Budgets and loop alerts</td>
+</tr>
+<tr>
+<td>Feedback</td>
+<td>Evaluation result on the span</td>
+<td>Tie quality to a step</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs/gen-ai">OpenTelemetry semantic-conventions-genai docs</a>; </em><em>lowob</em><em> worked example</em></p>
+<p><strong>Agent span.</strong> gen_ai.invoke_agent.internal, with gen_ai.agent.name and gen_ai.conversation.id. The main branch adds gen_ai.agent.invocation.root to mark the outermost run, but it isn't in v0.1.0, so leave it out until a release includes it. If your code decides the steps rather than the model, use the operation name invoke_workflow.</p>
+<p><strong>Plan span.</strong> gen_ai.plan.internal, only when your instrumentation can reliably tell planning apart from ordinary model calls. The model call that writes the plan should be its child, which lets you see a bad plan before it costs you ten steps.</p>
+<p><strong>Inference spans.</strong> One per model call: gen_ai.request.model, gen_ai.usage.input_tokens and output_tokens, cache and reasoning tokens when non-zero, and gen_ai.response.finish_reasons. A finish reason of length on a mid-run step often explains a broken answer later.</p>
+<p><strong>Tool spans.</strong> gen_ai.execute_tool with gen_ai.tool.name, gen_ai.tool.call.id when the provider gave one, and error.type when the tool failed or returned an error. Arguments and results are opt-in, because they often carry customer data.</p>
+<p><strong>Feedback.</strong> Attach scores as a gen_ai.evaluation.result event on the span being judged, so a bad score points to the step that earned it as well as the run.</p>
+<p>For the code, see the <a href="/research/opentelemetry-for-ai-agents-setup-guide/">OpenTelemetry for AI agents setup guide</a>.</p>
+<h2 id="can-you-replay-an-agent-run-from-a-trace">Can you replay an agent run from a trace?</h2>
+<p>Only if you recorded what went in. A trace with content capture off shows structure, timing, tokens and errors. That's enough to see where a run went wrong. You can't re-run a step from it, because the prompt and tool arguments are missing.</p>
+<p>There are two ways to keep inputs without copying customer data across your tracing tool. Set content capture to EVENT_ONLY, so content goes to log events that can have a shorter retention than spans. Or use the spec's upload hooks, which store content elsewhere and put only a reference on the span (gen_ai.input.messages_ref and similar). Either way, decide who can see it first. The piece on <a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a> covers masking.</p>
+<h2 id="how-do-you-roll-up-cost-and-tokens-per-run">How do you roll up cost and tokens per run?</h2>
+<p>Sum the inference spans under the run's root, and don't add the agent span's token count on top. The spec says usage attributes on different span types are not additive, so an agent span that reports totals would double-count.</p>
+<p>A worked example (illustrative): a run makes three model calls that use 1,200, 2,400 and 3,000 input tokens and 150, 300 and 600 output tokens. The run total is 6,600 input and 1,050 output tokens. If the agent span also reports 6,600 and 1,050 and you add every span, the dashboard shows 13,200 and 2,100, twice the real cost.</p>
+<p>Tools differ in how they handle this:</p>
+<ul>
+<li><strong>Langfuse</strong> stores usage and cost only on generation and embedding observations. It calculates cost from submitted usage and the model name, using price definitions you can override.</li>
+<li><strong>LangSmith</strong> totals tokens and cost per thread, but only for runs that carry the thread metadata. Set session_id or thread_id on child runs too.</li>
+<li><strong>Datadog</strong> bills Agent Observability per LLM span ingested, and one agent workflow can produce several. Tool, retrieval and workflow spans are not billed. Its free tier covers up to 40,000 LLM spans a month (<a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog pricing</a>).</li>
+</ul>
+<p>Run depth also drives the tracing bill itself. Langfuse counts every observation and score as a billable unit, LangSmith counts one trace per run, and Datadog counts model calls only. A 12-step run is 1 LangSmith trace but 12 or more Langfuse units. <a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a> prices the same run in each unit.</p>
+<p>Watch cost per run and ignore cost per call, because a cheaper model that needs three more steps can cost more per answer.</p>
+<h2 id="how-do-you-detect-agent-loops">How do you detect agent loops?</h2>
+<p>Count calls per run and compare them with your normal range. v0.1.0 added two per-run metrics for this: gen_ai.invoke_agent.tool_calls and gen_ai.invoke_agent.inference_calls. Each logical call is counted once, even if it was retried. Build three checks on them:</p>
+<ol>
+<li><strong>Ceiling.</strong> Alert when tool calls per run pass a set number, for example twice your median. If the median run makes 4 tool calls, alert at 8.</li>
+<li><strong>Repeats.</strong> Flag a run where the same tool name appears several times in a row. Matching arguments makes this sharper. If argument capture is off, store a hash of the arguments in a custom attribute of your own.</li>
+<li><strong>Duration.</strong> gen_ai.invoke_agent.duration buckets now extend to 24 hours, so long-running agents still land in a bucket. Alert on runs far above your normal range.</li>
+</ol>
+<p>Set a hard step limit in the agent itself too. Tracing only tells you a loop happened, and it's the limit that stops the bill.</p>
+<h2 id="which-llm-observability-platforms-handle-nested-agent-traces">Which LLM observability platforms handle nested agent traces?</h2>
+<p>All four tracked here document it, based on vendor documentation as of December 12, 2026. They were not tested hands-on.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Platform</th>
+<th scope="col">How it shows agent structure</th>
+<th scope="col">Reads OTel gen_ai.*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse</td>
+<td>Observation types including agent, tool, chain and retriever; agent graph inferred from nesting, with aggregated and expanded views</td>
+<td>Yes, over OTLP HTTP</td>
+</tr>
+<tr>
+<td>LangSmith</td>
+<td>Child runs inside a trace; threads group multi-turn runs</td>
+<td>Yes; gen_ai.tool.name sets the run type to tool</td>
+</tr>
+<tr>
+<td>Datadog Agent Observability</td>
+<td>Span kinds agent, workflow, LLM, tool, task, embedding, retrieval; agent span as root</td>
+<td>Yes, conventions v1.37 and later</td>
+</tr>
+<tr>
+<td>Arize AX</td>
+<td>gen_ai.operation.name classifies spans as LLM, embedding, tool, retriever, agent and chain; unclear spans are left unclassified</td>
+<td>Yes, native since August 11, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pick this when:</strong></p>
+<ul>
+<li><strong>Langfuse:</strong> you want an agent graph that draws loops as cycles, or you need to self-host.</li>
+<li><strong>LangSmith:</strong> the agent is built on LangGraph or LangChain and you evaluate multi-turn threads.</li>
+<li><strong>Datadog Agent Observability:</strong> your services already report to Datadog and the agent makes many tool calls per model call.</li>
+<li><strong>Arize AX:</strong> you already emit OpenTelemetry gen_ai.* spans and want them ingested without a client-side processor.</li>
+</ul>
+<p>None of the four can show a step you didn't instrument, so the instrumentation matters more than which one you pick. For prices, see <a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a>. For a wider shortlist, see <a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools: 10 platforms compared</a>. For the two most often compared, see <a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a>.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Instrument one agent end to end: agent span at the root, every tool wrapped, model calls auto-instrumented.</li>
+<li>Add a dashboard for cost per run and tool calls per run, built from inference spans and the v0.1.0 run metrics.</li>
+<li>Set an alert on tool calls per run and a hard step limit in code.</li>
+<li>Keep content off by default, and keep inputs for replay in a separate store with shorter retention.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is a multi-step agent trace?</h3><p>One trace per agent run, with a root agent span and child spans for each plan, model call and tool call, so you can see the order and cause of every step.</p><h3>Which LLM observability platforms support multi-step workflows?</h3><p>Langfuse, LangSmith, Datadog Agent Observability and Arize AX all document nested agent traces and read OpenTelemetry gen_ai.* spans. This is based on vendor documentation as of December 12, 2026, not hands-on tests.</p><h3>How do you trace multi-step AI agents?</h3><p>Open one agent span per run, wrap every tool call in its own span, and let model calls nest under the step that made them. Use the OpenTelemetry gen_ai.* names so any of the four platforms can read the result.</p><h3>Should I sum tokens on agent spans and model spans?</h3><p>No. Sum model (inference) spans only. The spec says usage on different span types is not additive.</p><h3>How do I spot an agent stuck in a loop?</h3><p>Watch tool calls per run, repeated tool names in a row and run duration. Add a hard step limit in the agent.</p><h3>Do I need prompt content to debug agents?</h3><p>Not for most problems. Structure, tokens, finish reasons and errors find the step that failed. You need content to replay a step.</p><h3>What is the difference between invoke_agent and invoke_workflow?</h3><p>invoke_agent means the model drives the steps through tool calls. invoke_workflow means your code defines the steps. Both are recorded on the same internal agent span type.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>If you want agent tracing, cost-per-run dashboards and loop alerts set up across your tools, <a href="/contact/?offer=synapse&amp;source=batcha-ba-n02">Book <strong>lowob</strong> SYNAPSE</a>. To map the rest of your stack, try the free <a href="/synapse/stack/">stack builder</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batcha-ba-n02"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batcha-ba-n02">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: GenAI agent spans</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: Execute tool spans</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: GenAI spans and content capture</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">OpenTelemetry semantic-conventions-genai: CHANGELOG (v0.1.0)</a></li>
+<li><a href="https://opentelemetry.io/docs/specs/otel/maturity-levels/" rel="noopener noreferrer" target="_blank">OpenTelemetry: maturity levels</a></li>
+<li><a href="https://langfuse.com/docs/observability/features/agent-graphs" rel="noopener noreferrer" target="_blank">Langfuse: Agent graphs</a></li>
+<li><a href="https://langfuse.com/docs/observability/features/observation-types" rel="noopener noreferrer" target="_blank">Langfuse: Observation types</a></li>
+<li><a href="https://langfuse.com/docs/observability/features/token-and-cost-tracking" rel="noopener noreferrer" target="_blank">Langfuse: Token and cost tracking</a></li>
+<li><a href="https://docs.langchain.com/langsmith/threads" rel="noopener noreferrer" target="_blank">LangSmith: Threads</a></li>
+<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry" rel="noopener noreferrer" target="_blank">LangSmith: Trace with OpenTelemetry</a></li>
+<li><a href="https://docs.datadoghq.com/llm_observability/quickstart/terms/" rel="noopener noreferrer" target="_blank">Datadog: Agent Observability terms and concepts</a></li>
+<li><a href="https://docs.datadoghq.com/llm_observability/" rel="noopener noreferrer" target="_blank">Datadog: Agent Observability overview</a></li>
+<li><a href="https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/" rel="noopener noreferrer" target="_blank">Datadog: Agent Observability OpenTelemetry instrumentation</a></li>
+<li><a href="https://www.datadoghq.com/pricing/?product=llm-observability" rel="noopener noreferrer" target="_blank">Datadog: Pricing</a></li>
+<li><a href="https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/" rel="noopener noreferrer" target="_blank">Arize: Arize AX supports OpenTelemetry GenAI semantic conventions (August 11, 2026)</a></li>
+</ul><p><em>Last checked December 12, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>LLM observability for multi-step agents: what to trace and why</cite>. <b>lowob</b> RESEARCH. Published 12 December 2026. <a href="/research/llm-observability-multi-step-agents/">https://lowob.com/research/llm-observability-multi-step-agents/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026llmobservabilitymultistepagents,
+  author  = {Wells, Chris},
+  title   = {LLM observability for multi-step agents: what to trace and why},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/llm-observability-multi-step-agents/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><p>12 Dec 2026: First published.</p></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/opentelemetry-for-ai-agents-setup-guide/">OpenTelemetry for AI agents: a setup guide</a></li>
+<li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI semantic conventions explained</a></li>
+<li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools: 10 platforms compared</a></li>
+<li><a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a></li>
+<li><a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a></li>
+<li><a href="/research/why-ai-agent-projects-fail/">Why AI agent projects fail</a></li>
+<li><a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-do-multi-step-agents-need-different-tracing">Why do multi-step agents need different tracing?</a></li><li><a href="#what-should-you-record-at-each-step">What should you record at each step?</a></li><li><a href="#can-you-replay-an-agent-run-from-a-trace">Can you replay an agent run from a trace?</a></li><li><a href="#how-do-you-roll-up-cost-and-tokens-per-run">How do you roll up cost and tokens per run?</a></li><li><a href="#how-do-you-detect-agent-loops">How do you detect agent loops?</a></li><li><a href="#which-llm-observability-platforms-handle-nested-agent-traces">Which LLM observability platforms handle nested agent traces?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this"><p class="r2-eyebrow">Tools for this</p><ul><li><a href="/synapse/stack/model-gateways-and-inference/">Model gateways</a></li><li><a href="/synapse/stack/observability-and-evals/">Observability and evals</a></li><li><a href="/synapse/builder/">Build your stack with <span class="lk"><b>lowob</b> SYNAPSE</span></a></li><li><a href="/research/ground-control/directory/">Browse all 296 in the directory</a></li><li><a href="/contact/?offer=review&amp;source=dec-tools">Suggest a tool</a></li></ul></aside><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/opentelemetry-for-ai-agents-setup-guide/" style="--next-signal:#39FF14"><div><h2>OpenTelemetry for AI agents: a setup guide</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-llm-observability-multi-step-agents">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script defer="" src="/assets/handoff-article.js"></script>
+</body></html>
