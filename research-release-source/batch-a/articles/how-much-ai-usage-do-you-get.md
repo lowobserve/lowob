@@ -120,7 +120,7 @@ Less than a buyer needs, and a different kind of number from each.
 
 | Product | Tokens per week | Messages per 5 hours | Multiple of the base plan | Size of the base plan's week |
 |---|---|---|---|---|
-| Claude | Not published | About 45 short, Pro (older help article) | 5x and 10x of Pro | Not published |
+| Claude | Not published | About 45 short, Pro (a help article's example) | 5x and 10x of Pro | Not published |
 | ChatGPT | Not published | Plus: 18 to 150 on GPT-6.3 Astra | None for the three Pro tiers | Not published |
 | Grok | Not published | No such window (weekly pool only) | 4x, 15x and 50x of Plus | Not published |
 | Muse agent | 500M and 3B Muse tokens | No such window found | 6x, implied by the token figures | 500M Muse tokens (unit not defined) |
@@ -132,11 +132,11 @@ Prices below are US monthly prices before tax, checked December 12, 2026.
 
 | Plan | Price | Published about usage (vendor's unit) | Not published | At the limit |
 |---|---|---|---|---|
-| Claude Pro | $20 | "1x" baseline with five-hour and weekly limits | Any absolute amount | Wait for the reset, or turn on usage credits at standard API rates |
+| Claude Pro | $20 | "1x" baseline with five-hour and weekly limits | Any absolute amount | Wait for the reset, upgrade, or turn on usage credits at standard API rates |
 | Claude Max | $100 | 5x Pro per five hours and per week | What 5x is five times of | Same |
 | Claude Ultra | $200 | 10x Pro per week; no five-hour limit for verified accounts | Weekly amount; the temporary limit on unverified accounts | Same |
 | ChatGPT Plus | $20 | Work and Codex: estimated local messages per five hours by model, such as 18 to 150 on GPT-6.3 Astra, "not guarantees" | Weekly size; everyday chat limits | Wait, continue on another available model, or buy credits |
-| ChatGPT Pro 100, Pro 200, Pro 500 | $100, $200, $500 | "Unlimited" everyday chat within guardrails; no five-hour limit in Work and Codex; $500 is "highest included usage" | Allowance size; any multiple of Plus; Pro-model message counts | Wait or buy credits; eligible accounts can buy an instant reset |
+| ChatGPT Pro 100, Pro 200, Pro 500 | $100, $200, $500 | "Unlimited" everyday chat within guardrails; no five-hour limit in Work and Codex; $500 is "highest included usage" | Allowance size; any multiple of Plus; Pro-model message counts | Wait or buy credits |
 | Grok Plus | $8 | "Base pool", weekly | Size of the pool in any unit | Paid features pause until the weekly reset unless you top up or upgrade |
 | Grok Premium, Super, Ultra | $30, $100, $200 | 4x, 15x, 50x Plus | Everything else, including the 720p video cap | Same |
 | Muse Power | $20 | 500M "Muse tokens" per week | What a Muse token is; extra-token prices | Wait, upgrade, or buy extra tokens |
@@ -144,7 +144,7 @@ Prices below are US monthly prices before tax, checked December 12, 2026.
 | Muse Code Everyday | $5 | 10 to 50 prompts every five hours, plus a weekly allowance | Weekly amount | Wait or upgrade |
 | Muse Code High, Power, Maximum | $15, $50, $200 | 5x, 20x, 80x Everyday | Weekly amounts | Wait or upgrade; Maximum can only wait |
 
-Three caveats. An [older Anthropic help article](https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage), read as a stored copy of unknown date, gives an example of about 45 short messages per five hours on Pro with a lighter model. Meta has not put the free Muse allowance on a help page; press reports attribute 100 million tokens a week to Mark Zuckerberg at launch and disagree about where he said it. And vendor pages conflict: Anthropic's Max usage article still describes a $200 tier at 20x per session, while its pricing page, the current position, says Ultra at 10x per week.
+Three caveats. An [Anthropic help article](https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage), still undated when re-read on December 13, gives an example of about 45 short messages per five hours on Pro with a lighter model. Meta has not put the free Muse allowance on a help page; press reports attribute 100 million tokens a week to Mark Zuckerberg at launch and disagree about where he said it. And vendor pages conflict: Anthropic's Max usage article still describes a $200 tier at 20x per session, while its pricing page, the current position, says Ultra at 10x per week.
 
 ## What do the published numbers look like in real terms?
 
@@ -157,7 +157,7 @@ Large, wherever a number exists. Each conversion below is illustrative: plain ar
 
 Nobody needs 4,200 books a week read for them, and a token total says little about fresh work. In the outside coding tests of Claude and ChatGPT described further down, most of the tokens counted were cached input, meaning text the model had already been sent. Meta has not said whether Muse tokens count the same way. One data point for Muse comes from Gizmodo, whose reporter built two small games, a website, 50 music variations and 50 animations, among other things, and saw Muse's own meter at about 6% of the free weekly allowance. If that allowance is the reported 100 million tokens, the session used about 6 million (100,000,000 × 0.06).
 
-**ChatGPT Plus as a pace.** A five-hour window is 300 minutes. OpenAI's estimate of 18 to 150 messages on GPT-6.3 Astra works out to one message every 2 minutes at best (300 ÷ 150) and one every 16 to 17 minutes at worst (300 ÷ 18). The top of the range is about eight times the bottom, which shows how much the size of each request matters. Claude's older 45-message example is one every 6 to 7 minutes (300 ÷ 45).
+**ChatGPT Plus as a pace.** A five-hour window is 300 minutes. OpenAI's estimate of 18 to 150 messages on GPT-6.3 Astra works out to one message every 2 minutes at best (300 ÷ 150) and one every 16 to 17 minutes at worst (300 ÷ 18). The top of the range is about eight times the bottom, which shows how much the size of each request matters. Claude's 45-message example is one every 6 to 7 minutes (300 ÷ 45).
 
 **What extra usage buys.** Every vendor but Meta shows a price here.
 
@@ -201,11 +201,11 @@ These date quickly because the limits keep moving. InventiveHQ measured 25 days 
 Most of it, and soon. Tags show how solid each item is.
 
 - **Claude.** Max 20x became Ultra at 10x Pro per week on October 30 (confirmed); Anthropic has not said whether the real weekly allowance changed. Usage credits bought since December 7 expire after 12 months (confirmed). The Decoder reported that regular Max and Team Premium limits fell 33% on July 20 (press report).
-- **ChatGPT.** ForkLog reported on November 11 that OpenAI told users it will merge ChatGPT and Codex limits into one token-measured pool in December, with everyday chat exempt (press report, not verified on a vendor page). Business promotions, including doubled weekly usage for new workspaces, end December 31 (confirmed).
+- **ChatGPT.** The New Stack (November 2) and TechRepublic (November 27) reported that OpenAI told users Plus, Pro and Business will move to one token-measured pool shared by ChatGPT and Codex starting in December, with Instant chat exempt and Enterprise unaffected (press report, not verified on a vendor page). Business promotions, including doubled weekly usage for new workspaces, end December 31 (confirmed).
 - **Grok.** The X Subscription replaced the SuperGrok names for new customers on October 12 (confirmed). The New Stack reported a support engineer saying legacy subscribers will be migrated later, with notice and no timeline (press report).
 - **Muse.** Muse Code left beta around September 1 with higher tiers at 3x and 10x, according to The New Stack (press report) and now lists 5x, 20x and 80x on Meta's pages (confirmed). Meta describes the Muse agent as in limited testing (confirmed).
 
-## What we'd do
+## What **lowob** would do
 
 **lowob**'s view is that an unpublished allowance should be bought like any unlabeled quantity: small first, measured, with the refill price known in advance.
 
@@ -222,7 +222,7 @@ Who is overpaying? Anyone on a $200 plan who mostly chats, and any subscriber wh
 ## Common questions
 
 ### How many messages do you get with Claude Pro?
-Anthropic does not publish a current number. An older help article gave an example of about 45 short messages per five hours on a lighter model.
+Anthropic does not publish a number and says there is no fixed count. A help article gives an example of about 45 short messages per five hours on a lighter model, as an illustration only.
 
 ### What does 5x or 10x usage mean on Claude?
 Five or ten times the Pro allowance. Max is 5x Pro per five hours and per week, and Ultra is 10x Pro per week. Pro's allowance is not published.
@@ -234,7 +234,7 @@ Everyday chat limits are not numbered. For Work and Codex, OpenAI estimates 18 t
 Only everyday chat, within abuse guardrails. Work and Codex have a weekly allowance of unpublished size, and Pro models are capped separately.
 
 ### What is the difference between ChatGPT Pro at $100, $200 and $500?
-Mainly the size of an allowance OpenAI does not publish; Ultrafast speed is fully included only on Pro 500. Press reported 5x, 20x and 25x of Plus at launch (TechCrunch and The New Stack), and OpenAI later doubled the Pro 100 and Pro 500 allowances.
+Mainly the size of an allowance OpenAI does not publish. Ultrafast speed is absent on Pro 100, limited to GPT-6.2 Sol in Codex on Pro 200, and available for GPT-6 Astra and GPT-6.1 Sol on Pro 500. Press reported 5x, 20x and 25x of Plus at launch (TechCrunch and The New Stack), and OpenAI later doubled the Pro 100 and Pro 500 allowances.
 
 ### How much usage does Grok Premium include?
 Four times the Plus pool. Super is 15x and Ultra is 50x. The Plus pool's size is not published, so the percentage meter is the only way to see it.
@@ -293,7 +293,8 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [The New Stack: X Subscription and Cursor pricing (Oct 13, 2026, press)](https://thenewstack.io/x-subscription-cursor-pricing/)
 - [The New Stack: Muse Code pricing (Sep 1, 2026, press)](https://thenewstack.io/muse-code-sdk-pricing/)
 - [The Decoder: Claude limit changes (Jul 18, 2026, press)](https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/)
-- [ForkLog: OpenAI to unify ChatGPT and Codex limits (Nov 11, 2026, press)](https://forklog.com/en/news/openai-to-unify-chatgpt-and-codex-limits-in-december)
+- [The New Stack: shared ChatGPT and Codex limits (Nov 2, 2026, press)](https://thenewstack.io/openai-chatgpt-codex-shared-limits/)
+- [TechRepublic: ChatGPT and Codex shared usage limits (Nov 27, 2026, press)](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/)
 - [Tech Bytes: Atlas ADE measurements of Claude Code (Nov 14, 2026, third-party)](https://techbytes.app/posts/what-a-week-of-claude-code-holds-the-usage-meter/)
 - [Alex Dobrushskiy: Claude Max $100 vs $200 measured (Mar 23, 2026, third-party)](https://dev.to/alexdobrushskiy/claude-max-100-vs-200-what-you-actually-get-measured-not-guessed-3kjd)
 - [InventiveHQ: Codex subscription usage measured (Oct 4, 2026, third-party)](https://inventivehq.com/blog/codex-subscription-usage-measured)

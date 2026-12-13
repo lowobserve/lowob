@@ -63,7 +63,7 @@ The list price per credit sits between half a cent and one cent at the three big
 | Microsoft Copilot Credits | ~$0.008 (pack), $0.01 (pay-as-you-go) | 2 per generative answer, 5 per agent action | ~$0.016 per generative answer, ~$0.04 per agent action |
 | HubSpot Credits | $0.010 | 50 per resolved conversation, 100 per prospecting lead, 10 per data agent response | $0.50, $1.00, $0.10 |
 
-Two vendors skip credits for support and price the outcome directly. Intercom charges $0.99 per Fin outcome on all plans. Nothing is charged if Fin can't answer, fails an action or the customer asks for a human, and it bills at most once per conversation. Zendesk charges per automated resolution: $1.50 committed or $2.00 pay-as-you-go.
+Two vendors skip credits for support and price the outcome directly. Intercom charges $0.99 per Fin outcome on all plans. Nothing is charged if Fin can't answer, fails an action or the customer asks for a human, and it bills at most once per conversation. Zendesk charges per automated resolution: $1.50 committed or $2.00 pay-as-you-go. One ownership note: Intercom, now renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Its pricing page still carries the Intercom name and its own price list, so it's treated as a separate product here.
 
 Microsoft has one large carve-out. Its billing page lists "No charge" on these meters when a user with a Microsoft 365 Copilot license runs the agent under their own identity in an employee-facing scenario. If most of your users are licensed, an internal agent may cost far less than the table suggests. Customer-facing and autonomous agents get no such break.
 
@@ -149,7 +149,7 @@ Yes. Credit terms are usually more negotiable than the per-credit price, and the
 
 Spend the most time on the commit level. Committing too high wastes credits that won't roll over. Committing too low exposes you to a pay-as-you-go premium: Zendesk's pay-as-you-go AR costs 33% more than its committed AR, and Microsoft's pay-as-you-go credit costs 25% more than the pack rate.
 
-## What we'd do
+## What **lowob** would do
 
 1. Ask each vendor for three numbers in writing: price per credit, burn rate per action, effective price per action.
 2. Price your top three tasks in each vendor's units with the formula above and compare cost per finished task.
@@ -217,6 +217,7 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 
 ## Changelog
 
+- December 13, 2026: Added a note that Intercom, renamed Fin, has been part of Salesforce since September 10, 2026.
 - December 12, 2026: Rebuilt. Updated every vendor to December 12 prices. Salesforce add-on $125 to $150, plus Max Edition and the $2 per conversation option. HubSpot $10 capacity packs; one HubSpot rate used throughout ($0.010), fixing a $9.00 per 1,000 vs $0.009 mismatch. Zendesk AR rates now cited from Zendesk. Added Fin Voice, Microsoft's 125% enforcement rule, Salesforce's conversation counting rule, three charts, an overage section and a negotiation section.
 - November 28, 2026: Added HubSpot, Fin and Zendesk, Microsoft burn rates and a five-way cost-per-task comparison.
 - November 16, 2026: First published with Salesforce and Microsoft prices.

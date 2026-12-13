@@ -204,7 +204,7 @@ The full dataset is a CSV with one row per vendor and action: vendor, unit, pric
 
 **Method.** Prices come from each vendor's public pricing or billing page, checked December 12, 2026. Effective cost is price per unit times units per action. Microsoft rows use the $0.008 pack rate unless marked pay-as-you-go; the burn rates come from Microsoft Learn and the prices from Microsoft's licensing guidance. Only actions with a published burn rate are listed. Volume discounts, negotiated rates and included credits are excluded, so your effective price may be lower.
 
-## What we'd do
+## What **lowob** would do
 
 1. List your three highest-volume AI tasks and the actions each one takes.
 2. Price each task with the CSV: actions per task × units per action × price per unit.
@@ -258,7 +258,7 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Microsoft Learn: Copilot Studio billing rates and management](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management)
 - [Microsoft: Copilot Studio licensing guidance](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)
 - [HubSpot: HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits)
-- [Intercom: Pricing](https://www.intercom.com/pricing)
+- [Intercom: Pricing](https://www.intercom.com/pricing). Intercom, renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)); its price list is still separate
 - [Zendesk: Pricing](https://www.zendesk.com/pricing/)
 - [Braintrust: Pricing](https://www.braintrust.dev/pricing)
 - [LangChain: LangSmith pricing](https://www.langchain.com/pricing)

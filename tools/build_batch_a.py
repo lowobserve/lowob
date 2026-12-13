@@ -48,18 +48,22 @@ def inline_md(text):
     return re.sub(r"^<p>|</p>$", "", out.strip())
 
 
+def heading_md(text):
+    return inline_md(text).replace("<strong>lowob</strong>", "<b>lowob</b>")
+
+
 def plain(text):
     return BeautifulSoup(md(text), "html.parser").get_text(" ", strip=True)
 
 
 def short_date(iso):
     d = dt.date.fromisoformat(iso)
-    return f"{d.day} {d.strftime('%b %Y')}"
+    return f"{d.strftime('%b')} {d.day}, {d.year}"
 
 
 def long_date(iso):
     d = dt.date.fromisoformat(iso)
-    return f"{d.day} {d.strftime('%B %Y')}"
+    return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 
 def svg_size(dist, src):
@@ -289,6 +293,8 @@ def build_article(fm, answer, preamble, sections, last_checked, dist, keep):
             body.append("".join(parts))
             continue
         hid = slugify(title)
+        if hid == "what-lowob-would-do":
+            hid = "what-wed-do"
         toc.append((hid, title))
         sec = polish(md(text), dist, state)
         if key == "key facts":
@@ -301,7 +307,7 @@ def build_article(fm, answer, preamble, sections, last_checked, dist, keep):
 
             head, sep, rest = sec.partition("<tbody>")
             sec = head + sep + re.sub(r"<tr>", tag_row, rest)
-        body.append(f'<h2 id="{hid}">{inline_md(title)}</h2>\n{sec}')
+        body.append(f'<h2 id="{hid}">{heading_md(title)}</h2>\n{sec}')
     return "\n".join(body), toc, faq, sources_urls, state, related
 
 
@@ -386,11 +392,11 @@ HEAD_STRIP = [
 ]
 
 
-def build_page(path, dist):
+def build_page(path, dist, reuse_shell=False):
     fm, answer, preamble, sections, last_checked, md_body = parse(path)
     slug = fm["slug"]
     target = dist / "research" / slug / "index.html"
-    rebuild = fm.get("type") == "rebuild" and target.exists()
+    rebuild = target.exists() and (fm.get("type") == "rebuild" or reuse_shell)
     shell_path = target if rebuild else dist / "research" / DONOR / "index.html"
     shell = shell_path.read_text(encoding="utf-8")
 
@@ -429,6 +435,7 @@ def build_page(path, dist):
         if m:
             keep["series"] = m.group(0)
 
+    has_changelog = any(t.lower() == "changelog" for t, _ in sections) and fm.get("type") == "rebuild"
     body_html, toc, faq, sources_urls, state, related = build_article(
         fm, answer, preamble, sections, last_checked, dist, keep
     )
@@ -445,7 +452,7 @@ def build_page(path, dist):
     h0 = rest.index('<header class="research-article-hero')
     h1 = rest.index("</header>", h0) + len("</header>")
     byline = f'Published <time datetime="{fm["datePublished"]}">{short_date(fm["datePublished"])}</time>'
-    if rebuild:
+    if rebuild and has_changelog:
         byline += ' · <a href="#changelog">What changed</a>'
     byline += f' · {esc(fm["reading_time"])} · {esc(fm["primary_section"])}'
     hero = (
@@ -470,7 +477,7 @@ def build_page(path, dist):
 
     # contents list
     toc_html = "<h2>Content List</h2><ol>" + "".join(
-        f'<li><a href="#{i}">{inline_md(t)}</a></li>' for i, t in toc
+        f'<li><a href="#{i}">{heading_md(t)}</a></li>' for i, t in toc
     ) + "</ol>"
     rest, n = re.subn(r"<h2>Content List</h2><ol>.*?</ol>", lambda _: toc_html, rest, count=1, flags=re.S)
     assert n == 1, f"{slug}: contents list not found"
@@ -505,13 +512,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", default="research-release-source/batch-a/articles")
     ap.add_argument("--dist", default="dist")
+    ap.add_argument("--only", nargs="*", help="build only these slugs")
+    ap.add_argument("--reuse-shell", action="store_true", help="reuse the shell of a page that is already in dist, whatever its type")
     args = ap.parse_args()
     dist = Path(args.dist)
     for path in sorted(Path(args.src).glob("*.md")):
+        if args.only and path.stem not in args.only:
+            continue
         if path.stem in HOLD:
             print(f"held     {path.stem}")
             continue
-        slug, kind, toc, faq, figs = build_page(path, dist)
+        slug, kind, toc, faq, figs = build_page(path, dist, args.reuse_shell)
         print(f"{kind:8} {slug}  sections={toc} faq={faq} charts={figs}")
 
 

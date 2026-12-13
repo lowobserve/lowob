@@ -56,7 +56,7 @@ cta_source: "batcha-ba-n12"
 
 **Seat pricing** charges a flat fee for each named user. Use it a lot or a little, the price is the same. Intercom's Copilot is a clean example: $29 per teammate a month with unlimited usage ([Intercom](https://www.intercom.com/pricing)).
 
-**Consumption pricing** charges for units of work. The unit differs by vendor: Intercom charges $0.99 per Fin outcome, Salesforce sells Flex Credits at half a cent each, and Datadog bills per 10,000 traced spans. The bill is volume times price.
+**Consumption pricing** charges for units of work. The unit differs by vendor: Intercom charges $0.99 per Fin outcome, Salesforce sells Flex Credits at half a cent each, and Datadog bills per 10,000 traced spans. The bill is volume times price. One ownership note: Intercom, now renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Its pricing page still carries the Intercom name and its own price list, so it's treated as a separate product here.
 
 Some vendors offer both for the same capability. Salesforce sells Agentforce as an unmetered per-user add-on at $150 a month, or as Flex Credits consumed per action ([Salesforce](https://www.salesforce.com/agentforce/pricing/)). When one vendor sells the same capability both ways, you're choosing how to budget as much as what to buy. For the full map of models, see [Seats, usage or outcomes](/research/seats-usage-or-outcomes/) and [What is seat-based pricing for AI?](/research/what-is-seat-based-pricing-for-ai/).
 
@@ -108,7 +108,7 @@ To test an unmetered seat, divide the seat price by the metered price to find th
 
 Seats hide a different risk, shelfware, meaning seats you pay for that nobody uses. A predictable bill isn't a good one if a third of the seats sit idle.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull 12 months of usage. One month won't show the swing between your lowest and highest month, and that swing is the number finance needs.
 2. Where a vendor sells both models, compute the break-even usage per user and put each team on the cheaper side of it.
