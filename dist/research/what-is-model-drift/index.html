@@ -238,7 +238,7 @@
 </table></div>
 <p>Month 2 was context drift: the change log showed a playbook edit, and reverting it restored scores. Month 3 was a provider change: the pass rate held, but drafts got 50% longer and approval dipped. Without a pinned version and a log, both would have looked like "the AI got worse."</p>
 <h2 id="what-tools-detect-model-drift">What tools detect model drift?</h2>
-<p>Pick tools by what you run. This list is based on vendor documentation as of November 2026. We didn't test the tools hands-on.</p>
+<p>Pick tools by what you run. This list is based on vendor documentation as of November 2026. The tools were not tested hands-on.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -283,11 +283,11 @@
 <td>Managed or open source</td>
 <td>Traces, eval runs and scores over time for LLM apps</td>
 <td>Agents and drafting tools</td>
-<td>Compared in our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a></td>
+<td>Compared in the <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a></td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Our view:</strong> if you run LLM agents and not classic models, you don't need a statistical drift tool first. You need an eval set, pinned versions and a change log. Add statistical monitoring when you have a scoring model that makes thousands of decisions a month.</p>
+<p><strong>The <b>lowob</b> view:</strong> if you run LLM agents and not classic models, you don't need a statistical drift tool first. You need an eval set, pinned versions and a change log. Add statistical monitoring when you have a scoring model that makes thousands of decisions a month.</p>
 <h2 id="how-should-you-manage-model-drift">How should you manage model drift?</h2>
 <p>Managing drift is a routine. These six controls catch most of it.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
@@ -349,7 +349,7 @@ Their weights don't change on their own, but providers update and retire them, a
 For tabular models, compare recent inputs and predictions with a reference window using statistical tests such as PSI, Kolmogorov-Smirnov or Jensen-Shannon distance. For LLM systems, re-run a fixed set of real tasks on a schedule and track approval and outcome rates.</p><h3>What PSI value means drift?</h3><p>
 There's no universal cut-off. Evidently, a popular open-source library, uses 0.1 as its default PSI threshold. Treat any threshold as a starting point and tune it against cases where you know performance actually dropped.</p><h3>Can you detect drift without labels?</h3><p>
 Partly. Input and prediction drift can be measured without labels, and tools such as NannyML estimate classification performance from the model's own confidence scores. Confirm with real outcomes when they arrive.</p><h3>How often should you check for drift?</h3><p>
-Monthly is a sensible default for most commercial AI, plus a re-test before every model or prompt change. High-volume scoring models can justify daily or weekly checks.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Pick your most-used AI workflow and build its 30-case eval set this week, starting from our guide to <a href="/research/what-is-a-golden-dataset/">what a golden dataset is</a>. Then choose where to run it from our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
+Monthly is a sensible default for most commercial AI, plus a re-test before every model or prompt change. High-volume scoring models can justify daily or weekly checks.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Pick your most-used AI workflow and build its 30-case eval set this week, starting from the guide to <a href="/research/what-is-a-golden-dataset/">what a golden dataset is</a>. Then choose where to run it from the <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
 <section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
 <li><a href="https://arxiv.org/abs/2307.09009v2">Chen, Zaharia and Zou: How is ChatGPT's behavior changing over time? (arXiv, July 2023)</a></li>
 <li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST AI 600-1: Generative Artificial Intelligence Profile, July 2024</a></li>

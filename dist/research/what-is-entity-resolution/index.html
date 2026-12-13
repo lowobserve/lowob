@@ -231,7 +231,7 @@
 <li><strong>Non-match doesn't mean unrelated.</strong> Pair C is likely a subsidiary. You don't merge it; you link it as a child of the parent account. Setting the upper threshold too low is how subsidiaries get swallowed by their parents.</li>
 </ol>
 <h2 id="which-entity-resolution-tools-are-there">Which entity resolution tools are there?</h2>
-<p>Your choice depends on where your data lives and how much of it there is. This table is based on each vendor's own documentation and public pricing as of November 2026. We didn't test the tools hands-on.</p>
+<p>Your choice depends on where your data lives and how much of it there is. This table is based on each vendor's own documentation and public pricing as of November 2026. The tools weren't tested hands-on.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -298,7 +298,7 @@
 <ul>
 <li><strong>Splink scale.</strong> Its docs say a laptop links about a million records in about a minute and big-data backends handle 100 million or more. The UK Ministry of Justice reported problems of around 15 million records running in under an hour, in a page last updated in 2021. These are the team's own figures.</li>
 <li><strong>Who uses Splink.</strong> Its docs list the UK Office for National Statistics, NHS England, the Australian Bureau of Statistics and Germany's Destatis among users.</li>
-<li><strong>Enrichment helps matching.</strong> A clean domain or company registration number is the strongest field you can have. Data vendors can fill those in; see our <a href="/research/clay-vs-apollo-vs-zoominfo/">Clay vs Apollo vs ZoomInfo comparison</a> for what each supplies.</li>
+<li><strong>Enrichment helps matching.</strong> A clean domain or company registration number is the strongest field you can have. Data vendors can fill those in; see the <a href="/research/clay-vs-apollo-vs-zoominfo/">Clay vs Apollo vs ZoomInfo comparison</a> for what each supplies.</li>
 </ul>
 <h3 id="what-does-it-cost-a-worked-example">What does it cost? A worked example</h3>
 <p><strong>Illustrative example.</strong> Say you have 400,000 CRM accounts, 250,000 billing customers and 150,000 support organizations: 800,000 records.</p>
@@ -313,7 +313,7 @@
 <h2 id="why-does-entity-resolution-matter-for-ai-agents">Why does entity resolution matter for AI agents?</h2>
 <p>Because agents act directly on records. An unresolved duplicate in a dashboard is a reporting error. An unresolved duplicate read by an agent is two actions: two follow-up emails, two quotes, or a renewal flagged as a new deal.</p>
 <p>It also changes what the agent sees. If one customer's history is split across three records, the agent reads a third of it and draws conclusions from that. Your CRM is <a href="/research/company-brain/12-clean-data/">memory, not a brain</a>, and memory split three ways is worse than none.</p>
-<p>Our rule: don't let an agent at <a href="/research/what-is-an-ai-autonomy-level/">autonomy level</a> 2 or above act on an account whose identity isn't resolved.</p>
+<p>The rule: don't let an agent at <a href="/research/what-is-an-ai-autonomy-level/">autonomy level</a> 2 or above act on an account whose identity isn't resolved.</p>
 <h2 id="what-are-the-common-mistakes">What are the common mistakes?</h2>
 <ul>
 <li><strong>Auto-merge threshold too low.</strong> Subsidiaries get merged into parents, and regional offices disappear.</li>
