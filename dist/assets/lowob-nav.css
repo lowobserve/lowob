@@ -37,3 +37,29 @@ html body header.topbar.topbar.topbar .top-actions a.top-conversation.top-conver
 html body .rx-nav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}html body .rx-nav::-webkit-scrollbar{display:none}html body .rx-nav a{white-space:nowrap;flex:0 0 auto}
 html body .rx-nav a .lk,html body .rx-nav a .lk b{color:inherit!important}
 html body .rx-nav a[aria-current=page] .lk,html body .rx-nav a[aria-current=page] .lk b{color:#f3f3ef!important}
+
+/* ==========================================================================
+   Wave 1 site fixes, December 2026: accessibility (site audit of 12 December 2026, item 6).
+   Appended to the end of the file. Nothing above this line was changed.
+   To undo, delete from the line of equals signs above to the end of the file.
+   ========================================================================== */
+/* 1. Keyboard focus. A visible outline when a link, button, select, summary or non-text input is reached
+      with the Tab key. :focus-visible does not fire on a mouse click on these controls, so clicking looks the same as before.
+      Text fields are left alone on purpose: browsers treat a click in a text field as keyboard focus. */
+html body a:focus-visible,
+html body button:focus-visible,
+html body select:focus-visible,
+html body summary:focus-visible,
+html body input:is([type=checkbox],[type=radio],[type=range],[type=button],[type=submit],[type=reset],[type=file],[type=color]):focus-visible,
+html body header.topbar.topbar.topbar .top-actions a.top-conversation.top-conversation.top-conversation:focus-visible{outline:2px solid #39ff14!important;outline-offset:2px!important}
+/* 2. Contrast. Faint grey labels raised to at least 4.5:1 against their backgrounds. Colour only; no size or layout change.
+      (The builders' own grey is fixed in the builder pages themselves, where it is defined.) */
+body.research-live .hx-tabs button:not([aria-selected=true]) span{color:#8f8f8a}
+body.research-live :is(#library-featured,#library-all) .research-card:not(:hover):not(:focus-visible) .research-card-foot{color:#8f8f8a}
+body.dec2-package .trace .ex,
+body.dec2-package .brief footer{color:#8f8f8a}
+/* 3. Links inside running text on the research index and the groundcontrol home were told apart by colour alone.
+      Underlined here. Navigation, tabs and card links are not matched by these selectors. */
+body.research-live p.hx-sub a,
+body.gc-page p.gcx-sub a,
+body.gc-page .tool-band>p a{text-decoration:underline;text-underline-offset:3px}

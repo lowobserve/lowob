@@ -56,7 +56,7 @@ cta_source: "batcha-ba-n11"
 
 Per-seat pricing charges a fixed fee for each person who logs in. Your bill follows headcount. If four agents work the queue, you pay for four seats.
 
-Per-resolution pricing charges for results. A "resolution" (Intercom calls it an "outcome", Zendesk an "automated resolution") is a ticket the AI closes with no human stepping in. Your bill follows how much work the AI finishes.
+Per-resolution pricing charges for results. A "resolution" (Intercom calls it an "outcome", Zendesk an "automated resolution") is a ticket the AI closes with no human stepping in. Your bill follows how much work the AI finishes. One ownership note: Intercom, now renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Its pricing page still carries the Intercom name and its own price list, so it's treated as a separate product here.
 
 Most support platforms now sell both at once: seats for the humans, a per-resolution fee for the AI. Salesforce is the odd one out here. Its $2 option is charged per conversation, where the others charge per resolution. The pricing page gives only the price. The definition sits in a Salesforce Help article on billable usage: a conversation is consumed when the customer sends a first message, and its window closes when the user ends the chat or, for a signed-in user, 24 hours after it starts ([Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)). Nothing in those terms excludes a conversation the agent fails to resolve or hands to a human. So the $2 is owed on every conversation the AI agent takes part in, and a signed-in customer who comes back the next day starts a second one. For a broader view of the three models, see [Seats, usage or outcomes](/research/seats-usage-or-outcomes/).
 
@@ -139,7 +139,7 @@ Zendesk's included resolutions barely matter at any of these volumes: 10 per age
 
 For how these fees behave at renewal, see [Renewal Season, chapter 8: AI support agents](/research/renewal-season/08-ai-support-agents/). For how credits translate into dollars, see [AI credits explained](/research/ai-credits-explained/) and the [2027 AI credit cost benchmarks](/research/ai-credit-cost-benchmarks-2027/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull last quarter's tickets and tag which ones a bot could have closed with no account access. That share is your realistic ceiling.
 2. Replace the example inputs: your tickets per agent per month and your real loaded cost. The $9 per ticket figure drives everything.

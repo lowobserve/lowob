@@ -58,7 +58,7 @@ The usage column repeats each vendor's own wording. "Not published" means the pa
 
 | Plan | Price per month | Usage as the vendor states it | Meant for |
 |---|---|---|---|
-| Claude Free | $0 | A five-hour session limit whose size "varies with demand" | No vendor label read; Sonnet and Haiku only |
+| Claude Free | $0 | Limited usage per five-hour window and per week; sizes not published | No vendor label read; Sonnet and Haiku only |
 | Claude Pro | $20, or $200 a year | 1x, the base. Five-hour and weekly limits; no absolute figure | "Everyday work" |
 | Claude Max | $100, monthly only | 5x Pro per five hours and per week | "All-day work" |
 | Claude Ultra | $200, monthly only | 10x Pro per week; no five-hour limit once the account is verified | "The longest tasks" |
@@ -72,7 +72,7 @@ The usage column repeats each vendor's own wording. "Not published" means the pa
 | ChatGPT Pro 200 | $200, monthly only | Same structure; allowance size not published | Demanding, continuous, parallel work |
 | ChatGPT Pro 500 | $500, monthly only | "Highest included usage"; size not published | The top allowance, plus Ultrafast speed |
 | ChatGPT Business, Standard seat | $25 per user ($20 on annual) | Five-hour limit and possible weekly limits; 15 Pro-model messages a month | Teams |
-| ChatGPT Business, Premium seat | $125 per user ($100 on annual) | No five-hour limit; 5x a Standard seat per the August 2026 launch post; 50 Pro-model messages a week | Heavier users in a team |
+| ChatGPT Business, Premium seat | $125 per user ($100 on annual) | No five-hour limit; 5x a Standard seat per the August 2026 launch post, reported by The New Stack as doubled on October 29; 50 Pro-model messages a week | Heavier users in a team |
 | ChatGPT Enterprise | Not published | A shared credit pool or token billing, per contract | Large organizations |
 | Grok Free | $0 | "Limited" | Trying it |
 | Grok Plus | $8, or $80 a year | 1x, the base weekly pool. Size not published | X benefits plus Grok chat and Grok Build; no Grok Bot |
@@ -101,7 +101,7 @@ The names are new. On October 30, 2026, "Max 5x" became plain Max and "Max 20x" 
 
 Since July 20, Anthropic's top model, Fable, sits outside the Pro plan: Pro and Team Standard users pay for each Fable message at API rates ($8 per million input tokens and $40 per million output tokens for Fable 5.2), while Max, Ultra and Team Premium can spend up to half their weekly limit on it ([Fable article](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan)). Since October 7, Max, Ultra and Team carry monthly API credits ($100 on Max, $200 on Ultra) that can't be spent on interactive Claude Code or on extra usage in the apps ([API credits article](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)).
 
-Pro includes Claude Code (the coding agent), Cowork (the desktop agent), Research, Projects and a context window of up to 1 million tokens depending on the model. Chat, Claude Code and Cowork drain the same limits. Team adds SSO (single sign-on) and spend caps; SCIM (automated user provisioning) and audit logs are Enterprise features. Anthropic's [privacy update](https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy) says consumer chats may be used for training if the user allows it; the page doesn't say what the default setting is. The pages read mention no ads and list no image, video or voice features by plan.
+Pro includes Claude Code (the coding agent), Cowork (the desktop agent), Research, Projects and a context window of up to 1 million tokens depending on the model. Chat, Claude Code and Cowork drain the same limits. Team adds SSO (single sign-on) and spend caps; SCIM (automated user provisioning) and audit logs are Enterprise features. Anthropic's [privacy article](https://privacy.claude.com/en/articles/12109829) says consumer chats may be used for training if the user allows it and doesn't state the default; Team's plan card says no training on your content by default. The pages read mention no ads, and memory, connectors, web search and voice mode are listed on every tier, Free included.
 
 **lowob**'s view: Claude Pro fits people whose day is long documents or code, because the coding agent, the desktop agent and the large context window all arrive at $20. Pro is the wrong plan for someone who expects the top model inside the subscription, since every Fable message there is metered. Ultra's weekly allowance is twice Max's for twice the price, so the real purchase is the missing five-hour limit and the larger API credit. Enterprise is no flat fee: $20 a seat buys access, and all usage is billed on top at API rates ([Enterprise billing](https://support.claude.com/en/articles/11526368)).
 
@@ -111,7 +111,7 @@ ChatGPT's individual ladder has six steps: Free, Go at $8, Plus at $20, then Pro
 
 Each plan runs several meters at once. Everyday "Instant" chat is described as unlimited on Free and Pro, within abuse guardrails. Reasoning and Pro-model messages have their own caps. Work (the agent product) and Codex (the coding agent) share one allowance, with a five-hour limit and a weekly limit on Plus and a weekly allowance only on Pro. For Plus, OpenAI publishes ranges of "local messages" per five hours by model, for example 18 to 150 on GPT-6.3 Astra. No weekly size is published for any plan, and OpenAI's current pages print no multiple of Plus for any Pro tier.
 
-Go launched in January 2026, and ad testing on Free and Go began February 9 in the US ([OpenAI help](https://help-lb.openai.com/en/articles/20001047)). [TechCrunch](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/) reported the $100 Pro tier in April at 5x Plus's Codex usage, with the $200 tier at 20x. [The New Stack](https://thenewstack.io/openai-halves-200-plan/) reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI cancelled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. [ForkLog](https://forklog.com/en/news/openai-to-unify-chatgpt-and-codex-limits-in-december) reports another restructuring for December that would merge ChatGPT and Codex limits into one pool; no vendor page confirms it yet.
+Go launched in January 2026, and ad testing on Free and Go began February 9 in the US ([OpenAI help](https://help-lb.openai.com/en/articles/20001047)). [TechCrunch](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/) reported the $100 Pro tier in April at 5x Plus's Codex usage, with the $200 tier at 20x. [The New Stack](https://thenewstack.io/openai-halves-200-plan/) reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI cancelled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. [The New Stack](https://thenewstack.io/openai-chatgpt-codex-shared-limits/) (November 2) and [TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/) (November 27) report that OpenAI told users Plus, Pro and Business move to one token-measured allowance shared by ChatGPT and Codex starting in December; no vendor page confirms it yet.
 
 Plus is ad-free and includes Work, Codex, expanded deep research, memory, projects and scheduled tasks. Pro adds the Pro models, unlimited voice and a monthly API credit equal to the plan price, which doesn't cover Codex through an API key and doesn't raise ChatGPT limits ([API credits article](https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)). Free and Go may show ads. Consumer plans train on your chats unless you opt out; Business and Enterprise are excluded by default ([OpenAI business data page](https://openai.com/business-data/)). Business has SAML SSO; SCIM and role-based access need Enterprise.
 
@@ -125,7 +125,7 @@ This lineup dates from October 12, 2026. The SuperGrok names are no longer sold 
 
 There's one weekly pool per paid seat and no five-hour or daily window ([usage limits](https://docs.grok.com/x-subscription/usage-limits)). Chat, voice, image and video generation, Grok Build coding and Grok Bot all draw on it at different, unpublished rates, and the meter is a percentage. xAI publishes no message, token or credit count for any plan, including the Plus base. Illustrative arithmetic: price divided by multiple gives $8.00 per unit of pool on Plus ($8 ÷ 1), $7.50 on Premium ($30 ÷ 4), $6.67 on Super ($100 ÷ 15) and $4.00 on Ultra ($200 ÷ 50).
 
-The bundle changes at Premium. Plus pairs X benefits (checkmark, fewer timeline ads) with Grok chat, Grok Build and API access on the base pool. Premium adds Grok Bot (an agent teammate), "latest Grok models", image and video generation and cloud agents. Claude and GPT models inside the coding agent are available from Premium up and are never part of included usage: they're paid from prepaid credit at API list price from the first request. Teams seats add SSO and admin controls; SCIM is Enterprise. No data-training default was found on the pages read.
+The bundle changes at Premium. Plus pairs X benefits (checkmark, fewer timeline ads) with Grok chat, image generation, Grok Build and API access on the base pool. Premium adds Grok Bot (an agent teammate), "latest Grok models", video generation and cloud agents. Claude and GPT models inside the coding agent are available from Premium up and are never part of included usage: they're paid from prepaid credit at API list price from the first request. Teams seats add SSO and admin controls; SCIM is Enterprise. xAI's consumer FAQ describes an "Improve the model" opt-out and doesn't state its default.
 
 **lowob**'s view: Grok Premium fits someone already on X who wants chat, image, video and a coding agent on one meter with one weekly reset. It's a weak fit for developers who mainly want other vendors' models in that coding agent, because those are billed separately on every tier. It's also hard to plan around for anyone who needs predictable video capacity. User reports collected by the third-party site [Roborhythms](https://www.roborhythms.com/grok-weekly-usage-limits/) conflict, putting one 10-second 720p clip anywhere from about 2% to about 10% of a weekly pool (the high figure on a legacy SuperGrok plan), and xAI doesn't publish the rate.
 
@@ -133,11 +133,11 @@ The bundle changes at Premium. Plus pairs X benefits (checkmark, fewer timeline 
 
 Meta's Muse is a personal agent sold in three tiers: Free, Power at $20 and Maximum at $100, with monthly billing only and no team or enterprise version found ([Muse subscriptions help page](https://www.meta.com/help/subscriptions/1021145227643680/)).
 
-All of it dates from 2026. Muse Code, the terminal coding agent, left beta around September 1 according to [The New Stack](https://thenewstack.io/muse-code-sdk-pricing/). The Muse agent launched in the US on September 8 ([launch post](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)), and Meta One, a subscription for Meta's social apps, was announced on September 15. These are three separate purchases.
+All of it dates from 2026. Muse Code, the terminal coding agent, left beta around September 1 according to [The New Stack](https://thenewstack.io/muse-code-sdk-pricing/). The Muse agent launched on September 8 ([launch post](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)) in what a later Meta post describes as the US and Canada, and Meta One, a subscription for Meta's social apps, was announced on September 15. These are three separate purchases.
 
 Muse is the one product here with a printed weekly volume. Power comes with 500 million Muse tokens a week and Maximum with 3 billion, which is six times as much for five times the price. The free allowance isn't on Meta's help page; press reports attribute 100 million tokens a week to Mark Zuckerberg at launch and disagree about where he said it. Meta doesn't define a Muse token or convert it into messages, tasks or hours. The weekly allowance doesn't roll over, and pack prices for extra tokens aren't on the page.
 
-Muse works on a dedicated cloud machine with its own browser, runs inside WhatsApp, and asks before sending email or buying anything. Power includes 10 phone calls a day and Maximum 20. Meta says users can opt out of training on their interactions and that conversations stay out of its ad systems. The default isn't stated outright, though an opt-out suggests training starts switched on. There's no SSO, admin console or seat model. Muse Code is sold separately from $5 to $200 a month, and its subscriptions default to "Contributor mode", which gives more usage in exchange for letting Meta train on prompts and code ([Muse Code subscriptions](https://dev.meta.ai/docs/muse-code/subscriptions)).
+Muse works on a dedicated cloud machine with its own browser, runs inside WhatsApp, and asks before sending email or buying anything. Power includes 10 phone calls a day and Maximum 20. Meta says users can opt out of training on their interactions and that conversations stay out of its ad systems. A [Meta help page](https://www.meta.com/en-gb/help/superintelligence/2225571704857152/) read on December 13 states that training is on when a person first uses Muse, and that the setting to turn it off is under Data controls. There's no SSO, admin console or seat model. Muse Code is sold separately from $5 to $200 a month, and its subscriptions default to "Contributor mode", which gives more usage in exchange for letting Meta train on prompts and code ([Muse Code subscriptions](https://dev.meta.ai/docs/muse-code/subscriptions)).
 
 **lowob** would put Muse Power with one person who wants errands and background tasks done by an agent and likes a number on the box. Teams should skip it, because nothing in it is built for more than one user. Developers shouldn't assume coding is included, and anyone who buys Muse Code for client work should switch Contributor mode off and accept less usage. Meta describes Muse as limited testing, offered only in some countries.
 
@@ -154,11 +154,11 @@ At this price the four plans differ more in contents than in cost. Grok Premium 
 | Top models | Opus included; Fable billed at API rates | GPT-6.3 Astra in; Pro models not in | "Latest Grok models" | Muse Spark; no plan difference published |
 | Images and video | not published | Images, count not published; video: not published | Both included; 720p cap not published | not published |
 | Ads | None mentioned | Ad-free | Fewer ads on most X surfaces | None mentioned |
-| Training on chats | If you allow it; default not stated | On unless you opt out | not published | Opt-out offered; default not stated |
+| Training on chats | If you allow it; default not stated | On unless you opt out | Opt-out setting; default not stated | On at first use; opt-out in settings |
 
 *Table: **lowob** RESEARCH. Source: vendor pricing, help and launch pages (Dec 12, 2026)*
 
-Three of the four include a coding agent at this tier, and Meta charges for its coding agent separately. At this tier, ChatGPT Plus is the one plan whose pages call it ad-free in so many words, and OpenAI's are the only pages read that put consumer training as on unless you opt out. Where a cell reads "not published", the pages read on December 12 gave nothing to put there.
+Three of the four include a coding agent at this tier, and Meta charges for its coding agent separately. At this tier, ChatGPT Plus is the one plan whose pages call it ad-free in so many words, and OpenAI's and Meta's pages put consumer training as on unless you opt out. Where a cell reads "not published", the pages read on December 12 gave nothing to put there.
 
 ## Which names sound alike but are different products?
 
@@ -203,7 +203,7 @@ Meta alone prints a volume on the side, in a unit it doesn't define. As an illus
 
 OpenAI's Pro allowances can't be sized at all, because its current pages print no multiple. [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/) takes the picture further, with the price per glass, Muse's allowance counted in books, and the third-party measurements.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the vendor by what's bundled, since the prices are close.
 2. Buy the roughly $20 plan monthly. Skip annual billing until the plan has survived a month of real work.
@@ -227,7 +227,7 @@ xAI stopped selling the SuperGrok names on October 12, 2026 and replaced them wi
 Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts.
 
 ### What is the difference between ChatGPT Pro 100, Pro 200 and Pro 500?
-Mainly the size of the Work and Codex allowance, which OpenAI doesn't publish. None has a five-hour limit, and Ultrafast speed is fully included only on Pro 500.
+Mainly the size of the Work and Codex allowance, which OpenAI doesn't publish. None has a five-hour limit. Ultrafast speed is absent on Pro 100, limited to GPT-6.2 Sol in Codex on Pro 200, and available for GPT-6 Astra and GPT-6.1 Sol on Pro 500.
 
 ### Does Meta One include Muse?
 Nothing on Meta's pages says so. Meta One Core ($7.99) and Premium ($19.99) raise AI allowances inside Meta's social apps. Muse Power ($20) is a separate subscription.
@@ -236,7 +236,7 @@ Nothing on Meta's pages says so. Meta One Core ($7.99) and Premium ($19.99) rais
 Claude Code comes with Claude Pro and up. Codex is included from ChatGPT Plus, with limited access on Free and Go. Grok Build is on every Grok plan, limited on Free. Muse Code is a separate subscription from $5 a month.
 
 ### Do these plans train on my chats?
-On consumer ChatGPT plans, yes, unless you opt out. Anthropic says consumer chats may be used if the user allows it and doesn't state the default on the page read. Meta offers an opt-out for Muse. No default was found on Grok's pages. ChatGPT Business and Enterprise aren't used for training by default.
+On consumer ChatGPT plans, yes, unless you opt out. Anthropic says consumer chats may be used if the user allows it and doesn't state the default; Claude Team's plan card says no training on your content by default. Meta's help page says Muse training is on at first use, with an opt-out in settings. Grok's consumer FAQ offers an "Improve the model" setting and doesn't state its default. ChatGPT Business and Enterprise aren't used for training by default.
 
 ### Which plans show ads?
 ChatGPT Free and Go may show ads; Plus and above don't. Grok's plans reduce ads on X by tier, with Ultra ad-free on most surfaces. No ads are mentioned on any Claude or Muse plan in the pages read. That's an absence of mention on those pages and no promise.
@@ -283,7 +283,7 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Meta: Muse Code](https://dev.meta.ai/products/muse-code) and [Muse Code subscriptions](https://dev.meta.ai/docs/muse-code/subscriptions)
 - [Meta: Introducing Meta One (Sep 15, 2026)](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/)
 - [Meta help: About Meta One Premium plans](https://www.meta.com/help/artificial-intelligence/1864308977565149/)
-- Press and third parties, attributed in the text: [TechCrunch on the $100 Pro tier](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/), [The New Stack on Pro 500](https://thenewstack.io/openai-halves-200-plan/), [ForkLog](https://forklog.com/en/news/openai-to-unify-chatgpt-and-codex-limits-in-december), [The New Stack on The X Subscription](https://thenewstack.io/x-subscription-cursor-pricing/), [The New Stack on Muse Code](https://thenewstack.io/muse-code-sdk-pricing/), [Roborhythms on Grok weekly limits](https://www.roborhythms.com/grok-weekly-usage-limits/) and [on legacy SuperGrok prices](https://www.roborhythms.com/is-supergrok-worth-it/), SmartScope and ToolColumn (relaying Meta help text), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
+- Press and third parties, attributed in the text: [TechCrunch on the $100 Pro tier](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/), [The New Stack on Pro 500](https://thenewstack.io/openai-halves-200-plan/), [The New Stack on shared ChatGPT and Codex limits](https://thenewstack.io/openai-chatgpt-codex-shared-limits/), [TechRepublic on shared usage limits](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/), [The New Stack on The X Subscription](https://thenewstack.io/x-subscription-cursor-pricing/), [The New Stack on Muse Code](https://thenewstack.io/muse-code-sdk-pricing/), [Roborhythms on Grok weekly limits](https://www.roborhythms.com/grok-weekly-usage-limits/) and [on legacy SuperGrok prices](https://www.roborhythms.com/is-supergrok-worth-it/), SmartScope and ToolColumn (relaying Meta help text), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
 
 ## Changelog
 

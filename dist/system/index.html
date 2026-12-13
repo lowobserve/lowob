@@ -15,14 +15,14 @@
 <meta property="og:title" content="lowob SYSTEM: strategy, growth, distribution, revenue"/>
 <meta property="og:description" content="lowob runs strategy, growth, distribution and revenue as one commercial system, from plan to build to run. Every engagement starts with a free consultation."/>
 <meta property="og:url" content="https://lowob.com/system/"/>
-<meta property="og:image" content="https://lowob.com/assets/social-preview-1ea1677977ed.png"/>
+<meta property="og:image" content="https://lowob.com/assets/system/og/system.png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Four functions, one system"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="lowob SYSTEM: strategy, growth, distribution, revenue"/>
 <meta name="twitter:description" content="lowob runs strategy, growth, distribution and revenue as one commercial system, from plan to build to run. Every engagement starts with a free consultation."/>
-<meta name="twitter:image" content="https://lowob.com/assets/social-preview-1ea1677977ed.png"/>
+<meta name="twitter:image" content="https://lowob.com/assets/system/og/system.png"/>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -863,7 +863,7 @@ h2{margin:0 0 12px;font-size:clamp(30px,3.4vw,44px);line-height:1.05;font-weight
 <section id="answer">
 <h2 id="answer-h">What is the <strong>lowob</strong> SYSTEM?</h2>
 <p>It’s how <strong>lowob</strong> runs commercial work: four connected functions, where each one hands the next what it needs. Every engagement is shaped to the problem in front of you, not picked from a menu.</p>
-<p class="upd">Updated <time datetime="2026-12-03">3 December 2026</time> · By Chris Wells</p>
+<p class="upd">Updated <time datetime="2026-12-03">December 3, 2026</time> · By Chris Wells</p>
 </section>
 <div class="stages" aria-label="The three stages in every function">
 <div class="stage"><b><span class="mk mk0" style="--c:var(--ink)"></span>Plan</b><p>Decide who, what and where.</p></div>
@@ -1039,7 +1039,7 @@ function select(s){sel=s;const a=active();cur=(a.find(i=>i.start)||a[0]).id;last
 function sync(){
   const a=active();
   tags.forEach(t=>{const on=sel&&sel.id===t.dataset.key;t.setAttribute('aria-pressed',String(!!on));t.style.opacity=sel&&!on?.45:1;});
-  document.querySelectorAll('.prob').forEach(p=>{const on=sel&&sel.type==='prob'&&sel.id===p.dataset.prob;p.classList.toggle('on',on);const sh=p.querySelector('.show');if(sh){sh.setAttribute('aria-pressed',String(on));sh.textContent=on?'Showing on the map':'Show on the map';}});
+  document.querySelectorAll('.prob').forEach(p=>{const on=sel&&sel.type==='prob'&&sel.id===p.dataset.prob;p.classList.toggle('on',on);const sh=p.querySelector('.show');if(sh){sh.setAttribute('aria-pressed',String(!!on));sh.textContent=on?'Showing on the map':'Show on the map';}});
   const tb=$('table');if(tb&&!DATA.focus)tb.classList.toggle('dim',!!sel);document.querySelectorAll('.svc').forEach(li=>li.classList.toggle('lit',lit(byId[li.dataset.id])));
   $('status').textContent=!sel?'Showing all examples':sel.type==='fn'?`Showing ${FNC[sel.id].name}`:`Where we’d look first for “${PROBS.find(p=>p.id===sel.id).label}”`;
   if(!DATA.focus){$('count').textContent=sel?(sel.type==='fn'?FNC[sel.id].name:'Where we’d look first'):'Examples of the work · 4 common starting points';$('clear').hidden=!sel;}
