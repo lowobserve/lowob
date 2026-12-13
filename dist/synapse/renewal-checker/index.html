@@ -7,7 +7,7 @@
 <link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
 <link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/>
 <link href="/assets/build-order.css?v=20261209" rel="stylesheet"/>
-<link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2"><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/><link href="/assets/tools/tools.css?v=3" rel="stylesheet"/>
+<link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2"><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/><link href="/assets/tools/tools.css?v=4" rel="stylesheet"/>
 <title>SaaS Renewal Checker: Exposure, Notice Dates, Build vs Buy</title>
 <link href="https://lowob.com/synapse/renewal-checker/" rel="canonical"/>
 <meta name="description" content="Sort every software contract into high, moderate or low exposure before renewal, get notice dates and a 90-day calendar, and test build versus buy."/>
@@ -38,20 +38,21 @@
 <section class="tool-panel" aria-labelledby="t1">
 <h2 id="t1">1. List the contracts coming up</h2>
 <p class="help">One row per tool. Tick each exposure signal that's true for you. Add as many rows as you need; ten covers most first passes.</p>
-<div class="article-table-scroll" role="region" tabindex="0" aria-label="Contracts"><table class="tool-table wide" id="rows">
+<div class="article-table-scroll" role="region" tabindex="0" aria-label="Contracts"><style>@media (max-width:600px){body.research-live .research-article-body.tool-body table.tool-table[data-cards] td[data-short]{grid-column:auto!important}body.research-live .research-article-body.tool-body table.tool-table[data-cards] td.tool-chk{display:flex!important;flex-direction:row;justify-content:flex-start;align-items:center;gap:.6rem}body.research-live .research-article-body.tool-body table.tool-table[data-cards] td.tool-chk input{order:-1;flex:0 0 22px;width:22px!important;min-width:22px!important;height:22px}body.research-live .research-article-body.tool-body table.tool-table[data-cards] td.tool-chk::before{margin:0;color:inherit;font-size:.92rem;flex:1 1 auto;min-width:0}}</style><table class="tool-table wide" id="rows" data-cards>
 <thead><tr><th>Tool</th><th>Category</th><th class="num">Annual cost ($)</th><th>Renewal date</th><th class="num">Seats paid</th><th class="num">Seats active</th><th title="Its value is mainly the interface or workflow convenience">1</th><th title="It's priced entirely per seat">2</th><th title="A coding agent could rebuild what you use in weeks">3</th><th title="Your data doesn't make it smarter over time">4</th><th title="It carries few compliance or security requirements">5</th><th></th></tr></thead>
 <tbody></tbody></table></div>
 <p class="help">The five signals, from <a href="/research/renewal-season/04-exposure-map/">Renewal Season chapter 4</a>: <b>1</b> its value is mainly the interface or workflow convenience; <b>2</b> it's priced entirely per seat; <b>3</b> a coding agent could rebuild what you use in weeks; <b>4</b> your data doesn't make it smarter over time; <b>5</b> it carries few compliance or security requirements.</p>
 <div class="tool-fields">
 <label class="tool-field"><span class="lab">Notice period</span><select id="notice"><option value="30">30 days</option><option value="60" selected>60 days</option><option value="90">90 days</option></select><small>How long before renewal you must give notice. Check each contract.</small></label>
 </div>
-<div class="tool-actions"><button class="tool-btn" id="addrow" type="button">Add a row</button></div>
+<div class="tool-actions"><button class="tool-btn" id="addrow" type="button" data-addrow>Add a row</button></div>
 <div class="tool-actions"><button class="tool-btn primary" data-run type="button">Show my results</button><button class="tool-btn" data-example type="button">Load an example</button><button class="tool-btn" data-reset type="button">Start over</button><span class="tool-saved"></span></div>
 </section>
 <section class="tool-panel" aria-labelledby="t2">
 <h2 id="t2">2. Build or keep renting? (optional)</h2>
-<p class="help">For one tool you're tempted to rebuild. The defaults are the worked example from chapter 4: a 200-person company paying $15 a user a month. The engineer cost is an example; use your own.</p>
+<p class="help">For one tool you're tempted to rebuild. Pick it from your list and its annual cost fills in. The engineer cost is an example; use your own.</p>
 <div class="tool-fields">
+<label class="tool-field"><span class="lab">Compare building against:</span><select id="bcmp"></select><small>Defaults to your highest-exposure tool.</small></label>
 <label class="tool-field"><span class="lab">Subscription per year ($)</span><input type="number" id="b_sub" value="36000" min="0"/></label>
 <label class="tool-field"><span class="lab">Weeks to build</span><input type="number" id="b_weeks" value="2" min="0" step="0.5"/></label>
 <label class="tool-field"><span class="lab">Engineer cost per year ($)</span><input type="number" id="b_eng" value="180000" min="0"/><small>Example figure. Use a fully loaded cost.</small></label>
@@ -61,11 +62,11 @@
 </section>
 <section class="tool-panel tool-results" hidden aria-labelledby="t3">
 <h2 id="t3">Your renewal map</h2>
-<div class="tool-kpis" id="kpis"></div>
-<div class="article-table-scroll" role="region" tabindex="0" aria-label="Results"><table class="tool-table" id="out"><thead><tr><th>Tool</th><th>Exposure</th><th>What to do at renewal</th><th class="num">Days left</th><th>Give notice by</th><th class="num">Unused seats</th></tr></thead><tbody></tbody></table></div>
+<div class="tool-kpis" id="kpis" data-live aria-live="polite" role="status"></div>
+<div class="article-table-scroll" role="region" tabindex="0" aria-label="Results"><table class="tool-table" id="out" data-cards><thead><tr><th>Tool</th><th>Exposure</th><th>What to do at renewal</th><th class="num">Days left</th><th>Give notice by</th><th class="num">Unused seats</th></tr></thead><tbody></tbody></table></div>
 <h3>Three-year build versus buy</h3>
 <div id="bvb"></div>
-<div class="tool-actions"><button class="tool-btn" data-copy type="button">Copy my results</button><button class="tool-btn" data-csv type="button">Download CSV</button><a class="tool-btn primary" data-send href="/contact/?offer=synapse&amp;topic=tool-synapse-renewal-checker&amp;source=tool-synapse-renewal-checker">Send to <b>lowob</b> →</a></div><p class="tool-note">"Send to lowob" copies your results and opens the brief form, so you can paste them in.</p>
+<div class="tool-actions"><button class="tool-btn" data-copy type="button">Copy my results</button><button class="tool-btn" data-csv type="button">Download CSV</button><a class="tool-btn primary" data-send href="/contact/?offer=synapse&amp;topic=tool-synapse-renewal-checker&amp;source=tool-synapse-renewal-checker">Send these results to <b>lowob</b> →</a></div><p class="tool-note">Opens the brief form with these results filled in.</p>
 <div class="tool-actions"><button class="tool-btn" id="ics" type="button">Download the 90-day renewal calendar (.ics)</button></div>
 </section>
 
@@ -101,7 +102,7 @@
 <p class="tool-note">Your answers stay in this browser. Nothing is sent to <b>lowob</b> unless you choose to send a brief.</p>
 </section>
 </div></div>
-</article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=synapse-renewal-checker">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script src="/assets/tools/tools.js?v=2"></script>
+</article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=synapse-renewal-checker">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script src="/assets/tools/tools.js?v=4"></script>
 <script>
 
 (function(){
@@ -110,19 +111,32 @@ var tb=document.querySelector('#rows tbody');
 function row(d){d=d||{};var tr=document.createElement('tr');
  tr.innerHTML='<td><input type="text" data-k="name" placeholder="Tool name" value="'+(d.name||'').replace(/"/g,'&quot;')+'"/></td>'+
  '<td><select data-k="cat">'+CATS.map(function(c){return '<option'+(c===d.cat?' selected':'')+'>'+c+'</option>'}).join('')+'</select></td>'+
- '<td><input type="number" min="0" data-k="cost" value="'+(d.cost||'')+'"/></td>'+
- '<td><input type="date" data-k="date" value="'+(d.date||'')+'"/></td>'+
- '<td><input type="number" min="0" data-k="paid" value="'+(d.paid||'')+'"/></td>'+
- '<td><input type="number" min="0" data-k="active" value="'+(d.active||'')+'"/></td>'+
- SIG.map(function(s,i){return '<td><input type="checkbox" aria-label="'+s[1]+'" data-k="'+s[0]+'"'+(d[s[0]]?' checked':'')+'/></td>'}).join('')+
+ '<td data-short><input type="number" min="0" data-k="cost" value="'+(d.cost||'')+'"/></td>'+
+ '<td data-short><input type="date" data-k="date" value="'+(d.date||'')+'"/></td>'+
+ '<td data-short><input type="number" min="0" data-k="paid" value="'+(d.paid||'')+'"/></td>'+
+ '<td data-short><input type="number" min="0" data-k="active" value="'+(d.active||'')+'"/></td>'+
+ SIG.map(function(s,i){return '<td data-label="'+s[1]+'"><input type="checkbox" aria-label="'+s[1]+'" data-k="'+s[0]+'"'+(d[s[0]]?' checked':'')+'/></td>'}).join('')+
  '<td><button class="tool-btn" type="button" aria-label="Remove row" data-del>×</button></td>';
- tb.appendChild(tr);}
-tb.addEventListener('click',function(e){if(e.target.hasAttribute('data-del')){e.target.closest('tr').remove();}});
+ tb.appendChild(tr);relabel();}
+function relabel(){[].forEach.call(tb.querySelectorAll('tr'),function(tr,i){var nm=tr.querySelector('[data-k=name]').value.trim()||'Row '+(i+1);
+ SIG.forEach(function(s){var c=tr.querySelector('[data-k='+s[0]+']');if(c)c.setAttribute('aria-label',nm+': '+s[1].charAt(0).toLowerCase()+s[1].slice(1));});
+ var L={cat:'Category',cost:'Annual cost ($)',date:'Renewal date',paid:'Seats paid',active:'Seats active'};Object.keys(L).forEach(function(k){var e=tr.querySelector('[data-k='+k+']');if(e)e.setAttribute('aria-label',L[k]+', '+nm);});
+ var n=tr.querySelector('[data-k=name]');n.setAttribute('aria-label','Tool, row '+(i+1));var b=tr.querySelector('[data-del]');if(b)b.setAttribute('aria-label','Remove '+nm);});}
+tb.addEventListener('input',function(e){if(e.target.dataset.k==='name')relabel();});
+tb.addEventListener('click',function(e){if(e.target.hasAttribute('data-del')){e.target.closest('tr').remove();relabel();document.querySelector('.tool-page').dispatchEvent(new Event('change'));}});
 document.getElementById('addrow').addEventListener('click',function(){row();});
 function rows(){return [].map.call(tb.querySelectorAll('tr'),function(tr){var d={};tr.querySelectorAll('[data-k]').forEach(function(el){d[el.dataset.k]=el.type==='checkbox'?el.checked:el.value});return d;}).filter(function(d){return d.name});}
-function collect(){return {rows:rows(),notice:document.getElementById('notice').value,b:['b_sub','b_weeks','b_eng','b_keep','b_host'].map(function(id){return document.getElementById(id).value})};}
+var BID=['b_sub','b_weeks','b_eng','b_keep','b_host'],bRow=null,engEdited=false;
+function collect(){return {rows:rows(),notice:document.getElementById('notice').value,b:BID.map(function(id){return document.getElementById(id).value}),brow:bRow,eng:engEdited};}
 function restore(s){tb.innerHTML='';(s.rows||[]).forEach(row);if(!(s.rows||[]).length){row();row();row();}
- document.getElementById('notice').value=s.notice||'60';(s.b||[]).forEach(function(v,i){document.getElementById(['b_sub','b_weeks','b_eng','b_keep','b_host'][i]).value=v;});}
+ document.getElementById('notice').value=s.notice||'60';(s.b||[]).forEach(function(v,i){document.getElementById(BID[i]).value=v;});bRow=s.brow===undefined?null:s.brow;engEdited=!!s.eng;}
+document.getElementById('b_eng').addEventListener('input',function(){engEdited=true;});
+document.getElementById('b_sub').addEventListener('input',function(){bRow='';var sel=document.getElementById('bcmp');if(sel)sel.value='';});
+document.getElementById('bcmp').addEventListener('change',function(e){bRow=e.target.value;syncB(rows());document.querySelector('.tool-page').dispatchEvent(new Event('change'));});
+function syncB(R){var sel=document.getElementById('bcmp'),names=R.map(function(d){return d.name});
+ if(bRow===null||(bRow&&names.indexOf(bRow)<0)){var best=R.slice().sort(function(a,b){return exposure(b).n-exposure(a).n||(+b.cost||0)-(+a.cost||0)})[0];bRow=best?best.name:'';}
+ sel.innerHTML=R.map(function(d){return '<option'+(d.name===bRow?' selected':'')+'>'+esc(d.name)+'</option>'}).join('')+'<option value=""'+(bRow===''?' selected':'')+'>My own figure</option>';
+ var pick=R.filter(function(d){return d.name===bRow})[0];if(pick)document.getElementById('b_sub').value=pick.cost||'';return pick;}
 function exposure(d){var n=SIG.filter(function(s){return d[s[0]]}).length;
  if(n>=4)return {n:n,level:'High',cls:'tool-bad',act:'Replace, consolidate or build. Renew month to month if you must. Watch for shadow tools and duplicate spend.'};
  if(n>=2)return {n:n,level:'Moderate',cls:'tool-warn',act:'Pilot a challenger as an overlay and renew short. Cut seats you no longer need.'};
@@ -134,19 +148,20 @@ var last=[];
 function compute(){var R=rows(),notice=+document.getElementById('notice').value,body=document.querySelector('#out tbody');body.innerHTML='';last=[];
  var tot=0,hi=0,soon=0,waste=0;
  R.forEach(function(d){var e=exposure(d),dl=days(d.date),cost=+d.cost||0,paid=+d.paid||0,act=+d.active||0,unused=paid&&act?Math.max(0,paid-act):0;
-  var nb=d.date?addDays(d.date,-notice):null;tot+=cost;if(e.level==='High')hi+=cost;if(isFinite(dl)&&dl<=90&&dl>=0)soon++;if(paid)waste+=cost*unused/paid;
+  var nb=d.date?addDays(d.date,-notice):null,passed=nb&&nb<new Date(new Date().toDateString());if(passed)e={n:e.n,level:e.level,cls:e.cls,act:'Notice window passed. Ask the vendor in writing for a short extension or a one-quarter renewal, and set the next notice date now.'};tot+=cost;if(e.level==='High')hi+=cost;if(isFinite(dl)&&dl<=90&&dl>=0)soon++;if(paid)waste+=cost*unused/paid;
   last.push({d:d,e:e,dl:dl,nb:nb,unused:unused});
   var tr=document.createElement('tr');
-  tr.innerHTML='<td>'+esc(d.name)+'<br><small>'+esc(d.cat)+'</small></td><td class="'+e.cls+'">'+e.level+' ('+e.n+' of 5)</td><td>'+e.act+'</td><td class="num">'+(isFinite(dl)?dl:'')+'</td><td>'+(nb?fmt(nb)+(nb<new Date()?' <span class="tool-bad">(passed)</span>':''):'')+'</td><td class="num">'+(unused||'')+'</td>';
+  tr.innerHTML='<td>'+esc(d.name)+'<br><small>'+esc(d.cat)+'</small></td><td class="'+e.cls+'" data-short>'+e.level+' ('+e.n+' of 5)</td><td>'+e.act+'</td><td class="num" data-short>'+(isFinite(dl)?dl:'')+'</td><td data-short>'+(nb?fmt(nb)+(passed?' <span class="tool-bad">(passed)</span>':''):'')+'</td><td class="num" data-short>'+(unused||'')+'</td>';
   body.appendChild(tr);});
  document.getElementById('kpis').innerHTML=k(T.money(tot),'annual spend listed')+k(T.money(hi),'in high-exposure tools')+k(String(soon),'renewals in the next 90 days')+k(T.money(waste),'a year on unused seats');
- var B=['b_sub','b_weeks','b_eng','b_keep','b_host'].map(function(id){return T.num(document.getElementById(id))});
+ var pick=syncB(R);var B=BID.map(function(id){var v=T.num(document.getElementById(id));return isFinite(v)?v:0});
  var buy=B[0]*3, build=B[2]*B[1]/52 + (B[2]*B[3]/100 + B[4])*3;
  var y1=B[2]*B[1]/52+B[2]*B[3]/100+B[4];
- document.getElementById('bvb').innerHTML='<table class="tool-table"><tr><th></th><th class="num">Year 1</th><th class="num">Three years</th></tr>'+
+ var cmpName=pick?esc(pick.name):'your own figure';
+ document.getElementById('bvb').innerHTML='<p>Comparing building against <strong>'+cmpName+'</strong> at '+T.money(B[0])+' a year.</p><table class="tool-table"><tr><th></th><th class="num">Year 1</th><th class="num">Three years</th></tr>'+
   '<tr><td>Keep renting</td><td class="num">'+T.money(B[0])+'</td><td class="num">'+T.money(buy)+'</td></tr>'+
   '<tr><td>Build and own it</td><td class="num">'+T.money(y1)+'</td><td class="num">'+T.money(build)+'</td></tr></table>'+
-  '<p>'+(build<buy*0.7?'<span class="tool-ok">Building looks clearly cheaper over three years.</span> Check it is specific to how you work, used by one team and free of compliance needs before you commit.':build<buy?'<span class="tool-warn">Building is only slightly cheaper.</span> A build estimate is most useful in the renewal negotiation.':'<span class="tool-bad">Renting is cheaper once upkeep is counted.</span> Use the build estimate to negotiate instead.')+'</p>';}
+  '<p>'+(build<buy*0.7?'<span class="tool-ok">Building looks clearly cheaper over three years.</span> Check it is specific to how you work, used by one team and free of compliance needs before you commit.':build<buy?'<span class="tool-warn">Building is only slightly cheaper.</span> A build estimate is most useful in the renewal negotiation.':'<span class="tool-bad">Renting is cheaper once upkeep is counted.</span> Use the build estimate to negotiate instead.')+(engEdited?'':' <span class="tool-warn">Example figure:</span> the engineer cost is the example, so enter yours.')+'</p>';}
 function k(v,l){return '<div class="tool-kpi"><b>'+v+'</b><small>'+l+'</small></div>';}
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
 function summary(){compute();return 'lowob SaaS renewal checker results\n'+last.map(function(x){return '- '+x.d.name+' ('+x.d.cat+'): '+x.e.level+' exposure, '+x.e.n+'/5 signals; renews '+(x.d.date||'n/a')+(x.nb?'; notice by '+fmt(x.nb):'')+'; $'+(x.d.cost||0)+'/yr'}).join('\n');}
@@ -157,14 +172,16 @@ function ics(){compute();var now=new Date(),lim=new Date();lim.setDate(lim.getDa
    ev.push('BEGIN:VEVENT\r\nUID:'+d+'-'+Math.random().toString(36).slice(2)+'@lowob.com\r\nDTSTAMP:'+now.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z\r\nDTSTART;VALUE=DATE:'+d+'\r\nSUMMARY:'+p[1].replace(/[,;]/g,' ')+'\r\nDESCRIPTION:'+x.e.level+' exposure. '+x.e.act.replace(/[,;]/g,' ')+'\r\nEND:VEVENT');}});});
  T.download('lowob-renewal-calendar.ics','BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//lowob//Renewal checker//EN\r\n'+ev.join('\r\n')+(ev.length?'\r\n':'')+'END:VCALENDAR\r\n','text/calendar');}
 document.getElementById('ics').addEventListener('click',ics);
-function example(){var t=new Date();function on(n){var d=new Date(t);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
+function example(){bRow=null;engEdited=false;var t=new Date();function on(n){var d=new Date(t);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
  restore({notice:'60',rows:[
   {name:'Request tracker',cat:'Internal request forms, simple dashboards',cost:36000,date:on(75),paid:200,active:140,ui:true,seat:true,copy:true,data:true,comp:true},
   {name:'Meeting notes',cat:'Meeting notes, transcription',cost:14400,date:on(40),paid:60,active:38,ui:true,seat:true,copy:true,data:false,comp:true},
   {name:'Help desk',cat:'Help desk seats',cost:42000,date:on(120),paid:35,active:31,ui:false,seat:true,copy:false,data:false,comp:true},
   {name:'CRM',cat:'CRM (as the record)',cost:96000,date:on(200),paid:80,active:76,ui:false,seat:true,copy:false,data:false,comp:false},
   {name:'Payroll',cat:'General ledger, payroll',cost:28000,date:on(300),paid:0,active:0}],b:['36000','2','180000','10','2400']});}
-T.wire({key:'renewal-checker',collect:collect,restore:restore,compute:compute,example:example,summary:summary,csv:csvRows,csvName:'lowob-renewal-map.csv'});
+T.wire({key:'renewal-checker',collect:collect,restore:restore,compute:compute,example:example,summary:summary,csv:csvRows,csvName:'lowob-renewal-map.csv',
+ clear:function(){tb.innerHTML='';row();row();row();bRow=null;engEdited=false;},isEmpty:function(){return !rows().length;},
+ rowHint:function(n){return 'Tick the signals that are true for '+n+'.';},emptyText:'Add a tool to see your renewal map.'});
 if(!tb.children.length){row();row();row();}
 })();
 

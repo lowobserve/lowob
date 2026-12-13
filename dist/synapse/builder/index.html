@@ -106,7 +106,8 @@ ul.tight{margin:0;padding-left:20px}ul.tight li{margin:4px 0}
 .co{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 14px}
 .co label{display:block;font-weight:600;font-size:18px;margin:0 0 8px}.co label small{color:var(--dim);font-weight:400;font-size:14px;margin-left:6px}
 input[type=text],input[type=email],input:not([type]),textarea{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
-input:focus,textarea:focus{outline:none;border-color:var(--lime)}
+input:focus,textarea:focus{outline:none;border-color:var(--lime)}input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .opts em{font-style:normal;display:inline-block;min-width:18px;height:18px;line-height:18px;text-align:center;border-radius:4px;background:var(--lime);color:#071006;font-size:12px;font-weight:700;margin-left:6px}
 #quick .actions,.step .actions{margin:22px 0 0}
 .btn{display:inline-block;background:none;color:var(--ink);border:1px solid var(--line);text-decoration:none}
@@ -142,14 +143,20 @@ a.tl.lp{border-color:#2f6b20}a.tl:hover{border-color:var(--lime)}a.tl small{colo
 @media print{.send,#quick,#deep,.co{display:none!important}}
 </style>
 <link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-<link rel="stylesheet" href="/assets/synapse-menu.css?v=1"/></head>
-<body>
+<link rel="stylesheet" href="/assets/synapse-menu.css?v=1"/><link rel="stylesheet" href="/assets/dec2-shared-shell.css"/>
+<link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/>
+<style id="builder-shell-20261213">body.builder-shell .index-trigger{color:#f4f4f1}body.builder-shell>.wrap{padding-top:96px}@media(max-width:700px){body.builder-shell>.wrap{padding-top:84px}}</style>
+<script defer src="/assets/clone.js?v=dec2-company-brain"></script>
+</head>
+<body class="dec2-package builder-shell">
+<header class="topbar dec2-site-shell"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index dec2-site-shell" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=synapse-builder" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=synapse-builder" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div>
+
 <div class="wrap">
-  <div class="top"><a href="/"><b>lowob</b></a> <span><a href="/synapse/">SYNAPSE</a> · Stack builder</span></div><nav class="cxm" aria-label="SYNAPSE section"><span class="cxm-name"><b>lowob</b> SYNAPSE</span><a href="/synapse/">Overview</a><a href="/synapse/stack/" aria-current="page">Stack builder</a><a href="/synapse/workbench/">Workbench</a><a href="/synapse/tools/">Reviews</a><a href="/synapse/industries/">Industries</a><a href="/synapse/guides/">Guides</a><a href="/synapse/guides/#free-tools">Free tools</a><a class="cxm-cta" href="/contact/?offer=synapse&amp;source=synapse-menu">Book <b>lowob</b>&nbsp;SYNAPSE →</a></nav>
+  <nav class="cxm" aria-label="SYNAPSE section"><span class="cxm-name"><b>lowob</b> SYNAPSE</span><a href="/synapse/">Overview</a><a href="/synapse/stack/" aria-current="page">Stack builder</a><a href="/synapse/workbench/">Workbench</a><a href="/synapse/tools/">Reviews</a><a href="/synapse/industries/">Industries</a><a href="/synapse/guides/">Guides</a><a href="/synapse/guides/#free-tools">Free tools</a><a class="cxm-cta" href="/contact/?offer=synapse&amp;source=synapse-menu">Book <b>lowob</b>&nbsp;SYNAPSE →</a></nav>
   <div class="wizard">
     <h1>Build your company's AI stack</h1>
     <p class="lede">Ten quick questions, about two minutes. You get a starting stack by layer, what to keep, buy, configure or build, what agents may do on their own, the risks to fix first and a 30-day plan, with starter files to take away.</p>
-    <p class="note">Want it sharper? Go deeper for nine more sections, then send it to us for a closer look. Nothing you enter leaves this page unless you press Send. Browse every tool in the <a href="/synapse/stack/">2027 stack directory</a> or read our <a href="/synapse/tools/">tool reviews</a>, each also listed in the <a href="/research/ground-control/directory/#gc-synapse-tools">groundcontrol directory</a>.</p>
+    <p class="note">Want it sharper? Go deeper for nine more sections, then send the plan to <b>lowob</b> for a closer look. Nothing you enter leaves this page unless you press Send. Browse every tool in the <a href="/synapse/stack/">2027 stack directory</a> or read the <a href="/synapse/tools/"><b>lowob</b> tool reviews</a>, each also listed in the <a href="/research/ground-control/directory/#gc-synapse-tools">groundcontrol directory</a>. Setting up AI for your own life instead? <a href="/cortex/stack/?source=synapse-builder">Go to <b>lowob</b> CORTEX →</a></p>
     <div class="co"><label for="company">Company name <small>optional, used only on your plan</small></label><input id="company" type="text" autocomplete="organization" placeholder="Your company"></div>
     <form id="quick" autocomplete="off"></form>
     <div id="deep" hidden>
@@ -160,7 +167,7 @@ a.tl.lp{border-color:#2f6b20}a.tl:hover{border-color:var(--lime)}a.tl small{colo
     </div>
   </div>
   <section id="plan" aria-live="polite"></section>
-  <p class="disc">Picks come from the <b>lowob</b> 2027 stack directory. No placement is paid, and we don't take referral fees. Prices and features change; check each vendor before you buy.</p>
+  <p class="disc">Picks come from the <b>lowob</b> 2027 stack directory. No placement is paid, and <b>lowob</b> takes no referral fees. Prices and features change; check each vendor before you buy.</p>
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script>
@@ -193,7 +200,7 @@ const GOALS = {
  ops: { label: "The meeting-to-memory loop", short: "Internal knowledge and admin",
   why: "Most of what your company knows is said in meetings and never written down. Capture it once and every later task gets easier.",
   steps: ["Pick one notetaker for everyone and set it to export transcripts.", "After key meetings, record the why in two lines: what was decided and the reason.", "Have an assistant draft CRM updates and follow-ups from each meeting. A person approves them.", "Store decisions somewhere every tool and agent can read: shared files first.", "Write 20 scored tasks (\"brief me on this client before tomorrow\") and test any new tool against them."] },
- reporting: { label: "Numbers everyone trusts", short: "Reporting we can trust",
+ reporting: { label: "Numbers everyone trusts", short: "Reporting the team can trust",
   why: "When three people give three answers to the same pipeline question, every agent you add will give a fourth. Definitions come before dashboards.",
   steps: ["Ask three team leads the same five questions (pipeline, active customers, churn, CAC, win rate) and write down every answer.", "Agree one written definition for each, with an owner.", "Put the definitions where tools can read them: your CRM's field descriptions, a shared page, or a semantic layer once you have a warehouse.", "Rebuild the weekly report from those definitions only.", "Retire any dashboard nobody opened in the last month."] },
  community: { label: "The community signal sweep", short: "Community growth",
@@ -260,6 +267,11 @@ const STEPS = [
 /* ---------- state ---------- */
 const KEY = "lowob-synapse-builder-v1";
 let A = {}; try { A = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+const RM = (() => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } })();
+const SB = () => ({ behavior: RM ? "auto" : "smooth" });
+/* 3.14.1 share link: #s= carries the answers; it wins over saved answers */
+let fromLink = false; try { const m = location.hash.match(/[#&]s=([^&]+)/); if (m) { const o = JSON.parse(decodeURIComponent(escape(atob(m[1])))); if (o && typeof o === "object") { A = o; fromLink = true; } } } catch (e) {}
+const shareLink = () => { try { return location.href.split("#")[0] + "#s=" + btoa(unescape(encodeURIComponent(JSON.stringify(A)))); } catch (e) { return location.href; } };
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(A)); } catch (e) {} };
 const $ = s => document.querySelector(s);
 function qHTML(q, val) {
@@ -365,9 +377,9 @@ function buildPlan() {
  if (sector === "software" || sector === "fintech") add("Governance", "Billing and usage", pick("Stripe", tech === "eng" ? "Lago" : null), "Buy", "If you charge on usage, meter it from day one.");
  const agents = tech === "none" ? pick("Zapier", "Claude", "ChatGPT") : tech === "some" ? pick("n8n", "Zapier") : pick("Claude Agent SDK", "LangGraph", "n8n");
  add("Actions", "Automations and agents", agents, tech === "eng" ? "Build" : "Configure", tech === "none" ? "Scheduled assistant tasks and simple automations for weekly sweeps." : tech === "some" ? "One automation tool, owned by your technical person, with every run logged." : "A thin agent layer of your own on a standard SDK, speaking MCP so tools stay swappable.");
- add("Connections", "Open connections", pick("Model Context Protocol", tech === "eng" ? "Composio" : null), "Configure", "Prefer tools with an MCP server, so agents and tools stay swappable.");
+ if (!((size === "s" || size === "m") && tech === "none") || (A.touch && A.touch.length) || A.auto) add("Connections", "Open connections", pick("Model Context Protocol", tech === "eng" ? "Composio" : null), "Configure", "Prefer tools with an MCP server, so agents and tools stay swappable.");
  add("Reasoning", "Memory store", tech === "none" ? pick("Notion", "Airtable") : tech === "some" ? pick("Supabase", "Airtable") : pick("Supabase", "pgvector", "Zep"), "Configure", tech === "none" ? "Shared files and a simple database. Export weekly." : eu ? "Managed Postgres with vector search, hosted in the EU." : "Managed Postgres with vector search, in a region your contracts allow.");
- add("Governance", "Model access", tech === "none" ? pick((A.ai || []).includes("claude") ? "Claude Enterprise" : null, ws === "m365" ? "Copilot Studio and Agent 365" : ws === "google" ? "Gemini Enterprise" : "Claude") : tech === "some" ? pick("OpenRouter") : pick("LiteLLM", "OpenRouter"), "Configure", tech === "none" ? "One team plan, with admin controls and a spend cap." : "A thin gateway that logs calls, enforces monthly caps and lets you swap models.");
+ add("Governance", "Model access", tech === "none" ? pick((A.ai || []).includes("claude") ? "Claude Enterprise" : null, ws === "m365" ? "Copilot Studio and Agent 365" : ws === "google" ? ((size === "s" || size === "m") ? "Gemini" : "Gemini Enterprise") : "Claude") : tech === "some" ? pick("OpenRouter") : pick("LiteLLM", "OpenRouter"), "Configure", tech === "none" ? "One team plan, with admin controls and a spend cap." : "A thin gateway that logs calls, enforces monthly caps and lets you swap models.");
  add("Governance", "Scored tasks and tracing", tech === "none" ? [] : pick("Braintrust", "Langfuse"), tech === "none" ? "Build" : "Buy", tech === "none" ? "A sheet of 20 real tasks with good answers. Re-run it before any tool or prompt change." : "Buy the tracing tool. Build the 20 to 30 task set yourself: it's the part that travels with you.");
  add("Governance", "Definitions and permissions", [], "Build", "One page defining customer, contact, deal, pipeline and outcome, plus the permission table below. Every tool and agent reads both.");
  if (regulated || big || has("cert", "asked") || has("cert", "progress")) add("Governance", "Compliance and AI security", pick("Vanta", (A.touch || []).length || A.auto === "earn" ? "Lakera" : null), "Buy", "Evidence for security reviews, and protection for any agent that reads untrusted text. The EU AI Act's high-risk rules apply from December 2027.");
@@ -425,10 +437,10 @@ const L = {
 };
 function summaryText(rows, start) {
  const lines = [];
- lines.push(`${A.company || "Our company"}: ${L.size[A.size] || "?"} people, ${L.sector[A.sector] || "?"}. Budget: ${L.budget[A.budget] || "?"} a month.`);
+ lines.push(`${A.company || "Your company"}: ${L.size[A.size] || "?"} people, ${L.sector[A.sector] || "?"}. Budget: ${L.budget[A.budget] || "?"} a month.`);
  lines.push(`Priorities: ${(A.goals || ["pipeline"]).map(g => GOALS[g].label).join(", ")}. Starting module: ${start.label}.`);
  lines.push("", "Stage 1 stack:");
- rows.forEach(r => lines.push(`- ${r.layer} / ${r.need}: ${r.tools.map(t => t.name).join(", ") || (r.box === "Keep" ? "keep what we have" : "build in-house")} (${r.box})`));
+ rows.forEach(r => lines.push(`- ${r.layer} / ${r.need}: ${r.tools.map(t => t.name).join(", ") || (r.box === "Keep" ? "keep what you have" : "build in-house")} (${r.box})`));
  return lines.join("\n");
 }
 function answersText() {
@@ -450,36 +462,38 @@ function render() {
  ${R.length ? `<div class="block"><h3>Fix these first</h3><div class="risks">${R.map(([h, p]) => `<div class="card"><h4>${esc(h)}</h4><p>${esc(p)}</p></div>`).join("")}</div></div>` : ""}
  <div class="block"><h3>Where to start</h3><div class="card"><h4>${esc(start.label)}</h4><p>${esc(start.why)}</p><ol>${start.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol></div></div>
  <div class="block"><h3>Stage 1 stack</h3><div class="tablewrap"><table class="stack"><thead><tr><th>Layer</th><th>Need</th><th>Picks</th><th>Default</th></tr></thead><tbody>${tr}</tbody></table></div>
- <p class="note">Green outline: a <b>lowob</b> pick. Tools marked "review" open our review. Keep: already owned. Buy: a commodity, so pick one that exports. Configure: set it up around your definitions. Build: the thin layer that's yours. No placements are paid.</p></div>
+ <p class="note">Green outline: a <b>lowob</b> pick. Tools marked "review" open the <b>lowob</b> review. Keep: already owned. Buy: a commodity, so pick one that exports. Configure: set it up around your definitions. Build: the thin layer that's yours. No placements are paid.</p></div>
  <div class="block grid3"><div class="card"><h4>Agents may do alone</h4><ul>${P.alone.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div><div class="card"><h4>With a person's approval</h4><ul>${P.approve.map(x => `<li>${esc(x)}</li>`).join("") || "<li>Nothing yet</li>"}</ul></div><div class="card"><h4>Only people</h4><ul>${P.people.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>
  <div class="block grid2"><div class="card"><h4>Move to stage 2 when any of these is true</h4><ul>${stage2().map(s => `<li>${esc(s)}</li>`).join("")}</ul></div><div class="card"><h4>What you build yourself</h4><ul><li>One page of definitions every tool reads.</li><li>The permission table above, enforced in each tool's settings.</li><li>20 to 30 scored tasks with good answers.</li><li>Your ranking and judgment rules: who to call first, what a good fit looks like.</li><li>A weekly export of every table, so you can always leave.</li></ul></div></div>
  <div class="block"><h3>Your first 30 days</h3><div class="card"><ol>${plan30().map(s => `<li>${esc(s)}</li>`).join("")}</ol></div></div>
- <div class="block"><h3>Take it with you</h3><div class="actions"><button class="btn" data-dl="csv">Download stack inventory (CSV)</button><button class="btn" data-dl="md">Download starter files (Markdown)</button><button class="btn" data-dl="copy">Copy the plan</button></div></div>
- <div class="block send" id="send"><h3>Send it to <b>lowob</b> for a closer look</h3><p>Add what the questions missed and we'll reply with notes on your plan. It's free, and it starts the <span class="lk"><b>lowob</b> SYNAPSE</span> conversation if you want one. Nothing is sent until you press Send.</p>
+ <div class="block"><h3>Take it with you</h3><div class="actions"><button class="btn" data-dl="csv">Download stack inventory (CSV)</button><button class="btn" data-dl="md">Download starter files (Markdown)</button><button class="btn" data-dl="copy">Copy the plan</button><button class="btn" data-dl="link">Copy a link to this plan</button></div></div>
+ <div class="block send" id="send"><h3>Send it to <b>lowob</b> for a closer look</h3><p>Add what the questions missed, and <b>lowob</b> replies with notes on the plan. It's free, and it starts the <span class="lk"><b>lowob</b> SYNAPSE</span> conversation if you want one. Nothing is sent until you press Send.</p>
  <form id="sendForm"><div class="fields"><label>Your name<input name="name" required autocomplete="name"></label><label>Work email<input name="email" type="email" required autocomplete="email"></label><label>Company<input name="company" value="${esc(A.company || "")}" autocomplete="organization"></label><label>Website<input name="website" placeholder="example.com"></label></div>
  <label>Tools you already pay for<textarea name="tools" rows="2" placeholder="For example: HubSpot, Gong, Notion, Zapier"></textarea></label>
  <label>The problem behind this, in your words<textarea name="problem" rows="3" placeholder="What's slipping, what it costs you, and what you've tried"></textarea></label>
- <label>Anything else we should know<textarea name="notes" rows="2" placeholder="Deadlines, constraints, who else is involved"></textarea></label>
+ <label>Anything else to know<textarea name="notes" rows="2" placeholder="Deadlines, constraints, who else is involved"></textarea></label>
  <label class="check"><input type="checkbox" name="include" checked> Include my answers and this plan</label>
  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
  <div class="actions"><button class="btn primary" type="submit">Send to <b>lowob</b> →</button><span class="dim" id="sendStatus"></span></div>
- <p class="note">We use what you send only to reply to you. See our <a href="/privacy/">privacy policy</a>.</p></form></div>`;
- $("#plan").scrollIntoView({ behavior: "smooth" });
+ <p class="note">What you send is used only to reply to you. See the <a href="/privacy/">privacy policy</a>.</p></form></div>
+ <div class="block"><div class="card"><h4>Setting up AI for your own life, not your company?</h4><p><b>lowob</b> CORTEX is the personal side: a Personal OS builder and a directory of personal tools, from calendars and money to health and home.</p><div class="actions"><a class="btn" href="/cortex/stack/?source=synapse-builder">Go to <b>lowob</b> CORTEX →</a></div></div></div>`;
+ $("#plan").scrollIntoView(SB());
  const td = $("#toDeep"); if (td) td.onclick = e => { e.preventDefault(); openDeep(); };
  $("#plan").querySelectorAll("[data-dl]").forEach(b => b.onclick = () => download(b.dataset.dl, rows, start, P));
  $("#sendForm").onsubmit = e => send(e, rows, start);
 }
 function download(kind, rows, start, P) {
- const name = (A.company || "our-company").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+ const name = (A.company || "your-company").toLowerCase().replace(/[^a-z0-9]+/g, "-");
  let text, fn, type = "text/markdown";
  if (kind === "csv") {
   const q = s => '"' + String(s).replace(/"/g, '""') + '"';
-  text = ["Layer,Need,Tool,Default,Owner,Monthly cost,Data held,Exports?", ...rows.flatMap(r => (r.tools.length ? r.tools : [{ name: r.box === "Keep" ? "(what we have)" : "(build in-house)" }]).map(t => [r.layer, r.need, t.name, r.box, "", "", "", ""].map(q).join(",")))].join("\n");
+  text = ["Layer,Need,Tool,Default,Owner,Monthly cost,Data held,Exports?", ...rows.flatMap(r => (r.tools.length ? r.tools : [{ name: r.box === "Keep" ? "(what you have)" : "(build in-house)" }]).map(t => [r.layer, r.need, t.name, r.box, "", "", "", ""].map(q).join(",")))].join("\n");
   fn = name + "-stack-inventory.csv"; type = "text/csv";
  } else {
-  text = `# ${A.company || "Our company"}: starter files\n\nFrom the lowob SYNAPSE stack builder.\n\n## Plan\n\n${summaryText(rows, start)}\n\n## Definitions (fill in)\n\n| Term | Definition | Owner |\n|---|---|---|\n| Customer | | |\n| Active customer | | |\n| Contact | | |\n| Qualified opportunity | | |\n| Pipeline | | |\n| Churn | | |\n\n## Permission table\n\n**Agents may do alone:** ${P.alone.join("; ")}\n\n**With approval:** ${P.approve.join("; ") || "nothing yet"}\n\n**Only people:** ${P.people.join("; ")}\n\n## Scored tasks (write 20)\n\n| # | Task, as someone would ask it | What a good answer includes | Pass? |\n|---|---|---|---|\n${Array.from({ length: 20 }, (_, i) => `| ${i + 1} | | | |`).join("\n")}\n\n## First 30 days\n\n${plan30().map((s, i) => `${i + 1}. ${s}`).join("\n")}\n`;
+  text = `# ${A.company || "Your company"}: starter files\n\nFrom the lowob SYNAPSE stack builder.\n\n## Plan\n\n${summaryText(rows, start)}\n\n## Definitions (fill in)\n\n| Term | Definition | Owner |\n|---|---|---|\n| Customer | | |\n| Active customer | | |\n| Contact | | |\n| Qualified opportunity | | |\n| Pipeline | | |\n| Churn | | |\n\n## Permission table\n\n**Agents may do alone:** ${P.alone.join("; ")}\n\n**With approval:** ${P.approve.join("; ") || "nothing yet"}\n\n**Only people:** ${P.people.join("; ")}\n\n## Scored tasks (write 20)\n\n| # | Task, as someone would ask it | What a good answer includes | Pass? |\n|---|---|---|---|\n${Array.from({ length: 20 }, (_, i) => `| ${i + 1} | | | |`).join("\n")}\n\n## First 30 days\n\n${plan30().map((s, i) => `${i + 1}. ${s}`).join("\n")}\n`;
   fn = name + "-synapse-starter.md";
  }
+ if (kind === "link") { const t = shareLink(); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Link copied. It opens with these answers."), () => toast("Copy didn't work in this browser")); return; }
  if (kind === "copy") { const t = summaryText(rows, start); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Plan copied"), () => toast("Copy didn't work in this browser")); return; }
  try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = fn; document.body.append(a); a.click(); a.remove(); toast("Downloading " + fn); } catch (e) { toast("Download didn't work in this browser"); }
 }
@@ -491,15 +505,15 @@ async function send(e, rows, start) {
  ["name", "email", "company", "website", "tools", "problem", "notes"].forEach(k => body.append(k, f.get(k) || ""));
  body.append("_subject", "SYNAPSE stack builder: " + (f.get("company") || f.get("name")));
  body.append("offer", "synapse"); body.append("source", "synapse-stack-builder");
- if (f.get("include")) { body.append("plan", summaryText(rows, start)); body.append("answers", answersText()); }
+ if (f.get("include")) { body.append("plan", summaryText(rows, start)); body.append("answers", answersText()); body.append("link", shareLink()); }
  st.textContent = "Sending…";
  try {
   const r = await fetch(FORM, { method: "POST", body, headers: { Accept: "application/json" } });
   if (!r.ok) throw new Error(r.status);
   $("#send").innerHTML = `<h3>Sent. Thank you.</h3><p>Chris will reply by email, usually within two working days. If you'd rather talk, <a href="/contact/?offer=synapse&amp;source=synapse-stack-builder">book a free one-hour consultation</a>.</p>`;
- } catch (err) { st.innerHTML = `That didn't send. Try again, or email us from the <a href="/contact/?offer=synapse&amp;source=synapse-stack-builder">contact page</a>.`; }
+ } catch (err) { st.innerHTML = `That didn't send. Try again, or use the <a href="/contact/?offer=synapse&amp;source=synapse-stack-builder">contact page</a>.`; }
 }
-function openDeep() { $("#deep").hidden = false; renderDeep(); $("#deep").scrollIntoView({ behavior: "smooth" }); }
+function openDeep() { $("#deep").hidden = false; renderDeep(); $("#deep").scrollIntoView(SB()); }
 
 /* ---------- wire up ---------- */
 renderQuick(); bind($("#quick")); bind($("#form"));
@@ -507,14 +521,15 @@ const co = $("#company"); co.value = A.company || ""; co.oninput = () => { A.com
 $("#quick").addEventListener("submit", e => { e.preventDefault(); render(); });
 $("#quick").addEventListener("click", e => {
  if (e.target.id === "goDeep") openDeep();
- if (e.target.id === "reset") { A = {}; save(); co.value = ""; renderQuick(); $("#deep").hidden = true; $("#plan").innerHTML = ""; $("#plan").classList.remove("on"); toast("Cleared"); }
+ if (e.target.id === "reset") { A = {}; save(); try { history.replaceState(null, "", location.pathname + location.search); } catch (err) {} co.value = ""; renderQuick(); $("#deep").hidden = true; $("#plan").innerHTML = ""; $("#plan").classList.remove("on"); toast("Cleared"); }
 });
 $("#steps").addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (!b) return; cur = +b.dataset.step; renderDeep(); });
 $("#form").addEventListener("click", e => {
- const g = e.target.closest("[data-go]"); if (g) { cur = +g.dataset.go; renderDeep(); $("#deep").scrollIntoView({ behavior: "smooth" }); }
+ const g = e.target.closest("[data-go]"); if (g) { cur = +g.dataset.go; renderDeep(); $("#deep").scrollIntoView(SB()); }
  if (e.target.closest("[data-build]")) render();
 });
-if (Object.keys(A).length > 1) toast("Your answers from last time are filled in");
+if (fromLink) { save(); try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} if (Object.keys(A).length) { render(); toast("Opened with the answers from the link"); } }
+else if (Object.keys(A).length > 1) toast("Your answers from last time are filled in");
 })();
 
 </script>

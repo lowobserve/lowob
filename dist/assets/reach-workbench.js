@@ -233,7 +233,7 @@ function transfer(){
 }
 $('#move').oninput=transfer
 const dialog=$('#call')
-function bracket(x){return x===0?'No planned spend':x<1000?'Under $1,000':x<5000?'$1,000–$4,999':x<15000?'$5,000–$14,999':x<50000?'$15,000–$49,999':x<100000?'$50,000–$99,999':'$100,000+'}
+function bracket(x){return x===0?'No planned spend':x<1000?'Under $1,000':x<5000?'$1,000 to $4,999':x<15000?'$5,000 to $14,999':x<50000?'$15,000 to $49,999':x<100000?'$50,000 to $99,999':'$100,000+'}
 function draft(){
  const m=compute(state)
  const names=Array.from(new Set(state.rows.filter(r=>r.budget>0).map(r=>r.custom?'Custom placement':r.name)))
