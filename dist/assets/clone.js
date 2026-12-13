@@ -285,3 +285,27 @@ if (document.querySelector('footer.architecture-footer') &&
     start();
   }
 })();
+
+/* 13 Dec 2026: keep two dated parts of every page current without republishing it.
+   1. "On the calendar" (groundcontrol): hide items whose date has passed; remove the box when none are left.
+   2. Footer: show the current year in "© lowob <year>". */
+(() => {
+  const run = () => {
+    const today = new Date();
+    const ymd = today.getFullYear() * 10000 + (today.getMonth() + 1) * 100 + today.getDate();
+    for (const box of document.querySelectorAll('.r2-calendar')) {
+      for (const t of box.querySelectorAll('li time[datetime]')) {
+        const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(t.getAttribute('datetime') || '');
+        if (m && Number(m[1] + m[2] + m[3]) < ymd) t.closest('li').remove();
+      }
+      if (!box.querySelector('li')) box.remove();
+    }
+    for (const p of document.querySelectorAll('.footer-copyright')) {
+      const last = p.lastChild;
+      if (last && last.nodeType === 3 && /\b20\d\d\s*$/.test(last.nodeValue)) {
+        last.nodeValue = last.nodeValue.replace(/\b20\d\d(\s*)$/, today.getFullYear() + '$1');
+      }
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();

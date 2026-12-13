@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28",
+  "checked": "2026-12-13",
   "items": [
     {
       "jurisdiction": "EU",
@@ -44,7 +44,7 @@
     {
       "jurisdiction": "EU",
       "rule": "AI Act: Article 50(2) marking for systems placed on the market before Aug 2, 2026",
-      "status": "Scheduled",
+      "status": "In effect",
       "date": "Dec 2, 2026",
       "scope": "Providers of existing generative AI systems",
       "source_url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
@@ -52,7 +52,7 @@
     {
       "jurisdiction": "EU",
       "rule": "AI Act: new ban on AI generating child sexual abuse material or non-consensual intimate imagery",
-      "status": "Scheduled",
+      "status": "In effect",
       "date": "Dec 2, 2026",
       "scope": "Providers and deployers of image, video and audio generators",
       "source_url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
@@ -110,7 +110,7 @@
       "rule": "AI Transparency Act (SB 942, as amended by AB 853), phase 1",
       "status": "In effect",
       "date": "Aug 2, 2026",
-      "scope": "Generative AI providers with over 1 million monthly users in California",
+      "scope": "Publicly accessible generative AI providers in California, any size",
       "source_url": "https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative"
     },
     {
