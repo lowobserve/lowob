@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="citation_title" content="When a Cheaper AI Model Costs More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/"/><meta name="citation_language" content="en"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><title>OpenTelemetry for AI Agents: A Setup Guide (2026) | lowob</title><link href="https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/" rel="canonical"/><link href="/research/opentelemetry-for-ai-agents-setup-guide/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Set up OpenTelemetry for an AI agent in six steps: pin GenAI v0.1.0, install the OpenAI instrumentation, keep content off, add agent spans, export over OTLP."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="OpenTelemetry for AI Agents: A Setup Guide (2026)" property="og:title"/><meta content="A six-step OpenTelemetry setup for AI agents in Python: version, packages, content capture, agent and tool spans, OTLP export to four backends, and how to check it worked." property="og:description"/><meta content="https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="OpenTelemetry for AI agents: a setup guide" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-12" property="article:published_time"/><meta content="2026-12-12" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="OpenTelemetry for AI Agents: A Setup Guide (2026)" name="twitter:title"/><meta content="A six-step OpenTelemetry setup for AI agents in Python: version, packages, content capture, agent and tool spans, OTLP export to four backends, and how to check it worked." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "OpenTelemetry for AI agents: a setup guide", "description": "Set up OpenTelemetry for an AI agent in six steps: pin GenAI v0.1.0, install the OpenAI instrumentation, keep content off, add agent spans, export over OTLP.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/", "url": "https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/", "citation": ["https://github.com/open-telemetry/semantic-conventions-genai", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md", "https://opentelemetry.io/docs/specs/otel/maturity-levels/", "https://pypi.org/project/opentelemetry-instrumentation-genai-openai/", "https://pypi.org/project/opentelemetry-instrumentation-openai-v2/", "https://langfuse.com/integrations/native/opentelemetry", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/", "https://arize.com/docs/ax/concepts/otel-openinference/exporter", "https://arize.com/docs/ax/instrument/configure-your-tracer"], "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "OpenTelemetry for AI agents: a setup guide", "item": "https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is OpenTelemetry for AI?", "acceptedAnswer": {"@type": "Answer", "text": "The OpenTelemetry standard plus its GenAI semantic conventions: shared gen_ai.* names for model calls, agent runs, tool calls and token usage, so any compatible backend can read your traces."}}, {"@type": "Question", "name": "Do I need a Collector?", "acceptedAnswer": {"@type": "Answer", "text": "No. The SDK can export straight to a backend over OTLP. A Collector helps when you want to mask data centrally or send to two backends."}}, {"@type": "Question", "name": "Which Python package instruments OpenAI?", "acceptedAnswer": {"@type": "Answer", "text": "opentelemetry-instrumentation-genai-openai, version 1.3b0 as of December 12, 2026. It continues opentelemetry-instrumentation-openai-v2."}}, {"@type": "Question", "name": "Does the instrumentation create agent spans for me?", "acceptedAnswer": {"@type": "Answer", "text": "Not for plain client code. It traces model calls. Agent frameworks may emit agent spans; otherwise add invoke_agent and execute_tool spans by hand."}}, {"@type": "Question", "name": "Will my prompts be sent to the backend?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. Content capture defaults to no_content, but test that it's really off before you ship."}}, {"@type": "Question", "name": "How do I send OpenTelemetry traces to Langfuse?", "acceptedAnswer": {"@type": "Answer", "text": "Point an OTLP HTTP exporter at https://cloud.langfuse.com/api/public/otel (EU) or https://us.cloud.langfuse.com/api/public/otel (US). Send an Authorization header with Bearer and your secret key, a langfuse-project-id header, and x-langfuse-ingestion-version=4 so data shows in real time. Step 5 has the exact variables."}}, {"@type": "Question", "name": "Does Langfuse support gRPC?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet, per its docs. Use OTLP over HTTP with JSON or protobuf."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-opentelemetry-for-ai-agents-setup-guide" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-opentelemetry-for-ai-agents-setup-guide" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>OpenTelemetry for AI agents: a setup guide</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-12">12 Dec 2026</time> · 7-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="opentelemetry-for-ai-agents-setup-guide" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>OpenTelemetry for AI is the OpenTelemetry SDK plus the GenAI semantic conventions, a shared set of gen_ai.* names for model calls, agent runs and tool calls. To set it up for an agent, pin the conventions to semantic-conventions-genai v0.1.0, install the SDK with an OTLP exporter and an official model instrumentation, and leave content capture off. Add agent and tool spans by hand, then point the exporter at your backend. It worked when model and tool spans nest under one agent span and token counts match the usage your provider returns.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> OpenTelemetry (OTel) is the open standard for traces, metrics and logs. For AI, it adds a naming standard, the GenAI semantic conventions, so a model call or tool call looks the same in every backend. That's what makes LLM tracing portable. You instrument once, then switch or add backends by changing an endpoint. The instrumentation packages cover model calls, and agent and tool steps are usually yours to add. Everything is still at Development status, so pin versions.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Conventions to target</td>
+<td>semantic-conventions-genai v0.1.0, first standalone release, tagged at a release commit dated November 21, 2026 (<a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md">CHANGELOG</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Status</td>
+<td>Development: breaking changes may occur (<a href="https://opentelemetry.io/docs/specs/otel/maturity-levels/">maturity levels</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Python OpenAI instrumentation</td>
+<td>opentelemetry-instrumentation-genai-openai 1.3b0, October 23, 2026; needs Python 3.10 or later; continues opentelemetry-instrumentation-openai-v2 (<a href="https://pypi.org/project/opentelemetry-instrumentation-genai-openai/">PyPI</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Content capture default</td>
+<td>no_content: prompts and replies are not recorded (<a href="https://pypi.org/project/opentelemetry-instrumentation-genai-openai/">PyPI</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Langfuse endpoint</td>
+<td>https://cloud.langfuse.com/api/public/otel (EU); HTTP only, no gRPC (<a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>LangSmith endpoint</td>
+<td>https://api.smith.langchain.com/otel (US); the exporter appends /v1/traces (<a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangSmith</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Arize AX endpoint</td>
+<td>https://otlp.arize.com/v1/traces over HTTP, with arize-space-id and authorization headers (<a href="https://arize.com/docs/ax/concepts/otel-openinference/exporter">Arize</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Datadog delay</td>
+<td>3 to 5 minutes before traces appear in Agent Observability (<a href="https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/">Datadog</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-does-opentelemetry-fit-into-an-ai-agent">How does OpenTelemetry fit into an AI agent?</h2>
+<p>OpenTelemetry sits in an agent as four pieces. Your app creates spans through the OTel SDK. An instrumentation package adds spans for model calls automatically. An optional Collector (a small service that receives, processes and forwards telemetry) can batch, mask and fan out. A backend such as Langfuse, LangSmith, Datadog or Arize stores and shows the traces.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Four-step pipeline: your app with the OpenTelemetry SDK, instrumentation that adds inference spans plus hand-written agent and tool spans, an optional Collector, and a backend such as Langfuse, LangSmith, Datadog or Arize." decoding="async" height="304" loading="lazy" src="/assets/research/batch-a/opentelemetry-for-ai-agents-setup-guide-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://github.com/open-telemetry/semantic-conventions-genai">OpenTelemetry semantic-conventions-genai</a>; <a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse</a>, <a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangSmith</a>, <a href="https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/">Datadog</a> and <a href="https://arize.com/docs/ax/concepts/otel-openinference/exporter">Arize</a> OTLP docs</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p><strong>OpenTelemetry for AI agents: setup steps.</strong> What to do, and how to know each step worked.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">What to do</th>
+<th scope="col">How to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Pick a version</td>
+<td>Target genai v0.1.0; write it down</td>
+<td>Version in README</td>
+</tr>
+<tr>
+<td>2. Install</td>
+<td>SDK, OTLP exporter, OpenAI instrumentation</td>
+<td>pip list shows packages</td>
+</tr>
+<tr>
+<td>3. Content capture</td>
+<td>Leave no_content in production</td>
+<td>No prompt text on spans</td>
+</tr>
+<tr>
+<td>4. Agent and tool spans</td>
+<td>invoke_agent and execute_tool by hand</td>
+<td>Tool spans nest under agent</td>
+</tr>
+<tr>
+<td>5. Export</td>
+<td>Set OTLP endpoint and headers</td>
+<td>Trace appears in backend</td>
+</tr>
+<tr>
+<td>6. Verify</td>
+<td>Compare tokens, model, tree</td>
+<td>Matches provider usage</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example; <a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md">OpenTelemetry semantic-conventions-genai v0.1.0</a></em></p>
+<h2 id="step-1-which-conventions-version-should-you-pick">Step 1: Which conventions version should you pick?</h2>
+<p>semantic-conventions-genai v0.1.0. The gen_ai.* names in the core semantic-conventions repo were deprecated in v1.42.0 (June 12, 2026), and v0.1.0 is the new repo's only release. Write it in your README next to your package versions.</p>
+<p>Read the spec at the v0.1.0 tag, not on the main branch. Main already holds unreleased changes, including new attributes and 12 breaking changes, and a name copied from there may not exist in the version you pinned. The <a href="/research/opentelemetry-genai-semantic-conventions-explained/">GenAI conventions explainer</a> lists what v0.1.0 renamed and what is waiting for the next release.</p>
+<h2 id="step-2-how-do-you-install-the-instrumentation">Step 2: How do you install the instrumentation?</h2>
+<p>For a Python agent that calls OpenAI, install the SDK, the OTLP HTTP exporter and the official instrumentation. The package needs Python 3.10 or later.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">pip install opentelemetry-sdk opentelemetry-exporter-otlp-proto-http \
+  "opentelemetry-instrumentation-genai-openai==1.3b0" openai
+</code></pre></div>
+<p>The pin matters because the instrumentation is a beta, and a new release can change the span and metric names it emits. Run <code>pip freeze</code> and commit the result so the SDK and exporter versions are fixed too. This guide's code was run against opentelemetry-sdk 1.46.1.</p>
+<p>opentelemetry-instrumentation-genai-openai continues the project published as opentelemetry-instrumentation-openai-v2, whose last release was 2.4b0 on May 1, 2026. The new package uses the latest experimental conventions with no opt-in. It shipped four weeks before v0.1.0, so its output can differ from v0.1.0 in places; step 6 is how you find out. If you stay on openai-v2, set OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_latest_experimental, or it emits the older v1.30.0 shape.</p>
+<p>Then wire up tracing once, at startup:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python"># tracing.py
+from opentelemetry import trace
+from opentelemetry.sdk.resources import Resource
+from opentelemetry.sdk.trace import TracerProvider
+from opentelemetry.sdk.trace.export import BatchSpanProcessor
+from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExporter
+from opentelemetry.instrumentation.genai.openai import OpenAIInstrumentor
+
+provider = TracerProvider(resource=Resource.create({"service.name": "support-agent"}))
+provider.add_span_processor(BatchSpanProcessor(OTLPSpanExporter()))
+trace.set_tracer_provider(provider)
+
+OpenAIInstrumentor().instrument()
+</code></pre></div>
+<p>OTLPSpanExporter() with no arguments reads its endpoint and headers from environment variables, set in step 5. This file sets up traces only. The instrumentation also emits token and duration metrics, and content events if you turn them on; those need a MeterProvider and a LoggerProvider configured the same way.</p>
+<h2 id="step-3-how-should-you-set-content-capture">Step 3: How should you set content capture?</h2>
+<p>Leave it off in production. The OpenAI package reads its own variable with lowercase values:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">export OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=no_content
+</code></pre></div>
+<p>no_content is also the default, so this line makes the choice explicit and visible in your deploy config. The other values are span_only, event_only and span_and_event. The spec's generic name is OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT with uppercase values, so check each package's README for the variable it reads. Turn content on only after you've decided retention, access and masking. <a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a> covers those decisions.</p>
+<h2 id="step-4-how-do-you-add-agent-and-tool-spans-by-hand">Step 4: How do you add agent and tool spans by hand?</h2>
+<p>The instrumentation creates a span per model call. It doesn't know where your agent run starts or which function is a tool. Add those two span types yourself, with the v0.1.0 names:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-python"># agent.py
+import os
+from openai import OpenAI
+from opentelemetry import trace
+
+import tracing  # noqa: F401  (sets up the provider)
+
+tracer = trace.get_tracer("support-agent")
+client = OpenAI()
+MODEL = os.environ.get("MODEL", "gpt-6-luna")
+AGENT = "support"
+
+
+def call_tool(name, fn, *args):
+    with tracer.start_as_current_span(f"execute_tool {name}") as span:
+        span.set_attribute("gen_ai.operation.name", "execute_tool")
+        span.set_attribute("gen_ai.tool.name", name)
+        span.set_attribute("gen_ai.tool.type", "function")
+        span.set_attribute("gen_ai.agent.name", AGENT)
+        try:
+            return fn(*args)
+        except Exception as exc:
+            span.set_attribute("error.type", type(exc).__qualname__)
+            raise
+
+
+def run_agent(question, order_id, conversation_id):
+    with tracer.start_as_current_span(f"invoke_agent {AGENT}") as span:
+        span.set_attribute("gen_ai.operation.name", "invoke_agent")
+        span.set_attribute("gen_ai.agent.name", AGENT)
+        span.set_attribute("gen_ai.conversation.id", conversation_id)
+
+        order = call_tool("lookup_order", lookup_order, order_id)
+        reply = client.chat.completions.create(  # traced by the instrumentation
+            model=MODEL,
+            messages=[{"role": "user", "content": f"{question}\n\nOrder: {order}"}],
+        )
+        return reply.choices[0].message.content
+</code></pre></div>
+<p>lookup_order is your own function. Both spans default to INTERNAL kind, which matches the spec. The context manager records exceptions and sets error status for you; the helper adds error.type, which the spec requires when an operation fails.</p>
+<p>Three rules from the spec:</p>
+<ul>
+<li><strong>Operation name.</strong> Use invoke_workflow instead of invoke_agent if your code, not the model, decides the steps.</li>
+<li><strong>Conversation ID.</strong> Set gen_ai.conversation.id only when you have a real one. Don't fall back to a generated UUID or the trace ID.</li>
+<li><strong>Agent name.</strong> Keep gen_ai.agent.name to a small, fixed set of values. It goes into span names and metrics.</li>
+</ul>
+<p>The example sets only attributes that v0.1.0 defines. The main branch adds gen_ai.agent.invocation.root for marking the outermost run, but it is unreleased, so leave it out until a release includes it.</p>
+<h2 id="step-5-how-do-you-export-to-langfuse-langsmith-datadog-or-arize">Step 5: How do you export to Langfuse, LangSmith, Datadog or Arize?</h2>
+<p>Set environment variables for one backend, in your shell or deploy config. Endpoints and headers below are from each vendor's docs, checked December 12, 2026.</p>
+<p><strong>Langfuse</strong> (EU shown; US is us.cloud.langfuse.com). The header makes spans show in real time; without it data can lag up to 10 minutes.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">OTEL_EXPORTER_OTLP_ENDPOINT="https://cloud.langfuse.com/api/public/otel"
+OTEL_EXPORTER_OTLP_HEADERS="Authorization=Bearer sk-lf-...,langfuse-project-id=&lt;your-project-id&gt;,x-langfuse-ingestion-version=4"
+</code></pre></div>
+<p><strong>LangSmith</strong> (US shown; EU is eu.api.smith.langchain.com). The exporter adds /v1/traces itself; a base URL that already ends in /v1/traces returns 404. The two agent headers go together: send both or neither. Langsmith-Project is now the legacy project header, and LangSmith rejects it with a 400 if you send it alongside the agent headers.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">OTEL_EXPORTER_OTLP_ENDPOINT="https://api.smith.langchain.com/otel"
+OTEL_EXPORTER_OTLP_HEADERS="x-api-key=&lt;your-langsmith-api-key&gt;,Langsmith-Agent-Id=&lt;your-agent-id&gt;,Langsmith-Agent-Environment=local"
+</code></pre></div>
+<p><strong>Datadog Agent Observability.</strong> Use the OTLP trace endpoint shown in Datadog's docs for your site; it includes /v1/traces. The dd-otlp-source header names the source, and the dd_llmobs_enabled resource attribute turns on conversion. Datadog reads GenAI conventions from v1.37 on.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">OTEL_EXPORTER_OTLP_TRACES_PROTOCOL=http/protobuf
+OTEL_EXPORTER_OTLP_TRACES_ENDPOINT=&lt;YOUR_OTLP_TRACE_ENDPOINT&gt;
+OTEL_EXPORTER_OTLP_TRACES_HEADERS="dd-api-key=&lt;your-api-key&gt;,dd-otlp-source=llmobs"
+OTEL_RESOURCE_ATTRIBUTES="dd_llmobs_enabled=true"
+</code></pre></div>
+<p><strong>Arize AX.</strong> The current header names are arize-space-id and authorization. Arize's <a href="https://arize.com/docs/ax/instrument/configure-your-tracer">tracer docs</a> say the older space_id and api_key names are still accepted but deprecated. The project goes in the openinference.project.name resource attribute.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">OTEL_EXPORTER_OTLP_TRACES_ENDPOINT="https://otlp.arize.com/v1/traces"
+OTEL_EXPORTER_OTLP_TRACES_HEADERS="arize-space-id=&lt;your-space-id&gt;,authorization=&lt;your-api-key&gt;"
+OTEL_RESOURCE_ATTRIBUTES="openinference.project.name=support-agent"
+</code></pre></div>
+<p>To send to two backends at once, run a Collector and fan out from it:</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-yaml">receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 0.0.0.0:4318
+processors:
+  batch: {}
+exporters:
+  otlphttp/langfuse:
+    endpoint: https://cloud.langfuse.com/api/public/otel
+    headers:
+      Authorization: "Bearer ${env:LANGFUSE_SECRET_KEY}"
+      langfuse-project-id: "${env:LANGFUSE_PROJECT_ID}"
+      x-langfuse-ingestion-version: "4"
+  otlphttp/langsmith:
+    endpoint: https://api.smith.langchain.com/otel
+    headers:
+      x-api-key: "${env:LANGSMITH_API_KEY}"
+      Langsmith-Agent-Id: "${env:LANGSMITH_AGENT_ID}"
+      Langsmith-Agent-Environment: "local"
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [otlphttp/langfuse, otlphttp/langsmith]
+</code></pre></div>
+<p>Your app then points OTEL_EXPORTER_OTLP_ENDPOINT at the Collector, for example http://localhost:4318, and drops its own OTEL_EXPORTER_OTLP_HEADERS, because the keys now live in the Collector's environment.</p>
+<p><strong>Export direct when</strong> you have one backend and no masking needs. <strong>Add a Collector when</strong> you send to two backends, want to mask or drop attributes in one place, or don't want vendor keys in the app's environment.</p>
+<h2 id="step-6-how-do-you-check-it-worked">Step 6: How do you check it worked?</h2>
+<p>Run one agent request and look for four things:</p>
+<ol>
+<li><strong>One trace, one root.</strong> The invoke_agent span is the root. The execute_tool span and the chat span sit under it.</li>
+<li><strong>Model and tokens.</strong> The chat span is named chat plus the model, for example chat gpt-6-luna. It carries gen_ai.request.model, gen_ai.usage.input_tokens and gen_ai.usage.output_tokens. Compare them with the usage field in the provider's response; they should be equal.</li>
+<li><strong>No content.</strong> With no_content set, gen_ai.input.messages and gen_ai.output.messages should be absent.</li>
+<li><strong>Nothing dropped.</strong> Datadog keeps only spans with gen_ai.* attributes or a few framework-specific ones, so any custom span without them disappears there. Allow 3 to 5 minutes before you look.</li>
+</ol>
+<p>If nothing arrives, check the endpoint path first. OTEL_EXPORTER_OTLP_ENDPOINT takes a base URL that the exporter extends with /v1/traces; that is the form the LangSmith and Langfuse examples use. The OTEL_EXPORTER_OTLP_TRACES_ENDPOINT variable is used as written, so it needs the full path. Then check the headers: a wrong key usually shows up as a 401 or 403 in the app's logs, not in the backend.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Write "semantic-conventions-genai v0.1.0" and your package versions in the repo README.</li>
+<li>Ship steps 2 to 4 with content off, and wrap every tool in one helper like call_tool.</li>
+<li>Send to one backend first, then add a Collector and a second backend to prove portability.</li>
+<li>Re-run step 6 after every instrumentation upgrade, and read the package changelog before you raise the pin.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is OpenTelemetry for AI?</h3><p>The OpenTelemetry standard plus its GenAI semantic conventions: shared gen_ai.* names for model calls, agent runs, tool calls and token usage, so any compatible backend can read your traces.</p><h3>Do I need a Collector?</h3><p>No. The SDK can export straight to a backend over OTLP. A Collector helps when you want to mask data centrally or send to two backends.</p><h3>Which Python package instruments OpenAI?</h3><p>opentelemetry-instrumentation-genai-openai, version 1.3b0 as of December 12, 2026. It continues opentelemetry-instrumentation-openai-v2.</p><h3>Does the instrumentation create agent spans for me?</h3><p>Not for plain client code. It traces model calls. Agent frameworks may emit agent spans; otherwise add invoke_agent and execute_tool spans by hand.</p><h3>Will my prompts be sent to the backend?</h3><p>Not by default. Content capture defaults to no_content, but test that it's really off before you ship.</p><h3>How do I send OpenTelemetry traces to Langfuse?</h3><p>Point an OTLP HTTP exporter at https://cloud.langfuse.com/api/public/otel (EU) or https://us.cloud.langfuse.com/api/public/otel (US). Send an Authorization header with Bearer and your secret key, a langfuse-project-id header, and x-langfuse-ingestion-version=4 so data shows in real time. Step 5 has the exact variables.</p><h3>Does Langfuse support gRPC?</h3><p>Not yet, per its docs. Use OTLP over HTTP with JSON or protobuf.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>If you want tracing wired into your agent and backends without the trial and error, <a href="/contact/?offer=synapse&amp;source=batcha-ba-n07">Book <strong>lowob</strong> SYNAPSE</a>. To see what else your stack needs, try the free <a href="/synapse/stack/">stack builder</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batcha-ba-n07"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batcha-ba-n07">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai" rel="noopener noreferrer" target="_blank">OpenTelemetry semantic-conventions-genai: repository README</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">OpenTelemetry semantic-conventions-genai: CHANGELOG (v0.1.0)</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: GenAI agent spans</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: Execute tool spans</a></li>
+<li><a href="https://opentelemetry.io/docs/specs/otel/maturity-levels/" rel="noopener noreferrer" target="_blank">OpenTelemetry: maturity levels</a></li>
+<li><a href="https://pypi.org/project/opentelemetry-instrumentation-genai-openai/" rel="noopener noreferrer" target="_blank">PyPI: opentelemetry-instrumentation-genai-openai</a></li>
+<li><a href="https://pypi.org/project/opentelemetry-instrumentation-openai-v2/" rel="noopener noreferrer" target="_blank">PyPI: opentelemetry-instrumentation-openai-v2</a></li>
+<li><a href="https://langfuse.com/integrations/native/opentelemetry" rel="noopener noreferrer" target="_blank">Langfuse: OpenTelemetry integration</a></li>
+<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry" rel="noopener noreferrer" target="_blank">LangSmith: Trace with OpenTelemetry</a></li>
+<li><a href="https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/" rel="noopener noreferrer" target="_blank">Datadog: Agent Observability OpenTelemetry instrumentation</a></li>
+<li><a href="https://arize.com/docs/ax/concepts/otel-openinference/exporter" rel="noopener noreferrer" target="_blank">Arize AX: OTLP exporter</a></li>
+<li><a href="https://arize.com/docs/ax/instrument/configure-your-tracer" rel="noopener noreferrer" target="_blank">Arize AX: Configure your tracer</a></li>
+</ul><p><em>Last checked December 12, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>OpenTelemetry for AI agents: a setup guide</cite>. <b>lowob</b> RESEARCH. Published 12 December 2026. <a href="/research/opentelemetry-for-ai-agents-setup-guide/">https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026opentelemetryforaiagentssetupguide,
+  author  = {Wells, Chris},
+  title   = {OpenTelemetry for AI agents: a setup guide},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><p>12 Dec 2026: First published.</p></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI semantic conventions explained</a></li>
+<li><a href="/research/llm-observability-multi-step-agents/">LLM observability for multi-step agents: what to trace and why</a></li>
+<li><a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a></li>
+<li><a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a></li>
+<li><a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-does-opentelemetry-fit-into-an-ai-agent">How does OpenTelemetry fit into an AI agent?</a></li><li><a href="#step-1-which-conventions-version-should-you-pick">Step 1: Which conventions version should you pick?</a></li><li><a href="#step-2-how-do-you-install-the-instrumentation">Step 2: How do you install the instrumentation?</a></li><li><a href="#step-3-how-should-you-set-content-capture">Step 3: How should you set content capture?</a></li><li><a href="#step-4-how-do-you-add-agent-and-tool-spans-by-hand">Step 4: How do you add agent and tool spans by hand?</a></li><li><a href="#step-5-how-do-you-export-to-langfuse-langsmith-datadog-or-arize">Step 5: How do you export to Langfuse, LangSmith, Datadog or Arize?</a></li><li><a href="#step-6-how-do-you-check-it-worked">Step 6: How do you check it worked?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this"><p class="r2-eyebrow">Tools for this</p><ul><li><a href="/synapse/stack/model-gateways-and-inference/">Model gateways</a></li><li><a href="/synapse/stack/observability-and-evals/">Observability and evals</a></li><li><a href="/synapse/builder/">Build your stack with <span class="lk"><b>lowob</b> SYNAPSE</span></a></li><li><a href="/research/ground-control/directory/">Browse all 296 in the directory</a></li><li><a href="/contact/?offer=review&amp;source=dec-tools">Suggest a tool</a></li></ul></aside><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/opentelemetry-genai-semantic-conventions-explained/" style="--next-signal:#39FF14"><div><h2>OpenTelemetry GenAI semantic conventions explained</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-opentelemetry-for-ai-agents-setup-guide">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script defer="" src="/assets/handoff-article.js"></script>
+</body></html>

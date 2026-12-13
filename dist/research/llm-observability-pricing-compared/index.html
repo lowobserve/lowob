@@ -1,471 +1,411 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>LLM Observability Pricing 2027: Langfuse to Datadog Compared | lowob</title><link href="https://lowob.com/research/llm-observability-pricing-compared/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/llm-observability-pricing-compared/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Entry plans run from $29 a month (Langfuse) to $249 (Braintrust Pro). A dated price table for five tools, their billing units and two worked bills."/><meta content="Chris Wells" name="author"/><meta content="LLM Observability Pricing 2027: Langfuse to Datadog Compared" name="twitter:title"/><meta content="Entry plans run from $29 a month (Langfuse) to $249 (Braintrust Pro). A dated price table for five tools, their billing units and two worked bills." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--llm-observability-pricing-compared.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="LLM Observability Pricing 2027: Langfuse to Datadog Compared" property="og:title"/><meta content="Entry plans run from $29 a month (Langfuse) to $249 (Braintrust Pro). A dated price table for five tools, their billing units and two worked bills." property="og:description"/><meta content="https://lowob.com/research/llm-observability-pricing-compared/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--llm-observability-pricing-compared.jpg" property="og:image"/><meta content="LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog", "description": "Dated LLM observability price table for Langfuse, LangSmith, Arize AX, Braintrust and Datadog, with billing units, overage rates, retention and two worked bills.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/llm-observability-pricing-compared/", "url": "https://lowob.com/research/llm-observability-pricing-compared/", "citation": ["https://langfuse.com/pricing", "https://langfuse.com/pricing-self-host", "https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge", "https://www.langchain.com/pricing", "https://docs.langchain.com/langsmith/billing", "https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice", "https://arize.com/pricing/", "https://arize.com/docs/ax/get-started/pricing-and-usage", "https://www.braintrust.dev/pricing", "https://www.datadoghq.com/pricing/?product=llm-observability"], "datePublished": "2026-11-16", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--llm-observability-pricing-compared.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "dateModified": "2026-12-09", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog", "item": "https://lowob.com/research/llm-observability-pricing-compared/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does LLM observability cost?", "acceptedAnswer": {"@type": "Answer", "text": "For a small team, often $0 to about $120 a month at list price. For a production agent doing 600,000 runs a month, our worked example ranges from about $705 (Langfuse Pro) to about $4,800 (Arize AX Pro), depending mostly on the billing unit."}}, {"@type": "Question", "name": "What is the cheapest LLM observability tool?", "acceptedAnswer": {"@type": "Answer", "text": "At small volume, the free tiers of Braintrust, Datadog and Arize, and Langfuse Hobby, cost nothing but keep data for only 14 to 30 days. At production volume in our example, Langfuse Pro and Datadog Pro were the lowest list-price bills, with very different retention."}}, {"@type": "Question", "name": "How is LLM observability priced?", "acceptedAnswer": {"@type": "Answer", "text": "Each vendor picks a different unit. Langfuse bills units (traces, observations and scores), LangSmith bills seats plus traces, Arize bills spans plus gigabytes, Braintrust bills gigabytes plus scores, and Datadog bills only LLM spans, meaning calls to a model provider."}}, {"@type": "Question", "name": "Does LangSmith publish its overage rate?", "acceptedAnswer": {"@type": "Answer", "text": "Its pricing page says pay as you go beyond included traces without stating a per-trace rate in the page text. A third-party tracker reports $5.00 per 1,000 traces since July 21, 2026. Get the rate in writing before you commit."}}, {"@type": "Question", "name": "How long do LLM observability tools keep data?", "acceptedAnswer": {"@type": "Answer", "text": "At list price: Langfuse 30 days (Hobby), 90 days (Core) or 3 years (Pro and Enterprise); LangSmith 14 days for base traces and 180 for extended; Arize AX 15 or 30 days; Braintrust 14 or 30 days; Datadog 15 days, with paid add-ons up to 90."}}, {"@type": "Question", "name": "Is self-hosting LLM observability cheaper?", "acceptedAnswer": {"@type": "Answer", "text": "The license can be. Langfuse's open-source edition is free under MIT with no usage limits. LangSmith self-hosting is Enterprise only. You still pay for the database, storage and staff time to run it."}}, {"@type": "Question", "name": "What costs aren't on the pricing page?", "acceptedAnswer": {"@type": "Answer", "text": "Judge-model calls for automated scoring (Langfuse estimates $0.01 to $0.10 per assessment), add-ons such as Langfuse's $300 Teams add-on for SSO, longer retention, and the infrastructure to self-host."}}, {"@type": "Question", "name": "How do I estimate my own LLM observability bill?", "acceptedAnswer": {"@type": "Answer", "text": "Write down your run shape: traces, spans, model calls, scores and kilobytes per run. Multiply by monthly runs, convert to each vendor's unit, and price it at today's volume and at 10 times it. Then add retention and judge-model costs."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog", "description": "Dated LLM observability price table for Langfuse, LangSmith, Arize AX, Braintrust and Datadog, with billing units, overage rates, retention and two worked bills.", "url": "https://lowob.com/research/llm-observability-pricing-compared/", "creator": {"@type": "Person", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "temporalCoverage": "2024/2026", "distribution": [{"@type": "DataDownload", "contentUrl": "https://lowob.com/data/statistics.json", "encodingFormat": "application/json"}], "isBasedOn": ["https://langfuse.com/pricing", "https://langfuse.com/pricing-self-host", "https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge", "https://www.langchain.com/pricing", "https://docs.langchain.com/langsmith/billing", "https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice", "https://arize.com/pricing/", "https://arize.com/docs/ax/get-started/pricing-and-usage", "https://www.braintrust.dev/pricing", "https://www.datadoghq.com/pricing/?product=llm-observability"]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/llm-observability-pricing-compared/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/llm-observability-pricing-compared/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-llm-observability-pricing-compared" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-llm-observability-pricing-compared" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--llm-observability-pricing-compared.svg" alt="" width="420" height="201" decoding="async"/><h1>LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-16">16 Nov 2026</time> · <a href="#changelog">What changed</a> · 11-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="llm-observability-pricing-compared" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>LLM observability pricing depends mostly on the billing unit. The plan fee matters less.</strong> As of November 28, 2026, entry paid plans run from $29 a month (Langfuse Core) to $249 (Braintrust Pro). Each vendor counts something different: units, seats and traces, spans and gigabytes, scores, or model calls only. At production volume, that can swing the bill several times over.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>LLM Observability Pricing 2027: LangSmith, Langfuse, Datadog | lowob</title><link href="https://lowob.com/research/llm-observability-pricing-compared/" rel="canonical"/><link href="/research/llm-observability-pricing-compared/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="LangSmith Plus is $39/seat, Langfuse Core $29 flat, Datadog Pro $160 annual. Full Dec 12 price table, worked bills at 8,000 and 600,000 runs, and hidden costs."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="LLM Observability Pricing 2027: LangSmith, Langfuse, Datadog" property="og:title"/><meta content="LangSmith, Langfuse, Datadog, Arize and Braintrust pricing side by side, checked December 12, 2026, with worked bills and the costs not on the pricing page." property="og:description"/><meta content="https://lowob.com/research/llm-observability-pricing-compared/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--llm-observability-pricing-compared.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><meta content="2026-12-12" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="LLM Observability Pricing 2027: LangSmith, Langfuse, Datadog" name="twitter:title"/><meta content="LangSmith, Langfuse, Datadog, Arize and Braintrust pricing side by side, checked December 12, 2026, with worked bills and the costs not on the pricing page." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--llm-observability-pricing-compared.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust", "description": "LangSmith Plus is $39/seat, Langfuse Core $29 flat, Datadog Pro $160 annual. Full Dec 12 price table, worked bills at 8,000 and 600,000 runs, and hidden costs.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/llm-observability-pricing-compared/", "url": "https://lowob.com/research/llm-observability-pricing-compared/", "citation": ["https://www.langchain.com/pricing", "https://docs.langchain.com/langsmith/online-evaluations", "https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice", "https://langfuse.com/pricing", "https://langfuse.com/pricing-self-host", "https://www.datadoghq.com/pricing/?product=llm-observability", "https://arize.com/pricing/", "https://arize.com/docs/ax/get-started/pricing-and-usage", "https://dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize", "https://www.braintrust.dev/pricing", "https://developers.openai.com/api/docs/pricing"], "datePublished": "2026-11-16", "dateModified": "2026-12-12", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--llm-observability-pricing-compared.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust", "item": "https://lowob.com/research/llm-observability-pricing-compared/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does LangSmith cost?", "acceptedAnswer": {"@type": "Answer", "text": "Developer is $0 for one seat and 5k base traces. Plus is $39 per seat a month with 10k base traces. Extra traces are pay as you go; a third party reports $5 per 1,000, not confirmed by LangChain."}}, {"@type": "Question", "name": "How much does Langfuse cost?", "acceptedAnswer": {"@type": "Answer", "text": "Hobby is free, Core is $29 a month, Pro is $199 and Enterprise is $2,499. Paid plans include 100k units, then $8 per 100k, lower with volume. Self-hosting the open-source core is free."}}, {"@type": "Question", "name": "How much does Datadog LLM Observability cost?", "acceptedAnswer": {"@type": "Answer", "text": "Datadog bills only model calls. Free covers 40k LLM spans. Pro is $160 a month annual, $200 monthly or $240 on-demand for 100k LLM spans, then $3.50 to $5 per 10k."}}, {"@type": "Question", "name": "How much does Braintrust cost?", "acceptedAnswer": {"@type": "Answer", "text": "Starter is free with 10 credits, 1 GB and 10k scores. Pro is $249 a month with 100 credits, 5 GB and 50k scores, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Users are unlimited."}}, {"@type": "Question", "name": "How much does Arize AX cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free covers 25k spans and 1 GB, Pro is $50 a month with 50k spans and 10 GB, and Enterprise is custom. The pricing page shows no overage; Arize's docs list $0.0008 per extra span and $3 per extra GB."}}, {"@type": "Question", "name": "Is LangSmith free?", "acceptedAnswer": {"@type": "Answer", "text": "Developer is $0 for one seat, and the page says it is free for new users until December 31. Usage beyond 5k traces is pay as you go."}}, {"@type": "Question", "name": "Which is cheaper, Langfuse or LangSmith?", "acceptedAnswer": {"@type": "Answer", "text": "For teams of two or more, usually Langfuse, because it doesn't charge per seat. See Langfuse vs LangSmith for team-size math."}}, {"@type": "Question", "name": "What is the cheapest LLM observability tool at scale?", "acceptedAnswer": {"@type": "Answer", "text": "In the 600,000-run example, Langfuse Core listed lowest at about $597 with 90 days of history. Datadog Pro ($755, 15 days) and Langfuse Pro ($705 to $767, 3 years) came next. The order changes with run shape and retention."}}, {"@type": "Question", "name": "What are the hidden costs of LLM observability?", "acceptedAnswer": {"@type": "Answer", "text": "Judge-model calls, platform evaluators, retention upgrades, seats, add-ons and self-hosting infrastructure. In the 600,000-run example, judge calls alone add about $1,800 a month if every run is scored."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-llm-observability-pricing-compared" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-llm-observability-pricing-compared" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--llm-observability-pricing-compared.svg" alt="" width="420" height="201" decoding="async"/><h1>LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-16">16 Nov 2026</time> · <a href="#changelog">What changed</a> · 13-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="llm-observability-pricing-compared" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>LangSmith Plus costs $39 per seat a month with 10k base traces. Langfuse Core costs $29 a month flat with 100k units and unlimited users, and Pro is $199. Datadog Agent Observability Pro costs $160 a month on annual terms ($200 monthly, $240 on-demand) with 100k LLM spans.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> At small volume, almost everyone is free or under $120 a month, and the real difference is how long your data is kept. At production volume, convert every vendor to your own run shape before comparing. Then add judge-model costs, add-ons and retention, which aren't in the headline price.</p>
-<p class="for-2027"><strong>What this means for 2027:</strong> For 2027 budgets, price your real volume in each vendor's billing unit, not the plan fee, and re-check list prices before you sign. Every price here was checked on November 28, 2026.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The plan fee is the small part of the bill. What matters is the billing unit: LangSmith counts traces and seats, Langfuse counts every trace, observation and score, Datadog counts only model calls, Arize counts spans and gigabytes, and Braintrust counts gigabytes, scores and credits. Convert your own workload into each unit before you compare. All prices checked December 12, 2026.</p>
 <p class="research-data-link">For list prices on the same agent workload across six tools, see the <a href="/research/llm-observability-cost-benchmark/">LLM observability cost benchmark</a>.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col"></th>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
 </tr>
 </thead>
 <tbody>
 <tr id="fact-1">
-<td>Prices checked</td>
-<td>November 28, 2026, from each vendor's own pricing page or docs</td>
+<td>LangSmith Plus</td>
+<td>$39 per seat a month, 10k base traces, 14-day base retention (<a href="https://www.langchain.com/pricing">LangChain</a>)</td>
 </tr>
 <tr id="fact-2">
-<td>Lowest paid plan</td>
-<td>Langfuse Core, $29 a month</td>
+<td>LangSmith overage</td>
+<td>"Pay as you go," rate not shown; $5.00 per 1,000 traces reported by a third party (<a href="https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice">UsagePricing</a>)</td>
 </tr>
 <tr id="fact-3">
-<td>Billing units in use</td>
-<td>Units, seats plus traces, spans plus GB, GB plus scores, LLM spans</td>
+<td>Langfuse Core / Pro</td>
+<td>$29 / $199 a month, 100k units, then $8 per 100k, lower with volume (<a href="https://langfuse.com/pricing">Langfuse</a>)</td>
 </tr>
 <tr id="fact-4">
-<td>Free-tier retention</td>
-<td>14 to 30 days</td>
+<td>Datadog Pro</td>
+<td>$160 annual, $200 monthly, $240 on-demand; 100k LLM spans (<a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog</a>)</td>
 </tr>
 <tr id="fact-5">
-<td>Longest list-price retention</td>
-<td>Langfuse Pro and Enterprise, 3 years</td>
+<td>Datadog overage</td>
+<td>$3.50 / $4.20 / $5 per 10k LLM spans by term (<a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog</a>)</td>
 </tr>
 <tr id="fact-6">
-<td>Overage not stated on the page</td>
-<td>LangSmith (page says pay as you go; reported $5.00 per 1,000 traces)</td>
+<td>Braintrust Pro</td>
+<td>$249 a month, 100 credits, 5 GB, 50k scores (<a href="https://www.braintrust.dev/pricing">Braintrust</a>)</td>
 </tr>
 <tr id="fact-7">
-<td>Production example (600,000 runs a month)</td>
-<td>About $705 (Langfuse Pro) to about $4,816 (Arize AX Pro)</td>
+<td>Arize AX Pro</td>
+<td>$50 a month, 50k spans, 10 GB; overage of $0.0008 per span and $3 per GB is in the docs, not on the pricing page (<a href="https://arize.com/pricing/">Arize</a>, <a href="https://arize.com/docs/ax/get-started/pricing-and-usage">Arize docs</a>)</td>
 </tr>
 <tr id="fact-8">
-<td>Hidden cost to budget</td>
-<td>Judge-model calls, about $0.01 to $0.10 per assessment (Langfuse estimate)</td>
+<td>Longest list retention</td>
+<td>Langfuse Pro and Enterprise, 3 years (<a href="https://langfuse.com/pricing">Langfuse</a>)</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="how-is-llm-observability-priced">How is LLM observability priced?</h2>
-<p>Every vendor bills a different thing, and that's the whole story. LLM observability means recording what your AI app or agent did on each request (the prompt, the model call, the tools it used, the answer and any score) so you can debug and improve it. Vendors charge for storing and processing those records, but they slice them differently.</p>
+<h2 id="what-changed-since-november-28">What changed since November 28</h2>
+<ul>
+<li><strong>Braintrust added credits.</strong> Starter includes 10 and Pro 100, then $1 each. Credits pay for Loop, Patterns and built-in-model features, even with your own provider key.</li>
+<li><strong>LangSmith Developer is "free for new users until 12/31."</strong> The page doesn't say what happens after. LangSmith also introduced the LSU (LangChain Standard Unit) at $1.00, which prices Agent Server compute (0.0675 LSU per vCPU-hour), Tuned Evaluators (0.015 LSU per successful run) and Fleet (7 LSUs per org a month on Developer, 37 on Plus).</li>
+<li><strong>Langfuse plan cards dropped the volume tiers.</strong> They now read "$8/100k units. Lower with volume." The FAQ on the same page still lists $8, $7, $6.50 and $6 per 100k by band. This comparison prices at $8 as the upper bound and shows the tiered figure alongside.</li>
+<li><strong>Arize's pricing page shows no overage.</strong> Arize's docs list $0.0008 per extra span and $3 per extra GB on Pro, billed automatically (<a href="https://arize.com/docs/ax/get-started/pricing-and-usage">Arize docs</a>). The examples below use that docs rate and label it.</li>
+<li><strong>Datadog renamed LLM Observability to Agent Observability.</strong> Prices are unchanged.</li>
+</ul>
+<h2 id="how-do-llm-observability-tools-bill">How do LLM observability tools bill?</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Vendor</th>
-<th scope="col">What you pay for</th>
-<th scope="col">What counts</th>
+<th scope="col">Billable unit</th>
+<th scope="col">What one agent run counts as</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>Langfuse</td>
-<td>Units</td>
-<td>Any tracing data point: a trace, an observation (span, event or generation) or a score</td>
-</tr>
 <tr>
 <td>LangSmith</td>
 <td>Seats plus traces</td>
-<td>Each user is a seat; each top-level run is a trace</td>
+<td>1 trace per run, plus each seat</td>
 </tr>
 <tr>
-<td>Arize AX</td>
-<td>Spans plus gigabytes</td>
-<td>Each step recorded as a span, plus data ingested</td>
-</tr>
-<tr>
-<td>Braintrust</td>
-<td>Gigabytes processed plus scores</td>
-<td>Data volume, plus each evaluation score</td>
+<td>Langfuse</td>
+<td>Units: each trace, observation, score and facet result</td>
+<td>Every step and every score</td>
 </tr>
 <tr>
 <td>Datadog</td>
-<td>LLM spans</td>
-<td>Only calls to a model provider such as OpenAI or Anthropic; tool and retrieval spans aren't billed</td>
+<td>LLM spans: calls to a model provider only</td>
+<td>Model calls; tool and retrieval spans are free</td>
+</tr>
+<tr>
+<td>Arize AX</td>
+<td>Spans plus GB ingested</td>
+<td>Every span</td>
+</tr>
+<tr>
+<td>Braintrust</td>
+<td>GB processed, scores, credits</td>
+<td>Payload size plus each score</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>If you already know this:</strong> the same agent run can be 1 billable item at LangSmith, 3 at Datadog, 10 at Arize and 12 at Langfuse. Comparing plan fees without converting your run shape is meaningless.</p>
-<h2 id="llm-observability-price-table-dated-november-28-2026">LLM observability price table (dated November 28, 2026)</h2>
-<p>This is the dataset behind this page. Every figure is from the vendor's own pricing page or docs on the date shown, except where marked.</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Vendor</th>
-<th scope="col">Plan</th>
-<th scope="col">Price (USD/month)</th>
-<th scope="col">Included</th>
-<th scope="col">Overage</th>
-<th scope="col">Retention</th>
-<th scope="col">Users</th>
-<th scope="col">Checked</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Langfuse</td>
-<td>Hobby</td>
-<td>$0</td>
-<td>50,000 units</td>
-<td>Not available</td>
-<td>30 days</td>
-<td>2</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Langfuse</td>
-<td>Core</td>
-<td>$29</td>
-<td>100,000 units</td>
-<td>$8 per 100,000 units (falls to $7, $6.50, $6 at volume)</td>
-<td>90 days</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Langfuse</td>
-<td>Pro</td>
-<td>$199</td>
-<td>100,000 units</td>
-<td>Same graduated rates</td>
-<td>3 years</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Langfuse</td>
-<td>Teams add-on</td>
-<td>+$300 on Pro</td>
-<td>SSO enforcement, project-level access control</td>
-<td>n/a</td>
-<td>n/a</td>
-<td>n/a</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Langfuse</td>
-<td>Enterprise</td>
-<td>$2,499</td>
-<td>100,000 units</td>
-<td>Same graduated rates</td>
-<td>3 years</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>LangSmith</td>
-<td>Developer</td>
-<td>$0</td>
-<td>5,000 base traces, 1 seat</td>
-<td>Pay as you go</td>
-<td>14 days base</td>
-<td>1</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>LangSmith</td>
-<td>Plus</td>
-<td>$39 per seat</td>
-<td>10,000 base traces</td>
-<td>Pay as you go; reported $5.00 per 1,000 traces (third party)</td>
-<td>14 days base; 180 days extended (extra fee, not stated)</td>
-<td>Unlimited seats, each billed</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>LangSmith</td>
-<td>Enterprise</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Arize AX</td>
-<td>Free</td>
-<td>$0</td>
-<td>25,000 spans, 1 GB</td>
-<td>Not listed</td>
-<td>15 days</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Arize AX</td>
-<td>Pro</td>
-<td>$50</td>
-<td>50,000 spans, 10 GB</td>
-<td>$0.0008 per span; $3 per GB (from Arize's docs; not on the pricing page)</td>
-<td>30 days</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Arize AX</td>
-<td>Enterprise</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Configurable</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Braintrust</td>
-<td>Starter</td>
-<td>$0</td>
-<td>1 GB, 10,000 scores</td>
-<td>$4 per GB; $2.50 per 1,000 scores</td>
-<td>14 days</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Braintrust</td>
-<td>Pro</td>
-<td>$249</td>
-<td>5 GB, 50,000 scores</td>
-<td>$3 per GB; $1.50 per 1,000 scores</td>
-<td>30 days (extra $0.50 per GB per month, up to 180 days)</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Braintrust</td>
-<td>Enterprise</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Unlimited</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Datadog</td>
-<td>Free</td>
-<td>$0</td>
-<td>Up to 40,000 LLM spans</td>
-<td>n/a</td>
-<td>15 days</td>
-<td>Not stated</td>
-<td>2026-11-28</td>
-</tr>
-<tr>
-<td>Datadog</td>
-<td>Pro</td>
-<td>$160 annual ($200 month to month, $240 on demand)</td>
-<td>100,000 LLM spans</td>
-<td>Per 10,000 LLM spans: $3.50 annual, $4.20 monthly, $5 on demand</td>
-<td>15 days; 30, 60 or 90 days for $6.50, $8 or $9 per 10,000 spans</td>
-<td>Not stated</td>
-<td>2026-11-28</td>
-</tr>
-</tbody>
-</table></div>
-<p>Langfuse's graduated overage: $8 per 100,000 units from 100,000 to 1 million, $7 from 1 to 10 million, $6.50 from 10 to 50 million, and $6 above 50 million. Arize and Braintrust also offer startup discounts; Braintrust says Pro can be free for 6 to 12 months for qualifying startups.</p>
-<h2 id="what-changed-since-our-november-16-check">What changed since our November 16 check</h2>
-<p>Two things moved. Datadog's pricing page now publishes its overage and retention add-on rates, so a Datadog production bill can be estimated from list prices. And on LangSmith, a third-party pricing tracker reports that since July 21, 2026, traces beyond the plan allowance are billed at 0.005 LangChain Standard Units each, with one unit at $1.00, which is $5.00 per 1,000 traces, up from $2.50. LangSmith's own pricing page now says usage is measured in LangChain Standard Units at $1.00 each, but it still doesn't state how many units a trace costs. So treat the $5.00 rate as reported. The vendor hasn't published it.</p>
-<h2 id="worked-example-1-a-small-team">Worked example 1: a small team</h2>
-<p><strong>Assumptions (illustrative):</strong> 8,000 agent runs a month, 3 users. Each run is 1 trace, 10 spans (3 of them model calls, 7 tool or retrieval steps), 1 automated score and about 20 KB of data. That's 96,000 Langfuse units, 8,000 LangSmith traces, 80,000 Arize spans, 0.16 GB and 8,000 scores at Braintrust, and 24,000 Datadog LLM spans.</p>
+<p>Sources: <a href="https://www.langchain.com/pricing">LangChain</a>, <a href="https://langfuse.com/pricing">Langfuse</a>, <a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog</a>, <a href="https://arize.com/pricing/">Arize</a>, <a href="https://www.braintrust.dev/pricing">Braintrust</a>.</p>
+<p>Take a run with 10 spans, 3 of them model calls, and 1 score, and count it each vendor's way. That run is 1 LangSmith trace, 3 Datadog spans, 10 Arize spans and 12 Langfuse units (1 trace, 10 observations, 1 score). On Braintrust it is 1 score plus its payload in GB.</p>
+<h2 id="what-is-the-full-price-table">What is the full price table?</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Vendor and plan</th>
-<th scope="col">How we counted it</th>
-<th scope="col">Monthly list price</th>
+<th scope="col">Monthly price</th>
+<th scope="col">Included</th>
+<th scope="col">Retention</th>
+<th scope="col">Overage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse Hobby</td>
+<td>$0</td>
+<td>50k units, 2 users</td>
+<td>30 days</td>
+<td>None listed</td>
+</tr>
+<tr>
+<td>Langfuse Core</td>
+<td>$29</td>
+<td>100k units, unlimited users</td>
+<td>90 days</td>
+<td>$8 per 100k, lower with volume</td>
+</tr>
+<tr>
+<td>Langfuse Pro</td>
+<td>$199</td>
+<td>100k units, unlimited users</td>
+<td>3 years</td>
+<td>$8 per 100k, lower with volume</td>
+</tr>
+<tr>
+<td>Langfuse Enterprise</td>
+<td>$2,499</td>
+<td>100k units</td>
+<td>3 years</td>
+<td>$8 per 100k, custom volume pricing</td>
+</tr>
+<tr>
+<td>Langfuse Teams add-on (Pro only)</td>
+<td>+$300</td>
+<td>SSO, fine-grained RBAC, dedicated channel</td>
+<td>n/a</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>LangSmith Developer</td>
+<td>$0</td>
+<td>1 seat, 5k base traces</td>
+<td>14 days</td>
+<td>Pay as you go</td>
+</tr>
+<tr>
+<td>LangSmith Plus</td>
+<td>$39 per seat</td>
+<td>10k base traces, unlimited seats</td>
+<td>14 days base, 180 extended</td>
+<td>Pay as you go (reported $5 per 1k)</td>
+</tr>
+<tr>
+<td>LangSmith Enterprise</td>
+<td>Custom, annual</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Committed credits</td>
+</tr>
+<tr>
+<td>Datadog Free</td>
+<td>$0</td>
+<td>40k LLM spans</td>
+<td>15 days</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Datadog Pro</td>
+<td>$160 annual / $200 monthly / $240 on-demand</td>
+<td>100k LLM spans</td>
+<td>15 days</td>
+<td>$3.50 / $4.20 / $5 per 10k</td>
+</tr>
+<tr>
+<td>Arize AX Free</td>
+<td>$0</td>
+<td>25k spans, 1 GB</td>
+<td>15 days</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Arize AX Pro</td>
+<td>$50</td>
+<td>50k spans, 10 GB</td>
+<td>30 days</td>
+<td>Not on pricing page; docs list $0.0008 per span, $3 per GB</td>
+</tr>
+<tr>
+<td>Braintrust Starter</td>
+<td>$0</td>
+<td>10 credits, 1 GB, 10k scores</td>
+<td>14 days</td>
+<td>$1 per credit, $4 per GB, $2.50 per 1k scores</td>
+</tr>
+<tr>
+<td>Braintrust Pro</td>
+<td>$249</td>
+<td>100 credits, 5 GB, 50k scores</td>
+<td>30 days (to 180 at $0.50 per GB)</td>
+<td>$1 per credit, $3 per GB, $1.50 per 1k scores</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources: vendor pricing pages linked in Key facts, checked December 12, 2026. Langfuse's FAQ lists graduated rates per 100k units: $8 up to 1M, $7 from 1M to 10M, $6.50 from 10M to 50M and $6 above 50M.</p>
+<h2 id="what-does-langsmith-cost">What does LangSmith cost?</h2>
+<p>LangSmith pricing has two parts: seats and traces. Developer is $0 for one seat and 5k base traces. Plus is $39 per seat a month with 10k base traces shared across the workspace. Seats are billed monthly, prorated when added, with no credit for seats removed mid-month. Traces are billed monthly in arrears (<a href="https://www.langchain.com/pricing">LangChain</a>).</p>
+<p>The overage is where it gets vague. The page says "pay as you go" but shows no rate. UsagePricing reported that the pricing page captured on July 21, 2026 priced extra traces at 0.005 LSU each, which works out to $5.00 per 1,000 traces. The same tracker quotes $2.50 per 1,000 base traces on the page archived June 9, 2026. LangChain hasn't confirmed the current rate publicly, so ask for it in writing.</p>
+<p>Retention costs extra too. Base traces keep 14 days, and extended traces keep 180 days for a fee the page does not state. Enterprise is custom, invoiced annually upfront, and the only plan with hybrid or self-hosted deployment.</p>
+<p><strong>Pick LangSmith Plus when</strong> you build on LangChain or LangGraph and few people need seats. At the reported rate, each extra 100,000 traces adds about $500 a month.</p>
+<h2 id="what-does-langfuse-cost">What does Langfuse cost?</h2>
+<p>Langfuse pricing is flat per plan with unlimited users on Core and above. Core at $29 and Pro at $199 both include 100k units. The difference is retention: 90 days on Core, 3 years on Pro. Pro also adds retention controls, SOC 2 and ISO 27001 reports and HIPAA compliance. Enterprise is $2,499 a month. Extra units cost $8 per 100k, lower with volume. The $300 Teams add-on is sold on Pro only. The core product is MIT-licensed and free to self-host (<a href="https://langfuse.com/pricing-self-host">Langfuse self-host</a>). Early-stage startups can apply for $2,000 in first-year credits.</p>
+<p><strong>Pick Langfuse Core when</strong> you need 90 days of history at the lowest plan fee. Pick Pro when you need up to 3 years, compliance reports or a deletion policy. Each extra 1M units adds at most $80 a month.</p>
+<h2 id="what-does-datadog-llm-observability-cost">What does Datadog LLM Observability cost?</h2>
+<p>Datadog's LLM Observability, now called Agent Observability, has a Free tier with 40k LLM spans a month and 15-day retention. Pro includes 100k LLM spans and costs $160 a month on annual terms, $200 month-to-month or $240 on-demand. Extra spans cost $3.50, $4.20 or $5 per 10k on the same three terms. An LLM span is a single call to a model provider. Tool, retrieval and workflow spans are not billed. The term you sign changes the price:</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Datadog on-demand costs about 43% more than annual at 10M spans. Grouped bar chart of monthly cost at 100K, 1M and 10M units for Langfuse Pro and Datadog Pro on annual, monthly and on-demand terms" decoding="async" height="487" loading="lazy" src="/assets/research/batch-a/llm-observability-pricing-compared-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example from Langfuse and Datadog pricing pages, December 12, 2026. Illustrative: list price; Langfuse at $8 per 100k units; Datadog extra 10k LLM spans at $3.50 annual, $4.20 monthly, $5 on-demand.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>At 10M LLM spans, annual terms list at $3,625 a month, monthly at $4,358 and on-demand at $5,190. On-demand costs about 43% more than annual at that volume. Those 10M Datadog spans are a much bigger workload than 10M Langfuse units, because Datadog skips tool and retrieval spans. Datadog also includes its Sensitive Data Scanner at 1 GB of scanning per 10k LLM spans.</p>
+<p>Datadog Pro is the cheap option if you already run Datadog and your agents make many tool calls per model call. Sign annual terms if the volume is steady, and price retention before you commit.</p>
+<h2 id="what-does-braintrust-cost">What does Braintrust cost?</h2>
+<p>Braintrust pricing has no seat fee. Starter is $0 with 10 credits, 1 GB of processed data, 10k scores and 14 days of retention. Beyond that, Starter charges $1 per credit, $4 per GB and $2.50 per 1,000 scores. Pro is $249 a month with 100 credits, 5 GB, 50k scores and 30 days, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Pro retention extends to 180 days at $0.50 per GB a month. Enterprise is custom and adds on-prem or hosted deployment (<a href="https://www.braintrust.dev/pricing">Braintrust</a>).</p>
+<p>Credits pay for Loop, Patterns and features that run on Braintrust's built-in models, such as Topics and playgrounds. Loop and Patterns draw credits even when you bring your own provider key. Qualifying startups can get Pro free for 6 to 12 months.</p>
+<p>Braintrust Pro is for teams whose main workload is evals and who need many people in the tool. Scores drive the bill: 1M scores a month on Pro costs 950 x $1.50, or $1,425, on top of the $249 fee.</p>
+<h2 id="what-does-arize-ax-cost">What does Arize AX cost?</h2>
+<p>Arize AX pricing has three tiers. Free is $0 with 25k spans, 1 GB and 15 days. Pro is $50 a month with 50k spans, 10 GB and 30 days. Enterprise is custom and can be self-hosted. Users are unlimited on every tier (<a href="https://arize.com/pricing/">Arize</a>). Phoenix, Arize's open-source tracing and eval tool, has no license fee.</p>
+<p>The pricing page shows no overage. Arize's docs say Pro usage beyond the monthly limits is billed automatically at $0.0008 per span and $3 per GB (<a href="https://arize.com/docs/ax/get-started/pricing-and-usage">Arize docs</a>). At that rate each extra 1M spans costs $800 a month, so Pro stops making sense well before production volume.</p>
+<p>AX Pro only suits you under about 100k spans a month. Above that, start on Phoenix or ask for an Enterprise quote. Dynatrace completed its acquisition of Arize on October 1, 2026, and said Arize will keep supporting both Phoenix and AX (<a href="https://dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize">Dynatrace</a>).</p>
+<h2 id="how-do-the-free-tiers-compare">How do the free tiers compare?</h2>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Free tiers range from 5k to 50k a month, in different units. Horizontal bar chart of monthly free-tier allowances: Langfuse Hobby 50k units, Datadog Free 40k LLM spans, Arize AX Free 25k spans, Braintrust Starter 10k scores, LangSmith Developer 5k traces" decoding="async" height="390" loading="lazy" src="/assets/research/batch-a/llm-observability-pricing-compared-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Langfuse, Datadog, Arize, Braintrust and LangChain pricing pages, December 12, 2026. Units differ by vendor.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>LangSmith's 5k traces looks smallest, but a trace is a whole run. At 12 units per run, Langfuse's 50k units is about 4,200 runs, while LangSmith's 5k traces is 5,000 runs. All free tiers keep data 14 to 30 days, which is fine for building and too short for production.</p>
+<h2 id="what-does-retention-cost">What does retention cost?</h2>
+<p><strong>What longer trace retention costs.</strong> Default retention and the list price of keeping data longer, checked Dec 12, 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Default</th>
+<th scope="col">Longer option</th>
+<th scope="col">Price of longer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse</td>
+<td>30 / 90 days (Hobby / Core)</td>
+<td>3 years (Pro)</td>
+<td>$199 a month flat</td>
+</tr>
+<tr>
+<td>LangSmith</td>
+<td>14 days (base traces)</td>
+<td>180 days (extended)</td>
+<td>Extra fee, not stated</td>
+</tr>
+<tr>
+<td>Arize AX</td>
+<td>15 / 30 days (Free / Pro)</td>
+<td>Custom (Enterprise)</td>
+<td>Quote</td>
+</tr>
+<tr>
+<td>Braintrust</td>
+<td>14 / 30 days (Starter / Pro)</td>
+<td>Up to 180 days (Pro)</td>
+<td>$0.50 per GB per month</td>
+</tr>
+<tr>
+<td>Datadog</td>
+<td>15 days</td>
+<td>30 / 60 / 90 days</td>
+<td>$6.50 / $8 / $9 per 10k spans</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: Langfuse, LangChain, Arize, Braintrust and Datadog pricing pages, December 12, 2026.</em></p>
+<p>Retention changes rankings. Matching 90 days on Datadog for 1.8M LLM spans a month adds 180 x $9, or $1,620 a month. Langfuse Core includes 90 days at $29. Braintrust Pro charges by stored size instead: $0.50 per GB a month to keep data up to 180 days.</p>
+<h2 id="what-does-a-real-bill-look-like">What does a real bill look like?</h2>
+<p><strong>Worked example 1, small team (illustrative).</strong> 8,000 runs a month, 3 users. Each run is 1 trace, 10 spans (3 model calls), 1 score, about 20 KB.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Plan</th>
+<th scope="col">Math</th>
+<th scope="col">Monthly</th>
 <th scope="col">Retention</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Langfuse Core</td>
-<td>96,000 units, inside 100,000 (Hobby is too small and allows 2 users)</td>
+<td>96k units, inside 100k</td>
 <td>$29</td>
 <td>90 days</td>
 </tr>
 <tr>
 <td>LangSmith Plus</td>
-<td>3 seats × $39; 8,000 traces inside 10,000</td>
+<td>3 seats x $39; 8k traces inside 10k</td>
 <td>$117</td>
 <td>14 days</td>
 </tr>
 <tr>
 <td>Arize AX Pro</td>
-<td>$50 + 30,000 extra spans × $0.0008 (Free allows 25,000)</td>
-<td>About $74</td>
+<td>$50 + 30k extra spans x $0.0008 (docs rate)</td>
+<td>about $74</td>
 <td>30 days</td>
 </tr>
 <tr>
 <td>Braintrust Starter</td>
-<td>0.16 GB and 8,000 scores, inside free limits</td>
+<td>0.16 GB, 8k scores, inside free limits</td>
 <td>$0</td>
 <td>14 days</td>
 </tr>
 <tr>
 <td>Datadog Free</td>
-<td>24,000 LLM spans, inside 40,000</td>
+<td>24k LLM spans, inside 40k</td>
 <td>$0</td>
 <td>15 days</td>
 </tr>
 </tbody>
 </table></div>
-<p>At this size, the price gap is small. The retention gap isn't. Two weeks of history is enough to debug yesterday's bug, but not to compare this month's agent against last quarter's.</p>
-<h2 id="worked-example-2-a-production-agent">Worked example 2: a production agent</h2><figure class="bo-figure handoff-figure"><img alt="Illustrative monthly list-price bill for 600,000 agent runs: Langfuse Pro about $705, Datadog Pro about $755, Braintrust Pro about $1,095, LangSmith Plus about $3,340 at a reported rate, Arize AX Pro about $4,816. Prices checked November 28, 2026." decoding="async" height="540" loading="lazy" src="/research/llm-observability-pricing-compared/lowob-llm-observability-bill.svg" width="960"/></figure>
-<p><strong>Assumptions (illustrative):</strong> 600,000 runs a month, same run shape, 10 users. That's 7.2 million Langfuse units, 600,000 traces, 6 million Arize spans, 12 GB and 600,000 scores, and 1.8 million LLM spans.</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Vendor and plan</th>
-<th scope="col">How we counted it</th>
-<th scope="col">Monthly list price</th>
-<th scope="col">Retention</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Langfuse Pro</td>
-<td>$199 + 900,000 units at $8 per 100,000 ($72) + 6.2 million at $7 ($434)</td>
-<td>About $705</td>
-<td>3 years</td>
-</tr>
-<tr>
-<td>Datadog Pro (annual)</td>
-<td>$160 + 1.7 million extra LLM spans at $3.50 per 10,000 ($595)</td>
-<td>About $755</td>
-<td>15 days</td>
-</tr>
-<tr>
-<td>Braintrust Pro</td>
-<td>$249 + 7 GB at $3 ($21) + 550,000 scores at $1.50 per 1,000 ($825)</td>
-<td>About $1,095</td>
-<td>30 days</td>
-</tr>
-<tr>
-<td>LangSmith Plus</td>
-<td>10 seats ($390) + 590,000 traces at the reported $5.00 per 1,000 ($2,950)</td>
-<td>About $3,340 (reported rate)</td>
-<td>14 days</td>
-</tr>
-<tr>
-<td>Arize AX Pro</td>
-<td>$50 + 5.95 million spans at $0.0008 ($4,760) + 2 GB at $3 ($6)</td>
-<td>About $4,816</td>
-<td>30 days</td>
-</tr>
-</tbody>
-</table></div>
-<p>Three lessons:</p>
-<ol>
-<li><strong>The unit decides the bill.</strong> Arize and Langfuse both count steps, but Arize's per-span rate works out to $80 per 100,000 against Langfuse's $7 to $8. Datadog counts only model calls, so tool-heavy agents are cheap there.</li>
-<li><strong>Retention changes the ranking.</strong> Datadog is close to Langfuse on price, but buying 90-day retention on 1.8 million spans adds 180 × $9, about $1,620 a month. That's the cost of matching what Langfuse Core includes, and still far short of Langfuse Pro's 3 years.</li>
-<li><strong>At this volume, ask for a quote.</strong> Every vendor here sells annual or enterprise deals. List price is your ceiling and your negotiating anchor. Expect to pay less.</li>
-</ol>
-<h2 id="what-costs-arent-on-the-pricing-page">What costs aren't on the pricing page?</h2>
+<p><strong>Worked example 2, production agent (illustrative).</strong> 600,000 runs a month, 10 users, same run shape: 7.2M Langfuse units, 600k traces, 6M spans, 1.8M LLM spans, 12 GB, 600k scores.</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Langfuse Core lists lowest at about $597 for 600,000 runs. Horizontal bar chart of list-price monthly bills for a 600,000-run agent: Langfuse Core $597, Datadog Pro $755, Langfuse Pro $767, Braintrust Pro $1,095, LangSmith Plus $3,340, Arize AX Pro $4,816" decoding="async" height="434" loading="lazy" src="/assets/research/batch-a/llm-observability-pricing-compared-4.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example; vendor pricing pages December 12, 2026; UsagePricing; Arize docs. Illustrative.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
 <ul>
-<li><strong>Judge-model calls.</strong> Automated scoring with an LLM as the judge means paying for another model call per score. Langfuse's docs estimate $0.01 to $0.10 per assessment. At 600,000 scores, that's $6,000 to $60,000 a month, which can dwarf the platform fee. Sample, don't score everything.</li>
-<li><strong>Add-ons.</strong> Langfuse's SSO enforcement and project-level access control sit in a $300 a month Teams add-on on Pro.</li>
-<li><strong>Longer retention.</strong> Braintrust charges $0.50 per GB per month for extra retention on Pro; Datadog sells 30, 60 and 90-day add-ons; LangSmith's extended traces carry an extra fee the page doesn't state.</li>
-<li><strong>Self-hosting.</strong> Langfuse's open-source edition is free under MIT with no usage limits, but you run the database, storage and upgrades. LangSmith self-hosting is Enterprise only.</li>
-<li><strong>Exit.</strong> Moving vendors means moving history. Check whether you can export traces in an open format before you commit.</li>
+<li><strong>Datadog Pro, annual:</strong> $160 + 170 x $3.50 = about $755. 15 days. With 90-day retention it is $755 + $1,620 = about $2,375.</li>
+<li><strong>Langfuse Pro:</strong> $199 + 71 x $8 = about $767 at the flat rate, or about $705 using the FAQ's graduated bands. 3 years. Langfuse Core has the same usage math on a $29 fee: about $597, with 90 days.</li>
+<li><strong>Braintrust Pro:</strong> $249 + 7 GB x $3 + 550k scores x $1.50 per 1k = about $1,095, assuming no extra credit use. 30 days.</li>
+<li><strong>LangSmith Plus:</strong> 10 seats x $39 + 590k traces x $5 per 1k (reported) = about $3,340. 14 days.</li>
+<li><strong>Arize AX Pro:</strong> $50 + 5.95M spans x $0.0008 + 2 GB x $3 = about $4,816 at the docs rate. 30 days. At this volume, ask for an Enterprise quote.</li>
 </ul>
-<h2 id="which-should-you-pick-on-price">Which should you pick on price?</h2>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">If you need</th>
-<th scope="col">Our pick on price</th>
-<th scope="col">Why</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Free, small team, short history is fine</td>
-<td>Braintrust Starter or Datadog Free</td>
-<td>$0 with unlimited users at Braintrust; Datadog if you already use it</td>
-</tr>
-<tr>
-<td>Long history at low cost</td>
-<td>Langfuse Pro</td>
-<td>3 years of retention included at $199 plus low graduated overage</td>
-</tr>
-<tr>
-<td>You already run Datadog</td>
-<td>Datadog Pro</td>
-<td>Bills only model calls, so tool-heavy agents stay cheap; budget for retention add-ons</td>
-</tr>
-<tr>
-<td>Heavy evaluation workflow</td>
-<td>Braintrust Pro</td>
-<td>Scores are a priced unit, so cost tracks how much you evaluate</td>
-</tr>
-<tr>
-<td>Deep LangChain or LangGraph use</td>
-<td>LangSmith Plus</td>
-<td>Price is per seat plus traces; get the trace rate in writing</td>
-</tr>
-</tbody>
-</table></div>
-<p>Price is one input. For features, see our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a> and the head-to-head <a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a>.</p>
+<p>The order depends on the run shape. Datadog lists low here because only 3 of 10 spans are model calls. If every span were a model call, Datadog would bill 6M spans and list at about $2,225. LangSmith's total rests on an unconfirmed rate, so read it as a ceiling to negotiate from.</p>
+<h2 id="what-costs-are-not-on-the-pricing-page">What costs are not on the pricing page?</h2>
+<ul>
+<li><strong>Judge-model calls.</strong> Each LLM-as-a-judge score is another model call. Illustrative: a judge call of 2,000 input and 200 output tokens on gpt-6.1-terra ($1 in, $5 out per 1M tokens) costs about $0.003. Scoring 600k runs is about $1,800 a month on top of the tool bill (<a href="https://developers.openai.com/api/docs/pricing">OpenAI</a>). Sample instead.</li>
+<li><strong>Platform-run evaluators.</strong> LangSmith Tuned Evaluators cost 0.015 LSU per successful run, or $15 per 1,000 runs. Braintrust's Loop and Patterns draw credits.</li>
+<li><strong>Silent retention upgrades.</strong> LangSmith online evaluators extend trace retention by default. You can opt out per evaluator (<a href="https://docs.langchain.com/langsmith/online-evaluations">LangSmith docs</a>).</li>
+<li><strong>Add-ons.</strong> Langfuse Teams is $300 a month on top of Pro. Datadog retention is $6.50 to $9 per 10k spans a month.</li>
+<li><strong>Seat creep.</strong> LangSmith Plus grows $39 with every person who needs access, and that soon includes PMs and support leads as well as engineers.</li>
+<li><strong>Self-hosting.</strong> Langfuse's license is free; the database, storage, upgrades and on-call are not. LangSmith self-hosting needs Enterprise.</li>
+<li><strong>Exit.</strong> Instrument with OpenTelemetry so you can move. See the <a href="/research/opentelemetry-for-ai-agents-setup-guide/">OpenTelemetry for AI agents setup guide</a>.</li>
+</ul>
+<h2 id="which-plan-should-you-pick">Which plan should you pick?</h2>
+<ul>
+<li><strong>Free, short history is fine:</strong> Braintrust Starter (unlimited users) or Datadog Free if you run Datadog.</li>
+<li><strong>90 days of history, lowest fee:</strong> Langfuse Core at $29.</li>
+<li><strong>Long history, low cost:</strong> Langfuse Pro, 3 years at $199.</li>
+<li><strong>Already on Datadog:</strong> Datadog Pro on annual terms. Budget for retention.</li>
+<li><strong>Eval-heavy:</strong> Braintrust Pro. Scores are priced, so sample.</li>
+<li><strong>LangChain or LangGraph:</strong> LangSmith Plus, with the overage rate in writing.</li>
+<li><strong>Open source first:</strong> Arize Phoenix or self-hosted Langfuse. Budget for the infrastructure and the people who run it.</li>
+</ul>
+<p>For features beyond price, see the comparison of <a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools</a>.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
-<li>Write down your run shape: traces, spans, model calls, scores and KB per run.</li>
-<li>Price it at each vendor using the table above, at today's volume and at 10 times today's.</li>
-<li>Decide the retention you actually need (we'd want at least 90 days for any agent in production) and add its cost.</li>
-<li>Estimate judge-model spend separately, and plan to score a sample.</li>
-<li>Ask the two cheapest vendors for an annual quote, and get any unpublished overage rate in writing.</li>
+<li>Write down your run shape: traces, spans, model calls, scores, KB per run.</li>
+<li>Convert it into each vendor's unit and price it at today's volume and at 10x.</li>
+<li>Choose retention (at least 90 days for production agents) and add its cost.</li>
+<li>Price judge-model calls separately and plan to score a sample.</li>
+<li>Ask the two cheapest vendors for annual quotes, with any rate that is missing from the pricing page in writing.</li>
 </ol>
-<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>How much does LLM observability cost?</h3><p>
-For a small team, often $0 to about $120 a month at list price. For a production agent doing 600,000 runs a month, our worked example ranges from about $705 (Langfuse Pro) to about $4,800 (Arize AX Pro), depending mostly on the billing unit.</p><h3>What is the cheapest LLM observability tool?</h3><p>
-At small volume, the free tiers of Braintrust, Datadog and Arize, and Langfuse Hobby, cost nothing but keep data for only 14 to 30 days. At production volume in our example, Langfuse Pro and Datadog Pro were the lowest list-price bills, with very different retention.</p><h3>How is LLM observability priced?</h3><p>
-Each vendor picks a different unit. Langfuse bills units (traces, observations and scores), LangSmith bills seats plus traces, Arize bills spans plus gigabytes, Braintrust bills gigabytes plus scores, and Datadog bills only LLM spans, meaning calls to a model provider.</p><h3>Does LangSmith publish its overage rate?</h3><p>
-Its pricing page says pay as you go beyond included traces without stating a per-trace rate in the page text. A third-party tracker reports $5.00 per 1,000 traces since July 21, 2026. Get the rate in writing before you commit.</p><h3>How long do LLM observability tools keep data?</h3><p>
-At list price: Langfuse 30 days (Hobby), 90 days (Core) or 3 years (Pro and Enterprise); LangSmith 14 days for base traces and 180 for extended; Arize AX 15 or 30 days; Braintrust 14 or 30 days; Datadog 15 days, with paid add-ons up to 90.</p><h3>Is self-hosting LLM observability cheaper?</h3><p>
-The license can be. Langfuse's open-source edition is free under MIT with no usage limits. LangSmith self-hosting is Enterprise only. You still pay for the database, storage and staff time to run it.</p><h3>What costs aren't on the pricing page?</h3><p>
-Judge-model calls for automated scoring (Langfuse estimates $0.01 to $0.10 per assessment), add-ons such as Langfuse's $300 Teams add-on for SSO, longer retention, and the infrastructure to self-host.</p><h3>How do I estimate my own LLM observability bill?</h3><p>
-Write down your run shape: traces, spans, model calls, scores and kilobytes per run. Multiply by monthly runs, convert to each vendor's unit, and price it at today's volume and at 10 times it. Then add retention and judge-model costs.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · LLM observability</p><ul><li class="r2-hub"><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a><span>Definition hub</span></li><li><a href="/research/what-are-traces-and-spans-in-llm-apps/">What Are Traces and Spans in LLM Applications?</a><span>Concepts</span></li><li><a href="/research/llm-observability-vs-apm/">LLM Observability vs Application Monitoring</a><span>Comparison with APM</span></li><li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM Observability Tools</a><span>Tools ranked</span></li><li><a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict</a><span>Head-to-head</span></li><li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI Semantic Conventions</a><span>Standard reference</span></li><li><a href="/research/openai-evals-alternatives/">OpenAI Evals Alternatives: 5 Eval Platforms to Move To</a><span>Eval alternatives</span></li></ul></aside>
-<aside aria-label="In the directory" class="r2-box r2-directory" data-r2="in-directory"><p class="r2-eyebrow">In the <b>groundcontrol</b> directory</p><p><a href="/research/ground-control/directory/#arize">Arize</a>, <a href="/research/ground-control/directory/#braintrust">Braintrust</a>, <a href="/research/ground-control/directory/#datadog-llm-observability">Datadog LLM Observability</a>, <a href="/research/ground-control/directory/#langsmith">LangSmith</a>, <a href="/research/ground-control/directory/#langfuse">Langfuse</a></p></aside>
-<aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Fill in your run shape this week and price it at two vendors, at today's volume and at 10 times it. Then use our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a> to check the cheapest one does what you need.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://langfuse.com/pricing">Langfuse: Pricing</a></li>
-<li><a href="https://langfuse.com/pricing-self-host">Langfuse: Self-hosted pricing</a></li>
-<li><a href="https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge">Langfuse docs: LLM-as-a-Judge</a></li>
-<li><a href="https://www.langchain.com/pricing">LangChain: LangSmith pricing</a></li>
-<li><a href="https://docs.langchain.com/langsmith/billing">LangChain docs: LangSmith billing</a></li>
-<li><a href="https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice">UsagePricing: LangSmith LCU and LSU reprice, Jul 21, 2026 (third-party tracker)</a></li>
-<li><a href="https://arize.com/pricing/">Arize: Pricing</a></li>
-<li><a href="https://arize.com/docs/ax/get-started/pricing-and-usage">Arize AX docs: Pricing and usage</a></li>
-<li><a href="https://www.braintrust.dev/pricing">Braintrust: Pricing</a></li>
-<li><a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog: Pricing, Agent (LLM) Observability</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>How much does LangSmith cost?</h3><p>Developer is $0 for one seat and 5k base traces. Plus is $39 per seat a month with 10k base traces. Extra traces are pay as you go; a third party reports $5 per 1,000, not confirmed by LangChain.</p><h3>How much does Langfuse cost?</h3><p>Hobby is free, Core is $29 a month, Pro is $199 and Enterprise is $2,499. Paid plans include 100k units, then $8 per 100k, lower with volume. Self-hosting the open-source core is free.</p><h3>How much does Datadog LLM Observability cost?</h3><p>Datadog bills only model calls. Free covers 40k LLM spans. Pro is $160 a month annual, $200 monthly or $240 on-demand for 100k LLM spans, then $3.50 to $5 per 10k.</p><h3>How much does Braintrust cost?</h3><p>Starter is free with 10 credits, 1 GB and 10k scores. Pro is $249 a month with 100 credits, 5 GB and 50k scores, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Users are unlimited.</p><h3>How much does Arize AX cost?</h3><p>Free covers 25k spans and 1 GB, Pro is $50 a month with 50k spans and 10 GB, and Enterprise is custom. The pricing page shows no overage; Arize's docs list $0.0008 per extra span and $3 per extra GB.</p><h3>Is LangSmith free?</h3><p>Developer is $0 for one seat, and the page says it is free for new users until December 31. Usage beyond 5k traces is pay as you go.</p><h3>Which is cheaper, Langfuse or LangSmith?</h3><p>For teams of two or more, usually Langfuse, because it doesn't charge per seat. See <a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a> for team-size math.</p><h3>What is the cheapest LLM observability tool at scale?</h3><p>In the 600,000-run example, Langfuse Core listed lowest at about $597 with 90 days of history. Datadog Pro ($755, 15 days) and Langfuse Pro ($705 to $767, 3 years) came next. The order changes with run shape and retention.</p><h3>What are the hidden costs of LLM observability?</h3><p>Judge-model calls, platform evaluators, retention upgrades, seats, add-ons and self-hosting infrastructure. In the 600,000-run example, judge calls alone add about $1,800 a month if every run is scored.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · LLM observability</p><ul><li class="r2-hub"><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a><span>Definition hub</span></li><li><a href="/research/what-are-traces-and-spans-in-llm-apps/">What Are Traces and Spans in LLM Applications?</a><span>Concepts</span></li><li><a href="/research/llm-observability-vs-apm/">LLM Observability vs Application Monitoring</a><span>Comparison with APM</span></li><li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM Observability Tools</a><span>Tools ranked</span></li><li><a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict</a><span>Head-to-head</span></li><li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI Semantic Conventions</a><span>Standard reference</span></li><li><a href="/research/openai-evals-alternatives/">OpenAI Evals Alternatives: 5 Eval Platforms to Move To</a><span>Eval alternatives</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>The observability bill is one line of your AI stack cost. <strong>lowob</strong> SYNAPSE prices the whole stack at your volume and tells you where to cut. <a href="/contact/?offer=synapse&amp;source=batcha-ba-r11">Book <strong>lowob</strong> SYNAPSE</a>, or start with the free <a href="/synapse/stack/">stack builder</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batcha-ba-r11"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batcha-ba-r11">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.langchain.com/pricing" rel="noopener noreferrer" target="_blank">LangChain pricing (LangSmith)</a></li>
+<li><a href="https://docs.langchain.com/langsmith/online-evaluations" rel="noopener noreferrer" target="_blank">LangSmith: online evaluations</a></li>
+<li><a href="https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice" rel="noopener noreferrer" target="_blank">UsagePricing: LangSmith reprice, July 21, 2026</a></li>
+<li><a href="https://langfuse.com/pricing" rel="noopener noreferrer" target="_blank">Langfuse pricing</a></li>
+<li><a href="https://langfuse.com/pricing-self-host" rel="noopener noreferrer" target="_blank">Langfuse self-hosting pricing</a></li>
+<li><a href="https://www.datadoghq.com/pricing/?product=llm-observability" rel="noopener noreferrer" target="_blank">Datadog pricing: Agent Observability</a></li>
+<li><a href="https://arize.com/pricing/" rel="noopener noreferrer" target="_blank">Arize pricing</a></li>
+<li><a href="https://arize.com/docs/ax/get-started/pricing-and-usage" rel="noopener noreferrer" target="_blank">Arize docs: pricing and usage</a></li>
+<li><a href="https://dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize" rel="noopener noreferrer" target="_blank">Dynatrace completes acquisition of Arize</a></li>
+<li><a href="https://www.braintrust.dev/pricing" rel="noopener noreferrer" target="_blank">Braintrust pricing</a></li>
+<li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI API pricing</a></li>
+</ul><p><em>Last checked December 12, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog</cite>. <b>lowob</b> RESEARCH. Published 16 November 2026, updated 28 November 2026. <a href="/research/llm-observability-pricing-compared/">https://lowob.com/research/llm-observability-pricing-compared/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust</cite>. <b>lowob</b> RESEARCH. Published 16 November 2026, updated 12 December 2026. <a href="/research/llm-observability-pricing-compared/">https://lowob.com/research/llm-observability-pricing-compared/</a></p>
 <details>
 <summary>BibTeX</summary>
-<pre><code>@online{lowob2026llmobservabilitypricingc,
+<pre><code>@online{lowob2026llmobservabilitypricingcompared,
   author  = {Wells, Chris},
-  title   = {LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog},
-  organization = {lowob},
-  date    = {2026-11-16},
-  urldate = {2026-11-28},
+  title   = {LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/llm-observability-pricing-compared/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>9 Dec 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.</li>
-<li>28 Nov 2026: Edited and fact-checked before launch: rechecked every plan price, allowance, overage rate and retention period against Langfuse, LangChain, Arize, Braintrust and Datadog pages and the UsagePricing tracker; reran both worked examples (no changes needed); noted that Arize's overage rates come from its docs and that LangSmith now names its $1.00 unit but not the per-trace rate; added Braintrust's 180-day retention cap; added an eighth common question and a bill comparison chart.</li>
-<li>28 Nov 2026: Rebuilt as a dated price table (one row per plan, with a checked date) for the tools dataset; added Datadog's newly listed overage and retention add-on rates; added the reported LangSmith trace rate; repriced both worked examples; added a pick-by-need table and FAQ.</li>
-<li>16 Nov 2026: Prices checked.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-is-llm-observability-priced">How is LLM observability priced?</a></li><li><a href="#llm-observability-price-table-dated-november-28-2026">LLM observability price table (dated November 28, 2026)</a></li><li><a href="#what-changed-since-our-november-16-check">What changed since our November 16 check</a></li><li><a href="#worked-example-1-a-small-team">Worked example 1: a small team</a></li><li><a href="#worked-example-2-a-production-agent">Worked example 2: a production agent</a></li><li><a href="#what-costs-arent-on-the-pricing-page">What costs aren't on the pricing page?</a></li><li><a href="#which-should-you-pick-on-price">Which should you pick on price?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/top-5-llm-observability-and-evaluation-platforms/" style="--next-signal:#39FF14"><div><h2>LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-llm-observability-pricing-compared">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>
+<li>December 12, 2026: Rechecked every price. Added "What changed since November 28" (Braintrust credits, LangSmith Developer free through December 31 and LSU pricing, Langfuse plan cards without volume tiers, Arize overage off its pricing page, Datadog renamed Agent Observability). Added per-vendor sections for LangSmith, Langfuse and Datadog pricing, a Datadog billing-term chart, free-tier and retention charts, a recalculated 600,000-run example and new hidden costs (platform evaluators, LangSmith retention upgrades from online evaluators). Added Braintrust and Arize AX pricing sections, Langfuse Core in the 600,000-run example, and the Arize docs overage rate with its source; corrected the Langfuse Pro compliance note.</li>
+<li>December 9, 2026: Refocused for 2027 planning; figures unchanged.</li>
+<li>November 28, 2026: Rebuilt as a dated price table; added Datadog overage and retention rates, the reported LangSmith rate and two worked examples.</li>
+<li>November 16, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools: 10 platforms compared</a></li>
+<li><a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a></li>
+<li><a href="/research/llm-observability-multi-step-agents/">LLM observability for multi-step agents</a></li>
+<li><a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a></li>
+<li><a href="/research/what-are-ai-credit-overages/">AI credit overages explained</a></li>
+<li><a href="/research/seat-vs-consumption-pricing-budget-predictability/">Seat vs consumption pricing and budget predictability</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-changed-since-november-28">What changed since November 28</a></li><li><a href="#how-do-llm-observability-tools-bill">How do LLM observability tools bill?</a></li><li><a href="#what-is-the-full-price-table">What is the full price table?</a></li><li><a href="#what-does-langsmith-cost">What does LangSmith cost?</a></li><li><a href="#what-does-langfuse-cost">What does Langfuse cost?</a></li><li><a href="#what-does-datadog-llm-observability-cost">What does Datadog LLM Observability cost?</a></li><li><a href="#what-does-braintrust-cost">What does Braintrust cost?</a></li><li><a href="#what-does-arize-ax-cost">What does Arize AX cost?</a></li><li><a href="#how-do-the-free-tiers-compare">How do the free tiers compare?</a></li><li><a href="#what-does-retention-cost">What does retention cost?</a></li><li><a href="#what-does-a-real-bill-look-like">What does a real bill look like?</a></li><li><a href="#what-costs-are-not-on-the-pricing-page">What costs are not on the pricing page?</a></li><li><a href="#which-plan-should-you-pick">Which plan should you pick?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/top-5-llm-observability-and-evaluation-platforms/" style="--next-signal:#39FF14"><div><h2>LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-llm-observability-pricing-compared">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

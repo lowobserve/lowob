@@ -1,22 +1,21 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Langfuse vs LangSmith 2027: Pricing, Self-Hosting, Verdict | lowob</title><link href="https://lowob.com/research/langfuse-vs-langsmith/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/langfuse-vs-langsmith/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Langfuse is free to self-host with unlimited users from $29 a month; LangSmith charges $39 a seat with 14-day traces. Worked costs, evals and our verdict."/><meta content="Chris Wells" name="author"/><meta content="Langfuse vs LangSmith 2027: Pricing, Self-Hosting, Verdict" name="twitter:title"/><meta content="Langfuse is free to self-host with unlimited users from $29 a month; LangSmith charges $39 a seat with 14-day traces. Worked costs, evals and our verdict." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--langfuse-vs-langsmith.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Langfuse vs LangSmith 2027: Pricing, Self-Hosting, Verdict" property="og:title"/><meta content="Langfuse is free to self-host with unlimited users from $29 a month; LangSmith charges $39 a seat with 14-day traces. Worked costs, evals and our verdict." property="og:description"/><meta content="https://lowob.com/research/langfuse-vs-langsmith/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--langfuse-vs-langsmith.jpg" property="og:image"/><meta content="Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict", "description": "Langfuse vs LangSmith going into 2027: LangSmith pricing vs Langfuse, billing units, retention, self-hosting, evals and OpenTelemetry, with worked costs.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/langfuse-vs-langsmith/", "url": "https://lowob.com/research/langfuse-vs-langsmith/", "citation": ["https://langfuse.com/pricing.md", "https://langfuse.com/pricing-self-host.md", "https://langfuse.com/docs/self-hosting", "https://langfuse.com/docs/evaluation/overview.md", "https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge", "https://langfuse.com/integrations/native/opentelemetry", "https://langfuse.com/resources/engineering/opentelemetry-languages.md", "https://raw.githubusercontent.com/langfuse/langfuse/main/LICENSE", "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability", "https://www.langchain.com/pricing", "https://docs.langchain.com/langsmith/usage-and-billing.md", "https://docs.langchain.com/langsmith/self-hosted", "https://docs.langchain.com/langsmith/evaluation-concepts", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://raw.githubusercontent.com/langchain-ai/langsmith-sdk/main/LICENSE", "https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice"], "datePublished": "2026-11-16", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--langfuse-vs-langsmith.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Product", "dateModified": "2026-12-09", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict", "item": "https://lowob.com/research/langfuse-vs-langsmith/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Langfuse better than LangSmith?", "acceptedAnswer": {"@type": "Answer", "text": "Neither is better in general. Langfuse wins if you need free self-hosting, many users or long retention at list price. LangSmith wins if you build on LangChain or LangGraph, want pairwise evaluation, or plan to use LangChain's deployment products."}}, {"@type": "Question", "name": "Is LangSmith open source?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only its client SDK is MIT-licensed. The platform is proprietary, and self-hosting is an Enterprise add-on that needs a license key from LangChain sales."}}, {"@type": "Question", "name": "Is Langfuse free?", "acceptedAnswer": {"@type": "Answer", "text": "The self-hosted core is free under the MIT license. Langfuse Cloud has a free Hobby plan with 50,000 units a month, 2 users and 30 days of data access; paid cloud plans start at $29 a month."}}, {"@type": "Question", "name": "How do Langfuse and LangSmith prices compare?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse Cloud costs $29, $199 or $2,499 a month with 100,000 units included, then $8 per 100,000 units at first. LangSmith Developer is free for one seat and Plus is $39 per seat a month with 10,000 base traces; its overage rate isn't on the pricing page."}}, {"@type": "Question", "name": "Can I use LangSmith without LangChain?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. LangSmith accepts OpenTelemetry traces over OTLP from any standard client at its /otel endpoint, with your API key in a header. LangChain and LangGraph just have a built-in shortcut."}}, {"@type": "Question", "name": "How long do Langfuse and LangSmith keep data?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse keeps 30 days on Hobby, 90 days on Core and 3 years on Pro and Enterprise. LangSmith keeps base traces 14 days and extended traces 180 days, and extended costs more."}}, {"@type": "Question", "name": "Who owns Langfuse now?", "acceptedAnswer": {"@type": "Answer", "text": "ClickHouse acquired Langfuse on January 16, 2026. ClickHouse said the core stays MIT-licensed, self-hosting stays allowed and Langfuse Cloud keeps running as a standalone service."}}, {"@type": "Question", "name": "Can I switch from LangSmith to Langfuse later?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly, because both ingest OpenTelemetry. Traces move more easily than datasets, evaluators and prompts, so export one full agent run and a dataset and load them into the other tool before you commit."}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/langfuse-vs-langsmith/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/langfuse-vs-langsmith/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-langfuse-vs-langsmith" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-langfuse-vs-langsmith" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--langfuse-vs-langsmith.svg" alt="" width="420" height="201" decoding="async"/><h1>Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-16">16 Nov 2026</time> · <a href="#changelog">What changed</a> · 12-minute read · Product</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="langfuse-vs-langsmith" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>Langfuse and LangSmith both trace, evaluate and review LLM apps, and both ingest OpenTelemetry, so features are close.</strong> The real differences are hosting and billing. Langfuse's core is MIT-licensed and free to self-host, with unlimited users from $29 a month. LangSmith charges $39 per seat, keeps base traces 14 days and self-hosts only on Enterprise.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Langfuse vs LangSmith 2027: Pricing, Self-Hosting, Verdict | lowob</title><link href="https://lowob.com/research/langfuse-vs-langsmith/" rel="canonical"/><link href="/research/langfuse-vs-langsmith/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Pick Langfuse to self-host free or for teams of 2+ (flat $29 or $199). Pick LangSmith for LangChain and LangGraph agents ($39 per seat). Dec 12 prices."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Langfuse vs LangSmith 2027: Pricing, Self-Hosting, Verdict" property="og:title"/><meta content="Langfuse vs LangSmith with December 2026 prices: cost by team size, a feature matrix and a self-host vs cloud decision path." property="og:description"/><meta content="https://lowob.com/research/langfuse-vs-langsmith/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--langfuse-vs-langsmith.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-11-16" property="article:published_time"/><meta content="2026-12-12" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Langfuse vs LangSmith 2027: Pricing, Self-Hosting, Verdict" name="twitter:title"/><meta content="Langfuse vs LangSmith with December 2026 prices: cost by team size, a feature matrix and a self-host vs cloud decision path." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--langfuse-vs-langsmith.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict", "description": "Pick Langfuse to self-host free or for teams of 2+ (flat $29 or $199). Pick LangSmith for LangChain and LangGraph agents ($39 per seat). Dec 12 prices.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/langfuse-vs-langsmith/", "url": "https://lowob.com/research/langfuse-vs-langsmith/", "citation": ["https://langfuse.com/pricing", "https://langfuse.com/pricing-self-host", "https://langfuse.com/integrations/native/opentelemetry", "https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta", "https://langfuse.com/faq/all/llm-as-a-judge-migration", "https://langfuse.com/docs/observability/features/masking", "https://langfuse.com/self-hosting/security/data-masking", "https://langfuse.com/blog/joining-clickhouse", "https://langfuse.com/docs/administration/data-retention", "https://www.langchain.com/pricing", "https://docs.langchain.com/langsmith/trace-with-opentelemetry", "https://docs.langchain.com/langsmith/online-evaluations", "https://docs.langchain.com/langsmith/mask-inputs-outputs", "https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith", "https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice"], "datePublished": "2026-11-16", "dateModified": "2026-12-12", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--langfuse-vs-langsmith.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict", "item": "https://lowob.com/research/langfuse-vs-langsmith/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Langfuse cheaper than LangSmith?", "acceptedAnswer": {"@type": "Answer", "text": "For teams of two or more, usually yes, because Langfuse Core ($29) and Pro ($199) are flat with unlimited users. LangSmith Plus is $39 per seat. Very deep runs at high volume can narrow the gap."}}, {"@type": "Question", "name": "Is there an open-source alternative to LangSmith?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Langfuse is the closest: its core is MIT-licensed, free to self-host and covers tracing, prompt management, evals and datasets. Arize Phoenix and Comet Opik are also open source. See the comparison of LLM observability tools ."}}, {"@type": "Question", "name": "Is Langfuse self-hosted or cloud better?", "acceptedAnswer": {"@type": "Answer", "text": "Self-host when traces must stay in your network and someone owns the database, storage and upgrades. Use Langfuse Cloud otherwise: Core is $29 a month with 90 days of history, and Pro is $199 with 3 years."}}, {"@type": "Question", "name": "Can you self-host LangSmith?", "acceptedAnswer": {"@type": "Answer", "text": "Only on Enterprise, which is custom-priced and invoiced annually. Langfuse's MIT-licensed core is free to self-host."}}, {"@type": "Question", "name": "Does Langfuse work with LangChain?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Langfuse is framework-agnostic and accepts OpenTelemetry traces, so LangChain and LangGraph apps can send traces to it."}}, {"@type": "Question", "name": "What is LangSmith's overage price?", "acceptedAnswer": {"@type": "Answer", "text": "The pricing page says \"pay as you go\" without a rate. A third-party tracker reported $5.00 per 1,000 traces after July 2026. LangChain hasn't confirmed it."}}, {"@type": "Question", "name": "How long do Langfuse and LangSmith keep traces?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse: 30 days on Hobby, 90 days on Core, 3 years on Pro and Enterprise. LangSmith: 14 days for base traces, 180 days for extended traces at an extra fee."}}, {"@type": "Question", "name": "Who owns Langfuse now?", "acceptedAnswer": {"@type": "Answer", "text": "ClickHouse acquired Langfuse on January 16, 2026. Langfuse said it stays open source and self-hostable with no planned license change, and its self-hosting page still lists the MIT license."}}, {"@type": "Question", "name": "Is LangSmith free?", "acceptedAnswer": {"@type": "Answer", "text": "LangSmith Developer is $0 for one seat and 5k base traces, and the page says it is free for new users until December 31. Usage beyond that is pay as you go."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-langfuse-vs-langsmith" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-langfuse-vs-langsmith" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--langfuse-vs-langsmith.svg" alt="" width="420" height="201" decoding="async"/><h1>Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Comparison</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-16">16 Nov 2026</time> · <a href="#changelog">What changed</a> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="langfuse-vs-langsmith" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Choose Langfuse if you want free self-hosting, long retention or a flat price for a growing team: Core is $29 a month and Pro is $199, both with unlimited users. Choose LangSmith if you build on LangChain or LangGraph and want its agent hosting and evaluators, and budget $39 per seat plus pay-as-you-go traces.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> Pick Langfuse if you must self-host without an enterprise contract, have a big team, or need long retention. Pick LangSmith if you build on LangChain or LangGraph and want its pairwise evals and deployment tools. Before you sign either, export one full agent run over OpenTelemetry and load it into the other tool.</p>
-<p class="for-2027"><strong>What this means for 2027:</strong> The choice still turns on hosting and billing more than features. If a 2027 security review needs your traces in your own cloud, Langfuse's free self-hosted core is the cheaper path. If your team builds on LangChain, model LangSmith's per-seat price at your real headcount.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Both tools trace LLM apps, run evals and accept OpenTelemetry. They differ on hosting, pricing model and retention. Langfuse is open source, flat-priced and keeps data up to 3 years on Pro. LangSmith is proprietary, priced per seat, keeps base traces 14 days and is the native choice if you build on LangChain or LangGraph. Prices checked December 12, 2026.</p>
 <p class="research-data-link">What would your workload cost? The <a href="/research/llm-observability-cost-benchmark/">LLM observability cost benchmark</a> prices six tools at three volumes.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
+<th scope="col">Fact</th>
 <th scope="col">Langfuse</th>
 <th scope="col">LangSmith</th>
 </tr>
@@ -24,381 +23,211 @@
 <tbody>
 <tr id="fact-1">
 <td>License</td>
-<td>Core MIT; some enterprise features separately licensed</td>
-<td>Platform proprietary; SDK MIT</td>
+<td>MIT core, free to self-host (<a href="https://langfuse.com/pricing-self-host">Langfuse</a>)</td>
+<td>Proprietary; self-hosting needs Enterprise (<a href="https://www.langchain.com/pricing">LangChain</a>)</td>
 </tr>
 <tr id="fact-2">
-<td>Free cloud tier</td>
-<td>Hobby: 50,000 units a month, 2 users, 30 days</td>
-<td>Developer: 1 seat, 5,000 base traces a month</td>
+<td>Free plan</td>
+<td>Hobby: 50k units, 2 users, 30 days (<a href="https://langfuse.com/pricing">Langfuse</a>)</td>
+<td>Developer: 1 seat, 5k base traces, 14 days (<a href="https://www.langchain.com/pricing">LangChain</a>)</td>
 </tr>
 <tr id="fact-3">
-<td>Paid cloud entry</td>
-<td>Core: $29 a month, unlimited users</td>
-<td>Plus: $39 per seat a month, 10,000 base traces</td>
+<td>Entry paid plan</td>
+<td>Core $29 a month, unlimited users (<a href="https://langfuse.com/pricing">Langfuse</a>)</td>
+<td>Plus $39 per seat a month (<a href="https://www.langchain.com/pricing">LangChain</a>)</td>
 </tr>
 <tr id="fact-4">
-<td>Billing unit</td>
-<td>Every trace, observation and score</td>
-<td>Seats plus traces</td>
+<td>Included usage</td>
+<td>100k units</td>
+<td>10k base traces</td>
 </tr>
 <tr id="fact-5">
-<td>Retention at list price</td>
-<td>30 days (Hobby), 90 days (Core), 3 years (Pro, Enterprise)</td>
-<td>14 days (base), 180 days (extended, extra fee)</td>
+<td>Overage</td>
+<td>$8 per 100k units, lower with volume (<a href="https://langfuse.com/pricing">Langfuse</a>)</td>
+<td>Pay as you go; $5 per 1k traces reported, unconfirmed (<a href="https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice">UsagePricing</a>)</td>
 </tr>
 <tr id="fact-6">
-<td>Self-hosting</td>
-<td>Free open-source edition; Enterprise and Government editions custom-priced</td>
-<td>Enterprise add-on with a license key</td>
+<td>Longest retention</td>
+<td>3 years on Pro ($199)</td>
+<td>180 days extended, extra fee not stated</td>
 </tr>
 <tr id="fact-7">
-<td>Startup offer</td>
-<td>US$2,000 in credits for the first year</td>
-<td>Discounted rates and up to $10,000 in credits for VC-backed startups</td>
+<td>OpenTelemetry</td>
+<td>OTLP over HTTP (<a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse</a>)</td>
+<td>Supported (<a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangSmith docs</a>)</td>
 </tr>
 <tr id="fact-8">
-<td>Ownership</td>
-<td>Acquired by ClickHouse, January 16, 2026</td>
+<td>Owner</td>
+<td>ClickHouse, since January 16, 2026 (<a href="https://langfuse.com/blog/joining-clickhouse">Langfuse</a>)</td>
 <td>LangChain</td>
 </tr>
-<tr id="fact-9">
-<td>Last checked</td>
-<td>November 28, 2026</td>
-<td>November 28, 2026</td>
-</tr>
 </tbody>
 </table></div>
-<p>This comparison is based on each vendor's own pricing pages and documentation as of November 28, 2026. We didn't run a hands-on benchmark; see "How we'd test it" below.</p>
-<h2 id="whats-the-difference-between-langfuse-and-langsmith">What's the difference between Langfuse and LangSmith?</h2>
-<p>Both tools record what your LLM app did (each call, retrieval and tool use, stitched into a trace), let you score outputs with people, code or a model acting as judge, and turn real traffic into test datasets. If traces and spans are new to you, start with <a href="/research/what-are-traces-and-spans-in-llm-apps/">what traces and spans are in LLM apps</a>.</p>
-<p>The differences that change your decision:</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Area</th>
-<th scope="col">Langfuse</th>
-<th scope="col">LangSmith</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Who it's built around</strong></td>
-<td>Framework-neutral</td>
-<td>LangChain and LangGraph, with OpenTelemetry for everything else</td>
-</tr>
-<tr>
-<td><strong>How you pay</strong></td>
-<td>Per data point, users unlimited from Core</td>
-<td>Per seat, plus per trace</td>
-</tr>
-<tr>
-<td><strong>Where it runs</strong></td>
-<td>Cloud (EU, US, Japan, HIPAA regions) or self-hosted for free</td>
-<td>Cloud (US, EU, APAC regions), or self-hosted or hybrid on Enterprise</td>
-</tr>
-<tr>
-<td><strong>Retention</strong></td>
-<td>Up to 3 years at list price on Pro</td>
-<td>14 days base; 180 days extended at an extra fee</td>
-</tr>
-<tr>
-<td><strong>Evaluation</strong></td>
-<td>Datasets, experiments, LLM-as-a-judge, code evaluators, annotation queues, a GitHub Action for CI</td>
-<td>Datasets, experiments, LLM-as-judge, code, pairwise evaluators and pairwise annotation queues, Tuned Evaluators (beta)</td>
-</tr>
-<tr>
-<td><strong>Bigger stack</strong></td>
-<td>AI Gateway (beta) in self-hosted architecture</td>
-<td>Agent Server deployments, Fleet, sandboxes, metered in LSUs</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="how-do-the-prices-compare">How do the prices compare?</h2>
-<figure class="bo-figure handoff-figure"><img alt="Side-by-side cards: Langfuse bills every data point with unlimited users from Core and free MIT self-hosting, so cost grows with trace depth; LangSmith bills $39 per seat plus traces with self-hosting as an Enterprise add-on, so cost grows with headcount." decoding="async" height="560" loading="lazy" src="/research/langfuse-vs-langsmith/lowob-langfuse-langsmith-billing.svg" width="960"/></figure>
-<p>They meter different things, so list prices alone mislead. Langfuse counts every data point: one trace with 12 spans and a score is 14 units. LangSmith counts one trace per run however deep it goes, but every invited user is a paid seat.</p>
-<h3 id="langfuse-cloud-plans">Langfuse Cloud plans</h3>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Plan</th>
-<th scope="col">Price</th>
-<th scope="col">Included</th>
-<th scope="col">Overage</th>
-<th scope="col">Users</th>
-<th scope="col">Data access</th>
-<th scope="col">Annotation queues</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Hobby</td>
-<td>Free</td>
-<td>50,000 units a month</td>
-<td>Not available</td>
-<td>2</td>
-<td>30 days</td>
-<td>1</td>
-</tr>
-<tr>
-<td>Core</td>
-<td>$29 a month</td>
-<td>100,000 units</td>
-<td>$8 per 100,000 (100k to 1M), $7 (1M to 10M), $6.50 (10M to 50M), $6 (50M+)</td>
-<td>Unlimited</td>
-<td>90 days</td>
-<td>3</td>
-</tr>
-<tr>
-<td>Pro</td>
-<td>$199 a month</td>
-<td>100,000 units</td>
-<td>Same as Core</td>
-<td>Unlimited</td>
-<td>3 years</td>
-<td>Unlimited</td>
-</tr>
-<tr>
-<td>Pro + Teams add-on</td>
-<td>+$300 a month</td>
-<td></td>
-<td></td>
-<td>Unlimited</td>
-<td>3 years</td>
-<td>Unlimited</td>
-</tr>
-<tr>
-<td>Enterprise</td>
-<td>$2,499 a month</td>
-<td>100,000 units</td>
-<td>Same as Core; custom volume pricing on yearly commitment</td>
-<td>Unlimited</td>
-<td>3 years</td>
-<td>Unlimited</td>
-</tr>
-</tbody>
-</table></div>
-<p>Pro adds SOC 2 and ISO 27001 reports and a HIPAA business associate agreement on request. The Teams add-on brings enterprise SSO (Okta, for example), SSO enforcement and fine-grained role-based access. Enterprise adds audit logs, a SCIM API for user provisioning, an uptime SLA and a named support engineer.</p>
-<h3 id="langsmith-plans">LangSmith plans</h3>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Plan</th>
-<th scope="col">Price</th>
-<th scope="col">Seats</th>
-<th scope="col">Included traces</th>
-<th scope="col">Retention</th>
-<th scope="col">Self-hosting</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Developer</td>
-<td>$0, then pay as you go</td>
-<td>1</td>
-<td>5,000 base traces a month</td>
-<td>14 days base, 180 extended</td>
-<td>No</td>
-</tr>
-<tr>
-<td>Plus</td>
-<td>$39 per seat a month, then pay as you go</td>
-<td>Unlimited, each paid</td>
-<td>10,000 base traces a month</td>
-<td>14 days base, 180 extended</td>
-<td>No</td>
-</tr>
-<tr>
-<td>Enterprise</td>
-<td>Custom, invoiced annually</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Custom</td>
-<td>Self-hosted or hybrid in your VPC</td>
-</tr>
-</tbody>
-</table></div>
-<p>The catch in the fine print: LangSmith's pricing page lists included traces and says "pay as you go" after that, but doesn't show the per-trace rate or the fee to upgrade base traces to extended retention. usagepricing.com reports that a July 2026 reprice set overage traces at $5.00 per 1,000, double the $2.50 previously listed. We couldn't confirm that on LangChain's own pages, so ask for the rate in writing.</p>
-<p>The second catch: LangSmith upgrades traces to extended retention automatically in some cases. Its billing docs say online evaluators and automation rules extend retention by default, and an automation rule that matches any run upgrades the whole trace. Feedback sent from the UI and manual annotation-queue adds don't. If you run online evaluators across all production traffic, expect to pay extended rates on those traces unless you opt out.</p>
-<h2 id="worked-example-what-would-each-cost">Worked example: what would each cost?</h2>
-<p>These are illustrative workloads priced at list rates. The LangSmith overage uses the reported $5.00 per 1,000 traces, which LangChain hasn't published on its pricing page.</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Workload</th>
-<th scope="col">Langfuse</th>
-<th scope="col">LangSmith</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Small team, shallow app:</strong> 2 people, 20,000 runs a month, 5 units each (100,000 units)</td>
-<td>Core: $29 (all included)</td>
-<td>Plus: 2 × $39 = $78, plus 10,000 extra traces ≈ $50, about $128</td>
-</tr>
-<tr>
-<td><strong>Mid team, agent app:</strong> 8 people, 50,000 runs, 12 spans plus 1 score each (650,000 units)</td>
-<td>Core: $29 + 5.5 × $8 = $73. Pro with 3-year retention: $243</td>
-<td>Plus: 8 × $39 = $312, plus 40,000 extra traces ≈ $200, about $512</td>
-</tr>
-<tr>
-<td><strong>Deep agents, few people:</strong> 3 people, 10,000 runs, 60 units each (600,000 units)</td>
-<td>Core: $29 + 5 × $8 = $69</td>
-<td>Plus: 3 × $39 = $117, all traces included</td>
-</tr>
-</tbody>
-</table></div>
-<p>What this shows: at list price Langfuse is usually cheaper on the cloud, and the gap widens with headcount. LangSmith closes the gap when runs are very deep and the team is small, because depth is free on a per-trace meter. Neither number includes extended retention on LangSmith or Langfuse's Teams add-on, and enterprise deals are negotiated. For more vendors on the same basis, see <a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a>.</p>
-<h2 id="how-does-self-hosting-compare">How does self-hosting compare?</h2>
-<p>Self-hosting is the sharpest difference. Langfuse's open-source edition is free under the MIT license and includes organization-level access control and enterprise SSO. LangSmith self-hosting is an add-on to the Enterprise plan, and you contact sales for a license key even to trial it.</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col"></th>
-<th scope="col">Langfuse</th>
-<th scope="col">LangSmith</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Free self-hosted edition</td>
-<td>Yes (MIT core)</td>
-<td>No</td>
-</tr>
-<tr>
-<td>Paid self-hosted editions</td>
-<td>Enterprise (custom price; adds project-level access control, audit logs, SCIM, retention management) and Government (adds FIPS 140-3 modules, hardened images, air-gapped deployment)</td>
-<td>Enterprise add-on</td>
-</tr>
-<tr>
-<td>How you deploy</td>
-<td>Docker Compose for testing on a single VM (no high availability or backups); Kubernetes with Helm, or AWS, Azure and GCP guides for production</td>
-<td>Kubernetes with Helm; Terraform can provision the cluster, datastores and Helm release together</td>
-</tr>
-<tr>
-<td>Data stores</td>
-<td>PostgreSQL, ClickHouse, Redis or Valkey, S3-compatible blob storage</td>
-<td>ClickHouse (or SmithDB on version 0.17 and later), PostgreSQL, Redis or Valkey, blob storage (required from version 0.18)</td>
-</tr>
-</tbody>
-</table></div>
-<p>If you already know this: Langfuse's paid self-hosted pricing is on top of any ClickHouse commercial plan you hold, and is billed through AWS Marketplace or invoice. On LangSmith, the newer SmithDB store needs its own PostgreSQL 18+ metastore and a dedicated object storage bucket.</p>
-<h2 id="how-do-evaluation-features-compare">How do evaluation features compare?</h2>
-<p>Both cover the core workflow: offline evaluation on datasets before you ship, online evaluation on live traffic, and human, code and model graders. The differences sit at the edges. For the basics, see <a href="/research/what-are-ai-evals/">what AI evals are</a> and <a href="/research/llm-as-a-judge-explained/">LLM-as-a-judge explained</a>.</p>
+<h2 id="what-changed-since-november-28">What changed since November 28</h2>
 <ul>
-<li><strong>LangSmith</strong> has pairwise evaluators that compare outputs from two versions of your app, and pairwise annotation queues built for quick A/B review. Its docs make the case plainly: picking the better of two summaries is often easier than giving one an absolute score. Tuned Evaluators are in public beta on Plus and Cloud Enterprise in the US, at 0.015 LSU ($0.015) per successful evaluation run.</li>
-<li><strong>Langfuse</strong> has a GitHub Action (<code>langfuse/experiment-action</code>) that runs an experiment on each pull request and fails the build when a score crosses your threshold. Annotation queues support handoff to a QA team, and Score Analytics shows how human and model scores agree.</li>
+<li><strong>LangSmith Developer is free for new users through December 31.</strong> The pricing page doesn't say what changes after that.</li>
+<li><strong>LangSmith added the LSU.</strong> One LangChain Standard Unit costs $1.00 and prices Agent Server compute (0.0675 LSU per vCPU-hour), sandboxes, Tuned Evaluators (0.015 LSU per successful run) and Fleet (7 LSUs per org a month on Developer, 37 on Plus) (<a href="https://www.langchain.com/pricing">LangChain</a>).</li>
+<li><strong>Langfuse plan cards no longer show volume tiers.</strong> They say "$8/100k units. Lower with volume." The FAQ on the same page still lists graduated bands down to $6 per 100k.</li>
+<li><strong>Langfuse launched trace evaluations (beta) on December 4.</strong> LLM-as-a-judge, decision-model and code evaluators can now score a whole trace. They replace the legacy trace evaluators that stopped producing results on Langfuse Cloud at the v4 cutover on November 16 (<a href="https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta">Langfuse</a>).</li>
+<li><strong>LangSmith added controls over who can see trace inputs and outputs</strong> on November 17, 2026, on Enterprise plans (<a href="https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith">LangChain</a>).</li>
 </ul>
-<p><strong>A change Langfuse Cloud users need to check:</strong> trace-level LLM-as-a-judge evaluators are deprecated in Langfuse v4. On Langfuse Cloud they stopped producing results at the v4 cutover on November 16, 2026. Self-hosted v4 stops them once you run in <code>events_only</code> mode. The replacement is observation-level evaluators, which score individual LLM calls, retrievals and tool calls. Langfuse publishes a migration guide.</p>
-<h2 id="how-does-opentelemetry-support-compare">How does OpenTelemetry support compare?</h2>
-<p>Both accept OpenTelemetry traces over OTLP/HTTP, which is your exit route if you switch later.</p>
+<h2 id="what-is-the-difference-between-langfuse-and-langsmith">What is the difference between Langfuse and LangSmith?</h2>
+<p>Langfuse is an open-source LLM engineering platform: tracing, prompt management, evals and datasets. You can run it on your own servers for free or use Langfuse Cloud. LangSmith is LangChain's hosted platform for tracing, evaluating and now deploying agents. It works with any framework, but it's built first for LangChain and LangGraph.</p>
+<p>Commercially, Langfuse sells a flat-priced platform. LangSmith sells seats plus usage, and increasingly a place to run your agents.</p>
+<h2 id="how-much-do-langfuse-and-langsmith-cost-by-team-size">How much do Langfuse and LangSmith cost by team size?</h2>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="At 25 people LangSmith Plus costs $975 and Langfuse Core $29. Grouped bar chart of monthly base cost for 1, 5, 10 and 25 people: LangSmith Plus $39 to $975, Langfuse Core flat $29, Langfuse Pro flat $199" decoding="async" height="469" loading="lazy" src="/assets/research/batch-a/langfuse-vs-langsmith-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: LangChain and Langfuse pricing pages, December 12, 2026. Plan fee only, before usage.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>LangSmith Plus is $39 per seat. Five people cost $195 a month, ten cost $390 and 25 cost $975. Langfuse Core stays $29 and Pro stays $199 at any headcount. Langfuse Core is cheaper from the first seat, and Pro becomes cheaper than LangSmith Plus at six people ($234 vs $199). A seat is any distinct user, including invited users, and LangSmith gives no credit for seats removed mid-month.</p>
+<p>For one person, both have a free plan: Langfuse Hobby (50k units, 2 users) and LangSmith Developer (1 seat, 5k base traces).</p>
+<p>Seats are only part of the bill. The rest is usage, and the two tools count it in different units. Langfuse counts each trace, observation (a span, event or model call) and score as one unit. LangSmith counts one trace per run, however many steps it has. A deep agent run is cheap in LangSmith traces and expensive in Langfuse units.</p>
+<h2 id="what-do-they-cost-on-real-workloads">What do they cost on real workloads?</h2>
+<p>Both examples are illustrative and use list prices. LangSmith overage uses the reported $5 per 1,000 traces.</p>
+<p><strong>Example A: five-person team, simple app.</strong> 20,000 runs a month. Each run is 1 trace, 3 observations and 1 score: 5 Langfuse units.</p>
+<ul>
+<li>Langfuse Core: 100k units, inside the allowance. <strong>$29</strong>, 90 days.</li>
+<li>LangSmith Plus: 5 x $39 = $195, plus 10k extra traces x $5 per 1k = $50. <strong>About $245</strong>, 14 days.</li>
+</ul>
+<p><strong>Example B: twelve-person team, production agent.</strong> 100,000 runs a month. Each run is 1 trace, 15 observations and 2 scores: 18 units, 1.8M a month.</p>
+<ul>
+<li>Langfuse Core: $29 + 17 x $8 = <strong>about $165</strong>, 90 days.</li>
+<li>Langfuse Pro: $199 + 17 x $8 = <strong>about $335</strong>, 3 years.</li>
+<li>LangSmith Plus: 12 x $39 = $468, plus 90k extra traces x $5 per 1k = $450. <strong>About $918</strong>, 14 days.</li>
+</ul>
+<p>The gap narrows when runs get very deep, because LangSmith charges per trace and Langfuse per step. At 50 units per run, Example B's Langfuse Core bill would be about $421 (4.9M extra units at $8 per 100k, plus $29). LangSmith's stays the same. In Example B the two bills meet at about 112 units per run: 11.2M units cost $29 + 111 x $8 = $917 on Langfuse Core. Below that depth Langfuse lists lower. Above it LangSmith does, if the reported $5 rate holds.</p>
+<h2 id="how-do-the-features-compare">How do the features compare?</h2>
+<p><strong>Langfuse vs LangSmith: feature and plan matrix.</strong> From each vendor's pricing page and docs, checked Dec 12, 2026.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
+<th scope="col">Feature</th>
 <th scope="col">Langfuse</th>
 <th scope="col">LangSmith</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Endpoint</td>
-<td><code>https://cloud.langfuse.com/api/public/otel</code> (EU), <code>https://us.cloud.langfuse.com/api/public/otel</code> (US)</td>
-<td><code>https://api.smith.langchain.com/otel</code>, plus EU, APAC and AWS US hosts; self-hosted at <code>/api/v1/otel</code></td>
+<td>Open-source core</td>
+<td>MIT</td>
+<td>No</td>
 </tr>
 <tr>
-<td>Auth</td>
-<td>HTTP Basic with public and secret key</td>
-<td><code>x-api-key</code> header; optional project header</td>
+<td>Free self-hosting</td>
+<td>Yes, you run the infra</td>
+<td>Enterprise only</td>
 </tr>
 <tr>
-<td>Protocol</td>
-<td>HTTP/JSON or HTTP/protobuf; no gRPC yet</td>
-<td>OTLP/HTTP</td>
+<td>OpenTelemetry ingest</td>
+<td>OTLP over HTTP</td>
+<td>Yes</td>
 </tr>
 <tr>
-<td>GenAI conventions</td>
-<td>Aims to follow OpenTelemetry GenAI semantic conventions; <code>langfuse.*</code> attributes take precedence</td>
-<td>Standard OTel clients work; LangChain apps can set <code>LANGSMITH_OTEL_ENABLED=true</code></td>
+<td>Flat team price</td>
+<td>Unlimited users</td>
+<td>$39 per seat</td>
+</tr>
+<tr>
+<td>Included usage (paid)</td>
+<td>100k units</td>
+<td>10k base traces</td>
+</tr>
+<tr>
+<td>Published overage</td>
+<td>$8 per 100k units</td>
+<td>Pay as you go, rate not shown</td>
+</tr>
+<tr>
+<td>Longest retention</td>
+<td>3 years (Pro)</td>
+<td>180 days, extra fee</td>
+</tr>
+<tr>
+<td>Whole-trace evals</td>
+<td>Trace evaluations (beta)</td>
+<td>Traces and threads</td>
+</tr>
+<tr>
+<td>Agent hosting</td>
+<td>No</td>
+<td>Agent Server (LSU)</td>
+</tr>
+<tr>
+<td>Input/output masking</td>
+<td>Client-side; server on self-host</td>
+<td>Env vars and rules</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="verdict-which-should-you-choose">Verdict: which should you choose?</h2>
-<p>Based on vendor documentation and public pricing as of November 2026:</p>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: Langfuse and LangChain pricing pages and docs, December 12, 2026.</em></p>
+<p><strong>Tracing.</strong> Both capture nested runs with inputs, outputs, tokens and latency. Langfuse accepts OpenTelemetry over HTTP and maps the GenAI semantic conventions to its data model; its own attributes win when both are set. gRPC is not supported yet (<a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse</a>). LangSmith also accepts OpenTelemetry (<a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangSmith docs</a>).</p>
+<p><strong>Evals.</strong> LangSmith online evaluators can trigger on traces, on any run or on threads (multi-turn), with a sampling rate to control cost (<a href="https://docs.langchain.com/langsmith/online-evaluations">LangSmith docs</a>). Langfuse now runs observation-level evaluators in real time plus trace evaluations in beta. If you're migrating legacy Langfuse trace evaluators, scores move from one per trace to one per matching observation (<a href="https://langfuse.com/faq/all/llm-as-a-judge-migration">Langfuse</a>).</p>
+<p><strong>Retention.</strong> Langfuse Core keeps 90 days, Pro 3 years. LangSmith base traces keep 14 days; extended traces keep 180 days at an extra fee the pricing page does not state. LangSmith online evaluators extend retention by default, which you can switch off per evaluator.</p>
+<p><strong>Agent hosting.</strong> LangSmith Plus includes one small serverless Agent Server, with more compute billed in LSUs. Langfuse doesn't host agents, though it now lists an AI Gateway for routing model calls and tracking spend.</p>
+<p><strong>Privacy.</strong> Langfuse masks data with a client-side function. Self-hosted deployments with an Enterprise license can also mask at ingestion (<a href="https://langfuse.com/docs/observability/features/masking">Langfuse docs</a>, <a href="https://langfuse.com/self-hosting/security/data-masking">self-hosted masking</a>). LangSmith supports <code>LANGSMITH_HIDE_INPUTS</code>, <code>LANGSMITH_HIDE_OUTPUTS</code> and rule-based masking (<a href="https://docs.langchain.com/langsmith/mask-inputs-outputs">LangSmith docs</a>). Its controls over who can see trace inputs and outputs are on Enterprise plans. The guide to <a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a> covers both tools' masking in detail.</p>
+<h2 id="should-you-self-host-or-use-the-cloud">Should you self-host or use the cloud?</h2>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Four-step decision path: data must stay in, who runs it, compare the bill, test a real trace" decoding="async" height="318" loading="lazy" src="/assets/research/batch-a/langfuse-vs-langsmith-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> analysis of Langfuse and LangChain pricing and self-hosting pages, December 12, 2026.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
 <ol>
-<li><strong>You must self-host and don't want an enterprise contract: Langfuse.</strong> It's the only one of the two with a free, production-capable self-hosted edition.</li>
-<li><strong>You have more than five or so people who need access: Langfuse.</strong> Unlimited users from Core beats $39 per seat as headcount grows.</li>
-<li><strong>You need long retention for audits or regression history: Langfuse Pro.</strong> Three years at $199 a month versus 180 days at an unpublished fee.</li>
-<li><strong>You build on LangChain or LangGraph: LangSmith.</strong> The integration is built in, and you'll likely use its deployment products too.</li>
-<li><strong>You compare model or prompt versions head to head: LangSmith.</strong> Pairwise evaluators and pairwise queues are first-class.</li>
-<li><strong>You're a solo developer: either free tier.</strong> Langfuse Hobby gives more volume (50,000 units, 2 users); LangSmith Developer gives one seat and 5,000 traces.</li>
+<li><strong>Must traces stay inside your network?</strong> If yes, self-host. Langfuse's core is free to run. LangSmith offers hybrid and self-hosted deployment only on Enterprise.</li>
 </ol>
-<p>The risks to weigh: Langfuse is now owned by ClickHouse, which promised to keep the core MIT-licensed and the cloud standalone, but roadmap priorities can shift after any acquisition. LangSmith's risks are seat costs climbing with team size, 14-day base retention and an overage rate you have to ask for.</p>
-<h2 id="how-wed-test-it">How we'd test it</h2>
-<ol>
-<li>Instrument one real agent workflow with OpenTelemetry and send the same traffic to both for two weeks.</li>
-<li>Count units in Langfuse and traces in LangSmith, and price each month at list rates.</li>
-<li>Build one dataset from production traces in each and run the same LLM-as-a-judge evaluator.</li>
-<li>Time how long a reviewer takes to clear 50 items in each annotation queue.</li>
-<li>Export a full trace and a dataset from each and import them into the other.</li>
-<li>For self-hosting, stand up each on Kubernetes and log the hours spent.</li>
-</ol>
+<p>Self-hosted Langfuse is not the same product as Langfuse Cloud Pro. Project-level access control, data retention policies, audit logs and ingestion masking need a self-hosted Enterprise license, which is custom-priced (<a href="https://langfuse.com/pricing-self-host">Langfuse</a>). Without a retention policy, self-hosted Langfuse keeps data indefinitely (<a href="https://langfuse.com/docs/administration/data-retention">Langfuse</a>).
+2. <strong>Who will run it?</strong> Self-hosting means you own the database, storage, upgrades and on-call. If no one on your team will take that on, use the cloud.
+3. <strong>Compare the bill.</strong> Price the cloud plan at today's volume and at 10x, then set that against infrastructure plus staff time.
+4. <strong>Test a real trace.</strong> Send one real agent run over OpenTelemetry to both tools before you commit.</p>
+<h2 id="whats-the-verdict">What's the verdict?</h2>
+<ul>
+<li><strong>Pick Langfuse</strong> if you need self-hosting, have more than one or two people who need access, or want 90 days to 3 years of history without add-ons.</li>
+<li><strong>Pick LangSmith</strong> if your stack is LangChain or LangGraph, you want to deploy agents on the same platform, or your runs are very deep (past about 100 steps each) and few people need seats.</li>
+<li><strong>Either way,</strong> instrument with OpenTelemetry so the choice is reversible. For deep agent tracing, see <a href="/research/llm-observability-multi-step-agents/">LLM observability for multi-step agents</a>.</li>
+</ul>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
-<li>Write down your three constraints: self-hosting, number of users, and retention days.</li>
-<li>Estimate units per run: count spans in one typical trace and add your scores.</li>
-<li>Price both with the worked-example formula above, and ask LangChain for its per-trace and extended-retention rates in writing.</li>
-<li>If you're on Langfuse Cloud, check today for trace-level evaluators that stopped after November 16, 2026, and migrate them.</li>
-<li>Run the two-week side-by-side above before you sign an annual contract.</li>
+<li>Count who needs access. Above five people, per-seat pricing becomes the main cost.</li>
+<li>Measure one real run: how many observations and scores it creates.</li>
+<li>Price both at today's volume and at 10x, with the retention you need.</li>
+<li>Ask LangChain for the trace overage rate in writing, and what Developer costs after December 31.</li>
+<li>Run both on the same traces for two weeks, then decide.</li>
 </ol>
-<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>Is Langfuse better than LangSmith?</h3><p>
-Neither is better in general. Langfuse wins if you need free self-hosting, many users or long retention at list price. LangSmith wins if you build on LangChain or LangGraph, want pairwise evaluation, or plan to use LangChain's deployment products.</p><h3>Is LangSmith open source?</h3><p>
-No. Only its client SDK is MIT-licensed. The platform is proprietary, and self-hosting is an Enterprise add-on that needs a license key from LangChain sales.</p><h3>Is Langfuse free?</h3><p>
-The self-hosted core is free under the MIT license. Langfuse Cloud has a free Hobby plan with 50,000 units a month, 2 users and 30 days of data access; paid cloud plans start at $29 a month.</p><h3>How do Langfuse and LangSmith prices compare?</h3><p>
-Langfuse Cloud costs $29, $199 or $2,499 a month with 100,000 units included, then $8 per 100,000 units at first. LangSmith Developer is free for one seat and Plus is $39 per seat a month with 10,000 base traces; its overage rate isn't on the pricing page.</p><h3>Can I use LangSmith without LangChain?</h3><p>
-Yes. LangSmith accepts OpenTelemetry traces over OTLP from any standard client at its /otel endpoint, with your API key in a header. LangChain and LangGraph just have a built-in shortcut.</p><h3>How long do Langfuse and LangSmith keep data?</h3><p>
-Langfuse keeps 30 days on Hobby, 90 days on Core and 3 years on Pro and Enterprise. LangSmith keeps base traces 14 days and extended traces 180 days, and extended costs more.</p><h3>Who owns Langfuse now?</h3><p>
-ClickHouse acquired Langfuse on January 16, 2026. ClickHouse said the core stays MIT-licensed, self-hosting stays allowed and Langfuse Cloud keeps running as a standalone service.</p><h3>Can I switch from LangSmith to Langfuse later?</h3><p>
-Mostly, because both ingest OpenTelemetry. Traces move more easily than datasets, evaluators and prompts, so export one full agent run and a dataset and load them into the other tool before you commit.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · LLM observability</p><ul><li class="r2-hub"><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a><span>Definition hub</span></li><li><a href="/research/what-are-traces-and-spans-in-llm-apps/">What Are Traces and Spans in LLM Applications?</a><span>Concepts</span></li><li><a href="/research/llm-observability-vs-apm/">LLM Observability vs Application Monitoring</a><span>Comparison with APM</span></li><li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM Observability Tools</a><span>Tools ranked</span></li><li><a href="/research/llm-observability-pricing-compared/">LLM Observability Pricing Compared (November 2026)</a><span>Pricing</span></li><li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI Semantic Conventions</a><span>Standard reference</span></li><li><a href="/research/openai-evals-alternatives/">OpenAI Evals Alternatives: 5 Eval Platforms to Move To</a><span>Eval alternatives</span></li></ul></aside>
-<aside aria-label="In the directory" class="r2-box r2-directory" data-r2="in-directory"><p class="r2-eyebrow">In the <b>groundcontrol</b> directory</p><p><a href="/research/ground-control/directory/#langsmith">LangSmith</a>, <a href="/research/ground-control/directory/#langfuse">Langfuse</a></p></aside>
-<aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Count the units in one real trace this week and price both tools with the table above. If evaluation is the bigger question than tracing, compare <a href="/research/openai-evals-alternatives/">OpenAI Evals alternatives</a>, and for the wider field see our <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://langfuse.com/pricing.md">Langfuse: Pricing</a></li>
-<li><a href="https://langfuse.com/pricing-self-host.md">Langfuse: Self-hosted pricing</a></li>
-<li><a href="https://langfuse.com/docs/self-hosting">Langfuse: Self-host Langfuse</a></li>
-<li><a href="https://langfuse.com/docs/evaluation/overview.md">Langfuse: Evaluation overview</a></li>
-<li><a href="https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge">Langfuse: LLM-as-a-Judge</a></li>
-<li><a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse: OpenTelemetry integration</a></li>
-<li><a href="https://langfuse.com/resources/engineering/opentelemetry-languages.md">Langfuse: OpenTelemetry languages guide</a></li>
-<li><a href="https://raw.githubusercontent.com/langfuse/langfuse/main/LICENSE">Langfuse repository license</a></li>
-<li><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse: ClickHouse welcomes Langfuse (Jan 16, 2026)</a></li>
-<li><a href="https://www.langchain.com/pricing">LangChain: Pricing</a></li>
-<li><a href="https://docs.langchain.com/langsmith/usage-and-billing.md">LangChain docs: LangSmith usage and billing</a></li>
-<li><a href="https://docs.langchain.com/langsmith/self-hosted">LangChain docs: Self-hosted LangSmith</a></li>
-<li><a href="https://docs.langchain.com/langsmith/evaluation-concepts">LangChain docs: LangSmith evaluation concepts</a></li>
-<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry">LangChain docs: Trace with OpenTelemetry</a></li>
-<li><a href="https://raw.githubusercontent.com/langchain-ai/langsmith-sdk/main/LICENSE">LangSmith SDK license</a></li>
-<li><a href="https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice">usagepricing.com: LangSmith July 2026 reprice (reported per-trace rate)</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Is Langfuse cheaper than LangSmith?</h3><p>For teams of two or more, usually yes, because Langfuse Core ($29) and Pro ($199) are flat with unlimited users. LangSmith Plus is $39 per seat. Very deep runs at high volume can narrow the gap.</p><h3>Is there an open-source alternative to LangSmith?</h3><p>Yes. Langfuse is the closest: its core is MIT-licensed, free to self-host and covers tracing, prompt management, evals and datasets. Arize Phoenix and Comet Opik are also open source. See the comparison of <a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools</a>.</p><h3>Is Langfuse self-hosted or cloud better?</h3><p>Self-host when traces must stay in your network and someone owns the database, storage and upgrades. Use Langfuse Cloud otherwise: Core is $29 a month with 90 days of history, and Pro is $199 with 3 years.</p><h3>Can you self-host LangSmith?</h3><p>Only on Enterprise, which is custom-priced and invoiced annually. Langfuse's MIT-licensed core is free to self-host.</p><h3>Does Langfuse work with LangChain?</h3><p>Yes. Langfuse is framework-agnostic and accepts OpenTelemetry traces, so LangChain and LangGraph apps can send traces to it.</p><h3>What is LangSmith's overage price?</h3><p>The pricing page says "pay as you go" without a rate. A third-party tracker reported $5.00 per 1,000 traces after July 2026. LangChain hasn't confirmed it.</p><h3>How long do Langfuse and LangSmith keep traces?</h3><p>Langfuse: 30 days on Hobby, 90 days on Core, 3 years on Pro and Enterprise. LangSmith: 14 days for base traces, 180 days for extended traces at an extra fee.</p><h3>Who owns Langfuse now?</h3><p>ClickHouse acquired Langfuse on January 16, 2026. Langfuse said it stays open source and self-hostable with no planned license change, and its self-hosting page still lists the MIT license.</p><h3>Is LangSmith free?</h3><p>LangSmith Developer is $0 for one seat and 5k base traces, and the page says it is free for new users until December 31. Usage beyond that is pay as you go.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · LLM observability</p><ul><li class="r2-hub"><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a><span>Definition hub</span></li><li><a href="/research/what-are-traces-and-spans-in-llm-apps/">What Are Traces and Spans in LLM Applications?</a><span>Concepts</span></li><li><a href="/research/llm-observability-vs-apm/">LLM Observability vs Application Monitoring</a><span>Comparison with APM</span></li><li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM Observability Tools</a><span>Tools ranked</span></li><li><a href="/research/llm-observability-pricing-compared/">LLM Observability Pricing Compared (November 2026)</a><span>Pricing</span></li><li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI Semantic Conventions</a><span>Standard reference</span></li><li><a href="/research/openai-evals-alternatives/">OpenAI Evals Alternatives: 5 Eval Platforms to Move To</a><span>Eval alternatives</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>This choice is one part of a bigger stack decision that also covers models, a gateway and evals. <strong>lowob</strong> SYNAPSE maps it and prices it at your volume. <a href="/contact/?offer=synapse&amp;source=batcha-ba-r13">Book <strong>lowob</strong> SYNAPSE</a>, or try the free <a href="/synapse/stack/">stack builder</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batcha-ba-r13"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batcha-ba-r13">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://langfuse.com/pricing" rel="noopener noreferrer" target="_blank">Langfuse pricing</a></li>
+<li><a href="https://langfuse.com/pricing-self-host" rel="noopener noreferrer" target="_blank">Langfuse self-hosting pricing</a></li>
+<li><a href="https://langfuse.com/integrations/native/opentelemetry" rel="noopener noreferrer" target="_blank">Langfuse OpenTelemetry integration</a></li>
+<li><a href="https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta" rel="noopener noreferrer" target="_blank">Langfuse changelog: trace evaluations beta</a></li>
+<li><a href="https://langfuse.com/faq/all/llm-as-a-judge-migration" rel="noopener noreferrer" target="_blank">Langfuse: upgrade trace-level evaluators</a></li>
+<li><a href="https://langfuse.com/docs/observability/features/masking" rel="noopener noreferrer" target="_blank">Langfuse masking docs</a></li>
+<li><a href="https://langfuse.com/self-hosting/security/data-masking" rel="noopener noreferrer" target="_blank">Langfuse self-hosted data masking</a></li>
+<li><a href="https://langfuse.com/blog/joining-clickhouse" rel="noopener noreferrer" target="_blank">Langfuse: joining ClickHouse</a></li>
+<li><a href="https://langfuse.com/docs/administration/data-retention" rel="noopener noreferrer" target="_blank">Langfuse: data retention</a></li>
+<li><a href="https://www.langchain.com/pricing" rel="noopener noreferrer" target="_blank">LangChain pricing (LangSmith)</a></li>
+<li><a href="https://docs.langchain.com/langsmith/trace-with-opentelemetry" rel="noopener noreferrer" target="_blank">LangSmith: trace with OpenTelemetry</a></li>
+<li><a href="https://docs.langchain.com/langsmith/online-evaluations" rel="noopener noreferrer" target="_blank">LangSmith: online evaluations</a></li>
+<li><a href="https://docs.langchain.com/langsmith/mask-inputs-outputs" rel="noopener noreferrer" target="_blank">LangSmith: mask inputs and outputs</a></li>
+<li><a href="https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith" rel="noopener noreferrer" target="_blank">LangChain: new controls for sensitive data in traces</a></li>
+<li><a href="https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice" rel="noopener noreferrer" target="_blank">UsagePricing: LangSmith reprice, July 21, 2026</a></li>
+</ul><p><em>Last checked December 12, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict</cite>. <b>lowob</b> RESEARCH. Published 16 November 2026, updated 28 November 2026. <a href="/research/langfuse-vs-langsmith/">https://lowob.com/research/langfuse-vs-langsmith/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict</cite>. <b>lowob</b> RESEARCH. Published 16 November 2026, updated 12 December 2026. <a href="/research/langfuse-vs-langsmith/">https://lowob.com/research/langfuse-vs-langsmith/</a></p>
 <details>
 <summary>BibTeX</summary>
 <pre><code>@online{lowob2026langfusevslangsmith,
   author  = {Wells, Chris},
-  title   = {Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict},
-  organization = {lowob},
-  date    = {2026-11-16},
-  urldate = {2026-11-28},
+  title   = {Langfuse vs LangSmith for 2027: Pricing by Team Size, Self-Hosting, Evals and a Verdict},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/langfuse-vs-langsmith/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>9 Dec 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.</li>
-<li>28 Nov 2026: New title, description and answer block. Refreshed both price tables (Langfuse graduated overage, Teams add-on, startup credits; LangSmith startup credits, Tuned Evaluator rate, reported July 2026 trace reprice). Added LangSmith's default retention auto-upgrades, the Langfuse v4 evaluator cutover date, SmithDB and blob storage changes in self-hosted LangSmith, three worked cost examples, a verdict by use case, "How we'd test it" and eight FAQs.</li>
-<li>17 Nov 2026: Updated.</li>
-<li>16 Nov 2026: Published.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#whats-the-difference-between-langfuse-and-langsmith">What's the difference between Langfuse and LangSmith?</a></li><li><a href="#how-do-the-prices-compare">How do the prices compare?</a></li><li><a href="#worked-example-what-would-each-cost">Worked example: what would each cost?</a></li><li><a href="#how-does-self-hosting-compare">How does self-hosting compare?</a></li><li><a href="#how-do-evaluation-features-compare">How do evaluation features compare?</a></li><li><a href="#how-does-opentelemetry-support-compare">How does OpenTelemetry support compare?</a></li><li><a href="#verdict-which-should-you-choose">Verdict: which should you choose?</a></li><li><a href="#how-wed-test-it">How we'd test it</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-are-traces-and-spans-in-llm-apps/" style="--next-signal:#39FF14"><div><h2>What Are Traces and Spans in LLM Applications?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-langfuse-vs-langsmith">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>
+<li>December 12, 2026: Verdict moved to the top. Rechecked all prices. Added "What changed since November 28" (LangSmith Developer free through December 31, LSU pricing, Langfuse plan cards without volume tiers, Langfuse trace evaluations beta, LangSmith trace-visibility controls). Added a cost-by-team-size chart, a feature matrix, a self-host vs cloud decision path and two new worked examples. Added the break-even run depth, the self-hosted Enterprise license limits and two questions on open-source alternatives and self-hosting.</li>
+<li>December 9, 2026: Reframed for 2027 planning; figures unchanged.</li>
+<li>November 28, 2026: Refreshed pricing; added the Langfuse v4 evaluator note, LangSmith retention behavior, worked examples and FAQs.</li>
+<li>November 17, 2026: Minor update.</li>
+<li>November 16, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a></li>
+<li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools: 10 platforms compared</a></li>
+<li><a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI semantic conventions explained</a></li>
+<li><a href="/research/llm-tracing-customer-facing-applications/">LLM tracing for customer-facing applications</a></li>
+<li><a href="/research/seat-vs-consumption-pricing-budget-predictability/">Seat vs consumption pricing and budget predictability</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-changed-since-november-28">What changed since November 28</a></li><li><a href="#what-is-the-difference-between-langfuse-and-langsmith">What is the difference between Langfuse and LangSmith?</a></li><li><a href="#how-much-do-langfuse-and-langsmith-cost-by-team-size">How much do Langfuse and LangSmith cost by team size?</a></li><li><a href="#what-do-they-cost-on-real-workloads">What do they cost on real workloads?</a></li><li><a href="#how-do-the-features-compare">How do the features compare?</a></li><li><a href="#should-you-self-host-or-use-the-cloud">Should you self-host or use the cloud?</a></li><li><a href="#whats-the-verdict">What's the verdict?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-are-traces-and-spans-in-llm-apps/" style="--next-signal:#39FF14"><div><h2>What Are Traces and Spans in LLM Applications?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-langfuse-vs-langsmith">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

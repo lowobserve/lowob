@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="citation_title" content="When a Cheaper AI Model Costs More"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/"/><meta name="citation_language" content="en"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><title>LLM Tracing for Customer-Facing Apps: Log vs Redact | lowob</title><link href="https://lowob.com/research/llm-tracing-customer-facing-applications/" rel="canonical"/><link href="/research/llm-tracing-customer-facing-applications/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Langfuse, LangSmith and Datadog can all trace customer-facing apps. Log structure on every turn, mask content before export and set short retention."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="LLM Tracing for Customer-Facing Apps: Log vs Redact" property="og:title"/><meta content="What to log on every customer turn, where customer data hides in a trace, and how Langfuse, LangSmith and Datadog let you mask, restrict and expire it." property="og:description"/><meta content="https://lowob.com/research/llm-tracing-customer-facing-applications/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="LLM tracing for customer-facing applications: what to log and what to redact" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-12" property="article:published_time"/><meta content="2026-12-12" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="LLM Tracing for Customer-Facing Apps: Log vs Redact" name="twitter:title"/><meta content="What to log on every customer turn, where customer data hides in a trace, and how Langfuse, LangSmith and Datadog let you mask, restrict and expire it." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM tracing for customer-facing applications: what to log and what to redact", "description": "Langfuse, LangSmith and Datadog can all trace customer-facing apps. Log structure on every turn, mask content before export and set short retention.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/llm-tracing-customer-facing-applications/", "url": "https://lowob.com/research/llm-tracing-customer-facing-applications/", "citation": ["https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md", "https://pypi.org/project/opentelemetry-instrumentation-genai-openai/", "https://langfuse.com/docs/observability/features/masking", "https://langfuse.com/self-hosting/security/data-masking", "https://langfuse.com/docs/administration/data-retention", "https://langfuse.com/docs/observability/features/user-feedback", "https://langfuse.com/integrations/native/opentelemetry", "https://langfuse.com/pricing", "https://docs.langchain.com/langsmith/mask-inputs-outputs", "https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith", "https://docs.langchain.com/langsmith/attach-user-feedback", "https://www.langchain.com/pricing", "https://docs.datadoghq.com/llm_observability/data_security_and_rbac/", "https://www.datadoghq.com/pricing/?product=llm-observability", "https://arize.com/pricing/", "https://www.braintrust.dev/pricing"], "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM tracing for customer-facing applications: what to log and what to redact", "item": "https://lowob.com/research/llm-tracing-customer-facing-applications/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which LLM tracing platforms work for customer-facing applications?", "acceptedAnswer": {"@type": "Answer", "text": "Langfuse, LangSmith and Datadog Agent Observability all document client-side masking or access controls. Pick based on where masking runs and who can see stored content."}}, {"@type": "Question", "name": "How do you redact PII from LLM traces?", "acceptedAnswer": {"@type": "Answer", "text": "Keep content capture off, or mask prompts, replies and tool data in your app before export. Langfuse uses a mask function, LangSmith uses hide variables and anonymizer rules, and Datadog uses SDK span processors plus its Sensitive Data Scanner."}}, {"@type": "Question", "name": "How does Langfuse masking work?", "acceptedAnswer": {"@type": "Answer", "text": "In Python, the mask_otel_spans hook runs at export and deletes or replaces span attributes, including those from third-party instrumentations. In JavaScript, a mask function on LangfuseSpanProcessor covers input, output and metadata. Server-side masking is for self-hosted deployments with an Enterprise license."}}, {"@type": "Question", "name": "How do I hide inputs and outputs in LangSmith?", "acceptedAnswer": {"@type": "Answer", "text": "Set LANGSMITH_HIDE_INPUTS=true and LANGSMITH_HIDE_OUTPUTS=true. Both work with the LangSmith SDK and LangChain. For partial masking, pass regex rules to create_anonymizer."}}, {"@type": "Question", "name": "Does OpenTelemetry log prompts by default?", "acceptedAnswer": {"@type": "Answer", "text": "No. The default is NO_CONTENT. Packages may read a different variable, so test it."}}, {"@type": "Question", "name": "Is masking or retention more important?", "acceptedAnswer": {"@type": "Answer", "text": "Masking, because masked data was never there. Retention only limits how long a leak lasts."}}, {"@type": "Question", "name": "Can LangSmith hide inputs from some users?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on Enterprise plans since November 17, 2026. Run trees, latency and cost stay visible."}}, {"@type": "Question", "name": "Can Langfuse mask data on the server?", "acceptedAnswer": {"@type": "Answer", "text": "Self-hosted, with an Enterprise license, through an ingestion callback. It fails open by default."}}, {"@type": "Question", "name": "How long should LLM traces be kept?", "acceptedAnswer": {"@type": "Answer", "text": "Only as long as someone uses them. Default retention runs from 14 days on LangSmith base traces to 3 years on Langfuse Pro. Langfuse Pro and Enterprise can delete data per project after as little as 3 days."}}, {"@type": "Question", "name": "Should I store user IDs in traces?", "acceptedAnswer": {"@type": "Answer", "text": "Store an internal ID or hash in place of a name or email, and set it on every span so filtering works."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-llm-tracing-customer-facing-applications" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-llm-tracing-customer-facing-applications" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>LLM tracing for customer-facing applications: what to log and what to redact</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-12">12 Dec 2026</time> · 9-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="llm-tracing-customer-facing-applications" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Langfuse, LangSmith and Datadog Agent Observability all work as LLM tracing platforms for customer-facing applications: each documents masking before export, limits on who sees trace content, or both. Log the structure of every customer turn: model, tokens, finish reason, tool names, errors, latency and the user's feedback score. Keep prompt, reply and tool content off by default. When you need it, mask it in your app before it leaves, limit who can see it, and expire it on a short retention. Masking does the protecting, and retention only limits how long anything it missed stays around.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A customer-facing AI app puts your customers' words into every trace. Most debugging doesn't need those words. Structure, token counts and errors find the broken step. When content is worth keeping, the order of defense is: don't capture it, mask it before export, restrict who sees it, then delete it on schedule. Langfuse, LangSmith and Datadog each support some of this, and none does all of it by default.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>OpenTelemetry default</td>
+<td>NO_CONTENT: prompts, replies and tool data are not recorded; invalid values fall back to it (<a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md">GenAI spans</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Langfuse client masking</td>
+<td>Python mask_otel_spans hook masks any exported span attribute; legacy mask covers SDK data (<a href="https://langfuse.com/docs/observability/features/masking">Langfuse</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Langfuse server masking</td>
+<td>Self-hosted, Enterprise license, OTLP endpoint only; callback fails open by default (<a href="https://langfuse.com/self-hosting/security/data-masking">Langfuse</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>LangSmith masking</td>
+<td>LANGSMITH_HIDE_INPUTS and LANGSMITH_HIDE_OUTPUTS, plus regex rules via create_anonymizer (<a href="https://docs.langchain.com/langsmith/mask-inputs-outputs">LangSmith</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>LangSmith access controls</td>
+<td>November 17, 2026: control who sees trace inputs and outputs; Enterprise plans (<a href="https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith">LangChain</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Datadog retention</td>
+<td>15 days included; 30, 60 or 90 days for $6.50, $8 or $9 per 10,000 spans a month (<a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Langfuse retention</td>
+<td>Per-project setting on Pro and Enterprise, minimum 3 days (<a href="https://langfuse.com/docs/administration/data-retention">Langfuse</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-is-tracing-a-customer-facing-app-different">Why is tracing a customer-facing app different?</h2>
+<p>Because the inputs belong to someone else. An internal tool's prompts are your team's text. A support bot's prompts are names, order numbers, addresses and complaints. A trace copies that text into another system, often another vendor, with its own staff access, retention and backups.</p>
+<p>That's no reason to stop tracing. A customer-facing app needs it more, because failures reach customers. What works is separating the metadata you always need from the content you rarely need.</p>
+<h2 id="where-does-customer-data-hide-in-a-trace">Where does customer data hide in a trace?</h2>
+<p>In four places, all of them opt-in under the OpenTelemetry GenAI conventions: input messages, output messages, tool call arguments and tool call results. System instructions and tool definitions are also content attributes, but they usually hold your own text and nothing from the customer.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Four opt-in attributes carry customer content in a trace. Span tree of one customer support turn with the content attributes highlighted for redaction: input messages, output messages, tool call arguments and tool call results. Model, tokens, tool names, errors and feedback scores are marked safe to keep." decoding="async" height="494" loading="lazy" src="/assets/research/batch-a/llm-tracing-customer-facing-applications-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs/gen-ai">OpenTelemetry semantic-conventions-genai v0.1.0</a>; </em><em>lowob</em><em> worked example</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>Two more leak paths are easy to miss. Model replies can echo what the customer said, so masking inputs alone is not enough. And Langfuse warns against putting personal data in OpenTelemetry baggage (context values that propagate across services), since it travels with every downstream call, including calls to third-party APIs (<a href="https://langfuse.com/integrations/native/opentelemetry">Langfuse</a>).</p>
+<h2 id="what-should-you-log-on-every-turn">What should you log on every turn?</h2>
+<p>Log these on every customer turn, with content capture off:</p>
+<ul>
+<li><strong>Agent or conversation span:</strong> gen_ai.conversation.id and a user ID you can look up internally but that doesn't identify the person on its own. A hash or internal account ID works.</li>
+<li><strong>Model call:</strong> gen_ai.request.model, input and output tokens, gen_ai.response.finish_reasons, latency.</li>
+<li><strong>Tool calls:</strong> gen_ai.tool.name, gen_ai.tool.call.id, error.type when a tool failed.</li>
+<li><strong>Outcome:</strong> whether a human took over, and the user's feedback score.</li>
+</ul>
+<p>That is enough to answer most support questions: which conversations failed, at which step, on which model, and at what cost. For the full per-step list in agent workflows, see <a href="/research/llm-observability-multi-step-agents/">LLM observability for multi-step agents</a>.</p>
+<h2 id="what-do-the-content-capture-levels-mean">What do the content capture levels mean?</h2>
+<p>The OpenTelemetry spec defines four values for OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT.</p>
+<p><strong>OpenTelemetry GenAI content capture levels.</strong> Default is NO_CONTENT.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Value</th>
+<th scope="col">Where content goes</th>
+<th scope="col">Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NO_CONTENT (default)</td>
+<td>Nowhere: metadata only</td>
+<td>Production default</td>
+</tr>
+<tr>
+<td>SPAN_ONLY</td>
+<td>Span attributes</td>
+<td>Debug with masking on</td>
+</tr>
+<tr>
+<td>EVENT_ONLY</td>
+<td>Log events, separate pipeline</td>
+<td>Different retention for content</td>
+</tr>
+<tr>
+<td>SPAN_AND_EVENT</td>
+<td>Both</td>
+<td>Short-lived debugging only</td>
+</tr>
+<tr>
+<td>Invalid value</td>
+<td>Falls back to NO_CONTENT</td>
+<td>Test that it is really off</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md">OpenTelemetry semantic-conventions-genai, gen-ai-spans.md</a></em></p>
+<p>EVENT_ONLY is the useful middle ground. Content goes to log events, which can flow through a separate pipeline with shorter retention and tighter access than your spans. The spec also allows upload hooks that store content elsewhere and leave only a reference on the span.</p>
+<p>Packages don't always use the spec's variable name. The official Python OpenAI instrumentation reads OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT with lowercase values (<a href="https://pypi.org/project/opentelemetry-instrumentation-genai-openai/">PyPI</a>). Its default is also no_content, but test that capture is really off before launch: send one request in staging and confirm the exported span has no message attributes.</p>
+<div class="handoff-code"><button class="handoff-copy" data-copy-code="" type="button">Copy</button><pre><code class="language-bash">export OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=no_content
+</code></pre></div>
+<h2 id="how-do-you-mask-data-before-it-leaves-your-app">How do you mask data before it leaves your app?</h2>
+<p>Mask in the client, so raw customer data never reaches the tracing vendor. This is also how to redact PII from LLM traces: replace or delete the content attributes before export, and keep the metadata. What each platform documents:</p>
+<p><strong>Langfuse.</strong> The Python SDK's recommended hook, mask_otel_spans, runs at export time on raw span attributes, including those from third-party instrumentations. It returns patches that delete or replace attributes. The older mask function covers only data passed through Langfuse SDK calls. In JavaScript, the mask function sits on LangfuseSpanProcessor and applies to input, output and metadata. One limit: mask_otel_spans only changes spans sent by that Langfuse client. Other exporters still get the raw spans. It also cannot change span names, events or resource attributes, so keep customer data out of those.</p>
+<p><strong>Langfuse self-hosted, server side.</strong> An Enterprise-licensed callback can mask OTLP data as it is ingested. Treat it as a safety net behind client-side masking. It covers only the OTLP endpoint (/api/public/otel); events sent to the legacy ingestion endpoint skip it. By default it fails open: if your callback fails or times out, events are processed unmasked. Set LANGFUSE_INGESTION_MASKING_CALLBACK_FAIL_CLOSED to true to drop those events instead.</p>
+<p><strong>LangSmith.</strong> Set LANGSMITH_HIDE_INPUTS=true and LANGSMITH_HIDE_OUTPUTS=true to send no inputs or outputs at all. For partial masking, create_anonymizer takes regex rules, such as one that replaces email addresses with a placeholder. By default it searches 10 nesting levels deep, so raise max_depth for deeply nested payloads. Per-function processing via process_inputs and process_outputs is also available, and it takes precedence over client-level rules.</p>
+<p><strong>Datadog Agent Observability.</strong> It integrates with Datadog's Sensitive Data Scanner to find and redact sensitive data, and its SDK span processors can modify inputs and outputs or drop spans before they are sent.</p>
+<p><strong>Any OTel pipeline.</strong> An OpenTelemetry Collector can mask with its attributes, redaction or transform processors. That happens after data leaves your app, so run the Collector inside your own trust boundary.</p>
+<p><strong>Pick this when:</strong></p>
+<ul>
+<li><strong>Langfuse:</strong> you want one hook that masks every exported span, or you need to self-host so traces stay in your network.</li>
+<li><strong>LangSmith:</strong> you want to switch inputs and outputs off with two environment variables, or you are on Enterprise and need to limit who reads content.</li>
+<li><strong>Datadog Agent Observability:</strong> you already run Datadog and want its Sensitive Data Scanner applied to LLM spans.</li>
+</ul>
+<p>For plan prices, see <a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a>. For a wider shortlist, see <a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools: 10 platforms compared</a>.</p>
+<h2 id="who-should-be-able-to-see-trace-content">Who should be able to see trace content?</h2>
+<p>As few people as the job needs. Engineers debugging latency need the run tree and token counts and can work without the conversation. Support leads reviewing bad answers may need the text, for their own customers only.</p>
+<p>LangSmith added this split on November 17, 2026: admins can limit who sees inputs and outputs while run trees, latency and cost stay visible, group users with per-workspace permissions, and write trace-level policies on metadata such as customer ID. These controls are on Enterprise plans. LangSmith stores the complete trace and restricts access to it; it doesn't redact the stored copy. Datadog scopes access to AI application data by its ml_app tag through Data Access Control.</p>
+<h2 id="how-long-should-you-keep-traces">How long should you keep traces?</h2>
+<p>Only as long as you use them. LLM trace retention is the backstop for whatever masking missed. List-price options as of December 12, 2026:</p>
+<p><strong>Trace retention options by platform.</strong></p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Platform</th>
+<th scope="col">Default retention</th>
+<th scope="col">Longer or shorter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Datadog</td>
+<td>15 days</td>
+<td>30/60/90 days: $6.50/$8/$9 per 10k spans/mo</td>
+</tr>
+<tr>
+<td>Langfuse Hobby / Core</td>
+<td>30 / 90 days access</td>
+<td>Upgrade plan</td>
+</tr>
+<tr>
+<td>Langfuse Pro</td>
+<td>3 years access</td>
+<td>Per-project setting, minimum 3 days</td>
+</tr>
+<tr>
+<td>LangSmith</td>
+<td>14 days (base traces)</td>
+<td>Extended: 180 days, extra fee</td>
+</tr>
+<tr>
+<td>Arize AX Free / Pro</td>
+<td>15 / 30 days</td>
+<td>Enterprise: custom</td>
+</tr>
+<tr>
+<td>Braintrust Starter / Pro</td>
+<td>14 / 30 days</td>
+<td>Pro: up to 180 days, $0.50/GB/mo</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Source: <a href="https://www.datadoghq.com/pricing/?product=llm-observability">Datadog</a>, <a href="https://langfuse.com/pricing">Langfuse</a>, <a href="https://www.langchain.com/pricing">LangChain</a>, <a href="https://arize.com/pricing/">Arize</a> and <a href="https://www.braintrust.dev/pricing">Braintrust</a> pricing pages; <a href="https://langfuse.com/docs/administration/data-retention">Langfuse data retention docs</a></em></p>
+<p>Set retention to the longest gap between a customer conversation and the moment someone would open its trace, such as your support reopen window or your eval review cycle. Then pick the plan that covers it. The defaults run from 14 days (LangSmith base traces, Braintrust Starter) to 3 years (Langfuse Pro).</p>
+<p>On Langfuse, longer access on a plan is not the same as a retention policy. The per-project deletion setting is on Pro and Enterprise, with a 3-day minimum. It deletes traces, observations, scores and media, but not audit logs or datasets. Self-hosted Langfuse keeps data indefinitely unless you set a policy, which needs the Enterprise Edition. Copies saved into datasets for evaluation outlive trace retention, so mask before you save them.</p>
+<h2 id="how-do-you-capture-user-feedback">How do you capture user feedback?</h2>
+<p>Attach it to the trace the customer is rating, so you can filter bad answers and see the step behind them.</p>
+<ul>
+<li><strong>Langfuse:</strong> feedback is a score on the trace. The browser SDK can send it with a key that has scores-only permissions, and the server SDK uses create_score with the trace ID.</li>
+<li><strong>LangSmith:</strong> create_feedback attaches a score to a run (<a href="https://docs.langchain.com/langsmith/attach-user-feedback">LangSmith</a>).</li>
+<li><strong>OpenTelemetry:</strong> a gen_ai.evaluation.result event on the span being judged.</li>
+</ul>
+<p>A thumbs-down plus the trace structure usually tells you what broke without reading the conversation.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li>Ship with content capture at no_content and test it in staging.</li>
+<li>Log conversation ID, a non-identifying user ID, model, tokens, tool names, errors and feedback on every turn.</li>
+<li>If you need content, mask it client-side first and route it to a separate store with shorter retention.</li>
+<li>Limit who can see inputs and outputs, and write retention down per project.</li>
+<li>Re-test masking after every SDK or instrumentation upgrade.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Which LLM tracing platforms work for customer-facing applications?</h3><p>Langfuse, LangSmith and Datadog Agent Observability all document client-side masking or access controls. Pick based on where masking runs and who can see stored content.</p><h3>How do you redact PII from LLM traces?</h3><p>Keep content capture off, or mask prompts, replies and tool data in your app before export. Langfuse uses a mask function, LangSmith uses hide variables and anonymizer rules, and Datadog uses SDK span processors plus its Sensitive Data Scanner.</p><h3>How does Langfuse masking work?</h3><p>In Python, the mask_otel_spans hook runs at export and deletes or replaces span attributes, including those from third-party instrumentations. In JavaScript, a mask function on LangfuseSpanProcessor covers input, output and metadata. Server-side masking is for self-hosted deployments with an Enterprise license.</p><h3>How do I hide inputs and outputs in LangSmith?</h3><p>Set LANGSMITH_HIDE_INPUTS=true and LANGSMITH_HIDE_OUTPUTS=true. Both work with the LangSmith SDK and LangChain. For partial masking, pass regex rules to create_anonymizer.</p><h3>Does OpenTelemetry log prompts by default?</h3><p>No. The default is NO_CONTENT. Packages may read a different variable, so test it.</p><h3>Is masking or retention more important?</h3><p>Masking, because masked data was never there. Retention only limits how long a leak lasts.</p><h3>Can LangSmith hide inputs from some users?</h3><p>Yes, on Enterprise plans since November 17, 2026. Run trees, latency and cost stay visible.</p><h3>Can Langfuse mask data on the server?</h3><p>Self-hosted, with an Enterprise license, through an ingestion callback. It fails open by default.</p><h3>How long should LLM traces be kept?</h3><p>Only as long as someone uses them. Default retention runs from 14 days on LangSmith base traces to 3 years on Langfuse Pro. Langfuse Pro and Enterprise can delete data per project after as little as 3 days.</p><h3>Should I store user IDs in traces?</h3><p>Store an internal ID or hash in place of a name or email, and set it on every span so filtering works.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>If you want tracing set up for a customer-facing app with masking, access and retention decided up front, <a href="/contact/?offer=synapse&amp;source=batcha-ba-n01">Book <strong>lowob</strong> SYNAPSE</a>. To see where tracing fits in your stack, try the free <a href="/synapse/stack/">stack builder</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batcha-ba-n01"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batcha-ba-n01">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: GenAI spans and content capture</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md" rel="noopener noreferrer" target="_blank">OpenTelemetry: Execute tool spans</a></li>
+<li><a href="https://pypi.org/project/opentelemetry-instrumentation-genai-openai/" rel="noopener noreferrer" target="_blank">PyPI: opentelemetry-instrumentation-genai-openai</a></li>
+<li><a href="https://langfuse.com/docs/observability/features/masking" rel="noopener noreferrer" target="_blank">Langfuse: Masking</a></li>
+<li><a href="https://langfuse.com/self-hosting/security/data-masking" rel="noopener noreferrer" target="_blank">Langfuse: Server-side ingestion masking (self-hosted)</a></li>
+<li><a href="https://langfuse.com/docs/administration/data-retention" rel="noopener noreferrer" target="_blank">Langfuse: Data retention</a></li>
+<li><a href="https://langfuse.com/docs/observability/features/user-feedback" rel="noopener noreferrer" target="_blank">Langfuse: User feedback</a></li>
+<li><a href="https://langfuse.com/integrations/native/opentelemetry" rel="noopener noreferrer" target="_blank">Langfuse: OpenTelemetry integration</a></li>
+<li><a href="https://langfuse.com/pricing" rel="noopener noreferrer" target="_blank">Langfuse: Pricing</a></li>
+<li><a href="https://docs.langchain.com/langsmith/mask-inputs-outputs" rel="noopener noreferrer" target="_blank">LangSmith: Mask inputs and outputs</a></li>
+<li><a href="https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith" rel="noopener noreferrer" target="_blank">LangChain: Protect sensitive data in your traces, new controls in LangSmith (November 17, 2026)</a></li>
+<li><a href="https://docs.langchain.com/langsmith/attach-user-feedback" rel="noopener noreferrer" target="_blank">LangSmith: Attach user feedback</a></li>
+<li><a href="https://www.langchain.com/pricing" rel="noopener noreferrer" target="_blank">LangChain: Pricing</a></li>
+<li><a href="https://docs.datadoghq.com/llm_observability/data_security_and_rbac/" rel="noopener noreferrer" target="_blank">Datadog: Agent Observability data security and RBAC</a></li>
+<li><a href="https://www.datadoghq.com/pricing/?product=llm-observability" rel="noopener noreferrer" target="_blank">Datadog: Pricing</a></li>
+<li><a href="https://arize.com/pricing/" rel="noopener noreferrer" target="_blank">Arize: Pricing</a></li>
+<li><a href="https://www.braintrust.dev/pricing" rel="noopener noreferrer" target="_blank">Braintrust: Pricing</a></li>
+</ul><p><em>Last checked December 12, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>LLM tracing for customer-facing applications: what to log and what to redact</cite>. <b>lowob</b> RESEARCH. Published 12 December 2026. <a href="/research/llm-tracing-customer-facing-applications/">https://lowob.com/research/llm-tracing-customer-facing-applications/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026llmtracingcustomerfacingapplications,
+  author  = {Wells, Chris},
+  title   = {LLM tracing for customer-facing applications: what to log and what to redact},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/llm-tracing-customer-facing-applications/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><p>12 Dec 2026: First published.</p></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/llm-observability-multi-step-agents/">LLM observability for multi-step agents: what to trace and why</a></li>
+<li><a href="/research/opentelemetry-for-ai-agents-setup-guide/">OpenTelemetry for AI agents: a setup guide</a></li>
+<li><a href="/research/langfuse-vs-langsmith/">Langfuse vs LangSmith</a></li>
+<li><a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a></li>
+<li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">LLM observability tools: 10 platforms compared</a></li>
+<li><a href="/research/renewal-season/08-ai-support-agents/">AI support agents: renewal season</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-is-tracing-a-customer-facing-app-different">Why is tracing a customer-facing app different?</a></li><li><a href="#where-does-customer-data-hide-in-a-trace">Where does customer data hide in a trace?</a></li><li><a href="#what-should-you-log-on-every-turn">What should you log on every turn?</a></li><li><a href="#what-do-the-content-capture-levels-mean">What do the content capture levels mean?</a></li><li><a href="#how-do-you-mask-data-before-it-leaves-your-app">How do you mask data before it leaves your app?</a></li><li><a href="#who-should-be-able-to-see-trace-content">Who should be able to see trace content?</a></li><li><a href="#how-long-should-you-keep-traces">How long should you keep traces?</a></li><li><a href="#how-do-you-capture-user-feedback">How do you capture user feedback?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this"><p class="r2-eyebrow">Tools for this</p><ul><li><a href="/synapse/stack/model-gateways-and-inference/">Model gateways</a></li><li><a href="/synapse/stack/observability-and-evals/">Observability and evals</a></li><li><a href="/synapse/builder/">Build your stack with <span class="lk"><b>lowob</b> SYNAPSE</span></a></li><li><a href="/research/ground-control/directory/">Browse all 296 in the directory</a></li><li><a href="/contact/?offer=review&amp;source=dec-tools">Suggest a tool</a></li></ul></aside><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/llm-observability-multi-step-agents/" style="--next-signal:#39FF14"><div><h2>LLM observability for multi-step agents: what to trace and why</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-llm-tracing-customer-facing-applications">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script defer="" src="/assets/handoff-article.js"></script>
+</body></html>

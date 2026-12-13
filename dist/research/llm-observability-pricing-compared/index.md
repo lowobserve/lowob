@@ -1,185 +1,271 @@
-# LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog
+# LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust
 
 Source: https://lowob.com/research/llm-observability-pricing-compared/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
+Updated: 2026-12-12
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: Dated LLM observability price table for Langfuse, LangSmith, Arize AX, Braintrust and Datadog, with billing units, overage rates, retention and two worked bills.
+> Summary: As of December 12, 2026, LangSmith Plus costs $39 per seat a month with 10k base traces, Langfuse Core costs $29 a month flat with 100k units, and Datadog Agent Observability Pro costs $160 a month on annual terms with 100k LLM spans. Because each vendor bills a different unit, a 600,000-run production agent lists at about $597 on Langfuse Core, $755 on Datadog and $767 on Langfuse Pro, but about $3,340 on LangSmith at a reported, unconfirmed overage rate.
 
 <section id="answer">
 
-**LLM observability pricing depends mostly on the billing unit, not the plan fee.** As of November 28, 2026, entry paid plans run from $29 a month (Langfuse Core) to $249 (Braintrust Pro). Each vendor counts something different: units, seats and traces, spans and gigabytes, scores, or model calls only. At production volume, that can swing the bill several times over.
+**LangSmith Plus costs $39 per seat a month with 10k base traces. Langfuse Core costs $29 a month flat with 100k units and unlimited users, and Pro is $199. Datadog Agent Observability Pro costs $160 a month on annual terms ($200 monthly, $240 on-demand) with 100k LLM spans.**
 
 </section>
 
-**IN SHORT:** At small volume, almost everyone is free or under $120 a month, and the real difference is how long your data is kept. At production volume, convert every vendor to your own run shape before comparing. Then add judge-model costs, add-ons and retention, which aren't in the headline price.
+**IN SHORT:** The plan fee is the small part of the bill. What matters is the billing unit: LangSmith counts traces and seats, Langfuse counts every trace, observation and score, Datadog counts only model calls, Arize counts spans and gigabytes, and Braintrust counts gigabytes, scores and credits. Convert your own workload into each unit before you compare. All prices checked December 12, 2026.
 
 ## Key facts
 
-| | |
-| --- | --- |
-| Prices checked | November 28, 2026, from each vendor's own pricing page or docs |
-| Lowest paid plan | Langfuse Core, $29 a month |
-| Billing units in use | Units, seats plus traces, spans plus GB, GB plus scores, LLM spans |
-| Free-tier retention | 14 to 30 days |
-| Longest list-price retention | Langfuse Pro and Enterprise, 3 years |
-| Overage not stated on the page | LangSmith (page says pay as you go; reported $5.00 per 1,000 traces) |
-| Production example (600,000 runs a month) | About $705 (Langfuse Pro) to about $4,816 (Arize AX Pro) |
-| Hidden cost to budget | Judge-model calls, about $0.01 to $0.10 per assessment (Langfuse estimate) |
+| Fact | Detail |
+|---|---|
+| LangSmith Plus | $39 per seat a month, 10k base traces, 14-day base retention ([LangChain](https://www.langchain.com/pricing)) |
+| LangSmith overage | "Pay as you go," rate not shown; $5.00 per 1,000 traces reported by a third party ([UsagePricing](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)) |
+| Langfuse Core / Pro | $29 / $199 a month, 100k units, then $8 per 100k, lower with volume ([Langfuse](https://langfuse.com/pricing)) |
+| Datadog Pro | $160 annual, $200 monthly, $240 on-demand; 100k LLM spans ([Datadog](https://www.datadoghq.com/pricing/?product=llm-observability)) |
+| Datadog overage | $3.50 / $4.20 / $5 per 10k LLM spans by term ([Datadog](https://www.datadoghq.com/pricing/?product=llm-observability)) |
+| Braintrust Pro | $249 a month, 100 credits, 5 GB, 50k scores ([Braintrust](https://www.braintrust.dev/pricing)) |
+| Arize AX Pro | $50 a month, 50k spans, 10 GB; overage of $0.0008 per span and $3 per GB is in the docs, not on the pricing page ([Arize](https://arize.com/pricing/), [Arize docs](https://arize.com/docs/ax/get-started/pricing-and-usage)) |
+| Longest list retention | Langfuse Pro and Enterprise, 3 years ([Langfuse](https://langfuse.com/pricing)) |
 
-## How is LLM observability priced?
+## What changed since November 28
 
-Every vendor bills a different thing, and that's the whole story. LLM observability means recording what your AI app or agent did on each request (the prompt, the model call, the tools it used, the answer and any score) so you can debug and improve it. Vendors charge for storing and processing those records, but they slice them differently.
+- **Braintrust added credits.** Starter includes 10 and Pro 100, then $1 each. Credits pay for Loop, Patterns and built-in-model features, even with your own provider key.
+- **LangSmith Developer is "free for new users until 12/31."** The page doesn't say what happens after. LangSmith also introduced the LSU (LangChain Standard Unit) at $1.00, which prices Agent Server compute (0.0675 LSU per vCPU-hour), Tuned Evaluators (0.015 LSU per successful run) and Fleet (7 LSUs per org a month on Developer, 37 on Plus).
+- **Langfuse plan cards dropped the volume tiers.** They now read "$8/100k units. Lower with volume." The FAQ on the same page still lists $8, $7, $6.50 and $6 per 100k by band. This comparison prices at $8 as the upper bound and shows the tiered figure alongside.
+- **Arize's pricing page shows no overage.** Arize's docs list $0.0008 per extra span and $3 per extra GB on Pro, billed automatically ([Arize docs](https://arize.com/docs/ax/get-started/pricing-and-usage)). The examples below use that docs rate and label it.
+- **Datadog renamed LLM Observability to Agent Observability.** Prices are unchanged.
 
-| Vendor | What you pay for | What counts |
-| --- | --- | --- |
-| Langfuse | Units | Any tracing data point: a trace, an observation (span, event or generation) or a score |
-| LangSmith | Seats plus traces | Each user is a seat; each top-level run is a trace |
-| Arize AX | Spans plus gigabytes | Each step recorded as a span, plus data ingested |
-| Braintrust | Gigabytes processed plus scores | Data volume, plus each evaluation score |
-| Datadog | LLM spans | Only calls to a model provider such as OpenAI or Anthropic; tool and retrieval spans aren't billed |
+## How do LLM observability tools bill?
 
-**If you already know this:** the same agent run can be 1 billable item at LangSmith, 3 at Datadog, 10 at Arize and 12 at Langfuse. Comparing plan fees without converting your run shape is meaningless.
+| Vendor | Billable unit | What one agent run counts as |
+|---|---|---|
+| LangSmith | Seats plus traces | 1 trace per run, plus each seat |
+| Langfuse | Units: each trace, observation, score and facet result | Every step and every score |
+| Datadog | LLM spans: calls to a model provider only | Model calls; tool and retrieval spans are free |
+| Arize AX | Spans plus GB ingested | Every span |
+| Braintrust | GB processed, scores, credits | Payload size plus each score |
 
-## LLM observability price table (dated November 28, 2026)
+Sources: [LangChain](https://www.langchain.com/pricing), [Langfuse](https://langfuse.com/pricing), [Datadog](https://www.datadoghq.com/pricing/?product=llm-observability), [Arize](https://arize.com/pricing/), [Braintrust](https://www.braintrust.dev/pricing).
 
-This is the dataset behind this page. Every figure is from the vendor's own pricing page or docs on the date shown, except where marked.
+Take a run with 10 spans, 3 of them model calls, and 1 score, and count it each vendor's way. That run is 1 LangSmith trace, 3 Datadog spans, 10 Arize spans and 12 Langfuse units (1 trace, 10 observations, 1 score). On Braintrust it is 1 score plus its payload in GB.
 
-| Vendor | Plan | Price (USD/month) | Included | Overage | Retention | Users | Checked |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Langfuse | Hobby | $0 | 50,000 units | Not available | 30 days | 2 | 2026-11-28 |
-| Langfuse | Core | $29 | 100,000 units | $8 per 100,000 units (falls to $7, $6.50, $6 at volume) | 90 days | Unlimited | 2026-11-28 |
-| Langfuse | Pro | $199 | 100,000 units | Same graduated rates | 3 years | Unlimited | 2026-11-28 |
-| Langfuse | Teams add-on | +$300 on Pro | SSO enforcement, project-level access control | n/a | n/a | n/a | 2026-11-28 |
-| Langfuse | Enterprise | $2,499 | 100,000 units | Same graduated rates | 3 years | Unlimited | 2026-11-28 |
-| LangSmith | Developer | $0 | 5,000 base traces, 1 seat | Pay as you go | 14 days base | 1 | 2026-11-28 |
-| LangSmith | Plus | $39 per seat | 10,000 base traces | Pay as you go; reported $5.00 per 1,000 traces (third party) | 14 days base; 180 days extended (extra fee, not stated) | Unlimited seats, each billed | 2026-11-28 |
-| LangSmith | Enterprise | Custom | Custom | Custom | Custom | Custom | 2026-11-28 |
-| Arize AX | Free | $0 | 25,000 spans, 1 GB | Not listed | 15 days | Unlimited | 2026-11-28 |
-| Arize AX | Pro | $50 | 50,000 spans, 10 GB | $0.0008 per span; $3 per GB (from Arize's docs; not on the pricing page) | 30 days | Unlimited | 2026-11-28 |
-| Arize AX | Enterprise | Custom | Custom | Custom | Configurable | Unlimited | 2026-11-28 |
-| Braintrust | Starter | $0 | 1 GB, 10,000 scores | $4 per GB; $2.50 per 1,000 scores | 14 days | Unlimited | 2026-11-28 |
-| Braintrust | Pro | $249 | 5 GB, 50,000 scores | $3 per GB; $1.50 per 1,000 scores | 30 days (extra $0.50 per GB per month, up to 180 days) | Unlimited | 2026-11-28 |
-| Braintrust | Enterprise | Custom | Custom | Custom | Custom | Unlimited | 2026-11-28 |
-| Datadog | Free | $0 | Up to 40,000 LLM spans | n/a | 15 days | Not stated | 2026-11-28 |
-| Datadog | Pro | $160 annual ($200 month to month, $240 on demand) | 100,000 LLM spans | Per 10,000 LLM spans: $3.50 annual, $4.20 monthly, $5 on demand | 15 days; 30, 60 or 90 days for $6.50, $8 or $9 per 10,000 spans | Not stated | 2026-11-28 |
+## What is the full price table?
 
-Langfuse's graduated overage: $8 per 100,000 units from 100,000 to 1 million, $7 from 1 to 10 million, $6.50 from 10 to 50 million, and $6 above 50 million. Arize and Braintrust also offer startup discounts; Braintrust says Pro can be free for 6 to 12 months for qualifying startups.
+| Vendor and plan | Monthly price | Included | Retention | Overage |
+|---|---|---|---|---|
+| Langfuse Hobby | $0 | 50k units, 2 users | 30 days | None listed |
+| Langfuse Core | $29 | 100k units, unlimited users | 90 days | $8 per 100k, lower with volume |
+| Langfuse Pro | $199 | 100k units, unlimited users | 3 years | $8 per 100k, lower with volume |
+| Langfuse Enterprise | $2,499 | 100k units | 3 years | $8 per 100k, custom volume pricing |
+| Langfuse Teams add-on (Pro only) | +$300 | SSO, fine-grained RBAC, dedicated channel | n/a | n/a |
+| LangSmith Developer | $0 | 1 seat, 5k base traces | 14 days | Pay as you go |
+| LangSmith Plus | $39 per seat | 10k base traces, unlimited seats | 14 days base, 180 extended | Pay as you go (reported $5 per 1k) |
+| LangSmith Enterprise | Custom, annual | Custom | Custom | Committed credits |
+| Datadog Free | $0 | 40k LLM spans | 15 days | n/a |
+| Datadog Pro | $160 annual / $200 monthly / $240 on-demand | 100k LLM spans | 15 days | $3.50 / $4.20 / $5 per 10k |
+| Arize AX Free | $0 | 25k spans, 1 GB | 15 days | n/a |
+| Arize AX Pro | $50 | 50k spans, 10 GB | 30 days | Not on pricing page; docs list $0.0008 per span, $3 per GB |
+| Braintrust Starter | $0 | 10 credits, 1 GB, 10k scores | 14 days | $1 per credit, $4 per GB, $2.50 per 1k scores |
+| Braintrust Pro | $249 | 100 credits, 5 GB, 50k scores | 30 days (to 180 at $0.50 per GB) | $1 per credit, $3 per GB, $1.50 per 1k scores |
 
-## What changed since our November 16 check
+Sources: vendor pricing pages linked in Key facts, checked December 12, 2026. Langfuse's FAQ lists graduated rates per 100k units: $8 up to 1M, $7 from 1M to 10M, $6.50 from 10M to 50M and $6 above 50M.
 
-Two things moved. Datadog's pricing page now publishes its overage and retention add-on rates, so a Datadog production bill can be estimated from list prices. And on LangSmith, a third-party pricing tracker reports that since July 21, 2026, traces beyond the plan allowance are billed at 0.005 LangChain Standard Units each, with one unit at $1.00, which is $5.00 per 1,000 traces, up from $2.50. LangSmith's own pricing page now says usage is measured in LangChain Standard Units at $1.00 each, but it still doesn't state how many units a trace costs. So treat the $5.00 rate as reported, not published.
+## What does LangSmith cost?
 
-## Worked example 1: a small team
+LangSmith pricing has two parts: seats and traces. Developer is $0 for one seat and 5k base traces. Plus is $39 per seat a month with 10k base traces shared across the workspace. Seats are billed monthly, prorated when added, with no credit for seats removed mid-month. Traces are billed monthly in arrears ([LangChain](https://www.langchain.com/pricing)).
 
-**Assumptions (illustrative):** 8,000 agent runs a month, 3 users. Each run is 1 trace, 10 spans (3 of them model calls, 7 tool or retrieval steps), 1 automated score and about 20 KB of data. That's 96,000 Langfuse units, 8,000 LangSmith traces, 80,000 Arize spans, 0.16 GB and 8,000 scores at Braintrust, and 24,000 Datadog LLM spans.
+The overage is where it gets vague. The page says "pay as you go" but shows no rate. UsagePricing reported that the pricing page captured on July 21, 2026 priced extra traces at 0.005 LSU each, which works out to $5.00 per 1,000 traces. The same tracker quotes $2.50 per 1,000 base traces on the page archived June 9, 2026. LangChain hasn't confirmed the current rate publicly, so ask for it in writing.
 
-| Vendor and plan | How we counted it | Monthly list price | Retention |
-| --- | --- | --- | --- |
-| Langfuse Core | 96,000 units, inside 100,000 (Hobby is too small and allows 2 users) | $29 | 90 days |
-| LangSmith Plus | 3 seats × $39; 8,000 traces inside 10,000 | $117 | 14 days |
-| Arize AX Pro | $50 + 30,000 extra spans × $0.0008 (Free allows 25,000) | About $74 | 30 days |
-| Braintrust Starter | 0.16 GB and 8,000 scores, inside free limits | $0 | 14 days |
-| Datadog Free | 24,000 LLM spans, inside 40,000 | $0 | 15 days |
+Retention costs extra too. Base traces keep 14 days, and extended traces keep 180 days for a fee the page does not state. Enterprise is custom, invoiced annually upfront, and the only plan with hybrid or self-hosted deployment.
 
-At this size, the price gap is small. The retention gap isn't. Two weeks of history is enough to debug yesterday's bug, but not to compare this month's agent against last quarter's.
+**Pick LangSmith Plus when** you build on LangChain or LangGraph and few people need seats. At the reported rate, each extra 100,000 traces adds about $500 a month.
 
-## Worked example 2: a production agent
+## What does Langfuse cost?
 
-**Assumptions (illustrative):** 600,000 runs a month, same run shape, 10 users. That's 7.2 million Langfuse units, 600,000 traces, 6 million Arize spans, 12 GB and 600,000 scores, and 1.8 million LLM spans.
+Langfuse pricing is flat per plan with unlimited users on Core and above. Core at $29 and Pro at $199 both include 100k units. The difference is retention: 90 days on Core, 3 years on Pro. Pro also adds retention controls, SOC 2 and ISO 27001 reports and HIPAA compliance. Enterprise is $2,499 a month. Extra units cost $8 per 100k, lower with volume. The $300 Teams add-on is sold on Pro only. The core product is MIT-licensed and free to self-host ([Langfuse self-host](https://langfuse.com/pricing-self-host)). Early-stage startups can apply for $2,000 in first-year credits.
 
-| Vendor and plan | How we counted it | Monthly list price | Retention |
-| --- | --- | --- | --- |
-| Langfuse Pro | $199 + 900,000 units at $8 per 100,000 ($72) + 6.2 million at $7 ($434) | About $705 | 3 years |
-| Datadog Pro (annual) | $160 + 1.7 million extra LLM spans at $3.50 per 10,000 ($595) | About $755 | 15 days |
-| Braintrust Pro | $249 + 7 GB at $3 ($21) + 550,000 scores at $1.50 per 1,000 ($825) | About $1,095 | 30 days |
-| LangSmith Plus | 10 seats ($390) + 590,000 traces at the reported $5.00 per 1,000 ($2,950) | About $3,340 (reported rate) | 14 days |
-| Arize AX Pro | $50 + 5.95 million spans at $0.0008 ($4,760) + 2 GB at $3 ($6) | About $4,816 | 30 days |
+**Pick Langfuse Core when** you need 90 days of history at the lowest plan fee. Pick Pro when you need up to 3 years, compliance reports or a deletion policy. Each extra 1M units adds at most $80 a month.
 
-Three lessons:
+## What does Datadog LLM Observability cost?
 
-1. **The unit decides the bill.** Arize and Langfuse both count steps, but Arize's per-span rate works out to $80 per 100,000 against Langfuse's $7 to $8. Datadog counts only model calls, so tool-heavy agents are cheap there.
-2. **Retention changes the ranking.** Datadog is close to Langfuse on price, but buying 90-day retention on 1.8 million spans adds 180 × $9, about $1,620 a month. That's the cost of matching what Langfuse Core includes, and still far short of Langfuse Pro's 3 years.
-3. **At this volume, ask for a quote.** Every vendor here sells annual or enterprise deals. List price is your ceiling and your negotiating anchor, not what you'd pay.
+Datadog's LLM Observability, now called Agent Observability, has a Free tier with 40k LLM spans a month and 15-day retention. Pro includes 100k LLM spans and costs $160 a month on annual terms, $200 month-to-month or $240 on-demand. Extra spans cost $3.50, $4.20 or $5 per 10k on the same three terms. An LLM span is a single call to a model provider. Tool, retrieval and workflow spans are not billed. The term you sign changes the price:
 
-## What costs aren't on the pricing page?
+![Datadog on-demand costs about 43% more than annual at 10M spans. Grouped bar chart of monthly cost at 100K, 1M and 10M units for Langfuse Pro and Datadog Pro on annual, monthly and on-demand terms](/assets/research/batch-a/llm-observability-pricing-compared-1.svg)
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example from Langfuse and Datadog pricing pages, December 12, 2026. Illustrative: list price; Langfuse at $8 per 100k units; Datadog extra 10k LLM spans at $3.50 annual, $4.20 monthly, $5 on-demand.*
 
-- **Judge-model calls.** Automated scoring with an LLM as the judge means paying for another model call per score. Langfuse's docs estimate $0.01 to $0.10 per assessment. At 600,000 scores, that's $6,000 to $60,000 a month, which can dwarf the platform fee. Sample, don't score everything.
-- **Add-ons.** Langfuse's SSO enforcement and project-level access control sit in a $300 a month Teams add-on on Pro.
-- **Longer retention.** Braintrust charges $0.50 per GB per month for extra retention on Pro; Datadog sells 30, 60 and 90-day add-ons; LangSmith's extended traces carry an extra fee the page doesn't state.
-- **Self-hosting.** Langfuse's open-source edition is free under MIT with no usage limits, but you run the database, storage and upgrades. LangSmith self-hosting is Enterprise only.
-- **Exit.** Moving vendors means moving history. Check whether you can export traces in an open format before you commit.
+At 10M LLM spans, annual terms list at $3,625 a month, monthly at $4,358 and on-demand at $5,190. On-demand costs about 43% more than annual at that volume. Those 10M Datadog spans are a much bigger workload than 10M Langfuse units, because Datadog skips tool and retrieval spans. Datadog also includes its Sensitive Data Scanner at 1 GB of scanning per 10k LLM spans.
 
-## Which should you pick on price?
+Datadog Pro is the cheap option if you already run Datadog and your agents make many tool calls per model call. Sign annual terms if the volume is steady, and price retention before you commit.
 
-| If you need | Our pick on price | Why |
-| --- | --- | --- |
-| Free, small team, short history is fine | Braintrust Starter or Datadog Free | $0 with unlimited users at Braintrust; Datadog if you already use it |
-| Long history at low cost | Langfuse Pro | 3 years of retention included at $199 plus low graduated overage |
-| You already run Datadog | Datadog Pro | Bills only model calls, so tool-heavy agents stay cheap; budget for retention add-ons |
-| Heavy evaluation workflow | Braintrust Pro | Scores are a priced unit, so cost tracks how much you evaluate |
-| Deep LangChain or LangGraph use | LangSmith Plus | Price is per seat plus traces; get the trace rate in writing |
+## What does Braintrust cost?
 
-Price is one input. For features, see our [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) and the head-to-head [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/).
+Braintrust pricing has no seat fee. Starter is $0 with 10 credits, 1 GB of processed data, 10k scores and 14 days of retention. Beyond that, Starter charges $1 per credit, $4 per GB and $2.50 per 1,000 scores. Pro is $249 a month with 100 credits, 5 GB, 50k scores and 30 days, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Pro retention extends to 180 days at $0.50 per GB a month. Enterprise is custom and adds on-prem or hosted deployment ([Braintrust](https://www.braintrust.dev/pricing)).
+
+Credits pay for Loop, Patterns and features that run on Braintrust's built-in models, such as Topics and playgrounds. Loop and Patterns draw credits even when you bring your own provider key. Qualifying startups can get Pro free for 6 to 12 months.
+
+Braintrust Pro is for teams whose main workload is evals and who need many people in the tool. Scores drive the bill: 1M scores a month on Pro costs 950 x $1.50, or $1,425, on top of the $249 fee.
+
+## What does Arize AX cost?
+
+Arize AX pricing has three tiers. Free is $0 with 25k spans, 1 GB and 15 days. Pro is $50 a month with 50k spans, 10 GB and 30 days. Enterprise is custom and can be self-hosted. Users are unlimited on every tier ([Arize](https://arize.com/pricing/)). Phoenix, Arize's open-source tracing and eval tool, has no license fee.
+
+The pricing page shows no overage. Arize's docs say Pro usage beyond the monthly limits is billed automatically at $0.0008 per span and $3 per GB ([Arize docs](https://arize.com/docs/ax/get-started/pricing-and-usage)). At that rate each extra 1M spans costs $800 a month, so Pro stops making sense well before production volume.
+
+AX Pro only suits you under about 100k spans a month. Above that, start on Phoenix or ask for an Enterprise quote. Dynatrace completed its acquisition of Arize on October 1, 2026, and said Arize will keep supporting both Phoenix and AX ([Dynatrace](https://dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize)).
+
+## How do the free tiers compare?
+
+![Free tiers range from 5k to 50k a month, in different units. Horizontal bar chart of monthly free-tier allowances: Langfuse Hobby 50k units, Datadog Free 40k LLM spans, Arize AX Free 25k spans, Braintrust Starter 10k scores, LangSmith Developer 5k traces](/assets/research/batch-a/llm-observability-pricing-compared-2.svg)
+*Chart: **lowob** RESEARCH. Source: Langfuse, Datadog, Arize, Braintrust and LangChain pricing pages, December 12, 2026. Units differ by vendor.*
+
+LangSmith's 5k traces looks smallest, but a trace is a whole run. At 12 units per run, Langfuse's 50k units is about 4,200 runs, while LangSmith's 5k traces is 5,000 runs. All free tiers keep data 14 to 30 days, which is fine for building and too short for production.
+
+## What does retention cost?
+
+**What longer trace retention costs.** Default retention and the list price of keeping data longer, checked Dec 12, 2026.
+
+| Vendor | Default | Longer option | Price of longer |
+|---|---|---|---|
+| Langfuse | 30 / 90 days (Hobby / Core) | 3 years (Pro) | $199 a month flat |
+| LangSmith | 14 days (base traces) | 180 days (extended) | Extra fee, not stated |
+| Arize AX | 15 / 30 days (Free / Pro) | Custom (Enterprise) | Quote |
+| Braintrust | 14 / 30 days (Starter / Pro) | Up to 180 days (Pro) | $0.50 per GB per month |
+| Datadog | 15 days | 30 / 60 / 90 days | $6.50 / $8 / $9 per 10k spans |
+
+*Table: **lowob** RESEARCH. Source: Langfuse, LangChain, Arize, Braintrust and Datadog pricing pages, December 12, 2026.*
+
+Retention changes rankings. Matching 90 days on Datadog for 1.8M LLM spans a month adds 180 x $9, or $1,620 a month. Langfuse Core includes 90 days at $29. Braintrust Pro charges by stored size instead: $0.50 per GB a month to keep data up to 180 days.
+
+## What does a real bill look like?
+
+**Worked example 1, small team (illustrative).** 8,000 runs a month, 3 users. Each run is 1 trace, 10 spans (3 model calls), 1 score, about 20 KB.
+
+| Plan | Math | Monthly | Retention |
+|---|---|---|---|
+| Langfuse Core | 96k units, inside 100k | $29 | 90 days |
+| LangSmith Plus | 3 seats x $39; 8k traces inside 10k | $117 | 14 days |
+| Arize AX Pro | $50 + 30k extra spans x $0.0008 (docs rate) | about $74 | 30 days |
+| Braintrust Starter | 0.16 GB, 8k scores, inside free limits | $0 | 14 days |
+| Datadog Free | 24k LLM spans, inside 40k | $0 | 15 days |
+
+**Worked example 2, production agent (illustrative).** 600,000 runs a month, 10 users, same run shape: 7.2M Langfuse units, 600k traces, 6M spans, 1.8M LLM spans, 12 GB, 600k scores.
+
+![Langfuse Core lists lowest at about $597 for 600,000 runs. Horizontal bar chart of list-price monthly bills for a 600,000-run agent: Langfuse Core $597, Datadog Pro $755, Langfuse Pro $767, Braintrust Pro $1,095, LangSmith Plus $3,340, Arize AX Pro $4,816](/assets/research/batch-a/llm-observability-pricing-compared-4.svg)
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example; vendor pricing pages December 12, 2026; UsagePricing; Arize docs. Illustrative.*
+
+- **Datadog Pro, annual:** $160 + 170 x $3.50 = about $755. 15 days. With 90-day retention it is $755 + $1,620 = about $2,375.
+- **Langfuse Pro:** $199 + 71 x $8 = about $767 at the flat rate, or about $705 using the FAQ's graduated bands. 3 years. Langfuse Core has the same usage math on a $29 fee: about $597, with 90 days.
+- **Braintrust Pro:** $249 + 7 GB x $3 + 550k scores x $1.50 per 1k = about $1,095, assuming no extra credit use. 30 days.
+- **LangSmith Plus:** 10 seats x $39 + 590k traces x $5 per 1k (reported) = about $3,340. 14 days.
+- **Arize AX Pro:** $50 + 5.95M spans x $0.0008 + 2 GB x $3 = about $4,816 at the docs rate. 30 days. At this volume, ask for an Enterprise quote.
+
+The order depends on the run shape. Datadog lists low here because only 3 of 10 spans are model calls. If every span were a model call, Datadog would bill 6M spans and list at about $2,225. LangSmith's total rests on an unconfirmed rate, so read it as a ceiling to negotiate from.
+
+## What costs are not on the pricing page?
+
+- **Judge-model calls.** Each LLM-as-a-judge score is another model call. Illustrative: a judge call of 2,000 input and 200 output tokens on gpt-6.1-terra ($1 in, $5 out per 1M tokens) costs about $0.003. Scoring 600k runs is about $1,800 a month on top of the tool bill ([OpenAI](https://developers.openai.com/api/docs/pricing)). Sample instead.
+- **Platform-run evaluators.** LangSmith Tuned Evaluators cost 0.015 LSU per successful run, or $15 per 1,000 runs. Braintrust's Loop and Patterns draw credits.
+- **Silent retention upgrades.** LangSmith online evaluators extend trace retention by default. You can opt out per evaluator ([LangSmith docs](https://docs.langchain.com/langsmith/online-evaluations)).
+- **Add-ons.** Langfuse Teams is $300 a month on top of Pro. Datadog retention is $6.50 to $9 per 10k spans a month.
+- **Seat creep.** LangSmith Plus grows $39 with every person who needs access, and that soon includes PMs and support leads as well as engineers.
+- **Self-hosting.** Langfuse's license is free; the database, storage, upgrades and on-call are not. LangSmith self-hosting needs Enterprise.
+- **Exit.** Instrument with OpenTelemetry so you can move. See the [OpenTelemetry for AI agents setup guide](/research/opentelemetry-for-ai-agents-setup-guide/).
+
+## Which plan should you pick?
+
+- **Free, short history is fine:** Braintrust Starter (unlimited users) or Datadog Free if you run Datadog.
+- **90 days of history, lowest fee:** Langfuse Core at $29.
+- **Long history, low cost:** Langfuse Pro, 3 years at $199.
+- **Already on Datadog:** Datadog Pro on annual terms. Budget for retention.
+- **Eval-heavy:** Braintrust Pro. Scores are priced, so sample.
+- **LangChain or LangGraph:** LangSmith Plus, with the overage rate in writing.
+- **Open source first:** Arize Phoenix or self-hosted Langfuse. Budget for the infrastructure and the people who run it.
+
+For features beyond price, see the comparison of [LLM observability tools](/research/top-5-llm-observability-and-evaluation-platforms/).
 
 ## What we'd do
 
-1. Write down your run shape: traces, spans, model calls, scores and KB per run.
-2. Price it at each vendor using the table above, at today's volume and at 10 times today's.
-3. Decide the retention you actually need (we'd want at least 90 days for any agent in production) and add its cost.
-4. Estimate judge-model spend separately, and plan to score a sample.
-5. Ask the two cheapest vendors for an annual quote, and get any unpublished overage rate in writing.
+1. Write down your run shape: traces, spans, model calls, scores, KB per run.
+2. Convert it into each vendor's unit and price it at today's volume and at 10x.
+3. Choose retention (at least 90 days for production agents) and add its cost.
+4. Price judge-model calls separately and plan to score a sample.
+5. Ask the two cheapest vendors for annual quotes, with any rate that is missing from the pricing page in writing.
 
 ## Common questions
 
-**How much does LLM observability cost?**
-For a small team, often $0 to about $120 a month at list price. For a production agent doing 600,000 runs a month, our worked example ranges from about $705 (Langfuse Pro) to about $4,800 (Arize AX Pro), depending mostly on the billing unit.
+### How much does LangSmith cost?
 
-**What is the cheapest LLM observability tool?**
-At small volume, the free tiers of Braintrust, Datadog and Arize, and Langfuse Hobby, cost nothing but keep data for only 14 to 30 days. At production volume in our example, Langfuse Pro and Datadog Pro were the lowest list-price bills, with very different retention.
+Developer is $0 for one seat and 5k base traces. Plus is $39 per seat a month with 10k base traces. Extra traces are pay as you go; a third party reports $5 per 1,000, not confirmed by LangChain.
 
-**How is LLM observability priced?**
-Each vendor picks a different unit. Langfuse bills units (traces, observations and scores), LangSmith bills seats plus traces, Arize bills spans plus gigabytes, Braintrust bills gigabytes plus scores, and Datadog bills only LLM spans, meaning calls to a model provider.
+### How much does Langfuse cost?
 
-**Does LangSmith publish its overage rate?**
-Its pricing page says pay as you go beyond included traces without stating a per-trace rate in the page text. A third-party tracker reports $5.00 per 1,000 traces since July 21, 2026. Get the rate in writing before you commit.
+Hobby is free, Core is $29 a month, Pro is $199 and Enterprise is $2,499. Paid plans include 100k units, then $8 per 100k, lower with volume. Self-hosting the open-source core is free.
 
-**How long do LLM observability tools keep data?**
-At list price: Langfuse 30 days (Hobby), 90 days (Core) or 3 years (Pro and Enterprise); LangSmith 14 days for base traces and 180 for extended; Arize AX 15 or 30 days; Braintrust 14 or 30 days; Datadog 15 days, with paid add-ons up to 90.
+### How much does Datadog LLM Observability cost?
 
-**Is self-hosting LLM observability cheaper?**
-The license can be. Langfuse's open-source edition is free under MIT with no usage limits. LangSmith self-hosting is Enterprise only. You still pay for the database, storage and staff time to run it.
+Datadog bills only model calls. Free covers 40k LLM spans. Pro is $160 a month annual, $200 monthly or $240 on-demand for 100k LLM spans, then $3.50 to $5 per 10k.
 
-**What costs aren't on the pricing page?**
-Judge-model calls for automated scoring (Langfuse estimates $0.01 to $0.10 per assessment), add-ons such as Langfuse's $300 Teams add-on for SSO, longer retention, and the infrastructure to self-host.
+### How much does Braintrust cost?
 
-**How do I estimate my own LLM observability bill?**
-Write down your run shape: traces, spans, model calls, scores and kilobytes per run. Multiply by monthly runs, convert to each vendor's unit, and price it at today's volume and at 10 times it. Then add retention and judge-model costs.
+Starter is free with 10 credits, 1 GB and 10k scores. Pro is $249 a month with 100 credits, 5 GB and 50k scores, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Users are unlimited.
+
+### How much does Arize AX cost?
+
+Free covers 25k spans and 1 GB, Pro is $50 a month with 50k spans and 10 GB, and Enterprise is custom. The pricing page shows no overage; Arize's docs list $0.0008 per extra span and $3 per extra GB.
+
+### Is LangSmith free?
+
+Developer is $0 for one seat, and the page says it is free for new users until December 31. Usage beyond 5k traces is pay as you go.
+
+### Which is cheaper, Langfuse or LangSmith?
+
+For teams of two or more, usually Langfuse, because it doesn't charge per seat. See [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/) for team-size math.
+
+### What is the cheapest LLM observability tool at scale?
+
+In the 600,000-run example, Langfuse Core listed lowest at about $597 with 90 days of history. Datadog Pro ($755, 15 days) and Langfuse Pro ($705 to $767, 3 years) came next. The order changes with run shape and retention.
+
+### What are the hidden costs of LLM observability?
+
+Judge-model calls, platform evaluators, retention upgrades, seats, add-ons and self-hosting infrastructure. In the 600,000-run example, judge calls alone add about $1,800 a month if every run is scored.
 
 ## Next move
 
-Fill in your run shape this week and price it at two vendors, at today's volume and at 10 times it. Then use our [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) to check the cheapest one does what you need.
+The observability bill is one line of your AI stack cost. **lowob** SYNAPSE prices the whole stack at your volume and tells you where to cut. [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-r11), or start with the free [stack builder](/synapse/stack/).
 
-## Changelog
+Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-r11).
 
-- 2026-11-28: Edited and fact-checked before launch: rechecked every plan price, allowance, overage rate and retention period against Langfuse, LangChain, Arize, Braintrust and Datadog pages and the UsagePricing tracker; reran both worked examples (no changes needed); noted that Arize's overage rates come from its docs and that LangSmith now names its $1.00 unit but not the per-trace rate; added Braintrust's 180-day retention cap; added an eighth common question and a bill comparison chart.
-- 2026-11-28: Rebuilt as a dated price table (one row per plan, with a checked date) for the tools dataset; added Datadog's newly listed overage and retention add-on rates; added the reported LangSmith trace rate; repriced both worked examples; added a pick-by-need table and FAQ.
-- 2026-11-16: Prices checked.
+## Related research
+
+- [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
+- [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/)
+- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
+- [AI credit overages explained](/research/what-are-ai-credit-overages/)
+- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
 
 ## Sources
 
-- [Langfuse: Pricing](https://langfuse.com/pricing)
-- [Langfuse: Self-hosted pricing](https://langfuse.com/pricing-self-host)
-- [Langfuse docs: LLM-as-a-Judge](https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge)
-- [LangChain: LangSmith pricing](https://www.langchain.com/pricing)
-- [LangChain docs: LangSmith billing](https://docs.langchain.com/langsmith/billing)
-- [UsagePricing: LangSmith LCU and LSU reprice, Jul 21, 2026 (third-party tracker)](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)
-- [Arize: Pricing](https://arize.com/pricing/)
-- [Arize AX docs: Pricing and usage](https://arize.com/docs/ax/get-started/pricing-and-usage)
-- [Braintrust: Pricing](https://www.braintrust.dev/pricing)
-- [Datadog: Pricing, Agent (LLM) Observability](https://www.datadoghq.com/pricing/?product=llm-observability)
+- [LangChain pricing (LangSmith)](https://www.langchain.com/pricing)
+- [LangSmith: online evaluations](https://docs.langchain.com/langsmith/online-evaluations)
+- [UsagePricing: LangSmith reprice, July 21, 2026](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)
+- [Langfuse pricing](https://langfuse.com/pricing)
+- [Langfuse self-hosting pricing](https://langfuse.com/pricing-self-host)
+- [Datadog pricing: Agent Observability](https://www.datadoghq.com/pricing/?product=llm-observability)
+- [Arize pricing](https://arize.com/pricing/)
+- [Arize docs: pricing and usage](https://arize.com/docs/ax/get-started/pricing-and-usage)
+- [Dynatrace completes acquisition of Arize](https://dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize)
+- [Braintrust pricing](https://www.braintrust.dev/pricing)
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+## Changelog
+
+- December 12, 2026: Rechecked every price. Added "What changed since November 28" (Braintrust credits, LangSmith Developer free through December 31 and LSU pricing, Langfuse plan cards without volume tiers, Arize overage off its pricing page, Datadog renamed Agent Observability). Added per-vendor sections for LangSmith, Langfuse and Datadog pricing, a Datadog billing-term chart, free-tier and retention charts, a recalculated 600,000-run example and new hidden costs (platform evaluators, LangSmith retention upgrades from online evaluators). Added Braintrust and Arize AX pricing sections, Langfuse Core in the 600,000-run example, and the Arize docs overage rate with its source; corrected the Langfuse Pro compliance note.
+- December 9, 2026: Refocused for 2027 planning; figures unchanged.
+- November 28, 2026: Rebuilt as a dated price table; added Datadog overage and retention rates, the reported LangSmith rate and two worked examples.
+- November 16, 2026: First published.
+
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
