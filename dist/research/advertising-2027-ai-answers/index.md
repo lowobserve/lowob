@@ -3,10 +3,11 @@
 Source: https://lowob.com/research/advertising-2027-ai-answers/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
-> Summary: Ad growth slows in 2027 while AI answers take clicks from search and ChatGPT ads pass $1B in run rate. Where budgets move next year and what to test.
+> Summary: Ad growth slows in 2027 while AI answers take clicks from search and ChatGPT ads pass $1B in run rate. Where budgets move in 2027 and what to test.
 
 **IN SHORT:** Most forecasters expect global ad growth to slow in 2027 after a strong 2026. At the same time, AI answers are taking clicks from search: Ahrefs found AI Overviews cut clicks to the top Google result by 58%. And ChatGPT ads reached a $1 billion annual run rate in under 200 days. In 2027, more ad money follows people into AI answers, and organic clicks keep getting harder to earn.
 

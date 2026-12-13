@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Where Does Work Get Lost? Trace One Handoff (2027) | lowob</title><link href="https://lowob.com/research/company-brain/07-trace-one-handoff/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="A workflow audit you can run in two days: trace one handoff end to end, mark where it leaks, price the worst leak and turn it into a pilot."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Where does work get lost between people and tools?"/><meta name="twitter:description" content="A workflow audit you can run in two days: trace one handoff end to end, mark where it leaks, price the worst leak and turn it into a pilot."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--07-trace-one-handoff.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Where does work get lost between people and tools?"/><meta property="og:description" content="A workflow audit you can run in two days: trace one handoff end to end, mark where it leaks, price the worst leak and turn it into a pilot."/><meta property="og:url" content="https://lowob.com/research/company-brain/07-trace-one-handoff/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--07-trace-one-handoff.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Find where work gets lost: trace one handoff"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Trace One Handoff End to End: The Workflow Audit"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/07-trace-one-handoff/#article", "headline": "Where does work get lost between people and tools?", "description": "A workflow audit you can run in two days: trace one handoff end to end, mark where it leaks, price the worst leak and turn it into a pilot.", "url": "https://lowob.com/research/company-brain/07-trace-one-handoff/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--07-trace-one-handoff.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 7, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/07-trace-one-handoff/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://www.cirrusinsight.com/blog/sales-productivity-statistics", "https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/", "https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/07-trace-one-handoff/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/07-trace-one-handoff-1.svg", "caption": "A traced handoff: inbound inquiry to booked call, with the four leaks marked.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/07-trace-one-handoff/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/07-trace-one-handoff/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/07-trace-one-handoff-2.svg", "caption": "The four leaks (copy, wait, drift, memory), what each looks like and the chapter that fixes it.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/07-trace-one-handoff/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/07-trace-one-handoff/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/07-trace-one-handoff-3.svg", "caption": "Time from inquiry to booked call in three traced examples: 4 hours, 30 hours and 144 hours.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/07-trace-one-handoff/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/07-trace-one-handoff/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/07-trace-one-handoff-4.svg", "caption": "What good looks like for tracing a handoff at 30, 60 and 90 days: Day 30: One workflow traced with timestamps; Day 60: The fix running as a pilot; Day 90: Re-trace shows median time halved and copy leaks gone.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/07-trace-one-handoff/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Find where work gets lost: trace one handoff", "item": "https://lowob.com/research/company-brain/07-trace-one-handoff/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a workflow audit?", "acceptedAnswer": {"@type": "Answer", "text": "Following real examples of one piece of work from first input to final action, logging who did each step, in which tool, how long it waited and where information was retyped or lost."}}, {"@type": "Question", "name": "Which workflow should we automate first?", "acceptedAnswer": {"@type": "Answer", "text": "The one that's frequent, checkable, crosses tools and people, and matters to revenue or customers, and whose worst leak costs the most. Trace before choosing."}}, {"@type": "Question", "name": "How long does it take?", "acceptedAnswer": {"@type": "Answer", "text": "One to two days for one workflow and three examples, including short conversations with the people involved."}}, {"@type": "Question", "name": "Do we need process-mapping software?", "acceptedAnswer": {"@type": "Answer", "text": "No. A table with eight columns is enough. The value is in the real examples. The diagram only summarizes them."}}, {"@type": "Question", "name": "What do we do with the map?", "acceptedAnswer": {"@type": "Answer", "text": "Fix the worst leak as a pilot, turn the examples into scored tasks, and re-trace after the fix to measure the change. Our two-week AI pilot guide covers running the fix."}}]}]}</script><meta name="citation_title" content="Find where work gets lost: trace one handoff"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/07-trace-one-handoff/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-07-trace-one-handoff" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-07-trace-one-handoff" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Where does work get lost between people and tools?</h1><p class="research-series-label">Chapter 7 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part II: The audit</p><p class="research-dek">A two-day workflow audit that shows where work is retyped, delayed or dropped between people and tools.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 13-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Has a handoff between two people ever gone wrong, and nobody could say where it broke?</p><p><strong>In this chapter:</strong> how to follow one piece of work from start to finish and spot where it leaks.</p><p><strong>You'll leave with:</strong> a map of one workflow with the weak points marked.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A company brain is what your company knows and how it decides, written down somewhere you own, so any AI tool can read it.</p></div><section id="answer" class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> A workflow audit traces one real handoff from first input to final action and marks every place work is retyped, delayed or lost. Tool lists tell you what you own; a traced handoff tells you where work actually breaks. Pick one frequent, checkable workflow (an inbound lead becoming a booked call, a client call becoming a follow-up, a support question becoming an answer), follow three recent examples all the way through, and log every step: who did it, in which tool, how long it waited, and whether anything was retyped, guessed or lost. The map almost always shows the same four leaks: copying between tools, waiting for one person, definitions that change between steps, and actions that depend on memory. The worst leak on the map becomes your first pilot. Done properly, this takes a day or two and turns "we should use AI" into "this step, in this tool, costs us this much."</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>Pick one workflow</strong> using the five qualities above.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<blockquote>
+<p><strong>Run this pass with the free workbook.</strong> <a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a> has a blank handoff map.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Sales reps spend about 40% of their week selling and 60% on other work</td>
+<td>2026</td>
+<td><a href="https://www.cirrusinsight.com/blog/sales-productivity-statistics">Cirrus Insight, citing Salesforce State of Sales</a></td>
+</tr>
+<tr id="fact-2">
+<td>82% of sales and revenue leaders said their teams spend 21% or more of their time on non-selling work such as CRM updates, data entry, follow-ups and approvals; 62% reported only partial CRM-to-back-office integration</td>
+<td>Oct 2026</td>
+<td><a href="https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/">Velosio CRM Modernization Report</a></td>
+</tr>
+<tr id="fact-3">
+<td>B2B sellers estimated 32% of their CRM records are inaccurate, incomplete or outdated</td>
+<td>Sep 2026</td>
+<td><a href="https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/">PPC Land, on Firmable</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/company-brain/07-trace-one-handoff-1.svg" alt="A traced handoff: inbound inquiry to booked call, with the four leaks marked." width="1200" height="675"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="why-trace-a-handoff-instead-of-listing-problems">Why trace a handoff instead of listing problems?</h2>
+<p>Ask a team where time goes and you get opinions. Trace one piece of work through the business and you get evidence.</p>
+<p>The difference matters because the obvious fix is often wrong. Teams think they need a better CRM when the real leak is that call notes never reach it. They think they need an AI SDR when the real problem is that inbound leads wait two days for one person to triage them. A traced handoff shows the actual step that costs the most, and that's the step worth connecting first.</p>
+<p>The numbers say the leaks are big. Salesforce's 2026 State of Sales found reps spend about 40% of their week selling and the rest on other work. In a separate 2026 survey, 82% of sales and revenue leaders said their teams spend more than a fifth of their time on CRM updates, data entry, follow-ups and approvals, and 62% said their CRM was only partly connected to the rest of the business. Most of that time lives inside handoffs.</p>
+<h2 id="what-makes-a-good-workflow-to-trace">What makes a good workflow to trace?</h2>
+<p>Pick one that is:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Quality</th>
+<th scope="col">Why</th>
+<th scope="col">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Frequent</strong></td>
+<td>Happens weekly or more, so improvements add up</td>
+<td>Inbound inquiries; client calls</td>
+</tr>
+<tr>
+<td><strong>Checkable</strong></td>
+<td>You can tell whether it went well</td>
+<td>The lead was booked; the follow-up went out within a day</td>
+</tr>
+<tr>
+<td><strong>Crosses tools</strong></td>
+<td>Leaks live at the joins</td>
+<td>Form → inbox → CRM → calendar</td>
+</tr>
+<tr>
+<td><strong>Crosses people</strong></td>
+<td>Waiting lives between people</td>
+<td>Marketing to sales; sales to delivery</td>
+</tr>
+<tr>
+<td><strong>Matters to revenue or customers</strong></td>
+<td>So the fix is worth doing</td>
+<td>Not internal expense reports</td>
+</tr>
+</tbody>
+</table></div>
+<p>Good first choices by business type:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Business</th>
+<th scope="col">Workflow to trace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B2B software</td>
+<td>Inbound demo request → qualified → booked call → follow-up</td>
+</tr>
+<tr>
+<td>Agency or consultancy</td>
+<td>Client call → notes → follow-up → proposal</td>
+</tr>
+<tr>
+<td>Community-led product</td>
+<td>Member question in Discord or Telegram → answered → resolved</td>
+</tr>
+<tr>
+<td>Service business</td>
+<td>Missed call → callback → booked job</td>
+</tr>
+<tr>
+<td>Ecommerce</td>
+<td>Customer DM about an order → lookup → reply</td>
+</tr>
+</tbody>
+</table></div>
+<p>Don't pick the workflow you most want to automate. Pick the one that happens most and crosses the most joins. They're often the same; when they aren't, the traced one usually teaches more.</p>
+<h2 id="how-to-trace-it-the-method">How to trace it: the method</h2>
+<h3 id="1-pick-three-real-recent-examples">1. Pick three real, recent examples</h3>
+<p>The real process, as it runs today. Diagrams and ideals come later. Three actual leads, calls or questions from the last two weeks. Choose one that went well, one that went badly and one typical. Three is enough to see the pattern without turning it into a project.</p>
+<h3 id="2-walk-each-one-step-by-step">2. Walk each one, step by step</h3>
+<p>Sit with the people who did the work and reconstruct what happened, using timestamps from email, the CRM, the calendar and chat. For each step, record eight things:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Step</td>
+<td>Inquiry arrives</td>
+</tr>
+<tr>
+<td>Who</td>
+<td>Website form → shared inbox</td>
+</tr>
+<tr>
+<td>Tool</td>
+<td>Form tool, email</td>
+</tr>
+<tr>
+<td>Arrived at</td>
+<td>Mon 9:14</td>
+</tr>
+<tr>
+<td>Acted on at</td>
+<td>Tue 15:40</td>
+</tr>
+<tr>
+<td>Wait</td>
+<td>30 hours</td>
+</tr>
+<tr>
+<td>Retyped, copied or guessed?</td>
+<td>Copied name, company and message into the CRM by hand</td>
+</tr>
+<tr>
+<td>Lost or changed?</td>
+<td>Company name typed differently from the existing record → duplicate</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-mark-the-four-leaks">3. Mark the four leaks</h3>
+<p>Every step that has one of these gets a mark on the map:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Leak</th>
+<th scope="col">What it looks like</th>
+<th scope="col">Where it's fixed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Copy</strong></td>
+<td>Information retyped or pasted from one tool to another</td>
+<td>Connect the tools (<a href="/research/company-brain/10-the-record-layer/">Chapter 10</a>)</td>
+</tr>
+<tr>
+<td><strong>Wait</strong></td>
+<td>Work sits until one specific person is free</td>
+<td>Routing and drafts (<a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a>)</td>
+</tr>
+<tr>
+<td><strong>Drift</strong></td>
+<td>A term means something different at the next step ("qualified," "hot," "closed")</td>
+<td>Shared definitions (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>)</td>
+</tr>
+<tr>
+<td><strong>Memory</strong></td>
+<td>The next action depends on someone remembering</td>
+<td>Actions layer and reminders (<a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/company-brain/07-trace-one-handoff-2.svg" alt="The four leaks (copy, wait, drift, memory), what each looks like and the chapter that fixes it." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<h3 id="4-price-the-worst-leak">4. Price the worst leak</h3>
+<p>For the leak that appears most across the three examples, estimate what it costs per month: hours spent copying, deals lost to waiting, follow-ups missed. Rough is fine. "About 6 hours a week retyping notes" or "roughly 1 in 5 inquiries waits more than a day" is enough to decide.</p>
+<h3 id="5-write-the-one-line-fix">5. Write the one-line fix</h3>
+<p>"Connect the notetaker to the CRM so notes land against the right deal, with a drafted follow-up for the owner to approve." That line becomes your pilot (<a href="/research/company-brain/17-meeting-notes-to-crm/">Chapter 17</a>).</p>
+<h2 id="a-worked-example-inbound-inquiry-to-booked-call">A worked example: inbound inquiry to booked call</h2>
+<p>An illustrative 20-person B2B services firm, drawn from patterns in our 2026 audits; the figures are illustrative.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Step</th>
+<th scope="col">Who / tool</th>
+<th scope="col">Wait</th>
+<th scope="col">Leak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Inquiry submitted on website</td>
+<td>Prospect / form</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lands in shared inbox</td>
+<td>Form → email</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Someone notices it</td>
+<td>Ops lead / email</td>
+<td>1 to 30 hours</td>
+<td><strong>Wait</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Checks if company is already a contact</td>
+<td>Ops lead / CRM search</td>
+<td></td>
+<td><strong>Copy</strong>: name searched by hand</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Creates contact and deal</td>
+<td>Ops lead / CRM</td>
+<td></td>
+<td><strong>Copy</strong>: typed from email; <strong>Drift</strong>: company name mismatch → duplicate</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Decides if it's a fit</td>
+<td>Ops lead</td>
+<td></td>
+<td><strong>Drift</strong>: no written definition of a fit</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Forwards to a partner</td>
+<td>Email</td>
+<td>0 to 48 hours</td>
+<td><strong>Wait</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Partner replies with times</td>
+<td>Partner / email</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Call booked</td>
+<td>Calendar</td>
+<td></td>
+<td><strong>Copy</strong>: not linked to the CRM deal</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Call happens</td>
+<td>Video / notetaker</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Follow-up sent</td>
+<td>Partner / email</td>
+<td>0 to 5 days</td>
+<td><strong>Memory</strong>: no reminder; some never sent</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/company-brain/07-trace-one-handoff-3.svg" alt="Time from inquiry to booked call in three traced examples: 4 hours, 30 hours and 144 hours." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p><strong>What the three examples showed:</strong></p>
+<ul>
+<li>The fastest inquiry was booked in 4 hours; the slowest in 6 days.</li>
+<li>Every inquiry was typed into the CRM by hand; one in three created a duplicate.</li>
+<li>Nobody could say what made an inquiry a "fit," so the ops lead forwarded nearly everything.</li>
+<li>One of the three follow-ups was never sent.</li>
+</ul>
+<p><strong>The worst leak:</strong> waiting at steps 3 and 7. <strong>The one-line fix:</strong> route every inquiry into the CRM automatically, match it to existing records, score it against a written fit definition, and put a drafted reply with booking link in the right partner's queue the same hour. A person still sends it.</p>
+<h2 id="which-leaks-will-you-almost-always-find">Which leaks will you almost always find?</h2>
+<p>Across the handoffs we've traced in sales, client service and support, the same patterns repeat:</p>
+<ul>
+<li><strong>The inbox is the CRM.</strong> Real work happens in email and chat; the CRM is updated afterward, partly.</li>
+<li><strong>One person is the router.</strong> Everything waits for the founder, the ops lead or the community manager.</li>
+<li><strong>Notes don't travel.</strong> Meeting notes sit in the notetaker; the CRM gets a one-line summary or nothing.</li>
+<li><strong>"Qualified" means three things.</strong> Marketing, sales and leadership each use it differently.</li>
+<li><strong>Follow-ups live in heads.</strong> Nobody is reminded, and nobody notices the ones that don't happen.</li>
+<li><strong>New channels are invisible.</strong> DMs, WhatsApp and community messages never reach any system (<a href="/research/company-brain/18-community-queue/">Chapter 18</a>).</li>
+</ul>
+<h2 id="how-the-traced-handoff-feeds-the-rest-of-the-series">How the traced handoff feeds the rest of the series</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What the trace found</th>
+<th scope="col">Where it goes next</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copy leaks</td>
+<td>The record layer: connect tools so information moves once (<a href="/research/company-brain/10-the-record-layer/">Chapter 10</a>)</td>
+</tr>
+<tr>
+<td>Drift leaks</td>
+<td>Shared definitions (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>)</td>
+</tr>
+<tr>
+<td>Duplicates</td>
+<td>Clean data (<a href="/research/company-brain/12-clean-data/">Chapter 12</a>)</td>
+</tr>
+<tr>
+<td>Wait and memory leaks</td>
+<td>The actions layer and your first pilot (<a href="/research/company-brain/15-the-actions-layer/">Chapters 15</a> and <a href="/research/company-brain/17-meeting-notes-to-crm/">17</a>)</td>
+</tr>
+<tr>
+<td>The good outcome you're aiming for</td>
+<td>Scored tasks: the traced examples become test cases (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>That last row is worth doing straight away. Each traced example, with what a good outcome looked like, is a ready-made scored task.</p>
+<h2 id="re-tracing-after-the-fix-what-to-measure">Re-tracing after the fix: what to measure</h2>
+<p>Two weeks after the fix goes live, trace three new examples of the same workflow and compare against the originals.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Measure</th>
+<th scope="col">Before</th>
+<th scope="col">After</th>
+<th scope="col">Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Median time from first input to final action</td>
+<td></td>
+<td></td>
+<td>Halved</td>
+</tr>
+<tr>
+<td>Slowest example</td>
+<td></td>
+<td></td>
+<td>Under one working day</td>
+</tr>
+<tr>
+<td>Steps with a copy leak</td>
+<td></td>
+<td></td>
+<td>Zero</td>
+</tr>
+<tr>
+<td>Duplicates created</td>
+<td></td>
+<td></td>
+<td>Zero</td>
+</tr>
+<tr>
+<td>Follow-ups not sent</td>
+<td></td>
+<td></td>
+<td>Zero</td>
+</tr>
+<tr>
+<td>Hours a week spent on the workflow</td>
+<td></td>
+<td></td>
+<td>Down, and recorded</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the numbers didn't move, the fix addressed the wrong leak, or people are working around it. Talk to whoever did the work before changing the tooling again.</p>
+<h2 id="which-handoffs-should-you-trace-next">Which handoffs should you trace next?</h2>
+<p>Once the first workflow is fixed, trace the next handoff that touches it. The usual order:</p>
+<ol>
+<li>Inquiry to booked call</li>
+<li>Call to follow-up and proposal (<a href="/research/company-brain/17-meeting-notes-to-crm/">Chapter 17</a>)</li>
+<li>Signed deal to delivery kickoff</li>
+<li>Customer question to answer (<a href="/research/company-brain/18-community-queue/">Chapter 18</a>)</li>
+<li>Renewal date to renewal conversation</li>
+</ol>
+<p>Each one feeds the record, the definitions and the scored tasks, so the company brain gets better with every trace.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p><strong>Tracing the ideal process.</strong> You'll map how it should work and miss the leaks. Use real examples and timestamps.</p>
+<p><strong>Tracing too much.</strong> One workflow, three examples. Tracing everything turns the audit into a consulting project and delays the first fix by months.</p>
+<p><strong>Skipping the people.</strong> The tools' timestamps show waits; only the people involved know why. Ten minutes each is enough.</p>
+<p><strong>Fixing before pricing.</strong> Without a rough cost on the worst leak, you'll fix the most annoying one, which is rarely the most expensive.</p>
+<h2 id="a-second-worked-example-client-call-to-proposal">A second worked example: client call to proposal</h2>
+<p>An illustrative 15-person agency, drawn from patterns in our 2026 audits.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Step</th>
+<th scope="col">Leak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Discovery call held</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Notes in the account lead's personal notetaker</td>
+<td><strong>Copy</strong>: not in the CRM</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Account lead writes a summary in chat for the team</td>
+<td><strong>Copy</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Team discusses scope over two days</td>
+<td><strong>Wait</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Someone searches the drive for a similar past proposal</td>
+<td><strong>Memory</strong>: depends on who remembers</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Proposal drafted from the old one</td>
+<td><strong>Drift</strong>: old prices and terms carried over</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Founder reviews</td>
+<td><strong>Wait</strong>: 1 to 4 days</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Sent</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Worst leak:</strong> finding the right precedent and waiting for review. <strong>One-line fix:</strong> meeting notes on the CRM with the two closest past projects and their decision records attached automatically, and a draft proposal built from them for the account lead to edit (<a href="/research/company-brain/14-connections/">Chapters 14</a> and <a href="/research/company-brain/17-meeting-notes-to-crm/">17</a>).</p>
+<h2 id="tracing-interview-the-questions-to-ask">Tracing interview: the questions to ask</h2>
+<p>Ten minutes with each person who touched the work:</p>
+<ol>
+<li>When did you first see it, and how did it reach you?</li>
+<li>What did you need to know before acting, and where did you find it?</li>
+<li>Did you copy or retype anything? From where to where?</li>
+<li>Were you waiting on anyone? For how long?</li>
+<li>Was any term ambiguous ("qualified," "ready," "approved")?</li>
+<li>What would have made this step faster or safer?</li>
+</ol>
+<p>Record answers in the map's notes column. The answers to questions 2 and 5 usually point at definitions and the record. Tools are rarely the cause.</p>
+<h2 id="which-chapters-use-the-traced-handoff">Which chapters use the traced handoff?</h2>
+<p>The trace turns the audit into a specific first fix.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/05-tool-inventory/">Chapter 5: The tool inventory</a></td>
+<td>The tools the workflow passes through</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/10-the-record-layer/">Chapter 10: The record layer</a></td>
+<td>Copy leaks</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/11-shared-definitions/">Chapter 11: Shared definitions</a></td>
+<td>Drift leaks</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/15-the-actions-layer/">Chapter 15: The actions layer</a></td>
+<td>Wait and memory leaks</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/17-meeting-notes-to-crm/">Chapter 17: Meeting notes to CRM</a></td>
+<td>The pilot</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/21-scored-tasks/">Chapter 21: Scored tasks</a></td>
+<td>Traced examples become scored tasks</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-good-look-like-at-30-60-and-90-days">What does good look like at 30, 60 and 90 days?</h2>
+<figure class="research-figure" id="figure-4"><img src="/assets/research/company-brain/07-trace-one-handoff-4.svg" alt="What good looks like for tracing a handoff at 30, 60 and 90 days: Day 30: One workflow traced with timestamps; Day 60: The fix running as a pilot; Day 90: Re-trace shows median time halved and copy leaks gone." width="1200" height="560" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>One workflow traced with timestamps; worst leak priced</td>
+<td>Map is the ideal process: redo with real examples</td>
+</tr>
+<tr>
+<td>60</td>
+<td>The fix running as a pilot</td>
+<td>Fix chosen was the most annoying leak, when a costlier one went untouched</td>
+</tr>
+<tr>
+<td>90</td>
+<td>Re-trace shows median time halved and copy leaks gone</td>
+<td>Numbers didn't move: talk to the people doing the work</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-gets-in-the-way-of-tracing-a-handoff">What gets in the way of tracing a handoff?</h2>
+<p><strong>"We know where the problems are."</strong> Everyone does, and they disagree. Timestamps settle it.</p>
+<p><strong>"Tracing takes too long."</strong> One workflow, three examples, one or two days.</p>
+<p><strong>"Our process is documented."</strong> Documented processes describe the ideal. The trace shows what actually happens.</p>
+<p><strong>"We'll just buy a tool for it."</strong> Price the worst leak first. The fix is often a connection or a definition. A new tool is rarely needed.</p>
+<h2 id="how-do-you-trace-your-first-handoff-this-month">How do you trace your first handoff this month?</h2>
+<p>One workflow, traced over ten working days.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Pick the workflow</td>
+<td>Choice</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pull three examples: good, bad, typical</td>
+<td>Examples</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Gather timestamps from email, CRM, calendar, chat</td>
+<td>Raw timeline</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Interview the people involved, ten minutes each</td>
+<td>Answers</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Fill in the handoff map</td>
+<td>Map</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Mark copy, wait, drift and memory leaks</td>
+<td>Leaks marked</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Price the worst leak</td>
+<td>Cost estimate</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Write the one-line fix</td>
+<td>Pilot brief</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Turn the three examples into scored tasks</td>
+<td>Tests</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Book the re-trace</td>
+<td>Calendar</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="three-ways-to-trace-a-handoff">Three ways to trace a handoff</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-auto">Automation</a>, <a href="/synapse/stack/#dir-crm">CRM</a>, <a href="/synapse/stack/#dir-meet">Meeting capture</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-sales/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch07-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/workflow-automation-vs-ai-agents/">Workflow automation vs AI agents</a></li>
+<li><a href="/research/what-are-pipeline-stage-definitions/">What are pipeline stage definitions?</a></li>
+<li><a href="/research/agent-account-record-exception-handoff/">Agent, account record and exception handoff</a></li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>Trace with timestamps, not interviews alone, and price the worst leak before choosing a fix. The traced examples double as your first scored tasks, and the one-line fix becomes your pilot brief. Two weeks after the fix, trace three new examples of the same workflow and compare.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Pick one workflow</strong> using the five qualities above.</li>
+<li><strong>Pull three real examples</strong> from the last two weeks: good, bad and typical.</li>
+<li><strong>Walk each one</strong> with the people involved, using timestamps.</li>
+<li><strong>Mark copy, wait, drift and memory leaks.</strong></li>
+<li><strong>Price the worst one</strong> and write the one-line fix.</li>
+<li><strong>Turn the three examples into scored tasks.</strong></li>
+<li><strong>Re-trace</strong> two weeks after the fix.</li>
+</ol>
+<h2 id="worksheet-the-handoff-map">Worksheet: the handoff map</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Step</th>
+<th scope="col">Who</th>
+<th scope="col">Tool</th>
+<th scope="col">Arrived</th>
+<th scope="col">Acted on</th>
+<th scope="col">Wait</th>
+<th scope="col">Copy / wait / drift / memory</th>
+<th scope="col">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Worst leak:</strong> ______ <strong>Rough monthly cost:</strong> ______ <strong>One-line fix:</strong> ______</p>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>What is a workflow audit?</strong>
+Following real examples of one piece of work from first input to final action, logging who did each step, in which tool, how long it waited and where information was retyped or lost.</p>
+<p><strong>Which workflow should we automate first?</strong>
+The one that's frequent, checkable, crosses tools and people, and matters to revenue or customers, and whose worst leak costs the most. Trace before choosing.</p>
+<p><strong>How long does it take?</strong>
+One to two days for one workflow and three examples, including short conversations with the people involved.</p>
+<p><strong>Do we need process-mapping software?</strong>
+No. A table with eight columns is enough. The value is in the real examples. The diagram only summarizes them.</p>
+<p><strong>What do we do with the map?</strong>
+Fix the worst leak as a pilot, turn the examples into scored tasks, and re-trace after the fix to measure the change. Our <a href="/research/two-week-ai-pilot/">two-week AI pilot</a> guide covers running the fix.</p>
+<h2 id="next-move">Next move</h2>
+<p>Pick your workflow and pull three examples today. Then read <a href="/research/company-brain/08-ownership-and-exit/">Chapter 8: ownership and exit</a>. The <a href="/downloads/lowob-2027-stack-audit.pdf">workbook</a> has a blank handoff map. If you want help, <span class="offer-action"><a href="/contact/?offer=synapse&source=brain-ch07"><span class="offer-label">book <span class="lk"><b>lowob</b> SYNAPSE</span></span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span>. Every <strong>lowob</strong> SYNAPSE audit traces one workflow end to end.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p class="research-series-pager">Previous: <a href="/research/company-brain/06-owners-and-permissions/">Chapter 6: Owners and permissions</a> · Next: <a href="/research/company-brain/08-ownership-and-exit/">Chapter 8: Ownership and exit</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.cirrusinsight.com/blog/sales-productivity-statistics">Cirrus Insight: Sales productivity statistics (citing Salesforce State of Sales 2026)</a></li>
+<li><a href="https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/">Velosio: From Revenue Friction to Revenue Flow with CRM Modernization (Oct 2026)</a></li>
+<li><a href="https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/">PPC Land: B2B sales teams estimate 32% of their CRM data is flawed (Firmable, Sep 2026)</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Find where work gets lost: trace one handoff</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/07-trace-one-handoff/">https://lowob.com/research/company-brain/07-trace-one-handoff/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202607traceonehandoff,
+  author  = {Wells, Chris},
+  title   = {Trace one handoff end to end: the workflow audit},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/07-trace-one-handoff/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/07-trace-one-handoff/#figure-1">https://lowob.com/research/company-brain/07-trace-one-handoff/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>2 Dec 2026: First published.</li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-trace-a-handoff-instead-of-listing-problems">Why trace a handoff instead of listing problems?</a></li><li><a href="#what-makes-a-good-workflow-to-trace">What makes a good workflow to trace?</a></li><li><a href="#how-to-trace-it-the-method">How to trace it: the method</a></li><li><a href="#a-worked-example-inbound-inquiry-to-booked-call">A worked example: inbound inquiry to booked call</a></li><li><a href="#which-leaks-will-you-almost-always-find">Which leaks will you almost always find?</a></li><li><a href="#how-the-traced-handoff-feeds-the-rest-of-the-series">How the traced handoff feeds the rest of the series</a></li><li><a href="#re-tracing-after-the-fix-what-to-measure">Re-tracing after the fix: what to measure</a></li><li><a href="#which-handoffs-should-you-trace-next">Which handoffs should you trace next?</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#a-second-worked-example-client-call-to-proposal">A second worked example: client call to proposal</a></li><li><a href="#tracing-interview-the-questions-to-ask">Tracing interview: the questions to ask</a></li><li><a href="#which-chapters-use-the-traced-handoff">Which chapters use the traced handoff?</a></li><li><a href="#what-does-good-look-like-at-30-60-and-90-days">What does good look like at 30, 60 and 90 days?</a></li><li><a href="#what-gets-in-the-way-of-tracing-a-handoff">What gets in the way of tracing a handoff?</a></li><li><a href="#how-do-you-trace-your-first-handoff-this-month">How do you trace your first handoff this month?</a></li><li><a href="#three-ways-to-trace-a-handoff">Three ways to trace a handoff</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-the-handoff-map">Worksheet: the handoff map</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-07-trace-one-handoff">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

@@ -1,5 +1,7 @@
 # What Is a Go-to-Market Strategy?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-a-go-to-market-strategy/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-27 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A go-to-market (GTM) strategy is the plan for how a company finds customers, persuades them to buy and does so at a cost that leaves a profitable business. **lowob** treats it as four decisions that must agree with each other: who exactly the buyer is, what they must believe, how trust moves from first contact to contract, and what evidence will show it is working. A list of channels and campaigns is not a GTM strategy; it is a list of tactics.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What a go-to-market strategy means
 

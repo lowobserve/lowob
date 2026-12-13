@@ -55,7 +55,7 @@ An AI system cannot retrieve reasons nobody recorded. That is why **lowob** star
 
 - **Successes only.** The slot then teaches repetition, not judgment.
 - **Superseded precedents.** A decision made under an old pricing policy should be marked as replaced, never silently reused. See [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/).
-- **Client detail travelling.** Precedent can be passed as a pattern, such as segment, size and discount, without another client's name or terms.
+- **Client detail traveling.** Precedent can be passed as a pattern, such as segment, size and discount, without another client's name or terms.
 - **No outcome field.** Without outcomes, precedent is just history.
 
 ## lowob takeaways
@@ -73,7 +73,7 @@ A reserved part of the agent's context holding three to five comparable past dec
 
 ### How is decision precedent different from few-shot prompting?
 
-Few-shot examples show a model the format or behaviour wanted. Precedents are real past decisions with reasons and outcomes, chosen because they resemble the decision at hand.
+Few-shot examples show a model the format or behavior wanted. Precedents are real past decisions with reasons and outcomes, chosen because they resemble the decision at hand.
 
 ### Where does an AI agent get precedents from?
 

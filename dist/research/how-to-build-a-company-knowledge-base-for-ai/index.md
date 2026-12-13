@@ -1,5 +1,7 @@
 # How to Build a Company Knowledge Base for AI
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/how-to-build-a-company-knowledge-base-for-ai/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 To build a company knowledge base for AI, choose one set of recurring questions, gather one authoritative copy of each source, remove duplicates and outdated versions, add owners, dates and metadata, fix permissions before rollout, and test answers against real questions before widening scope. Then link each policy to the decision record that explains it, because an assistant can retrieve a rule but cannot tell why it changed unless someone recorded that.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 A knowledge base is the store and part of the wiring in **lowob**'s model of the enterprise brain, a loop of store, wiring, record, reasoning and learning. [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/) explains why the store is necessary and not sufficient. This guide covers building the store well, and where it has to connect to the record.
 
@@ -29,7 +30,7 @@ In seven steps, each with a test for when it is done.
 | 2. Gather the sources | Find the document that answers each question, and its owner | Every question maps to at least one source with an owner |
 | 3. Keep one authoritative copy | Archive duplicates and outdated versions; turn on versioning | A search for each topic returns one current document |
 | 4. Structure for retrieval | Summary first, consistent headings, metadata such as product, segment, owner and review date | A reader can tell the topic, owner and date in the first lines |
-| 5. Fix permissions first | Review who can see what before connecting an assistant | Restricted material is invisible to unauthorised users in ordinary search |
+| 5. Fix permissions first | Review who can see what before connecting an assistant | Restricted material is invisible to unauthorized users in ordinary search |
 | 6. Link the decisions | Point each policy to the decision record that set it | Each policy shows what it replaced, when and why |
 | 7. Test with real questions | Run the step 1 questions; score answers; fix sources, not prompts | An agreed share of answers is correct, current and cited |
 
@@ -94,7 +95,7 @@ Not always. Anthropic noted in September 2024 that a knowledge base under 200,00
 
 ### How do you stop an AI assistant from exposing confidential documents?
 
-Fix access in the source systems before connecting it. Assistants such as Microsoft 365 Copilot answer from data the user already has permission to see, so a folder overshared by mistake becomes visible on request. Review high-risk sites and files, remove broad sharing, label sensitive material, and check that restricted content stays invisible to unauthorised users.
+Fix access in the source systems before connecting it. Assistants such as Microsoft 365 Copilot answer from data the user already has permission to see, so a folder overshared by mistake becomes visible on request. Review high-risk sites and files, remove broad sharing, label sensitive material, and check that restricted content stays invisible to unauthorized users.
 
 ### How often should an AI knowledge base be updated?
 

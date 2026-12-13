@@ -5,13 +5,13 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-06 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: There is no single right enterprise brain; the right one depends on the organisation's stage. Each size, from two people to ten thousand, has a different problem for the decision record to solve: false shared memory, the first stranger, meaning, delegation, governance and density. This hub sets out the whole ladder, what to build at each rung, the risk at each, and the five invariants that hold at every size.
+> Summary: There is no single right enterprise brain; the right one depends on the organization's stage. Each size, from two people to ten thousand, has a different problem for the decision record to solve: false shared memory, the first stranger, meaning, delegation, governance and density. This hub sets out the whole ladder, what to build at each rung, the risk at each, and the five invariants that hold at every size.
 
-There is no single right enterprise brain. There is a right one for two people, a different one for fifty, and a very different one for 10,000. What changes as an organisation grows is not whether it needs a record of its judgment, but which problem that record has to solve: false shared memory at two people, the first stranger at ten, meaning at fifty, delegation at two hundred, governance at a thousand and density at ten thousand. The mistake at every size is building the brain of the wrong stage. The rule is to build for the next rung, not two rungs up.
+There is no single right enterprise brain. There is a right one for two people, a different one for fifty, and a very different one for 10,000. What changes as an organization grows is not whether it needs a record of its judgment, but which problem that record has to solve: false shared memory at two people, the first stranger at ten, meaning at fifty, delegation at two hundred, governance at a thousand and density at ten thousand. The mistake at every size is building the brain of the wrong stage. The rule is to build for the next rung, not two rungs up.
 
 *Figure: No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.*
 
-Most writing about enterprise brains assumes a large, regulated organisation with platform teams, data stewards and a compliance function. Most organisations are not that, and the ones that are did not start that way. Every 10,000-person firm was once two people in a room, deciding things and remembering why, until one day they did not.
+Most writing about enterprise brains assumes a large, regulated organization with platform teams, data stewards and a compliance function. Most organizations are not that, and the ones that are did not start that way. Every 10,000-person firm was once two people in a room, deciding things and remembering why, until one day they did not.
 
 The SBA Office of Advocacy's 2026 profile, built on 2022 Census data, counts about 6.4 million small employer firms and 21,041 large businesses with 500 or more employees. Small businesses employ 45.9% of private-sector workers. Advice written for a 10,000-person firm does real harm when applied at fifty.
 
@@ -30,7 +30,7 @@ The first reason is arithmetic. Fred Brooks observed in *The Mythical Man-Month*
 | 1,000 | 499,500 | Functions exist whose job is to question other functions' decisions |
 | 10,000 | 49,995,000 | Enough repeated decisions to learn from, and too many records to unify |
 
-The organisational research points the same way. J. Richard Hackman, interviewed in *Harvard Business Review* in 2009, said the number of links a team must manage rises "at an accelerating, almost exponential rate" as it grows, and gave his rule of thumb for team size as "no double digits". An organisation is not a team, but it is made of them, and the links between teams grow the same way.
+The organizational research points the same way. J. Richard Hackman, interviewed in *Harvard Business Review* in 2009, said the number of links a team must manage rises "at an accelerating, almost exponential rate" as it grows, and gave his rule of thumb for team size as "no double digits". An organization is not a team, but it is made of them, and the links between teams grow the same way.
 
 Research on social group sizes suggests the breaks come in steps rather than smoothly. Zhou, Sornette, Hill and Dunbar's analysis, published by the Royal Society in 2005, found human group sizes cluster in a hierarchy with a scaling ratio close to three. That pattern, not any single number, is why a ladder with distinct rungs is a better model than a smooth curve.
 
@@ -38,7 +38,7 @@ The second reason is that scrutiny and tooling change with size too. The US Cens
 
 ## Six rungs, six problems
 
-**Two people: false shared memory.** Two founders remember the same decision differently, and neither is lying. Memory favours the version that fits each person's own view. Ross and Sicoly's classic 1979 study, as summarised by Caruso, Epley and Bazerman in 2006, found that when spouses each estimated their own share of household tasks, including important decisions, the estimates summed to more than 100%. The record's job is to be the one version both founders wrote at the time. See [*Two people: the founders' ledger*](https://lowob.com/research/two-people-the-founders-ledger/).
+**Two people: false shared memory.** Two founders remember the same decision differently, and neither is lying. Memory favors the version that fits each person's own view. Ross and Sicoly's classic 1979 study, as summarized by Caruso, Epley and Bazerman in 2006, found that when spouses each estimated their own share of household tasks, including important decisions, the estimates summed to more than 100%. The record's job is to be the one version both founders wrote at the time. See [*Two people: the founders' ledger*](https://lowob.com/research/two-people-the-founders-ledger/).
 
 **Ten people: the first stranger.** New hires do not share the founders' history, and every "why do we..." question routes to a founder. McKinsey Global Institute estimated in 2012 that interaction workers spend nearly 20% of their time looking for internal information or tracking down colleagues who can help. At ten people, the colleague is usually a founder. See [*Ten people: the first stranger*](https://lowob.com/research/ten-people-the-first-stranger/).
 
@@ -48,13 +48,13 @@ The second reason is that scrutiny and tooling change with size too. The US Cens
 
 **One thousand people: governance.** Auditors, regulators, risk functions and security teams arrive, and "we decided it in a meeting" stops being an acceptable record. In the EU, the Omnibus I Directive (EU) 2026/470, in force from 18 March 2026, sets the scope of the Corporate Sustainability Reporting Directive at more than 1,000 employees and more than EUR 450 million of turnover. See [*One thousand people: governance arrives*](https://lowob.com/research/one-thousand-people-governance-arrives/).
 
-**Ten thousand people: density.** There is finally enough volume in enough decision classes for a system to learn, and the challenge is federation: one organisation, many records. The same Omnibus I Directive puts the due diligence directive's scope at more than 5,000 employees and EUR 1.5 billion of turnover. See [*Ten thousand people: density, and the case for federation*](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/).
+**Ten thousand people: density.** There is finally enough volume in enough decision classes for a system to learn, and the challenge is federation: one organization, many records. The same Omnibus I Directive puts the due diligence directive's scope at more than 5,000 employees and EUR 1.5 billion of turnover. See [*Ten thousand people: density, and the case for federation*](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/).
 
-> What changes as an organisation grows is not whether it needs a judgment record. It is which problem the record has to solve.
+> What changes as an organization grows is not whether it needs a judgment record. It is which problem the record has to solve.
 
 ## The ladder in one table
 
-The table summarises each rung. The headcounts are approximate; the problems are the diagnosis.
+The table summarizes each rung. The headcounts are approximate; the problems are the diagnosis.
 
 | Rung | Approximate headcount | What breaks | What the record must do | What to build | The risk at this rung |
 | --- | --- | --- | --- | --- | --- |
@@ -118,13 +118,13 @@ Almost everything about the record changes with size: the tools, the owners, the
 | Sources are kept; summaries are views | A link to the call note or email | Evidence stored with timestamp and origin |
 | Views are superseded, never overwritten | A new entry that names the old one | Version history enforced by the platform |
 | Outcomes are written back | A weekly check of falsifier dates | Calibration reports by decision class |
-| The organisation owns the record | A document both founders can export | An export format every tool must support |
+| The organization owns the record | A document both founders can export | An export format every tool must support |
 
 The invariants cost almost nothing at two people and are the hardest thing to retrofit at ten thousand. Each rung adds volume, automation, governance or federation on top of them. None of these substitutes for the invariants, and all of them amplify whatever the invariants are, good or bad. Our explainer [*What is a decision record?*](https://lowob.com/research/what-is-a-decision-record/) covers the basic fields.
 
 ## What would prove this wrong
 
-The ladder is a claim about sequencing, and it can be tested. It would be wrong if organisations that build the full large-scale stack early gained from it at every stage, without excess cost or rework. Then the ladder is a false economy, and firms should build the 10,000-person brain at fifty.
+The ladder is a claim about sequencing, and it can be tested. It would be wrong if organizations that build the full large-scale stack early gained from it at every stage, without excess cost or rework. Then the ladder is a false economy, and firms should build the 10,000-person brain at fifty.
 
 It would also be weakened if the problems did not arrive in roughly this order. If most firms met governance before meaning, the ladder would need reordering. Regulated sectors are the clearest exception we know of.
 

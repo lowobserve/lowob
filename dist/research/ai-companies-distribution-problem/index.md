@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-15 · Updated: 2026-11-16
 Function: Distribution
 
-> Summary: Enterprise AI spend is large and growing, yet many AI products with strong demos still struggle to find paying customers. Buyers say most models are now good enough, procurement looks like ordinary software buying, and Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027 for cost and unclear value. This piece separates product problems from distribution and adoption problems and sets out how to diagnose which one a company has.
+> Summary: Enterprise AI spend is large and growing, yet many AI products with strong demos still struggle to find paying customers. Buyers say most models are now good enough, procurement looks like ordinary software buying, and Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027 for cost and unclear value. This piece separates product problems from distribution and adoption problems and sets out how to diagnose which one a company has.
 
 A company can build an impressive AI product, show a great demo, and still struggle to find paying customers. Often the problem is not that the model needs another improvement. It is that the company has not worked out who needs the product, why they should trust it, or how they will discover it. The market evidence points the same way: enterprise AI spend reached about $177 billion in 2026 by Menlo Ventures' estimate, yet buyers increasingly say the models perform well enough, and they now judge AI products on security, cost, integration and proof.
 
@@ -13,13 +13,13 @@ Model quality matters. But better model performance does not automatically creat
 
 ## A better model isn't a go-to-market plan
 
-Picture a small AI company that can summarise and search internal contracts. Its team spends weeks improving response quality. Meanwhile, the potential buyers are asking different questions. Can we connect it to the documents we already use? Who can see sensitive information? How would we check an incorrect answer? Who owns the rollout?
+Picture a small AI company that can summarize and search internal contracts. Its team spends weeks improving response quality. Meanwhile, the potential buyers are asking different questions. Can we connect it to the documents we already use? Who can see sensitive information? How would we check an incorrect answer? Who owns the rollout?
 
-The demonstration proves a capability. It does not yet make the product easy to adopt. This is a hypothetical example, but it captures the gap between building something useful and persuading an organisation to depend on it.
+The demonstration proves a capability. It does not yet make the product easy to adopt. This is a hypothetical example, but it captures the gap between building something useful and persuading an organization to depend on it.
 
 The buyer evidence supports the distinction. Andreessen Horowitz's 2025 survey of 100 CIOs across 15 industries found that "procurement now mirrors traditional software buying", with more rigorous evaluations and more price sensitivity. Security and cost had gained weight relative to accuracy and reliability. One leader put it plainly: "for most tasks, all the models perform well enough now."
 
-Gartner's June 2025 forecast that more than 40% of agentic AI projects will be cancelled by the end of 2027 names escalating costs and unclear business value as the causes. Neither is a model problem. Both are problems of fit, proof and adoption.
+Gartner's June 2025 forecast that more than 40% of agentic AI projects will be canceled by the end of 2027 names escalating costs and unclear business value as the causes. Neither is a model problem. Both are problems of fit, proof and adoption.
 
 A company can still need better technology. The point is to distinguish product problems from distribution and adoption problems before deciding what to build next.
 
@@ -51,7 +51,7 @@ Generic AI announcements compete with thousands of similar launches. An industry
 
 The data on how AI products are adopted backs this. Menlo's 2025 survey of 495 US enterprise AI decision makers found 27% of AI application spend came through product-led growth, against 7% in traditional software. Adoption often started with individual users who proved value in daily work before any central contract. Menlo reported that Cursor reached $200 million in revenue before hiring an enterprise sales rep. That is one company, reported by an investor, but the pattern across the survey is consistent: in AI, the person doing the work often finds the product first.
 
-Prioritise a few channels you can test: direct conversations with target accounts, credible practitioner partnerships, integrations and instructional content. Cloud marketplaces can shorten procurement once a buyer is interested, as our piece on [marketplace listings for B2B](https://lowob.com/research/marketplace-listings-for-b2b/) explains. Add paid acquisition where the economics make sense and the claims are supportable. Keep the resulting contacts and learning in systems the company controls.
+Prioritize a few channels you can test: direct conversations with target accounts, credible practitioner partnerships, integrations and instructional content. Cloud marketplaces can shorten procurement once a buyer is interested, as our piece on [marketplace listings for B2B](https://lowob.com/research/marketplace-listings-for-b2b/) explains. Add paid acquisition where the economics make sense and the claims are supportable. Keep the resulting contacts and learning in systems the company controls.
 
 Choose a distribution approach that remains useful even if the underlying models improve or suppliers change. Menlo's 2026 data shows how fast the supply side moves: Google's share of enterprise model API spend fell from 21% to 9% in a year while Anthropic's rose from 40% to 55%. A channel built on the buyer and the workflow survives those swings. A pitch built on whichever model leads this quarter does not.
 
@@ -90,9 +90,9 @@ Usually because the company has not named a specific buyer and job, made its pro
 
 Look at where prospects stop. Few trials point to reach; stalled setup points to onboarding; completed trials without purchase point to proof; purchases without repeat use point to product fit. Only the last is mainly a model problem.
 
-### Why are so many enterprise AI projects cancelled?
+### Why are so many enterprise AI projects canceled?
 
-Gartner expects more than 40% of agentic AI projects to be cancelled by the end of 2027, citing escalating costs and unclear business value. Projects without a defined job, owner and success measure are the most exposed.
+Gartner expects more than 40% of agentic AI projects to be canceled by the end of 2027, citing escalating costs and unclear business value. Projects without a defined job, owner and success measure are the most exposed.
 
 ### What distribution channels work best for AI products?
 

@@ -1,5 +1,7 @@
 # What Is an Agent Framework?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-agent-framework/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-22 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An agent framework is software that runs agent loops for you. It calls the model, executes the tools the model asks for, keeps state between steps, pauses for a person's approval and records what happened. LangGraph, the OpenAI Agents SDK, Microsoft Agent Framework and Google's Agent Development Kit are the best-known options. Choose one on how it handles state, approvals and tracing rather than on demos, and keep your instructions, tests and decision record outside it.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What an agent framework means
 

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Who Should Own Each AI Tool? Access Control (2027) | lowob</title><link href="https://lowob.com/research/company-brain/06-owners-and-permissions/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="AI tool access control for small teams: name owners, map who can see what, close wide access and handle shadow AI with an approved list."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Who should own each AI tool, and who can see what?"/><meta name="twitter:description" content="AI tool access control for small teams: name owners, map who can see what, close wide access and handle shadow AI with an approved list."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--06-owners-and-permissions.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Who should own each AI tool, and who can see what?"/><meta property="og:description" content="AI tool access control for small teams: name owners, map who can see what, close wide access and handle shadow AI with an approved list."/><meta property="og:url" content="https://lowob.com/research/company-brain/06-owners-and-permissions/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--06-owners-and-permissions.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Who owns each tool, and who can see what"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Owners and Permissions: Who Owns Each Tool, and Who Can See What"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/06-owners-and-permissions/#article", "headline": "Who should own each AI tool, and who can see what?", "description": "AI tool access control for small teams: name owners, map who can see what, close wide access and handle shadow AI with an approved list.", "url": "https://lowob.com/research/company-brain/06-owners-and-permissions/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--06-owners-and-permissions.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 6, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/06-owners-and-permissions/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://itbrief.com.au/story/shadow-ai-use-surges-as-staff-trade-security-for-speed", "https://www.theregister.com/ai-ml/2026/05/27/bosses-blinded-by-confidence-about-shadow-ai-use-by-workers/5247275", "https://www.helpnetsecurity.com/2026/05/25/trustedtech-workplace-shadow-ai-use-report/", "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/06-owners-and-permissions/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/06-owners-and-permissions-1.svg", "caption": "Leaders think they can see AI use; workers say otherwise: 90% of executives confident, 52% of knowledge workers using unapproved tools, 16% sharing credentials.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/06-owners-and-permissions/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/06-owners-and-permissions/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/06-owners-and-permissions-2.svg", "caption": "Four steps: name owners, map access, close what's too wide, open up shadow AI.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/06-owners-and-permissions/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/06-owners-and-permissions/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/06-owners-and-permissions-3.svg", "caption": "Five permission rules four partners agreed, with the reason for each.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/06-owners-and-permissions/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/06-owners-and-permissions/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/06-owners-and-permissions-4.svg", "caption": "What good looks like for owners and permissions at 30, 60 and 90 days: Day 30: Owner and backup for every memory tool; Day 60: Approved list published; Day 90: Offboarding checklist used at least once.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/06-owners-and-permissions/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Who owns each tool, and who can see what", "item": "https://lowob.com/research/company-brain/06-owners-and-permissions/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who should own AI tools in a small company?", "acceptedAnswer": {"@type": "Answer", "text": "A named person for each tool, usually whoever relies on it most, with protected time and a backup for core systems. One person can own several tools, but not more than they have time for."}}, {"@type": "Question", "name": "What is least privilege?", "acceptedAnswer": {"@type": "Answer", "text": "Giving each person, app and agent only the access its job needs. For small companies it mostly means fewer admins, fewer connected apps and tighter file sharing."}}, {"@type": "Question", "name": "How do we handle shadow AI?", "acceptedAnswer": {"@type": "Answer", "text": "Ask without punishment, publish a short approved list that covers the jobs people need, say clearly what data may never go into unapproved tools, and approve new tools quickly."}}, {"@type": "Question", "name": "Do AI assistants see everything in our workspace?", "acceptedAnswer": {"@type": "Answer", "text": "They usually see what the person using them can see. If your file sharing is loose, the assistant inherits that. Tighten sharing before widening access."}}, {"@type": "Question", "name": "Should agents use a person's account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Give agents their own accounts or keys so their actions are traceable and they can be switched off without locking a person out."}}]}]}</script><meta name="citation_title" content="Who owns each tool, and who can see what"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/06-owners-and-permissions/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-06-owners-and-permissions" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-06-owners-and-permissions" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Who should own each AI tool, and who can see what?</h1><p class="research-series-label">Chapter 6 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part II: The audit</p><p class="research-dek">Name an owner for every tool, and write down which people and AI agents can read and act on its data.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 14-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Could you say right now who in your company can see every client file?</p><p><strong>In this chapter:</strong> who owns each tool, and who can see what.</p><p><strong>You'll leave with:</strong> a simple table of owners and access, with the gaps to close first.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A company brain is what your company knows and how it decides, written down somewhere you own, so any AI tool can read it.</p></div><section id="answer" class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> AI tool access control means every tool has a named owner and a written answer to who can see its data and who, or what, can act with it. Most companies can't answer either. Tools outlive the people who set them up, AI features read more than anyone intended, and roughly half of workers use AI tools their employer hasn't approved. This pass fixes that in four steps: name owners, map access, close what's too wide, and bring shadow AI into the open with a short approved list rather than a ban. The output is an ownership table and an access map, which become the foundation for the agent permission table in <a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a>.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>Name an owner and backup</strong> for every memory-holding tool this week.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<blockquote>
+<p><strong>Run this pass with the free workbook.</strong> <a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a> has the blank ownership and permission tables.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>49% of workers said they use AI tools their employer hasn't approved (survey of 2,000 UK and US employees)</td>
+<td>Jan 2026</td>
+<td><a href="https://itbrief.com.au/story/shadow-ai-use-surges-as-staff-trade-security-for-speed">BlackFog via IT Brief</a></td>
+</tr>
+<tr id="fact-2">
+<td>90% of executives were confident in their visibility of AI tools, while 52% of knowledge workers admitted using unapproved ones; 16% had given those tools their login credentials</td>
+<td>May 2026</td>
+<td><a href="https://www.theregister.com/ai-ml/2026/05/27/bosses-blinded-by-confidence-about-shadow-ai-use-by-workers/5247275">The Register</a></td>
+</tr>
+<tr id="fact-3">
+<td>65% of decision-makers used unapproved AI tools, against 31% of employees below them</td>
+<td>May 2026</td>
+<td><a href="https://www.helpnetsecurity.com/2026/05/25/trustedtech-workplace-shadow-ai-use-report/">Help Net Security, on TrustedTech</a></td>
+</tr>
+<tr id="fact-4">
+<td>46% of UK GenAI users use free tools at work; 17% pay for their own</td>
+<td>Jun 2026</td>
+<td><a href="https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html">Deloitte GenAI Workforce Survey 2026</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/company-brain/06-owners-and-permissions-1.svg" alt="Leaders think they can see AI use; workers say otherwise: 90% of executives confident, 52% of knowledge workers using unapproved tools, 16% sharing credentials." width="1200" height="675"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. Source: The Register, May 2026. <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="why-do-owners-and-permissions-come-second">Why do owners and permissions come second?</h2>
+<p>The inventory (<a href="/research/company-brain/05-tool-inventory/">Chapter 5</a>) tells you what you have. This pass tells you who's responsible for it and who it exposes. Without it:</p>
+<ul>
+<li>Tools drift. Settings change after updates, integrations break quietly, and nobody notices until a customer does.</li>
+<li>Access spreads. Every new hire, contractor and connected app widens who can see customer data.</li>
+<li>AI features read everything a user can. An assistant switched on inside your workspace can usually read every file the person asking can read, which in many small companies is every file.</li>
+<li>Nobody can answer a security questionnaire. "Who has access to our data in your systems?" becomes a week of guessing.</li>
+</ul>
+<p>There's also a gap between what leaders believe and what's happening. In one 2026 survey, 90% of executives said they were confident in their visibility of AI tools while more than half of knowledge workers admitted using unapproved ones, and 16% had handed those tools their login credentials. Another found decision-makers were the heaviest users of unapproved tools. This isn't a junior-staff problem, and a policy alone won't fix it.</p>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/company-brain/06-owners-and-permissions-2.svg" alt="Four steps: name owners, map access, close what's too wide, open up shadow AI." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<h2 id="step-1-name-an-owner-for-every-tool">Step 1: name an owner for every tool</h2>
+<p><strong>What an owner does:</strong></p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Responsibility</th>
+<th scope="col">How often</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knows what the tool is for and who uses it</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>Reviews seats and access</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>Checks settings after major updates, especially AI features</td>
+<td>When updates ship</td>
+</tr>
+<tr>
+<td>Watches cost against the cap (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>, question 9)</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>Tests export (<a href="/research/company-brain/08-ownership-and-exit/">Chapter 8</a>)</td>
+<td>Twice a year</td>
+</tr>
+<tr>
+<td>Decides on renewals</td>
+<td>Before each notice date</td>
+</tr>
+<tr>
+<td>Is the person called when it breaks</td>
+<td>Always</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The rules:</strong></p>
+<ol>
+<li><strong>One owner, by name.</strong> Not "marketing," not "the team." A person.</li>
+<li><strong>One backup.</strong> For core systems (CRM, workspace, memory store), name a second person who could take over for a month.</li>
+<li><strong>Protected time.</strong> A core system needs about two hours a week. A simple tool may need an hour a month. Write it down; if nobody has the time, that's a finding.</li>
+<li><strong>Owners are current employees.</strong> When someone leaves, ownership moves before their last day (<a href="/research/company-brain/24-running-it/">Chapter 24</a>).</li>
+</ol>
+<p><strong>What usually turns up:</strong> tools owned by someone who left, tools "owned" by whoever pays the invoice but managed by nobody, and one person who owns twelve things and has time for three. In the illustrative 22-person agency example from <a href="/research/company-brain/05-tool-inventory/">Chapter 5</a>, four tools had owners who'd left, including the automation that synced leads to the CRM. It had been duplicating every inbound lead for months.</p>
+<h2 id="step-2-map-who-can-see-and-do-what">Step 2: map who can see and do what</h2>
+<p>For each tool that holds memory, fill in an access map. Keep it to four levels.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Level</th>
+<th scope="col">Can</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Admin</strong></td>
+<td>Change settings, add people, connect apps, export everything</td>
+</tr>
+<tr>
+<td><strong>Edit</strong></td>
+<td>Create and change records</td>
+</tr>
+<tr>
+<td><strong>View</strong></td>
+<td>Read records</td>
+</tr>
+<tr>
+<td><strong>Connected</strong></td>
+<td>Apps, integrations and AI features with access via API or sign-in grant</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fourth row is the one teams miss. An app granted access to company email through a "sign in with" button can often read every message, indefinitely, even after the person who connected it stops using it. Your workspace admin console lists these grants. Review them in this step, every one.</p>
+<p><strong>A simple access map for one tool:</strong></p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Admins</th>
+<th scope="col">Edit</th>
+<th scope="col">View</th>
+<th scope="col">Connected apps and AI features</th>
+<th scope="col">Data exposed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CRM</td>
+<td>2 named</td>
+<td>Sales team (6)</td>
+<td>Leadership (3)</td>
+<td>Notetaker, email sync, enrichment tool, CRM's own AI assistant</td>
+<td>All contacts, deals, call notes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do this for every memory-holding tool. For a 10 to 50 person team it's usually eight to fifteen rows.</p>
+<h2 id="step-3-close-access-thats-wider-than-it-should-be">Step 3: close access that's wider than it should be</h2>
+<p>Work through the map with one principle: each person, app and agent gets the least access it needs to do its job, and no more. Security teams call this least privilege. For a small company it comes down to six checks.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Check</th>
+<th scope="col">What to look for</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Too many admins</strong></td>
+<td>More than two or three people with admin rights on a core system</td>
+<td>Reduce to the owner and backup</td>
+</tr>
+<tr>
+<td><strong>Former staff and contractors</strong></td>
+<td>Accounts still active after someone left</td>
+<td>Remove the same day; make it part of offboarding</td>
+</tr>
+<tr>
+<td><strong>Stale connected apps</strong></td>
+<td>Apps nobody recognizes or uses, with read access to email, calendar or files</td>
+<td>Revoke</td>
+</tr>
+<tr>
+<td><strong>Shared logins</strong></td>
+<td>One account used by several people</td>
+<td>Individual accounts, so actions can be traced</td>
+</tr>
+<tr>
+<td><strong>AI features reading too much</strong></td>
+<td>An assistant that can read every file anyone can read</td>
+<td>Tighten the underlying file sharing first; then limit the assistant's scope where the tool allows</td>
+</tr>
+<tr>
+<td><strong>Training on your data</strong></td>
+<td>AI features that use your content to train vendor models</td>
+<td>Turn off where your contracts or policy require; record the setting</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fifth row needs care. AI assistants inside workspace suites usually respect existing file permissions, which means they inherit years of loose sharing. "Anyone with the link" and "everyone in the company" settings that were harmless when files were hard to find become a real exposure when an assistant can surface them in a sentence. Fix the sharing as well as the assistant.</p>
+<h2 id="step-4-bring-shadow-ai-into-the-open">Step 4: bring shadow AI into the open</h2>
+<p>Shadow AI is AI used for work without the company knowing or approving it. The 2026 surveys agree it's common: around half of workers in several large studies, and Deloitte found 46% of UK GenAI users using free tools at work and 17% paying for their own.</p>
+<p>A ban rarely works. People use these tools because they help, and a ban pushes them further out of sight. What works for small teams:</p>
+<ol>
+<li><strong>Ask without punishment.</strong> The inventory question from <a href="/research/company-brain/05-tool-inventory/">Chapter 5</a>, with the promise that nothing gets canceled for being listed.</li>
+<li><strong>Publish a short approved list.</strong> One general assistant, one notetaker, one writing tool, with a business account for each. Cover the jobs people were using shadow tools for.</li>
+<li><strong>Say what data may never go into an unapproved tool.</strong> Customer data, financials, contracts, credentials, anything under NDA. Three lines are enough.</li>
+<li><strong>Give a fast route to approval.</strong> A one-line request to the tool's would-be owner, answered within a week, using the scorecard (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>).</li>
+<li><strong>Make leaders go first.</strong> If decision-makers are the heaviest users of unapproved tools, as one 2026 study found, the approved list has to cover what they actually use.</li>
+<li><strong>Re-ask quarterly.</strong> New tools appear every month.</li>
+</ol>
+<h2 id="the-ownership-table">The ownership table</h2>
+<p>The output of this pass is one table. It joins the inventory and the scorecard in the workbook.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Owner</th>
+<th scope="col">Backup</th>
+<th scope="col">Hours/month</th>
+<th scope="col">Admins</th>
+<th scope="col">Edit</th>
+<th scope="col">View</th>
+<th scope="col">Connected apps and AI</th>
+<th scope="col">Access issues found</th>
+<th scope="col">Fixed?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="from-people-to-agents">From people to agents</h2>
+<p>Everything in this chapter applies to agents too, and that's where it leads. An agent is a new kind of user: it needs an owner, it should get the least access its job needs, and its actions need to be traceable. <a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a> turns the access map into an agent permission table (what each agent may do alone, what needs a person's approval, and what only a person may do), and <a href="/research/company-brain/20-human-gates/">Chapter 20</a> covers how to keep those approvals meaningful.</p>
+<p>Two rules carry straight across:</p>
+<ul>
+<li><strong>Every agent has a named human owner,</strong> just like every tool.</li>
+<li><strong>No agent uses a person's login.</strong> Agents get their own accounts or keys, so you can see what the agent did and switch it off without locking a person out.</li>
+</ul>
+<h2 id="a-worked-example-the-consultancys-permission-rules">A worked example: the consultancy's permission rules</h2>
+<p>The four-partner consultancy we built a company brain for in 2026 (details changed) had a permissions problem that was about people before it was about software. Each partner brought decades of relationships. Merging them into one system was the point, and also the risk.</p>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/company-brain/06-owners-and-permissions-3.svg" alt="Five permission rules four partners agreed, with the reason for each." width="1200" height="684" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>The rules they agreed:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Rule</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every contact has one owner, the partner with the strongest relationship</td>
+<td>No target hears from two partners in the same week</td>
+</tr>
+<tr>
+<td>Each partner chooses how much of their network the others can see: all, names only, or private</td>
+<td>Visibility needs consent</td>
+</tr>
+<tr>
+<td>Agents can read everything for ranking, but drafts only go to the contact's owner</td>
+<td>The system can spot an opportunity without exposing the relationship</td>
+</tr>
+<tr>
+<td>Nothing sends automatically</td>
+<td>Every message leaves from a partner's own inbox</td>
+</tr>
+<tr>
+<td>Corrections to contact data need the owner's approval</td>
+<td>Partners trust records they control</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first rule was the one that made partners comfortable sharing at all. The second became the first stage 2 trigger (<a href="/research/company-brain/04-stage-1-to-stage-2/">Chapter 4</a>), because stage 1's dashboard couldn't enforce row-level privacy.</p>
+<h2 id="the-offboarding-checklist">The offboarding checklist</h2>
+<p>Most ownership and access problems start the day someone leaves. Add these to your offboarding, and do them before the last day:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Transfer ownership of every tool they own to a named person</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Transfer ownership of their contacts and open deals in the CRM</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Remove their accounts from every tool on the inventory, including free ones</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Revoke connected apps they authorized with company email or files</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Move any customer conversations on personal channels into the shared inbox</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Transfer ownership of any agents, automations or scheduled tasks they set up</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Record the reasons behind open decisions they made (<a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a>)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Confirm in the ownership table that nothing still lists them</td>
+</tr>
+</tbody>
+</table></div>
+<p>Step 6 is the newest, and the one most often missed. Automations and agents keep running after their creator leaves, with nobody watching what they do.</p>
+<h2 id="how-does-this-change-by-type-of-business">How does this change by type of business?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Business</th>
+<th scope="col">The permission question that matters most</th>
+<th scope="col">Typical rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consultancy or agency</strong></td>
+<td>Who can see whose relationships?</td>
+<td>One owner per contact; consented visibility</td>
+</tr>
+<tr>
+<td><strong>B2B software</strong></td>
+<td>Who can see product usage and support data alongside deals?</td>
+<td>Sales sees summaries; support sees detail</td>
+</tr>
+<tr>
+<td><strong>Community-led product</strong></td>
+<td>What can moderators and bots do?</td>
+<td>Bots read and draft; moderators approve; admins are two named people</td>
+</tr>
+<tr>
+<td><strong>Fintech or regulated</strong></td>
+<td>What may leave the company, and to which model?</td>
+<td>Data classes enforced in the gateway (<a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22</a>)</td>
+</tr>
+<tr>
+<td><strong>Service business</strong></td>
+<td>Who can see customer messages on staff phones?</td>
+<td>Company numbers and a shared inbox</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-approved-list-worked-example">The approved list, worked example</h2>
+<p>What a short, workable approved list looks like for a 20-person company:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Job</th>
+<th scope="col">Approved tool</th>
+<th scope="col">Account type</th>
+<th scope="col">Never put in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General assistant</td>
+<td>One named assistant</td>
+<td>Business plan, training off</td>
+<td>Customer data unless the tool is approved for it</td>
+</tr>
+<tr>
+<td>Meeting notes</td>
+<td>One notetaker</td>
+<td>Company account, connected to CRM</td>
+<td>Calls without consent</td>
+</tr>
+<tr>
+<td>Writing and editing</td>
+<td>The assistant above</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Design</td>
+<td>One design suite</td>
+<td>Company seats</td>
+<td>Unreleased client work in free tools</td>
+</tr>
+<tr>
+<td>Automation</td>
+<td>One automation tool</td>
+<td>Owner-managed</td>
+<td>Credentials in plain text</td>
+</tr>
+</tbody>
+</table></div>
+<p>Plus three rules everyone can remember: no customer data in unapproved tools; no company credentials in any AI tool; ask the owner before connecting anything to company email or files.</p>
+<h2 id="where-do-owners-and-permissions-fit-in-the-company-brain">Where do owners and permissions fit in the company brain?</h2>
+<p>People's access comes first; agents inherit the same rules.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/05-tool-inventory/">Chapter 5: The tool inventory</a></td>
+<td>The inventory to assign owners to</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/15-the-actions-layer/">Chapter 15: The actions layer</a></td>
+<td>Agent permissions built on the access map</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/20-human-gates/">Chapter 20: Human gates</a></td>
+<td>Where agents stop for a person's approval</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/14-connections/">Chapter 14: Connections</a></td>
+<td>Contact ownership</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/24-running-it/">Chapter 24: Running it</a></td>
+<td>Offboarding and handovers</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-do-you-know-the-ownership-map-is-working">How do you know the ownership map is working?</h2>
+<figure class="research-figure" id="figure-4"><img src="/assets/research/company-brain/06-owners-and-permissions-4.svg" alt="What good looks like for owners and permissions at 30, 60 and 90 days: Day 30: Owner and backup for every memory tool; Day 60: Approved list published; Day 90: Offboarding checklist used at least once." width="1200" height="560" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Owner and backup for every memory tool; stale connected apps revoked</td>
+<td>Admin lists still long: cut to owner and backup</td>
+</tr>
+<tr>
+<td>60</td>
+<td>Approved list published; shadow tools moving onto it</td>
+<td>People still using personal accounts: the list doesn't cover their job</td>
+</tr>
+<tr>
+<td>90</td>
+<td>Offboarding checklist used at least once; nothing still listed under a leaver</td>
+<td>Orphaned automations found: add step 6 to offboarding</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-do-teams-push-back-on-this-pass">Why do teams push back on this pass?</h2>
+<p><strong>"Locking things down will slow people down."</strong> Least privilege removes access nobody uses. The approved list gives people the tools they need with business accounts.</p>
+<p><strong>"We trust our team."</strong> Trust isn't the issue. Former staff, stale apps and assistants that read everything are.</p>
+<p><strong>"Shadow AI is harmless."</strong> It's where customer data leaves without anyone knowing. Bring it into the open; don't ban it.</p>
+<p><strong>"We're too small for offboarding checklists."</strong> Small teams lose the most when one person leaves with their tools, contacts and automations.</p>
+<h2 id="what-do-the-first-two-weeks-look-like">What do the first two weeks look like?</h2>
+<p>Ten working days is enough to put a name and an access level on every tool.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Name an owner for every memory tool</td>
+<td>Owners</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Name backups for core systems</td>
+<td>Backups</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Agree protected hours</td>
+<td>Calendars</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Build the access map for each memory tool</td>
+<td>Access map</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Revoke stale connected apps</td>
+<td>Exposure cut</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Cut admins to owner and backup</td>
+<td>Fewer admins</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Remove former staff and contractors</td>
+<td>Clean accounts</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Review file sharing before widening any assistant</td>
+<td>Sharing tightened</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Publish the approved list and three data rules</td>
+<td>Shadow AI addressed</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Add offboarding steps</td>
+<td>Checklist live</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="three-ways-to-map-owners-and-permissions">Three ways to map owners and permissions</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-gov">Security and governance</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-ai-governance/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch06-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/the-permission-problem-when-commercial-context-leaks/">The permission problem when commercial context leaks</a></li>
+<li><a href="/research/ai-governance-framework-template/">AI governance framework template</a></li>
+<li><a href="/research/what-is-shadow-ai/">What is shadow AI?</a></li>
+<li><a href="/research/what-is-ai-governance/">What is AI governance?</a></li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>Two findings matter most and are fast to fix: connected apps with read access to company email or files, and AI assistants inheriting loose file sharing. Revoke the first and tighten the second before anything else. Then write ownership into offboarding, so the "owner left" finding never recurs.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Name an owner and backup</strong> for every memory-holding tool this week.</li>
+<li><strong>Export the connected-apps list</strong> from your workspace admin console and revoke anything unrecognized.</li>
+<li><strong>Cut admins</strong> on core systems to the owner and backup.</li>
+<li><strong>Review file sharing</strong> before switching on or widening any workspace AI assistant.</li>
+<li><strong>Publish the approved list</strong> and the three-line "never put this into an unapproved tool" rule.</li>
+<li><strong>Add ownership transfer and access removal</strong> to your offboarding checklist.</li>
+</ol>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Who should own AI tools in a small company?</strong>
+A named person for each tool, usually whoever relies on it most, with protected time and a backup for core systems. One person can own several tools, but not more than they have time for.</p>
+<p><strong>What is least privilege?</strong>
+Giving each person, app and agent only the access its job needs. For small companies it mostly means fewer admins, fewer connected apps and tighter file sharing.</p>
+<p><strong>How do we handle shadow AI?</strong>
+Ask without punishment, publish a short approved list that covers the jobs people need, say clearly what data may never go into unapproved tools, and approve new tools quickly.</p>
+<p><strong>Do AI assistants see everything in our workspace?</strong>
+They usually see what the person using them can see. If your file sharing is loose, the assistant inherits that. Tighten sharing before widening access.</p>
+<p><strong>Should agents use a person's account?</strong>
+No. Give agents their own accounts or keys so their actions are traceable and they can be switched off without locking a person out.</p>
+<h2 id="next-move">Next move</h2>
+<p>Export your connected-apps list today and revoke what nobody recognizes. Then read <a href="/research/company-brain/07-trace-one-handoff/">Chapter 7: trace one handoff end to end</a>. The <a href="/downloads/lowob-2027-stack-audit.pdf">workbook</a> has the ownership table. To run it with us, <span class="offer-action"><a href="/contact/?offer=synapse&source=brain-ch06"><span class="offer-label">book <span class="lk"><b>lowob</b> SYNAPSE</span></span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span>.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p class="research-series-pager">Previous: <a href="/research/company-brain/05-tool-inventory/">Chapter 5: Inventory every tool</a> · Next: <a href="/research/company-brain/07-trace-one-handoff/">Chapter 7: Trace one handoff</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://itbrief.com.au/story/shadow-ai-use-surges-as-staff-trade-security-for-speed">IT Brief: Shadow AI use surges as staff trade security for speed (BlackFog, Jan 2026)</a></li>
+<li><a href="https://www.theregister.com/ai-ml/2026/05/27/bosses-blinded-by-confidence-about-shadow-ai-use-by-workers/5247275">The Register: Bosses blinded by confidence about shadow AI use (May 2026)</a></li>
+<li><a href="https://www.helpnetsecurity.com/2026/05/25/trustedtech-workplace-shadow-ai-use-report/">Help Net Security: Turns out the C-suite loves shadow AI (TrustedTech, May 2026)</a></li>
+<li><a href="https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html">Deloitte: GenAI Workforce Survey 2026, shadow AI</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Who owns each tool, and who can see what</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/06-owners-and-permissions/">https://lowob.com/research/company-brain/06-owners-and-permissions/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202606ownersandpermissions,
+  author  = {Wells, Chris},
+  title   = {Owners and permissions: who owns each tool, and who can see what},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/06-owners-and-permissions/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/06-owners-and-permissions/#figure-1">https://lowob.com/research/company-brain/06-owners-and-permissions/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>2 Dec 2026: First published.</li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-do-owners-and-permissions-come-second">Why do owners and permissions come second?</a></li><li><a href="#step-1-name-an-owner-for-every-tool">Step 1: name an owner for every tool</a></li><li><a href="#step-2-map-who-can-see-and-do-what">Step 2: map who can see and do what</a></li><li><a href="#step-3-close-access-thats-wider-than-it-should-be">Step 3: close access that's wider than it should be</a></li><li><a href="#step-4-bring-shadow-ai-into-the-open">Step 4: bring shadow AI into the open</a></li><li><a href="#the-ownership-table">The ownership table</a></li><li><a href="#from-people-to-agents">From people to agents</a></li><li><a href="#a-worked-example-the-consultancys-permission-rules">A worked example: the consultancy's permission rules</a></li><li><a href="#the-offboarding-checklist">The offboarding checklist</a></li><li><a href="#how-does-this-change-by-type-of-business">How does this change by type of business?</a></li><li><a href="#the-approved-list-worked-example">The approved list, worked example</a></li><li><a href="#where-do-owners-and-permissions-fit-in-the-company-brain">Where do owners and permissions fit in the company brain?</a></li><li><a href="#how-do-you-know-the-ownership-map-is-working">How do you know the ownership map is working?</a></li><li><a href="#why-do-teams-push-back-on-this-pass">Why do teams push back on this pass?</a></li><li><a href="#what-do-the-first-two-weeks-look-like">What do the first two weeks look like?</a></li><li><a href="#three-ways-to-map-owners-and-permissions">Three ways to map owners and permissions</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-06-owners-and-permissions">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

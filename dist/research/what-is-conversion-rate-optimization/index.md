@@ -5,19 +5,19 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-05 · Updated: 2026-11-16
 Function: Growth
 
-> Summary: Conversion rate optimisation increases the share of visitors who sign up, apply, fund, buy or book, through diagnosis, hypothesis, testing and measurement. Baymard's checkout research shows how much loss comes from fixable friction. It needs enough traffic to test, the conversion the business actually runs on, and the right visitors; if the visitors were never going to buy, the problem is upstream.
+> Summary: Conversion rate optimization increases the share of visitors who sign up, apply, fund, buy or book, through diagnosis, hypothesis, testing and measurement. Baymard's checkout research shows how much loss comes from fixable friction. It needs enough traffic to test, the conversion the business actually runs on, and the right visitors; if the visitors were never going to buy, the problem is upstream.
 
-Conversion rate optimisation (CRO) is the work of finding what stops suitable visitors from taking a useful action, changing it for a reason and checking whether the change helped. Much of the loss is friction rather than reluctance: Baymard Institute finds 70.22% of online carts are abandoned, and among the reasons shoppers give, unexpected extra costs lead at 40%. CRO needs the right success metric, enough traffic to test honestly, and visitors who were plausible buyers in the first place.
+Conversion rate optimization (CRO) is the work of finding what stops suitable visitors from taking a useful action, changing it for a reason and checking whether the change helped. Much of the loss is friction rather than reluctance: Baymard Institute finds 70.22% of online carts are abandoned, and among the reasons shoppers give, unexpected extra costs lead at 40%. CRO needs the right success metric, enough traffic to test honestly, and visitors who were plausible buyers in the first place.
 
 Your website is attracting visitors, but too few are signing up, booking a call or completing an application. Before spending more money bringing people in, it makes sense to ask what is stopping the people already there. That is the job of CRO.
 
-## CRO is not changing the button colour
+## CRO is not changing the button color
 
 A typical process is simple: look at where visitors leave, talk to customers or review support questions, form a hypothesis and test a specific improvement. You might simplify an application, explain a confusing fee or make the next step clearer on a mobile screen.
 
 A new design can help, but a prettier page is not proof of better conversion. Neither is a temporary spike in sign-ups after a small edit. The discipline is in the sequence: evidence of a problem, a stated reason for the change, and a measurement plan agreed before anyone looks at results.
 
-## Optimise the action the business actually needs
+## Optimize the action the business actually needs
 
 Imagine a hypothetical fintech app whose landing page converts more visitors into sign-ups after a redesign. That looks promising until the team discovers that fewer of those users fund their accounts. If the business earns revenue from active funded customers, the measure cannot stop at registration.
 
@@ -83,7 +83,7 @@ If most visitors were never likely to buy, fix the audience, offer or acquisitio
 
 ## Common questions
 
-### What is conversion rate optimisation in simple terms?
+### What is conversion rate optimization in simple terms?
 
 It is improving the share of visitors who take a valuable action, such as buying, booking or applying, by finding what stops them, changing it for a stated reason and measuring the result.
 
@@ -97,7 +97,7 @@ In Baymard Institute's survey of US shoppers, unexpected extra costs led at 40%,
 
 ### When is CRO a waste of time?
 
-When the visitors are the wrong audience, when traffic is too low to test and the team treats small samples as proof, or when the metric being optimised is not the one the business earns from.
+When the visitors are the wrong audience, when traffic is too low to test and the team treats small samples as proof, or when the metric being optimized is not the one the business earns from.
 
 ## Sources and notes
 

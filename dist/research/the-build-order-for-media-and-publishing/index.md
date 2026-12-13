@@ -31,7 +31,7 @@ A publisher's commercial line has more strands than most. Each produces decision
 
 **Subscriptions.** Which retention offer to make to a subscriber who tries to cancel, at what discount and for how long. These decisions are made hundreds or thousands of times a month, and the outcome (still paying at 30 or 90 days, at what price) arrives quickly.
 
-**Events.** Which sponsors to place at which tier, and what to discount to fill a programme.
+**Events.** Which sponsors to place at which tier, and what to discount to fill a program.
 
 **Licensing.** Whether to license an archive or a live feed to an AI developer, on what terms and for how long. This class did not exist at scale a few years ago. It is infrequent, but each decision is large and its terms shape every later one.
 
@@ -54,7 +54,7 @@ The direction is clear even where the numbers are uncertain. Referred traffic is
 | Context | Commercial layer: CRM, order management, delivery reports, subscription data, rate cards. Editorial layer: separate | Retrieval that crosses the firewall |
 | Record | Retention offers, rate exceptions and make-goods, then licensing terms | Recording offers without recording the outcome |
 | Reasoning | A first agent that drafts renewal and sponsor briefs from delivery data into a queue | Misstated audience or delivery figures |
-| Gateway 1 | Named approval for anything sent to a client; stricter rules for sponsored content | Unlabelled or ambiguously labelled commercial content |
+| Gateway 1 | Named approval for anything sent to a client; stricter rules for sponsored content | Unlabelled or ambiguously labeled commercial content |
 | Gateway 2 | Value of each exception or offer; retained revenue written back | Discounts that retain subscribers at a loss |
 | Gateway 3 | Extension to ad operations, finance and audience development, never into editorial | Treating editorial as just another department |
 
@@ -86,7 +86,7 @@ Gateway 1, nothing sends without a person, is stricter in media for two reasons.
 
 **Native and sponsored content must be identifiable.** The FTC's guidance on native advertising says an ad should not suggest it is anything other than an ad. Terms such as "Ad", "Advertisement" and "Sponsored Advertising Content" are likely to be understood; "Promoted" is described as ambiguous. Disclosures should sit in front of or above the headline and carry over when content is republished. An agent drafting sponsored content must use the approved label every time, and the approver checks the label as well as the copy. Our pieces *Native advertising and sponsored content* and *Brand safety and suitability* cover the commercial practice.
 
-**AI-generated public-interest text needs a named editor or a label.** Article 50(4) of the EU AI Act, applicable since 2 August 2026, requires disclosure when AI-generated or AI-manipulated text is published to inform the public on matters of public interest. There is an exemption where the text has undergone human review and someone holds editorial responsibility. The European Commission's draft guidelines of May 2026, as summarised by Greenberg Traurig, read that exemption narrowly: a person with relevant expertise must review the substance, and an identifiable person or organisation with authority to approve, amend or reject the text must be publicly accountable for it. Spelling and grammar checks do not count. For a publisher this has a practical effect. Commercial content drafted with AI, such as a sponsored explainer, needs the same quality of attributable sign-off as editorial copy, or it needs a label.
+**AI-generated public-interest text needs a named editor or a label.** Article 50(4) of the EU AI Act, applicable since 2 August 2026, requires disclosure when AI-generated or AI-manipulated text is published to inform the public on matters of public interest. There is an exemption where the text has undergone human review and someone holds editorial responsibility. The European Commission's draft guidelines of May 2026, as summarized by Greenberg Traurig, read that exemption narrowly: a person with relevant expertise must review the substance, and an identifiable person or organization with authority to approve, amend or reject the text must be publicly accountable for it. Spelling and grammar checks do not count. For a publisher this has a practical effect. Commercial content drafted with AI, such as a sponsored explainer, needs the same quality of attributable sign-off as editorial copy, or it needs a label.
 
 The Digital Omnibus, in force since 27 July 2026, left most Article 50 obligations on their original date and gave generative AI systems already on the market until 2 December 2026 to meet the machine-readable marking requirement, according to White & Case. Publishers should treat 2 August 2026 as the date their own disclosure duties began.
 

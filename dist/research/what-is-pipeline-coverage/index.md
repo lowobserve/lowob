@@ -1,5 +1,7 @@
 # What Is Pipeline Coverage?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-pipeline-coverage/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-03 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Pipeline coverage is the value of open opportunities expected to close in a period, divided by the revenue target still to be met in that period. A ratio of 3x means there is three times as much pipeline as target. The right ratio is not a constant: it is roughly the inverse of your win rate by value, adjusted for how much of the pipeline can close in time. Coverage is only as reliable as the stage definitions and close dates behind it.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What pipeline coverage means
 
@@ -47,9 +48,9 @@ A defensible coverage target takes an afternoon with CRM data:
 4. **Measure at fixed points.** Record coverage on day one of the quarter and again at week six. Coverage that drops sharply mid-quarter shows deals with false close dates.
 5. **Clean before counting.** Exclude opportunities with no activity in 30 days, no next step, or a close date already moved twice.
 
-Gartner's finding that fewer than half of sales leaders trust their forecast points to the same root cause. Its 2020 survey also found only 47% of respondents believed their organisation had high-quality data. Coverage inherits that quality.
+Gartner's finding that fewer than half of sales leaders trust their forecast points to the same root cause. Its 2020 survey also found only 47% of respondents believed their organization had high-quality data. Coverage inherits that quality.
 
-For **lowob**, coverage is a reading of the record, not a target to hit. When an agent or assistant summarises pipeline health, it reads the same stages and close dates a person would. If those fields are stale, the agent reports false coverage with confidence. The fix is in the record, not the model.
+For **lowob**, coverage is a reading of the record, not a target to hit. When an agent or assistant summarizes pipeline health, it reads the same stages and close dates a person would. If those fields are stale, the agent reports false coverage with confidence. The fix is in the record, not the model.
 
 ## lowob takeaways
 

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Connect Apple Health to AI Safely: A Personal System</title><link href="https://lowob.com/research/personal-os/21-health-and-body/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Bring wearables, Apple Health or Health Connect, patient portals, appointments and medication lists into your personal OS safely: what HIPAA doesn't cover, and the rules that do."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Your health data with AI: organized and private"/><meta name="twitter:description" content="Bring wearables, Apple Health or Health Connect, patient portals, appointments and medication lists into your personal OS safely: what HIPAA doesn't cover, and the rules that do."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--personal-os--21-health-and-body.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Your health data with AI: organized and private"/><meta property="og:description" content="Bring wearables, Apple Health or Health Connect, patient portals, appointments and medication lists into your personal OS safely: what HIPAA doesn't cover, and the rules that do."/><meta property="og:url" content="https://lowob.com/research/personal-os/21-health-and-body/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--personal-os--21-health-and-body.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Your health data with AI: organized and private"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Health and Body Data: Organizing, Not Diagnosing"/><meta name="citation_title" content="Your health data with AI: organized and private"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/03"/><meta name="citation_online_date" content="2026/12/03"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/personal-os/21-health-and-body/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="alternate" type="text/markdown" href="https://lowob.com/research/personal-os/21-health-and-body/index.md"/><meta property="article:published_time" content="2026-12-03"/><meta property="article:modified_time" content="2026-12-08"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lowob.com/research/personal-os/21-health-and-body/#article", "headline": "Your health data with AI: organized and private", "description": "Bring wearables, Apple Health or Health Connect, patient portals, appointments and medication lists into your personal OS safely: what HIPAA doesn't cover, and the rules that do.", "url": "https://lowob.com/research/personal-os/21-health-and-body/", "mainEntityOfPage": {"@id": "https://lowob.com/research/personal-os/21-health-and-body/"}, "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--personal-os--21-health-and-body.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "datePublished": "2026-12-03", "dateModified": "2026-12-08", "inLanguage": "en", "articleSection": "Strategy", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/21-health-and-body/#figure-1", "contentUrl": "https://lowob.com/assets/research/personal-os/21-health-and-body-1.svg", "caption": "The health domain: hub, restricted folder, appointments and medication list, with a clinician at the end of every question.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/21-health-and-body/#figure-2", "contentUrl": "https://lowob.com/assets/research/personal-os/21-health-and-body-2.svg", "caption": "The one-page appointment prep: last visit, what's changed since, current medications, and your questions.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/21-health-and-body/#figure-3", "contentUrl": "https://lowob.com/assets/research/personal-os/21-health-and-body-3.svg", "caption": "Health over 90 days: day 30, one hub and the restricted folder; day 60, a printed medication list and a prep page before each appointment; day 90, no health data outside the restricted folder or the hub.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}], "isPartOf": {"@id": "https://lowob.com/research/personal-os/#series"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Personal OS in 2027", "item": "https://lowob.com/research/personal-os/"}, {"@type": "ListItem", "position": 3, "name": "Your health data with AI: organized and private", "item": "https://lowob.com/research/personal-os/21-health-and-body/"}]}</script><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-personal-os-21-health-and-body" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-personal-os-21-health-and-body" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Your health data with AI: organized and private</h1><p class="research-dek" style="font-size:20px;line-height:1.45;color:#a3aca3;max-width:760px;margin:14px 0 18px">Wearables, patient portals, appointments and medication lists in your personal OS, kept safe, with the rules HIPAA doesn&#x27;t cover.</p><p class="research-series-label"><em>Chapter 21 of 25 · <a href="/research/personal-os/">Build Your Personal OS in 2027</a> · Part IV: Life, domain by domain</em></p><p class="research-dek">One timeline instead of five apps and questions ready before appointments, with the risks of connecting your records spelled out.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-03">3 Dec 2026</time> · 10-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<p><em>This chapter is about organizing your information. It isn't medical advice. For anything about your health, talk to a qualified clinician.</em></p>
+<section id="answer" class="handoff-answer"><p><strong>IN SHORT:</strong> In 2026 every major assistant started asking for your health data: Apple Health, Health Connect, patient portals, wearables, lab results. The help is real: one timeline instead of five apps, questions prepared before an appointment, refills that don't depend on memory. So are the risks. When you connect your records to a consumer AI tool, they leave the protection of HIPAA, which covers your doctor and insurer. The chatbot falls outside it. A personal OS treats health as its most restricted domain: <strong>organize, don't diagnose</strong>; use a <strong>hub</strong> (Apple Health or Health Connect) rather than many connections; keep records in a <strong>restricted folder</strong>; connect read-only, with training off and memory off for health conversations; and bring everything to a clinician rather than acting on it alone.</p></section>
+<p><strong>Go deeper:</strong> <a href="/research/what-is-ai-hallucination/">What Is AI Hallucination?</a> explains why health answers need a clinician at the end.</p>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI launched Health in ChatGPT to US users on Free, Go, Plus and Pro plans, connecting Apple Health and supported medical records</td>
+<td>23 Jul 2026</td>
+<td><a href="https://www.paubox.com/blog/chatgpt-health-launches-nationwide-but-medical-records-not-hipaa-protected">Paubox</a></td>
+</tr>
+<tr>
+<td>Claude added Apple Health in beta for US Pro and Max subscribers</td>
+<td>Jan 2026</td>
+<td><a href="https://www.macrumors.com/2026/01/22/claude-ai-adds-apple-health-connectivity/">MacRumors</a></td>
+</tr>
+<tr>
+<td>Five major consumer health AI products launched between January and March 2026</td>
+<td>Q1 2026</td>
+<td><a href="https://iapp.org/news/a/the-health-ai-agent-rush-five-products-in-three-months-and-the-privacy-questions-that-got-left-behind">IAPP</a></td>
+</tr>
+<tr>
+<td>Once a patient connects records to a consumer AI tool, that data falls outside HIPAA, which covers providers, plans and their business associates</td>
+<td>2026</td>
+<td><a href="https://www.paubox.com/blog/ai-agents-reaching-into-phi">Paubox</a></td>
+</tr>
+<tr>
+<td>At one large health system, patients linking portal accounts to a consumer AI chatbot rose more than 7,000% from July to August 2026</td>
+<td>Nov 2026</td>
+<td><a href="https://www.nortonrosefulbright.com/en/insights/publications/2026/11/patients-are-plugging-their-charts-into-an-ai-chatbot-now-what">Norton Rose Fulbright</a></td>
+</tr>
+<tr>
+<td>A reporter's test of assistants reading ten years of Apple Watch data produced discouraging results</td>
+<td>Jan 2026</td>
+<td><a href="https://www.macrumors.com/2026/01/27/chatgpt-apple-health-integration-flaws/">MacRumors</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/personal-os/21-health-and-body-1.svg" alt="The health domain: hub, restricted folder, appointments and medication list, with a clinician at the end of every question." width="1200" height="622"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="the-appointment">The appointment</h2>
+<p>Daniel manages his father's care from two states away: a cardiologist, a GP, a pharmacy, a list of six medications, and a portal Daniel can see with his father's permission. Before every appointment he used to spend an hour reconstructing what had changed since the last one.</p>
+<p>Now the week before each appointment, his OS prepares a single page: what was said last time (from the visit summary in the restricted folder), medication changes since, the refill dates, three questions Daniel and his father wrote down over the month, and a note of anything unusual his father mentioned on the phone. It doesn't interpret anything. Daniel takes the page to the appointment, and the doctor reads it in two minutes.</p>
+<p>That's the pattern for this whole domain: the OS organizes so that the people who should decide can decide faster.</p>
+<h2 id="why-health-is-different">Why health is different</h2>
+<ul>
+<li><strong>The protections change when data moves.</strong> HIPAA covers healthcare providers, health plans and their business associates. When you move your records into a consumer AI tool, the tool isn't covered by HIPAA. What protects you is the company's own policy and any state law that applies.</li>
+<li><strong>The data is the most sensitive you have,</strong> and it's about the future too: conditions, family history, prescriptions.</li>
+<li><strong>AI is not reliable enough to interpret it alone.</strong> Early tests of assistants reading years of wearable data produced poor results, and physicians remain the right people to interpret results.</li>
+<li><strong>Other people's health is in your life too:</strong> parents you care for, children, a partner. Their information needs their agreement.</li>
+</ul>
+<h2 id="map-the-health-domain">Map: the health domain</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Signals</th>
+<th scope="col">Door</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Wearables</strong> (watch, ring, band)</td>
+<td>Sleep, heart rate, activity</td>
+<td>Into Apple Health or Health Connect</td>
+</tr>
+<tr>
+<td><strong>Health devices</strong> (scale, blood-pressure cuff, glucose monitor)</td>
+<td>Readings</td>
+<td>Into the hub, or the device app</td>
+</tr>
+<tr>
+<td><strong>Hub</strong> (Apple Health or Health Connect)</td>
+<td>Everything above, in one place</td>
+<td>Read-only connection to your assistant, selected data types only</td>
+</tr>
+<tr>
+<td><strong>Patient portals</strong></td>
+<td>Visit summaries, results, messages</td>
+<td>Downloaded PDFs into the restricted folder; portal connectors only if you choose</td>
+</tr>
+<tr>
+<td><strong>Pharmacy</strong></td>
+<td>Refill dates, prescriptions</td>
+<td>Reminder emails; your medication list</td>
+</tr>
+<tr>
+<td><strong>Insurance</strong></td>
+<td>Claims, explanations of benefits</td>
+<td>Email; restricted folder</td>
+</tr>
+<tr>
+<td><strong>Appointments</strong></td>
+<td>Dates, prep instructions</td>
+<td>Calendar</td>
+</tr>
+<tr>
+<td><strong>Care for others</strong></td>
+<td>Their appointments and medications</td>
+<td>Separate restricted section, with their agreement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-rules-write-all-of-these-down">The rules (write all of these down)</h2>
+<ol>
+<li><strong>Organize, don't diagnose.</strong> The OS summarizes, tracks, reminds and prepares questions. It doesn't interpret symptoms or results as advice.</li>
+<li><strong>Hub first.</strong> Connect one hub with selected data types. Skip connecting every app.</li>
+<li><strong>Restricted folder.</strong> Health documents live in a folder the OS doesn't read by default; you grant access per task.</li>
+<li><strong>Read-only.</strong> Nothing writes to your records or messages your providers.</li>
+<li><strong>Training off; memory off for health.</strong> Check your assistant's settings. ChatGPT, for example, says memories aren't created directly from data synced in its Health area; confirm the equivalent for whatever you use, and use a temporary or no-memory mode for health conversations elsewhere.</li>
+<li><strong>Firewall.</strong> Health data never enters a work account.</li>
+<li><strong>Others' health only with agreement,</strong> in its own restricted section.</li>
+<li><strong>Anything worrying goes to a clinician.</strong> The brief can say "worth mentioning to your doctor"; it never says "this means."</li>
+</ol>
+<h2 id="what-runs-daily-weekly-and-yearly">What runs daily, weekly and yearly?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">When</th>
+<th scope="col">What the OS prepares</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Daily</td>
+<td>Medication reminders; appointment prep instructions the day before</td>
+</tr>
+<tr>
+<td>Before appointments</td>
+<td>One page: last visit summary, changes since, medications, your questions</td>
+</tr>
+<tr>
+<td>After appointments</td>
+<td>Summary filed; follow-ups and next appointment on the calendar; questions answered noted</td>
+</tr>
+<tr>
+<td>Monthly</td>
+<td>Refill dates; a plain trend view from your hub if you want one (no interpretation)</td>
+</tr>
+<tr>
+<td>Yearly</td>
+<td>Checkups and screenings you've told it to track; insurance renewal and documents</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Your medication list.</strong> One table in the restricted folder: medication, dose, schedule, prescriber, pharmacy, refill date. It's the single most useful health document to have ready, for you and for anyone who may need it in an emergency.</p>
+<h2 id="choosing-a-health-assistant-or-feature">Choosing a health assistant or feature</h2>
+<p>Score any health tool on <a href="/research/personal-os/08-permissions-and-scorecard/">the ten questions</a>, and add three of its own:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Extra question</th>
+<th scope="col">Pass if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is health data kept separate from general chat and memory?</td>
+<td>Yes, with its own area and controls</td>
+</tr>
+<tr>
+<td>Can you choose exactly which data types it reads?</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Does it make clear it's not a substitute for a clinician?</td>
+<td>Yes, and it suggests professional care for anything serious</td>
+</tr>
+</tbody>
+</table></div>
+<p>Remember the HIPAA point: a tool that says it's "secure" or "private" is making a promise under its own policy. Health-privacy law gives no guarantee there.</p>
+<h2 id="how-much-of-this-could-a-twin-take-over">How much of this could a twin take over?</h2>
+<p>Keep health out of autonomy entirely, except for reminders and paperwork. The prediction log can help with logistics ("which appointment slot would I choose?"), never with health judgments.</p>
+<h2 id="what-may-the-os-do-on-its-own-here">What may the OS do on its own here?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">OS alone</th>
+<th scope="col">You approve</th>
+<th scope="col">Only you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medication and appointment reminders</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Read hub data types you selected</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Read the restricted folder</td>
+<td></td>
+<td>Per task</td>
+<td></td>
+</tr>
+<tr>
+<td>Prepare appointment pages and question lists</td>
+<td>Yes, when granted access</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Message providers, book appointments, request refills</td>
+<td></td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>Interpret symptoms or results as advice</td>
+<td></td>
+<td></td>
+<td>Never; ask a clinician</td>
+</tr>
+<tr>
+<td>Share any health information with anyone</td>
+<td></td>
+<td></td>
+<td>Only you</td>
+</tr>
+<tr>
+<td>Others' health information</td>
+<td></td>
+<td></td>
+<td>Only with their agreement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-do-you-build-it-this-weekend">How do you build it this weekend?</h2>
+<p>An hour, and most of it is deciding what not to connect.</p>
+<ol>
+<li><strong>Choose one hub:</strong> Apple Health or Health Connect on your phone. Let your wearables write to it; don't connect each one separately to an assistant.</li>
+<li><strong>Create the restricted folder</strong> in your store, with access limited to you. Health documents never go anywhere else.</li>
+<li><strong>Write the medication list:</strong> medication, dose, schedule, prescriber, pharmacy, refill date. Print a copy for your wallet.</li>
+<li><strong>Decide on the assistant connection deliberately.</strong> If you connect health data to an assistant, use its dedicated health area, choose exactly which data types it reads, and remember that once it's connected, the data sits outside HIPAA's protections.</li>
+<li><strong>Put appointments and refill dates on the calendar,</strong> with prep reminders the day before.</li>
+<li><strong>Write the health rules:</strong> organize and remind, never interpret; anything that worries you goes to a clinician.</li>
+</ol>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/personal-os/21-health-and-body-2.svg" alt="The one-page appointment prep: last visit, what's changed since, current medications, and your questions." width="1200" height="515" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<blockquote>
+<p><strong>The appointment prep prompt:</strong> "From my restricted Health folder only: give me one page for tomorrow's appointment with the last visit's summary, anything that's changed since (symptoms I noted, medication changes), my current medication list, and the questions I've saved. Don't interpret test results or suggest diagnoses."</p>
+</blockquote>
+<p><strong>After 30 days, good looks like this:</strong> your medication list is current and printed, every appointment comes with a prep page, and no health data sits outside the restricted folder or the hub you chose.</p>
+<h2 id="what-are-the-red-flags-in-a-health-setup">What are the red flags in a health setup?</h2>
+<ul>
+<li><strong>Health data in your general chat or memory.</strong> Use a dedicated health area, or keep it out.</li>
+<li><strong>An assistant interpreting results.</strong> It organizes and prepares questions; a clinician interprets.</li>
+<li><strong>Every wearable connected separately.</strong> One hub on your phone.</li>
+<li><strong>Records connected to a consumer tool</strong> without realizing they fall outside HIPAA once connected.</li>
+<li><strong>Someone else's health information</strong> (a parent's, a child's) without their agreement.</li>
+</ul>
+<h2 id="what-changes-for-different-situations">What changes for different situations?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A chronic condition</td>
+<td>The medication list and appointment prep matter most; trends only if your clinician wants them</td>
+</tr>
+<tr>
+<td>Pregnancy or a new baby</td>
+<td>Appointment prep and a question list; no interpretation</td>
+</tr>
+<tr>
+<td>Caring for a parent</td>
+<td>Their restricted folder, their agreement, and a printed medication list</td>
+</tr>
+<tr>
+<td>Athletes</td>
+<td>Training data can stay in the training app; keep medical records separate</td>
+</tr>
+<tr>
+<td>Mental health care</td>
+<td>Keep therapy notes out of any assistant; appointments only</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-will-you-know-its-working">How will you know it's working?</h2>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/personal-os/21-health-and-body-3.svg" alt="Health over 90 days: day 30, one hub and the restricted folder; day 60, a printed medication list and a prep page before each appointment; day 90, no health data outside the restricted folder or the hub." width="1200" height="501" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<h2 id="what-objections-come-up">What objections come up?</h2>
+<p><strong>"I don't want any AI near my health information."</strong> That's a reasonable choice. The hub, the restricted folder and the medication list work without any assistant at all.</p>
+<p><strong>"My doctor's portal is enough."</strong> For one doctor, maybe. With several providers, a pharmacy and a wearable, the portal sees only its own slice.</p>
+<p><strong>"Won't the AI tell me something wrong?"</strong> It can. That's why the OS organizes and prepares questions, and a clinician answers them.</p>
+<h2 id="three-ways-to-do-it">Three ways to do it</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">On your own</th>
+<th scope="col">With the right tools</th>
+<th scope="col">With us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it looks like</td>
+<td>The medication list worksheet</td>
+<td><a href="/research/lowob-top-picks-2027-health/">Health picks</a>: Apple Health or Health Connect as the hub</td>
+<td><a href="/contact/?offer=cortex&source=pos-ch21-ways"><strong>lowob</strong> CORTEX</a>: we set up the hub, the restricted folder and the prep routine with you</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tools-for-this-chapter">Tools for this chapter</h2><p>To compare the apps that do this job, start with these two lists in <span class="lk"><b>lowob</b> CORTEX</span>. Each one says what the app can read, what it can do on its own and what it costs.</p><ul><li><a href="/cortex/stack/health-hubs-and-wearables/">The Best Health Hubs and Wearables for 2027</a></li><li><a href="/cortex/stack/passwords-and-privacy/">The Best Password Managers and Data Removal Services for 2027</a></li><li><a href="/cortex/builder/">Build your own stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li></ul>
+<aside class="po-scenario lw-download" aria-label="Scenario"><h2 id="scenario">Scenario</h2><p>Before each of his father&#x27;s appointments, Marcus gets a one-page brief of medications and questions to hand to the doctor.</p><p class="lw-dl-note">Read the portrait: <a href="/research/personal-os-for-caring-for-an-aging-parent/">A Personal OS for Caring for an Aging Parent</a></p></aside>
+
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/what-is-ai-hallucination/">What Is AI Hallucination?</a></li>
+<li><a href="/research/what-is-zero-data-retention/">What Is Zero Data Retention?</a></li>
+<li><a href="/research/the-build-order-for-healthcare-and-life-sciences/">The Build Order for Healthcare and Life Sciences</a>: the company side.</li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>One hub, selected data types, read-only, training off, memory off for health. A restricted folder and a medication list. The OS prepares the appointment page; a clinician decides. And remember that connecting records to a consumer tool takes them outside HIPAA.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Write the eight rules</strong> into your Rules file.</li>
+<li><strong>Create the restricted Health folder</strong> and your medication list.</li>
+<li><strong>Choose your hub</strong> and connect selected data types only, read-only.</li>
+<li><strong>Check training and memory settings</strong> for health in your assistant.</li>
+<li><strong>Before your next appointment,</strong> have the OS prepare the one-page summary.</li>
+</ol>
+<h2 id="worksheet-medication-list">Worksheet: medication list</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Medication</th>
+<th scope="col">Dose</th>
+<th scope="col">Schedule</th>
+<th scope="col">Prescriber</th>
+<th scope="col">Pharmacy</th>
+<th scope="col">Next refill</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Should I connect Apple Health to ChatGPT or Claude?</strong>
+If it helps you organize and prepare for appointments, connect selected data types read-only, with training off and health kept separate from general memory. Treat what it says as organization. Diagnosis belongs with your doctor.</p>
+<p><strong>Is ChatGPT Health HIPAA compliant?</strong>
+HIPAA covers providers, health plans and their business associates. When you connect your own records to a consumer AI tool, that data is governed by the company's policy and any state law. HIPAA no longer applies.</p>
+<p><strong>Can AI read my medical records?</strong>
+Many assistants can now connect to patient portals. Keep downloaded records in a restricted folder, grant access per task, and bring anything that concerns you to a clinician.</p>
+<p><strong>Can AI help me manage a parent's care?</strong>
+It can organize appointments, medications and questions, with your parent's agreement, in a separate restricted section. Decisions stay with them and their clinicians.</p>
+<p><strong>Is it safe to connect my medical records to ChatGPT or Claude?</strong>
+Both have dedicated health areas with their own controls. Once connected, the records fall outside HIPAA, so read the terms and choose data types one by one.</p>
+<p><strong>Can AI help me prepare for a doctor's appointment?</strong>
+Yes. A one-page prep from your own records and questions is the best use.</p>
+<h2 id="next-move">Next move</h2>
+<p>Make your medication list and restricted folder this week, then read <a href="/research/personal-os/22-home-and-car/">Chapter 22: home and car</a>. To set it up with help, <a href="/contact/?offer=cortex&source=pos-ch21">book <strong>lowob</strong> CORTEX</a>.</p>
+<p><em>Previous: <a href="/research/personal-os/20-pets/">Chapter 20: Pets</a> · Next: <a href="/research/personal-os/22-home-and-car/">Chapter 22: Home and car</a></em></p>
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>
+<p><strong>3 Dec 2026:</strong> Expanded to the full <strong>lowob</strong> RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from <strong>lowob</strong> RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> First published as Chapter 21 of The Personal OS.</p>
+</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.paubox.com/blog/chatgpt-health-launches-nationwide-but-medical-records-not-hipaa-protected">Paubox: ChatGPT Health launches nationwide, but medical records not HIPAA protected (Jul 2026)</a></li>
+<li><a href="https://www.paubox.com/blog/ai-agents-reaching-into-phi">Paubox: AI agents reaching into PHI (2026)</a></li>
+<li><a href="https://www.macrumors.com/2026/01/22/claude-ai-adds-apple-health-connectivity/">MacRumors: Claude adds Apple Health connectivity (Jan 2026)</a></li>
+<li><a href="https://iapp.org/news/a/the-health-ai-agent-rush-five-products-in-three-months-and-the-privacy-questions-that-got-left-behind">IAPP: The health AI agent rush (2026)</a></li>
+<li><a href="https://www.nortonrosefulbright.com/en/insights/publications/2026/11/patients-are-plugging-their-charts-into-an-ai-chatbot-now-what">Norton Rose Fulbright: Patients are plugging their charts into an AI chatbot (Nov 2026)</a></li>
+<li><a href="https://www.macrumors.com/2026/01/27/chatgpt-apple-health-integration-flaws/">MacRumors: ChatGPT's Apple Health integration flaws (Jan 2026)</a></li>
+<li><a href="https://help.openai.com/en/articles/20001036-chatgpt-health-faq">OpenAI help: ChatGPT Health FAQ</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Your health data with AI: organized and private</cite>. <b>lowob</b> RESEARCH. Published 3 December 2026, updated 3 December 2026. <a href="/research/personal-os/21-health-and-body/">https://lowob.com/research/personal-os/21-health-and-body/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026healthandbodydataorganiz,
+  author = {Wells, Chris},
+  title = {Health and body data: organizing, not diagnosing},
+  organization = {lowob},
+  date = {2026-12-03},
+  url = {https://lowob.com/research/personal-os/21-health-and-body/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="#figure-1">https://lowob.com/research/personal-os/21-health-and-body/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-appointment">The appointment</a></li><li><a href="#why-health-is-different">Why health is different</a></li><li><a href="#map-the-health-domain">Map: the health domain</a></li><li><a href="#the-rules-write-all-of-these-down">The rules (write all of these down)</a></li><li><a href="#what-runs-daily-weekly-and-yearly">What runs daily, weekly and yearly?</a></li><li><a href="#choosing-a-health-assistant-or-feature">Choosing a health assistant or feature</a></li><li><a href="#how-much-of-this-could-a-twin-take-over">How much of this could a twin take over?</a></li><li><a href="#what-may-the-os-do-on-its-own-here">What may the OS do on its own here?</a></li><li><a href="#how-do-you-build-it-this-weekend">How do you build it this weekend?</a></li><li><a href="#what-are-the-red-flags-in-a-health-setup">What are the red flags in a health setup?</a></li><li><a href="#what-changes-for-different-situations">What changes for different situations?</a></li><li><a href="#how-will-you-know-its-working">How will you know it's working?</a></li><li><a href="#what-objections-come-up">What objections come up?</a></li><li><a href="#three-ways-to-do-it">Three ways to do it</a></li><li><a href="#tools-for-this-chapter">Tools for this chapter</a></li><li><a href="#scenario">Scenario</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-medication-list">Worksheet: medication list</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this chapter"><p class="r2-eyebrow">Tools for this chapter</p><ul><li><a href="/cortex/stack/health-hubs-and-wearables/">Health Hubs and Wearables</a></li><li><a href="/cortex/stack/passwords-and-privacy/">Password Managers and Data Removal Services</a></li><li><a href="/cortex/builder/">Build your stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li><li><a href="/research/ground-control/directory/#gc-cortex-tools">Browse the CORTEX directory</a></li><li><a href="/contact/?offer=review&amp;source=personal-os">Suggest a tool</a></li></ul></aside></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-personal-os-21-health-and-body">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

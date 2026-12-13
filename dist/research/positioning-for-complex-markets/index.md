@@ -1,5 +1,7 @@
 # Positioning for Complex Markets
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/positioning-for-complex-markets/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-07 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Positioning is the choice of which buyer you serve, which problem you solve and which alternative you replace. In complex markets that choice has to work without a seller in the room, across a buying group of a dozen people, against a competitor that is usually inaction. Forrester's 2024 study found 13 people involved in the average purchase and 91% of purchases stalling at some point. Research by Matt Dixon and Ted McKenna found 40% to 60% of lost deals end in no decision. A position built for those conditions names the status quo as the alternative, gives each role in the buying group a reason to agree, and carries proof a buyer can check alone.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 A complex market, for this piece, is one where the purchase is large relative to the buyer's budget, several functions must agree, the cycle runs for months and the category may still be forming. Most emerging technology sales meet all four conditions. So do many services, infrastructure and regulated products.
 
@@ -27,7 +28,7 @@ The position is formed before the first meeting, from material the seller did no
 
 Most positioning work defines the competition as other vendors. In complex markets the more common rival is the buyer's current way of working.
 
-Dixon and McKenna's research for *The JOLT Effect*, which analysed about 2.5 million recorded sales conversations, found 40% to 60% of lost deals ended in no decision, and that some level of buyer indecision was present in roughly nine of ten sales calls. Forrester's 2024 finding that 91% of purchases stall at some point is the same pattern seen from the buyer's side.
+Dixon and McKenna's research for *The JOLT Effect*, which analyzed about 2.5 million recorded sales conversations, found 40% to 60% of lost deals ended in no decision, and that some level of buyer indecision was present in roughly nine of ten sales calls. Forrester's 2024 finding that 91% of purchases stall at some point is the same pattern seen from the buyer's side.
 
 | Alternative the buyer weighs | What the position must answer | Typical weak answer | Stronger answer |
 | --- | --- | --- | --- |
@@ -67,7 +68,7 @@ A position can be written as one sentence: we help a named buyer solve a named p
 | Difference | What changes if they choose you | A feature list | One outcome the alternative cannot produce |
 | Proof | Why they should believe it | Logos | A checkable result from a buyer like them |
 
-The buyer component should come from the ideal customer profile, not from a separate workshop ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)). Proof is the component most often missing in emerging technology firms, because there are few customers yet. In that case the honest proof is a design partner's measured result, or a clearly labelled pilot. Our piece on believable case studies sets out what buyers accept ([What makes a case study believable](https://lowob.com/research/what-makes-a-case-study-believable/)).
+The buyer component should come from the ideal customer profile, not from a separate workshop ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)). Proof is the component most often missing in emerging technology firms, because there are few customers yet. In that case the honest proof is a design partner's measured result, or a clearly labeled pilot. Our piece on believable case studies sets out what buyers accept ([What makes a case study believable](https://lowob.com/research/what-makes-a-case-study-believable/)).
 
 > In a complex market the competitor you most often lose to is the buyer's current way of working.
 

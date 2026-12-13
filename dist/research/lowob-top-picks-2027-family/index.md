@@ -1,0 +1,117 @@
+---
+title: "lowob Top Picks 2027: Family and Kids' Logistics"
+seoTitle: "Best Family Organizer and AI Family Assistant Apps for 2027"
+slug: lowob-top-picks-2027-family
+description: "Our 2027 picks for running family logistics: shared calendars, AI tools that read school emails and flyers, wall displays, and how to keep kids' data minimal."
+pillar: Strategy
+type: guide
+series: 2027 Outlook
+primary_query: "best family organizer app 2027"
+secondary_queries: ["ai family assistant", "cozi vs skylight", "app that reads school emails", "best family calendar app", "fambot review"]
+author: Chris Wells
+status: published
+dataAsOf: 2026-12-03
+published: 2026-12-03
+updated: 2026-12-03
+related: [/research/personal-os/19-kids-and-family/, /research/personal-os/15-time-travel-errands/]
+---
+
+# **lowob** top picks for 2027: family and kids' logistics
+
+*Updated 3 December 2026 · Next review: June 2027 · By Chris Wells*
+
+**IN SHORT:** The family stack has three jobs: one shared calendar everyone sees, something that turns school and activity emails into events, and (optionally) a screen in the kitchen. **Cozi** is our top pick for a free shared organizer, with **Cozi Max** adding AI import from forwarded emails and flyers. **Skylight** is the top pick if you want a wall display. **Fambot** is the pick for parents drowning in school email and group chats. Whatever you choose: logistics, not profiles, and nothing sent to the school without a parent.
+
+## Key facts
+
+| Fact | As of | Source |
+|---|---|---|
+| Fambot launched in September 2026 with more than 1,000 families | Sep 2026 | [PR Newswire via Webull](https://www.webull.com/news/15503345659143168) |
+| Skylight's Calendar 2 turns a photo of a paper flyer into events | Jan 2026 | [TechCrunch](https://techcrunch.com/2026/01/07/skylight-debuts-calendar-2-to-keep-your-family-organized) |
+| Parents used AI daily at nearly twice the rate of non-parents; managing childcare was the top use | 2025 | [Menlo Ventures](https://menlovc.com/wp-content/uploads/2025/11/menlo_ventures_consumer_ai_report-2025.pdf) |
+
+## How we pick
+
+Every pick passes the personal scorecard from [Chapter 8](/research/personal-os/08-permissions-and-scorecard/) of Build Your Personal OS in 2027. Can you see exactly what it reads? Can you export your data? Can you keep it from training on your data? Does it act outward (send, pay, cancel, share) only with your approval? Does it keep personal and work apart? A tool that can act without asking *and* won't let you leave with your data doesn't make the list, however good the demo is.
+
+
+*Extra rule for this category:* we favor tools that read only the family streams you route to them, keep data about children to the minimum, and wait for a parent before any reply, form or payment.
+
+## What changed in 2026
+
+A wave of AI family assistants launched to read school emails, newsletters and group chats. Fambot launched in September with more than 1,000 families ([PR Newswire via Webull](https://www.webull.com/news/15503345659143168)). Skylight launched Calendar 2 at CES 2026, with AI that turns a photo of a paper flyer into events ([TechCrunch](https://techcrunch.com/2026/01/07/skylight-debuts-calendar-2-to-keep-your-family-organized)). Researchers who study families have also asked what these tools mean for relationships ([Fast Company](https://fastcompany.com/91599193/ai-wants-to-become-your-familys-chief-of-staff-should-you-let-it)), which is a good reason to keep them on logistics.
+
+## Shared calendar and organizer
+
+**Cozi (top pick, free).** The long-running family organizer: shared color-coded calendar, lists and meal planning. **Cozi Max** ($79 a year) adds AI Event Import: forward an email, PDF or flyer photo to your Cozi address and it lands on the family calendar ([Carly](https://www.usecarly.com/blog/best-ai-family-calendar-apps/)).
+
+**Google Family calendar (best value).** Free and enough for all-Google families. Pair it with email forwarding from [Chapter 13](/research/personal-os/13-build-your-own-connectors/).
+
+## School email and group chats
+
+**Fambot (top pick for school overload).** Reads the school emails, newsletters and chats you route to it and sends one daily plan by text. Route only family streams to it, not your whole inbox, and check its data and training settings.
+
+*Also worth a look:* Ohai, an AI family assistant you text with emails and photos.
+
+## Kitchen display
+
+**Skylight Calendar (top pick).** Syncs Google, Outlook, Apple, Yahoo and Cozi calendars onto a touchscreen; the 15-inch Calendar 2 is $299.99 ([Carly](https://www.usecarly.com/blog/skylight-calendar-alternatives/)). The AI import, meal planning and its Sidekick assistant need the Skylight Plus subscription ([Greenlight](https://greenlight.com/learning-center/reviews/skylight-calendar-review)).
+
+## At a glance
+
+| Pick | Job | Reads | Watch for |
+|---|---|---|---|
+| Cozi | Shared calendar and lists | What you enter | Ads on the free tier |
+| Google Family calendar | Shared calendar, free | Your Google calendars | Everyone needs a Google account |
+| Fambot | School email and chats into a daily plan | Only what you route to it | Route only family streams |
+| Skylight Calendar | A screen everyone sees | Synced calendars | Hardware cost |
+
+![The family stack.](/assets/research/top-picks-2027/lowob-top-picks-2027-family-1.svg)
+
+*Chart: **lowob** RESEARCH.*
+
+## How to set it up in your personal OS
+
+1. Create one family-streams email address and change it in every school and activity account.
+2. Make one shared calendar both parents can edit.
+3. If you use a family assistant, give it only the family streams.
+4. Agree the rules with the other parent before wiring anything.
+5. Send the evening brief to both parents at once.
+
+## What we'd do
+
+1. Write the five boundary rules from [Chapter 19](/research/personal-os/19-kids-and-family/) first.
+2. Route all school and activity mail to one address.
+3. Pick one shared calendar (Cozi or Google) and give both parents the same evening brief.
+4. Add an AI importer or display only if the routing alone isn't enough.
+
+*Disclosure: no vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+
+## Common questions
+
+**What's the best app for family organization?**
+Cozi for a free shared organizer; Cozi Max or Fambot if school email is the problem; Skylight if you want a screen everyone sees.
+
+**Is it safe to let an AI app read school emails?**
+Route only family streams to it, check that it doesn't train on your data, and make sure replies, forms and payments wait for a parent.
+
+**Do we need a wall display?**
+No. It helps families where not everyone checks a phone calendar. A shared calendar and one daily brief do most of the work.
+
+## Next move
+
+Picks are parts, not a system. Start with [Build Your Personal OS in 2027](/research/personal-os/), build the core you own, then plug these in. To build it with us, [book **lowob** CORTEX](/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
+
+## Changelog
+- **3 Dec 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
+- **3 Dec 2026:** First published.
+
+## Sources
+- [PR Newswire via Webull: Fambot launch (Sep 2026)](https://www.webull.com/news/15503345659143168)
+- [TechCrunch: Skylight debuts Calendar 2 (Jan 2026)](https://techcrunch.com/2026/01/07/skylight-debuts-calendar-2-to-keep-your-family-organized)
+- [Fast Company: AI wants to become your family's chief of staff](https://fastcompany.com/91599193/ai-wants-to-become-your-familys-chief-of-staff-should-you-let-it)
+- [Carly: Best AI family calendar apps in 2026](https://www.usecarly.com/blog/best-ai-family-calendar-apps/)
+- [Carly: Skylight Calendar alternatives in 2026](https://www.usecarly.com/blog/skylight-calendar-alternatives/)
+- [Greenlight: Skylight Calendar review (Jul 2026)](https://greenlight.com/learning-center/reviews/skylight-calendar-review)
+
+---

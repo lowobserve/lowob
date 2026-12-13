@@ -1,5 +1,7 @@
 # A Loop With Good Context
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/a-loop-with-good-context/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-18 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An agent is a loop. The engineering that matters has moved from what you ask to what the loop knows when it asks. Research on long inputs shows that adding more context makes models less reliable, so every serious team ends up choosing what enters. The most valuable context almost nobody supplies is prior judgment on comparable cases: a precedent slot of three to five past decisions, each with its reason, outcome and any dissent, filled before the task runs and tested blind against the current version.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 An agent has been described, memorably, as a for-loop with better PR. The joke carries a design rule. If the loop is a commodity, the work is in what enters it. Our explainer on [the agent loop](https://lowob.com/research/what-is-an-agent-loop/) covers the mechanics; this piece is about the inputs.
 
@@ -17,7 +18,7 @@ An agent has been described, memorably, as a for-loop with better PR. The joke c
 
 Anthropic's engineering guidance describes context engineering as "the set of strategies for curating and maintaining the optimal set of tokens" during a model's work, and treats it as the successor to prompt engineering. Its goal is the "smallest possible set of high-signal tokens" that makes the desired outcome likely. The reason is empirical. Chroma's July 2025 technical report tested 18 models from Anthropic, OpenAI, Google and Alibaba and found reliability fell as input length grew, even on simple retrieval tasks. Liu and colleagues had earlier found that models do best when relevant information sits at the start or end of a long input and worse when it sits in the middle.
 
-Public accounts from teams building on financial data describe the same pressure from the practitioner side. Nicolas Bustamante, who builds a financial-research agent at Fintool, wrote in February 2026 that "past 32K tokens, most models show sharp performance degradation" in his experience, and that crossing 200,000 input tokens triggers premium pricing on some models. In a January 2026 account he wrote that normalising financial data was "80% of the work", with off-the-shelf parsers failing on multi-column proxy statements and scanned exhibits. These are one builder's observations, not a controlled study, but they match the research.
+Public accounts from teams building on financial data describe the same pressure from the practitioner side. Nicolas Bustamante, who builds a financial-research agent at Fintool, wrote in February 2026 that "past 32K tokens, most models show sharp performance degradation" in his experience, and that crossing 200,000 input tokens triggers premium pricing on some models. In a January 2026 account he wrote that normalizing financial data was "80% of the work", with off-the-shelf parsers failing on multi-column proxy statements and scanned exhibits. These are one builder's observations, not a controlled study, but they match the research.
 
 The lesson every serious team reaches is the same: you cannot pour everything in. You have to choose. Our comparison of [long context windows and RAG](https://lowob.com/research/long-context-vs-rag/) covers the trade-offs in more depth. That shift, from prompt engineering to context engineering, has a corollary few teams act on.
 
@@ -56,7 +57,7 @@ The practical design is a reserved section of every agent's context, a precedent
 
 Records need those fields at capture time, or similarity search degrades into keyword matching. Our piece on [the commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) lists where to start.
 
-**How much budget.** Small. A few hundred tokens per precedent, summarised from the source record, with a link back. Anthropic's guidance favours "diverse, canonical examples" over long lists of edge cases, and the same applies here. Precedent should be dense, not long.
+**How much budget.** Small. A few hundred tokens per precedent, summarized from the source record, with a link back. Anthropic's guidance favors "diverse, canonical examples" over long lists of edge cases, and the same applies here. Precedent should be dense, not long.
 
 ## The failure mode to design against
 

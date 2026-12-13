@@ -3,12 +3,13 @@
 Source: https://lowob.com/research/fundraising-2027-vc-family-offices/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-28
 
 > Summary: Fewer rounds, bigger checks, and a narrow set of funds holding most of the money. What VCs and family offices want in 2027, with the Q3 2026 numbers behind it.
 
-**IN SHORT:** There is more venture money than ever, but it's going to fewer companies and coming from fewer funds. In Q3 2026, seed rounds on Carta fell 27% while seed dollars rose 21%. Family offices say AI is their top theme, yet most have little or no venture exposure. If you're raising in 2027, plan for a market that pays well for proof and ignores promise.
+**IN SHORT:** There's more venture money than ever, but it's going to fewer companies and coming from fewer funds. In Q3 2026, seed rounds on Carta fell 27% while seed dollars rose 21%. Family offices say AI is their top theme, yet most have little or no venture exposure. If you're raising in 2027, plan for a market that pays well for proof and ignores promise.
 
 ## The short version, in numbers
 
@@ -232,7 +233,7 @@ Nobody knows. It opens at a higher bar each time. The biggest test in 2027 is wh
 
 ## Next move
 
-Fill in the one-page proof from step 2 above and send it to two investors you trust for a blunt read before you start the raise. If you want an outside read on positioning and the raise plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Fill in the one-page proof from step 2 above and send it to two investors you trust for a blunt read before you start the raise. If you want an outside read on positioning and the raise plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

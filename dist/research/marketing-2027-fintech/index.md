@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-2027-fintech/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-29
 
@@ -198,7 +199,7 @@ Because acquisition cost is paid at sign-up but revenue starts at funding. If ha
 
 ## Next move
 
-Pull last month's sign-ups and count how many became funded, active customers. Divide your total acquisition spend by that number, not by sign-ups. If the result is above your ceiling, start with onboarding. If you want an outside read on the plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Pull last month's sign-ups and count how many became funded, active customers. Divide your total acquisition spend by that number, not by sign-ups. If the result is above your ceiling, start with onboarding. If you want an outside read on the plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

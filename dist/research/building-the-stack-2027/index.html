@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>AI Stack Audit 2027: How to Build an Enterprise Brain</title><link href="https://lowob.com/research/building-the-stack-2027/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Every platform now claims to be your company's brain. A seven-pass audit for 2027: what your company should own, what it should rent, and how to tell the difference."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Building the stack in 2027: own the core, rent the parts"/><meta name="twitter:description" content="Every platform now claims to be your company's brain. A seven-pass audit for 2027: what your company should own, what it should rent, and how to tell the difference."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--building-the-stack-2027.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Building the stack in 2027: own the core, rent the parts"/><meta property="og:description" content="Every platform now claims to be your company's brain. A seven-pass audit for 2027: what your company should own, what it should rent, and how to tell the difference."/><meta property="og:url" content="https://lowob.com/research/building-the-stack-2027/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--building-the-stack-2027.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Building the stack in 2027: own the core, rent the parts"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Building the stack in 2027: own the core, rent the parts"/><meta name="citation_title" content="Building the stack in 2027: own the core, rent the parts"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/05"/><meta name="citation_online_date" content="2026/12/05"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/building-the-stack-2027/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="alternate" type="text/markdown" href="https://lowob.com/research/building-the-stack-2027/index.md"/><meta property="article:published_time" content="2026-12-05"/><meta property="article:modified_time" content="2026-12-08"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lowob.com/research/building-the-stack-2027/#article", "headline": "Building the stack in 2027: own the core, rent the parts", "description": "Every platform now claims to be your company's brain. A seven-pass audit for 2027: what your company should own, what it should rent, and how to tell the difference.", "url": "https://lowob.com/research/building-the-stack-2027/", "mainEntityOfPage": {"@id": "https://lowob.com/research/building-the-stack-2027/"}, "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--building-the-stack-2027.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "datePublished": "2026-12-05", "dateModified": "2026-12-08", "inLanguage": "en", "articleSection": "Strategy", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/building-the-stack-2027/#figure-1", "contentUrl": "https://lowob.com/assets/research/charts/building-the-stack-2027-1.svg", "caption": "What the 2027 stack is up against: 57% of enterprises traced a confident, wrong agent answer to missing context; 46.9% were over AI budget in the second half of 2026; Gartner expects 40% of agentic projects to be canceled by end of 2027; 25% run a governed layer of shared definitions; 18% use AI evaluation tools.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/building-the-stack-2027/#figure-2", "contentUrl": "https://lowob.com/assets/research/charts/building-the-stack-2027-2.svg", "caption": "Own the core, rent the parts: the company owns its definitions, ranking rules, decision records, permissions, scored tasks, prompts, connector map and exportable records. Platforms, models and agents plug in through connectors and stay replaceable.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/building-the-stack-2027/#figure-3", "contentUrl": "https://lowob.com/assets/research/charts/building-the-stack-2027-3.svg", "caption": "The audit in seven passes over about three weeks: inventory, where memory lives, ownership and exit, definitions, permissions and gates, scored tasks (the longest), and pricing the run.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Building the stack in 2027: own the core, rent the parts", "item": "https://lowob.com/research/building-the-stack-2027/"}]}</script><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-building-the-stack-2027" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-building-the-stack-2027" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--building-the-stack-2027.svg" alt="" width="420" height="201" decoding="async"/><h1>Building the stack in 2027: own the core, rent the parts</h1><p class="research-dek">Every platform now says it's your company's brain. A seven-pass audit to decide what to own and what to rent.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-05">5 Dec 2026</time> · 19-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<p><strong>IN SHORT:</strong> The 2027 stack question is which parts of what your company knows you own, and which parts you rent. Every big platform now sells itself as your company's brain, a long list of independent AI tools changed owners in 2026, and agents have started doing things someone will later ask about. So audit before you buy, in seven passes: inventory, where memory lives, ownership and exit, definitions, permissions, scored tasks and the cost of running it. Then own the core (your definitions, judgment rules, decision records, permissions and tests, kept as plain files) and rent everything else as parts you can swap. For a team of 10 to 50 the audit takes about three weeks, part-time.</p>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>57% of enterprises running agents traced at least one confident, wrong answer to missing or inconsistent business context; 25% ran a governed semantic layer</td>
+<td>2026</td>
+<td><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat</a></td>
+</tr>
+<tr id="fact-2">
+<td>46.9% of enterprises reported AI spend over budget in the second half of 2026</td>
+<td>2026</td>
+<td><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum</a></td>
+</tr>
+<tr id="fact-3">
+<td>Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027</td>
+<td>Jun 2025</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner</a></td>
+</tr>
+<tr id="fact-4">
+<td>Only 18% of organizations use AI evaluation tools; Gartner projects 60% by 2028</td>
+<td>Feb 2026</td>
+<td><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari, citing Gartner</a></td>
+</tr>
+<tr id="fact-5">
+<td>Microsoft's Work IQ APIs, a "workplace intelligence layer" for agents, became generally available on 16 June 2026</td>
+<td>Jun 2026</td>
+<td><a href="https://microsoft.com/en-us/microsoft-365/blog/2026/06/02/announcing-the-new-work-iq-apis">Microsoft</a></td>
+</tr>
+<tr id="fact-6">
+<td>Writer launched a product named Enterprise Brain, in early access, on 9 September 2026</td>
+<td>Sep 2026</td>
+<td><a href="https://www.cmswire.com/customer-experience/writer-launches-enterprise-brain-to-unify-ai-agent-context/">CMSWire</a></td>
+</tr>
+<tr id="fact-7">
+<td>Dynatrace closed its $915 million purchase of Arize, an AI evaluation platform, on 1 October 2026</td>
+<td>Oct 2026</td>
+<td><a href="https://thenewstack.io/?p=22839306">The New Stack</a></td>
+</tr>
+<tr id="fact-8">
+<td>EU AI Act high-risk obligations, including logging and human oversight, apply to stand-alone systems from 2 December 2027</td>
+<td>May 2026</td>
+<td><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/">Gibson Dunn</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure id="figure-1" class="research-figure"><img src="/assets/research/charts/building-the-stack-2027-1.svg" alt="What the 2027 stack is up against: 57% of enterprises traced a confident, wrong agent answer to missing context; 46.9% were over AI budget in the second half of 2026; Gartner expects 40% of agentic projects to be canceled by end of 2027; 25% run a governed layer of shared definitions; 18% use AI evaluation tools." width="1200" height="675"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH. Sources: VentureBeat 2026; Futurum 2H 2026; Gartner Jun 2025; Gartner via Sayari Feb 2026.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+
+<h2 id="the-renewal-folder">The renewal folder</h2>
+<p>Nadia runs operations at a 30-person logistics software company. Every November she opens the same folder: next year's renewals. This year it had 61 line items.</p>
+<p>Three of them were pitching the same thing. The workspace suite's renewal deck said its assistant now understood "everything happening across your business." The CRM's said its agent should be the company's ground truth. A specialist tool she'd trialed in the summer had a new name for its product, and the name had "brain" in it. Each wanted a bigger contract to do it.</p>
+<p>Two other lines had changed hands. The tool her engineers used to watch their AI features had been bought by a much larger company and moved to maintenance mode. The billing tool now belonged to their payment processor. Nobody at Nadia's company had decided anything about either. It had simply happened to them.</p>
+<p>And finance had flagged AI spend as the line that grew fastest, with nobody able to say what it bought.</p>
+<p>So Nadia asked her leadership team a question none of them could answer: if we canceled every one of these tomorrow, what would we still know? Which customers matter most, why we priced the big renewal the way we did, what we never let an agent send. Where does that live?</p>
+<p>The honest answer was: in people's heads, in a few documents nobody had opened since spring, and in the memory of tools they were about to renew. That answer is why 2027 is an audit year.</p>
+<h2 id="why-is-2027-an-audit-year">Why is 2027 an audit year?</h2>
+<p>Three things changed in 2026, and together they make most stack plans out of date.</p>
+<p><strong>Every platform now says it's the brain.</strong> Microsoft calls its version Work IQ, a "workplace intelligence layer" that reaches beyond Microsoft 365 into other business systems; its APIs went generally available in June (<a href="https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/">Microsoft Learn</a>). Google built a Knowledge Catalog so every agent reads the same business definitions, announced it in April and put it at the center of its October Gemini at Work event (<a href="https://cloud.google.com/blog/products/data-analytics/introducing-the-google-cloud-knowledge-catalog">Google Cloud</a>; <a href="https://futurumgroup.com/insights/google-collapses-enterprise-ai-into-a-single-gemini-agent-at-gemini-at-work-2026/">Futurum</a>). Writer sells a product called Enterprise Brain. Constellation Research noted in May that ServiceNow, Salesforce, Microsoft, Workday and AWS were chasing the same goal, and asked whether customers want to be tied to one core platform at all (<a href="https://www.constellationr.com/insights/news/sap-sapphire-2026-sap-makes-its-case-it-should-your-autonomous-enterprise-platform">Constellation Research</a>). When five vendors each say their system is the ground truth, at most one of them can be right for you, and possibly none.</p>
+<p><strong>The independent tools got bought.</strong> In AI observability alone: ClickHouse bought Langfuse in January, Mintlify bought Helicone in March and put it in maintenance mode, ServiceNow bought Traceloop the same month, and Dynatrace closed its Arize deal on 1 October (<a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse</a>; <a href="https://mintlify.com/blog/mintlify-acquires-helicone">Mintlify</a>; <a href="https://www.traceloop.com/blog/traceloop-is-joining-servicenow">Traceloop</a>; <a href="https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/">Dynatrace</a>). Billing went the same way: Stripe bought Metronome, Adyen bought Orb and Salesforce bought m3ter (<a href="https://mgiresearch.com/the-margin/special-edition-monetization-deal-deep-dives/">MGI Research</a>; more in <a href="/research/ai-pricing-and-billing-tools/">AI pricing and billing tools</a>). A tool you chose for its independence in 2025 may now belong to your CRM, your payment processor or your monitoring vendor. Your exit costs changed even if the product didn't.</p>
+<p><strong>Agents act now, and someone will ask why.</strong> An agent that drafts is a productivity tool. An agent that sends, prices or routes is making decisions on your behalf. The EU AI Act's logging and oversight rules for high-risk systems arrive in December 2027, and customers' security reviews are already asking the same questions. Meanwhile nearly half of enterprises went over their AI budget in the second half of 2026 (<a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum</a>).</p>
+<p>The 2025 audit asked "which AI tool should we add?" The 2027 audit asks "what does our company know, who holds it, and can we prove the system works?"</p>
+<h2 id="what-does-own-the-core-rent-the-parts-mean-for-a-stack">What does "own the core, rent the parts" mean for a stack?</h2>
+<p>Strip out the branding and every company brain has the same four layers (<a href="/research/company-brain/02-the-four-layers/">Chapter 2 of the Company Brain series</a> covers them in depth):</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">The question it answers</th>
+<th scope="col">Where it usually lives today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Record</strong></td>
+<td>What happened?</td>
+<td>Email, meeting transcripts, CRM, proposals, files</td>
+</tr>
+<tr>
+<td><strong>Reasoning</strong></td>
+<td>Why did it happen?</td>
+<td>People's heads, meeting rooms, the odd debrief</td>
+</tr>
+<tr>
+<td><strong>Connections</strong></td>
+<td>How does it relate?</td>
+<td>Who knows whom; person to company to deal to outcome</td>
+</tr>
+<tr>
+<td><strong>Actions</strong></td>
+<td>What happens next?</td>
+<td>Follow-ups, risk flags, drafts, stop-and-ask prompts</td>
+</tr>
+</tbody>
+</table></div>
+<p>Vendors are good at the record and the actions, and they'll keep getting better and cheaper through 2027. Nobody can sell you the reasoning layer, because it's the judgment behind your decisions. And nobody can sell you your rules for what an agent may do.</p>
+<p>That's the split this article is built on.</p>
+<figure id="figure-2" class="research-figure"><img src="/assets/research/charts/building-the-stack-2027-2.svg" alt="Own the core, rent the parts: the company owns its definitions, ranking rules, decision records, permissions, scored tasks, prompts, connector map and exportable records. Platforms, models and agents plug in through connectors and stay replaceable." width="1200" height="675" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+
+<p><strong>The core is what you own.</strong> It's small, and most of it is writing: one meaning for customer, qualified lead and active client; your rules for ranking opportunities and who owns each contact; short decision records saying why you priced, declined or changed something; a permission table; a set of real tasks with agreed good answers; the prompts your agents run; and a map of what's connected to what. Plus your records, in systems you can export from.</p>
+<p><strong>The parts are what you rent.</strong> The workspace assistant, the CRM's agent, the notetaker, the help desk, the models, the automation tools. Each plugs into the core through a connector, ideally one that speaks an open standard such as the <a href="/research/what-is-the-model-context-protocol/">Model Context Protocol</a>, so any of them can be replaced without starting over.</p>
+<p>The test is simple. If your main platform vanished tomorrow, you'd lose convenience but not knowledge. Nadia's company would have failed it.</p>
+<h2 id="the-audit-in-seven-passes">The audit, in seven passes</h2>
+<p>Run these in order. Each pass produces one table, and the seven tables are the audit.</p>
+<figure id="figure-3" class="research-figure"><img src="/assets/research/charts/building-the-stack-2027-3.svg" alt="The audit in seven passes over about three weeks: inventory, where memory lives, ownership and exit, definitions, permissions and gates, scored tasks (the longest), and pricing the run." width="1200" height="675" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+
+<h3 id="pass-1-what-are-you-already-paying-for">Pass 1: what are you already paying for?</h3>
+<p>List every tool, who owns it, what it costs a year, and what data it holds. Include the AI features inside software you already pay for. Those are the ones nobody counts. Send every team lead one question: "What tools and AI features does your team use, including ones inside software we already have?" Then check it against billing, expenses and single sign-on, because the answers you get back will be incomplete (<a href="/research/company-brain/05-tool-inventory/">Chapter 5</a> has the five sources).</p>
+<p>When we ran this for a four-partner consultancy, the first version of the table had nine rows of open questions before a single tool was named. Which workspace? Where do contacts live? Which notetaker? Where do 25 years of client files sit? Who drafts proposals, and how is work priced? You can't choose tools until those are answered.</p>
+<h3 id="pass-2-where-does-each-layer-live">Pass 2: where does each layer live?</h3>
+<p>For each of the four layers, write down where that knowledge sits today. Expect the reasoning row to say "in people's heads" for most decisions that matter. It's your biggest risk and your best opportunity: when the person who knew why leaves, the reason leaves with them (<a href="/research/company-brain/01-what-a-company-brain-is/">the transitions that break the brain</a>).</p>
+<h3 id="pass-3-who-owns-the-vendor-and-can-you-leave">Pass 3: who owns the vendor, and can you leave?</h3>
+<p>For every tool that holds memory, answer five questions:</p>
+<ol>
+<li><strong>Who owns the vendor now?</strong> Check for 2026 deals. The list above is not complete.</li>
+<li><strong>Can you export everything,</strong> history included, in an open format such as CSV, JSON or Markdown?</li>
+<li><strong>What's the license,</strong> if it's open source? MIT and Apache 2.0 are very different from Elastic License 2.0.</li>
+<li><strong>Does it accept open standards,</strong> such as OpenTelemetry for traces or MCP for agent access?</li>
+<li><strong>What breaks if it disappears next quarter?</strong></li>
+</ol>
+<p>A tool that fails questions 2 and 5 together is a lock-in risk, whatever its feature list says. <a href="/research/company-brain/08-ownership-and-exit/">Chapter 8</a> turns this into a one-page exit plan per tool.</p>
+<h3 id="pass-4-do-your-teams-agree-on-what-words-mean">Pass 4: do your teams agree on what words mean?</h3>
+<p>Ask three teams the same question: "How much new pipeline did we create last quarter?" Three numbers means your definitions disagree, and every agent reading your systems inherits the disagreement. Write one definition for each core term and put it where every tool and agent can read it: a <a href="/research/what-is-a-semantic-layer/">semantic layer</a> for metrics, a short glossary for everything else (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>). Clean the duplicates while you're in there (<a href="/research/how-to-deduplicate-crm-records/">how to deduplicate CRM records</a>).</p>
+<h3 id="pass-5-who-may-do-what">Pass 5: who may do what?</h3>
+<p>Write one table of actions and who may take them. This is the one we used at the consultancy:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">Agent alone</th>
+<th scope="col">Person approves</th>
+<th scope="col">Person only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search memory, prepare briefs</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Draft outreach, emails, deliverables</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Send any message</td>
+<td></td>
+<td></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Share customer data across accounts</td>
+<td></td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>See a colleague's contacts</td>
+<td></td>
+<td>Owner consents</td>
+<td></td>
+</tr>
+<tr>
+<td>Set price or scope</td>
+<td></td>
+<td></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Write corrections or outcomes to memory</td>
+<td></td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>Use customer data in a third-party model</td>
+<td></td>
+<td>Yes, per contract</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Every agent also gets a stop-and-ask rule: when confidence is low, when the request touches price or a relationship, or when sources conflict, it hands the decision to a named person. Log every approval with who and when. That log is the start of the <a href="/research/what-are-decision-traces/">decision traces</a> regulators will expect, and the evidence you'll need later when a workflow asks to be trusted with more (<a href="/research/company-brain/20-human-gates/">human gates</a>).</p>
+<h3 id="pass-6-can-you-prove-a-change-helped">Pass 6: can you prove a change helped?</h3>
+<p>This is the pass most audits skip, and the one that matters most for 2027. Write down 20 to 30 real tasks your team does, each with an answer a senior person agrees is good. From the consultancy build:</p>
+<ul>
+<li>Find our three warmest paths into a named target organization.</li>
+<li>Draft a scope for a new engagement using our two closest past projects.</li>
+<li>Turn ten stakeholder interviews into themes, with the quotes that support them.</li>
+<li>Brief someone on a contact before a first meeting.</li>
+</ul>
+<p>Re-run the set after every change to a prompt, tool or model. It turns "the new model feels better" into a score, and it makes switching vendors cheap, because the test comes with you. Fewer than one organization in five uses evaluation tools at all (<a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari, citing Gartner</a>). A 20-person company with its own scored set is ahead of most enterprises. <a href="/research/company-brain/21-scored-tasks/">Chapter 21</a> shows how to write one, and <a href="/research/how-to-evaluate-an-ai-agent/">how to evaluate an AI agent</a> covers the method.</p>
+<h3 id="pass-7-what-will-it-cost-to-run">Pass 7: what will it cost to run?</h3>
+<p>Building got cheap. Owning didn't. Models get retired, integrations break and prompts drift, so every component needs:</p>
+<ul>
+<li><strong>A named owner</strong> with protected hours each week, and a backup.</li>
+<li><strong>An outside support arrangement</strong> for fixes and upgrades.</li>
+<li><strong>A yearly run budget</strong> covering licenses, model usage and support, agreed before go-live.</li>
+<li><strong>A monthly cap</strong> per tool and for model usage, with an alert at 80%.</li>
+</ul>
+<p>Check the model retirement calendar while you're here. Vendors retire models on their schedule, not yours (<a href="/research/ai-model-retirement-calendar/">AI model retirement calendar</a>).</p>
+<h2 id="keep-buy-configure-or-build">Keep, buy, configure or build?</h2>
+<p>With the seven tables done, sort every component into one of four boxes. Keep, buy and configure are the rented parts. Build is the core.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Component</th>
+<th scope="col">Default</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Workspace, email, files</td>
+<td>Keep</td>
+<td>Already owned; the core connects to it</td>
+</tr>
+<tr>
+<td>Meeting capture</td>
+<td>Buy</td>
+<td>A commodity; pick one that exports transcripts</td>
+</tr>
+<tr>
+<td>CRM and contacts</td>
+<td>Configure</td>
+<td>Holds the merged, de-duplicated records</td>
+</tr>
+<tr>
+<td>Memory and retrieval</td>
+<td>Configure a managed platform</td>
+<td>Saves you owning infrastructure</td>
+</tr>
+<tr>
+<td>Definitions, prompts, decision records, scored tasks</td>
+<td>Build</td>
+<td>This is your judgment, and the part no vendor sells</td>
+</tr>
+<tr>
+<td>Ranking and judgment rules (who to call first, what counts as a good fit)</td>
+<td>Build on standard plumbing</td>
+<td>Import and matching are standard; the ranking is yours</td>
+</tr>
+</tbody>
+</table></div>
+<p>The build row is small on purpose. It's also the part that makes switching vendors survivable, so everything in it should export as plain files. <a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3</a> has the full component table, and <a href="/research/buy-context-own-judgment-what-to-build-at-each-size/">buy context, own judgment</a> sizes it by company stage.</p>
+<h2 id="how-much-should-you-build-yourself">How much should you build yourself?</h2>
+<p>Three levels, and the right one is the one whose upkeep you'll actually do.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"><strong>Level 1: Configure</strong></th>
+<th scope="col"><strong>Level 2: Compose</strong></th>
+<th scope="col"><strong>Level 3: Build</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What it is</strong></td>
+<td>Your core files plus the platform where most of your records already live, set up to read them</td>
+<td>The core plus a store you control and several tools wired in through connectors, with a second model you could switch to</td>
+<td>Level 2 plus your own connectors, a model gateway, scheduled agents and an evaluation tool</td>
+</tr>
+<tr>
+<td><strong>Setup</strong></td>
+<td>Two to four weeks, mostly writing</td>
+<td>One to two months</td>
+<td>Ongoing</td>
+</tr>
+<tr>
+<td><strong>Owner time</strong></td>
+<td>Two hours a week</td>
+<td>Two to four hours a week</td>
+<td>A named owner and a backup</td>
+</tr>
+<tr>
+<td><strong>Good for</strong></td>
+<td>Most teams of 5 to 15</td>
+<td>Teams of 10 to 50 with more than one system that matters</td>
+<td>Teams with an engineer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Start at Level 1 even if you're aiming for Level 3. The core files are the same at every level, and you'll write better rules after a month of living with them.</p>
+<h2 id="start-light-and-write-down-when-to-grow">Start light, and write down when to grow</h2>
+<p>Most companies don't need a platform on day one. Start on the lightest setup that works (your current tools, a dashboard's built-in database, scheduled assistant tasks, one model called directly, and a weekly export of everything), and write down in advance what would make you move to something heavier. Three triggers cover most teams:</p>
+<ul>
+<li>People need privacy from each other's data.</li>
+<li>The data outgrows a single dashboard's database.</li>
+<li>A customer contract requires a set data location or an audit trail.</li>
+</ul>
+<p>When one fires, move. Until then, don't. Your definitions, prompts, rules and scored tasks carry across unchanged, so moving up is a migration of plumbing, not a rebuild (<a href="/research/company-brain/04-stage-1-to-stage-2/">Chapter 4</a>).</p>
+<p>We get asked about a small server in the office often enough to answer it here. It puts updates, power, backups and remote access on a company with no engineers, it's harder to defend in a customer's security review, and it's a single point of failure. Keep one for prototyping, or for running a local model on material too sensitive for the cloud.</p>
+<h2 id="what-breaks-and-the-safeguard-for-each">What breaks, and the safeguard for each</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Failure</th>
+<th scope="col">Safeguard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duplicate or wrong records</td>
+<td>One record per person and organization; conflicts flagged, never silently overwritten (<a href="/research/supersede-never-overwrite/">supersede, never overwrite</a>)</td>
+</tr>
+<tr>
+<td>Invented or stale signals</td>
+<td>No source link, no row; old signals decay weekly so they sink</td>
+</tr>
+<tr>
+<td>A scheduled job fails quietly</td>
+<td>Every run writes a log line; an alert fires on zero rows or no run</td>
+</tr>
+<tr>
+<td>Quality drifts after a change</td>
+<td>Re-run the scored tasks before any prompt, tool or model change ships</td>
+</tr>
+<tr>
+<td>Something goes out that shouldn't</td>
+<td>Nothing sends automatically; every approval logged; every agent has an off switch</td>
+</tr>
+<tr>
+<td>Lock-in to one model or vendor</td>
+<td>The core exports weekly as CSV, JSON and Markdown; models sit behind a gateway</td>
+</tr>
+<tr>
+<td>Costs creep</td>
+<td>Monthly caps with an 80% alert</td>
+</tr>
+<tr>
+<td>The builder moves on</td>
+<td>Named owner and backup, a runbook, an outside support agreement</td>
+</tr>
+<tr>
+<td>People stop using it</td>
+<td>A 15-minute weekly triage; anything unused for a month gets fixed or removed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="where-should-you-start-building">Where should you start building?</h2>
+<p>With relationship intelligence. It pays off within weeks and runs on data people already hold: their contacts and their sense of who matters. We built it first for an AI company's outreach, then for the consultancy (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>).</p>
+<ol>
+<li><strong>Import</strong> everyone's contacts, merged and tagged by sector and owner.</li>
+<li><strong>Sweep</strong> weekly for moments that matter at target organizations: a new leader, a reorganization, a funding round, someone saying in public that they have the exact problem you solve.</li>
+<li><strong>Score</strong> each signal as fit times heat. Heat 5 is a named leader saying this week that they face your problem; heat 1 is an old, indirect mention.</li>
+<li><strong>Triage</strong> each morning. Each person acts on their top three before anything else.</li>
+<li><strong>Draft</strong> a short note in that person's voice, opening on what the contact said or went through.</li>
+<li><strong>Send by hand.</strong> A person sends every message.</li>
+</ol>
+<p>Once more than one person shares it, two rules keep it civil: each contact has one owner, so no target hears from two of you in a week, and each person decides how much of their network the others can see.</p>
+<h2 id="how-does-pricing-change-once-the-stack-works">How does pricing change once the stack works?</h2>
+<p>If you bill by the hour, every hour the system saves is revenue you lose, so pricing has to change with the stack. Fixed fees keep the efficiency as margin. Retainers with tracked outcomes fit ongoing work. Productized offers come later, once your playbooks have proved themselves. Research from Stanford's Digital Economy Lab expects hybrid retainer-plus-outcome contracts to win out over pure outcome pricing, because attribution risk sets a floor (<a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf">Stanford Digital Economy Lab</a>).</p>
+<h2 id="the-2027-tool-scorecard">The 2027 tool scorecard</h2>
+<p>Score every tool that holds or acts on company memory. One point per yes; anything under 6 goes on the review list (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a> goes through each question).</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Does a named person own it, with time to maintain it?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Do we know who owns the vendor today, after the 2026 deals?</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Can we export all of its data and history in an open format?</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Does it use our definitions, or impose its own?</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Does it respect our permission table, including stop-and-ask?</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Does it log what it did and who approved it?</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Has it been run against our scored task set?</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Does it accept open standards (OpenTelemetry, MCP) so we can swap it?</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Is it under a monthly cost cap with an alert?</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Would anyone notice within a week if it stopped working?</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="does-this-apply-to-your-own-life-too">Does this apply to your own life too?</h2>
+<p>Yes, and the logic is the same. Your email, money, health and family logistics are being split across a dozen assistants and apps, each with its own memory of you. The answer is a small core you own (a profile, standing rules, a decision journal, a permission table) with assistants plugged in as parts. Keep it on the other side of a wall from your company's brain. <a href="/research/personal-os/">Build Your Personal OS in 2027</a> walks through it.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>This month:</strong> send the inventory question to every team lead and build the Pass 1 table.</li>
+<li><strong>Within three weeks:</strong> finish Passes 2 to 7 and score every tool that holds memory.</li>
+<li><strong>Write 20 scored tasks</strong> with good answers before you change any tool. They're the cheapest insurance you'll buy in 2027.</li>
+<li><strong>Create the core folder</strong> and write the glossary and the permission table first.</li>
+<li><strong>Pick one first module,</strong> usually relationship intelligence, and run it in shadow mode for two cycles: the agent and a person both do the work, then you compare.</li>
+<li><strong>Set the run budget, owner and caps</strong> before go-live, and review failures monthly.</li>
+<li><strong>Revisit pricing</strong> if you bill by the hour.</li>
+</ol>
+<p class="tool-inline">Want the same sort for your own stack? The <a href="/synapse/renewal-checker/">SaaS renewal checker</a> takes about ten minutes. <a href="/tools/">More free tools</a>.</p>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>What is an enterprise brain?</strong>
+A shared, governed memory under all of a company's tools and agents. It holds what happened, why, how things relate and what's next, with shared definitions, permissions and tests on top. Small teams usually call it a company brain. See <a href="/research/company-brain/01-what-a-company-brain-is/">what is an enterprise brain</a>.</p>
+<p><strong>How do you audit your AI tools?</strong>
+In seven passes: inventory what you pay for, map where memory lives, test ownership and exit, test definitions, set permissions and human gates, build a scored task set, and price the run. Then score each tool on ownership, export, definitions, permissions, logging, testing, standards and cost.</p>
+<p><strong>Should we build or buy an enterprise brain in 2027?</strong>
+Neither, entirely. Own the core (definitions, judgment rules, decision records, permissions and scored tasks) and rent the rest. In practice that means keeping the systems you have, buying commodities like meeting capture, configuring a managed memory platform, and building only the core.</p>
+<p><strong>Which platform should be our brain: Microsoft, Google, Salesforce or a specialist?</strong>
+Usually the one where most of your records already live, configured to read your definitions and governed by your permission table. Keep your definitions, prompts and tests outside it as exportable files, so you can move if its direction changes.</p>
+<p><strong>What changed in 2026 that affects 2027 stack decisions?</strong>
+The major platforms all launched brain-like products, many independent AI tools were bought, and agents moved from drafting to acting. The EU AI Act's high-risk logging and oversight rules also arrive in December 2027.</p>
+<p><strong>How long does an AI stack audit take?</strong>
+About three weeks of part-time work for a company of 10 to 50 people. The scored task set takes longest and is worth the most.</p>
+<h2 id="next-move">Next move</h2>
+<p>Write down five tasks your team did last week that you'd want an agent to help with, and what a good answer looked like for each. If you can't describe the good answer, no tool will find it for you. If you can, you've started your scored task set. To go deeper, read <a href="/research/company-brain/">Build Your Company Brain in 2027</a>, starting with <a href="/research/company-brain/01-what-a-company-brain-is/">Chapter 1</a>. For an outside view of your stack against these seven passes, <a href="/contact/?offer=read&source=building-the-stack">book <strong>lowob</strong> READ</a>; to build the core with us, <a href="/contact/?offer=synapse&source=building-the-stack">book <strong>lowob</strong> SYNAPSE</a>. Both start with a free one-hour consultation.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li><strong>5 Dec 2026:</strong> Rewritten around owning the core and renting the parts, to match Build Your Company Brain in 2027. Added the opening story, the 2026 observability and billing deals with sources, Microsoft's Work IQ release date, the date of Google's Knowledge Catalog announcement (April, not October), the three build levels, the personal side, and two new charts.</li>
+<li><strong>1 Dec 2026:</strong> First drafted, drawing on <strong>lowob</strong>'s 2026 company-brain builds and the 2026 platform launches and acquisitions.</li>
+<li><strong>Next review, Jun 2027:</strong> vendor ownership, EU AI Act dates and evaluation adoption figures.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat: enterprise agent survey (2026)</a></li>
+<li><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum: 46.9% of enterprises report AI spend over budget (2H 2026)</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)</a></li>
+<li><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari: Gartner names AI evaluation a category (Feb 2026)</a></li>
+<li><a href="https://microsoft.com/en-us/microsoft-365/blog/2026/06/02/announcing-the-new-work-iq-apis">Microsoft: Announcing the new Work IQ APIs (Jun 2026)</a></li>
+<li><a href="https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/">Microsoft Learn: Work IQ overview</a></li>
+<li><a href="https://cloud.google.com/blog/products/data-analytics/introducing-the-google-cloud-knowledge-catalog">Google Cloud: Introducing the Knowledge Catalog (Apr 2026)</a></li>
+<li><a href="https://futurumgroup.com/insights/google-collapses-enterprise-ai-into-a-single-gemini-agent-at-gemini-at-work-2026/">Futurum: Google at Gemini at Work 2026 (Oct 2026)</a></li>
+<li><a href="https://www.cmswire.com/customer-experience/writer-launches-enterprise-brain-to-unify-ai-agent-context/">CMSWire: Writer launches Enterprise Brain (Sep 2026)</a></li>
+<li><a href="https://www.constellationr.com/insights/news/sap-sapphire-2026-sap-makes-its-case-it-should-your-autonomous-enterprise-platform">Constellation Research: SAP Sapphire 2026 (May 2026)</a></li>
+<li><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse: ClickHouse welcomes Langfuse (Jan 2026)</a></li>
+<li><a href="https://mintlify.com/blog/mintlify-acquires-helicone">Mintlify: Mintlify acquires Helicone (Mar 2026)</a></li>
+<li><a href="https://www.traceloop.com/blog/traceloop-is-joining-servicenow">Traceloop: Traceloop is joining ServiceNow (Mar 2026)</a></li>
+<li><a href="https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/">Dynatrace: Dynatrace completes acquisition of Arize (Oct 2026)</a></li>
+<li><a href="https://thenewstack.io/?p=22839306">The New Stack: Dynatrace's $915M Arize deal (Oct 2026)</a></li>
+<li><a href="https://mgiresearch.com/the-margin/special-edition-monetization-deal-deep-dives/">MGI Research: monetization deal deep dives (Metronome, Orb, m3ter)</a></li>
+<li><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/">Gibson Dunn: EU AI Act Omnibus agreement (May 2026)</a></li>
+<li><a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf">Stanford Digital Economy Lab: AI agents and consulting service pricing (Aug 2026)</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Building the stack in 2027: own the core, rent the parts</cite>. <b>lowob</b> RESEARCH. Published 5 December 2026, updated 5 December 2026. <a href="/research/building-the-stack-2027/">https://lowob.com/research/building-the-stack-2027/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026buildingthestackin2027ow,
+  author = {Wells, Chris},
+  title = {Building the stack in 2027: own the core, rent the parts},
+  organization = {lowob},
+  date = {2026-12-05},
+  url = {https://lowob.com/research/building-the-stack-2027/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="#figure-1">https://lowob.com/research/building-the-stack-2027/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-renewal-folder">The renewal folder</a></li><li><a href="#why-is-2027-an-audit-year">Why is 2027 an audit year?</a></li><li><a href="#what-does-own-the-core-rent-the-parts-mean-for-a-stack">What does "own the core, rent the parts" mean for a stack?</a></li><li><a href="#the-audit-in-seven-passes">The audit, in seven passes</a></li><li><a href="#keep-buy-configure-or-build">Keep, buy, configure or build?</a></li><li><a href="#how-much-should-you-build-yourself">How much should you build yourself?</a></li><li><a href="#start-light-and-write-down-when-to-grow">Start light, and write down when to grow</a></li><li><a href="#what-breaks-and-the-safeguard-for-each">What breaks, and the safeguard for each</a></li><li><a href="#where-should-you-start-building">Where should you start building?</a></li><li><a href="#how-does-pricing-change-once-the-stack-works">How does pricing change once the stack works?</a></li><li><a href="#the-2027-tool-scorecard">The 2027 tool scorecard</a></li><li><a href="#does-this-apply-to-your-own-life-too">Does this apply to your own life too?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-building-the-stack-2027">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

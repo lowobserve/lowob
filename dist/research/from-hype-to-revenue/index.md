@@ -28,7 +28,7 @@ None of this says narrative is useless. Keyrock's best case combined an establis
 
 ## Funnel inputs, not outcomes
 
-Web3 growth has traditionally been judged on metrics that too often amount to noise: social followers, Discord members, momentary spikes in TVL, impressions inflated by bot activity, wallet connections, fully incentivised campaign participation, token volume and launch traction that fades when the incentives do.
+Web3 growth has traditionally been judged on metrics that too often amount to noise: social followers, Discord members, momentary spikes in TVL, impressions inflated by bot activity, wallet connections, fully incentivized campaign participation, token volume and launch traction that fades when the incentives do.
 
 Those numbers can all be informative. The problem comes when they are treated as the final outcome rather than as the top of a funnel. Our piece [stop reporting reach](https://lowob.com/research/stop-reporting-reach/) makes the general case; in crypto the reach number is often bought with the project's own token, which makes it more expensive and less informative at the same time.
 
@@ -46,7 +46,7 @@ None of this is complicated in theory. The hard part is building the discipline 
 
 A more useful approach starts with the commercial objective. If the goal is adoption, define which users matter and what meaningful adoption looks like. If the goal is revenue, identify which products, customer segments and partner channels produce it. If the goal is ecosystem growth, decide what a partner should contribute beyond a logo and a vague partnership announcement.
 
-| Objective | The audience that matters | The behaviour that proves it | The number to report |
+| Objective | The audience that matters | The behavior that proves it | The number to report |
 | --- | --- | --- | --- |
 | Adoption | A named user segment | A first meaningful action, then a return | 30-day and 90-day retained users, with and without incentives |
 | Revenue | Paying segments and channels | Fees paid and retained by the protocol | Protocol revenue by source, monthly |
@@ -65,18 +65,18 @@ It is a proposal; comments closed on 20 October 2026, and Congress's market-stru
 
 ## Operating discipline without losing speed
 
-Operating discipline does not mean giving up what made Web3 effective. The sector's speed, experimentation and ability to mobilise networks are worth keeping. The useful shift is to combine that speed with clearer ownership, measurable outcomes, viable revenue models and a willingness to move from hype as an end in itself towards products with durable demand.
+Operating discipline does not mean giving up what made Web3 effective. The sector's speed, experimentation and ability to mobilize networks are worth keeping. The useful shift is to combine that speed with clearer ownership, measurable outcomes, viable revenue models and a willingness to move from hype as an end in itself towards products with durable demand.
 
 Campaigns become tests of a commercial hypothesis instead of isolated bursts of activity. Partnerships are judged by what they actually deliver: users, integrations, sustainable liquidity, distribution, credibility or revenue. Community supports onboarding, education, retention, product feedback and referrals that stick. Content explains the product, drives demand and supports sales or partnership conversations instead of filling a posting calendar.
 
-In practice the loop is simple. Settle on a commercial objective. Define the audience. Decide what behaviour would prove the idea is working. Build the smallest credible campaign or distribution motion around it. Measure the result. Keep what worked, cut what did not, and carry the learning into the next round. Our playbook on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to set the decision rule before the test starts.
+In practice the loop is simple. Settle on a commercial objective. Define the audience. Decide what behavior would prove the idea is working. Build the smallest credible campaign or distribution motion around it. Measure the result. Keep what worked, cut what did not, and carry the learning into the next round. Our playbook on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to set the decision rule before the test starts.
 
 The strongest companies will still use narrative aggressively. They will still experiment with incentives, creators, partnerships, communities and market moments. The difference is that those tactics will have somewhere to go. They will feed an operating model rather than sit side by side as unrelated growth activity.
 
 ## lowob takeaways
 
 - **Attention is an input.** Followers, members, TVL spikes and wallet connections belong at the top of the funnel.
-- **Start from the objective.** Adoption, revenue, ecosystem growth and liquidity each need their own audience, behaviour and number.
+- **Start from the objective.** Adoption, revenue, ecosystem growth and liquidity each need their own audience, behavior and number.
 - **Run campaigns as tests.** Smallest credible motion, a decision rule, then keep or cut.
 - **Disclosure rewards discipline.** The SEC's 2026 proposal asks for the economics a disciplined team already tracks.
 
@@ -92,7 +92,7 @@ Retained users at 30 and 90 days with and without incentives, protocol revenue b
 
 ### What does operating discipline mean for a crypto startup?
 
-Setting a commercial objective, defining the audience and the behaviour that proves progress, running the smallest credible campaign, measuring it and keeping only what works, with clear ownership of each number.
+Setting a commercial objective, defining the audience and the behavior that proves progress, running the smallest credible campaign, measuring it and keeping only what works, with clear ownership of each number.
 
 ### What will US regulators require crypto projects to disclose?
 
@@ -125,6 +125,6 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 
 ## Next move
 
-Take your last three campaigns and write, for each, the commercial objective, the behaviour that would have proved it and what remained 90 days later. Cut the next campaign that cannot fill in the first two lines before launch.
+Take your last three campaigns and write, for each, the commercial objective, the behavior that would have proved it and what remained 90 days later. Cut the next campaign that cannot fill in the first two lines before launch.
 
 [Start a conversation](https://lowob.com/contact/)

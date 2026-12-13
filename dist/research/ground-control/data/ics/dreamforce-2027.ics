@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dreamforce-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Dreamforce 2027
+URL:https://lowob.com/research/ground-control/events/#dreamforce-2027
+DESCRIPTION:Moscone Center, San Francisco, CA
+END:VEVENT
+END:VCALENDAR

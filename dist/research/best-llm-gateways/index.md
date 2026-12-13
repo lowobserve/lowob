@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/best-llm-gateways/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-28
 
@@ -14,7 +15,7 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** A gateway sits between your app and the model providers and decides which model runs, what it costs and where your prompt goes. After OpenRouter pulled 125 endpoints from zero data retention in November 2026, the first thing to check is not price, it's whether you can pin a request to a provider you trust and stop it falling back to one you don't.
+**IN SHORT:** A gateway sits between your app and the model providers and decides which model runs, what it costs and where your prompt goes. After OpenRouter pulled 125 endpoints from zero data retention in November 2026, check one thing before price: can you pin a request to a provider you trust, and stop it falling back to one you don't?
 
 This review is based on vendor documentation and public pricing as of November 2026. We have not run these gateways under production load; the "How we'd test it" section says how we would.
 

@@ -1,5 +1,7 @@
 # Thought Leadership That Sales Can Use
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/thought-leadership-that-sales-can-use/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-18 · Updated: 2026-11-16
@@ -9,7 +11,6 @@ Function: Growth
 
 Thought leadership pays when a seller can use it in a conversation to help a buyer decide, and most of it is never used that way. The evidence on buying points to why that use matters: Gartner's 2026 survey found confident buyers were twice as likely to report a high-quality deal, and Challenger's analysis of 2.5 million sales calls found around half of lost deals ended in no decision. A published position becomes usable when it is converted into five things a seller can carry: a discovery question, a diagnostic, a business case line, an objection answer and a first step. The loop closes when what sellers hear flows back into the positions.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Part 9 gave each piece of content a job. Thought leadership has the hardest job of all: to change how a buyer thinks about a problem before they have decided to buy anything. That makes it the most difficult content to connect to revenue, and the easiest to cut when budgets tighten.
 
@@ -44,7 +45,7 @@ A single published position, if it meets the standard above, contains everything
 | The claim | A discovery question that tests whether the claim applies to this buyer | First and second meetings | The buyer answers with specifics, not a polite yes |
 | The evidence | A diagnostic the buyer can run on their own numbers | Between meetings, often shared internally | The buyer comes back with a result |
 | The consequence | One line for the business case, with the cost of inaction | Proposal and sponsor's internal pitch | The line appears in the buyer's own documents |
-| The disagreement | An answer to the most likely objection | Whenever a sceptic joins the buying group | The objection stops recurring |
+| The disagreement | An answer to the most likely objection | Whenever a skeptic joins the buying group | The objection stops recurring |
 | The Monday action | A first step for the mutual plan | Commit stage | The step is agreed and dated |
 
 Take an illustrative position from a firm that sells commercial advisory work: "most mid-size firms report pipeline coverage without the win rate behind it, so their boards cannot tell whether the pipeline is enough." Converted:

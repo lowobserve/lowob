@@ -1,5 +1,7 @@
 # What Is a Computer-Use Agent?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-a-computer-use-agent/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-26 · Updated: 2026-11-16
@@ -9,7 +11,6 @@ Function: Strategy
 
 A computer-use agent is an AI agent that operates software the way a person does: it looks at screenshots and decides where to click, what to type and when to scroll. It can work in applications that have no API or connector. It is also slower, less reliable and more exposed to manipulation than an agent working through APIs. Providers advise running it on an isolated machine with minimal access, and asking a person to confirm anything with real-world consequences.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What a computer-use agent means
 

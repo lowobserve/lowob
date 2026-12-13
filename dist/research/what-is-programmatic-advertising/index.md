@@ -15,7 +15,7 @@ A person opens a page or an app. The publisher has ad space to fill. Before the 
 
 Buyers' software, watching the exchange, decides in a few milliseconds whether that impression matches what the buyer wants and what it is worth. Bids are placed. The highest wins. The ad is served. The person sees it, or does not, depending on whether it was on screen at all. The Media Rating Council (MRC) counts a display ad as viewable only when at least 50% of its pixels are in view for one continuous second, and a video ad for two.
 
-This happens billions of times a day. No human looks at any individual impression. The ANA's study analysed 35.5 billion impressions from 21 advertisers over five months, which gives a sense of the scale a single buyer's log can reach.
+This happens billions of times a day. No human looks at any individual impression. The ANA's study analyzed 35.5 billion impressions from 21 advertisers over five months, which gives a sense of the scale a single buyer's log can reach.
 
 ## The parts, named
 
@@ -67,9 +67,9 @@ A buy with those three settings is media. A buy without them is a bag of impress
 
 ## What the transparency standards do and do not prove
 
-IAB Tech Lab publishes three standards that help a buyer investigate a supply path. Publishers post an ads.txt file (or app-ads.txt for apps) listing the companies authorised to sell their inventory. Ad systems publish a sellers.json file identifying the sellers they represent. The SupplyChain object, carried in the OpenRTB bid request, lists every party that touched the sale. Together they let a buyer see whether the seller of an impression was authorised and how many intermediaries stood in between.
+IAB Tech Lab publishes three standards that help a buyer investigate a supply path. Publishers post an ads.txt file (or app-ads.txt for apps) listing the companies authorized to sell their inventory. Ad systems publish a sellers.json file identifying the sellers they represent. The SupplyChain object, carried in the OpenRTB bid request, lists every party that touched the sale. Together they let a buyer see whether the seller of an impression was authorized and how many intermediaries stood in between.
 
-These standards are necessary and not sufficient. They show that a seller was authorised. They do not show that a genuine person was on the page, that the page was worth reaching, or that the impression produced a sale. That is why they sit alongside verification and outcome measurement rather than replacing them. Our companion pieces on [the middlemen](https://lowob.com/research/ad-network-vs-exchange-vs-dsp/) and on [which numbers to trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) take each of those steps further.
+These standards are necessary and not sufficient. They show that a seller was authorized. They do not show that a genuine person was on the page, that the page was worth reaching, or that the impression produced a sale. That is why they sit alongside verification and outcome measurement rather than replacing them. Our companion pieces on [the middlemen](https://lowob.com/research/ad-network-vs-exchange-vs-dsp/) and on [which numbers to trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) take each of those steps further.
 
 ## lowob takeaways
 
@@ -94,7 +94,7 @@ In the open exchange anyone can bid on any impression, which is cheapest and lea
 
 ### Does ads.txt stop ad fraud?
 
-No. ads.txt lets a publisher list who is authorised to sell its inventory, which makes domain spoofing harder. It does not show whether a human saw the ad or whether the page was worth reaching.
+No. ads.txt lets a publisher list who is authorized to sell its inventory, which makes domain spoofing harder. It does not show whether a human saw the ad or whether the page was worth reaching.
 
 ## Sources and notes
 
@@ -116,6 +116,6 @@ No. ads.txt lets a publisher list who is authorised to sell its inventory, which
 
 ## Next move
 
-Ask whoever runs your programmatic buy for three things this week: the inclusion list, the verification standard each impression must pass, and the outcome the buy optimises toward. If any of the three is missing, set it before the next invoice.
+Ask whoever runs your programmatic buy for three things this week: the inclusion list, the verification standard each impression must pass, and the outcome the buy optimizes toward. If any of the three is missing, set it before the next invoice.
 
 [Start a conversation](https://lowob.com/contact/)

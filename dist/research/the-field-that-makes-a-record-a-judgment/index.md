@@ -1,5 +1,7 @@
 # The Field That Makes a Record a Judgment
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/the-field-that-makes-a-record-a-judgment/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-07 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A decision record without a stated falsifier is a press release. The one field that turns it into judgment is "what would prove this wrong, by when". A good falsifier names a measure, a threshold, a date and an observer, which turns a decision into a prediction that someone other than the author can grade. It is also the field that reveals, at the moment of decision, whether the people agreeing actually agree.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 A rationale is an argument, and arguments do not expire. Most decision templates ask for context, options, the choice and the rationale. Every one of those can be written persuasively after the fact, and none of them can be checked. The [decision record](https://lowob.com/research/what-is-a-decision-record/) explainer calls the remedy the expected outcome; this piece is about writing it well.
 
@@ -21,7 +22,7 @@ The strongest evidence that explicit, graded predictions improve judgment comes 
 
 None of that is possible with a rationale. A business decision is not a geopolitical forecast, and most firms will never score themselves the way a tournament does. The transferable lesson is narrower: judgment improves when a claim is stated in a form that the world can contradict, and when someone checks.
 
-Daniel Kahneman and Gary Klein reached a related conclusion from opposite directions. In their 2009 paper on intuitive expertise they argued that judging whether to trust an expert's intuition depends on how predictable the environment is and whether the expert has had the chance to learn its regularities. In a 2010 interview with *McKinsey Quarterly*, Klein added feedback as the second condition. A falsifier is how an organisation manufactures feedback for decisions that would otherwise never get any.
+Daniel Kahneman and Gary Klein reached a related conclusion from opposite directions. In their 2009 paper on intuitive expertise they argued that judging whether to trust an expert's intuition depends on how predictable the environment is and whether the expert has had the chance to learn its regularities. In a 2010 interview with *McKinsey Quarterly*, Klein added feedback as the second condition. A falsifier is how an organization manufactures feedback for decisions that would otherwise never get any.
 
 ## Anatomy of a good falsifier
 

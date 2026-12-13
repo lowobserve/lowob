@@ -1,23 +1,24 @@
 # Why AI Agent Projects Fail: The Evidence and How to Avoid It
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/why-ai-agent-projects-fail/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027, and S&P Global found 42% of companies abandoning most AI initiatives before production. The causes are consistent across sources: tasks longer than agents can complete reliably, no workflow redesign, value nobody measures, rising running costs, poor data and weak controls. Each has a check a buyer can run before launch.
+> Summary: Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027, and S&P Global found 42% of companies abandoning most AI initiatives before production. The causes are consistent across sources: tasks longer than agents can complete reliably, no workflow redesign, value nobody measures, rising running costs, poor data and weak controls. Each has a check a buyer can run before launch.
 
-AI agent projects fail mainly because of escalating costs, unclear business value and agents given long, vague tasks they cannot complete reliably; Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027. Poor data and weak controls make each cause worse. Projects that survive start with short, checkable work, redesign the workflow around it and measure the result.
+AI agent projects fail mainly because of escalating costs, unclear business value and agents given long, vague tasks they cannot complete reliably; Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. Poor data and weak controls make each cause worse. Projects that survive start with short, checkable work, redesign the workflow around it and measure the result.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 Agent projects fail for reasons that are visible before the contract is signed. This guide sets out the evidence and the checks that catch each cause early. It builds on our hub piece, [What Is an AI Agent?](https://lowob.com/research/what-is-an-ai-agent/), and on the limits described in [What AI Agents Still Cannot Do](https://lowob.com/research/what-ai-agents-still-cannot-do/).
 
 ## How many AI agent projects fail?
 
-No one yet measures agent project failure directly, but the forecasts and adjacent data point to a high rate. Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027.
+No one yet measures agent project failure directly, but the forecasts and adjacent data point to a high rate. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027.
 
-S&P Global's 451 Research found the share of companies abandoning most AI initiatives before production rose from 17% to 42% in a year, and the average organisation scrapped 46% of proofs of concept. MIT's Project NANDA, in its July 2025 report "The GenAI Divide", was reported as finding 95% of organisations seeing no business return from generative AI. That report combined a review of more than 300 public initiatives with 52 interviews and 153 survey responses, so treat it as directional.
+S&P Global's 451 Research found the share of companies abandoning most AI initiatives before production rose from 17% to 42% in a year, and the average organization scrapped 46% of proofs of concept. MIT's Project NANDA, in its July 2025 report "The GenAI Divide", was reported as finding 95% of organizations seeing no business return from generative AI. That report combined a review of more than 300 public initiatives with 52 interviews and 153 survey responses, so treat it as directional.
 
 ## Why do AI agent projects fail?
 
@@ -39,7 +40,7 @@ The most common design error is handing an agent a whole job. METR's original st
 
 ### No workflow redesign, no measured value
 
-Projects that bolt an agent onto an unchanged process rarely show a return. McKinsey's distinction between high performers and the rest in 2026 is largely about redesign. Gartner's May 2026 release adds a warning for anyone building the case on headcount: among organisations piloting or deploying autonomous capabilities, about 80% reported workforce reductions, but those reductions did not appear to translate into return on investment.
+Projects that bolt an agent onto an unchanged process rarely show a return. McKinsey's distinction between high performers and the rest in 2026 is largely about redesign. Gartner's May 2026 release adds a warning for anyone building the case on headcount: among organizations piloting or deploying autonomous capabilities, about 80% reported workforce reductions, but those reductions did not appear to translate into return on investment.
 
 ### Costs, data and controls
 
@@ -71,11 +72,11 @@ Our own view, set out in [The First AI Agent Should Be Boring](https://lowob.com
 
 ### Why do AI agent projects fail?
 
-The main causes are escalating costs, unclear business value, tasks too long or vague for current agent reliability, poor data and weak controls. Gartner cites costs and unclear value in its forecast that over 40% of agentic AI projects will be cancelled by the end of 2027. Most failed projects show several causes at once, often starting with a goal nobody wrote down.
+The main causes are escalating costs, unclear business value, tasks too long or vague for current agent reliability, poor data and weak controls. Gartner cites costs and unclear value in its forecast that over 40% of agentic AI projects will be canceled by the end of 2027. Most failed projects show several causes at once, often starting with a goal nobody wrote down.
 
 ### What percentage of AI agent projects fail?
 
-There is no measured failure rate for agents yet. Gartner forecast in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives before production, and the average organisation scrapping 46% of proofs of concept, in a survey fielded in late 2024.
+There is no measured failure rate for agents yet. Gartner forecast in June 2025 that over 40% of agentic AI projects will be canceled by the end of 2027. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives before production, and the average organization scrapping 46% of proofs of concept, in a survey fielded in late 2024.
 
 ### How do you make an AI agent project succeed?
 
@@ -111,7 +112,7 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 - [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
 - [What AI Agents Still Cannot Do, and How to Tell Before You Buy](https://lowob.com/research/what-ai-agents-still-cannot-do/)
 - [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
-- [AI Agent Statistics 2026: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/)
+- [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/)
 
 ## Next move
 

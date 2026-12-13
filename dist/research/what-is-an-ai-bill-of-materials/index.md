@@ -1,4 +1,4 @@
-# What Is an AI BOM (AIBOM)? CycloneDX vs SPDX, a Sample File, and Who Asks for One
+# AI BOM (AIBOM) Explained: Sample File, CycloneDX vs SPDX, a Sample File, and Who Asks for One
 
 Source: https://lowob.com/research/what-is-an-ai-bill-of-materials/
 Publisher: lowob (https://lowob.com/)
@@ -7,7 +7,7 @@ Published: 2026-10-01
 Function: Trust
 Research checked: 2026-11-28
 
-> Summary: An AI BOM (AIBOM) lists the models, datasets and dependencies inside an AI system. CycloneDX vs SPDX 3.0, a valid sample file, and what buyers ask for.
+> Summary: An AI BOM (AIBOM, also called an AI SBOM or ML-BOM) lists the models, datasets and dependencies in an AI system. CycloneDX vs SPDX 3.0 and a sample file.
 
 <section id="answer">
 

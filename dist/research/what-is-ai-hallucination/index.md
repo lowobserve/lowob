@@ -1,5 +1,7 @@
 # What Is AI Hallucination?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-ai-hallucination/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-20 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Distribution
 
 AI hallucination is when a language model produces a statement that sounds plausible but is false, such as an invented figure, policy or citation. NIST calls it confabulation. It happens because models generate likely text rather than checking facts, and because standard training and testing reward a confident guess over "I don't know". It can be reduced but not eliminated, so outputs that reach clients need a person to check them.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What AI hallucination means
 

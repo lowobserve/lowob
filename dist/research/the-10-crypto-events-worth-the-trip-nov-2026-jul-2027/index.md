@@ -38,7 +38,7 @@ We ranked on three things: who attends (buyers, investors, partners or mostly bu
 
 | Our rank | Event | Dates (2027) | City and venue | Best for |
 | --- | --- | --- | --- | --- |
-| 5 | Consensus Hong Kong | Feb 1 to 3 (expo Feb 2 to 3) | Hong Kong Convention and Exhibition Centre | Asia market entry, exchanges, Asian investors |
+| 5 | Consensus Hong Kong | Feb 1 to 3 (expo Feb 2 to 3) | Hong Kong Convention and Exhibition Center | Asia market entry, exchanges, Asian investors |
 | 8 | ETHDenver | Mar 24 to 25 | Denver (venue not yet published) | Ethereum builders, developer relations, hiring |
 | 4 | Digital Asset Summit NYC | Mar 30 to Apr 1 | Javits North, New York | Institutional buyers, asset managers, banks |
 | 3 | EthCC[10] | Apr 12 to 15 | Palais des Festivals et des Congrès, Cannes | Ethereum ecosystem, European partners |
@@ -106,7 +106,7 @@ The first version of this page covered November 2026 to July 2027. These have no
 | Event | Dates | Where |
 | --- | --- | --- |
 | DeFi Security Summit | Nov 1 to 2, 2026 | Mumbai (during Devcon week) |
-| Devcon 8 | Nov 3 to 6, 2026 | Jio World Centre, Mumbai |
+| Devcon 8 | Nov 3 to 6, 2026 | Jio World Center, Mumbai |
 | Bluechip26 | Nov 10 to 11, 2026 | Vienna |
 | Solana Breakpoint 2026 | Nov 15 to 17, 2026 | Olympia, London (first UK edition) |
 
@@ -138,7 +138,7 @@ Our top three are Consensus Miami (May 4 to 6), TOKEN2049 Singapore (October 6 t
 Three editions: Dubai on April 21 to 22 at Madinat Jumeirah, the first New York edition on June 16 to 17 at the Javits Center, and Singapore on October 6 to 7 at Marina Bay Sands.
 
 **When is Consensus 2027?**
-Consensus Hong Kong runs February 1 to 3, 2027 at the Hong Kong Convention and Exhibition Centre, with the expo open February 2 to 3. Consensus Miami runs May 4 to 6, 2027 at the Miami Beach Convention Center.
+Consensus Hong Kong runs February 1 to 3, 2027 at the Hong Kong Convention and Exhibition Center, with the expo open February 2 to 3. Consensus Miami runs May 4 to 6, 2027 at the Miami Beach Convention Center.
 
 **When is ETHDenver 2027?**
 ETHDenver lists March 24 and 25, 2027 in Denver. The venue and full details weren't published when we checked on November 28, 2026.

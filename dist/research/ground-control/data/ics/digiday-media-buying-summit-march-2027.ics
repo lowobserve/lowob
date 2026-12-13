@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:digiday-media-buying-summit-march-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Digiday Media Buying Summit (March 2027)
+URL:https://lowob.com/research/ground-control/events/#digiday-media-buying-summit-march-2027
+DESCRIPTION:Wild Dunes Resort, Isle of Palms, Charleston, SC
+END:VEVENT
+END:VCALENDAR

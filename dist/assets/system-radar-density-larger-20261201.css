@@ -1,0 +1,10 @@
+/* Mobile-only density refinement of the existing radar. */
+@media (max-width:767px) {
+ .round4-system .lw-radar .lw-blip:not([data-radar-featured]) { display:none !important; }
+ .round4-system .lw-radar .lw-blip-label { font-size:28px !important; line-height:1.08 !important; white-space:nowrap !important; }
+ .round4-system .lw-radar > .r4-647fc4efdf0a > a:not(.lw-blip) > span:first-child { font-size:32px !important; line-height:1.1 !important; }
+ .round4-system .lw-radar > .r4-647fc4efdf0a > a:not(.lw-blip) > span:last-child { font-size:16px !important; line-height:1.15 !important; white-space:nowrap !important; }
+ .round4-system .r4-dfd00ba5ceb1 { padding-bottom:48px !important; }
+}
+
+@media (max-width:350px) { .round4-system .lw-radar .lw-blip-label { font-size:24px !important; } }

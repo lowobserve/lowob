@@ -101,7 +101,7 @@ Outcome-based pricing means paying per counted result rather than per seat or pe
 
 ## Three questions for any vendor
 
-1. **Exactly what event triggers a charge, and who verifies it?** Fin bills on customer behaviour; Zendesk on its own model's verdict. Both are reasonable; neither is neutral.
+1. **Exactly what event triggers a charge, and who verifies it?** Fin bills on customer behavior; Zendesk on its own model's verdict. Both are reasonable; neither is neutral.
 2. **Show us last quarter's resolution rate for a customer like us, measured by the customer, not the vendor.** Ask for the reopen rate on billed resolutions alongside it.
 3. **What happens to the price if our volume doubles, or halves?** Committed tiers, minimums and non-rolling credits all change the answer. Our explainer on [usage-based pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) covers how to model it.
 
@@ -147,9 +147,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a product or service that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

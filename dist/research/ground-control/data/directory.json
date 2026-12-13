@@ -1,0 +1,2139 @@
+{
+ "built": "2026-11-29",
+ "items": [
+  {
+   "name": "11x",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "AI agents and dev tools"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.11x.ai",
+   "research": []
+  },
+  {
+   "name": "500 Global",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "a16z",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "a16z speedrun SR009",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://speedrun.a16z.com/faq",
+   "research": []
+  },
+  {
+   "name": "a16z speedrun SR009 Demo Day",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "funding"
+   ],
+   "url": "https://speedrun.a16z.com/faq",
+   "research": []
+  },
+  {
+   "name": "Aave",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "Lending"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://aave.com",
+   "research": []
+  },
+  {
+   "name": "Ada Health",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "Healthcare technology"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://ada.com",
+   "research": []
+  },
+  {
+   "name": "AI Engineer World's Fair",
+   "types": [
+    "Event",
+    "Event organiser"
+   ],
+   "categories": [
+    "Event",
+    "Event gate"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.ai.engineer/worldsfair/2027",
+   "research": []
+  },
+  {
+   "name": "Airtable",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Decision log tools"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-tools-for-a-founders-decision-ledger"
+   ]
+  },
+  {
+   "name": "Alliance DAO",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Amazon Web Services",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://aws.amazon.com/startups/credits/",
+   "research": []
+  },
+  {
+   "name": "Anduril",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "Defence technology and autonomous systems"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.anduril.com",
+   "research": []
+  },
+  {
+   "name": "Antler",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": "https://www.antler.co/cohort-start-dates",
+   "research": []
+  },
+  {
+   "name": "Aptos Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://aptosnetwork.com/grants/ecosystem",
+   "research": []
+  },
+  {
+   "name": "Arbitrum Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme",
+    "Grant"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program/31207",
+   "research": []
+  },
+  {
+   "name": "Arize",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "LLM observability and evaluation"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-llm-observability-and-evaluation-platforms"
+   ]
+  },
+  {
+   "name": "AWS re:Invent",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://aws.amazon.com/events/reinvent/",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Berkeley SkyDeck",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Bitcoin 2027",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://bitcoinmagazine.com/news/bitcoin-2027-conference-nashville",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Bloomberg",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Financial data for agents"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": [
+    "the-financial-data-providers-your-agents-can-call-today"
+   ]
+  },
+  {
+   "name": "Bluechip26",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "BNB Chain",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.bnbchain.org/en/programs/mvb",
+   "research": []
+  },
+  {
+   "name": "Braintrust",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "LLM observability and evaluation"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-llm-observability-and-evaluation-platforms"
+   ]
+  },
+  {
+   "name": "Circleback",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI notetakers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-notetakers-for-decision-capture"
+   ]
+  },
+  {
+   "name": "Claude Agent SDK",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent frameworks"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "Coefficient Giving",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/",
+   "research": []
+  },
+  {
+   "name": "Cognee",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent memory layers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  },
+  {
+   "name": "Coinbase Ventures",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://docs.base.org/get-started/get-funded",
+   "research": []
+  },
+  {
+   "name": "CoinDesk",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Colosseum",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Consensus Hong Kong",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.coingabbar.com/en/event-details/consensus-hong-kong-2027",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Consensus Miami",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.coingabbar.com/en/event-details/consensus-miami-2027",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Cooperative AI Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Credo AI",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI governance and audit trail"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "CVPR",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Research deadline"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "DARPA",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "DAS NYC (Blockworks)",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://blockworks.com/news/ethdenver-plans-to-go-global",
+   "research": []
+  },
+  {
+   "name": "Databricks Data + AI Summit",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.databricks.com/dataaisummit",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Datadog LLM Observability",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "LLM observability and evaluation"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-llm-observability-and-evaluation-platforms"
+   ]
+  },
+  {
+   "name": "Decagon",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI customer service agents"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-customer-service-agents-by-pricing-model"
+   ]
+  },
+  {
+   "name": "DeFi Security Summit",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Devcon 8",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://cryptobriefing.com/devcon-8-mumbai-november-2026/",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Dust",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Enterprise context platforms"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-enterprise-context-platforms-ranked-for-regulated-firms"
+   ]
+  },
+  {
+   "name": "EA Funds",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
+   "research": []
+  },
+  {
+   "name": "Entrepreneur First",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "EthCC",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "EthCC[10]",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://en.palaisdesfestivals.com/offers/ethereum-community-conference-cannes-en-5198662/",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "ETHDenver",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "ETHDenver 2027",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.ethdenver.com/",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Ethereum Foundation",
+   "types": [
+    "Event organiser",
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme",
+    "Event gate",
+    "Grant"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://esp.ethereum.foundation/applicants",
+   "research": []
+  },
+  {
+   "name": "European Commission",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "European Innovation Council (EIC)",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "FactSet",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Financial data for agents"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": [
+    "the-financial-data-providers-your-agents-can-call-today"
+   ]
+  },
+  {
+   "name": "Fathom",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI notetakers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-notetakers-for-decision-capture"
+   ]
+  },
+  {
+   "name": "Figure AI",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "AI robotics"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.figure.ai",
+   "research": []
+  },
+  {
+   "name": "Filecoin Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme",
+    "Grant"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://fil.org/grants",
+   "research": []
+  },
+  {
+   "name": "Fin",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI customer service agents"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-customer-service-agents-by-pricing-model"
+   ]
+  },
+  {
+   "name": "Financial Conduct Authority",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Fireflies.ai",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI notetakers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-notetakers-for-decision-capture"
+   ]
+  },
+  {
+   "name": "Firelight",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "DeFi cover and risk protection"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://firelight.finance",
+   "research": []
+  },
+  {
+   "name": "Founder Institute",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Franklin Templeton",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "Asset manager, tokenised funds"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.franklintempleton.com",
+   "research": []
+  },
+  {
+   "name": "Galxe",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "Web3 growth and loyalty"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.galxe.com",
+   "research": []
+  },
+  {
+   "name": "Gartner Data & Analytics Summit",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.gartner.com/en/conferences/na/data-analytics-us",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Glean",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Enterprise context platforms"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-enterprise-context-platforms-ranked-for-regulated-firms"
+   ]
+  },
+  {
+   "name": "Google Agent Development Kit",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent frameworks"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "Google Cloud",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://cloud.google.com/startup/ai",
+   "research": []
+  },
+  {
+   "name": "Google Cloud Next",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.googlecloudevents.com/next-vegas/faq",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Google Gemini Enterprise",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Enterprise context platforms"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-enterprise-context-platforms-ranked-for-regulated-firms"
+   ]
+  },
+  {
+   "name": "Google Meet with Gemini notes",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI notetakers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-notetakers-for-decision-capture"
+   ]
+  },
+  {
+   "name": "Government of Canada",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Grab",
+   "types": [
+    "Company"
+   ],
+   "categories": [
+    "Consumer superapp"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": "https://www.grab.com",
+   "research": []
+  },
+  {
+   "name": "Granola",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI notetakers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-notetakers-for-decision-capture"
+   ]
+  },
+  {
+   "name": "GSMA",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Human Rights Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://hrf.org/program/financial-freedom/bitcoin-development-fund/",
+   "research": []
+  },
+  {
+   "name": "HumanX",
+   "types": [
+    "Event",
+    "Event organiser"
+   ],
+   "categories": [
+    "Event",
+    "Pitch competition"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.humanx.co/early-bird",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "IBM watsonx.governance",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI governance and audit trail"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "ICLR",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Research deadline"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "INSEAD",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Korea Blockchain Week",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Langfuse",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "LLM observability and evaluation"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-llm-observability-and-evaluation-platforms"
+   ]
+  },
+  {
+   "name": "LangGraph",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent frameworks"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "LangSmith",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "LLM observability and evaluation"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-llm-observability-and-evaluation-platforms"
+   ]
+  },
+  {
+   "name": "Letta",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent memory layers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  },
+  {
+   "name": "LSEG",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Financial data for agents"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": [
+    "the-financial-data-providers-your-agents-can-call-today"
+   ]
+  },
+  {
+   "name": "Mem0",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent memory layers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.microsoft.com/en-us/startups",
+   "research": []
+  },
+  {
+   "name": "Microsoft Agent Framework",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent frameworks"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "Microsoft Ignite",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://ignite.microsoft.com/",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Microsoft Work IQ",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Enterprise context platforms"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-enterprise-context-platforms-ranked-for-regulated-firms"
+   ]
+  },
+  {
+   "name": "ModelOp",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI governance and audit trail"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "Money20/20",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Money20/20 Asia",
+   "types": [
+    "Event",
+    "Event organiser"
+   ],
+   "categories": [
+    "Event",
+    "Event gate"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": "https://asia.money2020.com/attend/thailand-bkk",
+   "research": []
+  },
+  {
+   "name": "Money20/20 Europe",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://europe.money2020.com/",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Moody's",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Financial data for agents"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": [
+    "the-financial-data-providers-your-agents-can-call-today"
+   ]
+  },
+  {
+   "name": "NeurIPS",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Research deadline"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "NIH",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Notion",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Decision log tools"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-tools-for-a-founders-decision-ledger"
+   ]
+  },
+  {
+   "name": "NVIDIA",
+   "types": [
+    "Accelerator",
+    "Event organiser"
+   ],
+   "categories": [
+    "Always-open programme",
+    "Event gate"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.nvidia.com/en-us/startups/",
+   "research": []
+  },
+  {
+   "name": "NVIDIA GTC",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.nvidia.com/gtc/",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Obsidian",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Decision log tools"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-tools-for-a-founders-decision-ledger"
+   ]
+  },
+  {
+   "name": "OpenAI Agents SDK",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent frameworks"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "Outlier Ventures",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://outlierventures.io/base-camp/call-for-builders/",
+   "research": []
+  },
+  {
+   "name": "Pear VC",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Prezenti (Celo)",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "RAISE Summit",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "RSAC 2027 Conference",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://moscone.com/events/rsac-2027-conference",
+   "research": []
+  },
+  {
+   "name": "S&P Global",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Financial data for agents"
+   ],
+   "markets": [
+    "fintech"
+   ],
+   "url": null,
+   "research": [
+    "the-financial-data-providers-your-agents-can-call-today"
+   ]
+  },
+  {
+   "name": "SaaStr AI Annual",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.saastr.com/2027aievents/",
+   "research": []
+  },
+  {
+   "name": "Salesforce Agentforce",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI customer service agents"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-customer-service-agents-by-pricing-model"
+   ]
+  },
+  {
+   "name": "ServiceNow AI Control Tower",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI governance and audit trail"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "Sierra",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI customer service agents"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-customer-service-agents-by-pricing-model"
+   ]
+  },
+  {
+   "name": "Signal Week (formerly Paris Blockchain Week)",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/",
+   "research": []
+  },
+  {
+   "name": "Slite",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Decision log tools"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-tools-for-a-founders-decision-ledger"
+   ]
+  },
+  {
+   "name": "Slush",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Snowflake Summit",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.snowflake.com/en/summit/",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "Solana Breakpoint",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://solanacompass.com/news/solana-breakpoint-2026-comes-to-london-for-the-first-time-november-15-17-at-olympia",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Solana Foundation",
+   "types": [
+    "Event organiser",
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme",
+    "Event gate"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://solana.org/grants-funding",
+   "research": []
+  },
+  {
+   "name": "South Park Commons",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Starknet Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.starknet.io/grants/",
+   "research": []
+  },
+  {
+   "name": "Startmate",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Stellar Development Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Supermemory",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent memory layers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  },
+  {
+   "name": "Survival and Flourishing Fund",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "SXSW",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Tana",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Decision log tools"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-tools-for-a-founders-decision-ledger"
+   ]
+  },
+  {
+   "name": "Techstars",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "The AI Summit London",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://london.theaisummit.com/",
+   "research": [
+    "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "TOKEN2049",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "TOKEN2049 Dubai",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://www.theblock.co/post/393543/token2049-dubai-moved-to-2027",
+   "research": [
+    "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "TOKEN2049 Singapore",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "web3"
+   ],
+   "url": "https://token2049.com/singapore/faqs",
+   "research": []
+  },
+  {
+   "name": "UK Research and Innovation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-dawn-airr-supercomputers-gateway-route/",
+   "research": []
+  },
+  {
+   "name": "US National Science Foundation",
+   "types": [
+    "Funder"
+   ],
+   "categories": [
+    "Always-open programme",
+    "Grant"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://nairrpilot.org/opportunities/allocations",
+   "research": []
+  },
+  {
+   "name": "ValidMind",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI governance and audit trail"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "VivaTech",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Web Summit",
+   "types": [
+    "Event organiser"
+   ],
+   "categories": [
+    "Pitch competition"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Web Summit Vancouver",
+   "types": [
+    "Event"
+   ],
+   "categories": [
+    "Event"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": "https://innovatebc.ca/websummitvancouver",
+   "research": []
+  },
+  {
+   "name": "Writer",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Enterprise context platforms"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-enterprise-context-platforms-ranked-for-regulated-firms"
+   ]
+  },
+  {
+   "name": "Y Combinator",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Accelerator"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": null,
+   "research": []
+  },
+  {
+   "name": "Z Fellows",
+   "types": [
+    "Accelerator"
+   ],
+   "categories": [
+    "Always-open programme"
+   ],
+   "markets": [
+    "both"
+   ],
+   "url": "https://www.zfellows.com/",
+   "research": []
+  },
+  {
+   "name": "Zendesk AI agents",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "AI customer service agents"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "top-5-ai-customer-service-agents-by-pricing-model"
+   ]
+  },
+  {
+   "name": "Zep",
+   "types": [
+    "Vendor"
+   ],
+   "categories": [
+    "Agent memory layers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "url": null,
+   "research": [
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  }
+ ]
+}

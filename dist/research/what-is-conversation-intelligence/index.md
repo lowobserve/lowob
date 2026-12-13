@@ -1,5 +1,7 @@
 # What Is Conversation Intelligence?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-conversation-intelligence/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-31 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Conversation intelligence is software that records, transcribes and analyses sales calls and meetings. It flags topics such as competitor mentions, pricing questions and next steps, and gives managers material for coaching and deal reviews. Its limits are legal as much as technical: recording needs the right consent, and in the EU, inferring employees' emotions at work is prohibited.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What conversation intelligence means
 
@@ -32,9 +33,9 @@ The case is that the best evidence about a deal is in the conversation. Objectio
 
 The constraints are legal first.
 
-**Recording consent.** Rules vary by jurisdiction. California's Penal Code section 632 makes it an offence to record a confidential communication "without the consent of all parties", with a fine of up to $2,500 per violation. A team calling buyers across states and countries needs a consent approach that meets the strictest rule it faces. Gong's consent settings show how vendors handle this. A consent page "displays a consent page before the participant joins the meeting". An audio prompt plays when someone joins. Settings are fixed by an admin, and "you can't disable the settings for an individual call".
+**Recording consent.** Rules vary by jurisdiction. California's Penal Code section 632 makes it an offense to record a confidential communication "without the consent of all parties", with a fine of up to $2,500 per violation. A team calling buyers across states and countries needs a consent approach that meets the strictest rule it faces. Gong's consent settings show how vendors handle this. A consent page "displays a consent page before the participant joins the meeting". An audio prompt plays when someone joins. Settings are fixed by an admin, and "you can't disable the settings for an individual call".
 
-**Emotion recognition.** Some tools score sentiment or emotion. Article 5(1)(f) of the EU AI Act prohibits AI systems used "to infer emotions of a natural person in the areas of workplace and education institutions", except for medical or safety reasons. Lewis Silkin's summary of the Commission's guidance gives tracking call centre employees' emotions as an example of prohibited use. A firm with EU staff should check what any sentiment feature measures, and about whom.
+**Emotion recognition.** Some tools score sentiment or emotion. Article 5(1)(f) of the EU AI Act prohibits AI systems used "to infer emotions of a natural person in the areas of workplace and education institutions", except for medical or safety reasons. Lewis Silkin's summary of the Commission's guidance gives tracking call center employees' emotions as an example of prohibited use. A firm with EU staff should check what any sentiment feature measures, and about whom.
 
 **Accuracy.** Automatic insights are approximations. Salesforce itself notes that detected next steps "can vary widely by language". A next step a tool infers is a draft, not a commitment.
 

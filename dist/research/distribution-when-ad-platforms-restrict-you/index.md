@@ -11,7 +11,7 @@ A rejected ad account is the first distribution decision made on your behalf, an
 
 Somewhere in your company there is a screenshot of a rejected ad account.
 
-It may say the product falls under a restricted financial category. It may ask for a licence number you do not have because your product does not need one. It may say nothing beyond a policy code and a link to an appeal form that leads to another appeal form.
+It may say the product falls under a restricted financial category. It may ask for a license number you do not have because your product does not need one. It may say nothing beyond a policy code and a link to an appeal form that leads to another appeal form.
 
 For a large group of legitimate companies, this is the first distribution decision anyone makes on their behalf, and it is made by a reviewer who will never see the product.
 
@@ -19,7 +19,7 @@ The instinct is to treat the rejection as an obstacle to be cleared. Resubmit. R
 
 ## The rejection is about your category
 
-Platforms publish the rules that produce most rejections, and those rules are written around categories, documents and geographies rather than products. Google's financial products and services policy says advertisers must complete a verification process to advertise financial services in some locations, typically supplying licences and registration numbers. On 23 June 2026 Google announced a new wave covering 24 European Economic Area markets, from Austria to Sweden, with rolling enforcement from 23 July 2026. Advertisers that are not directly authorised by a regulator cannot apply in their own right; an authorised firm must apply for them.
+Platforms publish the rules that produce most rejections, and those rules are written around categories, documents and geographies rather than products. Google's financial products and services policy says advertisers must complete a verification process to advertise financial services in some locations, typically supplying licenses and registration numbers. On 23 June 2026 Google announced a new wave covering 24 European Economic Area markets, from Austria to Sweden, with rolling enforcement from 23 July 2026. Advertisers that are not directly authorized by a regulator cannot apply in their own right; an authorized firm must apply for them.
 
 Meta works through targeting rather than only approval. Its developer documentation shows that from January 2025, financial products and services campaigns aimed at US audiences must run in a special ad category, with fixed age ranges, no gender targeting, minimum location radii and no lookalike audiences. A fintech whose plan depended on lookalikes lost that tool on a date it did not choose.
 
@@ -31,7 +31,7 @@ Every channel a company could use sits in one of three bands. The assignment cha
 
 | Band | What it means | Examples (policies checked 16 November 2026) | How to plan |
 | --- | --- | --- | --- |
-| Open | Carries the category without pre-approval | Affiliate and partner programmes, creator distribution with disclosure, clipping networks, owned email and content, much of programmatic display and video | Build here first and forecast against it |
+| Open | Carries the category without pre-approval | Affiliate and partner programs, creator distribution with disclosure, clipping networks, owned email and content, much of programmatic display and video | Build here first and forecast against it |
 | Restricted | Carries the category with documentation, licensing or approval | Google financial services verification and crypto certification; Meta's special ad category for US financial ads; TikTok's licensing and permission process for financial and crypto ads | File the paperwork; forecast nothing until it clears |
 | Closed | Will not run the category in this geography today, however the copy is worded | Google's global ban on ads for DeFi trading protocols and initial coin offerings; Google's disapproval of binary options; crypto ads in markets where TikTok lists them as not allowed | Write it down as closed and stop proposing it |
 
@@ -48,8 +48,8 @@ List every channel the company would like to use. For each one, record what the 
 | Channel and geography | One row per platform per market |
 | Policy page and date checked | The platform's own page, with the date you read it |
 | Band | Open, restricted or closed |
-| Documentation required | Licence, registration number, certification, third-party verifier |
-| Can we supply it | Yes, no, or only through a partner's authorisation |
+| Documentation required | License, registration number, certification, third-party verifier |
+| Can we supply it | Yes, no, or only through a partner's authorization |
 | Weeks to clear | Your honest estimate, with no forecast attached |
 
 Two things happen. The plan stops carrying channels that were never going to work, so forecasts stop being fiction. And the company gains something rare in a sales conversation: the ability to tell a buyer, a board or an investor exactly where it cannot be seen, before anyone else does.
@@ -60,7 +60,7 @@ Two things happen. The plan stops carrying channels that were never going to wor
 
 The open band is not a consolation prize. In categories the platforms review, it is the band where the bidding is thinnest, because the companies that would normally crowd it are still refreshing their appeal status. Our piece on [thin bidding](https://lowob.com/research/thin-bidding/) sets out why the unglamorous channels are often the cheap ones.
 
-A consumer fintech app that cannot get a Meta account approved can still recruit two hundred personal-finance creators on a cost-per-account basis, stand up an affiliate programme on a network that already carries its category, and buy programmatic inventory against audiences it defines itself. None of those channels asked for a licence. All of them report numbers the company can check.
+A consumer fintech app that cannot get a Meta account approved can still recruit two hundred personal-finance creators on a cost-per-account basis, stand up an affiliate program on a network that already carries its category, and buy programmatic inventory against audiences it defines itself. None of those channels asked for a license. All of them report numbers the company can check.
 
 Open does not mean unregulated. The US Federal Trade Commission's guidance for influencers says any financial, employment, personal or family relationship with a brand must be disclosed, placed with the endorsement itself, and in video stated in the video rather than only in the description. Financial regulators apply their own promotion rules on top. The open band is open to the category, not to loose claims. [Partner channel design](https://lowob.com/research/partner-channel-design/) and [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) cover how to structure the terms so the channel holds.
 
@@ -79,7 +79,7 @@ Re-check the map each quarter. Google posted crypto policy updates in July 2025,
 
 This is not a method for getting past a platform's review. If a category is closed, it is closed, and a company that pretends otherwise spends money teaching the platform to distrust it.
 
-The platforms say so plainly. Google's circumventing systems policy covers cloaking, creating new accounts after a suspension and supplying false information to verification programmes. It treats violations as egregious: accounts are suspended "upon detection and without prior warning", and the advertiser "will not be allowed to advertise with Google Ads again". Reinstatement happens only in compelling circumstances. A vendor who promises an approval is selling a route to that outcome.
+The platforms say so plainly. Google's circumventing systems policy covers cloaking, creating new accounts after a suspension and supplying false information to verification programs. It treats violations as egregious: accounts are suspended "upon detection and without prior warning", and the advertiser "will not be allowed to advertise with Google Ads again". Reinstatement happens only in compelling circumstances. A vendor who promises an approval is selling a route to that outcome.
 
 The point is the opposite: know where you cannot be seen, say so, and put the budget where the answer was already yes. Map the three bands, build in the open one, and treat every approval as a bonus rather than a foundation.
 

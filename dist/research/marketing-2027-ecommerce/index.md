@@ -3,12 +3,13 @@
 Source: https://lowob.com/research/marketing-2027-ecommerce/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Growth
 Research checked: 2026-11-29
 
 > Summary: Budgets are flat, reach costs more and discovery is moving into AI answers. Where 2027 marketing money should go, how to set an acquisition ceiling, and a 30-day plan.
 
-**IN SHORT:** Marketing budgets have been flat at about 7.8% of revenue for four years, while the cost of reaching people keeps rising and more discovery happens inside AI answers. In 2027 there is little new money. The teams that grow will move spend toward what they can prove: one product, one customer, a written acquisition ceiling and a test that shows what the next dollar does.
+**IN SHORT:** Marketing budgets have been flat at about 7.8% of revenue for four years, while the cost of reaching people keeps rising and more discovery happens inside AI answers. In 2027 there's little new money. The teams that grow will move spend toward what they can prove: one product, one customer, a written acquisition ceiling and a test that shows what the next dollar does.
 
 This is one of six sector pieces in our 2027 marketing outlook. This one is for companies that sell products online. The others cover [AI and B2B software](https://lowob.com/research/marketing-2027-ai-b2b-software/), [crypto and web3](https://lowob.com/research/marketing-2027-crypto-web3/), [fintech](https://lowob.com/research/marketing-2027-fintech/), [local service businesses](https://lowob.com/research/marketing-2027-local-services/) and the [commercial systems](https://lowob.com/research/marketing-2027-commercial-systems/) behind every plan. The budget and measurement data in sections 1 and 5 applies to all of them.
 
@@ -246,7 +247,7 @@ Focus on being known before buyers make contact, since buyers choose their pre-c
 
 ## Next move
 
-Pick the one product you'd spend the next $1,000 to sell. Write its acquisition ceiling and the result that would earn the next $1,000. If you want an outside read on that plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Pick the one product you'd spend the next $1,000 to sell. Write its acquisition ceiling and the result that would earn the next $1,000. If you want an outside read on that plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

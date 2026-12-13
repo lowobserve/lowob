@@ -1,15 +1,14 @@
 # EU Court Adviser Says AI Chatbots' Real-Time Use of Press Content May Infringe Publishers' Rights
 
 Source: https://lowob.com/news/eu-ai-retrieval-press-publisher-rights/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-03
-Function: Revenue
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: An EU Advocate General says real-time AI retrieval of press content may infringe press publishers' rights (Like Company, C-250/25). It's advisory, not a ruling.
+> Summary: An EU Advocate General says real-time AI retrieval of press content may infringe press publishers' rights (Like Company, C-250/25). The opinion is advisory.
 
 **IN SHORT:** On November 3, Advocate General Maciej Szpunar said in Like Company, Case C-250/25, that real-time retrieval and reuse of online press publications by AI chatbots may infringe press publishers' rights in some circumstances.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,10 +31,28 @@ Keep the case on your watchlist, but don't wait for the judgment to build a righ
 
 Related: [The build order for media and publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/) · [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [Court of Justice summary](https://curia.europa.eu/site/jcms/p1_1000088866/en/)
-- [Court press release](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf)
-- [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
+* [Court of Justice summary](https://curia.europa.eu/site/jcms/p1_1000088866/en/)
+* [Court press release](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf)
+* [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[The Build Order for Media and Publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/)[Event, Newsletter, and Podcast Sponsorships Explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)

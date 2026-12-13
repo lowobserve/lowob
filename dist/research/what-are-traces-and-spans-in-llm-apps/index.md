@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 
@@ -144,7 +145,7 @@ Your existing application monitoring vendor may also ingest GenAI spans. If you 
 ## What we'd do
 
 1. **Instrument one flow this week.** Pick your highest-traffic AI feature and add OpenTelemetry-based instrumentation for your framework. Don't start with everything.
-2. **Name the root span after the job.** `invoke_agent support_agent` is searchable; `run` is not.
+2. **Name the root span after the job.** `invoke_agent support_agent` is searchable; `run` isn't.
 3. **Set `gen_ai.conversation.id`.** Without it you can't stitch a multi-turn chat back together.
 4. **Leave content capture at `NO_CONTENT` in production** until someone has signed off on what's stored and who can read it.
 5. **Build three views:** cost per trace, spans per trace, and error rate by tool. The second one catches loops.

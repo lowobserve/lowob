@@ -1,0 +1,132 @@
+.lk {
+  white-space: nowrap;
+  text-transform: none;
+  font-style: normal;
+}
+.lk b { font-weight: 700; }
+
+footer:is(.architecture-footer, .prototype-footer),
+footer:is(.architecture-footer, .prototype-footer) :is(a, b, p, span, strong) {
+  color: #fff !important;
+}
+@media screen {
+  .dec2-workbook footer.pg :where(.wrap, a, b, span) { color: #fff !important; }
+  footer:is(.architecture-footer, .prototype-footer, .pg) a:where(:not(.footer-studio-lockup, .lowob-lockup)):is(:hover, :focus-visible) {
+    color: #000 !important;
+    background-color: var(--radar-green, #39ff14);
+  }
+  footer:is(.architecture-footer, .prototype-footer, .pg) a:where(:not(.footer-studio-lockup, .lowob-lockup)):is(:hover, :focus-visible) * {
+    color: inherit !important;
+  }
+}
+
+header.topbar .brand-lockup > svg.lowob-mark {
+  display: block;
+  flex: none;
+  width: 31px;
+  height: 31px;
+}
+
+/* Use the existing hover accent for each bottom link, including its label. */
+html body nav.detail-system > a,
+html body nav.detail-system > a > span {
+  color: var(--item-signal) !important;
+}
+html body nav.detail-system > a:hover,
+html body nav.detail-system > a:hover > span {
+  color: #000 !important;
+}
+
+/* Match the homepage primary CTA's lift and glow on the SYSTEM booking link. */
+.round4-system .system-engagement-cta {
+  transition: transform .22s ease, box-shadow .24s ease;
+}
+.round4-system .system-engagement-cta:is(:hover, :focus-visible) {
+  color: #080808 !important;
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 10px color-mix(in srgb, #39ff14 26%, transparent),
+    0 0 20px color-mix(in srgb, #39ff14 10%, transparent);
+}
+@media (min-width: 781px) {
+  .round4-system .system-engagement-cta:is(:hover, :focus-visible) {
+    box-shadow:
+      0 9px 28px rgba(0, 0, 0, .38),
+      0 0 24px color-mix(in srgb, #39ff14 58%, transparent),
+      0 0 64px color-mix(in srgb, #39ff14 34%, transparent),
+      0 0 110px color-mix(in srgb, #39ff14 16%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .round4-system .system-engagement-cta { transition: none; }
+  .round4-system .system-engagement-cta:is(:hover, :focus-visible) { transform: none; }
+}
+
+.dec2-package-note { margin: 16px auto; width: min(100% - 32px, 1140px); }
+.synapse-pointer, .gc27-tool-line { margin: 12px 0 18px; }
+.research-article-body .research-cite {
+  margin-block: 34px;
+  padding: 20px;
+  border: 1px solid #2c2c2c;
+  background: #101010;
+  border-radius: 8px;
+}
+.research-article-body .research-cite h2 { margin-top: 0; }
+.research-article-body .research-cite pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.research-article-body .research-cite a { overflow-wrap: anywhere; }
+.research-article-body .research-figure { margin: 24px 0; }
+.research-article-body .research-figure img { display: block; max-width: 100%; height: auto; }
+.research-article-body .figure-link { display: inline-block; margin-inline-start: .5em; }
+.research-article-body .research-review { color: #b8b8b5; font-size: .9rem; margin-top: 0; }
+.research-series-label {
+  margin: 12px 0;
+  font: .75rem/1.5 var(--mono, monospace);
+}
+.research-series-label a,
+.research-series-pager a { color: var(--lime, #39ff14); }
+.research-series-pager { padding-block: 12px; border-block: 1px solid #2c2c2c; }
+.build-order-index {
+  margin: 24px clamp(20px, 5vw, 80px);
+  padding-block: 24px;
+  border-block: 1px solid #2c2c2c;
+}
+.build-order-index h2 {
+  margin-top: 0;
+  scroll-margin-top: 100px;
+}
+.build-order-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.build-order-index a { text-decoration: underline; }
+.research-article-body .sa-panel .sa-btn { box-sizing: border-box; }
+@media (max-width: 760px) {
+  .research-article-body .gc27-stack-panel { grid-template-columns: 1fr !important; padding: 16px !important; }
+  .research-article-body .gc27-stack-panel a { justify-self: start; }
+}
+@media print {
+  .dec2-package .dec2-site-shell { display: none !important; }
+}
+.dec2-stack-tabs { margin-top: 18px; }
+.dec2-workbook footer.pg,
+.dec2-workbook footer.pg > .wrap {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Research article link styling otherwise gives the green buttons green text. */
+html body .research-article-body .sa-panel a.sa-btn:not(.sa-ghost),
+html body .research-article-body .gc27-stack-panel a {
+  color: #080808 !important;
+}

@@ -1,0 +1,257 @@
+---
+title: What Your Devices Know About You
+seoTitle: 'Smart Home and Connected Device Privacy: The Device Audit'
+slug: personal-os/07-devices-and-sensors
+description: 'Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids'' and pets'' devices. What
+  each collects, where it goes, and how it plugs in.'
+pillar: Strategy
+type: guide
+series: Build Your Personal OS in 2027
+seriesPosition: 7
+part: II · The life audit
+primary_query: smart home ai privacy
+secondary_queries:
+- what data does my car collect
+- connected car privacy
+- smart speaker privacy
+- wearable data privacy
+- home assistant local ai
+author: Chris Wells
+status: published
+dataAsOf: 2026-12-03
+published: 2026-12-03
+updated: '2026-12-05'
+aiAssisted: true
+reviewedBy: Chris Wells
+related:
+- /research/personal-os/05-the-life-audit/
+- /research/personal-os/12-connectors-and-mcp/
+- /research/personal-os/21-health-and-body/
+- /research/personal-os/22-home-and-car/
+og_image: /assets/research/personal-os/og/00-hub.png
+chart: /assets/research/personal-os/07-devices-and-sensors-1.svg
+---
+
+# What your devices know about you
+
+<p class="research-dek">Your car, watch, doorbell and speakers all collect data. List them, see where it goes, and decide what stays.</p>
+
+*Chapter 7 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part II: The life audit*
+
+*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+
+*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Do you know what your car, your watch and your doorbell are sharing about you?</p><p><strong>In this chapter:</strong> how to list every device that collects data about your household, and decide what stays.</p><p><strong>You'll leave with:</strong> a decision for every device: use it, limit it or remove it.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div>
+
+**IN SHORT:** Your devices already know more about your days than any assistant: where you went, how you slept, when you left the house, how you drive, when the dog was fed. Most of that data flows to the device maker's cloud, some of it to partners you never chose, and almost none of it to you in a form you can use. The device audit lists every device that collects data about your household (phones, computers, wearables, speakers, cameras, doorbells, thermostats, TVs, the car, kids' devices, pet collars and feeders, health devices), and records what each collects, where it sends it, who else sees it, and how it could plug into your OS. Then you decide for each: **use it** (connect it), **limit it** (change settings), or **remove it**. Prefer devices and hubs that keep data local, and treat the car as the device most likely to be sharing more than you think.
+
+**Go deeper:** [Physical AI in 2027](/research/physical-ai-2027/) covers where devices and AI are heading next.
+
+## Key facts
+
+| Fact | As of | Source |
+|---|---|---|
+| About a third of Americans have a smart speaker; smaller shares have AI-enabled doorbells or thermostats | Feb 2026 | [Pew Research Center](https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/?stream=top) |
+| The FTC's final order against GM and OnStar requires affirmative consent for collecting, using or sharing connected-vehicle data for 20 years | Jan 2026 | [PYMNTS](https://www.pymnts.com/?p=3499881) |
+| GM driving data had been sold to data brokers LexisNexis and Verisk, which packaged it into reports for insurers | 2026 | [Techlicious](https://www.techlicious.com/blog/gm-banned-from-sharing-driving-data-with-insurers/) |
+| Maryland, Oregon and Virginia (from 1 July 2026) ban the sale of precise geolocation data | 2026 | [MoneyGeek](https://www.moneygeek.com/insurance/auto/driving-data-insurers-privacy/) |
+| A widely used Home Assistant MCP server runs locally, keeping smart-home data on your own network | 2026 | [PyPI: ha-mcp](https://pypi.org/project/ha-mcp/4.14.2/) |
+
+![What a typical household's devices collect: location, sleep and heart rate, voices, video, driving, pet activity.](/assets/research/personal-os/07-devices-and-sensors-1.svg)
+
+*Chart: **lowob** RESEARCH.*
+
+## The insurance letter
+
+Marcus's car-insurance renewal came in 22% higher. No claims, no tickets, same car. When he called, the agent mentioned "driving behavior data." He'd never enrolled in a driving-score program. As far as he could tell, he'd accepted terms in the car's app on the day he picked it up from the dealer, on his phone, in the parking lot, without reading them.
+
+Marcus is a composite, but the pattern isn't. In January 2026 the FTC finalized an order against General Motors and OnStar after finding that drivers' data had been sold to data brokers who packaged it for insurers, and that some owners had been enrolled through a misleading sign-up process. The order requires GM to get drivers' affirmative consent before collecting or sharing connected-vehicle data, for 20 years.
+
+The car is the extreme case. The principle applies to every device in your home: it's collecting something, and you probably haven't checked where it goes.
+
+## Why devices get their own pass
+
+Accounts are things you signed up for. Devices are things that sign you up: once they're on, they collect continuously, often from everyone in the house, including guests, kids and pets.
+
+They also matter to your OS in a positive way. A device is often the best possible source of a signal: the thermostat knows when you're away, the collar knows when the dog was last walked, the watch knows you slept badly before an important meeting. The goal isn't to remove devices. It's to decide, on purpose, which signals you want, where they should go, and which you'd rather not exist.
+
+## What goes in the device inventory?
+
+Walk the house, the car and everyone's pockets. List every device that connects to the internet or to a phone.
+
+| Category | Common devices | Typical data | Who else may see it |
+|---|---|---|---|
+| **Phones and computers** | Phones, tablets, laptops | Location, contacts, messages, app usage | App makers, ad networks via apps |
+| **Wearables** | Watches, rings, fitness bands, earbuds | Heart rate, sleep, activity, location | The maker's cloud; apps you connected |
+| **Voice** | Smart speakers and displays | Voice recordings, routines, purchases | The maker; skills you enabled |
+| **Cameras and doorbells** | Indoor cameras, doorbells, baby monitors | Video, audio, motion events, visitors | The maker's cloud; anyone with shared access |
+| **Climate and energy** | Thermostats, smart plugs, energy monitors | When you're home, routines | The maker; sometimes your utility |
+| **TVs and streaming** | Smart TVs, streaming sticks, consoles | Viewing habits, sometimes what's on screen | TV maker; ad partners |
+| **Car** | Built-in connectivity, the car's app, aftermarket plugs | Location, speed, braking, trips | Car maker; sometimes data brokers and insurers |
+| **Kids' devices** | Tablets, kids' watches, game consoles | Location, messages, play time | Makers; parental-control services |
+| **Pet devices** | GPS and health collars, feeders, cameras, litter boxes | Location, activity, sleep, feeding | The maker; your vet if you share |
+| **Health devices** | Scales, blood-pressure cuffs, glucose monitors, sleep devices | Clinical-grade readings | The maker; your doctor; apps you connect |
+| **Locks and security** | Smart locks, alarms, sensors | Who comes and goes, when | The maker; the monitoring company |
+
+## Six questions for every device
+
+| # | Question | Where to find the answer |
+|---|---|---|
+| 1 | What does it collect? | The device's privacy page; the app's data settings |
+| 2 | Where does it send it: local only, the maker's cloud, or third parties? | Privacy policy, "data sharing" settings |
+| 3 | Who else in or outside the house can see it? | Shared-access settings; family accounts |
+| 4 | Can you see, export and delete what it holds? | Account or privacy dashboard |
+| 5 | How could it plug into your OS? Connector, MCP server, a hub like Apple Health or Home Assistant, email, or not at all | The maker's integrations page; [Chapter 12](/research/personal-os/12-connectors-and-mcp/) |
+| 6 | Decision: use, limit or remove? | You |
+
+Add the answers to a Devices file in your core ([Chapter 3](/research/personal-os/03-own-the-core/)), one row per device.
+
+## Use, limit or remove
+
+**Use** a device when its signal is valuable to you and you're comfortable with where it goes. Then connect it, ideally through a hub:
+
+- **Apple Health or Health Connect** collects data from wearables, scales and many fitness apps, and both are now connectable to major assistants. One hub beats six app connections.
+- **Home Assistant** pulls most smart-home devices into one local system, and its MCP server lets an assistant see and control the house. A community version runs entirely on your own network.
+- **Pet collar apps** increasingly hold the dog's records and activity in one place; some now read vet documents you upload.
+
+**Limit** a device when you want its function but not all of its collection:
+
+- Turn off voice-recording storage and human review on smart speakers.
+- Switch cameras to local storage where possible; turn off indoor cameras when you're home.
+- Opt out of "viewing data" and ad personalization on TVs.
+- In the car's app, find the data-sharing and driving-score settings and turn off what you didn't choose. Ask the maker for a copy of what it holds about your driving.
+- Set kids' devices to share location with parents only.
+
+**Remove** a device when you don't use it, can't control its sharing, or it holds a past you'd rather not keep (an old camera with years of footage in someone's cloud). Factory-reset it, delete its cloud account, and remove it from your network.
+
+## The car deserves its own hour
+
+Connected cars combine precise location, driving behavior and an owner who usually clicked "accept" at the dealership. Regulators have noticed: beyond the FTC's GM order, California announced a $12.75 million settlement with GM in May 2026 (subject to court approval), and several states now ban selling precise geolocation data.
+
+For your own car:
+
+1. Open the car's app and every connected-services account. Read the data-sharing settings and turn off driving-score or insurance programs you didn't knowingly join.
+2. Request a copy of the data the maker holds about you, using the privacy request link in its policy.
+3. If you're in a state with a broker-deletion process (California's DROP, [Chapter 6](/research/personal-os/06-accounts-and-digital-trail/)), include the brokers that buy driving data.
+4. Add the car's service schedule, registration and insurance dates to your OS ([Chapter 22](/research/personal-os/22-home-and-car/)). That's the signal you actually want from it.
+
+## Local first
+
+Where a device or hub offers a choice, prefer local processing and storage:
+
+- Data that never leaves your house can't be sold, breached in someone's cloud or subpoenaed from a third party.
+- Local hubs (Home Assistant on a small home server, for example) also make the house easier to connect to your OS without granting a cloud service access to everything.
+- The trade-off is upkeep. A local hub is a small computer you maintain. That's a [Level 3](/research/personal-os/03-own-the-core/) choice, and worth it mainly if the home domain scored high on pain in your audit.
+
+## What the OS may do with devices
+
+| Action | OS alone | You approve | Only you |
+|---|---|---|---|
+| Read device states and summaries (sleep last night, house empty, dog walked) | Yes | | |
+| Remind and flag (filter due, collar battery low, car service) | Yes | | |
+| Control low-stakes devices (lights, thermostat) | | Yes, or by rule | |
+| Unlock doors, disarm alarms, open the garage | | | Only you |
+| Share any device data with anyone | | | Only you |
+| Access kids' device data | | | Only you, and only for safety |
+
+## What are the red flags on a device?
+
+- **Location sharing you didn't choose,** on the phone, the car or a tracker.
+- **A camera or microphone in a bedroom or a child's room** that uploads to the cloud.
+- **A driving-score or "safe driver" program** your insurer or carmaker enrolled you in.
+- **A device you can't update anymore.** If the maker stopped issuing updates, it's a security risk on your network.
+- **An app that wants your contacts or location** to control a light bulb.
+
+## What changes in different homes?
+
+| Home | What to check first |
+|---|---|
+| Renters | Devices the landlord installed (smart locks, thermostats, cameras in shared areas) and who can see their data |
+| Families with kids | Kids' tablets and watches: location sharing, who can contact them, what's recorded |
+| Shared houses | Cameras and speakers in common areas; agree the rules with everyone who lives there |
+| Older relatives | Fall-detection and medical alert devices: who gets alerted, and where the data goes |
+| Two cars or more | Each car's app and data settings, separately |
+
+## How long does the device pass take?
+
+One evening for most homes: a walk through each room listing what's plugged in, then 10 minutes per device in its app's privacy settings. The car takes its own hour.
+
+## How will you know it's done?
+
+![The device pass over 90 days: day 30, every device listed with what it collects; day 60, unwanted sharing turned off and the car's data settings checked; day 90, the useful signals routed through one hub.](/assets/research/personal-os/07-devices-and-sensors-3.svg)
+
+*Chart: **lowob** RESEARCH.*
+
+## Three ways to do it
+
+| | On your own | With the right tools | With us |
+|---|---|---|---|
+| What it looks like | The device inventory below, room by room | One smart-home hub ([home and car picks](/research/lowob-top-picks-2027-home-and-car/)) | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch07-ways): we review your devices and set up a local hub with you |
+
+## More from **lowob** RESEARCH
+
+- [Physical AI in 2027](/research/physical-ai-2027/): robots, devices and sensors.
+- [Security in 2027](/research/security-2027/): the threats that are growing.
+- [What Is Excessive Agency?](/research/what-is-excessive-agency/): why a device or agent shouldn't do more than it needs to.
+
+## If you already know this:
+
+Hubs reduce exposure: one well-chosen hub (Apple Health or Health Connect for the body, Home Assistant for the house) beats a dozen app connections. Keep locks, alarms and anything that opens the house out of automatic control. Audit the car's data sharing this month; it's the device most likely to surprise you.
+
+## What we'd do
+
+1. **Walk the house and the car** and list every connected device.
+2. **Answer the six questions** for each, starting with the car and cameras.
+3. **Remove** what you don't use; **limit** what over-collects.
+4. **Pick one hub per domain** you want to connect (body, house).
+5. **Save the list** as your Devices file.
+
+## Worksheet: the device inventory
+
+| Device | Room or person | What it collects | Where it goes | Who else sees | Export and delete? | Door to the OS | Use / limit / remove |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+## Common questions
+
+**What data does my car collect?**
+Most connected cars collect location, speed, braking and trip data, and some makers have shared it with data brokers and insurers. Check the car's app and connected-services settings, and request a copy of your data from the maker.
+
+**Are smart speakers always listening?**
+They listen for a wake word and send audio after it. Check whether recordings are stored, whether humans review them, and delete history you don't want kept.
+
+**Should I connect my wearable to an AI assistant?**
+If it helps you, through a hub like Apple Health or Health Connect, read-only, with training on your data turned off. See [Chapter 21](/research/personal-os/21-health-and-body/).
+
+**What is Home Assistant?**
+An open-source smart-home platform that runs on a small computer in your home and connects most devices locally. Its MCP server lets an AI assistant see and control your home without sending everything to the cloud.
+
+**Should my AI assistant control my smart home?**
+Low-stakes devices like lights and heating, by written rule, yes. Locks, alarms and the garage, never.
+
+**How do I stop my car sharing driving data?**
+Check the carmaker's app and account settings for data-sharing or driving-score programs, and ask your insurer what it receives.
+
+## Next move
+
+Do the device walk this week, starting with the car. Then run [Chapter 8: permissions and the scorecard](/research/personal-os/08-permissions-and-scorecard/). To do it with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch07).
+
+*Previous: [Chapter 6: Accounts, subscriptions and your digital trail](/research/personal-os/06-accounts-and-digital-trail/) · Next: [Chapter 8: Permissions and the ten-question scorecard](/research/personal-os/08-permissions-and-scorecard/)*
+
+## Changelog
+- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+
+- **3 Dec 2026:** First published as Chapter 7 of The Personal OS.
+
+## Sources
+
+- [Pew Research Center: Americans and AI 2026 (Jun 2026)](https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/)
+- [PYMNTS: FTC and state regulators step up scrutiny of connected-vehicle data (Feb 2026)](https://www.pymnts.com/?p=3499881)
+- [Techlicious: GM banned from sharing driving data with insurers (Jan 2026)](https://www.techlicious.com/blog/gm-banned-from-sharing-driving-data-with-insurers/)
+- [MoneyGeek: Your car has been selling your driving data to insurers](https://www.moneygeek.com/insurance/auto/driving-data-insurers-privacy/)
+- [PyPI: ha-mcp, the Home Assistant MCP server](https://pypi.org/project/ha-mcp/4.14.2/)
+- [Home Assistant: Model Context Protocol Server](https://www.home-assistant.io/integrations/mcp%5Fserver/)
+- [OpenAI help: Health in ChatGPT (Apple Health and Health Connect)](https://help.openai.com/articles/20001036)
+- [eWeek: Best AI tools for pet parents](https://www.eweek.com/de/artificial-intelligence/best-ai-tools-for-pet-parents/)

@@ -7,11 +7,11 @@ Function: Strategy
 
 > Summary: A memory that edits itself in place cannot explain itself, because the change is the information. Judgment records should keep two dates (when a view was true and when it was held) and replace old views by linked supersession rather than editing them. Databases, architecture decision records and at least one agent-memory design already work this way.
 
-Finance already knows how to store what was true and when it was known. Apply the same discipline to beliefs. A memory that edits itself in place cannot explain itself, and the change is the information. Judgment records should carry two dates (when a view was valid and when the organisation held it), and a changed view should be a new record linked to the old one by an explicit supersession, with a date, an author, a reason and a trigger.
+Finance already knows how to store what was true and when it was known. Apply the same discipline to beliefs. A memory that edits itself in place cannot explain itself, and the change is the information. Judgment records should carry two dates (when a view was valid and when the organization held it), and a changed view should be a new record linked to the old one by an explicit supersession, with a date, an author, a reason and a trigger.
 
 *Figure: The Build Order, end to end. This piece maps the whole route.*
 
-Most knowledge stores are updated like documents: open, edit, save. The previous version may survive in a history panel nobody reads. For a judgment system this is fatal, because when an organisation changes its mind, the change itself, and the reason for it, is the most valuable thing to record. Our explainer on [the decision record](https://lowob.com/research/what-is-a-decision-record/) sets out the fields; this piece is about what happens when one of them changes.
+Most knowledge stores are updated like documents: open, edit, save. The previous version may survive in a history panel nobody reads. For a judgment system this is fatal, because when an organization changes its mind, the change itself, and the reason for it, is the most valuable thing to record. Our explainer on [the decision record](https://lowob.com/research/what-is-a-decision-record/) sets out the fields; this piece is about what happens when one of them changes.
 
 ## Two clocks, not one
 
@@ -19,14 +19,14 @@ Data teams have long distinguished between two times. Martin Fowler's account of
 
 Fowler's worked example is a salary. Payroll runs on 25 February at the old rate. On 15 March, HR reports a raise effective 15 February. On 5 April, HR corrects the amount. The record of what was believed on 25 February must stay as it was, because a payment was made on that belief, while the actual history is revised twice. Records are appended, not overwritten.
 
-The database world standardised this. SQL:2011 introduced application-time periods, which track "the history of the thing out there", and system-versioned tables, which track when the database changed. A 2019 survey of implementations found IBM DB2 and MariaDB supporting bitemporal tables that combine both, and every major database surveyed supporting at least one kind of period.
+The database world standardized this. SQL:2011 introduced application-time periods, which track "the history of the thing out there", and system-versioned tables, which track when the database changed. A 2019 survey of implementations found IBM DB2 and MariaDB supporting bitemporal tables that combine both, and every major database surveyed supporting at least one kind of period.
 
 | Clock | Question it answers | Example |
 | --- | --- | --- |
 | As-of (actual or valid time) | When was this view true? | "Account at risk from 1 March" |
-| As-at (record or transaction time) | When did the organisation hold this view? | "Recorded on 20 March, replaced on 2 June" |
+| As-at (record or transaction time) | When did the organization hold this view? | "Recorded on 20 March, replaced on 2 June" |
 
-Judgment records need the same two clocks. When was this assessment valid? And when did the organisation hold it? Without both, you cannot answer the question every review eventually asks: what did we believe at the time we decided?
+Judgment records need the same two clocks. When was this assessment valid? And when did the organization hold it? Without both, you cannot answer the question every review eventually asks: what did we believe at the time we decided?
 
 ## What a supersession records
 
@@ -43,9 +43,9 @@ The link should carry four things:
 | Reason | One sentence | The most useful line in the record |
 | Trigger | New evidence, correction of an error, or reinterpretation of the same evidence | Separates learning from wavering |
 
-That last field is underrated. An organisation that frequently changes its mind on the same evidence has a different problem from one that changes its mind because new facts arrived. Fowler's salary example contains both: the raise was new information, the corrected amount was an error.
+That last field is underrated. An organization that frequently changes its mind on the same evidence has a different problem from one that changes its mind because new facts arrived. Fowler's salary example contains both: the raise was new information, the corrected amount was an error.
 
-> When an organisation changes its mind, the change, and the reason for it, is the most valuable thing to record.
+> When an organization changes its mind, the change, and the reason for it, is the most valuable thing to record.
 
 ## What it buys
 
@@ -53,7 +53,7 @@ That last field is underrated. An organisation that frequently changes its mind 
 
 **Regulatory answers.** "What did you believe when you approved this, and on what basis?" becomes a query rather than a forensic exercise. Under the EU AI Act, once the high-risk rules apply (from 2 December 2027 for Annex III systems, as amended by Regulation (EU) 2026/1744), deployers of high-risk systems must keep automatically generated logs for at least six months; a supersession history gives those logs a business meaning. Our explainer on [the AI audit trail](https://lowob.com/research/what-is-an-ai-audit-trail/) covers the wider requirement.
 
-**Reversal patterns.** Over time you can see which kinds of belief the organisation revises most often, and how long each view typically survives. A view that is reversed every six months is telling you something about how it is formed.
+**Reversal patterns.** Over time you can see which kinds of belief the organization revises most often, and how long each view typically survives. A view that is reversed every six months is telling you something about how it is formed.
 
 **Replay.** You can rerun a decision with the record as it stood, to test whether a new model or process would have done better on the same information.
 
@@ -61,7 +61,7 @@ That last field is underrated. An organisation that frequently changes its mind 
 
 ## The cost
 
-Storage and a little discipline. Records grow by a fraction of their size each time a view changes. Retrieval needs to default to current records and expose history on request. Both are trivial next to an organisation that cannot say why it changed its mind.
+Storage and a little discipline. Records grow by a fraction of their size each time a view changes. Retrieval needs to default to current records and expose history on request. Both are trivial next to an organization that cannot say why it changed its mind.
 
 The one real design choice is deletion. Where a record must be erased for legal reasons, the supersession chain should keep a tombstone saying something was removed, when and why, as set out in [Keep the sources; let the summary regenerate](https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/).
 
@@ -71,7 +71,7 @@ Add as-of and as-at dates to every judgment record. Replace edit-in-place with s
 
 Once a quarter, list the most frequently reversed views and ask why. Split them by trigger: a high share of reinterpretations of the same evidence is the signal to look at how those views are formed.
 
-**What would prove this wrong:** organisations with edit-in-place memory doing as well on hindsight-free review, regulatory reconstruction and learning from reversals as those with full supersession history. Then the history is not earning its keep.
+**What would prove this wrong:** organizations with edit-in-place memory doing as well on hindsight-free review, regulatory reconstruction and learning from reversals as those with full supersession history. Then the history is not earning its keep.
 
 ## lowob takeaways
 
@@ -84,11 +84,11 @@ Once a quarter, list the most frequently reversed views and ask why. Split them 
 
 ### What is the difference between as-of and as-at dates?
 
-As-of is when something was true in the world. As-at is when the organisation knew or recorded it. Database designers call these actual (or valid) time and record (or transaction) time.
+As-of is when something was true in the world. As-at is when the organization knew or recorded it. Database designers call these actual (or valid) time and record (or transaction) time.
 
 ### Why should a knowledge base never overwrite old entries?
 
-When an organisation changes its mind, the change and its reason are the most valuable thing to record. Edit-in-place makes it impossible to say what was believed at the time of a decision.
+When an organization changes its mind, the change and its reason are the most valuable thing to record. Edit-in-place makes it impossible to say what was believed at the time of a decision.
 
 ### What should a supersession record contain?
 

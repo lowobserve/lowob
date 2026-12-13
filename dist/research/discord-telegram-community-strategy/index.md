@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-09-05 · Updated: 2026-11-17
 Function: Growth
 
-> Summary: Opening a Discord or Telegram makes a Web3 project feel operational before the relationships and operating system exist. Start from the jobs members need done, build the smallest set of spaces that serves them, treat moderation and security messaging as product design, and move durable knowledge out of chat. Choose the platform after the behaviour.
+> Summary: Opening a Discord or Telegram makes a Web3 project feel operational before the relationships and operating system exist. Start from the jobs members need done, build the smallest set of spaces that serves them, treat moderation and security messaging as product design, and move durable knowledge out of chat. Choose the platform after the behavior.
 
-A Discord server or Telegram group is infrastructure, not a strategy. Start from the jobs members need done, decide which need real-time chat and which need durable documentation, and build the smallest set of spaces that serves them. In crypto, safety is part of the design: the FBI recorded $11.4 billion in crypto-related fraud losses in 2025, and a chat full of impersonators is where much of it starts. Choose the platform after the behaviour.
+A Discord server or Telegram group is infrastructure, not a strategy. Start from the jobs members need done, decide which need real-time chat and which need durable documentation, and build the smallest set of spaces that serves them. In crypto, safety is part of the design: the FBI recorded $11.4 billion in crypto-related fraud losses in 2025, and a chat full of impersonators is where much of it starts. Choose the platform after the behavior.
 
 Opening a Discord or Telegram is one of the fastest ways for a Web3 project to feel operational. There are channels, roles, moderators, bots, announcements and a visible member count. The interface resembles a community before the relationships and operating system exist.
 
@@ -25,7 +25,7 @@ List the jobs members need the environment to perform, then decide where each be
 | Meet collaborators | Discussion space, events, smaller groups | Needs real-time conversation and repeat contact |
 | Give structured feedback | Forum or form with an owner | Needs to be counted and answered |
 | Contribute code, research, governance or content | Briefs, working groups, a governance forum | Needs a durable record and recognition |
-| Discuss the market | One clearly labelled channel | Keeps speculation away from official guidance |
+| Discuss the market | One clearly labeled channel | Keeps speculation away from official guidance |
 
 An FAQ belongs in searchable documentation. A sensitive support issue belongs in a ticket. A product workshop may belong on a call. A governance proposal needs a durable forum. A critical announcement needs a canonical home, even if it is distributed through chat.
 
@@ -40,7 +40,7 @@ For an early project, a small number of clearly differentiated spaces usually wo
 - **Contribute:** specific opportunities, briefs, working groups and recognition.
 - **Events:** schedule, preparation, notes and follow-up.
 
-Create additional channels only when repeated behaviour justifies them. Empty segmentation makes the community look less active and raises navigation cost.
+Create additional channels only when repeated behavior justifies them. Empty segmentation makes the community look less active and raises navigation cost.
 
 Both platforms now have native tools for this. Discord's Community Onboarding lets members answer questions that assign them roles and channels; Discord requires at least seven default channels, at least five of which everyone can view and post in, so the minimum architecture above fits the tool. Telegram added Topics in November 2022, which turn a large group into separate threads with their own media and notification settings, and admins control who can create them. Telegram's own FAQ draws the line between its two formats: groups, up to 200,000 members, are for collaboration; channels, with unlimited subscribers, are "a tool for broadcasting messages to large audiences". Use a channel for announcements and a group with Topics for conversation, rather than one group doing both.
 
@@ -52,9 +52,9 @@ The first meaningful action should be more useful than posting an introduction n
 
 ## Treat moderation and security as product design
 
-Moderation is not merely deleting spam. It defines the behaviour the environment rewards.
+Moderation is not merely deleting spam. It defines the behavior the environment rewards.
 
-Publish rules that address scams, impersonation, harassment, price discussion, unsolicited promotion, direct-message safety, disclosure and enforcement. Give moderators documented escalation paths. Discord's guidance recommends letting automation handle routine issues around the clock while recognising that "not every violation will have a simple solution", and keeping enforcement "as fair and consistent as possible". Its AutoMod tool supports custom keyword rules of up to 1,000 terms, a spam content filter, a cap on mentions per message and alerts to a private moderator channel. Use those for repeatable protection and keep humans responsible for context.
+Publish rules that address scams, impersonation, harassment, price discussion, unsolicited promotion, direct-message safety, disclosure and enforcement. Give moderators documented escalation paths. Discord's guidance recommends letting automation handle routine issues around the clock while recognizing that "not every violation will have a simple solution", and keeping enforcement "as fair and consistent as possible". Its AutoMod tool supports custom keyword rules of up to 1,000 terms, a spam content filter, a cap on mentions per message and alerts to a private moderator channel. Use those for repeatable protection and keep humans responsible for context.
 
 In Web3, security communication should be repetitive by design. The stakes are measurable. The FBI's 2025 Internet Crime Report recorded $11.366 billion in crypto-related losses across 181,565 complaints, with crypto investment fraud alone at $7.2 billion. Chainalysis estimated more than $3.4 billion was stolen in crypto hacks in 2025, with personal wallet compromises accounting for 20% of value stolen. Not all of that starts in a community chat, but impersonated admins, fake support DMs and spoofed links are a common entry point.
 
@@ -64,9 +64,9 @@ So state, in the start-here space and in every announcement that matters: where 
 
 ## Prevent knowledge from disappearing into chat
 
-Real-time conversation creates information and then rapidly buries it. Every week, extract recurring questions, unresolved product confusion, valuable member answers, feature requests, emerging risks or rumours, decisions from working sessions and resources worth preserving.
+Real-time conversation creates information and then rapidly buries it. Every week, extract recurring questions, unresolved product confusion, valuable member answers, feature requests, emerging risks or rumors, decisions from working sessions and resources worth preserving.
 
-Move durable knowledge into documentation, an FAQ, a forum or the project's public playbooks, and link back to the canonical answer. Discord's own guidance suggests a read-only FAQ channel members are pointed to before they ask. This reduces repeated work and turns community activity into organisational knowledge. The same principle runs through our playbook on [content with a job](https://lowob.com/research/content-with-a-job/): a durable answer needs an owner and a review date, or it drifts from the product.
+Move durable knowledge into documentation, an FAQ, a forum or the project's public playbooks, and link back to the canonical answer. Discord's own guidance suggests a read-only FAQ channel members are pointed to before they ask. This reduces repeated work and turns community activity into organizational knowledge. The same principle runs through our playbook on [content with a job](https://lowob.com/research/content-with-a-job/): a durable answer needs an owner and a review date, or it drifts from the product.
 
 ## Measure whether the environment creates value
 
@@ -74,7 +74,7 @@ Useful measures include time to first useful response, percentage of questions r
 
 Message volume can indicate engagement or confusion. Context determines which. A spike in the help channel after a release is a product signal, not a community win.
 
-## Choose the platform after the behaviour
+## Choose the platform after the behavior
 
 Telegram may suit fast-moving announcements and lightweight conversation. Discord may better support structured roles, onboarding, topic areas, events and moderation. Forums and documentation are better for durable knowledge. Email reaches people who will not monitor another chat. Smaller private groups may produce more trust than one public server.
 
@@ -83,7 +83,7 @@ The right answer is often a simple system across several surfaces, each with a d
 ## lowob takeaways
 
 - **Jobs before channels.** List what members need done, then give each job a home.
-- **Small and differentiated.** About six spaces for an early project; add channels only when behaviour demands them.
+- **Small and differentiated.** About six spaces for an early project; add channels only when behavior demands them.
 - **Security is repetitive by design.** State where announcements live, that the team never DMs first, and how to report incidents.
 - **Extract weekly.** Move durable answers out of chat into documentation and link back.
 
@@ -95,7 +95,7 @@ Decide after listing member jobs. Telegram channels suit broadcast announcements
 
 ### How many channels should a new Discord server have?
 
-Start small: orientation, announcements, help, one or two discussion spaces, contribution and events. Discord's Community Onboarding needs at least seven default channels, so build to that and add more only when repeated behaviour justifies them.
+Start small: orientation, announcements, help, one or two discussion spaces, contribution and events. Discord's Community Onboarding needs at least seven default channels, so build to that and add more only when repeated behavior justifies them.
 
 ### How do you protect a crypto community from scams?
 

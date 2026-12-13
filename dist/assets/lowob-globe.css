@@ -1,0 +1,54 @@
+/* lowob globe radar and site-wide pulse (Option C, 3 Dec 2026). Load after the site CSS. */
+
+/* The pulse travels down the page while the canvas paints only the visible viewport. */
+[data-lowob-wash]{position:relative}
+.lg-wash{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5;mix-blend-mode:screen;contain:strict}
+/* Section backgrounds stay under the glow; everything inside a section sits above it.
+   Tested on the live homepage with data-lowob-wash on div.workspace: no element moved, the fixed
+   topbar and #site-index stay fixed. .closing-target is excluded because it is absolutely positioned. */
+[data-lowob-wash] > :is(section,nav,footer) > :not(.closing-target){position:relative;z-index:6}
+/* the hidden list of picks for search and screen readers */
+.lg .lr-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.lg{display:flex;flex-direction:column;font-family:Arial,Helvetica,sans-serif;color:#f3f3ef}
+.lg-head{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1.6px;line-height:12px;color:#858585;text-transform:uppercase;padding:0 2px 10px;border-bottom:1px solid #2c2c2c}
+.lg-head strong{text-transform:none;letter-spacing:0}
+.lg-sq{display:inline-block;width:6px;height:6px;background:#39FF14;margin-right:8px}
+.lg-globe{position:relative}
+.lg-globe canvas{display:block;width:100%;aspect-ratio:1/1;outline:none}
+.lg-sector{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;gap:6px;align-items:center;padding:4px 7px;font:400 10px/10px Arial,Helvetica,sans-serif;letter-spacing:1px;text-transform:uppercase;background:transparent;border:1px solid transparent;color:#858585;cursor:pointer;white-space:nowrap;opacity:var(--lg-sector-opacity,1)}
+.lg-sector[data-lg-back]{opacity:calc(.35 * var(--lg-sector-opacity,1))}
+.lg-sector b{font-weight:400;color:#5a5b57}
+
+.lg-key{position:absolute;top:10px;right:2px;z-index:6;display:flex;gap:22px;font-size:10px;letter-spacing:1px;line-height:12px;color:#858585;pointer-events:none}
+.lg-key > div{display:flex;flex-direction:column;gap:8px}
+.lg-key-types{text-transform:uppercase}
+.lg-key-note{color:#5a5b57}
+.lg-key i{display:inline-block;margin-right:6px;vertical-align:middle}
+.lg-key-fns i{width:14px;height:2px}
+.k-outlook{width:7px;height:7px;border:1.5px solid #39FF14;border-radius:50%;box-sizing:border-box}
+.k-research{width:6px;height:6px;background:#f3f3ef;border-radius:50%}
+.k-playbook{width:6px;height:6px;border:1px solid #f3f3ef;box-sizing:border-box}
+.k-tool{width:7px;height:7px;background:#39FF14}
+
+/* readout: border in the current piece's lowob SYSTEM color (--rc is set by the script) */
+.lg-readout{--rc:57,255,20;display:grid;grid-template-columns:1fr auto;gap:3px 14px;padding:13px 17px 14px;background:#080808;border:1px solid rgb(var(--rc));border-radius:9px;margin-top:6px;position:relative;z-index:6;color:#f3f3ef;text-decoration:none;transition:border-color .4s,box-shadow .35s}
+.lg-readout:hover{color:#f3f3ef;box-shadow:0 0 9px rgba(var(--rc),.35),0 0 22px rgba(var(--rc),.12)}
+.lg-meta{font-size:12px;line-height:16px;color:#858585}
+.lg-when{font-size:12px;line-height:16px;color:#b8b9b5;white-space:nowrap}
+.lg-title{grid-column:1/-1;font-weight:600;font-size:17px;letter-spacing:-.16px;line-height:22px}
+.lg-desc{grid-column:1/-1;font-size:14px;line-height:20px;color:#c9cac5}
+.lg-x{grid-column:1/-1;font-size:12px;line-height:17px;color:#7e7f7a}
+.lg-flipA{animation:lgflipA .6s ease-out}.lg-flipB{animation:lgflipB .6s ease-out}
+@keyframes lgflipA{from{background:#141a13}}@keyframes lgflipB{from{background:#141a13}}
+@media (prefers-reduced-motion:reduce){.lg-flipA,.lg-flipB{animation:none}}
+
+@media (max-width:760px){
+  .lg-globe{margin:104px 18px 0}
+  .lg-sector{font-size:9px;padding:3px 5px}
+  .lg-key{top:-92px;left:-14px;right:-14px;flex-direction:column;gap:12px}
+  .lg-key > div{flex-direction:row;flex-wrap:wrap;gap:8px 14px}
+}
+@media (min-width:761px) and (max-width:1180px){
+  .lg-globe{max-width:720px;width:100%;margin:0 auto}
+}

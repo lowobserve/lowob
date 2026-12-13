@@ -1,5 +1,7 @@
 # Market Maps That Sales Actually Uses
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/market-maps-that-sales-actually-uses/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-20 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A market map that sales uses is not a slide. It is a list of named accounts held in the CRM, each with a segment, a tier, the trigger that makes it timely, an owner and a status, refreshed on a fixed rhythm. Most maps fail because they describe the market rather than direct the work. Gartner found 84% of sales leaders said analytics had less influence on sales performance than expected, and Forrester found sellers choosing from an average of 1,400 sales assets. Another document will not help. A working map turns the segment choice from Part 3 into a weekly list of who to call and why.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Every commercial team has a market map somewhere. Usually it was built for a board meeting or a fundraise: a grid of categories, logos in boxes, perhaps a total addressable market figure in the corner. It describes the market accurately. Nobody in sales opens it again.
 
@@ -46,7 +47,7 @@ The universe should be finite and countable. If it holds 1,200 accounts, everyon
 
 Tiers decide where effort goes. They should combine fit (how closely the account resembles customers who won, stayed and grew) with potential (the realistic value if it buys). Current spend is a weak proxy for either.
 
-Gartner research reported in 2021 found that customers elevated to key-account status mainly for their large spend were 51% less likely to increase it over time, and that 58% of B2B sales organisations missed key-account quota. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities, found top performers prioritised accounts and personas they had successfully closed before. Fit, in other words, predicts better than size.
+Gartner research reported in 2021 found that customers elevated to key-account status mainly for their large spend were 51% less likely to increase it over time, and that 58% of B2B sales organizations missed key-account quota. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities, found top performers prioritized accounts and personas they had successfully closed before. Fit, in other words, predicts better than size.
 
 | Tier | Typical share of the universe | Criteria | Coverage | Motion |
 | --- | --- | --- | --- | --- |
@@ -81,7 +82,7 @@ Record the trigger on the account with its date. A trigger older than its decay 
 
 Most market maps show only prospects. The installed base often holds faster revenue. A whitespace view lists each current customer against the offers the firm sells, and marks what each has bought, what it could buy and what it has declined.
 
-McKinsey's 2021 analysis of B2B commercial analytics described a distributor that was losing customers representing up to 30% of its yearly sales and, by focusing analytics on churn first, added $5 million to $10 million in run-rate revenue within eight months. Gartner's account-growth research found organisations that frequently update account plans are three times more likely to build customer decision confidence.
+McKinsey's 2021 analysis of B2B commercial analytics described a distributor that was losing customers representing up to 30% of its yearly sales and, by focusing analytics on churn first, added $5 million to $10 million in run-rate revenue within eight months. Gartner's account-growth research found organizations that frequently update account plans are three times more likely to build customer decision confidence.
 
 | Customer (illustrative) | Core offer | Offer B | Offer C | Renewal date | Next step |
 | --- | --- | --- | --- | --- | --- |
@@ -93,7 +94,7 @@ Recording why an offer was declined, and when, is what lets the firm return at t
 
 ## Keeping the map alive
 
-Maps decay. People change jobs, companies are acquired and triggers expire. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organisation's CRM data was accurate and complete. A map built on that data will mislead unless it is maintained ([What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)).
+Maps decay. People change jobs, companies are acquired and triggers expire. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organization's CRM data was accurate and complete. A map built on that data will mislead unless it is maintained ([What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)).
 
 The maintenance rhythm is modest and fits the operating rhythm in Part 6.
 
@@ -141,7 +142,7 @@ Gateway card
 
 ### What is a market map in sales?
 
-A list of named accounts in a target market, organised by segment and tier, with the trigger, owner and status for each, held in the CRM so sellers can work from it.
+A list of named accounts in a target market, organized by segment and tier, with the trigger, owner and status for each, held in the CRM so sellers can work from it.
 
 ### How do you tier accounts for sales?
 

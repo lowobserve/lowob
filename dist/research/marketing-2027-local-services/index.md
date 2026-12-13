@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-2027-local-services/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Growth
 Research checked: 2026-11-29
 
@@ -198,7 +199,7 @@ If you miss more than a few calls a week, often yes. Compare its monthly cost wi
 
 ## Next move
 
-Call your own business at 8am, noon and 6pm tomorrow. Note whether a person or a booking system answered, and how long it took. If any call went to voicemail, that's where your 2027 plan starts. If you want an outside read on the plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Call your own business at 8am, noon and 6pm tomorrow. Note whether a person or a booking system answered, and how long it took. If any call went to voicemail, that's where your 2027 plan starts. If you want an outside read on the plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

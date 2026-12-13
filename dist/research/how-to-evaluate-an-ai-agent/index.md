@@ -1,5 +1,7 @@
 # How to Evaluate an AI Agent: Tests, Metrics and Graders
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/how-to-evaluate-an-ai-agent/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 To evaluate an AI agent, run it many times on a fixed set of 20 to 50 real tasks, grade the final outcome and key steps with code, model and human graders, and track both the pass rate and how consistently it passes. Agents fail differently from single model calls: a run can look fluent and still leave the system in the wrong state. Consistency across repeated trials is the number most teams forget to measure.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 This guide covers agents in particular. For the basics of evals see [what AI evals are](https://lowob.com/research/what-are-ai-evals/), and for the tools that run them see our ranking of the [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 

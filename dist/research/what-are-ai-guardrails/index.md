@@ -1,5 +1,7 @@
 # What Are AI Guardrails?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-are-ai-guardrails/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-09 · Updated: 2026-11-17
@@ -9,11 +11,10 @@ Function: Strategy
 
 AI guardrails are controls placed around a language model that check its inputs, its outputs and the actions it takes against a set of rules. They can block harmful content, keep an assistant on topic, mask personal data, flag answers not supported by sources and limit which tools an agent may call. Guardrails reduce risk but do not remove it. The strongest ones are design choices: narrow permissions and a person approving anything that leaves the company.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What AI guardrails mean
 
-A model's own training includes some refusals and safety behaviour. Guardrails are separate. They are software checks that sit in front of, behind or alongside the model and apply rules the business sets.
+A model's own training includes some refusals and safety behavior. Guardrails are separate. They are software checks that sit in front of, behind or alongside the model and apply rules the business sets.
 
 NVIDIA's NeMo Guardrails documentation gives a useful map of where checks can sit. Input rails check and clean user messages before they reach the model. Retrieval rails screen retrieved material so only trusted context is passed in. Dialog rails keep multi-turn conversations on track. Execution rails govern tool and function calls, including their inputs and outputs. Output rails review replies and can filter, rewrite or block them.
 
@@ -30,7 +31,7 @@ Amazon Bedrock Guardrails describes the checks by type rather than position. Con
 
 The risks are now catalogued. OWASP's 2025 Top 10 for LLM applications lists, in order: prompt injection, sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, misinformation and unbounded consumption. Most map to a guardrail type. Input rails address injection. Sensitive information filters address disclosure. Grounding checks address misinformation.
 
-For a revenue team the practical failures are specific. A support assistant quotes a discount it was never authorised to offer. A proposal assistant pastes one client's details into another's draft. An inbound email contains hidden instructions that tell an agent to forward the pipeline report. A content filter does little about the first two. An execution rail and a permission model do.
+For a revenue team the practical failures are specific. A support assistant quotes a discount it was never authorized to offer. A proposal assistant pastes one client's details into another's draft. An inbound email contains hidden instructions that tell an agent to forward the pipeline report. A content filter does little about the first two. An execution rail and a permission model do.
 
 NIST's July 2024 generative AI profile treats guardrails as something to maintain, not install once. Its suggested actions include regularly reviewing security and safety guardrails, especially when a system is used in new circumstances, and regularly evaluating vulnerabilities to circumvention of safety measures. It also recommends AI red-teaming.
 

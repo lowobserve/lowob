@@ -1,5 +1,7 @@
 # What Are AI Evals?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-are-ai-evals/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-27 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 AI evals, short for evaluations, are structured tests that measure whether an AI system does a specific task well. Each eval pairs a set of realistic inputs with a way of scoring the outputs, by exact match, by a person or by another model. Evals turn "it seems to work" into a number you can track across prompt changes, model upgrades and vendors. They are the basis for deciding how much autonomy an AI tool gets.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What AI evals mean
 
@@ -24,7 +25,7 @@ The UK AI Security Institute's Inspect framework shows the standard structure. A
 | A fixed set of real examples with agreed scoring | A demo on a few hand-picked prompts |
 | Repeated on every prompt, model or vendor change | A one-off acceptance test |
 | Specific to one task and its failure modes | A general measure of model intelligence |
-| A source of evidence for autonomy decisions | A guarantee of behaviour on unseen inputs |
+| A source of evidence for autonomy decisions | A guarantee of behavior on unseen inputs |
 
 ## How evals work, and why they matter for a commercial team
 
@@ -40,7 +41,7 @@ Grading is where most of the effort goes.
 | Model-based | Fast, flexible, handles judgment | Must be validated; position and length bias | Does the brief cite only facts in the CRM record? |
 | Human | Highest quality, most flexible | Slow and expensive | Would you send this proposal section? |
 
-Anthropic advises choosing the fastest reliable method and notes that more questions with slightly noisier automated grading usually beat fewer hand-graded ones. Model graders need a detailed rubric and a constrained output, such as pass or fail. OpenAI adds that they tend to favour the first answer shown and longer answers, so they should be checked against human judgments before use.
+Anthropic advises choosing the fastest reliable method and notes that more questions with slightly noisier automated grading usually beat fewer hand-graded ones. Model graders need a detailed rubric and a constrained output, such as pass or fail. OpenAI adds that they tend to favor the first answer shown and longer answers, so they should be checked against human judgments before use.
 
 For a revenue or operations team, evals do two jobs. They show whether a tool is good enough to adopt at all. They also show when it is good enough to move up **lowob**'s autonomy dial, from draft to act with approval, for example. Approval rate alone is a weak signal, because reviewers tire and approve more over time. An eval set gives a stable baseline that does not drift with reviewer fatigue.
 

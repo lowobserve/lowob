@@ -1,5 +1,7 @@
 # RevOps vs Sales Ops: What Changed and Why It Matters
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/revops-vs-sales-ops/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-03 · Updated: 2026-11-17
@@ -9,13 +11,12 @@ Function: Revenue
 
 Sales operations (sales ops) is the function that gives a sales team its processes, tools, data and plans: territories, quotas, compensation, CRM administration and the forecast. Revenue operations (RevOps) runs the same kind of work across the whole revenue line, so marketing, sales and customer success share one set of definitions, one data model and one set of systems. The change is one of scope and ownership. It matters more now because AI tools read across all three functions and inherit every disagreement between them.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What the two terms mean
 
 **Sales operations** grew up to make a sales team efficient. Gartner's description covers designing and managing the team that supports the revenue process, improving sales analytics and data quality, raising data literacy among sellers and managers, and designing compensation plans and quotas. In practice a sales ops lead owns the CRM configuration, territory design, pipeline reporting and the forecast cadence. The customer is the sales leader.
 
-**Revenue operations** takes the same disciplines and applies them to every function that touches revenue. Gartner frames it as one operating model organised into strategy, process, workflow, data, analysis and technology across go-to-market teams. Forrester's definition is "a highly configured, iterative commercial execution strategy designed to maximize customer value and company performance." Our explainer on [revenue operations](https://lowob.com/research/what-is-revenue-operations/) covers the function in more depth. Here the question is what differs from sales ops.
+**Revenue operations** takes the same disciplines and applies them to every function that touches revenue. Gartner frames it as one operating model organized into strategy, process, workflow, data, analysis and technology across go-to-market teams. Forrester's definition is "a highly configured, iterative commercial execution strategy designed to maximize customer value and company performance." Our explainer on [revenue operations](https://lowob.com/research/what-is-revenue-operations/) covers the function in more depth. Here the question is what differs from sales ops.
 
 | Dimension | Sales ops | RevOps |
 | --- | --- | --- |
@@ -25,7 +26,7 @@ Sales operations (sales ops) is the function that gives a sales team its process
 | Systems owned | CRM and sales tools | The go-to-market stack and the data flowing between tools |
 | Typical metrics | Pipeline coverage, win rate, quota attainment | The same, plus conversion across functions, retention and net revenue retention |
 | Planning | Territories, quotas, compensation | Capacity and targets across all revenue teams |
-| Typical failure | Optimises sales while marketing and success use other numbers | Becomes a reporting team without authority to change process |
+| Typical failure | Optimizes sales while marketing and success use other numbers | Becomes a reporting team without authority to change process |
 
 ## What changed, and why
 
@@ -33,13 +34,13 @@ The shift was a response to handoffs. Gartner's 2021 announcement argued that se
 
 Three changes follow from that.
 
-**One set of definitions.** A marketing-qualified lead, a sales-accepted opportunity and a renewal at risk are defined once, in writing, and every system uses them. Without that, marketing reports leads that sales does not recognise, and customer success forecasts renewals on criteria nobody else sees. Clear [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/) are the usual starting point.
+**One set of definitions.** A marketing-qualified lead, a sales-accepted opportunity and a renewal at risk are defined once, in writing, and every system uses them. Without that, marketing reports leads that sales does not recognize, and customer success forecasts renewals on criteria nobody else sees. Clear [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/) are the usual starting point.
 
 **One data model.** Accounts, contacts and deals link across the marketing tool, the CRM and the customer success platform. Recurring revenue made this more pressing: in a subscription business, much of the revenue arrives after the sale, in renewals and expansion that sales ops never owned.
 
 **One owner for the stack.** Tools are bought and configured against the whole process, not team by team.
 
-Forrester's point about structure, made about Asia Pacific organisations, is worth noting for smaller firms. RevOps does not always mean a new department. In some firms a separate team takes on the work; in others, existing sales and marketing operations teams expand their remit.
+Forrester's point about structure, made about Asia Pacific organizations, is worth noting for smaller firms. RevOps does not always mean a new department. In some firms a separate team takes on the work; in others, existing sales and marketing operations teams expand their remit.
 
 ## Why it matters more with AI
 

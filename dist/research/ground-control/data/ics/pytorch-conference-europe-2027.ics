@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:pytorch-conference-europe-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:PyTorch Conference Europe 2027
+URL:https://lowob.com/research/ground-control/events/#pytorch-conference-europe-2027
+DESCRIPTION:Beurs van Berlage, Amsterdam
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,7 @@
 # What Is Structured Output in AI?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-structured-output/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-15 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Structured output is a model feature that makes an AI response follow a fixed format, usually a JSON schema the developer supplies, so software can read it without guessing. The main providers now enforce the schema during generation, so the output parses and contains the required fields. It does not make the values correct. Structured output is how AI can write into a CRM, a queue or an approval step safely, provided the values are checked before anything acts on them.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What structured output means
 
@@ -44,7 +45,7 @@ In **lowob**'s model of the brain, structured output is how the [decision record
 
 | Practice | Why |
 | --- | --- |
-| Use enums for fixed lists such as stages, segments and loss reasons | Keeps values aligned with your [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/); Anthropic notes enum values can differ in capitalisation, so compare without case |
+| Use enums for fixed lists such as stages, segments and loss reasons | Keeps values aligned with your [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/); Anthropic notes enum values can differ in capitalization, so compare without case |
 | Make the reason field required | Blank reasons are the most common gap in commercial records |
 | Validate values in code after parsing | Schema compliance is not accuracy |
 | Handle refusal and token-limit stops explicitly | Both can break the schema |

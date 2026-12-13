@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-02-25 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: A useful Web3 advisor helps founders make a few consequential, often irreversible decisions well: sequencing audiences, restraining incentive programmes, judging regulatory posture, finding distribution beyond the crypto timeline, translating for institutions and saying no to an unready launch. In 2026 the rules on disclosure and promotion make the structure matter more: put it in writing, lock the tokens and disclose everything.
+> Summary: A useful Web3 advisor helps founders make a few consequential, often irreversible decisions well: sequencing audiences, restraining incentive programs, judging regulatory posture, finding distribution beyond the crypto timeline, translating for institutions and saying no to an unready launch. In 2026 the rules on disclosure and promotion make the structure matter more: put it in writing, lock the tokens and disclose everything.
 
 A useful Web3 advisor helps founders make a small number of consequential, often irreversible decisions well: which audience moves first, how much to spend on incentives, which decisions need counsel, where distribution exists beyond the crypto timeline, what institutions need, and when to say "you are not ready". The structure matters as much as the advice. US and EU rules treat undisclosed paid promotion and public promises as legal facts, so put the scope in writing, lock the tokens and disclose every connection.
 
@@ -28,15 +28,15 @@ And the company usually faces several audiences at once: users, developers, liqu
 | Contribution | What it looks like in practice | The question the advisor keeps asking |
 | --- | --- | --- |
 | Sequencing | Naming which audience must move first and what evidence it needs; holding announcements that are early | Which of the markets around this product is the real constraint? |
-| Restraint on incentives | Reviewing points, airdrops and ambassador programmes before they are announced | What behaviour is rewarded, how is it farmed, and what remains when it stops? |
+| Restraint on incentives | Reviewing points, airdrops and ambassador programs before they are announced | What behavior is rewarded, how is it farmed, and what remains when it stops? |
 | Regulatory posture | Judgment about which decisions need counsel first, which jurisdictions to launch in and what not to say | Has a lawyer seen this before we commit to it in public? |
-| Distribution beyond the timeline | Pointing to affiliate, partner, disclosed creator programmes, owned email and programmatic | Who already holds the customer we want? |
+| Distribution beyond the timeline | Pointing to affiliate, partner, disclosed creator programs, owned email and programmatic | Who already holds the customer we want? |
 | Institutional translation | Explaining what diligence requires, who needs to be in the room and how long it takes | What will the allocator's risk team ask in week three? |
 | A credible no | Saying "you are not ready to launch this" when the community wants the announcement | What happens to the company if this goes wrong next week? |
 
 **Sequencing.** An advisor who has watched several launches can see the dependency chain the team is too close to notice, and can say which audience is actually the constraint.
 
-**Restraint on incentives.** Points, airdrops and ambassador programmes are the most effective and most misused tools in the category. Our analysis of [airdrops and points](https://lowob.com/research/airdrops-points-community-incentives/) sets out the evidence: Nansen found 41.1% of the top 10,000 ZKsync recipients sold their entire allocation within a day. The useful advisor asks the hard questions before the programme is announced rather than after.
+**Restraint on incentives.** Points, airdrops and ambassador programs are the most effective and most misused tools in the category. Our analysis of [airdrops and points](https://lowob.com/research/airdrops-points-community-incentives/) sets out the evidence: Nansen found 41.1% of the top 10,000 ZKsync recipients sold their entire allocation within a day. The useful advisor asks the hard questions before the program is announced rather than after.
 
 **Regulatory posture.** Not legal advice, but judgment. The 2026 position makes that judgment more specific. In the US, the SEC and CFTC interpretation of 17 March 2026 sorts tokens into categories and says a token can be tied to an investment contract through the issuer's promises, weighing who made them, when and through which medium. The SEC's proposed Regulation Crypto Assets of August 2026 is still a proposal, and the CLARITY Act failed Senate cloture 49 to 50 in September 2026. In the EU, MiCA requires marketing to be consistent with the white paper, and its transitional period for service providers ended on 1 July 2026. The cheapest advice in Web3 is "ask a lawyer first", and it is rarely taken without someone in the room insisting on it.
 
@@ -79,7 +79,7 @@ The same tests apply to advisors for AI companies, which our piece on [what advi
 
 ### What does a Web3 advisor actually do?
 
-Helps founders sequence which audience moves first, restrains incentive programmes, judges which decisions need counsel, finds distribution beyond crypto-native channels, translates for institutions and says when the team is not ready to launch.
+Helps founders sequence which audience moves first, restrains incentive programs, judges which decisions need counsel, finds distribution beyond crypto-native channels, translates for institutions and says when the team is not ready to launch.
 
 ### How should a Web3 advisor agreement be structured?
 
@@ -116,6 +116,6 @@ They ask about the customer before the token, what the product does for someone 
 
 ## Next move
 
-Before announcing the next incentive programme, ask what behaviour it rewards, how it can be farmed and what remains when it stops. If you have advisors, check that each agreement has a written scope, a token lock that survives launch and a disclosure clause.
+Before announcing the next incentive program, ask what behavior it rewards, how it can be farmed and what remains when it stops. If you have advisors, check that each agreement has a written scope, a token lock that survives launch and a disclosure clause.
 
 [Start a conversation](https://lowob.com/contact/)

@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/ai-compute-power-memory-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 
@@ -33,7 +34,7 @@ What the makers are saying:
 
 - **SK hynix** CEO Kwak Noh-jung said 2027 will be the "worst year" for the memory shortage, which he expects to last until 2030 ([Tom's Hardware](https://www.tomshardware.com/pc-components/dram/sk-hynix-says-2027-will-be-the-worst-year-for-memory-shortage-forecasts-crunch-to-last-until-2030-ceo-shares-grim-outlook-on-the-day-sk-hynix-gets-listed-on-nasdaq)).
 - **Samsung** said on its 29 October 2026 earnings call that its 2027 HBM supply was already sold out, with tight conditions possibly through 2028 ([eWeek](https://www.eweek.com/news/samsung-ai-memory-chip-shortage-2027-apac/)).
-- **Micron** said in October 2026 that most of next year's supply was already committed and the squeeze would tighten through 2028 ([Computerworld](https://computerworld.com/article/4229635/memory-squeeze-set-to-tighten-through-2028-micron-says-3.html)).
+- **Micron** said in October 2026 that most of its 2027 supply was already committed and the squeeze would tighten through 2028 ([Computerworld](https://computerworld.com/article/4229635/memory-squeeze-set-to-tighten-through-2028-micron-says-3.html)).
 
 What the analysts expect:
 

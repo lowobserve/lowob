@@ -22,20 +22,20 @@ Thought leadership is content published to establish a person or a company as an
 
 ## What buyers say they value
 
-The most useful evidence on this comes from the annual B2B Thought Leadership Impact Report by Edelman and LinkedIn. Both organisations sell services that benefit from more thought leadership spending, so read the figures as buyer opinion gathered by interested parties. The samples are large and the direction has been consistent across editions.
+The most useful evidence on this comes from the annual B2B Thought Leadership Impact Report by Edelman and LinkedIn. Both organizations sell services that benefit from more thought leadership spending, so read the figures as buyer opinion gathered by interested parties. The samples are large and the direction has been consistent across editions.
 
 The 2026 edition, published in November 2026, surveyed more than 1,100 business executives in seven countries:
 
 | Finding (2026 edition) | Share |
 | --- | --- |
-| Used AI to summarise thought leadership during vendor evaluation | 84% |
+| Used AI to summarize thought leadership during vendor evaluation | 84% |
 | Said thought leadership helped assess whether a vendor understood their needs | 76% |
 | Named useful data, research or evidence as what makes it worth sharing | 73% |
 | Final decision makers who said poor or absent thought leadership led to a vendor being removed | 59% |
 | Said the strongest trust driver is showing clear understanding of their challenges | 56% |
 | Said the strongest trust driver is the strength of the product or service | 14% |
 
-The 2025 edition, which surveyed nearly 2,000 professionals including "hidden" buyers outside the formal decision group, found 86% favoured perspectives that challenge their assumptions, and 91% of hidden buyers wanted insights that reveal unseen risks or opportunities. It also found 79% were more likely to champion a vendor in a formal evaluation if it consistently published quality thought leadership.
+The 2025 edition, which surveyed nearly 2,000 professionals including "hidden" buyers outside the formal decision group, found 86% favored perspectives that challenge their assumptions, and 91% of hidden buyers wanted insights that reveal unseen risks or opportunities. It also found 79% were more likely to champion a vendor in a formal evaluation if it consistently published quality thought leadership.
 
 Three of the four requirements above show up directly in what buyers report: evidence (73%), consequence (understanding their challenges and revealing risks), and position (challenging assumptions). The fourth, consistency, is what "consistently publishes" measures.
 
@@ -47,7 +47,7 @@ They start from the desire to be seen as a leader rather than from a view. They 
 
 The tell is the ending. Real thought leadership ends with a claim the reader could disagree with.
 
-AI has raised the stakes in two directions. Drafting is now cheap, so agreeable content is abundant; our piece [Judgment is the moat](https://lowob.com/research/judgment-is-the-moat/) covers what that does to differentiation. And the reader is often a model: when 84% of decision makers summarise thought leadership with AI, a piece with no specific claim summarises to nothing. A position with evidence survives compression. A tone does not.
+AI has raised the stakes in two directions. Drafting is now cheap, so agreeable content is abundant; our piece [Judgment is the moat](https://lowob.com/research/judgment-is-the-moat/) covers what that does to differentiation. And the reader is often a model: when 84% of decision makers summarize thought leadership with AI, a piece with no specific claim summarizes to nothing. A position with evidence survives compression. A tone does not.
 
 ## How it differs from content marketing
 

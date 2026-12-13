@@ -13,7 +13,7 @@ This is the crypto chapter of our [guide to building a community that lasts](htt
 
 ## Farmers sell, and that is fine
 
-An airdrop farmer is a rational actor doing exactly what the programme paid for. They completed the task, claimed the reward and sold it. Nothing in that sequence was a relationship.
+An airdrop farmer is a rational actor doing exactly what the program paid for. They completed the task, claimed the reward and sold it. Nothing in that sequence was a relationship.
 
 Messias, Yaish and Livshits studied nine airdrops, including Uniswap, Arbitrum and Optimism, using on-chain data to October 2024. For several, a large share of tokens went straight to exchanges as the recipient's first action: 65.75% for Lido, 58.67% for 1inch and 48.21% for Optimism. Within 24 hours, 66.09% of 1inch recipients had sent tokens to an exchange. The authors conclude that airdrops "may be necessary to attract users initially, but insufficient on their own".
 
@@ -41,17 +41,17 @@ A token distribution deserves the cost-per-outcome treatment our piece on [deman
 
 Quest platforms produce completion. A wallet connects, follows an account, retweets a post, joins a server. Every box is ticked and nobody has used the product.
 
-Pay-to-post programmes were the same pattern with more money attached. On 15 January 2026, X's product lead announced that X had revoked API access for apps that paid users to post. The Block reported the KAITO token fell 14.5% that day, and Kaito said it would wind down its incentivised leaderboards. Teams that had built their whole engagement layer on that machinery lost it in one policy change they had no vote on.
+Pay-to-post programs were the same pattern with more money attached. On 15 January 2026, X's product lead announced that X had revoked API access for apps that paid users to post. The Block reported the KAITO token fell 14.5% that day, and Kaito said it would wind down its incentivized leaderboards. Teams that had built their whole engagement layer on that machinery lost it in one policy change they had no vote on.
 
 The lesson is platform dependency, not any one platform. Any channel you rent can be repriced or removed. Our piece on [distribution when the platforms are closed](https://lowob.com/research/distribution-when-the-platforms-are-closed/) covers this across sectors. In crypto, the dependency is usually deeper and the switch-off is usually faster. Keep using the platforms. Just never let them hold the only copy of your community.
 
 ## Earned allocation with filters that bite
 
-If you are going to distribute tokens to users, distribute them for behaviour you want repeated. Not for showing up. For using the product in the way a long-term user would.
+If you are going to distribute tokens to users, distribute them for behavior you want repeated. Not for showing up. For using the product in the way a long-term user would.
 
 That means allocation weighted to usage over time, not usage in a single window. Position size matters less than consistency. Sybil filtering is a product feature, built before the snapshot, not a clean-up after. Messias and colleagues document a farmer on ZKsync Era who used more than 20,000 accounts and deployed a fake exchange to qualify for one distribution. Their recommendations include scaling rewards with the costs users incur, and running several smaller distributions over time rather than one.
 
-Expect the filters to be contested. Publish the rules in advance, apply them without exception, and keep an appeals channel that a human reads. The people who argue in good faith are often the users you most want to keep. Our companion piece on [airdrops, points and community incentives](https://lowob.com/research/airdrops-points-community-incentives/) sets out how each mechanism shapes behaviour.
+Expect the filters to be contested. Publish the rules in advance, apply them without exception, and keep an appeals channel that a human reads. The people who argue in good faith are often the users you most want to keep. Our companion piece on [airdrops, points and community incentives](https://lowob.com/research/airdrops-points-community-incentives/) sets out how each mechanism shapes behavior.
 
 > A holder with nothing to do is a seller waiting for a price. A holder with a job has a reason to stay that is not the chart.
 
@@ -61,7 +61,7 @@ The jobs that work are real work, not engagement theatre:
 
 - **Test** new markets or features before they go live, with feedback visible and acted on.
 - **Curate** listings, parameters or content where judgment matters and you cannot automate it.
-- **Govern** decisions that have consequences, not polls about logo colours.
+- **Govern** decisions that have consequences, not polls about logo colors.
 - **Refer** people they are willing to vouch for, with their name on the referral.
 
 Governance needs particular care, because token voting concentrates fast. A 2024 study of Aave, Compound, Lido and Uniswap found only about 5% of tokens were cast on a typical proposal and the top three or four holders could decide almost every vote.
@@ -91,11 +91,11 @@ Design for the fraction who stay. Allocate for repeated usage over time, give ho
 
 ### What percentage of airdrop recipients sell their tokens?
 
-It varies by programme, but it is usually high. Dune data showed 93% of Uniswap airdrop recipients had sold all their UNI after two years, and one academic study found up to 66% of tokens in some airdrops were sold quickly.
+It varies by program, but it is usually high. Dune data showed 93% of Uniswap airdrop recipients had sold all their UNI after two years, and one academic study found up to 66% of tokens in some airdrops were sold quickly.
 
 ### Are airdrop farmers a problem?
 
-Farmers are rational actors doing what the programme paid for. The mistake is counting them as users rather than planning the airdrop as an acquisition cost with an expected loss rate.
+Farmers are rational actors doing what the program paid for. The mistake is counting them as users rather than planning the airdrop as an acquisition cost with an expected loss rate.
 
 ### How should sybil filtering work for a token distribution?
 

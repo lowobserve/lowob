@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:marketingprofs-b2b-forum-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:MarketingProfs B2B Forum 2027
+URL:https://lowob.com/research/ground-control/events/#marketingprofs-b2b-forum-2027
+DESCRIPTION:Omni Boston Hotel at the Seaport, Boston, MA
+END:VEVENT
+END:VCALENDAR

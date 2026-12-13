@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How Do Small Teams Run AI Operations? Owner and Rituals</title><link href="https://lowob.com/research/company-brain/24-running-it/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Who keeps your company brain running, and how?"/><meta name="twitter:description" content="AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--24-running-it.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Who keeps your company brain running, and how?"/><meta property="og:description" content="AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit."/><meta property="og:url" content="https://lowob.com/research/company-brain/24-running-it/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--24-running-it.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Keeping your company brain running"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Running It: The Owner, the Rituals and the Monthly Review"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/24-running-it/#article", "headline": "Who keeps your company brain running, and how?", "description": "AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit.", "url": "https://lowob.com/research/company-brain/24-running-it/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--24-running-it.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 24, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/24-running-it/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027", "https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/", "https://sayari.com/blog/gartner-ai-tprm-category/"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/24-running-it/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/24-running-it-1.svg", "caption": "The operating rhythm: daily, weekly, monthly, quarterly and yearly.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/24-running-it/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/24-running-it/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/24-running-it-2.svg", "caption": "The six items of the 15-minute Friday triage.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/24-running-it/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/24-running-it/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/24-running-it-3.svg", "caption": "What the runbook holds.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/24-running-it/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/24-running-it/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/24-running-it-4.svg", "caption": "What good looks like for running it at 30, 60 and 90 days: Day 30: Owner and backup named with protected hours; Day 60: First monthly review held; Day 90: Backup has run a week alone.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/24-running-it/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Keeping your company brain running", "item": "https://lowob.com/research/company-brain/24-running-it/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who should own AI in a small company?", "acceptedAnswer": {"@type": "Answer", "text": "One named person with about two protected hours a week, close to the work and trusted by the team, plus a backup and outside support. They don't need to be technical."}}, {"@type": "Question", "name": "How do you maintain AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "Watch run logs and alerts daily, triage use and quality weekly, run scored tasks and review costs monthly, refresh inventory and access quarterly, and re-audit yearly."}}, {"@type": "Question", "name": "What goes in an AI runbook?", "acceptedAnswer": {"@type": "Answer", "text": "A map of tools and agents, where access is managed, daily checks, common fixes, off switches, the incident routine, exports and restores, contacts and the change routine."}}, {"@type": "Question", "name": "How much time does running a company brain take?", "acceptedAnswer": {"@type": "Answer", "text": "For a team of 10 to 50 people, about two hours a week for the owner, 15 minutes a week for a small group, and an hour a month for a review."}}, {"@type": "Question", "name": "What happens when the person who built it leaves?", "acceptedAnswer": {"@type": "Answer", "text": "If there's a runbook, a backup and the offboarding checklist, very little. Without them, it's how most small-company systems decay."}}]}]}</script><meta name="citation_title" content="Keeping your company brain running"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/24-running-it/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-24-running-it" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-24-running-it" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Who keeps your company brain running, and how?</h1><p class="research-series-label">Chapter 24 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part VI: Running it</p><p class="research-dek">One owner, a 15-minute weekly check and a monthly review: the routine that survives retired models and people leaving.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 12-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<section id="answer" class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> AI operations for a small team means one named owner, a 15-minute weekly triage, a one-hour monthly review and a runbook anyone could follow. Models get retired, integrations break, prompts drift, people leave and habits fade. Add a backup with protected hours, a handover routine for when people change and a re-audit once a year, and the system survives all of it. Most of this is small, and all of it is easy to skip, which is exactly why systems built in a burst of enthusiasm quietly decay by the second quarter. This chapter is the operating manual.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>Name the owner and backup,</strong> with protected hours in their calendars.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs, unclear value and inadequate risk controls</td>
+<td>Jun 2025</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner</a></td>
+</tr>
+<tr id="fact-2">
+<td>46.9% of enterprises reported AI spend over budget in the second half of 2026</td>
+<td>2026</td>
+<td><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum</a></td>
+</tr>
+<tr id="fact-3">
+<td>Only 18% of organizations use AI evaluation tools</td>
+<td>Feb 2026</td>
+<td><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari, citing Gartner</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/company-brain/24-running-it-1.svg" alt="The operating rhythm: daily, weekly, monthly, quarterly and yearly." width="1200" height="675"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="who-should-own-the-company-brain">Who should own the company brain?</h2>
+<p>Every company brain needs one named owner. Not a committee, not "operations," a person.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">The owner...</th>
+<th scope="col">Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knows what every agent does and what it touches</td>
+<td></td>
+</tr>
+<tr>
+<td>Runs the weekly triage and monthly review</td>
+<td>15 minutes a week, plus an hour a month</td>
+</tr>
+<tr>
+<td>Watches alerts, costs and logs</td>
+<td>A few minutes a day</td>
+</tr>
+<tr>
+<td>Approves changes to prompts, tools and models after scored tasks run</td>
+<td>As needed</td>
+</tr>
+<tr>
+<td>Keeps the runbook current</td>
+<td>As things change</td>
+</tr>
+<tr>
+<td>Is the person called when something breaks</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>About two hours a week for a team of 10 to 50 people</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Plus a <strong>backup</strong> who could take over for a month, and an <strong>outside support arrangement</strong> for fixes and upgrades the owner can't do alone.</p>
+<p>Who should it be? Usually someone in operations, revenue operations or the founder's office: close to the work, organized, and trusted by the team. Not necessarily technical. If nobody can give it two protected hours a week, stop building until someone can. In our builds it's been the most reliable predictor of whether a small company's system survives its first year.</p>
+<h2 id="what-happens-in-the-weekly-triage">What happens in the weekly triage?</h2>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/company-brain/24-running-it-2.svg" alt="The six items of the 15-minute Friday triage." width="1200" height="676" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Same time every week; Friday works well. The owner and one or two regular users.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Question</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Health</strong></td>
+<td>Did every scheduled job run and produce output?</td>
+<td>Run logs and alerts (<a href="/research/company-brain/23-failure-modes/">Chapter 23</a>)</td>
+</tr>
+<tr>
+<td><strong>Use</strong></td>
+<td>Were the morning priorities acted on? Which were dismissed, and why?</td>
+<td>Acted-on and dismissal rates (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>)</td>
+</tr>
+<tr>
+<td><strong>Quality</strong></td>
+<td>Which drafts needed heavy edits? Any trends?</td>
+<td>Edit rates (<a href="/research/company-brain/20-human-gates/">Chapter 20</a>)</td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td>Is the conflict queue under control?</td>
+<td>Weekly routine (<a href="/research/company-brain/12-clean-data/">Chapter 12</a>)</td>
+</tr>
+<tr>
+<td><strong>Decisions</strong></td>
+<td>Which decision records are due an outcome check?</td>
+<td>Decision log (<a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a>)</td>
+</tr>
+<tr>
+<td><strong>Broken</strong></td>
+<td>Anything that went wrong, and is it fixed?</td>
+<td>Incident notes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Write three lines afterward: what's working, what broke, what changes next week. Fifteen minutes. If it regularly runs longer, something upstream needs fixing.</p>
+<h2 id="what-happens-in-the-monthly-review">What happens in the monthly review?</h2>
+<p>The owner plus whoever approves spending.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Scored tasks</strong></td>
+<td>Run the full set; compare with last month (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>)</td>
+</tr>
+<tr>
+<td><strong>Costs</strong></td>
+<td>Spend per agent and total against caps; cost per useful output</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>The two or three measures that matter (follow-up time, replies, meetings, response times) against baseline</td>
+</tr>
+<tr>
+<td><strong>Risk register</strong></td>
+<td>Review all nine failures; test one safeguard (<a href="/research/company-brain/23-failure-modes/">Chapter 23</a>)</td>
+</tr>
+<tr>
+<td><strong>Stage triggers</strong></td>
+<td>Has any stage 2 trigger fired? (<a href="/research/company-brain/04-stage-1-to-stage-2/">Chapter 4</a>)</td>
+</tr>
+<tr>
+<td><strong>Vendors</strong></td>
+<td>Any model retirements, price changes or ownership changes announced? (<a href="/research/company-brain/08-ownership-and-exit/">Chapter 8</a>)</td>
+</tr>
+<tr>
+<td><strong>Unused parts</strong></td>
+<td>Anything nobody used this month gets fixed or removed</td>
+</tr>
+<tr>
+<td><strong>Next month</strong></td>
+<td>One improvement, chosen and owned</td>
+</tr>
+</tbody>
+</table></div>
+<p>The "unused parts" rule matters more than it looks. Systems accumulate agents, automations and dashboards that seemed useful once. Each one costs attention and money and is a place for failures to hide.</p>
+<h2 id="the-quarterly-check">The quarterly check</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Re-run the record tests</strong></td>
+<td>The six tests from <a href="/research/company-brain/10-the-record-layer/">Chapter 10</a></td>
+</tr>
+<tr>
+<td><strong>Refresh the inventory</strong></td>
+<td>New tools, canceled ones, renewals coming up (<a href="/research/company-brain/05-tool-inventory/">Chapter 5</a>)</td>
+</tr>
+<tr>
+<td><strong>Review access</strong></td>
+<td>Connected apps, admins, former staff (<a href="/research/company-brain/06-owners-and-permissions/">Chapter 6</a>)</td>
+</tr>
+<tr>
+<td><strong>Watchlist review</strong></td>
+<td>Organizations nobody acted on in two quarters come off (<a href="/research/company-brain/19-outside-signals/">Chapter 19</a>)</td>
+</tr>
+<tr>
+<td><strong>Owner review of relationships</strong></td>
+<td>Each person's top 50 contacts (<a href="/research/company-brain/14-connections/">Chapter 14</a>)</td>
+</tr>
+<tr>
+<td><strong>Glossary</strong></td>
+<td>Any definitions to add or change (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-yearly-re-audit">The yearly re-audit</h2>
+<p>Once a year, run the seven-pass audit again (<a href="/research/the-2027-stack-audit/">The 2027 Stack Audit</a>) and re-score every tool (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>). A year is long enough for vendors to change hands, models to be retired, and your business to change shape. Treat the result as next year's plan.</p>
+<h2 id="the-runbook">The runbook</h2>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/company-brain/24-running-it-3.svg" alt="What the runbook holds." width="1200" height="716" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>One document, kept current by the owner, that lets someone else run the system for a month.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Section</th>
+<th scope="col">Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Map</strong></td>
+<td>Every tool, agent, automation and scheduled job; what each reads and writes</td>
+</tr>
+<tr>
+<td><strong>Access</strong></td>
+<td>Where credentials live (never the credentials themselves), who has admin</td>
+</tr>
+<tr>
+<td><strong>Daily and weekly checks</strong></td>
+<td>What to look at and what "normal" looks like</td>
+</tr>
+<tr>
+<td><strong>Common fixes</strong></td>
+<td>Expired credentials, failed syncs, stuck queues, how to re-run a job</td>
+</tr>
+<tr>
+<td><strong>Off switches</strong></td>
+<td>How to pause each agent</td>
+</tr>
+<tr>
+<td><strong>Incident routine</strong></td>
+<td>The seven steps from <a href="/research/company-brain/23-failure-modes/">Chapter 23</a></td>
+</tr>
+<tr>
+<td><strong>Exports and restores</strong></td>
+<td>Where the weekly export goes, how to restore</td>
+</tr>
+<tr>
+<td><strong>Contacts</strong></td>
+<td>Backup, outside support, vendor support routes</td>
+</tr>
+<tr>
+<td><strong>Change routine</strong></td>
+<td>Scored tasks before any change; who approves</td>
+</tr>
+</tbody>
+</table></div>
+<p>Test the runbook by having the backup run the weekly triage alone once a quarter.</p>
+<h2 id="handovers-when-people-change">Handovers: when people change</h2>
+<p>People leaving, joining or changing roles is where company brains lose the most (<a href="/research/company-brain/01-what-a-company-brain-is/">the transitions that break the brain</a>). Three routines:</p>
+<p><strong>When someone leaves:</strong> the offboarding checklist in <a href="/research/company-brain/06-owners-and-permissions/">Chapter 6</a>: transfer tool ownership, contacts and open deals, agents and automations they set up; remove access; capture reasoning behind open decisions.</p>
+<p><strong>When someone joins:</strong> read the glossary, the permission table and the decision log for their area in the first week; set up their contacts with strength and visibility; join the Friday triage for a month.</p>
+<p><strong>When the owner changes:</strong> a two-week overlap. The new owner runs the weekly triage with the old owner watching, then the monthly review. The runbook is updated by the new owner as they go; gaps they find are the gaps that would have caused the next failure.</p>
+<h2 id="change-control-lightly">Change control, lightly</h2>
+<p>Small teams don't need a change board. They need one rule: <strong>no change to a prompt, tool, model or permission ships until the scored tasks for the affected agents have been run and the owner has approved.</strong> Record the change and the results in one line. That's enough to make drift visible and rollbacks possible.</p>
+<h2 id="a-worked-month">A worked month</h2>
+<p>An illustrative first month of running for a 15-person firm with one module live:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Week</th>
+<th scope="col">What happened in the triage</th>
+<th scope="col">Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Sweep ran; 12 of 15 top-three items acted on; edit rate high on one person's drafts</td>
+<td>Added five of that person's real notes as voice examples</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Notetaker sync stopped Wednesday; alert caught it Thursday morning</td>
+<td>Expired credential renewed; runbook updated with the fix</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Conflict queue grew to 60 items</td>
+<td>Found an enrichment tool overwriting titles; switched it to propose-only</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Monthly review: scored tasks steady; costs at 55% of cap; follow-up time halved against baseline</td>
+<td>Chose next month's improvement: add the decision log to briefs</td>
+</tr>
+</tbody>
+</table></div>
+<p>None of these needed new software. All of them would have quietly degraded the system without the routine.</p>
+<h2 id="what-does-running-it-cost">What does running it cost?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Typical for a 10 to 50 person team</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Owner time</td>
+<td>About two hours a week</td>
+</tr>
+<tr>
+<td>Backup time</td>
+<td>An hour a month, plus cover</td>
+</tr>
+<tr>
+<td>Weekly triage</td>
+<td>15 minutes, two or three people</td>
+</tr>
+<tr>
+<td>Monthly review</td>
+<td>One hour, two people</td>
+</tr>
+<tr>
+<td>Outside support</td>
+<td>Retainer or as-needed</td>
+</tr>
+<tr>
+<td>Licenses and usage</td>
+<td>Under caps, reviewed monthly</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="/research/company-brain/25-cost-and-90-day-plan/">Chapter 25</a> puts numbers around the whole thing. If you'd rather not staff it yourself, the run step of <strong>lowob</strong> SYNAPSE covers it, from $6,000 a month.</p>
+<h2 id="how-does-this-change-by-type-of-business">How does this change by type of business?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Business</th>
+<th scope="col">Owner is usually</th>
+<th scope="col">Biggest running risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consultancy or agency</strong></td>
+<td>Operations lead or a partner with protected time</td>
+<td>Partners skipping the morning three</td>
+</tr>
+<tr>
+<td><strong>B2B software</strong></td>
+<td>Revenue operations</td>
+<td>Too many agents added too fast</td>
+</tr>
+<tr>
+<td><strong>Community-led product</strong></td>
+<td>Community or support lead</td>
+<td>Incident readiness slipping between drills</td>
+</tr>
+<tr>
+<td><strong>Service business</strong></td>
+<td>The owner or office manager</td>
+<td>Nobody watching when the owner is on site</td>
+</tr>
+<tr>
+<td><strong>Ecommerce</strong></td>
+<td>Customer experience lead</td>
+<td>Seasonal spikes breaking caps and queues</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="outside-support-what-to-ask-for">Outside support: what to ask for</h2>
+<p>If someone outside helps run the system, agree:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Response times for breaks</td>
+<td>So a stopped sweep isn't a week-long gap</td>
+</tr>
+<tr>
+<td>What they may change without asking</td>
+<td>Usually nothing in prompts, permissions or models</td>
+</tr>
+<tr>
+<td>Scored tasks before any change they make</td>
+<td>The same rule as your team</td>
+</tr>
+<tr>
+<td>Access through their own accounts</td>
+<td>Traceable, revocable</td>
+</tr>
+<tr>
+<td>Monthly written report</td>
+<td>What broke, what changed, costs</td>
+</tr>
+<tr>
+<td>Handover materials if you part ways</td>
+<td>Runbook, configuration register, exports</td>
+</tr>
+</tbody>
+</table></div>
+<p>This is what the run step of <strong>lowob</strong> SYNAPSE covers.</p>
+<h2 id="where-does-running-it-fit-in-the-series">Where does running it fit in the series?</h2>
+<p>Running it is where the whole series turns into a habit.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/23-failure-modes/">Chapter 23: Failure modes</a></td>
+<td>Risk register and safeguards</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/13-capturing-reasoning/">Chapter 13: Capturing reasoning</a></td>
+<td>Decision outcomes</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/21-scored-tasks/">Chapter 21: Scored tasks</a></td>
+<td>Monthly scored tasks</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/25-cost-and-90-day-plan/">Chapter 25: Cost and the 90-day plan</a></td>
+<td>Run costs and the 90-day review</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/04-stage-1-to-stage-2/">Chapter 4: Stage 1 to stage 2</a></td>
+<td>Stage triggers reviewed monthly</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/08-ownership-and-exit/">Chapter 8: Ownership and exit</a></td>
+<td>Vendor watch</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-do-you-know-the-routine-is-working">How do you know the routine is working?</h2>
+<figure class="research-figure" id="figure-4"><img src="/assets/research/company-brain/24-running-it-4.svg" alt="What good looks like for running it at 30, 60 and 90 days: Day 30: Owner and backup named with protected hours; Day 60: First monthly review held; Day 90: Backup has run a week alone." width="1200" height="560" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Owner and backup named with protected hours; Friday triage happening</td>
+<td>Triage skipped twice: shorten it, don't drop it</td>
+</tr>
+<tr>
+<td>60</td>
+<td>First monthly review held; runbook written</td>
+<td>Runbook missing: write it in one sitting</td>
+</tr>
+<tr>
+<td>90</td>
+<td>Backup has run a week alone; unused parts removed</td>
+<td>Only the owner can run it: schedule the backup week</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-do-people-push-back-on-about-the-routine">What do people push back on about the routine?</h2>
+<p><strong>"Two hours a week is too much."</strong> It's less than the time the system saves, and it's what keeps it saving time.</p>
+<p><strong>"We'll hire someone to own it later."</strong> Name an interim owner now. Systems without owners decay before the hire arrives.</p>
+<p><strong>"The weekly triage will become a status meeting."</strong> Keep it to the six items and 15 minutes. Write three lines and stop.</p>
+<p><strong>"We don't need a runbook for a small setup."</strong> Small setups have one person who understands them. The runbook is for the day they're unavailable.</p>
+<p><strong>"We'll re-audit when something breaks."</strong> By then you're fixing, with no time left to audit. Once a year keeps the plan current.</p>
+<h2 id="what-should-you-do-in-the-first-two-weeks">What should you do in the first two weeks?</h2>
+<p>Use this if you're a new owner taking over a system that's already running.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Read runbook, configuration register, glossary, permissions</td>
+<td>Orientation</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Check every job's last run and every cap</td>
+<td>Health check</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Run the scored tasks</td>
+<td>Baseline</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Join the Friday triage</td>
+<td>Rhythm</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Write three things to change</td>
+<td>Priorities</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Book the monthly review</td>
+<td>Calendar</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Fix the first runbook gap</td>
+<td>Better runbook</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Review access and admins</td>
+<td>Access tidy</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Meet outside support</td>
+<td>Contacts confirmed</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Run the triage alone</td>
+<td>Ownership taken</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="a-closer-look-removing-what-nobody-uses">A closer look: removing what nobody uses</h2>
+<p>Systems grow by addition. Every month someone adds an agent, a dashboard, an automation or a report. Few are ever removed, and each one adds cost, risk and attention. The monthly rule ("anything unused this month is fixed or removed") needs a way to see use:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">Sign of use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent</td>
+<td>Outputs acted on or sent</td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td>Opened by its intended users</td>
+</tr>
+<tr>
+<td>Automation</td>
+<td>Its output read or acted on downstream</td>
+</tr>
+<tr>
+<td>Report</td>
+<td>Referenced in a decision or meeting</td>
+</tr>
+<tr>
+<td>Signal type</td>
+<td>Acted on as well as found</td>
+</tr>
+</tbody>
+</table></div>
+<p>If a part fails its sign of use for a month, ask its owner whether to fix or remove it. Removal is a decision record too: what it was for, why it's gone, what would bring it back.</p>
+<h2 id="three-ways-to-run-it">Three ways to run it</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-eval">Observability and evals</a>, <a href="/synapse/stack/#dir-auto">Automation</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-ai-governance/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch24-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/revops-vs-sales-ops/">RevOps vs sales ops</a></li>
+<li><a href="/research/ai-governance-framework-template/">AI governance framework template</a></li>
+<li><a href="/research/ai-agents-in-commercial-operations/">AI agents in commercial operations</a></li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The owner's protected time and the weekly 15 minutes are the two things that decide whether the system survives. Everything else (monthly review, quarterly checks, the runbook, change control) exists to make those two sustainable. Test the runbook by having the backup run a week alone, and remove anything nobody used last month.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Name the owner and backup,</strong> with protected hours in their calendars.</li>
+<li><strong>Book the Friday triage</strong> and the monthly review as recurring meetings.</li>
+<li><strong>Write the runbook</strong> in one sitting, then improve it every week.</li>
+<li><strong>Adopt the one change-control rule.</strong></li>
+<li><strong>Add the handover routines</strong> to onboarding and offboarding.</li>
+<li><strong>Book the yearly re-audit.</strong></li>
+</ol>
+<h2 id="worksheet-operating-calendar">Worksheet: operating calendar</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Rhythm</th>
+<th scope="col">What</th>
+<th scope="col">Who</th>
+<th scope="col">When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Daily</td>
+<td>Alerts and costs</td>
+<td>Owner</td>
+<td></td>
+</tr>
+<tr>
+<td>Weekly</td>
+<td>15-minute triage</td>
+<td>Owner + users</td>
+<td></td>
+</tr>
+<tr>
+<td>Monthly</td>
+<td>One-hour review</td>
+<td>Owner + approver</td>
+<td></td>
+</tr>
+<tr>
+<td>Quarterly</td>
+<td>Record tests, inventory, access, watchlist</td>
+<td>Owner</td>
+<td></td>
+</tr>
+<tr>
+<td>Yearly</td>
+<td>Full re-audit</td>
+<td>Owner + outside help</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Who should own AI in a small company?</strong>
+One named person with about two protected hours a week, close to the work and trusted by the team, plus a backup and outside support. They don't need to be technical.</p>
+<p><strong>How do you maintain AI agents?</strong>
+Watch run logs and alerts daily, triage use and quality weekly, run scored tasks and review costs monthly, refresh inventory and access quarterly, and re-audit yearly.</p>
+<p><strong>What goes in an AI runbook?</strong>
+A map of tools and agents, where access is managed, daily checks, common fixes, off switches, the incident routine, exports and restores, contacts and the change routine.</p>
+<p><strong>How much time does running a company brain take?</strong>
+For a team of 10 to 50 people, about two hours a week for the owner, 15 minutes a week for a small group, and an hour a month for a review.</p>
+<p><strong>What happens when the person who built it leaves?</strong>
+If there's a runbook, a backup and the offboarding checklist, very little. Without them, it's how most small-company systems decay.</p>
+<h2 id="next-move">Next move</h2>
+<p>Put the Friday triage in the calendar today. Then read <a href="/research/company-brain/25-cost-and-90-day-plan/">Chapter 25: what it costs, and your 90-day plan</a>. If you'd rather we ran it, <span class="offer-action"><a href="/contact/?offer=synapse&source=brain-ch24"><span class="offer-label">book <span class="lk"><b>lowob</b> SYNAPSE</span></span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span>.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p class="research-series-pager">Previous: <a href="/research/company-brain/23-failure-modes/">Chapter 23: What breaks</a> · Next: <a href="/research/company-brain/25-cost-and-90-day-plan/">Chapter 25: Cost and your 90-day plan</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)</a></li>
+<li><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026</a></li>
+<li><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari: Gartner names AI evaluation a category (Feb 2026)</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Keeping your company brain running</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/24-running-it/">https://lowob.com/research/company-brain/24-running-it/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202624runningit,
+  author  = {Wells, Chris},
+  title   = {Running it: the owner, the rituals and the monthly review},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/24-running-it/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/24-running-it/#figure-1">https://lowob.com/research/company-brain/24-running-it/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>2 Dec 2026: First published.</li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#who-should-own-the-company-brain">Who should own the company brain?</a></li><li><a href="#what-happens-in-the-weekly-triage">What happens in the weekly triage?</a></li><li><a href="#what-happens-in-the-monthly-review">What happens in the monthly review?</a></li><li><a href="#the-quarterly-check">The quarterly check</a></li><li><a href="#the-yearly-re-audit">The yearly re-audit</a></li><li><a href="#the-runbook">The runbook</a></li><li><a href="#handovers-when-people-change">Handovers: when people change</a></li><li><a href="#change-control-lightly">Change control, lightly</a></li><li><a href="#a-worked-month">A worked month</a></li><li><a href="#what-does-running-it-cost">What does running it cost?</a></li><li><a href="#how-does-this-change-by-type-of-business">How does this change by type of business?</a></li><li><a href="#outside-support-what-to-ask-for">Outside support: what to ask for</a></li><li><a href="#where-does-running-it-fit-in-the-series">Where does running it fit in the series?</a></li><li><a href="#how-do-you-know-the-routine-is-working">How do you know the routine is working?</a></li><li><a href="#what-do-people-push-back-on-about-the-routine">What do people push back on about the routine?</a></li><li><a href="#what-should-you-do-in-the-first-two-weeks">What should you do in the first two weeks?</a></li><li><a href="#a-closer-look-removing-what-nobody-uses">A closer look: removing what nobody uses</a></li><li><a href="#three-ways-to-run-it">Three ways to run it</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-operating-calendar">Worksheet: operating calendar</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-24-running-it">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

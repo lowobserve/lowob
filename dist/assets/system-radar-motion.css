@@ -1,0 +1,14 @@
+/* SYSTEM hub only. No changes to dimensions, grid, typography or existing links. */
+.round4-system .lw-radar[data-motion-ready] .lw-blip.is-swept .lw-dot,
+.round4-system .lw-radar[data-motion-ready] .lw-blip.is-locked .lw-dot {
+  background:#f3f3ef!important; box-shadow:0 0 5px #39ff14,0 0 18px #39ff1499!important;
+}
+.round4-system .lw-radar[data-motion-ready] .lw-blip.is-locked .lw-blip-label,
+.round4-system .lw-radar[data-motion-ready] .lw-blip:focus-visible .lw-blip-label {color:#f3f3ef!important;}
+.round4-system .lw-radar[data-motion-ready] .lw-blip.is-locked::after {
+  content:'';position:absolute;left:-13px;top:-13px;width:26px;height:26px;pointer-events:none;
+  background:linear-gradient(#39ff14,#39ff14) left top/7px 1px,linear-gradient(#39ff14,#39ff14) left top/1px 7px,linear-gradient(#39ff14,#39ff14) right top/7px 1px,linear-gradient(#39ff14,#39ff14) right top/1px 7px,linear-gradient(#39ff14,#39ff14) left bottom/7px 1px,linear-gradient(#39ff14,#39ff14) left bottom/1px 7px,linear-gradient(#39ff14,#39ff14) right bottom/7px 1px,linear-gradient(#39ff14,#39ff14) right bottom/1px 7px;background-repeat:no-repeat;
+}
+.round4-system .lw-radar .r4-edfcca9adeca {pointer-events:none;transform-origin:center;}
+.round4-system .lw-radar .radar-motion-toggle {position:absolute;left:406px;top:406px;width:48px;height:48px;padding:0;border:0;background:transparent;color:inherit;cursor:pointer;z-index:3;border-radius:50%;}
+.round4-system .lw-radar .radar-motion-toggle:focus-visible {outline:2px solid #39ff14;outline-offset:2px;}

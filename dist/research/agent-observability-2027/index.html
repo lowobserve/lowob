@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Agent Observability 2027: Tracing, Evals and Consolidation</title><link href="https://lowob.com/research/agent-observability-2027/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/agent-observability-2027/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Only 18% of organizations use AI eval tools; Gartner expects 60% by 2028. How agent observability, evals and OpenTelemetry change in 2027."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Agent Observability 2027: Tracing, Evals and Consolidation"/><meta name="twitter:description" content="Only 18% of organizations use AI eval tools; Gartner expects 60% by 2028. How agent observability, evals and OpenTelemetry change in 2027."/><meta content="https://lowob.com/assets/research/master/research--agent-observability-2027.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Agent Observability 2027: Tracing, Evals and Consolidation"/><meta property="og:description" content="Only 18% of organizations use AI eval tools; Gartner expects 60% by 2028. How agent observability, evals and OpenTelemetry change in 2027."/><meta content="https://lowob.com/research/agent-observability-2027/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--agent-observability-2027.jpg" property="og:image"/><meta content="Watching the Agents in 2027: Observability, Evals and the Consolidation Wave" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta content="2026-11-30" property="article:published_time"/><meta content="2026-11-30" property="article:modified_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Watching the Agents in 2027: Observability, Evals and the Consolidation Wave", "description": "Only 18% of organizations use AI eval tools; Gartner expects 60% by 2028. How agent observability, evals and OpenTelemetry change in 2027 after a year of buyouts.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "dateModified": "2026-12-08", "mainEntityOfPage": "https://lowob.com/research/agent-observability-2027/", "datePublished": "2026-11-30", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--agent-observability-2027.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "url": "https://lowob.com/research/agent-observability-2027/", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/agent-observability-2027/#figure-1", "contentUrl": "https://lowob.com/assets/research/2027/agent-observability-2027-1.svg", "caption": "Bar chart: 89% of agent teams have any observability, 62% have step-level tracing, 52.4% run offline evals and 37.3% run online evals.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/agent-observability-2027/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/agent-observability-2027/#figure-2", "contentUrl": "https://lowob.com/assets/research/2027/agent-observability-2027-2.svg", "caption": "Few organizations test AI today; Gartner expects most software teams to by 2028: 18% of organizations use AI evaluation tools (2026); Gartner forecasts 60% of software engineering teams will use evaluation and observability platforms by 2028.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/agent-observability-2027/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/agent-observability-2027/#figure-3", "contentUrl": "https://lowob.com/assets/research/2027/agent-observability-2027-3.svg", "caption": "Horizontal bar chart: of 33,563 MCP server builds, 49% had a non-informational finding, 40.6% had a tool that can touch files, credentials or code or delete, 36% matched a priority review rule, 7.8% showed code execution patterns and 6.6% listened on a network-exposed host.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/agent-observability-2027/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is agent observability?", "acceptedAnswer": {"@type": "Answer", "text": "Agent observability is recording each step an AI agent takes (model calls, tool calls, decisions) with inputs, outputs, timing and cost, so you can see what it did and why. It differs from classic monitoring because the output can be wrong even when the system is healthy."}}, {"@type": "Question", "name": "What is the difference between observability and evals?", "acceptedAnswer": {"@type": "Answer", "text": "Observability tells you what happened. Evals score whether it was right. In LangChain's survey, 62% of agent teams had step-level tracing but only 37.3% ran evals on live traffic."}}, {"@type": "Question", "name": "Who bought the LLM observability companies in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "ClickHouse bought Langfuse, Mintlify bought Helicone, OpenAI announced it would buy Promptfoo, ServiceNow bought Traceloop, Cisco bought Galileo for Splunk, and Dynatrace bought Arize AI (completed 1 October 2026). CoreWeave already owned Weights & Biases."}}, {"@type": "Question", "name": "Is Langfuse still open source?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. After ClickHouse bought Langfuse in January 2026, it said the core remains MIT-licensed and self-hostable, and that Langfuse Cloud continues as a standalone service."}}, {"@type": "Question", "name": "Are the OpenTelemetry GenAI semantic conventions stable?", "acceptedAnswer": {"@type": "Answer", "text": "No. As of September 2026, every gen_ai span, metric and attribute was at Development status, and the conventions moved to their own repository in June 2026 without a tagged release. Use them, but pin your library versions."}}, {"@type": "Question", "name": "How many companies use AI evaluation tools?", "acceptedAnswer": {"@type": "Answer", "text": "Gartner says only 18% of organizations use AI evaluation tools today and expects 60% of software engineering teams to use AI evaluation and observability platforms by 2028."}}, {"@type": "Question", "name": "What happened in the LiteLLM supply chain attack?", "acceptedAnswer": {"@type": "Answer", "text": "On 24 March 2026 attackers published malicious LiteLLM versions 1.82.7 and 1.82.8 to PyPI that stole credentials and API keys. The bad release was downloaded more than 40,000 times before being quarantined."}}, {"@type": "Question", "name": "How much does LLM tracing cost?", "acceptedAnswer": {"@type": "Answer", "text": "List prices start low: Langfuse Cloud Core is $29 a month with 100k units and $8 per extra 100k, and LangSmith Plus is $39 per seat with 10k base traces. Costs rise with the number of steps per task, so model your bill at several times today's volume."}}]}]}</script><style id="overnight-article-style">.overnight-content img{max-width:100%;height:auto}.overnight-table{max-width:100%;overflow-x:auto}.overnight-content table{width:100%}.overnight-content pre{overflow-x:auto}.overnight-content{min-width:0;overflow-wrap:anywhere}</style><meta name="citation_title" content="Watching the Agents in 2027: Observability, Evals and the Consolidation Wave"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/30"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/agent-observability-2027/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-agent-observability-2027" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><p class="company-brain-backlink">Go deeper: <a href="/research/company-brain/15-the-actions-layer/">The Actions Layer: What Agents May Do Alone, and Where They Stop and Ask</a> (Chapter 15 of The Company Brain).</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-agent-observability-2027" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--agent-observability-2027.svg" alt="" width="420" height="201" decoding="async"/><h1>Watching the Agents in 2027: Observability, Evals and the Consolidation Wave</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>2027 Outlook</span><b>lowob</b> RESEARCH</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-30">30 Nov 2026</time> · 23-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article overnight-content" data-original-slug="agent-observability-2027" id="article-body"><p><em>Updated 8 December 2026 · Next review: March 2027</em></p>
+<section id="answer" class="handoff-answer"><p><strong>IN SHORT:</strong> In 2026 most of the independent tools for watching AI agents were bought by larger platforms, so in 2027 agent observability becomes a feature of your database, monitoring or IT vendor. Tracing is common (62% of agent teams have step-level traces), but checking whether live answers are correct isn't: only 37% run evaluations on production traffic, and Gartner says just 18% of organizations use eval tools at all. The job for 2027 is to close that gap with open standards so you can switch vendors.</p></section>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>As of</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>ClickHouse acquired Langfuse; Langfuse core stays MIT-licensed and Langfuse Cloud continues</td>
+<td>Jan 2026</td>
+<td><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse</a></td>
+</tr>
+<tr id="fact-2">
+<td>Dynatrace completed its acquisition of Arize AI on 1 October 2026, at about $915 million</td>
+<td>Oct 2026</td>
+<td><strong>lowob</strong> RESEARCH</td>
+</tr>
+<tr id="fact-3">
+<td>Only 18% of organizations use AI evaluation tools; Gartner expects 60% of software engineering teams to use eval and observability platforms by 2028</td>
+<td>Feb 2026</td>
+<td><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari on Gartner</a></td>
+</tr>
+<tr id="fact-4">
+<td>89% of agent teams have some observability and 62% have step-level tracing, but only 37.3% run online evals</td>
+<td>Dec 2025</td>
+<td><a href="https://langchain.com/state-of-agent-engineering">LangChain</a></td>
+</tr>
+<tr id="fact-5">
+<td>Every gen_ai span, metric and attribute in the OpenTelemetry GenAI conventions is still at Development status</td>
+<td>Sep 2026</td>
+<td><a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained">Dash0</a></td>
+</tr>
+<tr id="fact-6">
+<td>Malicious LiteLLM versions 1.82.7 and 1.82.8 were uploaded to PyPI on 24 March 2026</td>
+<td>Mar 2026</td>
+<td><a href="https://www.helpnetsecurity.com/2026/03/25/teampcp-supply-chain-attacks/">Help Net Security</a></td>
+</tr>
+<tr id="fact-7">
+<td>40.6% of 33,563 scanned MCP server builds had a tool that can access files or credentials, run code or take destructive actions</td>
+<td>Aug 2026</td>
+<td><a href="https://securitybrief.co.uk/story/island-flags-security-concerns-in-nearly-half-of-mcp-servers">SecurityBrief</a></td>
+</tr>
+<tr id="fact-8">
+<td>50% of surveyed enterprises shipped an agent or LLM feature that passed internal evals and then failed in front of customers</td>
+<td>Jul 2026</td>
+<td><a href="https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway">VentureBeat</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-short-version-in-numbers">The short version, in numbers</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Number</th>
+<th>What it tells you</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td>Observability and eval tools that changed hands (or said they would) between May 2025 and May 2026</td>
+<td><a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a></td>
+</tr>
+<tr>
+<td>18% to 60%</td>
+<td>Eval tool use today versus Gartner's 2028 forecast</td>
+<td><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari on Gartner</a></td>
+</tr>
+<tr>
+<td>62% vs 37.3%</td>
+<td>Teams with step-level tracing versus teams running online evals</td>
+<td><a href="https://langchain.com/state-of-agent-engineering">LangChain</a></td>
+</tr>
+<tr>
+<td>13 of 20</td>
+<td>Observability tools that state OpenTelemetry or OTLP ingest on their own pages</td>
+<td><a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a></td>
+</tr>
+<tr>
+<td>5%</td>
+<td>Enterprises that fully trust automated evaluation today</td>
+<td><a href="https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway">VentureBeat</a></td>
+</tr>
+<tr>
+<td>40,000+</td>
+<td>Downloads of a compromised LiteLLM release before it was pulled</td>
+<td><a href="https://www.infoq.com/news/2026/03/litellm-supply-chain-attack/">InfoQ</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>First, the words. <strong>Observability</strong> means recording what your AI system did: each model call, tool call and step, with timing, cost and inputs. A record of one request end to end is a <strong>trace</strong>; each step inside it is a <strong>span</strong>. <strong>Evals</strong> (evaluations) are tests that score whether the output was good. Observability tells you what happened. Evals tell you whether it was right.</p>
+<h2 id="1-who-owns-agent-observability-now">1. Who owns agent observability now?</h2>
+<p>Most of the independent LLM observability market was bought in 2026, so the 2027 choice is between platforms.</p>
+<p>Here is what changed hands:</p>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Buyer</th>
+<th>When</th>
+<th>What happened to the product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse</td>
+<td>ClickHouse</td>
+<td>Announced 16 Jan 2026</td>
+<td>Core stays MIT-licensed and self-hostable; Langfuse Cloud continues as a standalone service (<a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse</a>)</td>
+</tr>
+<tr>
+<td>Helicone</td>
+<td>Mintlify</td>
+<td>Announced 3 Mar 2026</td>
+<td>Maintenance mode: security fixes, new models and bug fixes still ship (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>)</td>
+</tr>
+<tr>
+<td>Promptfoo</td>
+<td>OpenAI</td>
+<td>Announced 9 Mar 2026</td>
+<td>To be folded into OpenAI Frontier; OpenAI says it will keep developing the open-source project (<a href="https://openai.com/index/openai-to-acquire-promptfoo/">OpenAI</a>)</td>
+</tr>
+<tr>
+<td>Traceloop (OpenLLMetry)</td>
+<td>ServiceNow</td>
+<td>Announced Mar 2026, completed May 2026 per ServiceNow</td>
+<td>Feeds ServiceNow's AI Control Tower; OpenLLMetry stays Apache 2.0 (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>)</td>
+</tr>
+<tr>
+<td>Galileo</td>
+<td>Cisco (Splunk)</td>
+<td>Completed 22 May 2026</td>
+<td>Folded into Splunk Observability (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>)</td>
+</tr>
+<tr>
+<td>Arize AI</td>
+<td>Dynatrace</td>
+<td>Agreed 13 Aug 2026, completed 1 Oct 2026 (about $915M)</td>
+<td>Part of Dynatrace (<strong>lowob</strong> RESEARCH)</td>
+</tr>
+<tr>
+<td>Weights & Biases (Weave)</td>
+<td>CoreWeave</td>
+<td>Completed 5 May 2025</td>
+<td>Weave docs and pricing now sit under CoreWeave (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>)</td>
+</tr>
+<tr>
+<td>Humanloop</td>
+<td>Team joined Anthropic</td>
+<td>Platform sunset 8 Sep 2025</td>
+<td>Shut down; customers had to export prompts, datasets and eval history (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most prices weren't disclosed. The two figures we have are Arize at about $915 million and Traceloop at a reported $60 million to $80 million (both <strong>lowob</strong> RESEARCH from deal reporting). Langfuse's scale at the time of sale is a clue to why buyers paid up: 23.1 million SDK installs a month, 6 million Docker pulls and use at 63 of the Fortune 500 (<a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse</a>).</p>
+<p>The buyers fall into three groups. Data platforms (ClickHouse) want the storage bill, because traces are big. Monitoring vendors (Dynatrace, Cisco's Splunk) want AI to sit next to the rest of your application monitoring. IT and model vendors (ServiceNow, OpenAI) want governance and testing inside their own platform. For the wider deal picture, see <a href="/research/ai-consolidation-2027/">AI consolidation in 2027</a>.</p>
+<p>If you already know this: the 2027 risk is roadmap drift, since none of these tools is disappearing. A tool bought by a monitoring vendor gets built for that vendor's customers, and features you relied on as a standalone user can stall. Pick the platform whose owner's incentives match yours, and keep your traces in a format you can move.</p>
+<h2 id="2-tracing-is-common-checking-answers-is-not">2. Tracing is common. Checking answers is not.</h2>
+<p>Most teams can see what their agent did. Far fewer check, automatically, whether it was right.</p>
+<p>LangChain surveyed 1,340 people building agents between 18 November and 2 December 2025. 57.3% had agents in production and another 30.4% were building toward it. 89% had some observability and 62% had detailed tracing of individual agent steps and tool calls. But only 52.4% ran offline evals on test sets and 37.3% ran online evals on live traffic. Quality was the top barrier to production, cited by 32% (<a href="https://langchain.com/state-of-agent-engineering">LangChain</a>).</p>
+<p>
+<em>Chart: <strong>lowob</strong> RESEARCH. Source: LangChain State of Agent Engineering, 1,340 responses, Nov to Dec 2025.</em></p><figure class="research-figure" id="figure-1"><img alt="Bar chart: 89% of agent teams have any observability, 62% have step-level tracing, 52.4% run offline evals and 37.3% run online evals." src="/assets/research/2027/agent-observability-2027-1.svg" width="1200" height="675" loading="lazy"/><figcaption>Chart: <span class="lk"><b>lowob</b> RESEARCH</span>.<a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>A smaller enterprise sample tells the same story with sharper edges. VentureBeat's June 2026 survey of 157 enterprises (self-selected, so directional) found 50% had shipped an agent or LLM feature that passed internal evals and then caused a customer-facing failure in the past year. Only 5% fully trust automated evaluation. 51% monitor only whether the system is running, not whether outputs are correct, and the authors estimate about three-quarters have no automated real-time check of correctness in production (<a href="https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway">VentureBeat</a>).</p>
+<p>Note the most-cited reason evals fail: poor alignment with real-world outcomes (29%). In those cases the test passed because the test itself was wrong.</p>
+<p>The 2027 gap runs from "we can see it" to "we know it was right." Closing it takes online evals on a sample of real traffic, tied to an outcome a customer would recognize.</p>
+<h2 id="3-what-does-gartner-say-about-ai-evaluation-and-observability">3. What does Gartner say about AI evaluation and observability?</h2>
+<p>Gartner now treats evals and observability as one software category, and expects adoption to more than triple.</p>
+<p>Gartner published its first Market Guide for AI Evaluation and Observability Platforms (AEOP) on 2 February 2026. A Market Guide is Gartner's early-stage category report, before a full Magic Quadrant ranking. The headline numbers: only 18% of organizations use AI evaluation tools to test the AI applications they deploy, and Gartner's planning assumption is that by 2028, 60% of software engineering teams will use AI evaluation and observability platforms (<a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari on Gartner</a>).</p>
+<p>
+<em>Chart: <strong>lowob</strong> RESEARCH. Source: Gartner Market Guide for AI Evaluation and Observability Platforms, Feb 2026, via Sayari.</em></p><figure class="research-figure" id="figure-2"><img alt="Few organizations test AI today; Gartner expects most software teams to by 2028: 18% of organizations use AI evaluation tools (2026); Gartner forecasts 60% of software engineering teams will use evaluation and observability platforms by 2028." src="/assets/research/2027/agent-observability-2027-2.svg" width="1200" height="675" loading="lazy"/><figcaption>Chart: <span class="lk"><b>lowob</b> RESEARCH</span>.<a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>The two numbers measure slightly different groups (organizations today, software teams in 2028), so the jump shows direction. Don't do arithmetic on it. Gartner also published its first Magic Quadrant for AI Governance Platforms on 16 June 2026, with IBM, ServiceNow and Truyo as Leaders (<strong>lowob</strong> RESEARCH). Governance and observability are converging: ServiceNow bought Traceloop to feed exactly that governance product. We cover the policy side in <a href="/research/ai-governance-2027/">AI governance in 2027</a>.</p>
+<p>There's a harder number in the background. Gartner has said more than 40% of agentic AI projects will be canceled by the end of 2027 (<strong>lowob</strong> RESEARCH). Weak measurement is one of the reasons: if you can't show an agent is right, you can't defend its budget.</p>
+<h2 id="4-is-opentelemetry-for-ai-agents-ready">4. Is OpenTelemetry for AI agents ready?</h2>
+<p>OpenTelemetry (OTel) is becoming the common format for AI traces, but its AI conventions are not stable yet. Use it, and pin versions.</p>
+<p>OpenTelemetry is the open standard most monitoring tools use to send and receive traces. Its "semantic conventions" are agreed names for fields, so a span from one tool means the same thing in another. The GenAI conventions cover model calls, agents, tool calls and MCP (Model Context Protocol, the standard way agents connect to tools).</p>
+<p>Two facts matter for 2027. First, on 12 June 2026, with release 1.42.0, the GenAI conventions moved out of the core OpenTelemetry repository into a dedicated one, and the old spec pages are now redirect stubs (<a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained">Dash0</a>). The new repository has no tagged release and its README still lists the schema URL as "TODO" (<a href="https://github.com/open-telemetry/semantic-conventions-genai">GitHub</a>). Second, every gen_ai span, metric and attribute is at Development status, meaning names "can change between releases" without compatibility guarantees (<a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained">Dash0</a>).</p>
+<p>The agent conventions now define spans such as create_agent, invoke_agent, invoke_workflow and plan, all at Development status (<a href="https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md">GitHub</a>).</p>
+<p>Adoption is ahead of stability. 13 of 20 observability tools in one directory state OpenTelemetry or OTLP (the OTel wire protocol) ingest on their own pages (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>). OpenAI Codex, Claude Code and VS Code Copilot emit GenAI telemetry, though Claude Code's traces are in beta. OpenLLMetry, which predates the conventions, has not fully converged, so mixed setups can end up with two naming schemes for the same data (<a href="https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained">Dash0</a>). Our explainer goes field by field: <a href="/research/opentelemetry-genai-semantic-conventions-explained/">OpenTelemetry GenAI semantic conventions explained</a>.</p>
+<p>For practitioners: pin your instrumentation library version, use its stability opt-in where it has one, and map attributes in your collector rather than in application code. That way a rename is one config change. On the buying side, require OTel or OTLP ingest from any new vendor in 2027 and budget for one attribute migration when the conventions stabilize.</p>
+<h2 id="5-evals-move-from-notebooks-into-ci-and-production">5. Evals move from notebooks into CI and production</h2>
+<p>Evals used to be a one-off spreadsheet. They are turning into a release gate (a test that must pass before code ships) and a production monitor.</p>
+<p>The acquisitions show where evals are going. OpenAI said Promptfoo's technology will bring automated red-teaming (attacking your own system to find weaknesses), security testing inside development workflows, and reporting for compliance into its Frontier platform. Promptfoo's tools are used by more than 25% of Fortune 500 companies (<a href="https://openai.com/index/openai-to-acquire-promptfoo/">OpenAI</a>). ServiceNow put OpenLLMetry behind a runtime monitor of agent behavior (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>).</p>
+<p>Spending follows. In VentureBeat's survey, production observability tooling was the top area for spending growth (30%), ahead of human review workflows (26%) and automated eval pipelines (16%) (<a href="https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway">VentureBeat</a>). The same survey found 66% either already allow (34%) or are working toward (33%) deploying agent changes with no human sign-off. Shipping without a human in the loop only works if the automated checks are good, and only 5% trust them fully today.</p>
+<p>A practical 2027 setup has three layers:</p>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>When it runs</th>
+<th>What it checks</th>
+<th>Who owns it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Offline eval set</td>
+<td>Every pull request (CI)</td>
+<td>50 to 500 known cases with expected outcomes</td>
+<td>Engineering</td>
+</tr>
+<tr>
+<td>Online eval sample</td>
+<td>Continuously, on a share of live traffic</td>
+<td>Correctness, policy, cost per task</td>
+<td>Engineering plus the business owner</td>
+</tr>
+<tr>
+<td>Human review queue</td>
+<td>Daily or weekly</td>
+<td>Flagged and random traces</td>
+<td>The team that owns the outcome</td>
+</tr>
+</tbody>
+</table></div>
+<p>The case counts and structure are <strong>lowob</strong> RESEARCH rules of thumb; no standard exists yet. For how to build the eval set, see <a href="/research/how-to-evaluate-an-ai-agent/">how to evaluate an AI agent</a> and <a href="/research/what-are-ai-evals/">what are AI evals</a>.</p>
+<p>Treat your eval set like a test suite. If last week's customer complaint isn't in it yet, it isn't working.</p>
+<h2 id="6-what-does-tracing-cost">6. What does tracing cost?</h2>
+<p>Tracing gets expensive at volume because agents produce many spans per task. Price it at the volume you expect in 2027.</p>
+<p>Datadog's telemetry shows why volumes rise. In its April 2026 report, average tokens per request more than doubled for the median customer and quadrupled at the 90th percentile in a year, more than 70% of organizations used three or more models, and agent framework adoption rose from about 9% to almost 18% of organizations (<a href="https://datadoghq.com/state-of-ai-engineering/">Datadog</a>). More steps per request means more spans to store.</p>
+<p>Published list prices, checked November 2026:</p>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Entry paid plan</th>
+<th>Included</th>
+<th>Overage</th>
+<th>Retention</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse Cloud Core</td>
+<td>$29/month</td>
+<td>100k units/month</td>
+<td>$8 per 100k units</td>
+<td>90 days</td>
+<td><a href="https://langfuse.com/pricing">Langfuse</a></td>
+</tr>
+<tr>
+<td>Langfuse Cloud Pro</td>
+<td>$199/month</td>
+<td>100k units/month</td>
+<td>$8 per 100k units</td>
+<td>3 years</td>
+<td><a href="https://langfuse.com/pricing">Langfuse</a></td>
+</tr>
+<tr>
+<td>LangSmith Plus</td>
+<td>$39/seat/month</td>
+<td>10k base traces/month</td>
+<td>Pay as you go, rate not shown on page</td>
+<td>14 days base, 180 days extended</td>
+<td><a href="https://www.langchain.com/pricing">LangChain</a></td>
+</tr>
+<tr>
+<td>Galileo (Splunk)</td>
+<td>From $100/month</td>
+<td>1.2 million spans, billed annually</td>
+<td>Not shown</td>
+<td>Not shown</td>
+<td><a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Datadog's LLM Observability price was not readable on its pricing page when we checked, so we leave it out.</p>
+<p>A worked example at Langfuse's listed rate: 10 million units a month on the Core plan is $29 plus 99 blocks of 100k at $8, or about $821 a month (<strong>lowob</strong> RESEARCH calculation; check for volume discounts). The exact figure matters less than the shape: the bill scales with steps, and agents add steps. For a fuller comparison, see <a href="/research/llm-observability-pricing-compared/">LLM observability pricing compared</a>.</p>
+<p>Two cost controls matter in 2027. Sample: keep every trace that errors or gets flagged, and a fixed share of the rest. And watch retention: 14 days is enough for debugging but not for an audit trail. Before you sign anything, model the bill at 3x and 10x today's traffic.</p>
+<h2 id="7-security-the-observability-stack-is-now-an-attack-surface">7. Security: the observability stack is now an attack surface</h2>
+<p>The tools that sit between your app and the model often hold your API keys. In 2026 attackers noticed.</p>
+<p>On 24 March 2026, malicious LiteLLM versions 1.82.7 and 1.82.8 were uploaded to PyPI (the Python package index), in an attack attributed to the TeamPCP group, which had compromised Aqua's Trivy security scanner days earlier (<a href="https://www.helpnetsecurity.com/2026/03/25/teampcp-supply-chain-attacks/">Help Net Security</a>). LiteLLM is a popular proxy that routes calls to many model providers. The payload stole SSH keys, cloud credentials, Kubernetes configs, API keys and crypto wallets. The compromised version was downloaded more than 40,000 times; it was found when a developer's machine crashed after a local MCP server pulled the latest LiteLLM, and it was quarantined about 40 minutes after being reported (<a href="https://www.infoq.com/news/2026/03/litellm-supply-chain-attack/">InfoQ</a>).</p>
+<p>MCP servers carry similar risk. Island scanned 33,563 MCP server builds covering 475,865 tools. 49% had at least one non-informational finding, 40.6% had a tool that could access files or credentials, execute code or take destructive actions, and 6.6% listened on a network-exposed address. Island counts these as flags for review; none has been confirmed as a vulnerability. 84% of packages with a known maintainer count had a single maintainer (<a href="https://securitybrief.co.uk/story/island-flags-security-concerns-in-nearly-half-of-mcp-servers">SecurityBrief</a>).</p>
+<p>
+<em>Chart: <strong>lowob</strong> RESEARCH. Source: Island scan of 33,563 MCP server builds, via SecurityBrief, Aug 2026.</em></p><figure class="research-figure" id="figure-3"><img alt="Horizontal bar chart: of 33,563 MCP server builds, 49% had a non-informational finding, 40.6% had a tool that can touch files, credentials or code or delete, 36% matched a priority review rule, 7.8% showed code execution patterns and 6.6% listened on a network-exposed host." src="/assets/research/2027/agent-observability-2027-3.svg" width="1200" height="675" loading="lazy"/><figcaption>Chart: <span class="lk"><b>lowob</b> RESEARCH</span>.<a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Academic work points the same way: in one test of seven MCP clients, five lacked static validation of tool descriptions, which is how "tool poisoning" (hiding malicious instructions in a tool's description) gets through (<a href="https://arxiv.org/html/2603.22489v1">arXiv</a>).</p>
+<p>For observability, this means two things. Your traces should record which tool and which version of it each agent called, so you can answer "were we exposed?" in minutes. And the tracing library itself is a dependency to pin and scan, like every proxy and SDK. A trace in 2027 doubles as a security log. See the <a href="/research/ai-agent-monitoring-checklist/">AI agent monitoring checklist</a>.</p>
+<h2 id="8-open-source-after-the-buyouts">8. Open source after the buyouts</h2>
+<p>The main open-source projects survived their acquisitions with licenses intact, which is your exit route.</p>
+<p>Langfuse core stays MIT-licensed and free to self-host (<a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse</a>). OpenLLMetry stays Apache 2.0, Promptfoo's README says it remains MIT-licensed, and the Weave repository remains Apache 2.0 (<a href="https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026">Developers Digest</a>). Helicone is in maintenance mode, so treat it as stable but not growing.</p>
+<p>Licenses can change later, but a fork of the last permissive version stays available. The bigger practical risk is that the hosted version and the open-source version drift apart. Our list of <a href="/research/open-source-llm-observability-tools/">open-source LLM observability tools</a> tracks which are still actively developed.</p>
+<h2 id="9-what-should-buyers-ask-an-observability-vendor-in-2027">9. What should buyers ask an observability vendor in 2027?</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Good answer</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Do you accept OTLP and OTel GenAI attributes?</td>
+<td>Yes, natively, with a documented version</td>
+<td>Lets you switch vendors without re-instrumenting</td>
+</tr>
+<tr>
+<td>Can we export raw traces and eval results?</td>
+<td>Yes, in bulk, in an open format</td>
+<td>Your eval history is the asset; Humanloop customers had to export in a hurry</td>
+</tr>
+<tr>
+<td>Can we self-host?</td>
+<td>Yes, or a clear data residency option</td>
+<td>Traces contain prompts and customer data</td>
+</tr>
+<tr>
+<td>How do you run online evals?</td>
+<td>On a configurable sample of live traffic, with custom scorers</td>
+<td>This is the gap most teams have</td>
+</tr>
+<tr>
+<td>What happens to pricing if usage triples?</td>
+<td>A published overage rate and volume tiers</td>
+<td>Agents multiply spans</td>
+</tr>
+<tr>
+<td>What does your new owner plan for this product?</td>
+<td>A named roadmap and support commitment</td>
+<td>Seven tools changed hands in a year</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="three-scenarios-for-2027">Three scenarios for 2027</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>What happens</th>
+<th>Signs it's happening</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Base case (our view)</strong></td>
+<td>Agent observability is bought as part of a monitoring, data or IT platform. OTel becomes the default way traces move between tools. Online evals spread from AI-native teams to enterprises, but most production agents still lack automated correctness checks by year end.</td>
+<td>Monitoring vendors bundle AI tracing into existing contracts; procurement checklists ask for OTel; eval tooling appears as a budget line.</td>
+</tr>
+<tr>
+<td><strong>Upside</strong></td>
+<td>The OTel GenAI conventions stabilize, evals become a standard release gate, and Gartner-style adoption rises fast toward the 60% forecast.</td>
+<td>A tagged stable release of the GenAI conventions; a Magic Quadrant for the category; surveys showing online eval use above half of agent teams.</td>
+</tr>
+<tr>
+<td><strong>Downside</strong></td>
+<td>A major agent failure or supply-chain attack forces heavy-handed controls; budgets go to security tools instead of quality; agent projects get cut instead of fixed.</td>
+<td>Another LiteLLM-style compromise in a widely used AI package; more cancellations in line with Gartner's 40% forecast.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="key-dates-to-watch">Key dates to watch</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ongoing, no date set</td>
+<td>First tagged release of the OTel GenAI conventions repository</td>
+<td>Signals when attribute names stop moving (<a href="https://github.com/open-telemetry/semantic-conventions-genai">GitHub</a>)</td>
+</tr>
+<tr>
+<td>Early 2027</td>
+<td>Close of OpenAI's Promptfoo deal, if not already confirmed</td>
+<td>Shows how fast evals move inside a model vendor's platform (<strong>lowob</strong> RESEARCH)</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>First product releases from Dynatrace with Arize, and Splunk with Galileo</td>
+<td>Tells you whether standalone users get investment or migration notices (<strong>lowob</strong> RESEARCH)</td>
+</tr>
+<tr>
+<td>2 Dec 2027</td>
+<td>EU AI Act high-risk obligations for stand-alone systems</td>
+<td>Logging and monitoring become legal requirements for some uses (<strong>lowob</strong> RESEARCH)</td>
+</tr>
+<tr>
+<td>End of 2027</td>
+<td>Gartner's forecast that 40%+ of agentic AI projects are canceled</td>
+<td>A test of whether measurement saved projects or didn't (<strong>lowob</strong> RESEARCH)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-case-against-our-view">The case against our view</h2>
+<p>The strongest argument against "observability becomes a platform feature" is that the platforms are slow and AI tooling moves fast. Independent tools may keep winning on features, especially for small teams that don't own Datadog or Splunk contracts. LangChain, which sells LangSmith, raised $300 million in November 2026 (<strong>lowob</strong> RESEARCH), so at least one well-funded independent remains.</p>
+<p>A second argument: evals may not need a separate category at all. If model vendors (OpenAI with Promptfoo) ship good-enough testing inside their platforms, many teams will never buy a standalone tool.</p>
+<p>We still think platform bundling wins in 2027 for enterprises, because the buyer is the person who already owns the monitoring contract. Smaller AI-native teams will keep using independents and open source.</p>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Observability:</strong> recording what a system did so you can explain its behavior after the fact.</li>
+<li><strong>Trace / span:</strong> a trace is one request end to end; a span is one step inside it (a model call, a tool call).</li>
+<li><strong>Evals:</strong> automated or human tests that score output quality.</li>
+<li><strong>Offline eval:</strong> a test on a fixed set of cases before release.</li>
+<li><strong>Online eval:</strong> a test on a sample of real production traffic.</li>
+<li><strong>OpenTelemetry (OTel) / OTLP:</strong> the open standard and wire protocol for sending traces between tools.</li>
+<li><strong>Semantic conventions:</strong> agreed field names so data means the same thing across tools.</li>
+<li><strong>MCP (Model Context Protocol):</strong> a standard way for agents to connect to tools and data.</li>
+<li><strong>Tool poisoning:</strong> hiding instructions in a tool's description so an agent misbehaves.</li>
+<li><strong>Red-teaming:</strong> attacking your own system on purpose to find weaknesses.</li>
+</ul>
+<h2 id="the-2027-call">The 2027 call</h2>
+<p><strong>Our call:</strong> by the end of 2027, most enterprises running agents in production will buy observability from a vendor they already use for monitoring, data or IT service management, and OTel will be the default way traces move. Online evals will still cover a minority of production agents.</p>
+<p><strong>What would prove us wrong:</strong> a large new independent observability company winning enterprise share against Dynatrace, Splunk, ServiceNow and Datadog; or the OTel GenAI conventions stalling while a proprietary format wins; or a credible survey showing most production agents with automated correctness checks.</p>
+<h2 id="what-we-d-do">What we'd do</h2>
+<ol>
+<li><strong>List every agent in production</strong> and note what each one traces, where the traces go and who reads them.</li>
+<li><strong>Instrument with OpenTelemetry</strong> and route through a collector, so the backend is swappable.</li>
+<li><strong>Build a 50-case eval set per agent</strong> from real failures and run it on every change.</li>
+<li><strong>Turn on online evals for a sample</strong> of live traffic, scored against one outcome the business owner cares about.</li>
+<li><strong>Pin and scan</strong> every AI proxy, SDK and MCP server, and record tool versions in traces.</li>
+</ol>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>What is agent observability?</strong>
+Agent observability is recording each step an AI agent takes (model calls, tool calls, decisions) with inputs, outputs, timing and cost, so you can see what it did and why. It differs from classic monitoring because the output can be wrong even when the system is healthy.</p>
+<p><strong>What is the difference between observability and evals?</strong>
+Observability tells you what happened. Evals score whether it was right. In LangChain's survey, 62% of agent teams had step-level tracing but only 37.3% ran evals on live traffic.</p>
+<p><strong>Who bought the LLM observability companies in 2026?</strong>
+ClickHouse bought Langfuse, Mintlify bought Helicone, OpenAI announced it would buy Promptfoo, ServiceNow bought Traceloop, Cisco bought Galileo for Splunk, and Dynatrace bought Arize AI (completed 1 October 2026). CoreWeave already owned Weights & Biases.</p>
+<p><strong>Is Langfuse still open source?</strong>
+Yes. After ClickHouse bought Langfuse in January 2026, it said the core remains MIT-licensed and self-hostable, and that Langfuse Cloud continues as a standalone service.</p>
+<p><strong>Are the OpenTelemetry GenAI semantic conventions stable?</strong>
+No. As of September 2026, every gen_ai span, metric and attribute was at Development status, and the conventions moved to their own repository in June 2026 without a tagged release. Use them, but pin your library versions.</p>
+<p><strong>How many companies use AI evaluation tools?</strong>
+Gartner says only 18% of organizations use AI evaluation tools today and expects 60% of software engineering teams to use AI evaluation and observability platforms by 2028.</p>
+<p><strong>What happened in the LiteLLM supply chain attack?</strong>
+On 24 March 2026 attackers published malicious LiteLLM versions 1.82.7 and 1.82.8 to PyPI that stole credentials and API keys. The bad release was downloaded more than 40,000 times before being quarantined.</p>
+<p><strong>How much does LLM tracing cost?</strong>
+List prices start low: Langfuse Cloud Core is $29 a month with 100k units and $8 per extra 100k, and LangSmith Plus is $39 per seat with 10k base traces. Costs rise with the number of steps per task, so model your bill at several times today's volume.</p>
+<h2 id="next-move">Next move</h2>
+<p>Pick your highest-traffic agent and pull 20 random traces from last week. Score each one by hand: right, wrong or unclear. That number is your real quality baseline, and the wrong ones are the first 20 cases in your eval set.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<h2 id="method-and-limits">Method and limits</h2>
+<p>We combined vendor announcements, the Gartner AEOP findings as reported by Sayari, survey data from LangChain (a vendor, 1,340 responses) and VentureBeat (157 enterprises, self-selected), Datadog's customer telemetry, security research from Island, Help Net Security and InfoQ, and vendor pricing pages checked in November 2026. Vendor surveys skew toward their own users. Deal values for Arize and Traceloop come from deal reporting we did not re-fetch, and are labeled <strong>lowob</strong> RESEARCH. MCP scan findings are flags for review and haven't been confirmed as vulnerabilities. This is not legal or security advice.</p>
+<h2 id="references">References</h2>
+<ol>
+<li>ClickHouse, "ClickHouse acquires Langfuse," Jan 2026. https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability</li>
+<li>Developers Digest, "LLM observability acquisitions 2026." https://www.developersdigest.tech/blog/llm-observability-acquisitions-2026</li>
+<li>OpenAI, "OpenAI to acquire Promptfoo," Mar 2026. https://openai.com/index/openai-to-acquire-promptfoo/</li>
+<li>Sayari, on Gartner's AI evaluation and observability recognition, 2026. https://sayari.com/blog/gartner-ai-tprm-category/</li>
+<li>LangChain, "State of Agent Engineering." https://langchain.com/state-of-agent-engineering</li>
+<li>VentureBeat, "The agent evaluation gap," Jul 2026. https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway</li>
+<li>Dash0, "OpenTelemetry GenAI semantic conventions explained," Sep 2026. https://www.dash0.com/knowledge/opentelemetry-genai-semantic-conventions-explained</li>
+<li>OpenTelemetry, semantic-conventions-genai repository. https://github.com/open-telemetry/semantic-conventions-genai</li>
+<li>OpenTelemetry, GenAI agent spans. https://raw.githubusercontent.com/open-telemetry/semantic-conventions-genai/main/docs/gen-ai/gen-ai-agent-spans.md</li>
+<li>Datadog, "State of AI Engineering," Apr 2026. https://datadoghq.com/state-of-ai-engineering/</li>
+<li>Langfuse, pricing. https://langfuse.com/pricing</li>
+<li>LangChain, LangSmith pricing. https://www.langchain.com/pricing</li>
+<li>Help Net Security, "LiteLLM PyPI packages compromised in expanding TeamPCP supply chain attacks," Mar 2026. https://www.helpnetsecurity.com/2026/03/25/teampcp-supply-chain-attacks/</li>
+<li>InfoQ, "LiteLLM supply chain attack," Mar 2026. https://www.infoq.com/news/2026/03/litellm-supply-chain-attack/</li>
+<li>SecurityBrief UK, "Island flags security concerns in nearly half of MCP servers," Aug 2026. https://securitybrief.co.uk/story/island-flags-security-concerns-in-nearly-half-of-mcp-servers</li>
+<li>arXiv, "Model Context Protocol Threat Modeling and Analyzing Vulnerabilities to Prompt Injection with Tool Poisoning." https://arxiv.org/html/2603.22489v1</li>
+</ol>
+</div><aside class="research-article-aside preview-toc"><a aria-label="Browse all lowob research" class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list and featured research" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-short-version-in-numbers">The short version, in numbers</a></li><li><a href="#1-who-owns-agent-observability-now">1. Who owns agent observability now?</a></li><li><a href="#2-tracing-is-common-checking-answers-is-not">2. Tracing is common. Checking answers is not.</a></li><li><a href="#3-what-does-gartner-say-about-ai-evaluation-and-observability">3. What does Gartner say about AI evaluation and observability?</a></li><li><a href="#4-is-opentelemetry-for-ai-agents-ready">4. Is OpenTelemetry for AI agents ready?</a></li><li><a href="#5-evals-move-from-notebooks-into-ci-and-production">5. Evals move from notebooks into CI and production</a></li><li><a href="#6-what-does-tracing-cost">6. What does tracing cost?</a></li><li><a href="#7-security-the-observability-stack-is-now-an-attack-surface">7. Security: the observability stack is now an attack surface</a></li><li><a href="#8-open-source-after-the-buyouts">8. Open source after the buyouts</a></li><li><a href="#9-what-should-buyers-ask-an-observability-vendor-in-2027">9. What should buyers ask an observability vendor in 2027?</a></li><li><a href="#three-scenarios-for-2027">Three scenarios for 2027</a></li><li><a href="#key-dates-to-watch">Key dates to watch</a></li><li><a href="#the-case-against-our-view">The case against our view</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#the-2027-call">The 2027 call</a></li><li><a href="#what-we-d-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#method-and-limits">Method and limits</a></li><li><a href="#references">References</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a class="toc-featured-link" href="/research/llm-observability-pricing-compared/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog</span></a><a class="toc-featured-link" href="/research/open-source-llm-observability-tools/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">Open-Source LLM Observability Tools Going Into 2027: Who Got Acquired, What's Still Independent, and How to Stay Portable</span></a><a class="toc-featured-link" href="/research/top-5-llm-observability-and-evaluation-platforms/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</span></a><a class="toc-featured-link" href="/research/opentelemetry-genai-semantic-conventions-explained/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">OpenTelemetry GenAI Semantic Conventions: gen_ai.* Attribute Reference, Code and Tool Support</span></a><a class="toc-featured-link" href="/research/what-are-ai-evals/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">What Are AI Evals?</span></a></section></div></aside></div><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Watching the Agents in 2027: Observability, Evals and the Consolidation Wave</cite>. <b>lowob</b> RESEARCH. Published 30 November 2026, updated 30 November 2026. <a href="/research/agent-observability-2027/">https://lowob.com/research/agent-observability-2027/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026agentobservability2027,
+  author  = {Wells, Chris},
+  title   = {Watching the Agents in 2027: Observability, Evals and the Consolidation Wave},
+  organization = {lowob},
+  date    = {2026-11-30},
+  urldate = {2026-11-30},
+  url     = {https://lowob.com/research/agent-observability-2027/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/agent-observability-2027/#figure-1">https://lowob.com/research/agent-observability-2027/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>30 Nov 2026: First published.</li>
+<li><strong>Next review, Mar 2027:</strong> re-check OTel GenAI release status, Promptfoo close, Dynatrace-Arize and Splunk-Galileo product changes, Langfuse and LangSmith pricing, and any new Gartner research.</li>
+</ul></details><aside class="gc27-stack-panel" style="border:1px solid #2c2c2c;border-top:2px solid #39FF14;border-radius:10px;background:#101010;padding:28px;margin:48px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center">
+<div>
+<p style="font:500 14px 'Instrument Sans',Arial,sans-serif;color:#39FF14;margin:0 0 8px"><b>lowob</b> SYNAPSE · free tool</p>
+<h3 style="font:500 28px/1.05 Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px;color:#f3f3ef">Build your 2027 stack.</h3>
+<p style="color:#a8a8a4;margin:0">Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 <b>lowob</b> picks. Free, and nothing you type leaves your browser.</p>
+</div>
+<a href="/synapse/stack/" style="display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;background:#39FF14;color:#080808;font:500 15px 'Instrument Sans',Arial,sans-serif;text-decoration:none">Build my stack →</a>
+</aside></article><a class="service-next research-article-next" href="/research/llm-observability-pricing-compared/" style="--next-signal:#39FF14"><div><h2>LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-agent-observability-2027">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

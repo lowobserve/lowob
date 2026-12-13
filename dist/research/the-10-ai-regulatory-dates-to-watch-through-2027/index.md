@@ -27,7 +27,7 @@ Four items from the first version of this list, or close to it, have now passed.
 
 **19 October 2026: the FCA's AI good practice review.** The FCA published *AI in financial services: good practice and areas for improvement*. It sets no new rules, but it names the records it expects: prompts, outputs, model versions, applied filters and escalation decisions, and auditable decisions with rationale and challenge. It also flags firms whose AI decisions were "poorly documented with limited audit trails".
 
-**14 October 2026: the first harmonised standard.** The Commission published EN 18286, a quality management system standard, under the AI Act. Following it gives providers a presumption of conformity for the requirements it covers. It does not yet cover logging, which remains in the standardisation pipeline.
+**14 October 2026: the first harmonized standard.** The Commission published EN 18286, a quality management system standard, under the AI Act. Following it gives providers a presumption of conformity for the requirements it covers. It does not yet cover logging, which remains in the standardization pipeline.
 
 ## The list
 
@@ -70,7 +70,7 @@ Three items deserve a closer reading.
 
 ## The one thing to build regardless
 
-Every date above points to the same artefact: a record you can reconstruct, showing what an AI system saw, what it produced, who checked it, and what was done. Colorado asks deployers to keep it for three years. The AI Act asks for logs. FINRA asks how firms track agent actions. US bank supervisors ask whether agent decisions can be audited. Build that record once and most of this calendar becomes paperwork rather than a project. Our explainer [What is an AI audit trail?](https://lowob.com/research/what-is-an-ai-audit-trail/) sets out the fields.
+Every date above points to the same artifact: a record you can reconstruct, showing what an AI system saw, what it produced, who checked it, and what was done. Colorado asks deployers to keep it for three years. The AI Act asks for logs. FINRA asks how firms track agent actions. US bank supervisors ask whether agent decisions can be audited. Build that record once and most of this calendar becomes paperwork rather than a project. Our explainer [What is an AI audit trail?](https://lowob.com/research/what-is-an-ai-audit-trail/) sets out the fields.
 
 ## lowob takeaways
 
@@ -100,7 +100,7 @@ Not yet. SR 26-2 excludes generative and agentic AI, and the promised request fo
 ## In the news
 
 - 4 November 2026 · OCC[OCC publishes Bulletin 2026-54, an examiner framework for bank AI](https://lowob.com/news/#2026-11-04-occ-publishes-bulletin-2026-54-an-examiner-framework-for-ba)It is examiner guidance and sets no new expectations for banks on its own. It still tells you which records an exam will ask to see.
-- 27 October 2026 · Orrick[First harmonised standard published under the EU AI Act](https://lowob.com/news/#2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act)EN 18286 turns parts of the Act into something an auditor can check. Firms working towards ISO 42001 should map the overlap.
+- 27 October 2026 · Orrick[First harmonized standard published under the EU AI Act](https://lowob.com/news/#2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act)EN 18286 turns parts of the Act into something an auditor can check. Firms working towards ISO 42001 should map the overlap.
 
 Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 

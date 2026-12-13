@@ -1,15 +1,14 @@
 # Ant International Launches Settlement Protocol Linking Tokenized Deposits and Money Market Funds
 
 Source: https://lowob.com/news/ant-whale-treasury-settlement/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-19
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Ant's Whale Orchestration Protocol, built under MAS BLOOM, settles tokenized deposits against tokenized money market funds. Pilots ran with DBS and Franklin Templeton.
+> Summary: Ant's Whale protocol, built under MAS BLOOM, settles tokenized deposits against tokenized money market funds. Pilots ran with DBS and Franklin Templeton.
 
 **IN SHORT:** Ant International launched the Whale Orchestration Protocol on its WhaleRTP platform under Singapore's MAS BLOOM initiative, with pilot transactions alongside DBS and Franklin Templeton.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -31,9 +30,27 @@ The pilots show an integration among named participants. Confirm each asset, cou
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [What a CFO Should Ask Before Accepting Tokenized Cash](https://lowob.com/research/cfo-questions-tokenized-cash/)
+
 ## Sources
 
-- [Ant International announcement via The Asian Banker](https://www.theasianbanker.com/press-releases/ant-international-launches-whale-orchestration-protocol-under-mas-bloom-initiative-to-connect-tokenised-money-market-funds-and-tokenised-deposits)
-- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+* [Ant International announcement via The Asian Banker](https://www.theasianbanker.com/press-releases/ant-international-launches-whale-orchestration-protocol-under-mas-bloom-initiative-to-connect-tokenised-money-market-funds-and-tokenised-deposits)
+* [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

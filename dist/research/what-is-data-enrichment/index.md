@@ -1,5 +1,7 @@
 # What Is Data Enrichment?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-data-enrichment/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-05 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Data enrichment is the process of adding missing or more current details to CRM records from outside sources. Typical additions are company size, industry, location and technology for accounts, and job title, seniority and contact details for people. It makes records usable for routing, scoring and segmentation, but it can also overwrite good data with bad, so the setup matters as much as the provider.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What data enrichment means
 
@@ -23,7 +24,7 @@ It is different from CRM data hygiene, though the two are often bought together.
 | --- | --- | --- |
 | Purpose | Add missing or newer attributes | Keep existing records correct |
 | Source | External providers | Internal rules, checks and people |
-| Typical work | Append industry, size, title, phone | Deduplicate, standardise, archive |
+| Typical work | Append industry, size, title, phone | Deduplicate, standardize, archive |
 | Main risk | Overwriting good data with wrong data | Decay between clean-ups |
 | Cadence | On create, then periodic refresh | Continuous, with monthly review |
 
@@ -43,7 +44,7 @@ A newer pattern uses AI agents to read a company's website, filings or job posts
 
 ## Why it matters for a commercial team
 
-Routing, lead scoring, territory design and account selection all depend on fields such as industry and employee count. If those fields are blank, the rules fail silently: leads go to a default queue and scores undercount fit. Gartner's estimate that poor data quality costs the average organisation $12.9 million a year is a broad figure across all data, not CRM alone, but it indicates the scale analysts attach to the problem.
+Routing, lead scoring, territory design and account selection all depend on fields such as industry and employee count. If those fields are blank, the rules fail silently: leads go to a default queue and scores undercount fit. Gartner's estimate that poor data quality costs the average organization $12.9 million a year is a broad figure across all data, not CRM alone, but it indicates the scale analysts attach to the problem.
 
 Enrichment also carries legal obligations. The UK Information Commissioner's Office calls this practice "data matching or appending" and says that if people have not agreed to you having the details, it is "likely to be unfair in most cases" to obtain them for direct marketing. Where you collect personal data indirectly, the ICO says you must provide privacy information within a reasonable period and at the latest within a month, and it warns that "it is not enough to simply accept a third party's assurances" about compliance. The ICO notes this guidance is under review following the Data (Use and Access) Act 2025. Company-level firmographics carry far less risk than personal contact data.
 
@@ -72,7 +73,7 @@ It is the process of adding missing or more current details to contact and compa
 
 ### What is the difference between data enrichment and data cleansing?
 
-Enrichment adds new attributes from outside sources. Cleansing, or hygiene, corrects, standardises and deduplicates the data you already hold.
+Enrichment adds new attributes from outside sources. Cleansing, or hygiene, corrects, standardizes and deduplicates the data you already hold.
 
 ### What is waterfall enrichment?
 

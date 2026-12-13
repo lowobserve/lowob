@@ -19,7 +19,7 @@ First, the product objection is dead. The thing works. It has worked for real us
 
 Second, there is no lead story. The team has been telling three stories to three audiences. Each one is plausible. Together they cancel out. A buyer who hears three reasons to care hears none.
 
-Third, shipping was the comfortable work. A release is visible, finite and hard to criticise. Distribution is slow, repetitive and easy to criticise. Given the choice, most teams build.
+Third, shipping was the comfortable work. A release is visible, finite and hard to criticize. Distribution is slow, repetitive and easy to criticize. Given the choice, most teams build.
 
 An onchain protocol launches a dozen new markets in a month and deposits fall. An AI product adds an integration every week while weekly active teams stay flat. The pattern is the same. Supply went up. Demand did not follow, because nobody was working demand.
 
@@ -72,7 +72,7 @@ Report the core number two ways from this week on.
 
 If the second line is flat while the first moves, you have been buying the number. Now everyone can see it.
 
-The split matters because incentive effects are often temporary and hard to read without a comparison. Gauntlet, a risk-modelling firm, analysed Uniswap's liquidity-mining programme for the protocol's governance forum in June 2023, comparing incentivised pools with control pools. Results were mixed: some pools settled at a higher level after rewards stopped, one large spike in deposits disappeared, and two pools showed no statistically significant lift. Without the control pools and the post-programme read, the lasting effect could not have been separated from the paid one. The same logic applies to a free tier in a [product-led motion](https://lowob.com/research/what-is-product-led-growth/): free usage shows reach, paid conversion shows demand.
+The split matters because incentive effects are often temporary and hard to read without a comparison. Gauntlet, a risk-modeling firm, analyzed Uniswap's liquidity-mining program for the protocol's governance forum in June 2023, comparing incentivized pools with control pools. Results were mixed: some pools settled at a higher level after rewards stopped, one large spike in deposits disappeared, and two pools showed no statistically significant lift. Without the control pools and the post-program read, the lasting effect could not have been separated from the paid one. The same logic applies to a free tier in a [product-led motion](https://lowob.com/research/what-is-product-led-growth/): free usage shows reach, paid conversion shows demand.
 
 ## What not to do
 
@@ -95,7 +95,7 @@ Reason and owner
 :   Eleven releases in a quarter had coincided with a fall in paying accounts, and churned users cited price and fit, not defects. Owned by the CEO, with the head of partnerships running the list.
 
 What changed
-:   Three partners began referring merchants without prompting by week seven. Paying accounts without incentives rose slightly while the incentivised total was flat, which showed the earlier growth had been bought.
+:   Three partners began referring merchants without prompting by week seven. Paying accounts without incentives rose slightly while the incentivized total was flat, which showed the earlier growth had been bought.
 
 Illustrative: a composite of an early-stage fintech infrastructure company, built from patterns across engagements.
 

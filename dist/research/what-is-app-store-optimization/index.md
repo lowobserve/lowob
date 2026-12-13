@@ -7,13 +7,13 @@ Function: Distribution
 
 > Summary: App store optimization is improving how an app ranks in store search, converts from listing to install, and passes store review. Apple says nearly 65% of App Store downloads happen directly after a search, and both stores now offer native listing tests and keyword-targeted pages. For fintech and crypto apps that cannot buy installs freely, the store is open-band distribution every other channel depends on, so the listing is the channel.
 
-App store optimisation (ASO) is the practice of improving how an app is found and chosen in the app stores: its ranking in store search, its conversion from store page to install, and its eligibility for featuring. Apple says nearly 65% of App Store downloads happen directly after a search. For fintech and crypto apps that cannot buy installs freely, the store is open-band distribution every other channel depends on, and store review is a constraint to plan around, so the listing is the channel.
+App store optimization (ASO) is the practice of improving how an app is found and chosen in the app stores: its ranking in store search, its conversion from store page to install, and its eligibility for featuring. Apple says nearly 65% of App Store downloads happen directly after a search. For fintech and crypto apps that cannot buy installs freely, the store is open-band distribution every other channel depends on, and store review is a constraint to plan around, so the listing is the channel.
 
 For any company whose product is an app, the store is a distribution channel with its own rules, and for reviewed categories it is often the largest channel that cannot be bought. That framing matters more as of November 2026 than it did a year ago, because the stores have added keyword-targeted pages, native experiments and stricter licensing declarations, and Apple has said it will add more paid placements to search results during 2026.
 
 ## How the stores decide what to show
 
-Apple states its search factors plainly: results are based on "text relevance (matches for your app's title, subtitle, keywords, and primary category), as well as user behavior (downloads, ratings and reviews, and more)." App names are limited to 30 characters and the keyword field to 100 characters. Google Play also caps titles at 30 characters. Neither store publishes the full list or the weights. Install volume and velocity, retention and engagement signals the stores measure themselves, and conversion from the listing are the behavioural inputs most ASO work targets.
+Apple states its search factors plainly: results are based on "text relevance (matches for your app's title, subtitle, keywords, and primary category), as well as user behavior (downloads, ratings and reviews, and more)." App names are limited to 30 characters and the keyword field to 100 characters. Google Play also caps titles at 30 characters. Neither store publishes the full list or the weights. Install volume and velocity, retention and engagement signals the stores measure themselves, and conversion from the listing are the behavioral inputs most ASO work targets.
 
 Featuring (editorial placement on store pages) is decided by store teams based on quality, design, use of platform features, and, to a degree nobody outside the stores fully understands, relationships and timing.
 
@@ -27,7 +27,7 @@ Both stores also review apps against content and category policies before listin
 
 **Ratings and reviews.** Prompting satisfied users at the right moment, responding to reviews, and fixing what the negative ones repeat. Apple confirms ratings and reviews "can influence how your app ranks." On conversion, the best-known public evidence is a 2015 survey of 350 US smartphone owners by Apptentive, a feedback-software vendor: 96% said they would consider an app with a four-star rating, about half at three stars and 15% at two. That is stated intent from an old vendor sample, not measured conversion, so treat four stars as a working threshold rather than a proven cliff.
 
-**Localisation.** Listings adapted to each market's language and search behaviour, not machine-translated.
+**Localization.** Listings adapted to each market's language and search behavior, not machine-translated.
 
 **Ongoing testing.** The stores offer native tools to test listing variations, set out below. In our work, few fintech teams run them continuously.
 
@@ -35,9 +35,9 @@ Both stores also review apps against content and category policies before listin
 | --- | --- | --- |
 | Custom product pages | Apple | Up to 70 extra versions of the product page, varying screenshots, promotional text and previews; each can be assigned keywords to appear in search, and can deep link into the app |
 | Product page optimization | Apple | Tests up to three alternative icons, screenshot sets or previews against the default, shown to random user groups |
-| In-app events | Apple | Timely events shown on the product page, in search results and in editorial and personalised recommendations |
+| In-app events | Apple | Timely events shown on the product page, in search results and in editorial and personalized recommendations |
 | Custom store listings | Google Play | Up to 50 listings targeted by country, pre-registration, inactive users, Google Ads campaign or unique URL |
-| Store listing experiments | Google Play | Up to two variants against the current listing; one default graphics experiment or up to five localised experiments at a time, with a set minimum detectable effect and confidence level |
+| Store listing experiments | Google Play | Up to two variants against the current listing; one default graphics experiment or up to five localized experiments at a time, with a set minimum detectable effect and confidence level |
 
 Apple doubled the custom product page limit to 70 and added keywords for those pages on 29 October 2025. It reports that custom product pages lifted conversion by an average of 2.5 percentage points against the default page. AppTweak, an ASO vendor, notes that only five in-app events can be published at once, and that the event name and short description are indexed for search while the long description is not. Treat listing tests as experiments with a written threshold, as in [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/); Google's minimum detectable effect setting exists for exactly that reason.
 
@@ -52,8 +52,8 @@ The review rules are specific and have tightened.
 | Rule | Apple App Store | Google Play |
 | --- | --- | --- |
 | Who may submit | Apps in highly regulated fields, including banking, financial services and crypto exchanges, should be submitted by the legal entity providing the service (guideline 5.1.1(ix)) | Crypto exchanges and software wallets must complete the Financial Features Declaration |
-| Crypto exchanges | Only in countries or regions where the app holds appropriate licensing (3.1.5(iii)) | Country-specific licences; for example FinCEN money services business registration plus state money transmitter status, or a bank charter, in the US; MiCA CASP authorisation in the EU; FCA registration in the UK |
-| Wallets | Must be offered by developers enrolled as an organisation (3.1.5(i)) | Non-custodial software wallets can declare themselves as such where no local licence applies |
+| Crypto exchanges | Only in countries or regions where the app holds appropriate licensing (3.1.5(iii)) | Country-specific licenses; for example FinCEN money services business registration plus state money transmitter status, or a bank charter, in the US; MiCA CASP authorization in the EU; FCA registration in the UK |
+| Wallets | Must be offered by developers enrolled as an organization (3.1.5(i)) | Non-custodial software wallets can declare themselves as such where no local license applies |
 | Metadata | No packing with trademarked terms, popular app names, pricing or irrelevant phrases; Apple may modify keywords (2.3.7) | No repetitive or unrelated keywords; no "#1", "best" or price promotions in title, icon or developer name |
 
 Google's policy page carried a change log dated October 2026 and adds EEA provisions from July 2026, so check it before each submission. The sector build orders for [financial services and fintech](https://lowob.com/research/the-build-order-for-financial-services-and-fintech/) and [crypto and digital assets](https://lowob.com/research/the-build-order-for-crypto-and-digital-assets/) cover where store review sits among a firm's other approval gates.
@@ -71,17 +71,17 @@ Every other channel ends at the store. A creator's link, an affiliate placement,
 - **Write metadata for search.** Use the words people type, inside 30-character titles and a 100-character keyword field.
 - **Use the native tools.** Custom pages with their own keywords, and listing experiments with a threshold set in advance.
 - **Protect the rating.** Apple says ratings influence ranking, and a vendor survey found willingness to install falls sharply below four stars.
-- **Plan for review.** Have licences, entity enrolment and disclosures ready before submission, and check policy change logs.
+- **Plan for review.** Have licenses, entity enrollment and disclosures ready before submission, and check policy change logs.
 
 ## Common questions
 
-### What is app store optimisation?
+### What is app store optimization?
 
 The practice of improving how an app is found and chosen in the app stores: its search ranking, its conversion from store page to install, and its eligibility for featuring.
 
 ### What factors affect App Store search ranking?
 
-Apple names text relevance across title, subtitle, keywords and primary category, plus user behaviour such as downloads, ratings and reviews. Install velocity, retention and listing conversion also matter; exact weights are not published.
+Apple names text relevance across title, subtitle, keywords and primary category, plus user behavior such as downloads, ratings and reviews. Install velocity, retention and listing conversion also matter; exact weights are not published.
 
 ### Why does ASO matter more for fintech and crypto apps?
 

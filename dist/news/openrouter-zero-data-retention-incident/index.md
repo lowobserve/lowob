@@ -1,14 +1,14 @@
 # OpenRouter Drops Three Providers After Prompts Labeled 'Not Stored' Were Kept
 
 Source: https://lowob.com/news/openrouter-zero-data-retention-incident/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-22
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: OpenRouter removed three inference providers and 125 endpoints from its zero data retention list after researchers found compromised or non-compliant hosts.
 
 **IN SHORT:** OpenRouter removed three inference providers and 125 endpoints from its zero data retention list after researchers found compromised or non-compliant hosts.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -16,7 +16,7 @@ OpenRouter routes your request to one of many companies that host AI models. On 
 
 ## Why it matters
 
-A "no data kept" badge on a router is a promise about someone else's servers. Buyers in regulated industries will now ask how you verify retention claims down the chain, not just at the router.
+A "no data kept" badge on a router is a promise about someone else's servers. Buyers in regulated industries will now ask how you verify retention claims all the way down the chain, past the router.
 
 ## What we'd do
 
@@ -29,8 +29,24 @@ A "no data kept" badge on a router is a promise about someone else's servers. Bu
 
 Press reports say the researchers planted unique links and fake credentials in about two million prompts and watched who used them. It's cheap, and you can run the same canary test on your own stack.
 
+## Go deeper
+
+* [Best LLM Gateways 2027: OpenRouter, Portkey, LiteLLM](https://lowob.com/research/best-llm-gateways/)
+* [Zero Data Retention (ZDR): Vendor Policies Compared](https://lowob.com/research/what-is-zero-data-retention/)
+* [OpenRouter review](https://lowob.com/synapse/tools/openrouter/) on **lowob** SYNAPSE
+
 ## Sources
 
-- [OpenRouter blog, Nov 22](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
+* [OpenRouter blog, Nov 22](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)

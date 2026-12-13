@@ -67,7 +67,7 @@ Same mistake in both. The story for one audience was built without the evidence 
 | Product truth | What it is, who buys it, why now | Deck, homepage, community posts, sales calls | Three stories that contradict each other |
 | Evidence log | Dated pilots, quotes, usage, contributions, with source | Investors, customers, community | The best proof sits in one team's notes |
 | Calendar | Raise milestones, community moments, customer pushes | Founders, community lead, sales | A launch lands the week the round goes quiet |
-| Owner | The sequence and the trade-offs between audiences | Everyone | Each workstream optimises its own scoreboard |
+| Owner | The sequence and the trade-offs between audiences | Everyone | Each workstream optimizes its own scoreboard |
 
 The cost of running them apart is not only duplicated work. Gartner's June 2025 survey of 632 buyers found 69% reported inconsistencies between a supplier's website and what its sellers told them. A customer who hears one story from the site, another from the founder and a third from the community channel discounts all three. The same applies to an investor who checks the community before taking a second meeting.
 

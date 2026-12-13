@@ -1,15 +1,14 @@
 # Anthropic Releases Claude Fable 5.2 at $8 In and $40 Out. Budget Escalation as Its Own Line
 
 Source: https://lowob.com/news/claude-fable-5-2-escalation-budget/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-09
-Function: Strategy
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Anthropic launched Claude Fable 5.2 and Mythos 5.2 with $8 input and $40 output per million tokens. Use premium models for hard cases and price the escalation.
 
 **IN SHORT:** Anthropic introduced Claude Fable 5.2 and Mythos 5.2 on November 9, sharing an underlying model with different access, at standard API prices of $8 per million input tokens and $40 per million output tokens, plus a pricier fast mode.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,9 +31,28 @@ Prices are as announced. Check current terms before budgeting.
 
 Related: [How much does an AI agent cost?](https://lowob.com/research/how-much-does-an-ai-agent-cost/) · [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+## Go deeper
+
+* [AI Inference Cost per 1M Tokens: 2027 Price Guide](https://lowob.com/research/what-is-ai-inference-cost/)
+* [Anthropic review](https://lowob.com/synapse/tools/anthropic/) on **lowob** SYNAPSE
+
 ## Sources
 
-- [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2)
-- [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
+* [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+* [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[How Much Does an AI Agent Cost? Build, Buy and Run Costs for 2027 Budgets](https://lowob.com/research/how-much-does-an-ai-agent-cost/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

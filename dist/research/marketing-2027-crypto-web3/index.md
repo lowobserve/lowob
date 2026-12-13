@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-2027-crypto-web3/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-29
 
@@ -205,7 +206,7 @@ The UK cryptoasset regime goes live on 25 October 2027, and firms that apply by 
 
 ## Next move
 
-Fill in the license and platform table for your top five markets today. If a market has no license and no route to approval, move its paid budget to education and owned channels this quarter. If you want an outside read on the plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Fill in the license and platform table for your top five markets today. If a market has no license and no route to approval, move its paid budget to education and owned channels this quarter. If you want an outside read on the plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

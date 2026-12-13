@@ -23,7 +23,7 @@ The failure literature on AI projects is consistent on one point: complexity add
 | --- | --- | --- |
 | RAND, 2024 | Five root causes from 65 practitioner interviews, including focusing on the latest technology rather than real problems for users; "chasing the latest and greatest advances in AI for their own sake is one of the most frequent pathways to failure" | Start from a decision, not a tool |
 | Anthropic, 2024 | Find the simplest solution possible and increase complexity only when needed; frameworks can obscure prompts and responses | Workflows before agents; no framework until one is needed |
-| Gartner, 2025 | Over 40% of agentic projects cancelled by 2027 on cost and unclear value; about 130 genuine agentic vendors among thousands | Most "agent" purchases are not what they claim |
+| Gartner, 2025 | Over 40% of agentic projects canceled by 2027 on cost and unclear value; about 130 genuine agentic vendors among thousands | Most "agent" purchases are not what they claim |
 | MIT NANDA, 2025 | Generic tools such as ChatGPT outperformed bespoke enterprise tools in the study, even on the same underlying models | Rent the general assistant before building a custom one |
 | McKinsey, 2025 | Redesigning individual workflows was among the strongest contributors to impact; high performers nearly three times as likely to have done it | Change the work, not the stack |
 
@@ -105,7 +105,7 @@ Illustrative: a composite of a small professional services firm, built from patt
 
 ## lowob takeaways
 
-- **The evidence favours cutting.** Most AI waste comes from building ahead of a defined problem.
+- **The evidence favors cutting.** Most AI waste comes from building ahead of a defined problem.
 - **Below about 50 people, most steps shrink.** The context layer becomes the suite, the record becomes a table, and Gateway 3 waits.
 - **Four steps stay at every size.** Owner, one recorded class, nothing sends without a person, no lethal trifecta.
 - **Handovers are the small firm's first record.** Each departure carries a larger share of what the firm knows.
@@ -130,7 +130,7 @@ Not in the enterprise sense. A firm under about 50 people needs a named owner, a
 
 ### Why do AI projects fail?
 
-RAND's 2024 study identified five root causes, including leaders misunderstanding the problem, insufficient data, and focusing on the latest technology rather than the user's problem. Gartner has forecast that over 40% of agentic AI projects will be cancelled by 2027 on cost and unclear value.
+RAND's 2024 study identified five root causes, including leaders misunderstanding the problem, insufficient data, and focusing on the latest technology rather than the user's problem. Gartner has forecast that over 40% of agentic AI projects will be canceled by 2027 on cost and unclear value.
 
 ### Should a small company build AI agents or use off-the-shelf tools?
 

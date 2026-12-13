@@ -1,5 +1,7 @@
 # What Is Context Engineering?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-context-engineering/
 Publisher: lowob (https://lowob.com)
 Published: 2026-06-14 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Context engineering is the practice of choosing and maintaining the information an AI model sees at each step of a task: its instructions, the documents and records retrieved for it, the results of tools it calls and the history of the conversation. It extends prompt engineering from the wording of a request to everything around it. The discipline exists because models get worse, not better, when given too much. The right few facts beat a full data dump.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What context engineering means
 
@@ -41,7 +42,7 @@ Anthropic's guidance describes several techniques for agents working on long tas
 | Technique | What it does | Commercial example |
 | --- | --- | --- |
 | Just-in-time retrieval | Keeps references, such as record IDs or links, and loads data only when needed | An assistant fetches the contract only when asked about terms |
-| Compaction | Summarises a long session and restarts with the summary | A multi-day deal review carries forward a short summary, not every message |
+| Compaction | Summarizes a long session and restarts with the summary | A multi-day deal review carries forward a short summary, not every message |
 | Structured notes | The agent writes notes to a file outside its context and reads them later | A running account note of decisions and open questions |
 | Sub-agents | Focused agents work in clean context and return condensed results | One agent reads support tickets and returns a five-line summary for the brief |
 

@@ -1,5 +1,7 @@
 # What Is a Data Processing Agreement for AI Tools?
 
+[The Build Order](/research/#the-build-order) · Gateway 0
+
 Source: https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-12 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A data processing agreement (DPA) is the contract that governs how a vendor processes personal data on your behalf. Article 28 of the GDPR, and of the UK GDPR, requires one whenever a processor handles personal data for a controller, with a fixed set of terms. For an AI tool, the DPA shows whether the vendor may use your prompts beyond your instructions, which model providers receive them, and what is deleted at the end.
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 ## What a DPA means
 
@@ -43,7 +44,7 @@ Term (a) carries most of the weight for AI. A processor acting only on your inst
 
 ## What a vendor DPA looks like in practice
 
-OpenAI's published DPA, updated 1 December 2025, is a useful public reference. OpenAI states it "acts as a Data Processor on the Customer's behalf", processing customer data only to deliver the services. Customers give general authorisation for sub-processors, are notified of changes, and may object within 30 days; an unresolved objection allows either side to terminate the affected service. Transfers from the EEA rely on standard contractual clauses or an adequacy decision, and UK transfers on the clauses as amended by the UK Addendum. Breaches are notified "without undue delay", with no fixed number of hours.
+OpenAI's published DPA, updated 1 December 2025, is a useful public reference. OpenAI states it "acts as a Data Processor on the Customer's behalf", processing customer data only to deliver the services. Customers give general authorization for sub-processors, are notified of changes, and may object within 30 days; an unresolved objection allows either side to terminate the affected service. Transfers from the EEA rely on standard contractual clauses or an adequacy decision, and UK transfers on the clauses as amended by the UK Addendum. Breaches are notified "without undue delay", with no fixed number of hours.
 
 Audit rights are typical of large vendors: information once a year, audits at the customer's expense, or a summary of audit reports instead. A 20-to-500-person firm will rarely negotiate these terms; its real choice is which tools to approve.
 
@@ -53,7 +54,7 @@ Audit rights are typical of large vendors: information once a year, audits at th
 - **Upstream terms.** If the tool runs on another firm's model, whether that provider's terms match what the vendor promises you.
 - **Location.** Where processing happens, if clients or regulators require it; see [data residency for AI](https://lowob.com/research/what-is-data-residency-for-ai/).
 
-This summarises the legal requirements and is not legal advice. Contracts involving special category data or regulated clients need counsel.
+This summarizes the legal requirements and is not legal advice. Contracts involving special category data or regulated clients need counsel.
 
 ## The **lowob** view
 

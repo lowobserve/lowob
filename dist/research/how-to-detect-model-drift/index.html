@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How to Detect Model Drift: Methods, Thresholds, Tools</title><link href="https://lowob.com/research/how-to-detect-model-drift/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/how-to-detect-model-drift/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Model drift detection in practice: PSI, KS tests and performance decay, the thresholds teams use, drift in LLMs, and a monthly monitoring plan."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="How to Detect Model Drift: Methods, Thresholds, Tools"/><meta name="twitter:description" content="Model drift detection in practice: PSI, KS tests and performance decay, the thresholds teams use, drift in LLMs, and a monthly monitoring plan."/><meta content="https://lowob.com/assets/research/master/research--how-to-detect-model-drift.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="How to Detect Model Drift: Methods, Thresholds, Tools"/><meta property="og:description" content="Model drift detection in practice: PSI, KS tests and performance decay, the thresholds teams use, drift in LLMs, and a monthly monitoring plan."/><meta content="https://lowob.com/research/how-to-detect-model-drift/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--how-to-detect-model-drift.jpg" property="og:image"/><meta content="How to Detect Model Drift: PSI, KS Tests, Performance Monitoring and What to Do Next" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta content="2026-11-30" property="article:published_time"/><meta content="2026-11-30" property="article:modified_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Detect Model Drift: PSI, KS Tests, Performance Monitoring and What to Do Next", "description": "Model drift detection in practice: the metrics (PSI, KS, performance decay), thresholds teams use, how drift works for LLMs, and a monitoring plan you can run monthly.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "dateModified": "2026-12-08", "mainEntityOfPage": "https://lowob.com/research/how-to-detect-model-drift/", "datePublished": "2026-11-30", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--how-to-detect-model-drift.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "url": "https://lowob.com/research/how-to-detect-model-drift/", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "citation": ["https://www.gartner.com/en/documents/7387730", "https://sayari.com/blog/gartner-ai-tprm-category/"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/how-to-detect-model-drift/#figure-1", "contentUrl": "https://lowob.com/assets/research/charts/how-to-detect-model-drift-1.svg", "caption": "Few teams use evaluation tools yet: 2026 18%; 2028 (Gartner projection) 60%.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/how-to-detect-model-drift/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is model drift?", "acceptedAnswer": {"@type": "Answer", "text": "When a model's accuracy degrades because the data it sees or the relationship it learned has changed since training."}}, {"@type": "Question", "name": "How do you detect model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Compare input distributions to training data (PSI, KS tests) and track prediction performance against real outcomes. Input checks warn early; performance checks confirm harm."}}, {"@type": "Question", "name": "What is a good PSI threshold?", "acceptedAnswer": {"@type": "Answer", "text": "A common rule is under 0.1 stable, 0.1 to 0.25 worth watching, over 0.25 a significant shift. Adjust for how sensitive your model is."}}, {"@type": "Question", "name": "What's the difference between data drift and concept drift?", "acceptedAnswer": {"@type": "Answer", "text": "Data drift is a change in the inputs. Concept drift is a change in how inputs relate to the outcome. Concept drift reduces accuracy even when inputs look the same."}}, {"@type": "Question", "name": "Do LLMs experience drift?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Vendor model updates, prompt edits, changing retrieved documents and new user questions all shift behavior. Monitor with a fixed evaluation set and production quality signals."}}, {"@type": "Question", "name": "How often should you check for model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly for most business models, weekly for fast-moving ones like fraud or LLM apps, and after every model, prompt or data change."}}]}]}</script><style id="overnight-article-style">.overnight-content img{max-width:100%;height:auto}.overnight-table{max-width:100%;overflow-x:auto}.overnight-content table{width:100%}.overnight-content pre{overflow-x:auto}.overnight-content{min-width:0;overflow-wrap:anywhere}</style><meta name="citation_title" content="How to Detect Model Drift: PSI, KS Tests, Performance Monitoring and What to Do Next"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/11/30"/><meta name="citation_online_date" content="2026/11/29"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/how-to-detect-model-drift/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-detect-model-drift" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><p class="company-brain-backlink">Go deeper: <a href="/research/company-brain/23-failure-modes/">What Breaks, and the Safeguard for Each</a> (Chapter 23 of The Company Brain).</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-detect-model-drift" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--how-to-detect-model-drift.svg" alt="" width="420" height="201" decoding="async"/><h1>How to Detect Model Drift: PSI, KS Tests, Performance Monitoring and What to Do Next</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>How To</span><b>lowob</b> RESEARCH</p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-11-30">30 Nov 2026</time> · 5-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article overnight-content" data-original-slug="how-to-detect-model-drift" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<section id="answer" class="handoff-answer"><p><strong>IN SHORT:</strong> Model drift is when a model's inputs or the world it predicts change, so its accuracy slips. You detect it two ways: watch the inputs (are today's customers different from the training data?) and watch the results (are predictions still right?). Set a threshold for each, check monthly, and decide in advance what happens when one trips: retrain, recalibrate or roll back.</p></section>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>As of</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Common rule of thumb for Population Stability Index (PSI): under 0.1 stable, 0.1 to 0.25 watch, over 0.25 significant shift</td>
+<td>Industry practice</td>
+<td><strong>lowob</strong> RESEARCH</td>
+</tr>
+<tr id="fact-2">
+<td>Gartner projects use of AI evaluation tools rising from 18% of organizations to 60% by 2028</td>
+<td>Feb 2026</td>
+<td><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari, citing Gartner</a></td>
+</tr>
+<tr id="fact-3">
+<td>Gartner published its first Market Guide for AI Evaluation and Observability Platforms on 2 Feb 2026</td>
+<td>Feb 2026</td>
+<td><a href="https://www.gartner.com/en/documents/7387730">Gartner</a></td>
+</tr>
+<tr id="fact-4">
+<td>US bank model risk guidance (SR 26-2) expects ongoing monitoring of model performance</td>
+<td>Apr 2026</td>
+<td><a href="/research/sr-26-2-vs-sr-11-7/"><strong>lowob</strong>: SR 26-2 vs SR 11-7</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>
+<em>Chart: <strong>lowob</strong> RESEARCH. Source: Gartner via Sayari.</em></p><figure class="research-figure" id="figure-1"><img alt="Few teams use evaluation tools yet: 2026 18%; 2028 (Gartner projection) 60%." src="/assets/research/charts/how-to-detect-model-drift-1.svg" width="1200" height="675" loading="lazy"/><figcaption>Chart: <span class="lk"><b>lowob</b> RESEARCH</span>.<a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="the-three-kinds-of-drift">The three kinds of drift</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What changed</th>
+<th>Example</th>
+<th>How you spot it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data drift</strong></td>
+<td>The inputs</td>
+<td>A lead-scoring model trained on US leads now sees mostly European ones</td>
+<td>Compare input distributions to training data</td>
+</tr>
+<tr>
+<td><strong>Concept drift</strong></td>
+<td>The relationship between inputs and outcome</td>
+<td>The same lead profile used to convert at 10%, now 4%, because the market changed</td>
+<td>Watch accuracy against real outcomes</td>
+</tr>
+<tr>
+<td><strong>Label or prior drift</strong></td>
+<td>The base rate of the outcome</td>
+<td>Churn jumped across all customers after a price change</td>
+<td>Track the outcome rate itself</td>
+</tr>
+</tbody>
+</table></div>
+<p>Data drift is the early warning. Concept drift is what actually hurts.</p>
+<h2 id="method-1-watch-the-inputs">Method 1: Watch the inputs</h2>
+<p>Compare the distribution of each important input today with the distribution in your training data.</p>
+<ul>
+<li><strong>PSI (Population Stability Index):</strong> splits a variable into buckets and measures how much the share in each bucket moved. It's the standard in credit risk. The rule of thumb above is widely used, but set your own thresholds based on how sensitive your model is.</li>
+<li><strong>KS test (Kolmogorov-Smirnov):</strong> a statistical test of whether two samples come from the same distribution. Good for continuous variables. With large samples it flags tiny, harmless shifts, so pair it with a size measure like PSI.</li>
+<li><strong>Category share:</strong> for categorical inputs, track the share of each category month to month.</li>
+</ul>
+<p>Start with the 5 to 10 inputs that matter most to the model. Monitoring all of them buries the signal.</p>
+<h2 id="method-2-watch-the-results">Method 2: Watch the results</h2>
+<p>Input checks can't tell you the model is wrong. Performance checks can, once real outcomes arrive, and those lag (a churn model learns the truth months later).</p>
+<ul>
+<li><strong>Track the metric you validated on:</strong> accuracy, AUC, precision at your decision threshold, or forecast error.</li>
+<li><strong>Check calibration:</strong> of the cases the model scored at 70%, did about 70% happen? A model can rank well and still be badly calibrated.</li>
+<li><strong>Use proxy signals while you wait:</strong> for lead scoring, early-stage conversion rates; for fraud, analyst override rates.</li>
+</ul>
+<h2 id="drift-in-llm-applications">Drift in LLM applications</h2>
+<p>Large language model apps drift for different reasons. The vendor may update the model, the prompts change, the documents it retrieves change, and users ask new kinds of questions.</p>
+<p>We'd monitor four things.</p>
+<ol>
+<li><strong>Model version.</strong> Pin it where you can and log it on every call. Vendor model retirements force changes on a schedule you don't control.</li>
+<li><strong>Evaluation set scores.</strong> Keep 50 to 200 representative questions with good answers. Re-run them weekly and after any change.</li>
+<li><strong>Production quality signals:</strong> user thumbs-down, escalations to humans, and LLM-as-judge scores on a sample of real traffic. See <a href="/research/llm-as-a-judge-explained/">LLM as a judge</a>.</li>
+<li><strong>Input mix:</strong> cluster user questions monthly. A new cluster is new territory the app wasn't tested on.</li>
+</ol>
+<p>Tools for this are covered in <a href="/research/open-source-llm-observability-tools/">open-source LLM observability tools</a>.</p>
+<h2 id="thresholds-and-actions-decide-before-it-happens">Thresholds and actions: decide before it happens</h2>
+<div aria-label="Scrollable data table" class="overnight-table" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Threshold (example)</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PSI on a key input</td>
+<td>Over 0.25</td>
+<td>Investigate within a week; check performance</td>
+</tr>
+<tr>
+<td>Accuracy or AUC</td>
+<td>Drops more than 5% from validation</td>
+<td>Retrain or recalibrate</td>
+</tr>
+<tr>
+<td>Calibration</td>
+<td>Predicted vs actual off by more than 10 points in any band</td>
+<td>Recalibrate</td>
+</tr>
+<tr>
+<td>LLM eval set</td>
+<td>Score drops more than 5 points after a change</td>
+<td>Roll back the change</td>
+</tr>
+<tr>
+<td>Escalation rate</td>
+<td>Doubles week over week</td>
+<td>Review recent traffic and prompts</td>
+</tr>
+</tbody>
+</table></div>
+<p>Write these down with an owner. A drift alert with no agreed response just gets snoozed.</p>
+<h2 id="what-we-d-do">What we'd do</h2>
+<ol>
+<li><strong>List your models and AI apps</strong> with an owner for each.</li>
+<li><strong>Pick five key inputs per model</strong> and set up PSI monthly.</li>
+<li><strong>Set one performance metric</strong> with a threshold, and log it monthly.</li>
+<li><strong>For LLM apps, build a 100-question eval set</strong> and run it weekly.</li>
+<li><strong>Write the action table</strong> above for each system and keep it with the model's documentation.</li>
+</ol>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>What is model drift?</strong>
+When a model's accuracy degrades because the data it sees or the relationship it learned has changed since training.</p>
+<p><strong>How do you detect model drift?</strong>
+Compare input distributions to training data (PSI, KS tests) and track prediction performance against real outcomes. Input checks warn early; performance checks confirm harm.</p>
+<p><strong>What is a good PSI threshold?</strong>
+A common rule is under 0.1 stable, 0.1 to 0.25 worth watching, over 0.25 a significant shift. Adjust for how sensitive your model is.</p>
+<p><strong>What's the difference between data drift and concept drift?</strong>
+Data drift is a change in the inputs. Concept drift is a change in how inputs relate to the outcome. Concept drift reduces accuracy even when inputs look the same.</p>
+<p><strong>Do LLMs experience drift?</strong>
+Yes. Vendor model updates, prompt edits, changing retrieved documents and new user questions all shift behavior. Monitor with a fixed evaluation set and production quality signals.</p>
+<p><strong>How often should you check for model drift?</strong>
+Monthly for most business models, weekly for fast-moving ones like fraud or LLM apps, and after every model, prompt or data change.</p>
+<h2 id="next-move">Next move</h2>
+<p>Pick your most important model. Calculate PSI for its top five inputs this month against its training data. If any is over 0.25, you've found something worth a conversation.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.gartner.com/en/documents/7387730">Gartner: Market Guide for AI Evaluation and Observability Platforms (Feb 2026)</a></li>
+<li><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari: Gartner names AI evaluation a category</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>How to Detect Model Drift: PSI, KS Tests, Performance Monitoring and What to Do Next</cite>. <b>lowob</b> RESEARCH. Published 30 November 2026, updated 29 November 2026. <a href="/research/how-to-detect-model-drift/">https://lowob.com/research/how-to-detect-model-drift/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026howtodetectmodeldrift,
+  author  = {Wells, Chris},
+  title   = {How to Detect Model Drift: PSI, KS Tests, Performance Monitoring and What to Do Next},
+  organization = {lowob},
+  date    = {2026-11-30},
+  urldate = {2026-11-29},
+  url     = {https://lowob.com/research/how-to-detect-model-drift/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/how-to-detect-model-drift/#figure-1">https://lowob.com/research/how-to-detect-model-drift/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>30 Nov 2026: First published.</li>
+<li><strong>Next review, Jun 2027.</strong></li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a aria-label="Browse all lowob research" class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list and featured research" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-three-kinds-of-drift">The three kinds of drift</a></li><li><a href="#method-1-watch-the-inputs">Method 1: Watch the inputs</a></li><li><a href="#method-2-watch-the-results">Method 2: Watch the results</a></li><li><a href="#drift-in-llm-applications">Drift in LLM applications</a></li><li><a href="#thresholds-and-actions-decide-before-it-happens">Thresholds and actions: decide before it happens</a></li><li><a href="#what-we-d-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a class="toc-featured-link" href="/research/what-is-model-drift/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">What Is Model Drift? Types, Detection Methods and Tools</span></a><a class="toc-featured-link" href="/research/what-is-model-risk-management/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">What Is Model Risk Management? SR 26-2, OCC 2026-54 and the Three Lines Explained</span></a><a class="toc-featured-link" href="/research/model-risk-management-software/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">Model Risk Management Software for 2027: What It Does, Who Sells It, and How to Choose After SR 26-2</span></a><a class="toc-featured-link" href="/research/open-source-llm-observability-tools/"><span class="toc-featured-thumb toc-featured-thumb-logo"><img alt="" height="56" src="/assets/favicon.svg" width="56"/></span><span class="toc-featured-title">Open-Source LLM Observability Tools Going Into 2027: Who Got Acquired, What's Still Independent, and How to Stay Portable</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-model-drift/" style="--next-signal:#39FF14"><div><h2>What Is Model Drift? Types, Detection Methods and Tools</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-detect-model-drift">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

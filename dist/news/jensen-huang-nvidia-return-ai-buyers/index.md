@@ -1,15 +1,14 @@
 # Nvidia Reinstates Jensen Huang 11 Days After His Resignation. What AI Buyers Should Change
 
 Source: https://lowob.com/news/jensen-huang-nvidia-return-ai-buyers/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-23
-Function: Strategy
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Nvidia's board accepted Jensen Huang's resignation on November 11 and reinstated him on November 22. Buyers should test vendor dependencies, not forecast GPU supply.
+> Summary: Nvidia's board accepted Jensen Huang's resignation on Nov 11 and reinstated him Nov 22. Buyers should test vendor dependencies. Nobody can forecast GPU supply.
 
 **IN SHORT:** Nvidia's board accepted Jensen Huang's resignation as president, CEO and director effective November 11, named CFO Colette Kress interim CEO, then reinstated Huang in all three roles on November 22, announced November 23.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -33,9 +32,23 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 
 ## Sources
 
-- [NVIDIA departure filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)
-- [NVIDIA reinstatement filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
-- [NVIDIA press release on reinstatement (8-K exhibit, Nov 23)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
-- [NPR via WUSF: board says it does not intend to reinstate Huang (Nov 17)](https://www.wusf.org/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo)
+* [NVIDIA departure filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)
+* [NVIDIA reinstatement filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
+* [NVIDIA press release on reinstatement (8-K exhibit, Nov 23)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
+* [NPR via WUSF: board says it does not intend to reinstate Huang (Nov 17)](https://www.wusf.org/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

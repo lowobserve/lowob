@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: Long-cycle companies raise against milestones, not time. Build a capital stack that mixes dilutive, non-dilutive, strategic and project money, each matched to the risk it can carry, and show investors one retired risk per round. With a median two years between seed and Series A, runway has to cover the full sales cycle plus the next raise.
 
-Long-cycle companies raise against milestones, not time. Build a capital stack that mixes dilutive, non-dilutive, strategic and project money, and show investors one retired risk per round. The 2026 data supports the approach: hardware funding on Carta's platform nearly doubled in the first half of the year, but non-dilutive programmes proved slow and conditional, and US project lenders say plainly that they will not fund pilots.
+Long-cycle companies raise against milestones, not time. Build a capital stack that mixes dilutive, non-dilutive, strategic and project money, and show investors one retired risk per round. The 2026 data supports the approach: hardware funding on Carta's platform nearly doubled in the first half of the year, but non-dilutive programs proved slow and conditional, and US project lenders say plainly that they will not fund pilots.
 
 *This is commercial advice about how to run a raise, not investment advice.*
 
@@ -33,9 +33,9 @@ No single source carries a long-cycle company. The stack is layered, and each la
 | Ecosystem and foundation funds | Work that strengthens a shared protocol or network | Alignment with the ecosystem's priorities | Varies by ecosystem |
 | Project finance | Proven assets with contracted cash flows | Lender conditions, requires a proven model first | US federal energy loans prefer TRL 8 and contracted cash flows |
 
-Non-dilutive money goes first where it exists. It is slow, and the reporting is real, but it funds the work investors will not pay for yet. The slowness is not hypothetical. The Congressional Research Service records that US SBIR and STTR programmes, which obligated $4.4 billion and $662.3 million in awards in fiscal 2022, lost their authority for six months before the Small Business Innovation and Economic Security Act was signed on 13 April 2026. The new law extends them to 30 September 2031 and adds Strategic Breakthrough awards of up to $30 million, which must be matched dollar for dollar by new private capital or other funds. In Europe, the EIC Accelerator offers grants of up to €2.5 million covering 70% of development costs from technology readiness level 6, with equity of up to €10 million for market entry, across six cut-off dates in 2026.
+Non-dilutive money goes first where it exists. It is slow, and the reporting is real, but it funds the work investors will not pay for yet. The slowness is not hypothetical. The Congressional Research Service records that US SBIR and STTR programs, which obligated $4.4 billion and $662.3 million in awards in fiscal 2022, lost their authority for six months before the Small Business Innovation and Economic Security Act was signed on 13 April 2026. The new law extends them to 30 September 2031 and adds Strategic Breakthrough awards of up to $30 million, which must be matched dollar for dollar by new private capital or other funds. In Europe, the EIC Accelerator offers grants of up to €2.5 million covering 70% of development costs from technology readiness level 6, with equity of up to €10 million for market entry, across six cut-off dates in 2026.
 
-Strategic investors are useful when they need what you build. A corporate with a hard operational problem is a better partner than one running an innovation theatre. Check whether their ask is a cheque or a controlling relationship.
+Strategic investors are useful when they need what you build. A corporate with a hard operational problem is a better partner than one running an innovation theatre. Check whether their ask is a check or a controlling relationship.
 
 Project finance belongs later. It funds the hundredth unit, not the first. Mayer Brown's August 2026 guide to the US Office of Energy Dominance Financing, formerly the Loan Programs Office, notes a preferred technology readiness level of 8, that research, pilot and demonstration projects will be denied, that loans cannot exceed 80% of eligible project costs, and that direct loans are typically $500 million or more. Using equity to build hardware that project finance could fund is a common and expensive mistake. Using equity because project finance will not yet fund it is the correct choice.
 
@@ -71,7 +71,7 @@ The deck has one job on slide one and a different job on slide two.
 
 Slide one is the category. Why it will exist, why now, why it is large. This is where the investor decides whether to care.
 
-Slide two is the next eighteen months. The milestone this round funds, the proof you will have, and what that proof makes possible. This is where the investor decides whether to write a cheque.
+Slide two is the next eighteen months. The milestone this round funds, the proof you will have, and what that proof makes possible. This is where the investor decides whether to write a check.
 
 Most emerging tech decks are all slide one. They sell the future and never show the step. Investors who have seen a hundred category stories want to know what changes by next year.
 
@@ -81,7 +81,7 @@ Keep the claims register from [One truth, three audiences](https://lowob.com/res
 
 - **Size the round to a milestone.** Name the one it funds and the one after.
 - **Match each layer of capital to the risk it can carry.** Grants for research, equity for de-risking, project finance for proven units.
-- **Plan for slow public money.** Apply early and keep a fallback if a programme pauses.
+- **Plan for slow public money.** Apply early and keep a fallback if a program pauses.
 - **Fund the whole cycle plus the next raise.** Two years is the floor when the cycle is eighteen months.
 
 ## Common questions
@@ -122,6 +122,6 @@ One retired risk per round: technical de-risking in a real deployment, a paying 
 
 ## Next move
 
-Write the milestone this round funds and the one after it on one page. Then list every non-dilutive programme you qualify for, with its next deadline, and model the runway as if none of them pays out on time.
+Write the milestone this round funds and the one after it on one page. Then list every non-dilutive program you qualify for, with its next deadline, and model the runway as if none of them pays out on time.
 
 [Start a conversation](https://lowob.com/contact/)

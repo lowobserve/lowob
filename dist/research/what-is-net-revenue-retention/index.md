@@ -1,5 +1,7 @@
 # What Is Net Revenue Retention (NRR)?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-net-revenue-retention/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-04 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Net revenue retention (NRR) is the revenue a firm earns from a group of existing customers at the end of a period, divided by what the same customers paid at the start. It includes expansion, downgrades and churn, and excludes new customers. Above 100% means the existing base grows on its own. Its companion, gross revenue retention (GRR), excludes expansion and can never exceed 100%.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What net revenue retention means
 

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:iab-annual-leadership-meeting-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:IAB Annual Leadership Meeting 2027
+URL:https://lowob.com/research/ground-control/events/#iab-annual-leadership-meeting-2027
+DESCRIPTION:JW Marriott San Antonio Hill Country Resort & Spa, San Antonio, TX
+END:VEVENT
+END:VCALENDAR

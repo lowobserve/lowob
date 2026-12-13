@@ -1,15 +1,14 @@
 # Bank of Japan Puts Redemption at Face Value at the Center of Stablecoin Policy
 
 Source: https://lowob.com/news/japan-stablecoin-redemption/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-27
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: A Bank of Japan executive said stablecoins need reserve rules and links to central bank money. For payments teams, the test is what the receiver gets in the bank.
+> Summary: A Bank of Japan executive said stablecoins need reserve rules and links to central bank money. For payments teams: what does the receiver get?
 
-**IN SHORT:** BoJ Executive Director Kazushige Kamiyama said digital money forms will coexist, and stablecoins need reserve rules and links to central bank money to stay convertible at face value. It's a policy view, not new rules.
+**IN SHORT:** BoJ Executive Director Kazushige Kamiyama said digital money forms will coexist, and stablecoins need reserve rules and links to central bank money to stay convertible at face value. It's a policy view. No new rules come with it.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -23,18 +22,36 @@ A stablecoin and a tokenized bank deposit can both move on a ledger, but the rec
 
 1. Demo a normal payment and one submitted after the payout partner's cutoff, showing the bank credit and amount after fees.
 2. Ask partners who can redeem directly, where the fiat leg settles and who covers a shortfall, corridor by corridor.
-3. Put the bank credit, cutoff and exception owner in front of the buyer, not just transfer speed.
+3. Put the bank credit, cutoff and exception owner in front of the buyer. Transfer speed alone won't win the deal.
 
 ## If you already know this
 
-This is a speech, not regulation. Treat it as evidence of the central bank's priorities, and verify the specific route your customer would buy.
+This is a speech, so it carries no regulatory force. Treat it as evidence of the central bank's priorities, and verify the specific route your customer would buy.
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [Stablecoin Settlement Partner Scorecard](https://lowob.com/research/stablecoin-settlement-corridor-scorecard/)
+
 ## Sources
 
-- [Bank of Japan keynote](https://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm)
-- [The Block reporting](https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059)
-- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+* [Bank of Japan keynote](https://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm)
+* [The Block reporting](https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059)
+* [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

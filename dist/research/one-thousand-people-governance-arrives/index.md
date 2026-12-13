@@ -13,7 +13,7 @@ This is the fifth rung of [*The scale ladder*](https://lowob.com/research/the-sc
 
 ## Who starts asking
 
-Somewhere in this range, often earlier for regulated firms, the organisation acquires functions whose job is to ask questions about other functions' decisions. Risk. Compliance. Internal audit. Information security. Procurement teams at large customers who send hundred-question security reviews. Each wants to know who decided, on what basis, and who checked.
+Somewhere in this range, often earlier for regulated firms, the organization acquires functions whose job is to ask questions about other functions' decisions. Risk. Compliance. Internal audit. Information security. Procurement teams at large customers who send hundred-question security reviews. Each wants to know who decided, on what basis, and who checked.
 
 Regulation arrives at explicit size thresholds. The EU's Omnibus I Directive (EU) 2026/470, in force from 18 March 2026, narrowed the Corporate Sustainability Reporting Directive to EU companies with more than 1,000 employees and more than EUR 450 million of turnover. Its due-diligence counterpart now starts at 5,000 employees. Neither is an AI rule, but both bring the audit habit with them: documented processes, assurance, and a record of who approved what.
 
@@ -33,7 +33,7 @@ The regulatory picture changed in 2026, and the change cuts both ways.
 
 In US banking, SR 26-2, issued on 17 April 2026 by the Federal Reserve, the OCC and the FDIC, superseded SR 11-7 and is expected to be most relevant to banks with more than $30 billion of assets. Its footnote 3 states that generative and agentic AI models "are not within the scope of this guidance", and that a bank's own risk management and governance practices should determine the controls for them. US bank supervisors have not issued agent-specific logging rules. That leaves the design of those controls to the firm, and a firm that cannot show how an agent-assisted decision was made will still have to explain it.
 
-In the EU, Regulation (EU) 2026/1744, in force from 27 July 2026, moved the AI Act's Annex III high-risk obligations to 2 December 2027 and Annex I to 2 August 2028. It softened the Article 4 AI literacy obligation to a duty to support literacy. On 14 October 2026 the Commission published EN 18286, the first harmonised standard under the Act, covering the quality management system in Article 17. Orrick notes that it is designed to sit on top of ISO/IEC 42001 and that conformity with it gives a presumption of conformity for the requirements it covers. Our explainer [*The EU AI Act for commercial teams*](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) covers which uses are high-risk.
+In the EU, Regulation (EU) 2026/1744, in force from 27 July 2026, moved the AI Act's Annex III high-risk obligations to 2 December 2027 and Annex I to 2 August 2028. It softened the Article 4 AI literacy obligation to a duty to support literacy. On 14 October 2026 the Commission published EN 18286, the first harmonized standard under the Act, covering the quality management system in Article 17. Orrick notes that it is designed to sit on top of ISO/IEC 42001 and that conformity with it gives a presumption of conformity for the requirements it covers. Our explainer [*The EU AI Act for commercial teams*](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) covers which uses are high-risk.
 
 > The absence of an agent-specific rule is not the absence of an expectation. Someone will still ask how the decision was made.
 
@@ -43,7 +43,7 @@ In the EU, Regulation (EU) 2026/1744, in force from 27 July 2026, moved the AI A
 
 **An evidenced review gate.** Review that leaves proof: sources opened, time on item, class of edit, blind second looks on a sample. [*A reviewer who does not verify is not a control*](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/) explains why approval alone proves little.
 
-**Agent identity and permissions.** Every agent registered, with an owner, a scope, and permissions that follow the user it acts for. This is the area where the large software vendors are competing hardest, and for most organisations it is a buy, not a build. Microsoft's Entra Agent ID, for example, documents agent identities created from blueprints, named owners and sponsors, inheritable permissions, conditional access policies for agents and lifecycle governance, with Agent 365 as a control plane built on it. Our explainer [*What is agent identity?*](https://lowob.com/research/what-is-agent-identity/) compares the approaches.
+**Agent identity and permissions.** Every agent registered, with an owner, a scope, and permissions that follow the user it acts for. This is the area where the large software vendors are competing hardest, and for most organizations it is a buy, not a build. Microsoft's Entra Agent ID, for example, documents agent identities created from blueprints, named owners and sponsors, inheritable permissions, conditional access policies for agents and lifecycle governance, with Agent 365 as a control plane built on it. Our explainer [*What is agent identity?*](https://lowob.com/research/what-is-agent-identity/) compares the approaches.
 
 **Retention and deletion, agreed with counsel.** What is kept, for how long, who can see it, and how deletion leaves a tombstone rather than a hole.
 
@@ -59,7 +59,7 @@ At this size, connectors, enterprise search, assistants and agent registries are
 
 **In practice:** write the trace specification with compliance for each AI-assisted decision class. Register every agent with an owner, scope and inherited permissions. Assign each decision record to its business function, and give the platform team standards and tooling. Run a reconstruction drill: rebuild a three-month-old decision end to end, and time it.
 
-**What would prove this wrong:** thousand-person organisations passing audits, examinations and customer security reviews of AI-assisted decisions without traces or evidenced review. The next rung, [*Ten thousand people: density, and the case for federation*](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/), is where those traces become numerous enough to learn from.
+**What would prove this wrong:** thousand-person organizations passing audits, examinations and customer security reviews of AI-assisted decisions without traces or evidenced review. The next rung, [*Ten thousand people: density, and the case for federation*](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/), is where those traces become numerous enough to learn from.
 
 ## lowob takeaways
 

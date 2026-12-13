@@ -1,5 +1,7 @@
 # What Is a Knowledge Graph (for AI)?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-a-knowledge-graph/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-12 · Updated: 2026-11-17
@@ -9,13 +11,12 @@ Function: Strategy
 
 A knowledge graph stores information as entities, such as companies, people, products and contracts, connected by named relationships, such as "works at", "signed" or "replaced". For AI, it gives a model a map of how facts connect, so it can answer questions that need several hops across sources. Text search finds similar passages; a graph follows links. Graphs help most where relationships matter and least where nobody maintains them.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What a knowledge graph means
 
 A knowledge graph is a way of storing facts as a network. Each node is an entity, a thing with an identity. Each edge is a relationship with a name. For example, the sentence "a mid-size logistics client renewed its contract on 1 March" becomes a set of linked facts: the client, the contract, the renewal, the date, and the person who signed it.
 
-The idea is older than the current AI wave. The W3C's Resource Description Framework (RDF) standardises the basic unit; its 1.1 version, a 2014 W3C Recommendation, states that an RDF triple consists of a subject, a predicate and an object, and that a graph is a set of triples. Google's Knowledge Graph, launched in May 2012, made the idea familiar to search users. Its launch post described a graph of more than 500 million objects and over 3.5 billion facts and relationships, designed to understand "real-world entities and their relationships to one another: things, not strings."
+The idea is older than the current AI wave. The W3C's Resource Description Framework (RDF) standardizes the basic unit; its 1.1 version, a 2014 W3C Recommendation, states that an RDF triple consists of a subject, a predicate and an object, and that a graph is a set of triples. Google's Knowledge Graph, launched in May 2012, made the idea familiar to search users. Its launch post described a graph of more than 500 million objects and over 3.5 billion facts and relationships, designed to understand "real-world entities and their relationships to one another: things, not strings."
 
 | Knowledge graph | Vector index | Relational database |
 | --- | --- | --- |

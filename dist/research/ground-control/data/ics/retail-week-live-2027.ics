@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:retail-week-live-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Retail Week LIVE 2027
+URL:https://lowob.com/research/ground-control/events/#retail-week-live-2027
+DESCRIPTION:Convene 155 Bishopsgate, London
+END:VEVENT
+END:VCALENDAR

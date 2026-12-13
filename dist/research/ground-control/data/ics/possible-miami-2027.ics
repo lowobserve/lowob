@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:possible-miami-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:POSSIBLE Miami 2027
+URL:https://lowob.com/research/ground-control/events/#possible-miami-2027
+DESCRIPTION:Fontainebleau and Eden Roc, Miami Beach, Miami Beach, FL
+END:VEVENT
+END:VCALENDAR

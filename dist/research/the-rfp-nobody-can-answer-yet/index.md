@@ -13,7 +13,7 @@ More of the requests for proposals reaching us ask for three things in one brief
 
 A pattern has become hard to miss in the briefs we receive. A company issues one RFP asking for an assistant for its staff, connectors into its email, drive and CRM, and something it calls a brain, knowledge base or "single source of truth" that AI agents can work from. The requirements are reasonable. The structure is not. Everything is due at once, the internal owner is rarely named, and the brief seldom says how anyone will know, six months later, whether it worked.
 
-Vendors respond in kind. A search vendor proposes to index everything. A CRM vendor proposes an upgrade with an assistant attached. A consultancy proposes a multi-month programme ending in an operating model. Each answer is defensible on its own terms, and they cannot be compared, because each vendor has quietly defined "brain" as the thing it sells.
+Vendors respond in kind. A search vendor proposes to index everything. A CRM vendor proposes an upgrade with an assistant attached. A consultancy proposes a multi-month program ending in an operating model. Each answer is defensible on its own terms, and they cannot be compared, because each vendor has quietly defined "brain" as the thing it sells.
 
 This piece explains why the briefs look like this, what the market can and cannot deliver today, and the order of build that the rest of this series follows.
 
@@ -23,13 +23,13 @@ With the vendor vocabulary removed, three requests remain.
 
 | Layer | What the brief asks for | What it usually means in practice |
 | --- | --- | --- |
-| Tooling | "AI for all staff", assistant licences, automation | Seats for a chat assistant, plus some workflow glue |
+| Tooling | "AI for all staff", assistant licenses, automation | Seats for a chat assistant, plus some workflow glue |
 | Context layer | "Connect our systems", "one source of truth" | Connectors into suite, CRM and drive, with search that respects permissions |
 | Brain | "Institutional memory", "knows our clients", "agents that act" | A system that knows what the firm decided, remembers what happened, and lets agents act on it |
 
 The third row is where the budget really sits and where the brief is least specific. It is also the part no single product delivers.
 
-What the briefs leave out is consistent. They rarely set a sequence, so tooling, connectors and agents are scoped in parallel. They rarely name an internal owner with time to make it work. And they rarely define a measure of success that a finance director would accept. Those three gaps, more than any vendor choice, decide whether the programme survives its first renewal.
+What the briefs leave out is consistent. They rarely set a sequence, so tooling, connectors and agents are scoped in parallel. They rarely name an internal owner with time to make it work. And they rarely define a measure of success that a finance director would accept. Those three gaps, more than any vendor choice, decide whether the program survives its first renewal.
 
 ## Why nobody can answer it yet
 
@@ -37,9 +37,9 @@ The honest reason vendors answer so differently is that the full brain does not 
 
 In *The first two-fifths* we broke the promise into five parts: knowledge, memory, meaning, governance and judgment. The market has built two of them well. Data owners and search vendors have built knowledge: trusted content, made callable by agents. Software incumbents have built governance: identity, permissions and agent registries. Meaning exists in narrow form. Memory and judgment are largely missing, because both depend on something software rarely does: link an outcome back to the decision that caused it.
 
-The large platforms now sell the context layer explicitly. Microsoft made Work IQ generally available in June 2026 as a permission-aware context layer billed on usage. Google's October 2026 Gemini Enterprise launch described an agent with four memory types and a shared knowledge catalogue. Both are serious products. Neither claims to know why a company made a decision, or whether that decision was right.
+The large platforms now sell the context layer explicitly. Microsoft made Work IQ generally available in June 2026 as a permission-aware context layer billed on usage. Google's October 2026 Gemini Enterprise launch described an agent with four memory types and a shared knowledge catalog. Both are serious products. Neither claims to know why a company made a decision, or whether that decision was right.
 
-Memory is where claims and evidence diverge most. Patronus AI's MEMTRACK benchmark, which simulates work spread across Slack, Linear and Git, found current models and memory add-ons struggling to track state over long horizons and to resolve conflicting information. Independent reproductions summarised by Mnemoverse found vendor-reported memory scores of 92% to 97% falling to 49% to 74% when third parties ran them. In *Retrieval is not the bottleneck* we reached the same conclusion from a different direction: systems usually find the right material and then weigh it badly when facts have changed.
+Memory is where claims and evidence diverge most. Patronus AI's MEMTRACK benchmark, which simulates work spread across Slack, Linear and Git, found current models and memory add-ons struggling to track state over long horizons and to resolve conflicting information. Independent reproductions summarized by Mnemoverse found vendor-reported memory scores of 92% to 97% falling to 49% to 74% when third parties ran them. In *Retrieval is not the bottleneck* we reached the same conclusion from a different direction: systems usually find the right material and then weigh it badly when facts have changed.
 
 ## Spending has outrun use
 

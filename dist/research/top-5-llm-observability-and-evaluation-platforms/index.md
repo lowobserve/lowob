@@ -1,4 +1,4 @@
-# LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price
+# LLM Observability Tools: 10 Platforms Compared on Tracing, Evals, OpenTelemetry and Price
 
 Source: https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/
 Publisher: lowob (https://lowob.com/)
@@ -7,7 +7,7 @@ Published: 2026-10-20
 Function: Operations
 Research checked: 2026-11-28
 
-> Summary: Langfuse, LangSmith, Arize, Braintrust and Datadog compared on tracing, evals, OpenTelemetry, self-hosting and list price, plus how to move off OpenAI Evals.
+> Summary: Langfuse, LangSmith, Arize, Braintrust, Datadog, Opik, MLflow, Logfire, Weave and HoneyHive compared on tracing, evals, OpenTelemetry and price.
 
 <section id="answer">
 
@@ -178,7 +178,7 @@ Not for you: if you make fewer than a few thousand model calls a month, the free
 
 ## Common questions
 
-**What are the best LLM observability tools in 2026?**
+**What are the best LLM observability tools in 2027?**
 Our top five are Langfuse, LangSmith, Arize (Phoenix and AX), Braintrust and Datadog LLM Observability. Langfuse wins if you need to self-host; LangSmith if you build on LangChain or LangGraph; Braintrust if evals are the main job; Datadog if you already run Datadog.
 
 **Which LLM observability tools can I self-host?**

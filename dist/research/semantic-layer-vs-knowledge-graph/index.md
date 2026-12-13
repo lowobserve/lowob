@@ -1,5 +1,7 @@
 # Semantic Layer vs Knowledge Graph
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/semantic-layer-vs-knowledge-graph/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-11 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A semantic layer fixes how business terms and numbers are calculated, such as revenue, active client or win rate, so every report and agent gets the same answer. A knowledge graph records how things connect, such as which person signed which contract and which proposal replaced which, so a system can follow those links. The semantic layer answers "how much"; the graph answers "how is this related". Both make business meaning explicit, and most commercial teams need the definitions first.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What the two terms mean
 
@@ -31,7 +32,7 @@ A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) store
 
 The line is blurrier than it looks. dbt's own documentation says MetricFlow works through YAML files "where a semantic graph links language to data," and calls entities the "edges between semantic models." A semantic layer is a small graph of tables and joins.
 
-The Sequeda, Allemang and Jacob benchmark shows the overlap from the other side. Its knowledge graph was "a contextual layer incorporating an ontology and mappings" over an insurance company's SQL database. The data stayed in the database. What the graph added was explicit meaning: what a policy is, how a claim relates to it. That is the job a semantic layer does, written in graph form. GPT-4 accuracy rose from 16% to 54%. The authors work at data.world, a data-catalogue vendor, so treat it as one domain and one vendor's test. The lesson is that explicit meaning beats raw tables, whichever format holds it.
+The Sequeda, Allemang and Jacob benchmark shows the overlap from the other side. Its knowledge graph was "a contextual layer incorporating an ontology and mappings" over an insurance company's SQL database. The data stayed in the database. What the graph added was explicit meaning: what a policy is, how a claim relates to it. That is the job a semantic layer does, written in graph form. GPT-4 accuracy rose from 16% to 54%. The authors work at data.world, a data-catalog vendor, so treat it as one domain and one vendor's test. The lesson is that explicit meaning beats raw tables, whichever format holds it.
 
 The real difference is the kind of question each one is built for.
 

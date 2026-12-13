@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/what-is-a-co-marketing-agreement/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
@@ -14,7 +15,7 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Co-marketing works when both sides agree, before launch, what each puts in and what each gets out. The clause that matters most is lead ownership, and that is limited by what people agreed to on the sign-up form, not just by what the partners agree with each other. Get the form and the credit rules right, and the rest is a short document.
+**IN SHORT:** Co-marketing works when both sides agree, before launch, what each puts in and what each gets out. The clause that matters most is lead ownership, and it's limited by what people agreed to on the sign-up form as well as by what the partners agree with each other. Get the form and the credit rules right, and the rest is a short document.
 
 ## Key facts
 

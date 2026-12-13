@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/site.css?v=18" rel="stylesheet"/>
+<link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/>
+<link href="/assets/research-release.css?v=1" rel="stylesheet"/>
+<link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/>
+<link href="/assets/build-order.css?v=20261209" rel="stylesheet"/>
+<link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2"><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/><link href="/assets/tools/tools.css?v=3" rel="stylesheet"/>
+<title>SaaS Renewal Checker: Exposure, Notice Dates, Build vs Buy | lowob</title>
+<link href="https://lowob.com/synapse/renewal-checker/" rel="canonical"/>
+<meta name="description" content="Sort every software contract into high, moderate or low exposure before renewal, get notice dates and a 90-day calendar, and test build versus buy."/>
+<meta content="Chris Wells" name="author"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="SaaS Renewal Checker: Exposure, Notice Dates, Build vs Buy" property="og:title"/>
+<meta content="Sort every software contract into high, moderate or low exposure before renewal, get notice dates and a 90-day calendar, and test build versus buy." property="og:description"/>
+<meta content="https://lowob.com/synapse/renewal-checker/" property="og:url"/>
+<meta content="https://lowob.com/assets/tools/synapse--renewal-checker.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="SaaS Renewal Checker" property="og:image:alt"/>
+<meta content="lowob" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="SaaS Renewal Checker: Exposure, Notice Dates, Build vs Buy" name="twitter:title"/>
+<meta content="Sort every software contract into high, moderate or low exposure before renewal, get notice dates and a 90-day calendar, and test build versus buy." name="twitter:description"/>
+<meta content="https://lowob.com/assets/tools/synapse--renewal-checker.png" name="twitter:image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "SaaS Renewal Checker", "url": "https://lowob.com/synapse/renewal-checker/", "description": "Sort every software contract into high, moderate or low exposure before renewal, get notice dates and a 90-day calendar, and test build versus buy.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/tools/synapse--renewal-checker.png", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "citation": ["https://lowob.com/research/renewal-season/04-exposure-map/", "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai", "https://www.thesaascfo.com/the-saaspocalypse-ai-agents-vibe-coding-and-the-changing-economics-of-saas/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://lowob.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "SaaS Renewal Checker", "item": "https://lowob.com/synapse/renewal-checker/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which software is most at risk at renewal?", "acceptedAnswer": {"@type": "Answer", "text": "Tools whose value is mainly the interface, priced entirely per seat, easy to rebuild with a coding agent, that don't get smarter from your data and carry few compliance needs. Internal request forms, simple dashboards, single-team project boards and meeting notes usually score high."}}, {"@type": "Question", "name": "Should we build instead of renewing?", "acceptedAnswer": {"@type": "Answer", "text": "Only for tools specific to how your company works, used by one team, with no compliance needs. For the rest, a credible build estimate is most useful in the renewal negotiation, because upkeep often makes the build cost about the same as the subscription within a year or two."}}, {"@type": "Question", "name": "When should I give notice on a SaaS contract?", "acceptedAnswer": {"@type": "Answer", "text": "Check each contract's notice clause; 30, 60 and 90 days are common. The checker works out the notice date from the renewal date and flags any that have passed, and the calendar file puts each one in your diary."}}, {"@type": "Question", "name": "Is my data saved or shared?", "acceptedAnswer": {"@type": "Answer", "text": "Your rows are saved in this browser only. Nothing reaches lowob unless you copy your results and send a brief."}}]}]}</script>
+</head>
+<body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=synapse-renewal-checker" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=synapse-renewal-checker" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article tool-page" id="tool">
+<header class="research-article-hero"><h1>SaaS Renewal Checker</h1>
+<div class="research-article-meta"><p class="bo-series"><span>Free tools</span><a href="/tools/">All free tools</a></p>
+<span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Updated <time datetime="2026-12-09">9 Dec 2026</time> · Runs in your browser · Free, no sign-up</span></div></header>
+<div class="research-article-layout"><div class="research-article-body tool-body" id="article-body">
+<p class="tool-lede">List the contracts coming up. Tick five exposure signals for each. You get a renewal map that says what to keep, what to rent short and what to replace or build, plus notice dates, a 90-day calendar file and a three-year build-versus-buy check.</p>
+<div class="tool-shell">
+
+<section class="tool-panel" aria-labelledby="t1">
+<h2 id="t1">1. List the contracts coming up</h2>
+<p class="help">One row per tool. Tick each exposure signal that's true for you. Add as many rows as you need; ten covers most first passes.</p>
+<div class="article-table-scroll" role="region" tabindex="0" aria-label="Contracts"><table class="tool-table wide" id="rows">
+<thead><tr><th>Tool</th><th>Category</th><th class="num">Annual cost ($)</th><th>Renewal date</th><th class="num">Seats paid</th><th class="num">Seats active</th><th title="Its value is mainly the interface or workflow convenience">1</th><th title="It's priced entirely per seat">2</th><th title="A coding agent could rebuild what you use in weeks">3</th><th title="Your data doesn't make it smarter over time">4</th><th title="It carries few compliance or security requirements">5</th><th></th></tr></thead>
+<tbody></tbody></table></div>
+<p class="help">The five signals, from <a href="/research/renewal-season/04-exposure-map/">Renewal Season chapter 4</a>: <b>1</b> its value is mainly the interface or workflow convenience; <b>2</b> it's priced entirely per seat; <b>3</b> a coding agent could rebuild what you use in weeks; <b>4</b> your data doesn't make it smarter over time; <b>5</b> it carries few compliance or security requirements.</p>
+<div class="tool-fields">
+<label class="tool-field"><span class="lab">Notice period</span><select id="notice"><option value="30">30 days</option><option value="60" selected>60 days</option><option value="90">90 days</option></select><small>How long before renewal you must give notice. Check each contract.</small></label>
+</div>
+<div class="tool-actions"><button class="tool-btn" id="addrow" type="button">Add a row</button></div>
+<div class="tool-actions"><button class="tool-btn primary" data-run type="button">Show my results</button><button class="tool-btn" data-example type="button">Load an example</button><button class="tool-btn" data-reset type="button">Start over</button><span class="tool-saved"></span></div>
+</section>
+<section class="tool-panel" aria-labelledby="t2">
+<h2 id="t2">2. Build or keep renting? (optional)</h2>
+<p class="help">For one tool you're tempted to rebuild. The defaults are the worked example from chapter 4: a 200-person company paying $15 a user a month. The engineer cost is an example; use your own.</p>
+<div class="tool-fields">
+<label class="tool-field"><span class="lab">Subscription per year ($)</span><input type="number" id="b_sub" value="36000" min="0"/></label>
+<label class="tool-field"><span class="lab">Weeks to build</span><input type="number" id="b_weeks" value="2" min="0" step="0.5"/></label>
+<label class="tool-field"><span class="lab">Engineer cost per year ($)</span><input type="number" id="b_eng" value="180000" min="0"/><small>Example figure. Use a fully loaded cost.</small></label>
+<label class="tool-field"><span class="lab">Upkeep (% of one engineer)</span><input type="number" id="b_keep" value="10" min="0" max="100"/><small>Hosting, security reviews, fixes and requests.</small></label>
+<label class="tool-field"><span class="lab">Hosting and tools per year ($)</span><input type="number" id="b_host" value="2400" min="0"/><small>Example figure.</small></label>
+</div>
+</section>
+<section class="tool-panel tool-results" hidden aria-labelledby="t3">
+<h2 id="t3">Your renewal map</h2>
+<div class="tool-kpis" id="kpis"></div>
+<div class="article-table-scroll" role="region" tabindex="0" aria-label="Results"><table class="tool-table" id="out"><thead><tr><th>Tool</th><th>Exposure</th><th>What to do at renewal</th><th class="num">Days left</th><th>Give notice by</th><th class="num">Unused seats</th></tr></thead><tbody></tbody></table></div>
+<h3>Three-year build versus buy</h3>
+<div id="bvb"></div>
+<div class="tool-actions"><button class="tool-btn" data-copy type="button">Copy my results</button><button class="tool-btn" data-csv type="button">Download CSV</button><a class="tool-btn primary" data-send href="/contact/?offer=synapse&amp;topic=tool-synapse-renewal-checker&amp;source=tool-synapse-renewal-checker">Send to <b>lowob</b> →</a></div><p class="tool-note">"Send to lowob" copies your results and opens the brief form, so you can paste them in.</p>
+<div class="tool-actions"><button class="tool-btn" id="ics" type="button">Download the 90-day renewal calendar (.ics)</button></div>
+</section>
+
+</div>
+<section class="tool-content">
+
+<h2 id="how-it-works">How the checker works</h2>
+<p>Software is most exposed at renewal when its value is the interface, it's priced only per seat, it holds little data of its own and it carries few compliance needs. It holds up best when it's a system of record with years of data, compliance built in, and agents that depend on its data. Each tool gets one point per exposure signal: four or five is high exposure, two or three is moderate, and none or one is lower.</p>
+<p>The three piles get three different treatments. Keep the lower-exposure tools, but negotiate on price and data access. Rent the moderate ones on short terms while you pilot a challenger as an overlay. Replace, consolidate or build the high-exposure ones, and renew them month to month if you have to. That's the method from <a href="/research/renewal-season/04-exposure-map/">The Exposure Map</a>, chapter 4 of <a href="/research/renewal-season/">Renewal Season</a>.</p>
+<h3>Why the build looks cheaper than it is</h3>
+<p>A working version of a simple tool can take an engineer with a coding agent two weeks. After that you own the hosting, security reviews, access control, bug fixes and every feature request for as long as the tool lives. If that takes 10% of one engineer's time, the build costs about the same as the subscription within a year or two. The build-versus-buy table counts that upkeep for three years.</p>
+<p>In 2026, 32% of organizations decided against buying at least one software product because they could build it with agentic coding tools, according to McKinsey's State of AI survey.</p>
+
+<h2 id="related">Where to go next</h2>
+<div class="tool-next"><a href="/research/renewal-season/"><strong>Renewal Season</strong><span>The 25-chapter series on what nimble software is replacing</span></a><a href="/synapse/stack/"><strong>2027 stack builder and tool directory</strong><span>582 tools in 45 categories, with keep, buy, configure or build tags</span></a><a href="/synapse/tools/"><strong>Tool reviews</strong><span>94 reviews, editorial, nobody pays to be listed</span></a><a href="/research/the-2027-stack-audit/"><strong>The 2027 Stack Audit</strong><span>The seven-pass method and free worksheets</span></a><a href="/research/ground-control/"><strong>groundcontrol</strong><span>The 2027 calls and the tool directory</span></a></div>
+<section class="tool-panel"><h2>Want a second pair of eyes on your results?</h2><p class="help">Copy your results, then send them with a short brief. Chris reads every brief and replies within two working days. Every engagement starts with a free one-hour consultation.</p><div class="tool-actions"><a class="tool-btn primary" href="/contact/?offer=synapse&amp;source=tool-synapse-renewal-checker">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a><a class="tool-btn" href="/tools/">All free tools</a></div></section>
+<h2 id="common-questions">Common questions</h2>
+<h3>Which software is most at risk at renewal?</h3>
+<p>Tools whose value is mainly the interface, priced entirely per seat, easy to rebuild with a coding agent, that don't get smarter from your data and carry few compliance needs. Internal request forms, simple dashboards, single-team project boards and meeting notes usually score high.</p>
+<h3>Should we build instead of renewing?</h3>
+<p>Only for tools specific to how your company works, used by one team, with no compliance needs. For the rest, a credible build estimate is most useful in the renewal negotiation, because upkeep often makes the build cost about the same as the subscription within a year or two.</p>
+<h3>When should I give notice on a SaaS contract?</h3>
+<p>Check each contract's notice clause; 30, 60 and 90 days are common. The checker works out the notice date from the renewal date and flags any that have passed, and the calendar file puts each one in your diary.</p>
+<h3>Is my data saved or shared?</h3>
+<p>Your rows are saved in this browser only. Nothing reaches lowob unless you copy your results and send a brief.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://lowob.com/research/renewal-season/04-exposure-map/">lowob RESEARCH: The Exposure Map (Renewal Season, chapter 4)</a></li>
+<li><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">McKinsey: The state of AI in 2026</a></li>
+<li><a href="https://www.thesaascfo.com/the-saaspocalypse-ai-agents-vibe-coding-and-the-changing-economics-of-saas/">The SaaS CFO: The SaaSpocalypse</a></li>
+</ul>
+<p class="tool-note">Your answers stay in this browser. Nothing is sent to <b>lowob</b> unless you choose to send a brief.</p>
+</section>
+</div></div>
+</article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=synapse-renewal-checker">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script src="/assets/tools/tools.js?v=2"></script>
+<script>
+
+(function(){
+var T=lowobTools, SIG=[["ui", "Its value is mainly the interface or workflow convenience"], ["seat", "It's priced entirely per seat"], ["copy", "A coding agent could rebuild what you use in weeks"], ["data", "Your data doesn't make it smarter over time"], ["comp", "It carries few compliance or security requirements"]], CATS=["General ledger, payroll", "CRM (as the record)", "Help desk seats", "Sales data subscriptions", "Meeting notes, transcription", "Internal request forms, simple dashboards", "Project boards for one team", "Security tooling", "Other"];
+var tb=document.querySelector('#rows tbody');
+function row(d){d=d||{};var tr=document.createElement('tr');
+ tr.innerHTML='<td><input type="text" data-k="name" placeholder="Tool name" value="'+(d.name||'').replace(/"/g,'&quot;')+'"/></td>'+
+ '<td><select data-k="cat">'+CATS.map(function(c){return '<option'+(c===d.cat?' selected':'')+'>'+c+'</option>'}).join('')+'</select></td>'+
+ '<td><input type="number" min="0" data-k="cost" value="'+(d.cost||'')+'"/></td>'+
+ '<td><input type="date" data-k="date" value="'+(d.date||'')+'"/></td>'+
+ '<td><input type="number" min="0" data-k="paid" value="'+(d.paid||'')+'"/></td>'+
+ '<td><input type="number" min="0" data-k="active" value="'+(d.active||'')+'"/></td>'+
+ SIG.map(function(s,i){return '<td><input type="checkbox" aria-label="'+s[1]+'" data-k="'+s[0]+'"'+(d[s[0]]?' checked':'')+'/></td>'}).join('')+
+ '<td><button class="tool-btn" type="button" aria-label="Remove row" data-del>×</button></td>';
+ tb.appendChild(tr);}
+tb.addEventListener('click',function(e){if(e.target.hasAttribute('data-del')){e.target.closest('tr').remove();}});
+document.getElementById('addrow').addEventListener('click',function(){row();});
+function rows(){return [].map.call(tb.querySelectorAll('tr'),function(tr){var d={};tr.querySelectorAll('[data-k]').forEach(function(el){d[el.dataset.k]=el.type==='checkbox'?el.checked:el.value});return d;}).filter(function(d){return d.name});}
+function collect(){return {rows:rows(),notice:document.getElementById('notice').value,b:['b_sub','b_weeks','b_eng','b_keep','b_host'].map(function(id){return document.getElementById(id).value})};}
+function restore(s){tb.innerHTML='';(s.rows||[]).forEach(row);if(!(s.rows||[]).length){row();row();row();}
+ document.getElementById('notice').value=s.notice||'60';(s.b||[]).forEach(function(v,i){document.getElementById(['b_sub','b_weeks','b_eng','b_keep','b_host'][i]).value=v;});}
+function exposure(d){var n=SIG.filter(function(s){return d[s[0]]}).length;
+ if(n>=4)return {n:n,level:'High',cls:'tool-bad',act:'Replace, consolidate or build. Renew month to month if you must. Watch for shadow tools and duplicate spend.'};
+ if(n>=2)return {n:n,level:'Moderate',cls:'tool-warn',act:'Pilot a challenger as an overlay and renew short. Cut seats you no longer need.'};
+ return {n:n,level:'Lower',cls:'tool-ok',act:'Keep. Negotiate on price and data access; sign longer if the price is right. Check export rights, API limits and AI add-on charges.'};}
+function days(date){if(!date)return NaN;var t=new Date(date+'T00:00:00');return Math.round((t-new Date(new Date().toDateString()))/864e5);}
+function addDays(date,n){var t=new Date(date+'T00:00:00');t.setDate(t.getDate()+n);return t;}
+function fmt(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});}
+var last=[];
+function compute(){var R=rows(),notice=+document.getElementById('notice').value,body=document.querySelector('#out tbody');body.innerHTML='';last=[];
+ var tot=0,hi=0,soon=0,waste=0;
+ R.forEach(function(d){var e=exposure(d),dl=days(d.date),cost=+d.cost||0,paid=+d.paid||0,act=+d.active||0,unused=paid&&act?Math.max(0,paid-act):0;
+  var nb=d.date?addDays(d.date,-notice):null;tot+=cost;if(e.level==='High')hi+=cost;if(isFinite(dl)&&dl<=90&&dl>=0)soon++;if(paid)waste+=cost*unused/paid;
+  last.push({d:d,e:e,dl:dl,nb:nb,unused:unused});
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td>'+esc(d.name)+'<br><small>'+esc(d.cat)+'</small></td><td class="'+e.cls+'">'+e.level+' ('+e.n+' of 5)</td><td>'+e.act+'</td><td class="num">'+(isFinite(dl)?dl:'')+'</td><td>'+(nb?fmt(nb)+(nb<new Date()?' <span class="tool-bad">(passed)</span>':''):'')+'</td><td class="num">'+(unused||'')+'</td>';
+  body.appendChild(tr);});
+ document.getElementById('kpis').innerHTML=k(T.money(tot),'annual spend listed')+k(T.money(hi),'in high-exposure tools')+k(String(soon),'renewals in the next 90 days')+k(T.money(waste),'a year on unused seats');
+ var B=['b_sub','b_weeks','b_eng','b_keep','b_host'].map(function(id){return T.num(document.getElementById(id))});
+ var buy=B[0]*3, build=B[2]*B[1]/52 + (B[2]*B[3]/100 + B[4])*3;
+ var y1=B[2]*B[1]/52+B[2]*B[3]/100+B[4];
+ document.getElementById('bvb').innerHTML='<table class="tool-table"><tr><th></th><th class="num">Year 1</th><th class="num">Three years</th></tr>'+
+  '<tr><td>Keep renting</td><td class="num">'+T.money(B[0])+'</td><td class="num">'+T.money(buy)+'</td></tr>'+
+  '<tr><td>Build and own it</td><td class="num">'+T.money(y1)+'</td><td class="num">'+T.money(build)+'</td></tr></table>'+
+  '<p>'+(build<buy*0.7?'<span class="tool-ok">Building looks clearly cheaper over three years.</span> Check it is specific to how you work, used by one team and free of compliance needs before you commit.':build<buy?'<span class="tool-warn">Building is only slightly cheaper.</span> A build estimate is most useful in the renewal negotiation.':'<span class="tool-bad">Renting is cheaper once upkeep is counted.</span> Use the build estimate to negotiate instead.')+'</p>';}
+function k(v,l){return '<div class="tool-kpi"><b>'+v+'</b><small>'+l+'</small></div>';}
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
+function summary(){compute();return 'lowob SaaS renewal checker results\n'+last.map(function(x){return '- '+x.d.name+' ('+x.d.cat+'): '+x.e.level+' exposure, '+x.e.n+'/5 signals; renews '+(x.d.date||'n/a')+(x.nb?'; notice by '+fmt(x.nb):'')+'; $'+(x.d.cost||0)+'/yr'}).join('\n');}
+function csvRows(){compute();return [['Tool','Category','Annual cost','Renewal date','Notice by','Exposure','Signals','Unused seats','Action']].concat(last.map(function(x){return [x.d.name,x.d.cat,x.d.cost,x.d.date,x.nb?x.nb.toISOString().slice(0,10):'',x.e.level,x.e.n,x.unused,x.e.act]}));}
+function ics(){compute();var now=new Date(),lim=new Date();lim.setDate(lim.getDate()+90);
+ var ev=[];last.forEach(function(x){if(!x.d.date)return;var r=new Date(x.d.date+'T00:00:00');
+  [[x.nb,'Give notice: '+x.d.name],[r,'Renews: '+x.d.name]].forEach(function(p){if(p[0]&&p[0]>=new Date(now.toDateString())&&p[0]<=lim){var d=p[0].toISOString().slice(0,10).replace(/-/g,'');
+   ev.push('BEGIN:VEVENT\r\nUID:'+d+'-'+Math.random().toString(36).slice(2)+'@lowob.com\r\nDTSTAMP:'+now.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z\r\nDTSTART;VALUE=DATE:'+d+'\r\nSUMMARY:'+p[1].replace(/[,;]/g,' ')+'\r\nDESCRIPTION:'+x.e.level+' exposure. '+x.e.act.replace(/[,;]/g,' ')+'\r\nEND:VEVENT');}});});
+ T.download('lowob-renewal-calendar.ics','BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//lowob//Renewal checker//EN\r\n'+ev.join('\r\n')+(ev.length?'\r\n':'')+'END:VCALENDAR\r\n','text/calendar');}
+document.getElementById('ics').addEventListener('click',ics);
+function example(){var t=new Date();function on(n){var d=new Date(t);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
+ restore({notice:'60',rows:[
+  {name:'Request tracker',cat:'Internal request forms, simple dashboards',cost:36000,date:on(75),paid:200,active:140,ui:true,seat:true,copy:true,data:true,comp:true},
+  {name:'Meeting notes',cat:'Meeting notes, transcription',cost:14400,date:on(40),paid:60,active:38,ui:true,seat:true,copy:true,data:false,comp:true},
+  {name:'Help desk',cat:'Help desk seats',cost:42000,date:on(120),paid:35,active:31,ui:false,seat:true,copy:false,data:false,comp:true},
+  {name:'CRM',cat:'CRM (as the record)',cost:96000,date:on(200),paid:80,active:76,ui:false,seat:true,copy:false,data:false,comp:false},
+  {name:'Payroll',cat:'General ledger, payroll',cost:28000,date:on(300),paid:0,active:0}],b:['36000','2','180000','10','2400']});}
+T.wire({key:'renewal-checker',collect:collect,restore:restore,compute:compute,example:example,summary:summary,csv:csvRows,csvName:'lowob-renewal-map.csv'});
+if(!tb.children.length){row();row();row();}
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sxsw-2027-podcast-festival-with-podcast-movement-evolutions@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:SXSW 2027 Podcast Festival (with Podcast Movement Evolutions)
+URL:https://lowob.com/research/ground-control/events/#sxsw-2027-podcast-festival-with-podcast-movement-evolutions
+DESCRIPTION:Austin, TX
+END:VEVENT
+END:VCALENDAR

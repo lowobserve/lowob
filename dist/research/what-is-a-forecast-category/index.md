@@ -1,5 +1,7 @@
 # What Is a Forecast Category?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-a-forecast-category/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-01 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 A forecast category is a label a seller puts on a deal to say how likely it is to close in the current period, typically Pipeline, Best Case or Commit. It is separate from the deal's stage, which says where the deal is in the sales process. The category is useful only when each label has a written definition and can differ from what the stage implies.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What a forecast category means
 

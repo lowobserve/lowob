@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:iapp-global-summit-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:IAPP Global Summit 2027
+URL:https://lowob.com/research/ground-control/events/#iapp-global-summit-2027
+DESCRIPTION:Marriott Marquis Washington, DC and Walter E. Washington Convention Center, Washington, DC
+END:VEVENT
+END:VCALENDAR

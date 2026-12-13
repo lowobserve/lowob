@@ -1,5 +1,7 @@
 # What Is MEDDICC?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-meddicc/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-02 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 MEDDICC is a sales qualification framework for complex B2B deals. The letters stand for Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition. Each element is a question the seller must answer with evidence from the buyer, not with an opinion. It works best when each letter becomes a field in the CRM and a condition for moving a deal to the next stage.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What MEDDICC means
 

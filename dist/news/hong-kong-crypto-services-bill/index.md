@@ -1,14 +1,14 @@
 # Hong Kong's Bill Would License Crypto Dealing, Advice, Asset Management and Custody
 
 Source: https://lowob.com/news/hong-kong-crypto-services-bill/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-21
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: The Virtual Asset Services Legislation (Amendment) Bill 2026 adds four licensed activities and requires HKMA-supervised banks to register with the SFC. First reading Dec 2.
+> Summary: Hong Kong's 2026 virtual asset bill adds four licensed activities and requires HKMA-supervised banks to register with the SFC. First reading Dec 2.
 
 **IN SHORT:** The Virtual Asset Services Legislation (Amendment) Bill 2026 adds four licensed activities and requires HKMA-supervised banks to register with the SFC. First reading Dec 2.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -24,8 +24,22 @@ Hong Kong already licenses exchanges and stablecoin issuers. This covers almost 
 2. If you only bank in Hong Kong, expect more questions from your bank once it needs its own registration.
 3. Watch for the transition period; that sets your real deadline.
 
+## Go deeper
+
+* [Where Crypto Companies Can Sell in Asia in 2027](https://lowob.com/research/crypto-gtm-asia-2027/)
+* [Top Tokenization Events in Asia 2027: 10 Worth the Trip](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/)
+
 ## Sources
 
-- [Hong Kong Government press release, Nov 20](https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm)
+* [Hong Kong Government press release, Nov 20](https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [Sources](#sources)

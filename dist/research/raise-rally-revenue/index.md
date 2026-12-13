@@ -48,9 +48,9 @@ Each vertical changes four things and leaves the rest alone.
 | --- | --- | --- | --- | --- |
 | **AI** | The team that owns the workflow, then the budget holder | Output quality on the buyer's own data; a security pack that passed review | Marketplaces, developer communities, answer engines | Retained paid teams, gross margin, cost per task |
 | **Crypto** | Users with funds at stake, then integrators, allocators and holders | Retained usage without incentives; named, dated audits; a token with a job | Issuers, integrations, curators, ecosystems | Protocol revenue, retained deposits, incentive cost per sticky dollar |
-| **Fintech** | The person trusting you with money, and the compliance owner behind them | Licences, the custodian, loss ratios, funded accounts that stay | Partners who hold the customer, practitioners, comparison sites | Funded accounts, cost per funded account, 90-day retention |
+| **Fintech** | The person trusting you with money, and the compliance owner behind them | Licenses, the custodian, loss ratios, funded accounts that stay | Partners who hold the customer, practitioners, comparison sites | Funded accounts, cost per funded account, 90-day retention |
 | **Media** | Readers first, then sponsors, licensees and data buyers | Owned audience, paid conversion, renewal, sponsor results | Owned lists, membership, being the cited source, events | Paid conversion, churn, revenue per subscriber, platform independence |
-| **Emerging tech** | The cost owner, reached through integrators, OEMs and consortia | Field deployments that passed a success test; risk retired | Integrators, OEMs, platform programmes, standards bodies | Converted pilots, contracted annual value, margin including service |
+| **Emerging tech** | The cost owner, reached through integrators, OEMs and consortia | Field deployments that passed a success test; risk retired | Integrators, OEMs, platform programs, standards bodies | Converted pilots, contracted annual value, margin including service |
 
 The measures column is where most teams drift. Our guide to [commercial KPIs a board will trust](https://lowob.com/research/commercial-kpis-a-board-will-trust/) covers how to choose a short set and keep their definitions fixed.
 

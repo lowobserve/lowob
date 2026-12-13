@@ -1,14 +1,14 @@
 # Three December Deadlines for AI Founders: Canada's Compute Fund, GSMA and INSEAD
 
 Source: https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-27
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Canada added $700 million to its AI Compute Access Fund (statement of interest Dec 17); GSMA's AI financial health fund closes Dec 17; INSEAD's free sprint closes Dec 1.
+> Summary: Canada's AI Compute Access Fund and GSMA's AI financial health fund both close Dec 17; INSEAD's free founder sprint closes Dec 1.
 
 **IN SHORT:** Canada added $700 million to its AI Compute Access Fund (statement of interest Dec 17); GSMA's AI financial health fund closes Dec 17; INSEAD's free sprint closes Dec 1.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 
 ## Why it matters
 
-Two of these are non-dilutive money. The third is structure and investor feedback, not a check.
+Two of these are non-dilutive money. The third offers structure and investor feedback, with no check attached.
 
 ## What we'd do
 
@@ -28,12 +28,25 @@ Two of these are non-dilutive money. The third is structure and investor feedbac
 2. GSMA: read the terms for the grant size before committing a week to it.
 3. INSEAD: apply if you want a deadline to sharpen your pitch. Skip it if January is about cash.
 
-All three are in [Ground Control's deadlines list](https://lowob.com/research/ground-control/).
+All three are in [groundcontrol by **lowob** BETA's deadlines list](https://lowob.com/research/ground-control/).
+
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-- [ISED Canada: AI Compute Access Fund](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund)
-- [GSMA Innovation Fund](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/)
-- [INSEAD AI Venture Lab](https://venture-lab.ai/sprint2027)
+* [ISED Canada: AI Compute Access Fund](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund)
+* [GSMA Innovation Fund](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/)
+* [INSEAD AI Venture Lab](https://venture-lab.ai/sprint2027)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [Sources](#sources)

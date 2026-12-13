@@ -1,5 +1,7 @@
 # What Is a Sales Engagement Platform?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-a-sales-engagement-platform/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-01 · Updated: 2026-11-17
@@ -9,15 +11,14 @@ Function: Revenue
 
 A sales engagement platform is software that runs a seller's outreach as sequences: planned series of emails, calls, social touches and tasks, sent or prompted on a schedule from one console. It logs every activity back to the CRM. It differs from marketing automation, which sends to lists, and from an AI SDR, which also decides what to write and send.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What a sales engagement platform means
 
 A seller working a list of prospects has to remember who to email, who to call and when to follow up. A sales engagement platform turns that into a schedule. The seller enrols a prospect in a sequence, and the platform sends automatic steps and creates tasks for manual ones.
 
-Outreach's documentation lists the usual step types. An automatic email sends "to Prospects at each step's set interval". A manual email creates a task so the seller can personalise the message before sending. A call step creates a call task that completes when the call is logged. Generic tasks cover anything outside the tool, and LinkedIn tasks cover connection requests and messages. A sequence schedule "determines what days the Sequence sends emails or sets due dates for tasks".
+Outreach's documentation lists the usual step types. An automatic email sends "to Prospects at each step's set interval". A manual email creates a task so the seller can personalize the message before sending. A call step creates a call task that completes when the call is logged. Generic tasks cover anything outside the tool, and LinkedIn tasks cover connection requests and messages. A sequence schedule "determines what days the Sequence sends emails or sets due dates for tasks".
 
-The category is easiest to see beside its neighbours.
+The category is easiest to see beside its neighbors.
 
 | Tool | Main job | Who writes the message | Typical unit |
 | --- | --- | --- | --- |
@@ -32,7 +33,7 @@ The platform's value is consistency. Follow-ups happen on schedule, sellers see 
 
 The risks come from volume. A platform makes it easy to send more email than the domain can sustain. Limits exist at two levels. HubSpot's documentation sets a sequence limit per user of "up to 500 emails per day" on a Sales or Service Professional seat and "up to 1,000 emails per day" on Enterprise. It also warns that "each email provider has its own rate limits", which HubSpot cannot override.
 
-Mailbox providers set the second level. Google's sender guidelines apply extra rules to senders of more than 5,000 messages a day to Gmail accounts, including SPF, DKIM and DMARC authentication. Spam rates should stay below 0.10% and never reach 0.30%. Marketing messages must support one-click unsubscribe. The usual mechanism is RFC 8058, an IETF proposed standard from January 2017. It lets a mail client unsubscribe a user with a single HTTPS request, signalled by a List-Unsubscribe-Post header.
+Mailbox providers set the second level. Google's sender guidelines apply extra rules to senders of more than 5,000 messages a day to Gmail accounts, including SPF, DKIM and DMARC authentication. Spam rates should stay below 0.10% and never reach 0.30%. Marketing messages must support one-click unsubscribe. The usual mechanism is RFC 8058, an IETF proposed standard from January 2017. It lets a mail client unsubscribe a user with a single HTTPS request, signaled by a List-Unsubscribe-Post header.
 
 AI features are now standard in the category: drafted emails, suggested next steps, reply classification. Each sits somewhere on **lowob**'s autonomy dial. A drafted email that a seller edits and sends is level 1. An automatic step that an AI writes and sends unseen is level 3 or 4, and it belongs behind an approval gate until the error rate is known.
 
@@ -43,8 +44,8 @@ AI features are now standard in the category: drafted emails, suggested next ste
 | CRM sync | Do activities, replies and outcomes write back to the CRM as the system of record, in both directions? |
 | Sending controls | Can admins set daily limits per user and per domain? |
 | Deliverability | Does it support authentication checks, one-click unsubscribe and bounce handling? |
-| Opt-out handling | Is an unsubscribe in one sequence honoured across every sequence and tool? |
-| Manual steps | Can sellers personalise before sending, rather than only automate? |
+| Opt-out handling | Is an unsubscribe in one sequence honored across every sequence and tool? |
+| Manual steps | Can sellers personalize before sending, rather than only automate? |
 | AI features | Which AI actions send without review, and can each be set to draft only? |
 | Reporting | Can you see reply and meeting rates by sequence and by step? |
 | Pricing basis | Is it per seat, and are AI features or credits charged separately? |

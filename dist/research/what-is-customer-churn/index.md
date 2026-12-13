@@ -1,5 +1,7 @@
 # What Is Customer Churn?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-customer-churn/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-14 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Customer churn is the loss of customers, or of the recurring revenue they bring, over a set period. Logo churn counts the share of customers lost. Gross revenue churn counts the share of starting recurring revenue lost to cancellations and downgrades, and is 100% minus gross revenue retention. The gap between the two shows whether you are losing many small accounts or a few large ones.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What customer churn means
 

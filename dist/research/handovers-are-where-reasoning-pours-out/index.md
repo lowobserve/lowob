@@ -5,11 +5,11 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-01 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: Organisations leak reasons constantly, but at handovers the reasoning behind live decisions leaves all at once, on a known date. That makes the handover the cheapest and most obvious place to start a judgment record. A five-part handover pack, started four weeks before departure, captures what a standard document dump loses.
+> Summary: Organizations leak reasons constantly, but at handovers the reasoning behind live decisions leaves all at once, on a known date. That makes the handover the cheapest and most obvious place to start a judgment record. A five-part handover pack, started four weeks before departure, captures what a standard document dump loses.
 
-Reasons leak from organisations all the time. At handovers they pour out, all at once, on a date everyone knows in advance. The standard handover transfers files, logins and a status list, which is what was already written down, and loses the reasoning, which was not. A five-part pack started four weeks before departure keeps it: extracted decisions, open threads, relationships, a graveyard of abandoned approaches, and a question log for the first 90 days. For an organisation with no judgment record, it is the cheapest place to start one.
+Reasons leak from organizations all the time. At handovers they pour out, all at once, on a date everyone knows in advance. The standard handover transfers files, logins and a status list, which is what was already written down, and loses the reasoning, which was not. A five-part pack started four weeks before departure keeps it: extracted decisions, open threads, relationships, a graveyard of abandoned approaches, and a question log for the first 90 days. For an organization with no judgment record, it is the cheapest place to start one.
 
-A programme lead rotates. A committee's season ends and a new panel starts cold. The first commercial hire inherits a CRM and a folder of half-finished documents. An agency's work comes in-house. An advisor's engagement closes. Each time, the reasons behind dozens of live decisions leave with the person, usually within a two-week notice period spent mostly on other things.
+A program lead rotates. A committee's season ends and a new panel starts cold. The first commercial hire inherits a CRM and a folder of half-finished documents. An agency's work comes in-house. An advisor's engagement closes. Each time, the reasons behind dozens of live decisions leave with the person, usually within a two-week notice period spent mostly on other things.
 
 The standard handover makes this worse, not better. It is a document dump: the files, the logins, a status list. It transfers what is already written down and loses what is not, which is the part that mattered.
 
@@ -17,7 +17,7 @@ The standard handover makes this worse, not better. It is a document dump: the f
 
 Three bodies of evidence explain why the reasoning is the part that goes missing.
 
-**Unshared information stays unshared.** Garold Stasser and William Titus's 1985 experiments found that when members of a group held different information, discussion centred on what they already shared, and information only one member held was rarely raised. A handover meeting is a small group with exactly that structure. The outgoing person talks about what both people can see on screen. What only they know stays in their head unless something forces it out.
+**Unshared information stays unshared.** Garold Stasser and William Titus's 1985 experiments found that when members of a group held different information, discussion centered on what they already shared, and information only one member held was rarely raised. A handover meeting is a small group with exactly that structure. The outgoing person talks about what both people can see on screen. What only they know stays in their head unless something forces it out.
 
 **The why lives outside the systems.** Ashu Garg's 2025 essay on context graphs observes that systems of record hold the what but not the why: approvals happen on calls and in direct messages, and "the org chart creates a role to carry the context that software doesn't capture." When that role changes hands, the context goes with the person.
 
@@ -62,7 +62,7 @@ Start four weeks out, not in the last week. The extraction interview should happ
 
 Handovers are timed. You know they are coming. They have an obvious owner, the incoming person, who is highly motivated to get the reasoning. And they produce immediate, visible value: the new person makes fewer avoidable mistakes in their first quarter.
 
-For an organisation with no judgment record at all, the handover is the easiest point at which to begin one. Each handover seeds a decision record, a graveyard and a relationship map for that role. After a few, the organisation has the start of a record without ever having launched a programme. The same logic applies to the commercial handover between teams, covered in [The handover from sales to delivery](https://lowob.com/research/the-handover-from-sales-to-delivery/), and to the organisational transitions in [The transitions that break the brain](https://lowob.com/research/the-transitions-that-break-the-brain/).
+For an organization with no judgment record at all, the handover is the easiest point at which to begin one. Each handover seeds a decision record, a graveyard and a relationship map for that role. After a few, the organization has the start of a record without ever having launched a program. The same logic applies to the commercial handover between teams, covered in [The handover from sales to delivery](https://lowob.com/research/the-handover-from-sales-to-delivery/), and to the organizational transitions in [The transitions that break the brain](https://lowob.com/research/the-transitions-that-break-the-brain/).
 
 ## How to tell if it worked
 
@@ -82,7 +82,7 @@ Incoming people with a five-part pack ramping no faster, and repeating no fewer 
 - **The dump keeps the files and loses the why.** Reasoning only transfers if something forces it out.
 - **Interview, do not ask for a form.** Sixty to ninety minutes, and ask what the replacement should not do.
 - **Start four weeks out.** And agree the 30-day follow-up before the person leaves.
-- **Keep every pack.** Together they become the first version of the organisation's judgment record.
+- **Keep every pack.** Together they become the first version of the organization's judgment record.
 
 ## Common questions
 

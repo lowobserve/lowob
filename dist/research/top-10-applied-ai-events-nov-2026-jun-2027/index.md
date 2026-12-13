@@ -25,7 +25,7 @@ The vendor shows are where the roadmaps are announced. The analyst and finance-s
 | Rank | Event | Dates | Where | Best for | Watch out for |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Gartner Data & Analytics Summit](https://www.gartner.com/en/conferences/na/data-analytics-us) | 8–10 Mar 2027 | Gaylord Palms, Orlando | Chief data and analytics officers comparing governance and operating models | Expensive: $4,475 early, $4,925 standard |
-| 2 | [Money20/20 Europe](https://europe.money2020.com/) | 8–10 Jun 2027 | RAI, Amsterdam | Banks and payments leaders on AI in fraud, payments and compliance; the organiser says one in three attendees is C-suite | Fintech-first; AI is a track, not the theme |
+| 2 | [Money20/20 Europe](https://europe.money2020.com/) | 8–10 Jun 2027 | RAI, Amsterdam | Banks and payments leaders on AI in fraud, payments and compliance; the organizer says one in three attendees is C-suite | Fintech-first; AI is a track, not the theme |
 | 3 | [AWS re:Invent](https://aws.amazon.com/events/reinvent/) | 30 Nov–4 Dec 2026 | Las Vegas | Agent infrastructure on AWS, which many data and ratings firms run on | 60,000+ people; plan meetings in advance. Pass $2,499 |
 | 4 | [Microsoft Ignite](https://ignite.microsoft.com/) | 17–20 Nov 2026 | Moscone Center, San Francisco | Copilot, agent identity and governance for Microsoft 365 shops | Prices not published on the site |
 | 5 | [HumanX](https://www.humanx.co/early-bird) | 8–10 Mar 2027 | Mandalay Bay, Las Vegas | Chief AI officers and AI security leaders across industries | $2,995 early, rising to $3,995; free "Adopter" passes by application |
@@ -71,9 +71,9 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell us what is new.
 
-Building a event that belongs here? Running a raise, a programme or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
+Building a event that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
 
-Your emailCompany, programme or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
 
 ## Sources and notes
 

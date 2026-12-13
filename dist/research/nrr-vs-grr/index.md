@@ -1,5 +1,7 @@
 # NRR vs GRR: Which Retention Number to Report
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/nrr-vs-grr/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-24 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Net revenue retention (NRR) is what a group of existing customers pays you now, divided by what the same customers paid a year ago, including expansion. Gross revenue retention (GRR) uses the same cohort but excludes expansion, so it shows only what you kept after churn and downgrades, and it cannot exceed 100%. NRR tells you whether the base grows on its own; GRR tells you how much of it leaks. Report both, because the same NRR can hide very different levels of churn.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What the two terms mean
 

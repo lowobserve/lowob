@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:iab-newfronts-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:IAB NewFronts 2027
+URL:https://lowob.com/research/ground-control/events/#iab-newfronts-2027
+DESCRIPTION:Presentations at partner venues across New York City; IAB Stage on Mar 24, New York City
+END:VEVENT
+END:VCALENDAR

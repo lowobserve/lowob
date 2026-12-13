@@ -89,7 +89,7 @@ For quality review, usually yes, at least on a sample. OpenTelemetry makes conte
 - [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/)
 - [What Is an AI Audit Trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
 - [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
-- [Top 5 LLM Observability and Evaluation Platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Top 10 LLM Observability and Evaluation Platforms (2027)](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
 - [Langfuse vs LangSmith: Which LLM Observability Tool to Choose](https://lowob.com/research/langfuse-vs-langsmith/)
 
 ## Next move

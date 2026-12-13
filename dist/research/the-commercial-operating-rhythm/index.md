@@ -17,9 +17,9 @@ The rhythm is what turns a set of choices into a system. It is also the part of 
 
 ## A system without a rhythm drifts
 
-Decision time is the scarce resource. McKinsey's 2019 survey of 1,228 managers found respondents spent 37% of their working time making decisions, and 61% said most of that time was used ineffectively. The same survey found organisations that make decisions quickly are twice as likely to make high-quality decisions as slow ones. Speed and quality move together.
+Decision time is the scarce resource. McKinsey's 2019 survey of 1,228 managers found respondents spent 37% of their working time making decisions, and 61% said most of that time was used ineffectively. The same survey found organizations that make decisions quickly are twice as likely to make high-quality decisions as slow ones. Speed and quality move together.
 
-Commercial meetings are where much of that time goes, and where drift shows. Typical symptoms are recognisable.
+Commercial meetings are where much of that time goes, and where drift shows. Typical symptoms are recognizable.
 
 | Symptom | What it indicates |
 | --- | --- |
@@ -43,7 +43,7 @@ The cadences should share one data source and one set of definitions, the condit
 
 ## Weekly: deals and coverage
 
-The weekly meeting should review changes, not the whole pipeline. Three questions organise it.
+The weekly meeting should review changes, not the whole pipeline. Three questions organize it.
 
 **What slipped?** Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities at 530 companies, found win rates fell 67% when deals slipped, especially for deals delayed by more than eight weeks. A slipped deal is the clearest sign that something has changed, and it needs a decision: re-qualify, escalate or close.
 
@@ -57,7 +57,7 @@ Exceptions within the pricing rules from Part 4 can be approved here. Exceptions
 
 The monthly meeting has two jobs: a forecast the firm can plan against, and decisions about where effort goes next.
 
-Forecasting is the weaker of the two in most firms. Gartner's 2020 research found only 45% of sales leaders and sellers had high confidence in their organisation's forecasting accuracy, and only 47% believed their organisation had high-quality data. A 2021 Forrester Consulting study of 327 revenue operations decision makers, commissioned by Clari, found only 18% said their quarterly forecasts were within 5% of actual revenue, and 55% said they missed by more than 10% on average.
+Forecasting is the weaker of the two in most firms. Gartner's 2020 research found only 45% of sales leaders and sellers had high confidence in their organization's forecasting accuracy, and only 47% believed their organization had high-quality data. A 2021 Forrester Consulting study of 327 revenue operations decision makers, commissioned by Clari, found only 18% said their quarterly forecasts were within 5% of actual revenue, and 55% said they missed by more than 10% on average.
 
 A forecast improves most from consistent categories. Microsoft's Dynamics 365 documentation uses a typical set: pipeline for early or stalled deals, best case where the deal is progressing without commitment, and committed where the customer has committed and the firm is waiting on paperwork. The value lies less in the labels than in applying the same entry rule every month.
 

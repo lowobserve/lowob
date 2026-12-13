@@ -9,7 +9,7 @@ Function: Distribution
 
 CPM, CPC, CPL and CPA describe what a company pays for, and each one hides what the next reveals. ROAS flatters: Google's own definition divides conversion value by ad spend and nothing else, so margin, fees and the attribution model all sit outside it. The number to manage the business on is customer acquisition cost (CAC) against value over a realistic horizon, with payback period as the constraint.
 
-Every media report is built on a small set of acronyms. They describe what was paid for and what came back, and each one hides something the others reveal. The choice of which to manage to is not a reporting preference. It decides what the media buyer, the platform's bidding system and the finance team are all optimising.
+Every media report is built on a small set of acronyms. They describe what was paid for and what came back, and each one hides something the others reveal. The choice of which to manage to is not a reporting preference. It decides what the media buyer, the platform's bidding system and the finance team are all optimizing.
 
 ## The pricing acronyms: what you pay for
 
@@ -21,9 +21,9 @@ A low CPM is often a symptom of poor inventory. The ANA's 2023 programmatic tran
 
 **CPL, cost per lead.** What you pay for a contact: a form, a sign-up, a download. The standard for business-to-business and any considered purchase. Useful only if "lead" is defined tightly; a loose definition produces cheap leads nobody can sell to. Our piece on [demand generation economics](https://lowob.com/research/demand-generation-economics/) argues for managing to cost per qualified opportunity instead, for exactly this reason.
 
-**CPA, cost per acquisition (or action).** What you pay for a defined outcome: an account opened, a purchase made, a subscription started. The standard for performance marketing and affiliate programmes. The closest of the pricing acronyms to something the finance team recognises.
+**CPA, cost per acquisition (or action).** What you pay for a defined outcome: an account opened, a purchase made, a subscription started. The standard for performance marketing and affiliate programs. The closest of the pricing acronyms to something the finance team recognizes.
 
-**CPV, cost per view,** for video and clipping programmes, and **CPI, cost per install,** for apps, follow the same logic: a price for a defined event that may or may not lead to a customer.
+**CPV, cost per view,** for video and clipping programs, and **CPI, cost per install,** for apps, follow the same logic: a price for a defined event that may or may not lead to a customer.
 
 ## The return acronyms: what you get back
 
@@ -55,7 +55,7 @@ CAC hides nothing much, which is why fewer reports feature it.
 
 ## Why the platform's number is not the company's number
 
-Every figure in the CPA and ROAS rows is calculated from conversions the platform recorded. Each platform counts independently, so the totals across platforms routinely exceed the number of real customers. Since browsers and Apple's App Tracking Transparency cut what pixels can see, platforms also fill gaps with modelled conversions: Google's guide to conversion modelling describes estimating conversions for users who decline consent. Our piece on [how marketing tracking works](https://lowob.com/research/how-marketing-tracking-works/) covers the mechanics.
+Every figure in the CPA and ROAS rows is calculated from conversions the platform recorded. Each platform counts independently, so the totals across platforms routinely exceed the number of real customers. Since browsers and Apple's App Tracking Transparency cut what pixels can see, platforms also fill gaps with modeled conversions: Google's guide to conversion modeling describes estimating conversions for users who decline consent. Our piece on [how marketing tracking works](https://lowob.com/research/how-marketing-tracking-works/) covers the mechanics.
 
 The fix is a reconciliation step. Every CPA, CPL and ROAS figure in a report should say which events the company's own tracking confirmed, rather than which events a partner or platform claimed. Where the two differ, the company's number is the one to pay against.
 

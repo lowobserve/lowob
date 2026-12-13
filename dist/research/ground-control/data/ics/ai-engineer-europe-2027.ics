@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ai-engineer-europe-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AI Engineer Europe 2027
+URL:https://lowob.com/research/ground-control/events/#ai-engineer-europe-2027
+DESCRIPTION:ExCeL London, London
+END:VEVENT
+END:VCALENDAR

@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/what-is-a-customer-advisory-board/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 
@@ -14,7 +15,7 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** A customer advisory board (CAB) is not a focus group or a sales event. It's a standing group of customers who get early sight of your plans in exchange for candid advice. It takes about six months to set up and a few years to pay off, and it fails for boring reasons: no clear purpose, no executive sponsor and no follow-up.
+**IN SHORT:** A customer advisory board (CAB) isn't a focus group or a sales event. It's a standing group of customers who get early sight of your plans in exchange for candid advice. It takes about six months to set up and a few years to pay off, and it fails for boring reasons: no clear purpose, no executive sponsor and no follow-up.
 
 ## Key facts
 

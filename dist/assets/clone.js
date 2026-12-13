@@ -31,95 +31,6 @@
     });
   }
 
-  // The four bottom tiles share their destinations and colors with the main menu.
-  const bottomDestinations = [
-    { href: "/system/", label: "lowob SYSTEM", signal: "#a879ff" },
-    { href: "/research/", label: "lowob RESEARCH", signal: "#23d8ff" },
-    { href: "/research/ground-control/", label: "Ground Control", signal: "#ff42d0" },
-    { href: "/news/", label: "News Desk", signal: "#ff6b35" }
-  ];
-
-  if (layer) {
-    const nav = layer.querySelector(":scope > nav");
-    const destinations = [
-      ...bottomDestinations,
-      { href: "/the-read/", label: "The Read", signal: "#39FF14" },
-      { href: "/about/", label: "About", signal: "#39FF14" },
-      { href: "/contact/", label: "Contact", signal: "#39FF14" }
-    ];
-    if (nav) {
-      nav.setAttribute("aria-label", "Site menu");
-      const links = destinations.map(({ href, label, signal }) => {
-        const link = document.createElement("a");
-        link.className = "main-index-destination";
-        link.href = href;
-        link.style.setProperty("--signal", signal);
-        const icon = document.createElement("i");
-        icon.className = "nav-cue";
-        icon.setAttribute("aria-hidden", "true");
-        const title = document.createElement("strong");
-        title.textContent = label;
-        link.append(icon, title);
-        return link;
-      });
-      nav.replaceChildren(...links);
-    }
-
-    const sidebar = layer.querySelector(":scope > aside > div:last-child");
-    if (sidebar) {
-      const caption = sidebar.querySelector(":scope > span");
-      if (caption) caption.innerHTML = "<strong>lowob</strong> / SITE MENU";
-      const description = sidebar.querySelector(":scope > p");
-      if (description) description.textContent = "Commercial systems, research, deadlines and the news that moves markets.";
-      const key = sidebar.querySelector(":scope > .signal-key");
-      if (key) {
-        key.replaceChildren(...destinations.map(({ href, label, signal }) => {
-          const link = document.createElement("a");
-          link.href = href;
-          link.style.setProperty("--signal", signal);
-          const dot = document.createElement("i");
-          link.append(dot, document.createTextNode(label));
-          return link;
-        }));
-      }
-    }
-  }
-
-  // Shared footer destinations on all lowob pages, including generated research.
-  document.querySelectorAll('footer.architecture-footer nav[aria-label="Footer navigation"]').forEach((nav) => {
-    const destinations = [
-      { href: "/system/", label: "lowob SYSTEM" },
-      { href: "/the-read/", label: "The Read" },
-      { href: "/research/", label: "Research" },
-      { href: "/news/", label: "News Desk" },
-      { href: "/research/ground-control/", label: "Ground Control" },
-      { href: "/about/", label: "About" },
-      { href: "/contact/", label: "Contact" }
-    ];
-    const links = destinations.map(({ href, label }) => {
-      const a = [...nav.querySelectorAll("a")].find((link) => link.getAttribute("href") === href);
-      const link = a || document.createElement("a");
-      link.setAttribute("href", href);
-      link.textContent = label;
-      return link;
-    });
-    nav.replaceChildren(...links);
-  });
-
-  // Keep four bottom tiles consistent even on older generated article pages.
-  document.querySelectorAll("nav.detail-system").forEach((nav) => {
-    const links = [...nav.querySelectorAll(":scope > a")];
-    if (links.length !== bottomDestinations.length) return;
-    links.forEach((link, i) => {
-      const destination = bottomDestinations[i];
-      link.href = destination.href;
-      link.style.setProperty("--item-signal", destination.signal);
-      const title = link.querySelector(".preview-footer-label");
-      if (title) title.textContent = destination.label;
-      else link.textContent = destination.label;
-    });
-  });
-
   const nodes = [...document.querySelectorAll(".radar-node")];
   const readout = document.querySelector(".radar-readout");
   const primaryAction = document.querySelector(".hero-actions .primary-action");
@@ -258,7 +169,7 @@
     });
   });
 
-  const briefForm = document.querySelector("#brief-form");
+  const briefForm = document.querySelector("#brief-form:not([data-brief-handler])");
   briefForm?.addEventListener("submit", async (event) => {
     event.preventDefault();
     const button = briefForm.querySelector('button[type="submit"]');
@@ -295,7 +206,6 @@
 
 
 /* Public lowob SYSTEM / RESEARCH navigation. */
-(()=>{document.querySelectorAll('#site-index nav a').forEach(a=>{const m=(a.getAttribute('href')||'').match(/^\/(strategy|growth|distribution|revenue)\/?$/);if(m)a.setAttribute('href','/system/#'+m[1]);});document.querySelectorAll('.footer-links-grid nav a').forEach(a=>{const t=(a.textContent||'').trim().toLowerCase();if(t==='services'||t==='the lowob system'||t==='lowob system'){a.setAttribute('href','/system/');a.textContent='lowob SYSTEM';}else if(t==='research'||t==='lowob research'){a.setAttribute('href','/research/');a.textContent='lowob RESEARCH';}});document.querySelectorAll('.detail-system .preview-footer-label').forEach(x=>{if(x.textContent.trim().toLowerCase()==='the lowob system')x.textContent='lowob SYSTEM';});})();
 
 // Load the existing footer animation on pages that use the shared footer.
 if (document.querySelector('footer.architecture-footer') &&

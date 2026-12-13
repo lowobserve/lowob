@@ -1,15 +1,14 @@
 # Amazon's Shopping Agent Now Takes Orders by Text, With Sponsored Products in Replies
 
 Source: https://lowob.com/news/amazon-shopping-text-ads-measurement/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-06
-Function: Growth
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Amazon began invite-only texting for Alexa for Shopping, with Sponsored Products in replies, free to advertisers for now. Agent-completed purchases stay ad-free.
+> Summary: Amazon began invite-only texting for Alexa for Shopping, with Sponsored Products in replies, free to advertisers for now. Agent purchases stay ad-free.
 
 **IN SHORT:** Amazon started letting invited US customers text Alexa for Shopping to search, compare and buy. Digiday reported Sponsored Products appear in replies, free to advertisers for now, while purchases the agent completes stay ad-free.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,9 +31,27 @@ These are early rollout terms. Recheck pricing and eligibility before committing
 
 Related: [Programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) · [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [Digiday](https://digiday.com/media-buying/amazons-shopping-agent-now-takes-orders-by-text-with-sponsored-product-ads-in-the-replies/)
-- [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
+* [Digiday](https://digiday.com/media-buying/amazons-shopping-agent-now-takes-orders-by-text-with-sponsored-product-ads-in-the-replies/)
+* [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)[Event, Newsletter, and Podcast Sponsorships Explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)

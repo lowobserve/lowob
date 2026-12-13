@@ -1,5 +1,7 @@
 # Keep the Sources; Let the Summary Regenerate
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-03 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A generated summary must never be the only surviving copy of a decision. Every summary is a lossy compression made by one model on one day, and research shows what gets lost: a 2025 study found model summaries of scientific papers were nearly five times more likely than expert summaries to turn hedged findings into broad generalisations. Provenance is the asset. The summary is a view. Keep immutable sources, version every summary with the model and prompt that made it, and regenerate when models improve.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 The tempting design stores what is useful. Each interaction becomes a clean summary, tagged and embedded. The raw notes, transcripts and documents are discarded, or left in some other system with a different retention policy. Within a year the summaries are all that remain, and nobody decided that on purpose. Our review of [AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) shows how easily this happens by default.
 
@@ -29,11 +30,11 @@ The older problem is content that was never there. Maynez and colleagues reporte
 | Who said what | Accountability and a person to ask |
 | What was left undecided | Open questions read as settled |
 
-> When a decision is challenged, the organisation should not be left defending what a model once wrote about what happened.
+> When a decision is challenged, the organization should not be left defending what a model once wrote about what happened.
 
 ## Summaries of summaries drift further
 
-Summaries are often summarised again: a meeting summary feeds a weekly digest, which feeds a quarterly review. Each step compresses the last. A related effect is documented in model training. Shumailov and colleagues showed in *Nature* in 2024 that models trained on model-generated data lose the rare, low-probability parts of the original distribution and produce a narrower range of output, which they called model collapse. A chain of summaries is not model training, but the mechanism rhymes: each pass keeps the typical and drops the unusual, and the unusual is often what mattered.
+Summaries are often summarized again: a meeting summary feeds a weekly digest, which feeds a quarterly review. Each step compresses the last. A related effect is documented in model training. Shumailov and colleagues showed in *Nature* in 2024 that models trained on model-generated data lose the rare, low-probability parts of the original distribution and produce a narrower range of output, which they called model collapse. A chain of summaries is not model training, but the mechanism rhymes: each pass keeps the typical and drops the unusual, and the unusual is often what mattered.
 
 When a decision is challenged eighteen months later, by a regulator, an auditor, a counterparty or a new owner, there is nothing to go back to. And models change. The summary written in 2026 reflects a 2026 model's sense of salience. In 2028 you will have a better one and nothing for it to read.
 

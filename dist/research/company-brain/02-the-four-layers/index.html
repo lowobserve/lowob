@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Are the Four Layers of an Enterprise Brain? (2027)</title><link href="https://lowob.com/research/company-brain/02-the-four-layers/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Enterprise brain architecture in four layers: record, reasoning, connections and actions, plus the governance wrapper. Examples, owners and tests."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="What are the four layers of a company brain?"/><meta name="twitter:description" content="Enterprise brain architecture in four layers: record, reasoning, connections and actions, plus the governance wrapper. Examples, owners and tests."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--02-the-four-layers.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="What are the four layers of a company brain?"/><meta property="og:description" content="Enterprise brain architecture in four layers: record, reasoning, connections and actions, plus the governance wrapper. Examples, owners and tests."/><meta property="og:url" content="https://lowob.com/research/company-brain/02-the-four-layers/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--02-the-four-layers.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: The four layers of a company brain"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="The Four Layers of a Company Brain: Record, Reasoning, Connections, Actions"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/02-the-four-layers/#article", "headline": "What are the four layers of a company brain?", "description": "Enterprise brain architecture in four layers: record, reasoning, connections and actions, plus the governance wrapper. Examples, owners and tests.", "url": "https://lowob.com/research/company-brain/02-the-four-layers/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--02-the-four-layers.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 2, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/02-the-four-layers/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending", "https://www.nasdaq.com/articles/atlassian-q4-earnings-call-highlights", "https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less", "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/02-the-four-layers/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/02-the-four-layers-1.svg", "caption": "The four layers of a company brain and the governance wrapper: record, reasoning, connections, actions.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/02-the-four-layers/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/02-the-four-layers-2.svg", "caption": "One signal traced through record, connections, reasoning, actions and governance.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/02-the-four-layers/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/02-the-four-layers-3.svg", "caption": "Where each layer lives for teams of 5 to 15, 15 to 50 and 50 or more people.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/02-the-four-layers/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/02-the-four-layers-4.svg", "caption": "What good looks like for the four layers at 30, 60 and 90 days: Day 30: Every layer scored 0 to 3 with an owner; Day 60: The weakest layer up by at least one point; Day 90: Record and governance at 2 or better.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "The four layers of a company brain", "item": "https://lowob.com/research/company-brain/02-the-four-layers/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the layers of an enterprise brain?", "acceptedAnswer": {"@type": "Answer", "text": "Four layers and a wrapper: record (what happened), reasoning (why), connections (how it relates), actions (what happens next), and governance (definitions, permissions, tests and logs)."}}, {"@type": "Question", "name": "Which layer should we build first?", "acceptedAnswer": {"@type": "Answer", "text": "The record, because every other layer reads from it. The first module most teams build on top is relationship intelligence, which uses the record and connections (Chapter 16)."}}, {"@type": "Question", "name": "What is a context layer?", "acceptedAnswer": {"@type": "Answer", "text": "The term Gartner and many vendors use for shared, governed meaning that agents can read. In this series it covers the record and connections plus the definitions in the governance wrapper."}}, {"@type": "Question", "name": "Is the reasoning layer just meeting notes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Meeting notes are record. Reasoning is the short entry, written by the decision-maker, that says what was decided, on what evidence, what else was considered and what would change it."}}, {"@type": "Question", "name": "Do we need a knowledge graph?", "acceptedAnswer": {"@type": "Answer", "text": "Not at first. The CRM's links between contacts, companies and deals are enough for most teams under 50 people. Add a graph when questions about relationships become slow or impossible to answer."}}]}]}</script><meta name="citation_title" content="The four layers of a company brain"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/02-the-four-layers/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-02-the-four-layers" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-02-the-four-layers" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What are the four layers of a company brain?</h1><p class="research-series-label">Chapter 2 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part I: Foundations</p><p class="research-dek">Record, reasoning, connections and actions: what any AI assistant needs to know about your company before you can trust its answers.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 15-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<p><em>Destination: a company that runs its routine work on its own judgment. We're not there yet. Here's how to build toward it.</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Ever asked an AI tool about a client and got an answer that was confident and wrong?</p><p><strong>In this chapter:</strong> the four things any assistant needs to know about your company, and the one no tool can supply for you.</p><p><strong>You'll leave with:</strong> a score for each of the four, so you know your weakest spot.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A company brain is what your company knows and how it decides, written down somewhere you own, so any AI tool can read it.</p></div>
+<section class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> Enterprise brain architecture comes down to four layers that every company brain needs, whatever the vendor calls them. The record answers "what happened?" The reasoning answers "why?" The connections answer "how does it relate?" The actions answer "what happens next?" A governance wrapper of definitions, permissions, scored tasks and logs answers "can we trust it?" Most companies have a decent record, almost no reasoning, scattered connections and actions that depend on memory. Vendors sell the record and the actions well, and they'll get better and cheaper through 2027. Nobody sells the reasoning, and nobody can sell your governance: those are the core you own. This chapter explains each layer: what goes in it, where it lives today, who owns it, how it fails, and how to tell whether yours is working.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>Score each layer from 0 to 3</strong> for your company today (0 = missing, 3 = working and owned). Most teams land around 2, 0, 1, 1, 0.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Gartner said a lack of shared semantics causes inaccurate AI agents and wasted spending, and advised a context layer as core infrastructure</td>
+<td>May 2026</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending">Gartner</a></td>
+</tr>
+<tr id="fact-2">
+<td>Atlassian said its Teamwork Graph of over 200 billion objects makes agents up to 44% more accurate with 48% fewer tokens (vendor-reported)</td>
+<td>Aug 2026</td>
+<td><a href="https://www.nasdaq.com/articles/atlassian-q4-earnings-call-highlights">Nasdaq, Atlassian Q4 call</a></td>
+</tr>
+<tr id="fact-3">
+<td>57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context; 25% run a governed semantic layer</td>
+<td>2026</td>
+<td><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat</a></td>
+</tr>
+<tr id="fact-4">
+<td>EU AI Act high-risk obligations, including logging and human oversight, apply to stand-alone systems from 2 December 2027</td>
+<td>May 2026</td>
+<td><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/">Gibson Dunn</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure id="figure-1" class="research-figure"><img src="/assets/research/company-brain/02-the-four-layers-1.svg" alt="The four layers of a company brain and the governance wrapper: record, reasoning, connections, actions." width="1200" height="675"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+
+<h2 id="why-four-layers">Why four layers?</h2>
+<p>Ana started as an account manager at Fieldline, a 30-person B2B software company, on a Monday in September. By Wednesday she was due on a renewal call with one of its larger customers.</p>
+<p>Fieldline was well equipped. It had a CRM, a notetaker, a help desk, a shared drive and an AI assistant in its workspace that could search all of them. Ana asked the assistant to brief her on the account. It gave her a confident page: contract value, open tickets, the last three call summaries, a note that the customer was "highly engaged."</p>
+<p>What it didn't give her was what she actually needed. It didn't know that the customer had been promised a feature by the end of the quarter, because that was said on a call and agreed in a hallway. It didn't know that sales and customer success disagreed about whether this account counted as "expansion-ready," because the two teams defined the term differently. It didn't know that the customer's new head of operations used to be a customer of Fieldline's at her previous company. And it didn't know that Ana wasn't allowed to offer a discount above 10% without the head of sales signing off.</p>
+<p>So it filled the gaps. Its "highly engaged" came from ticket volume, which was high because the customer was unhappy.</p>
+<p>Those four gaps are the four layers. Anyone, person or agent, needs to know what has happened with this customer (the record) and why things were done the way they were (the reasoning). They need to know who else is involved, on both sides, and which past account is most like this one (the connections). They need to know what they're expected to do next (the actions). And they need to know which numbers they can trust, and what they're allowed to promise (the governance).</p>
+<p>The difference between Ana and the assistant is that Ana asked a colleague when something was missing. An agent fills the gap with a confident guess. In one 2026 survey, 57% of enterprises traced at least one confident, wrong agent answer in six months to exactly this: missing or inconsistent business context.</p>
+<p>The layers aren't a product architecture. They're a checklist for what your company has to know, in a form someone new could use. It's the same structure as <a href="/research/personal-os/02-the-four-layers/">a personal OS's four layers</a>, scaled to a company.</p>
+<h2 id="layer-1-the-record-what-happened">Layer 1: the record. What happened?</h2>
+<p><strong>What goes in it:</strong> everything that happened, with a date and a source. Emails, meeting notes and transcripts, deals and their stages, proposals sent, invoices, support tickets, community messages, contracts, delivered work.</p>
+<p><strong>Where it lives today:</strong> spread across the inbox, the calendar, the notetaker, the CRM, the drive, the help desk and the billing system. Each holds a slice, and the slices rarely agree.</p>
+<p><strong>Who should own it:</strong> whoever owns the CRM or the main system of record, usually an operations or revenue lead, with each tool having a named owner (<a href="/research/company-brain/06-owners-and-permissions/">Chapter 6</a>).</p>
+<p><strong>What good looks like:</strong></p>
+<ul>
+<li>One record per person and per organization, with duplicates merged (<a href="/research/company-brain/12-clean-data/">Chapter 12</a>).</li>
+<li>Meeting notes land against the right contact and deal within a day, without anyone copying them.</li>
+<li>Every record carries a source and a date, so anyone can check it.</li>
+<li>Nothing is silently overwritten. When two sources disagree, the conflict is flagged and a person decides (<a href="/research/supersede-never-overwrite/">supersede, never overwrite</a>).</li>
+</ul>
+<p><strong>How it fails:</strong></p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Failure</th>
+<th scope="col">What you see</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Notes never reach the CRM</td>
+<td>Follow-ups depend on memory; the pipeline is always out of date</td>
+<td>Connect the notetaker to the CRM, with a person confirming the match (<a href="/research/company-brain/17-meeting-notes-to-crm/">Chapter 17</a>)</td>
+</tr>
+<tr>
+<td>Duplicates</td>
+<td>Two people email the same contact in the same week</td>
+<td>Merge, and set one owner per contact</td>
+</tr>
+<tr>
+<td>Stale records</td>
+<td>An agent cites a price from last year</td>
+<td>Date every record; let old signals decay</td>
+</tr>
+<tr>
+<td>Missing channels</td>
+<td>DMs, WhatsApp or Discord never reach any system</td>
+<td>Bring them into one inbox (<a href="/research/company-brain/18-community-queue/">Chapter 18</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The test:</strong> pick a client at random. Can someone who has never worked on the account tell, in five minutes, what happened in the last 90 days? If not, the record isn't there yet. <a href="/research/company-brain/10-the-record-layer/">Chapter 10</a> covers the record layer in full.</p>
+<h2 id="layer-2-the-reasoning-why-did-it-happen">Layer 2: the reasoning. Why did it happen?</h2>
+<p><strong>Contents:</strong> the judgment behind decisions. Why you priced a deal at that number. Why you declined a client. Why you changed the offer, dropped a channel, or chose one vendor over another. What you expected to happen, and what would have changed your mind.</p>
+<p><strong>Today it sits in:</strong> people's heads, in meetings, and occasionally in a debrief someone wrote and nobody can find.</p>
+<p><strong>Owner:</strong> whoever makes the decision writes the reason. The system's owner makes sure the ritual happens.</p>
+<p><strong>Why it matters most:</strong> for a services business, the reasoning is the product. Clients pay for the judgment behind a recommendation. The document it arrives in is packaging. For a product company it's the difference between repeating a good decision and repeating a lucky one. And it's the layer that leaves when people leave. When the person who knew why moves on, the reason goes with them (<a href="/research/company-brain/01-what-a-company-brain-is/">the transitions that break the brain</a>).</p>
+<p><strong>Why nobody sells it:</strong> most tools capture the record well and the reasoning not at all. A brain that only stores documents can tell you what a policy says, but not how it was applied last time. That's the gap we described in <a href="/research/company-brain/13-capturing-reasoning/">the enterprise brain is a record, not a mind</a>.</p>
+<p><strong>What a reasoning entry looks like:</strong> short, structured and written the same day. We use five fields:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Decision</strong></td>
+<td>Propose a smaller first phase to the university client</td>
+</tr>
+<tr>
+<td><strong>Evidence</strong></td>
+<td>CFO mentioned a budget freeze on the 12 Nov call (link to notes)</td>
+</tr>
+<tr>
+<td><strong>Alternatives considered</strong></td>
+<td>Full program at a discount; delaying to Q2</td>
+</tr>
+<tr>
+<td><strong>What would change this</strong></td>
+<td>Budget confirmed for next fiscal year</td>
+</tr>
+<tr>
+<td><strong>Outcome</strong> (added later)</td>
+<td>Phase one signed 3 Dec; phase two discussion booked for March</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fourth field, what would change this, is the one that separates a decision record from a justification. <a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a> gives the ten-minute ritual for capturing these without turning it into paperwork.</p>
+<p><strong>Quick check:</strong> pick your last three significant decisions. Could someone find out why each was made, without asking the person who made it?</p>
+<h2 id="layer-3-the-connections-how-does-it-relate">Layer 3: the connections. How does it relate?</h2>
+<p><strong>What it holds:</strong> the links between things. Which person works at which organization. Who in your firm knows them, and how well. Which deal they're on, and which past project is most like it. Which customer referred which. Which outcome followed which decision.</p>
+<p><strong>Where you'll find it now:</strong> partly in the CRM (contact to company to deal), partly on LinkedIn, mostly in people's heads ("oh, I know their CFO from a previous job").</p>
+<p><strong>Who owns it:</strong> each person owns their own contacts. The system owns the merge and the rules.</p>
+<p><strong>Why it matters:</strong> connections turn a list into a map. "We have 4,000 contacts" is a record. "Three of us know someone at this target, and the warmest path is through a former client who moved there in June" is a connection, and it's the thing that wins work. It's also why large platforms invest in graphs. Atlassian says its Teamwork Graph of over 200 billion objects makes agents up to 44% more accurate with 48% fewer tokens. Treat vendor numbers with care, but the direction is right: an agent that knows how things relate wastes less effort guessing.</p>
+<p><strong>Two rules once more than one person shares the map:</strong></p>
+<ol>
+<li><strong>One owner per contact,</strong> so no target hears from two of your people in the same week.</li>
+<li><strong>Each person chooses how much of their network others can see.</strong> Visibility needs consent.</li>
+</ol>
+<p><strong>How to test it:</strong> name a target organization. Can the system tell you, in under a minute, who in your firm has the warmest path in, and why? <a href="/research/company-brain/14-connections/">Chapter 14</a> covers how to build this.</p>
+<h2 id="layer-4-the-actions-what-happens-next">Layer 4: the actions. What happens next?</h2>
+<p><strong>What fills it:</strong> the work that follows from the other three layers. Follow-ups due. Drafts waiting for review. Risk flags (a renewal coming up with no recent contact; a client who mentioned a competitor). Briefs before meetings. Morning priorities.</p>
+<p><strong>Usually found in:</strong> calendars, to-do apps, CRM tasks nobody updates, and memory.</p>
+<p><strong>Ownership:</strong> each action has a person. Agents can prepare actions; people take the ones that matter.</p>
+<p><strong>What agents should and shouldn't do here:</strong> this is where agents earn their keep and where they cause the most damage. The default permission table we recommend for small firms:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">Agent alone</th>
+<th scope="col">Person approves</th>
+<th scope="col">Person only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search memory, prepare a brief</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Draft a message or deliverable</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Send any message</td>
+<td></td>
+<td></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Set price or scope</td>
+<td></td>
+<td></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Write a correction or outcome to memory</td>
+<td></td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>Share customer data across accounts</td>
+<td></td>
+<td>Yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Every agent also gets a stop-and-ask rule: when confidence is low, when sources conflict, or when the request touches price or a relationship, it hands the decision to a named person. <a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a> goes through the actions layer in detail, and <a href="/research/company-brain/20-human-gates/">Chapter 20</a> covers how to keep human approval meaningful rather than a rubber stamp.</p>
+<p><strong>A test you can run:</strong> what fraction of last week's follow-ups happened on time? If you don't know, the actions layer isn't there.</p>
+<h2 id="the-wrapper-governance-can-we-trust-it">The wrapper: governance. Can we trust it?</h2>
+<p>The four layers hold knowledge. The wrapper decides whether anyone should act on it. It has six parts:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Part</th>
+<th scope="col">What it is</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shared definitions</strong></td>
+<td>One meaning for customer, contact, deal, pipeline, outcome, in a form every tool and agent reads</td>
+<td><a href="/research/company-brain/11-shared-definitions/">11</a></td>
+</tr>
+<tr>
+<td><strong>Permissions</strong></td>
+<td>What each person and agent can see and do, and when it must stop and ask</td>
+<td><a href="/research/company-brain/06-owners-and-permissions/">6</a>, <a href="/research/company-brain/20-human-gates/">20</a></td>
+</tr>
+<tr>
+<td><strong>Reasoning capture</strong></td>
+<td>The light ritual that fills layer 2</td>
+<td><a href="/research/company-brain/13-capturing-reasoning/">13</a></td>
+</tr>
+<tr>
+<td><strong>Scored tasks</strong></td>
+<td>20 to 30 real tasks with agreed good answers, re-run before every change</td>
+<td><a href="/research/company-brain/21-scored-tasks/">21</a></td>
+</tr>
+<tr>
+<td><strong>Reviewed write-back</strong></td>
+<td>A person approves corrections and outcomes before they enter memory</td>
+<td><a href="/research/company-brain/20-human-gates/">20</a></td>
+</tr>
+<tr>
+<td><strong>A model gateway</strong></td>
+<td>Models sit behind one switch, so changing one means re-running tests with no rebuild</td>
+<td><a href="/research/company-brain/22-model-gateway-and-mcp/">22</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Governance is where small teams can get ahead cheaply. Only about a quarter of enterprises ran a governed semantic layer in 2026. A one-page glossary, a one-page permission table and 25 test tasks put a 20-person company ahead of most of them.</p>
+<p>It also has a deadline. The EU AI Act's logging and human-oversight obligations for stand-alone high-risk systems apply from 2 December 2027. Most small-company uses won't be classed as high-risk, but customers and partners are already asking the same questions in security reviews: what did the agent do, who approved it, and can you show me?</p>
+<h2 id="how-the-layers-work-together-one-example">How the layers work together: one example</h2>
+<figure id="figure-2" class="research-figure"><img src="/assets/research/company-brain/02-the-four-layers-2.svg" alt="One signal traced through record, connections, reasoning, actions and governance." width="1200" height="675" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+
+<p>A worked example from a consultancy build (details changed).</p>
+<ol>
+<li><strong>Record:</strong> a target university announces a new chief people officer. The sweep picks it up from a public source, with a link.</li>
+<li><strong>Connections:</strong> the system finds that one partner worked with her at a previous institution, and that the firm delivered a similar program for a comparable university last year.</li>
+<li><strong>Reasoning:</strong> the record of that past project includes why the firm proposed a phased start (budget timing at public universities) and what happened (phase two signed six months later).</li>
+<li><strong>Actions:</strong> the agent drafts a short congratulatory note in the partner's voice that mentions her published remarks on the topic, and a one-page brief with the comparable project. It scores the signal high on fit and heat and puts it in that partner's morning top three.</li>
+<li><strong>Governance:</strong> the draft waits for the partner; the partner edits and sends from their own inbox; the send is logged; the contact's owner is set so no other partner reaches out that week.</li>
+</ol>
+<p>Remove any one layer and the result gets worse in a predictable way. Without the record, the signal is missed. Without connections, the note comes from the wrong partner. Without reasoning, the proposal repeats a full-program pitch that failed before. Without actions, it sits in a dashboard. Without governance, an agent emails a new executive on her first day without anyone checking.</p>
+<h2 id="where-does-each-layer-live-a-map-by-company-size">Where does each layer live? A map by company size</h2>
+<figure id="figure-3" class="research-figure"><img src="/assets/research/company-brain/02-the-four-layers-3.svg" alt="Where each layer lives for teams of 5 to 15, 15 to 50 and 50 or more people." width="1200" height="675" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">5 to 15 people</th>
+<th scope="col">15 to 50 people</th>
+<th scope="col">50+ people</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Record</td>
+<td>Workspace + CRM + notetaker</td>
+<td>Same, with webhooks between them</td>
+<td>Same, plus a warehouse</td>
+</tr>
+<tr>
+<td>Reasoning</td>
+<td>A shared decisions doc, five fields</td>
+<td>A decisions table in the memory store</td>
+<td>Decision records linked to deals and projects</td>
+</tr>
+<tr>
+<td>Connections</td>
+<td>The CRM's contact-company-deal links</td>
+<td>Merged contacts with owners and visibility rules</td>
+<td>A graph layer or the platform's own</td>
+</tr>
+<tr>
+<td>Actions</td>
+<td>Scheduled assistant tasks, a private dashboard</td>
+<td>Scheduled cloud jobs, a small app with sign-on</td>
+<td>An agent platform under your permission table</td>
+</tr>
+<tr>
+<td>Governance</td>
+<td>One glossary, one permission table, 20 tasks</td>
+<td>Same, plus a model gateway and cost caps</td>
+<td>Same, plus a semantic layer and audit logs</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="/research/company-brain/04-stage-1-to-stage-2/">Chapter 4</a> covers when to move from one column to the next.</p>
+<h2 id="the-layers-in-different-businesses">The layers in different businesses</h2>
+<p>The four questions are the same everywhere. What fills each layer changes.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Business</th>
+<th scope="col">Record</th>
+<th scope="col">Reasoning</th>
+<th scope="col">Connections</th>
+<th scope="col">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consultancy or agency</strong></td>
+<td>Meetings, proposals, delivered work</td>
+<td>Why we scoped and priced each engagement</td>
+<td>Partners' networks; similar past projects</td>
+<td>Follow-ups, proposal drafts, relationship flags</td>
+</tr>
+<tr>
+<td><strong>B2B software</strong></td>
+<td>Deals, usage, tickets</td>
+<td>Why we discounted, why we lost</td>
+<td>Champions, users, partners</td>
+<td>Renewal risk, expansion signals, follow-ups</td>
+</tr>
+<tr>
+<td><strong>Community-led product or exchange</strong></td>
+<td>Member questions, incidents, announcements</td>
+<td>Why we answered an incident the way we did</td>
+<td>Moderators, ambassadors, key members</td>
+<td>Triage, drafted replies, incident updates</td>
+</tr>
+<tr>
+<td><strong>Service business</strong></td>
+<td>Calls, bookings, invoices, reviews</td>
+<td>Why we priced a job; why we declined one</td>
+<td>Repeat customers, referrers, suppliers</td>
+<td>Missed-call text-backs, reminders, review replies</td>
+</tr>
+<tr>
+<td><strong>Ecommerce</strong></td>
+<td>Orders, returns, DMs, reviews</td>
+<td>Why we changed a product, price or policy</td>
+<td>Repeat buyers, creators, wholesale partners</td>
+<td>Order replies, return routing, review responses</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-tell-which-layer-is-your-bottleneck">How to tell which layer is your bottleneck</h2>
+<p>Answer five questions honestly. The first "no" is where to start.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Question</th>
+<th scope="col">If no, start with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Could someone new tell what happened with any customer in five minutes?</td>
+<td>Record (<a href="/research/company-brain/10-the-record-layer/">Chapter 10</a>)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Would three people give the same number for last quarter's new business?</td>
+<td>Definitions (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Could you find why your last three big decisions were made, without asking?</td>
+<td>Reasoning (<a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a>)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Could you name your warmest path into a target organization in a minute?</td>
+<td>Connections (<a href="/research/company-brain/14-connections/">Chapter 14</a>)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Did every follow-up last week happen on time?</td>
+<td>Actions (<a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most teams fail question 1 or 2 first. That's normal, and it's why the record and definitions come before agents.</p>
+<h2 id="which-chapters-go-deeper-on-each-layer">Which chapters go deeper on each layer?</h2>
+<p>Each layer has its own chapter. Governance runs through Part V.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/01-what-a-company-brain-is/">Chapter 1: What a company brain is</a></td>
+<td>The overall map</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/10-the-record-layer/">Chapter 10: The record layer</a></td>
+<td>Record, in depth</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/13-capturing-reasoning/">Chapter 13: Capturing reasoning</a></td>
+<td>Reasoning, in depth</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/14-connections/">Chapter 14: Connections</a></td>
+<td>Connections, in depth</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/15-the-actions-layer/">Chapter 15: The actions layer</a></td>
+<td>Actions, in depth</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/20-human-gates/">Chapter 20: Human gates</a></td>
+<td>Governance: human gates</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-will-you-know-the-layers-are-getting-stronger">How will you know the layers are getting stronger?</h2>
+<figure id="figure-4" class="research-figure"><img src="/assets/research/company-brain/02-the-four-layers-4.svg" alt="What good looks like for the four layers at 30, 60 and 90 days: Day 30: Every layer scored 0 to 3 with an owner; Day 60: The weakest layer up by at least one point; Day 90: Record and governance at 2 or better." width="1200" height="560" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Every layer scored 0 to 3 with an owner</td>
+<td>Scores are guesses: run the five bottleneck questions with real examples</td>
+</tr>
+<tr>
+<td>60</td>
+<td>The weakest layer up by at least one point</td>
+<td>You fixed a layer above the bottleneck: go back down</td>
+</tr>
+<tr>
+<td>90</td>
+<td>Record and governance at 2 or better</td>
+<td>Pause new agents until they are</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="which-approach-fits-your-team">Which approach fits your team?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-crm">CRM</a>, <a href="/synapse/stack/#dir-mem">Agent memory</a>, <a href="/synapse/stack/#dir-sem">Semantic layer</a>, <a href="/synapse/stack/#dir-gov">Security and governance</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-data-and-memory/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch02-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/what-is-a-context-graph/">What is a context graph?</a></li>
+<li><a href="/research/semantic-layer-vs-knowledge-graph/">Semantic layer vs knowledge graph</a></li>
+<li><a href="/research/what-is-a-decision-record/">What is a decision record?</a></li>
+<li><a href="/research/a-loop-with-good-context/">A loop with good context</a></li>
+</ul>
+<h2 id="what-the-research-says-in-plain-english">What the research says, in plain English</h2>
+<p>Four findings back up the idea that an assistant needs your record, your reasons and your rules. A clever model isn't enough.</p>
+<p><strong>1. AI gives better answers when it can look things up in your own documents.</strong> Researchers found that a model which first searches a set of documents, then answers, is more accurate and more specific than one answering from memory alone. That's the record layer at work. [1]</p>
+<p><em>What it means for you:</em> give your assistant a tidy record to search before you worry about which model is smartest.</p>
+<p><strong>2. AI still makes things up, and sounds sure when it does.</strong> A large review of the research found that models regularly produce confident statements that aren't supported by their sources. It's a known, measured problem that shows up often. [2]</p>
+<p><em>What it means for you:</em> ask for answers that point back to the email, file or note they came from, so anyone can check them.</p>
+<p><strong>3. The reasons behind decisions are the first thing to go missing.</strong> Studies of how teams record their decisions found that people readily write down <em>what</em> was decided and rarely <em>why</em>. Capturing the why takes effort at the moment you least have time for it. [3]</p>
+<p><em>What it means for you:</em> keep the decision log short enough that someone will actually fill it in. Five fields is plenty.</p>
+<p><strong>4. Know-how travels best when it's built into tools and routines.</strong> Research on how companies pass knowledge from one team to another found it moves most easily when it's part of a tool, a checklist or a routine, and least easily when it lives only in people's heads. [4]</p>
+<p><em>What it means for you:</em> turn your best people's habits into written rules and templates the whole team, and the assistant, can follow.</p>
+<p><strong>What we don't know yet.</strong> Most of this research looked at large organizations or lab tests. There's little on how a 10-person firm's record and rules hold up over years. We'll update this chapter as that evidence appears.</p>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The layers you can buy (record, actions) are the ones vendors compete on, so their prices fall and their features converge. The layers you can't buy (reasoning, governance) are where your advantage sits, and they're cheap to start: a five-field decision record, a glossary, a permission table and a test set. Keep all four as plain files outside any one vendor. The record and actions layers are the parts you rent; the reasoning layer and the governance wrapper are the core you own (<a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3</a>).</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Score each layer from 0 to 3</strong> for your company today (0 = missing, 3 = working and owned). Most teams land around 2, 0, 1, 1, 0.</li>
+<li><strong>Fix the record first</strong> if it's below 2. Nothing above it works without it.</li>
+<li><strong>Start the reasoning ritual next week.</strong> Pick your three biggest decisions each week and write the five fields.</li>
+<li><strong>Write the permission table</strong> before any agent touches a customer.</li>
+<li><strong>Write 10 scored tasks</strong> now, even before you build anything, so you can measure the change.</li>
+</ol>
+<h2 id="worksheet-the-layer-scorecard">Worksheet: the layer scorecard</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">Score (0 to 3)</th>
+<th scope="col">Where it lives</th>
+<th scope="col">Owner</th>
+<th scope="col">One fix this month</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Record</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Reasoning</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Connections</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Actions</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Governance</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>What are the layers of an enterprise brain?</strong>
+Four layers and a wrapper: record (what happened), reasoning (why), connections (how it relates), actions (what happens next), and governance (definitions, permissions, tests and logs).</p>
+<p><strong>Which layer should we build first?</strong>
+The record, because every other layer reads from it. The first module most teams build on top is relationship intelligence, which uses the record and connections (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>).</p>
+<p><strong>What is a context layer?</strong>
+The term Gartner and many vendors use for shared, governed meaning that agents can read. In this series it covers the record and connections plus the definitions in the governance wrapper.</p>
+<p><strong>Is the reasoning layer just meeting notes?</strong>
+No. Meeting notes are record. Reasoning is the short entry, written by the decision-maker, that says what was decided, on what evidence, what else was considered and what would change it.</p>
+<p><strong>Do we need a knowledge graph?</strong>
+Not at first. The CRM's links between contacts, companies and deals are enough for most teams under 50 people. Add a graph when questions about relationships become slow or impossible to answer.</p>
+<h2 id="next-move">Next move</h2>
+<p>Score your five layers with the worksheet above. Then read <a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3: keep, buy, configure or build</a>. If you want a second pair of eyes, <a href="/contact/?offer=synapse&source=brain-ch02">book <strong>lowob</strong> SYNAPSE</a>. It starts with a free one-hour consultation.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p><em>Previous: <a href="/research/company-brain/01-what-a-company-brain-is/">Chapter 1: What a company brain is</a> · Next: <a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3: Keep, buy, configure or build</a></em></p>
+
+
+<h2 id="references">References</h2>
+<ol>
+<li>Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W., Rocktäschel, T., Riedel, S., & Kiela, D. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. <em>Advances in Neural Information Processing Systems, 33</em>, 9459-9474.</li>
+<li>Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y. J., Madotto, A., & Fung, P. (2023). Survey of hallucination in natural language generation. <em>ACM Computing Surveys, 55</em>(12), Article 248. <a href="https://doi.org/10.1145/3571730">https://doi.org/10.1145/3571730</a></li>
+<li>Lee, J. (1997). Design rationale systems: Understanding the issues. <em>IEEE Expert, 12</em>(3), 78-85.</li>
+<li>Argote, L., & Ingram, P. (2000). Knowledge transfer: A basis for competitive advantage in firms. <em>Organizational Behavior and Human Decision Processes, 82</em>(1), 150-169.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending">Gartner: Lack of semantics causes inaccurate AI agents (May 2026)</a></li>
+<li><a href="https://www.nasdaq.com/articles/atlassian-q4-earnings-call-highlights">Nasdaq: Atlassian Q4 earnings call highlights (Aug 2026)</a></li>
+<li><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat: enterprise agent survey (2026)</a></li>
+<li><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/">Gibson Dunn: EU AI Act Omnibus agreement (May 2026)</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>The four layers of a company brain</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/02-the-four-layers/">https://lowob.com/research/company-brain/02-the-four-layers/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202602thefourlayers,
+  author  = {Wells, Chris},
+  title   = {The four layers of a company brain: record, reasoning, connections, actions},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/02-the-four-layers/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/02-the-four-layers/#figure-1">https://lowob.com/research/company-brain/02-the-four-layers/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li><strong>4 Dec 2026:</strong> Reframed for Build Your Company Brain in 2027: opening story (Ana's first week), destination line, own-the-core framing.</li>
+<li><strong>2 Dec 2026:</strong> First published as Chapter 2 of The Company Brain.</li>
+</ul></details></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-four-layers">Why four layers?</a></li><li><a href="#layer-1-the-record-what-happened">Layer 1: the record. What happened?</a></li><li><a href="#layer-2-the-reasoning-why-did-it-happen">Layer 2: the reasoning. Why did it happen?</a></li><li><a href="#layer-3-the-connections-how-does-it-relate">Layer 3: the connections. How does it relate?</a></li><li><a href="#layer-4-the-actions-what-happens-next">Layer 4: the actions. What happens next?</a></li><li><a href="#the-wrapper-governance-can-we-trust-it">The wrapper: governance. Can we trust it?</a></li><li><a href="#how-the-layers-work-together-one-example">How the layers work together: one example</a></li><li><a href="#where-does-each-layer-live-a-map-by-company-size">Where does each layer live? A map by company size</a></li><li><a href="#the-layers-in-different-businesses">The layers in different businesses</a></li><li><a href="#how-to-tell-which-layer-is-your-bottleneck">How to tell which layer is your bottleneck</a></li><li><a href="#which-chapters-go-deeper-on-each-layer">Which chapters go deeper on each layer?</a></li><li><a href="#how-will-you-know-the-layers-are-getting-stronger">How will you know the layers are getting stronger?</a></li><li><a href="#which-approach-fits-your-team">Which approach fits your team?</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#what-the-research-says-in-plain-english">What the research says, in plain English</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-the-layer-scorecard">Worksheet: the layer scorecard</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#references">References</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-02-the-four-layers">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

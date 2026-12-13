@@ -13,7 +13,7 @@ This is the fourth rung of [*The scale ladder*](https://lowob.com/research/the-s
 
 ## What delegation breaks
 
-Growth introduces a middle layer. Decisions that a founder once made in a minute, with full context, are now made by a team lead with partial context, often following a precedent set by someone who has since left. The organisation is making more decisions than ever, and each one is made with less of the history behind it.
+Growth introduces a middle layer. Decisions that a founder once made in a minute, with full context, are now made by a team lead with partial context, often following a precedent set by someone who has since left. The organization is making more decisions than ever, and each one is made with less of the history behind it.
 
 Turnover makes this routine rather than occasional. The US Bureau of Labor Statistics reported median tenure with the current employer of 4.1 years in January 2026, and 3.9 years in the private sector. In a firm of two hundred, people change roles or leave most months, and every move takes reasons with it. Our piece [*Handovers are where reasoning pours out*](https://lowob.com/research/handovers-are-where-reasoning-pours-out/) describes the mechanism.
 
@@ -21,7 +21,7 @@ The result is inconsistency that nobody sees until someone measures it. Daniel K
 
 This is also the first stage at which some decision classes become frequent enough to learn from. Sales deals, support escalations, hiring decisions and discount approvals each run into the hundreds a year.
 
-> The organisation is making more decisions than ever, and each one is made with less of the history behind it.
+> The organization is making more decisions than ever, and each one is made with less of the history behind it.
 
 ## Decision classes, formally
 
@@ -59,9 +59,9 @@ It is the cheapest protection against losing reasoning when people move. On the 
 
 ## The first calibration
 
-Pick the highest-volume class with outcomes that arrive within two quarters, often sales deals or renewals, and add a probability to each decision. After a year you will know, for the first time, whether the organisation's judgment in that class is well calibrated, and whose calls are reliable.
+Pick the highest-volume class with outcomes that arrive within two quarters, often sales deals or renewals, and add a probability to each decision. After a year you will know, for the first time, whether the organization's judgment in that class is well calibrated, and whose calls are reliable.
 
-The forecasting research supports the effort. Barbara Mellers, Philip Tetlock and colleagues, summarising the Good Judgment Project, report that training in probabilistic reasoning helps, that teams forecast significantly better than individuals working alone, and that well-designed aggregation of forecasts beat the simple average by as much as 60%. None of that is possible without a recorded probability and a recorded outcome. Our piece [*Calibration is the honest learning signal*](https://lowob.com/research/calibration-is-the-honest-learning-signal/) sets out the method.
+The forecasting research supports the effort. Barbara Mellers, Philip Tetlock and colleagues, summarizing the Good Judgment Project, report that training in probabilistic reasoning helps, that teams forecast significantly better than individuals working alone, and that well-designed aggregation of forecasts beat the simple average by as much as 60%. None of that is possible without a recorded probability and a recorded outcome. Our piece [*Calibration is the honest learning signal*](https://lowob.com/research/calibration-is-the-honest-learning-signal/) sets out the method.
 
 ## The trap: compliance theatre
 
@@ -69,14 +69,14 @@ The trap at two hundred is compliance theatre. Templates get longer, fields mult
 
 **In practice:** define the ten most common decision classes with owner, template, needs list and falsifier convention. Add a precedent slot to the workflow for each class. Make the handover pack mandatory for any role that owns decisions. Start calibration in one high-volume class with short outcome lag. Audit capture time quarterly, and cut any field that is not used.
 
-**What would prove this wrong:** two-hundred-person organisations without structured decision classes or precedent showing no more inconsistency in similar decisions, and no slower manager ramp-up, than those with them. A noise audit in one class is the cheapest way to find out. The next rung, [*One thousand people: governance arrives*](https://lowob.com/research/one-thousand-people-governance-arrives/), is where outsiders start asking to see the record.
+**What would prove this wrong:** two-hundred-person organizations without structured decision classes or precedent showing no more inconsistency in similar decisions, and no slower manager ramp-up, than those with them. A noise audit in one class is the cheapest way to find out. The next rung, [*One thousand people: governance arrives*](https://lowob.com/research/one-thousand-people-governance-arrives/), is where outsiders start asking to see the record.
 
 ## lowob takeaways
 
 - **Assume inconsistency until measured.** Run a small noise audit in one class before arguing about it.
-- **Formalise the classes.** Owner, template, needs list and falsifier convention for the ten most common.
+- **Formalize the classes.** Owner, template, needs list and falsifier convention for the ten most common.
 - **Show precedent before the decision.** Three comparable prior cases, with outcomes.
-- **Standardise handovers.** Decisions, open threads, relationships, graveyard and question log.
+- **Standardize handovers.** Decisions, open threads, relationships, graveyard and question log.
 - **Guard the floor.** Three required fields, everything else drafted, capture under a minute.
 
 ## Common questions
@@ -116,6 +116,6 @@ Hold a three-field floor: decision, reason and what would change your mind. Draf
 
 ## Next move
 
-Pick one recurring decision class, give five recent cases to three managers who did not decide them, and compare their answers. The spread tells you whether to formalise that class first.
+Pick one recurring decision class, give five recent cases to three managers who did not decide them, and compare their answers. The spread tells you whether to formalize that class first.
 
 [Start a conversation](https://lowob.com/contact/)

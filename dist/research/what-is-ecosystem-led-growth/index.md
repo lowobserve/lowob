@@ -1,5 +1,7 @@
 # What Is Ecosystem-Led Growth?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-ecosystem-led-growth/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-30 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Distribution
 
 Ecosystem-led growth (ELG) is a go-to-market approach in which a company uses its partners, and the customers it shares with them, to find, win and keep business. It differs from partner-led growth in one main way: the partner does not have to resell anything. The partner's customer overlap, relationships and product integrations help the company's own sellers. The term was popularised by account-mapping vendors, so its most quoted figures are vendor data and should be read that way.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What ecosystem-led growth means
 
@@ -43,7 +44,7 @@ Crossbeam's ELG page also quotes larger figures, such as deals 53% more likely t
 
 ## How to start
 
-A mid-size firm does not need a large partner programme to test ELG. It needs a few partners with real customer overlap and a way to record what happens.
+A mid-size firm does not need a large partner program to test ELG. It needs a few partners with real customer overlap and a way to record what happens.
 
 | Step | What to do | What to record |
 | --- | --- | --- |
@@ -53,7 +54,7 @@ A mid-size firm does not need a large partner programme to test ELG. It needs a 
 | Run one play | Ask for introductions on ten shared prospects | Each request, its owner and its expected outcome |
 | Compare | After a quarter, compare win rate and cycle length with similar deals without a partner touch | The outcome, written back to each deal |
 
-The comparison is the step most programmes skip. Without it, partner influence becomes a field sellers fill in after the deal closes.
+The comparison is the step most programs skip. Without it, partner influence becomes a field sellers fill in after the deal closes.
 
 In **lowob**'s model the mapping tool is wiring: rent it. The record of which introduction was asked for, by whom, with what expected result, is yours to own. An agent can scan overlap and draft introduction requests at autonomy level 2. A person approves each one, because the partner relationship is the asset at risk.
 

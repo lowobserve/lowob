@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-2027-commercial-systems/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-29
 
@@ -188,7 +189,7 @@ Connect the few systems it has: store or booking system, phone, email and accoun
 
 ## Next move
 
-Open a spreadsheet and list every commercial tool you pay for, with its monthly cost and the last time anyone used it. Cancel one this week. If you want an outside read on the system behind your plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Open a spreadsheet and list every commercial tool you pay for, with its monthly cost and the last time anyone used it. Cancel one this week. If you want an outside read on the system behind your plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The 2027 Stack Audit workbook · lowob RESEARCH</title>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="description" content="Fill in the 2027 Stack Audit online: seven passes, automatic scoring and a 90-day plan. Save it as a PDF, or send it to lowob for a free consultation."/>
+<link rel="canonical" href="https://lowob.com/research/the-2027-stack-audit/workbook/"/>
+<style>
+/* VOICE: a working tool from lowob RESEARCH, calm and exact, like the live site.
+   IDEA: an audit binder; seven tabbed passes that add up to a scorecard.
+   PICTURE: the live progress strip and scorecard; the workbook itself is the picture.
+   COLOUR and TYPE: lowob.com tokens: ground #080808, panels #101010, rules #2c2c2c, radar green #39FF14; Arial 500 display, Instrument Sans text.
+   LAYOUT: sticky pass index on the left above 960px, one calm column of passes, send panel last. */
+:root{color-scheme:dark;--bg:#080808;--panel:#101010;--panel2:#0b0b0b;--rule:#2c2c2c;--ink:#f3f3ef;--mut:#9a9a94;--g:#39FF14;--warn:#ffb547}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",Arial,Helvetica,sans-serif;overflow-x:clip}
+a{color:var(--g)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.hero{padding:clamp(28px,5vw,64px) 0 24px;border-bottom:1px solid var(--rule);background:radial-gradient(60% 120% at 85% 0%,rgba(57,255,20,.10),transparent 60%)}
+.kick{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.kick b{font-family:Arial,sans-serif;color:var(--ink);font-size:15px;letter-spacing:-.3px}
+.mark{width:15px;height:15px;fill:var(--ink)}
+h1{font:500 clamp(32px,5vw,52px)/1.05 Arial,Helvetica,sans-serif;letter-spacing:-1.4px;margin:14px 0 12px;text-wrap:balance}
+.lede{color:#c9c9c3;max-width:68ch;margin:0 0 20px}
+.meter{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;max-width:720px}
+.bar{height:8px;background:#1b1b1b;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .4s}
+.meter span{font-size:14px;color:var(--mut);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button,.btn{font:600 15px/1 "Instrument Sans",Arial,sans-serif;border-radius:8px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);padding:0 16px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:hover{border-color:#555}button.go{background:var(--g);border-color:var(--g);color:#061a02}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.note{font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding:32px 0 80px}
+nav.idx{position:sticky;top:20px;align-self:start}
+nav.idx a{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:8px;color:#cfcfca;text-decoration:none;font-size:15px}
+nav.idx a:hover{background:var(--panel)}nav.idx a.done::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--g);align-self:center;flex:none}
+section.pass{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:clamp(18px,3vw,30px);margin-bottom:22px}
+.pn{font-size:14px;color:var(--g);font-weight:600}
+h2{font:500 clamp(24px,3vw,32px)/1.1 Arial,Helvetica,sans-serif;letter-spacing:-.6px;margin:4px 0 8px}
+h3{font:600 17px/1.3 "Instrument Sans",Arial,sans-serif;margin:22px 0 6px}
+.pass>p{color:#c9c9c3;margin:0 0 14px;max-width:72ch}
+.scroll{overflow-x:auto;margin:0 -2px;padding:0 2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mut);padding:8px 6px;border-bottom:1px solid var(--rule);vertical-align:bottom}
+td{padding:4px 6px;border-bottom:1px solid #1d1d1d;vertical-align:top}
+td.lab{padding-top:13px;font-weight:600}td.lab small{display:block;font-weight:400;color:var(--mut)}
+input,select,textarea{width:100%;font:16px/1.4 "Instrument Sans",Arial,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid #262626;border-radius:6px;padding:10px 10px;min-height:44px}
+textarea{resize:vertical;min-height:64px}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;min-height:0;accent-color:var(--g);margin:11px auto;display:block}
+td.c{text-align:center}td.n,td.n input{text-align:right}
+.add{margin-top:10px;min-height:40px;font-size:14px}
+.q{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 10px;margin-bottom:12px}.q span{color:var(--mut);padding-top:2px}.q label{font-weight:600}
+.q textarea{grid-column:2}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:4px 8px;border-radius:6px;white-space:nowrap}
+.bad{background:rgba(255,181,71,.14);color:var(--warn)}.ok{background:rgba(57,255,20,.12);color:var(--g)}
+.tot{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+.tot div{font-size:14px;color:var(--mut)}.tot b{display:block;font:500 30px/1.1 Arial,sans-serif;color:var(--ink);letter-spacing:-.6px}
+.empty{padding:16px;border:1px dashed var(--rule);border-radius:8px;color:var(--mut)}
+.chk{display:grid;grid-template-columns:30px minmax(0,1fr) minmax(0,10em) minmax(0,9em);gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid #1d1d1d}
+.chk input[type=checkbox]{margin:0}.chk label{font-size:15px}
+.phase{font:500 20px/1.2 Arial,sans-serif;margin:22px 0 4px}.phase small{display:block;font:600 13px "Instrument Sans",Arial;color:var(--g);letter-spacing:.2px}
+.send{border-color:var(--g)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;max-width:760px}
+.form label{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
+.form .full{grid-column:1/-1}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#d8d8d2}.tick input{margin:2px 0 0;flex:none}
+#status{min-height:1.5em;margin-top:12px;font-weight:600}
+details{margin-top:12px}summary{cursor:pointer;color:var(--mut);font-size:14px}
+pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--panel2);border:1px solid var(--rule);border-radius:8px;padding:12px;max-height:320px;overflow:auto}
+footer.pg{border-top:1px solid var(--rule);padding:24px 0 40px;color:var(--mut);font-size:14px}
+@media(max-width:960px){.grid{grid-template-columns:minmax(0,1fr)}nav.idx{position:static;display:flex;overflow-x:auto;gap:4px;padding-bottom:6px}nav.idx a{flex:none}}
+@media(max-width:600px){.form{grid-template-columns:1fr}.chk{grid-template-columns:30px minmax(0,1fr)}.chk input:not([type=checkbox]){grid-column:2}
+ .stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}.stack td.c input{margin:6px 0}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+@media print{:root{--bg:#fff;--panel:#fff;--panel2:#fff;--ink:#111;--mut:#555;--rule:#bbb}body{font-size:12px}nav.idx,.tools,.add,.send,.hero .meter{display:none}.grid{display:block;padding:0}
+ section.pass{break-inside:auto;border:0;border-top:2px solid #111;border-radius:0;padding:12px 0}input,select,textarea{border:0;border-bottom:1px solid #bbb;border-radius:0;min-height:0;padding:3px 2px;font-size:12px;background:none;color:#111}
+ textarea{resize:none}input[type=checkbox]{margin:2px auto}.hero{background:none}.mark{fill:#111}}
+</style>
+<link rel="stylesheet" href="/assets/dec2-shared-shell.css"/><link rel="icon" href="/assets/favicon.svg"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--the-2027-stack-audit--workbook.jpg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="lowob RESEARCH title card: The 2027 Stack Audit, filled in as you go"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--the-2027-stack-audit--workbook.jpg"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+</head>
+<body class="dec2-package research-live dec2-workbook"><header class="topbar dec2-site-shell"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index dec2-site-shell" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-the-2027-stack-audit-workbook" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-the-2027-stack-audit-workbook" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div>
+<header class="hero"><div class="wrap">
+<div class="kick"><svg class="mark" viewbox="0 0 66 66" aria-hidden="true"><rect x="30" y="4" width="6" height="22"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><b>lowob</b> RESEARCH · 2027 Outlook · Workbook</div>
+<h1>The 2027 Stack Audit, filled in as you go</h1>
+<p class="lede">Seven passes, a scorecard and a 90-day plan. Scores add up for you, your answers save on this device as you type, and when you're done you can send the finished audit to <b>lowob</b> and save it as a PDF. It recommends no vendors. Method: <a href="/research/the-2027-stack-audit/">read the full guide</a>.</p>
+<div class="meter"><span>Progress</span><div class="bar"><i id="pbar"></i></div><span id="ptxt">0 of 12 sections started</span></div>
+<div class="tools">
+<a class="btn" href="#sendform">Send my audit</a>
+<button type="button" id="print">Save as PDF</button>
+<button type="button" id="csv">Download CSV</button>
+<button type="button" id="copy">Copy summary</button>
+<button type="button" id="clear">Start over</button>
+</div>
+<p class="note" id="saved">Answers save in this browser only. Nobody sees them until you press Send.</p>
+</div></header>
+<div class="wrap grid">
+<nav class="idx" id="idx" aria-label="Workbook sections"></nav>
+<main id="main"></main>
+</div>
+<footer class="pg"><div class="wrap">Free from <b>lowob</b> RESEARCH. Prefer paper? <a href="/downloads/lowob-2027-stack-audit.pdf">Download the fillable PDF</a>. Questions: <span>chris@lowob.com</span>.</div></footer>
+<script>
+{
+/* ---------- config: Set the Formspree results endpoint during release setup ---------- */
+const RESULTS_ENDPOINT = "https://formspree.io/f/mvkaeqlp";
+const LIVE_HOSTS = ["lowob.com", "www.lowob.com"];
+const KEY = "lowob-stack-audit-2027-v1";
+/* true once Formspree is set to include submission data in the autoresponse (needs lowob.com verified as the sending domain).
+   While false, the reader is promised a confirmation, not a copy of their answers. */
+const COPY_INCLUDES_ANSWERS = false;
+/* true only on a paid Formspree plan (Professional or above), which sends automatic replies.
+   While false, the page promises no email to the reader and hides the "email me" box. */
+const AUTORESPONSE = false;
+
+const YN = ["", "Yes", "No", "Not sure"];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+
+/* ---------- schema ---------- */
+const BASICS = ["Which workspace do we run on (email, calendar, files)?","Where do contacts live, and how many copies of each are there?","Which notetaker records meetings, and where do transcripts go?","Where do past client files sit, and roughly how many are there?","Who drafts proposals, and from what?","How do we price our work?","What does our AI policy say, and who wrote it?","Where does each person's time leak each week?"];
+const LAYERS = [["Record","What happened?"],["Reasoning","Why did it happen?"],["Connections","How does it relate?"],["Actions","What happens next?"]];
+const TERMS = ["Customer","Contact","Deal","Won","Outcome","Playbook"];
+const PERMS = [["Search memory, prepare briefs","alone"],["Draft outreach, emails, deliverables","alone"],["Send any message","only"],["Share customer data across accounts","approves"],["See a colleague's contacts (owner consents)","approves"],["Set price or scope","only"],["Write corrections or outcomes to memory","approves"],["Use customer data in a third-party model (per contract)","approves"]];
+const SORT = [["Workspace, email, files","Keep"],["Meeting capture","Buy"],["CRM and contacts","Configure"],["Memory and retrieval","Configure"],["Definitions, prompts, frameworks, scored tasks","Build"],["Ranking and judgment rules","Build"]];
+const STAGE2 = ["People need row-level privacy on each other's data.","The data outgrows a single page's database.","A customer contract requires a set data location or an audit trail."];
+const SCOREQ = ["Does a named person own it, with time to maintain it?","Do we know who owns the vendor today?","Can we export all of its data and history in an open format?","Does it use our definitions, or impose its own?","Does it respect our permission table, including stop-and-ask?","Does it log what it did and who approved it?","Has it been run against our scored task set?","Does it accept open standards so we could swap it?","Is it under a monthly cost cap with an alert?","Would anyone notice within a week if it stopped working?"];
+const PLAN = [["Days 1 to 30","Audit and score",["Send the inventory question to every team lead and fill in Pass 1.","Finish Passes 2 to 7 within three weeks.","Score every memory-holding tool and set the review list.","Write 20 scored tasks with good answers before changing any tool."]],
+ ["Days 31 to 60","Fix and start one module",["Act on the review list: replace, configure or add an export for each tool under 6.","Write the one-definition glossary where every tool and agent can read it.","Pick one first module, usually relationship intelligence.","Run it in shadow mode for two cycles: agent and person both do the work, then compare."]],
+ ["Days 61 to 90","Run it like a system",["Set the run budget, owner, backup and caps before go-live.","Go live with a person approving every message.","Hold a weekly 15-minute triage, and review failures monthly.","Revisit pricing if you bill by the hour."]]];
+const SAFE = [["Duplicate or wrong records","One record per person and organization; conflicts flagged, never silently overwritten"],["Invented or stale signals","No source link, no row; old signals decay weekly"],["A scheduled job fails quietly","Every run writes a log line; an alert fires on zero rows or no run"],["Quality drifts after a change","Re-run the scored tasks before any change ships"],["Something goes out that shouldn't","Nothing sends automatically; every approval logged; every agent has an off switch"],["Lock-in to one model or vendor","Weekly export as CSV, JSON and Markdown; models behind a gateway"],["Costs creep","Monthly caps with an 80% alert"],["The builder moves on","A named owner and backup, a runbook, an outside support agreement"],["People stop using it","Weekly triage; any part unused for a month is fixed or removed"]];
+
+const SECTIONS = [["basics","Basics"],["p1","1 · Inventory"],["p2","2 · Memory"],["p3","3 · Ownership and exit"],["p4","4 · Definitions"],["p5","5 · Permissions"],["p6","6 · Scored tasks"],["p7","7 · Run cost"],["sort","Keep, buy, build"],["score","Scorecard"],["plan","90-day plan"],["safe","Safeguards"],["send","Send"]];
+
+/* ---------- state ---------- */
+const blank = () => ({
+  basics: BASICS.map(() => ""),
+  p1: Array.from({length: 6}, () => ({tool:"",owner:"",cost:"",data:"",ai:"",mem:""})),
+  p2: LAYERS.map(() => ({where:"",who:"",lose:"",fix:""})), p2r: Array.from({length: 3}, () => ({dec:"",rec:"",who:""})),
+  p3: {}, p4q: "", p4a: Array.from({length: 3}, () => ({person:"",ans:"",src:""})),
+  p4: TERMS.map(t => ({term:t,def:"",where:"",owner:""})),
+  p5: PERMS.map(([a, d]) => ({action:a,who:d,appr:""})), p5t: "", p5p: "",
+  p6: Array.from({length: 20}, () => ({task:"",good:"",judge:"",now:"",after:""})),
+  p7: Array.from({length: 5}, () => ({comp:"",owner:"",backup:"",hrs:"",sup:"",budget:"",cap:"",alert:false})),
+  p7m: Array.from({length: 3}, () => ({model:"",where:"",date:"",tested:""})),
+  sort: SORT.map(([c, d]) => ({comp:c,def:d,call:d})), s2: STAGE2.map(() => false),
+  score: {}, rev: {}, plan: PLAN.flatMap(p => p[2].map(() => ({done:false,owner:"",due:""}))), safe: SAFE.map(() => false),
+  me: {name:"",email:"",company:"",size:"",copy:true,follow:false}
+});
+let S = blank();
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(blank(), JSON.parse(raw)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); $("saved").textContent = "Saved on this device at " + new Date().toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}) + ". Nobody sees your answers until you press Send."; } catch (e) { $("saved").textContent = "This browser won't save drafts. Send or save as PDF before you leave."; } };
+
+/* ---------- field helpers: data-p is a path like p1.3.tool ---------- */
+const get = p => p.split(".").reduce((o, k) => o?.[k], S);
+const set = (p, v) => { const ks = p.split("."); const last = ks.pop(); let o = S; for (const k of ks) { if (o[k] === undefined) o[k] = {}; o = o[k]; } o[last] = v; };
+const inp = (p, lab, type = "text") => `<input data-p="${esc(p)}" type="${type}" ${type === "number" ? 'inputmode="decimal" min="0"' : ""} aria-label="${esc(lab)}" value="${esc(get(p))}">`;
+const area = (p, lab, rows = 2) => `<textarea data-p="${esc(p)}" rows="${rows}" aria-label="${esc(lab)}">${esc(get(p))}</textarea>`;
+const sel = (p, lab, opts) => `<select data-p="${esc(p)}" aria-label="${esc(lab)}">${opts.map(o => `<option${o === get(p) ? " selected" : ""}>${esc(o)}</option>`).join("")}</select>`;
+const chk = (p, lab) => `<input data-p="${esc(p)}" type="checkbox" aria-label="${esc(lab)}"${get(p) ? " checked" : ""}>`;
+const th = cols => `<thead><tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead>`;
+const tdl = (lab, html, cls = "") => `<td class="${cls}" data-l="${esc(lab)}">${html}</td>`;
+const memTools = () => S.p1.filter(r => r.tool.trim() && r.mem === "Yes").map(r => r.tool.trim());
+const money = n => "$" + Math.round(n).toLocaleString();
+
+/* ---------- renderers ---------- */
+const R = {
+basics: () => `<div class="pn">Before Pass 1</div><h2>Answer the basics first</h2><p>You can't choose tools until these are answered.</p>` +
+  BASICS.map((q, i) => `<div class="q"><span>${i + 1}</span><label for="b${i}">${esc(q)}</label>${area("basics." + i, q).replace("<textarea", `<textarea id="b${i}"`)}</div>`).join(""),
+
+p1: () => `<div class="pn">Pass 1 of 7</div><h2>Inventory what you already pay for</h2><p>Every tool, who owns it, what it costs a year and what data it holds. Include AI features inside software you already pay for. Mark <b>Holds memory</b> Yes for any tool that stores customer, deal, meeting or decision history: those tools carry into Pass 3 and the scorecard.</p>
+<div class="scroll"><table class="stack">${th(["Tool","Owner","Cost per year ($)","Data it holds","AI features inside","Holds memory?"])}<tbody>` +
+  S.p1.map((r, i) => `<tr>${tdl("Tool", inp(`p1.${i}.tool`, "Tool"))}${tdl("Owner", inp(`p1.${i}.owner`, "Owner"))}${tdl("Cost per year ($)", inp(`p1.${i}.cost`, "Cost per year", "number"), "n")}${tdl("Data it holds", inp(`p1.${i}.data`, "Data it holds"))}${tdl("AI features inside", inp(`p1.${i}.ai`, "AI features"))}${tdl("Holds memory?", sel(`p1.${i}.mem`, "Holds memory", YN))}</tr>`).join("") +
+  `</tbody></table></div><button type="button" class="add" data-add="p1">Add a tool</button><div class="tot" id="p1tot"></div>`,
+
+p2: () => `<div class="pn">Pass 2 of 7</div><h2>Map where memory lives</h2><p>Expect the reasoning row to say "in people's heads" for most important decisions. That row is your biggest risk and your biggest opportunity.</p>
+<div class="scroll"><table class="stack">${th(["Layer","Where it lives today","Who holds it","What we lose if they leave","Fix first?"])}<tbody>` +
+  LAYERS.map(([l, q], i) => `<tr><td class="lab">${l}<small>${q}</small></td>${tdl("Where it lives today", area(`p2.${i}.where`, l + " where"))}${tdl("Who holds it", area(`p2.${i}.who`, l + " who"))}${tdl("What we lose if they leave", area(`p2.${i}.lose`, l + " lose"))}${tdl("Fix first?", sel(`p2.${i}.fix`, l + " fix first", YN))}</tr>`).join("") +
+  `</tbody></table></div><h3>The reasoning test</h3><p class="note">Pick three decisions from the last quarter. For each, write where the reason is recorded, or who knows it.</p>
+<div class="scroll"><table class="stack">${th(["Decision","Where the reason is recorded","Or: who knows"])}<tbody>` +
+  S.p2r.map((r, i) => `<tr>${tdl("Decision", inp(`p2r.${i}.dec`, "Decision"))}${tdl("Where the reason is recorded", inp(`p2r.${i}.rec`, "Where recorded"))}${tdl("Or: who knows", inp(`p2r.${i}.who`, "Who knows"))}</tr>`).join("") + `</tbody></table></div>`,
+
+p3: () => { const tools = memTools();
+  return `<div class="pn">Pass 3 of 7</div><h2>Test ownership and exit</h2><p>Five questions for each tool you marked as holding memory. A tool with no full export that would break a lot if it disappeared is flagged as a lock-in risk.</p>` +
+  (tools.length ? `<div class="scroll"><table class="stack">${th(["Tool","Who owns the vendor now","Full export?","License (if open source)","Open standards?","If it disappeared next quarter","Lock-in"])}<tbody>` +
+  tools.map(t => { const k = "p3." + t.replace(/\./g, "·"); const r = get(k) || {}; const lock = r.exp === "No" && r.brk === "A lot breaks";
+    return `<tr><td class="lab">${esc(t)}</td>${tdl("Who owns the vendor now", inp(k + ".own", t + " owner"))}${tdl("Full export?", sel(k + ".exp", t + " export", YN))}${tdl("License", inp(k + ".lic", t + " license"))}${tdl("Open standards?", sel(k + ".std", t + " standards", YN))}${tdl("If it disappeared", sel(k + ".brk", t + " what breaks", ["", "Little breaks", "Some things break", "A lot breaks"]))}${tdl("Lock-in", lock ? '<span class="badge bad">Lock-in risk</span>' : '<span class="note">-</span>', "c")}</tr>`; }).join("") + `</tbody></table></div>`
+  : `<div class="empty">Mark tools as "Holds memory: Yes" in Pass 1 and they appear here.</div>`); },
+
+p4: () => `<div class="pn">Pass 4 of 7</div><h2>Test your definitions</h2><p>Ask three people the same question. If you get three numbers, your definitions disagree, and any agent reading your systems will inherit the disagreement.</p>
+<label class="note" for="p4q">Question asked, for example "How much new business did we win last quarter?"</label>${inp("p4q", "Question asked").replace("<input", '<input id="p4q"')}
+<div class="scroll"><table class="stack">${th(["Person","Their answer","Where they got it"])}<tbody>` +
+  S.p4a.map((r, i) => `<tr>${tdl("Person", inp(`p4a.${i}.person`, "Person"))}${tdl("Their answer", inp(`p4a.${i}.ans`, "Answer"))}${tdl("Where they got it", inp(`p4a.${i}.src`, "Source"))}</tr>`).join("") +
+  `</tbody></table></div><h3>One definition per term</h3><div class="scroll"><table class="stack">${th(["Term","Our one definition","Where every tool and agent can read it","Owner"])}<tbody>` +
+  S.p4.map((r, i) => `<tr>${tdl("Term", inp(`p4.${i}.term`, "Term"))}${tdl("Our one definition", area(`p4.${i}.def`, "Definition", 1))}${tdl("Where it lives", inp(`p4.${i}.where`, "Where"))}${tdl("Owner", inp(`p4.${i}.owner`, "Owner"))}</tr>`).join("") +
+  `</tbody></table></div><button type="button" class="add" data-add="p4">Add a term</button>`,
+
+p5: () => `<div class="pn">Pass 5 of 7</div><h2>Set permissions and human gates</h2><p>The starting choices below work for most small firms. Change any row, then add your own actions.</p>
+<div class="scroll"><table class="stack">${th(["Action","Agent alone","Person approves","Person only","Approver"])}<tbody>` +
+  S.p5.map((r, i) => `<tr>${tdl("Action", inp(`p5.${i}.action`, "Action"))}` + ["alone", "approves", "only"].map(w => tdl({alone:"Agent alone",approves:"Person approves",only:"Person only"}[w], `<input type="radio" name="p5r${i}" data-p="p5.${i}.who" value="${w}" aria-label="${w}"${r.who === w ? " checked" : ""}>`, "c")).join("") + `${tdl("Approver", inp(`p5.${i}.appr`, "Approver"))}</tr>`).join("") +
+  `</tbody></table></div><button type="button" class="add" data-add="p5">Add an action</button>
+<h3>Our stop-and-ask rule</h3><p class="note">Every agent hands the decision to a named person when confidence is low, when a request touches price or a relationship, or when sources conflict. Add your own triggers.</p>${area("p5t", "Other triggers", 3)}<label class="note">Named person, and backup</label>${inp("p5p", "Named person and backup")}`,
+
+p6: () => `<div class="pn">Pass 6 of 7</div><h2>Build the scored task set</h2><p>Write 20 to 30 real tasks, each with an answer a senior person agrees is good. Score each answer 0 to 3 now, then again after any change to a prompt, tool or model. <b>3</b>: would send as is. <b>2</b>: small edits. <b>1</b>: right idea, heavy edits. <b>0</b>: wrong.</p>
+<div class="scroll"><table class="stack">${th(["#","Real task","What a good answer looks like","Judge","Now","After"])}<tbody>` +
+  S.p6.map((r, i) => `<tr><td class="lab">${i + 1}</td>${tdl("Real task", area(`p6.${i}.task`, "Task " + (i + 1), 1))}${tdl("Good answer", area(`p6.${i}.good`, "Good answer " + (i + 1), 1))}${tdl("Judge", inp(`p6.${i}.judge`, "Judge"))}${tdl("Now", sel(`p6.${i}.now`, "Score now", ["", "0", "1", "2", "3"]))}${tdl("After", sel(`p6.${i}.after`, "Score after", ["", "0", "1", "2", "3"]))}</tr>`).join("") +
+  `</tbody></table></div>${S.p6.length < 30 ? '<button type="button" class="add" data-add="p6">Add a task</button>' : ""}<div class="tot" id="p6tot"></div>`,
+
+p7: () => `<div class="pn">Pass 7 of 7</div><h2>Price what it costs to run</h2><p>Every component needs an owner, a backup, outside support, a yearly run budget and a monthly cap with an alert at 80%.</p>
+<div class="scroll"><table class="stack">${th(["Component","Owner","Backup","Hours per week","Outside support","Yearly run budget ($)","Monthly cap ($)","80% alert set"])}<tbody>` +
+  S.p7.map((r, i) => `<tr>${tdl("Component", inp(`p7.${i}.comp`, "Component"))}${tdl("Owner", inp(`p7.${i}.owner`, "Owner"))}${tdl("Backup", inp(`p7.${i}.backup`, "Backup"))}${tdl("Hours per week", inp(`p7.${i}.hrs`, "Hours", "number"), "n")}${tdl("Outside support", inp(`p7.${i}.sup`, "Support"))}${tdl("Yearly run budget ($)", inp(`p7.${i}.budget`, "Budget", "number"), "n")}${tdl("Monthly cap ($)", inp(`p7.${i}.cap`, "Cap", "number"), "n")}${tdl("80% alert set", chk(`p7.${i}.alert`, "Alert set"), "c")}</tr>`).join("") +
+  `</tbody></table></div><button type="button" class="add" data-add="p7">Add a component</button><div class="tot" id="p7tot"></div>
+<h3>Model retirement check</h3><div class="scroll"><table class="stack">${th(["Model in use","Where it's used","Announced retirement date","Replacement tested?"])}<tbody>` +
+  S.p7m.map((r, i) => `<tr>${tdl("Model", inp(`p7m.${i}.model`, "Model"))}${tdl("Where used", inp(`p7m.${i}.where`, "Where"))}${tdl("Retirement date", inp(`p7m.${i}.date`, "Retirement date"))}${tdl("Replacement tested?", sel(`p7m.${i}.tested`, "Tested", YN))}</tr>`).join("") + `</tbody></table></div>`,
+
+sort: () => `<div class="pn">Sort</div><h2>Keep, buy, configure or build?</h2><p>The default for a company without engineers: configure what you already pay for, and build only the thin layer that is yours.</p>
+<div class="scroll"><table class="stack">${th(["Component","Our default","Our call"])}<tbody>` +
+  S.sort.map((r, i) => `<tr>${tdl("Component", inp(`sort.${i}.comp`, "Component"))}${tdl("Our default", `<span class="note">${esc(r.def || "-")}</span>`)}${tdl("Our call", sel(`sort.${i}.call`, "Our call", ["", "Keep", "Buy", "Configure", "Build", "Drop"]))}</tr>`).join("") +
+  `</tbody></table></div><button type="button" class="add" data-add="sort">Add a component</button>
+<h3>Move to stage 2 when any one of these is true</h3>` + STAGE2.map((s, i) => `<div class="chk">${chk("s2." + i, s)}<label>${esc(s)}</label></div>`).join("") + `<div class="tot" id="s2tot"></div>`,
+
+score: () => { const tools = memTools();
+  return `<div class="pn">Scorecard</div><h2>The 2027 tool audit scorecard</h2><p>One point per yes for every tool that holds or acts on company memory. <b>Anything under 6 goes on the review list.</b></p>` +
+  (tools.length ? `<div class="scroll"><table>${th(["Question", ...tools])}<tbody>` +
+  SCOREQ.map((q, qi) => `<tr><td>${qi + 1}. ${esc(q)}</td>${tools.map(t => `<td class="c">${chk("score." + t.replace(/\./g, "·") + "." + qi, t + " question " + (qi + 1))}</td>`).join("")}</tr>`).join("") +
+  `<tr><td><b>Total out of 10</b></td>${tools.map(t => `<td class="c" data-tot="${esc(t)}"></td>`).join("")}</tr></tbody></table></div>
+  <h3>Review list</h3><div id="rev"></div>` : `<div class="empty">Mark tools as "Holds memory: Yes" in Pass 1 and they appear here.</div>`); },
+
+plan: () => { let k = 0;
+  return `<div class="pn">Plan</div><h2>Your 90-day plan</h2><p>The order we'd use. Add an owner and a date to each line, and tick it off as you go.</p>` +
+  PLAN.map(([d, t, items]) => `<div class="phase"><small>${d}</small>${t}</div>` + items.map(it => { const i = k++;
+    return `<div class="chk">${chk(`plan.${i}.done`, it)}<label>${esc(it)}</label>${inp(`plan.${i}.owner`, "Owner").replace("<input", '<input placeholder="Owner"')}${inp(`plan.${i}.due`, "Due date", "date")}</div>`; }).join("")).join(""); },
+
+safe: () => `<div class="pn">Safeguards</div><h2>What breaks, and the safeguard for each</h2><p>Tick each safeguard once it's in place.</p>` +
+  SAFE.map(([f, s], i) => `<div class="chk">${chk("safe." + i, f)}<label><b>${esc(f)}.</b> ${esc(s)}</label></div>`).join("") + `<div class="tot" id="safetot"></div>`,
+
+send: () => `<div class="pn">Done?</div><h2>Send my audit</h2><p>${!AUTORESPONSE ? "Send it and <b>lowob</b> gets a copy of your answers" : COPY_INCLUDES_ANSWERS ? "We'll email a copy of your answers to you, and <b>lowob</b> gets the same copy" : "<b>lowob</b> gets a copy of your answers and we email you a confirmation; use <b>Save as PDF</b> to keep your own copy"}, so a free consultation can start from your audit rather than from scratch. If you'd rather keep it to yourself, just use <b>Save as PDF</b>.</p>
+<form id="sendform" class="form" novalidate>
+ <div><label for="m-name">Your name</label><input id="m-name" data-p="me.name" autocomplete="name" value="${esc(S.me.name)}"></div>
+ <div><label for="m-email">Work email</label><input id="m-email" data-p="me.email" type="email" autocomplete="email" required value="${esc(S.me.email)}"></div>
+ <div><label for="m-co">Company</label><input id="m-co" data-p="me.company" autocomplete="organization" value="${esc(S.me.company)}"></div>
+ <div><label for="m-size">Team size</label>${sel("me.size", "Team size", ["", "1 to 4", "5 to 9", "10 to 24", "25 to 50", "51 to 200", "Over 200"]).replace("<select", '<select id="m-size"')}</div>
+ ${AUTORESPONSE ? '<label class="tick full">' + chk("me.copy", "Email me a copy") + (COPY_INCLUDES_ANSWERS ? "Email me a copy of my answers." : "Email me a confirmation with a link back to this workbook.") + "</label>" : ""}
+ <label class="tick full">${chk("me.follow", "Follow up")}<span><b>lowob</b> may contact me about my audit. We don't add you to a newsletter or share your answers.</span></label>
+ <div class="full"><button class="go" type="submit">Send my audit</button></div>
+</form><div id="status" role="status" aria-live="polite"></div>
+<details><summary>See exactly what will be sent</summary><pre id="preview"></pre></details>`
+};
+
+/* ---------- derived numbers ---------- */
+function recalc() {
+  const yearly = S.p1.reduce((a, r) => a + (+r.cost || 0), 0), mem = memTools().length;
+  if ($("p1tot")) $("p1tot").innerHTML = `<div><b>${S.p1.filter(r => r.tool.trim()).length}</b>tools listed</div><div><b>${money(yearly)}</b>spent per year</div><div><b>${mem}</b>hold company memory</div>`;
+  const sc = k => S.p6.filter(r => r[k] !== "").reduce((a, r) => a + (+r[k]), 0), scored = k => S.p6.filter(r => r[k] !== "").length;
+  const now = sc("now"), aft = sc("after"), an = scored("after");
+  if ($("p6tot")) $("p6tot").innerHTML = `<div><b>${S.p6.filter(r => r.task.trim()).length}</b>tasks written</div><div><b>${now} / ${scored("now") * 3}</b>score now</div><div><b>${aft} / ${an * 3}</b>score after change</div><div><b>${an ? (aft >= now ? '<span class="badge ok">Can ship</span>' : '<span class="badge bad">Don\'t ship yet</span>') : "-"}</b>change ships only if it scores at least as well</div>`;
+  const bud = S.p7.reduce((a, r) => a + (+r.budget || 0), 0), cap = S.p7.reduce((a, r) => a + (+r.cap || 0), 0);
+  if ($("p7tot")) $("p7tot").innerHTML = `<div><b>${money(bud)}</b>yearly run budget</div><div><b>${money(cap)}</b>monthly caps, combined</div><div><b>${S.p7.filter(r => r.comp.trim() && (!r.owner.trim() || !r.backup.trim())).length}</b>components missing an owner or backup</div>`;
+  if ($("s2tot")) $("s2tot").innerHTML = `<div><b>${S.s2.some(Boolean) ? "Yes" : "Not yet"}</b>time to move to stage 2</div>`;
+  if ($("safetot")) $("safetot").innerHTML = `<div><b>${S.safe.filter(Boolean).length} of ${SAFE.length}</b>safeguards in place</div>`;
+  const tools = memTools(), rows = [];
+  tools.forEach(t => { const k = t.replace(/\./g, "·"), a = S.score[k] || {}, tot = SCOREQ.reduce((n, _, i) => n + (a[i] ? 1 : 0), 0);
+    const cell = document.querySelector(`[data-tot="${CSS.escape(t)}"]`); if (cell) cell.innerHTML = `<b>${tot}</b> ${tot < 6 ? '<span class="badge bad">Review</span>' : '<span class="badge ok">OK</span>'}`;
+    if (tot < 6) rows.push([t, k, tot, SCOREQ.map((q, i) => a[i] ? null : i + 1).filter(Boolean)]); });
+  if ($("rev")) $("rev").innerHTML = rows.length ? `<div class="scroll"><table class="stack">${th(["Tool","Score","Questions answered no","Decision and date"])}<tbody>` +
+    rows.map(([t, k, tot, gaps]) => `<tr>${tdl("Tool", `<b>${esc(t)}</b>`)}${tdl("Score", `${tot} / 10`)}${tdl("Questions answered no", gaps.join(", "))}${tdl("Decision and date", inp("rev." + k, t + " decision"))}</tr>`).join("") + `</tbody></table></div>`
+    : `<p class="note">${tools.length ? "Every tool scores 6 or more. Nothing to review." : ""}</p>`;
+  progress(); if ($("preview")) $("preview").textContent = summary();
+}
+const started = {
+  basics: () => S.basics.some(x => x.trim()), p1: () => S.p1.some(r => r.tool.trim()), p2: () => S.p2.some(r => r.where.trim()),
+  p3: () => Object.values(S.p3).some(r => r && (r.exp || r.own)), p4: () => S.p4.some(r => r.def.trim()) || !!S.p4q.trim(), p5: () => S.p5.some(r => r.appr.trim()) || !!S.p5t.trim(),
+  p6: () => S.p6.some(r => r.task.trim()), p7: () => S.p7.some(r => r.comp.trim()), sort: () => S.sort.some(r => r.call !== r.def),
+  score: () => Object.values(S.score).some(a => a && Object.values(a).some(Boolean)), plan: () => S.plan.some(r => r.done || r.owner.trim()), safe: () => S.safe.some(Boolean)
+};
+function progress() {
+  const done = Object.keys(started).filter(k => started[k]());
+  $("pbar").style.width = (done.length / 12 * 100) + "%"; $("ptxt").textContent = `${done.length} of 12 sections started`;
+  document.querySelectorAll("nav.idx a").forEach(a => a.classList.toggle("done", done.includes(a.dataset.s)));
+}
+
+/* ---------- summary text (email, copy, preview) ---------- */
+function summary() {
+  const L = [], line = s => L.push(s), filled = o => Object.values(o).some(v => v !== "" && v !== false && v != null);
+  line(`THE 2027 STACK AUDIT · ${S.me.company || "Company not given"} · ${new Date().toLocaleDateString()}`);
+  line("\nBASICS"); BASICS.forEach((q, i) => S.basics[i].trim() && line(`- ${q} ${S.basics[i].trim()}`));
+  line("\nPASS 1 INVENTORY"); S.p1.filter(r => r.tool.trim()).forEach(r => line(`- ${r.tool} | owner ${r.owner || "?"} | ${r.cost ? money(+r.cost) + "/yr" : "cost ?"} | data: ${r.data || "?"} | AI: ${r.ai || "-"} | memory: ${r.mem || "?"}`));
+  line("\nPASS 2 MEMORY"); LAYERS.forEach(([l], i) => filled(S.p2[i]) && line(`- ${l}: ${S.p2[i].where} | held by ${S.p2[i].who} | lose: ${S.p2[i].lose} | fix first: ${S.p2[i].fix}`));
+  S.p2r.filter(filled).forEach(r => line(`- Decision: ${r.dec} | recorded: ${r.rec} | knows: ${r.who}`));
+  line("\nPASS 3 OWNERSHIP AND EXIT"); memTools().forEach(t => { const r = S.p3[t.replace(/\./g, "·")] || {}; line(`- ${t} | owner now ${r.own || "?"} | export ${r.exp || "?"} | license ${r.lic || "-"} | standards ${r.std || "?"} | ${r.brk || "?"}${r.exp === "No" && r.brk === "A lot breaks" ? " | LOCK-IN RISK" : ""}`); });
+  line("\nPASS 4 DEFINITIONS"); S.p4q.trim() && line(`- Test question: ${S.p4q}`); S.p4a.filter(filled).forEach(r => line(`- ${r.person}: ${r.ans} (${r.src})`));
+  S.p4.filter(r => r.def.trim()).forEach(r => line(`- ${r.term}: ${r.def} | lives in ${r.where || "?"} | owner ${r.owner || "?"}`));
+  line("\nPASS 5 PERMISSIONS"); S.p5.filter(r => r.action.trim()).forEach(r => line(`- ${r.action}: ${({alone:"agent alone",approves:"person approves",only:"person only"})[r.who] || "?"}${r.appr ? " | approver " + r.appr : ""}`));
+  S.p5t.trim() && line(`- Stop-and-ask triggers: ${S.p5t}`); S.p5p.trim() && line(`- Named person: ${S.p5p}`);
+  line("\nPASS 6 SCORED TASKS"); S.p6.filter(r => r.task.trim()).forEach((r, i) => line(`- ${i + 1}. ${r.task} | good: ${r.good} | judge ${r.judge || "?"} | now ${r.now || "-"} | after ${r.after || "-"}`));
+  line("\nPASS 7 RUN COST"); S.p7.filter(r => r.comp.trim()).forEach(r => line(`- ${r.comp} | owner ${r.owner || "?"} | backup ${r.backup || "?"} | ${r.budget ? money(+r.budget) + "/yr" : "budget ?"} | cap ${r.cap ? money(+r.cap) + "/mo" : "?"} | alert ${r.alert ? "set" : "not set"}`));
+  S.p7m.filter(filled).forEach(r => line(`- Model ${r.model} in ${r.where} | retires ${r.date || "?"} | replacement tested ${r.tested || "?"}`));
+  line("\nKEEP, BUY, CONFIGURE OR BUILD"); S.sort.filter(r => r.comp.trim()).forEach(r => line(`- ${r.comp}: ${r.call || "?"}`));
+  line(`- Stage 2 triggers met: ${STAGE2.filter((_, i) => S.s2[i]).join(" ") || "none"}`);
+  line("\nSCORECARD"); memTools().forEach(t => { const a = S.score[t.replace(/\./g, "·")] || {}, tot = SCOREQ.reduce((n, _, i) => n + (a[i] ? 1 : 0), 0); line(`- ${t}: ${tot}/10${tot < 6 ? " REVIEW" + (S.rev[t.replace(/\./g, "·")] ? " | decision: " + S.rev[t.replace(/\./g, "·")] : "") : ""}`); });
+  line("\n90-DAY PLAN"); let k = 0; PLAN.forEach(([d, , items]) => items.forEach(it => { const r = S.plan[k++]; line(`- [${r.done ? "x" : " "}] ${d}: ${it}${r.owner ? " | " + r.owner : ""}${r.due ? " | due " + r.due : ""}`); }));
+  line("\nSAFEGUARDS"); SAFE.forEach(([f], i) => line(`- [${S.safe[i] ? "x" : " "}] ${f}`));
+  return L.join("\n");
+}
+function payload() {
+  const tools = memTools(), sc = tools.map(t => { const a = S.score[t.replace(/\./g, "·")] || {}; return t + " " + SCOREQ.reduce((n, _, i) => n + (a[i] ? 1 : 0), 0) + "/10"; });
+  const p = { name: S.me.name, company: S.me.company, team_size: S.me.size, follow_up_ok: S.me.follow ? "yes" : "no", copy_requested: S.me.copy ? "yes" : "no",
+    _subject: "Stack audit: " + (S.me.company || S.me.name || "new submission"), source: "stack-audit-workbook",
+    tools_listed: S.p1.filter(r => r.tool.trim()).length, yearly_tool_spend: money(S.p1.reduce((a, r) => a + (+r.cost || 0), 0)),
+    memory_tools: tools.join(", "), scorecard: sc.join("; "), review_list: sc.filter(s => +s.split(" ").pop().split("/")[0] < 6).join("; "),
+    lock_in: tools.filter(t => { const r = S.p3[t.replace(/\./g, "·")] || {}; return r.exp === "No" && r.brk === "A lot breaks"; }).join(", "),
+    safeguards_in_place: S.safe.filter(Boolean).length + " of " + SAFE.length, audit: summary() };
+  /* Formspree sends its autoresponse to the field named "email". Only fill it when the reader asked for a copy. */
+  if (AUTORESPONSE && S.me.copy) p.email = S.me.email; else p._replyto = S.me.email;
+  return p;
+}
+
+/* ---------- mount ---------- */
+function mount() {
+  $("idx").innerHTML = SECTIONS.map(([id, t]) => `<a href="#${id}" data-s="${id}">${esc(t)}</a>`).join("");
+  $("main").innerHTML = SECTIONS.map(([id]) => `<section class="pass${id === "send" ? " send" : ""}" id="${id}">${R[id]()}</section>`).join("");
+  recalc();
+}
+const rerender = id => { const el = $(id); if (el) el.innerHTML = R[id](); };
+const ADD = { p1: () => ({tool:"",owner:"",cost:"",data:"",ai:"",mem:""}), p4: () => ({term:"",def:"",where:"",owner:""}), p5: () => ({action:"",who:"approves",appr:""}),
+  p6: () => ({task:"",good:"",judge:"",now:"",after:""}), p7: () => ({comp:"",owner:"",backup:"",hrs:"",sup:"",budget:"",cap:"",alert:false}), sort: () => ({comp:"",def:"",call:""}) };
+
+document.addEventListener("input", e => { const p = e.target.dataset?.p; if (!p) return;
+  const v = e.target.type === "checkbox" ? e.target.checked : e.target.type === "radio" ? e.target.value : e.target.value;
+  set(p, v); save();
+  if (p.startsWith("p1.") && /\.(tool|mem)$/.test(p)) { clearTimeout(window._t1); window._t1 = setTimeout(() => { rerender("p3"); rerender("score"); recalc(); }, 500); }
+  else if (p.startsWith("p3.") && /\.(exp|brk)$/.test(p)) { rerender("p3"); const f = document.querySelector(`[data-p="${CSS.escape(p)}"]`); f && f.focus(); recalc(); }
+  else recalc(); });
+document.addEventListener("change", e => { if (e.target.matches("select,input[type=checkbox],input[type=radio]")) e.target.dispatchEvent(new Event("input", {bubbles: true})); });
+document.addEventListener("click", e => { const a = e.target.dataset?.add; if (!a) return; S[a].push(ADD[a]()); save(); rerender(a); recalc(); });
+
+$("print").onclick = () => { try { window.print(); } catch (e) {} };
+$("copy").onclick = async () => { try { await navigator.clipboard.writeText(summary()); $("saved").textContent = "Summary copied. Paste it into an email or doc."; } catch (e) { $("saved").textContent = "Copying was blocked here. Open \"See exactly what will be sent\" at the bottom and copy from there."; } };
+$("csv").onclick = () => { const rows = [["section","row","field","value"]];
+  const walk = (o, path) => { if (o && typeof o === "object") Object.entries(o).forEach(([k, v]) => walk(v, path.concat(k))); else if (o !== "" && o !== false && o != null) rows.push([path[0], path.slice(1, -1).join("."), path[path.length - 1], String(o)]); };
+  walk(S, []);
+  const csv = rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n");
+  try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); a.download = "2027-stack-audit.csv"; document.body.appendChild(a); a.click(); a.remove(); } catch (e) {} };
+$("clear").onclick = () => { const b = $("clear"); if (b.dataset.armed) { S = blank(); try { localStorage.removeItem(KEY); } catch (e) {} b.textContent = "Start over"; delete b.dataset.armed; mount(); } else { b.dataset.armed = "1"; b.textContent = "Click again to erase everything"; setTimeout(() => { b.textContent = "Start over"; delete b.dataset.armed; }, 4000); } };
+
+document.addEventListener("submit", async e => { if (e.target.id !== "sendform") return; e.preventDefault();
+  const st = $("status"), em = S.me.email.trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { st.textContent = "Add a valid email so Chris can reply."; $("m-email").focus(); return; }
+  if (!Object.values(started).some(f => f())) { st.textContent = "Fill in at least one section first."; return; }
+  if (!LIVE_HOSTS.includes(location.hostname) || !/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]{6,}$/.test(RESULTS_ENDPOINT)) { st.textContent = "Preview only. Your audit was kept in this browser. Open \"See exactly what will be sent\" to check it."; return; }
+  st.textContent = "Sending…";
+  try { const r = await fetch(RESULTS_ENDPOINT, {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(payload())});
+    st.textContent = r.ok ? ((AUTORESPONSE && S.me.copy) ? (COPY_INCLUDES_ANSWERS ? `Sent. A copy is on its way to ${em}. Your answers stay saved here too.` : `Sent. A confirmation is on its way to ${em}. Use Save as PDF to keep your own copy.`) : "Sent to lowob. Your answers stay saved here too.") : "That didn't go through. Try again, or use Save as PDF and email it to chris@lowob.com.";
+  } catch (err) { st.textContent = "That didn't go through. Check your connection and try again, or use Save as PDF."; } });
+
+mount();
+}
+</script>
+<nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-the-2027-stack-audit-workbook">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer><script src="/assets/clone.js?v=dec2-company-brain" defer="True"></script></body>
+</html>

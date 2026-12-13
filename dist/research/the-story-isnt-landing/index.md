@@ -37,7 +37,7 @@ This traces to two earlier pieces: [One truth, three audiences](https://lowob.co
 
 [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/) said one product truth, one belief per audience, and a claims register. If the deck does not land, check whether the truth has a buyer in it and whether a belief was ever written for the investor. Most decks skip that step and hope the product sells itself.
 
-[Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/) said raise against evidence, not narrative. The evidence log exists so you can lead with the strongest organic proof. If the log is thin, or full of incentivised signals, the deck will feel like narrative no matter how well it is written. That is a different problem, and no rewrite fixes it: the answer is to go and produce better evidence before the next meeting.
+[Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/) said raise against evidence, not narrative. The evidence log exists so you can lead with the strongest organic proof. If the log is thin, or full of incentivized signals, the deck will feel like narrative no matter how well it is written. That is a different problem, and no rewrite fixes it: the answer is to go and produce better evidence before the next meeting.
 
 > Design makes a clear story cleaner. It cannot find a buyer that is not there.
 
@@ -51,7 +51,7 @@ Three moves, in order. Each takes an afternoon.
 | Rewrite the truth | Remove the category word, insert the buyer and the problem | Investor can repeat it to a partner without notes |
 | One investor belief | A single sentence they must accept to invest | Every slide either proves it or gets cut |
 
-Start with the evidence. Pull the log from [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/). Pick the one item a sceptic would find hardest to dismiss. Put it on slide 2, with a number and a date if you have them, and nothing else on the slide.
+Start with the evidence. Pull the log from [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/). Pick the one item a skeptic would find hardest to dismiss. Put it on slide 2, with a number and a date if you have them, and nothing else on the slide.
 
 Then the truth. Write it as "we help [buyer] do [thing] so that [outcome]". Resist the urge to sound bigger. Specific reads as credible. Our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how to choose the buyer and the alternative behind that sentence.
 
@@ -108,7 +108,7 @@ Usually one of three structural faults: the deck is written for the wrong audien
 
 ### Where should traction go in a pitch deck?
 
-On slide 2, right after the title: the one non-founder proof a sceptic would find hardest to dismiss, with a number and a date if you have them, and nothing else on the slide.
+On slide 2, right after the title: the one non-founder proof a skeptic would find hardest to dismiss, with a number and a date if you have them, and nothing else on the slide.
 
 ### How long do investors spend reading a pitch deck?
 

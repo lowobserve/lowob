@@ -1,5 +1,7 @@
 # What Is a System of Record?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-a-system-of-record/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-12 · Updated: 2026-11-17
@@ -9,11 +11,10 @@ Function: Strategy
 
 A system of record is the one system a business treats as authoritative for a given type of data, such as the CRM for accounts and opportunities or the finance system for invoices. When two systems disagree, the system of record wins. It stores what is true now. It rarely stores why a decision was made, and that is the gap AI agents expose.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What a system of record means
 
-The term describes a role, not a product category. TechTarget's definition is an information storage and retrieval system that holds valuable data about an organisational system or process. Its key condition is that, "to ensure data integrity and validity, there must be only one SOR for a given piece of information."
+The term describes a role, not a product category. TechTarget's definition is an information storage and retrieval system that holds valuable data about an organizational system or process. Its key condition is that, "to ensure data integrity and validity, there must be only one SOR for a given piece of information."
 
 Most firms already have several systems of record without having named them. Trouble starts when a second copy of the same data is treated as equally true.
 

@@ -1,5 +1,7 @@
 # Vector Database vs Knowledge Graph
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/vector-database-vs-knowledge-graph/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-07 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A vector database stores text as embeddings, lists of numbers that capture meaning, and finds the items closest to a question. A knowledge graph stores facts as entities and the named relationships between them, such as "account A is owned by person B". Vectors are good at "find me things like this". Graphs are good at "show me how these things connect, and prove it". Many AI systems use both, and the products are converging.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What the two terms mean
 
@@ -21,7 +22,7 @@ A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) holds
 | --- | --- | --- |
 | Stores | Embeddings of text, images or records | Entities and typed relationships |
 | Question it answers well | "Find passages like this one" | "How are these connected, and through what?" |
-| How a query works | Nearest neighbours by similarity score | Traversal along named links |
+| How a query works | Nearest neighbors by similarity score | Traversal along named links |
 | Exactness | Approximate by design | Exact, if the data is right |
 | Effort to build | Low: chunk, embed, index | Higher: define entity types, resolve duplicates, maintain links |
 | How it explains a result | A similarity score | A path you can read |
@@ -31,7 +32,7 @@ A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) holds
 
 ## Where each one breaks
 
-Vector search struggles when the answer is not in any single passage. The GraphRAG paper by Edge and colleagues at Microsoft names the problem directly: questions that need an understanding of a whole corpus are summarisation tasks, not retrieval tasks. Their method uses a language model to extract an entity graph from the text, then summarises clusters of related entities. On two datasets of about 1 million and 1.7 million tokens, it produced more comprehensive and diverse answers to whole-corpus questions than a vector baseline.
+Vector search struggles when the answer is not in any single passage. The GraphRAG paper by Edge and colleagues at Microsoft names the problem directly: questions that need an understanding of a whole corpus are summarization tasks, not retrieval tasks. Their method uses a language model to extract an entity graph from the text, then summarizes clusters of related entities. On two datasets of about 1 million and 1.7 million tokens, it produced more comprehensive and diverse answers to whole-corpus questions than a vector baseline.
 
 Vectors also blur exact facts. Two contracts with different renewal dates may embed almost identically. A seller asking "which accounts share a parent company with our largest client" needs a relationship, not a resemblance.
 
@@ -49,7 +50,7 @@ The choice is less binary than vendor marketing suggests. Neo4j, a graph databas
 | --- | --- | --- |
 | "Find the policy, case study or past answer that matches this" | Vector index | Fast to stand up from existing documents |
 | "Who owns this account, and who approved its last discount?" | Graph or relational record | An exact fact with a named owner |
-| "What themes run through two years of lost-deal notes?" | Graph-based summarisation, or a long-context model | Whole-corpus question |
+| "What themes run through two years of lost-deal notes?" | Graph-based summarization, or a long-context model | Whole-corpus question |
 | "Which contacts link these two accounts?" | Graph | Multi-hop relationship |
 | "Brief me before this call" | Both | Vectors find the notes; the graph supplies the structure |
 
@@ -57,7 +58,7 @@ A short checklist before buying either:
 
 - **Write down ten real questions.** Mark each one "resemblance" or "relationship".
 - **Check what you already run.** Postgres or an existing graph database may cover both needs.
-- **Count your entity types.** Accounts, contacts, deals and decisions are a small, valuable graph. Modelling everything is not.
+- **Count your entity types.** Accounts, contacts, deals and decisions are a small, valuable graph. Modeling everything is not.
 - **Ask who maintains the links.** A graph nobody updates is worse than none.
 
 ## The **lowob** view
@@ -85,7 +86,7 @@ For questions about exact relationships or whole-corpus themes, graphs often do 
 
 ### What is GraphRAG?
 
-A Microsoft Research method that uses a language model to build a knowledge graph from documents, summarises clusters of related entities, and answers questions that need a view of the whole corpus.
+A Microsoft Research method that uses a language model to build a knowledge graph from documents, summarizes clusters of related entities, and answers questions that need a view of the whole corpus.
 
 ## Sources and notes
 

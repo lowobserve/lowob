@@ -1,5 +1,7 @@
 # What Is a Reasoning Model?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-a-reasoning-model/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-25 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A reasoning model is a large language model trained to work through a problem in a series of intermediate steps before giving its answer, spending extra computation at the moment of the request. OpenAI's o1, released in September 2024, and DeepSeek-R1, in January 2025, made the approach mainstream, and other major providers, including Anthropic, now offer a reasoning or "thinking" setting. Reasoning models are stronger on multi-step problems, slower and more expensive, and their visible reasoning is not a reliable account of why they answered as they did.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What a reasoning model means
 
@@ -17,14 +18,14 @@ A standard model produces its answer directly, one token after another. A reason
 
 OpenAI described o1 as trained with "a large-scale reinforcement learning algorithm" that "teaches the model how to think productively using its chain of thought". It reported that performance improved with more training and with more time spent thinking at the moment of use. That second lever, often called test-time compute, is what buyers now pay for.
 
-DeepSeek's R1 paper reported that pure reinforcement learning produced behaviours such as self-reflection, verification and changing strategy mid-problem. It also showed that reasoning patterns from large models could be used to improve smaller ones, which is part of why reasoning settings spread quickly across providers.
+DeepSeek's R1 paper reported that pure reinforcement learning produced behaviors such as self-reflection, verification and changing strategy mid-problem. It also showed that reasoning patterns from large models could be used to improve smaller ones, which is part of why reasoning settings spread quickly across providers.
 
 |  | Standard model | Reasoning model |
 | --- | --- | --- |
-| How it answers | Directly | After hidden or summarised intermediate steps |
+| How it answers | Directly | After hidden or summarized intermediate steps |
 | Speed | Faster | Slower |
 | Cost | Pay for visible output | Also pay for reasoning tokens |
-| Strong at | Drafting, summarising, lookups, classification | Maths, code, planning, multi-step checks |
+| Strong at | Drafting, summarizing, lookups, classification | Maths, code, planning, multi-step checks |
 | Main control | Prompt and context | Prompt, context and an effort setting |
 | What you see | The answer | The answer, plus a summary of the reasoning on some products |
 

@@ -7,7 +7,7 @@ Function: Distribution
 
 > Summary: Crypto and digital-asset firms run The Build Order as written, but Gateway 1 is stricter than anywhere else, because public posts can be marketing communications under MiCA and financial promotions in the UK. The commercial line is distribution: integrations, listings, grants, incentives and creator campaigns. The wall is signing keys, treasury wallets and non-public token information.
 
-Crypto and digital-asset companies can run The Build Order as written. The commercial line is distribution: which integrations to pursue, which grants to fund, which creators to pay and how much to spend on incentives. Two things are different. First, Gateway 1 is stricter than in any other sector, because a post on X, Telegram or Discord can be a marketing communication under the EU's MiCA regulation or a financial promotion under UK law, and MiCA's transitional period for unauthorised providers ended on 1 July 2026. Second, the wall is physical as well as informational: signing keys, treasury wallets and deployment credentials must never be reachable by any agent. Chainalysis counted more than $3.4bn stolen from crypto services and users in 2025, with attacks on private key infrastructure and signing processes behind the largest losses.
+Crypto and digital-asset companies can run The Build Order as written. The commercial line is distribution: which integrations to pursue, which grants to fund, which creators to pay and how much to spend on incentives. Two things are different. First, Gateway 1 is stricter than in any other sector, because a post on X, Telegram or Discord can be a marketing communication under the EU's MiCA regulation or a financial promotion under UK law, and MiCA's transitional period for unauthorized providers ended on 1 July 2026. Second, the wall is physical as well as informational: signing keys, treasury wallets and deployment credentials must never be reachable by any agent. Chainalysis counted more than $3.4bn stolen from crypto services and users in 2025, with attacks on private key infrastructure and signing processes behind the largest losses.
 
 *Figure: The Build Order, end to end. This piece maps the whole route.*
 
@@ -17,11 +17,11 @@ Crypto firms adopt tools early. Many already run community bots, AI-written thre
 
 ## Where the commercial line sits
 
-For most crypto companies, the commercial line is distribution rather than a sales pipeline. A protocol grows when wallets, exchanges, fintechs and developers integrate it. An exchange grows through listings, market makers and partner channels. An infrastructure provider grows through API customers and ecosystem programmes. Our piece *Issuers, integrations and curators* describes the channel structure.
+For most crypto companies, the commercial line is distribution rather than a sales pipeline. A protocol grows when wallets, exchanges, fintechs and developers integrate it. An exchange grows through listings, market makers and partner channels. An infrastructure provider grows through API customers and ecosystem programs. Our piece *Issuers, integrations and curators* describes the channel structure.
 
 | Lens | What it looks like in crypto and digital assets |
 | --- | --- |
-| Commercial line | Integrations and partnerships, listings, grants, incentive and points programmes, creator and KOL campaigns |
+| Commercial line | Integrations and partnerships, listings, grants, incentive and points programs, creator and KOL campaigns |
 | Store | Often a spreadsheet, Telegram groups and Notion; sometimes a CRM; on-chain data alongside |
 | Outcome lag | Days for on-chain activity; 30 to 90 days for retained users and integrations that stay live |
 | Who defends the decision | Head of growth or business development, the foundation's grants committee, finance |
@@ -29,17 +29,17 @@ For most crypto companies, the commercial line is distribution rather than a sal
 | The wall | Signing keys, treasury and deployer wallets, and non-public information on listings, token releases or treasury moves |
 | Gateway that bites | Gateway 1: public statements |
 
-The decisions pass the test from *Where judgment arrives first*. A growth team decides weekly which integration partners to prioritise, which grant applications to fund, which creators to pay and how to set incentive rates. The decisions resemble each other and have an owner who must defend the spend.
+The decisions pass the test from *Where judgment arrives first*. A growth team decides weekly which integration partners to prioritize, which grant applications to fund, which creators to pay and how to set incentive rates. The decisions resemble each other and have an owner who must defend the spend.
 
-The outcome lag is the sector's distinctive feature. On-chain data is public and fast: deposits, transactions, active addresses and volume arrive within days. That means the record can pay back sooner than in almost any other sector. It also means the obvious outcome measure is easy to inflate. Incentive programmes attract capital that leaves when rewards end, and campaign metrics can be bought. Our pieces *Community that survives the airdrop* and *Web3 KOL campaign measurement* cover how to choose outcomes that survive; the short version is to grade on retained users and integrations still live at 90 days, not on the first week.
+The outcome lag is the sector's distinctive feature. On-chain data is public and fast: deposits, transactions, active addresses and volume arrive within days. That means the record can pay back sooner than in almost any other sector. It also means the obvious outcome measure is easy to inflate. Incentive programs attract capital that leaves when rewards end, and campaign metrics can be bought. Our pieces *Community that survives the airdrop* and *Web3 KOL campaign measurement* cover how to choose outcomes that survive; the short version is to grade on retained users and integrations still live at 90 days, not on the first week.
 
 ## What the evidence says
 
-**Security.** Chainalysis reported more than $3.4bn stolen in 2025, including $1.5bn from the February compromise of the Bybit exchange. It attributed at least $2.02bn to North Korean actors. Sophisticated attacks on private key infrastructure and signing processes drove the largest losses at centralised services. Personal wallets were compromised in 158,000 incidents affecting at least 80,000 victims. For an AI build, the lesson is direct: anything that can reach a signing process is part of the attack surface, and an agent with tool access is one more path to it. Our explainer *What is prompt injection?* explains why a model that reads untrusted text, such as Discord messages, cannot be trusted with privileged tools.
+**Security.** Chainalysis reported more than $3.4bn stolen in 2025, including $1.5bn from the February compromise of the Bybit exchange. It attributed at least $2.02bn to North Korean actors. Sophisticated attacks on private key infrastructure and signing processes drove the largest losses at centralized services. Personal wallets were compromised in 158,000 incidents affecting at least 80,000 victims. For an AI build, the lesson is direct: anything that can reach a signing process is part of the attack surface, and an agent with tool access is one more path to it. Our explainer *What is prompt injection?* explains why a model that reads untrusted text, such as Discord messages, cannot be trusted with privileged tools.
 
-**EU marketing rules.** MiCA's Article 7 requires marketing communications for crypto-assets to be clearly identifiable as such, fair, clear and not misleading, and consistent with the white paper where one is required. They must state that a white paper has been published and carry a prescribed statement that the communication has not been reviewed or approved by any competent authority. ESMA's public statement of 23 June 2026 said that, from 1 July 2026, providers without MiCA authorisation must stop onboarding new EU clients and stop marketing and solicitation. Serving EU clients from outside the EU is permitted only on the client's own exclusive initiative.
+**EU marketing rules.** MiCA's Article 7 requires marketing communications for crypto-assets to be clearly identifiable as such, fair, clear and not misleading, and consistent with the white paper where one is required. They must state that a white paper has been published and carry a prescribed statement that the communication has not been reviewed or approved by any competent authority. ESMA's public statement of 23 June 2026 said that, from 1 July 2026, providers without MiCA authorization must stop onboarding new EU clients and stop marketing and solicitation. Serving EU clients from outside the EU is permitted only on the client's own exclusive initiative.
 
-**UK promotions.** Since 8 October 2023 every firm marketing crypto-assets to UK consumers, including overseas firms, must use one of four permitted routes, apply prescribed risk warnings and a 24-hour cooling-off period, and keep promotions fair, clear and not misleading. The FCA describes the regime as technology-neutral and applying to social media. A promotion outside the permitted routes is a criminal offence under section 21 of FSMA, carrying up to two years' imprisonment, an unlimited fine or both.
+**UK promotions.** Since 8 October 2023 every firm marketing crypto-assets to UK consumers, including overseas firms, must use one of four permitted routes, apply prescribed risk warnings and a 24-hour cooling-off period, and keep promotions fair, clear and not misleading. The FCA describes the regime as technology-neutral and applying to social media. A promotion outside the permitted routes is a criminal offense under section 21 of FSMA, carrying up to two years' imprisonment, an unlimited fine or both.
 
 **US position.** The SEC's 2022 settlement with Kim Kardashian, who was paid $250,000 to promote a token on Instagram without disclosing the payment and agreed to pay $1.26m, remains the reference case on undisclosed paid promotion. Federal market structure law is unresolved. Orrick reported that the CLARITY Act passed the House in July 2025, then failed a Senate cloture vote 49 to 50 on 15 September 2026. The SEC proposed its own Regulation Crypto Assets in August 2026, and the SEC and CFTC issued a joint interpretation setting out a crypto-asset taxonomy in March 2026. The GENIUS Act of 2025 covers payment stablecoins.
 
@@ -66,7 +66,7 @@ Taken together, a crypto firm's public statements are regulated in every major m
 
 **Record.** The first decision classes are integration priorities and grants. Each record holds the reason, the owner, the value at stake and the expected outcome at 90 days: for an integration, live and carrying activity; for a grant, the milestone delivered. Incentive rates and creator deals follow, with the same 90-day check. Part 9 lists the fields.
 
-**Reasoning.** The first agent prepares business development staff for partner calls and triages grant applications against the programme's criteria, with a person deciding. It does not read public community channels while holding any tool beyond drafting. Part 7, *The first AI agent should be boring*, makes the general case.
+**Reasoning.** The first agent prepares business development staff for partner calls and triages grant applications against the program's criteria, with a person deciding. It does not read public community channels while holding any tool beyond drafting. Part 7, *The first AI agent should be boring*, makes the general case.
 
 ## Gateway 1: why public statements make it strict
 
@@ -78,7 +78,7 @@ Three features of the sector make Gateway 1 strict:
 
 - **Every channel is a promotion channel.** A post in a project's Telegram, a reply on X or an announcement in Discord may be a marketing communication under MiCA or a financial promotion in the UK. Under MiCA it must be consistent with the white paper. An agent that improvises a description of token utility or rewards can breach that in a sentence.
 - **Statements move prices.** A drafted post that hints at a listing, a token release or a partnership before it is public can move a market. Information of that kind is treated as inside information under MiCA's market abuse rules.
-- **Paid promotion must be disclosed.** The SEC's Kardashian settlement and the FCA's guidance to influencers both turn on undisclosed or unauthorised promotion. An agent drafting creator briefs must include the disclosure terms every time.
+- **Paid promotion must be disclosed.** The SEC's Kardashian settlement and the FCA's guidance to influencers both turn on undisclosed or unauthorized promotion. An agent drafting creator briefs must include the disclosure terms every time.
 
 The rules for this sector are tighter than "nothing sends without a person". Nothing posts publicly without a named person. Anything that mentions price, yield, rewards, listings or token releases passes compliance review as well. Community support agents may answer from approved documentation only, and hand off anything about funds, rewards or eligibility to a person. Part 8, *Nothing sends without a person*, explains how to log approvals.
 
@@ -144,9 +144,9 @@ Not to any wallet or credential that can sign, deploy or move funds. Chainalysis
 
 ### What changed for crypto firms in the EU on 1 July 2026?
 
-MiCA's transitional period ended. ESMA said providers without authorisation must stop onboarding EU clients and stop marketing and solicitation, with serving EU clients from outside the EU allowed only at the client's own initiative.
+MiCA's transitional period ended. ESMA said providers without authorization must stop onboarding EU clients and stop marketing and solicitation, with serving EU clients from outside the EU allowed only at the client's own initiative.
 
-### How should Web3 teams measure the results of incentive programmes and grants?
+### How should Web3 teams measure the results of incentive programs and grants?
 
 Record the spend and the expected outcome when each decision is made, then grade at 90 days on retained users, integrations still live and milestones delivered, rather than on first-week volume or deposits.
 

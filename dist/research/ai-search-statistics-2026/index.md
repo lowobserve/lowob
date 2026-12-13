@@ -1,12 +1,13 @@
-# AI Search Statistics 2026: Traffic, Citations and Clicks
+# AI Search Statistics for 2027: Traffic, Citations, Clicks
 
 Source: https://lowob.com/research/ai-search-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
-> Summary: 46 AI search statistics for 2026: AI Mode and ChatGPT usage, AI Overview click-through rates, citation effects and AI referral traffic, each dated and sourced.
+> Summary: 46 AI search statistics to plan 2027 on: AI Mode and ChatGPT usage, AI Overview click-through rates, citation effects and AI referral traffic, each dated.
 
 <section id="answer">
 

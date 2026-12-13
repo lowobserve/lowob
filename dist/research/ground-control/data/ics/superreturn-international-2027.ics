@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:superreturn-international-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:SuperReturn International 2027
+URL:https://lowob.com/research/ground-control/events/#superreturn-international-2027
+DESCRIPTION:InterContinental Berlin, Berlin
+END:VEVENT
+END:VCALENDAR

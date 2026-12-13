@@ -107,7 +107,7 @@ The FTC's Endorsement Guides, revised effective July 26, 2023, define "product" 
 - **Typical results.** If you can't show a customer's result is representative, you should clearly disclose what people can generally expect. The Guides say a generic "results not typical" line isn't enough.
 - **Material connections.** If the customer got a discount, free work or a referral fee, and readers wouldn't expect that, disclose it.
 
-Separately, the FTC's rule on consumer reviews and testimonials, announced August 14, 2024 and effective October 21, 2024, bans fake testimonials, undisclosed insider testimonials and suppressing negative reviews, among other practices. It allows civil penalties for knowing violations. The maximum was adjusted to $53,088 per violation in January 2025, and in a notice published September 15, 2026 the FTC said its penalty amounts would stay unchanged for 2026, because the 2026 inflation adjustment was cancelled. This isn't legal advice; if you operate in a regulated sector, have counsel read your case study program.
+Separately, the FTC's rule on consumer reviews and testimonials, announced August 14, 2024 and effective October 21, 2024, bans fake testimonials, undisclosed insider testimonials and suppressing negative reviews, among other practices. It allows civil penalties for knowing violations. The maximum was adjusted to $53,088 per violation in January 2025, and in a notice published September 15, 2026 the FTC said its penalty amounts would stay unchanged for 2026, because the 2026 inflation adjustment was canceled. This isn't legal advice; if you operate in a regulated sector, have counsel read your case study program.
 
 ## What if the client can't be named?
 

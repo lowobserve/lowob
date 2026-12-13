@@ -1,5 +1,7 @@
 # LLM-as-a-Judge Explained: When Model Graders Work and When They Fail
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/llm-as-a-judge-explained/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 LLM-as-a-judge is the practice of using one language model to score another model's output against a written rubric; strong judges matched human preferences over 80% of the time in a 2023 study, but they show position, length and self-preference biases. Model graders work well for narrow, well-specified checks with constrained answers. They fail when the rubric is vague, the stakes are high or the judge is grading its own work.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 Model graders are how most observability tools score traces at scale, so the platforms in our [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) all offer them. For evals in general, see [what AI evals are](https://lowob.com/research/what-are-ai-evals/).
 
@@ -33,8 +34,8 @@ Four are well documented: position, length, self-preference and leniency. Each h
 
 | Bias | What happens | Evidence | Mitigation |
 | --- | --- | --- | --- |
-| Position | The judge favours the answer shown first, or second | Wang et al., May 2023: order changes let Vicuna-13B beat ChatGPT on 66 of 80 queries | Run both orders and combine the results |
-| Verbosity | The judge favours longer answers | Zheng et al., 2023; OpenAI's guide, read November 2026 | Control for length; prefer pass or fail criteria |
+| Position | The judge favors the answer shown first, or second | Wang et al., May 2023: order changes let Vicuna-13B beat ChatGPT on 66 of 80 queries | Run both orders and combine the results |
+| Verbosity | The judge favors longer answers | Zheng et al., 2023; OpenAI's guide, read November 2026 | Control for length; prefer pass or fail criteria |
 | Self-preference | The judge scores its own model's outputs higher | Panickssery et al., April 2024 | Use a judge from a different model family |
 | Leniency and prompt sensitivity | Scores lean generous and shift with prompt complexity and length | Thakur et al., June 2024 | Fix the rubric, add worked examples, recheck after any prompt edit |
 
@@ -88,7 +89,7 @@ In a 2023 study by Zheng and colleagues, GPT-4 as a judge agreed with human pref
 
 ### What are the biases of LLM judges?
 
-Documented biases include position bias, favouring an answer because of where it appears; verbosity bias, favouring longer answers; self-preference, rating the judge's own model's outputs higher; and leniency. Mitigations include swapping answer order, pass or fail rubrics, a judge from a different model family and regular human sampling.
+Documented biases include position bias, favoring an answer because of where it appears; verbosity bias, favoring longer answers; self-preference, rating the judge's own model's outputs higher; and leniency. Mitigations include swapping answer order, pass or fail rubrics, a judge from a different model family and regular human sampling.
 
 ### How do you validate an LLM judge?
 
@@ -96,7 +97,7 @@ Label a set of real outputs by hand, run the judge on the same set and measure a
 
 ### Should an LLM judge use the same model as the application?
 
-It is safer not to. Panickssery and colleagues found in 2024 that models can recognise their own outputs and tend to score them higher than human raters would. Using a judge from a different model family reduces that self-preference bias, though it does not remove the need for human checks.
+It is safer not to. Panickssery and colleagues found in 2024 that models can recognize their own outputs and tend to score them higher than human raters would. Using a judge from a different model family reduces that self-preference bias, though it does not remove the need for human checks.
 
 ## Sources and notes
 

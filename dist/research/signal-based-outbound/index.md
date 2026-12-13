@@ -5,13 +5,13 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-05-28 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: Personalisation theatre (a line about the prospect's podcast on top of a generic pitch) is not a reason to talk. Signal-based outbound starts from an observable change in the prospect's business, scores it for recency, relevance, magnitude, access and proof, and writes from a hypothesis. With about 95% of buyers out of market at any time, the discipline is as much about who not to contact as who to contact.
+> Summary: Personalization theatre (a line about the prospect's podcast on top of a generic pitch) is not a reason to talk. Signal-based outbound starts from an observable change in the prospect's business, scores it for recency, relevance, magnitude, access and proof, and writes from a hypothesis. With about 95% of buyers out of market at any time, the discipline is as much about who not to contact as who to contact.
 
 Mentioning a prospect's podcast is not a reason to send a sales pitch. Better outreach starts with an observable change in the prospect's business and a problem you might solve because of it. Most buyers are not in market at any given time, and Gartner finds 67% would prefer to buy without a rep at all, so the bar for interrupting someone is high. Score each signal before you spend time on it, write from a hypothesis rather than a diagnosis, and use automation to cut research cost, not to raise send volume.
 
-Cold outreach has developed a personalisation theatre problem. A seller mentions the prospect's university, praises a recent podcast, inserts a line about the funding round, and then sends the same irrelevant pitch that went to everyone else.
+Cold outreach has developed a personalization theatre problem. A seller mentions the prospect's university, praises a recent podcast, inserts a line about the funding round, and then sends the same irrelevant pitch that went to everyone else.
 
-The email is personalised. The reason for the conversation is not. Buyers do not owe a response because a system proved it could scrape their biography. They respond when the message connects a real change in their business to a problem worth solving now. That is the difference between cosmetic personalisation and signal-based outbound.
+The email is personalized. The reason for the conversation is not. Buyers do not owe a response because a system proved it could scrape their biography. They respond when the message connects a real change in their business to a problem worth solving now. That is the difference between cosmetic personalization and signal-based outbound.
 
 ## Why the reason matters more than the greeting
 
@@ -43,7 +43,7 @@ For each account, complete four fields:
 - **Observed change:** what happened, with a link to the evidence.
 - **Likely implication:** what new pressure, opportunity or coordination problem it could create.
 - **Relevant capability:** how your product or service might help.
-- **Credible next step:** a small conversation or artefact that would be useful even if the prospect does not buy.
+- **Credible next step:** a small conversation or artifact that would be useful even if the prospect does not buy.
 
 That produces a reason-to-talk statement: *Because the company is doing X, the team may now encounter Y. We have relevant experience with Z and can offer Q as a useful next step.*
 
@@ -85,7 +85,7 @@ There is no fake compliment and no miniature brochure. The value of the message 
 
 A strong Claude workflow can monitor an approved account list, extract supported signals, score them against the ICP and prepare a research brief. It can flag missing evidence and generate several opening hypotheses.
 
-It should not automatically send every message it can produce. When the marginal cost of outreach approaches zero, organisations are tempted to spend buyer attention carelessly. That is precisely when judgment matters more. Our piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the approval gate, and [what an AI SDR can and cannot do](https://lowob.com/research/what-is-an-ai-sdr/) covers the tools.
+It should not automatically send every message it can produce. When the marginal cost of outreach approaches zero, organizations are tempted to spend buyer attention carelessly. That is precisely when judgment matters more. Our piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the approval gate, and [what an AI SDR can and cannot do](https://lowob.com/research/what-is-an-ai-sdr/) covers the tools.
 
 There is also a hard technical limit. Google's sender guidelines require all senders to keep the spam rate reported in Postmaster Tools below 0.3%, and recommend staying below 0.1%; Yahoo applies the same 0.3% ceiling. Since November 2025 Gmail has been ramping up enforcement, including rejecting non-compliant mail. A high-volume, low-relevance sequence can damage the reputation of the domain your invoices and customer emails also use. Our guide to [email deliverability](https://lowob.com/research/email-deliverability-explained/) covers the setup.
 
@@ -106,9 +106,9 @@ It is prospecting that starts from an observable change in a target company, suc
 
 Strong signals include a funded expansion into a market you serve, a new leader of a function you sell to, a public statement that your problem is a priority, a relevant regulatory change, or several people from one target account researching your category.
 
-### Does personalising cold emails improve response rates?
+### Does personalizing cold emails improve response rates?
 
-Personalising the greeting does little if the reason for writing is generic. What helps is a specific, verified reason the message is relevant now, stated as a hypothesis the reader can confirm or reject.
+Personalizing the greeting does little if the reason for writing is generic. What helps is a specific, verified reason the message is relevant now, stated as a hypothesis the reader can confirm or reject.
 
 ### Can AI write and send cold emails automatically?
 

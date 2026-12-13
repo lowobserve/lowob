@@ -1,15 +1,14 @@
 # Anthropic Goes Public at $83 a Share. What AI Buyers Should Check Now
 
 Source: https://lowob.com/news/anthropic-ipo-ai-vendor-diligence/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-19
-Function: Strategy
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Anthropic priced its IPO at $83 and began trading on Nasdaq as ANT. Filings help diligence; buyers still need capacity, pricing and switching terms.
 
 **IN SHORT:** Anthropic priced its IPO at $83 a share, began trading on Nasdaq under ANT on November 19 and closed the offering on November 20. Public disclosures help diligence; they don't forecast model prices or uptime.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,11 +31,30 @@ Share price and negotiated service levels are different evidence. Weight the cap
 
 Related: [How to choose an AI agent platform](https://lowob.com/research/how-to-choose-an-ai-agent-platform/) · [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+## Go deeper
+
+* [Anthropic IPO Explained: Price, Lock-Up, Governance](https://lowob.com/research/anthropic-ipo-what-we-know/)
+* [Anthropic review](https://lowob.com/synapse/tools/anthropic/) on **lowob** SYNAPSE
+
 ## Sources
 
-- [NBC Bay Area on the first day of trading](https://www.nbcbayarea.com/news/business/anthropic-ipo-begin-trading-nasdaq/4178595/)
-- [Anthropic IPO pricing announcement and linked closing notice](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
-- [SEC Anthropic prospectus filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/0001628280-26-074944-index.htm)
-- [Anthropic closing release](https://www.anthropic.com/news/ipo-close)
+* [NBC Bay Area on the first day of trading](https://www.nbcbayarea.com/news/business/anthropic-ipo-begin-trading-nasdaq/4178595/)
+* [Anthropic IPO pricing announcement and linked closing notice](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
+* [SEC Anthropic prospectus filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/0001628280-26-074944-index.htm)
+* [Anthropic closing release](https://www.anthropic.com/news/ipo-close)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[How to Choose an AI Agent Platform: A Buyer's Checklist](https://lowob.com/research/how-to-choose-an-ai-agent-platform/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

@@ -1,5 +1,7 @@
 # What Is an AI Connector?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-an-ai-connector/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-03 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An AI connector is an integration that makes one business system, such as email, a CRM or a shared drive, readable or writable by an AI assistant or agent. Some connectors copy content into an index ahead of time; others fetch it live when someone asks, increasingly through the Model Context Protocol (MCP). A good connector carries the source system's permissions with it, which makes those permissions the first thing to check. Connectors are wiring: rent them rather than build them.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What an AI connector means
 
@@ -42,7 +43,7 @@ This is why [permission-aware retrieval](https://lowob.com/research/what-is-perm
 
 Connectors are what turn a general assistant into a commercial one. A meeting brief that draws on the CRM, the last email thread and the current proposal needs three connectors and no custom code. In **lowob**'s model they sit in the wiring stage, between the store and reasoning. The principle is to rent the wiring and own the record. Vendors maintain connectors for their own systems, and switching assistants should not mean rebuilding them.
 
-Anthropic's documentation also notes that enabling a connector for an organisation "doesn't automatically grant anyone access": each person authenticates. That is the right default. It means access follows people, and leavers lose it when their accounts close.
+Anthropic's documentation also notes that enabling a connector for an organization "doesn't automatically grant anyone access": each person authenticates. That is the right default. It means access follows people, and leavers lose it when their accounts close.
 
 ## What to check before connecting
 

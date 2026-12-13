@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/crypto-gtm-asia-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
@@ -86,7 +87,7 @@ Two Asian events matter most for crypto business development in 2027, plus Dubai
 
 | Date | What | Where | Why go, or why it matters |
 | --- | --- | --- | --- |
-| February 1 to 3, 2027 | Consensus Hong Kong (expo February 2 to 3) | Hong Kong Convention and Exhibition Centre | Organizers expect 10,000+ attendees; tokenization, stablecoins and regulation on the agenda; meet licensed Hong Kong firms |
+| February 1 to 3, 2027 | Consensus Hong Kong (expo February 2 to 3) | Hong Kong Convention and Exhibition Center | Organizers expect 10,000+ attendees; tokenization, stablecoins and regulation on the agenda; meet licensed Hong Kong firms |
 | April 21 to 22, 2027 | TOKEN2049 Dubai | Madinat Jumeirah, Dubai | Organizers expect 15,000+; exchanges and offshore business |
 | By about mid-2027 (our estimate) | Japan's FIEA crypto rules in force | Japan | Within one year of promulgation |
 | October 6 to 7, 2027 | TOKEN2049 Singapore | Marina Bay Sands | Organizers expect 25,000+ attendees and 7,000+ companies |

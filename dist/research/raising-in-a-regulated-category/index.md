@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-11 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: Fintech investors underwrite trust and durability, not growth alone. Show the licence as an asset with a dated path, build unit economics per funded account, put compliance cost and losses in the model, and have a plan for when a partner bank leaves. The 2024 Synapse failure and a wave of 2026 US charter approvals have made the partner bank question the first one experienced investors ask.
+> Summary: Fintech investors underwrite trust and durability, not growth alone. Show the license as an asset with a dated path, build unit economics per funded account, put compliance cost and losses in the model, and have a plan for when a partner bank leaves. The 2024 Synapse failure and a wave of 2026 US charter approvals have made the partner bank question the first one experienced investors ask.
 
-Fintech investors underwrite trust and durability, not growth alone. Show the licence as an asset, the economics per funded account, the losses and the compliance cost in the model, and the plan for when a partner leaves. Two recent events sharpen every one of those questions: the 2024 bankruptcy of the banking-as-a-service provider Synapse, which led the FDIC to propose new recordkeeping rules for fintech custodial accounts, and a run of 2026 US charter approvals that gave some fintechs a path to holding the customer relationship themselves.
+Fintech investors underwrite trust and durability, not growth alone. Show the license as an asset, the economics per funded account, the losses and the compliance cost in the model, and the plan for when a partner leaves. Two recent events sharpen every one of those questions: the 2024 bankruptcy of the banking-as-a-service provider Synapse, which led the FDIC to propose new recordkeeping rules for fintech custodial accounts, and a run of 2026 US charter approvals that gave some fintechs a path to holding the customer relationship themselves.
 
 *This is operating guidance from go-to-market work, not investment, legal or regulatory advice.*
 
@@ -15,20 +15,20 @@ Fintech investors underwrite trust and durability, not growth alone. Show the li
 
 Most decks bury licensing in "regulatory" on the risks slide. Move it to the assets slide.
 
-A granted licence tells an investor three things. The regulator looked at you and said yes. You can operate without borrowing someone else's permission. And the next competitor needs the same months and the same spend to catch up.
+A granted license tells an investor three things. The regulator looked at you and said yes. You can operate without borrowing someone else's permission. And the next competitor needs the same months and the same spend to catch up.
 
-The months are real and measurable. Davis Wright Tremaine's August 2026 review of OCC approvals traced one de novo national bank from application on 18 December 2025 to conditional OCC approval on 8 May 2026 and FDIC deposit insurance approval on 4 August 2026. Circle's national trust bank received conditional approval in December 2025 and final approval on 10 July 2026. The same review notes the OCC said in June 2026 that filings must be complete at submission and that it may return materially deficient ones. In the UK, the FCA reported that 97.9% of authorisation cases were decided within their deadline from April to June 2026, but that new firm authorisations and payment services and e-money authorisations both missed their targets.
+The months are real and measurable. Davis Wright Tremaine's August 2026 review of OCC approvals traced one de novo national bank from application on 18 December 2025 to conditional OCC approval on 8 May 2026 and FDIC deposit insurance approval on 4 August 2026. Circle's national trust bank received conditional approval in December 2025 and final approval on 10 July 2026. The same review notes the OCC said in June 2026 that filings must be complete at submission and that it may return materially deficient ones. In the UK, the FCA reported that 97.9% of authorization cases were decided within their deadline from April to June 2026, but that new firm authorizations and payment services and e-money authorizations both missed their targets.
 
-A licence in progress is still an asset if you show the path: the application date, the stage, the known gaps, the budget, the fallback if it slips. [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/) said raise on evidence. A dated application with a named responsible person is evidence.
+A license in progress is still an asset if you show the path: the application date, the stage, the known gaps, the budget, the fallback if it slips. [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/) said raise on evidence. A dated application with a named responsible person is evidence.
 
 What you cannot do is leave it vague. "We are exploring licensing options" reads as "we have not started."
 
-| Licence status | What to show | What it signals |
+| License status | What to show | What it signals |
 | --- | --- | --- |
-| Granted | Licence, scope, conditions, supervisor | Permission to operate in your own name |
+| Granted | License, scope, conditions, supervisor | Permission to operate in your own name |
 | Filed | Filing date, stage, open questions, budget | A path with a timeline an investor can test |
 | Planned | Target regime, adviser, filing date, cost | Intent; fundable only with a partner in place |
-| Not needed yet | The partner whose licence you use, and why | Dependency, which the partner slide must answer |
+| Not needed yet | The partner whose license you use, and why | Dependency, which the partner slide must answer |
 
 ## The unit is a funded account
 
@@ -57,11 +57,11 @@ They are not asking whether you have a dependency. Almost everyone does. They ar
 | What they ask | What a good answer contains |
 | --- | --- |
 | Who is the partner? | Named, with the agreement term and notice period |
-| What do they control? | Account issuance, custody, card programme, compliance sign-off, or all of it |
+| What do they control? | Account issuance, custody, card program, compliance sign-off, or all of it |
 | What do they cost? | Fees in the model, including minimums and step-ups |
 | What is concentrated? | Share of revenue or accounts running through that partner |
 | Who holds the ledger? | Where the record of each customer's balance lives, and how often it is reconciled with the bank |
-| What is the exit plan? | Second partner in diligence, or a licence path that removes the dependency, with a timeline |
+| What is the exit plan? | Second partner in diligence, or a license path that removes the dependency, with a timeline |
 
 A one-slide version of this table does more for the round than another slide on market size.
 
@@ -71,7 +71,7 @@ A one-slide version of this table does more for the round than another slide on 
 
 [Run the round like a sales process](https://lowob.com/research/run-the-round-like-a-sales-process/) said build the data room before the first meeting. In fintech the room has a specific extra shelf.
 
-Licences and registrations, current and in progress. The compliance programme: policies, the named compliance officer, the monitoring approach, the last audit or review and what it found. Bank partner and BaaS agreements. Ledger reconciliation reports. Any external audit or attestation. Loss data by month with the control changes marked. Complaint volumes and resolution times. Regulatory correspondence, including anything uncomfortable.
+Licenses and registrations, current and in progress. The compliance program: policies, the named compliance officer, the monitoring approach, the last audit or review and what it found. Bank partner and BaaS agreements. Ledger reconciliation reports. Any external audit or attestation. Loss data by month with the control changes marked. Complaint volumes and resolution times. Regulatory correspondence, including anything uncomfortable.
 
 The uncomfortable items go in on purpose. Investors find them anyway. Our [Build Order for financial services and fintech](https://lowob.com/research/the-build-order-for-financial-services-and-fintech/) covers how to keep these records as a matter of routine, so the room is an export rather than a project.
 
@@ -79,9 +79,9 @@ The uncomfortable items go in on purpose. Investors find them anyway. Our [Build
 
 Banks, payment networks and large payroll or accounting platforms invest in fintech for reasons that are not purely financial. Usually they want one of three things: distribution into your customers, data on a segment they cannot see, or an option to acquire you later.
 
-None of these is bad. All of them change the deal. A strategic investor can bring a partnership that cuts your acquisition cost in half. They can also bring exclusivity terms that close off the other channels in [Distribution when the platforms are closed](https://lowob.com/research/distribution-when-the-platforms-are-closed/). PitchBook's midyear 2026 outlook noted that public-market favour was going to sectors with regulatory support, naming fintech and crypto among them, which makes the "option to acquire" conversation more likely to come up.
+None of these is bad. All of them change the deal. A strategic investor can bring a partnership that cuts your acquisition cost in half. They can also bring exclusivity terms that close off the other channels in [Distribution when the platforms are closed](https://lowob.com/research/distribution-when-the-platforms-are-closed/). PitchBook's midyear 2026 outlook noted that public-market favor was going to sectors with regulatory support, naming fintech and crypto among them, which makes the "option to acquire" conversation more likely to come up.
 
-Decide what you want from them before the meeting. Then ask directly what they want from you. The answer tells you whether the cheque is worth the terms.
+Decide what you want from them before the meeting. Then ask directly what they want from you. The answer tells you whether the check is worth the terms.
 
 ## lowob takeaways
 
@@ -98,7 +98,7 @@ Trust and durability, not growth alone: licensing shown as an asset, economics p
 
 ### How should a fintech startup answer the partner bank question from investors?
 
-Name the partner with the agreement term and notice period, what they control and cost, how concentrated you are, who holds the ledger, and the exit plan: a second partner in diligence or a licence path, with a timeline.
+Name the partner with the agreement term and notice period, what they control and cost, how concentrated you are, who holds the ledger, and the exit plan: a second partner in diligence or a license path, with a timeline.
 
 ### How long does it take a fintech to get a US bank charter?
 
@@ -106,7 +106,7 @@ It varies. One 2026 de novo national bank went from application in December 2025
 
 ### What should be in a fintech data room?
 
-Licences and registrations, the compliance programme, bank partner and BaaS agreements, ledger reconciliation reports, audits or attestations, monthly loss data with control changes marked, complaint data and regulatory correspondence.
+Licenses and registrations, the compliance program, bank partner and BaaS agreements, ledger reconciliation reports, audits or attestations, monthly loss data with control changes marked, complaint data and regulatory correspondence.
 
 ## Sources and notes
 

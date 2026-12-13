@@ -1,5 +1,7 @@
 # Long Context Windows vs RAG
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/long-context-vs-rag/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-04 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Long context means putting whole documents directly into the model's prompt and letting it read everything. Retrieval-augmented generation (RAG) means searching a store first and giving the model only the passages that look relevant. Long context is simpler and often more accurate on a bounded set of documents. RAG is cheaper, scales to large and changing collections, and is the natural place to enforce who may see what.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What the two approaches mean
 

@@ -1,5 +1,7 @@
 # What Is a Context Window?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-a-context-window/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-06 · Updated: 2026-11-17
@@ -9,13 +11,12 @@ Function: Strategy
 
 A context window is all the text a language model can consider in a single request, including the response it is writing. It works as the model's working memory, separate from what it learned in training, and it is measured in tokens. Current frontier models offer windows of up to a million tokens. Research shows that accuracy falls as inputs grow, so choosing what goes in matters more than how much fits.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What a context window means
 
 A language model has two kinds of knowledge. The first is what it absorbed in training, fixed at a cut-off date. The second is what it is given in the current request. Anthropic's documentation calls the second a "working memory" and defines the context window as everything the model can reference while generating, including its own reply.
 
-The window is measured in tokens. Using OpenAI's English rule of thumb of about 75 words per 100 tokens, a 200,000-token window holds roughly 150,000 words and a million tokens roughly 750,000. These are approximations; each provider's tokeniser counts differently.
+The window is measured in tokens. Using OpenAI's English rule of thumb of about 75 words per 100 tokens, a 200,000-token window holds roughly 150,000 words and a million tokens roughly 750,000. These are approximations; each provider's tokenizer counts differently.
 
 When a request is too large, it fails or stops. Anthropic's API returns a "prompt is too long" error if the input alone exceeds the limit. On newer models, if generation reaches the limit mid-reply, the output stops with a specific stop reason.
 
@@ -43,11 +44,11 @@ The commercial implication is that a bigger window does not remove the need to c
 | Retrieve, do not dump | Send the five relevant records, not the whole CRM export |
 | Put key material at the edges | Instructions and the decisive facts at the start or end |
 | Count before you send | Use the provider's token counter to estimate size |
-| Compact long conversations | Summarise earlier turns, keeping decisions and open questions |
+| Compact long conversations | Summarize earlier turns, keeping decisions and open questions |
 | Keep tool results short | Return the fields needed, not full records |
 | Store the decision outside | Write outcomes to a record; the window forgets them |
 
-A common mistake is treating the window as memory. A conversation that ran yesterday is not in today's window unless something resends it. Another is choosing a model for its window size alone. A model with a smaller window and well-chosen inputs will often beat a larger one fed everything. Test both on your own documents before deciding.
+A common mistake is treating the window as memory. Yesterday's conversation isn't in today's window unless something sends it again. Another is choosing a model for its window size alone. A model with a smaller window and well-chosen inputs will often beat a larger one fed everything. Test both on your own documents before deciding.
 
 ## lowob takeaways
 
@@ -64,7 +65,7 @@ It is the maximum amount of text, measured in tokens, that a model can consider 
 
 ### How big is a 1-million-token context window?
 
-Roughly 750,000 English words, using OpenAI's rule of thumb of about 75 words per 100 tokens. The exact figure depends on the tokeniser and the language.
+Roughly 750,000 English words, using OpenAI's rule of thumb of about 75 words per 100 tokens. The exact figure depends on the tokenizer and the language.
 
 ### Does a bigger context window mean better answers?
 

@@ -1,5 +1,7 @@
 # What Is Lead Source Attribution?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-lead-source-attribution/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-09 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Growth
 
 Lead source attribution is the practice of recording where each lead came from and carrying that source through to the opportunity and the revenue it produces. In most CRMs it starts as a single field holding one value, which means it captures first touch only. It answers "which channels bring us business" well enough to steer spend, provided the source list is fixed, the field is protected, and nobody mistakes it for proof of cause.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What lead source attribution means
 
@@ -24,14 +25,14 @@ HubSpot works differently. A deal's Original Traffic Source comes from the assoc
 | Lead source field (first touch) | The first recorded origin | Simple, complete, cheap | Ignores everything after first touch |
 | Last touch | The final interaction before conversion | Easy to track online | Overcredits search and direct traffic |
 | Multi-touch (rules-based) | Several touches by fixed weights | Shows the journey | Weights are arbitrary |
-| Data-driven (algorithmic) | Touches by modelled contribution | Adapts to data | Opaque, needs volume |
+| Data-driven (algorithmic) | Touches by modeled contribution | Adapts to data | Opaque, needs volume |
 | Self-reported | What the buyer says | Captures untracked channels | Memory is imperfect |
 
 ## Why it matters for a commercial team
 
 ### Budget follows the field
 
-Whatever the source field says gets funded. If referrals are recorded as "Web" because the buyer filled in a form after a colleague recommended the firm, the referral programme looks worthless and the website looks brilliant. The field is a decision input, so its definitions need the same care as stage definitions.
+Whatever the source field says gets funded. If referrals are recorded as "Web" because the buyer filled in a form after a colleague recommended the firm, the referral program looks worthless and the website looks brilliant. The field is a decision input, so its definitions need the same care as stage definitions.
 
 ### Most of the journey is invisible
 

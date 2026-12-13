@@ -56,7 +56,7 @@ One truth, three audiences introduced the claims register: every public claim, i
 | Deprecated docs removed, not banner-archived | Stale docs are how an integrator deploys against a contract you retired | MiCA Article 7 requires marketing consistent with the white paper; old docs are public claims too |
 | Every number has an owner and a date | If nobody owns it, nobody corrects it | The SEC's 2026 interpretation weighs who said what, when and in which medium |
 
-If nobody owns a claim, it comes down. In the UK, crypto promotions to consumers have been regulated since 8 October 2023 and must carry specific risk warnings; a promotion made outside the permitted routes can be a criminal offence. In the EU, MiCA Article 7 also requires marketing to be clearly identifiable as such and bars it before a required white paper is published.
+If nobody owns a claim, it comes down. In the UK, crypto promotions to consumers have been regulated since 8 October 2023 and must carry specific risk warnings; a promotion made outside the permitted routes can be a criminal offense. In the EU, MiCA Article 7 also requires marketing to be clearly identifiable as such and bars it before a required white paper is published.
 
 > If legal would not sign the word, do not post it.
 
@@ -66,7 +66,7 @@ Docs, app and deck must use the same names for the same things. "Vault" in the d
 
 Keep a glossary. One owner. When a name changes, it changes everywhere in the same week.
 
-Chain choice is also a positioning statement, whether you intended it or not. Where you deploy picks your users, your integrators, your liquidity sources and your grant counterparties. Say why in one line. "We are here because our users are here" is positioning. "We are multi-chain" with no primary home is the absence of positioning. In the EU, the choice of venue and custody partner now also carries a regulatory test: since MiCA's transitional period ended on 1 July 2026, ESMA expects unauthorised service providers to stop onboarding and marketing to EU clients.
+Chain choice is also a positioning statement, whether you intended it or not. Where you deploy picks your users, your integrators, your liquidity sources and your grant counterparties. Say why in one line. "We are here because our users are here" is positioning. "We are multi-chain" with no primary home is the absence of positioning. In the EU, the choice of venue and custody partner now also carries a regulatory test: since MiCA's transitional period ended on 1 July 2026, ESMA expects unauthorized service providers to stop onboarding and marketing to EU clients.
 
 ## The narrative trap
 
@@ -90,7 +90,7 @@ Gateway card
 ## lowob takeaways
 
 - **Product first, token second.** The token merges your audiences; the user sentence separates them again.
-- **One belief per audience.** Each with one piece of evidence that a sceptic can check.
+- **One belief per audience.** Each with one piece of evidence that a skeptic can check.
 - **Hard lines in the register.** No yields, no "safe", audits named and dated, every number owned.
 - **Claims are legal facts.** In the EU and US, what you say in public shapes how the token is treated.
 

@@ -1,0 +1,63 @@
+{
+  "read": {
+    "lockup": "lowob READ",
+    "url": "/the-read/",
+    "book_label": "Book lowob READ",
+    "book_url": "/contact/?offer=read",
+    "price_from": "$2,000",
+    "price_note": "set by scope",
+    "timeline": "2 to 3 weeks",
+    "system_timeline": "Weeks 1 to 3",
+    "expedite": "Need it in 1 to 2 weeks? Ask about timing.",
+    "clock_start": "The clock starts when the first half is paid and access is in.",
+    "deliverables": "about 30 pages, a 90-day plan, a budget view, a fix list and a 60 to 90 minute walkthrough",
+    "parts": [
+      "Strategy",
+      "Growth",
+      "Distribution",
+      "Revenue",
+      "Tools and data"
+    ],
+    "first_step": "Starts with a free one-hour consultation.",
+    "bonus_2027": "READs booked by 31 March 2027 include lowob SYNAPSE as a bonus"
+  },
+  "synapse": {
+    "lockup": "lowob SYNAPSE",
+    "url": "/synapse/",
+    "book_label": "Book lowob SYNAPSE",
+    "book_url": "/contact/?offer=synapse",
+    "audit_from": "$1,000",
+    "build": "an 8-week project, scoped after the audit",
+    "first_step": "Starts with a free one-hour consultation.",
+    "free_tool": {
+      "label": "Build your 2027 stack, free",
+      "url": "/synapse/stack/"
+    }
+  },
+  "ongoing": {
+    "label": "Ongoing support",
+    "price": "monthly, scoped from what the READ finds"
+  },
+  "contact": {
+    "email": "chris@lowob.com",
+    "reply_promise": "Chris reads every brief and replies within two working days."
+  },
+  "retired": [
+    "The Read",
+    "$2,500",
+    "Ground Control",
+    "GROUND CONTROL",
+    "News Desk",
+    "NEWS DESK",
+    "lowob research",
+    "lowob Research",
+    "lowob takeaways",
+    "By lowob",
+    "Start with The Read",
+    "Explore Synapse",
+    "never a percentage of spend",
+    "Unlock the 2027 package",
+    "judgement",
+    "includeding"
+  ]
+}

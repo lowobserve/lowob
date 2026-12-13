@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Can You Leave Your AI Vendor? The Lock-In Exit Test | lowob</title><link href="https://lowob.com/research/company-brain/08-ownership-and-exit/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="AI vendor lock-in in 2027: who owns the vendor now, can you export everything, what's the license, and a one-page exit plan for each tool."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Can you leave your AI vendor? The exit test"/><meta name="twitter:description" content="AI vendor lock-in in 2027: who owns the vendor now, can you export everything, what's the license, and a one-page exit plan for each tool."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--08-ownership-and-exit.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Can you leave your AI vendor? The exit test"/><meta property="og:description" content="AI vendor lock-in in 2027: who owns the vendor now, can you export everything, what's the license, and a one-page exit plan for each tool."/><meta property="og:url" content="https://lowob.com/research/company-brain/08-ownership-and-exit/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--08-ownership-and-exit.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Can you leave? The exit test for every AI tool"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Ownership and Exit: The Vendor Test for Every AI Tool"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/08-ownership-and-exit/#article", "headline": "Can you leave your AI vendor? The exit test", "description": "AI vendor lock-in in 2027: who owns the vendor now, can you export everything, what's the license, and a one-page exit plan for each tool.", "url": "https://lowob.com/research/company-brain/08-ownership-and-exit/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--08-ownership-and-exit.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 8, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/08-ownership-and-exit/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability", "https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability", "https://pub.towardsai.net/the-llm-observability-land-grab-of-2026-477ac3624389", "https://www.truefoundry.com/blog/langfuse-alternatives", "https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition", "https://www.cbinsights.com/company/metronome", "https://www.salesforceben.com/servicenow-complete-record-breaking-deal-to-buy-ai-platform-moveworks-for-2-85b/", "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/08-ownership-and-exit/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/08-ownership-and-exit-1.svg", "caption": "A year of AI tooling changing hands: selected 2025 and 2026 deals in observability, billing and knowledge assistants.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/08-ownership-and-exit/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/08-ownership-and-exit/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/08-ownership-and-exit-2.svg", "caption": "Risk grid: export plus impact sets low, medium or high lock-in risk.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/08-ownership-and-exit/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/08-ownership-and-exit/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/08-ownership-and-exit-3.svg", "caption": "Five tools through the exit test at an illustrative 30-person software company.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/08-ownership-and-exit/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/08-ownership-and-exit/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/08-ownership-and-exit-4.svg", "caption": "What good looks like for the exit test at 30, 60 and 90 days: Day 30: Real export tests done for every memory tool; Day 60: Exit plans written for medium and high risks; Day 90: At least one high-risk tool fixed or replaced.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/08-ownership-and-exit/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Can you leave? The exit test for every AI tool", "item": "https://lowob.com/research/company-brain/08-ownership-and-exit/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I avoid vendor lock-in with AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "Test exports before you buy, prefer tools that accept open standards like MCP and OpenTelemetry, keep definitions, prompts, rules and tests outside the vendor, export core memory weekly, and write an exit plan for anything high-risk."}}, {"@type": "Question", "name": "Is an acquired tool a problem?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Check what the buyer committed to in writing. \"Stays open source and self-hostable\" is very different from \"maintenance mode.\""}}, {"@type": "Question", "name": "Does open source protect me from lock-in?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Check the license type, which features are actually open, and whether you could run it yourself. Source-available and open-core licenses can leave the parts you need behind a paywall."}}, {"@type": "Question", "name": "How often should we test exports?", "acceptedAnswer": {"@type": "Answer", "text": "Twice a year for each memory-holding tool, plus an automated weekly export of core memory."}}, {"@type": "Question", "name": "What should be in an exit plan?", "acceptedAnswer": {"@type": "Answer", "text": "The trigger for leaving, what data to export and how, two scored alternatives, the integrations to rewire, the steps and timing, and an owner."}}]}]}</script><meta name="citation_title" content="Can you leave? The exit test for every AI tool"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/08-ownership-and-exit/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-08-ownership-and-exit" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-08-ownership-and-exit" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Can you leave your AI vendor? The exit test</h1><p class="research-series-label">Chapter 8 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part II: The audit</p><p class="research-dek">Who owns each vendor now, whether you can export everything, and a one-page exit plan for the tools that hold your company's memory.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 14-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">If one of your software vendors were bought tomorrow, could you take your data and leave?</p><p><strong>In this chapter:</strong> how to check who really owns each tool and what leaving would cost.</p><p><strong>You'll leave with:</strong> an exit plan for the tools that matter most.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A company brain is what your company knows and how it decides, written down somewhere you own, so any AI tool can read it.</p></div><section id="answer" class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> AI vendor lock-in is the risk that a tool holding your company's memory changes owner, price or license and you can't get your data out. In 2026, observability, evaluation, billing and knowledge-assistant vendors were bought by databases, monitoring platforms, payment processors and software suites. Some kept their products open and unchanged; at least one went into maintenance mode soon after the sale. A tool you picked for its independence can belong to a company with a different agenda by next quarter. So for every tool that holds company memory, ask five questions: who owns the vendor now, can we export everything, what's the license, does it accept open standards, and what breaks if it disappears. Any tool that can't export and would break something important if it vanished is a lock-in risk, whatever its feature list says. Then write a one-page exit plan for each, before you need it.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>List every memory-holding tool</strong> from the inventory.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<blockquote>
+<p><strong>Run this pass with the free workbook.</strong> <a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a> has the blank exit table.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>ClickHouse acquired Langfuse, the open-source LLM observability platform, saying it would remain open source and self-hostable</td>
+<td>Jan 2026</td>
+<td><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse</a>; <a href="https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability">HackerNoon</a></td>
+</tr>
+<tr id="fact-2">
+<td>Mintlify acquired Helicone; its post said Helicone moves into maintenance mode, with no open-source or self-hosting commitment</td>
+<td>Mar 2026</td>
+<td><a href="https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability">HackerNoon</a></td>
+</tr>
+<tr id="fact-3">
+<td>Splunk (Cisco) completed its acquisition of Galileo by May 2026; the product is now described as Splunk Agent Observability</td>
+<td>May 2026</td>
+<td><a href="https://pub.towardsai.net/the-llm-observability-land-grab-of-2026-477ac3624389">Towards AI</a></td>
+</tr>
+<tr id="fact-4">
+<td>Stripe completed its acquisition of Metronome, the usage-based billing platform</td>
+<td>Late 2025</td>
+<td><a href="https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition">Stripe</a>; <a href="https://www.cbinsights.com/company/metronome">CB Insights</a></td>
+</tr>
+<tr id="fact-5">
+<td>ServiceNow agreed to buy Moveworks for $2.85 billion; AWS closed Amazon Q Business to new customers in 2026</td>
+<td>2025 to 2026</td>
+<td><a href="https://www.salesforceben.com/servicenow-complete-record-breaking-deal-to-buy-ai-platform-moveworks-for-2-85b/">Salesforce Ben</a>; <a href="https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html">AWS</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/company-brain/08-ownership-and-exit-1.svg" alt="A year of AI tooling changing hands: selected 2025 and 2026 deals in observability, billing and knowledge assistants." width="1200" height="560"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. Sources: ClickHouse; HackerNoon; Towards AI; Stripe; Salesforce Ben. <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="why-does-vendor-ownership-matter-more-in-2027">Why does vendor ownership matter more in 2027?</h2>
+<p>When you choose a tool you're also choosing the company behind it, and its roadmap, pricing and license. In 2026 that company changed for a lot of AI tools.</p>
+<p>The pattern was clearest in LLM observability, the tools that record what models and agents do. ClickHouse bought Langfuse in January 2026. Mintlify bought Helicone in March. Splunk's purchase of Galileo completed by May, and the product no longer carries its own name. CoreWeave had already bought Weights & Biases in 2025. One 2026 review summed it up for buyers: pick a tool you would still want under new owners.</p>
+<p>It happened in billing too: Stripe completed its purchase of Metronome, whose metering engine powers usage-based billing for several large AI companies. And in knowledge assistants: ServiceNow agreed to buy Moveworks, Workday bought Sana, and AWS closed its own assistant to new customers.</p>
+<p>Acquisitions aren't bad in themselves. The outcomes varied a lot:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What the buyer committed to</th>
+<th scope="col">Example</th>
+<th scope="col">What it means for you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Nothing changes," stays open source and self-hostable</td>
+<td>Langfuse under ClickHouse</td>
+<td>Low immediate risk; watch the roadmap</td>
+</tr>
+<tr>
+<td>Folded into the buyer's platform under its brand</td>
+<td>Galileo, now Splunk Agent Observability</td>
+<td>Pricing, packaging and integrations may change</td>
+</tr>
+<tr>
+<td>Maintenance mode, no open-source commitment</td>
+<td>Helicone under Mintlify</td>
+<td>Plan to move</td>
+</tr>
+<tr>
+<td>Integrated into a broader platform</td>
+<td>Metronome into Stripe Billing</td>
+<td>Good if you use the platform; a pull toward it if you don't</td>
+</tr>
+</tbody>
+</table></div>
+<p>The point of the ownership test is to know which situation you're in, and to have written down what you'd do.</p>
+<h2 id="the-five-questions">The five questions</h2>
+<p>For every tool the inventory marked as holding memory (<a href="/research/company-brain/05-tool-inventory/">Chapter 5</a>, field 12):</p>
+<h3 id="1-who-owns-the-vendor-now">1. Who owns the vendor now?</h3>
+<p><strong>How to check:</strong> search the vendor's name with "acquired" for the last 18 months; read the legal entity in the footer of its terms of service; check its blog for "joining" or "welcome" posts.</p>
+<p><strong>What to record:</strong> the owner, the date, and what the new owner committed to in writing, beyond what was reported. If there's no written commitment about pricing, open source or self-hosting, record that too.</p>
+<p><strong>Red flags:</strong> "maintenance mode," a product renamed into the buyer's suite, a new terms-of-service entity you haven't reviewed, sudden plan changes.</p>
+<h3 id="2-can-we-export-everything-history-included-in-an-open-format">2. Can we export everything, history included, in an open format?</h3>
+<p><strong>How to check:</strong> run a real export from your account. Help pages describe intentions. Test the real export.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Check</th>
+<th scope="col">Pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Current records</td>
+<td>All of them, unfiltered</td>
+</tr>
+<tr>
+<td>History</td>
+<td>Past versions, activity and conversations, as well as current state</td>
+</tr>
+<tr>
+<td>Attachments</td>
+<td>Files, recordings, transcripts</td>
+</tr>
+<tr>
+<td>Metadata</td>
+<td>Dates, authors, owners, IDs, links between records</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>CSV, JSON or Markdown, readable without the tool</td>
+</tr>
+<tr>
+<td>Effort</td>
+<td>Self-serve, with no support ticket or paid plan required</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Write down:</strong> date of the last test, what was missing, how long it took.</p>
+<h3 id="3-whats-the-license-if-its-open-source">3. What's the license, if it's open source?</h3>
+<p>Open source looks like an exit guarantee. It isn't automatically.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">License type</th>
+<th scope="col">What it allows</th>
+<th scope="col">Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Permissive</strong> (MIT, Apache 2.0)</td>
+<td>Use, modify and host freely</td>
+<td>Future versions can still change license</td>
+</tr>
+<tr>
+<td><strong>Copyleft</strong> (GPL, AGPL)</td>
+<td>Use and modify; sharing changes may be required</td>
+<td>Obligations if you offer it as a service</td>
+</tr>
+<tr>
+<td><strong>Source-available</strong> (BSL, SSPL, custom)</td>
+<td>Read the code; restrictions on commercial or hosted use</td>
+<td>Not open source in the usual sense; terms vary widely</td>
+</tr>
+<tr>
+<td><strong>Open core</strong></td>
+<td>Core is open; key features are paid</td>
+<td>The features you need may be in the paid part</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Record:</strong> license name, which parts are open, and whether you could run it yourself if the hosted version changed.</p>
+<h3 id="4-does-it-accept-open-standards">4. Does it accept open standards?</h3>
+<p>Open standards are what make tools replaceable. The relevant ones for a company brain:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Standard</th>
+<th scope="col">What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Model Context Protocol (MCP)</strong></td>
+<td>How agents reach tools and data (<a href="/research/what-is-the-model-context-protocol/">what is MCP</a>)</td>
+</tr>
+<tr>
+<td><strong>OpenTelemetry</strong></td>
+<td>Traces, logs and metrics, including for LLM calls</td>
+</tr>
+<tr>
+<td><strong>Documented REST APIs and webhooks</strong></td>
+<td>Reading, writing and reacting to changes</td>
+</tr>
+<tr>
+<td><strong>Standard data formats</strong></td>
+<td>CSV, JSON, Markdown, iCalendar, vCard</td>
+</tr>
+<tr>
+<td><strong>Single sign-on (SAML, OIDC)</strong></td>
+<td>Identity, so access is managed in one place</td>
+</tr>
+</tbody>
+</table></div>
+<p>A tool that speaks these can be swapped without rewiring everything around it. A tool that only connects to its maker's other products locks you into all of them.</p>
+<h3 id="5-what-breaks-if-it-disappears-next-quarter">5. What breaks if it disappears next quarter?</h3>
+<p>Imagine the vendor shuts the product with 90 days' notice. Write down:</p>
+<ul>
+<li>What data you'd lose without an export.</li>
+<li>Which workflows stop.</li>
+<li>Which other tools depend on it (integrations, automations, agents).</li>
+<li>How long a replacement would take.</li>
+</ul>
+<p>This is the question that sets priority. A tool whose disappearance would stop client work is a different risk from one you'd replace in an afternoon.</p>
+<h2 id="scoring-the-risk">Scoring the risk</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Exports fully (Q2)</th>
+<th scope="col">Breaks something important (Q5)</th>
+<th scope="col">Risk</th>
+<th scope="col">Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yes</td>
+<td>No</td>
+<td>Low</td>
+<td>Re-check yearly</td>
+</tr>
+<tr>
+<td>Yes</td>
+<td>Yes</td>
+<td>Medium</td>
+<td>Keep a tested export schedule; write an exit plan</td>
+</tr>
+<tr>
+<td>No</td>
+<td>No</td>
+<td>Medium</td>
+<td>Fix export or replace at renewal</td>
+</tr>
+<tr>
+<td>No</td>
+<td>Yes</td>
+<td><strong>High: lock-in</strong></td>
+<td>Escalate now: negotiate export, start an alternative, or move</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/company-brain/08-ownership-and-exit-2.svg" alt="Risk grid: export plus impact sets low, medium or high lock-in risk." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Add one notch of risk if question 1 turned up a recent acquisition without written commitments, or question 3 turned up a source-available license.</p>
+<h2 id="the-one-page-exit-plan">The one-page exit plan</h2>
+<p>For every medium- or high-risk tool, write one page before you need it:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Section</th>
+<th scope="col">Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Trigger</strong></td>
+<td>What would make us leave: price rise over X%, maintenance mode, a license change, a failed export</td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td>What to export, in what format, how often (weekly for core memory)</td>
+</tr>
+<tr>
+<td><strong>Alternatives</strong></td>
+<td>Two candidates, scored on the ten-question scorecard (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+</tr>
+<tr>
+<td><strong>Dependencies</strong></td>
+<td>Integrations, automations and agents to rewire</td>
+</tr>
+<tr>
+<td><strong>Steps and time</strong></td>
+<td>The order of the move, and how long each step takes</td>
+</tr>
+<tr>
+<td><strong>Owner</strong></td>
+<td>Who runs it</td>
+</tr>
+</tbody>
+</table></div>
+<p>The plan matters less for the day you leave than for every day before it. Writing it forces the weekly export, finds the hidden dependencies, and turns a vendor's bad news into a scheduled task instead of a crisis.</p>
+<h2 id="what-should-you-keep-outside-every-vendor">What should you keep outside every vendor?</h2>
+<p>The best protection is keeping the parts that encode how your company thinks outside any one tool, as plain files you control:</p>
+<ul>
+<li>Your glossary of definitions (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>).</li>
+<li>Your prompts and agent instructions.</li>
+<li>Your ranking and judgment rules (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>).</li>
+<li>Your permission table (<a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a>).</li>
+<li>Your scored tasks (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>).</li>
+<li>Your decision log (<a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a>).</li>
+<li>A weekly export of every memory table.</li>
+</ul>
+<p>With those in hand, replacing a CRM, a model or a platform is a migration. Without them, it's starting again. Models get the same treatment: put them behind a gateway so switching one means re-running your tests, not rebuilding context (<a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22</a>).</p>
+<h2 id="negotiating-exit-terms">Negotiating exit terms</h2>
+<p>For tools you pay meaningful money for, ask at renewal:</p>
+<ol>
+<li><strong>Data export on termination,</strong> complete and in open formats, at no extra cost, within a set number of days.</li>
+<li><strong>Notice of change of control,</strong> and the right to terminate without penalty if the product is discontinued or materially changed.</li>
+<li><strong>Price protection</strong> for the contract term, including after an acquisition.</li>
+<li><strong>Deletion confirmation</strong> after export.</li>
+<li><strong>No training on your data</strong> unless you opt in.</li>
+</ol>
+<p>Small companies often assume they can't negotiate. Export and change-of-control terms are among the easier asks, because they cost the vendor little until the day they matter.</p>
+<h2 id="a-worked-example">A worked example</h2>
+<p>An illustrative 30-person software company, drawn from patterns in our 2026 audits:</p>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/company-brain/08-ownership-and-exit-3.svg" alt="Five tools through the exit test at an illustrative 30-person software company." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Owner change in 18 months?</th>
+<th scope="col">Full export?</th>
+<th scope="col">License</th>
+<th scope="col">Open standards</th>
+<th scope="col">Breaks if gone</th>
+<th scope="col">Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CRM</td>
+<td>No</td>
+<td>Yes</td>
+<td>Proprietary</td>
+<td>API, webhooks, MCP</td>
+<td>Everything sales does</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>LLM observability</td>
+<td>Yes, acquired; written open-source commitment</td>
+<td>Yes</td>
+<td>Permissive</td>
+<td>OpenTelemetry</td>
+<td>Agent debugging</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Second observability tool</td>
+<td>Yes, acquired; maintenance mode</td>
+<td>Partial</td>
+<td>Permissive (old version)</td>
+<td>Partial</td>
+<td>Cost reports</td>
+<td><strong>High</strong></td>
+</tr>
+<tr>
+<td>Meeting notetaker</td>
+<td>No</td>
+<td>Summaries only, as PDF</td>
+<td>Proprietary</td>
+<td>None</td>
+<td>18 months of call history</td>
+<td><strong>High</strong></td>
+</tr>
+<tr>
+<td>Usage billing</td>
+<td>Yes, acquired by a payment platform</td>
+<td>Yes</td>
+<td>Proprietary</td>
+<td>API</td>
+<td>Invoicing</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Actions:</strong> moved off the maintenance-mode tool within the quarter; exported all notetaker history and switched to one that exports full transcripts; added change-of-control and export terms at the CRM renewal; wrote exit plans for all three medium-risk tools.</p>
+<h2 id="exit-plan-worked-example-replacing-a-notetaker">Exit plan, worked example: replacing a notetaker</h2>
+<p>An illustrative one-page plan for a 25-person firm whose notetaker exported only PDF summaries.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Section</th>
+<th scope="col">Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Trigger</strong></td>
+<td>Export test failed: summaries only, no transcripts or metadata</td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td>Request a full export through support; download every transcript manually where possible; record what can't be recovered</td>
+</tr>
+<tr>
+<td><strong>Alternatives</strong></td>
+<td>Two notetakers that export full transcripts and connect to the CRM, scored on the scorecard (8 and 9 out of 10)</td>
+</tr>
+<tr>
+<td><strong>Dependencies</strong></td>
+<td>CRM integration; two automations that read summaries; the follow-up drafter agent</td>
+</tr>
+<tr>
+<td><strong>Steps and time</strong></td>
+<td>Week 1 export; week 2 new tool in shadow; week 3 switch, rewire automations, update agent; week 4 cancel and confirm deletion</td>
+</tr>
+<tr>
+<td><strong>Owner</strong></td>
+<td>Head of client services</td>
+</tr>
+</tbody>
+</table></div>
+<p>What made the move easy: the follow-up drafter named a role, not a tool, and its scored tasks ran unchanged on the new notetaker's output (<a href="/research/company-brain/21-scored-tasks/">Chapters 21</a> and <a href="/research/company-brain/22-model-gateway-and-mcp/">22</a>).</p>
+<h2 id="exit-risk-by-tool-type">Exit risk by tool type</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool type</th>
+<th scope="col">Usual risk</th>
+<th scope="col">Why</th>
+<th scope="col">Main protection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CRM</strong></td>
+<td>Medium</td>
+<td>Holds everything; exports exist but are large</td>
+<td>Scheduled full exports; documented configuration</td>
+</tr>
+<tr>
+<td><strong>Notetaker</strong></td>
+<td>Often high</td>
+<td>Years of conversations; weak exports</td>
+<td>Choose on export; weekly transcript export</td>
+</tr>
+<tr>
+<td><strong>Help desk and community inbox</strong></td>
+<td>Medium</td>
+<td>Ticket history and approved answers</td>
+<td>Export answers library as files you own</td>
+</tr>
+<tr>
+<td><strong>Memory store</strong></td>
+<td>Low to medium</td>
+<td>Usually standard databases</td>
+<td>Weekly dumps to plain files</td>
+</tr>
+<tr>
+<td><strong>Observability and evals</strong></td>
+<td>Medium</td>
+<td>Many changed owners in 2026</td>
+<td>Open standards (OpenTelemetry); keep scored tasks as files</td>
+</tr>
+<tr>
+<td><strong>Model provider</strong></td>
+<td>Low if behind a gateway</td>
+<td>Models change often</td>
+<td>Roles in a gateway; scored tasks</td>
+</tr>
+<tr>
+<td><strong>Automation tool</strong></td>
+<td>Medium</td>
+<td>Flows are hard to move</td>
+<td>Document every flow with an owner</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ownership-watch-how-to-keep-up">Ownership watch: how to keep up</h2>
+<p>You don't need to track the whole market. Twice a year:</p>
+<ol>
+<li>For each memory-holding vendor, search its name with "acquired" and "acquisition."</li>
+<li>Read its blog and terms page for a new legal entity.</li>
+<li>Check your renewal notices for plan or pricing changes.</li>
+<li>Record the result in the exit table, with the date.</li>
+</ol>
+<p>Add anything you notice in between to the monthly review (<a href="/research/company-brain/24-running-it/">Chapter 24</a>).</p>
+<h2 id="what-does-the-exit-test-depend-on-and-what-does-it-feed">What does the exit test depend on, and what does it feed?</h2>
+<p>Exit risk is the reason you keep definitions, prompts and tests as your own files.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/05-tool-inventory/">Chapter 5: The tool inventory</a></td>
+<td>Which tools hold memory</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/09-tool-scorecard/">Chapter 9: The tool scorecard</a></td>
+<td>Questions 2, 3 and 8 of the scorecard</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22: Gateway and open standards</a></td>
+<td>Models and tools you can swap without rebuilding</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/23-failure-modes/">Chapter 23: Failure modes</a></td>
+<td>The lock-in failure mode</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-will-you-tell-if-the-exit-test-is-paying-off">How will you tell if the exit test is paying off?</h2>
+<figure class="research-figure" id="figure-4"><img src="/assets/research/company-brain/08-ownership-and-exit-4.svg" alt="What good looks like for the exit test at 30, 60 and 90 days: Day 30: Real export tests done for every memory tool; Day 60: Exit plans written for medium and high risks; Day 90: At least one high-risk tool fixed or replaced." width="1200" height="560" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Real export tests done for every memory tool; risk scored</td>
+<td>Exports untested: test the notetaker and CRM first</td>
+</tr>
+<tr>
+<td>60</td>
+<td>Exit plans written for medium and high risks; weekly export running</td>
+<td>High-risk tools still unplanned: escalate at the monthly review</td>
+</tr>
+<tr>
+<td>90</td>
+<td>At least one high-risk tool fixed or replaced; exit terms in renewals</td>
+<td>Renewals signed without terms: add them to the checklist</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-do-people-push-back-on-about-the-exit-test">What do people push back on about the exit test?</h2>
+<p><strong>"Our vendors are big; they won't disappear."</strong> Big vendors retire products and change pricing. Acquired small vendors change faster.</p>
+<p><strong>"Export tests are a waste of time."</strong> They're the only way to know. Notetakers and CRMs fail them most often.</p>
+<p><strong>"We can't negotiate with vendors."</strong> Export and change-of-control terms are easy asks; they cost the vendor little until the day they matter.</p>
+<p><strong>"Open source means no lock-in."</strong> Check the license type and which features are actually open.</p>
+<h2 id="what-should-you-do-in-the-first-two-weeks">What should you do in the first two weeks?</h2>
+<p>The ownership and exit pass fits into two working weeks like this.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>List memory-holding tools</td>
+<td>Scope</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Check vendor ownership for each</td>
+<td>Owner and date</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Read written commitments after any acquisition</td>
+<td>Commitments noted</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Run real exports for the notetaker and CRM</td>
+<td>Export results</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Run exports for the rest</td>
+<td>Full results</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Record licenses and open standards</td>
+<td>Exit table</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Score risk on the grid</td>
+<td>Risk levels</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Write exit plans for high risks</td>
+<td>Plans</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Set up weekly exports of core memory</td>
+<td>Exports running</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Add exit terms to the renewal checklist</td>
+<td>Checklist</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="which-approach-fits-your-team">Which approach fits your team?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-eval">Observability and evals</a>, <a href="/synapse/stack/#dir-bill">Billing</a>, <a href="/synapse/stack/#dir-gate">Model gateways</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-ai-governance/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch08-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/soc-2-for-ai-vendors/">SOC 2 for AI vendors</a></li>
+<li><a href="/research/ai-vendor-security-questionnaire/">AI vendor security questionnaire</a></li>
+<li><a href="/research/mcp-vs-api-integrations/">MCP vs API integrations</a></li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The fastest way to lower lock-in risk is a scheduled weekly export of every memory table to plain files, plus keeping definitions, prompts, rules and tests outside every vendor. Then check vendor ownership twice a year and write the one-page exit plan for anything that fails both the export and the "what breaks" question.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>List every memory-holding tool</strong> from the inventory.</li>
+<li><strong>Answer the five questions</strong> for each, with a real export test.</li>
+<li><strong>Score risk</strong> with the export-and-breaks grid.</li>
+<li><strong>Write exit plans</strong> for every medium and high risk.</li>
+<li><strong>Set up the weekly export</strong> of core memory.</li>
+<li><strong>Add exit terms</strong> to your renewal checklist.</li>
+<li><strong>Book a twice-yearly ownership check.</strong></li>
+</ol>
+<h2 id="worksheet-the-exit-table">Worksheet: the exit table</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Vendor owner and date</th>
+<th scope="col">Written commitments</th>
+<th scope="col">Last export test</th>
+<th scope="col">Complete?</th>
+<th scope="col">License</th>
+<th scope="col">Open standards</th>
+<th scope="col">What breaks</th>
+<th scope="col">Risk</th>
+<th scope="col">Exit plan written?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>How do I avoid vendor lock-in with AI tools?</strong>
+Test exports before you buy, prefer tools that accept open standards like MCP and OpenTelemetry, keep definitions, prompts, rules and tests outside the vendor, export core memory weekly, and write an exit plan for anything high-risk.</p>
+<p><strong>Is an acquired tool a problem?</strong>
+Not necessarily. Check what the buyer committed to in writing. "Stays open source and self-hostable" is very different from "maintenance mode."</p>
+<p><strong>Does open source protect me from lock-in?</strong>
+Partly. Check the license type, which features are actually open, and whether you could run it yourself. Source-available and open-core licenses can leave the parts you need behind a paywall.</p>
+<p><strong>How often should we test exports?</strong>
+Twice a year for each memory-holding tool, plus an automated weekly export of core memory.</p>
+<p><strong>What should be in an exit plan?</strong>
+The trigger for leaving, what data to export and how, two scored alternatives, the integrations to rewire, the steps and timing, and an owner.</p>
+<h2 id="next-move">Next move</h2>
+<p>Run a real export from your notetaker and your CRM this week; those two fail most often. Then read <a href="/research/company-brain/09-tool-scorecard/">Chapter 9: the ten-question scorecard</a>. The <a href="/downloads/lowob-2027-stack-audit.pdf">workbook</a> has the exit table. To run it with us, <span class="offer-action"><a href="/contact/?offer=synapse&source=brain-ch08"><span class="offer-label">book <span class="lk"><b>lowob</b> SYNAPSE</span></span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span>.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p class="research-series-pager">Previous: <a href="/research/company-brain/07-trace-one-handoff/">Chapter 7: Trace one handoff</a> · Next: <a href="/research/company-brain/09-tool-scorecard/">Chapter 9: The ten-question scorecard</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability">ClickHouse: ClickHouse welcomes Langfuse (Jan 2026)</a></li>
+<li><a href="https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability">HackerNoon: Two acquisitions deep, two still standing (2026)</a></li>
+<li><a href="https://pub.towardsai.net/the-llm-observability-land-grab-of-2026-477ac3624389">Towards AI: The LLM observability land grab of 2026</a></li>
+<li><a href="https://www.truefoundry.com/blog/langfuse-alternatives">TrueFoundry: Langfuse alternatives (Sep 2026)</a></li>
+<li><a href="https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition">Stripe: Stripe completes Metronome acquisition</a></li>
+<li><a href="https://www.cbinsights.com/company/metronome">CB Insights: Metronome</a></li>
+<li><a href="https://www.salesforceben.com/servicenow-complete-record-breaking-deal-to-buy-ai-platform-moveworks-for-2-85b/">Salesforce Ben: ServiceNow completes Moveworks deal</a></li>
+<li><a href="https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html">AWS: Amazon Q Business availability change</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Can you leave? The exit test for every AI tool</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/08-ownership-and-exit/">https://lowob.com/research/company-brain/08-ownership-and-exit/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202608ownershipandexit,
+  author  = {Wells, Chris},
+  title   = {Ownership and exit: the vendor test for every AI tool},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/08-ownership-and-exit/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/08-ownership-and-exit/#figure-1">https://lowob.com/research/company-brain/08-ownership-and-exit/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>2 Dec 2026: First published.</li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-does-vendor-ownership-matter-more-in-2027">Why does vendor ownership matter more in 2027?</a></li><li><a href="#the-five-questions">The five questions</a></li><li><a href="#scoring-the-risk">Scoring the risk</a></li><li><a href="#the-one-page-exit-plan">The one-page exit plan</a></li><li><a href="#what-should-you-keep-outside-every-vendor">What should you keep outside every vendor?</a></li><li><a href="#negotiating-exit-terms">Negotiating exit terms</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#exit-plan-worked-example-replacing-a-notetaker">Exit plan, worked example: replacing a notetaker</a></li><li><a href="#exit-risk-by-tool-type">Exit risk by tool type</a></li><li><a href="#ownership-watch-how-to-keep-up">Ownership watch: how to keep up</a></li><li><a href="#what-does-the-exit-test-depend-on-and-what-does-it-feed">What does the exit test depend on, and what does it feed?</a></li><li><a href="#how-will-you-tell-if-the-exit-test-is-paying-off">How will you tell if the exit test is paying off?</a></li><li><a href="#what-do-people-push-back-on-about-the-exit-test">What do people push back on about the exit test?</a></li><li><a href="#what-should-you-do-in-the-first-two-weeks">What should you do in the first two weeks?</a></li><li><a href="#which-approach-fits-your-team">Which approach fits your team?</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-the-exit-table">Worksheet: the exit table</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-08-ownership-and-exit">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

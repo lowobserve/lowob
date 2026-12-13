@@ -1,15 +1,14 @@
 # PNC Lets Corporate Clients Receive USDC as Dollars in Their Bank Account
 
 Source: https://lowob.com/news/pnc-coinbase-usdc-treasury/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-09
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: PNC clients can now receive USDC on Ethereum via Coinbase, converted one-to-one into dollars in a designated PNC account. Treasury teams should test reconciliation.
+> Summary: PNC clients can receive USDC on Ethereum via Coinbase, converted one-to-one into dollars in a PNC account. Treasury teams should test reconciliation.
 
 **IN SHORT:** PNC said its Corporate and Institutional Banking clients can receive USDC on Ethereum through Coinbase Payment products, automatically converted one-to-one into dollars and deposited into a designated PNC account.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,8 +31,26 @@ For a $12,000 test invoice, any difference between invoice and deposit needs a f
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [Stablecoin Receivables Pilot With One Buyer](https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/)
+
 ## Sources
 
-- [PNC announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
+* [PNC announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

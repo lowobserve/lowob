@@ -1,14 +1,14 @@
 # AWS Lets AI Agents Buy From Its Marketplace and Pay on the AWS Bill
 
 Source: https://lowob.com/news/aws-marketplace-agents-x402/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-21
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Agents can now buy some AWS Marketplace products per request using x402, with spending limits, approvals and logs, billed on the normal AWS invoice.
 
 **IN SHORT:** Agents can now buy some AWS Marketplace products per request using x402, with spending limits, approvals and logs, billed on the normal AWS invoice.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -28,9 +28,23 @@ Selling to an agent just got much easier: no contract, no procurement review, an
 
 Buyers don't need a stablecoin wallet. x402 began as a crypto payments standard; AWS made it work on an ordinary invoice.
 
+## Go deeper
+
+* [How to Close Your First AWS Marketplace Private Offer](https://lowob.com/research/aws-marketplace-first-private-offer/)
+
 ## Sources
 
-- [AWS Marketplace blog, Nov 19](https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/)
-- [AWS Machine Learning blog, Nov 19](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/)
+* [AWS Marketplace blog, Nov 19](https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/)
+* [AWS Machine Learning blog, Nov 19](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)

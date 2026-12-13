@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-audit-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 
@@ -124,10 +125,10 @@ Spend that can't be tied to any outcome, usually because tracking and pipeline d
 
 ## Next move
 
-Run section 5 yourself this week. If more than a fifth of spend can't be tied to an outcome, a full audit will pay for itself. Ours is [The Read](https://lowob.com/the-read/).
+Run section 5 yourself this week. If more than a fifth of spend can't be tied to an outcome, a full audit will pay for itself. Ours is [lowob READ](https://lowob.com/the-read/).
 
 ## Sources
 
-- [lowob: The Read](https://lowob.com/the-read/)
+- [lowob: lowob READ](https://lowob.com/the-read/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*

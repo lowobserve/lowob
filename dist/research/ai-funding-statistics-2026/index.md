@@ -1,8 +1,9 @@
-# AI Funding Statistics 2026: How Much, What Stage, What Valuation
+# AI Funding Statistics for 2027 Planning: How Much, What Stage, What Valuation
 
 Source: https://lowob.com/research/ai-funding-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 

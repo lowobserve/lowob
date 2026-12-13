@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/site.css?v=18" rel="stylesheet"/>
+<link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/>
+<link href="/assets/research-release.css?v=1" rel="stylesheet"/>
+<link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/>
+<link href="/assets/build-order.css?v=20261209" rel="stylesheet"/>
+<link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2"><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/><link href="/assets/tools/tools.css?v=3" rel="stylesheet"/>
+<title>AI Pricing Calculator: Seat vs Usage vs Hybrid vs Outcome | lowob</title>
+<link href="https://lowob.com/research/ai-pricing-calculator/" rel="canonical"/>
+<meta name="description" content="Price an AI product four ways from your real cost per task: per seat, usage, hybrid and outcome. See gross margin overall and on your heaviest customers."/>
+<meta content="Chris Wells" name="author"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="AI Pricing Calculator: Seat vs Usage vs Hybrid vs Outcome" property="og:title"/>
+<meta content="Price an AI product four ways from your real cost per task: per seat, usage, hybrid and outcome. See gross margin overall and on your heaviest customers." property="og:description"/>
+<meta content="https://lowob.com/research/ai-pricing-calculator/" property="og:url"/>
+<meta content="https://lowob.com/assets/tools/research--ai-pricing-calculator.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="AI Pricing Calculator" property="og:image:alt"/>
+<meta content="lowob" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AI Pricing Calculator: Seat vs Usage vs Hybrid vs Outcome" name="twitter:title"/>
+<meta content="Price an AI product four ways from your real cost per task: per seat, usage, hybrid and outcome. See gross margin overall and on your heaviest customers." name="twitter:description"/>
+<meta content="https://lowob.com/assets/tools/research--ai-pricing-calculator.png" name="twitter:image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "AI Pricing Calculator", "url": "https://lowob.com/research/ai-pricing-calculator/", "description": "Price an AI product four ways from your real cost per task: per seat, usage, hybrid and outcome. See gross margin overall and on your heaviest customers.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/tools/research--ai-pricing-calculator.png", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "citation": ["https://lowob.com/research/what-is-ai-inference-cost/", "https://lowob.com/research/ai-pricing-statistics-2026/", "https://lowob.com/research/ai-pricing-2027/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://lowob.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "AI Pricing Calculator", "item": "https://lowob.com/research/ai-pricing-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How should I price an AI product?", "acceptedAnswer": {"@type": "Answer", "text": "Start from your cost per task and your heaviest customers. Usage, hybrid and outcome pricing keep margin when use grows; seat pricing only works if usage per seat is predictable. Hybrid, a fixed fee plus a meter, is the most common model at 37% of software companies."}}, {"@type": "Question", "name": "What gross margin do AI products make?", "acceptedAnswer": {"@type": "Answer", "text": "ICONIQ put the average AI product gross margin at 45% in 2025, with 53% projected for 2026, well below traditional SaaS."}}, {"@type": "Question", "name": "How much does an AI task cost?", "acceptedAnswer": {"@type": "Answer", "text": "Tokens times list price times model calls. On a mid-tier model at $2 input and $10 output per million tokens, a task with 6,000 input and 1,200 output tokens over four calls costs about $0.10 in model fees."}}, {"@type": "Question", "name": "Does outcome pricing protect margin?", "acceptedAnswer": {"@type": "Answer", "text": "Only if success rates are high. You pay for every attempt but bill only successes, so a 70% success rate raises your effective cost per billed outcome by about 43%."}}]}]}</script>
+</head>
+<body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-ai-pricing-calculator" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-ai-pricing-calculator" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article tool-page" id="tool">
+<header class="research-article-hero"><h1>AI Pricing Calculator</h1>
+<div class="research-article-meta"><p class="bo-series"><span>Free tools</span><a href="/tools/">All free tools</a></p>
+<span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Updated <time datetime="2026-12-09">9 Dec 2026</time> · Runs in your browser · Free, no sign-up</span></div></header>
+<div class="research-article-layout"><div class="research-article-body tool-body" id="article-body">
+<p class="tool-lede">Work out what one task costs you at current model prices, then price your customer base four ways: per seat, per task, hybrid and per outcome. You see revenue and gross margin overall and on your heaviest 10% of customers, where seat pricing usually breaks.</p>
+<div class="tool-shell">
+
+<section class="aq" aria-labelledby="aq-h"><h2 id="aq-h">Start from a product like yours</h2>
+<p class="help">Pick the closest match. Every number below fills in, and the results update as you change anything. The prices are starting points taken from the <a href="/research/ai-pricing-index/">AI Pricing Index</a>; the usage figures are illustrative.</p>
+<div class="aq-chips" role="group" aria-label="Product type">
+<button type="button" data-preset="support">Support agent<small>like Fin, $0.99 a resolution</small></button>
+<button type="button" data-preset="sdr">Sales or SDR agent<small>like AiSDR, $1.50 a person</small></button>
+<button type="button" data-preset="coding">Coding assistant<small>like Grok Build, $30 a seat</small></button>
+<button type="button" data-preset="workplace">Workplace assistant<small>like Claude Team, $20 a seat</small></button>
+<button type="button" data-preset="docs">Document automation<small>like Agentforce, about $0.10 an action</small></button>
+<button type="button" data-preset="notes">Meeting notetaker<small>like Otter, $19.99 a seat</small></button>
+</div>
+<div class="aq-live" aria-live="polite"><div><b id="aq-cpt">-</b><span>cost per task</span></div><div><b id="aq-best">-</b><span>best margin</span></div><div><b id="aq-seat">-</b><span>seat margin on your heaviest customers</span></div></div>
+<div class="aq-bars" id="aq-bars"></div>
+<p class="aq-share"><button type="button" class="tool-btn" id="aq-link">Copy a link to these numbers</button> <a class="tool-btn" id="aq-ask" href="/contact/?offer=read&amp;source=ai-pricing-calculator">Get a second opinion on this →</a></p>
+</section>
+<style>.aq{border:1px solid #2c2c2c;border-radius:14px;padding:1.4rem 1.5rem;margin:0 0 2rem;background:#0d0d0d}.aq h2{margin:0 0 .4rem;font-size:1.3rem}
+.aq-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:1rem 0 1.2rem}
+.aq-chips button{all:unset;cursor:pointer;border:1px solid #2c2c2c;border-radius:10px;padding:.75rem .9rem;color:#f3f3ef;font:600 .98rem Arial,Helvetica,sans-serif;display:flex;flex-direction:column;gap:.25rem}
+.aq-chips button small{font-weight:400;color:#9a9a95;font-size:.82rem}.aq-chips button:hover,.aq-chips button[aria-pressed=true]{border-color:#39FF14}.aq-chips button[aria-pressed=true]{background:#0f2a0a}
+.aq-chips button:focus-visible{outline:2px solid #39FF14;outline-offset:2px}
+.aq-live{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-bottom:1rem}.aq-live div{border-top:1px solid #2c2c2c;padding-top:.6rem}
+.aq-live b{display:block;font-size:1.6rem;font-weight:500;color:#f3f3ef}.aq-live span{color:#9a9a95;font-size:.85rem}
+.aq-bars{display:grid;gap:.45rem;margin:.4rem 0 1rem}.aq-row{display:grid;grid-template-columns:90px minmax(0,1fr) 64px;gap:.7rem;align-items:center;font-size:.9rem;color:#d6d6d1}
+.aq-track{height:10px;background:#1a1a1a;border-radius:5px;position:relative;overflow:hidden}.aq-fill{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:#245a18;transition:width .35s ease}.aq-row.best .aq-fill{background:#39FF14}.aq-row.neg .aq-fill{background:#ff6b35}
+.aq-row b{text-align:right;font-weight:600}.aq-share{display:flex;gap:.6rem;flex-wrap:wrap;margin:0}
+@media(max-width:700px){.aq-chips,.aq-live{grid-template-columns:1fr 1fr}.aq-row{grid-template-columns:70px minmax(0,1fr) 56px}}</style>
+<section class="tool-panel" aria-labelledby="a1"><h2 id="a1">1. What one task costs you</h2>
+<p class="help">A task is one unit of work your product does: an answer, a resolved ticket, a drafted email. List prices per 1M tokens, checked November 28, 2026, from <a href="/research/what-is-ai-inference-cost/">AI Inference Cost</a>.</p>
+<div class="tool-fields">
+<label class="tool-field"><span class="lab">Model</span><select id="model"><option value="haiku">Claude Haiku 5.5 ($0.10 in, $0.50 out)</option><option value="mid" selected>Claude Sonnet 5.5 or gpt-6.2-sol ($2 in, $10 out)</option><option value="opus">Claude Opus 5.5 or Gemini 4 Carbon ($4 in, $20 out)</option><option value="top">Top tier: Claude Fable 5.2, gpt-6.2-astra ($8 in, $40 out)</option></select></label>
+<label class="tool-field"><span class="lab">Input tokens per task</span><input type="number" id="tin" min="0"/><small>Instructions, documents, history, tool definitions.</small></label>
+<label class="tool-field"><span class="lab">Output tokens per task</span><input type="number" id="tout" min="0"/></label>
+<label class="tool-field"><span class="lab">Model calls per task</span><input type="number" id="calls" min="1" step="1"/><small>Agents make several calls per task.</small></label>
+<label class="tool-field"><span class="lab">Other cost per task ($)</span><input type="number" id="other" min="0" step="0.001"/><small>Search, tools, hosting, human review.</small></label>
+</div></section>
+<section class="tool-panel" aria-labelledby="a2"><h2 id="a2">2. Your customers and four ways to price</h2>
+<div class="tool-fields">
+<label class="tool-field"><span class="lab">Customers</span><input type="number" id="cust" min="0"/></label>
+<label class="tool-field"><span class="lab">Seats per customer</span><input type="number" id="seats" min="0"/></label>
+<label class="tool-field"><span class="lab">Tasks per customer a month (average)</span><input type="number" id="tasks" min="0"/></label>
+<label class="tool-field"><span class="lab">Your heaviest 10% use how many times the average?</span><input type="number" id="heavy" min="1" step="0.5"/><small>This is where seat pricing loses money.</small></label>
+<label class="tool-field"><span class="lab">Seat price ($ per seat a month)</span><input type="number" id="pSeat" min="0"/></label>
+<label class="tool-field"><span class="lab">Usage price ($ per task)</span><input type="number" id="pUse" min="0" step="0.01"/></label>
+<label class="tool-field"><span class="lab">Hybrid: platform fee ($ a month)</span><input type="number" id="hBase" min="0"/></label>
+<label class="tool-field"><span class="lab">Hybrid: tasks included</span><input type="number" id="hInc" min="0"/></label>
+<label class="tool-field"><span class="lab">Hybrid: overage ($ per task)</span><input type="number" id="hOver" min="0" step="0.01"/></label>
+<label class="tool-field"><span class="lab">Outcome price ($ per successful task)</span><input type="number" id="pOut" min="0" step="0.01"/></label>
+<label class="tool-field"><span class="lab">Share of tasks that succeed (%)</span><input type="number" id="succ" min="0" max="100"/><small>You pay for every attempt but bill only successes.</small></label>
+</div>
+<div class="tool-actions"><button class="tool-btn primary" data-run type="button">Show my results</button><button class="tool-btn" data-example type="button">Load an example</button><button class="tool-btn" data-reset type="button">Start over</button><span class="tool-saved"></span></div>
+</section>
+<section class="tool-panel tool-results" hidden aria-labelledby="a3"><h2 id="a3">How each price performs</h2>
+<div class="tool-kpis" id="kp"></div>
+<div class="article-table-scroll" role="region" tabindex="0" aria-label="Pricing results"><table class="tool-table" id="res"></table></div>
+<p id="adv"></p>
+<div class="tool-actions"><button class="tool-btn" data-copy type="button">Copy my results</button><button class="tool-btn" data-csv type="button">Download CSV</button><a class="tool-btn primary" data-send href="/contact/?offer=read&amp;topic=tool-research-ai-pricing-calculator&amp;source=tool-research-ai-pricing-calculator">Send to <b>lowob</b> →</a></div><p class="tool-note">"Send to lowob" copies your results and opens the brief form, so you can paste them in.</p>
+</section>
+</div>
+<section class="tool-content">
+<h2 id="how-it-works">How the calculator works</h2>
+<p>Cost per task is tokens times list price, times the number of model calls, plus anything else a task costs. The calculator then prices the same customer base four ways: per seat, per task, a hybrid platform fee with included tasks and overage, and per successful outcome. Usage isn't spread evenly, so it splits customers into a typical 90% and a heavy 10% with the same overall average. Seat pricing usually looks fine on average and loses money on the heavy tail.</p>
+<p>For context: 42% of AI companies now charge by usage and 23% for outcomes (ICONIQ, July 2026), hybrid pricing is the most common model at 37% of software companies (Growth Unhinged), and the average AI product gross margin was 45% in 2025, well below traditional SaaS. See <a href="/research/ai-pricing-statistics-2026/">AI Pricing Statistics for 2027 Planning</a> and <a href="/research/ai-pricing-2027/">AI Pricing in 2027</a>.</p>
+<h2 id="related">Where to go next</h2>
+<div class="tool-next"><a href="/research/ai-credit-cost-calculator/"><strong>AI credit cost calculator</strong><span>Monthly cost and overages on credit-priced AI products</span></a><a href="/research/how-to-price-an-ai-product/"><strong>How to price an AI product</strong><span>The pricing decision, step by step</span></a><a href="/research/ai-agent-pricing-teardown-2026/"><strong>How 20 AI companies price their agents</strong><span>Model, unit, price and overage for each</span></a><a href="/synapse/stack/billing-pricing-and-payments/"><strong>Billing and pricing tools</strong><span>Usage billing platforms in the directory</span></a><a href="/the-read/"><strong><b>lowob</b> READ</strong><span>A commercial audit that includes pricing and packaging</span></a></div>
+<section class="tool-panel"><h2>Want a second pair of eyes on your results?</h2><p class="help">Copy your results, then send them with a short brief. Chris reads every brief and replies within two working days. Every engagement starts with a free one-hour consultation.</p><div class="tool-actions"><a class="tool-btn primary" href="/contact/?offer=read&amp;source=tool-research-ai-pricing-calculator">Book <span class="lk"><b>lowob</b> READ</span> →</a><a class="tool-btn" href="/tools/">All free tools</a></div></section>
+<h2 id="common-questions">Common questions</h2>
+<h3>How should I price an AI product?</h3>
+<p>Start from your cost per task and your heaviest customers. Usage, hybrid and outcome pricing keep margin when use grows; seat pricing only works if usage per seat is predictable. Hybrid, a fixed fee plus a meter, is the most common model at 37% of software companies.</p>
+<h3>What gross margin do AI products make?</h3>
+<p>ICONIQ put the average AI product gross margin at 45% in 2025, with 53% projected for 2026, well below traditional SaaS.</p>
+<h3>How much does an AI task cost?</h3>
+<p>Tokens times list price times model calls. On a mid-tier model at $2 input and $10 output per million tokens, a task with 6,000 input and 1,200 output tokens over four calls costs about $0.10 in model fees.</p>
+<h3>Does outcome pricing protect margin?</h3>
+<p>Only if success rates are high. You pay for every attempt but bill only successes, so a 70% success rate raises your effective cost per billed outcome by about 43%.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://lowob.com/research/what-is-ai-inference-cost/">lowob RESEARCH: AI Inference Cost (prices checked November 28, 2026)</a></li>
+<li><a href="https://lowob.com/research/ai-pricing-statistics-2026/">lowob RESEARCH: AI Pricing Statistics for 2027 Planning (ICONIQ, Growth Unhinged)</a></li>
+<li><a href="https://lowob.com/research/ai-pricing-2027/">lowob RESEARCH: AI Pricing in 2027</a></li>
+</ul>
+<p class="tool-note">Your answers stay in this browser. Nothing is sent to <b>lowob</b> unless you choose to send a brief.</p>
+</section>
+</div></div>
+</article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-ai-pricing-calculator">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script src="/assets/tools/tools.js?v=2"></script>
+<script>
+
+(function(){var T=lowobTools,M=[["haiku", "Claude Haiku 5.5 ($0.10 in, $0.50 out)", 0.1, 0.5], ["mid", "Claude Sonnet 5.5 or gpt-6.2-sol ($2 in, $10 out)", 2, 10], ["opus", "Claude Opus 5.5 or Gemini 4 Carbon ($4 in, $20 out)", 4, 20], ["top", "Top tier: Claude Fable 5.2, gpt-6.2-astra ($8 in, $40 out)", 8, 40]];var ids=['model','tin','tout','calls','other','cust','seats','tasks','heavy','pSeat','pUse','hBase','hInc','hOver','pOut','succ'];
+function g(i){return T.num(document.getElementById(i));}
+function collect(){var o={};ids.forEach(function(i){o[i]=document.getElementById(i).value});return o;}
+function restore(s){ids.forEach(function(i){if(s[i]!=null)document.getElementById(i).value=s[i]});}
+var out=[];
+function compute(){var m=M.filter(function(x){return x[0]===document.getElementById('model').value})[0];
+ var cpt=(g('tin')*m[2]+g('tout')*m[3])/1e6*g('calls')+(g('other')||0);
+ var C=g('cust'),S=g('seats'),U=g('tasks'),H=g('heavy');
+ // 90% typical customers use u, 10% heavy use H*u, with the mean equal to U
+ var u=U/(0.9+0.1*H), uh=u*H;
+ function cust(fn){return 0.9*C*fn(u)+0.1*C*fn(uh);}
+ var models=[
+  ['Per seat',function(x){return S*g('pSeat')}],
+  ['Usage',function(x){return x*g('pUse')}],
+  ['Hybrid',function(x){return g('hBase')+Math.max(0,x-g('hInc'))*g('hOver')}],
+  ['Outcome',function(x){return x*g('succ')/100*g('pOut')}]];
+ out=models.map(function(md){var rev=cust(md[1]),cost=C*U*cpt,gm=rev?(rev-cost)/rev:NaN,
+   heavyRev=md[1](uh),heavyCost=uh*cpt,heavyGm=heavyRev?(heavyRev-heavyCost)/heavyRev:NaN;
+   return {name:md[0],rev:rev,cost:cost,gm:gm,heavyGm:heavyGm};});
+ document.getElementById('kp').innerHTML=k(T.money(cpt,4),'cost per task')+k(T.money(cpt*U,2),'cost per average customer a month')+k(T.money(cpt*uh,2),'cost per heavy customer a month')+k('45%','average AI product gross margin, 2025 (ICONIQ)');
+ document.getElementById('res').innerHTML='<tr><th>Pricing model</th><th class="num">Monthly revenue</th><th class="num">Model cost</th><th class="num">Gross margin</th><th class="num">Margin on a heavy customer</th></tr>'+
+  out.map(function(r){return '<tr><td>'+r.name+'</td><td class="num">'+T.money(r.rev)+'</td><td class="num">'+T.money(r.cost)+'</td><td class="num '+cls(r.gm)+'">'+T.pct(r.gm)+'</td><td class="num '+cls(r.heavyGm)+'">'+T.pct(r.heavyGm)+'</td></tr>'}).join('');
+ var best=out.filter(function(r){return isFinite(r.gm)}).sort(function(a,b){return b.gm-a.gm})[0];
+ var seat=out[0];
+ document.getElementById('adv').innerHTML=(best?'<strong>'+best.name+'</strong> gives the best margin at these numbers. ':'')+
+  (seat.heavyGm<seat.gm-0.1?'Seat pricing hides a problem: your heaviest customers earn '+T.pct(seat.heavyGm)+' margin against '+T.pct(seat.gm)+' overall. A fixed fee plus a meter (hybrid, the most common model at 37% of software companies) protects you without surprising buyers. ':'')+
+  'Before you publish a price, re-run this with the next model tier down: a cheaper model that does the job is the fastest margin gain.';}
+function cls(v){return !isFinite(v)?'':v>=0.5?'tool-ok':v>=0.3?'tool-warn':'tool-bad';}
+function k(v,l){return '<div class="tool-kpi"><b>'+v+'</b><small>'+l+'</small></div>';}
+function summary(){compute();return 'lowob AI pricing calculator\n'+out.map(function(r){return '- '+r.name+': revenue $'+Math.round(r.rev)+'/mo, margin '+T.pct(r.gm)+', heavy-customer margin '+T.pct(r.heavyGm)}).join('\n');}
+function csv(){compute();return [['Model','Monthly revenue','Model cost','Gross margin','Heavy customer margin']].concat(out.map(function(r){return [r.name,Math.round(r.rev),Math.round(r.cost),T.pct(r.gm,1),T.pct(r.heavyGm,1)]}));}
+function example(){restore({model:'mid',tin:6000,tout:1200,calls:4,other:0.01,cust:200,seats:10,tasks:2000,heavy:6,pSeat:40,pUse:0.25,hBase:400,hInc:1500,hOver:0.25,pOut:0.4,succ:70});}
+window.__aipc={restore:restore,compute:compute,collect:collect,out:function(){return out}};T.wire({key:'ai-pricing',live:function(){if(!document.getElementById('tin').value)return;compute();var r=document.querySelector('.tool-results');if(r)r.hidden=false;if(window.__aipcLive)window.__aipcLive();},collect:collect,restore:restore,compute:compute,example:example,summary:summary,csv:csv,csvName:'lowob-ai-pricing.csv'});
+})();
+</script>
+<script>
+(function(){var A=window.__aipc;if(!A)return;
+var P={support:{model:'mid',tin:8000,tout:800,calls:5,other:0.02,cust:150,seats:12,tasks:3000,heavy:6,pSeat:50,pUse:0.6,hBase:500,hInc:1500,hOver:0.5,pOut:0.99,succ:65},
+sdr:{model:'mid',tin:12000,tout:1500,calls:8,other:0.05,cust:80,seats:5,tasks:1500,heavy:5,pSeat:150,pUse:1.5,hBase:750,hInc:500,hOver:1.5,pOut:5,succ:10},
+coding:{model:'mid',tin:20000,tout:2000,calls:6,other:0,cust:300,seats:8,tasks:1200,heavy:8,pSeat:30,pUse:0.6,hBase:400,hInc:800,hOver:0.6,pOut:0.9,succ:70},
+workplace:{model:'mid',tin:4000,tout:600,calls:2,other:0,cust:400,seats:25,tasks:4000,heavy:5,pSeat:20,pUse:0.05,hBase:400,hInc:4000,hOver:0.05,pOut:0.08,succ:85},
+docs:{model:'mid',tin:6000,tout:800,calls:2,other:0.005,cust:120,seats:6,tasks:2500,heavy:4,pSeat:60,pUse:0.1,hBase:300,hInc:2000,hOver:0.1,pOut:0.15,succ:90},
+notes:{model:'haiku',tin:20000,tout:1500,calls:2,other:0.01,cust:500,seats:10,tasks:600,heavy:3,pSeat:19.99,pUse:0.2,hBase:150,hInc:600,hOver:0.2,pOut:0.25,succ:95}};
+var chips=[].slice.call(document.querySelectorAll('[data-preset]'));
+function fire(){var e=document.getElementById('tin');e.dispatchEvent(new Event('input',{bubbles:true}));}
+function pick(k){A.restore(P[k]);chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-preset')===k)});fire();}
+chips.forEach(function(c){c.addEventListener('click',function(){pick(c.getAttribute('data-preset'))})});
+function pc(v){return isFinite(v)?Math.round(v*100)+'%':'n/a'}
+window.__aipcLive=function(){var o=A.out();if(!o||!o.length)return;var s=A.collect();
+ var m={haiku:[.1,.5],mid:[2,10],opus:[4,20],top:[8,40]}[s.model]||[2,10];
+ var cpt=((+s.tin)*m[0]+(+s.tout)*m[1])/1e6*(+s.calls)+(+s.other||0);
+ document.getElementById('aq-cpt').textContent='$'+cpt.toFixed(cpt<1?3:2);
+ var ok=o.filter(function(r){return isFinite(r.gm)}),best=ok.slice().sort(function(a,b){return b.gm-a.gm})[0];
+ document.getElementById('aq-best').textContent=best?best.name+', '+pc(best.gm):'-';
+ document.getElementById('aq-seat').textContent=pc(o[0].heavyGm);
+ document.getElementById('aq-bars').innerHTML=o.map(function(r){var w=Math.max(0,Math.min(100,(r.gm||0)*100));return '<div class="aq-row'+(r===best?' best':'')+(r.gm<0?' neg':'')+'"><span>'+r.name+'</span><div class="aq-track"><div class="aq-fill" style="width:'+(r.gm<0?100:w)+'%"></div></div><b>'+pc(r.gm)+'</b></div>'}).join('');
+ var q=Object.keys(s).map(function(k){return k+'='+encodeURIComponent(s[k])}).join('&');history.replaceState(null,'','#'+q);
+ var brief='AI pricing calculator: cost per task $'+cpt.toFixed(3)+'. '+o.map(function(r){return r.name+' margin '+pc(r.gm)+' (heavy '+pc(r.heavyGm)+')'}).join('; ')+'. Link: '+location.href;
+ document.getElementById('aq-ask').href='/contact/?offer=read&source=ai-pricing-calculator&brief='+encodeURIComponent(brief);};
+document.getElementById('aq-link').addEventListener('click',function(){var b=this;try{navigator.clipboard.writeText(location.href).then(function(){b.textContent='Link copied';setTimeout(function(){b.textContent='Copy a link to these numbers'},1600)})}catch(e){}});
+var h=location.hash.slice(1),st={};if(h){h.split('&').forEach(function(kv){var p=kv.split('=');if(p[0])st[p[0]]=decodeURIComponent(p[1]||'')});}
+if(st.tin){A.restore(st);fire();}else if(!document.getElementById('tin').value){pick('support');}else{fire();}
+})();
+</script></body></html>

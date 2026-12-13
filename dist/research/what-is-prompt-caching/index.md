@@ -1,5 +1,7 @@
 # What Is Prompt Caching?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-prompt-caching/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-18 · Updated: 2026-11-16
@@ -9,7 +11,6 @@ Function: Strategy
 
 Prompt caching is a provider feature that stores the processed form of the fixed start of a prompt, such as instructions, tool definitions or a long document, so later requests that begin the same way skip that work. Cached input is billed at a fraction of the normal rate and the response starts sooner. The answer itself is unchanged. It only works if the repeated part comes first and stays identical, so prompt design decides whether a team gets the saving.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What prompt caching means
 
@@ -76,7 +77,7 @@ No. Response caching returns a stored answer without calling the model. Prompt c
 
 ### Can other customers see my cached prompts?
 
-Anthropic and OpenAI both state that caches are isolated between organisations, even when prompts are identical.
+Anthropic and OpenAI both state that caches are isolated between organizations, even when prompts are identical.
 
 ## Sources and notes
 

@@ -1,5 +1,7 @@
 # Business Decision Records vs Architecture Decision Records
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/business-decision-records-vs-architecture-decision-records/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An architecture decision record (ADR) captures one significant software design choice with its context, decision, status and consequences; a business decision record applies the same format to commercial and operating decisions, and adds one named owner, an expected outcome, a falsifier and a check date. The immutability rule carries over unchanged: an accepted record is superseded, never edited. What changes is the reader, the storage and the need to grade the outcome.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Both formats serve the record layer of the enterprise brain, the part of the loop a company has to write for itself, as argued in [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/). Engineering teams have practised it since 2011; most commercial teams have not.
 

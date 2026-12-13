@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:twitchcon-san-diego-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:TwitchCon San Diego 2027
+URL:https://lowob.com/research/ground-control/events/#twitchcon-san-diego-2027
+DESCRIPTION:San Diego Convention Center, San Diego, CA
+END:VEVENT
+END:VCALENDAR

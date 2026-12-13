@@ -1,5 +1,7 @@
 # What Are Embeddings?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-are-embeddings/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-23 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An embedding is a list of numbers that represents a piece of text, an image or another item, arranged so that items with similar meaning sit close together. Comparing those numbers lets software find related content without matching exact words. Embeddings power semantic search, recommendations and retrieval for AI assistants. They measure similarity, not truth, and the right model depends on the task.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What embeddings mean
 
@@ -17,7 +18,7 @@ Computers compare numbers easily and meaning poorly. An embedding model bridges 
 
 The model is trained so that position carries meaning. Google's machine learning crash course uses food as its example. In a simple illustrative space, hot dog and shawarma sit near each other, while apple strudel sits further away. Real embeddings have far more dimensions; Google notes that word embeddings often use 256, 512 or 1,024, and that the individual dimensions are rarely as readable as "sandwich-ness".
 
-The same course makes a point that matters for buyers: embeddings reflect the task they were trained for. Cereal and breakfast sausage might sit close together in a model organised by time of day and far apart in one organised by vegetarian or not.
+The same course makes a point that matters for buyers: embeddings reflect the task they were trained for. Cereal and breakfast sausage might sit close together in a model organized by time of day and far apart in one organized by vegetarian or not.
 
 | Embeddings are | Embeddings are not |
 | --- | --- |

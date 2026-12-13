@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:advertising-week-europe-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Advertising Week Europe 2027
+URL:https://lowob.com/research/ground-control/events/#advertising-week-europe-2027
+DESCRIPTION:180 Studios, The Strand, London, London, UK
+END:VEVENT
+END:VCALENDAR

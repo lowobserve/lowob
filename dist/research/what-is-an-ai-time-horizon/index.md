@@ -1,5 +1,7 @@
 # What Is an AI Agent's Time Horizon?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-ai-time-horizon/
 Publisher: lowob (https://lowob.com)
 Published: 2026-06-07 · Updated: 2026-11-16
@@ -9,7 +11,6 @@ Function: Strategy
 
 An AI agent's time horizon is the length of task, measured by how long it takes a skilled human, that the agent can complete with a stated probability, usually 50%. The measure comes from METR, an AI evaluation non-profit, which found that the 50% horizon of frontier models has doubled roughly every seven months since 2019. It is a useful signal of how fast agents are improving, and a poor guide to how much client work an agent can be trusted with unsupervised.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What the time horizon means
 

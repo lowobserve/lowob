@@ -1,5 +1,7 @@
 # MCP vs API Integrations: What Changes and What Does Not
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/mcp-vs-api-integrations/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-01 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An API integration is code that a developer writes against one system's interface, following a path fixed in advance. The Model Context Protocol (MCP) is an open standard that lets an AI application connect to many systems the same way, discover what tools each one offers, and let the model decide when to call them. MCP changes who chooses the call and how connections are packaged. It does not replace the API underneath, and it does not remove the need for permissions, clean data or a person approving actions.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What the two terms mean
 
@@ -39,7 +40,7 @@ In practice, an MCP server for a CRM is usually a thin wrapper around the CRM's 
 
 ## What does not change
 
-**The API's permissions.** An MCP server can do only what its credentials allow. If the service account can delete records, so can the model. The authorisation rules, based on OAuth 2.1 for HTTP connections, forbid passing a client's token through to downstream APIs, but they do not decide which scopes you grant. That remains your call.
+**The API's permissions.** An MCP server can do only what its credentials allow. If the service account can delete records, so can the model. The authorization rules, based on OAuth 2.1 for HTTP connections, forbid passing a client's token through to downstream APIs, but they do not decide which scopes you grant. That remains your call.
 
 **Data quality.** MCP gives a model faster access to the same fields. If stage definitions are loose or owner fields are stale, the model reads loose, stale data more quickly.
 
@@ -75,7 +76,7 @@ The part to own is what happens around each call: which tools an agent may use, 
 
 ## lowob takeaways
 
-- **MCP standardises the plug, not the system.** The API, its permissions and its data stay the same.
+- **MCP standardizes the plug, not the system.** The API, its permissions and its data stay the same.
 - **The model chooses the call.** That flexibility is useful and is also the main new risk.
 - **Use direct APIs for fixed paths.** Syncs and form handlers do not need a model deciding.
 - **Gate the write tools.** Start read-only, add write access behind approval, and log every call.

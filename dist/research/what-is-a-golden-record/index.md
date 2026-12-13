@@ -1,5 +1,7 @@
 # What Is a Golden Record?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-a-golden-record/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-02 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 A golden record is the single, trusted version of one real-world entity, such as a customer, account or product, assembled from matching records held in several systems. Entity resolution decides which records belong together; survivorship rules decide which value wins for each field. A good golden record keeps its source records, so every value can be traced.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What a golden record means
 

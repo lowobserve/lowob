@@ -1,5 +1,7 @@
 # How to Document an AI Model for Regulators: A Practical Template
 
+[The Build Order](/research/#the-build-order) · Gateway 0
+
 Source: https://lowob.com/research/how-to-document-an-ai-model-for-regulators/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,11 +11,10 @@ Function: Strategy
 
 To document an AI model for regulators, keep one current file per AI system covering purpose, owner, risk tier, design and data, vendors, testing, limitations, human oversight, monitoring, change history and links to decision records, written so someone outside the build team can audit it. Scale the depth to the system's consequences.
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 Most AI documentation is written for the people who built the system. Supervisors read it to answer a different question: is this use understood, controlled and checked by people with the standing to stop it? This template is built for that reader. It complements the decision-level record in our [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/), and our pillar guide [Regulators want the chain, not the model](https://lowob.com/research/regulators-want-the-chain-not-the-model/) explains why the record of what the system did now matters as much as the model file.
 
-The template summarises public supervisory texts for orientation. It is not legal advice, and the final form should be agreed with your compliance and model risk functions.
+The template summarizes public supervisory texts for orientation. It is not legal advice, and the final form should be agreed with your compliance and model risk functions.
 
 ## What documentation do regulators expect for an AI model?
 
@@ -71,7 +72,7 @@ Under the EU AI Act, SMEs and small mid-caps may use a simplified technical docu
 
 By recording what the firm understands about the model, how it checks the model in use, and what it changed. Firms rarely see a vendor's training data or weights; supervisors know that.
 
-SR 26-2 calls "developing an understanding of the vendor model" sound practice, along with "ongoing monitoring and outcome analysis to assess whether vendor models" remain fit for purpose. Where vendor models are customised, it expects firms to be "documenting, justifying, and evaluating adjustments made to customize the model." The OCC framework adds contract points: whether bank data can be used to train the vendor's models, and how the bank learns when "existing vendors may add SI features, functionality or change models." In the OCC's usage, SI, or super intelligence, means the technologies previously called artificial intelligence.
+SR 26-2 calls "developing an understanding of the vendor model" sound practice, along with "ongoing monitoring and outcome analysis to assess whether vendor models" remain fit for purpose. Where vendor models are customized, it expects firms to be "documenting, justifying, and evaluating adjustments made to customize the model." The OCC framework adds contract points: whether bank data can be used to train the vendor's models, and how the bank learns when "existing vendors may add SI features, functionality or change models." In the OCC's usage, SI, or super intelligence, means the technologies previously called artificial intelligence.
 
 For section 6, attach the vendor's own documentation, the contract clauses on change notice and data use, and the firm's own test results on its data.
 
@@ -96,7 +97,7 @@ Requirements vary by regime. US bank guidance in SR 26-2 expects adequate docume
 
 ### What is in EU AI Act Annex IV technical documentation?
 
-Annex IV lists nine elements: a general description of the system, a detailed description of its elements and development, monitoring and control, performance metrics, the risk management system, lifecycle changes, harmonised standards applied, the EU declaration of conformity, and the post-market monitoring system. It applies to providers of high-risk AI systems, with a simplified form for SMEs and small mid-caps.
+Annex IV lists nine elements: a general description of the system, a detailed description of its elements and development, monitoring and control, performance metrics, the risk management system, lifecycle changes, harmonized standards applied, the EU declaration of conformity, and the post-market monitoring system. It applies to providers of high-risk AI systems, with a simplified form for SMEs and small mid-caps.
 
 ### Is a model card enough for regulators?
 

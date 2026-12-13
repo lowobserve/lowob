@@ -1,5 +1,7 @@
 # What Is a Sales Playbook?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-a-sales-playbook/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-13 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 A sales playbook is a written guide to how a team sells in defined situations: which buyers to pursue, what to ask, what to say, what evidence to share and what to do next at each stage. Its purpose is to make good practice repeatable across sellers. Most playbooks fail because they are long documents kept outside the CRM; the ones that work are short, situation-specific and built into the tools sellers already use.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What a sales playbook means
 
@@ -31,11 +32,11 @@ A useful playbook usually covers a small number of named situations, each with t
 
 ### They compete with too much content
 
-Forrester analysts reported in 2022 that the average rep has about 1,400 sales assets to choose from, and that buyer interactions per buying cycle had risen 54% over the previous two years. In that environment, sales playbooks showed low influence and low utilisation across every stage of the buyer's journey. By contrast, conversation intelligence tools, which analyse recorded calls, were influential at all stages. The difference is that one sits in the seller's daily workflow and the other sits in a shared drive.
+Forrester analysts reported in 2022 that the average rep has about 1,400 sales assets to choose from, and that buyer interactions per buying cycle had risen 54% over the previous two years. In that environment, sales playbooks showed low influence and low utilization across every stage of the buyer's journey. By contrast, conversation intelligence tools, which analyze recorded calls, were influential at all stages. The difference is that one sits in the seller's daily workflow and the other sits in a shared drive.
 
-### They describe behaviour rather than change it
+### They describe behavior rather than change it
 
-Gartner's 2023 research found 77% of sellers struggle to complete their assigned tasks efficiently, and 82% of 213 sales leaders said enablement content or delivery must change significantly to meet revenue goals. Gartner's recommendation is to move enablement from learning towards behaviour change, tie specific behaviours to sales goals, and use just-in-time prompts rather than one-off training. A 40-page playbook delivered at onboarding is the opposite of that.
+Gartner's 2023 research found 77% of sellers struggle to complete their assigned tasks efficiently, and 82% of 213 sales leaders said enablement content or delivery must change significantly to meet revenue goals. Gartner's recommendation is to move enablement from learning towards behavior change, tie specific behaviors to sales goals, and use just-in-time prompts rather than one-off training. A 40-page playbook delivered at onboarding is the opposite of that.
 
 ### Buyers need less of the seller's script
 

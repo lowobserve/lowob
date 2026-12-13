@@ -1,5 +1,7 @@
 # What Is Data Residency for AI Tools?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-data-residency-for-ai/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-10 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Data residency for AI tools is the ability to control the geographic location where your prompts, files, conversation history and outputs are stored, and where the model processes them. For AI the second part matters as much as the first: a vendor can store data in Europe and still run inference in another region. Residency is usually a contract or security requirement rather than a legal one, so the right choice depends on what customers, sector rules and your own data map require.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What data residency means for AI
 
@@ -27,14 +28,14 @@ Residency is not the same as zero data retention, which is about whether data is
 
 ## What vendors offer in 2026
 
-Offerings differ in what they localise and who can use them.
+Offerings differ in what they localize and who can use them.
 
 | Provider | What is offered | Notes |
 | --- | --- | --- |
 | OpenAI ChatGPT Enterprise and Edu | Conversations, files, custom GPTs and image outputs stored at rest in the selected region | New workspaces; announcement covers storage, not inference location |
 | OpenAI API | Region-specific projects with in-region request handling | For enterprise customers approved for advanced data controls |
 | Anthropic Claude API | Inference geo "us" or "global"; workspace geo for storage | Only "us" storage available; US inference at 1.1 times standard price |
-| Microsoft cloud services | EU Data Boundary for customer data, pseudonymised personal data and support data | Core services in EU and EFTA; limited global security transfers |
+| Microsoft cloud services | EU Data Boundary for customer data, pseudonymized personal data and support data | Core services in EU and EFTA; limited global security transfers |
 
 Two points are easy to miss. First, residency usually applies to new workspaces or projects, so an existing account may need migrating. Second, features differ: on Anthropic's API, for example, older models do not support the inference geography setting and return an error if it is set.
 

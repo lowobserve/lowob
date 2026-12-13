@@ -1,15 +1,14 @@
 # Google Releases Gemini 4 Hydrogen for Everyday and Agentic Work
 
 Source: https://lowob.com/news/gemini-4-hydrogen-routine-agent-workflows/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-12
-Function: Strategy
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Google introduced Gemini 4 Hydrogen for everyday and agentic workflows. Test it on a high-volume task with exceptions before making it the default.
 
 **IN SHORT:** Google introduced Gemini 4 Hydrogen on November 12 for everyday and agentic workflows, rolling out across several Google products and developer routes with different access terms.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -28,13 +27,31 @@ Picking a default model before defining the work gets the order wrong. The real 
 
 ## If you already know this
 
-Google's own sibling model, Gemini 4 Neon, launched on November 18 at $3 in and $15 out per million tokens. See our earlier News Desk piece.
+Google's own sibling model, Gemini 4 Neon, launched on November 18 at $3 in and $15 out per million tokens. See our earlier lowob NEWSDESK piece.
 
 Related: [How to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/) · [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+## Go deeper
+
+* [Gemini review](https://lowob.com/cortex/tools/gemini/) on **lowob** CORTEX
+
 ## Sources
 
-- [Google's introduction to Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/)
-- [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
+* [Google's introduction to Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/)
+* [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[How to Evaluate an AI Agent: Tests, Metrics and Graders](https://lowob.com/research/how-to-evaluate-an-ai-agent/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

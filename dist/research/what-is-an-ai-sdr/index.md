@@ -1,5 +1,7 @@
 # What Is an AI SDR?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-ai-sdr/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-30 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 An AI SDR is an AI agent that does the work of a sales development representative: it researches target accounts, writes and sends prospecting emails, answers replies and books meetings for human sellers. Products differ mainly in how much they may do without a person. The safe starting point is to let it research and draft, and to have a person approve every message before it sends.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What an AI SDR means
 
@@ -22,7 +23,7 @@ Two large CRM vendors show the range. Salesforce's Agentforce SDR agent has thre
 | Task | What the AI SDR does | Suggested autonomy level |
 | --- | --- | --- |
 | Account and contact research | Finds fitting accounts and people from signals and CRM data | 0 or 1 |
-| First-touch email | Drafts personalised outreach | 1 (draft) or 2 (send on approval) |
+| First-touch email | Drafts personalized outreach | 1 (draft) or 2 (send on approval) |
 | Follow-ups in a sequence | Writes and schedules later steps | 2 |
 | Replies to prospects | Answers questions, handles opt-outs | 2; opt-outs can run at 3 |
 | Meeting booking | Offers times and books calendars | 2 or 3 once error rates are known |
@@ -44,7 +45,7 @@ Outbound volume is cheap to raise and expensive to repair. Three constraints dec
 | Sending controls | Can every message require approval, and can that be set per task? |
 | Limits | Are there daily caps on new contacts and emails, set by the buyer? |
 | Domain and authentication | Which domain sends, and are SPF, DKIM and DMARC in place? |
-| Opt-outs | Are unsubscribes honoured across all tools and written back to the CRM? |
+| Opt-outs | Are unsubscribes honored across all tools and written back to the CRM? |
 | Sources | Does each message show the signals and data it relied on? |
 | Write-back | Are activities and outcomes recorded in the CRM as the system of record? |
 | Pricing | Is it per seat, per lead, per credit or per meeting? |

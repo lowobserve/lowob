@@ -25,7 +25,7 @@ But: "Can personal-finance creators on cost-per-account terms produce funded acc
 
 The second version is uncomfortable to write, because it commits the company to a decision before it knows the answer. That discomfort is the point. A test without a pre-committed decision becomes an argument after the results arrive, and arguments are won by whoever wanted the channel in the first place.
 
-Researchers have a name for this. Nosek and colleagues, in the paper published in *PNAS* in 2018 as "The preregistration revolution", define preregistration as committing to analytic steps without advance knowledge of the research outcomes. They separate prediction, which tests an idea about what will happen, from postdiction, which uses the data to explain what already did. The risk they name is hindsight bias: outcomes look more predictable after the fact. A growth report written after the money is spent is postdiction. Stefan Thomke makes the business version of the point in Harvard Business School's Working Knowledge: a sound experiment needs a testable hypothesis, a control and an organisation that agrees in advance to abide by the result.
+Researchers have a name for this. Nosek and colleagues, in the paper published in *PNAS* in 2018 as "The preregistration revolution", define preregistration as committing to analytic steps without advance knowledge of the research outcomes. They separate prediction, which tests an idea about what will happen, from postdiction, which uses the data to explain what already did. The risk they name is hindsight bias: outcomes look more predictable after the fact. A growth report written after the money is spent is postdiction. Stefan Thomke makes the business version of the point in Harvard Business School's Working Knowledge: a sound experiment needs a testable hypothesis, a control and an organization that agrees in advance to abide by the result.
 
 | Field | Example |
 | --- | --- |
@@ -41,7 +41,7 @@ Researchers have a name for this. Nosek and colleagues, in the paper published i
 
 The pre-written threshold matters more than intuition suggests, because most ideas do not clear it. In "The surprising power of online experiments", published in *Harvard Business Review* in 2017, Ron Kohavi and Stefan Thomke reported that across Microsoft about a third of experiments proved effective, a third were neutral and a third were negative. At Google and Bing only about 10% to 20% generated positive results. Thomke has since put the general rate at roughly one experiment in ten improving the bottom line.
 
-These are organisations with large engineering teams, careful idea selection and millions of users. A growth team picking channels on a hunch will not beat their hit rate. If most ideas fail, a process that lets each failure be described as "promising" will fund mostly failures.
+These are organizations with large engineering teams, careful idea selection and millions of users. A growth team picking channels on a hunch will not beat their hit rate. If most ideas fail, a process that lets each failure be described as "promising" will fund mostly failures.
 
 > A test without a pre-committed decision becomes an argument after the results arrive, and arguments are won by whoever wanted the channel in the first place.
 
@@ -55,7 +55,7 @@ And sequential tests are biased. The first channel gets the most attention and t
 
 Run the two or three most plausible channels in parallel, each with a small budget, its own tracking, and its own written question. A week is enough to learn whether there is water under the hull. It is not enough to learn what the voyage will earn, and a test that claims otherwise is overselling itself.
 
-Own the tracking. Gordon, Zettelmeyer, Bhargava and Chapsky compared observational measurement with randomised experiments across 15 advertising studies at Facebook, published in *Marketing Science* in 2019. The observational methods often failed to measure the true effect and generally overstated it. A platform's own attribution report is an observational method. For the difference between what a channel was credited with and what it caused, see [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/).
+Own the tracking. Gordon, Zettelmeyer, Bhargava and Chapsky compared observational measurement with randomized experiments across 15 advertising studies at Facebook, published in *Marketing Science* in 2019. The observational methods often failed to measure the true effect and generally overstated it. A platform's own attribution report is an observational method. For the difference between what a channel was credited with and what it caused, see [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/).
 
 ## Commit expensively, one at a time
 
@@ -93,7 +93,7 @@ That is enough to decide where the next serious money goes, and it is far more t
 ## lowob takeaways
 
 - **Write the decision first.** A question, a threshold, a minimum volume and what happens on each side, before the first dollar.
-- **Expect most ideas to fail.** Even the best testing programmes see a minority of positive results, so "promising" is not a result.
+- **Expect most ideas to fail.** Even the best testing programs see a minority of positive results, so "promising" is not a result.
 - **Test in parallel, on tracking you own.** Two or three channels in the same weeks, each with its own question.
 - **Commit to one.** Fund the channel that read until it is built or shows its ceiling.
 - **Keep the ruled-out list.** It stops the same channel being re-argued every quarter.
@@ -114,7 +114,7 @@ A minority. Kohavi and Thomke reported about one third of Microsoft experiments 
 
 ### What can a small, one-week marketing test tell you?
 
-Whether a channel is open, whether it converts, roughly what an outcome costs at small scale and whether tracking works. It cannot tell you long-run customer value, seasonal effects or behaviour at much larger volume.
+Whether a channel is open, whether it converts, roughly what an outcome costs at small scale and whether tracking works. It cannot tell you long-run customer value, seasonal effects or behavior at much larger volume.
 
 ## Sources and notes
 

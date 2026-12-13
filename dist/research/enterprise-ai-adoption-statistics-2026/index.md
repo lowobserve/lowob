@@ -1,4 +1,4 @@
-# Enterprise AI Adoption Statistics 2026: Use, Scale and ROI, Sourced and Dated
+# Enterprise AI Adoption Statistics for 2027 Planning: Use, Scale and ROI, Sourced and Dated
 
 Source: https://lowob.com/research/enterprise-ai-adoption-statistics-2026/
 Publisher: lowob (https://lowob.com/)
@@ -7,7 +7,7 @@ Published: 2026-11-16
 Function: Revenue
 Research checked: 2026-11-28
 
-> Summary: Enterprise AI adoption statistics for 2026 from McKinsey, Census, Ramp, Menlo, KPMG, Gallup and Zapier, each with sample and date. Refreshed monthly.
+> Summary: Enterprise AI adoption statistics to plan 2027 on, from McKinsey, Census, Ramp, Menlo, KPMG, Gallup and Zapier, each with sample and date. Refreshed monthly.
 
 <section id="answer">
 

@@ -1,5 +1,7 @@
 # AI Governance Framework Template for Mid-Size Financial Firms
 
+[The Build Order](/research/#the-build-order) · Gateway 0
+
 Source: https://lowob.com/research/ai-governance-framework-template/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,11 +11,10 @@ Function: Strategy
 
 An AI governance framework for a mid-size financial firm is a short written system of named owners, an AI inventory, risk tiers, approval gates, oversight rules, vendor controls, monitoring and records, mapped to the rules that bind the firm. It should fit on a few pages and be provable from records, not from slides.
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 Mid-size financial firms sit in an awkward place on AI. They are too regulated to run AI informally and usually too small for a dedicated AI risk function. The answer is a framework short enough to be used, built on the risk, compliance and vendor processes the firm already has. Our pillar guide [Regulators want the chain, not the model](https://lowob.com/research/regulators-want-the-chain-not-the-model/) explains why the records the framework produces matter most under examination.
 
-This template draws on public supervisory texts and labelled readings. It is not legal advice; adapt it with your compliance function to the rules that apply to you.
+This template draws on public supervisory texts and labeled readings. It is not legal advice; adapt it with your compliance function to the rules that apply to you.
 
 ## What is an AI governance framework?
 
@@ -143,7 +144,7 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 - [How to Document an AI Model for Regulators: A Practical Template](https://lowob.com/research/how-to-document-an-ai-model-for-regulators/)
 - [What Is AI Governance?](https://lowob.com/research/what-is-ai-governance/)
 - [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [FINRA and AI in 2026: What Broker-Dealers Must Record and Supervise](https://lowob.com/research/finra-ai-guidance-2026/)
+- [FINRA and AI Going Into 2027: What Broker-Dealers Must Record and Supervise](https://lowob.com/research/finra-ai-guidance-2026/)
 
 ## Next move
 

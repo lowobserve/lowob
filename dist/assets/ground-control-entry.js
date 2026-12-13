@@ -23,6 +23,10 @@
     const button = form.querySelector('button[type="submit"]');
     const status = form.querySelector("[role=status]");
     if (!button || !status) return;
+    if (form.hasAttribute("data-staging-preview") || !/^(www\.)?lowob\.com$/.test(location.hostname)) {
+      status.textContent = "Preview only. Nothing was sent.";
+      return;
+    }
 
     const label = button.textContent;
     let sent = false;
@@ -40,7 +44,7 @@
       if (!response.ok) throw new Error("Beta signup failed");
       sent = true;
       form.reset();
-      status.textContent = "Thanks for signing up for Ground Control.";
+      status.textContent = "Thanks for subscribing to lowob groundcontrol.";
       status.classList.add("success");
       button.textContent = "Joined";
     } catch {

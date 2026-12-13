@@ -1,5 +1,7 @@
 # What Is a Decision Record?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-a-decision-record/
 Publisher: lowob (https://lowob.com)
 Published: 2026-06-13 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A decision record is a short, dated entry that captures one decision: what was decided, why, who owns it, its current status and what outcome is expected. The format comes from software architecture, where Michael Nygard proposed architecture decision records in 2011. For a commercial team it is the part of the enterprise brain that no connector can supply, because a reason nobody wrote down cannot be retrieved.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What a decision record means
 
@@ -33,7 +34,7 @@ A commercial decision record needs fewer words than an architecture one, and one
 | Expected outcome | Measure, threshold, date | Renewal signed at or above the prior year's value by quarter end |
 | Check date and links | When to review; links to the quote and thread | Quarter end; CRM opportunity and email |
 
-The expected outcome is what makes the record a judgement rather than a press release. "If it does not work out" leaves the meaning to be decided later. A measure, a threshold and a date can be checked by someone other than the author. When the check date arrives, the outcome is written back to the same record.
+The expected outcome is what makes the record a judgment rather than a press release. "If it does not work out" leaves the meaning to be decided later. A measure, a threshold and a date can be checked by someone other than the author. When the check date arrives, the outcome is written back to the same record.
 
 For AI agents, the record does a second job. An agent preparing a renewal can read the last three comparable discount decisions, their reasons and what happened. Documents tell an agent what is true. Decisions tell it what the company does.
 

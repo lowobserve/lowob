@@ -1,5 +1,7 @@
 # What Is Outcome Write-Back?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-outcome-write-back/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-15 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Outcome write-back is the step where what actually happened after a decision is recorded against that decision, in the system the next decision will read from. It is the learning stage of the enterprise brain. Without it, agents and people see what was decided but never whether it worked, so the same mistakes repeat with more confidence each time.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What outcome write-back means
 
@@ -27,7 +28,7 @@ The mechanics are not new. Data teams have used "reverse ETL" for years. Hightou
 
 ## Why it matters for a commercial team
 
-Agents now act on records automatically, which makes stale or ungraded records costly. In Validity's 2026 survey of 500 marketing professionals, nearly 78% of C-suite respondents said they had acted on an AI recommendation they later suspected was wrong because of bad underlying data. Two in three organisations had increased the marketing decisions delegated to autonomous agents in the past year. Validity sells data-quality software, so this is vendor research, but the direction is clear: more decisions are being made by systems that never learn whether the last one worked.
+Agents now act on records automatically, which makes stale or ungraded records costly. In Validity's 2026 survey of 500 marketing professionals, nearly 78% of C-suite respondents said they had acted on an AI recommendation they later suspected was wrong because of bad underlying data. Two in three organizations had increased the marketing decisions delegated to autonomous agents in the past year. Validity sells data-quality software, so this is vendor research, but the direction is clear: more decisions are being made by systems that never learn whether the last one worked.
 
 Regulators and standards bodies point the same way. NIST's AI Risk Management Framework asks that post-deployment monitoring plans are implemented, including mechanisms for capturing and evaluating input from users, and that measurable activities for continual improvement are built into system updates. For a regulated firm, a written-back outcome is part of the evidence chain: what was decided, by whom, on what basis, and what followed.
 
@@ -39,8 +40,8 @@ Pick decisions whose outcomes arrive within a quarter and already land in a syst
 
 | Decision | Outcome to write back | Where it comes from | When |
 | --- | --- | --- | --- |
-| Discount approved | Won or lost; margin realised | CRM and invoice | At close |
-| Account prioritised for the quarter | Pipeline created | CRM | Quarter end |
+| Discount approved | Won or lost; margin realized | CRM and invoice | At close |
+| Account prioritized for the quarter | Pipeline created | CRM | Quarter end |
 | Agent follow-up draft approved | Reply received; edits made | Email and approval log | After 14 days |
 | Deal marked lost | Confirmed loss reason; any return | CRM and call notes | 90 days later |
 | Pricing exception granted | Renewal at or above prior value | Billing | At renewal |

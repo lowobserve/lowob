@@ -1,14 +1,14 @@
 # Banks Are Putting AI Agent Risk on Their Customers. Here's What That Means for Agent Builders
 
 Source: https://lowob.com/news/banks-shift-ai-agent-liability-to-customers/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-23
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Citi, PNC, Citizens and Wells Fargo changed their terms so customers are liable for what third-party AI agents do in their accounts.
 
 **IN SHORT:** Citi, PNC, Citizens and Wells Fargo changed their terms so customers are liable for what third-party AI agents do in their accounts.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -29,9 +29,23 @@ The bank has moved the loss onto the customer, and the customer will try to move
 
 We couldn't read Wells Fargo's own page; its terms come from the press report.
 
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [TechCrunch, Nov 18](https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/)
-- [American Banker](https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents)
+* [TechCrunch, Nov 18](https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/)
+* [American Banker](https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)

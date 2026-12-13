@@ -1,12 +1,13 @@
-# Marketing Agency Fees 2026: Retainers, Percent of Spend and Project Rates
+# Marketing Agency Fees for 2027 Budgets: Retainers, Percent of Spend and Project Rates
 
 Source: https://lowob.com/research/marketing-agency-fees-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
-> Summary: What agencies charge in 2026: percent of ad spend, monthly retainers, hourly and project rates by agency type, with sources, worked examples and red flags.
+> Summary: What agencies charge going into 2027: percent of ad spend, monthly retainers, hourly and project rates by agency type, with sources, examples and red flags.
 
 <section id="answer">
 
@@ -14,7 +15,7 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** There is no single "agency fee." The number depends on the type of agency, the model (percent of spend, retainer, hourly, project or performance) and your size. Use the ranges below as a reference point, not a price list, and pay most attention to how the fee moves when your budget moves.
+**IN SHORT:** There's no single "agency fee." The number depends on the type of agency, the model (percent of spend, retainer, hourly, project or performance) and your size. Use the ranges below as a reference point, not a price list, and pay most attention to how the fee moves when your budget moves.
 
 ## Key facts
 
@@ -63,7 +64,7 @@ A flat fee is usually better once your spend is big enough that the percentage e
 
 ![Line chart of monthly agency fee against monthly ad spend from $10,000 to $100,000 under four models: 15% of spend, 10% of spend, a flat $4,000 fee, and the greater of $4,500 or 12%. A 10% fee passes the flat fee at $40,000 of spend. Illustrative numbers.](https://lowob.com/research/marketing-agency-fees-2026/lowob-fee-vs-spend.svg)
 
-Percent of spend is simple and scales down for small budgets. The problem is the incentive: the agency earns more when you spend more, whether or not the extra spend works. We cover that conflict in depth in [percent of spend media fees](https://lowob.com/research/percent-of-spend-media-fees/).
+Percent of spend is simple and scales down for small budgets. The problem is the incentive: the agency earns more when you spend more, whether or not the extra spend works. We cover that conflict in depth in [percent of spend media fees](https://lowob.com/research/how-marketing-services-are-priced/).
 
 | Model | Agency earns more when | Best for | Watch for |
 | --- | --- | --- | --- |
@@ -141,7 +142,7 @@ Every figure on this page, one row each. Dates are the publication or update dat
 | Marketers using commissions for media | 19 | % of marketers | Dec 2022 | [MediaPost on ANA](https://www.mediapost.com/publications/article/380651/ana-finds-commissions-persist-more-for-media-than.html) |
 | Marketers using fee-based compensation | 82 | % of marketers | Dec 13, 2022 | [ANA](https://ana.net/content/show/id/76981) |
 | Global brands on fixed fee or output model | 33 (from 20) | % of brands | Oct 1, 2026 | [VideoWeek on WFA](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/) |
-| Global brands on labour-based model | 19 | % of brands | Oct 1, 2026 | [VideoWeek on WFA](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/) |
+| Global brands on labor-based model | 19 | % of brands | Oct 1, 2026 | [VideoWeek on WFA](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/) |
 | Marketers ranking outcome-based fees in top 3 | 66 | % of marketers | Jan 2026 survey | [Google and BCG](https://www.bcg.com/assets/2026/the-new-era-of-marketing-partnerships.pdf) |
 | Agency fees, share of marketing budgets | 24.5 now, 15 by 2030 (forecast) | % of budget | Nov 16, 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-predicts-that-by-2030-agency-fees-will-represent-15-percent-of-marketing-budgets-down-from-24-point-5-percent-at-the-start-of-the-decade) |
 | Marketers using principal media | 58 (from 47) | % of marketers | Mar 19, 2026 | [ANA](https://www.ana.net/content/show/id/pr-2026-03-principalmedia) |
@@ -185,7 +186,7 @@ Principal media is inventory an agency buys for itself and resells to you at a p
 
 ## Next move
 
-Take your last three agency invoices and work out your effective fee in dollars per month and as a percent of spend. If the percentage deal now costs more than a flat fee would, use [percent of spend media fees](https://lowob.com/research/percent-of-spend-media-fees/) to reopen the terms, and [fractional CMO vs agency vs advisor](https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/) if the real question is whether you need an agency at all.
+Take your last three agency invoices and work out your effective fee in dollars per month and as a percent of spend. If the percentage deal now costs more than a flat fee would, use [percent of spend media fees](https://lowob.com/research/how-marketing-services-are-priced/) to reopen the terms, and [fractional CMO vs agency vs advisor](https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/) if the real question is whether you need an agency at all.
 
 ## Sources
 

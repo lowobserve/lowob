@@ -1,5 +1,7 @@
 # Segment Selection With Evidence
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/segment-selection-with-evidence/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-10 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Segment selection is the decision about which groups of buyers the firm pursues first, which it serves when they arrive, and which it declines. Most firms make it on market size and logo appeal. The better evidence is usually in the CRM already: win rate, deal size, cycle length and retention by segment, combined into a value per opportunity. Gartner's research on key accounts found that customers elevated mainly for their large spend were 51% less likely to increase it over time, a reminder that size is not the same as potential. Choose on evidence, check the chosen segment is large enough from the bottom up, and record the choice with its disqualifiers and a review date.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Part 2 of this series argued that a position starts with a named buyer. This piece is about choosing that buyer from evidence. It is the most consequential decision in the Strategy part of the commercial system, because every later part inherits it: Growth targets the segment, Distribution chooses partners who reach it and Revenue qualifies against it.
 
@@ -21,7 +22,7 @@ The usual process starts with a market report, a total addressable market figure
 
 Wing VC's guide to market sizing describes top-down sizing as starting from public industry data and narrowing with filters, and notes that industry sources are not always available or current in fast-moving markets. For emerging technology firms that caveat is often decisive. The category may not exist in any report yet.
 
-The bias toward size also distorts account choice. Gartner research reported in 2021 found that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase that spend over time, and that 58% of B2B sales organisations missed key-account quota. Large is attractive. It is not evidence of fit.
+The bias toward size also distorts account choice. Gartner research reported in 2021 found that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase that spend over time, and that 58% of B2B sales organizations missed key-account quota. Large is attractive. It is not evidence of fit.
 
 | Question | Top-down sizing answers it | Win-loss and CRM evidence answers it |
 | --- | --- | --- |
@@ -37,13 +38,13 @@ Most firms with 20 or more customers can rank segments from their own records. F
 
 **Win rate by segment.** Closed-won divided by closed-won plus closed-lost, including no-decision losses, over the last four to eight quarters.
 
-**Deal size.** First-year contract value, using realised price after discounts.
+**Deal size.** First-year contract value, using realized price after discounts.
 
 **Cycle length.** Days from qualified opportunity to close. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities at 530 companies, found that win rates fell 67% when deals slipped, especially beyond eight weeks. Long cycles carry a hidden cost beyond time.
 
 **Retention.** Gross and net revenue retention for the segment's customers. SaaS Capital's 2025 benchmarks found net retention rises with contract value, with a median of 102% for contracts of $25,000 to $50,000. Growth Unhinged's 2025 survey of more than 800 software firms found companies with high net retention and short CAC payback grew at 71% on average, against 10% for those weak on both.
 
-Ebsta's analysis adds one behavioural finding: top performers prioritise the accounts and personas they have closed before. The best sellers already select segments from evidence. The firm's job is to make that selection explicit.
+Ebsta's analysis adds one behavioral finding: top performers prioritize the accounts and personas they have closed before. The best sellers already select segments from evidence. The firm's job is to make that selection explicit.
 
 ## Scoring segments: a worked method
 
@@ -59,7 +60,7 @@ Expected value per opportunity-month = win rate × first-year value × gross ret
 
 Segment B has the largest deals and would lead most board slides. On evidence, A is the better first choice: each month a seller spends on an A opportunity is worth almost twice a month on a B opportunity. Segment C wins most often but churns.
 
-Two adjustments keep the score honest. First, add cost to serve where it differs materially: onboarding effort, support load or required customisation. Second, add a reach factor. A segment the firm cannot reach through channels it already has will need investment in Distribution before the score is realised. Ebsta found partnership channels returned 3.8 times the velocity, yet only 8% of businesses had one.
+Two adjustments keep the score honest. First, add cost to serve where it differs materially: onboarding effort, support load or required customization. Second, add a reach factor. A segment the firm cannot reach through channels it already has will need investment in Distribution before the score is realized. Ebsta found partnership channels returned 3.8 times the velocity, yet only 8% of businesses had one.
 
 > The largest deals are rarely the best segment. The best segment is where a seller's month is worth most.
 

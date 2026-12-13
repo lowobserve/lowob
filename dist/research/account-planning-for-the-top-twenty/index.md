@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-10-29 · Updated: 2026-11-17
 Function: Revenue
 
-> Summary: Key account programmes underperform with unusual consistency: Gartner found 58% of B2B sales organisations missing quota on key accounts and most rebuilding their programmes repeatedly. The causes are selection by size of spend, plans that are written once, and coordination that stops at the sales team. This piece sets out a selection rule, a one-page plan, a monthly review and the record that makes each plan a set of decisions rather than a document.
+> Summary: Key account programs underperform with unusual consistency: Gartner found 58% of B2B sales organizations missing quota on key accounts and most rebuilding their programs repeatedly. The causes are selection by size of spend, plans that are written once, and coordination that stops at the sales team. This piece sets out a selection rule, a one-page plan, a monthly review and the record that makes each plan a set of decisions rather than a document.
 
-Account planning for the top twenty is the discipline of choosing the twenty or so customers with the most room to grow, writing a short plan for each, and reviewing those plans monthly with the people who serve the account. The evidence says most firms get the selection wrong and the cadence wrong. Gartner found customers chosen as key accounts mainly for their large spend were 51% less likely to increase it, and that organisations which update plans frequently and use them in customer decisions are three times more likely to build the customer's decision confidence. Pick by potential, keep the plan to a page, and review it every month.
+Account planning for the top twenty is the discipline of choosing the twenty or so customers with the most room to grow, writing a short plan for each, and reviewing those plans monthly with the people who serve the account. The evidence says most firms get the selection wrong and the cadence wrong. Gartner found customers chosen as key accounts mainly for their large spend were 51% less likely to increase it, and that organizations which update plans frequently and use them in customer decisions are three times more likely to build the customer's decision confidence. Pick by potential, keep the plan to a page, and review it every month.
 
 *Figure: The wiring turns nine places into one brief. It cannot retrieve a decision nobody wrote down; that is the record's job.*
 
@@ -15,13 +15,13 @@ Most firms of 20 to 500 people know who their largest customers are. Fewer have 
 
 [*What is account planning?*](https://lowob.com/research/what-is-account-planning/) covers the definition and the contents of a plan. This piece covers how to run planning for a defined set of accounts as a routine: how to choose them, how short the plan should be, and how the monthly review turns it into decisions.
 
-## Why key account programmes keep being rebuilt
+## Why key account programs keep being rebuilt
 
-Gartner's research on key accounts, reported in 2021, is unusually blunt. In a survey of 69 chief sales officers, 95% expected higher growth from key accounts than from other customers. Yet 58% of B2B sales organisations missed quota on those accounts, and 46% had rebuilt their key account programme two or more times in seven years because it underperformed. Gartner's current summary puts the share that have rebuilt at least once in seven years at 79%.
+Gartner's research on key accounts, reported in 2021, is unusually blunt. In a survey of 69 chief sales officers, 95% expected higher growth from key accounts than from other customers. Yet 58% of B2B sales organizations missed quota on those accounts, and 46% had rebuilt their key account program two or more times in seven years because it underperformed. Gartner's current summary puts the share that have rebuilt at least once in seven years at 79%.
 
 Gartner's diagnosis, as reported by CRM Magazine, is a sales-centric view: key accounts are chosen and managed by the sales team, when what they need is a commitment from the wider firm. The supporting figure is that key account managers reporting high cross-functional collaboration saw roughly three times higher spend from key customers, while 66% of key account managers say internal coordination limits their ability to plan.
 
-Academic research reaches a similar conclusion from a different direction. Homburg, Workman and Jensen's cross-industry, cross-national study in the Journal of Marketing identified eight distinct ways firms organise key account management and found significant performance differences between them, which suggests the design of the routine matters as much as the effort put into it.
+Academic research reaches a similar conclusion from a different direction. Homburg, Workman and Jensen's cross-industry, cross-national study in the Journal of Marketing identified eight distinct ways firms organize key account management and found significant performance differences between them, which suggests the design of the routine matters as much as the effort put into it.
 
 That points to three failures, and the rest of this piece addresses them in order: the wrong accounts, a plan nobody uses, and a review that includes only sellers.
 
@@ -42,7 +42,7 @@ The selection should weigh growth potential and the firm's ability to capture it
 
 Score each candidate on a simple scale and choose the top twenty, then check the list against revenue concentration. If the list leaves out an account that represents a large share of revenue, protect it with a retention plan rather than a growth plan. [*How to write an ICP*](https://lowob.com/research/how-to-write-an-icp/) covers how to define fit so it can be scored consistently.
 
-Re-tier twice a year. Gartner's own recommendation is to monitor relationship health and move accounts out of the programme when they stop performing, rather than overinvesting in them.
+Re-tier twice a year. Gartner's own recommendation is to monitor relationship health and move accounts out of the program when they stop performing, rather than overinvesting in them.
 
 ## The one-page plan
 
@@ -52,7 +52,7 @@ A plan that runs to twenty slides will not be read monthly. A plan that fits on 
 | --- | --- | --- |
 | The customer's goal | What the customer is trying to achieve this year, in their words | Account lead |
 | Where we help | The two or three places your work connects to that goal | Account lead |
-| Decision map | Who decides, who influences, who is sceptical, and how well you know each | Account lead and delivery lead |
+| Decision map | Who decides, who influences, who is skeptical, and how well you know each | Account lead and delivery lead |
 | Objectives | Two to four objectives, each with a measure and a date | Account lead |
 | Actions | The next action for each objective, with an owner from any function | Named owners |
 | Risks | What could lose the account or stall growth | Account lead and delivery lead |
@@ -66,7 +66,7 @@ The plan also inherits from earlier parts of this series. The decision map and r
 
 ## The monthly review
 
-The review is where plans either stay alive or quietly die. Gartner reports that organisations which update account plans frequently, and rely on them to guide customer decisions, are three times more likely to build customer decision confidence, and that customers with high decision confidence are ten times more likely to make a high-quality, low-regret purchase.
+The review is where plans either stay alive or quietly die. Gartner reports that organizations which update account plans frequently, and rely on them to guide customer decisions, are three times more likely to build customer decision confidence, and that customers with high decision confidence are ten times more likely to make a high-quality, low-regret purchase.
 
 CRM vendors say the same about the document itself. Salesforce's training module on account plans calls the plan "a living document" and says "This isn't a one-time exercise", but sets no review schedule, which is the gap a monthly cadence fills. Its suggested contents (an account vision, the customer's priorities and success metrics, and the competitive landscape) map onto the one-page plan above.
 
@@ -88,7 +88,7 @@ The economic case for account planning rests on retention and expansion rather t
 
 For recurring-revenue firms the same logic shows in net revenue retention. SaaS Capital's 2025 benchmarks put median net revenue retention at 102% for private companies with annual contract values of $25,000 to $50,000, and found groups with retention of 110% or more grew faster than the median. Expansion has to come from somewhere, and account planning concentrates effort on the customers with the most headroom rather than spreading it evenly.
 
-| Programme health signal | Healthy | Warning |
+| Program health signal | Healthy | Warning |
 | --- | --- | --- |
 | Plans reviewed in the last month | All twenty | Fewer than fifteen |
 | Objectives with an owner and a date | All | Some with neither |
@@ -105,7 +105,7 @@ That makes it a natural place for the record and the context layer to meet. The 
 Illustrative example: moving an account out of the twenty
 
 Decision
-:   Move the second-largest account from the growth programme to a retention plan, and add a smaller account with more headroom.
+:   Move the second-largest account from the growth program to a retention plan, and add a smaller account with more headroom.
 
 Reason and owner
 :   The account had little category spend left to win and a single senior contact; the replacement scored higher on headroom and strategic intent. Owned by the revenue lead, agreed with the chief executive.
@@ -124,7 +124,7 @@ Illustrative: a composite of a mid-size B2B technology firm, built from patterns
 
 Gateway card
 
-### Before you call it a key account programme
+### Before you call it a key account program
 
 - A written selection rule weighing headroom, fit and health as well as spend
 - One-page plans for every account on the list
@@ -145,7 +145,7 @@ Weigh growth potential and your ability to capture it, not just current spend. G
 
 ### How often should account plans be reviewed?
 
-Monthly for the top accounts, by exception, with delivery represented. Gartner reports that organisations which update plans frequently are three times more likely to build customer decision confidence.
+Monthly for the top accounts, by exception, with delivery represented. Gartner reports that organizations which update plans frequently are three times more likely to build customer decision confidence.
 
 ### What should a key account plan include?
 

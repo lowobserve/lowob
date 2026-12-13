@@ -1,4 +1,4 @@
-# Langfuse vs LangSmith (2026): Pricing, Self-Hosting, Evals and a Verdict
+# Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict
 
 Source: https://lowob.com/research/langfuse-vs-langsmith/
 Publisher: lowob (https://lowob.com/)

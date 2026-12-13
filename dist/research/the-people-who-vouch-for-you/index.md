@@ -47,9 +47,9 @@ Twenty customers willing to be named. Named means a logo, a quote, a reference c
 
 Recruit the practitioners first. A practitioner who already trusts you brings the named customers with them.
 
-## The practitioner programme
+## The practitioner program
 
-A practitioner programme has four parts. Keep it that simple.
+A practitioner program has four parts. Keep it that simple.
 
 **Education.** Short, useful sessions on the problem, not the product. How to run client treasury. What changes when a client crosses a payment threshold. Practitioners share things that make them look sharp.
 
@@ -68,7 +68,7 @@ Disclosure is the minimum, and some rules go further. Check the referrer's own r
 | UK chartered accountants | ICAEW Code of Ethics and guidance | Obtain client consent and notify clients of the amounts received |
 | Promoters of a US SEC-registered adviser | SEC marketing rule | Clear and prominent disclosure of whether the promoter is a client and is paid; a written agreement above $1,000 a year |
 | Anyone referring US mortgage settlement business | RESPA Section 8 (Regulation X, 12 CFR 1024.14) | Fees for referrals are prohibited |
-| Anyone promoting a regulated UK financial product | FCA financial promotion rules (FG24/1) | Approval by an authorised person; the firm stays responsible |
+| Anyone promoting a regulated UK financial product | FCA financial promotion rules (FG24/1) | Approval by an authorized person; the firm stays responsible |
 
 For small-business and institutional products, add a user advisory group: six to ten customers, quarterly, with a roadmap in front of them. They tell you what to build. You tell them what you decided and why.
 
@@ -82,7 +82,7 @@ Complaint handling is the other half. A complaint answered in public, within hou
 
 Some things turn a community asset into a liability overnight.
 
-**No incentivised reviews.** The FTC's rule on consumer reviews and testimonials, in force since 21 October 2024, prohibits paying or rewarding reviews that express a particular sentiment. A small reward for any honest review is not inherently unlawful, but a discount for a five-star review is. The FTC's guidance puts it plainly: "You can't condition an incentive, for example a discount, on a review being positive." Penalties can reach $51,744 per violation, adjusted annually.
+**No incentivized reviews.** The FTC's rule on consumer reviews and testimonials, in force since 21 October 2024, prohibits paying or rewarding reviews that express a particular sentiment. A small reward for any honest review is not inherently unlawful, but a discount for a five-star review is. The FTC's guidance puts it plainly: "You can't condition an incentive, for example a discount, on a review being positive." Penalties can reach $51,744 per violation, adjusted annually.
 
 **No testimonial you cannot substantiate.** If a named customer says they saved a number, you need the number in a file.
 

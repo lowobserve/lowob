@@ -22,7 +22,7 @@ The first job is to write down where the company cannot be seen, from each platf
 | Channel | What the policy requires | Band at week one |
 | --- | --- | --- |
 | Meta | Financial ads to US audiences run in a special ad category: fixed age range, no gender targeting, minimum location radius, no lookalike audiences. Documentation the company can supply, with no defined review timeline | Restricted, paperwork filed |
-| Google Ads | Financial services verification in the locations that require it, with licences and registration numbers; physical address and fees disclosed on the page | Restricted, paperwork filed |
+| Google Ads | Financial services verification in the locations that require it, with licenses and registration numbers; physical address and fees disclosed on the page | Restricted, paperwork filed |
 | TikTok | Local licensing, disclosures and 18+ targeting; in the company's main market the product sits in a category needing pre-approval it cannot yet obtain | Closed for now |
 | Programmatic exchanges | Carry the category against the company's own audience definitions | Open |
 | Affiliate networks | At least one network carries the category | Open |
@@ -47,21 +47,21 @@ Affiliate read. Eleven publishers recruited by hand, sixty-three funded accounts
 
 Creators read partially: strong cost per account from three of the eight, nothing from the rest. Programmatic did not read: installs were cheap, funding was poor, and the rejection rate on the initial buy was near zero, which explained the cheap installs.
 
-The decision, per the written thresholds: build the affiliate programme now, expand the three creators into a structured programme, and hold programmatic until a proper desk with inventory standards can be stood up.
+The decision, per the written thresholds: build the affiliate program now, expand the three creators into a structured program, and hold programmatic until a proper desk with inventory standards can be stood up.
 
 > None of it required getting past a review. All of it required knowing where the answer was already yes.
 
 ## Weeks three to eight: build the thing that read
 
-The affiliate programme gets terms: a bounty on funded accounts above a minimum balance, a thirty-day cookie, a validation period long enough to catch reversals, no brand bidding, no scraped codes, coupon partners tiered at a lower rate and capped. It is placed on one network that carries the category, with a direct platform for the hand-recruited publishers. Forty partners are recruited in six weeks, each with creative, an FAQ and a compliance-approved claims sheet. [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) and our piece on [affiliate programmes that do not pay for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/) cover each term.
+The affiliate program gets terms: a bounty on funded accounts above a minimum balance, a thirty-day cookie, a validation period long enough to catch reversals, no brand bidding, no scraped codes, coupon partners tiered at a lower rate and capped. It is placed on one network that carries the category, with a direct platform for the hand-recruited publishers. Forty partners are recruited in six weeks, each with creative, an FAQ and a compliance-approved claims sheet. [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) and our piece on [affiliate programs that do not pay for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/) cover each term.
 
-The creator programme gets a brief, disclosure language, per-creator tracking and cost-per-funded-account terms. The three that converted recruit the next tier. The disclosure language follows the US Federal Trade Commission's 2023 Endorsement Guides, which added a definition of "clear and conspicuous" and warned that a platform's built-in disclosure tool might not be adequate. The guides also set out the potential liability of advertisers as well as endorsers, which is why the claims sheet is the company's, not the creator's.
+The creator program gets a brief, disclosure language, per-creator tracking and cost-per-funded-account terms. The three that converted recruit the next tier. The disclosure language follows the US Federal Trade Commission's 2023 Endorsement Guides, which added a definition of "clear and conspicuous" and warned that a platform's built-in disclosure tool might not be adequate. The guides also set out the potential liability of advertisers as well as endorsers, which is why the claims sheet is the company's, not the creator's.
 
 Owned channels get the neglected fix: every partner and creator link lands on a page that asks for an email, and the list gets a fortnightly message compliance has reviewed.
 
 ## Weeks nine to thirteen: add the desk
 
-With affiliate and creators producing, programmatic is revisited under proper terms: a flat fee per account, an inclusion list, a verification standard, a rejection rule that discards inventory failing it, and a real-CPM report. The buy is optimised to funded accounts, not installs. It reads, at a higher cost per outcome than affiliate, and is kept at a size that does not crowd the channel that works. Our piece on [programmatic numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) covers the standard.
+With affiliate and creators producing, programmatic is revisited under proper terms: a flat fee per account, an inclusion list, a verification standard, a rejection rule that discards inventory failing it, and a real-CPM report. The buy is optimized to funded accounts, not installs. It reads, at a higher cost per outcome than affiliate, and is kept at a size that does not crowd the channel that works. Our piece on [programmatic numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) covers the standard.
 
 The Meta approval arrives in week eleven. It is added as a fourth channel, capped, and its outcomes compared with the others on incrementality rather than on its own attribution. The special ad category limits matter here: without lookalikes or detailed demographic targeting, Meta behaves less like a precision tool and more like broad reach, which is another reason to judge it against a holdout. [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/) covers the method.
 
@@ -94,9 +94,9 @@ A restricted-category distribution plan is a map, a week of cheap measurement, o
 
 Map every channel as open, restricted or closed from the platforms' own policies, test two or three open channels for a week against written thresholds, build the one that reads properly, and file restricted applications with nothing forecast against them.
 
-### What is a good cost per funded account for a fintech affiliate programme?
+### What is a good cost per funded account for a fintech affiliate program?
 
-It depends on account value and retention. Set the threshold from your own unit economics before testing; in this composite it was under $100, and the programme read at $71.
+It depends on account value and retention. Set the threshold from your own unit economics before testing; in this composite it was under $100, and the program read at $71.
 
 ### How should affiliate terms for a fintech be structured?
 

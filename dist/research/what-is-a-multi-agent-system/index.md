@@ -1,5 +1,7 @@
 # What Is a Multi-Agent System?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-a-multi-agent-system/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-13 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A multi-agent system is a setup in which several AI agents, each with its own instructions, tools and context, work on parts of a task and pass results between them, usually under a lead agent that plans the work and combines the answers. It helps when work splits into independent parts that can run in parallel, such as broad research. It uses far more tokens than a single agent and fails in new ways when agents need to share context. Most commercial teams should start with one agent.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What a multi-agent system means
 
@@ -23,15 +24,15 @@ A single agent runs one [agent loop](https://lowob.com/research/what-is-an-agent
 | Group chat | Several agents discuss and a manager decides | Exploring options | Cost, and agreement mistaken for accuracy |
 | Cross-vendor | Agents from different vendors exchange tasks | Work spanning two companies' systems | Trust, identity and logging across boundaries |
 
-Microsoft Agent Framework 1.0 ships sequential, concurrent, handoff and group-chat orchestration. Cross-vendor exchange is what the [Agent2Agent protocol](https://lowob.com/research/what-is-the-agent2agent-protocol/) standardises.
+Microsoft Agent Framework 1.0 ships sequential, concurrent, handoff and group-chat orchestration. Cross-vendor exchange is what the [Agent2Agent protocol](https://lowob.com/research/what-is-the-agent2agent-protocol/) standardizes.
 
 ## The evidence for and against
 
 The strongest published case for multiple agents comes from Anthropic. Its research feature uses a lead agent on Claude Opus 4 with subagents on Claude Sonnet 4 that search in parallel. On Anthropic's internal research evaluation it beat single-agent Opus 4 by 90.2%. The explanation was largely spend: on the BrowseComp benchmark, token usage alone explained 80% of the variance in performance. Multi-agent runs used about 15 times the tokens of a chat. Anthropic also named poor fits: tasks where agents must share the same context, tasks with many dependencies between agents, and most coding.
 
-Cognition's essay "Don't Build Multi-Agents", by Walden Yan, made the opposite case for tightly coupled work. Its example: split "build a Flappy Bird clone" between two subagents, and one builds a background resembling Super Mario Bros while the other builds a bird that does not match. Each made reasonable choices the other never saw. Its principles were to share full context and full traces, and to recognise that every action embeds decisions.
+Cognition's essay "Don't Build Multi-Agents", by Walden Yan, made the opposite case for tightly coupled work. Its example: split "build a Flappy Bird clone" between two subagents, and one builds a background resembling Super Mario Bros while the other builds a bird that does not match. Each made reasonable choices the other never saw. Its principles were to share full context and full traces, and to recognize that every action embeds decisions.
 
-The academic evidence points the same way. Cemri and colleagues analysed more than 1,600 annotated traces from seven popular frameworks, with high agreement between annotators, and sorted the failures into system design issues, inter-agent misalignment and task verification. Those are failures of setup, coordination and checking, which a better model alone does not fix.
+The academic evidence points the same way. Cemri and colleagues analyzed more than 1,600 annotated traces from seven popular frameworks, with high agreement between annotators, and sorted the failures into system design issues, inter-agent misalignment and task verification. Those are failures of setup, coordination and checking, which a better model alone does not fix.
 
 ## Why it matters for a commercial team
 

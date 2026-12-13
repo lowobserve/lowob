@@ -1,5 +1,7 @@
 # AI Agent Monitoring Checklist: What to Watch in Production
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/ai-agent-monitoring-checklist/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An AI agent monitoring checklist covers what to watch once an agent is live: every run's trace and tool calls, cost and token spend, latency, error and loop rates, sampled quality scores, human approvals and overrides, and security signals such as failed tool calls. The 16 checks below fit on one page. Most can be built from OpenTelemetry's GenAI signals, which were still at Development status on 16 November 2026.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 This checklist assumes you already trace your agents. If not, start with [what LLM observability is](https://lowob.com/research/what-is-llm-observability/), and for the tools that collect these signals see our ranking of the [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
@@ -122,7 +123,7 @@ Prompt injection, tool misuse, privilege abuse, memory and context poisoning, an
 
 ## Related research
 
-- [Top 5 LLM Observability and Evaluation Platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Top 10 LLM Observability and Evaluation Platforms (2027)](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
 - [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/)
 - [OpenTelemetry GenAI Semantic Conventions Explained](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/)
 - [What Is an AI Audit Trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)

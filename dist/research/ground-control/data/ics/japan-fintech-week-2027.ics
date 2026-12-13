@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:japan-fintech-week-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270306
+SUMMARY:Japan Fintech Week 2027
+URL:https://lowob.com/research/ground-control/events/#japan-fintech-week-2027
+DESCRIPTION:Partner events at multiple venues across Japan, Tokyo and across Japan
+END:VEVENT
+END:VCALENDAR

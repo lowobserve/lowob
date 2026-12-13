@@ -1,14 +1,14 @@
 # Visa and Solana Ship Agent Payment Tools in the Same Week
 
 Source: https://lowob.com/news/agent-payment-rails-visa-solana/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-23
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Visa is testing an agent wallet that ties agents to a verified card holder; Solana launched solana.ai with pay.sh and capped payment channels for USDC.
 
 **IN SHORT:** Visa is testing an agent wallet that ties agents to a verified card holder; Solana launched solana.ai with pay.sh and capped payment channels for USDC.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -25,10 +25,23 @@ Agents now have several ways to pay: x402 on AWS, Visa's wallet and Solana's too
 3. Plan for agent identity: know which verified person each agent acts for.
 4. Pilot beta pieces; don't build the product on them.
 
+## Go deeper
+
+* [Agent Payment Protocols: x402, AP2 and Others](https://lowob.com/research/what-are-agent-payment-protocols/)
+
 ## Sources
 
-- [The Block, Nov 23](https://www.theblock.co/news/business/2026-11-23-visa-launches-experimental-ai-agent-wallet-for-eligible-us-users-to-earn-ousd-from-paid-tasks-444903)
-- [solana.ai](https://solana.ai/)
-- [crypto.news, Nov 23](https://crypto.news/solana-launches-solana-ai-platform-for-autonomous-ai-agents-and-payments/)
+* [The Block, Nov 23](https://www.theblock.co/news/business/2026-11-23-visa-launches-experimental-ai-agent-wallet-for-eligible-us-users-to-earn-ousd-from-paid-tasks-444903)
+* [solana.ai](https://solana.ai/)
+* [crypto.news, Nov 23](https://crypto.news/solana-launches-solana-ai-platform-for-autonomous-ai-agents-and-payments/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [Sources](#sources)

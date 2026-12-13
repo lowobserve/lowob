@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/what-is-a-geo-lift-test/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Growth
 Research checked: 2026-11-28
 
@@ -177,7 +178,7 @@ Incremental return on ad spend: the extra revenue a test shows your ads caused, 
 
 ## Next move
 
-Pull 90 days of outcome data by region and run a power analysis before you commit budget. If you're new to the idea, read [what incrementality testing is](https://lowob.com/research/what-is-incrementality-testing/) first; if you want to feed results into a model, compare [marketing mix modeling tools](https://lowob.com/research/marketing-mix-modeling-tools/).
+Pull 90 days of outcome data by region and run a power analysis before you commit budget. If you're new to the idea, read [what incrementality testing is](https://lowob.com/research/what-is-incrementality-testing/) first; if you want to feed results into a model, compare [marketing mix modeling tools](https://lowob.com/research/marketing-mix-modeling-tools-compared/).
 
 ## Changelog
 

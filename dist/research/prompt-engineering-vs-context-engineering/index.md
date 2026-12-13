@@ -1,5 +1,7 @@
 # Prompt Engineering vs Context Engineering
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/prompt-engineering-vs-context-engineering/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-27 · Updated: 2026-11-17
@@ -9,11 +11,10 @@ Function: Strategy
 
 Prompt engineering is the practice of writing and structuring a model's instructions so its output meets a requirement. Context engineering is the wider practice of choosing everything the model sees at each step: instructions, retrieved documents and records, tool results and conversation history. Prompting mostly fixes format, tone and task framing. Context mostly fixes accuracy. A well-written prompt cannot rescue a model that was handed the wrong facts.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What the two terms mean
 
-[Prompt engineering](https://lowob.com/research/what-is-prompt-engineering/) is about the instructions. OpenAI's guide lists its main techniques: separating developer instructions from user input, marking sections with Markdown or XML tags, giving a few input and output examples, and pinning production apps to a dated model snapshot so behaviour does not shift underneath them. Anthropic's guide lists clarity, examples, XML structure, role prompting and prompt chaining. The work product is a template.
+[Prompt engineering](https://lowob.com/research/what-is-prompt-engineering/) is about the instructions. OpenAI's guide lists its main techniques: separating developer instructions from user input, marking sections with Markdown or XML tags, giving a few input and output examples, and pinning production apps to a dated model snapshot so behavior does not shift underneath them. Anthropic's guide lists clarity, examples, XML structure, role prompting and prompt chaining. The work product is a template.
 
 [Context engineering](https://lowob.com/research/what-is-context-engineering/) is about the whole state the model works from. Anthropic's September 2025 engineering post defines it as "the set of strategies for curating and maintaining the optimal set of tokens (information) during LLM inference." The guiding principle is to find the "smallest possible set of high-signal tokens" that makes the desired outcome likely. For an agent that runs many steps, that state changes at every step, so the work is continuous.
 
@@ -39,7 +40,7 @@ More material does not help on its own. Chroma's research team tested 18 models 
 That is why Anthropic's techniques for long-running agents are context techniques, not wording techniques:
 
 - **Just-in-time retrieval:** keep lightweight references, such as record IDs, and load the data only when it is needed.
-- **Compaction:** summarise a long session and continue in a fresh window with the summary.
+- **Compaction:** summarize a long session and continue in a fresh window with the summary.
 - **Structured notes:** write notes outside the window and read them back later.
 - **Sub-agents:** delegate focused work to agents with clean context that return condensed results.
 

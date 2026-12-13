@@ -53,6 +53,37 @@
     empty.hidden = matches !== 0;
   }
 
+  const token = value => value.toLowerCase().replace(/\s+/g, "-");
+  const functions = new Map(functionButtons.filter(b => b.dataset.libraryFunction)
+    .map(b => [token(b.dataset.libraryFunction), b.dataset.libraryFunction]));
+  const markets = new Map(marketButtons.filter(b => b.dataset.libraryMarket)
+    .map(b => [token(b.dataset.libraryMarket), b.dataset.libraryMarket]));
+  if (markets.has("crypto")) markets.set("web3", markets.get("crypto"));
+
+  function readHash() {
+    const hash = location.hash.slice(1).toLowerCase();
+    if (hash === "all" || hash === "featured" || !hash) {
+      view = hash === "all" || !canShowFeatured ? "all" : "featured";
+      commercialFunction = market = "";
+    } else {
+      const parts = hash.split("+");
+      if (!parts.every(part => functions.has(part) || markets.has(part))) return;
+      commercialFunction = parts.map(part => functions.get(part)).find(Boolean) || "";
+      market = parts.map(part => markets.get(part)).find(Boolean) || "";
+      view = "all";
+    }
+    if (query) query.value = "";
+    if (topic) topic.value = "";
+    limit = pageSize;
+    render();
+  }
+
+  function writeHash() {
+    const parts = [commercialFunction, market].filter(Boolean).map(token);
+    const hash = "#" + (parts.length ? parts.join("+") : view);
+    if (location.hash !== hash) history.pushState(null, "", hash);
+  }
+
   function filterChanged() {
     if (commercialFunction || market || query?.value.trim() || topic?.value) view = "all";
     limit = pageSize;
@@ -67,6 +98,7 @@
       if (query) query.value = "";
       if (topic) topic.value = "";
       limit = pageSize;
+      writeHash();
       render();
     });
   }
@@ -75,6 +107,7 @@
       const selected = button.dataset.libraryFunction;
       commercialFunction = selected === commercialFunction ? "" : selected;
       filterChanged();
+      writeHash();
     });
   }
   for (const button of marketButtons) {
@@ -82,6 +115,7 @@
       const selected = button.dataset.libraryMarket;
       market = selected === market ? "" : selected;
       filterChanged();
+      writeHash();
     });
   }
   query?.addEventListener("input", filterChanged);
@@ -90,11 +124,42 @@
     limit += pageSize;
     render();
   });
-  window.addEventListener("hashchange", () => {
-    if (location.hash === "#all" && canShowFeatured) {
-      view = "all";
-      render();
+  window.addEventListener("hashchange", readHash);
+  function applyCatalogMix() {
+    const config = document.getElementById('research-catalog-mix');
+    if (!config) return;
+
+    const { startAt, endAt, order, hidden } = JSON.parse(config.textContent);
+    const now = Date.now();
+    if (now < startAt || now >= endAt) return;
+
+    const original = new Map(cards);
+    const omitted = new Set(hidden);
+    const cardPath = (card) => card.getAttribute('href');
+
+    function display(panel, orderedCards) {
+      panel.replaceChildren(...orderedCards);
+      cards.set(panel, orderedCards);
     }
-  });
+
+    for (const [panel, originalCards] of original) {
+      const paths = order[panel.dataset.libraryPanel];
+      if (!paths) continue;
+      const selected = new Set(paths);
+      const cardsByPath = new Map(originalCards.map((card) => [cardPath(card), card]));
+      const reordered = paths.map((path) => cardsByPath.get(path)).filter(Boolean);
+      let index = 0;
+      const arranged = originalCards.map((card) => selected.has(cardPath(card)) ? reordered[index++] : card);
+      display(panel, arranged.filter((card) => !omitted.has(cardPath(card))));
+    }
+
+    window.setTimeout(() => {
+      for (const [panel, originalCards] of original) display(panel, originalCards);
+      render();
+    }, endAt - now);
+  }
+
+  applyCatalogMix();
   render();
+  readHash();
 })();

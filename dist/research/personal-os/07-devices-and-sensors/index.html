@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Smart Home and Connected Device Privacy: The Device Audit</title><link href="https://lowob.com/research/personal-os/07-devices-and-sensors/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids&#x27; and pets&#x27; devices."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="What your devices know about you"/><meta name="twitter:description" content="Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids&#x27; and pets&#x27; devices."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--personal-os--07-devices-and-sensors.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="What your devices know about you"/><meta property="og:description" content="Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids&#x27; and pets&#x27; devices."/><meta property="og:url" content="https://lowob.com/research/personal-os/07-devices-and-sensors/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--personal-os--07-devices-and-sensors.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: What your devices know about you"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Devices, Sensors and the Things That Watch You"/><meta name="citation_title" content="What your devices know about you"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/03"/><meta name="citation_online_date" content="2026/12/03"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/personal-os/07-devices-and-sensors/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="alternate" type="text/markdown" href="https://lowob.com/research/personal-os/07-devices-and-sensors/index.md"/><meta property="article:published_time" content="2026-12-03"/><meta property="article:modified_time" content="2026-12-08"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lowob.com/research/personal-os/07-devices-and-sensors/#article", "headline": "What your devices know about you", "description": "Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids' and pets' devices. What each collects, where it goes, and how it plugs in.", "url": "https://lowob.com/research/personal-os/07-devices-and-sensors/", "mainEntityOfPage": {"@id": "https://lowob.com/research/personal-os/07-devices-and-sensors/"}, "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--personal-os--07-devices-and-sensors.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "datePublished": "2026-12-03", "dateModified": "2026-12-08", "inLanguage": "en", "articleSection": "Strategy", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/07-devices-and-sensors/#figure-1", "contentUrl": "https://lowob.com/assets/research/personal-os/07-devices-and-sensors-1.svg", "caption": "What a typical household's devices collect: location, sleep and heart rate, voices, video, driving, pet activity.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/07-devices-and-sensors/#figure-2", "contentUrl": "https://lowob.com/assets/research/personal-os/07-devices-and-sensors-3.svg", "caption": "The device pass over 90 days: day 30, every device listed with what it collects; day 60, unwanted sharing turned off and the car's data settings checked; day 90, the useful signals routed through one hub.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}], "isPartOf": {"@id": "https://lowob.com/research/personal-os/#series"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Personal OS in 2027", "item": "https://lowob.com/research/personal-os/"}, {"@type": "ListItem", "position": 3, "name": "What your devices know about you", "item": "https://lowob.com/research/personal-os/07-devices-and-sensors/"}]}</script><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-personal-os-07-devices-and-sensors" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-personal-os-07-devices-and-sensors" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What your devices know about you</h1><p class="research-series-label"><em>Chapter 7 of 25 · <a href="/research/personal-os/">Build Your Personal OS in 2027</a> · Part II: The life audit</em></p><p class="research-dek">Your car, watch, doorbell and speakers all collect data. List them, see where it goes, and decide what stays.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-03">3 Dec 2026</time> · 11-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<p><em>Destination: your digital twin. We're not there yet. Here's how to build toward it.</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Do you know what your car, your watch and your doorbell are sharing about you?</p><p><strong>In this chapter:</strong> how to list every device that collects data about your household, and decide what stays.</p><p><strong>You'll leave with:</strong> a decision for every device: use it, limit it or remove it.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div><section id="answer" class="handoff-answer"><p><strong>IN SHORT:</strong> Your devices already know more about your days than any assistant: where you went, how you slept, when you left the house, how you drive, when the dog was fed. Most of that data flows to the device maker's cloud, some of it to partners you never chose, and almost none of it to you in a form you can use. The device audit lists every device that collects data about your household (phones, computers, wearables, speakers, cameras, doorbells, thermostats, TVs, the car, kids' devices, pet collars and feeders, health devices), and records what each collects, where it sends it, who else sees it, and how it could plug into your OS. Then you decide for each: <strong>use it</strong> (connect it), <strong>limit it</strong> (change settings), or <strong>remove it</strong>. Prefer devices and hubs that keep data local, and treat the car as the device most likely to be sharing more than you think.</p></section>
+<p><strong>Go deeper:</strong> <a href="/research/physical-ai-2027/">Physical AI in 2027</a> covers where devices and AI are heading next.</p>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>About a third of Americans have a smart speaker; smaller shares have AI-enabled doorbells or thermostats</td>
+<td>Feb 2026</td>
+<td><a href="https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/?stream=top">Pew Research Center</a></td>
+</tr>
+<tr>
+<td>The FTC's final order against GM and OnStar requires affirmative consent for collecting, using or sharing connected-vehicle data for 20 years</td>
+<td>Jan 2026</td>
+<td><a href="https://www.pymnts.com/?p=3499881">PYMNTS</a></td>
+</tr>
+<tr>
+<td>GM driving data had been sold to data brokers LexisNexis and Verisk, which packaged it into reports for insurers</td>
+<td>2026</td>
+<td><a href="https://www.techlicious.com/blog/gm-banned-from-sharing-driving-data-with-insurers/">Techlicious</a></td>
+</tr>
+<tr>
+<td>Maryland, Oregon and Virginia (from 1 July 2026) ban the sale of precise geolocation data</td>
+<td>2026</td>
+<td><a href="https://www.moneygeek.com/insurance/auto/driving-data-insurers-privacy/">MoneyGeek</a></td>
+</tr>
+<tr>
+<td>A widely used Home Assistant MCP server runs locally, keeping smart-home data on your own network</td>
+<td>2026</td>
+<td><a href="https://pypi.org/project/ha-mcp/4.14.2/">PyPI: ha-mcp</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/personal-os/07-devices-and-sensors-1.svg" alt="What a typical household's devices collect: location, sleep and heart rate, voices, video, driving, pet activity." width="1200" height="591"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="the-insurance-letter">The insurance letter</h2>
+<p>Marcus's car-insurance renewal came in 22% higher. No claims, no tickets, same car. When he called, the agent mentioned "driving behavior data." He'd never enrolled in a driving-score program. As far as he could tell, he'd accepted terms in the car's app on the day he picked it up from the dealer, on his phone, in the parking lot, without reading them.</p>
+<p>Marcus is a composite, but the pattern isn't. In January 2026 the FTC finalized an order against General Motors and OnStar after finding that drivers' data had been sold to data brokers who packaged it for insurers, and that some owners had been enrolled through a misleading sign-up process. The order requires GM to get drivers' affirmative consent before collecting or sharing connected-vehicle data, for 20 years.</p>
+<p>The car is the extreme case. The principle applies to every device in your home: it's collecting something, and you probably haven't checked where it goes.</p>
+<h2 id="why-devices-get-their-own-pass">Why devices get their own pass</h2>
+<p>Accounts are things you signed up for. Devices are things that sign you up: once they're on, they collect continuously, often from everyone in the house, including guests, kids and pets.</p>
+<p>They also matter to your OS in a positive way. A device is often the best possible source of a signal: the thermostat knows when you're away, the collar knows when the dog was last walked, the watch knows you slept badly before an important meeting. The goal is to decide, on purpose, which signals you want, where they should go, and which you'd rather not exist.</p>
+<h2 id="what-goes-in-the-device-inventory">What goes in the device inventory?</h2>
+<p>Walk the house, the car and everyone's pockets. List every device that connects to the internet or to a phone.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Category</th>
+<th scope="col">Common devices</th>
+<th scope="col">Typical data</th>
+<th scope="col">Who else may see it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phones and computers</strong></td>
+<td>Phones, tablets, laptops</td>
+<td>Location, contacts, messages, app usage</td>
+<td>App makers, ad networks via apps</td>
+</tr>
+<tr>
+<td><strong>Wearables</strong></td>
+<td>Watches, rings, fitness bands, earbuds</td>
+<td>Heart rate, sleep, activity, location</td>
+<td>The maker's cloud; apps you connected</td>
+</tr>
+<tr>
+<td><strong>Voice</strong></td>
+<td>Smart speakers and displays</td>
+<td>Voice recordings, routines, purchases</td>
+<td>The maker; skills you enabled</td>
+</tr>
+<tr>
+<td><strong>Cameras and doorbells</strong></td>
+<td>Indoor cameras, doorbells, baby monitors</td>
+<td>Video, audio, motion events, visitors</td>
+<td>The maker's cloud; anyone with shared access</td>
+</tr>
+<tr>
+<td><strong>Climate and energy</strong></td>
+<td>Thermostats, smart plugs, energy monitors</td>
+<td>When you're home, routines</td>
+<td>The maker; sometimes your utility</td>
+</tr>
+<tr>
+<td><strong>TVs and streaming</strong></td>
+<td>Smart TVs, streaming sticks, consoles</td>
+<td>Viewing habits, sometimes what's on screen</td>
+<td>TV maker; ad partners</td>
+</tr>
+<tr>
+<td><strong>Car</strong></td>
+<td>Built-in connectivity, the car's app, aftermarket plugs</td>
+<td>Location, speed, braking, trips</td>
+<td>Car maker; sometimes data brokers and insurers</td>
+</tr>
+<tr>
+<td><strong>Kids' devices</strong></td>
+<td>Tablets, kids' watches, game consoles</td>
+<td>Location, messages, play time</td>
+<td>Makers; parental-control services</td>
+</tr>
+<tr>
+<td><strong>Pet devices</strong></td>
+<td>GPS and health collars, feeders, cameras, litter boxes</td>
+<td>Location, activity, sleep, feeding</td>
+<td>The maker; your vet if you share</td>
+</tr>
+<tr>
+<td><strong>Health devices</strong></td>
+<td>Scales, blood-pressure cuffs, glucose monitors, sleep devices</td>
+<td>Clinical-grade readings</td>
+<td>The maker; your doctor; apps you connect</td>
+</tr>
+<tr>
+<td><strong>Locks and security</strong></td>
+<td>Smart locks, alarms, sensors</td>
+<td>Who comes and goes, when</td>
+<td>The maker; the monitoring company</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="six-questions-for-every-device">Six questions for every device</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Question</th>
+<th scope="col">Where to find the answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>What does it collect?</td>
+<td>The device's privacy page; the app's data settings</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Where does it send it: local only, the maker's cloud, or third parties?</td>
+<td>Privacy policy, "data sharing" settings</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Who else in or outside the house can see it?</td>
+<td>Shared-access settings; family accounts</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Can you see, export and delete what it holds?</td>
+<td>Account or privacy dashboard</td>
+</tr>
+<tr>
+<td>5</td>
+<td>How could it plug into your OS? Connector, MCP server, a hub like Apple Health or Home Assistant, email, or not at all</td>
+<td>The maker's integrations page; <a href="/research/personal-os/12-connectors-and-mcp/">Chapter 12</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Decision: use, limit or remove?</td>
+<td>You</td>
+</tr>
+</tbody>
+</table></div>
+<p>Add the answers to a Devices file in your core (<a href="/research/personal-os/03-own-the-core/">Chapter 3</a>), one row per device.</p>
+<h2 id="use-limit-or-remove">Use, limit or remove</h2>
+<p><strong>Use</strong> a device when its signal is valuable to you and you're comfortable with where it goes. Then connect it, ideally through a hub:</p>
+<ul>
+<li><strong>Apple Health or Health Connect</strong> collects data from wearables, scales and many fitness apps, and both are now connectable to major assistants. One hub beats six app connections.</li>
+<li><strong>Home Assistant</strong> pulls most smart-home devices into one local system, and its MCP server lets an assistant see and control the house. A community version runs entirely on your own network.</li>
+<li><strong>Pet collar apps</strong> increasingly hold the dog's records and activity in one place; some now read vet documents you upload.</li>
+</ul>
+<p><strong>Limit</strong> a device when you want its function but not all of its collection:</p>
+<ul>
+<li>Turn off voice-recording storage and human review on smart speakers.</li>
+<li>Switch cameras to local storage where possible; turn off indoor cameras when you're home.</li>
+<li>Opt out of "viewing data" and ad personalization on TVs.</li>
+<li>In the car's app, find the data-sharing and driving-score settings and turn off what you didn't choose. Ask the maker for a copy of what it holds about your driving.</li>
+<li>Set kids' devices to share location with parents only.</li>
+</ul>
+<p><strong>Remove</strong> a device when you don't use it, can't control its sharing, or it holds a past you'd rather not keep (an old camera with years of footage in someone's cloud). Factory-reset it, delete its cloud account, and remove it from your network.</p>
+<h2 id="the-car-deserves-its-own-hour">The car deserves its own hour</h2>
+<p>Connected cars combine precise location, driving behavior and an owner who usually clicked "accept" at the dealership. Regulators have noticed: beyond the FTC's GM order, California announced a $12.75 million settlement with GM in May 2026 (subject to court approval), and several states now ban selling precise geolocation data.</p>
+<p>For your own car:</p>
+<ol>
+<li>Open the car's app and every connected-services account. Read the data-sharing settings and turn off driving-score or insurance programs you didn't knowingly join.</li>
+<li>Request a copy of the data the maker holds about you, using the privacy request link in its policy.</li>
+<li>If you're in a state with a broker-deletion process (California's DROP, <a href="/research/personal-os/06-accounts-and-digital-trail/">Chapter 6</a>), include the brokers that buy driving data.</li>
+<li>Add the car's service schedule, registration and insurance dates to your OS (<a href="/research/personal-os/22-home-and-car/">Chapter 22</a>). That's the signal you actually want from it.</li>
+</ol>
+<h2 id="local-first">Local first</h2>
+<p>Where a device or hub offers a choice, prefer local processing and storage:</p>
+<ul>
+<li>Data that never leaves your house can't be sold, breached in someone's cloud or subpoenaed from a third party.</li>
+<li>Local hubs (Home Assistant on a small home server, for example) also make the house easier to connect to your OS without granting a cloud service access to everything.</li>
+<li>The trade-off is upkeep. A local hub is a small computer you maintain. That's a <a href="/research/personal-os/03-own-the-core/">Level 3</a> choice, and worth it mainly if the home domain scored high on pain in your audit.</li>
+</ul>
+<h2 id="what-the-os-may-do-with-devices">What the OS may do with devices</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">OS alone</th>
+<th scope="col">You approve</th>
+<th scope="col">Only you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read device states and summaries (sleep last night, house empty, dog walked)</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Remind and flag (filter due, collar battery low, car service)</td>
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Control low-stakes devices (lights, thermostat)</td>
+<td></td>
+<td>Yes, or by rule</td>
+<td></td>
+</tr>
+<tr>
+<td>Unlock doors, disarm alarms, open the garage</td>
+<td></td>
+<td></td>
+<td>Only you</td>
+</tr>
+<tr>
+<td>Share any device data with anyone</td>
+<td></td>
+<td></td>
+<td>Only you</td>
+</tr>
+<tr>
+<td>Access kids' device data</td>
+<td></td>
+<td></td>
+<td>Only you, and only for safety</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-are-the-red-flags-on-a-device">What are the red flags on a device?</h2>
+<ul>
+<li><strong>Location sharing you didn't choose,</strong> on the phone, the car or a tracker.</li>
+<li><strong>A camera or microphone in a bedroom or a child's room</strong> that uploads to the cloud.</li>
+<li><strong>A driving-score or "safe driver" program</strong> your insurer or carmaker enrolled you in.</li>
+<li><strong>A device you can't update anymore.</strong> If the maker stopped issuing updates, it's a security risk on your network.</li>
+<li><strong>An app that wants your contacts or location</strong> to control a light bulb.</li>
+</ul>
+<h2 id="what-changes-in-different-homes">What changes in different homes?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Home</th>
+<th scope="col">What to check first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Renters</td>
+<td>Devices the landlord installed (smart locks, thermostats, cameras in shared areas) and who can see their data</td>
+</tr>
+<tr>
+<td>Families with kids</td>
+<td>Kids' tablets and watches: location sharing, who can contact them, what's recorded</td>
+</tr>
+<tr>
+<td>Shared houses</td>
+<td>Cameras and speakers in common areas; agree the rules with everyone who lives there</td>
+</tr>
+<tr>
+<td>Older relatives</td>
+<td>Fall-detection and medical alert devices: who gets alerted, and where the data goes</td>
+</tr>
+<tr>
+<td>Two cars or more</td>
+<td>Each car's app and data settings, separately</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-long-does-the-device-pass-take">How long does the device pass take?</h2>
+<p>One evening for most homes: a walk through each room listing what's plugged in, then 10 minutes per device in its app's privacy settings. The car takes its own hour.</p>
+<h2 id="how-will-you-know-its-done">How will you know it's done?</h2>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/personal-os/07-devices-and-sensors-3.svg" alt="The device pass over 90 days: day 30, every device listed with what it collects; day 60, unwanted sharing turned off and the car's data settings checked; day 90, the useful signals routed through one hub." width="1200" height="501" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<h2 id="three-ways-to-do-it">Three ways to do it</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">On your own</th>
+<th scope="col">With the right tools</th>
+<th scope="col">With us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it looks like</td>
+<td>The device inventory below, room by room</td>
+<td>One smart-home hub (<a href="/research/lowob-top-picks-2027-home-and-car/">home and car picks</a>)</td>
+<td><a href="/contact/?offer=cortex&source=pos-ch07-ways"><strong>lowob</strong> CORTEX</a>: we review your devices and set up a local hub with you</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tools-for-this-chapter">Tools for this chapter</h2><p>To compare the apps that do this job, start with these two lists in <span class="lk"><b>lowob</b> CORTEX</span>. Each one says what the app can read, what it can do on its own and what it costs.</p><ul><li><a href="/cortex/stack/health-hubs-and-wearables/">The Best Health Hubs and Wearables for 2027</a></li><li><a href="/cortex/stack/smart-home-and-maintenance/">The Best Smart Home Hubs and Home Maintenance Apps for 2027</a></li><li><a href="/cortex/builder/">Build your own stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li></ul>
+<aside class="po-scenario lw-download" aria-label="Scenario"><h2 id="scenario">Scenario</h2><p>Marcus learns his father&#x27;s smartwatch already records falls and heart rate. Deciding who may see that data comes before any assistant reads it.</p><p class="lw-dl-note">Read the portrait: <a href="/research/personal-os-for-caring-for-an-aging-parent/">A Personal OS for Caring for an Aging Parent</a></p></aside>
+
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/physical-ai-2027/">Physical AI in 2027</a>: robots, devices and sensors.</li>
+<li><a href="/research/security-2027/">Security in 2027</a>: the threats that are growing.</li>
+<li><a href="/research/what-is-excessive-agency/">What Is Excessive Agency?</a>: why a device or agent shouldn't do more than it needs to.</li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>Hubs reduce exposure: one well-chosen hub (Apple Health or Health Connect for the body, Home Assistant for the house) beats a dozen app connections. Keep locks, alarms and anything that opens the house out of automatic control. Audit the car's data sharing this month; it's the device most likely to surprise you.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Walk the house and the car</strong> and list every connected device.</li>
+<li><strong>Answer the six questions</strong> for each, starting with the car and cameras.</li>
+<li><strong>Remove</strong> what you don't use; <strong>limit</strong> what over-collects.</li>
+<li><strong>Pick one hub per domain</strong> you want to connect (body, house).</li>
+<li><strong>Save the list</strong> as your Devices file.</li>
+</ol>
+<h2 id="worksheet-the-device-inventory">Worksheet: the device inventory</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Device</th>
+<th scope="col">Room or person</th>
+<th scope="col">What it collects</th>
+<th scope="col">Where it goes</th>
+<th scope="col">Who else sees</th>
+<th scope="col">Export and delete?</th>
+<th scope="col">Door to the OS</th>
+<th scope="col">Use / limit / remove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>What data does my car collect?</strong>
+Most connected cars collect location, speed, braking and trip data, and some makers have shared it with data brokers and insurers. Check the car's app and connected-services settings, and request a copy of your data from the maker.</p>
+<p><strong>Are smart speakers always listening?</strong>
+They listen for a wake word and send audio after it. Check whether recordings are stored, whether humans review them, and delete history you don't want kept.</p>
+<p><strong>Should I connect my wearable to an AI assistant?</strong>
+If it helps you, through a hub like Apple Health or Health Connect, read-only, with training on your data turned off. See <a href="/research/personal-os/21-health-and-body/">Chapter 21</a>.</p>
+<p><strong>What is Home Assistant?</strong>
+An open-source smart-home platform that runs on a small computer in your home and connects most devices locally. Its MCP server lets an AI assistant see and control your home without sending everything to the cloud.</p>
+<p><strong>Should my AI assistant control my smart home?</strong>
+Low-stakes devices like lights and heating, by written rule, yes. Locks, alarms and the garage, never.</p>
+<p><strong>How do I stop my car sharing driving data?</strong>
+Check the carmaker's app and account settings for data-sharing or driving-score programs, and ask your insurer what it receives.</p>
+<h2 id="next-move">Next move</h2>
+<p>Do the device walk this week, starting with the car. Then run <a href="/research/personal-os/08-permissions-and-scorecard/">Chapter 8: permissions and the scorecard</a>. To do it with help, <a href="/contact/?offer=cortex&source=pos-ch07">book <strong>lowob</strong> CORTEX</a>.</p>
+<p><em>Previous: <a href="/research/personal-os/06-accounts-and-digital-trail/">Chapter 6: Accounts, subscriptions and your digital trail</a> · Next: <a href="/research/personal-os/08-permissions-and-scorecard/">Chapter 8: Permissions and the ten-question scorecard</a></em></p>
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>
+<p><strong>3 Dec 2026:</strong> Expanded to the full <strong>lowob</strong> RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from <strong>lowob</strong> RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> Facts and links rechecked; voice pass; chart drawn to the <strong>lowob</strong> RESEARCH style.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> First published as Chapter 7 of The Personal OS.</p>
+</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/">Pew Research Center: Americans and AI 2026 (Jun 2026)</a></li>
+<li><a href="https://www.pymnts.com/?p=3499881">PYMNTS: FTC and state regulators step up scrutiny of connected-vehicle data (Feb 2026)</a></li>
+<li><a href="https://www.techlicious.com/blog/gm-banned-from-sharing-driving-data-with-insurers/">Techlicious: GM banned from sharing driving data with insurers (Jan 2026)</a></li>
+<li><a href="https://www.moneygeek.com/insurance/auto/driving-data-insurers-privacy/">MoneyGeek: Your car has been selling your driving data to insurers</a></li>
+<li><a href="https://pypi.org/project/ha-mcp/4.14.2/">PyPI: ha-mcp, the Home Assistant MCP server</a></li>
+<li><a href="https://www.home-assistant.io/integrations/mcp%5Fserver/">Home Assistant: Model Context Protocol Server</a></li>
+<li><a href="https://help.openai.com/articles/20001036">OpenAI help: Health in ChatGPT (Apple Health and Health Connect)</a></li>
+<li><a href="https://www.eweek.com/de/artificial-intelligence/best-ai-tools-for-pet-parents/">eWeek: Best AI tools for pet parents</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>What your devices know about you</cite>. <b>lowob</b> RESEARCH. Published 3 December 2026, updated 3 December 2026. <a href="/research/personal-os/07-devices-and-sensors/">https://lowob.com/research/personal-os/07-devices-and-sensors/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026devicessensorsandthethin,
+  author = {Wells, Chris},
+  title = {Devices, sensors and the things that watch you},
+  organization = {lowob},
+  date = {2026-12-03},
+  url = {https://lowob.com/research/personal-os/07-devices-and-sensors/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="#figure-1">https://lowob.com/research/personal-os/07-devices-and-sensors/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-insurance-letter">The insurance letter</a></li><li><a href="#why-devices-get-their-own-pass">Why devices get their own pass</a></li><li><a href="#what-goes-in-the-device-inventory">What goes in the device inventory?</a></li><li><a href="#six-questions-for-every-device">Six questions for every device</a></li><li><a href="#use-limit-or-remove">Use, limit or remove</a></li><li><a href="#the-car-deserves-its-own-hour">The car deserves its own hour</a></li><li><a href="#local-first">Local first</a></li><li><a href="#what-the-os-may-do-with-devices">What the OS may do with devices</a></li><li><a href="#what-are-the-red-flags-on-a-device">What are the red flags on a device?</a></li><li><a href="#what-changes-in-different-homes">What changes in different homes?</a></li><li><a href="#how-long-does-the-device-pass-take">How long does the device pass take?</a></li><li><a href="#how-will-you-know-its-done">How will you know it's done?</a></li><li><a href="#three-ways-to-do-it">Three ways to do it</a></li><li><a href="#tools-for-this-chapter">Tools for this chapter</a></li><li><a href="#scenario">Scenario</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-the-device-inventory">Worksheet: the device inventory</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this chapter"><p class="r2-eyebrow">Tools for this chapter</p><ul><li><a href="/cortex/stack/health-hubs-and-wearables/">Health Hubs and Wearables</a></li><li><a href="/cortex/stack/smart-home-and-maintenance/">Smart Home Hubs and Home Maintenance Apps</a></li><li><a href="/cortex/builder/">Build your stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li><li><a href="/research/ground-control/directory/#gc-cortex-tools">Browse the CORTEX directory</a></li><li><a href="/contact/?offer=review&amp;source=personal-os">Suggest a tool</a></li></ul></aside></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-personal-os-07-devices-and-sensors">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

@@ -7,7 +7,7 @@ Published: 2026-03-02
 Function: Distribution
 Research checked: 2026-11-28
 
-> Summary: A press release is the official written record of an announcement. Its structure, what journalists want in 2026, when to issue one and when not to.
+> Summary: A press release is the official written record of an announcement. Its structure, what journalists want now, when to issue one and when not to.
 
 <section id="answer">
 
@@ -185,7 +185,7 @@ When the news is material and citable: a funding round with the amount and lead 
 **When should you not issue a press release?**
 For minor feature updates, opinion pieces, momentum claims without numbers, or to fill a quiet month. Those belong on your blog or in a pitch, not on a wire.
 
-**Are press releases still relevant in 2026?**
+**Are press releases still relevant in 2027?**
 Yes, as the citable record of an announcement and, for US listed companies, as one recognized way to disclose material news broadly. Not as a channel that brings in customers on its own.
 
 **Is a wire service worth paying for?**

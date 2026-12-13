@@ -1,0 +1,17 @@
+/* groundcontrol inline package block (Outlook pieces). Uses the site's :root tokens. Load after site CSS. */
+.gc27-inline{margin:3rem 0;padding:1.75rem 1.5rem;border:1px solid var(--line,#2c2c2c);border-top:2px solid var(--lime,#39FF14);background:var(--panel,#101010);border-radius:8px}
+.gc27-inline-eyebrow{margin:0 0 .75rem;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#858585)}
+.gc27-inline-eyebrow span{color:var(--white,#f3f3ef);font-weight:700;text-transform:none;letter-spacing:0}
+.gc27-inline-title{margin:0 0 .5rem;font-family:var(--sans);font-size:1.5rem;line-height:1.2;color:var(--white,#f3f3ef)}
+.gc27-inline-copy{margin:0 0 1.25rem;color:var(--white,#f3f3ef);opacity:.85}
+.gc27-inline-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gc27-inline-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.gc27-inline-row input{flex:1 1 220px;min-width:0;padding:.8rem 1rem;background:transparent;color:var(--white,#f3f3ef);border:1px solid var(--line,#2c2c2c);border-radius:8px;font:inherit}
+.gc27-inline-row input:focus{outline:2px solid var(--lime,#39FF14);outline-offset:1px}
+.gc27-inline-row button{flex:0 0 auto;padding:.8rem 1.1rem;background:var(--lime,#39FF14);color:var(--black,#080808);border:0;border-radius:8px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.gc27-inline-row button[disabled]{opacity:.6;cursor:progress}
+.gc27-inline-status{margin:.75rem 0 0;font-family:var(--mono);font-size:12px;color:var(--lime,#39FF14)}
+.gc27-inline-status[hidden]{display:none}
+.gc27-inline-note{margin:1rem 0 0;font-size:.85rem;color:var(--muted,#858585)}
+.gc27-inline-note a{color:var(--white,#f3f3ef)}
+@media (max-width:480px){.gc27-inline{padding:1.25rem 1rem}.gc27-inline-row button{width:100%}}

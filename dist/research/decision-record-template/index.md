@@ -1,5 +1,7 @@
 # Decision Record Template: Fields, Example and How to Use It
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/decision-record-template/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A decision record template is a fixed set of fields for writing down one decision: what was decided, why, who owns it, its status, the expected outcome, the date to check it and the falsifier that would prove it wrong. The template below has 18 fields, of which 10 are required. Copy it into a spreadsheet or database, fill it at the moment of decision, and never edit an accepted record: supersede it with a new one.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 This template is the record layer of **lowob**'s model of the enterprise brain, set out in [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/). The brain is a loop: store, wiring, record, reasoning and learning. Connectors and models can be rented. The record of what the company decided, and why, has to be written by the company, and this is the form to write it in.
 
@@ -33,7 +34,7 @@ Ten fields are required on every material decision; the other eight are recommen
 | 6 | Alternatives considered | Each serious option rejected, and why | Recommended | MADR 4.0: considered options |
 | 7 | Owner | One named person accountable for the decision | Yes | **lowob**: accountability needs a name |
 | 8 | Approver and consulted | Who signed off; who was asked | Recommended | GOV.UK 2025: stakeholders consulted |
-| 9 | Date decided (as-at) | When the organisation took this view | Yes | GOV.UK 2025; Fowler 2021: record time |
+| 9 | Date decided (as-at) | When the organization took this view | Yes | GOV.UK 2025; Fowler 2021: record time |
 | 10 | Effective from (as-of) | When the decision starts to apply, if different | Recommended | Fowler 2021: actual time |
 | 11 | Status | Proposed, accepted, superseded or closed | Yes | Nygard 2011; Fowler 2026 |
 | 12 | Decision class and tags | Fixed values, such as pricing, segment, size band | Recommended | **lowob**: lets records be grouped |

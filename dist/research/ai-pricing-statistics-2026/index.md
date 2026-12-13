@@ -1,4 +1,4 @@
-# AI Pricing Statistics 2026: 42% of AI Companies Now Charge by Usage
+# AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage
 
 Source: https://lowob.com/research/ai-pricing-statistics-2026/
 Publisher: lowob (https://lowob.com/)
@@ -7,7 +7,7 @@ Published: 2026-11-16
 Function: Revenue
 Research checked: 2026-11-28
 
-> Summary: AI pricing statistics for 2026: 42% of AI companies use usage pricing, 37% hybrid, 45% gross margins, plus dated list prices. Each stat with date and source.
+> Summary: AI pricing statistics to plan 2027 on: 42% of AI companies use usage pricing, 37% hybrid, 45% gross margins, plus list prices. Every stat dated and sourced.
 
 <section id="answer">
 
@@ -54,7 +54,7 @@ If you already know this: watch the direction, not the share. Every source shows
 
 ## How common are AI credits?
 
-AI credits are now mainstream. Credits are a vendor's own unit of currency: you buy a block, and each AI action burns a set number. Growth Unhinged found 29% of companies offer AI credits, 33% plan to add them within 6 to 12 months, and roughly one in two companies above $50 million in annual recurring revenue plan to add them this year. Credit models grew 126% year on year in 2025.
+AI credits are now mainstream. Credits are a vendor's own unit of currency: you buy a block, and each AI action burns a set number. Growth Unhinged found 29% of companies offer AI credits, 33% plan to add them within 6 to 12 months, and roughly one in two companies above $50 million in annual recurring revenue planned to add them in 2026. Credit models grew 126% year on year in 2025.
 
 In practice, a Salesforce Flex Credit lists at $500 per 100,000 (20 credits, or $0.10, per standard action), and a Microsoft Copilot Studio pack is $200 for 25,000 credits a month, both checked November 28, 2026. Salesforce Flex Credits don't roll over into later subscription terms. For how credits burn and how to budget them, see our [AI credits explainer](https://lowob.com/research/ai-credits-explained/).
 

@@ -1,5 +1,7 @@
 # How to Choose an AI Agent Platform: A Buyer's Checklist
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/how-to-choose-an-ai-agent-platform/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Choose an AI agent platform by testing it on your own tasks against six things: what it decides, which systems it connects to, how it limits permissions, how humans approve actions, what each run costs and whether you can replay a run. Ask for measured success rates on work like yours, repeated over several trials. A platform that cannot show you one complete run is not ready for client-facing work.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 This checklist is for an owner, operations lead or revenue leader choosing where their company's agents will run. It applies the definition in our hub piece, [What Is an AI Agent?](https://lowob.com/research/what-is-an-ai-agent/): a model working in a loop toward a goal, acting through tools within limits. The platform is the thing that sets those tools and limits.
 
@@ -46,7 +47,7 @@ On connectors, prefer platforms that support open standards. The Linux Foundatio
 
 ### Identity, permissions and approval
 
-These three rows carry most of the risk. OWASP's LLM06:2025 entry defines excessive agency as damaging actions taken in response to unexpected, ambiguous or manipulated model outputs, and its prevention list includes minimising tools and permissions, requiring user approval for high-impact operations and enforcing authorisation in downstream systems rather than relying on the model. OWASP's prompt injection entry states that it is unclear whether fool-proof prevention exists. A platform should therefore let you keep agents that read untrusted content away from actions that send or pay.
+These three rows carry most of the risk. OWASP's LLM06:2025 entry defines excessive agency as damaging actions taken in response to unexpected, ambiguous or manipulated model outputs, and its prevention list includes minimizing tools and permissions, requiring user approval for high-impact operations and enforcing authorization in downstream systems rather than relying on the model. OWASP's prompt injection entry states that it is unclear whether fool-proof prevention exists. A platform should therefore let you keep agents that read untrusted content away from actions that send or pay.
 
 Buyers are right to be cautious. In Gartner's 2025 survey, 74% of IT application leaders believed AI agents represent a new attack vector, and only 13% strongly agreed they had the right governance structures. KPMG's Q3 2026 survey found 49% of US leaders at $1 billion-plus firms had defined high-risk use cases where agents cannot make autonomous decisions. See [Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/) for how to set the gate.
 
@@ -72,7 +73,7 @@ Menlo Ventures, an investor in AI companies, reported in November 2026 that mode
 
 ## What does an AI agent platform cost to run?
 
-Running cost depends on usage more than licence. McKinsey found about 20% of respondents saying AI operating costs, including tokens, had constrained their AI use, and KPMG found 43% of large US firms using usage or token budgets. Ask for per-run cost from the pilot, not a list price. Our pricing guide [How Much Does an AI Agent Cost?](https://lowob.com/research/how-much-does-an-ai-agent-cost/) and the pillar [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/) cover the models.
+Running cost depends on usage more than license. McKinsey found about 20% of respondents saying AI operating costs, including tokens, had constrained their AI use, and KPMG found 43% of large US firms using usage or token budgets. Ask for per-run cost from the pilot, not a list price. Our pricing guide [How Much Does an AI Agent Cost?](https://lowob.com/research/how-much-does-an-ai-agent-cost/) and the pillar [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/) cover the models.
 
 ## lowob takeaways
 

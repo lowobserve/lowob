@@ -1,5 +1,7 @@
 # Retrieval Is Not the Bottleneck
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/retrieval-is-not-the-bottleneck/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-28 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 The right evidence is usually there. Memory systems fail at weighing and applying it, especially when it has changed. A June 2026 benchmark found that when memory systems failed, the relevant evidence was retrievable about ten times more often than it was missing, and that questions about how a fact changed were the weakest category. Better search will not fix that. Giving every piece of evidence a standing, with status, validity dates, provenance and links to what it replaced, will.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 Most memory roadmaps assume the hard problem is finding the right fact. So the investment goes into better embeddings, a knowledge graph, re-ranking, a bigger context window. The independent evidence of the last two years points somewhere else. Our explainer on [agent memory](https://lowob.com/research/what-is-agent-memory/) covers the main designs; this piece is about why they fail.
 

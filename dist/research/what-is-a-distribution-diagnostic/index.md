@@ -30,14 +30,14 @@ We sell one as the Sounding, a one-week paid distribution diagnostic. The mechan
 | Band | What it means | Example of what the map records | What the diagnostic does with it |
 | --- | --- | --- | --- |
 | Open | The platform carries the category under its standard rules | Normal ad review, no certification | Candidate for a test this week |
-| Conditional | Allowed with certification, licensing or country limits | Google certification plus a local licence for crypto exchange ads in a named country | Records the conditions and lead time; tests only if already met |
+| Conditional | Allowed with certification, licensing or country limits | Google certification plus a local license for crypto exchange ads in a named country | Records the conditions and lead time; tests only if already met |
 | Closed | The platform does not carry the category, or not in this market | No permitted route for the product in that country | Ruled out in writing, with the reason |
 
 The band map is not a one-off. Platform rules move. Google's cryptocurrency policy, for example, permitted exchange and software wallet ads in Argentina from September 2025 for advertisers on the national securities regulator's registry and certified by Google, and in Indonesia from February 2026 for advertisers licensed by the Financial Services Authority. A map dated six months ago can be wrong in both directions, which is why it is written down with a date. Our explainer on [what a restricted category is](https://lowob.com/research/what-is-a-restricted-category/) covers how the conditional band works.
 
 ## What one week cannot tell you
 
-Long-run customer value. Seasonal effects. How a channel behaves at ten times the volume. Whether a restricted-band approval will arrive. Whether a partner programme will produce in month six what it produced in week one.
+Long-run customer value. Seasonal effects. How a channel behaves at ten times the volume. Whether a restricted-band approval will arrive. Whether a partner program will produce in month six what it produced in week one.
 
 A diagnostic that claims to answer those questions is overselling. What it can do is close the question of where the next dollar goes, which is more than most companies know when they spend it.
 

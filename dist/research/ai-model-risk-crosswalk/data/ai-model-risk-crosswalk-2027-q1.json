@@ -1,0 +1,98 @@
+[
+ {
+  "control": "Inventory of AI and models",
+  "evidence_to_keep": "A register of every model and AI use, in production and in development, with owner and risk rating",
+  "sr_26_2": "Inventory with \"sufficient information to understand model risks\"",
+  "occ_bulletin_2026_54": "Defined Purpose and Permitted Use (includes an inventory)",
+  "nist_ai_rmf_1_0": "Govern 1.6",
+  "eu_ai_act": "Art. 49: registration of high-risk systems in the EU database"
+ },
+ {
+  "control": "Defined purpose and permitted use",
+  "evidence_to_keep": "Scope, users, data, permitted actions and escalation triggers for each use",
+  "sr_26_2": "Purpose plus exposure determines materiality",
+  "occ_bulletin_2026_54": "Purpose pillar: Defined Purpose and Permitted Use",
+  "nist_ai_rmf_1_0": "Map 1.1",
+  "eu_ai_act": "Art. 13: instructions for use; Art. 26: use as instructed"
+ },
+ {
+  "control": "Risk tiering",
+  "evidence_to_keep": "A tier for each use, with the reasoning behind it",
+  "sr_26_2": "Materiality sets the rigor; immaterial models may only be monitored",
+  "occ_bulletin_2026_54": "Risk Classification and Criticality Assessment; four illustrative tiers",
+  "nist_ai_rmf_1_0": "Map function (context and impacts)",
+  "eu_ai_act": "Art. 6: high-risk classification; Art. 9: risk management system"
+ },
+ {
+  "control": "Named accountability",
+  "evidence_to_keep": "Who owns each use, who approves it, and who can stop it",
+  "sr_26_2": "Not addressed",
+  "occ_bulletin_2026_54": "Governance & Accountability",
+  "nist_ai_rmf_1_0": "Govern 2.1",
+  "eu_ai_act": "Art. 17: quality management system, including accountability"
+ },
+ {
+  "control": "Human oversight",
+  "evidence_to_keep": "Reviewers with the competence and authority to reject, pause or halt, and evidence the review is real",
+  "sr_26_2": "Not addressed",
+  "occ_bulletin_2026_54": "Human-in-the-Loop and Human-on-the-Loop Controls",
+  "nist_ai_rmf_1_0": "Govern 3.2; Map 3.5",
+  "eu_ai_act": "Art. 14: oversight by design; Art. 26: competent, trained people assigned"
+ },
+ {
+  "control": "Testing and validation",
+  "evidence_to_keep": "Test results, including repeated runs, red teaming and validation of any LLM-as-a-judge setup",
+  "sr_26_2": "Validation: \"whether models perform as expected\"",
+  "occ_bulletin_2026_54": "Testing",
+  "nist_ai_rmf_1_0": "Measure 2.5",
+  "eu_ai_act": "Art. 9: testing; Art. 15: accuracy, robustness and cybersecurity"
+ },
+ {
+  "control": "Independent challenge",
+  "evidence_to_keep": "Who challenged the model, how independent they were, and what changed",
+  "sr_26_2": "Effective challenge \"by objective experts\"",
+  "occ_bulletin_2026_54": "Internal Audit & Independent Challenge",
+  "nist_ai_rmf_1_0": "Measure 1.3",
+  "eu_ai_act": "Art. 43: conformity assessment"
+ },
+ {
+  "control": "Monitoring in production",
+  "evidence_to_keep": "Drift checks, outcome analysis and thresholds, reviewed on a schedule",
+  "sr_26_2": "Monitoring and outcomes analysis",
+  "occ_bulletin_2026_54": "Performance Monitoring",
+  "nist_ai_rmf_1_0": "Measure 2.4",
+  "eu_ai_act": "Art. 72: post-market monitoring; Art. 26: deployers monitor operation"
+ },
+ {
+  "control": "Documentation and decision records",
+  "evidence_to_keep": "Enough to reconstruct a decision: inputs, outputs, sources, tool calls, approvals, overrides; version control for models and prompts",
+  "sr_26_2": "Documentation that supports continuity of operations",
+  "occ_bulletin_2026_54": "Documentation & Auditability",
+  "nist_ai_rmf_1_0": "Measure 2.8",
+  "eu_ai_act": "Art. 11: technical documentation; Art. 12 and 19: automatic logs"
+ },
+ {
+  "control": "Data governance",
+  "evidence_to_keep": "Training and grounding data, its source, quality checks and sensitivity",
+  "sr_26_2": "Not addressed",
+  "occ_bulletin_2026_54": "Data Governance; Privacy",
+  "nist_ai_rmf_1_0": "Map 4.1 (third-party data)",
+  "eu_ai_act": "Art. 10: data and data governance"
+ },
+ {
+  "control": "Vendor and third-party models",
+  "evidence_to_keep": "What the vendor discloses, what you customized, change notices, incident terms and liability",
+  "sr_26_2": "Vendor models validated \"by internal or outside parties\", even without full access",
+  "occ_bulletin_2026_54": "Third-Party & Vendor Risk",
+  "nist_ai_rmf_1_0": "Govern 6.1",
+  "eu_ai_act": "Art. 25: responsibilities along the AI value chain"
+ },
+ {
+  "control": "Kill switch and incident response",
+  "evidence_to_keep": "A tested way to stop a misbehaving system, a fallback process, and an incident log",
+  "sr_26_2": "Not addressed",
+  "occ_bulletin_2026_54": "Operational Resilience (kill switches, rollback, customer remediation)",
+  "nist_ai_rmf_1_0": "Manage 2.4; Manage 4.3",
+  "eu_ai_act": "Art. 14: ability to interrupt the system; Art. 73: serious incident reporting"
+ }
+]

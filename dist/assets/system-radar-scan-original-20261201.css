@@ -1,0 +1,7 @@
+/* Mobile-only scanning reinforcement; no geometry or label changes. */
+@media (max-width:767px) {
+ .round4-system .lw-radar[data-motion-ready] .r4-edfcca9adeca { animation:none !important; transform-origin:center !important; }
+ .round4-system .lw-radar[data-motion-ready] .lw-blip.is-swept .lw-dot,
+ .round4-system .lw-radar[data-motion-ready] .lw-blip.is-locked .lw-dot { background:#f3f3ef !important; box-shadow:0 0 5px #39ff14,0 0 18px #39ff1499 !important; }
+ .round4-system .lw-radar[data-motion-ready] .lw-blip.is-locked .lw-blip-label { color:#f3f3ef !important; }
+}

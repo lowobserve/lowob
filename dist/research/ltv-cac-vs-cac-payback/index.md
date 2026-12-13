@@ -1,5 +1,7 @@
 # LTV:CAC vs CAC Payback: Which Unit Economics Metric to Trust
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/ltv-cac-vs-cac-payback/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-05 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 LTV:CAC is the ratio of a customer's estimated lifetime value, usually lifetime gross profit, to the cost of acquiring that customer. CAC payback is the number of months of gross profit it takes to recover the acquisition cost. Both start from the same inputs. The difference is that LTV:CAC needs a forecast of how long customers stay, while payback does not. For most firms of 20 to 500 people, payback is the number to trust for budget decisions, and LTV:CAC is a check once several years of retention data exist.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What the two terms mean
 

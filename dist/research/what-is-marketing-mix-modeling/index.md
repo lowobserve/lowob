@@ -108,8 +108,8 @@ All three are free to download and expensive to staff. Expect a capable analyst 
 **What is marketing mix modeling?**
 A statistical method that estimates how much each marketing channel, plus factors like price, promotions and seasonality, contributed to an outcome such as sales or sign-ups, using aggregate weekly or monthly data.
 
-**Is it marketing mix modeling or modelling?**
-Both. 'Modeling' is the US spelling and 'modelling' the UK spelling; they mean the same thing, and MMM covers either.
+**Is it marketing mix modeling or modeling?**
+Both. 'Modeling' is the US spelling and 'modeling' the UK spelling; they mean the same thing, and MMM covers either.
 
 **How much data do I need for MMM?**
 Meta's Robyn guide asks for at least two years of weekly data, or four to five years of monthly data, and about ten observations per variable. Google's Meridian notes that two years of weekly national data supports only a small model.

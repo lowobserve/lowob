@@ -1,5 +1,7 @@
 # What Is CAC Payback?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-cac-payback/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 CAC payback is the number of months it takes for the gross profit from a new customer to repay the cost of acquiring that customer. The common formula is customer acquisition cost divided by monthly revenue per customer multiplied by gross margin. A shorter payback means growth ties up less cash and survives more churn. The number is only useful if the cost side includes everything spent to win the customer.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What CAC payback means
 

@@ -1,5 +1,7 @@
 # The Build Order for B2B SaaS
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/the-build-order-for-b2b-saas/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-08 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 The Build Order holds in B2B SaaS, with one change: product usage data joins the context layer early, because in a recurring-revenue business the strongest commercial signal is what customers do inside the product. The first decisions worth recording are renewals, expansion offers and the discounts attached to both, since retention drives growth more than new logos for most private SaaS firms. The sector's wall is the content customers store inside the product. Usage metadata can inform a renewal brief. A customer's own records, tickets and documents cannot, because the vendor holds them as a processor on the customer's instructions.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 Most sectors in this series start the build with a store that needs work and a context layer that has to be assembled from scattered systems. B2B SaaS companies start further along. Their CRM is usually current enough to forecast from, billing sits in a subscription platform, product analytics record every login and feature used, and support tickets live in a help desk with an API. That is a head start. It is also a trap, because a firm with this much context is tempted to connect all of it at once and call the result a brain.
 
@@ -67,7 +68,7 @@ The UK Information Commissioner's Office is clear about what that means. A proce
 The practical rule for the build:
 
 - **Connect usage aggregates.** Active seats, feature adoption and usage against plan, defined once and refreshed on a schedule.
-- **Connect support metadata, not support content.** Ticket counts, categories and resolution times are context. Ticket bodies often contain the customer's own data and should be summarised into fields by the support team, or left out.
+- **Connect support metadata, not support content.** Ticket counts, categories and resolution times are context. Ticket bodies often contain the customer's own data and should be summarized into fields by the support team, or left out.
 - **Never connect tenant content.** The commercial assistant should have no path to what customers store in the product, whatever the technical permissions allow.
 
 Regulation in the EU raises the stakes on the renewal record. The EU Data Act's switching rules have applied since 12 September 2025 and cover SaaS, including productivity suites and CRM platforms. Customers can give a maximum of two months' notice, providers must support moving exportable data within a 30-day transition period, and switching and egress charges must be eliminated from 12 January 2027. The cost of leaving is falling. A record of why customers renewed, contracted or left becomes more valuable as that cost falls, because the firm can no longer rely on friction to hold the base.
@@ -84,7 +85,7 @@ These decisions pass the test in *Where judgment arrives first*. They are freque
 
 The first agent drafts a renewal brief 90 days before each contract ends. It reads the CRM, the billing status, the usage measures and the record of past decisions on the account, and places the brief in a queue for the customer success manager. It does not email the customer. That is deliberately unglamorous, and Part 7 explains why.
 
-The store will need work first. Validity's 2026 survey of 500 marketers, as reported by MarTech, found only 21% considered their CRM data very well prepared for the AI tools they use or plan to use, and 62% said poor CRM data had probably or definitely cost their organisation revenue. The same survey found 45% already use agentic AI that can act without human review. In SaaS that combination is the one to avoid: an agent acting on usage thresholds and a CRM nobody fully trusts.
+The store will need work first. Validity's 2026 survey of 500 marketers, as reported by MarTech, found only 21% considered their CRM data very well prepared for the AI tools they use or plan to use, and 62% said poor CRM data had probably or definitely cost their organization revenue. The same survey found 45% already use agentic AI that can act without human review. In SaaS that combination is the one to avoid: an agent acting on usage thresholds and a CRM nobody fully trusts.
 
 Composite example: a vertical SaaS company walls off the product
 

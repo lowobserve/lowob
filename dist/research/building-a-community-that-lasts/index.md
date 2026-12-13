@@ -41,7 +41,7 @@ The field still counts heads. CMX's 2025 survey of 589 community professionals f
 
 An audience receives. A customer transacts. A user engages with a product. A network participant, such as a developer, liquidity provider or node operator, makes a shared system more useful. A community member participates in a group whose value is partly created by other members. One person can be all of these, but the strategies differ.
 
-The quickest test is the peer-value test: remove the company for a week and see whether members still help each other, share knowledge and organise. If activity stops, the company has an audience or a support channel. That is not a failure. The mistake is designing for one group while measuring another.
+The quickest test is the peer-value test: remove the company for a week and see whether members still help each other, share knowledge and organize. If activity stops, the company has an audience or a support channel. That is not a failure. The mistake is designing for one group while measuring another.
 
 The test can also be run on data. Common Room's 2022 analysis of 141 communities (vendor research) found members replied to each other 28% of the time outside GitHub, against 13% for staff. Where staff answer everything, the community is a help desk.
 
@@ -75,7 +75,7 @@ The first hundred community members are recruited, not attracted. Paul Graham's 
 
 **[The first hundred](https://lowob.com/research/the-first-hundred/) covers recruitment.** List 30 names: potential customers, respected builders, operators and sharp critics. Ask each for judgment on a real decision rather than attention. Give those who say yes a job with an end date. Close the loop in public, so they can see what changed because of them. Ask each for the next name. Because participation is unequal, the aim is to get the people who will do most of the work into the first hundred.
 
-**[Find your first 100 people who actually care](https://lowob.com/research/first-100-community-members/) covers operation.** Define an active member by behaviour (answering a question, testing the product, creating a resource, returning over several weeks) rather than by joining. Write a narrow member thesis. Start with one recurring ritual, such as a weekly teardown or an integration clinic, and make sure every newcomer's first question gets answered, which is what the Kraut findings point to. Give members consequential roles, run a weekly member-health review and invite the next cohort only when the first is getting consistent value. Growth through density beats growth through size: Common Room found engagement rates of 2% to 12% across surfaces, highest in smaller communities.
+**[Find your first 100 people who actually care](https://lowob.com/research/first-100-community-members/) covers operation.** Define an active member by behavior (answering a question, testing the product, creating a resource, returning over several weeks) rather than by joining. Write a narrow member thesis. Start with one recurring ritual, such as a weekly teardown or an integration clinic, and make sure every newcomer's first question gets answered, which is what the Kraut findings point to. Give members consequential roles, run a weekly member-health review and invite the next cohort only when the first is getting consistent value. Growth through density beats growth through size: Common Room found engagement rates of 2% to 12% across surfaces, highest in smaller communities.
 
 Kraut and Resnick's *Building Successful Online Communities* (MIT Press) turns the research behind this stage into design claims on contribution and commitment.
 
@@ -87,11 +87,11 @@ Opening a Discord or Telegram is one of the fastest ways for a project to feel o
 
 Platform metrics help if read correctly. Discord's Server Insights tracks visitors, communicators who post, and the share of new members who return after a week, and suggests about 30% communicators as a healthy goal. These measure presence, not whether the job is getting done.
 
-Staffing follows from the same logic. [Community management vs social media management](https://lowob.com/research/community-vs-social-media-management/) sets out why they are different jobs. Social media management is editorial: the company's voice on its accounts. Community management is hosting: members' voices in the company's spaces. Combining them by default means one gets neglected, and which one depends on the person's temperament rather than the company's needs. The resourcing gap is real: CMX found 17% of organisations had no one working full time on community, the highest share it had recorded.
+Staffing follows from the same logic. [Community management vs social media management](https://lowob.com/research/community-vs-social-media-management/) sets out why they are different jobs. Social media management is editorial: the company's voice on its accounts. Community management is hosting: members' voices in the company's spaces. Combining them by default means one gets neglected, and which one depends on the person's temperament rather than the company's needs. The resourcing gap is real: CMX found 17% of organizations had no one working full time on community, the highest share it had recorded.
 
 ## Stage 5: Use incentives as acquisition costs
 
-Incentives can overcome a cold start, distribute ownership and reward early users. They also redefine what participation means. If a project rewards transaction count, participants maximise transactions; if it rewards posting, they maximise posts. [Airdrops can buy attention. They cannot buy belief.](https://lowob.com/research/airdrops-points-community-incentives/) sets out the questions to answer before launching any incentive: the behaviour being rewarded, the durable value it creates, how it can be farmed and what happens when the reward ends.
+Incentives can overcome a cold start, distribute ownership and reward early users. They also redefine what participation means. If a project rewards transaction count, participants maximize transactions; if it rewards posting, they maximize posts. [Airdrops can buy attention. They cannot buy belief.](https://lowob.com/research/airdrops-points-community-incentives/) sets out the questions to answer before launching any incentive: the behavior being rewarded, the durable value it creates, how it can be farmed and what happens when the reward ends.
 
 The evidence on airdrops is consistent. Beyond the Messias and Dune findings above, Keyrock, a crypto market maker, reviewed 62 airdrops in 2024 and found only eight trading above their launch price after 90 days, with larger distributions holding up better than small ones.
 
@@ -111,7 +111,7 @@ Member count is the easiest number to inflate and one of the weakest indicators 
 | Distinct contributors per month | Breadth of the active core | Every community |
 | Contribution to the chosen job | Bugs, referrals, integrations, guides | Test, refer, build, teach |
 | Governance participation excluding the largest holders and team | Real distribution of decisions | Govern job |
-| Retained usage 30 days after incentives stop | The community that remains | Any incentive programme |
+| Retained usage 30 days after incentives stop | The community that remains | Any incentive program |
 | Member retention and paid revenue from referring members | Whether peer value funds the business | Media memberships |
 
 The single most important line is the retained-usage figure. Define the action that means someone is using the product, not visiting it. Run incentives for a set period, stop, and count how many keep doing it. Write the decision you will make on the result before you start; [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how. Keep that record (a member list, a contribution log and a way to reach people) on systems you own, so a platform policy change cannot take it.

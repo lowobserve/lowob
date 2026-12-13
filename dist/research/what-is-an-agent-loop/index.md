@@ -1,5 +1,7 @@
 # What Is an Agent Loop?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-agent-loop/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-28 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An agent loop is the repeated cycle in which an AI model reads the current state, decides on a next step, calls a tool, observes the result and goes round again until it finishes or a limit stops it. It is what separates an agent from a single model call. The loop itself is now standard in every major agent toolkit. What differs between agents is the context that goes in and the limits placed around it.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What an agent loop means
 
@@ -25,13 +26,13 @@ A model on its own answers once. An agent keeps going. Each pass through the loo
 
 The pattern has a short history. ReAct, from researchers at Princeton and Google Research, had models write a reasoning step, take an action such as a Wikipedia lookup, read the result and continue. Grounding each step in retrieved facts reduced the hallucination and error propagation seen when models reasoned without acting.
 
-## How it works in today's toolkits
+## How it works in current tools
 
 Anthropic's documentation for its Claude Agent SDK walks through a four-turn example. Asked to fix failing tests, the agent runs the tests, reads two files, edits one and reruns the tests, then replies in text with no tool call. That text-only reply ends the loop. The SDK offers a maximum number of turns and a maximum spend in dollars; both default to no limit, and the documentation recommends a budget as "a good default for production agents".
 
 OpenAI's Agents SDK describes the same cycle with one addition: a handoff, where control passes to a different agent. If the run exceeds its `max\_turns` setting, the SDK raises a `MaxTurnsExceeded` error.
 
-Two details matter for business use. First, context accumulates. Every tool result stays in the conversation, and when the window fills, Anthropic's SDK summarises older history. Its documentation warns that instructions from early in a session may not survive, so standing rules belong in a file reloaded on every request. Second, both SDKs let code intervene between deciding and acting. Anthropic's "hooks" can block a tool call before it runs, and its permission modes range from asking before each tool to running without approval.
+Two details matter for business use. First, context accumulates. Every tool result stays in the conversation, and when the window fills, Anthropic's SDK summarizes older history. Its documentation warns that instructions from early in a session may not survive, so standing rules belong in a file reloaded on every request. Second, both SDKs let code intervene between deciding and acting. Anthropic's "hooks" can block a tool call before it runs, and its permission modes range from asking before each tool to running without approval.
 
 An illustrative commercial loop: a meeting-prep agent searches the CRM for the account, reads the last email thread, opens the current proposal, drafts a brief and stops. Four or five turns, all read-only except one draft. Nothing in that loop needs to send.
 

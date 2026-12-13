@@ -21,7 +21,7 @@
       [".section-heading", ":scope > span, :scope > div > h2, :scope > div > p"],
       [".system-grid", ":scope > *", "panel"],
       [".research-showcase-head", ":scope > div:first-child > span, :scope > div:first-child > .research-lockup, :scope > div:last-child > h2, :scope > div:last-child > .research-view-all"],
-      [".home-research-grid", ":scope > *", "panel"],
+      [".home-research-grid:not(.v2-carousel-track)", ":scope > *", "panel"],
       [".gc-entry:not(.gc27) .gc-entry-copy", ":scope > .gc-entry-brand, :scope > h2, :scope > .gc-entry-lead, :scope > .gc-beta-form"],
       [".closing-layout", ":scope > h2, :scope > .closing-positioning, :scope > .closing-support, :scope > a"],
       [".detail-hero", ":scope > span, :scope > h1, :scope > p"],
@@ -58,6 +58,7 @@
     document.querySelectorAll(".founder-section > img").forEach((element) => register(element, 1, "visual"));
 
     document.querySelectorAll([
+      ".v2-carousel",
       ".signal-panel",
       ".contact-form-wrap",
       ".service-next",

@@ -1,5 +1,7 @@
 # Sales Capacity and Quota Setting
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/sales-capacity-and-quota-setting/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-19 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Sales capacity is the revenue a team can realistically produce in a period, given who is in seat, how long new hires take to ramp and what share of quota sellers usually attain. Quota setting should start from that number and then reconcile it with the target, not the other way round. The Bridge Group's 2026 study of 158 B2B companies found 48% of account executives at quota, down from 51% in 2024, with average ramp time at 6.2 months, the longest in the study's history. A plan that ignores those two figures is a wish with a spreadsheet attached.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Every annual plan contains a moment where a revenue target meets a sales team. In most firms of 20 to 500 people, that meeting is a division: the target divided by the number of sellers, adjusted a little for seniority and territory. The result is called a quota.
 

@@ -1,5 +1,7 @@
 # What Is Robotic Process Automation (RPA) in the Age of Agents?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-robotic-process-automation/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-28 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Robotic process automation (RPA) is software that repeats a person's actions on a screen, such as clicking, typing and copying data between applications, to run rule-based tasks. It is most useful where a system has no API or connector. In the age of agents, RPA has become the dependable executor that agents and workflows call, while models handle the judgment that RPA scripts never could.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What RPA means
 

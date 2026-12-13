@@ -1,15 +1,14 @@
 # People Inc. Is Building Custom APIs to Deliver Its Journalism to AI Agents
 
 Source: https://lowob.com/news/people-inc-publisher-api-licensing/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-02
-Function: Revenue
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: People Inc. is moving from crawling and cloud storage to custom APIs that serve article text in Markdown with author and date metadata. The API is an operating offer.
+> Summary: People Inc. is moving AI partners from crawling to custom APIs that serve article text in Markdown with author and date metadata.
 
 **IN SHORT:** Digiday reported People Inc. is building custom APIs that give AI agents article text in Markdown with author and publication or update dates, after earlier delivering via crawling and then cloud storage that supported updates and retractions.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -28,13 +27,32 @@ An API makes it easier to separate what a partner can get: a historical corpus, 
 
 ## If you already know this
 
-These are statements about one publisher's delivery direction, not the terms of any particular AI deal.
+These are statements about one publisher's delivery direction. They don't reveal the terms of any particular AI deal.
 
 Related: [The build order for media and publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/) · [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+## Go deeper
+
+* [Correction and Retraction Feeds for AI Partners](https://lowob.com/research/publisher-correction-retraction-feed/)
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [Digiday](https://digiday.com/media/people-inc-is-building-custom-apis-to-make-its-journalism-easier-for-ai-agents-to-use/)
-- [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
+* [Digiday](https://digiday.com/media/people-inc-is-building-custom-apis-to-make-its-journalism-easier-for-ai-agents-to-use/)
+* [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[The Build Order for Media and Publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/)[Event, Newsletter, and Podcast Sponsorships Explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)

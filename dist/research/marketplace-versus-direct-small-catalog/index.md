@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketplace-versus-direct-small-catalog/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-29
 
@@ -20,14 +21,14 @@ Research checked: 2026-11-29
 
 | | |
 | --- | --- |
-| Example product | $60 price, $24 to make and fulfil |
+| Example product | $60 price, $24 to make and fulfill |
 | Marketplace example | $12 fees and ads, $24 left |
 | Direct example | $3 payment and tools plus $15 acquisition, $18 left |
 | Hidden cost | Hours to run two routes |
 | Base case | Exclude repeat sales until cohorts prove them |
 
 
-![Key facts: Example product: $60 price, $24 to make and fulfil; Marketplace example: $12 fees and ads, $24 left; Direct example: $3 payment and tools plus $15 acquisition, $18 left](https://lowob.com/assets/research/batch-3/marketplace-versus-direct-small-catalog.svg)
+![Key facts: Example product: $60 price, $24 to make and fulfill; Marketplace example: $12 fees and ads, $24 left; Direct example: $3 payment and tools plus $15 acquisition, $18 left](https://lowob.com/assets/research/batch-3/marketplace-versus-direct-small-catalog.svg)
 
 ## Should a small brand sell on a marketplace or its own store first?
 

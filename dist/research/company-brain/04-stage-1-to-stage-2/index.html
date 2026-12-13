@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>When Should You Scale AI Infrastructure? Stage 1 to 2</title><link href="https://lowob.com/research/company-brain/04-stage-1-to-stage-2/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="When to scale AI infrastructure: start your company brain light, write testable triggers for moving up, and migrate with a shadow run."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="When does your company brain need to scale?"/><meta name="twitter:description" content="When to scale AI infrastructure: start your company brain light, write testable triggers for moving up, and migrate with a shadow run."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--04-stage-1-to-stage-2.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="When does your company brain need to scale?"/><meta property="og:description" content="When to scale AI infrastructure: start your company brain light, write testable triggers for moving up, and migrate with a shadow run."/><meta property="og:url" content="https://lowob.com/research/company-brain/04-stage-1-to-stage-2/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--04-stage-1-to-stage-2.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Start small, then scale: when your company brain needs more"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Stage 1 to Stage 2: When to Move Your Company Brain to a Bigger Setup"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/#article", "headline": "When does your company brain need to scale?", "description": "When to scale AI infrastructure: start your company brain light, write testable triggers for moving up, and migrate with a shadow run.", "url": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--04-stage-1-to-stage-2.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 4, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027", "https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/", "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/", "https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/04-stage-1-to-stage-2-1.svg", "caption": "Stage 1 and stage 2, layer by layer: what changes and what carries across.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/04-stage-1-to-stage-2-2.svg", "caption": "Six migration steps: freeze, baseline, build alongside, shadow run, switch, keep rollback.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/04-stage-1-to-stage-2-3.svg", "caption": "The consultancy's four stage 2 triggers written as testable statements: privacy, data size, contract and owner time.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/04-stage-1-to-stage-2-4.svg", "caption": "What good looks like for staging at 30, 60 and 90 days: Day 30: Stage 1 written, triggers written as testable statements, weekly export running; Day 60: First module live on stage 1; triggers reviewed once; Day 90: A clear stay-or-move decision, recorded with evidence.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Start small, then scale: when your company brain needs more", "item": "https://lowob.com/research/company-brain/04-stage-1-to-stage-2/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should a small company move to a bigger AI setup?", "acceptedAnswer": {"@type": "Answer", "text": "When a written trigger fires: people need privacy from each other's data, data outgrows the dashboard's database, or a contract requires a data location or audit trail. Not before."}}, {"@type": "Question", "name": "Isn't starting light just building twice?", "acceptedAnswer": {"@type": "Answer", "text": "No. Definitions, prompts, ranking rules, permissions, scored tasks and data all carry across unchanged. Only the plumbing moves."}}, {"@type": "Question", "name": "What's the minimum stage 1?", "acceptedAnswer": {"@type": "Answer", "text": "Your current tools, a dashboard with a built-in database, scheduled assistant tasks, one model, a weekly export, and your governance files."}}, {"@type": "Question", "name": "Do we need engineers for stage 2?", "acceptedAnswer": {"@type": "Answer", "text": "Not full-time. One owner with protected hours and an outside support arrangement can run a stage 2 for a team of 10 to 50 people."}}, {"@type": "Question", "name": "What should we migrate first?", "acceptedAnswer": {"@type": "Answer", "text": "The memory store, alone, with a two-cycle shadow run comparing outputs and scored-task results."}}]}]}</script><meta name="citation_title" content="Start small, then scale: when your company brain needs more"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/04-stage-1-to-stage-2/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-04-stage-1-to-stage-2" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-04-stage-1-to-stage-2" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>When does your company brain need to scale?</h1><p class="research-series-label">Chapter 4 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part I: Foundations</p><p class="research-dek">Begin with the tools you already have, write down the signs you've outgrown them, and switch without losing anything.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 15-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<p><em>Destination: a company that runs its routine work on its own judgment. We're not there yet. Here's how to build toward it.</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Wondering whether you need a big system, or whether a shared folder will do for now?</p><p><strong>In this chapter:</strong> how to start small, and how to tell when it's time to move up.</p><p><strong>You'll leave with:</strong> the three signs that you're ready for the next step.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A company brain is what your company knows and how it decides, written down somewhere you own, so any AI tool can read it.</p></div>
+<section class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> Scale your AI infrastructure in 2027 when a written trigger fires. A good vendor demo is no reason to move. Start your company brain on the lightest setup that works (we call it stage 1): your current tools, a dashboard's built-in database, scheduled assistant tasks, one model called directly, and a weekly export of everything. Write down, before you start, the specific events that will move you to stage 2: people needing privacy from each other's data, data outgrowing a single page's database, or a customer contract demanding a set data location or an audit trail. When one fires, move. Until then, don't. The parts that matter most (your definitions, prompts, ranking rules and scored tasks) carry across unchanged, so moving up is a migration of plumbing with no rebuild. Growing becomes a decision you make on evidence, the same way your workflows earn autonomy.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>Write your stage 1</strong> using the table above. If it needs any new vendor, ask why.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs, unclear value and weak risk controls</td>
+<td>Jun 2025</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner</a></td>
+</tr>
+<tr id="fact-2">
+<td>46.9% of enterprises reported AI spend over budget in the second half of 2026</td>
+<td>2026</td>
+<td><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum</a></td>
+</tr>
+<tr id="fact-3">
+<td>EU AI Act high-risk obligations, including logging and human oversight, apply to stand-alone systems from 2 December 2027</td>
+<td>May 2026</td>
+<td><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/">Gibson Dunn</a></td>
+</tr>
+<tr id="fact-4">
+<td>Gartner advised data leaders to treat a context layer as core infrastructure for agentic AI</td>
+<td>May 2026</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending">Gartner</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure id="figure-1" class="research-figure"><img src="/assets/research/company-brain/04-stage-1-to-stage-2-1.svg" alt="Stage 1 and stage 2, layer by layer: what changes and what carries across." width="1200" height="700"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+
+<h2 id="two-first-years">Two first years</h2>
+<p>Two 12-person companies started building a company brain in January 2026. Both had the same goal: stop losing deals because follow-ups slipped.</p>
+<p>The first bought big. It signed an annual contract for an enterprise agent platform, set up a cloud database, hired a contractor to build a custom dashboard and connected everything it could find. By March it had a monthly bill, a contractor invoice and an impressive demo. By June it had one workflow that sort of worked, a permissions question nobody could answer (could the junior team see the partners' notes?), and a contractor who had moved on to another client. In September the founder turned most of it off.</p>
+<p>The second started light. It wrote a one-page glossary and a permission table, used the workspace and CRM it already paid for, ran a scheduled assistant task each morning that drafted follow-ups from yesterday's meetings, and exported everything weekly. It also wrote down, before it started, three things that would make it move to something heavier. In July one of them fired: a new enterprise client's contract required an audit trail. The company moved up in three weeks, because its glossary, prompts, rules and test tasks came across unchanged. Only the plumbing moved.</p>
+<p>The difference wasn't budget or ambition. The second company decided in advance what would make it grow, and grew when that happened. That's this chapter.</p>
+<h2 id="why-start-light-at-all">Why start light at all?</h2>
+<p>Because the expensive part of a company brain is the run, more than the build, and a heavy setup runs expensively from day one.</p>
+<p>Gartner's forecast that over 40% of agentic AI projects will be canceled by the end of 2027 names three causes: escalating costs, unclear business value and inadequate risk controls. All three get worse when you start big. A platform with a minimum contract, a cloud database, a custom app and an orchestration framework has a monthly bill before it has proved a single workflow. It also has more parts that can break, more access to govern and more for the one person who owns it to understand.</p>
+<p>Starting light reverses that. You prove one workflow on tools you already have, measure it against your scored tasks (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>), and only pay for more when a specific need appears. The cost of the light version is mostly owner time, which you'd need anyway.</p>
+<p>There's a second reason. In 2026 nearly half of enterprises overshot their AI budgets. Most small teams can't absorb that kind of surprise. A light stage 1 with hard caps keeps the downside small while you learn what the system is actually worth.</p>
+<h2 id="what-does-stage-1-look-like">What does stage 1 look like?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">Stage 1: light</th>
+<th scope="col">What it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Systems of record</strong></td>
+<td>Your current tools: workspace, CRM, website, notetaker</td>
+<td>Nothing new</td>
+</tr>
+<tr>
+<td><strong>Memory store</strong></td>
+<td>A dashboard's built-in database, plus shared files for longer documents</td>
+<td>Usually included in a tool you have</td>
+</tr>
+<tr>
+<td><strong>Agents</strong></td>
+<td>Scheduled assistant tasks that run weekly or daily sweeps</td>
+<td>Included in an assistant plan, or small usage</td>
+</tr>
+<tr>
+<td><strong>Model</strong></td>
+<td>One model, called directly by the assistant</td>
+<td>Usage, under a cap</td>
+</tr>
+<tr>
+<td><strong>Front end</strong></td>
+<td>A private dashboard page each person opens in the morning</td>
+<td>Included</td>
+</tr>
+<tr>
+<td><strong>Integrations</strong></td>
+<td>The native connectors your tools already have, or one no-code automation</td>
+<td>Low</td>
+</tr>
+<tr>
+<td><strong>Safety net</strong></td>
+<td>A weekly export of every table to plain files (CSV, JSON, Markdown)</td>
+<td>Owner time</td>
+</tr>
+<tr>
+<td><strong>Governance</strong></td>
+<td>Glossary, permission table, scored tasks, decision log: all as plain files</td>
+<td>Owner time</td>
+</tr>
+</tbody>
+</table></div>
+<p>That's it. No servers, no custom code beyond a few prompts, no new vendor. For the four-partner consultancy we built a company brain for in 2026, stage 1 was a private dashboard with a built-in database, six scheduled agents and the firm's existing workspace and CRM. It ran the relationship-intelligence module (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>) for several weeks before anything heavier was even discussed.</p>
+<p><strong>What stage 1 is good at:</strong> proving value, fast changes, low cost, and teaching the team the habits (the morning triage, the reasoning ritual, the Friday review) that matter more than the technology.</p>
+<p><strong>What stage 1 is bad at:</strong> privacy between people, large data volumes, strict data location, detailed audit trails, and anything that has to run without a person opening a page.</p>
+<h2 id="what-does-stage-2-look-like">What does stage 2 look like?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">Stage 2: when you outgrow stage 1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Systems of record</strong></td>
+<td>Same tools, plus webhooks from the CRM and website so changes arrive as they happen</td>
+</tr>
+<tr>
+<td><strong>Memory store</strong></td>
+<td>A managed database (typically Postgres with vector search), in a region your contracts allow</td>
+</tr>
+<tr>
+<td><strong>Agents</strong></td>
+<td>Small scheduled cloud jobs that call a model API, each with its own log</td>
+</tr>
+<tr>
+<td><strong>Model</strong></td>
+<td>A thin gateway in front of one or more models: logs every call, enforces caps, allows swaps (<a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22</a>)</td>
+</tr>
+<tr>
+<td><strong>Front end</strong></td>
+<td>A small web app behind single sign-on, with per-person permissions</td>
+</tr>
+<tr>
+<td><strong>Integrations</strong></td>
+<td>Webhooks and an automation tool with documented flows and owners</td>
+</tr>
+<tr>
+<td><strong>Safety net</strong></td>
+<td>Automatic backups, a run log, and alerts on failure or zero output</td>
+</tr>
+<tr>
+<td><strong>Governance</strong></td>
+<td>The same files, now read by the gateway and the app: software enforces the permissions, so habit no longer has to</td>
+</tr>
+</tbody>
+</table></div>
+<p>Stage 2 is still small. It's not an enterprise platform. For most teams of 10 to 50 people it's a managed database, a handful of scheduled jobs, a gateway and a simple app, maintained by one owner with outside support.</p>
+<h2 id="when-should-you-move-to-stage-2">When should you move to stage 2?</h2>
+<p>Write these down before you start, and agree them with whoever signs off spending. Move to stage 2 when <strong>any one</strong> is true.</p>
+<h3 id="trigger-1-people-need-privacy-from-each-others-data">Trigger 1: people need privacy from each other's data</h3>
+<p>In stage 1, everyone who can open the dashboard can usually see everything in it. That's fine for a founding team. It stops being fine when:</p>
+<ul>
+<li>Partners or salespeople each bring their own networks and want to choose what others see.</li>
+<li>A new hire shouldn't see compensation-related notes, board discussions or another team's pipeline.</li>
+<li>A client's confidential material must be visible only to the people on that engagement.</li>
+</ul>
+<p>Stage 2's app behind single sign-on enforces per-person, per-row permissions. This was the trigger we wrote first for the consultancy: four partners, overlapping networks, and a rule that each partner chooses how much of their network the others can see.</p>
+<h3 id="trigger-2-the-data-outgrows-a-single-pages-database">Trigger 2: the data outgrows a single page's database</h3>
+<p>Built-in dashboard databases are convenient and limited. Signs you've hit the limit:</p>
+<ul>
+<li>Pages get slow to load or to update.</li>
+<li>A sweep that used to take minutes now times out.</li>
+<li>You need to keep years of history.</li>
+<li>You want to search across documents by meaning (vector search) as well as by keyword.</li>
+</ul>
+<h3 id="trigger-3-a-contract-requires-a-data-location-or-an-audit-trail">Trigger 3: a contract requires a data location or an audit trail</h3>
+<p>Customer contracts and security reviews increasingly ask where data is stored, who can access it, and whether you can show what an AI system did. When a contract names a region, or asks for logs of actions and approvals, stage 1's convenience tools may not be able to promise it. The EU AI Act's logging and oversight duties for high-risk systems apply from 2 December 2027; most small-company uses won't be classed as high-risk, but customers are asking the same questions regardless.</p>
+<h3 id="optional-triggers-to-consider">Optional triggers to consider</h3>
+<p>Some teams add their own. Good candidates:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Trigger</th>
+<th scope="col">Why it might apply</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A second team starts using the agents</td>
+<td>Different permissions, different definitions, more load</td>
+</tr>
+<tr>
+<td>Something must run without anyone opening a page</td>
+<td>Real-time routing, alerts, inbound handling</td>
+</tr>
+<tr>
+<td>Monthly model usage passes a set amount</td>
+<td>Time for a gateway to cap, log and route cheaper models</td>
+</tr>
+<tr>
+<td>The owner spends more than a set number of hours a week patching</td>
+<td>The light setup has become the expensive one</td>
+</tr>
+</tbody>
+</table></div>
+<p>Write each optional trigger as a number or a yes/no, never as "when it feels right."</p>
+<h2 id="what-carries-across-when-you-move-up">What carries across when you move up?</h2>
+<p>This is why starting light isn't wasted work. Everything that encodes how your company thinks travels from stage 1 to stage 2 as-is:</p>
+<ul>
+<li><strong>Definitions:</strong> the glossary (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>).</li>
+<li><strong>Prompts:</strong> the instructions each agent follows.</li>
+<li><strong>Ranking rules:</strong> fit, heat, who to call first (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>).</li>
+<li><strong>Permission table:</strong> now enforced by software instead of habit.</li>
+<li><strong>Scored tasks:</strong> re-run on stage 2 to prove nothing got worse (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>).</li>
+<li><strong>Decision log:</strong> the reasoning entries (<a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a>).</li>
+<li><strong>The data itself:</strong> exported weekly as plain files, so the migration is a simple import.</li>
+</ul>
+<p>What changes is plumbing: where the tables live, how agents are scheduled, how models are called, how people log in.</p>
+<p>This is the own-the-core stance from <a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3</a> in practice: what carries across is the core you own, and what you migrate is a rented part. Stages describe how heavy the infrastructure is; build levels describe how much of it you make. Levels 1 and 2 run comfortably on stage 1. Level 3 usually means stage 2.</p>
+<h2 id="how-to-migrate-without-breaking-anything">How to migrate without breaking anything</h2>
+<p>The migration we use, in six steps:</p>
+<figure id="figure-2" class="research-figure"><img src="/assets/research/company-brain/04-stage-1-to-stage-2-2.svg" alt="Six migration steps: freeze, baseline, build alongside, shadow run, switch, keep rollback." width="1200" height="675" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+
+<ol>
+<li><strong>Freeze the definitions.</strong> No changes to glossary, prompts or ranking rules during the move.</li>
+<li><strong>Run the scored tasks on stage 1</strong> and record the results. This is your baseline.</li>
+<li><strong>Build stage 2 alongside stage 1.</strong> Import the latest weekly export. Don't switch anything off.</li>
+<li><strong>Shadow run for two cycles.</strong> Both setups run the same sweeps and drafts; compare outputs and scored-task results side by side.</li>
+<li><strong>Switch when stage 2 matches or beats the baseline</strong> on the scored tasks and the outputs agree. Move people over, then switch off stage 1 agents.</li>
+<li><strong>Keep stage 1's last export for 90 days.</strong> It's your rollback.</li>
+</ol>
+<p>For a team of 10 to 50 people this usually takes two to four weeks of part-time work, most of it in the shadow run.</p>
+<h2 id="what-mistakes-do-teams-make">What mistakes do teams make?</h2>
+<p><strong>Starting at stage 2.</strong> The most expensive mistake. A team buys a platform, a database and an agent framework before proving one workflow, then spends months configuring while nobody uses it. If you can't name the workflow that's working in stage 1, you're not ready for stage 2.</p>
+<p><strong>Never moving.</strong> The opposite failure. A stage 1 setup that's outgrown its limits limps along with an owner patching it every week, because nobody wrote down when to move. The triggers exist to stop this.</p>
+<p><strong>Moving everything at once.</strong> Migrating the memory store, agents, gateway and app in one weekend means that when something breaks, you don't know which part. Move one layer at a time, memory store first.</p>
+<p><strong>Losing the governance in the move.</strong> Teams rebuild the plumbing and forget that the permission table was enforced by habit in stage 1. If the new app doesn't enforce it in software, you've moved backward.</p>
+<p><strong>Skipping the shadow run.</strong> Without it, you can't tell whether a change in output is the migration or a real problem.</p>
+<h2 id="a-worked-example-the-consultancys-triggers">A worked example: the consultancy's triggers</h2>
+<p>From our 2026 build, details changed.</p>
+<figure id="figure-3" class="research-figure"><img src="/assets/research/company-brain/04-stage-1-to-stage-2-3.svg" alt="The consultancy's four stage 2 triggers written as testable statements: privacy, data size, contract and owner time." width="1200" height="675" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Trigger</th>
+<th scope="col">Written as</th>
+<th scope="col">Status after the first months</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Privacy between partners</td>
+<td>"Any partner asks to keep part of their network private from the others"</td>
+<td>Expected first; drove the stage 2 design</td>
+</tr>
+<tr>
+<td>Data size</td>
+<td>"The contacts table passes the dashboard database's comfortable limit, or a sweep times out twice in a month"</td>
+<td>Not yet</td>
+</tr>
+<tr>
+<td>Contract</td>
+<td>"Any client contract specifies data location or an audit trail of AI actions"</td>
+<td>Being checked as new contracts arrive</td>
+</tr>
+<tr>
+<td>Owner time</td>
+<td>"The owner spends more than four hours a week keeping stage 1 running"</td>
+<td>Monitored at the Friday review</td>
+</tr>
+</tbody>
+</table></div>
+<p>The stage 2 design (managed Postgres with vector search in an allowed region, scheduled cloud jobs, a gateway, a small app behind single sign-on) was written in advance, so when the first trigger fires the move follows a plan.</p>
+<h2 id="does-this-look-different-in-your-kind-of-business">Does this look different in your kind of business?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Business</th>
+<th scope="col">Stage 1 setup</th>
+<th scope="col">Most likely first trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consultancy or agency</strong></td>
+<td>Dashboard with built-in database, scheduled sweeps, workspace and CRM</td>
+<td>Privacy between partners</td>
+</tr>
+<tr>
+<td><strong>B2B software (10 to 50 people)</strong></td>
+<td>CRM plus product data export, scheduled agents, one model</td>
+<td>A second team using agents; product data volume</td>
+</tr>
+<tr>
+<td><strong>Community-led product or exchange</strong></td>
+<td>Shared inbox, approved-answer library, scheduled triage</td>
+<td>Real-time routing in incidents; data location in contracts</td>
+</tr>
+<tr>
+<td><strong>Service business</strong></td>
+<td>Field-service or booking tool, missed-call text-back, one assistant</td>
+<td>Rarely needs stage 2; stays light</td>
+</tr>
+<tr>
+<td><strong>Ecommerce</strong></td>
+<td>Store platform, help desk, scheduled reports</td>
+<td>Order volume and real-time replies</td>
+</tr>
+</tbody>
+</table></div>
+<p>Some businesses never need stage 2. A five-person service business with one workflow running well should stay light and spend the money on the next workflow instead.</p>
+<h2 id="what-does-stage-2-cost">What does stage 2 cost?</h2>
+<p>The move adds five kinds of cost. Write your own numbers next to each before the trigger fires:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Cost</th>
+<th scope="col">What</th>
+<th scope="col">Typical shape</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Database</strong></td>
+<td>Managed Postgres with vector search, backups</td>
+<td>A modest monthly fee that grows with data</td>
+</tr>
+<tr>
+<td><strong>Compute</strong></td>
+<td>Scheduled cloud jobs</td>
+<td>Small; usage-based</td>
+</tr>
+<tr>
+<td><strong>Gateway</strong></td>
+<td>Managed or self-hosted</td>
+<td>A fee or hosting cost; pays for itself in caps and logs</td>
+</tr>
+<tr>
+<td><strong>App and sign-on</strong></td>
+<td>A small internal app behind single sign-on</td>
+<td>Build time once, then upkeep</td>
+</tr>
+<tr>
+<td><strong>People</strong></td>
+<td>The owner's hours rise during migration</td>
+<td>Two to four weeks of extra part-time work</td>
+</tr>
+</tbody>
+</table></div>
+<p>The biggest cost is still people. If the owner can't take on the migration, bring in outside help for the move and keep the owner on the shadow run.</p>
+<h2 id="questions-to-ask-before-you-move">Questions to ask before you move</h2>
+<ol>
+<li>Which trigger fired, and is the evidence written down?</li>
+<li>Is the weekly export current, and has it been tested as a restore?</li>
+<li>Have the scored tasks been run on stage 1 for a baseline?</li>
+<li>Who owns stage 2, and do they have the hours?</li>
+<li>What's the rollback if stage 2 underperforms in the shadow run?</li>
+<li>Which customer contracts does the new data location need to satisfy?</li>
+</ol>
+<p>If any answer is "not yet," fix it before starting the move.</p>
+<h2 id="which-chapters-does-staging-touch">Which chapters does staging touch?</h2>
+<p>Stage decisions sit between the audit and running it.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3: Keep, buy, configure or build</a></td>
+<td>What's configured versus built</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/21-scored-tasks/">Chapter 21: Scored tasks</a></td>
+<td>Scored tasks for the baseline</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22: Gateway and open standards</a></td>
+<td>The gateway arrives at stage 2</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/24-running-it/">Chapter 24: Running it</a></td>
+<td>Triggers reviewed at the monthly check</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-good-look-like-at-30-60-and-90-days">What does good look like at 30, 60 and 90 days?</h2>
+<figure id="figure-4" class="research-figure"><img src="/assets/research/company-brain/04-stage-1-to-stage-2-4.svg" alt="What good looks like for staging at 30, 60 and 90 days: Day 30: Stage 1 written, triggers written as testable statements, weekly export running; Day 60: First module live on stage 1; triggers reviewed once; Day 90: A clear stay-or-move decision, recorded with evidence." width="1200" height="560" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Stage 1 written, triggers written as testable statements, weekly export running</td>
+<td>No export yet: set it up first</td>
+</tr>
+<tr>
+<td>60</td>
+<td>First module live on stage 1; triggers reviewed once</td>
+<td>Owner patching weekly: check the owner-time trigger</td>
+</tr>
+<tr>
+<td>90</td>
+<td>A clear stay-or-move decision, recorded with evidence</td>
+<td>Drifting toward stage 2 without a trigger: stop and write one</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-objections-come-up-about-starting-light">What objections come up about starting light?</h2>
+<p><strong>"Starting light means rebuilding later."</strong> Only the plumbing moves. Definitions, prompts, rules, tests and data carry across.</p>
+<p><strong>"Our investors expect a real platform."</strong> They expect results. A working module on stage 1 is a better story than an unused platform.</p>
+<p><strong>"The dashboard database won't scale."</strong> It doesn't need to yet. That's what the data-size trigger is for.</p>
+<p><strong>"We'll lose time migrating."</strong> Two to four weeks of part-time work, done once, when a trigger proves you need it.</p>
+<h2 id="what-should-you-do-in-the-first-two-weeks">What should you do in the first two weeks?</h2>
+<p>Use these ten working days to write the stage plan before you build anything.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>List current tools by layer</td>
+<td>Stage 1 draft</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mark anything that needs a new vendor; justify it</td>
+<td>Lean stage 1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Write three triggers as testable statements</td>
+<td>Triggers</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Add optional triggers</td>
+<td>Full list</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Agree triggers with whoever approves spending</td>
+<td>Sign-off</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Set up the weekly export to plain files</td>
+<td>Export running</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Test a restore from the export</td>
+<td>Restore works</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Sketch stage 2 on one page</td>
+<td>Plan B</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Put trigger review in the monthly meeting</td>
+<td>Calendar</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Record the stage decision and why</td>
+<td>Decision record</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="who-should-set-up-stage-1">Who should set up stage 1?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-data">Warehouses and pipelines</a>, <a href="/synapse/stack/#dir-vec">Vector search</a>, <a href="/synapse/stack/#dir-gate">Model gateways</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-data-and-memory/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch04-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/the-scale-ladder/">The scale ladder</a></li>
+<li><a href="/research/what-is-a-vector-database/">What is a vector database?</a></li>
+<li><a href="/research/vector-database-vs-knowledge-graph/">Vector database vs knowledge graph</a></li>
+<li><a href="/research/the-pilot-that-survives-security-review/">The pilot that survives security review</a></li>
+</ul>
+<h2 id="what-the-research-says-in-plain-english">What the research says, in plain English</h2>
+<p>Three findings explain why starting small, and moving up only when you have a reason, works better than a big launch.</p>
+<p><strong>1. New technology often makes things worse before it makes them better.</strong> Economists looking at past waves of technology found a dip: companies spend time and money learning, reorganizing and building new habits before the gains show up. They call it a J-curve. [1]</p>
+<p><em>What it means for you:</em> expect the first month to feel slower. Judge the system after a quarter. A week is too soon.</p>
+<p><strong>2. The payoff comes from changing how work gets done. The tool only enables it.</strong> A study of hundreds of large US firms found that computers paid off most in companies that also changed how they organized work and trained people. The same spending did far less in firms that changed nothing else. [2]</p>
+<p><em>What it means for you:</em> pair every new tool with one change to how the team works, such as who checks drafts or where decisions get written down.</p>
+<p><strong>3. Small, visible wins build momentum.</strong> A well-known paper argued that big problems feel overwhelming and stall people, while a series of small, concrete wins keeps them moving and makes the next step easier. [3]</p>
+<p><em>What it means for you:</em> pick one workflow, get it working, show the team, then pick the next.</p>
+<p><strong>What we don't know yet.</strong> The J-curve research looks at whole economies and large companies over years. Nobody has measured it carefully for small firms adopting AI assistants. The shape is likely similar. The length of the dip is a guess.</p>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The triggers are the deliverable. The architecture follows from them. Write them as testable statements, agree them with whoever approves spending, and review them at the monthly check (<a href="/research/company-brain/24-running-it/">Chapter 24</a>). Keep every "build" artifact as plain files from day one so stage 2 is an import. And migrate the memory store first, alone, with a shadow run.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Write your stage 1</strong> using the table above. If it needs any new vendor, ask why.</li>
+<li><strong>Write three triggers</strong> as yes/no or numeric statements, plus any optional ones.</li>
+<li><strong>Set up the weekly export</strong> on day one, to plain files.</li>
+<li><strong>Sketch stage 2</strong> in one page now, so the move is a plan.</li>
+<li><strong>Review the triggers monthly.</strong> When one fires, run the six-step migration.</li>
+</ol>
+<h2 id="worksheet-your-stage-plan">Worksheet: your stage plan</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">Stage 1 (now)</th>
+<th scope="col">Stage 2 (when triggered)</th>
+<th scope="col">Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Systems of record</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Memory store</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Agents</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Model and gateway</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Front end</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Safety net</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Trigger</th>
+<th scope="col">Written as a testable statement</th>
+<th scope="col">Checked when</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Privacy between people</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Data size</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Contract terms</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>(Optional)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>When should a small company move to a bigger AI setup?</strong>
+When a written trigger fires: people need privacy from each other's data, data outgrows the dashboard's database, or a contract requires a data location or audit trail. Not before.</p>
+<p><strong>Isn't starting light just building twice?</strong>
+No. Definitions, prompts, ranking rules, permissions, scored tasks and data all carry across unchanged. Only the plumbing moves.</p>
+<p><strong>What's the minimum stage 1?</strong>
+Your current tools, a dashboard with a built-in database, scheduled assistant tasks, one model, a weekly export, and your governance files.</p>
+<p><strong>Do we need engineers for stage 2?</strong>
+Not full-time. One owner with protected hours and an outside support arrangement can run a stage 2 for a team of 10 to 50 people.</p>
+<p><strong>What should we migrate first?</strong>
+The memory store, alone, with a two-cycle shadow run comparing outputs and scored-task results.</p>
+<h2 id="next-move">Next move</h2>
+<p>Write your three triggers this week, as testable statements. Then read <a href="/research/company-brain/05-tool-inventory/">Chapter 5: the tool inventory</a>. Try the free <a href="/synapse/stack/">2027 stack builder</a> for a stage 1 stack by layer and the triggers that fit your answers, or <a href="/contact/?offer=synapse&source=brain-ch04">book <strong>lowob</strong> SYNAPSE</a>.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p><em>Previous: <a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3: Keep, buy, configure or build</a> · Next: <a href="/research/company-brain/05-tool-inventory/">Chapter 5: Inventory every tool</a></em></p>
+
+
+<h2 id="references">References</h2>
+<ol>
+<li>Brynjolfsson, E., Rock, D., & Syverson, C. (2021). The productivity J-curve: How intangibles complement general purpose technologies. <em>American Economic Journal: Macroeconomics, 13</em>(1), 333-372.</li>
+<li>Bresnahan, T. F., Brynjolfsson, E., & Hitt, L. M. (2002). Information technology, workplace organization, and the demand for skilled labor: Firm-level evidence. <em>The Quarterly Journal of Economics, 117</em>(1), 339-376.</li>
+<li>Weick, K. E. (1984). Small wins: Redefining the scale of social problems. <em>American Psychologist, 39</em>(1), 40-49.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)</a></li>
+<li><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026</a></li>
+<li><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/">Gibson Dunn: EU AI Act Omnibus agreement (May 2026)</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending">Gartner: Lack of semantics causes inaccurate AI agents (May 2026)</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Start small, then scale: when your company brain needs more</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/04-stage-1-to-stage-2/">https://lowob.com/research/company-brain/04-stage-1-to-stage-2/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202604stage1tostage2,
+  author  = {Wells, Chris},
+  title   = {Stage 1 to stage 2: when to move your company brain to a bigger setup},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/04-stage-1-to-stage-2/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/04-stage-1-to-stage-2/#figure-1">https://lowob.com/research/company-brain/04-stage-1-to-stage-2/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li><strong>4 Dec 2026:</strong> Reframed for Build Your Company Brain in 2027: opening story (two first years), destination line, link between stages and build levels.</li>
+<li><strong>2 Dec 2026:</strong> First published as Chapter 4 of The Company Brain.</li>
+</ul></details></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#two-first-years">Two first years</a></li><li><a href="#why-start-light-at-all">Why start light at all?</a></li><li><a href="#what-does-stage-1-look-like">What does stage 1 look like?</a></li><li><a href="#what-does-stage-2-look-like">What does stage 2 look like?</a></li><li><a href="#when-should-you-move-to-stage-2">When should you move to stage 2?</a></li><li><a href="#what-carries-across-when-you-move-up">What carries across when you move up?</a></li><li><a href="#how-to-migrate-without-breaking-anything">How to migrate without breaking anything</a></li><li><a href="#what-mistakes-do-teams-make">What mistakes do teams make?</a></li><li><a href="#a-worked-example-the-consultancys-triggers">A worked example: the consultancy's triggers</a></li><li><a href="#does-this-look-different-in-your-kind-of-business">Does this look different in your kind of business?</a></li><li><a href="#what-does-stage-2-cost">What does stage 2 cost?</a></li><li><a href="#questions-to-ask-before-you-move">Questions to ask before you move</a></li><li><a href="#which-chapters-does-staging-touch">Which chapters does staging touch?</a></li><li><a href="#what-does-good-look-like-at-30-60-and-90-days">What does good look like at 30, 60 and 90 days?</a></li><li><a href="#what-objections-come-up-about-starting-light">What objections come up about starting light?</a></li><li><a href="#what-should-you-do-in-the-first-two-weeks">What should you do in the first two weeks?</a></li><li><a href="#who-should-set-up-stage-1">Who should set up stage 1?</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#what-the-research-says-in-plain-english">What the research says, in plain English</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-your-stage-plan">Worksheet: your stage plan</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#references">References</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-04-stage-1-to-stage-2">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

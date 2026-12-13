@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Separate Work and Personal AI: The Personal Firewall</title><link href="https://lowob.com/research/personal-os/04-the-firewall/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Why your personal assistant and your work assistant must never share accounts, memory or connections, and how to set up the four walls and the crossover rules."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Keep work and personal AI apart from day one"/><meta name="twitter:description" content="Why your personal assistant and your work assistant must never share accounts, memory or connections, and how to set up the four walls and the crossover rules."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--personal-os--04-the-firewall.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Keep work and personal AI apart from day one"/><meta property="og:description" content="Why your personal assistant and your work assistant must never share accounts, memory or connections, and how to set up the four walls and the crossover rules."/><meta property="og:url" content="https://lowob.com/research/personal-os/04-the-firewall/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--personal-os--04-the-firewall.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Keep work and personal AI apart from day one"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="The Firewall: Separating Personal and Professional AI From Day One"/><meta name="citation_title" content="Keep work and personal AI apart from day one"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/03"/><meta name="citation_online_date" content="2026/12/03"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/personal-os/04-the-firewall/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="alternate" type="text/markdown" href="https://lowob.com/research/personal-os/04-the-firewall/index.md"/><meta property="article:published_time" content="2026-12-03"/><meta property="article:modified_time" content="2026-12-08"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lowob.com/research/personal-os/04-the-firewall/#article", "headline": "Keep work and personal AI apart from day one", "description": "Why your personal assistant and your work assistant must never share accounts, memory or connections, and how to set up the four walls and the crossover rules.", "url": "https://lowob.com/research/personal-os/04-the-firewall/", "mainEntityOfPage": {"@id": "https://lowob.com/research/personal-os/04-the-firewall/"}, "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--personal-os--04-the-firewall.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "datePublished": "2026-12-03", "dateModified": "2026-12-08", "inLanguage": "en", "articleSection": "Strategy", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/04-the-firewall/#figure-1", "contentUrl": "https://lowob.com/assets/research/personal-os/04-the-firewall-1.svg", "caption": "Most activity on personal AI accounts is work: 64.5% of activity on personal accounts is business use; 45.6% of personal AI activity runs on employer plans; 38% of US workers put work information in personal AI accounts.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/04-the-firewall/#figure-2", "contentUrl": "https://lowob.com/assets/research/personal-os/04-the-firewall-2.svg", "caption": "The four walls between personal and work: accounts, memory, connections, devices.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/04-the-firewall/#figure-3", "contentUrl": "https://lowob.com/assets/research/personal-os/04-the-firewall-3.svg", "caption": "The firewall over 90 days: day 30, separate accounts and stores; day 60, a crossover test with made-up data passes; day 90, the quarterly firewall check is booked and nothing has crossed unapproved.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}], "isPartOf": {"@id": "https://lowob.com/research/personal-os/#series"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Personal OS in 2027", "item": "https://lowob.com/research/personal-os/"}, {"@type": "ListItem", "position": 3, "name": "Keep work and personal AI apart from day one", "item": "https://lowob.com/research/personal-os/04-the-firewall/"}]}</script><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-personal-os-04-the-firewall" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-personal-os-04-the-firewall" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Keep work and personal AI apart from day one</h1><p class="research-series-label"><em>Chapter 4 of 25 · <a href="/research/personal-os/">Build Your Personal OS in 2027</a> · Part I: The case</em></p><p class="research-dek">Why your own assistant and your company's AI should never share an account, a memory or a device, and how to keep them apart.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-03">3 Dec 2026</time> · 12-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<p><em>Destination: your digital twin. We're not there yet. Here's how to build toward it.</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Have you ever pasted something from work into your personal ChatGPT, or the other way round?</p><p><strong>In this chapter:</strong> how to keep your work AI and your personal AI apart.</p><p><strong>You'll leave with:</strong> a short check you can run tonight.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div><section id="answer" class="handoff-answer"><p><strong>IN SHORT:</strong> Your personal OS and your company's brain must never share an account, a memory, a connection or a device profile. The reason is practical. A personal assistant that has read work email holds your employer's data on terms your employer never agreed to. A work assistant that knows about your health, money or family holds your life on terms you never agreed to, in an account you'll lose the day you leave. In 2026 the line blurred badly: one study found work happening on personal AI accounts nearly two-thirds of the time. The fix is four walls (accounts, memory, connections, devices) and a short list of crossover rules for the things that legitimately move between them, like your calendar availability. Build the walls before you connect anything.</p></section>
+<p><strong>Go deeper:</strong> <a href="/research/the-permission-problem-when-commercial-context-leaks/">The Permission Problem: When Commercial Context Leaks</a> shows how leaks happen at work, and <a href="/research/what-is-shadow-ai/">What Is Shadow AI?</a> explains why employers care.</p>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employees used personal AI accounts for work 64.5% of the time; 45.6% of personal AI activity ran on employer-paid enterprise plans</td>
+<td>May 2026</td>
+<td><a href="https://itbrief.com.au/story/employees-use-personal-ai-accounts-for-work-study-finds">IT Brief, citing Harmonic Security</a></td>
+</tr>
+<tr>
+<td>89% of workers had entered company data into AI; 31% had entered login credentials or API keys</td>
+<td>Jul 2026</td>
+<td><a href="https://zapier.com/blog/sharing-with-ai/">Zapier</a></td>
+</tr>
+<tr>
+<td>38% of US workers had put work information into a personal AI account their employer doesn't control; only 35.8% said their employer has a clear written AI policy</td>
+<td>Jul 2026</td>
+<td><a href="https://keyt.com/stacker-ai/2026/07/30/nearly-2-in-5-us-workers-have-put-company-information-into-personal-ai-accounts-and-most-dont-know-it-can-be-illegal/">Kolmogorov Law survey, via KEYT</a></td>
+</tr>
+<tr>
+<td>43% of people using personal AI accounts for work said they wanted to keep that use private from their employer</td>
+<td>Jul 2026</td>
+<td><a href="https://wsbtv.com/news/79-workers-have/YG44FEP3IQ7QZKV6VTUIQY7ZS4">Zapier survey, via WSB-TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/personal-os/04-the-firewall-1.svg" alt="Most activity on personal AI accounts is work: 64.5% of activity on personal accounts is business use; 45.6% of personal AI activity runs on employer plans; 38% of US workers put work information in personal AI accounts." width="1200" height="490"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH. Sources: Harmonic Security, May 2026; Kolmogorov Law, Jul 2026.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="why-does-the-firewall-come-before-everything-else">Why does the firewall come before everything else?</h2>
+<p>Because the leaks run both ways, and both are hard to undo.</p>
+<p><strong>Work into personal.</strong> When you paste a client email, a deck or a spreadsheet into your personal assistant, that data now sits in an account your employer doesn't control, under terms it never accepted. Its built-in memory may keep pieces of it. Depending on your contract and where you live, that can breach confidentiality terms, and a law firm's 2026 survey found most workers didn't know it can sometimes break the law. It's also how a personal assistant ends up confidently mixing a client's details into a note to your family.</p>
+<p><strong>Personal into work.</strong> When you ask the work assistant about a medical result, a loan or a family matter, that history sits in an account your employer administers. Company admins can often see usage, and some can see content. Its memory may surface your private context in a work draft. And when you leave the company, you lose access to everything you put there, while they may keep it.</p>
+<p>The data says this isn't an edge case. Harmonic Security found employees doing work on personal AI accounts 64.5% of the time, and nearly half of personal activity running on employer-paid plans. People use whichever assistant is open. The firewall's job is to make the right one the one that's open.</p>
+<h2 id="the-four-walls">The four walls</h2>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/personal-os/04-the-firewall-2.svg" alt="The four walls between personal and work: accounts, memory, connections, devices." width="1200" height="734" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<h3 id="wall-1-accounts">Wall 1: accounts</h3>
+<p>Separate sign-ins for everything that holds memory or connects to data.</p>
+<ul>
+<li><strong>Assistant:</strong> a personal account on your personal email; the work account on your work email. Never sign in to one with the other's address.</li>
+<li><strong>Email and calendar:</strong> life admin goes to a personal address. Move bills, banks, insurers, doctors, schools and subscriptions off your work email now; you'll lose them when you leave.</li>
+<li><strong>Drive:</strong> personal documents in a personal drive. Not in a "Personal" folder on the work drive.</li>
+<li><strong>Password manager:</strong> a personal vault for personal accounts. If your employer provides one, that's for work accounts only.</li>
+</ul>
+<h3 id="wall-2-memory">Wall 2: memory</h3>
+<p>Each assistant should only remember its own side of your life.</p>
+<ul>
+<li>Read the memory in each account (<a href="/research/personal-os/01-your-life-is-a-fingerprint/">Chapter 1</a> asked you to). Delete anything that belongs on the other side.</li>
+<li>Turn off memory in the work assistant for anything personal, or use its temporary or incognito mode for the occasional personal question. Better: don't ask it personal questions.</li>
+<li>Keep your core files (<a href="/research/personal-os/03-own-the-core/">Chapter 3</a>) in your personal drive. A work version of your profile, if you want one, is a different, shorter file that says nothing about your private life.</li>
+</ul>
+<h3 id="wall-3-connections">Wall 3: connections</h3>
+<p>Each assistant connects only to its own side.</p>
+<ul>
+<li>The personal assistant connects to personal email, calendar, drive and, if you choose, a read-only money view. Never to work email, Slack, CRM or work drive.</li>
+<li>The work assistant connects only to what your employer approves. Never to personal email or bank accounts.</li>
+<li>Check the connected-apps list on both sides now. Remove anything that crosses (<a href="/research/personal-os/08-permissions-and-scorecard/">Chapter 8</a>).</li>
+</ul>
+<h3 id="wall-4-devices-and-browsers">Wall 4: devices and browsers</h3>
+<p>The walls leak most often through the browser.</p>
+<ul>
+<li>Use separate browser profiles for work and personal, each signed in to its own accounts. Assistant extensions and sidebars installed in the work profile only see work; in the personal profile, only personal.</li>
+<li>On a work laptop, assume your employer can see what's on it. Keep personal assistants off it, or at minimum in a separate profile you'd be comfortable with them seeing.</li>
+<li>On your phone, use the separate work profile or app container if your phone and employer support it.</li>
+</ul>
+<h2 id="the-crossover-rules">The crossover rules</h2>
+<p>Some things legitimately need to cross. Write down exactly what, and how.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What crosses</th>
+<th scope="col">Direction</th>
+<th scope="col">How</th>
+<th scope="col">Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your availability</td>
+<td>Personal → work</td>
+<td>Free/busy only, from the personal calendar into the work calendar</td>
+<td>Show "busy," never the title or details</td>
+</tr>
+<tr>
+<td>Work hours</td>
+<td>Work → personal</td>
+<td>A recurring block on the personal calendar</td>
+<td>The personal assistant knows when you're working, with no detail on what</td>
+</tr>
+<tr>
+<td>Expense receipts</td>
+<td>Personal → work</td>
+<td>Forward the single receipt to the work expense tool</td>
+<td>Never connect the personal bank to work tools</td>
+</tr>
+<tr>
+<td>Your work contacts who are also friends</td>
+<td>Both</td>
+<td>One entry on each side, each with only its own context</td>
+<td>No shared contact database</td>
+</tr>
+<tr>
+<td>Professional development, job search</td>
+<td>Personal only</td>
+<td>Personal assistant, personal email</td>
+<td>Never on employer systems</td>
+</tr>
+<tr>
+<td>Self-employed or founder? Company money</td>
+<td>Company only</td>
+<td>Company accounts, company tools</td>
+<td>Personal and business finances never in one view</td>
+</tr>
+</tbody>
+</table></div>
+<p>That last row is the one founders and the self-employed get wrong most. If you run a company, its books, clients and team belong in the company's systems, governed the company's way. That's what <a href="/synapse/"><strong>lowob</strong> SYNAPSE</a> builds for businesses, and why the personal OS is a separate thing. Your personal OS may know that you run a company, and when you're busy with it. It shouldn't hold the company's data.</p>
+<h2 id="what-about-founders-and-the-self-employed">What about founders and the self-employed?</h2>
+<p>When you are the company, the walls feel artificial. Build them anyway, for three reasons.</p>
+<ol>
+<li><strong>Clients and partners will ask.</strong> Security questionnaires now ask where client data goes and which AI tools touch it. "My personal ChatGPT" is not an answer that survives a review.</li>
+<li><strong>The company may outlive your role in it.</strong> Sell it, take on partners or hire a successor, and the company's memory needs to go with the company. Your personal account is the wrong home for it.</li>
+<li><strong>Taxes and liability.</strong> Mixed personal and business records make tax season harder and can weaken the separation between you and your company. Talk to your accountant; the firewall makes their job easier.</li>
+</ol>
+<p>The setup is the same four walls, with the company as the "work" side: a company domain for business email, company accounts for business AI, company drive for business files.</p>
+<h2 id="what-if-my-employer-doesnt-give-me-an-ai-assistant">What if my employer doesn't give me an AI assistant?</h2>
+<p>Then you have three honest options. Ask for one. Use your personal assistant only for work that contains no company, client or colleague information: general research, learning, drafting from scratch. Or don't use AI for that work. What you shouldn't do is paste company data into a personal account and hope. In the 2026 surveys, the most common reason for using personal accounts was simply that people preferred them, and the second was that getting an approved tool was too slow. Both are reasons to ask first. Neither justifies a leak.</p>
+<h2 id="how-to-tell-your-firewall-is-working">How to tell your firewall is working</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Test</th>
+<th scope="col">Pass if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ask your personal assistant what it knows about your employer's clients</td>
+<td>It knows nothing beyond the company name</td>
+</tr>
+<tr>
+<td>Ask your work assistant what it knows about your family, health or money</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Check connected apps on your personal Google, Apple or Microsoft account</td>
+<td>No work tools</td>
+</tr>
+<tr>
+<td>Check connected apps on your work account</td>
+<td>No personal email, bank or drive</td>
+</tr>
+<tr>
+<td>Imagine you left your job today</td>
+<td>You lose nothing personal</td>
+</tr>
+<tr>
+<td>Open your personal browser profile</td>
+<td>Signed in to personal accounts only</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-does-a-leak-across-the-wall-actually-look-like">What does a leak across the wall actually look like?</h2>
+<p>Rarely dramatic. Usually one of these:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Leak</th>
+<th scope="col">How it happens</th>
+<th scope="col">The wall that stops it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A client file in your personal assistant</td>
+<td>You pasted it in to get help with a deadline at 11 p.m.</td>
+<td>Accounts: work tasks happen in the work assistant or not at all</td>
+</tr>
+<tr>
+<td>Your health or family details in a work tool</td>
+<td>A personal note synced into a work notebook</td>
+<td>Memory: no shared history, no shared notes app</td>
+</tr>
+<tr>
+<td>A personal assistant reading your work inbox</td>
+<td>You connected your work email to a personal account "just to try it"</td>
+<td>Connections: work email connects only to tools your employer approved</td>
+</tr>
+<tr>
+<td>Work content on a personal phone backup</td>
+<td>A work app's files saved to personal cloud storage</td>
+<td>Devices: a work profile, or a separate device</td>
+</tr>
+<tr>
+<td>Your employer's AI seeing your private life</td>
+<td>Personal questions asked in the work assistant</td>
+<td>Accounts again: the work assistant is for work</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-are-the-red-flags-that-your-wall-has-a-gap">What are the red flags that your wall has a gap?</h2>
+<ul>
+<li>One email account receives both personal and work mail.</li>
+<li>Your personal assistant suggests something it could only know from work.</li>
+<li>You've pasted work content into a personal tool in the last month.</li>
+<li>Your work laptop syncs to a personal cloud drive.</li>
+<li>You can't say which assistant your employer allows, or whether it keeps your prompts.</li>
+</ul>
+<h2 id="what-changes-for-different-kinds-of-work">What changes for different kinds of work?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Your situation</th>
+<th scope="col">What the wall looks like</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee with an approved work assistant</td>
+<td>Two assistants, two accounts. Work never enters personal; personal never enters work.</td>
+</tr>
+<tr>
+<td>Employee with no approved assistant</td>
+<td>Don't use a personal assistant for work content. Use it for your own learning and planning, with no client or company data.</td>
+</tr>
+<tr>
+<td>Self-employed or founder</td>
+<td>You own both sides, but the wall still matters: client confidentiality, tax records and audits. Separate workspaces, separate stores.</td>
+</tr>
+<tr>
+<td>Regulated work (health, finance, law)</td>
+<td>Assume no personal tool may touch work data. Check your firm's policy before anything else.</td>
+</tr>
+<tr>
+<td>Two jobs or a side business</td>
+<td>Three spaces, kept apart. Each client or employer gets its own.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-long-does-it-take-to-build-the-wall">How long does it take to build the wall?</h2>
+<p>About an afternoon for most people: create or confirm separate accounts, move any work files out of personal storage, disconnect work email from personal tools, and set up a work profile on your phone if your employer offers one. The crossover rules take another half hour to write.</p>
+<h2 id="how-will-you-know-the-wall-holds">How will you know the wall holds?</h2>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/personal-os/04-the-firewall-3.svg" alt="The firewall over 90 days: day 30, separate accounts and stores; day 60, a crossover test with made-up data passes; day 90, the quarterly firewall check is booked and nothing has crossed unapproved." width="1200" height="501" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Run the test from the worksheet with made-up data: ask your personal assistant about a fake client, and your work assistant about a fake family appointment. Neither should know.</p>
+<h2 id="three-ways-to-build-the-wall">Three ways to build the wall</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">On your own</th>
+<th scope="col">With the right tools</th>
+<th scope="col">With us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it looks like</td>
+<td>The firewall check worksheet, once a quarter</td>
+<td>A password manager with separate vaults and a phone work profile (<a href="/research/lowob-top-picks-2027-security-and-privacy/">security picks</a>)</td>
+<td><a href="/contact/?offer=cortex&source=pos-ch04-ways"><strong>lowob</strong> CORTEX</a> sets up the spaces and crossover rules; <a href="/synapse/"><strong>lowob</strong> SYNAPSE</a> does the company side</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Employees with simple setups</td>
+<td>Founders and the self-employed</td>
+<td>Anyone handling client or regulated data</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tools-for-this-chapter">Tools for this chapter</h2><p>To compare the apps that do this job, start with these two lists in <span class="lk"><b>lowob</b> CORTEX</span>. Each one says what the app can read, what it can do on its own and what it costs.</p><ul><li><a href="/cortex/stack/passwords-and-privacy/">The Best Password Managers and Data Removal Services for 2027</a></li><li><a href="/cortex/stack/email-and-calendar/">The Best AI Email and Calendar Apps for 2027</a></li><li><a href="/cortex/builder/">Build your own stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li></ul>
+<aside class="po-scenario lw-download" aria-label="Scenario"><h2 id="scenario">Scenario</h2><p>Maya, a tax partner, writes one rule at the top of her assistant&#x27;s profile: never accept anything about a client. The firewall is the reason she can use a personal assistant at all.</p><p class="lw-dl-note">Read the portrait: <a href="/research/personal-os-for-lawyers-and-accountants/">A Personal OS for Lawyers and Accountants: Client Secrets Stay Out</a></p></aside>
+
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/what-is-an-ai-acceptable-use-policy/">What Is an AI Acceptable Use Policy?</a>: what your employer's policy should say.</li>
+<li><a href="/research/what-is-permission-aware-retrieval/">What Is Permission-Aware Retrieval?</a>: how company systems decide who sees what.</li>
+<li><a href="/research/company-brain/06-owners-and-permissions/">Owners and Permissions</a>: the company side of the wall.</li>
+<li><a href="/research/what-is-zero-data-retention/">What Is Zero Data Retention?</a>: what happens to what you type.</li>
+</ul>
+<h2 id="what-the-research-says-in-plain-english">What the research says, in plain English</h2>
+<p>Three findings explain why a clear line between work and personal AI is worth the effort.</p>
+<p><strong>1. Work and home are different roles, and switching between them takes effort.</strong> Researchers who study daily life describe work and home as roles we move between many times a day. Every switch has a small cost, and blurred lines make the switching harder. [1]</p>
+<p><em>What it means for you:</em> separate accounts and browser profiles make the switch automatic, so you don't have to think about which assistant you're talking to.</p>
+<p><strong>2. Feeling in control of the line matters more than where you draw it.</strong> A study of people working from home found that those who felt in control of how they separated work and life were less stressed, whatever their arrangement looked like. [2]</p>
+<p><em>What it means for you:</em> there's no single right setup. Write down your own crossover rules and stick to them.</p>
+<p><strong>3. Privacy is about information staying where it was shared.</strong> An influential way of thinking about privacy says the problem is information moving out of the setting it was shared in, like a health detail you told your family ending up in a work tool. [3]</p>
+<p><em>What it means for you:</em> the question for any crossover is simple. Would the person who shared this expect it to end up here?</p>
+<p><strong>What we don't know yet.</strong> This research predates AI assistants that remember. How much personal detail drifts into work tools, and the reverse, is only starting to be measured, mostly by security companies rather than independent researchers.</p>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The walls are boring and they're the whole game. Separate accounts, separate memories, separate connections, separate browser profiles, and a written list of what crosses (availability as free/busy, receipts one at a time, nothing else). Do it now, while each side is small; separating them later means reading through years of mixed memory.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Move every life-admin account off your work email</strong> this week.</li>
+<li><strong>Read both assistants' memories</strong> and delete anything from the other side.</li>
+<li><strong>Make two browser profiles</strong> and move each assistant's extension to the right one.</li>
+<li><strong>Review connected apps</strong> on both your personal and work accounts; remove crossings.</li>
+<li><strong>Write your crossover rules</strong> in your Permissions file, using the table above.</li>
+<li><strong>Founders:</strong> list the company data you currently hold in personal tools, and move it.</li>
+</ol>
+<h2 id="worksheet-the-firewall-check">Worksheet: the firewall check</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Wall</th>
+<th scope="col">Personal side</th>
+<th scope="col">Work side</th>
+<th scope="col">Crossings found</th>
+<th scope="col">Fixed?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accounts</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Memory</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Connections</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Devices and browsers</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Crossover rules written?</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Should I use my personal ChatGPT or Claude for work?</strong>
+Not for anything containing company, client or colleague information, unless your employer explicitly allows it. Use the tool your employer provides, or ask for one.</p>
+<p><strong>Can my employer see my AI chats?</strong>
+On an employer-provided account, often yes: admins can typically see usage and sometimes content, depending on the plan and settings. Assume they can. Your personal account on your personal email is different, but not if you use it on a work device they monitor.</p>
+<p><strong>What should never cross from work to personal?</strong>
+Client, customer, colleague and company data of any kind, including documents, emails, numbers and credentials.</p>
+<p><strong>What can safely cross?</strong>
+Free/busy availability, a work-hours block, and individual receipts forwarded for expenses. Write the list down and keep it short.</p>
+<p><strong>I'm self-employed. Do I really need two of everything?</strong>
+Two accounts, yes: one for the business, one for your life. It protects your clients, makes tax time easier, and means the business can be sold or handed over cleanly.</p>
+<p><strong>Can I use my personal ChatGPT or Claude for work?</strong>
+Only if your employer allows it, and never with confidential or client data. When in doubt, use the work tool or nothing.</p>
+<p><strong>What can cross the wall?</strong>
+Specific facts you approve, one at a time, like "busy 2 to 3 p.m." Never raw records.</p>
+<h2 id="next-move">Next move</h2>
+<p>Run the firewall check above. Then read <a href="/research/personal-os/08-permissions-and-scorecard/">Chapter 8: what your assistant can see</a> and, when you're ready to act, <a href="/research/personal-os/23-guardrails/">Chapter 23: what it may do alone</a>. For your own life, <a href="/contact/?offer=cortex&source=pos-ch04">book <strong>lowob</strong> CORTEX</a>. For your company's side of the wall, <a href="/contact/?offer=synapse&source=pos-ch04">book <strong>lowob</strong> SYNAPSE</a>; <a href="/research/company-brain/06-owners-and-permissions/">The Company Brain's chapter on owners and permissions</a> and <a href="/research/company-brain/20-human-gates/">its chapter on human gates</a> cover the rules there.</p>
+<p><em>Previous: <a href="/research/personal-os/03-own-the-core/">Chapter 3: Own the core, rent the parts</a> · Next: <a href="/research/personal-os/05-the-life-audit/">Chapter 5: The life audit</a></em></p>
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>
+<p><strong>3 Dec 2026:</strong> Expanded to the full <strong>lowob</strong> RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from <strong>lowob</strong> RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> Facts and links rechecked; voice pass; chart drawn to the <strong>lowob</strong> RESEARCH style.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> First published as Chapter 4 of The Personal OS.</p>
+</li>
+</ul>
+<h2 id="references">References</h2>
+<ol>
+<li>Ashforth, B. E., Kreiner, G. E., & Fugate, M. (2000). All in a day's work: Boundaries and micro role transitions. <em>Academy of Management Review, 25</em>(3), 472-491.</li>
+<li>Kossek, E. E., Lautsch, B. A., & Eaton, S. C. (2006). Telecommuting, control, and boundary management: Correlates of policy use and practice, job control, and work-family effectiveness. <em>Journal of Vocational Behavior, 68</em>(2), 347-367.</li>
+<li>Nissenbaum, H. (2004). Privacy as contextual integrity. <em>Washington Law Review, 79</em>(1), 119-157.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://itbrief.com.au/story/employees-use-personal-ai-accounts-for-work-study-finds">IT Brief: Employees use personal AI accounts for work (Harmonic Security, May 2026)</a></li>
+<li><a href="https://securitybrief.co.uk/story/employees-use-personal-ai-accounts-for-work-study">SecurityBrief UK: Harmonic Security study details (May 2026)</a></li>
+<li><a href="https://zapier.com/blog/sharing-with-ai/">Zapier: 79% of workers have entered sensitive info into AI (Jul 2026)</a></li>
+<li><a href="https://wsbtv.com/news/79-workers-have/YG44FEP3IQ7QZKV6VTUIQY7ZS4">WSB-TV: Zapier survey findings (Jul 2026)</a></li>
+<li><a href="https://keyt.com/stacker-ai/2026/07/30/nearly-2-in-5-us-workers-have-put-company-information-into-personal-ai-accounts-and-most-dont-know-it-can-be-illegal/">KEYT: Kolmogorov Law survey on personal AI accounts (Jul 2026)</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Keep work and personal AI apart from day one</cite>. <b>lowob</b> RESEARCH. Published 3 December 2026, updated 3 December 2026. <a href="/research/personal-os/04-the-firewall/">https://lowob.com/research/personal-os/04-the-firewall/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026thefirewallseparatingper,
+  author = {Wells, Chris},
+  title = {The firewall: separating personal and professional AI from day one},
+  organization = {lowob},
+  date = {2026-12-03},
+  url = {https://lowob.com/research/personal-os/04-the-firewall/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="#figure-1">https://lowob.com/research/personal-os/04-the-firewall/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#why-does-the-firewall-come-before-everything-else">Why does the firewall come before everything else?</a></li><li><a href="#the-four-walls">The four walls</a></li><li><a href="#the-crossover-rules">The crossover rules</a></li><li><a href="#what-about-founders-and-the-self-employed">What about founders and the self-employed?</a></li><li><a href="#what-if-my-employer-doesnt-give-me-an-ai-assistant">What if my employer doesn't give me an AI assistant?</a></li><li><a href="#how-to-tell-your-firewall-is-working">How to tell your firewall is working</a></li><li><a href="#what-does-a-leak-across-the-wall-actually-look-like">What does a leak across the wall actually look like?</a></li><li><a href="#what-are-the-red-flags-that-your-wall-has-a-gap">What are the red flags that your wall has a gap?</a></li><li><a href="#what-changes-for-different-kinds-of-work">What changes for different kinds of work?</a></li><li><a href="#how-long-does-it-take-to-build-the-wall">How long does it take to build the wall?</a></li><li><a href="#how-will-you-know-the-wall-holds">How will you know the wall holds?</a></li><li><a href="#three-ways-to-build-the-wall">Three ways to build the wall</a></li><li><a href="#tools-for-this-chapter">Tools for this chapter</a></li><li><a href="#scenario">Scenario</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#what-the-research-says-in-plain-english">What the research says, in plain English</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-the-firewall-check">Worksheet: the firewall check</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#references">References</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this chapter"><p class="r2-eyebrow">Tools for this chapter</p><ul><li><a href="/cortex/stack/passwords-and-privacy/">Password Managers and Data Removal Services</a></li><li><a href="/cortex/stack/email-and-calendar/">AI Email and Calendar Apps</a></li><li><a href="/cortex/builder/">Build your stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li><li><a href="/research/ground-control/directory/#gc-cortex-tools">Browse the CORTEX directory</a></li><li><a href="/contact/?offer=review&amp;source=personal-os">Suggest a tool</a></li></ul></aside></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-personal-os-04-the-firewall">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

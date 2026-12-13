@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mipcom-cannes-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:MIPCOM Cannes 2027
+URL:https://lowob.com/research/ground-control/events/#mipcom-cannes-2027
+DESCRIPTION:Palais des Festivals, Cannes, France
+END:VEVENT
+END:VCALENDAR

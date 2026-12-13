@@ -1,12 +1,13 @@
-# B2B Marketing Statistics 2026, Sourced and Dated
+# B2B Marketing Statistics for 2027, Sourced and Dated
 
 Source: https://lowob.com/research/b2b-marketing-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Growth
 Research checked: 2026-11-28
 
-> Summary: 58 B2B marketing statistics for 2026 on budgets, AI, content, buyers and thought leadership, each with its value, date and source link. Refreshed monthly.
+> Summary: 58 B2B marketing statistics to plan 2027 on: budgets, AI, content, buyers and thought leadership, each with its value, date and source. Refreshed monthly.
 
 <section id="answer">
 

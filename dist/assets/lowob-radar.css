@@ -56,3 +56,33 @@
   .lr-head-l::before, .lr-readout.is-flash { animation: none; }
 }
 
+
+/* lowob radar, Dec 2026 changes (G-04). Paste at the END of /assets/lowob-radar.css,
+   or load this file right after it. Nothing above it needs editing. */
+
+/* No monospace in the radar */
+.lr { --lr-label-font: Arial, Helvetica, sans-serif; }
+
+/* Sector labels: no dark fill behind them */
+.lr-sector { background: transparent; }
+
+/* Readout: a plain rounded card, no coloured bar on the left */
+.lr-readout,
+.lr-readout.is-deadline {
+  border: 1px solid #2c2c2c;
+  border-left: 1px solid #2c2c2c;
+  border-radius: 10px;
+  background: #0d0d0d;
+  padding: 14px 16px 15px;
+}
+.lr-ro-meta { font: 12px/1.3 Arial, Helvetica, sans-serif; letter-spacing: 0; text-transform: none; }
+.lr-ro-when,
+.lr-readout:not(.is-deadline) .lr-ro-when { color: #b8b9b5; font: 11px/1.3 Arial, Helvetica, sans-serif; letter-spacing: .04em; }
+@keyframes lr-flash-card { from { background: #141a13; } to { background: #0d0d0d; } }
+.lr-readout.is-flash { animation: lr-flash-card .6s ease-out; }
+@media (prefers-reduced-motion: reduce) { .lr-readout.is-flash { animation: none; } }
+
+/* Legend marks for the new types */
+.lr-k-outlook { border: 1.5px solid var(--lr-lime, #39FF14); border-radius: 50%; }
+.lr-k-guide { border: 1.2px solid #f3f3ef; transform: scale(.85); }
+.lr-k-tool { background: var(--lr-lime, #39FF14); }

@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: People share what they know when they get something back in the same moment. A promise of future collective value is a public-goods problem, and two decades of research on knowledge sharing show it gets under-supplied. Knowledge capture should give a private, immediate, visible return: precedent, a warning, work done for them, or credit when their record is reused.
 
-People share what they know when they get something back in the same moment. A promise of future collective value is a public-goods problem, and public goods are under-supplied: organisational researchers have described knowledge sharing as a social dilemma since at least 2002. The smartest capture designs are two-way. The system gives the person something useful at the moment of work and takes their knowledge in return, and both halves land in the same interaction. Make the return private, immediate and visible.
+People share what they know when they get something back in the same moment. A promise of future collective value is a public-goods problem, and public goods are under-supplied: organizational researchers have described knowledge sharing as a social dilemma since at least 2002. The smartest capture designs are two-way. The system gives the person something useful at the moment of work and takes their knowledge in return, and both halves land in the same interaction. Make the return private, immediate and visible.
 
 *Figure: No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.*
 
@@ -15,11 +15,11 @@ People share what they know when they get something back in the same moment. A p
 
 Every capture prompt in a decision system is a small trade. The person spends time writing down a reason, a context or an outcome. Someone else, usually later, gets the benefit. When the return to the contributor is "it will help the team", the trade does not clear.
 
-This is not a new observation. Cabrera and Cabrera, writing in Organization Studies in 2002, framed knowledge sharing in organisations as a social dilemma of the public-goods kind. Sharing costs the contributor time and sometimes advantage, while the group benefits whether or not each person contributed. Non-contribution is individually tempting, and a few free riders can pull a group into a low-cooperation equilibrium. Their remedies were to restructure the payoffs, to show contributors their efficacy, and to strengthen group identity.
+This is not a new observation. Cabrera and Cabrera, writing in Organization Studies in 2002, framed knowledge sharing in organizations as a social dilemma of the public-goods kind. Sharing costs the contributor time and sometimes advantage, while the group benefits whether or not each person contributed. Non-contribution is individually tempting, and a few free riders can pull a group into a low-cooperation equilibrium. Their remedies were to restructure the payoffs, to show contributors their efficacy, and to strengthen group identity.
 
-The empirical work since has refined the picture rather than overturned it. Kankanhalli, Tan and Wei's 2005 study of electronic knowledge repositories in public-sector organisations found that knowledge self-efficacy and enjoyment in helping others significantly predicted contribution, while the effect of codification effort depended on context. People contribute when they believe what they know is useful and when the act itself is rewarding. Both are in the designer's hands.
+The empirical work since has refined the picture rather than overturned it. Kankanhalli, Tan and Wei's 2005 study of electronic knowledge repositories in public-sector organizations found that knowledge self-efficacy and enjoyment in helping others significantly predicted contribution, while the effect of codification effort depended on context. People contribute when they believe what they know is useful and when the act itself is rewarding. Both are in the designer's hands.
 
-So the economics are simple. The contributor pays now, the organisation collects later, and rational people stop paying. Price the trade so it clears in the session.
+So the economics are simple. The contributor pays now, the organization collects later, and rational people stop paying. Price the trade so it clears in the session.
 
 ## Four returns that clear on the spot
 
@@ -81,7 +81,7 @@ Measure return visits per user per week. If they are not rising, the give side i
 
 ### Why don't employees contribute to knowledge management systems?
 
-Contributors pay now while the organisation collects later, so rational people stop paying. Researchers have described this as a public-goods social dilemma since 2002. It is a pricing problem, not a culture problem.
+Contributors pay now while the organization collects later, so rational people stop paying. Researchers have described this as a public-goods social dilemma since 2002. It is a pricing problem, not a culture problem.
 
 ### How do I get people to share knowledge in a decision system?
 

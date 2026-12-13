@@ -11,7 +11,7 @@ Brand safety keeps a company's ads away from content that would harm it by assoc
 
 Brand safety is the practice of keeping a company's ads away from content that would harm it by association: violence, hate, illegal activity, adult material, misinformation. Brand suitability is the narrower practice of keeping ads near content that fits the brand and away from content that is legal and harmless but wrong for it: a children's product beside crime reporting, a wealth product beside a story about layoffs.
 
-Both matter. Both are also enforced by blunt tools that cost advertisers more reach than they realise.
+Both matter. Both are also enforced by blunt tools that cost advertisers more reach than they realize.
 
 ## How enforcement works
 
@@ -44,7 +44,7 @@ The advertiser loses reach among engaged, affluent readers; the publisher loses 
 
 For five years the industry had a shared reference point. The World Federation of Advertisers launched the Global Alliance for Responsible Media (GARM) in 2019, after footage of the Christchurch mosque shootings was live-streamed on Facebook. GARM published a Brand Safety Floor, content no advertiser should fund, and an adjacency standards framework setting out how close an ad could sit to sensitive content. It gave buyers, platforms and vendors a common vocabulary.
 
-GARM was discontinued in August 2024, days after X filed an antitrust lawsuit against it, the WFA and several members, alleging an organised advertiser boycott. GARM said the case had drained its resources. Its documents can still be read, but they are no longer maintained, so buyers cannot treat them as a current industry standard.
+GARM was discontinued in August 2024, days after X filed an antitrust lawsuit against it, the WFA and several members, alleging an organized advertiser boycott. GARM said the case had drained its resources. Its documents can still be read, but they are no longer maintained, so buyers cannot treat them as a current industry standard.
 
 The practical consequence is that there is no longer an industry default to defer to. Each buyer has to set and document its own standard. That is more work, and it is also an opportunity: suitability was always a judgment about fit that should be made by the brand, and our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) is a better starting point for that judgment than any vendor's default list.
 

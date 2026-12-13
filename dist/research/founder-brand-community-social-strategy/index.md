@@ -19,7 +19,7 @@ This wastes the reason those channels exist separately.
 
 People follow founders to understand how they see the world, why they are building and how they make decisions.
 
-That can mean explaining a difficult tradeoff, sharing a lesson from building, recognising a customer or partner, or expressing a view on where the market is heading. The founder has credibility because they are close to these decisions, not because they repeat the latest press release.
+That can mean explaining a difficult tradeoff, sharing a lesson from building, recognizing a customer or partner, or expressing a view on where the market is heading. The founder has credibility because they are close to these decisions, not because they repeat the latest press release.
 
 The audience for that view is commercial as well as social. In the 2024 Edelman-LinkedIn B2B Thought Leadership Impact Report, 73% of decision-makers said a firm's thought leadership was a more trustworthy basis for judging its capabilities than its marketing materials. Our piece on [thought leadership that sales can use](https://lowob.com/research/thought-leadership-that-sales-can-use/) covers how a founder's position turns into discovery questions and objection answers, and the [founder interview content engine](https://lowob.com/research/founder-interview-content-engine/) covers how to produce it without making the founder a full-time creator.
 
@@ -27,11 +27,11 @@ It should not become a copy-and-paste distribution endpoint for every press rele
 
 ## The company account: clarity and proof
 
-The company account is the canonical source for what the organisation knows, offers, ships and can substantiate.
+The company account is the canonical source for what the organization knows, offers, ships and can substantiate.
 
 Use it for reliable product explanations, launches, customer and partner evidence, helpful educational resources, event information, recruiting updates and corrections. Readers should know where to find the authoritative version of a claim.
 
-Its tone can be recognisable without pretending to be a person. The standard is clarity, consistency and reliability. Cadence helps here in a way it does not for founders: LinkedIn's own guidance, vendor advice from the platform, says companies that post weekly see twice the engagement on their Page content, and recommends notifying employees of important posts no more than once a week.
+Its tone can be recognizable without pretending to be a person. The standard is clarity, consistency and reliability. Cadence helps here in a way it does not for founders: LinkedIn's own guidance, vendor advice from the platform, says companies that post weekly see twice the engagement on their Page content, and recommends notifying employees of important posts no more than once a week.
 
 ## Community channels: participation and interpretation
 
@@ -65,7 +65,7 @@ The underlying fact is consistent. The value added by each voice is different.
 
 ## Define boundaries before a difficult moment
 
-Account roles become especially important during incidents, rumours, market volatility or criticism.
+Account roles become especially important during incidents, rumors, market volatility or criticism.
 
 Decide which account publishes confirmed facts, when a founder speaks personally, what moderators can answer and when legal, security or executive review is required. Keep updates in one durable place so speculation cannot replace the company's official account.
 
@@ -73,7 +73,7 @@ For listed companies, regulators have already drawn this line. In 2013 the US SE
 
 Disclosure applies on personal accounts too. The FTC's staff guidance says that when an employee promotes their employer's product, "listing your employer on your profile page isn't enough"; the connection should be clear in the post. A founder's connection to their own company is usually obvious, but staff and advisers posting about a launch should say who they work for.
 
-Without these rules, urgency produces contradictory messages and unauthorised interpretation.
+Without these rules, urgency produces contradictory messages and unauthorized interpretation.
 
 ## Create a practical operating matrix
 
@@ -84,7 +84,7 @@ Give each recurring content type a primary account, a responsible owner, any req
 | Market opinion | Founder | Founder | Founder only | Company links to a fuller article |
 | Product launch | Company | Product marketing | Product and legal for claims | Founder explains why; community hosts questions |
 | Incident update | Company | Communications lead | Legal, security, executive | Founder speaks only after the company post |
-| Contributor programme | Community | Community operations | Community lead | Company recognises output |
+| Contributor program | Community | Community operations | Community lead | Company recognizes output |
 | Hiring | Company | People lead | People lead | Founder explains the team's next problem |
 
 Do not force equal activity. A founder may post only when they have something worth saying. The company may maintain a predictable editorial cadence. Community channels may be active every day because members are interacting. Consistency means fulfilling the account's promise, not hitting the same quota everywhere.

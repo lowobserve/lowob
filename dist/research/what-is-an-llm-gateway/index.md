@@ -1,5 +1,7 @@
 # What Is an LLM Gateway?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-llm-gateway/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-14 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An LLM gateway is a proxy that sits between a company's applications and the AI model providers they call. Every request passes through it, so the gateway can check who is calling, enforce budgets and rate limits, route to a different model if one fails, filter sensitive data and log each call. It turns many separate API keys and bills into one control point.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What an LLM gateway means
 
@@ -76,7 +77,7 @@ Rent, do not build. Open-source and hosted gateways already cover the common nee
 
 ### What is the difference between an LLM gateway and an API gateway?
 
-An API gateway manages traffic to any web service. An LLM gateway is specialised for model calls, adding token-based cost tracking, model routing, fallbacks and AI-specific filtering.
+An API gateway manages traffic to any web service. An LLM gateway is specialized for model calls, adding token-based cost tracking, model routing, fallbacks and AI-specific filtering.
 
 ### Do small companies need an LLM gateway?
 

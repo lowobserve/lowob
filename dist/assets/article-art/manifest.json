@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-21-restored",
-  "style": "Original lowob visual-lab palette, three preserved gradient originals + 12 new charcoal/olive line-art illustrations",
-  "total": 15,
+  "version": "2026-12-03-homepage-carousel-21",
+  "style": "lowob line art in #39FF14 on #080a08 for the 21 homepage carousel pieces (homepage_carousel = order); other entries unchanged",
+  "total": 32,
   "articles": [
     {
       "slug": "judgment-is-the-moat",
@@ -11,7 +11,10 @@
       "minutes": 8,
       "url": "/research/judgment-is-the-moat/",
       "label": "Strategy · AI",
-      "art": "original-gradient-01"
+      "art": "svg",
+      "image": "/assets/article-art/line-judgment-is-the-moat.svg",
+      "duration": "8-minute read",
+      "homepage_carousel": 6
     },
     {
       "slug": "the-enterprise-brain-is-a-record-not-a-mind",
@@ -21,7 +24,10 @@
       "minutes": 6,
       "url": "/research/the-enterprise-brain-is-a-record-not-a-mind/",
       "label": "Strategy · AI",
-      "art": "original-gradient-02"
+      "art": "svg",
+      "image": "/assets/article-art/line-the-enterprise-brain-is-a-record-not-a-mind.svg",
+      "duration": "6-minute read",
+      "homepage_carousel": 8
     },
     {
       "slug": "the-agency-spent-50k-and-i-have-nothing-to-point-at",
@@ -31,7 +37,10 @@
       "minutes": 5,
       "url": "/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/",
       "label": "Growth",
-      "art": "original-gradient-03"
+      "art": "svg",
+      "image": "/assets/article-art/line-the-agency-spent-50k-and-i-have-nothing-to-point-at.svg",
+      "duration": "5-minute read",
+      "homepage_carousel": 7
     },
     {
       "slug": "what-makes-a-case-study-believable",
@@ -41,7 +50,8 @@
       "minutes": 8,
       "url": "/research/what-makes-a-case-study-believable/",
       "image": "/assets/article-art/editorial-what-makes-a-case-study-believable.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Revenue · Go-to-market"
     },
     {
       "slug": "attribution-vs-incrementality",
@@ -50,8 +60,11 @@
       "excerpt": "Attribution assigns credit for conversions; incrementality tests what the spend caused.",
       "minutes": 7,
       "url": "/research/attribution-vs-incrementality/",
-      "image": "/assets/article-art/editorial-attribution-vs-incrementality.svg",
-      "art": "svg"
+      "image": "/assets/article-art/line-attribution-vs-incrementality.svg",
+      "art": "svg",
+      "label": "Strategy · Media",
+      "duration": "7-minute read",
+      "homepage_carousel": 9
     },
     {
       "slug": "how-marketing-tracking-works",
@@ -60,8 +73,11 @@
       "excerpt": "Pixels, first-party data, server-side tracking and consent: what a company should own.",
       "minutes": 7,
       "url": "/research/how-marketing-tracking-works/",
-      "image": "/assets/article-art/editorial-how-marketing-tracking-works.svg",
-      "art": "svg"
+      "image": "/assets/article-art/line-how-marketing-tracking-works.svg",
+      "art": "svg",
+      "label": "Distribution · Media",
+      "duration": "7-minute read",
+      "homepage_carousel": 19
     },
     {
       "slug": "community-is-a-job-not-a-number",
@@ -71,7 +87,8 @@
       "minutes": 8,
       "url": "/research/community-is-a-job-not-a-number/",
       "image": "/assets/article-art/editorial-community-is-a-job-not-a-number.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Growth · Community"
     },
     {
       "slug": "ai-made-average-marketing-cheaper",
@@ -81,7 +98,8 @@
       "minutes": 8,
       "url": "/research/ai-made-average-marketing-cheaper/",
       "image": "/assets/article-art/editorial-ai-made-average-marketing-cheaper.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Growth · Ai"
     },
     {
       "slug": "token-or-no-token",
@@ -91,7 +109,8 @@
       "minutes": 9,
       "url": "/research/token-or-no-token/",
       "image": "/assets/article-art/editorial-token-or-no-token.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Strategy · Web3"
     },
     {
       "slug": "protocol-revenue-fees-real-yield-and-what-to-report",
@@ -101,7 +120,8 @@
       "minutes": 8,
       "url": "/research/protocol-revenue-fees-real-yield-and-what-to-report/",
       "image": "/assets/article-art/editorial-protocol-revenue-fees-real-yield-and-what-to-report.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Revenue · Fintech"
     },
     {
       "slug": "the-user-story-before-the-token-story",
@@ -111,7 +131,8 @@
       "minutes": 8,
       "url": "/research/the-user-story-before-the-token-story/",
       "image": "/assets/article-art/editorial-the-user-story-before-the-token-story.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Strategy · Web3"
     },
     {
       "slug": "ai-companies-distribution-problem",
@@ -121,7 +142,8 @@
       "minutes": 7,
       "url": "/research/ai-companies-distribution-problem/",
       "image": "/assets/article-art/editorial-ai-companies-distribution-problem.svg",
-      "art": "svg"
+      "art": "svg",
+      "label": "Distribution · Ai"
     },
     {
       "slug": "an-audience-is-not-a-business",
@@ -130,8 +152,11 @@
       "excerpt": "An audience is an asset, not a business. Who pays for access to it, and which part do you own?",
       "minutes": 7,
       "url": "/research/an-audience-is-not-a-business/",
-      "image": "/assets/article-art/editorial-an-audience-is-not-a-business.svg",
-      "art": "svg"
+      "image": "/assets/article-art/line-an-audience-is-not-a-business.svg",
+      "art": "svg",
+      "label": "Strategy · Media",
+      "duration": "7-minute read",
+      "homepage_carousel": 12
     },
     {
       "slug": "positioning-for-complex-markets",
@@ -140,8 +165,11 @@
       "excerpt": "How to position a B2B offer when buying committees are large and the main rival is no decision.",
       "minutes": 9,
       "url": "/research/positioning-for-complex-markets/",
-      "image": "/assets/article-art/editorial-positioning-for-complex-markets.svg",
-      "art": "svg"
+      "image": "/assets/article-art/line-positioning-for-complex-markets.svg",
+      "art": "svg",
+      "label": "Strategy · Go-to-market",
+      "duration": "9-minute read",
+      "homepage_carousel": 10
     },
     {
       "slug": "the-build-order-for-industrial-distribution",
@@ -150,8 +178,220 @@
       "excerpt": "How a distributor should sequence an AI build: quoting, ERP and the data that supports it.",
       "minutes": 13,
       "url": "/research/the-build-order-for-industrial-distribution/",
-      "image": "/assets/article-art/editorial-the-build-order-for-industrial-distribution.svg",
-      "art": "svg"
+      "image": "/assets/article-art/line-the-build-order-for-industrial-distribution.svg",
+      "art": "svg",
+      "label": "Revenue · Infrastructure",
+      "duration": "13-minute read",
+      "homepage_carousel": 11
+    },
+    {
+      "slug": "company-brain",
+      "sector": "enterprise",
+      "title": "Build Your Company Brain in 2027",
+      "excerpt": "A 25-chapter guide to the shared layer your people and agents work from: what to own, what to rent, and how to run it.",
+      "minutes": 5,
+      "label": "Strategy · AI",
+      "url": "/research/company-brain/",
+      "image": "/assets/article-art/line-company-brain.svg",
+      "art": "svg",
+      "duration": "25 chapters",
+      "homepage_carousel": 1
+    },
+    {
+      "slug": "ai-budgets-2027",
+      "sector": "AI",
+      "title": "AI in 2027: The Money Moves From Building to Proving",
+      "excerpt": "Gartner expects $4 trillion of AI spending in 2027, most of it on infrastructure. What that means for buyers, sellers and anyone budgeting for agents next year.",
+      "minutes": 14,
+      "label": "Strategy · AI",
+      "url": "/research/ai-budgets-2027/",
+      "image": "/assets/article-art/line-ai-budgets-2027.svg",
+      "art": "svg",
+      "duration": "14-minute read",
+      "homepage_carousel": 13
+    },
+    {
+      "slug": "stablecoins-2027-genius-act",
+      "sector": "fintech",
+      "title": "Stablecoins in 2027: What Changes on January 18",
+      "excerpt": "The GENIUS Act takes effect on 18 January 2027. Who can issue, what the OCC finalized, what's still missing, and what the shrinking stablecoin supply is telling us.",
+      "minutes": 13,
+      "label": "Revenue · Fintech",
+      "url": "/research/stablecoins-2027-genius-act/",
+      "image": "/assets/article-art/line-stablecoins-2027-genius-act.svg",
+      "art": "svg",
+      "duration": "13-minute read",
+      "homepage_carousel": 14
+    },
+    {
+      "slug": "b2b-buying-2027",
+      "sector": "go-to-market",
+      "title": "B2B Buying in 2027: You're Picked Before You're Called",
+      "excerpt": "Buyers choose their favorite vendor before contacting sales 82% of the time, and AI chat is now where shortlists form. What that means for go-to-market in 2027.",
+      "minutes": 13,
+      "label": "Growth · Go-to-market",
+      "url": "/research/b2b-buying-2027/",
+      "image": "/assets/article-art/line-b2b-buying-2027.svg",
+      "art": "svg",
+      "duration": "13-minute read",
+      "homepage_carousel": 15
+    },
+    {
+      "slug": "ai-search-citations-2027",
+      "sector": "go-to-market",
+      "title": "Being Found in 2027: What AI Answers Actually Cite",
+      "excerpt": "Most AEO and GEO advice isn't backed by evidence. What controlled studies show actually gets a page cited by AI answers, and what to stop spending on in 2027.",
+      "minutes": 16,
+      "label": "Distribution · AI",
+      "url": "/research/ai-search-citations-2027/",
+      "image": "/assets/article-art/line-ai-search-citations-2027.svg",
+      "art": "svg",
+      "duration": "16-minute read",
+      "homepage_carousel": 16
+    },
+    {
+      "slug": "advertising-2027-ai-answers",
+      "sector": "media",
+      "title": "Advertising in 2027: When the Answer Becomes the Ad Slot",
+      "excerpt": "Ad growth slows in 2027 while AI answers take clicks from search and ChatGPT ads pass $1B in run rate. Where budgets move next year and what to test.",
+      "minutes": 14,
+      "label": "Distribution · Media",
+      "url": "/research/advertising-2027-ai-answers/",
+      "image": "/assets/article-art/line-advertising-2027-ai-answers.svg",
+      "art": "svg",
+      "duration": "14-minute read",
+      "homepage_carousel": 17
+    },
+    {
+      "slug": "the-2027-stack-audit",
+      "sector": "infrastructure",
+      "title": "The 2027 Stack Audit",
+      "excerpt": "A vendor-neutral, seven-pass audit for 2027: what to keep, buy, configure or build, and how to own what your company knows. Free worksheets to download.",
+      "minutes": 15,
+      "label": "Strategy · Emerging technology",
+      "url": "/research/the-2027-stack-audit/",
+      "image": "/assets/article-art/line-the-2027-stack-audit.svg",
+      "art": "svg",
+      "duration": "15-minute read",
+      "homepage_carousel": 18
+    },
+    {
+      "slug": "ai-compute-power-memory-2027",
+      "sector": "infrastructure",
+      "title": "Compute in 2027: Power and Memory Set the Pace",
+      "excerpt": "Chips get the headlines, but electricity and memory decide how fast AI capacity grows in 2027. The forecasts, the shortages, and what they mean for your costs.",
+      "minutes": 14,
+      "label": "Strategy · AI",
+      "url": "/research/ai-compute-power-memory-2027/",
+      "image": "/assets/article-art/line-ai-compute-power-memory-2027.svg",
+      "art": "svg",
+      "duration": "14-minute read",
+      "homepage_carousel": 20
+    },
+    {
+      "slug": "crypto-market-structure-2027",
+      "sector": "web3",
+      "title": "Crypto in 2027: Building Without the CLARITY Act",
+      "excerpt": "How to build and market a crypto business while the US market-structure bill stays stuck.",
+      "minutes": 13,
+      "url": "/research/crypto-market-structure-2027/",
+      "label": "Strategy · web3",
+      "art": "svg",
+      "image": "/assets/article-art/line-crypto-market-structure-2027.svg",
+      "duration": "13-minute read",
+      "homepage_carousel": 21
+    },
+    {
+      "slug": "the-build-order-for-crypto-and-digital-assets",
+      "sector": "web3",
+      "title": "The Build Order for Crypto and Digital Assets",
+      "excerpt": "The order to build a crypto company's commercial system in, and where compliance comes first.",
+      "minutes": 12,
+      "url": "/research/the-build-order-for-crypto-and-digital-assets/",
+      "label": "Distribution · web3",
+      "art": "svg",
+      "image": "/assets/article-art/line-the-build-order-for-crypto-and-digital-assets.svg",
+      "duration": "12-minute read",
+      "homepage_carousel": 22
+    },
+    {
+      "slug": "marketing-2027-ecommerce",
+      "sector": "go-to-market",
+      "title": "Marketing in 2027 for Ecommerce: What Deserves More Spend",
+      "excerpt": "Where an ecommerce brand's marketing budget should move next year, and what to cut.",
+      "minutes": 20,
+      "url": "/research/marketing-2027-ecommerce/",
+      "label": "Growth · Commerce",
+      "art": "svg",
+      "image": "/assets/article-art/line-marketing-2027-ecommerce.svg",
+      "duration": "20-minute read",
+      "homepage_carousel": 23
+    },
+    {
+      "slug": "the-build-order-for-professional-services-firms",
+      "sector": "enterprise",
+      "title": "The Build Order for Professional Services Firms",
+      "excerpt": "How law, accounting and consulting firms should sequence an AI build: start at the pitch.",
+      "minutes": 12,
+      "url": "/research/the-build-order-for-professional-services-firms/",
+      "label": "Strategy · Professional services",
+      "art": "svg",
+      "image": "/assets/article-art/line-the-build-order-for-professional-services-firms.svg",
+      "duration": "12-minute read",
+      "homepage_carousel": 24
+    },
+    {
+      "slug": "pricing-architecture-for-services-firms",
+      "sector": "go-to-market",
+      "title": "Pricing Architecture for Services Firms",
+      "excerpt": "How services firms should structure pricing: the fee model, packages, discount rules and pocket price.",
+      "minutes": 10,
+      "url": "/research/pricing-architecture-for-services-firms/",
+      "label": "Strategy · Professional services",
+      "art": "svg",
+      "image": "/assets/article-art/line-pricing-architecture-for-services-firms.svg",
+      "duration": "10-minute read",
+      "homepage_carousel": 25
+    },
+    {
+      "slug": "personal-os",
+      "url": "/research/personal-os/",
+      "image": "/assets/article-art/line-personal-os.svg",
+      "duration": "25 chapters",
+      "label": "Strategy · AI",
+      "title": "Build Your Personal OS in 2027",
+      "excerpt": "A 25-chapter guide to building a personal AI assistant you own: every part of your life it can reach, a firewall from work, and a free builder tool.",
+      "homepage_carousel": 3
+    },
+    {
+      "slug": "building-the-stack-2027",
+      "url": "/research/building-the-stack-2027/",
+      "image": "/assets/article-art/line-building-the-stack-2027.svg",
+      "duration": "18-minute read",
+      "label": "Strategy · 2027 Outlook",
+      "title": "Building the Stack in 2027: Own the Core, Rent the Parts",
+      "excerpt": "Every platform now says it is your company’s brain. A seven-pass audit for what to own, what to rent, and how to tell the difference.",
+      "homepage_carousel": 2
+    },
+    {
+      "slug": "build-your-company-brain",
+      "url": "/research/build-your-company-brain/",
+      "image": "/assets/article-art/series/cb-00.svg",
+      "duration": "8-minute read",
+      "label": "Start here · Strategy",
+      "title": "Company Brain",
+      "excerpt": "Your company already has a brain. It’s just scattered. What that means in plain words, and five things to do this week.",
+      "homepage_carousel": 4
+    },
+    {
+      "slug": "your-life-is-a-fingerprint",
+      "url": "/research/your-life-is-a-fingerprint/",
+      "image": "/assets/article-art/series/pos-00.svg",
+      "duration": "10-minute read",
+      "label": "Start here · AI",
+      "title": "Personal OS",
+      "excerpt": "Your life is a fingerprint. Build one that fits, instead of buying one that doesn’t. Where to start, in plain words.",
+      "homepage_carousel": 5
     }
   ]
 }

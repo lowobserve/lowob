@@ -1,15 +1,14 @@
 # Microsoft Expands Agent Governance at Ignite 2026. Test Revocation Before You Scale
 
 Source: https://lowob.com/news/microsoft-ignite-agent-governance-rollout/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-18
-Function: Strategy
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Microsoft announced agent governance updates across Agent 365, Entra, Intune, Defender and Purview at Ignite. Buyers should test who can see and stop an agent.
 
 **IN SHORT:** At Ignite (November 17 to 20), Microsoft announced agent governance and security updates across Agent 365, Entra, Intune, Defender and Purview, at mixed release stages. Check availability per tenant and feature.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,9 +31,28 @@ Vendors outside Microsoft's stack should show how customer admins see agent acti
 
 Related: [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/) · [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+## Go deeper
+
+* [Agent Governance Pilot Checklist for a Mixed-Vendor Stack](https://lowob.com/research/agent-governance-mixed-vendor-pilot/)
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [Microsoft Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news)
-- [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
+* [Microsoft Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news)
+* [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[AI Agent Monitoring Checklist: What to Watch in Production](https://lowob.com/research/ai-agent-monitoring-checklist/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

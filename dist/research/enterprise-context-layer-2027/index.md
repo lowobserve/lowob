@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/enterprise-context-layer-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Strategy
 Research checked: 2026-11-28
 
@@ -41,13 +42,13 @@ In 2026, Gartner moved from describing this to telling clients to build it:
 
 ## 3. What practitioners report
 
-A 2026 VentureBeat survey of enterprises running agents found 57% had seen agents be confidently wrong, and only 25% ran a governed semantic layer (one governed definition of the business that every AI reads from) ([VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)). The same survey found 66% let agents push to production on automated evaluations alone, or were working toward it, while only 5% fully trusted those evaluations.
+A 2026 VentureBeat survey of enterprises running agents found 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context, and only 25% ran a governed semantic layer (one governed definition of the business that every AI reads from) ([VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)). The same survey found 66% let agents push to production on automated evaluations alone, or were working toward it, while only 5% fully trusted those evaluations.
 
 Forrester describes "agentic sprawl" driven by governance gaps: agents built by different teams, on different definitions, with no shared record of what they did ([Forrester](https://forrester.com/blogs/the-state-of-agentic-ai-in-2026-companies-are-chasing-few-are-catching)).
 
 **What it means:** most companies have more agents than context. The fix isn't fewer agents. It's one shared source of meaning they all read from.
 
-![Bar chart from a 2026 VentureBeat survey: 66% push agents to production on automated evaluations or are working toward it, 57% have seen agents be confidently wrong, 25% run a governed semantic layer, 5% fully trust automated evaluations.](https://lowob.com/assets/research/2027/enterprise-context-layer-2027-1.svg)
+![Bar chart from a 2026 VentureBeat survey: 66% push agents to production on automated evaluations or are working toward it, 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context, 25% run a governed semantic layer, 5% fully trust automated evaluations.](https://lowob.com/assets/research/2027/enterprise-context-layer-2027-1.svg)
 *Chart: lowob RESEARCH. Source: VentureBeat enterprise agent survey, 2026.*
 
 ## 4. Why 2027 is when it becomes a budget line
@@ -169,7 +170,7 @@ A semantic layer defines metrics and entities (what "revenue" means). A context 
 MCP connects agents to data sources, but it doesn't tell them what the data means. Gartner predicts 60% of agentic analytics projects relying only on MCP will fail without a semantic layer.
 
 **Why do AI agents give wrong answers about company data?**
-Usually because definitions conflict across systems and nothing tells the agent which to use. In one 2026 survey, 57% of enterprises had seen agents be confidently wrong, and only 25% had a governed semantic layer.
+Usually because definitions conflict across systems and nothing tells the agent which to use. In one 2026 survey, 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context, and only 25% had a governed semantic layer.
 
 **Where should a company start building an enterprise brain?**
 With one function and the 20 terms people argue about most. Define them, assign owners, put the definitions where machines can read them, and test one agent against them.

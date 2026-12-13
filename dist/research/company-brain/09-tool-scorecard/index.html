@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How Do You Evaluate AI Tools? A 10-Question Scorecard</title><link href="https://lowob.com/research/company-brain/09-tool-scorecard/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="How to evaluate AI tools: score each one on ten yes-or-no questions covering ownership, export, permissions, logs, tests, standards and cost."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="How do you evaluate an AI tool before you buy it?"/><meta name="twitter:description" content="How to evaluate AI tools: score each one on ten yes-or-no questions covering ownership, export, permissions, logs, tests, standards and cost."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--09-tool-scorecard.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="How do you evaluate an AI tool before you buy it?"/><meta property="og:description" content="How to evaluate AI tools: score each one on ten yes-or-no questions covering ownership, export, permissions, logs, tests, standards and cost."/><meta property="og:url" content="https://lowob.com/research/company-brain/09-tool-scorecard/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--09-tool-scorecard.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Ten questions to ask of every AI tool"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="The Ten-Question Scorecard for Every AI Tool"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/09-tool-scorecard/#article", "headline": "How do you evaluate an AI tool before you buy it?", "description": "How to evaluate AI tools: score each one on ten yes-or-no questions covering ownership, export, permissions, logs, tests, standards and cost.", "url": "https://lowob.com/research/company-brain/09-tool-scorecard/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--09-tool-scorecard.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 9, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/09-tool-scorecard/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://sayari.com/blog/gartner-ai-tprm-category/", "https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less", "https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/", "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/09-tool-scorecard/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/09-tool-scorecard-1.svg", "caption": "The ten scorecard questions in four groups: ownership, control, proof and cost.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/09-tool-scorecard/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/09-tool-scorecard/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/09-tool-scorecard-3.svg", "caption": "Score bands: 9 to 10 healthy, 6 to 8 fix gaps this quarter, under 6 fix, replace or retire within 90 days.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/09-tool-scorecard/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/09-tool-scorecard/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/09-tool-scorecard-2.svg", "caption": "Three tools scored on ten questions: CRM 9 of 10, personal notetaker 0 of 10, help-desk AI assistant 7 of 10.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/09-tool-scorecard/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/09-tool-scorecard/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/09-tool-scorecard-4.svg", "caption": "What good looks like for the scorecard at 30, 60 and 90 days: Day 30: Every memory tool scored with evidence; Day 60: Cheap gaps fixed: owners, caps, vendor checks; Day 90: No lock-in flags without a plan.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/09-tool-scorecard/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Ten questions to ask of every AI tool", "item": "https://lowob.com/research/company-brain/09-tool-scorecard/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you evaluate an AI tool?", "acceptedAnswer": {"@type": "Answer", "text": "Ask ten questions: who owns it, who owns the vendor, can you export everything, does it use your definitions, does it respect your permissions, does it log actions and approvals, has it been tested on your own tasks, does it accept open standards, is its cost capped, and would anyone notice if it broke."}}, {"@type": "Question", "name": "What should I ask an AI vendor before buying?", "acceptedAnswer": {"@type": "Answer", "text": "At minimum: show me a full export, can any feature act without human approval, show me the audit log, can we run our own test tasks before signing, and can we set a hard monthly cap."}}, {"@type": "Question", "name": "What score is good enough?", "acceptedAnswer": {"@type": "Answer", "text": "9 or 10 is healthy, 6 to 8 is usable with gaps to fix, under 6 needs fixing or replacing within 90 days. Any tool that can't export and could fail silently is a lock-in risk regardless of score."}}, {"@type": "Question", "name": "How is this different from a security questionnaire?", "acceptedAnswer": {"@type": "Answer", "text": "A security questionnaire asks whether the vendor protects data. The scorecard asks whether you can own, control, test and leave the tool. You need both."}}, {"@type": "Question", "name": "Does this work for agents as well as tools?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An agent that holds memory or takes actions gets a row like any tool, and questions 5, 6 and 7 matter most for it (how to evaluate an AI agent)."}}]}]}</script><meta name="citation_title" content="Ten questions to ask of every AI tool"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/09-tool-scorecard/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-09-tool-scorecard" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-09-tool-scorecard" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How do you evaluate an AI tool before you buy it?</h1><p class="research-series-label">Chapter 9 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part II: The audit</p><p class="research-dek">A yes-or-no scorecard for whether a tool is safe to trust with what your company knows.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 16-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">How do you decide whether an AI tool is safe to let near what your company knows?</p><p><strong>In this chapter:</strong> ten yes-or-no questions to score any tool that holds or acts on your company's memory.</p><p><strong>You'll leave with:</strong> a score for every tool, and a clear keep, fix or drop.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A company brain is what your company knows and how it decides, written down somewhere you own, so any AI tool can read it.</p></div><section id="answer" class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> To evaluate an AI tool, score it on ten yes-or-no questions about ownership, export, definitions, permissions, logs, tests, standards and cost. The scorecard asks whether you can live with it: who owns it, whether you can leave, whether it uses your definitions and respects your permissions, whether it logs what it did, whether it's been tested on your work, whether it uses open standards, whether its cost is capped, and whether anyone would notice if it broke. One point per yes. Score every tool that holds or acts on company memory. Anything under 6 goes on the review list; anything that fails both the export question and the "what breaks" test is a lock-in risk, whatever its feature list says. Use the same ten questions to choose new tools, so the audit and the buying decision run on one standard.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>List every memory-holding or action-taking tool</strong> from the inventory.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<blockquote>
+<p><strong>Run this pass with the free workbook.</strong> <a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a> has a blank scorecard page.</p>
+</blockquote>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Only 18% of organizations use AI evaluation tools; Gartner projects 60% by 2028</td>
+<td>Feb 2026</td>
+<td><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari, citing Gartner</a></td>
+</tr>
+<tr id="fact-2">
+<td>57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context</td>
+<td>2026</td>
+<td><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat</a></td>
+</tr>
+<tr id="fact-3">
+<td>46.9% of enterprises reported AI spend over budget in the second half of 2026</td>
+<td>2026</td>
+<td><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum</a></td>
+</tr>
+<tr id="fact-4">
+<td>Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027</td>
+<td>Jun 2025</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/company-brain/09-tool-scorecard-1.svg" alt="The ten scorecard questions in four groups: ownership, control, proof and cost." width="1200" height="675"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="the-scorecard">The scorecard</h2>
+<p>Score every tool that holds or acts on company memory. One point per yes. A partial answer is a no.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Question</th>
+<th scope="col">Group</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Does a named person own it, with time to maintain it?</td>
+<td>Ownership</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Do we know who owns the vendor today?</td>
+<td>Ownership</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Can we export all of its data and history in an open format?</td>
+<td>Ownership</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Does it use our definitions, or impose its own?</td>
+<td>Control</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Does it respect our permission table, including stop-and-ask?</td>
+<td>Control</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Does it log what it did and who approved it?</td>
+<td>Control</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Has it been run against our scored task set?</td>
+<td>Proof</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Does it accept open standards so we could swap it?</td>
+<td>Proof</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Is it under a monthly cost cap with an alert?</td>
+<td>Cost</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Would anyone notice within a week if it stopped working?</td>
+<td>Cost</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/company-brain/09-tool-scorecard-3.svg" alt="Score bands: 9 to 10 healthy, 6 to 8 fix gaps this quarter, under 6 fix, replace or retire within 90 days." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p><strong>How to read the score:</strong></p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score</th>
+<th scope="col">Meaning</th>
+<th scope="col">Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9 to 10</td>
+<td>Healthy</td>
+<td>Keep; re-score yearly</td>
+</tr>
+<tr>
+<td>6 to 8</td>
+<td>Usable with gaps</td>
+<td>Fix the gaps this quarter</td>
+</tr>
+<tr>
+<td>Under 6</td>
+<td>On the review list</td>
+<td>Fix, replace or retire within 90 days</td>
+</tr>
+<tr>
+<td>Fails 3 and 10 together</td>
+<td>Lock-in risk</td>
+<td>Escalate now, whatever the total</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="which-tools-should-you-score">Which tools should you score?</h2>
+<p>Every tool where the inventory (<a href="/research/company-brain/05-tool-inventory/">Chapter 5</a>) says it holds memory or takes actions: the CRM, the notetaker, the help desk or community inbox, the memory store, any assistant with access to company data, any agent or automation that sends, routes or writes. Don't score a PDF editor. Do score the AI feature inside your help desk, as its own row.</p>
+<p>For a team of 10 to 50 people that's usually 8 to 15 rows.</p>
+<h2 id="the-ten-questions-in-depth">The ten questions, in depth</h2>
+<h3 id="1-does-a-named-person-own-it-with-time-to-maintain-it">1. Does a named person own it, with time to maintain it?</h3>
+<p>Tools without owners drift. Settings change after updates, integrations break quietly, seats pile up, and nobody notices until something goes wrong in front of a customer. "The team" isn't an owner. "Whoever set it up" isn't an owner if they've left.</p>
+<p>To check, make sure the inventory's owner field names a current employee, and ask that person how many hours a month they spend on it. Two hours a week is typical for a core system like the CRM; an hour a month may be enough for a simple tool.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A named, current person owns it and has protected time.</td>
+<td>The owner left, is "everyone," or would be surprised to hear they own it.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-do-we-know-who-owns-the-vendor-today">2. Do we know who owns the vendor today?</h3>
+<p>In 2026 many of the best-known independent AI tools were bought, mostly by platforms, payment processors and monitoring companies. A tool you chose for its independence may now belong to a company with different priorities: a roadmap that favors its own platform, a license change, new pricing, or a product folded into something else. Your exit costs can change even when the product doesn't.</p>
+<p>Search the vendor's name with "acquired" for the last 18 months. Check the footer of its terms of service for the legal entity. <a href="/research/company-brain/08-ownership-and-exit/">Chapter 8</a> covers what to do with the answer.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You checked within the last six months and wrote the answer down.</td>
+<td>You haven't checked.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-can-we-export-all-of-its-data-and-history-in-an-open-format">3. Can we export all of its data and history in an open format?</h3>
+<p>This is the question that decides whether you can leave. A tool that holds two years of call transcripts, decisions or customer conversations, and can only export last month's summary as a PDF, owns that memory. You don't.</p>
+<p>Do a real export. Reading the help page proves nothing. Check that it includes history (not only current state), attachments, and the metadata that makes records useful (dates, authors, links between records). Open formats are CSV, JSON and Markdown; a proprietary backup file you can only restore into the same tool doesn't count.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A test export in the last six months produced complete, usable files.</td>
+<td>Export is partial, manual, paywalled or untested.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-does-it-use-our-definitions-or-impose-its-own">4. Does it use our definitions, or impose its own?</h3>
+<p>Every tool comes with built-in meanings: what counts as a lead, an opportunity, an active customer, a resolved ticket. If your CRM says "qualified" means one thing and your sales team means another, every report and every agent that reads it inherits the disagreement. It's the single most common reason agents give confident wrong answers.</p>
+<p>Compare the tool's key fields and stages against your glossary (<a href="/research/company-brain/11-shared-definitions/">Chapter 11</a>). For AI features, check whether you can give the tool your glossary as context, and whether its outputs use your terms.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The tool's fields, stages and AI outputs match your written definitions.</td>
+<td>You don't have written definitions yet, or the tool uses its own.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-does-it-respect-our-permission-table-including-stop-and-ask">5. Does it respect our permission table, including stop-and-ask?</h3>
+<p>An assistant that can read everything any user can read, or an agent that can send without approval, turns a small mistake into a customer incident. Your permission table (<a href="/research/company-brain/15-the-actions-layer/">Chapter 15</a>) says who and what may see and do each thing. The tool has to enforce it. Allowing it isn't enough.</p>
+<p>For each row of your permission table that applies to the tool, try it. Can the agent send a message without approval? Can a user see a colleague's private contacts? Does the tool hand off to a person when it's unsure, or answer anyway?</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every applicable rule is enforced by the tool's settings, and there's a stop-and-ask path.</td>
+<td>Any rule depends on people remembering.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-does-it-log-what-it-did-and-who-approved-it">6. Does it log what it did and who approved it?</h3>
+<p>When something goes wrong, the first question is "what happened?" and the second is "who approved it?" Without a log you can't answer either, and you can't show a customer, an auditor or a regulator what your systems did. The EU AI Act's logging duties for high-risk systems arrive in December 2027; customers' security questionnaires are asking now.</p>
+<p>Find the activity or audit log. Check that it records the action, the time, the person or agent, and any approval, and that you can export it.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actions and approvals are logged with who and when, and the log exports.</td>
+<td>Logs are missing, partial or only visible to the vendor.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-has-it-been-run-against-our-scored-task-set">7. Has it been run against our scored task set?</h3>
+<p>A demo is run on the vendor's best examples. Your scored task set (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>) is 20 to 30 real tasks from your own work, each with an answer a senior person agreed is good. Running the tool against it is the only way to know whether it's good at your work, and the only way to tell whether the next update made it better or worse. Fewer than one organization in five uses AI evaluation tools at all, so this question alone separates careful buyers from the rest.</p>
+<p>To check, run the relevant tasks from your set through the tool and score the results against the agreed answers. Record the score.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It's been scored on your tasks in the last quarter, and after its last major update.</td>
+<td>You're relying on the demo or on how it feels.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-does-it-accept-open-standards-so-we-could-swap-it">8. Does it accept open standards so we could swap it?</h3>
+<p>Open standards make tools interchangeable. The <a href="/research/what-is-the-model-context-protocol/">Model Context Protocol</a> lets agents reach tools and data through one common interface; OpenTelemetry does the same for traces and logs; standard formats do it for data. A tool that speaks them can be replaced without rewiring everything around it.</p>
+<p>Look for MCP support (as a server, a client or both), a documented API, webhooks, and standard export formats. For AI features, check whether you can choose or change the model.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It supports at least one relevant open standard and has a documented API.</td>
+<td>It only connects to the vendor's own products.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="9-is-it-under-a-monthly-cost-cap-with-an-alert">9. Is it under a monthly cost cap with an alert?</h3>
+<p>AI costs move with usage, and usage moves with success. Nearly half of enterprises went over their AI budget in the second half of 2026. A cap with an alert at 80% turns a surprise invoice into a decision.</p>
+<p>To check, look for a monthly limit in the tool's billing settings, or in the model gateway in front of it (<a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22</a>), and an alert that reaches the owner.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A cap and an 80% alert are set and tested.</td>
+<td>You'd find out from the invoice.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="10-would-anyone-notice-within-a-week-if-it-stopped-working">10. Would anyone notice within a week if it stopped working?</h3>
+<p>This is the question that finds both silent failures and dead weight. If an automation stopped syncing leads, would anyone notice before a customer did? If nobody would notice a tool disappearing for a week, maybe it doesn't need to exist.</p>
+<p>Ask the owner how they'd know. Look for an alert on failure or on zero output (<a href="/research/company-brain/23-failure-modes/">Chapter 23</a>).</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Score it yes if</th>
+<th scope="col">Score it no if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A failure would trigger an alert or be noticed in normal work within a week.</td>
+<td>It could fail silently, or nobody uses its output.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Note how 3 and 10 combine. A tool that fails 3 (you can't export) and 10 (it could fail silently) holds memory you can't get out and can't watch. That's the lock-in flag.</p>
+<h2 id="three-worked-examples">Three worked examples</h2>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/company-brain/09-tool-scorecard-2.svg" alt="Three tools scored on ten questions: CRM 9 of 10, personal notetaker 0 of 10, help-desk AI assistant 7 of 10." width="1200" height="804" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Illustrative scores, drawn from patterns in our 2026 audits.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Question</th>
+<th scope="col">CRM (after cleanup)</th>
+<th scope="col">Personal notetaker</th>
+<th scope="col">Help-desk AI assistant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Named owner with time</td>
+<td>Yes</td>
+<td>No: each person's own</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Know who owns the vendor</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Full export, open format</td>
+<td>Yes</td>
+<td>No: summaries only</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Uses our definitions</td>
+<td>Yes, after mapping stages</td>
+<td>No</td>
+<td>No: vendor's ticket categories</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Respects permission table</td>
+<td>Yes</td>
+<td>No: shares by link</td>
+<td>Yes: drafts only</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Logs actions and approvals</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Run on our scored tasks</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Open standards</td>
+<td>Yes: API, MCP</td>
+<td>No</td>
+<td>Yes: API</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Cost cap with alert</td>
+<td>Yes</td>
+<td>No</td>
+<td>No: usage credits uncapped</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Failure noticed within a week</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Score</strong></td>
+<td><strong>9</strong></td>
+<td><strong>0</strong></td>
+<td><strong>7</strong></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Action</strong></td>
+<td>Write scored tasks</td>
+<td>Retire; move to one company notetaker</td>
+<td>Load glossary, set a cap, run scored tasks</td>
+</tr>
+</tbody>
+</table></div>
+<p>The notetaker result is common and important: personal AI tools that hold client conversations often score zero, and they hold some of the most sensitive data in the company.</p>
+<h2 id="can-you-use-the-scorecard-to-buy-tools">Can you use the scorecard to buy tools?</h2>
+<p>The same ten questions make a strong buying checklist. Turn them into questions for the vendor:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Ask the vendor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>(Internal) Who on our side will own this, and for how many hours a month?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Who owns your company? Any change of control in the last 18 months, or planned?</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Show me a full export of a test account, including history, in CSV or JSON.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Can we load our glossary and use our stages and fields? Will the AI features use them?</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Can an agent or AI feature take any action without human approval? Can we turn that off per action?</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Show me the audit log. Can we export it? How long is it kept?</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Can we run our own test tasks in a trial before we sign?</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Do you support MCP, a documented API and webhooks? Can we choose the model?</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Can we set a hard monthly cap and an alert? What happens at the cap?</td>
+</tr>
+<tr>
+<td>10</td>
+<td>How would we know if a sync or agent failed? What alerts exist?</td>
+</tr>
+</tbody>
+</table></div>
+<p>A vendor that answers 3, 5 and 7 well is worth a trial. A vendor that won't let you run your own tasks before signing is asking you to buy the demo.</p>
+<h2 id="what-objections-come-up-with-the-scorecard">What objections come up with the scorecard?</h2>
+<p><strong>"We're too small for this."</strong> The scorecard takes about 15 minutes per tool. For a team with 10 tools, that's an afternoon, and it usually finds at least one tool holding client data that nobody could export.</p>
+<p><strong>"We don't have a scored task set yet, so question 7 always fails."</strong> That's the point. It's the question that tells you to write one, and it's the cheapest insurance you'll buy in 2027.</p>
+<p><strong>"Our main platform will score low on question 4 because it has fixed categories."</strong> Then score it honestly and write down the mapping between its categories and your definitions. A documented mapping is a partial fix; an undocumented one is a future wrong answer.</p>
+<p><strong>"Vendors will just say yes."</strong> Ask them to show you: the export, the log, the cap, a trial on your tasks.</p>
+<h2 id="scoring-by-tool-type-what-usually-fails">Scoring by tool type: what usually fails</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool type</th>
+<th scope="col">Questions it usually fails</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Personal AI tools</strong></td>
+<td>Almost all</td>
+<td>No owner, no export, no logs, no permissions</td>
+</tr>
+<tr>
+<td><strong>Notetakers</strong></td>
+<td>3, 4, 10</td>
+<td>Weak exports; vendor's summary format; silent sync failures</td>
+</tr>
+<tr>
+<td><strong>CRM</strong></td>
+<td>4, 7</td>
+<td>Vendor default stages; never tested on your tasks</td>
+</tr>
+<tr>
+<td><strong>Workspace assistants</strong></td>
+<td>5, 7</td>
+<td>Inherit loose file sharing; untested</td>
+</tr>
+<tr>
+<td><strong>Help desk AI</strong></td>
+<td>4, 9</td>
+<td>Vendor categories; uncapped credits</td>
+</tr>
+<tr>
+<td><strong>Automation tools</strong></td>
+<td>1, 6, 10</td>
+<td>Flows without owners, logs or failure alerts</td>
+</tr>
+<tr>
+<td><strong>Model providers</strong></td>
+<td>7, 9</td>
+<td>Untested on your work; no cap</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="running-a-scoring-session">Running a scoring session</h2>
+<p>For a team of 10 to 50 people, one 90-minute session covers most tools:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Time</th>
+<th scope="col">Activity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 to 10 min</td>
+<td>Owner explains the ten questions and the "partial is no" rule</td>
+</tr>
+<tr>
+<td>10 to 70 min</td>
+<td>Score each tool with its owner present; about five minutes per tool</td>
+</tr>
+<tr>
+<td>70 to 85 min</td>
+<td>Sort: healthy, fix this quarter, review list, lock-in flags</td>
+</tr>
+<tr>
+<td>85 to 90 min</td>
+<td>Assign an owner and date to every fix</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bring evidence, not memory: the export file, the audit log screen, the billing cap setting. If nobody can show it, it's a no.</p>
+<h2 id="where-does-the-scorecard-fit-in-the-company-brain">Where does the scorecard fit in the company brain?</h2>
+<p>The scorecard is the standard for both the audit and every future purchase.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/05-tool-inventory/">Chapter 5: The tool inventory</a></td>
+<td>Which tools to score</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/08-ownership-and-exit/">Chapter 8: Ownership and exit</a></td>
+<td>Ownership and export answers</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/03-keep-buy-configure-build/">Chapter 3: Keep, buy, configure or build</a></td>
+<td>Boxes may change after scoring</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/21-scored-tasks/">Chapter 21: Scored tasks</a></td>
+<td>Question 7 needs scored tasks</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22: Gateway and open standards</a></td>
+<td>Questions 8 and 9</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-do-you-know-the-scorecard-is-working">How do you know the scorecard is working?</h2>
+<figure class="research-figure" id="figure-4"><img src="/assets/research/company-brain/09-tool-scorecard-4.svg" alt="What good looks like for the scorecard at 30, 60 and 90 days: Day 30: Every memory tool scored with evidence; Day 60: Cheap gaps fixed: owners, caps, vendor checks; Day 90: No lock-in flags without a plan." width="1200" height="560" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Every memory tool scored with evidence</td>
+<td>Scores from memory: rerun with evidence</td>
+</tr>
+<tr>
+<td>60</td>
+<td>Cheap gaps fixed: owners, caps, vendor checks</td>
+<td>Same gaps open: assign owners and dates</td>
+</tr>
+<tr>
+<td>90</td>
+<td>No lock-in flags without a plan; scored tasks written so question 7 can pass</td>
+<td>Question 7 still failing everywhere: write the task set</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-do-you-score-every-tool-in-two-weeks">How do you score every tool in two weeks?</h2>
+<p>Scoring takes most of two weeks once the inventory is done.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>List tools to score</td>
+<td>Scope</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gather evidence for each: export, log, cap</td>
+<td>Evidence folder</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Book the 90-minute session with owners</td>
+<td>Session</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Score</td>
+<td>Scores</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Flag under-6 and lock-in tools</td>
+<td>Review list</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fix cheap gaps: owners, caps, vendor checks</td>
+<td>Quick wins</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Plan fixes for the rest</td>
+<td>Owners and dates</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Write scored tasks so question 7 can pass</td>
+<td>Tests started</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Turn the scorecard into the vendor checklist</td>
+<td>Buying standard</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Book re-scoring</td>
+<td>Calendar</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="three-ways-to-approach-the-scorecard">Three ways to approach the scorecard</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each one with the ten questions above before you commit</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-eval">Observability and evals</a>, <a href="/synapse/stack/#dir-gov">Security and governance</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-ai-governance/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch09-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/ai-vendor-security-questionnaire/">AI vendor security questionnaire</a></li>
+<li><a href="/research/soc-2-for-ai-vendors/">SOC 2 for AI vendors</a></li>
+<li><a href="/research/agent-governance-mixed-vendor-pilot/">Agent governance in a mixed-vendor pilot</a></li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>Questions 3, 5 and 7 do most of the work. Export decides whether you can leave, permissions decide whether a mistake reaches a customer, and scored tasks decide whether you know the tool is good. If you only have time for three, ask those, and ask them before you sign.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>List every memory-holding or action-taking tool</strong> from the inventory.</li>
+<li><strong>Score each one honestly.</strong> A partial answer is a no.</li>
+<li><strong>Flag every tool under 6, and every tool failing 3 and 10 together.</strong></li>
+<li><strong>Fix the cheap gaps first:</strong> name owners, set caps, check vendor ownership. Those take minutes.</li>
+<li><strong>Write your scored task set</strong> (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>) and re-score question 7 across the board.</li>
+<li><strong>Use the vendor version</strong> for every new tool from now on.</li>
+</ol>
+<h2 id="worksheet-the-scorecard">Worksheet: the scorecard</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Q1</th>
+<th scope="col">Q2</th>
+<th scope="col">Q3</th>
+<th scope="col">Q4</th>
+<th scope="col">Q5</th>
+<th scope="col">Q6</th>
+<th scope="col">Q7</th>
+<th scope="col">Q8</th>
+<th scope="col">Q9</th>
+<th scope="col">Q10</th>
+<th scope="col">Score</th>
+<th scope="col">Lock-in flag (fails 3 and 10)?</th>
+<th scope="col">Action</th>
+<th scope="col">By when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>How do you evaluate an AI tool?</strong>
+Ask ten questions: who owns it, who owns the vendor, can you export everything, does it use your definitions, does it respect your permissions, does it log actions and approvals, has it been tested on your own tasks, does it accept open standards, is its cost capped, and would anyone notice if it broke.</p>
+<p><strong>What should I ask an AI vendor before buying?</strong>
+At minimum: show me a full export, can any feature act without human approval, show me the audit log, can we run our own test tasks before signing, and can we set a hard monthly cap.</p>
+<p><strong>What score is good enough?</strong>
+9 or 10 is healthy, 6 to 8 is usable with gaps to fix, under 6 needs fixing or replacing within 90 days. Any tool that can't export and could fail silently is a lock-in risk regardless of score.</p>
+<p><strong>How is this different from a security questionnaire?</strong>
+A security questionnaire asks whether the vendor protects data. The scorecard asks whether you can own, control, test and leave the tool. You need both.</p>
+<p><strong>Does this work for agents as well as tools?</strong>
+Yes. An agent that holds memory or takes actions gets a row like any tool, and questions 5, 6 and 7 matter most for it (<a href="/research/how-to-evaluate-an-ai-agent/">how to evaluate an AI agent</a>).</p>
+<h2 id="next-move">Next move</h2>
+<p>Score your three most important tools today: usually the CRM, the notetaker and whichever assistant touches customer data. Then read <a href="/research/company-brain/10-the-record-layer/">Chapter 10: the record layer</a>. The <a href="/synapse/stack/#directory">directory</a> lists tools that pass our version of this test as <strong>lowob</strong> picks. If you want it done with you, <span class="offer-action"><a href="/contact/?offer=synapse&source=brain-ch09"><span class="offer-label">book <span class="lk"><b>lowob</b> SYNAPSE</span></span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span>.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p class="research-series-pager">Previous: <a href="/research/company-brain/08-ownership-and-exit/">Chapter 8: Ownership and exit</a> · Next: <a href="/research/company-brain/10-the-record-layer/">Chapter 10: The record layer</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://sayari.com/blog/gartner-ai-tprm-category/">Sayari: Gartner names AI evaluation a category (Feb 2026)</a></li>
+<li><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat: enterprise agent survey (2026)</a></li>
+<li><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Ten questions to ask of every AI tool</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/09-tool-scorecard/">https://lowob.com/research/company-brain/09-tool-scorecard/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202609toolscorecard,
+  author  = {Wells, Chris},
+  title   = {The ten-question scorecard for every AI tool},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/09-tool-scorecard/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/09-tool-scorecard/#figure-1">https://lowob.com/research/company-brain/09-tool-scorecard/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>2 Dec 2026: First published.</li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-scorecard">The scorecard</a></li><li><a href="#which-tools-should-you-score">Which tools should you score?</a></li><li><a href="#the-ten-questions-in-depth">The ten questions, in depth</a></li><li><a href="#three-worked-examples">Three worked examples</a></li><li><a href="#can-you-use-the-scorecard-to-buy-tools">Can you use the scorecard to buy tools?</a></li><li><a href="#what-objections-come-up-with-the-scorecard">What objections come up with the scorecard?</a></li><li><a href="#scoring-by-tool-type-what-usually-fails">Scoring by tool type: what usually fails</a></li><li><a href="#running-a-scoring-session">Running a scoring session</a></li><li><a href="#where-does-the-scorecard-fit-in-the-company-brain">Where does the scorecard fit in the company brain?</a></li><li><a href="#how-do-you-know-the-scorecard-is-working">How do you know the scorecard is working?</a></li><li><a href="#how-do-you-score-every-tool-in-two-weeks">How do you score every tool in two weeks?</a></li><li><a href="#three-ways-to-approach-the-scorecard">Three ways to approach the scorecard</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-the-scorecard">Worksheet: the scorecard</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-09-tool-scorecard">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

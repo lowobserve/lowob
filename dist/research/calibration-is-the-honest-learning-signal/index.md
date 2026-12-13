@@ -62,9 +62,9 @@ Two cautions apply. The tournament asked geopolitical questions with clear resol
 | The person who made the call | Team or averaged probabilities hide whose judgment is improving | One named forecaster per decision |
 | A safe introduction | Early league tables teach people to predict 50% about everything | Private feedback for the first cycles |
 
-Volume is why calibration works first where decisions are frequent and similar, such as renewals, discount approvals and early-warning flags. Where decisions are rare and all different, a calibration curve may take years to stabilise; our piece [Below the volume floor](https://lowob.com/research/below-the-volume-floor/) covers what works instead.
+Volume is why calibration works first where decisions are frequent and similar, such as renewals, discount approvals and early-warning flags. Where decisions are rare and all different, a calibration curve may take years to stabilize; our piece [Below the volume floor](https://lowob.com/research/below-the-volume-floor/) covers what works instead.
 
-Within a few cycles, the organisation can see where its judgment is overconfident, which categories it systematically misreads, and whose calls in which areas tend to be right. That is the closest thing to measurable institutional learning available today. Adding the probability is one field in the [decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/).
+Within a few cycles, the organization can see where its judgment is overconfident, which categories it systematically misreads, and whose calls in which areas tend to be right. That is the closest thing to measurable institutional learning available today. Adding the probability is one field in the [decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/).
 
 ## What would prove this wrong
 
@@ -79,7 +79,7 @@ Calibration feedback producing no improvement in decision-makers' later calibrat
 
 ## Common questions
 
-### How can you tell if an organisation's judgment is improving?
+### How can you tell if an organization's judgment is improving?
 
 Record a probability for the expected outcome when each decision is made, then compare predictions with outcomes over enough cases to measure calibration and discrimination, scored with a rule such as the Brier score.
 

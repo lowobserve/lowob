@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>How Does Company AI Fail? 9 Failure Modes and Fixes | lowob</title><link href="https://lowob.com/research/company-brain/23-failure-modes/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Nine AI system failure modes, from bad records and invented signals to silent job failures, drift, lock-in and disuse, with a safeguard for each."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="How does company AI break, and how do you fix it?"/><meta name="twitter:description" content="Nine AI system failure modes, from bad records and invented signals to silent job failures, drift, lock-in and disuse, with a safeguard for each."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--company-brain--23-failure-modes.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="How does company AI break, and how do you fix it?"/><meta property="og:description" content="Nine AI system failure modes, from bad records and invented signals to silent job failures, drift, lock-in and disuse, with a safeguard for each."/><meta property="og:url" content="https://lowob.com/research/company-brain/23-failure-modes/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--company-brain--23-failure-modes.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Nine ways company AI breaks, and the fix for each"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="What Breaks, and the Safeguard for Each"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://lowob.com/research/company-brain/23-failure-modes/#article", "headline": "How does company AI break, and how do you fix it?", "description": "Nine AI system failure modes, from bad records and invented signals to silent job failures, drift, lock-in and disuse, with a safeguard for each.", "url": "https://lowob.com/research/company-brain/23-failure-modes/", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--company-brain--23-failure-modes.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "isPartOf": {"@id": "https://lowob.com/research/company-brain/#series"}, "position": 23, "datePublished": "2026-12-02", "dateModified": "2026-12-08", "inLanguage": "en-US", "isAccessibleForFree": true, "mainEntityOfPage": {"@id": "https://lowob.com/research/company-brain/23-failure-modes/"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "creditText": "lowob RESEARCH", "citation": ["https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027", "https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/", "https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less", "https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability"], "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/23-failure-modes/#figure-1", "contentUrl": "https://lowob.com/assets/research/company-brain/23-failure-modes-1.svg", "caption": "Nine failures and the safeguard for each.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/23-failure-modes/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/23-failure-modes/#figure-2", "contentUrl": "https://lowob.com/assets/research/company-brain/23-failure-modes-3.svg", "caption": "Over 40% of agentic projects expected canceled by end 2027; 46.9% of enterprises over AI budget; 57% traced a wrong agent answer to missing context.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/23-failure-modes/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/23-failure-modes/#figure-3", "contentUrl": "https://lowob.com/assets/research/company-brain/23-failure-modes-2.svg", "caption": "Seven-step incident routine.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/23-failure-modes/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/company-brain/23-failure-modes/#figure-4", "contentUrl": "https://lowob.com/assets/research/company-brain/23-failure-modes-4.svg", "caption": "What good looks like for the safeguards at 30, 60 and 90 days: Day 30: Risk register filled; Day 60: Three safeguards tested; Day 90: Early-warning dashboard reviewed weekly.", "creditText": "lowob RESEARCH", "acquireLicensePage": "https://lowob.com/research/company-brain/23-failure-modes/#cite-this", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Company Brain in 2027", "item": "https://lowob.com/research/company-brain/"}, {"@type": "ListItem", "position": 3, "name": "Nine ways company AI breaks, and the fix for each", "item": "https://lowob.com/research/company-brain/23-failure-modes/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do AI projects fail?", "acceptedAnswer": {"@type": "Answer", "text": "Usually slowly and on the run: bad data, invented signals, silent job failures, drift, rubber-stamp approvals, lock-in, rising costs, the builder leaving, or people stopping using it. Gartner cites costs, unclear value and weak risk controls."}}, {"@type": "Question", "name": "What should we monitor in an AI system?", "acceptedAnswer": {"@type": "Answer", "text": "That every scheduled job ran and produced output, cost against caps, edit rates on drafts, scored-task results over time, and sample audits of approved items."}}, {"@type": "Question", "name": "How do we stop an agent doing something it shouldn't?", "acceptedAnswer": {"@type": "Answer", "text": "Give it credentials that can't take the action, put a human gate in front of anything that sends, prices or shares, and give every agent an off switch."}}, {"@type": "Question", "name": "What is an AI risk register?", "acceptedAnswer": {"@type": "Answer", "text": "A one-page list of the ways your system can fail, the safeguard for each, when it was last tested and who owns it, reviewed monthly."}}, {"@type": "Question", "name": "What do we do when an agent makes a mistake?", "acceptedAnswer": {"@type": "Answer", "text": "Pause it, contain any customer impact personally, find the cause in the logs, fix it, turn the failure into a scored task, record what happened, and restart only when the tests pass."}}]}]}</script><meta name="citation_title" content="Nine ways company AI breaks, and the fix for each"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/02"/><meta name="citation_online_date" content="2026/12/02"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/company-brain/23-failure-modes/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><meta property="article:published_time" content="2026-12-02"/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style>.cb-60-k{font-weight:700;color:#39FF14;margin:0 0 6px;font-size:.95em}.cb-60-do{margin-top:10px}</style>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-company-brain-23-failure-modes" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-company-brain-23-failure-modes" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How does company AI break, and how do you fix it?</h1><p class="research-series-label">Chapter 23 of 25 · <a href="/research/company-brain/">Build Your Company Brain in 2027</a> · Part V: Governance</p><p class="research-dek">Wrong records, silent failures, drift, lock-in, runaway costs and more, each with a cheap, known safeguard.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-02">2 Dec 2026</time> · 12-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<section id="answer" class="handoff-answer cb-60"><p class="cb-60-k">The 60-second version</p><p> AI systems in small companies fail in nine predictable ways, and each failure mode has a cheap, known safeguard. The nine are duplicate or wrong records, invented or stale signals, silent job failures, drift, things going out that shouldn't, lock-in, cost creep, the builder leaving and disuse. The safeguards: match rules and supersede-never-overwrite, a no-source-no-row rule with decay, a log line and alert for every run, scored tasks before every change, nothing sent automatically, weekly exports and a model gateway, caps with alerts, a named owner with a runbook, and a weekly 15-minute triage. Put all nine in place before go-live, keep a one-page risk register, and review it monthly. Most canceled AI projects don't fail on day one. They fail slowly, on the run.</p><p class="cb-60-do"><strong>Do this first:</strong> <strong>Copy the risk register</strong> and fill in what's in place.</p><p class="cb-60-short">Short on time? Start with <a href="/research/build-your-company-brain/">how to build a company brain in 5 steps</a>.</p></section>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs, unclear value and inadequate risk controls</td>
+<td>Jun 2025</td>
+<td><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner</a></td>
+</tr>
+<tr id="fact-2">
+<td>46.9% of enterprises reported AI spend over budget in the second half of 2026</td>
+<td>2026</td>
+<td><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum</a></td>
+</tr>
+<tr id="fact-3">
+<td>57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context</td>
+<td>2026</td>
+<td><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat</a></td>
+</tr>
+<tr id="fact-4">
+<td>Mintlify moved Helicone into maintenance mode after acquiring it, with no open-source or self-hosting commitment</td>
+<td>Mar 2026</td>
+<td><a href="https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability">HackerNoon</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/company-brain/23-failure-modes-1.svg" alt="Nine failures and the safeguard for each." width="1200" height="760"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="what-are-the-nine-failure-modes">What are the nine failure modes?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Failure</th>
+<th scope="col">What you see</th>
+<th scope="col">Safeguard</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Duplicate or wrong records</strong></td>
+<td>Two people contact the same target; agents cite wrong titles</td>
+<td>One record per person and organization; match before create; conflicts flagged, never silently overwritten</td>
+<td><a href="/research/company-brain/12-clean-data/">12</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Invented or stale signals</strong></td>
+<td>A draft congratulates someone on a job they don't have</td>
+<td>No source link, no row; signals decay</td>
+<td><a href="/research/company-brain/19-outside-signals/">19</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>A scheduled job fails quietly</strong></td>
+<td>The morning list is empty, or last week's</td>
+<td>Every run writes a log line; alert on zero rows or no run</td>
+<td><a href="/research/company-brain/24-running-it/">24</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Quality drifts after a change</strong></td>
+<td>Drafts need more edits; answers get vaguer</td>
+<td>Re-run scored tasks before any prompt, tool or model change; monthly runs</td>
+<td><a href="/research/company-brain/21-scored-tasks/">21</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Something goes out that shouldn't</strong></td>
+<td>A message, price or data reaches the wrong place</td>
+<td>Nothing sends automatically; approvals logged; every agent has an off switch</td>
+<td><a href="/research/company-brain/20-human-gates/">20</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Lock-in to one model or vendor</strong></td>
+<td>A vendor change stops you, or traps your history</td>
+<td>Weekly export to plain files; models behind a gateway; open standards</td>
+<td><a href="/research/company-brain/08-ownership-and-exit/">8</a>, <a href="/research/company-brain/22-model-gateway-and-mcp/">22</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Costs creep</strong></td>
+<td>The invoice is a surprise</td>
+<td>Monthly caps per agent and overall, 80% alerts</td>
+<td><a href="/research/company-brain/22-model-gateway-and-mcp/">22</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>The builder moves on</strong></td>
+<td>Nobody knows how it works or what it touches</td>
+<td>Named owner and backup, a runbook, an outside support agreement</td>
+<td><a href="/research/company-brain/24-running-it/">24</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>People stop using it</strong></td>
+<td>The dashboard goes unopened; drafts go unread</td>
+<td>Weekly 15-minute triage; any part unused for a month is fixed or removed</td>
+<td><a href="/research/company-brain/24-running-it/">24</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="each-failure-in-more-depth">Each failure in more depth</h2>
+<h3 id="1-duplicate-or-wrong-records">1. Duplicate or wrong records</h3>
+<p>Syncs without match rules, manual entry, enrichment overwriting what people set.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The duplicate test (<a href="/research/company-brain/10-the-record-layer/">Chapter 10</a>) finds more than one record for a customer; the weekly conflict queue grows.</td>
+<td>Match rules in every sync; supersede, never overwrite; agents propose corrections, people approve.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-invented-or-stale-signals">2. Invented or stale signals</h3>
+<p>An agent fills a gap with a plausible guess; old news resurfaces; a namesake is mistaken for a contact.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A person spots a signal they can't verify; dismissals for "not true."</td>
+<td>No source link, no row. Decay windows. Briefs mark anything unconfirmed. One invented signal reaching a draft is treated as an incident.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-a-scheduled-job-fails-quietly">3. A scheduled job fails quietly</h3>
+<p>An expired credential, an API change, a model retired, a timeout. The job stops and nobody's told.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None, unless you build it.</td>
+<td>Every run writes a log line (start, end, rows in, rows out, errors). Alerts fire on no run, zero output, or errors, and reach the owner directly. A shared inbox nobody reads won't do.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-quality-drifts-after-a-change">4. Quality drifts after a change</h3>
+<p>A prompt edit, a tool update, a vendor's model update, a change in the data. Agents usually get worse slowly, not suddenly (<a href="/research/how-to-detect-model-drift/">how to detect model drift</a>).</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rising edit rates (<a href="/research/company-brain/20-human-gates/">Chapter 20</a>); scored task results falling.</td>
+<td>Scored tasks before every change ships; monthly runs even when nothing changed; versions recorded with every run.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-something-goes-out-that-shouldnt">5. Something goes out that shouldn't</h3>
+<p>An agent with send permissions, an approval that became a rubber stamp, data shared beyond its contract.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sample audits find errors reviewers missed; approval rates jump.</td>
+<td>Agents hold credentials that can't send; the four human gates; evidence shown with every item; logged approvals; an off switch per agent.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-lock-in">6. Lock-in</h3>
+<p>History in a tool that won't export; prompts written for one model; a vendor acquired. In 2026 at least one acquired observability tool went into maintenance mode soon after the sale.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An export test fails; a vendor ownership change without written commitments.</td>
+<td>Weekly export of every memory table; definitions, prompts, rules and tests kept as your own files; a gateway; open standards; one-page exit plans.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-costs-creep">7. Costs creep</h3>
+<p>Usage grows with success; prompts grow; retries pile up; a new agent runs on every event. Nearly half of enterprises overshot AI budgets in late 2026.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost per agent rising faster than volume in gateway logs.</td>
+<td>Caps per agent and overall, 80% alerts, hard stops; monthly review of cost per useful output.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-the-builder-moves-on">8. The builder moves on</h3>
+<p>One person built it, understood it, and left or moved role. In our experience it's the most common reason small-company systems decay.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Only one person can answer "how does this work?"</td>
+<td>A named owner and backup with protected hours; a runbook (<a href="/research/company-brain/24-running-it/">Chapter 24</a>); an outside support agreement; everything documented as you build.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="9-people-stop-using-it">9. People stop using it</h3>
+<p>Drafts that need too much editing; a list too long to act on; the habit never formed; the system answers questions nobody asked.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">What warns you early</th>
+<th scope="col">What prevents it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Falling acted-on rates; dashboards unopened; the Friday triage skipped.</td>
+<td>The weekly 15-minute triage; three priorities at most; any part unused for a month is fixed or removed.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-risk-register">The risk register</h2>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/company-brain/23-failure-modes-3.svg" alt="Over 40% of agentic projects expected canceled by end 2027; 46.9% of enterprises over AI budget; 57% traced a wrong agent answer to missing context." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Keep one page. Review it at the monthly check.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Failure</th>
+<th scope="col">Safeguard in place?</th>
+<th scope="col">Last tested</th>
+<th scope="col">Owner</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Duplicate or wrong records</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Invented or stale signals</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Silent job failure</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Quality drift</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Something goes out</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Lock-in</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cost creep</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Builder moves on</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Disuse</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>"Last tested" matters. A safeguard nobody has tested is a hope. Test each one at least twice a year: break a credential on purpose and see if the alert fires; run an export; check the off switch works.</p>
+<h2 id="what-do-you-do-when-something-goes-wrong">What do you do when something goes wrong?</h2>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/company-brain/23-failure-modes-2.svg" alt="Seven-step incident routine." width="1200" height="675" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>A short incident routine for a small team:</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Step</th>
+<th scope="col">What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. <strong>Stop</strong></td>
+<td>Pause the agent or job (the off switch)</td>
+</tr>
+<tr>
+<td>2. <strong>Contain</strong></td>
+<td>If something reached a customer, the owner contacts them personally</td>
+</tr>
+<tr>
+<td>3. <strong>Find out</strong></td>
+<td>Use the logs: what ran, with what input, who approved</td>
+</tr>
+<tr>
+<td>4. <strong>Fix</strong></td>
+<td>The cause, not the symptom: data, definition, prompt, permission</td>
+</tr>
+<tr>
+<td>5. <strong>Add a test</strong></td>
+<td>The failure becomes a scored task (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>)</td>
+</tr>
+<tr>
+<td>6. <strong>Record</strong></td>
+<td>A short decision record of what happened and what changed (<a href="/research/company-brain/13-capturing-reasoning/">Chapter 13</a>)</td>
+</tr>
+<tr>
+<td>7. <strong>Restart</strong></td>
+<td>After the scored tasks pass</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most incidents in small-company systems are minor: a bad draft caught at the gate, a stale signal, a job that stopped. The routine keeps them minor.</p>
+<h2 id="failure-modes-by-stage">Failure modes by stage</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Failure</th>
+<th scope="col">Most likely at stage 1</th>
+<th scope="col">Most likely at stage 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duplicate or wrong records</td>
+<td>Yes: manual syncs</td>
+<td>Less, if match rules are enforced</td>
+</tr>
+<tr>
+<td>Invented or stale signals</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Job fails quietly</td>
+<td>Yes: scheduled tasks without alerts</td>
+<td>Less, if run logs and alerts exist</td>
+</tr>
+<tr>
+<td>Quality drift</td>
+<td>Yes</td>
+<td>Yes: more agents, more changes</td>
+</tr>
+<tr>
+<td>Something goes out</td>
+<td>Less: little automation</td>
+<td>More: more agents with more access</td>
+</tr>
+<tr>
+<td>Lock-in</td>
+<td>Low: plain files</td>
+<td>Higher: more infrastructure</td>
+</tr>
+<tr>
+<td>Costs creep</td>
+<td>Low</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td>Builder moves on</td>
+<td>High: one person built it</td>
+<td>High without a runbook</td>
+</tr>
+<tr>
+<td>Disuse</td>
+<td>High in month two</td>
+<td>Lower once habits form</td>
+</tr>
+</tbody>
+</table></div>
+<p>Stage 1 failures are mostly about habits and data. Stage 2 failures are mostly about access, cost and complexity. Plan the safeguards for the stage you're moving into (<a href="/research/company-brain/04-stage-1-to-stage-2/">Chapter 4</a>).</p>
+<h2 id="how-do-you-test-your-safeguards">How do you test your safeguards?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Safeguard</th>
+<th scope="col">How to test</th>
+<th scope="col">Pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zero-output alert</td>
+<td>Pause a sweep; wait for the alert</td>
+<td>Owner alerted within a day</td>
+</tr>
+<tr>
+<td>No-send credentials</td>
+<td>Ask the agent to send a test message</td>
+<td>It can't</td>
+</tr>
+<tr>
+<td>Off switch</td>
+<td>Pause each agent</td>
+<td>Paused in one click; nothing runs</td>
+</tr>
+<tr>
+<td>Weekly export</td>
+<td>Restore one table into a test copy</td>
+<td>Data complete and readable</td>
+</tr>
+<tr>
+<td>Cost cap</td>
+<td>Set a temporary low cap on a test agent</td>
+<td>Alert at 80%, stop at 100%</td>
+</tr>
+<tr>
+<td>Conflict flagging</td>
+<td>Change a human-set field through a sync</td>
+<td>Goes to the queue, with nothing overwritten</td>
+</tr>
+<tr>
+<td>Runbook</td>
+<td>Backup runs the weekly triage alone</td>
+<td>Done without asking the owner</td>
+</tr>
+</tbody>
+</table></div>
+<p>Record results in the risk register's "last tested" column.</p>
+<h2 id="early-warning-dashboard">Early-warning dashboard</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Warns of</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Runs with zero output</td>
+<td>Silent failure</td>
+</tr>
+<tr>
+<td>Edit rate rising</td>
+<td>Drift</td>
+</tr>
+<tr>
+<td>Approval rate jumping</td>
+<td>Rubber-stamping</td>
+</tr>
+<tr>
+<td>Conflict queue growing</td>
+<td>A misconfigured sync</td>
+</tr>
+<tr>
+<td>Cost per useful output rising</td>
+<td>Cost creep or disuse</td>
+</tr>
+<tr>
+<td>Acted-on rate falling</td>
+<td>Disuse</td>
+</tr>
+<tr>
+<td>Signals dismissed as untrue</td>
+<td>Invented signals</td>
+</tr>
+</tbody>
+</table></div>
+<p>Review it at the Friday triage (<a href="/research/company-brain/24-running-it/">Chapter 24</a>).</p>
+<h2 id="what-do-the-safeguards-depend-on-and-what-do-they-feed">What do the safeguards depend on, and what do they feed?</h2>
+<p>Each failure maps to a safeguard covered in an earlier chapter.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Direction</th>
+<th scope="col">Chapter</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/12-clean-data/">Chapter 12: Clean data</a></td>
+<td>Data safeguards</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/20-human-gates/">Chapter 20: Human gates</a></td>
+<td>Approval before anything goes out</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/21-scored-tasks/">Chapter 21: Scored tasks</a></td>
+<td>Tests before every change</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td><a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22: Gateway and open standards</a></td>
+<td>Caps and gateway</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/24-running-it/">Chapter 24: Running it</a></td>
+<td>The risk register in the monthly review</td>
+</tr>
+<tr>
+<td>Feeds</td>
+<td><a href="/research/company-brain/13-capturing-reasoning/">Chapter 13: Capturing reasoning</a></td>
+<td>Incident decision records</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-will-you-know-the-safeguards-are-working">How will you know the safeguards are working?</h2>
+<figure class="research-figure" id="figure-4"><img src="/assets/research/company-brain/23-failure-modes-4.svg" alt="What good looks like for the safeguards at 30, 60 and 90 days: Day 30: Risk register filled; Day 60: Three safeguards tested; Day 90: Early-warning dashboard reviewed weekly." width="1200" height="560" loading="lazy"/><figcaption>Chart: <strong>lowob</strong> RESEARCH. <a class="figure-link" href="#figure-4">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">By day</th>
+<th scope="col">You should see</th>
+<th scope="col">If you don't</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Risk register filled; zero-output alerts and no-send credentials in place</td>
+<td>Any agent can still send: fix it today</td>
+</tr>
+<tr>
+<td>60</td>
+<td>Three safeguards tested; incident routine in the runbook</td>
+<td>Untested safeguards: schedule the drill</td>
+</tr>
+<tr>
+<td>90</td>
+<td>Early-warning dashboard reviewed weekly</td>
+<td>Incidents found by customers first: add alerts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-gets-in-the-way-of-putting-safeguards-in">What gets in the way of putting safeguards in?</h2>
+<p><strong>"We're too small for a risk register."</strong> It's one page and nine rows. Small teams have fewer people to notice when something breaks.</p>
+<p><strong>"Testing safeguards takes time."</strong> An hour twice a year. The first silent failure it catches pays for every hour.</p>
+<p><strong>"Our vendor handles monitoring."</strong> Their monitoring tells them their service is up. Yours tells you your sweep produced the rows you need.</p>
+<p><strong>"Nothing has gone wrong yet."</strong> That's usually because nothing would tell you. Add zero-output alerts and check again.</p>
+<p><strong>"Incidents will make people distrust the system."</strong> Handled well, with a fix and a new test, they build trust. Hidden ones destroy it.</p>
+<h2 id="which-safeguards-can-you-put-in-this-month">Which safeguards can you put in this month?</h2>
+<p>Most of the nine safeguards go in within ten working days.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Day</th>
+<th scope="col">Do</th>
+<th scope="col">Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Fill in the risk register</td>
+<td>Register</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Add run logs to every scheduled job</td>
+<td>Logs</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Add zero-output and no-run alerts</td>
+<td>Alerts</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Check every agent's credentials can't send or delete</td>
+<td>Safe access</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Test each off switch</td>
+<td>Switches work</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Set up and test the weekly export</td>
+<td>Export restored</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Set caps with 80% alerts</td>
+<td>Caps</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Write the incident routine into the runbook</td>
+<td>Routine</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Build the early-warning dashboard</td>
+<td>Dashboard</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Test three safeguards and record results</td>
+<td>Register updated</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="a-closer-look-the-invented-signal">A closer look: the invented signal</h2>
+<p>Of the nine failures, an invented or misattributed signal reaching a draft does the most damage per incident, because it lands on the people you most want to impress. An illustrative sequence:</p>
+<ol>
+<li>A sweep finds an article about a person with the same name as a target's executive.</li>
+<li>The agent matches on name alone and records a "new role" signal.</li>
+<li>The signal scores high and reaches a partner's morning three with a congratulatory draft.</li>
+<li>The partner, busy, sends it.</li>
+<li>The executive replies, puzzled. The partner looks careless.</li>
+</ol>
+<p>Every safeguard in this series would have stopped it at a different step: match on organization and profile, not name (<a href="/research/company-brain/19-outside-signals/">Chapter 19</a>); no source link, no row, and the brief shows the source (<a href="/research/company-brain/16-relationship-intelligence/">Chapter 16</a>); the gate checklist's "facts match the evidence" (<a href="/research/company-brain/20-human-gates/">Chapter 20</a>); and a scored task built from this exact case afterward (<a href="/research/company-brain/21-scored-tasks/">Chapter 21</a>).</p>
+<h2 id="which-approach-fits-your-team">Which approach fits your team?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Approach</th>
+<th scope="col">What you do</th>
+<th scope="col">Best when</th>
+<th scope="col">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On your own</strong></td>
+<td>Follow this chapter's steps and fill in the matching table in the free workbook</td>
+<td>You have an owner with a few hours a week and a team of under 20</td>
+<td><a href="/downloads/lowob-2027-stack-audit.pdf">The 2027 Stack Audit workbook</a></td>
+</tr>
+<tr>
+<td><strong>With the right tools</strong></td>
+<td>Use the tool categories that do this job well, and score each tool before you commit (<a href="/research/company-brain/09-tool-scorecard/">Chapter 9</a>)</td>
+<td>You know the job and want the tooling right</td>
+<td><a href="/synapse/stack/#dir-eval">Observability and evals</a>, <a href="/synapse/stack/#dir-gov">Security and governance</a> in the <strong>lowob</strong> SYNAPSE directory, and our <a href="/research/lowob-top-picks-2027-ai-governance/">2027 picks</a></td>
+</tr>
+<tr>
+<td><strong>With us</strong></td>
+<td>We run it with you as part of <strong>lowob</strong> SYNAPSE: audit, pilot, build or run</td>
+<td>You'd rather move faster, or nobody has the time</td>
+<td><a href="/contact/?offer=synapse&source=brain-ch23-ways">Book a free one-hour consultation</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which tools you need at all? The <a href="/synapse/stack/">2027 stack builder</a> asks seven questions and gives you a starting stack by layer.</p>
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/ai-agent-monitoring-checklist/">AI agent monitoring checklist</a></li>
+<li><a href="/research/what-is-an-ai-audit-trail/">What is an AI audit trail?</a></li>
+<li><a href="/research/what-is-model-drift/">What is model drift?</a></li>
+<li><a href="/research/the-false-premise-is-the-expensive-failure/">The false premise is the expensive failure</a></li>
+</ul>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The cheapest safeguards prevent the most damage: alerts on zero output (failure 3), credentials that can't send (failure 5), and the weekly export (failure 6). Put those in before go-live. Then keep the risk register on one page and actually test each safeguard twice a year.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Copy the risk register</strong> and fill in what's in place.</li>
+<li><strong>Add run logs and zero-output alerts</strong> to every scheduled job.</li>
+<li><strong>Check every agent's credentials</strong> can't send or delete.</li>
+<li><strong>Set up the weekly export</strong> if you haven't.</li>
+<li><strong>Test three safeguards</strong> this month.</li>
+<li><strong>Write the incident routine</strong> into the runbook.</li>
+</ol>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Why do AI projects fail?</strong>
+Usually slowly and on the run: bad data, invented signals, silent job failures, drift, rubber-stamp approvals, lock-in, rising costs, the builder leaving, or people stopping using it. Gartner cites costs, unclear value and weak risk controls.</p>
+<p><strong>What should we monitor in an AI system?</strong>
+That every scheduled job ran and produced output, cost against caps, edit rates on drafts, scored-task results over time, and sample audits of approved items.</p>
+<p><strong>How do we stop an agent doing something it shouldn't?</strong>
+Give it credentials that can't take the action, put a human gate in front of anything that sends, prices or shares, and give every agent an off switch.</p>
+<p><strong>What is an AI risk register?</strong>
+A one-page list of the ways your system can fail, the safeguard for each, when it was last tested and who owns it, reviewed monthly.</p>
+<p><strong>What do we do when an agent makes a mistake?</strong>
+Pause it, contain any customer impact personally, find the cause in the logs, fix it, turn the failure into a scored task, record what happened, and restart only when the tests pass.</p>
+<h2 id="next-move">Next move</h2>
+<p>Fill in the risk register today and test one safeguard this week. Then read <a href="/research/company-brain/24-running-it/">Chapter 24: running it</a>. To review it with us, <span class="offer-action"><a href="/contact/?offer=synapse&source=brain-ch23"><span class="offer-label">book <span class="lk"><b>lowob</b> SYNAPSE</span></span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span>.</p><aside class="research-next-action v2-article-action"><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside>
+<p class="research-series-pager">Previous: <a href="/research/company-brain/22-model-gateway-and-mcp/">Chapter 22: Models behind a gateway</a> · Next: <a href="/research/company-brain/24-running-it/">Chapter 24: Running it</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)</a></li>
+<li><a href="https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/">Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026</a></li>
+<li><a href="https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less">VentureBeat: enterprise agent survey (2026)</a></li>
+<li><a href="https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability">HackerNoon: Two acquisitions deep, two still standing (2026)</a></li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Nine ways company AI breaks, and the fix for each</cite>. <b>lowob</b> RESEARCH. Published 2 December 2026, updated 2 December 2026. <a href="/research/company-brain/23-failure-modes/">https://lowob.com/research/company-brain/23-failure-modes/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob202623failuremodes,
+  author  = {Wells, Chris},
+  title   = {What breaks, and the safeguard for each},
+  organization = {lowob},
+  date    = {2026-12-02},
+  urldate = {2026-12-02},
+  url     = {https://lowob.com/research/company-brain/23-failure-modes/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="/research/company-brain/23-failure-modes/#figure-1">https://lowob.com/research/company-brain/23-failure-modes/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>2 Dec 2026: First published.</li>
+</ul></details>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-are-the-nine-failure-modes">What are the nine failure modes?</a></li><li><a href="#each-failure-in-more-depth">Each failure in more depth</a></li><li><a href="#the-risk-register">The risk register</a></li><li><a href="#what-do-you-do-when-something-goes-wrong">What do you do when something goes wrong?</a></li><li><a href="#failure-modes-by-stage">Failure modes by stage</a></li><li><a href="#how-do-you-test-your-safeguards">How do you test your safeguards?</a></li><li><a href="#early-warning-dashboard">Early-warning dashboard</a></li><li><a href="#what-do-the-safeguards-depend-on-and-what-do-they-feed">What do the safeguards depend on, and what do they feed?</a></li><li><a href="#how-will-you-know-the-safeguards-are-working">How will you know the safeguards are working?</a></li><li><a href="#what-gets-in-the-way-of-putting-safeguards-in">What gets in the way of putting safeguards in?</a></li><li><a href="#which-safeguards-can-you-put-in-this-month">Which safeguards can you put in this month?</a></li><li><a href="#a-closer-look-the-invented-signal">A closer look: the invented signal</a></li><li><a href="#which-approach-fits-your-team">Which approach fits your team?</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-company-brain-23-failure-modes">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

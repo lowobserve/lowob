@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-06-24 · Updated: 2026-11-16
 Function: Distribution
 
-> Summary: The most dangerous distribution position is being visible on one channel someone else controls. Platform rules, ranking systems and click behaviour all shifted on dated announcements in 2024 to 2026. Price the dependency with three numbers, build a second channel with a different failure mode while the first still pays for it, and keep no channel above half of outcomes for more than two quarters.
+> Summary: The most dangerous distribution position is being visible on one channel someone else controls. Platform rules, ranking systems and click behavior all shifted on dated announcements in 2024 to 2026. Price the dependency with three numbers, build a second channel with a different failure mode while the first still pays for it, and keep no channel above half of outcomes for more than two quarters.
 
 The most dangerous distribution position is not being invisible. It is being visible on one channel that someone else controls. Platforms change rules, ranking systems and features on their own dates: Meta removed lookalike audiences for US financial ads in January 2025, Google cut low-quality results in search by 45% in 2024, and Pew found users clicked a result about half as often on Google searches that showed an AI summary. Price the dependency with three numbers, build a second channel with a different failure mode while the first one still pays for it, and keep no channel above half of outcomes for more than two quarters.
 
@@ -63,7 +63,7 @@ Set that figure beside the cost of standing up a second channel at modest scale 
 
 The counterintuitive part is timing. The right moment to stand up the second channel is when the company can least see the need for it: when the first one is performing and the budget seems better spent there.
 
-That is because a second channel takes time nobody has once the first one fails. An affiliate programme needs terms, partner recruitment, tracking and a few months of history before it carries real volume. A creator programme needs relationships. A programmatic buy needs inventory standards and a learning period. All of that can be built at modest cost while the main channel pays for it. None of it can be built in the two weeks after an account is suspended.
+That is because a second channel takes time nobody has once the first one fails. An affiliate program needs terms, partner recruitment, tracking and a few months of history before it carries real volume. A creator program needs relationships. A programmatic buy needs inventory standards and a learning period. All of that can be built at modest cost while the main channel pays for it. None of it can be built in the two weeks after an account is suspended.
 
 ## What the alternatives look like
 
@@ -71,8 +71,8 @@ The point is not to abandon the channel that works. It is to add channels with d
 
 | Dependent on | Add | Why it fails differently |
 | --- | --- | --- |
-| One ad platform | An affiliate and partner programme | Partners choose to carry a product, and no reviewer can un-choose it for them |
-| One creator | A second tier of smaller creators in a structured programme | No single relationship carries the category |
+| One ad platform | An affiliate and partner program | Partners choose to carry a product, and no reviewer can un-choose it for them |
+| One creator | A second tier of smaller creators in a structured program | No single relationship carries the category |
 | Search | Owned email and content | No ranking update can remove a list you own |
 | One marketplace | Direct distribution | The customer relationship sits with you, not the platform |
 | One partner | A second partner of a different type | Channel rules stop one partner's terms becoming yours |
@@ -83,7 +83,7 @@ Each of these is unglamorous compared with the channel that is working. Each is 
 
 No channel above half of outcomes for more than two quarters. When a channel crosses that line, the next measurement starts, funded from the channel that is working. Report the share of the largest channel to the board alongside cost per outcome, so concentration is visible before it becomes a crisis.
 
-The goal is a small constellation of channels rather than one bright light: individually faint, together recognisable, and still visible when any single one goes out. A channel that works is a reason to start building the next one, not a reason to stop.
+The goal is a small constellation of channels rather than one bright light: individually faint, together recognizable, and still visible when any single one goes out. A channel that works is a reason to start building the next one, not a reason to stop.
 
 ## lowob takeaways
 

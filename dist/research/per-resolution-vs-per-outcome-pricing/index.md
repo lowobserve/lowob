@@ -1,5 +1,7 @@
 # Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check
 
+[The Build Order](/research/#the-build-order) · Gateway 0
+
 Source: https://lowob.com/research/per-resolution-vs-per-outcome-pricing/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-16 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Per-resolution pricing charges only when an AI agent solves the customer's issue; per-outcome pricing charges for a wider set of results, which at Intercom since 12 March 2026 includes resolutions, procedure handoffs, qualifications and disqualifications, from $0.99 each. Zendesk moved the other way in May 2026, billing only resolutions its own model verifies. The unit's definition sets the price.
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 Outcome-based pricing, explained in [what outcome-based pricing for AI is](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/), charges for results rather than seats or volume. **lowob**'s pricing hub, [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), sets out when it fits. This page covers one detail that now decides the bill: what counts as a result.
 
@@ -26,7 +27,7 @@ A resolution is one kind of result: the customer's problem is solved. An outcome
 | Published price | $0.99; qualification $9.99 | Through sales | Through sales |
 | Since | 12 March 2026 | 18 May 2026 | Described in May 2025 |
 
-Sources: Intercom and Zendesk help centres, checked 16 November 2026; Sierra as described in Inference by Sequoia, 8 May 2025.
+Sources: Intercom and Zendesk help centers, checked 16 November 2026; Sierra as described in Inference by Sequoia, 8 May 2025.
 
 ## What changed at Intercom in March 2026?
 
@@ -34,7 +35,7 @@ Intercom widened the billable unit from resolutions to outcomes on 12 March 2026
 
 A resolution still has two forms, both billable. A confirmed resolution is when the customer "explicitly confirms Fin helped". An assumed resolution is when the customer "doesn't ask for more help after Fin's answer". The new categories add events that are not resolutions: a procedure handoff, for example, is when "Fin successfully executes a Procedure that you've configured to end in a handoff to a human or a workflow".
 
-Intercom also lists what is never billed. Escalations from Fin's default behaviour, such as a customer asking for a human or showing frustration, do not count, and neither do procedure failures. Its article states: "You will never be charged for an outcome that didn't happen."
+Intercom also lists what is never billed. Escalations from Fin's default behavior, such as a customer asking for a human or showing frustration, do not count, and neither do procedure failures. Its article states: "You will never be charged for an outcome that didn't happen."
 
 ## How does Zendesk count resolutions now?
 
@@ -65,10 +66,10 @@ The bill rises 20% with no change in what the agent does. The price per actual r
 
 ## What should you check before you renew?
 
-Ask for the definition in the order form, not a help-centre link, and recount a month under it. The [top 5 AI customer-service agents by pricing model](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/) compares vendors on the same questions.
+Ask for the definition in the order form, not a help-center link, and recount a month under it. The [top 5 AI customer-service agents by pricing model](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/) compares vendors on the same questions.
 
 - Which events are billable, in one sentence each, and which are excluded.
-- Who decides an event counted: the customer's behaviour or the vendor's model.
+- Who decides an event counted: the customer's behavior or the vendor's model.
 - When a conversation is final, and whether a reopened case reverses the charge.
 - How much notice you get before the unit changes, and whether the old unit holds until renewal.
 - Whether you can export the raw events behind each charge.
@@ -90,7 +91,7 @@ Per-resolution pricing charges when an AI agent solves the customer's issue. Per
 
 ### How much does Intercom Fin cost per outcome?
 
-Intercom's help centre, checked in November 2026, lists $0.99 for a resolution, procedure handoff, disqualification or self-serve routing, and $9.99 for a qualification. Fin is charged at most once per conversation. Customers asking for a human, procedure failures, spam and abandoned conversations are not billed. Check the current list before signing, since it changed in March 2026.
+Intercom's help center, checked in November 2026, lists $0.99 for a resolution, procedure handoff, disqualification or self-serve routing, and $9.99 for a qualification. Fin is charged at most once per conversation. Customers asking for a human, procedure failures, spam and abandoned conversations are not billed. Check the current list before signing, since it changed in March 2026.
 
 ### What is a verified resolution in Zendesk?
 

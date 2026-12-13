@@ -5,7 +5,7 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-04-03 · Updated: 2026-11-16
 Function: Strategy
 
-> Summary: Buyers do not pay for a model; they pay for a finished job. Enterprise buyers now run several models at once and say most perform well enough, so positioning on the model makes every pitch sound the same. This piece sets out how to position on the job and workflow, answer the wrapper objection by showing what you own, put every AI claim through a register regulators would recognise, and keep the investor and customer stories apart.
+> Summary: Buyers do not pay for a model; they pay for a finished job. Enterprise buyers now run several models at once and say most perform well enough, so positioning on the model makes every pitch sound the same. This piece sets out how to position on the job and workflow, answer the wrapper objection by showing what you own, put every AI claim through a register regulators would recognize, and keep the investor and customer stories apart.
 
 Buyers do not pay for a model. They pay for a finished job. Position on the job, prove every AI claim, and tell investors a different story from customers. The market has made this sharper: 37% of enterprises in a16z's 2025 CIO survey used five or more models, and model market share swings by double digits in a year, so a pitch built on the model is a pitch any competitor can copy.
 
@@ -33,7 +33,7 @@ You will hear "isn't this just a wrapper?" from investors, buyers and engineers.
 
 | What you own | What it looks like | How to prove it |
 | --- | --- | --- |
-| Data | Proprietary, labelled or permissioned data the model cannot see | Show results with and without it |
+| Data | Proprietary, labeled or permissioned data the model cannot see | Show results with and without it |
 | Distribution | A channel, install base or integration the model provider does not have | Show where the users come from |
 | Workflow depth | The steps around the prompt that make it fit a real job | Show a user doing the job end to end |
 
@@ -51,7 +51,7 @@ This is no longer only a matter of buyer trust. In September 2024 the US Federal
 
 | Claim | The question it must answer | Evidence that holds |
 | --- | --- | --- |
-| Accuracy | On what dataset, measured how, by whom, when? | A dated eval on a described test set, demo and production numbers labelled separately |
+| Accuracy | On what dataset, measured how, by whom, when? | A dated eval on a described test set, demo and production numbers labeled separately |
 | "Agent" | Does it act without a human in the loop, for which steps, and what happens when it is wrong? | A list of actions it takes alone and those that need approval |
 | "Learns from your data" | Does the model update, or does retrieval? | A plain statement of which, and where customer data goes |
 | Time or cost saved | Against what baseline, for which task? | A before and after on one named workflow |

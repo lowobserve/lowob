@@ -1,0 +1,125 @@
+# The Website Nobody Has to Ticket
+
+*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Growth*
+
+*[Renewal Season](/research/renewal-season/) · Chapter 10 of 25 · Part II: Front office*
+
+The campaign was ready on Monday. The landing page was scheduled for the third week, behind two other requests in the web team's queue. On Tuesday, Sam's product manager described the page to an AI builder in four sentences, connected a form and a payment link, and published it before lunch. On Wednesday, the website platform renewal arrived, along with a question nobody had asked before: why does Halden need a web queue at all?
+
+*Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
+
+**IN SHORT:** Prompt-to-site builders grew faster than any website platform before them. Lovable passed a $600 million revenue run rate in September 2026 at a $13.3 billion valuation, and apps built on it draw more than 900 million visits a month. Webflow, Squarespace, Wix and Framer answered with AI builders of their own. AI builders are fastest for landing pages, prototypes and small apps; established platforms still lead on content management, SEO structure and the edits a marketing team makes every week. Decide by who edits the site after launch.
+
+**If you already know this:** the risks are in "What breaks after launch." The decision is in "Switch, stay or stack."
+
+## Key facts
+
+| Fact | As of | Source |
+|---|---|---|
+| Lovable raised $400 million at a $13.3 billion valuation, double its valuation eight months earlier | Aug 2026 | [VKTR](https://www.vktr.com/ai-platforms/lovable-raises-400-million-at-133-billion-valuation/) |
+| Lovable's run-rate revenue passed $600 million by 24 September 2026, up from $200 million in late 2025 | Sep 2026 | [Value Add VC](https://valueaddvc.com/blog/lovable-vibe-coding-app-builder-company-deep-dive) |
+| More than 70 million projects created; Lovable-built apps get over 900 million visits a month; used at nearly two-thirds of the Fortune 500 | Aug 2026 | [AI Magazine](https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr) |
+| Webflow's AI site builder now generates multi-page sites with structure, styles and animations | Feb 2026 | [Webflow](https://webflow.com/updates/ai-site-builder-evolved) |
+
+![Lovable's run rate: $100 million in July 2025, $200 million in November 2025, $400 million in February 2026 and more than $600 million in September 2026.](/assets/research/saas/rs-10-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: VKTR; DEV Community; Value Add VC (2026).* [Link to this chart](#figure-1)
+
+## What changed in websites?
+
+For twenty years, a company website meant a platform and a queue. Squarespace and Wix served small businesses with templates. Webflow and Framer served designers who wanted control. Either way, changes went through whoever knew the tool.
+
+AI builders removed the queue. Lovable turns plain-English instructions into full-stack React sites and apps, with hosting, authentication and a database included ([Lovable](https://lovable.dev/guides/best-no-code-website-builders)). It connects to Supabase for data and Stripe for payments, and syncs both ways with GitHub ([Lovable](https://lovable.dev/pt-br/guides/squarespace-alternatives)). Replit and Bolt compete in the same space; Replit was valued at $9 billion in March 2026 ([VKTR](https://www.vktr.com/ai-platforms/lovable-raises-400-million-at-133-billion-valuation/)).
+
+## The challenger's story
+
+Lovable launched in November 2024. It reached $100 million in ARR within about eight months and $200 million by late 2025 ([VKTR](https://www.vktr.com/ai-platforms/lovable-raises-400-million-at-133-billion-valuation/)), $400 million in February 2026 with 146 employees ([DEV Community](https://dev.to/andrew-ooo/lovable-hits-400m-arr-with-146-employees-274-million-per-person-1i63)), and more than $600 million by late September ([Value Add VC](https://valueaddvc.com/blog/lovable-vibe-coding-app-builder-company-deep-dive)).
+
+The interesting number for a buyer is the last one in its August update: the product is used at nearly two-thirds of the Fortune 500 ([AI Magazine](https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr)). That's people outside web teams building things the web team never saw. One analysis of the round called it a bet that far more employees will build software themselves ([TechRepublic](https://www.techrepublic.com/fr/article/news-lovable-400m-funding-13-3b-valuation/)).
+
+## The incumbent's answer
+
+Every established builder shipped AI.
+
+- **Webflow** made its AI site builder generate full multi-page sites with a design system, then hand off to its editor with nothing locked ([Webflow](https://webflow.com/fr/blog/ai-site-builder); [Product Hunt](https://www.producthunt.com/p/webflow/webflow-ai-site-builder?page=2)). It also simplified plans and added AI credits to every workspace in May 2026 ([productgrowth.in](https://productgrowth.in/tools/no-code/webflow/)).
+- **Squarespace** published a direct comparison against Lovable, leaning on design quality and built-in marketing and commerce ([Squarespace](https://www.squarespace.com/compare/lovable)).
+- **Framer** positions itself as the place to keep an AI-generated site editable on a canvas, with CMS, SEO and hosting in one workflow ([Framer](https://framer.com/compare/)).
+- **Wix and Canva** added AI builders to huge existing user bases; Sacra notes Canva has pushed AI website creation to more than 10 million monthly users ([Sacra](https://sacra.com/chat/h/65801e10-3669-408e-b86f-912bb29b62b8/)).
+
+![Webflow, Squarespace, Framer, Wix and Canva all shipped AI site builders in 2026.](/assets/research/saas/rs-10-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Webflow; productgrowth.in; Squarespace; Framer; Sacra.* [Link to this chart](#figure-2)
+
+## What breaks after launch
+
+AI builders are fastest on day one. These problems show up on day ninety.
+
+![Five problems after launch: ongoing edits, SEO structure, ownership, security and cost.](/assets/research/saas/rs-10-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: lowob RESEARCH; Lovable.* [Link to this chart](#figure-3)
+
+
+The last point comes from the vendor itself: Lovable's guide notes that its agent mode uses variable credits based on task complexity, making costs less predictable than fixed plans ([Lovable](https://lovable.dev/ja/guides/squarespace-alternatives)).
+
+## Switch, stay or stack
+
+| Your situation | Choose | Why |
+|---|---|---|
+| Campaign pages, prototypes, small internal apps | **Switch** these to an AI builder | Speed matters most; pages are short-lived |
+| A content-heavy marketing site edited weekly | **Stay** on a platform with a strong CMS | Editing and SEO structure matter most |
+| Both | **Stack**: main site on the platform, campaign pages on an AI builder, both on company accounts | Speed without losing the main site's structure |
+| Your web team is the bottleneck | **Change the process**, then the tool | Give non-engineers a safe place to publish |
+
+## Who should care
+
+- **Marketing leads** waiting on a web queue for campaign pages.
+- **Founders** choosing between a template site and a custom build.
+- **IT and security** teams finding pages and apps they didn't know existed.
+
+## What Halden decided
+
+Halden renewed its website platform for the main site and its content, and approved an AI builder for campaign pages and prototypes, on company accounts, with a monthly credit cap and a security checklist before anything collects data. The web queue for landing pages went from three weeks to a day. Pages were the easy part; the next chapter is about what happens when the same speed reaches outbound sales.
+
+## What we'd do
+
+1. Separate your web requests into the main site and short-lived pages.
+2. Let non-engineers build short-lived pages on an AI builder, on company accounts only.
+3. Keep the main site where marketing can edit copy, images and SEO fields without code.
+4. Require a data and security check before any generated page collects personal data or payments.
+5. Set a monthly credit cap and review it after the first two months.
+
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch10) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+## Common questions
+
+### Is Lovable good for building a business website?
+
+It's very fast for landing pages, prototypes and small web apps. For a content-heavy marketing site that many people edit, platforms with a mature CMS such as Webflow, Framer or Squarespace are usually easier to run.
+
+### What is vibe coding?
+
+Building software by describing what you want in plain language to an AI tool, which writes and deploys the code.
+
+### Are AI-built websites good for SEO?
+
+They can be, if titles, structured data, sitemaps and page structure are controlled. Check those before publishing; generated apps don't always include them by default.
+
+## Next move
+
+Need pages that convert once they're live? **lowob** [REACH](/reach/) runs the ads behind them. Mapping your whole stack? Use the free [2027 stack builder](/synapse/stack/). Building a site builder? [Suggest it for review](/contact/?offer=review&source=renewal-ch10).
+
+## Sources and notes
+
+- [VKTR: Lovable raises $400 million at a $13.3 billion valuation](https://www.vktr.com/ai-platforms/lovable-raises-400-million-at-133-billion-valuation/)
+- [Value Add VC: Lovable deep dive 2026](https://valueaddvc.com/blog/lovable-vibe-coding-app-builder-company-deep-dive)
+- [AI Magazine: Lovable crosses $600m ARR](https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr)
+- [DEV Community: Lovable hits $400M ARR](https://dev.to/andrew-ooo/lovable-hits-400m-arr-with-146-employees-274-million-per-person-1i63)
+- [TechRepublic: Lovable raises $400M](https://www.techrepublic.com/fr/article/news-lovable-400m-funding-13-3b-valuation/)
+- [Lovable: Best no-code website builders](https://lovable.dev/guides/best-no-code-website-builders) and [Squarespace alternatives](https://lovable.dev/pt-br/guides/squarespace-alternatives)
+- [Webflow: AI site builder, evolved](https://webflow.com/updates/ai-site-builder-evolved) and [blog](https://webflow.com/fr/blog/ai-site-builder)
+- [productgrowth.in: Webflow](https://productgrowth.in/tools/no-code/webflow/)
+- [Squarespace: Squarespace vs Lovable](https://www.squarespace.com/compare/lovable)
+- [Framer: Compare AI website builders](https://framer.com/compare/)
+- [Sacra: Bundled AI threat to Framer](https://sacra.com/chat/h/65801e10-3669-408e-b86f-912bb29b62b8/)
+- [Product Hunt: Webflow AI site builder](https://www.producthunt.com/p/webflow/webflow-ai-site-builder?page=2)
+- Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.

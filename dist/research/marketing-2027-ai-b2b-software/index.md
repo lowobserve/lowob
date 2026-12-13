@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/marketing-2027-ai-b2b-software/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Growth
 Research checked: 2026-11-29
 
@@ -208,7 +209,7 @@ The CMO Survey's spring 2026 data put B2B product companies at 7.0% of revenue o
 
 ## Next move
 
-Ask ChatGPT, Gemini and Claude for a shortlist in your category today. Screenshot the answers. If your company isn't named or your price is wrong, that's the first line of your 2027 plan. If you want an outside read on the plan, that's what [The Read](https://lowob.com/the-read/) is for.
+Ask ChatGPT, Gemini and Claude for a shortlist in your category today. Screenshot the answers. If your company isn't named or your price is wrong, that's the first line of your 2027 plan. If you want an outside read on the plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
 
 ## Method and limits
 

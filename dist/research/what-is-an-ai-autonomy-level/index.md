@@ -1,5 +1,7 @@
 # What Is an AI Autonomy Level?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-ai-autonomy-level/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-20 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 An AI autonomy level is a setting that states how much an AI system may do without a person: answer a question, draft work, act once approved, act and report afterwards, or act alone. It is a design decision made for each task, separate from how capable the model is. **lowob** uses a five-step dial from 0 to 4. Most commercial value today sits at levels 1 to 3, and anything that reaches a client stays at level 2 or below until there is evidence to move it.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What an autonomy level means
 

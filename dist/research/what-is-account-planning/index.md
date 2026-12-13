@@ -15,7 +15,7 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Most sales leaders expect key accounts to grow fastest, and most miss quota on them anyway. The fix is not a longer template. Pick accounts by growth potential, write the plan across functions, and review it on a fixed cadence.
+**IN SHORT:** Most sales leaders expect key accounts to grow fastest, and most miss quota on them anyway. The fix isn’t a longer template. Pick accounts by growth potential, write the plan across functions, and review it on a fixed cadence.
 
 ## Key facts
 

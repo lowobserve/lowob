@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hong-kong-web3-festival-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Hong Kong Web3 Festival 2027
+URL:https://lowob.com/research/ground-control/events/#hong-kong-web3-festival-2027
+DESCRIPTION:Hong Kong Convention and Exhibition Centre, Hong Kong
+END:VEVENT
+END:VCALENDAR

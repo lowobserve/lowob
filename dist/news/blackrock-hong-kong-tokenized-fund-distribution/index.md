@@ -1,15 +1,14 @@
 # BlackRock's Tokenized Hong Kong Dollar Fund Gives Distributors Two Routes to Price
 
 Source: https://lowob.com/news/blackrock-hong-kong-tokenized-fund-distribution/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-24
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: BlackRock's HKD Digital Liquidity Fund has conventional and onchain classes. Distributors need to know which customers each route helps, including the exit.
 
 **IN SHORT:** BlackRock's HKD Digital Liquidity Fund offers conventional and onchain classes. The Block reported professional investors can subscribe or redeem via HKDAP, with Standard Chartered and Ant International as seed investors.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -31,10 +30,28 @@ Run the redemption leg before calling a pilot a success. Teams often discover th
 
 Related: [Partner channel design](https://lowob.com/research/partner-channel-design/) · [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [How to Design a Tokenized Fund Distribution Pilot](https://lowob.com/research/tokenized-fund-distributor-pilot/)
+
 ## Sources
 
-- [BlackRock conventional class](https://www.blackrock.com/hk/en/products/352131/blackrock-hkd-digital-liquidity-fund)
-- [The Block](https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524)
-- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+* [BlackRock conventional class](https://www.blackrock.com/hk/en/products/352131/blackrock-hkd-digital-liquidity-fund)
+* [The Block](https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524)
+* [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[Partner Channel Design](https://lowob.com/research/partner-channel-design/)[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

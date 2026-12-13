@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nrf-2027-retail-s-big-show@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+URL:https://lowob.com/research/ground-control/events/#nrf-2027-retail-s-big-show
+DESCRIPTION:Jacob K. Javits Convention Center, New York
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,7 @@
 # What Is Selling Time, and Why Do Sellers Spend So Little of It Selling?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-seller-time-to-sell/
 Publisher: lowob (https://lowob.com)
 Published: 2026-05-17 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Selling time is the share of a seller's working week spent directly engaging prospects and clients: prospecting, meetings, calls and correspondence with buyers. Large surveys put it at roughly 30% to 40% of the week. The rest goes to administration, internal coordination, data entry and searching for information, most of which can be reduced by better process before any AI tool is added.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What selling time means
 
@@ -60,7 +61,7 @@ The first gains come from process, not tools. AI then helps with the remainder, 
 | Shorter internal reviews | Status meetings | Review exceptions only, from CRM data |
 | Drafting assistance | Writing first drafts of emails and summaries | An assistant at autonomy level 1, drafts only |
 
-Salesforce's 2026 research found 54% of sellers had used AI agents, with nearly nine in ten planning to by 2027. The useful early applications are the boring ones: summarising calls into the CRM, drafting follow-ups and assembling account briefings. In **lowob**'s model, these sit at autonomy level 1, drafting only, and nothing sends without a person. That keeps the time saving without handing judgment to a tool reading imperfect data.
+Salesforce's 2026 research found 54% of sellers had used AI agents, with nearly nine in ten planning to by 2027. The useful early applications are the boring ones: summarizing calls into the CRM, drafting follow-ups and assembling account briefings. In **lowob**'s model, these sit at autonomy level 1, drafting only, and nothing sends without a person. That keeps the time saving without handing judgment to a tool reading imperfect data.
 
 Measure before and after. A two-week time diary for three or four sellers, split into the categories above, gives a baseline that any change can be judged against.
 
@@ -83,7 +84,7 @@ Administration, data entry, internal meetings, searching for information and coo
 
 ### How do you increase selling time?
 
-Automate activity capture, require fewer fields, centralise content, disqualify weak deals earlier and use AI assistants for drafts and summaries.
+Automate activity capture, require fewer fields, centralize content, disqualify weak deals earlier and use AI assistants for drafts and summaries.
 
 ### Can AI agents give sellers more time to sell?
 

@@ -1,5 +1,7 @@
 # What Is Agent Memory?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-agent-memory/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-22 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Agent memory is the mechanism that lets an AI agent carry information from one step, task or session to the next: facts about customers, what happened in earlier conversations, and the rules for doing a job. Short-term memory lasts for one conversation and is now built into most platforms. Long-term memory persists across sessions and is where products differ. It is useful, but it is not the same as a company's record of decisions, and it struggles most with facts that have changed.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What agent memory means
 

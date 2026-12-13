@@ -18,7 +18,7 @@ Many companies say they have a community because they have opened a Discord serv
 | Group | Who they are | Where value flows | What to measure |
 | --- | --- | --- | --- |
 | Audience | People who pay attention to the company or its ideas | Company to individual | Qualified reach, return readership |
-| Customers or users | People who exchange money, data or behaviour for a product outcome; they may never meet | Product to individual | Activation, retention, revenue |
+| Customers or users | People who exchange money, data or behavior for a product outcome; they may never meet | Product to individual | Activation, retention, revenue |
 | Network participants | People whose activity increases the utility of a shared system: developers, liquidity providers, creators, node operators | Participant to system | Integrations, liquidity, uptime, usage of what they built |
 | Community | People who develop repeated relationships, shared norms, identity and mutual value around an interest or purpose | Member to member | Peer help, distinct contributors, returning members |
 
@@ -28,7 +28,7 @@ Research on online communities draws a related line. Kraut and Resnick's *Buildi
 
 ## The peer-value test
 
-Remove the company from the room for one week. Would members still help one another, exchange knowledge, build things, organise activities or maintain relationships?
+Remove the company from the room for one week. Would members still help one another, exchange knowledge, build things, organize activities or maintain relationships?
 
 If all activity stops, the company may have an audience or support channel rather than a community. That is not necessarily a failure. A useful customer-support environment can be more valuable than a forced community. The mistake is designing for one group while measuring another.
 
@@ -56,7 +56,7 @@ Participation often starts with observing and asking questions. As people become
 
 Expect the ladder to narrow. Jakob Nielsen's analysis of participation inequality found that in most online communities about 90% of people only read, 9% contribute occasionally and 1% produce most of the content. Nielsen argued the pattern cannot be removed, only improved: lower the barrier to a first contribution, let people edit rather than create from scratch, and promote quality rather than volume. Each of those is an invitation to the next rung.
 
-| Rung | Typical behaviour | The invitation that moves people up |
+| Rung | Typical behavior | The invitation that moves people up |
 | --- | --- | --- |
 | Observe | Reads, attends | A starter resource and a clear first step |
 | Ask | Posts a question | A fast, useful reply from a member or host |
@@ -70,7 +70,7 @@ Member count is the easiest number to inflate and one of the weakest indicators 
 
 Look at how many newcomers make a meaningful first contribution, how often people return and whether members help each other without relying on staff. Track distinct contributors, the time to a useful response, and work that generates product, support, knowledge or distribution value. These measures tell a more useful story than server size or message volume alone.
 
-Discord's own Server Insights guidance treats engagement and retention as the main signs of health. It separates visitors, who open a channel, from communicators, who post, and tracks new member retention as the share of new members who return after a week. It also notes that engagement and retention are among the factors it reviews for its Partner programme.
+Discord's own Server Insights guidance treats engagement and retention as the main signs of health. It separates visitors, who open a channel, from communicators, who post, and tracks new member retention as the share of new members who return after a week. It also notes that engagement and retention are among the factors it reviews for its Partner program.
 
 The field still leans on headcount. CMX's 2025 survey of community professionals found the number of active members was the most used health metric, at 84%, and only 24% could confidently put a financial value on their community. Our piece [Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) sets out the contribution measures that fit each kind of community.
 
@@ -78,7 +78,7 @@ The field still leans on headcount. CMX's 2025 survey of community professionals
 
 Some products need excellent onboarding, support, education and customer communication, not a member-led social system.
 
-Community becomes commercially useful when peer relationships, contribution, identity or network participation improve the product or purpose. If none of those conditions exists, forcing customers into a chat room creates operational cost without durable value. That cost is real: CMX found 17% of organisations had no one working full time on community, the highest share it had recorded. An under-resourced community that nobody needs is worse than none.
+Community becomes commercially useful when peer relationships, contribution, identity or network participation improve the product or purpose. If none of those conditions exists, forcing customers into a chat room creates operational cost without durable value. That cost is real: CMX found 17% of organizations had no one working full time on community, the highest share it had recorded. An under-resourced community that nobody needs is worse than none.
 
 Where the honest answer is an audience, build an audience well; our piece on [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/) covers how to judge one. Where the answer is users, invest in onboarding and retention. The strongest community strategy sometimes begins with intellectual honesty: deciding which group the company actually has and what that group needs.
 
@@ -97,7 +97,7 @@ An audience receives from the company; value flows one way. A community is a gro
 
 ### How do you know if you have a real community?
 
-Run the peer-value test: remove the company for a week and see whether members still help each other, share knowledge and organise. Also compare how many questions members answer against how many staff answer.
+Run the peer-value test: remove the company for a week and see whether members still help each other, share knowledge and organize. Also compare how many questions members answer against how many staff answer.
 
 ### What metrics show community health?
 

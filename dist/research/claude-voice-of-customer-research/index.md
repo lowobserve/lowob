@@ -7,11 +7,11 @@ Function: Strategy
 
 > Summary: The strongest messaging is recovered from the market, not invented in a workshop, and the evidence sits scattered across calls, tickets, reviews and lost-deal notes. Claude can read that material at scale if the method is disciplined: structured extraction with quoted excerpts first, clustering by buying situation, a disagreement report against internal copy, and a monthly refresh. Research on AI coding shows why quotes matter: models match humans on explicit themes and fall short on interpretive ones.
 
-Most companies write messaging from the inside out, and sales then discovers that buyers use different language for the problem. The strongest messaging is recovered from the market. Claude is useful as a qualitative research layer across calls, tickets, reviews and lost-deal notes, provided the team uses a disciplined method: extract fields with quoted excerpts before summarising, cluster by buying situation, and compare customer language with the company's own. A 2024 study found GPT-4 matched human coders on explicit themes but fell short on interpretive ones, which is why every finding needs its quote.
+Most companies write messaging from the inside out, and sales then discovers that buyers use different language for the problem. The strongest messaging is recovered from the market. Claude is useful as a qualitative research layer across calls, tickets, reviews and lost-deal notes, provided the team uses a disciplined method: extract fields with quoted excerpts before summarizing, cluster by buying situation, and compare customer language with the company's own. A 2024 study found GPT-4 matched human coders on explicit themes but fell short on interpretive ones, which is why every finding needs its quote.
 
 Most companies write messaging from the inside out. The product team describes what was built. The founder explains the vision. Marketing turns those descriptions into benefits. Sales then discovers that buyers use completely different language for the problem.
 
-The strongest messaging is rarely invented in a workshop. It is recovered from the market. Customers explain what was happening before they searched for a solution, what triggered urgency, what alternatives they tried, what made them sceptical and what outcome finally mattered. The difficulty is that this evidence is scattered across call transcripts, emails, support tickets, community channels, reviews, CRM notes and private conversations.
+The strongest messaging is rarely invented in a workshop. It is recovered from the market. Customers explain what was happening before they searched for a solution, what triggered urgency, what alternatives they tried, what made them skeptical and what outcome finally mattered. The difficulty is that this evidence is scattered across call transcripts, emails, support tickets, community channels, reviews, CRM notes and private conversations.
 
 Claude is particularly useful as a qualitative research layer across that material, provided the team uses a disciplined method rather than asking for a generic summary. Our piece on [positioning vs messaging vs branding](https://lowob.com/research/positioning-vs-messaging-vs-branding/) covers which of the three this work fixes.
 
@@ -57,7 +57,7 @@ Anthropic's own prompting guidance points the same way. For long documents it ad
 
 ## Cluster by buying situation, not demographics
 
-Teams often segment evidence by company size or industry because those fields are already in the CRM. Those attributes can matter, but they do not necessarily explain behaviour. More useful clusters often emerge around the buying situation:
+Teams often segment evidence by company size or industry because those fields are already in the CRM. Those attributes can matter, but they do not necessarily explain behavior. More useful clusters often emerge around the buying situation:
 
 | Buying situation | What it usually changes |
 | --- | --- |
@@ -85,7 +85,7 @@ Once the evidence has been reviewed, translate it into five layers.
 
 **Proof.** Match evidence to the buyer's perceived risk.
 
-For example, "AI-powered community intelligence" describes a capability. "See emerging customer complaints across Discord, Reddit and Telegram before they become a launch problem" describes a situation, consequence and outcome a buyer can recognise. Our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how the architecture sits under a positioning statement.
+For example, "AI-powered community intelligence" describes a capability. "See emerging customer complaints across Discord, Reddit and Telegram before they become a launch problem" describes a situation, consequence and outcome a buyer can recognize. Our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how the architecture sits under a positioning statement.
 
 ## Create a disagreement report
 
@@ -93,11 +93,11 @@ One of the most valuable Claude workflows is comparing internal messaging with e
 
 1. phrases the company uses that customers never use
 2. problems customers repeat that the website barely mentions
-3. benefits marketing emphasises that do not influence decisions
+3. benefits marketing emphasizes that do not influence decisions
 4. objections sales encounters that content never addresses
 5. segments whose language differs enough to need separate messaging.
 
-Each item should cite both sides: the company's sentence and the customers' quotes. This is not an instruction to copy every customer phrase literally. Customers understand their pain better than they understand the architecture of the solution. The company still needs judgment. But messaging should begin from recognisable market reality.
+Each item should cite both sides: the company's sentence and the customers' quotes. This is not an instruction to copy every customer phrase literally. Customers understand their pain better than they understand the architecture of the solution. The company still needs judgment. But messaging should begin from recognizable market reality.
 
 ## Make voice-of-customer research continuous
 
@@ -107,7 +107,7 @@ The value compounds when the findings update sales enablement, landing pages, pr
 
 ## lowob takeaways
 
-- **Extract before summarising.** Ten fields per conversation, each with a quote and a source.
+- **Extract before summarizing.** Ten fields per conversation, each with a quote and a source.
 - **Trust explicit, check interpretive.** Models match humans on what was said, not on what it meant.
 - **Cluster by situation.** Triggers explain buying speed better than firmographics.
 - **Run the disagreement report monthly.** Your copy against their words, with both sides quoted.
@@ -116,9 +116,9 @@ The value compounds when the findings update sales enablement, landing pages, pr
 
 ### How do you use AI for voice-of-customer research?
 
-Gather transcripts, tickets, reviews and lost-deal notes, then have the model extract fixed fields per conversation with quoted excerpts and source labels. Only then cluster and summarise, with a person reviewing each theme against its quotes.
+Gather transcripts, tickets, reviews and lost-deal notes, then have the model extract fixed fields per conversation with quoted excerpts and source labels. Only then cluster and summarize, with a person reviewing each theme against its quotes.
 
-### Can Claude analyse customer interview transcripts accurately?
+### Can Claude analyze customer interview transcripts accurately?
 
 For explicit, descriptive content, models now match human coders closely. For interpretive judgments, a 2024 study found clear gaps, so require quotes and have a person review any inferred theme.
 

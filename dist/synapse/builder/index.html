@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI stack builder for your company | lowob SYNAPSE</title>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="description" content="Answer ten questions about your company and get a starting AI stack: what to keep, buy, configure or build, the risks to fix first and a 30-day plan."/>
+<link rel="canonical" href="https://lowob.com/synapse/builder/">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/fonts/instrument-sans.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="lowob">
+<meta property="og:title" content="Build your company's AI stack | lowob SYNAPSE">
+<meta property="og:description" content="Ten questions, about two minutes. A starting stack by layer, agent permissions, risks and a 30-day plan.">
+<meta property="og:url" content="https://lowob.com/synapse/builder/">
+<meta property="og:image" content="https://lowob.com/assets/synapse/builder-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lowob.com/assets/synapse/builder-og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"lowob SYNAPSE stack builder","url":"https://lowob.com/synapse/builder/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free tool that turns ten answers about a company into a starting AI stack, agent permission table, risk list and 30-day plan.","publisher":{"@type":"Organization","name":"lowob","url":"https://lowob.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"lowob","item":"https://lowob.com/"},{"@type":"ListItem","position":2,"name":"SYNAPSE","item":"https://lowob.com/synapse/"},{"@type":"ListItem","position":3,"name":"Stack builder","item":"https://lowob.com/synapse/builder/"}]}]}</script>
+<style>
+:root{--bg:#0a0c0a;--panel:#0f130f;--panel2:#141a14;--line:#252c25;--ink:#f4f4f1;--mute:#a7ada6;--dim:#6f776e;--lime:#3dff1f;--lime2:#2bd10f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",Arial,Helvetica,sans-serif}
+a{color:var(--lime)}
+.wrap{max-width:980px;margin:0 auto;padding:40px 24px 120px}
+.top{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:34px}
+.top b{font-weight:700}.top span{color:var(--mute);font-weight:400}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;font-weight:600}
+.lede{color:var(--mute);max-width:720px;margin:0 0 10px;font-size:19px}
+.note{color:var(--dim);font-size:14px;margin:0 0 30px}
+/* progress */
+.prog{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 70%,transparent);padding:14px 0 18px;margin:0 0 8px}
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps button{flex:1 1 90px;min-width:90px;background:var(--panel);border:1px solid var(--line);color:var(--mute);border-radius:8px;padding:8px 10px;font:inherit;font-size:13px;text-align:left;cursor:pointer;line-height:1.25}
+.steps button.on{border-color:var(--lime);color:var(--ink)}
+.steps button.done{color:var(--ink)}
+.steps button.done::before{content:"✓ ";color:var(--lime)}
+.bar{height:3px;background:var(--line);border-radius:2px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--lime);width:0;transition:width .3s}
+/* questions */
+.step{display:none}.step.on{display:block}
+.step h2{font-size:28px;letter-spacing:-.02em;margin:18px 0 6px;font-weight:600}
+.step>p.why{color:var(--mute);margin:0 0 22px;max-width:720px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 14px}
+.q h3{font-size:18px;margin:0 0 4px;font-weight:600}
+.q .hint{color:var(--dim);font-size:14px;margin:0 0 12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--ink);font-size:15px;transition:.15s}
+.opts label:hover span{border-color:#3a443a}
+.opts input:checked+span{border-color:var(--lime);background:#173a10;color:#fff}
+.opts input:focus-visible+span{outline:2px solid var(--lime);outline-offset:2px}
+.grid14{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center}
+.grid14 .lab{font-size:15px}
+.grid14 .lab small{display:block;color:var(--dim);font-size:13px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg label{cursor:pointer;position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;padding:6px 12px;font-size:13px;color:var(--mute);border-left:1px solid var(--line)}
+.seg label:first-child span{border-left:0}
+.seg input:checked+span{background:#173a10;color:#fff}
+.nav{display:flex;justify-content:space-between;gap:10px;margin:26px 0 0}
+.btn{background:var(--lime);color:#071006;border:0;border-radius:8px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+/* results */
+#plan{display:none;margin-top:40px}
+#plan.on{display:block}
+.plan-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin:10px 0 18px}
+.plan-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;margin:0;font-weight:600}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 16px}
+.card h3{margin:0 0 8px;font-size:20px;font-weight:600}
+.card h3 small{color:var(--dim);font-weight:400;font-size:14px;margin-left:6px}
+.card p{margin:0 0 10px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 16px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-size:22px;letter-spacing:-.01em}
+.kpi span{color:var(--dim);font-size:13px}
+.pick{display:flex;gap:14px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0}
+.pick:first-of-type{border-top:0}
+.pick .tag{flex:none;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--lime);width:120px;padding-top:3px}
+.pick .body b{display:block}
+.pick .body span{color:var(--mute);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-top:1px solid var(--line)}
+th{color:var(--lime);font-weight:600;font-size:13px;border-top:0}
+td small{color:var(--dim)}
+.scroll{overflow-x:auto}
+ul.tight{margin:0;padding-left:20px}ul.tight li{margin:4px 0}
+.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:8px;border:1px solid var(--line);color:var(--mute);margin-left:6px}
+.pill.l{border-color:#2f6b20;color:#9ef58a}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.file{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.file b{display:block}.file span{color:var(--dim);font-size:13px}
+.file .row{display:flex;gap:8px;margin-top:8px}
+.file button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.file button:hover{border-color:var(--lime)}
+.disc{color:var(--dim);font-size:13px;margin-top:22px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#111;padding:9px 14px;border-radius:8px;font-size:14px;opacity:0;transition:.2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (max-width:640px){.grid14{grid-template-columns:1fr}.pick{flex-direction:column;gap:2px}.pick .tag{width:auto}.steps button{flex-basis:44%}}
+@media print{.prog,.nav,.actions,.wizard,.top,.lede,.note,.file .row{display:none!important}body{background:#fff;color:#000}.card,.kpi{border-color:#ccc;background:#fff}th{color:#000}}
+
+.top a{color:inherit;text-decoration:none}
+.co{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 14px}
+.co label{display:block;font-weight:600;font-size:18px;margin:0 0 8px}.co label small{color:var(--dim);font-weight:400;font-size:14px;margin-left:6px}
+input[type=text],input[type=email],input:not([type]),textarea{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
+input:focus,textarea:focus{outline:none;border-color:var(--lime)}
+.opts em{font-style:normal;display:inline-block;min-width:18px;height:18px;line-height:18px;text-align:center;border-radius:4px;background:var(--lime);color:#071006;font-size:12px;font-weight:700;margin-left:6px}
+#quick .actions,.step .actions{margin:22px 0 0}
+.btn{display:inline-block;background:none;color:var(--ink);border:1px solid var(--line);text-decoration:none}
+.btn.primary{background:var(--lime);color:#071006;border-color:var(--lime)}
+.btn.ghost{border-color:transparent;color:var(--mute)}
+.eyebrow{color:var(--lime);font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
+.plan-head{display:block}.plan-head p{color:var(--mute);margin:10px 0 0}
+.block{margin:0 0 28px}.block>h3{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 12px}
+.card h4{margin:0 0 8px;font-size:18px;font-weight:600}.card ol,.card ul{margin:0;padding-left:20px}.card li{margin:6px 0}
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.risks .card{margin:0}.risks h4{color:var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid3 .card,.grid2 .card{margin:0}
+.tablewrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+table.stack td{padding:12px 14px}table.stack th{padding:12px 14px}
+td.layer{color:var(--dim);font-size:13px;white-space:nowrap}
+.need{font-weight:600}.whyr{color:var(--mute);font-size:14px;margin-top:2px;max-width:420px}
+.picks{display:flex;flex-wrap:wrap;gap:6px}
+a.tl{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+a.tl.lp{border-color:#2f6b20}a.tl:hover{border-color:var(--lime)}a.tl small{color:var(--lime);font-size:11px;margin-left:2px}
+.dim{color:var(--dim)}
+.box{display:inline-block;font-size:12px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);white-space:nowrap}
+.box.Keep,.box.Buy{color:var(--mute)}.box.Configure,.box.Build{color:var(--ink);border-color:#2f6b20}
+.block .note{margin:12px 0 0}
+.send{background:var(--panel);border:1px solid #2f6b20;border-radius:16px;padding:24px}
+.send>p{color:var(--mute);margin:0 0 16px;max-width:700px}
+.send form>label{display:block;margin:0 0 12px;font-size:15px;color:var(--mute)}
+.send form>label textarea,.fields input{margin-top:6px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}.fields label{font-size:15px;color:var(--mute)}
+.send label.check{display:flex;gap:8px;align-items:center;color:var(--ink)}
+.send label.check input{width:auto;accent-color:var(--lime)}
+.lk b{font-weight:700}
+@media (max-width:760px){.grid3,.grid2,.fields{grid-template-columns:1fr}td.layer{white-space:normal}}
+@media (max-width:640px){table.stack thead{display:none}table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}table.stack tr{border-top:1px solid var(--line);padding:12px 14px;position:relative}table.stack tr:first-child{border-top:0}table.stack td{border:0;padding:3px 0}table.stack td.layer{font-size:12px;text-transform:uppercase;letter-spacing:.05em}table.stack td:last-child{position:absolute;top:12px;right:14px;width:auto}.whyr{max-width:none}}
+@media print{.send,#quick,#deep,.co{display:none!important}}
+</style>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="/"><b>lowob</b></a> <span><a href="/synapse/">SYNAPSE</a> · Stack builder</span></div>
+  <div class="wizard">
+    <h1>Build your company's AI stack</h1>
+    <p class="lede">Ten quick questions, about two minutes. You get a starting stack by layer, what to keep, buy, configure or build, what agents may do on their own, the risks to fix first and a 30-day plan, with starter files to take away.</p>
+    <p class="note">Want it sharper? Go deeper for nine more sections, then send it to us for a closer look. Nothing you enter leaves this page unless you press Send. Browse every tool in the <a href="/synapse/stack/">2027 stack directory</a> or read our <a href="/synapse/tools/">tool reviews</a>, each also listed in the <a href="/research/ground-control/directory/#gc-synapse-tools">groundcontrol directory</a>.</p>
+    <div class="co"><label for="company">Company name <small>optional, used only on your plan</small></label><input id="company" type="text" autocomplete="organization" placeholder="Your company"></div>
+    <form id="quick" autocomplete="off"></form>
+    <div id="deep" hidden>
+      <h2 style="font-size:28px;margin:34px 0 6px;letter-spacing:-.02em">Go deeper</h2>
+      <p class="why" style="color:var(--mute);margin:0 0 6px">Nine short sections for a more exact plan: regulation, sales, marketing, support, data, knowledge, agents, security and who owns the build. Your ten answers stay in place. Skip anything that doesn't apply, and build whenever you like.</p>
+      <div class="prog"><div class="steps" id="steps"></div><div class="bar"><i id="barfill"></i></div></div>
+      <form id="form" autocomplete="off"></form>
+    </div>
+  </div>
+  <section id="plan" aria-live="polite"></section>
+  <p class="disc">Picks come from the <b>lowob</b> 2027 stack directory. No placement is paid, and we don't take referral fees. Prices and features change; check each vendor before you buy.</p>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(() => {
+/* ---------- tools (from the 2027 directory) ---------- */
+const TOOLS = {"Apollo":{"d":"apollo.io","n":"Contacts, enrichment and sequences in one; bought Pocus (Mar 2026)","p":1},"Clay":{"d":"clay.com","n":"Waterfall enrichment and AI research on any list","p":1},"Cognism":{"d":"cognism.com","n":"Phone-verified contacts, strong in EMEA","p":1},"UserGems":{"d":"usergems.com","n":"Job-change and champion tracking","p":1},"Common Room":{"d":"commonroom.io","n":"Community, product and social signals per account","p":1},"Outreach":{"d":"outreach.io","n":"Enterprise sequencing and agents; MCP suite added Jun 2026","p":0},"Salesloft":{"d":"salesloft.com","n":"Cadences plus Clari forecasting|Merged with Clari (Dec 2025)","p":0},"Instantly":{"d":"instantly.ai","n":"High-volume cold email with warm-up","p":1},"lemlist":{"d":"lemlist.com","n":"Multichannel sequences with personalization","p":1},"HeyReach":{"d":"heyreach.io","n":"LinkedIn outreach across many senders","p":0},"Agentforce Sales":{"d":"salesforce.com/agentforce","n":"Salesforce's prospecting and SDR agents","p":0},"HubSpot Prospecting Agent":{"d":"hubspot.com/products/artificial-intelligence","n":"Research and draft outreach inside HubSpot","p":0},"Regie.ai":{"d":"regie.ai","n":"Prospecting agents with a person in the loop","p":1},"Salesforce":{"d":"salesforce.com","n":"Enterprise CRM with Agentforce and Data Cloud","p":0},"HubSpot":{"d":"hubspot.com","n":"All-in-one CRM with Breeze agents","p":1},"Attio":{"d":"attio.com","n":"Flexible, data-model-first CRM","p":1},"Pipedrive":{"d":"pipedrive.com","n":"Pipeline-first CRM for small sales teams","p":0},"Dynamics 365 Sales":{"d":"dynamics.microsoft.com","n":"CRM inside the Microsoft estate","p":0},"folk":{"d":"folk.app","n":"Relationship CRM for networks","p":0},"Gong":{"d":"gong.io","n":"Call recording, deal insights and forecasting","p":1},"Granola":{"d":"granola.ai","n":"Botless notes that build on your own jottings","p":1},"Fathom":{"d":"fathom.video","n":"Free notetaker with CRM sync","p":1},"Teams Copilot":{"d":"microsoft.com/microsoft-teams","n":"Recap and notes inside Microsoft 365 Copilot","p":0},"Gemini in Google Meet":{"d":"workspace.google.com","n":"\"Take notes for me\" in Workspace","p":0},"Ahrefs":{"d":"ahrefs.com","n":"Backlinks, keywords and Brand Radar; free webmaster tools","p":1},"SE Ranking":{"d":"seranking.com","n":"Affordable all-in-one with an AI Search toolkit","p":1},"Google Search Console":{"d":"search.google.com/search-console","n":"Free index, query and Core Web Vitals data","p":1},"Bing Webmaster Tools":{"d":"bing.com/webmasters","n":"Bing index data, which also feeds Copilot","p":1},"Profound":{"d":"tryprofound.com","n":"Enterprise AI visibility tracking and content","p":1},"Peec AI":{"d":"peec.ai","n":"Prompt tracking and citation sources","p":1},"HubSpot Marketing Hub":{"d":"hubspot.com/products/marketing","n":"Email, forms and automation on the CRM","p":1},"Klaviyo":{"d":"klaviyo.com","n":"Ecommerce email and SMS with a built-in CDP","p":1},"Mailchimp":{"d":"mailchimp.com","n":"Small-business email (Intuit)","p":0},"beehiiv":{"d":"beehiiv.com","n":"Newsletter platform with an ad network","p":1},"Typefully":{"d":"typefully.com","n":"Writing and scheduling for X, LinkedIn and Threads","p":1},"Discord":{"d":"discord.com","n":"Real-time community servers","p":1},"Telegram":{"d":"telegram.org","n":"Groups and channels; the crypto default","p":0},"Circle":{"d":"circle.so","n":"Branded community, courses and events","p":0},"Luma":{"d":"luma.com","n":"Event pages and invites","p":1},"Google Analytics 4":{"d":"analytics.google.com","n":"Free web and app analytics","p":0},"PostHog":{"d":"posthog.com","n":"Product analytics, replays, flags and experiments","p":1},"Microsoft Clarity":{"d":"clarity.microsoft.com","n":"Free heatmaps and session replays","p":1},"Triple Whale":{"d":"triplewhale.com","n":"Ecommerce attribution and AI analyst","p":0},"Lovable":{"d":"lovable.dev","n":"Prompt-to-app builder on React and Supabase","p":1},"Replit":{"d":"replit.com","n":"Agent builds, hosts and runs full apps","p":1},"Webflow":{"d":"webflow.com","n":"Designer-grade sites with CMS and AI","p":1},"Framer":{"d":"framer.com","n":"Fast marketing sites with AI and CMS","p":1},"Shopify":{"d":"shopify.com","n":"Ecommerce sites and checkout","p":0},"Sanity":{"d":"sanity.io","n":"Structured content with AI and APIs","p":1},"Vercel":{"d":"vercel.com","n":"Frontend hosting, AI SDK and AI Gateway","p":1},"ChatGPT":{"d":"chatgpt.com","n":"General assistant, agents and deep research","p":0},"Claude":{"d":"claude.ai","n":"Writing, analysis and agentic work","p":1},"Gemini":{"d":"gemini.google.com","n":"Google's assistant across Workspace","p":0},"NotebookLM":{"d":"notebooklm.google","n":"Research on your own sources, with audio overviews","p":1},"Canva":{"d":"canva.com","n":"Design suite with AI and brand kits","p":1},"HeyGen":{"d":"heygen.com","n":"Avatar and localized presenter video","p":1},"Descript":{"d":"descript.com","n":"Edit video by editing the transcript","p":1},"Opus Clip":{"d":"opus.pro","n":"Long video into short clips","p":1},"Claude Enterprise":{"d":"claude.com","n":"Claude, Claude Code and agents with admin controls","p":1},"Copilot Studio and Agent 365":{"d":"microsoft.com/microsoft-copilot/microsoft-copilot-studio","n":"Build agents; Agent 365 registers and governs them","p":1},"Gemini Enterprise":{"d":"cloud.google.com/gemini-enterprise","n":"Agents across Workspace and business data","p":1},"LangGraph":{"d":"langchain.com/langgraph","n":"Stateful agent graphs","p":1},"Claude Agent SDK":{"d":"docs.claude.com","n":"The agent harness behind Claude Code","p":1},"Model Context Protocol":{"d":"modelcontextprotocol.io","n":"Open standard for giving agents tools and data","p":1},"Zapier":{"d":"zapier.com","n":"Thousands of app automations, agents and MCP","p":1},"n8n":{"d":"n8n.io","n":"Fair-code workflows and agents you can self-host","p":1},"Airtable":{"d":"airtable.com","n":"Database apps with AI fields","p":0},"Notion":{"d":"notion.com","n":"Docs, wiki, databases and agents","p":0},"Composio":{"d":"composio.dev","n":"Hundreds of authenticated tools for agents","p":1},"Supabase":{"d":"supabase.com","n":"Postgres with auth, storage and pgvector","p":1},"dbt":{"d":"getdbt.com","n":"Transformations and the dbt Semantic Layer","p":1},"Cube":{"d":"cube.dev","n":"Semantic layer and AI analytics","p":1},"pgvector":{"d":"github.com/pgvector/pgvector","n":"Vectors inside Postgres","p":1},"Zep":{"d":"getzep.com","n":"Temporal knowledge-graph memory","p":1},"Glean":{"d":"glean.com","n":"Enterprise search and agents on company knowledge","p":1},"OpenRouter":{"d":"openrouter.ai","n":"One API for hundreds of models","p":1},"LiteLLM":{"d":"litellm.ai","n":"Open-source proxy with budgets and logging","p":1},"Langfuse":{"d":"langfuse.com","n":"Open-source tracing, prompts and evals|ClickHouse (2026)","p":1},"Braintrust":{"d":"braintrust.dev","n":"Evals, logging and prompt playground","p":1},"Lakera":{"d":"lakera.ai","n":"Prompt-injection defense|Check Point (2025)","p":1},"Vanta":{"d":"vanta.com","n":"SOC 2 and ISO automation","p":1},"Stripe":{"d":"stripe.com","n":"Payments, billing and usage metering","p":1},"Lago":{"d":"getlago.com","n":"Open-source usage billing","p":1},"Decagon":{"d":"decagon.ai","n":"Conversational support agents","p":1},"Sierra":{"d":"sierra.ai","n":"Branded customer agents","p":0},"Gorgias":{"d":"gorgias.com","n":"Ecommerce help desk with an AI agent","p":0},"Help Scout":{"d":"helpscout.com","n":"Simple help desk with AI answers","p":1},"Vapi":{"d":"vapi.ai","n":"Developer platform for voice agents","p":1},"ElevenLabs Agents":{"d":"elevenlabs.io","n":"Voice agents on ElevenLabs voices","p":1},"Dune":{"d":"dune.com","n":"SQL over onchain data, with dashboards","p":1},"DefiLlama":{"d":"defillama.com","n":"Free TVL, fees and revenue data","p":1},"Galxe":{"d":"galxe.com","n":"Quests, credentials and campaigns","p":1},"Layer3":{"d":"layer3.xyz","n":"Onchain quests and distribution","p":1},"Zendesk":{"d":"zendesk.com","n":"Agents inside Zendesk","p":0},"Intercom":{"d":"intercom.com","n":"","p":0}};
+const REV = {"Apollo":"apollo","Clay":"clay","Cognism":"cognism","UserGems":"usergems","Common Room":"common-room","Instantly":"instantly","lemlist":"lemlist","Regie.ai":"regie-ai","HubSpot":"hubspot","Attio":"attio","Gong":"gong","Granola":"granola","Fathom":"fathom","Ahrefs":"ahrefs","SE Ranking":"se-ranking","Google Search Console":"google-search-console","Bing Webmaster Tools":"bing-webmaster-tools","Profound":"profound","Peec AI":"peec-ai","HubSpot Marketing Hub":"hubspot-marketing-hub","Klaviyo":"klaviyo","beehiiv":"beehiiv","Typefully":"typefully","Discord":"discord","Luma":"luma","PostHog":"posthog","Microsoft Clarity":"microsoft-clarity","Lovable":"lovable","Replit":"replit","Webflow":"webflow","Framer":"framer","Sanity":"sanity","Vercel":"vercel","Claude":"claude","NotebookLM":"notebooklm","Canva":"canva","HeyGen":"heygen","Descript":"descript","Opus Clip":"opus-clip","Claude Enterprise":"claude-enterprise","Copilot Studio and Agent 365":"copilot-studio-and-agent-365","Gemini Enterprise":"gemini-enterprise","LangGraph":"langgraph","Claude Agent SDK":"claude-agent-sdk","Model Context Protocol":"model-context-protocol","Zapier":"zapier","n8n":"n8n","Composio":"composio","Supabase":"supabase","dbt":"dbt","Cube":"cube","pgvector":"pgvector","Zep":"zep","Glean":"glean","OpenRouter":"openrouter","LiteLLM":"litellm","Langfuse":"langfuse","Braintrust":"braintrust","Lakera":"lakera","Vanta":"vanta","Stripe":"stripe","Lago":"lago","Decagon":"decagon","Help Scout":"help-scout","Vapi":"vapi","ElevenLabs Agents":"elevenlabs-agents","Dune":"dune","DefiLlama":"defillama","Galxe":"galxe","Layer3":"layer3"};
+const byName = n => TOOLS[n] ? Object.assign({ name: n }, TOOLS[n], { url: REV[n] ? "/synapse/tools/" + REV[n] + "/" : "https://" + TOOLS[n].d, rev: !!REV[n] }) : null;
+const pick = (...ns) => ns.filter(Boolean).map(byName).filter(Boolean);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const FORM = "https://formspree.io/f/myeyngpb";
+
+/* ---------- quick questions ---------- */
+const GOALS = {
+ pipeline: { label: "Relationship intelligence", short: "More qualified pipeline",
+  why: "It pays off within weeks and runs on data your people already hold: their contacts and their sense of who matters.",
+  steps: ["Import everyone's contacts into one CRM, merged and tagged by sector and by owner. One owner per contact.", "Sweep weekly for moments that matter at target accounts: a new leader, a reorganization, a funding round, a public statement of the problem you solve.", "Score each signal as fit times heat. Heat 5 means a named leader said this week they face your problem.", "Each morning, each person acts on their top three before anything else.", "An assistant drafts a short note in that person's voice. The person sends it by hand."] },
+ inbound: { label: "AI search baseline", short: "SEO and AI search visibility",
+  why: "Buyers now ask ChatGPT, Gemini and Perplexity before they search. You can't improve what you don't measure, and the baseline costs little.",
+  steps: ["Verify the site in Google Search Console and Bing Webmaster Tools. Bing data also feeds Copilot.", "Write the 25 questions a buyer asks before they'd call you, and track them weekly in an AI visibility tool.", "Note which pages and third-party sources the engines cite in your place.", "Rewrite your ten most important pages to answer those questions directly, with a short answer first and sources.", "Re-check the 25 prompts monthly. Expand only the topics that start to move."] },
+ content: { label: "A content library engine", short: "Content at volume",
+  why: "One researched piece a week, cut five ways, beats daily posts nobody remembers. The library compounds.",
+  steps: ["Pick three topics you want to own. Write them down as the questions buyers ask.", "Publish one researched long-form piece a week, with sources and a clear point of view.", "Cut each piece into a LinkedIn post, a newsletter section, a short video and a visual.", "Keep a style guide and a fact-check step. An assistant drafts; a person approves.", "Track which pieces earn replies, links and AI citations, and write more like those."] },
+ site: { label: "A site that sells and gets cited", short: "A better website",
+  why: "Your site is the record AI engines and buyers both read. Fix structure before design.",
+  steps: ["List the five pages that do the selling: home, what you do, proof, pricing or process, contact.", "Rebuild them on a builder your team can edit without a developer.", "Give every page one job, a plain-language answer near the top and structured data.", "Install analytics and session replay, and set one conversion goal.", "Ship in two weeks, then improve one page a week from what the replays show."] },
+ support: { label: "Support deflection in shadow mode", short: "Customer support load",
+  why: "Support has the clearest scored tasks of any function: real tickets with known good answers.",
+  steps: ["Export your last 200 resolved tickets. Group them by topic.", "Write or fix help articles for the top ten topics.", "Turn on an AI agent in shadow mode: it drafts, a person sends.", "Score drafts against what your team actually sent for two weeks.", "Let it answer alone only on topics where it scores well, with a handoff rule for everything else."] },
+ ops: { label: "The meeting-to-memory loop", short: "Internal knowledge and admin",
+  why: "Most of what your company knows is said in meetings and never written down. Capture it once and every later task gets easier.",
+  steps: ["Pick one notetaker for everyone and set it to export transcripts.", "After key meetings, record the why in two lines: what was decided and the reason.", "Have an assistant draft CRM updates and follow-ups from each meeting. A person approves them.", "Store decisions somewhere every tool and agent can read: shared files first.", "Write 20 scored tasks (\"brief me on this client before tomorrow\") and test any new tool against them."] },
+ reporting: { label: "Numbers everyone trusts", short: "Reporting we can trust",
+  why: "When three people give three answers to the same pipeline question, every agent you add will give a fourth. Definitions come before dashboards.",
+  steps: ["Ask three team leads the same five questions (pipeline, active customers, churn, CAC, win rate) and write down every answer.", "Agree one written definition for each, with an owner.", "Put the definitions where tools can read them: your CRM's field descriptions, a shared page, or a semantic layer once you have a warehouse.", "Rebuild the weekly report from those definitions only.", "Retire any dashboard nobody opened in the last month."] },
+ community: { label: "The community signal sweep", short: "Community growth",
+  why: "Your community already tells you who's ready to buy, build or advocate. Most teams never read it systematically.",
+  steps: ["Connect your community channels to one place that tracks members across them.", "Each week, list the ten most active members and anyone new from a target account.", "Tag questions that repeat. Answer them once, publicly, and link to the answer.", "Run one quest or campaign a month with a single, measurable goal.", "Hand warm members to sales or partnerships with context and the conversation so far."] }
+};
+const QUICK = [
+ { id: "size", t: "1. Team size", type: "one", o: [["s", "1 to 10"], ["m", "11 to 50"], ["l", "51 to 200"], ["xl", "201 to 1,000"], ["xxl", "1,000+"]] },
+ { id: "sector", t: "2. What you sell", type: "one", o: [["services", "Services or consulting"], ["software", "Software or AI"], ["ecom", "Ecommerce or DTC"], ["fintech", "Fintech"], ["web3", "Crypto or web3"], ["local", "Local services"], ["media", "Media or creator"]] },
+ { id: "buyer", t: "3. Who you sell to", type: "one", o: [["b2b", "Businesses"], ["b2c", "Consumers"], ["both", "Both"]] },
+ { id: "goals", t: "4. What should the stack fix first?", hint: "Pick up to three, most important first. Your first pick becomes your starting module.", type: "many", max: 3, ordered: true, o: Object.entries(GOALS).map(([k, g]) => [k, g.short]) },
+ { id: "ws", t: "5. Your workspace", type: "one", o: [["google", "Google Workspace"], ["m365", "Microsoft 365"], ["mix", "Other or mixed"]] },
+ { id: "crm", t: "6. Your CRM", hint: "The one people actually use.", type: "one", o: [["hubspot", "HubSpot"], ["salesforce", "Salesforce"], ["attio", "Attio"], ["pipedrive", "Pipedrive"], ["other", "Another CRM"], ["none", "None, or a spreadsheet"]] },
+ { id: "ai", t: "7. AI tools people use at work today", hint: "Pick all that apply, approved or not.", type: "many", o: [["chatgpt", "ChatGPT"], ["claude", "Claude"], ["gemini", "Gemini"], ["copilot", "Microsoft Copilot"], ["agents", "Agents or automations"], ["none", "None yet"]] },
+ { id: "tech", t: "8. Technical capacity", type: "one", o: [["none", "No one technical"], ["some", "One technical person"], ["eng", "An engineering team"]] },
+ { id: "auto", t: "9. How much should agents do on their own?", hint: "You can change this per task later.", type: "one", o: [["draft", "Only read and draft"], ["approve", "Prepare work; a person approves each one"], ["earn", "Low-risk tasks alone, once proven"]] },
+ { id: "budget", t: "10. Monthly budget for new tools", type: "one", o: [["1", "Under $500"], ["2", "$500 to $2,000"], ["3", "$2,000 to $10,000"], ["4", "$10,000+"]] }
+];
+/* ---------- deeper sections ---------- */
+const STEPS = [
+ { id: "company", t: "Company", why: "Where you sell and how regulated you are decide where data may live and which tools pass review.", qs: [
+  { id: "regions", t: "Where your customers are", type: "many", o: [["us", "US"], ["eu", "EU or UK"], ["apac", "Asia-Pacific"], ["latam", "Latin America"], ["global", "Everywhere"]] },
+  { id: "reg", t: "Regulation that applies to you", type: "many", o: [["none", "None in particular"], ["fin", "Financial services"], ["health", "Health data"], ["public", "Public sector"], ["crypto", "Crypto licensing"], ["children", "Children's data"]] },
+  { id: "motion", t: "How customers buy", type: "many", o: [["self", "Self-serve, by card"], ["sales", "Through a salesperson"], ["partner", "Through partners or resellers"], ["store", "Online store"]] },
+  { id: "stage", t: "Company stage", type: "one", o: [["pre", "Pre-revenue"], ["early", "Under $1M revenue"], ["growth", "$1M to $10M"], ["scale", "$10M+"]] } ] },
+ { id: "sales", t: "Sales", why: "Deal size and cycle length decide how much research each account deserves and what an agent should prepare.", qs: [
+  { id: "deal", t: "Typical first-year deal", type: "one", o: [["xs", "Under $1,000"], ["s", "$1,000 to $10,000"], ["m", "$10,000 to $50,000"], ["l", "$50,000+"]] },
+  { id: "cycle", t: "Sales cycle", type: "one", o: [["days", "Days"], ["weeks", "A few weeks"], ["months", "One to six months"], ["long", "Longer"]] },
+  { id: "sources", t: "Where new customers come from", type: "many", o: [["referral", "Referrals and network"], ["outbound", "Outbound"], ["inbound", "Inbound and search"], ["partners", "Partners"], ["events", "Events"], ["community", "Community"], ["paid", "Paid ads"]] },
+  { id: "outreach", t: "Outreach tool in use", type: "one", o: [["none", "None"], ["apollo", "Apollo"], ["lemlist", "lemlist"], ["outreach", "Outreach or Salesloft"], ["hubspot", "HubSpot sequences"], ["other", "Other"]] } ] },
+ { id: "marketing", t: "Marketing", why: "What already works is the channel your stack should feed first.", qs: [
+  { id: "channels", t: "Channels that work today", type: "many", o: [["seo", "Search"], ["linkedin", "LinkedIn"], ["paid", "Paid social"], ["email", "Email or newsletter"], ["events", "Events"], ["community", "Community"], ["pr", "PR and media"], ["none", "Nothing reliably yet"]] },
+  { id: "site", t: "Website built on", type: "one", o: [["webflow", "Webflow"], ["framer", "Framer"], ["wordpress", "WordPress"], ["shopify", "Shopify"], ["code", "Custom code"], ["other", "Other"]] },
+  { id: "email", t: "Email or newsletter tool", type: "one", o: [["none", "None"], ["hubspot", "HubSpot"], ["klaviyo", "Klaviyo"], ["mailchimp", "Mailchimp"], ["beehiiv", "beehiiv or Substack"], ["other", "Other"]] },
+  { id: "cadence", t: "How often you publish", type: "one", o: [["rarely", "Rarely"], ["monthly", "Monthly"], ["weekly", "Weekly"], ["daily", "Daily"]] } ] },
+ { id: "support", t: "Customers and support", why: "Support volume decides whether an agent is worth it yet, and the help desk keeps the history it learns from.", qs: [
+  { id: "tickets", t: "Support requests per month", type: "one", o: [["lt100", "Under 100"], ["lt1k", "100 to 1,000"], ["lt10k", "1,000 to 10,000"], ["more", "More"]] },
+  { id: "desk", t: "Help desk in use", type: "one", o: [["none", "Shared inbox"], ["zendesk", "Zendesk"], ["intercom", "Intercom"], ["helpscout", "Help Scout"], ["gorgias", "Gorgias"], ["other", "Other"]] },
+  { id: "schan", t: "Where customers reach you", type: "many", o: [["email", "Email"], ["chat", "Chat"], ["phone", "Phone"], ["social", "Social or community"]] } ] },
+ { id: "data", t: "Data and reporting", why: "Agents repeat whatever your numbers say. If teams disagree on definitions, fix that before buying anything.", qs: [
+  { id: "numbers", t: "Where the numbers live", type: "many", o: [["crm", "CRM reports"], ["sheets", "Spreadsheets"], ["bi", "A BI tool"], ["warehouse", "A data warehouse"]] },
+  { id: "agree", t: "Ask three leaders for pipeline. Do they give the same number?", type: "one", o: [["yes", "Yes"], ["mostly", "Mostly"], ["no", "No"]] },
+  { id: "analytics", t: "Web and product analytics", type: "many", o: [["ga4", "Google Analytics"], ["posthog", "PostHog"], ["mixpanel", "Mixpanel or Amplitude"], ["none", "None set up properly"]] } ] },
+ { id: "knowledge", t: "Meetings and knowledge", why: "Decisions and their reasons are the part of the stack no vendor can sell you.", qs: [
+  { id: "notes", t: "Meeting notetaker", type: "one", o: [["none", "None"], ["builtin", "Built into Zoom, Meet or Teams"], ["granola", "Granola"], ["fathom", "Fathom or Fireflies"], ["gong", "Gong"], ["other", "Other"]] },
+  { id: "decisions", t: "Where decisions get written down", type: "one", o: [["nowhere", "Mostly nowhere"], ["docs", "Docs and Slack"], ["wiki", "A wiki like Notion or Confluence"], ["crm", "CRM notes"]] },
+  { id: "handoff", t: "When someone leaves, how much leaves with them?", type: "one", o: [["most", "Most of it"], ["some", "Some"], ["little", "Very little"]] } ] },
+ { id: "agents", t: "AI and agents", why: "These set your permission table: what agents may do alone, with approval, or never.", qs: [
+  { id: "policy", t: "AI use policy", type: "one", o: [["yes", "Written and followed"], ["draft", "Drafted"], ["no", "None yet"]] },
+  { id: "shadow", t: "Do people use AI tools nobody approved?", type: "one", o: [["yes", "Yes"], ["unsure", "Not sure"], ["no", "No"]] },
+  { id: "touch", t: "What should agents be allowed to touch first?", type: "many", o: [["crm", "CRM records"], ["email", "Email drafts"], ["support", "Support replies"], ["content", "Content drafts"], ["data", "Reports and data"], ["billing", "Billing or pricing"]] },
+  { id: "never", t: "What should never happen without a person?", type: "many", o: [["send", "Sending to a customer"], ["price", "Quoting a price or discount"], ["delete", "Deleting records"], ["pay", "Moving money"], ["publish", "Publishing anything public"]] } ] },
+ { id: "security", t: "Security and governance", why: "Customer security reviews and data location rules filter which tools you can buy.", qs: [
+  { id: "cert", t: "SOC 2 or ISO 27001", type: "one", o: [["have", "We have it"], ["progress", "In progress"], ["asked", "Customers are asking"], ["no", "Not needed yet"]] },
+  { id: "sso", t: "Single sign-on for company tools", type: "one", o: [["yes", "Yes"], ["some", "For some tools"], ["no", "No"]] },
+  { id: "location", t: "Must data stay in a region?", type: "one", o: [["eu", "EU or UK"], ["us", "US"], ["other", "Another region"], ["no", "No requirement"]] },
+  { id: "approver", t: "Who approves a new tool?", type: "one", o: [["anyone", "Anyone can sign up"], ["lead", "The team lead"], ["it", "IT or security"], ["founder", "The founder"]] } ] },
+ { id: "build", t: "Your build", why: "A stack nobody owns drifts. Pick the setup whose upkeep you'll actually do.", qs: [
+  { id: "owner", t: "Who will own the stack?", type: "one", o: [["founder", "The founder"], ["ops", "Operations or RevOps"], ["it", "IT"], ["agency", "An outside partner"], ["nobody", "Nobody yet"]] },
+  { id: "hours", t: "Hours a week someone can give it", type: "one", o: [["2", "About 2"], ["5", "About 5"], ["10", "10 or more"]] },
+  { id: "when", t: "When you want the first module working", type: "one", o: [["month", "This month"], ["quarter", "This quarter"], ["later", "Later this year"]] } ] }
+];
+
+/* ---------- state ---------- */
+const KEY = "lowob-synapse-builder-v1";
+let A = {}; try { A = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(A)); } catch (e) {} };
+const $ = s => document.querySelector(s);
+function qHTML(q, val) {
+ const many = q.type === "many";
+ return `<div class="q" data-q="${q.id}"><h3>${esc(q.t)}</h3>${q.hint ? `<p class="hint">${esc(q.hint)}</p>` : ""}<div class="opts">` +
+  q.o.map(([v, l]) => { const on = many ? (val || []).includes(v) : val === v; return `<label><input type="${many ? "checkbox" : "radio"}" name="${q.id}" value="${v}"${on ? " checked" : ""}><span>${esc(l)}${q.ordered && on ? ` <em>${(val || []).indexOf(v) + 1}</em>` : ""}</span></label>`; }).join("") + `</div></div>`;
+}
+function bind(root) {
+ root.addEventListener("change", e => {
+  const inp = e.target, qid = inp.name, q = [...QUICK, ...STEPS.flatMap(s => s.qs)].find(x => x.id === qid); if (!q) return;
+  if (q.type === "many") {
+   let cur = A[qid] || [];
+   if (inp.checked) { if (q.max && cur.length >= q.max) { inp.checked = false; toast(`Pick up to ${q.max}. Untick one to swap.`); return; } if (inp.value === "none") cur = []; else cur = cur.filter(x => x !== "none"); cur.push(inp.value); }
+   else cur = cur.filter(x => x !== inp.value);
+   A[qid] = cur;
+   root.querySelectorAll(`[name="${qid}"]`).forEach(x => { x.checked = cur.includes(x.value); });
+   if (q.ordered) root.querySelector(`[data-q="${qid}"]`).outerHTML = qHTML(q, cur);
+  } else A[qid] = inp.value;
+  save(); updateProg();
+ });
+}
+function renderQuick() {
+ $("#quick").innerHTML = QUICK.map(q => qHTML(q, A[q.id])).join("") +
+  `<div class="actions"><button class="btn primary" type="submit">Build my stack →</button><button class="btn" type="button" id="goDeep">Go deeper first</button><button class="btn ghost" type="button" id="reset">Start over</button></div>`;
+}
+let cur = 0;
+function renderDeep() {
+ $("#steps").innerHTML = STEPS.map((s, i) => `<button type="button" data-step="${i}" class="${i === cur ? "on" : ""} ${s.qs.some(q => A[q.id] && (A[q.id].length || typeof A[q.id] === "string")) ? "done" : ""}">${esc(s.t)}</button>`).join("");
+ $("#form").innerHTML = STEPS.map((s, i) => `<section class="step${i === cur ? " on" : ""}"><h2>${esc(s.t)}</h2><p class="why">${esc(s.why)}</p>${s.qs.map(q => qHTML(q, A[q.id])).join("")}
+  <div class="actions">${i > 0 ? `<button class="btn" type="button" data-go="${i - 1}">← Back</button>` : ""}${i < STEPS.length - 1 ? `<button class="btn" type="button" data-go="${i + 1}">Next: ${esc(STEPS[i + 1].t)} →</button>` : ""}<button class="btn primary" type="button" data-build>Build my stack →</button></div></section>`).join("");
+ updateProg();
+}
+function updateProg() {
+ const all = STEPS.flatMap(s => s.qs), n = all.filter(q => A[q.id] && (Array.isArray(A[q.id]) ? A[q.id].length : true)).length;
+ const b = $("#barfill"); if (b) b.style.width = Math.round(100 * n / all.length) + "%";
+ document.querySelectorAll("#steps button").forEach((btn, i) => btn.classList.toggle("done", STEPS[i].qs.some(q => A[q.id] && (Array.isArray(A[q.id]) ? A[q.id].length : true))));
+}
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove("on"), 2600); }
+
+/* ---------- the plan ---------- */
+const has = (k, v) => Array.isArray(A[k]) ? A[k].includes(v) : A[k] === v;
+function buildPlan() {
+ const size = A.size || "m", sector = A.sector || "services", ws = A.ws || "mix", tech = A.tech || "none", budget = +(A.budget || 2);
+ const G = (A.goals && A.goals.length) ? A.goals : ["pipeline"];
+ const small = size === "s", big = size === "xl" || size === "xxl", lowB = budget <= 1, hiB = budget >= 3;
+ const regulated = (A.reg || []).some(x => x !== "none") || sector === "fintech";
+ const eu = has("location", "eu") || (A.regions || []).includes("eu");
+ const rows = [];
+ const add = (layer, need, tools, box, why) => rows.push({ layer, need, tools, box, why });
+ const CRMN = { hubspot: "HubSpot", salesforce: "Salesforce", attio: "Attio", pipedrive: "Pipedrive" };
+ add("Record", "Workspace, email and files", [], "Keep", ws === "m365" ? "Microsoft 365 stays. Everything else connects to it." : ws === "google" ? "Google Workspace stays. Everything else connects to it." : "Keep what people already use, and pick one home for shared files.");
+ if (A.crm && A.crm !== "none") add("Record", "CRM", pick(CRMN[A.crm]), "Keep", "Keep your CRM. Clean duplicates and write one definition each for contact, company, deal and stage.");
+ else {
+  let crm;
+  if (sector === "ecom") crm = pick("Shopify", "Klaviyo");
+  else if (big) crm = pick(ws === "m365" ? "Dynamics 365 Sales" : "Salesforce", "HubSpot");
+  else if (sector === "services" || sector === "web3") crm = pick("Attio", "folk", "HubSpot");
+  else crm = pick("HubSpot", "Attio");
+  add("Record", "CRM", crm, "Configure", sector === "ecom" ? "For ecommerce, your store and email platform are the customer record." : "Pick one and merge everything into it. It holds the record every agent will read.");
+ }
+ const notes = A.notes;
+ if (notes && notes !== "none" && notes !== "builtin") add("Record", "Meeting capture", pick({ granola: "Granola", fathom: "Fathom", gong: "Gong" }[notes]), "Keep", "Keep it. Check that transcripts export, and use one tool for everyone.");
+ else add("Record", "Meeting capture", ws === "m365" ? pick("Teams Copilot", "Granola") : ws === "google" ? pick("Gemini in Google Meet", "Granola", "Fathom") : pick("Granola", "Fathom"), "Buy", "Commodity. Choose one for everyone, and make sure transcripts export.");
+ add("Record", "Analytics", pick((A.analytics || []).includes("posthog") || sector === "software" ? "PostHog" : "Google Analytics 4", "Microsoft Clarity", sector === "ecom" && !lowB ? "Triple Whale" : null), (A.analytics || []).some(x => x !== "none") ? "Keep" : "Configure", "One conversion goal, set up properly, beats ten dashboards.");
+ if (G.includes("pipeline") || (A.sources || []).includes("outbound")) {
+  add("Connections", "Prospect data and signals", lowB || small ? pick("Apollo", "Common Room") : hiB ? pick("Clay", "UserGems", "Common Room") : pick("Clay", "Apollo"), "Buy", "Data is a commodity. The ranking of who matters is yours to build.");
+  if (eu) rows[rows.length - 1].tools.push(...pick("Cognism"));
+  const ot = A.outreach;
+  if (ot && ot !== "none" && ot !== "other") add("Actions", "Outreach", pick({ apollo: "Apollo", lemlist: "lemlist", outreach: "Outreach", hubspot: "HubSpot" }[ot]), "Keep", "Keep it. A person reviews and sends; sequences only after a reply or a clear signal.");
+  else add("Actions", "Outreach", big ? pick("Outreach", "Salesloft") : lowB ? pick("Apollo", "HeyReach") : pick("lemlist", "Instantly"), "Buy", "A person reviews and sends. Sequences only after a reply or a clear signal.");
+  if (hiB && !small && A.auto !== "draft") add("Actions", "Sales agent, in shadow mode", big ? pick("Agentforce Sales", "Regie.ai") : pick("Regie.ai", "HubSpot Prospecting Agent"), "Configure", "Run it next to a person for two cycles and compare before it acts alone.");
+ }
+ if (G.includes("inbound") || (A.channels || []).includes("seo")) {
+  add("Record", "Search and AI visibility", pick("Google Search Console", "Bing Webmaster Tools", lowB ? "SE Ranking" : "Ahrefs", big || hiB ? "Profound" : "Peec AI"), "Buy", "Free search data first, then one suite and one AI visibility tracker.");
+ }
+ if (G.includes("content")) {
+  add("Actions", "Writing and research", pick("Claude", "ChatGPT", "NotebookLM"), "Buy", "Assistants draft. Your style guide and fact-check step make it yours.");
+  add("Actions", "Design and video", pick("Canva", "Descript", "Opus Clip", hiB ? "HeyGen" : null), "Buy", "One design tool with your brand kit, one editor, one clipper.");
+  const em = A.email;
+  add("Actions", "Distribution", em && em !== "none" && em !== "other" ? pick({ hubspot: "HubSpot Marketing Hub", klaviyo: "Klaviyo", mailchimp: "Mailchimp", beehiiv: "beehiiv" }[em], "Typefully") : pick(sector === "ecom" ? "Klaviyo" : sector === "media" ? "beehiiv" : "Typefully", "beehiiv"), em && em !== "none" ? "Keep" : "Buy", "An owned list first. Social schedules around it.");
+ }
+ if (G.includes("site")) {
+  const keep = { webflow: "Webflow", framer: "Framer", shopify: "Shopify" }[A.site];
+  add("Actions", "Website", keep ? pick(keep) : sector === "ecom" ? pick("Shopify") : tech === "none" ? pick("Framer", "Webflow") : pick("Framer", "Sanity", "Vercel"), keep ? "Keep" : "Configure", keep ? "Keep the builder. Fix structure: one job per page and a plain answer near the top." : tech === "none" ? "A builder your team edits without a developer." : "A builder for marketing pages; code and a headless CMS only where you need them.");
+  add("Actions", "Small tools and calculators", pick("Lovable", "Replit"), "Build", "Prompt-to-app for internal tools and lead magnets. Connect GitHub so you own the code.");
+ }
+ if (G.includes("support") || has("tickets", "lt10k") || has("tickets", "more")) {
+  const d = { zendesk: "Zendesk", intercom: "Intercom", helpscout: "Help Scout", gorgias: "Gorgias" }[A.desk];
+  add("Actions", "Help desk and support agent", d ? pick(d) : sector === "ecom" ? pick("Gorgias") : small || lowB ? pick("Help Scout") : big ? pick("Zendesk", "Decagon", "Sierra") : pick("Zendesk", "Help Scout"), d ? "Keep" : "Configure", "The help desk keeps the history. The agent drafts first, then answers alone only on proven topics.");
+  if (has("schan", "phone")) add("Actions", "Voice agent, after-hours first", pick("ElevenLabs Agents", "Vapi"), "Configure", "Start with after-hours calls and a clear handoff to a person.");
+ }
+ if (G.includes("community") || sector === "web3" || (A.sources || []).includes("community")) {
+  add("Connections", "Community", sector === "web3" ? pick("Discord", "Telegram", "Common Room") : pick("Circle", "Common Room", "Luma"), "Keep", "Stay where your members already are, and track them across channels.");
+  if (sector === "web3") add("Actions", "Onchain growth and data", pick("Layer3", "Galxe", "Dune", "DefiLlama"), "Buy", "Quests for activation; onchain data to see who stays.");
+ }
+ if (G.includes("ops") || has("handoff", "most") || has("decisions", "nowhere")) {
+  add("Reasoning", "Decisions and company knowledge", big ? pick(ws === "m365" ? "Copilot Studio and Agent 365" : ws === "google" ? "Gemini Enterprise" : "Glean", "Glean") : pick("Notion", "Claude"), "Configure", "Decisions and the reasons behind them, somewhere every tool can read.");
+ }
+ if (G.includes("reporting") || has("agree", "no") || (A.numbers || []).includes("warehouse")) {
+  if ((A.numbers || []).includes("warehouse") || big) add("Reasoning", "Shared metric definitions", pick("dbt", "Cube"), "Configure", "Define each metric once, in code, and let dashboards and agents read the same definition.");
+  else add("Reasoning", "Shared metric definitions", [], "Build", "One page of definitions with an owner per metric. A warehouse can come later.");
+ }
+ if (sector === "software" || sector === "fintech") add("Governance", "Billing and usage", pick("Stripe", tech === "eng" ? "Lago" : null), "Buy", "If you charge on usage, meter it from day one.");
+ const agents = tech === "none" ? pick("Zapier", "Claude", "ChatGPT") : tech === "some" ? pick("n8n", "Zapier") : pick("Claude Agent SDK", "LangGraph", "n8n");
+ add("Actions", "Automations and agents", agents, tech === "eng" ? "Build" : "Configure", tech === "none" ? "Scheduled assistant tasks and simple automations for weekly sweeps." : tech === "some" ? "One automation tool, owned by your technical person, with every run logged." : "A thin agent layer of your own on a standard SDK, speaking MCP so tools stay swappable.");
+ add("Connections", "Open connections", pick("Model Context Protocol", tech === "eng" ? "Composio" : null), "Configure", "Prefer tools with an MCP server, so agents and tools stay swappable.");
+ add("Reasoning", "Memory store", tech === "none" ? pick("Notion", "Airtable") : tech === "some" ? pick("Supabase", "Airtable") : pick("Supabase", "pgvector", "Zep"), "Configure", tech === "none" ? "Shared files and a simple database. Export weekly." : eu ? "Managed Postgres with vector search, hosted in the EU." : "Managed Postgres with vector search, in a region your contracts allow.");
+ add("Governance", "Model access", tech === "none" ? pick((A.ai || []).includes("claude") ? "Claude Enterprise" : null, ws === "m365" ? "Copilot Studio and Agent 365" : ws === "google" ? "Gemini Enterprise" : "Claude") : tech === "some" ? pick("OpenRouter") : pick("LiteLLM", "OpenRouter"), "Configure", tech === "none" ? "One team plan, with admin controls and a spend cap." : "A thin gateway that logs calls, enforces monthly caps and lets you swap models.");
+ add("Governance", "Scored tasks and tracing", tech === "none" ? [] : pick("Braintrust", "Langfuse"), tech === "none" ? "Build" : "Buy", tech === "none" ? "A sheet of 20 real tasks with good answers. Re-run it before any tool or prompt change." : "Buy the tracing tool. Build the 20 to 30 task set yourself: it's the part that travels with you.");
+ add("Governance", "Definitions and permissions", [], "Build", "One page defining customer, contact, deal, pipeline and outcome, plus the permission table below. Every tool and agent reads both.");
+ if (regulated || big || has("cert", "asked") || has("cert", "progress")) add("Governance", "Compliance and AI security", pick("Vanta", (A.touch || []).length || A.auto === "earn" ? "Lakera" : null), "Buy", "Evidence for security reviews, and protection for any agent that reads untrusted text. The EU AI Act's high-risk rules apply from December 2027.");
+ return rows;
+}
+function permissions() {
+ const touch = A.touch && A.touch.length ? A.touch : ["crm", "email", "content"];
+ const never = A.never && A.never.length ? A.never : ["send", "price", "delete", "pay", "publish"];
+ const L = { crm: "Update CRM records", email: "Draft emails", support: "Answer support questions", content: "Draft content", data: "Prepare reports", billing: "Change billing or pricing" };
+ const N = { send: "Send anything to a customer", price: "Quote a price or discount", delete: "Delete records", pay: "Move money", publish: "Publish anything public" };
+ const alone = [], approve = [], people = never.map(k => N[k]);
+ touch.forEach(k => {
+  const risky = k === "billing" || (k === "support" && A.auto !== "earn") || (k === "crm" && A.auto === "draft");
+  if (A.auto === "earn" && (k === "data" || k === "content" || k === "crm")) alone.push(L[k] + " (once it scores well on your test set)");
+  else if (risky && k === "billing") people.push(L[k]);
+  else approve.push(L[k]);
+ });
+ alone.unshift("Read, search and summarize what it has been given access to");
+ return { alone, approve, people: [...new Set(people)] };
+}
+function risks() {
+ const r = [];
+ if (has("shadow", "yes") || has("shadow", "unsure")) r.push(["Unapproved AI tools are in use", "Start Pass 1 with an inventory of every AI tool and feature in use. Approve one option per job so people have a better choice."]);
+ if (has("agree", "no") || has("agree", "mostly")) r.push(["Teams disagree on the numbers", "Write the definitions page before any agent touches reporting. Agents repeat whatever the data says."]);
+ if (has("policy", "no")) r.push(["No AI use policy", "A one-page policy: approved tools, what data may go in, and what needs a person. It takes an afternoon."]);
+ if (has("handoff", "most") || has("decisions", "nowhere")) r.push(["Knowledge leaves with people", "Start recording decisions with their reasons. Two lines after each key meeting is enough."]);
+ if (has("location", "eu") || (A.regions || []).includes("eu")) r.push(["EU data rules apply", "Choose tools that host in the EU or sign standard contractual clauses, and check where AI processing happens as well as storage."]);
+ if ((A.reg || []).some(x => x !== "none")) r.push(["Regulated data", "Keep regulated data out of general AI tools until a vendor passes review. Log approvals and outcomes in a record you own."]);
+ if (has("owner", "nobody")) r.push(["Nobody owns the stack", "Name one owner and a backup before buying anything. A stack nobody owns drifts within a quarter."]);
+ if (has("approver", "anyone")) r.push(["Anyone can sign up for tools", "Keep a tool register with an owner, cost and data held for each, and review it monthly."]);
+ return r;
+}
+function stage2() {
+ const t = ["People need row-level privacy on each other's contacts or deals.", "Your data outgrows a shared sheet or a single page's database.", "A customer contract requires a set data location or an audit trail."];
+ if (A.tech === "none") t.push("You hire your first technical person, or automations break more than once a month.");
+ if (["l", "xl", "xxl"].includes(A.size)) t.push("More than one team runs agents: you need single sign-on and per-person permissions.");
+ if (has("cert", "asked")) t.push("A deal depends on a security certification.");
+ return t;
+}
+function plan30() {
+ const h = A.hours || "5", owner = { founder: "the founder", ops: "operations", it: "IT", agency: "your outside partner", nobody: "a named owner (pick one this week)" }[A.owner] || "the stack owner";
+ return [
+  `Week 1, inventory: ${owner} asks every team lead which tools and AI features they use, including ones inside software you already pay for. List owner, cost and the data each holds.`,
+  "Week 1, memory: for record, reasoning, connections and actions, write down where that knowledge lives today. Expect \"in people's heads\" for reasoning.",
+  "Week 2, exit and definitions: check who owns each vendor that holds your memory and whether it exports. Ask three teams the same pipeline question and reconcile the answers.",
+  "Week 2, permissions: agree the permission table. Sending, pricing and anything on your never-list stay with people.",
+  `Week 3, scored tasks: write 20 real tasks with good answers. Start the first module in shadow mode${h === "2" ? ", keeping it to one workflow given about two hours a week" : ""}.`,
+  "Week 4, run cost: name an owner and a backup for each tool, set monthly caps with an 80% alert, and book a monthly review."
+ ];
+}
+const L = {
+ size: { s: "1 to 10", m: "11 to 50", l: "51 to 200", xl: "201 to 1,000", xxl: "1,000+" },
+ sector: { services: "services", software: "software and AI", ecom: "ecommerce", fintech: "fintech", web3: "crypto and web3", local: "local services", media: "media" },
+ budget: { 1: "under $500", 2: "$500 to $2,000", 3: "$2,000 to $10,000", 4: "$10,000+" }
+};
+function summaryText(rows, start) {
+ const lines = [];
+ lines.push(`${A.company || "Our company"}: ${L.size[A.size] || "?"} people, ${L.sector[A.sector] || "?"}. Budget: ${L.budget[A.budget] || "?"} a month.`);
+ lines.push(`Priorities: ${(A.goals || ["pipeline"]).map(g => GOALS[g].label).join(", ")}. Starting module: ${start.label}.`);
+ lines.push("", "Stage 1 stack:");
+ rows.forEach(r => lines.push(`- ${r.layer} / ${r.need}: ${r.tools.map(t => t.name).join(", ") || (r.box === "Keep" ? "keep what we have" : "build in-house")} (${r.box})`));
+ return lines.join("\n");
+}
+function answersText() {
+ const all = [...QUICK, ...STEPS.flatMap(s => s.qs)];
+ return all.filter(q => A[q.id] && (Array.isArray(A[q.id]) ? A[q.id].length : true)).map(q => {
+  const v = Array.isArray(A[q.id]) ? A[q.id] : [A[q.id]];
+  return `${q.t.replace(/^\d+\.\s*/, "")}: ${v.map(x => (q.o.find(o => o[0] === x) || [x, x])[1]).join(", ")}`;
+ }).join("\n");
+}
+function render() {
+ const rows = buildPlan(), G = (A.goals && A.goals.length) ? A.goals : ["pipeline"], start = GOALS[G[0]], P = permissions(), R = risks();
+ const who = A.company ? esc(A.company) : "Your company";
+ const deepN = STEPS.flatMap(s => s.qs).filter(q => A[q.id] && (Array.isArray(A[q.id]) ? A[q.id].length : true)).length;
+ const tr = rows.map(r => `<tr><td class="layer">${r.layer}</td><td><div class="need">${esc(r.need)}</div><div class="whyr">${esc(r.why)}</div></td><td><div class="picks">${r.tools.length ? r.tools.map(t => `<a class="tl${t.p ? " lp" : ""}" href="${t.url}"${t.rev ? "" : ' target="_blank" rel="noopener nofollow"'} title="${esc(t.n || "")}">${esc(t.name)}${t.rev ? ' <small>review</small>' : ""}</a>`).join("") : `<span class="dim">${r.box === "Keep" ? "What you have" : "Yours to write"}</span>`}</div></td><td><span class="box ${r.box}">${r.box}</span></td></tr>`).join("");
+ $("#plan").classList.add("on");
+ $("#plan").innerHTML = `
+ <div class="plan-head"><p class="eyebrow">Your starting stack${deepN ? "" : " · from ten answers"}</p><h2>${who}: start with ${esc(start.label[0].toLowerCase() + start.label.slice(1))}.</h2>
+ <p>${L.size[A.size] || ""} people · ${esc(L.sector[A.sector] || "")} · ${rows.filter(r => r.box === "Keep").length} to keep, ${rows.filter(r => r.box === "Buy" || r.box === "Configure").length} to buy or configure, ${rows.filter(r => r.box === "Build").length} to build. ${deepN ? `Sharpened by ${deepN} deeper answers.` : `<a href="#deep" id="toDeep">Go deeper</a> for a sharper plan.`}</p></div>
+ ${R.length ? `<div class="block"><h3>Fix these first</h3><div class="risks">${R.map(([h, p]) => `<div class="card"><h4>${esc(h)}</h4><p>${esc(p)}</p></div>`).join("")}</div></div>` : ""}
+ <div class="block"><h3>Where to start</h3><div class="card"><h4>${esc(start.label)}</h4><p>${esc(start.why)}</p><ol>${start.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol></div></div>
+ <div class="block"><h3>Stage 1 stack</h3><div class="tablewrap"><table class="stack"><thead><tr><th>Layer</th><th>Need</th><th>Picks</th><th>Default</th></tr></thead><tbody>${tr}</tbody></table></div>
+ <p class="note">Green outline: a <b>lowob</b> pick. Tools marked "review" open our review. Keep: already owned. Buy: a commodity, so pick one that exports. Configure: set it up around your definitions. Build: the thin layer that's yours. No placements are paid.</p></div>
+ <div class="block grid3"><div class="card"><h4>Agents may do alone</h4><ul>${P.alone.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div><div class="card"><h4>With a person's approval</h4><ul>${P.approve.map(x => `<li>${esc(x)}</li>`).join("") || "<li>Nothing yet</li>"}</ul></div><div class="card"><h4>Only people</h4><ul>${P.people.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>
+ <div class="block grid2"><div class="card"><h4>Move to stage 2 when any of these is true</h4><ul>${stage2().map(s => `<li>${esc(s)}</li>`).join("")}</ul></div><div class="card"><h4>What you build yourself</h4><ul><li>One page of definitions every tool reads.</li><li>The permission table above, enforced in each tool's settings.</li><li>20 to 30 scored tasks with good answers.</li><li>Your ranking and judgment rules: who to call first, what a good fit looks like.</li><li>A weekly export of every table, so you can always leave.</li></ul></div></div>
+ <div class="block"><h3>Your first 30 days</h3><div class="card"><ol>${plan30().map(s => `<li>${esc(s)}</li>`).join("")}</ol></div></div>
+ <div class="block"><h3>Take it with you</h3><div class="actions"><button class="btn" data-dl="csv">Download stack inventory (CSV)</button><button class="btn" data-dl="md">Download starter files (Markdown)</button><button class="btn" data-dl="copy">Copy the plan</button></div></div>
+ <div class="block send" id="send"><h3>Send it to <b>lowob</b> for a closer look</h3><p>Add what the questions missed and we'll reply with notes on your plan. It's free, and it starts the <span class="lk"><b>lowob</b> SYNAPSE</span> conversation if you want one. Nothing is sent until you press Send.</p>
+ <form id="sendForm"><div class="fields"><label>Your name<input name="name" required autocomplete="name"></label><label>Work email<input name="email" type="email" required autocomplete="email"></label><label>Company<input name="company" value="${esc(A.company || "")}" autocomplete="organization"></label><label>Website<input name="website" placeholder="example.com"></label></div>
+ <label>Tools you already pay for<textarea name="tools" rows="2" placeholder="For example: HubSpot, Gong, Notion, Zapier"></textarea></label>
+ <label>The problem behind this, in your words<textarea name="problem" rows="3" placeholder="What's slipping, what it costs you, and what you've tried"></textarea></label>
+ <label>Anything else we should know<textarea name="notes" rows="2" placeholder="Deadlines, constraints, who else is involved"></textarea></label>
+ <label class="check"><input type="checkbox" name="include" checked> Include my answers and this plan</label>
+ <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+ <div class="actions"><button class="btn primary" type="submit">Send to <b>lowob</b> →</button><span class="dim" id="sendStatus"></span></div>
+ <p class="note">We use what you send only to reply to you. See our <a href="/privacy/">privacy policy</a>.</p></form></div>`;
+ $("#plan").scrollIntoView({ behavior: "smooth" });
+ const td = $("#toDeep"); if (td) td.onclick = e => { e.preventDefault(); openDeep(); };
+ $("#plan").querySelectorAll("[data-dl]").forEach(b => b.onclick = () => download(b.dataset.dl, rows, start, P));
+ $("#sendForm").onsubmit = e => send(e, rows, start);
+}
+function download(kind, rows, start, P) {
+ const name = (A.company || "our-company").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+ let text, fn, type = "text/markdown";
+ if (kind === "csv") {
+  const q = s => '"' + String(s).replace(/"/g, '""') + '"';
+  text = ["Layer,Need,Tool,Default,Owner,Monthly cost,Data held,Exports?", ...rows.flatMap(r => (r.tools.length ? r.tools : [{ name: r.box === "Keep" ? "(what we have)" : "(build in-house)" }]).map(t => [r.layer, r.need, t.name, r.box, "", "", "", ""].map(q).join(",")))].join("\n");
+  fn = name + "-stack-inventory.csv"; type = "text/csv";
+ } else {
+  text = `# ${A.company || "Our company"}: starter files\n\nFrom the lowob SYNAPSE stack builder.\n\n## Plan\n\n${summaryText(rows, start)}\n\n## Definitions (fill in)\n\n| Term | Definition | Owner |\n|---|---|---|\n| Customer | | |\n| Active customer | | |\n| Contact | | |\n| Qualified opportunity | | |\n| Pipeline | | |\n| Churn | | |\n\n## Permission table\n\n**Agents may do alone:** ${P.alone.join("; ")}\n\n**With approval:** ${P.approve.join("; ") || "nothing yet"}\n\n**Only people:** ${P.people.join("; ")}\n\n## Scored tasks (write 20)\n\n| # | Task, as someone would ask it | What a good answer includes | Pass? |\n|---|---|---|---|\n${Array.from({ length: 20 }, (_, i) => `| ${i + 1} | | | |`).join("\n")}\n\n## First 30 days\n\n${plan30().map((s, i) => `${i + 1}. ${s}`).join("\n")}\n`;
+  fn = name + "-synapse-starter.md";
+ }
+ if (kind === "copy") { const t = summaryText(rows, start); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Plan copied"), () => toast("Copy didn't work in this browser")); return; }
+ try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = fn; document.body.append(a); a.click(); a.remove(); toast("Downloading " + fn); } catch (e) { toast("Download didn't work in this browser"); }
+}
+async function send(e, rows, start) {
+ e.preventDefault();
+ const f = new FormData(e.target), st = $("#sendStatus");
+ if (f.get("_gotcha")) return;
+ const body = new FormData();
+ ["name", "email", "company", "website", "tools", "problem", "notes"].forEach(k => body.append(k, f.get(k) || ""));
+ body.append("_subject", "SYNAPSE stack builder: " + (f.get("company") || f.get("name")));
+ body.append("offer", "synapse"); body.append("source", "synapse-stack-builder");
+ if (f.get("include")) { body.append("plan", summaryText(rows, start)); body.append("answers", answersText()); }
+ st.textContent = "Sending…";
+ try {
+  const r = await fetch(FORM, { method: "POST", body, headers: { Accept: "application/json" } });
+  if (!r.ok) throw new Error(r.status);
+  $("#send").innerHTML = `<h3>Sent. Thank you.</h3><p>Chris will reply by email, usually within two working days. If you'd rather talk, <a href="/contact/?offer=synapse&amp;source=synapse-stack-builder">book a free one-hour consultation</a>.</p>`;
+ } catch (err) { st.innerHTML = `That didn't send. Try again, or email us from the <a href="/contact/?offer=synapse&amp;source=synapse-stack-builder">contact page</a>.`; }
+}
+function openDeep() { $("#deep").hidden = false; renderDeep(); $("#deep").scrollIntoView({ behavior: "smooth" }); }
+
+/* ---------- wire up ---------- */
+renderQuick(); bind($("#quick")); bind($("#form"));
+const co = $("#company"); co.value = A.company || ""; co.oninput = () => { A.company = co.value.trim(); save(); };
+$("#quick").addEventListener("submit", e => { e.preventDefault(); render(); });
+$("#quick").addEventListener("click", e => {
+ if (e.target.id === "goDeep") openDeep();
+ if (e.target.id === "reset") { A = {}; save(); co.value = ""; renderQuick(); $("#deep").hidden = true; $("#plan").innerHTML = ""; $("#plan").classList.remove("on"); toast("Cleared"); }
+});
+$("#steps").addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (!b) return; cur = +b.dataset.step; renderDeep(); });
+$("#form").addEventListener("click", e => {
+ const g = e.target.closest("[data-go]"); if (g) { cur = +g.dataset.go; renderDeep(); $("#deep").scrollIntoView({ behavior: "smooth" }); }
+ if (e.target.closest("[data-build]")) render();
+});
+if (Object.keys(A).length > 1) toast("Your answers from last time are filled in");
+})();
+
+</script>
+
+</body>
+</html>

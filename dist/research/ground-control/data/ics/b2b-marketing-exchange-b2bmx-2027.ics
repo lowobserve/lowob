@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b2b-marketing-exchange-b2bmx-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:B2B Marketing Exchange (B2BMX) 2027
+URL:https://lowob.com/research/ground-control/events/#b2b-marketing-exchange-b2bmx-2027
+DESCRIPTION:Omni La Costa Resort, Carlsbad, CA
+END:VEVENT
+END:VCALENDAR

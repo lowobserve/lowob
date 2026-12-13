@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:black-hat-usa-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270806
+SUMMARY:Black Hat USA 2027
+URL:https://lowob.com/research/ground-control/events/#black-hat-usa-2027
+DESCRIPTION:Mandalay Bay Convention Center, Las Vegas
+END:VEVENT
+END:VCALENDAR

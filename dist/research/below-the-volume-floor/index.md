@@ -7,7 +7,7 @@ Function: Strategy
 
 > Summary: At around 150 material decisions a year, all different, no model will learn a company's judgment, and pooling across companies does not rescue it. What works is the company's own prior reasoning, recorded properly, plus public base rates, read and argued with by a person. Forecasting research supports starting from the reference class.
 
-At 150 decisions a year, all different, no model will learn your judgment, and pooling across companies does not rescue it. The arithmetic is unforgiving: split 150 decisions across ten classes and a calibration curve needs years per class to stabilise. What still works is narrower and still valuable: your own prior reasoning, recorded properly, plus public base rates, read and argued with by a person. Forecasting research supports starting from the base rate.
+At 150 decisions a year, all different, no model will learn your judgment, and pooling across companies does not rescue it. The arithmetic is unforgiving: split 150 decisions across ten classes and a calibration curve needs years per class to stabilize. What still works is narrower and still valuable: your own prior reasoning, recorded properly, plus public base rates, read and argued with by a person. Forecasting research supports starting from the base rate.
 
 The enterprise designs that work rest on volume. Enough similar cases that exceptions recur and patterns form. A large financial institution can run tens of thousands of comparable credit or compliance decisions a year through the same workflow. At that density, rare variations cluster, and a system can learn from the experts who handle them.
 
@@ -41,13 +41,13 @@ Pattern learning has the same problem in a sharper form. A model that learns fro
 
 The obvious response is to pool: fifteen companies times 150 decisions is 2,250 records. It is not 2,250 samples. Within any segment comparable enough to learn from (same stage, same model, same market, same kind of decision), the effective sample may be in single digits.
 
-Pooling also raises problems that matter more than statistics. Did each client consent to their decisions informing someone else's? Who owns a pattern derived from several clients? What happens when it helps a competitor? And in narrow markets, a pattern assembled from three accounts can be recognisable without a single name attached. De-identification is not anonymity when the market has twenty players.
+Pooling also raises problems that matter more than statistics. Did each client consent to their decisions informing someone else's? Who owns a pattern derived from several clients? What happens when it helps a competitor? And in narrow markets, a pattern assembled from three accounts can be recognizable without a single name attached. De-identification is not anonymity when the market has twenty players.
 
 ## What does work at this scale
 
-**Your own prior reasoning.** The single most transferable thing at low volume is the company's own reasoning on its nearest comparable decision. That needs one organisation, no consent architecture, and a record kept with discipline: evidence, alternatives, a falsifier, the outcome. Martin Fowler's description of the architecture decision record is a good template: one decision, its context, the alternatives considered and the consequences, with the record superseded rather than edited when the decision changes. Our piece [Two people: the founder's ledger](https://lowob.com/research/two-people-the-founders-ledger/) shows the smallest working version.
+**Your own prior reasoning.** The single most transferable thing at low volume is the company's own reasoning on its nearest comparable decision. That needs one organization, no consent architecture, and a record kept with discipline: evidence, alternatives, a falsifier, the outcome. Martin Fowler's description of the architecture decision record is a good template: one decision, its context, the alternatives considered and the consequences, with the record superseded rather than edited when the decision changes. Our piece [Two people: the founder's ledger](https://lowob.com/research/two-people-the-founders-ledger/) shows the smallest working version.
 
-**Public base rates.** Where a decision has a public reference class, use it. Forecasting research has long found that starting from the outside view, how similar efforts usually turn out, beats starting from the specifics of your own plan. In the Good Judgment Project, Barbara Mellers, Philip Tetlock and colleagues found that training forecasters to use reference classes, along with simple heuristics such as averaging estimates, improved both calibration and resolution. Some domains have rich public outcome data. Credit is the clearest: S&P Global publishes default rates by rating back to 1981, including a five-year cumulative default rate of 0.34% for AAA-rated corporates. Launches, listings, funding rounds and programme results have thinner but usable equivalents. Base rates are a weaker claim than patterns, and a more honest one.
+**Public base rates.** Where a decision has a public reference class, use it. Forecasting research has long found that starting from the outside view, how similar efforts usually turn out, beats starting from the specifics of your own plan. In the Good Judgment Project, Barbara Mellers, Philip Tetlock and colleagues found that training forecasters to use reference classes, along with simple heuristics such as averaging estimates, improved both calibration and resolution. Some domains have rich public outcome data. Credit is the clearest: S&P Global publishes default rates by rating back to 1981, including a five-year cumulative default rate of 0.34% for AAA-rated corporates. Launches, listings, funding rounds and program results have thinner but usable equivalents. Base rates are a weaker claim than patterns, and a more honest one.
 
 **AI as drafter and checker, not learner.** At this scale the model's job is to draft the entry from a call or a memo, propose the alternatives nobody named, suggest a falsifier, flag contradictions with earlier entries, and surface the nearest prior case before the next meeting. A person reads it and argues with it. This is close to what Daniel Kahneman, Olivier Sibony and Cass Sunstein call decision hygiene: sequencing information so judgment is not formed too early, and breaking a complex judgment into parts.
 
@@ -71,7 +71,7 @@ Pooled cross-company models producing demonstrably better decisions for low-volu
 ## lowob takeaways
 
 - **Volume is the precondition for learning.** At 15 cases a class a year, waiting does not help.
-- **Pooling adds records, not samples.** And it brings consent, ownership and recognisability problems.
+- **Pooling adds records, not samples.** And it brings consent, ownership and recognizability problems.
 - **Start from the base rate.** Forecasting research shows reference classes improve judgment.
 - **Use AI to draft and challenge.** A person reads the nearest prior case and argues with it.
 
@@ -83,7 +83,7 @@ Not at around 150 material decisions a year that share little with each other. L
 
 ### Does pooling decision data across companies help train a model?
 
-Rarely. Within any segment comparable enough to learn from, the effective sample may be in single digits, and pooling raises consent, ownership and recognisability problems in narrow markets.
+Rarely. Within any segment comparable enough to learn from, the effective sample may be in single digits, and pooling raises consent, ownership and recognizability problems in narrow markets.
 
 ### What should a small team use instead of a learned decision model?
 

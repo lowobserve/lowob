@@ -15,8 +15,8 @@ When paid channels are closed, distribution in crypto comes from the people who 
 
 | Band | What sits in it (policies checked 16 November 2026) | How to treat it |
 | --- | --- | --- |
-| Open | Owned media, integrations, partner co-marketing, ecosystem programmes, answer engines | Build here first; this is most of your distribution |
-| Restricted | Google ads for exchanges and software wallets, with certification and local registration such as FCA registration in the UK or MiCA authorisation in the EU; TikTok crypto ads in markets that permit them, through a sales representative; paid placements and sponsorships with disclosure and legal review | Use sparingly, with every piece of copy reviewed before it runs |
+| Open | Owned media, integrations, partner co-marketing, ecosystem programs, answer engines | Build here first; this is most of your distribution |
+| Restricted | Google ads for exchanges and software wallets, with certification and local registration such as FCA registration in the UK or MiCA authorization in the EU; TikTok crypto ads in markets that permit them, through a sales representative; paid placements and sponsorships with disclosure and legal review | Use sparingly, with every piece of copy reviewed before it runs |
 | Closed | Google ads for DeFi trading protocols, token liquidity pools, crypto loans, unregulated dApps and ICOs, in every market; crypto ads in markets where TikTok lists them as not allowed; anything that promises returns | Do not plan around it; policy can shift, but not on your timeline |
 
 Put every channel you are considering into a band before you budget for it. Most teams discover that their plan was mostly in the closed band and their time was mostly in the restricted one.
@@ -78,7 +78,7 @@ Ecosystem foundations fund teams because they want activity on their chain. That
 
 Ask every grant for what comes with it: announcement slots, event placement, introductions to the wallets and front-ends in their ecosystem, co-marketing from their own channels. If a grant offers money with no distribution, weigh it against one that offers both.
 
-KOLs are a legitimate channel when done in the open. Paid partnership disclosed as such, every time. The US Federal Trade Commission's guidance says the disclosure belongs in the endorsement itself, in plain words such as "ad" or "sponsored", and in the video for video content. In the UK, the Financial Conduct Authority's 2024 guidance says influencers who promote a regulated product without approval from an authorised firm may be committing a criminal offence. The claims rules below apply to their copy as much as to yours. A KOL who will not disclose is a liability with a follower count.
+KOLs are a legitimate channel when done in the open. Paid partnership disclosed as such, every time. The US Federal Trade Commission's guidance says the disclosure belongs in the endorsement itself, in plain words such as "ad" or "sponsored", and in the video for video content. In the UK, the Financial Conduct Authority's 2024 guidance says influencers who promote a regulated product without approval from an authorized firm may be committing a criminal offense. The claims rules below apply to their copy as much as to yours. A KOL who will not disclose is a liability with a follower count.
 
 ## Claims rules and answer engines
 
@@ -104,7 +104,7 @@ Answer engines now shape a large share of how people first hear about a product.
 
 ### How do crypto projects market when ad platforms are closed to them?
 
-Build mostly in open channels: owned media, issuer co-marketing, integrations, ecosystem programmes and answer engines. Use restricted paid placements sparingly with review, and do not plan around closed channels such as Google ads for DeFi protocols.
+Build mostly in open channels: owned media, issuer co-marketing, integrations, ecosystem programs and answer engines. Use restricted paid placements sparingly with review, and do not plan around closed channels such as Google ads for DeFi protocols.
 
 ### Can DeFi protocols advertise on Google?
 

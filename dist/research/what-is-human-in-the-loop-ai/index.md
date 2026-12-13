@@ -1,5 +1,7 @@
 # What Is Human-in-the-Loop AI?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-human-in-the-loop-ai/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-05 · Updated: 2026-11-16
@@ -9,7 +11,6 @@ Function: Distribution
 
 Human-in-the-loop AI is a design in which a person reviews, approves or can override an AI system's output before it takes effect. It appears in the EU AI Act's human oversight article, in UK data protection guidance and in OWASP's security mitigations. It is a real control only when the reviewer understands the output, can reject or stop it, and is measured on whether they actually check.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What human-in-the-loop means
 
@@ -73,7 +74,7 @@ Article 14 requires high-risk AI systems to allow effective human oversight, inc
 
 ### What is automation bias?
 
-The tendency to over-rely on an automated system's output. The EU AI Act names it explicitly as something human overseers must be able to recognise.
+The tendency to over-rely on an automated system's output. The EU AI Act names it explicitly as something human overseers must be able to recognize.
 
 ## Sources and notes
 

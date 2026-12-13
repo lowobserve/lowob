@@ -1,5 +1,7 @@
 # What Is the Model Context Protocol (MCP)?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-the-model-context-protocol/
 Publisher: lowob (https://lowob.com)
 Published: 2026-05-15 · Updated: 2026-11-16
@@ -9,7 +11,6 @@ Function: Strategy
 
 The Model Context Protocol (MCP) is an open standard for connecting AI applications to the systems where data and tools live, such as a CRM, a document store or a database. Instead of building a custom integration for every pairing of AI tool and business system, each system exposes one MCP server and any MCP-compatible assistant can use it. It is now supported by most major AI products. It is wiring, not judgment, so it needs permissions and logs around it.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What MCP means
 

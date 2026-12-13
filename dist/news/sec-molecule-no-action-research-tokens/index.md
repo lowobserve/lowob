@@ -1,14 +1,14 @@
 # SEC Staff Clear Molecule's Research Tokens. What the Structure Teaches Token Designers
 
 Source: https://lowob.com/news/sec-molecule-no-action-research-tokens/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-25
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: SEC staff issued a no-action letter for Molecule's Project Tokens: advisory votes for holders, with equity behind a separate identity-checked, board-approved gate.
+> Summary: SEC staff cleared Molecule's Project Tokens: advisory votes for holders, with equity behind a separate identity-checked, board-approved gate.
 
 **IN SHORT:** SEC staff issued a no-action letter for Molecule's Project Tokens: advisory votes for holders, with equity behind a separate identity-checked, board-approved gate.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -16,7 +16,7 @@ A no-action letter is SEC staff saying in writing they won't recommend enforceme
 
 ## Why it matters
 
-It's a public example of a structure staff accepted: tokens for participation, equity behind a separate gate. For teams stuck on the token-or-no-token question, it's a reference design, not a safe harbor.
+It's a public example of a structure staff accepted: tokens for participation, equity behind a separate gate. For teams stuck on the token-or-no-token question, it's a useful reference design. It doesn't create a safe harbor.
 
 ## What we'd do
 
@@ -26,7 +26,16 @@ It's a public example of a structure staff accepted: tokens for participation, e
 
 ## Sources
 
-- [The Block, Nov 24](https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067)
-- [crypto.news, Nov 24](https://crypto.news/molecule-sec-no-action-letter-biotech-tokens/)
+* [The Block, Nov 24](https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067)
+* [crypto.news, Nov 24](https://crypto.news/molecule-sec-no-action-letter-biotech-tokens/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [Sources](#sources)

@@ -49,10 +49,10 @@ The specifics belong with counsel. The general point is that legal clarity is a 
 
 | Jurisdiction | Current position, November 2026 | What it means for GTM |
 | --- | --- | --- |
-| US, SEC and CFTC | Joint interpretation of 17 March 2026 sets five categories: digital commodities, collectibles, tools and payment stablecoins outside securities law; tokenised securities inside it. A non-security token can still be sold as part of an investment contract, which can end when promised efforts are completed or abandoned | What the team promises, when, and through which medium feeds the analysis. Chairman Atkins said promises that create reliance "must be explicit and unambiguous" |
+| US, SEC and CFTC | Joint interpretation of 17 March 2026 sets five categories: digital commodities, collectibles, tools and payment stablecoins outside securities law; tokenized securities inside it. A non-security token can still be sold as part of an investment contract, which can end when promised efforts are completed or abandoned | What the team promises, when, and through which medium feeds the analysis. Chairman Atkins said promises that create reliance "must be explicit and unambiguous" |
 | US, SEC proposal | Regulation Crypto Assets, proposed 18 August 2026: a $5 million four-year startup exemption, a fundraising exemption of up to $75 million in 12 months, and a safe harbor once promised efforts are complete. Comments closed 20 October 2026; not final | Plan for principles-based disclosure and antifraud liability whatever exemption you use |
 | US, Congress | The CLARITY Act passed the House 294 to 134 in July 2025 but failed Senate cloture 49 to 50 on 15 September 2026; passage this Congress is widely seen as unlikely. The GENIUS Act of 2025 covers payment stablecoins | Agency rules can be reversed; build for uncertainty |
-| EU, MiCA | White papers "shall not contain any assertions as regards the future value" of the token, must state it may lose value in part or in full, and marketing must be consistent with the white paper. The transitional period for service providers ended 1 July 2026 | Every public claim has to match a filed document; exchange and custody partners must be authorised |
+| EU, MiCA | White papers "shall not contain any assertions as regards the future value" of the token, must state it may lose value in part or in full, and marketing must be consistent with the white paper. The transitional period for service providers ended 1 July 2026 | Every public claim has to match a filed document; exchange and custody partners must be authorized |
 
 The common thread is that a marketing claim your team makes in month nine can matter as much as the structure you set in month one. That makes legal part of GTM. Your claims register from [one truth, three audiences](https://lowob.com/research/one-truth-three-audiences/) needs a legal reviewer with sign-off, not a courtesy copy. Our piece on [raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/) covers how that changes the fundraising conversation.
 
@@ -117,7 +117,7 @@ Under the SEC and CFTC interpretation of March 2026, many native network tokens,
 
 ### What does MiCA require before a token launch in the EU?
 
-For offers needing one, a white paper with no assertions on future value and a statement that the token may lose value, marketing consistent with it and not issued before it, and authorised service providers since the transitional period ended on 1 July 2026.
+For offers needing one, a white paper with no assertions on future value and a statement that the token may lose value, marketing consistent with it and not issued before it, and authorized service providers since the transitional period ended on 1 July 2026.
 
 ## In the news
 

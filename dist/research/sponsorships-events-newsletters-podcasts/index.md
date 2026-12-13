@@ -15,13 +15,13 @@ Sponsorships are among the oldest forms of marketing and among the least measure
 
 | Format | What is sold | What is delivered | Pricing unit | The number to interrogate |
 | --- | --- | --- | --- | --- |
-| Event | Tiers from logo to speaking slot, booth, hosted dinner, naming rights | Visibility, access to attendees, the organiser's implied endorsement | Per tier | Attendee composition by role and account |
+| Event | Tiers from logo to speaking slot, booth, hosted dinner, naming rights | Visibility, access to attendees, the organizer's implied endorsement | Per tier | Attendee composition by role and account |
 | Newsletter | An issue placement, a dedicated send, a series | Attention of readers who chose the newsletter, room to explain | Per issue, per thousand subscribers or opens, or per click | Clicks on past sponsorships, share of list in your markets |
 | Podcast | Host-read spots at start, middle or end, or a series | A personal recommendation at a moment of full attention | Per thousand downloads | How downloads are counted, and audience fit |
 
 ## Event sponsorships
 
-What is sold: a tier, from logo placement to a speaking slot, a booth, a hosted dinner, or naming rights. What is delivered: visibility to attendees, access to them, and the implied endorsement of the organiser.
+What is sold: a tier, from logo placement to a speaking slot, a booth, a hosted dinner, or naming rights. What is delivered: visibility to attendees, access to them, and the implied endorsement of the organizer.
 
 What it is worth depends almost entirely on access. Logo tiers deliver little beyond a line on a slide. Speaking slots deliver authority if the talk is substantive and nothing if it is a pitch. Hosted dinners and small sessions deliver relationships, which for institutional sales is the whole point.
 
@@ -43,7 +43,7 @@ What is sold: a host-read ad at the start, middle, or end of an episode, or a se
 
 Host-read ads score well on trust in listener surveys. YouGov's 2026 US podcast advertising study of more than 1,300 adults found about one in five podcast consumers named host-read ads the most trustworthy podcast ad type, and 60% of podcast consumers said they had taken some action after an audio ad, against 53% of radio listeners. Those are self-reported actions, not measured sales. Host-read spots are also hard to measure directly: listeners do not click. Use a dedicated code or landing page, ask listeners how they heard about you at sign-up, and watch branded search during the flight.
 
-Price is per thousand downloads, and downloads are the metric to interrogate: within what window, verified by whom, and how does the show's audience map to your buyer? The IAB Tech Lab's podcast measurement guidelines, updated to version 2.3 in September 2026 to cover video episodes, count a download only when roughly one minute of playable content is delivered, identify a unique consumer by IP address and user agent, and filter bots and pre-loads. A download is still a file request, not a confirmed listen; the guidelines use "downloads" for that reason. Ask whether the host is certified under the IAB Tech Lab's compliance programme. If not, ask how its numbers differ.
+Price is per thousand downloads, and downloads are the metric to interrogate: within what window, verified by whom, and how does the show's audience map to your buyer? The IAB Tech Lab's podcast measurement guidelines, updated to version 2.3 in September 2026 to cover video episodes, count a download only when roughly one minute of playable content is delivered, identify a unique consumer by IP address and user agent, and filter bots and pre-loads. A download is still a file request, not a confirmed listen; the guidelines use "downloads" for that reason. Ask whether the host is certified under the IAB Tech Lab's compliance program. If not, ask how its numbers differ.
 
 > A small newsletter read by exactly your buyers outperforms a large one read by everyone.
 
@@ -57,7 +57,7 @@ Disclosure applies to all three. The FTC's staff guidance for talk shows and liv
 
 ## For companies the platforms restrict
 
-Sponsorships are decided by the property's owner, not by a classifier. A newsletter about personal finance will take a compliant sponsorship from a savings product; a podcast about crypto will take one from a wallet. That puts sponsorships in the open band for many [restricted categories](https://lowob.com/research/what-is-a-restricted-category/), with the usual conditions: compliant claims, clear disclosure, and the property's own standards, which vary. In UK financial services, the FCA's 2024 guidance on social media promotions is a reminder that a promotion for a regulated product generally needs approval by an authorised firm, whoever delivers it.
+Sponsorships are decided by the property's owner, not by a classifier. A newsletter about personal finance will take a compliant sponsorship from a savings product; a podcast about crypto will take one from a wallet. That puts sponsorships in the open band for many [restricted categories](https://lowob.com/research/what-is-a-restricted-category/), with the usual conditions: compliant claims, clear disclosure, and the property's own standards, which vary. In UK financial services, the FCA's 2024 guidance on social media promotions is a reminder that a promotion for a regulated product generally needs approval by an authorized firm, whoever delivers it.
 
 ## A simple test
 
@@ -86,11 +86,11 @@ Ask what a qualified conversation is worth and how many the sponsorship will pla
 
 ### Can crypto or fintech companies use sponsorships when ad platforms restrict them?
 
-Often yes, because the property's owner decides, subject to compliant claims, clear disclosure and the property's own standards. Regulated financial promotions may still need approval by an authorised firm.
+Often yes, because the property's owner decides, subject to compliant claims, clear disclosure and the property's own standards. Regulated financial promotions may still need approval by an authorized firm.
 
 ## In the news
 
-- 29 September 2026 · PPC Land[IAB Tech Lab finalises podcast measurement v2.3, now covering video](https://lowob.com/news/#2026-09-29-iab-tech-lab-finalises-podcast-measurement-v2-3-now-coverin)Video podcasts finally have a shared counting rule. Ask sponsors which version their numbers follow.
+- 29 September 2026 · PPC Land[IAB Tech Lab finalizes podcast measurement v2.3, now covering video](https://lowob.com/news/#2026-09-29-iab-tech-lab-finalises-podcast-measurement-v2-3-now-coverin)Video podcasts finally have a shared counting rule. Ask sponsors which version their numbers follow.
 
 Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 

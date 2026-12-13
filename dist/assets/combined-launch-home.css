@@ -1,0 +1,41 @@
+body.option-c-home a.home-title-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+body.option-c-home a.home-title-link:is(:hover, :focus-visible) {
+  color: #39ff14;
+}
+
+body.option-c-home a.home-title-link:focus-visible {
+  outline: 2px solid #39ff14;
+  outline-offset: 5px;
+}
+
+body.option-c-home .news-strip-head > a .lk > b {
+  color: #fff;
+}
+
+body.option-c-home .option-c-carousel-stage {
+  display: flow-root;
+}
+
+/* Give the glow room above and below the cards, and fade it at the sides. */
+body.option-c-home .v2-carousel-viewport {
+  margin: -64px -24px;
+  padding: 64px 24px;
+  mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+  pointer-events: none;
+}
+
+body.option-c-home .research-showcase .v2-carousel .v2-carousel-track > .v2-carousel-card {
+  border: 0 !important;
+  pointer-events: auto;
+}
+
+body.option-c-home .v2-carousel-card > img {
+  object-fit: contain;
+  background: #080a08;
+  border: 0;
+}

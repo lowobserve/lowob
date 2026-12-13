@@ -1,5 +1,7 @@
 # Which AI Assistant, Which Seats
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/which-ai-assistant-which-seats/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-12 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Most firms choose an AI assistant by comparing model benchmarks, then buy seats for everyone. Both choices are usually wrong. The model is the fastest-changing layer of the stack and the least sticky; what lasts is how well the assistant fits your suite, reaches your systems, respects your controls and records what it did. And seats bought ahead of a workflow go unused. Buy for the people in the first commercial workflow, and expand on evidence.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Choosing a business AI assistant has become a ritual of comparison tables and benchmark scores. A team reads which model leads this month's leaderboard, runs a few prompts, and signs for enough seats to cover the company. Three months later, weekly use has settled at a fraction of seats, and the leaderboard has changed.
 
@@ -57,7 +58,7 @@ The alternative is to buy for the commercial cohort only: the people in the firs
 
 ## The cost question
 
-Seat prices are visible; the larger costs are not. Microsoft's pricing page listed Microsoft 365 Copilot Business at $21 per user per month on annual billing in November 2026, on top of an existing Microsoft 365 licence, and the other assistants publish similar business tiers. For a cohort of twenty people that is a modest line. The cost that matters is unused seats across a whole company, and the time spent rolling out an assistant nobody was asked to use for anything in particular. Our analysis *Seats, usage or outcomes* covers how AI vendors price, and why usage-based billing is spreading.
+Seat prices are visible; the larger costs are not. Microsoft's pricing page listed Microsoft 365 Copilot Business at $21 per user per month on annual billing in November 2026, on top of an existing Microsoft 365 license, and the other assistants publish similar business tiers. For a cohort of twenty people that is a modest line. The cost that matters is unused seats across a whole company, and the time spent rolling out an assistant nobody was asked to use for anything in particular. Our analysis *Seats, usage or outcomes* covers how AI vendors price, and why usage-based billing is spreading.
 
 Illustrative example: right-sizing the seats
 

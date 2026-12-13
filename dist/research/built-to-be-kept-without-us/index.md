@@ -25,19 +25,19 @@ These rules address one kind of lock-in: the cost of moving data. A judgment rec
 
 ## What "kept without us" requires
 
-**Ownership.** The organisation owns the records, the sources and the accounts. Not a licence to view them; ownership.
+**Ownership.** The organization owns the records, the sources and the accounts. Not a license to view them; ownership.
 
 **Portability.** Everything can be exported, with history, supersession links and outcomes, in a documented format that can be read without the original tools.
 
-**Operability.** The routines that keep the record alive (capture, conflict adjudication, the falsifier sweep) are documented and can be run by the organisation's own people.
+**Operability.** The routines that keep the record alive (capture, conflict adjudication, the falsifier sweep) are documented and can be run by the organization's own people.
 
 **A handover at the end.** Every engagement closes with a handover pack of the builder's own reasoning: what was recommended, what was rejected and why, what to watch, and the graveyard of approaches tried and dropped during the engagement.
 
 | Requirement | What it means | How to test it | Failure it prevents |
 | --- | --- | --- | --- |
-| Ownership | Records, sources and accounts held by the organisation | Check whose name each account and storage location is in | Access withdrawn at cancellation |
+| Ownership | Records, sources and accounts held by the organization | Check whose name each account and storage location is in | Access withdrawn at cancellation |
 | Portability | Full export with history, supersession links and outcomes | Export everything and open it without the original tools | Data that moves but cannot be read |
-| Operability | Routines documented for the organisation's own people | Someone else runs a week of routines from the documents alone | Only the builder can keep it alive |
+| Operability | Routines documented for the organization's own people | Someone else runs a week of routines from the documents alone | Only the builder can keep it alive |
 | Handover pack | The builder's reasoning, including rejected options | Ask a new hire to explain a past decision from the pack | The next team repeats dropped approaches |
 
 The portability test has a precedent in software. Michael Nygard's 2011 proposal for architecture decision records kept each decision as a short text file in the project's own repository, with its context, status and consequences. Superseded records stay, marked with what replaced them, and numbers are never reused. Plain files in the client's own store are about as portable as a record can be. Our piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) applies the same rule to judgment records, and our explainer on [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) sets out the fields.
@@ -46,13 +46,13 @@ The portability test has a precedent in software. Michael Nygard's 2011 proposal
 
 Ownership is necessary and not sufficient. A judgment record that nobody maintains loses value. Precedents age. Conditions change. Views that were current become superseded in the world but not in the record, and an unmaintained record starts to mislead rather than inform.
 
-So say it plainly, in the same breath as handing it over: you own this, and it depreciates unless someone keeps it current. Then give the organisation what it needs to do that itself: a maintenance rhythm small enough to survive, with a weekly decision review, a quarterly falsifier sweep and an annual read of what keeps going wrong.
+So say it plainly, in the same breath as handing it over: you own this, and it depreciates unless someone keeps it current. Then give the organization what it needs to do that itself: a maintenance rhythm small enough to survive, with a weekly decision review, a quarterly falsifier sweep and an annual read of what keeps going wrong.
 
 | Rhythm | What happens | What it catches |
 | --- | --- | --- |
 | Weekly decision review | New decisions captured; open ones checked for owner and status | Decisions made but never recorded |
 | Quarterly falsifier sweep | Each live view checked against what would have proved it wrong | Views the world has superseded |
-| Annual read | Patterns across the year's outcomes and dropped approaches | The mistakes the organisation keeps repeating |
+| Annual read | Patterns across the year's outcomes and dropped approaches | The mistakes the organization keeps repeating |
 
 The cost of skipping it is measurable in other settings. Panopto's 2018 survey of 1,000 workers estimated that 42% of institutional knowledge is unique to the individual in the role, and that knowledge workers lost 5.3 hours a week waiting for or recreating information. A record that is not maintained drifts back toward that state, one stale entry at a time. Where AI agents draw on the record as [decision precedent](https://lowob.com/research/what-is-decision-precedent-in-ai/), a stale entry is worse than a missing one, because it is retrieved and trusted.
 
@@ -66,7 +66,7 @@ Handing over the memory gives up one reason to be rehired. That is deliberate.
 
 ## The bet
 
-Organisations rehire the people and products that left them better off, not the ones they could not get rid of. In a market where every vendor can reach the same data through the same protocol with the same models, trust earned that way may be the most durable advantage left.
+Organizations rehire the people and products that left them better off, not the ones they could not get rid of. In a market where every vendor can reach the same data through the same protocol with the same models, trust earned that way may be the most durable advantage left.
 
 The enterprise brain worth having is the one that can show what it decided, why, what would have proved it wrong, and when it changed its mind, and that still can, after everyone who built it has gone. Our explainer on [what an enterprise brain is](https://lowob.com/research/what-is-an-enterprise-brain/) sets out the loop the record sits inside.
 
@@ -80,7 +80,7 @@ Evidence that clients consistently prefer, and get better outcomes from, judgmen
 
 ## lowob takeaways
 
-- **Own it outright.** The organisation should own the records, sources and accounts, not hold a licence to view them.
+- **Own it outright.** The organization should own the records, sources and accounts, not hold a license to view them.
 - **Test the exit early.** Export the record and have someone else run a week of routines from the documentation alone.
 - **Hand over the reasoning.** Every engagement should end with a pack of the builder's own reasoning, including rejected approaches.
 - **Budget for maintenance.** A record without a weekly, quarterly and annual rhythm depreciates and starts to mislead.

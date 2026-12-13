@@ -1,22 +1,22 @@
-# Japan Drafts AI Rules That Would Require Harm Reporting From Foreign Providers Too
+# Japan Drafts AI Rules That Would Require Harm Reporting From Widely Used AI Services
 
 Source: https://lowob.com/news/japan-draft-ai-rules-harm-reporting/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-28
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-09
 
-> Summary: A Japanese working group draft would require covered AI services to block certain outputs and report serious harm, with a ladder from recommendation to order to fine.
+> Summary: A Cabinet Office draft would require widely used high-performance AI services in Japan to take safety measures and report serious harm, backed by orders and penalties.
 
-**IN SHORT:** A Japanese working group draft would require covered AI services to block certain outputs and report serious harm, with a ladder from recommendation to order to fine.
+**IN SHORT:** A Cabinet Office working group draft would require providers of high-performance AI services used widely in Japan to take safety measures and report serious harm, with recommendations, orders and penalties behind it.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
-A Japanese government working group saw a draft report on November 27 that would add enforcement to the country's 2025 AI law, which so far only lets the state investigate and advise. Covered high-performance AI services would have to block outputs that could help cyberattacks or chemical, biological, radiological, nuclear or explosive threats, and report serious harm, or a concrete risk of it, once they find it. Penalties follow a ladder: a recommended fix, then an order, then a fine if the order is ignored. Nikkei reports fines of up to 100 million yen (roughly $627,000) and that foreign developers would be covered. The plan is public comment, then a bill in the 2027 Diet session.
+On November 27, the Cabinet Office working group reviewing Japan's AI legal framework published a draft summary that would add enforcement to the 2025 AI law, which so far lets the state investigate and advise. The duties would apply to providers of high-performance AI services that meet a test of how widely they are used in Japan. Covered providers would have to take safety measures against serious harm to life, health, property and rights, with cyberattacks, chemical, biological, radiological, nuclear and explosive threats, and serious accidents from unexpected AI behavior given as examples. They would also have to report to the government when they find serious harm or a concrete risk of it. Enforcement runs from a recommendation to an order, with penalties for ignoring reporting duties or orders. The draft calls for legislation soon but gives no bill date and no penalty amount.
 
 ## Why it matters
 
-Japan was the light-touch example in AI regulation. A harm-reporting duty that reaches foreign providers moves it closer to the EU model, and adds one more jurisdiction to the compliance map for any AI service used there.
+Japan was the light-touch example in AI regulation. Because coverage turns on use in Japan, where a provider is based may matter less than how many people in Japan use it. That adds one more jurisdiction to the compliance map for any large AI service with Japanese users.
 
 ## What we'd do
 
@@ -25,10 +25,25 @@ Japan was the light-touch example in AI regulation. A harm-reporting duty that r
 
 ## If you already know this
 
-There's no bill text yet, "covered" isn't defined, and the fine figure is press reporting.
+There's no bill text yet, and the compute threshold that would define "high-performance" isn't set. Nikkei reported fines of up to 100 million yen; that figure isn't in the draft, which leaves the penalty level for later study.
+
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-- [Startup Fortune, Nov 28, citing Nikkei and TBS](https://startupfortune.com/japans-draft-ai-law-would-fine-foreign-ai-companies-that-defy-its-orders/)
+* [Cabinet Office, working group draft summary, Nov 27, 2026 (Japanese)](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf)
+* [Nikkei, Nov 27, 2026 (Japanese)](https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked December 9, 2026. Sources updated December 9 to the Cabinet Office draft. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)

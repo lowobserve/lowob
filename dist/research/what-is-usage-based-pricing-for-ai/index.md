@@ -1,4 +1,4 @@
-# Usage-Based Pricing for AI: How It Works, Real Examples and Overage Rules (2026)
+# Usage-Based Pricing for AI: How It Works, Real Examples and Overage Rules (2027 Guide)
 
 Source: https://lowob.com/research/what-is-usage-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)

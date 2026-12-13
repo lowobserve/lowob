@@ -1,15 +1,14 @@
 # Coinbase Opens a National Trust Company After OCC Approval
 
 Source: https://lowob.com/news/coinbase-national-trust-custody-diligence/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-09
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Coinbase National Trust Company opened November 9 after OCC conditional approval. Custody buyers should map which entity holds assets and which signs.
 
 **IN SHORT:** Coinbase launched Coinbase National Trust Company on November 9. The OCC granted final conditional approval on November 6 and authorized it to open, with plans to exercise fiduciary powers.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -31,9 +30,27 @@ Individual customers still need to confirm which entity will serve them and whic
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [Custodian Onboarding: From First Meeting to First Report](https://lowob.com/research/custodian-onboarding-first-report/)
+
 ## Sources
 
-- [OCC decision](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1370.pdf)
-- [Coinbase announcement](https://www.coinbase.com/en-gb/blog/coinbase-launches-national-trust-company-with-federally-regulated-institutional-grade-custody-offering)
+* [OCC decision](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1370.pdf)
+* [Coinbase announcement](https://www.coinbase.com/en-gb/blog/coinbase-launches-national-trust-company-with-federally-regulated-institutional-grade-custody-offering)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

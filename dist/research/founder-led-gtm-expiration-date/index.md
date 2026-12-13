@@ -47,7 +47,7 @@ Five questions show how much of the motion still lives in one person. Score each
 | Can a deal advance one stage without founder intervention? | The sales path has no stages anyone else can run |
 | Do important relationships belong to the company or only to the founder? | Key accounts and partners leave if the founder steps back |
 
-If the answer to most is no, the company has not yet converted founder activity into organisational capability.
+If the answer to most is no, the company has not yet converted founder activity into organizational capability.
 
 The first question has a measurable symptom outside the company. Gartner's survey of 632 B2B buyers, published in June 2025, found 69% reported inconsistencies between a supplier's website and what its sellers told them. When the narrative lives only in the founder, every other surface drifts from it.
 
@@ -84,7 +84,7 @@ Companies move out of founder-led GTM in three stages, and the middle one is the
 
 Companies often try to jump from explorer to absent executive. That produces a premature hire expected to reproduce intuition that was never transferred. The missing stage is architecture. For the marketing side of the same transition, [From founder-led to team-led marketing](https://lowob.com/research/from-founder-led-to-team-led-marketing/) sets out which decisions transfer in which order, and [What is a sales playbook?](https://lowob.com/research/what-is-a-sales-playbook/) covers the document stage two should produce.
 
-The stakes are personal as well as commercial. Noam Wasserman of Harvard Business School studied more than 200 US startups for "The Founder's Dilemma" (*HBR*, 2008) and found that by about year three, half of founders were no longer CEO. His earlier research explained the timing: once the product is built, the company must sell it, which means building a sales organisation and managing more functions, and many founders lack those skills. Outside investors often make a new CEO a condition of new capital. The architect stage is how a founder builds the capability without being replaced by it.
+The stakes are personal as well as commercial. Noam Wasserman of Harvard Business School studied more than 200 US startups for "The Founder's Dilemma" (*HBR*, 2008) and found that by about year three, half of founders were no longer CEO. His earlier research explained the timing: once the product is built, the company must sell it, which means building a sales organization and managing more functions, and many founders lack those skills. Outside investors often make a new CEO a condition of new capital. The architect stage is how a founder builds the capability without being replaced by it.
 
 ## Know when the phase is ending
 
@@ -93,10 +93,10 @@ Founder-led GTM is ready to evolve when several conditions are present:
 - The same customer profile repeatedly advances.
 - The same buying triggers appear.
 - The narrative survives outside the founder's voice.
-- The sales path contains recognisable stages.
+- The sales path contains recognizable stages.
 - Objections can be anticipated.
 - Proof can be packaged.
-- Enough qualified volume exists for specialisation.
+- Enough qualified volume exists for specialization.
 
 The goal is not to remove the founder from the market. It is to stop requiring the founder for every instance of the motion.
 
@@ -117,7 +117,7 @@ Founder-led sales is the early phase in which the founder runs the main customer
 
 ### When should a founder hire their first salesperson?
 
-When the same customer profile and triggers keep appearing, the narrative works without the founder, the sales path has recognisable stages and there is enough qualified volume to specialise. Hiring before that asks the hire to reproduce intuition nobody wrote down.
+When the same customer profile and triggers keep appearing, the narrative works without the founder, the sales path has recognizable stages and there is enough qualified volume to specialize. Hiring before that asks the hire to reproduce intuition nobody wrote down.
 
 ### Why do first sales hires fail at startups?
 

@@ -40,7 +40,7 @@ The order is a ranking by the cost of earning attention, not by size. Paid can b
 
 The best early partner is someone who has your customer and gains something when you succeed. For a DeFi protocol, every asset issuer whose token you support has a reason to promote a new use for it. For an AI tool, the platform you integrate with often runs a marketplace, a partner directory or co-marketing for apps that make it stickier.
 
-The weight of evidence in technology markets points the same way. Canalys, an analyst firm, forecast that 70% of customer spending on technology, IT services and telecom services would go through partners in 2025. Forrester's 2025 buyers' journey survey, cited in a February 2026 post, found an average of nine people from outside the buying organisation involved in a purchase decision. Much of a buyer's trust is formed by people who are not you. [What is ecosystem-led growth?](https://lowob.com/research/what-is-ecosystem-led-growth/) covers how firms use partner overlap to reach those buyers.
+The weight of evidence in technology markets points the same way. Canalys, an analyst firm, forecast that 70% of customer spending on technology, IT services and telecom services would go through partners in 2025. Forrester's 2025 buyers' journey survey, cited in a February 2026 post, found an average of nine people from outside the buying organization involved in a purchase decision. Much of a buyer's trust is formed by people who are not you. [What is ecosystem-led growth?](https://lowob.com/research/what-is-ecosystem-led-growth/) covers how firms use partner overlap to reach those buyers.
 
 Write the shared goal down before the first call: what each side gets, what each side does, and the single first use case you will launch together. A partnership without a first use case is a logo swap. [Partner channel design](https://lowob.com/research/partner-channel-design/) covers roles and payment by partner type, and [co-selling with platforms](https://lowob.com/research/co-selling-with-platforms/) covers the case where the partner is a cloud or software platform.
 
@@ -48,7 +48,7 @@ Write the shared goal down before the first call: what each side gets, what each
 
 ## Affiliates and creators, done properly
 
-Affiliates and referral partners are paid on results, which makes them the natural second rung: the company pays when something it can verify has happened. The terms decide whether the programme builds an asset or leaks margin to coupon sites. Our piece on [building an affiliate programme without paying for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/) covers the terms.
+Affiliates and referral partners are paid on results, which makes them the natural second rung: the company pays when something it can verify has happened. The terms decide whether the program builds an asset or leaks margin to coupon sites. Our piece on [building an affiliate program without paying for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/) covers the terms.
 
 Pay creators for a job, not a post: a tutorial, a walkthrough, an honest review, a live session. Match on audience fit, not follower count. Require clear disclosure every time, both because the rules require it and because undisclosed promotion is exactly what erodes trust in crypto and AI alike.
 

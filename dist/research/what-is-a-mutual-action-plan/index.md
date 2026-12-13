@@ -1,5 +1,7 @@
 # What Is a Mutual Action Plan?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-a-mutual-action-plan/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-22 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 A mutual action plan (MAP) is a shared document, agreed by buyer and seller, that lists the steps to a purchase decision and the start of work, each with a date and a named owner. It turns a close date the seller hopes for into a sequence the buyer has accepted. A plan the buyer never confirmed is a forecast assumption, not a mutual plan.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What a mutual action plan means
 

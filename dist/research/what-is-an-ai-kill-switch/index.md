@@ -1,5 +1,7 @@
 # What Is an AI Kill Switch?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-an-ai-kill-switch/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-11 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Distribution
 
 An AI kill switch is a control that lets a named person stop an AI agent, or every agent, immediately. It is rarely one button. It is a set of layers: pause the agent, revoke its credentials, cut its tools and cap its spending. A kill switch that has never been tested is an assumption, not a control.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What an AI kill switch means
 

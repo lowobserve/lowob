@@ -1,0 +1,100 @@
+/* lowob free tools: shared styles. Site font only, no monospace, no boxed uppercase labels. */
+.tool-page .tool-lede{font-size:1.15rem;color:var(--mute,#a7ada6);max-width:44rem;margin:.4rem 0 1.4rem}
+.tool-page .tool-note{color:var(--dim,#7d857c);font-size:.92rem;max-width:44rem}
+.tool-shell{display:grid;gap:1.25rem;margin:1.5rem 0 2rem}
+.tool-panel{background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:1.25rem 1.35rem}
+.tool-panel h2{margin:.1rem 0 .35rem;font-size:1.35rem;letter-spacing:-.01em}
+.tool-panel h3{margin:1rem 0 .35rem;font-size:1.05rem}
+.tool-panel p.help{color:var(--mute,#a7ada6);margin:.15rem 0 .9rem;font-size:.95rem}
+.tool-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.85rem 1rem}
+.tool-field{display:flex;flex-direction:column;gap:.3rem;font-size:.95rem}
+.tool-field span.lab{font-weight:600}
+.tool-field small{color:var(--dim,#7d857c);font-size:.82rem;line-height:1.35}
+.tool-page input[type=text],.tool-page input[type=number],.tool-page input[type=date],.tool-page select,.tool-page textarea{
+  font:inherit;font-size:1rem;color:inherit;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16);
+  border-radius:9px;padding:.55rem .7rem;width:100%;box-sizing:border-box}
+.tool-page input:focus,.tool-page select:focus,.tool-page textarea:focus{outline:2px solid #3dff1f;outline-offset:1px;border-color:transparent}
+.tool-q{display:grid;grid-template-columns:1fr auto;gap:.6rem 1rem;align-items:center;padding:.75rem 0;border-top:1px solid rgba(255,255,255,.07)}
+.tool-q:first-of-type{border-top:0}
+.tool-q p{margin:0}
+.tool-q .meta{color:var(--dim,#7d857c);font-size:.85rem}
+.tool-choice{display:inline-flex;border:1px solid rgba(255,255,255,.16);border-radius:9px;overflow:hidden}
+.tool-choice label{cursor:pointer;position:relative}
+.tool-choice input{position:absolute;opacity:0;pointer-events:none}
+.tool-choice span{display:block;padding:.4rem .8rem;font-size:.92rem;color:var(--mute,#a7ada6)}
+.tool-choice label+label span{border-left:1px solid rgba(255,255,255,.16)}
+.tool-choice input:checked+span{background:rgba(61,255,31,.16);color:#fff}
+.tool-choice input:focus-visible+span{outline:2px solid #3dff1f;outline-offset:-2px}
+.tool-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.tool-btn{font:inherit;font-size:.95rem;cursor:pointer;border-radius:999px;padding:.55rem 1.05rem;border:1px solid rgba(255,255,255,.22);background:transparent;color:inherit;text-decoration:none;display:inline-block}
+.tool-btn.primary{background:#3dff1f;color:#061006;border-color:#3dff1f;font-weight:600}
+.tool-btn:hover{border-color:#3dff1f}
+.tool-results[hidden]{display:none}
+.tool-score{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin:.2rem 0 .6rem}
+.tool-score strong{font-size:2.6rem;line-height:1;letter-spacing:-.03em}
+.tool-score span{color:var(--mute,#a7ada6)}
+.tool-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.75rem;margin:.6rem 0 1rem}
+.tool-kpi{border-top:1px solid rgba(255,255,255,.14);padding-top:.55rem}
+.tool-kpi b{display:block;font-size:1.45rem;letter-spacing:-.02em}
+.tool-kpi small{color:var(--mute,#a7ada6);font-size:.86rem}
+.tool-meter{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:.35rem 0 .2rem}
+.tool-meter i{display:block;height:100%;background:#3dff1f;border-radius:99px}
+.tool-table{width:100%;border-collapse:collapse;font-size:.95rem;margin:.6rem 0}
+.tool-table th,.tool-table td{text-align:left;padding:.5rem .55rem;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.tool-table th{font-weight:600;color:var(--mute,#a7ada6)}
+.tool-table td.num,.tool-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tool-table input{padding:.35rem .5rem}
+.tool-ok{color:#3dff1f}.tool-warn{color:#ffb547}.tool-bad{color:#ff6b6b}
+.tool-fixes li{margin:.35rem 0}
+.tool-disclosure{border-left:2px solid rgba(255,255,255,.2);padding:.2rem 0 .2rem .9rem;color:var(--mute,#a7ada6);font-size:.93rem}
+.tool-next{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.75rem;margin:.75rem 0}
+.tool-next a{display:block;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:.85rem 1rem;text-decoration:none;color:inherit}
+.tool-next a:hover{border-color:#3dff1f}
+.tool-next a strong{display:block;margin-bottom:.2rem}
+.tool-next a span{color:var(--mute,#a7ada6);font-size:.9rem}
+.tool-saved{color:var(--dim,#7d857c);font-size:.85rem;margin-left:.3rem}
+@media print{.topbar,.index-layer,.tool-actions,.detail-system,footer{display:none!important}}
+/* layout fixes inside the article body */
+.tool-body{min-width:0;max-width:100%}
+.tool-shell{grid-template-columns:minmax(0,1fr)}
+.tool-panel,.tool-shell>*{min-width:0;max-width:100%;box-sizing:border-box}
+.tool-next a,.tool-next a *{text-decoration:none!important;background-image:none!important}
+.tool-next a span{display:block;line-height:1.45}
+.tool-next a strong{font-size:1.02rem}
+.tool-panel .article-table-scroll{overflow-x:auto;max-width:100%}
+.tool-table.wide{min-width:980px}
+.tool-table.wide input[type=text]{min-width:150px}
+.tool-table.wide select{min-width:170px}
+.tool-table.wide input[type=number]{min-width:84px}
+.tool-table.wide input[type=date]{min-width:140px}
+.tool-page .tool-table th{white-space:nowrap}
+.tool-band .tool-next{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+@media (max-width:700px){.tool-panel{padding:1rem}.tool-fields{grid-template-columns:minmax(0,1fr)}.tool-score strong{font-size:2.1rem}.tool-q{grid-template-columns:minmax(0,1fr)}}
+/* 9 Dec 2026: tool tables size to their content; the article table rules (fixed layout, 100% width) don't suit forms */
+body.research-live .research-article-body.tool-body table.tool-table{table-layout:auto!important;width:100%!important;min-width:0!important}
+body.research-live .research-article-body.tool-body table.tool-table.wide{min-width:960px!important}
+body.research-live .research-article-body.tool-body table.tool-table :is(th,td){width:auto!important;padding:.6rem .7rem!important;font-size:.92rem}
+body.research-live .research-article-body.tool-body table.tool-table th{white-space:nowrap}
+body.research-live .research-article-body.tool-body table.tool-table.wide td:first-child{min-width:220px}
+body.research-live .research-article-body.tool-body table.tool-table.wide td:first-child input[type=text]{min-width:260px;width:100%}
+body.research-live .research-article-body.tool-body table.tool-table td small,body.research-live .research-article-body.tool-body table.tool-table td .note{display:block;font-size:.8rem;line-height:1.35;margin-top:.25rem;color:var(--mute,#a7ada6)}
+body.research-live .research-article-body.tool-body table.tool-table#out td:nth-child(3),body.research-live .research-article-body.tool-body table.tool-table#res td:last-child{min-width:240px}
+body.research-live .research-article-body.tool-body table.tool-table input[type=checkbox]{width:18px;height:18px;accent-color:#39FF14}
+/* Tool pages: line up with the headline's left edge, then use the width to the right so forms don't scroll */
+body.research-live .research-article-layout:has(> .tool-body){display:block!important;max-width:none!important;margin:0!important;padding:0 40px 0 max(24px,calc((100% - 840px) / 2))!important;box-sizing:border-box;grid-template-columns:none!important}
+body.research-live .research-article-layout > .research-article-body.tool-body{max-width:1060px!important;width:100%!important;margin:0!important;grid-column:auto!important}
+body.research-live .tool-body .tool-shell{max-width:none!important;grid-template-columns:minmax(0,1fr)!important}
+@media (max-width:700px){body.research-live .research-article-layout:has(> .tool-body){padding:0 18px!important}}
+/* groundcontrol: the tools and lists bands sit on the page's own gutter */
+.detail-workspace > .tool-band{padding:28px 51.2px 12px;margin:0!important;box-sizing:border-box}
+.detail-workspace > .tool-band > h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 1rem;font-weight:500}
+.gc-lists .gc-evlist{columns:3!important;column-gap:2.5rem!important;list-style:none;padding:0!important}
+.gc-lists .gc-evlist li{padding:.3rem 0;break-inside:avoid}
+.gc-lists .gc-evlist a,.gc-lists p a{color:#39FF14;text-decoration:none}
+.gc-lists .gc-evlist a:hover,.gc-lists p a:hover{text-decoration:underline}
+@media (max-width:760px){.detail-workspace > .tool-band{padding:24px 18px 8px}.gc-lists .gc-evlist{columns:1!important}}
+/* research hub: indexes and benchmarks band, on the hub's 64px gutter */
+.tool-band.hub-band{padding:40px 64px 8px;margin:0;box-sizing:border-box}
+.tool-band.hub-band > h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 1rem;font-weight:500}
+.tool-band.hub-band .tool-next{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.tool-band.hub-band{padding:28px 18px 4px}.tool-band.hub-band .tool-next{grid-template-columns:1fr}}

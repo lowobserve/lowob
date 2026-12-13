@@ -33,12 +33,12 @@ Anthropic's five workflow patterns cover most commercial uses.
 | Pattern | How it works | Commercial example |
 | --- | --- | --- |
 | Prompt chaining | Steps run in sequence, with checks between them | Extract call notes, then draft a follow-up, then check tone |
-| Routing | Classify the input, then send it to a specialised step | Sort inbound email into sales, support or billing |
+| Routing | Classify the input, then send it to a specialized step | Sort inbound email into sales, support or billing |
 | Parallelisation | Run subtasks at once, or the same task several times and compare | Score a lead against five criteria in parallel |
 | Orchestrator-workers | A central model splits a task and delegates parts | Assemble an RFP response from several source libraries |
-| Evaluator-optimiser | One model drafts, another critiques, in a loop | Draft a proposal section, then check it against the brief |
+| Evaluator-optimizer | One model drafts, another critiques, in a loop | Draft a proposal section, then check it against the brief |
 
-The patterns sit beside two other layers that are often confused with orchestration. The Model Context Protocol (MCP) standardises how a model reaches tools and data. The Agent2Agent protocol standardises how agents from different vendors talk to each other. Orchestration decides when each of those is used and in what order.
+The patterns sit beside two other layers that are often confused with orchestration. The Model Context Protocol (MCP) standardizes how a model reaches tools and data. The Agent2Agent protocol standardizes how agents from different vendors talk to each other. Orchestration decides when each of those is used and in what order.
 
 The tooling ranges widely. IBM lists LangChain for building modular AI applications and Kubernetes for running them at scale. LangGraph, from the LangChain team, describes itself as a low-level orchestration framework and runtime for long-running, stateful agents. Its documented features include durable execution, so a process can resume after a failure, and human-in-the-loop controls. Its documentation names Klarna, Uber and J.P. Morgan as users, a vendor claim.
 
@@ -77,7 +77,7 @@ An agent is a model that chooses its own next steps. Orchestration is the wider 
 
 ### What is multi-agent orchestration?
 
-It is a setup where a coordinating model or program splits work across several specialised agents and combines their results. Anthropic calls one version the orchestrator-workers pattern.
+It is a setup where a coordinating model or program splits work across several specialized agents and combines their results. Anthropic calls one version the orchestrator-workers pattern.
 
 ### Do I need a framework like LangGraph for AI orchestration?
 

@@ -1,15 +1,14 @@
 # Marlowe Raises $277 Million Seed Round for Multi-Chip Inference Infrastructure
 
 Source: https://lowob.com/news/marlowe-inference-workload-economics/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-23
-Function: Revenue
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Accel led a $277 million seed round in Marlowe, which matches chip types to inference workloads. Buyers should price cost per accepted output, not chip-hours.
+> Summary: Accel led a $277 million seed round in Marlowe, which matches chip types to inference workloads. Buyers should price cost per accepted output.
 
 **IN SHORT:** Accel said it led a $277 million seed round in Marlowe, which builds infrastructure matching different chip types to inference workloads. The raise is a thesis; it doesn't show customer savings.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,9 +31,27 @@ Treat the round as a reason to test the offer. Tie any volume commitment to resu
 
 Related: [How much does an AI agent cost?](https://lowob.com/research/how-much-does-an-ai-agent-cost/) · [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [Accel](https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory)
-- [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
+* [Accel](https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory)
+* [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[How Much Does an AI Agent Cost? Build, Buy and Run Costs for 2027 Budgets](https://lowob.com/research/how-much-does-an-ai-agent-cost/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

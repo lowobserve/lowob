@@ -1,0 +1,110 @@
+---
+title: "lowob VOICE: Press, AI Search, Founder Voice and Events"
+url: https://lowob.com/voice/
+published: 2026-12-09
+updated: 2026-12-09
+author: Chris Wells
+publisher: lowob
+summary: "lowob VOICE earns press with coverage agreed in writing, visibility in AI search, founder voice, KOL introductions and the right rooms. Placements from $2,000 a month. Free first call."
+---
+
+# lowob VOICE: Be the name they trust.
+
+Press, visibility in AI search, founder voice on X and LinkedIn, KOLs your buyers already follow, and the rooms where deals close, for companies whose buyers look for proof from someone other than you.
+
+## Sound familiar?
+
+Built for AI, Web3, fintech and media companies, the markets lowob works in every day.
+
+- “Nobody else has written about us.”: Partners, institutional clients and investors look for independent coverage before they commit, and there isn’t any.
+- “AI describes us from someone else’s story.”: Buyers ask a chatbot first, and it answers from whatever coverage exists, or names a competitor.
+- “The people we need won’t take a cold call.”: Banks, institutions and senior buyers have to be met in a room worth their time.
+
+## What’s included
+
+Most clients start with press and founder voice, then add KOLs and rooms once there’s a story to tell.
+
+- Press, with agreed coverage: Your story in the business, fintech, crypto and tech media your buyers read. How many pieces you get is set in your scope. Wire releases are optional, on top.
+- Visibility in AI search: Coverage and profiles that give ChatGPT, Perplexity and Gemini accurate material about your category, checked before and after. No one controls what an AI tool says, so we report what changed.
+- Founder and company voice: Regular posts on X and LinkedIn in the founder’s own voice, approved by them before anything goes out, plus podcast and stage pitches.
+- Rooms and events: Dinners, conference support and your own events, planned around the buyers, partners and investors you need in the room.
+- KOLs from our roster: Introductions to key opinion leaders (KOLs) in AI, Web3, fintech and media: analysts, operators, creators and hosts your buyers already follow. We match them to your story, agree the terms with both sides and label anything paid. The roster is shared by introduction, after a first call.
+
+## How it works: a twelve-week first quarter
+
+Every release carries a named customer (with their written permission), a number or new data. Anything without one runs as a post.
+
+- Discovery: A baseline of your coverage, social and AI search; the buyer list; the messaging and first story approved.
+- Launch: The first release on a real result, founder content running, first podcast and stage pitches.
+- Rooms: A dinner or conference moment for the buyers you need, where events are in scope.
+- Review: A read-out against week one, a case study if you approve one, and a decision on what runs next.
+
+## What we measure
+
+- Right-buyer reach: Coverage in the outlets your buyers actually read.
+- AI-search presence: Whether AI answers name you for your category, before and after.
+- Meetings and pipeline: Qualified conversations, inbound and demo requests you can trace to the work.
+- Proof: Approved quotes, a named story and a case study you can reuse.
+
+## What it costs
+
+The number of placements, the deliverables and the price are agreed in writing before work starts. Wires and paid placements are on top, and always labeled as paid.
+
+- lowob VOICE Placements: An agreed number of placements each month in the media your buyers read, built on one story angle, with a monthly report on who read them. From $2,000 a month.
+- lowob VOICE Retainer: Press with the number of pieces set in your scope, visibility in AI search, and founder voice on X and LinkedIn, plus podcast and stage pitches. From $5,000 a month.
+- Rooms and events: Conference support (interviews, introductions, side events and dinners), presence at the right event, a full conference push, or a dinner or event of your own. On its own or with the retainer. Quoted per event after the first call.
+
+## What we promise, and what we don’t
+
+- Coverage agreed in writing. How many pieces you get is set in your scope. Specific outlets are never promised.
+- Every piece tied to impact. Who read it, where, and what it changed, reported every month.
+- Paid is labeled. Wires, sponsored articles and paid features are disclosed as paid, and you always know which coverage is earned. For US native advertising we follow the FTC’s guidance on clear disclosure.
+- Built for regulated markets. Every public statement goes to your legal or compliance team for sign-off before it’s published, and the plan leaves time for that. We’re not your lawyers.
+
+## lowob RESEARCH: the thinking behind it
+
+Many releases start as research: a finding, a number or a benchmark is what gets covered.
+
+- [Answer Engine Visibility Needs a Citation Strategy](https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/)
+- [The B2B Content Brief That Starts With a Sales Objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
+- [The Podcast Ad With Something to Say](https://lowob.com/research/the-podcast-ad-with-something-to-say/)
+- [Your Community Launch Needs a Job Description](https://lowob.com/research/your-community-launch-needs-a-job-description/)
+- [Media and Publishing Events 2027](https://lowob.com/research/media-publishing-events-2027/)
+- [How to Get Your Brand Cited by ChatGPT and Google’s AI: What the 2026 Evidence Says](https://lowob.com/research/how-to-get-cited-by-chatgpt/)
+- [How to Measure Your Visibility in AI Search](https://lowob.com/research/how-to-measure-ai-search-visibility/)
+- [How to Write a B2B Press Release in 2027: Template, Structure and What Makes AI Cite It](https://lowob.com/research/how-to-write-a-b2b-press-release/)
+- [How to Write a B2B Case Study People Believe: Checklist and Before/After Example](https://lowob.com/research/what-makes-a-case-study-believable/)
+- [One Founder Interview Should Produce a Month of Content. Here Is the System.](https://lowob.com/research/founder-interview-content-engine/)
+- [Events That Pay Back](https://lowob.com/research/events-that-pay-back/)
+
+## Before you book
+
+### Do you work with KOLs?
+
+Yes. We introduce you to KOLs from our roster in AI, Web3, fintech and media, matched to your story and your buyers. Terms are agreed with both sides, anything paid is labeled, and paid amplification of their posts runs through lowob REACH.
+
+### Do you commit to an amount of coverage?
+
+Yes. How many pieces you get is set in your scope. We don’t promise specific outlets, and paid features are always labeled.
+
+### What’s the smallest way to start?
+
+lowob VOICE Placements, from $2,000 a month: an agreed number of placements each month on one story. Move up to the retainer when you want AI search and founder voice too.
+
+### How is this different from lowob REACH?
+
+REACH runs your ad platforms and media spend. VOICE earns coverage, builds the founder’s voice and puts you in the right rooms. Many clients run both.
+
+### Do we need a founder who posts?
+
+It helps a lot. Journalists and podcast hosts want a person to talk to, so we look at how ready yours is on the first call.
+
+### Can we just do one event?
+
+Yes. Rooms and events can be booked on their own, quoted per event.
+
+### Will you name your partners?
+
+If a specialist partner delivers part of the work, we name them in your scope before you sign, along with how we’re paid.
+
+Book: https://lowob.com/contact/?offer=voice

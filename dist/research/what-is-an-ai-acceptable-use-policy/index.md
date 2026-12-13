@@ -1,5 +1,7 @@
 # What Is an AI Acceptable Use Policy?
 
+[The Build Order](/research/#the-build-order) · Gateway 0
+
 Source: https://lowob.com/research/what-is-an-ai-acceptable-use-policy/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-02 · Updated: 2026-11-16
@@ -9,17 +11,16 @@ Function: Strategy
 
 An AI acceptable use policy is a short document that tells staff which AI tools they may use at work, what data they may and may not put into them, which uses need review or approval, and who to ask when unsure. It is the practical front end of AI governance. For a firm of 20 to 500 people, a one-page policy with a clear data rule and a named owner does more than a long one nobody reads.
 
-*Figure: Where this piece sits in The Build Order: Gateway 0.*
 
 ## What an AI acceptable use policy means
 
 Acceptable use policies are familiar from IT: rules for email, devices and internet use. An AI version applies the same idea to tools that receive and process whatever staff give them. It answers the questions people actually have: can I use this, can I paste this into it, and do I need to tell anyone?
 
-It is narrower than an AI governance programme. Governance covers inventories, risk assessment, vendor review and accountability. The acceptable use policy is the part every employee reads.
+It is narrower than an AI governance program. Governance covers inventories, risk assessment, vendor review and accountability. The acceptable use policy is the part every employee reads.
 
 | An AI acceptable use policy is | It is not |
 | --- | --- |
-| Rules for how staff use AI tools at work | The full AI governance programme |
+| Rules for how staff use AI tools at work | The full AI governance program |
 | Short enough to read in five minutes | A legal document only counsel understands |
 | Specific about data classes and approved tools | A general statement of ethical principles |
 | Owned, dated and reviewed | A file written once and forgotten |
@@ -32,11 +33,11 @@ NIST's *Generative Artificial Intelligence Profile* (AI 600-1, July 2024) includ
 
 ### The EU expects training on it
 
-Article 4 of the EU AI Act sets an AI literacy duty for providers and deployers of AI systems. According to Covington's summary of the European Commission's May 2025 Q&A, it requires organisations to train anyone directly dealing with AI systems. The obligation has applied since 2 February 2025. Regulation (EU) 2026/1744 softened it in July 2026 to a duty to take measures to support AI literacy, with no specific level required of any individual. The Commission's updated Q&A says national authorities supervise it from 2 August 2026 and no certificate is required. See [What Is AI Literacy?](https://lowob.com/research/what-is-ai-literacy/) for the amended text. There is no prescribed curriculum, but relying only on instructions for use may not be enough. A clear policy, with a record of who has been briefed on it, is a reasonable foundation.
+Article 4 of the EU AI Act sets an AI literacy duty for providers and deployers of AI systems. According to Covington's summary of the European Commission's May 2025 Q&A, it requires organizations to train anyone directly dealing with AI systems. The obligation has applied since 2 February 2025. Regulation (EU) 2026/1744 softened it in July 2026 to a duty to take measures to support AI literacy, with no specific level required of any individual. The Commission's updated Q&A says national authorities supervise it from 2 August 2026 and no certificate is required. See [What Is AI Literacy?](https://lowob.com/research/what-is-ai-literacy/) for the amended text. There is no prescribed curriculum, but relying only on instructions for use may not be enough. A clear policy, with a record of who has been briefed on it, is a reasonable foundation.
 
 ### Most firms have nothing written
 
-IBM's 2025 Cost of a Data Breach study, researched by the Ponemon Institute, found 63% of breached organisations had no AI governance policy or were still developing one. Gartner, reporting a survey of cybersecurity leaders in November 2025, put defining clear enterprise-wide policies for AI tool usage first among its recommendations against shadow AI.
+IBM's 2025 Cost of a Data Breach study, researched by the Ponemon Institute, found 63% of breached organizations had no AI governance policy or were still developing one. Gartner, reporting a survey of cybersecurity leaders in November 2025, put defining clear enterprise-wide policies for AI tool usage first among its recommendations against shadow AI.
 
 > The policy people read is the one that tells them, in a sentence, what they must never paste.
 

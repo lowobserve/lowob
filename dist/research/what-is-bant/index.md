@@ -1,5 +1,7 @@
 # What Is BANT, and Is It Still Useful?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-bant/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-27 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 BANT is a sales qualification framework that checks four things about a prospect: Budget, Authority, Need and Timeline. It is still useful as a quick screen for inbound leads and smaller, single-buyer sales. It is weak for complex B2B deals, where authority is spread across a buying group and budget is often created after the need is proven. Most teams now use it early in the funnel and switch to a fuller framework such as MEDDICC once a deal is real.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What BANT means
 
@@ -34,7 +35,7 @@ Three changes in buying have reduced BANT's predictive value for larger deals.
 
 **Buyers arrive late and informed.** Gartner's 2026 survey found 67% of B2B buyers preferred a rep-free experience. By the time a seller asks about need and timeline, the buyer may already have a shortlist and criteria. BANT says nothing about decision criteria, the decision process or competition, which is where those deals are won or lost.
 
-Pipedrive's guide summarises the critique: BANT is seen as outdated for modern sales, partly because of multiple decision-makers and partly because, used badly, it becomes a box-ticking exercise.
+Pipedrive's guide summarizes the critique: BANT is seen as outdated for modern sales, partly because of multiple decision-makers and partly because, used badly, it becomes a box-ticking exercise.
 
 ## Where BANT still earns its place
 
@@ -52,7 +53,7 @@ Practical adjustments make it more useful:
 
 1. **Reorder it.** Start with need, then timeline, then authority, then budget. Need is the natural opening question, because the other three depend on it.
 2. **Tie timeline to an event.** A contract renewal, a regulatory date or a board meeting is evidence. "This quarter" is not.
-3. **Record answers as fields.** If the answers live only in call notes, they cannot be checked or used by anyone else, including an AI assistant summarising the account.
+3. **Record answers as fields.** If the answers live only in call notes, they cannot be checked or used by anyone else, including an AI assistant summarizing the account.
 4. **Hand off cleanly.** When a lead passes the screen, the record should show what was confirmed, so the account executive does not ask the same questions again.
 
 In **lowob**'s model, BANT answers are early context in the commercial record. They are not judgments about whether to pursue an account. That decision, with its reason and owner, belongs to a person.

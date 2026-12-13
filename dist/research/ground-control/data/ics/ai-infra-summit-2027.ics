@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ai-infra-summit-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270903
+SUMMARY:AI Infra Summit 2027
+URL:https://lowob.com/research/ground-control/events/#ai-infra-summit-2027
+DESCRIPTION:San Jose McEnery Convention Center, San Jose
+END:VEVENT
+END:VCALENDAR

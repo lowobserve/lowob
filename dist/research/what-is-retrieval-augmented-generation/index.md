@@ -1,5 +1,7 @@
 # What Is Retrieval-Augmented Generation (RAG)?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-retrieval-augmented-generation/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-19 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Retrieval-augmented generation (RAG) is a technique in which an AI system first searches a store of documents for passages relevant to a question, then gives those passages to a language model to write its answer. It lets a general model answer from your proposals, contracts and policies without retraining it. It reduces made-up answers but does not remove them. Most RAG failures are retrieval failures, so the quality of what goes in decides the quality of what comes out.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What RAG means
 

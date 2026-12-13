@@ -1,0 +1,39 @@
+/* lowob AI in the header bar (wave 3, Dec 2026).
+   The link also carries .top-conversation, so it takes the exact font, size and shape the header button already has on each page;
+   only the colors change, to an outlined version. */
+.topbar .top-actions a.top-conversation.top-ai,
+body .topbar .top-actions a.top-conversation.top-ai{background:transparent!important;color:#f2f3ee!important;border-color:rgba(61,255,31,.6)!important;box-shadow:inset 0 0 0 1px rgba(61,255,31,.6)!important}
+.topbar .top-actions a.top-conversation.top-ai:hover,
+.topbar .top-actions a.top-conversation.top-ai:focus-visible{background:#3dff1f!important;color:#080808!important;border-color:#3dff1f!important;box-shadow:none!important}
+.top-ai b{font-weight:700;text-transform:none;letter-spacing:0}
+/* homepage: REACH joins the two offer cards; the line under them */
+.v2-offer-also{display:flex;flex-direction:column;justify-content:center;gap:14px}
+.v2-offer-also p{margin:0}
+.v2-offer-also a{color:#f2f3ee;text-decoration:underline;text-underline-offset:3px}
+/* Phones: the header has no room for a second button at the site's own size, so lowob AI leads the Menu there instead. */
+@media (max-width:640px){html:root body .topbar .top-actions a.top-conversation.top-ai.top-ai.top-ai,html:root body header.topbar .top-actions a.top-conversation.top-ai.top-ai.top-ai{display:none!important}}
+/* homepage closing: the lowob AI line reads as a text link */
+.closing-dark .closing-support a.closing-ai{display:inline!important;min-height:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;color:#3dff1f!important;font:inherit!important;letter-spacing:inherit!important;text-transform:none!important;text-decoration:underline;text-underline-offset:3px}
+.closing-dark .closing-support a.closing-ai::after{display:none!important}
+/* footer: the same links and type as live, laid out in even columns of six on desktop */
+@media (min-width:900px){footer nav[aria-label="Footer navigation"]{display:grid!important;grid-template-rows:repeat(6,auto);grid-auto-flow:column!important;column-gap:6vw!important;row-gap:11px!important;justify-items:end!important;align-content:start!important;grid-template-columns:none!important}}
+@media (min-width:900px){footer .footer-links-grid{grid-template-columns:max-content max-content!important;column-gap:6vw!important;justify-content:end!important}}
+/* groundcontrol by lowob BETA: BETA sits in a lime box with black type, wherever the lockup appears */
+.gc-beta,a .gc-beta,a:hover .gc-beta,nav .gc-beta,.lk .gc-beta{display:inline-block!important;font-size:.62em!important;font-weight:700!important;letter-spacing:.06em;line-height:1!important;color:#080808!important;background:#39FF14!important;padding:.28em .42em .24em!important;border-radius:3px;margin-left:.35em;vertical-align:.18em;white-space:nowrap;opacity:1!important;text-transform:uppercase;-webkit-text-fill-color:#080808}
+
+/* groundcontrol by lowob lockup: always white (Dec 10 2026) */
+html body .lk:has(>.gc-beta),html body .lk:has(>.gc-beta) b,html body .lk:has(>.gc-beta) *:not(.gc-beta),.lk:has(>.gc-beta),.lk:has(>.gc-beta) b,.lk:has(>.gc-beta) strong,a:hover .lk:has(>.gc-beta),a:hover .lk:has(>.gc-beta) b{color:#f3f3ef!important;-webkit-text-fill-color:#f3f3ef}
+html body nav.detail-system > a .lk:has(>.gc-beta),html body nav.detail-system > a .lk:has(>.gc-beta) b,html body nav.detail-system > a:hover .lk:has(>.gc-beta) b{color:#f3f3ef!important;-webkit-text-fill-color:#f3f3ef}
+
+/* header actions match the homepage on every page: no monospace (Dec 10 2026) */
+html body header.topbar .top-actions a.top-conversation{font-family:Arial,Helvetica,sans-serif!important;font-size:14px!important;font-weight:600!important;text-transform:none!important;letter-spacing:normal!important;padding:10px 16px!important;min-height:46px;box-sizing:border-box;display:inline-flex;align-items:center}
+html body header.topbar .top-actions a.top-conversation b{font-family:inherit!important;font-weight:700!important;letter-spacing:normal!important;text-transform:none!important}
+html body header.topbar .index-trigger span{font-family:Arial,Helvetica,sans-serif!important;font-size:14px!important;font-weight:600!important;text-transform:none!important;letter-spacing:normal!important}
+html body .gc-beta{font-family:Arial,Helvetica,sans-serif!important}
+@media(max-width:700px){html body header.topbar .top-actions a.top-conversation{font-size:13px!important;padding:8px 12px!important;min-height:40px}}
+html body header.topbar{--mono:Arial,Helvetica,sans-serif}
+html body header.topbar.topbar.topbar .top-actions a.top-conversation.top-conversation.top-conversation{font-family:Arial,Helvetica,sans-serif!important;font-size:14px!important;font-weight:600!important;text-transform:none!important;letter-spacing:normal!important;width:auto!important;min-width:0!important;max-width:none!important;flex:0 0 auto!important;inline-size:auto!important;height:46px!important;min-height:46px!important;padding:0 16px!important;line-height:1!important;white-space:nowrap!important}
+@media(max-width:700px){html body header.topbar.topbar.topbar .top-actions a.top-conversation.top-conversation.top-conversation{font-size:13px!important;height:40px!important;min-height:40px!important;padding:0 12px!important}}
+html body .rx-nav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}html body .rx-nav::-webkit-scrollbar{display:none}html body .rx-nav a{white-space:nowrap;flex:0 0 auto}
+html body .rx-nav a .lk,html body .rx-nav a .lk b{color:inherit!important}
+html body .rx-nav a[aria-current=page] .lk,html body .rx-nav a[aria-current=page] .lk b{color:#f3f3ef!important}

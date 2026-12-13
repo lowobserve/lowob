@@ -5,9 +5,9 @@ Publisher: lowob (https://lowob.com)
 Published: 2026-07-22 · Updated: 2026-11-17
 Function: Growth
 
-> Summary: Web3 paid publicly to learn what creator partnerships do and do not do. Fintech and AI companies moving budget into the channel can read those lessons, and regulators have since made several of them law: the FTC's 2024 rule bans buying fake followers and views, and the FCA holds firms responsible for what their influencers promote. Run creators as a programme with terms, briefs, tracking, disclosure and pay per outcome.
+> Summary: Web3 paid publicly to learn what creator partnerships do and do not do. Fintech and AI companies moving budget into the channel can read those lessons, and regulators have since made several of them law: the FTC's 2024 rule bans buying fake followers and views, and the FCA holds firms responsible for what their influencers promote. Run creators as a program with terms, briefs, tracking, disclosure and pay per outcome.
 
-Web3 spent several years and a great deal of money learning what creator partnerships do and do not do: reach that produced nothing, screenshots instead of evidence, undisclosed payments, and audiences that turned out to be other creators. Fintech and AI companies now moving budget into the same channel can read those lessons, and regulators have turned several of them into rules. The FTC's 2024 rule bans buying fake followers and views, its Endorsement Guides make advertisers liable for deceptive endorsements, and the FCA holds firms responsible for financial promotions their influencers make. Creators are worth doing well, as a programme rather than a set of posts.
+Web3 spent several years and a great deal of money learning what creator partnerships do and do not do: reach that produced nothing, screenshots instead of evidence, undisclosed payments, and audiences that turned out to be other creators. Fintech and AI companies now moving budget into the same channel can read those lessons, and regulators have turned several of them into rules. The FTC's 2024 rule bans buying fake followers and views, its Endorsement Guides make advertisers liable for deceptive endorsements, and the FCA holds firms responsible for financial promotions their influencers make. Creators are worth doing well, as a program rather than a set of posts.
 
 ## Why the channel is worth doing well
 
@@ -15,7 +15,7 @@ For a category the ad platforms restrict, creators are one of the few channels w
 
 The money is moving. The Performance Marketing Association's 2025 industry study, conducted with London Research, put US affiliate and performance partnership investment at about $13.6 billion in 2024. Financial services rose from 12% to 15% of that spend, and content creators and bloggers took a larger share of investment. This is trade-body research, but the direction is consistent with what fintech teams report.
 
-The channel is also thinly bid relative to its value, for the unglamorous reason that it takes work. Recruiting, briefing, tracking and paying two hundred creators is a programme, not a media buy. Most companies will not build it, which is why the price is still reasonable.
+The channel is also thinly bid relative to its value, for the unglamorous reason that it takes work. Recruiting, briefing, tracking and paying two hundred creators is a program, not a media buy. Most companies will not build it, which is why the price is still reasonable.
 
 ## The five mistakes, translated
 
@@ -41,13 +41,13 @@ The channel is also thinly bid relative to its value, for the unglamorous reason
 
 For financial products, disclosure is the floor, not the ceiling. What the creator may claim is regulated too.
 
-The UK is the clearest case. The FCA's FG24/1 guidance says firms working with affiliate marketers such as influencers "should take proactive responsibility" for them, and should consider how to monitor their partners' marketing. An influencer who promotes a regulated product without approval from an authorised person may be committing a criminal offence under section 21 of FSMA, punishable by up to two years' imprisonment. Each promotion must be standalone compliant, and firms should not rely on the social platform to keep their records.
+The UK is the clearest case. The FCA's FG24/1 guidance says firms working with affiliate marketers such as influencers "should take proactive responsibility" for them, and should consider how to monitor their partners' marketing. An influencer who promotes a regulated product without approval from an authorized person may be committing a criminal offense under section 21 of FSMA, punishable by up to two years' imprisonment. Each promotion must be standalone compliant, and firms should not rely on the social platform to keep their records.
 
 The FCA enforces this. In a week of action starting 20 April 2026, as one of 17 regulators taking part, it made 120 account takedown requests, issued 34 warning alerts and identified 1,267 illegal financial adverts on Meta platforms reaching at least 2.3 million UK accounts.
 
-> A regulator does not distinguish between the creator's mistake and the company's. Neither should your programme.
+> A regulator does not distinguish between the creator's mistake and the company's. Neither should your program.
 
-In the US, the FTC's endorsement rules apply across consumer categories, and other regulators add their own for specific products. The SEC's marketing rule, for example, requires an investment adviser's advertisements to disclose clearly and prominently whether a promoter is a client and whether they are paid. The brief should carry the approved claims and disclosure language, and the programme should check compliance before and after posting, because the FTC's guidance notes it is easier to review posts before they go live than to search for them afterwards.
+In the US, the FTC's endorsement rules apply across consumer categories, and other regulators add their own for specific products. The SEC's marketing rule, for example, requires an investment adviser's advertisements to disclose clearly and prominently whether a promoter is a client and whether they are paid. The brief should carry the approved claims and disclosure language, and the program should check compliance before and after posting, because the FTC's guidance notes it is easier to review posts before they go live than to search for them afterwards.
 
 ## Choosing the tier
 
@@ -56,16 +56,16 @@ Creators are not one channel. They are three, with different jobs.
 | Tier | Job | How to pay | How to measure |
 | --- | --- | --- | --- |
 | A handful of authorities | Change what an audience believes; launches and products that need explaining | Negotiated fee, sometimes with an outcome element | Comprehension and qualified action, not volume |
-| A middle tier of subject-matter creators | The core of a performance programme | Cost per outcome, structured briefs, monthly creative refresh | Verified outcomes and cost per outcome |
+| A middle tier of subject-matter creators | The core of a performance program | Cost per outcome, structured briefs, monthly creative refresh | Verified outcomes and cost per outcome |
 | A long tail of small creators | Volume at the best unit cost | Public terms, paid per outcome, run as a channel | Cost per outcome; accept unpredictable volume |
 
-The long tail often produces the best cost per outcome and the least predictable volume. A programme needs all three tiers, in proportions that match the product's stage. A company that buys only the first tier has a launch. A company that builds only the third has a channel with no story.
+The long tail often produces the best cost per outcome and the least predictable volume. A program needs all three tiers, in proportions that match the product's stage. A company that buys only the first tier has a launch. A company that builds only the third has a channel with no story.
 
 ## The structure that makes it a channel
 
 Written terms. A standard brief. Product access and an FAQ. Creative the creator can adapt. Tracking per creator. A named person who answers within a day. A monthly review of who is producing outcomes and who is producing posts. Clear disclosure language and a compliance check.
 
-That is a programme. It is the same programme Web3 needed and mostly did not build. Our [Partner channel design](https://lowob.com/research/partner-channel-design/) covers how to set roles and pay across partner types, and [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers registering and paying for introductions so the economics hold. The companies entering the channel from fintech and AI have no excuse for skipping it, and every reason to build it before their competitors clear the review queue.
+That is a program. It is the same program Web3 needed and mostly did not build. Our [Partner channel design](https://lowob.com/research/partner-channel-design/) covers how to set roles and pay across partner types, and [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers registering and paying for introductions so the economics hold. The companies entering the channel from fintech and AI have no excuse for skipping it, and every reason to build it before their competitors clear the review queue.
 
 ## lowob takeaways
 
@@ -83,7 +83,7 @@ Yes. In the US, the FTC requires material connections such as payment, free prod
 
 ### Can an influencer promote a financial product in the UK?
 
-Only if the promotion is made or approved by an FCA-authorised person and meets the financial promotion rules. The FCA says unauthorised influencers promoting regulated products without approval may be committing a criminal offence.
+Only if the promotion is made or approved by an FCA-authorized person and meets the financial promotion rules. The FCA says unauthorized influencers promoting regulated products without approval may be committing a criminal offense.
 
 ### Should you pay creators a flat fee or per result?
 

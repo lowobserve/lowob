@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:gartner-cso-sales-leader-conference-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:Gartner CSO & Sales Leader Conference 2027
+URL:https://lowob.com/research/ground-control/events/#gartner-cso-sales-leader-conference-2027
+DESCRIPTION:Caesars Palace, Las Vegas, NV
+END:VEVENT
+END:VCALENDAR

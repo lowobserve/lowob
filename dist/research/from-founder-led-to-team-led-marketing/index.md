@@ -1,5 +1,7 @@
 # From Founder-Led to Team-Led Marketing
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/from-founder-led-to-team-led-marketing/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-22 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Growth
 
 Marketing moves from founder-led to team-led when decision rights transfer in a deliberate order and the founder's reasoning is handed over in writing, not when a marketing hire starts. The usual failures are a first hire asked to generate demand before the position is settled, and a founder who approves every post for two years. The evidence argues for structure: McKinsey found only 46% of respondents rated delegated decisions high quality, against 65% for big bets, and Gartner found 69% of buyers see inconsistencies between a supplier's website and its sellers. Transfer execution first, then channels and budget, then messaging. The founder keeps the position and a voice, not the approvals.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Part 11 described a loop in which sales evidence shapes the firm's positions and positions become tools for sales. In a young firm, the founder runs that loop alone, often without noticing. They hear the objections, write the posts, choose the events and decide what the company believes. That works until the firm needs more marketing than one person can produce, and it fails quietly when the founder's time runs out.
 
@@ -29,7 +30,7 @@ Both failures have the same cause: decision rights were never made explicit, so 
 
 The case for a structured handover rests on three findings.
 
-**Delegated decisions are where quality drops.** McKinsey's survey of 1,228 executives found 65% rated their organisation's big-bet decisions as high quality, but only 46% said the same of delegated decisions. Delegation without context, criteria and a record of past choices produces worse decisions. The answer is not to stop delegating. It is to hand over the reasoning with the right.
+**Delegated decisions are where quality drops.** McKinsey's survey of 1,228 executives found 65% rated their organization's big-bet decisions as high quality, but only 46% said the same of delegated decisions. Delegation without context, criteria and a record of past choices produces worse decisions. The answer is not to stop delegating. It is to hand over the reasoning with the right.
 
 **Inconsistency costs trust.** Gartner's 2025 survey of 632 buyers found 69% reported inconsistencies between a supplier's website and what its sellers said. A founder speaking, a marketing team writing and sellers selling from three different mental models produce exactly that.
 
@@ -90,7 +91,7 @@ The founder should not disappear from marketing. Two things argue against it.
 
 The first is distribution. Search sends fewer clicks than it did: Pew found Google users clicked a traditional result on 8% of visits when an AI summary appeared, against 15% without one, and the Reuters Institute's 2026 report cites Chartbeat data showing publisher search traffic down 33% globally in a year. When owned and search channels lose reach, a founder's personal audience and network become relatively more valuable, not less.
 
-The second is cost. Bessemer's analysis of its cloud portfolio found sales and marketing to be the largest cost centre, averaging about half of revenue even at $100m of recurring revenue. Outside software the line is still large: Gartner's 2025 CMO Spend Survey of 402 marketing leaders put marketing budgets at 7.7% of company revenue. A function of that size cannot be run on one person's intuition, but it also benefits from one person's judgment at the points where judgment matters most.
+The second is cost. Bessemer's analysis of its cloud portfolio found sales and marketing to be the largest cost center, averaging about half of revenue even at $100m of recurring revenue. Outside software the line is still large: Gartner's 2025 CMO Spend Survey of 402 marketing leaders put marketing budgets at 7.7% of company revenue. A function of that size cannot be run on one person's intuition, but it also benefits from one person's judgment at the points where judgment matters most.
 
 So the founder keeps three things: a public voice, fed by the same interview process and checked against the same ledger as everything else; sign-off on new positions; and a small number of relationships, such as key analysts, partners and design customers, where the founder's presence is the asset. Everything else moves.
 

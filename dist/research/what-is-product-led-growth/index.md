@@ -1,5 +1,7 @@
 # What Is Product-Led Growth?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-product-led-growth/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-09 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Growth
 
 Product-led growth (PLG) is a go-to-market motion in which the product does most of the work of acquiring, converting and expanding customers. People sign up, try it free or cheaply and start paying when it proves useful; sales, if there is a sales team, joins later to grow the account. It suits products that deliver value without a conversation and a buyer who can decide alone. Benchmarks suggest only a small share of free users ever pay, so the economics depend on volume and on what happens after sign-up.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What product-led growth means
 
@@ -43,7 +44,7 @@ Activation is the step that decides the rest. OpenView's 2022 report found 87% o
 
 ## Why it matters for a commercial team
 
-Buyer behaviour supports the motion. Gartner's survey of 646 B2B buyers, run in August and September 2025, found 67% prefer a rep-free experience, up from 61% in its 2024 survey. The same research found 45% had used AI during a recent purchase.
+Buyer behavior supports the motion. Gartner's survey of 646 B2B buyers, run in August and September 2025, found 67% prefer a rep-free experience, up from 61% in its 2024 survey. The same research found 45% had used AI during a recent purchase.
 
 The growth figures need care. OpenView's 2022 finding that product-led companies were twice as likely to double revenue came from a survey of founders who chose to respond, and fast-growing firms may adopt PLG rather than PLG causing fast growth.
 

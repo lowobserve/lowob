@@ -1,5 +1,7 @@
 # What Is Sales Velocity?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-sales-velocity/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-28 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Sales velocity is the revenue a sales pipeline produces per day. It multiplies the number of qualified opportunities by average deal size and win rate, then divides by the average sales cycle in days. The single number matters less than its four inputs: velocity shows which lever is moving, and lets a team test whether a change in one is worth a loss in another.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What sales velocity means
 
@@ -40,7 +41,7 @@ The sensitivity is easy to see on Pipedrive's baseline:
 
 Recent data shows several levers moving at once. Ebsta and Pavilion's analysis of 4.2 million opportunities found win rates fell 18% and average deal values fell 21% in 2023 against 2022, while sales cycles grew 38% against 2021 before shortening towards the end of 2023. On the formula, falls of that size compound.
 
-Buyer behaviour explains part of the cycle effect. Forrester's 2024 survey of more than 16,000 business buyers found 13 people on average involved in a buying decision, 89% of purchases involving two or more departments, and 86% of purchases stalling during the process. Gartner's 2026 survey of 646 buyers found 67% preferred a rep-free experience and 45% had used AI during a recent purchase. More stakeholders and more self-directed research tend to stretch the time from first contact to close.
+Buyer behavior explains part of the cycle effect. Forrester's 2024 survey of more than 16,000 business buyers found 13 people on average involved in a buying decision, 89% of purchases involving two or more departments, and 86% of purchases stalling during the process. Gartner's 2026 survey of 646 buyers found 67% preferred a rep-free experience and 45% had used AI during a recent purchase. More stakeholders and more self-directed research tend to stretch the time from first contact to close.
 
 ## How to use it without gaming it
 

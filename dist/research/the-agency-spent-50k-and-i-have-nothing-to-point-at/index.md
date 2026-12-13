@@ -38,7 +38,7 @@ That doesn't make awareness unimportant. If you hired an agency to help potentia
 | Job the agency was hired for | Evidence that fits the job | Evidence that does not prove it |
 | --- | --- | --- |
 | Awareness in a new category | Relevant reach, recall, branded search, qualified inquiries | Raw impressions or total views |
-| Creator or community programme | Quality and number of useful posts, creators worth keeping | Follower counts of the creators |
+| Creator or community program | Quality and number of useful posts, creators worth keeping | Follower counts of the creators |
 | Acquisition | Funded accounts, first transactions, active users after 30 days | Clicks and cost per click alone |
 | B2B pipeline | Qualified conversations with buyers who have budget and authority | Form fills and downloads |
 

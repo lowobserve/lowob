@@ -3,6 +3,7 @@
 Source: https://lowob.com/research/what-is-llms-txt/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Distribution
 Research checked: 2026-11-28
 
@@ -57,7 +58,7 @@ The format is deliberately simple:
 > lowob is a commercial growth practice for AI, Web3, fintech and media companies. Research articles are available as Markdown.
 
 ## Core pages
-- [The Read](https://lowob.com/the-read/): a paid marketing and commercial audit
+- [lowob READ](https://lowob.com/the-read/): a paid marketing and commercial audit
 - [Ground Control](https://lowob.com/research/ground-control/): 2027 deadlines, events and rules
 
 ## Research: AI pricing

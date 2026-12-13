@@ -1,15 +1,14 @@
 # Maybank and Etiqa Complete Tokenized Malaysian Government Securities Pilot
 
 Source: https://lowob.com/news/maybank-tokenized-bond-custody/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-20
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Maybank and Etiqa ran a pilot trade in tokenized Malaysian Government Securities with delivery versus payment. The next test is an outside institution.
 
 **IN SHORT:** Bernama reported Maybank and Etiqa Life Insurance completed a pilot trade in tokenized Malaysian Government Securities, linking tokenized securities and deposits in a delivery-versus-payment workflow, with Maybank as custodian.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,9 +31,27 @@ For vendors, the opening may be reconciliation or connectivity rather than the l
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [What a CFO Should Ask Before Accepting Tokenized Cash](https://lowob.com/research/cfo-questions-tokenized-cash/)
+
 ## Sources
 
-- [Bernama](https://www.bernama.com/en/news.php?id=2637013)
-- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+* [Bernama](https://www.bernama.com/en/news.php?id=2637013)
+* [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

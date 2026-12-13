@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Build Your Own AI Assistant: Own the Core, Rent the Parts</title><link href="https://lowob.com/research/personal-os/03-own-the-core/" rel="canonical"/>
+<meta content="article" property="og:type"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><meta name="description" content="Why to build your personal OS around a core you own instead of one vendor's app: the core files, the connectors, three build levels and the honest upkeep of each."/><meta content="Chris Wells" name="author"/><meta name="twitter:title" content="Build your own AI assistant, and never start over"/><meta name="twitter:description" content="Why to build your personal OS around a core you own instead of one vendor's app: the core files, the connectors, three build levels and the honest upkeep of each."/><meta name="twitter:image" content="https://lowob.com/assets/research/master/research--personal-os--03-own-the-core.jpg"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta property="og:title" content="Build your own AI assistant, and never start over"/><meta property="og:description" content="Why to build your personal OS around a core you own instead of one vendor's app: the core files, the connectors, three build levels and the honest upkeep of each."/><meta property="og:url" content="https://lowob.com/research/personal-os/03-own-the-core/"/><meta property="og:image" content="https://lowob.com/assets/research/master/research--personal-os--03-own-the-core.jpg"/><meta property="og:image:alt" content="lowob RESEARCH title card: Build your own AI assistant, and never start over"/><meta content="lowob" property="og:site_name"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="twitter:image:alt" content="Own the Core, Rent the Parts: How to Build Your Own AI Assistant"/><meta name="citation_title" content="Build your own AI assistant, and never start over"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/03"/><meta name="citation_online_date" content="2026/12/03"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/personal-os/03-own-the-core/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="alternate" type="text/markdown" href="https://lowob.com/research/personal-os/03-own-the-core/index.md"/><meta property="article:published_time" content="2026-12-03"/><meta property="article:modified_time" content="2026-12-08"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lowob.com/research/personal-os/03-own-the-core/#article", "headline": "Build your own AI assistant, and never start over", "description": "Why to build your personal OS around a core you own instead of one vendor's app: the core files, the connectors, three build levels and the honest upkeep of each.", "url": "https://lowob.com/research/personal-os/03-own-the-core/", "mainEntityOfPage": {"@id": "https://lowob.com/research/personal-os/03-own-the-core/"}, "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--personal-os--03-own-the-core.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "datePublished": "2026-12-03", "dateModified": "2026-12-08", "inLanguage": "en", "articleSection": "Strategy", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "hasPart": [{"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/03-own-the-core/#figure-1", "contentUrl": "https://lowob.com/assets/research/personal-os/03-own-the-core-1.svg", "caption": "The Personal OS stack: the core (profile, rules, voice, reasoning, maps, permissions, records) in the center; connectors in a ring; rented assistants, apps and devices outside; three build levels shaded.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/03-own-the-core/#figure-2", "contentUrl": "https://lowob.com/assets/research/personal-os/03-own-the-core-2.svg", "caption": "Three build levels compared on setup time, weekly upkeep, swappability and reach.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, {"@type": "ImageObject", "@id": "https://lowob.com/research/personal-os/03-own-the-core/#figure-3", "contentUrl": "https://lowob.com/assets/research/personal-os/03-own-the-core-3.svg", "caption": "Owning the core over 90 days: day 30, files written and loaded; day 60, a second assistant passes the same brief; day 90, a full swap test in an afternoon.", "creditText": "Source: lowob RESEARCH", "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}], "isPartOf": {"@id": "https://lowob.com/research/personal-os/#series"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob RESEARCH", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 2, "name": "Build Your Personal OS in 2027", "item": "https://lowob.com/research/personal-os/"}, {"@type": "ListItem", "position": 3, "name": "Build your own AI assistant, and never start over", "item": "https://lowob.com/research/personal-os/03-own-the-core/"}]}</script><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-personal-os-03-own-the-core" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-personal-os-03-own-the-core" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Build your own AI assistant, and never start over</h1><p class="research-series-label"><em>Chapter 3 of 25 · <a href="/research/personal-os/">Build Your Personal OS in 2027</a> · Part I: The case</em></p><p class="research-dek">Own the core, rent the parts. Keep the part that's really you in files you own, and plug any assistant into it.</p><div class="research-article-meta preview-article-meta"><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-03">3 Dec 2026</time> · 13-minute read</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-a-deal-desk" id="article-body"><p><em>Updated 8 December 2026 · Next review: June 2027</em></p>
+<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Worried that changing assistants means starting over from scratch?</p><p><strong>In this chapter:</strong> how to keep the part that's really you in files you own, so any assistant can pick it up.</p><p><strong>You'll leave with:</strong> a folder any assistant can read, and a setup that fits your week.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div><section id="answer" class="handoff-answer"><p><strong>IN SHORT:</strong> Don't move your life into one vendor's assistant. Build a small core you own and plug assistants, models, apps and devices into it. The core is mostly writing: a profile, standing rules, your voice, a decision journal, maps of your people, accounts and devices, a permission table, and your records in storage you control. The rented parts connect through connectors, ideally the open Model Context Protocol (MCP), so any one of them can be replaced without starting over. There are three ways to build it. <strong>Configure:</strong> one assistant reading your files, no code. <strong>Compose:</strong> your files plus several connectors and a store you control, with assistants you can swap. <strong>Build:</strong> your own connectors, a home server and scheduled jobs. Pick the level whose upkeep you'll actually do.</p></section>
+<p><strong>Go deeper:</strong> <a href="/research/company-brain/03-keep-buy-configure-build/">The Company Brain, Chapter 3</a> makes the same keep, buy, configure or build call for a team, and <a href="/research/buy-context-own-judgment-what-to-build-at-each-size/">Buy Context. Own Judgment.</a> sets out the principle.</p>
+<h2 id="key-facts">Key facts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">As of</th>
+<th scope="col">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT is used by 44% of US adults, Gemini 24%, Copilot 17%, Meta AI 14%, Grok 8%, Claude 6%</td>
+<td>Feb 2026</td>
+<td><a href="https://www.pewresearch.org/chart/chatgpt-tops-the-list-of-chatbots-americans-use/">Pew Research Center</a></td>
+</tr>
+<tr>
+<td>The official MCP Registry listed 52,042 servers; 66% offered a hosted endpoint</td>
+<td>28 Oct 2026</td>
+<td><a href="https://eseospace.com/blog/mcp-statistics/">eSEOspace</a></td>
+</tr>
+<tr>
+<td>MCP's auth and transport rules changed materially in a July 2026 update, so servers not updated since early 2026 may predate them</td>
+<td>2026</td>
+<td><a href="https://dev.to/amareswer/the-mcp-registry-by-the-numbers-38nc">DEV: the MCP Registry by the numbers</a></td>
+</tr>
+<tr>
+<td>Home Assistant's community MCP server runs locally, keeping smart-home data on your own network</td>
+<td>2026</td>
+<td><a href="https://pypi.org/project/ha-mcp/4.14.2/">PyPI: ha-mcp</a></td>
+</tr>
+<tr>
+<td>Claude offers memory import from and export to other assistants</td>
+<td>2026</td>
+<td><a href="https://www.techradar.com/ai-platforms-assistants/claude-ai-is-catching-up-fast-with-memory-for-pro-users-and-it-plays-nicely-with-chatgpt-and-gemini">TechRadar</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="research-figure" id="figure-1"><img src="/assets/research/personal-os/03-own-the-core-1.svg" alt="The Personal OS stack: the core (profile, rules, voice, reasoning, maps, permissions, records) in the center; connectors in a ring; rented assistants, apps and devices outside; three build levels shaded." width="1200" height="873"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<h2 id="the-day-the-assistant-changed">The day the assistant changed</h2>
+<p>Sam had used the same assistant every day for two years. It knew his kids' names, his running schedule, the way he wrote emails, the fact that he hated phone calls before ten. Then, in the space of a month, three things happened. A newer assistant from a different company was clearly better at the work he cared about. His plan's price went up. And the memory feature was rebuilt, so the list of things it knew about him became a background summary he couldn't read line by line.</p>
+<p>He wanted to switch. He realized he couldn't without starting over. Two years of context lived inside one company's product, in a form only that product understood.</p>
+<p>His neighbor Lena switched the same month in an afternoon. Her assistant had always read from a folder in her own drive: a profile, a list of rules, a style guide with examples, a short decision journal, a map of her accounts. She pointed the new assistant at the folder, connected her calendar and email, and by the evening it knew her about as well as the old one had.</p>
+<p>That's the whole argument of this chapter. Sam rented everything. Lena owned the core and rented the parts.</p>
+<h2 id="why-not-just-pick-the-best-assistant">Why not just pick the best assistant?</h2>
+<p>Because "best" doesn't last, and your life does.</p>
+<ul>
+<li><strong>Models leapfrog.</strong> The leading assistants trade places every few months on the things people care about.</li>
+<li><strong>Products change under you.</strong> Memory systems get rebuilt, plans get repriced, features get retired, companies get bought.</li>
+<li><strong>No one product covers your fingerprint.</strong> Even the most connected assistant doesn't reach your kids' school app, your dog's collar or your car. You'll use several tools whatever you do. The question is whether they share a picture of you.</li>
+<li><strong>Concentration is a risk.</strong> One vendor holding your email, money, health and family logistics means one set of terms, one breach surface and one company deciding what you can take with you.</li>
+</ul>
+<p>You still need a main assistant, and choosing it well matters (see below). But it should be the engine. Your core is the vault.</p>
+<h2 id="whats-in-the-core">What's in the core</h2>
+<p>Keep it in a folder in storage you control, called something like <em>Personal OS/</em>. Plain documents or Markdown, so any assistant can read them and you can read them in ten years.</p>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">File</th>
+<th scope="col">What it holds</th>
+<th scope="col">Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Profile</strong></td>
+<td>Who you are, who's in your life, what you're working toward, how you like to be helped</td>
+<td><a href="/research/personal-os/10-profile-rules-voice/">10</a></td>
+</tr>
+<tr>
+<td><strong>Rules</strong></td>
+<td>Your standing rules, one per line</td>
+<td><a href="/research/personal-os/10-profile-rules-voice/">10</a></td>
+</tr>
+<tr>
+<td><strong>Voice</strong></td>
+<td>How you write, with three real examples</td>
+<td><a href="/research/personal-os/10-profile-rules-voice/">10</a></td>
+</tr>
+<tr>
+<td><strong>Decisions</strong></td>
+<td>The decision journal, plus the prediction log that feeds the twin</td>
+<td><a href="/research/personal-os/11-decision-journal/">11</a></td>
+</tr>
+<tr>
+<td><strong>People</strong></td>
+<td>Who matters, how you know them, dates, last contact</td>
+<td><a href="/research/personal-os/16-people/">16</a></td>
+</tr>
+<tr>
+<td><strong>Accounts</strong></td>
+<td>Which account pays which bill, renewal dates, how to cancel. Never passwords or account numbers</td>
+<td><a href="/research/personal-os/17-bills-and-spending/">17</a></td>
+</tr>
+<tr>
+<td><strong>Devices</strong></td>
+<td>Every device and sensor, what it collects, which app it reports to</td>
+<td><a href="/research/personal-os/07-devices-and-sensors/">7</a></td>
+</tr>
+<tr>
+<td><strong>Connectors</strong></td>
+<td>What's connected to what, with what access, since when</td>
+<td><a href="/research/personal-os/12-connectors-and-mcp/">12</a></td>
+</tr>
+<tr>
+<td><strong>Permissions</strong></td>
+<td>What any part may read, draft or do; the never-list; the firewall rules</td>
+<td><a href="/research/personal-os/23-guardrails/">23</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>And alongside the files, <strong>your records</strong>: a personal email address, a calendar and a document store you control, with a simple folder structure (<a href="/research/personal-os/09-the-record/">Chapter 9</a>).</p>
+<p>The test of a good core: if your main assistant disappeared tomorrow, you'd lose convenience but not knowledge.</p>
+<h2 id="what-you-rent-and-how-it-plugs-in">What you rent, and how it plugs in</h2>
+<p>Everything outside the core is a part. Each plugs in through a door, and the doors have an order of preference:</p>
+<ol>
+<li><strong>An official connector or MCP server</strong> from the app or a well-maintained open-source project. Best: standard, scoped, revocable.</li>
+<li><strong>An export or API</strong> you can pull on a schedule.</li>
+<li><strong>Email forwarding:</strong> many apps that won't connect will still email you, and email is a door every assistant can read.</li>
+<li><strong>A phone automation</strong> (Shortcuts on iPhone, the equivalents on Android) that moves data from an app to your store.</li>
+<li><strong>Manual capture:</strong> a photo, a scan, a note. Still a door, and sometimes the right one.</li>
+</ol>
+<p><a href="/research/personal-os/12-connectors-and-mcp/">Chapter 12</a> covers the first two; <a href="/research/personal-os/13-build-your-own-connectors/">Chapter 13</a> covers what to do when an app has no door at all.</p>
+<p>A note on MCP: it's the reason building your own is realistic in 2027. A common protocol means your assistant can reach your notes, files, calendar and even your smart home through the same kind of connection, and you can swap the assistant without rewiring. It also means more doors to watch. Most servers in the public registry are tiny or abandoned, and the protocol's security rules changed in July 2026, so check that a server is maintained before you trust it with anything personal.</p>
+<h2 id="the-three-build-levels">The three build levels</h2>
+<figure class="research-figure" id="figure-2"><img src="/assets/research/personal-os/03-own-the-core-2.svg" alt="Three build levels compared on setup time, weekly upkeep, swappability and reach." width="1200" height="572" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col"><strong>Level 1: Configure</strong></th>
+<th scope="col"><strong>Level 2: Compose</strong></th>
+<th scope="col"><strong>Level 3: Build</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What it is</strong></td>
+<td>One main assistant reading your core files; connected to personal email and calendar</td>
+<td>Core files plus a store you control, several connectors (MCP where possible), a second assistant you could switch to tomorrow</td>
+<td>Level 2 plus your own connectors, a home server (for example Home Assistant), scheduled jobs, maybe a local model</td>
+</tr>
+<tr>
+<td><strong>Code</strong></td>
+<td>None</td>
+<td>Little to none</td>
+<td>Some, or help from a coding assistant</td>
+</tr>
+<tr>
+<td><strong>Setup</strong></td>
+<td>A weekend</td>
+<td>Two to four weekends</td>
+<td>Ongoing project</td>
+</tr>
+<tr>
+<td><strong>Weekly upkeep</strong></td>
+<td>15-minute review</td>
+<td>15-minute review, monthly connector check</td>
+<td>Review, connector updates, fixing what breaks</td>
+</tr>
+<tr>
+<td><strong>Swap the assistant</strong></td>
+<td>An afternoon</td>
+<td>An hour</td>
+<td>An hour</td>
+</tr>
+<tr>
+<td><strong>Reach</strong></td>
+<td>Email, calendar, documents</td>
+<td>Plus money views, family, pets, health, home</td>
+<td>Anything with a door, including ones you made</td>
+</tr>
+<tr>
+<td><strong>Good for</strong></td>
+<td>Most people starting out</td>
+<td>Busy professionals, parents, the self-employed</td>
+<td>People who enjoy building, or whose life has unusual parts</td>
+</tr>
+</tbody>
+</table></div>
+<p>Honest advice: start at Level 1, even if you plan to reach Level 3. The core files are the same at every level, and you'll write better rules after a month of living with them. Move up when a specific domain is costing you time and the door to it needs more than Level 1 offers.</p>
+<p>The upkeep row is the one to respect. Every connector you add is something that can break, change its terms or be bought. A Level 3 build that you stop maintaining is worse than a Level 1 setup you check every Sunday.</p>
+<h2 id="choosing-the-main-assistant">Choosing the main assistant</h2>
+<p>You need one assistant as the engine. Choose it on four questions, then score it on <a href="/research/personal-os/08-permissions-and-scorecard/">the ten-question scorecard</a>:</p>
+<ol>
+<li><strong>Can it read your core?</strong> Projects, files or standing instructions it reads every time.</li>
+<li><strong>Can you read and edit what it remembers,</strong> and turn memory off for a conversation?</li>
+<li><strong>Can you leave with your history,</strong> through conversation and memory export?</li>
+<li><strong>Does it speak MCP</strong> or have connectors to the places your life happens?</li>
+</ol>
+<p>Where your life already lives still matters: Google's assistant has the shortest path into a Google account, Apple's and Microsoft's into theirs. But with a core you own, that's a convenience you can drop at any time.</p>
+<p><strong>One main assistant.</strong> A second you could switch to is healthy. Three in daily use means three partial memories of you, held by three companies.</p>
+<h2 id="three-worked-builds">Three worked builds</h2>
+<h3 id="daniel-the-shift-worker-level-1">Daniel, the shift worker (Level 1)</h3>
+<ul>
+<li><strong>Core:</strong> profile, rules (the rota is the master calendar; dad's pharmacy calls the landline), voice, accounts map.</li>
+<li><strong>Connected:</strong> personal email and calendar, read-only.</li>
+<li><strong>Rented:</strong> one assistant; a password manager.</li>
+<li><strong>Routine:</strong> a brief after each shift; Sunday review.</li>
+<li><strong>Later:</strong> a shared view of his father's appointments, with his father's agreement.</li>
+</ul>
+<h3 id="priya-agency-owner-with-kids-and-a-dog-level-2">Priya, agency owner with kids and a dog (Level 2)</h3>
+<ul>
+<li><strong>Core:</strong> all nine files; a family section in the profile; a strict firewall to the agency.</li>
+<li><strong>Store:</strong> her personal drive, with folders for kids, dog, home, money.</li>
+<li><strong>Connected:</strong> personal email and calendar; school emails forwarded from the address she never opens; the dog's vet portal emails; a read-only spending view.</li>
+<li><strong>Rented:</strong> a main assistant, plus a family app for the school stream, both reading from and writing to her calendar.</li>
+<li><strong>Swap test:</strong> she moved assistants once, in about an hour.</li>
+</ul>
+<h3 id="marcus-who-likes-to-tinker-level-3">Marcus, who likes to tinker (Level 3)</h3>
+<ul>
+<li><strong>Core and store</strong> as Priya's, plus a home server running Home Assistant with its MCP server, so his assistant can see the house without sending it to the cloud.</li>
+<li><strong>His own connectors:</strong> a script that pulls his car's service reminders from email into his store; a Shortcut that files receipts from photos.</li>
+<li><strong>Scheduled jobs:</strong> a Sunday-night sweep that drafts his weekly review.</li>
+<li><strong>Upkeep:</strong> an hour a month, and he knows it.</li>
+</ul>
+<h2 id="the-traps">The traps</h2>
+<p><strong>Letting the assistant write your core.</strong> Vendor memory is a useful draft. Your files are the source of truth.</p>
+<p><strong>Building at Level 3 on day one.</strong> You'll spend the first month on plumbing instead of rules, and the rules are what make it good.</p>
+<p><strong>Connecting every MCP server you find.</strong> Each one is a door. Prefer official or well-maintained ones, scope them tightly, and write each one into your connectors file.</p>
+<p><strong>Keeping passwords or account numbers in the core.</strong> Those belong in a password manager, never in a file an assistant reads (<a href="/research/personal-os/23-guardrails/">Chapter 23</a>).</p>
+<p><strong>Forgetting the wall.</strong> A core you own still needs a firewall from work (<a href="/research/personal-os/04-the-firewall/">Chapter 4</a>).</p>
+<h2 id="what-does-a-swap-actually-look-like">What does a swap actually look like?</h2>
+<p>The test of owning your core is switching your main assistant without losing anything that matters. Here is the afternoon, step by step.</p>
+<ol>
+<li><strong>Export what the old assistant remembers.</strong> Read it, keep anything true that isn't already in your files, and add it to Profile or Rules.</li>
+<li><strong>Load your core files into the new assistant</strong>: Profile, Rules, Voice, and the maps (People, Accounts, Devices, Connectors).</li>
+<li><strong>Reconnect the doors</strong> that belong to the assistant (email, calendar, files), read-only, one at a time. Doors you built yourself (forwarding, exports, your own MCP servers) don't change.</li>
+<li><strong>Run the same morning brief</strong> in both for three days and compare.</li>
+<li><strong>Revoke the old assistant's connections</strong> and delete what it holds, once you're happy.</li>
+</ol>
+<p>If any step takes more than an hour, something in your core is living in the vendor instead of in your files.</p>
+<h2 id="where-do-people-lock-themselves-in-without-noticing">Where do people lock themselves in without noticing?</h2>
+<ul>
+<li><strong>Custom instructions that only live in one app.</strong> Copy them into your Rules file and paste from there.</li>
+<li><strong>Projects full of uploaded files with no copy elsewhere.</strong> Your store is the original; the project holds copies.</li>
+<li><strong>Automations built inside one assistant's tool.</strong> Fine, as long as the logic is written down in your Connectors file.</li>
+<li><strong>A voice the assistant learned but you never wrote.</strong> Write the Voice file; that's portable.</li>
+<li><strong>A finance or health area you can't export from.</strong> Use it read-only and keep your own records (<a href="/research/personal-os/17-bills-and-spending/">Chapters 17</a> and <a href="/research/personal-os/21-health-and-body/">21</a>).</li>
+</ul>
+<h2 id="which-level-should-you-pick">Which level should you pick?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">If you...</th>
+<th scope="col">Start at</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Want it working this month and don't code</td>
+<td>Level 1: configure</td>
+</tr>
+<tr>
+<td>Run a household or a business from your phone, and want money, family and home in one view</td>
+<td>Level 2: compose</td>
+</tr>
+<tr>
+<td>Enjoy building, run a home server, or have parts of life no app covers</td>
+<td>Level 3: build</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most people should start at Level 1 and move up one domain at a time. Nobody needs Level 3 everywhere.</p>
+<h2 id="how-long-does-each-level-take-to-set-up-and-keep-running">How long does each level take to set up and keep running?</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Level 1</th>
+<th scope="col">Level 2</th>
+<th scope="col">Level 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Setup</td>
+<td>A weekend</td>
+<td>Two to four weekends</td>
+<td>One to three months, then ongoing</td>
+</tr>
+<tr>
+<td>Weekly upkeep</td>
+<td>15 minutes</td>
+<td>15 minutes plus a monthly connector check</td>
+<td>An hour or more, depending on what you built</td>
+</tr>
+<tr>
+<td>Monthly cost</td>
+<td>One assistant plan, about $20</td>
+<td>About $25 to $60</td>
+<td>About $25 to $150, plus hardware</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are planning ranges from the plans and tools in this series, not quotes (<a href="/research/personal-os/24-running-it/">Chapter 24</a>).</p>
+<h2 id="how-will-you-know-the-core-is-really-yours">How will you know the core is really yours?</h2>
+<figure class="research-figure" id="figure-3"><img src="/assets/research/personal-os/03-own-the-core-3.svg" alt="Owning the core over 90 days: day 30, files written and loaded; day 60, a second assistant passes the same brief; day 90, a full swap test in an afternoon." width="1200" height="523" loading="lazy"/><figcaption><em>Chart: <strong>lowob</strong> RESEARCH.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<h2 id="three-ways-to-own-the-core">Three ways to own the core</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">On your own</th>
+<th scope="col">With the right tools</th>
+<th scope="col">With us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it looks like</td>
+<td>The core and parts worksheet, then the swap test</td>
+<td><a href="/research/lowob-top-picks-2027-personal-notes/">Notes and store picks</a> and the <a href="/cortex/builder/">Personal OS builder</a></td>
+<td><a href="/contact/?offer=cortex&source=pos-ch03-ways"><strong>lowob</strong> CORTEX</a> writes and tests your core with you</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Anyone with an afternoon</td>
+<td>People choosing a store and an assistant</td>
+<td>People switching assistants or starting over</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tools-for-this-chapter">Tools for this chapter</h2><p>To compare the apps that do this job, start with these two lists in <span class="lk"><b>lowob</b> CORTEX</span>. Each one says what the app can read, what it can do on its own and what it costs.</p><ul><li><a href="/cortex/stack/ai-personal-assistants/">The Best AI Personal Assistants for 2027</a></li><li><a href="/cortex/stack/notes-and-documents/">The Best Notes Apps and Document Tools for 2027</a></li><li><a href="/cortex/builder/">Build your own stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li></ul>
+<aside class="po-scenario lw-download" aria-label="Scenario"><h2 id="scenario">Scenario</h2><p>Ana switches AI assistants twice a year as new models ship. Because her profile and notes live in files she owns, each switch takes an afternoon.</p><p class="lw-dl-note">Read the portrait: <a href="/research/personal-os-for-founders-and-investors/">A Personal OS for Founders and Investors</a></p></aside>
+
+<h2 id="more-from-lowob-research">More from <strong>lowob</strong> RESEARCH</h2>
+<ul>
+<li><a href="/research/which-ai-assistant-which-seats/">Which AI Assistant, Which Seats</a>: how ChatGPT, Claude, Gemini and Copilot differ.</li>
+<li><a href="/research/ai-assistant-pricing-compared-2026/">AI Assistant Pricing Compared for 2027: Copilot, ChatGPT, Claude and Gemini for Business</a>: the plans and tiers.</li>
+<li><a href="/research/company-brain/08-ownership-and-exit/">Ownership and Exit: The Vendor Test</a>: the company version of the swap test.</li>
+<li><a href="/research/mem0-vs-zep-vs-supermemory/">Mem0 vs Zep vs Supermemory</a>: memory layers for people who build.</li>
+<li><a href="/research/lowob-top-picks-2027-personal-assistants/"><strong>lowob</strong> top picks for 2027: personal AI assistants</a></li>
+</ul>
+<h2 id="what-the-research-says-in-plain-english">What the research says, in plain English</h2>
+<p>Three findings explain why your notes about yourself should live with you, outside any one company's app.</p>
+<p><strong>1. The harder it is to leave, the more a company can get away with.</strong> Economists call the time, money and hassle of moving to a new provider switching costs. When they're high, providers can raise prices or let quality slip, because customers stay anyway. Years of your history locked inside one assistant is a switching cost. [1]</p>
+<p><em>What it means for you:</em> keep your profile, rules and notes in your own files, so leaving is an afternoon's work.</p>
+<p><strong>2. The same AI can change without telling you.</strong> Researchers tested the same two ChatGPT models a few months apart. On one task, a model went from 84% to 51% accuracy between March and June 2023, with no announcement. [2]</p>
+<p><em>What it means for you:</em> if your assistant suddenly starts getting things wrong, it may not be you. Keep a few test questions you can rerun.</p>
+<p><strong>3. In some places you have a legal right to take your data with you.</strong> European data law gives people the right to get their personal data from a company in a common, machine-readable format, and to move it elsewhere. Similar rights are spreading, unevenly, in US states. [3]</p>
+<p><em>What it means for you:</em> use the export button before you need it, and check that it includes your history and what the assistant remembers about you.</p>
+<p><strong>What we don't know yet.</strong> Nobody has studied what it costs ordinary people to switch personal AI assistants after years of use. The economics suggests it will only grow.</p>
+<p>More on the method in <a href="/research/building-the-stack-2027/">Building the Stack in 2027</a>.</p>
+<h2 id="if-you-already-know-this">If you already know this:</h2>
+<p>The asset is the core. Assistants come and go. Nine short files and a store you control, written once and kept current at the weekly review. Everything else is a part with a door, a scope and an owner, and should be replaceable in an hour. MCP makes that realistic; your upkeep makes it last.</p>
+<h2 id="what-wed-do">What we'd do</h2>
+<ol>
+<li><strong>Create the <em>Personal OS/</em> folder</strong> in storage you control.</li>
+<li><strong>Write Profile and Rules this week.</strong> The rest can follow.</li>
+<li><strong>Choose your level,</strong> honestly, by the upkeep you'll do.</li>
+<li><strong>Name your main assistant</strong> and point it at the folder.</li>
+<li><strong>Run the swap test</strong> in a month: give the folder to a second assistant and see how well it knows you.</li>
+</ol>
+<h2 id="worksheet-core-and-parts">Worksheet: core and parts</h2>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Core (own) or part (rent)?</th>
+<th scope="col">Where it lives</th>
+<th scope="col">Door type</th>
+<th scope="col">Can I replace it in an hour?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Should I build my own AI assistant or use ChatGPT, Claude or Gemini?</strong>
+Both. Use one of them as the engine, and build the core it reads from: your profile, rules, voice, reasoning, maps and records in storage you control. Then the assistant is replaceable and you aren't locked in.</p>
+<p><strong>Do I need to code?</strong>
+Not for Levels 1 or 2. Level 3 involves some scripting, which a coding assistant can help with.</p>
+<p><strong>What is MCP, and do I need it?</strong>
+An open standard that lets assistants connect to tools and data the same way. You don't need to understand it, but prefer assistants and apps that support it, because it keeps your parts swappable.</p>
+<p><strong>Isn't one big provider simpler?</strong>
+Simpler to start, harder to leave, and riskier if that provider changes its terms or has a breach. A core you own costs a weekend and protects everything after.</p>
+<p><strong>How do I avoid lock-in?</strong>
+Keep the core outside any one assistant, prefer connectors that use open standards, test exports, and run the swap test every few months.</p>
+<p><strong>What if my assistant's memory is better than my files?</strong>
+Then copy what's true out of it into your files. Memory you can't export is rented.</p>
+<p><strong>Can I use two assistants at once?</strong>
+Yes. Many people use one for writing and one for a specific area like money or health. The core files keep them consistent.</p>
+<h2 id="next-move">Next move</h2>
+<p>Create the folder and write your profile. Then read <a href="/research/personal-os/04-the-firewall/">Chapter 4: the firewall</a>. For the company version of this decision, see <a href="/research/company-brain/03-keep-buy-configure-build/">The Company Brain, Chapter 3</a> and <a href="/research/the-2027-stack-audit/">The 2027 Stack Audit</a>. To build yours with help, <a href="/contact/?offer=cortex&source=pos-ch03">book <strong>lowob</strong> CORTEX</a>.</p>
+<p><em>Previous: <a href="/research/personal-os/02-the-four-layers/">Chapter 2: The four layers</a> · Next: <a href="/research/personal-os/04-the-firewall/">Chapter 4: The firewall</a></em></p>
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li>
+<p><strong>3 Dec 2026:</strong> Expanded to the full <strong>lowob</strong> RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from <strong>lowob</strong> RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> Facts and links rechecked; voice pass; chart drawn to the <strong>lowob</strong> RESEARCH style.</p>
+</li>
+<li>
+<p><strong>3 Dec 2026:</strong> First published as Chapter 3 of The Personal OS.</p>
+</li>
+</ul>
+<h2 id="references">References</h2>
+<ol>
+<li>Farrell, J., & Klemperer, P. (2007). Coordination and lock-in: Competition with switching costs and network effects. In M. Armstrong & R. Porter (Eds.), <em>Handbook of Industrial Organization</em> (Vol. 3, pp. 1967-2072). Elsevier.</li>
+<li>Chen, L., Zaharia, M., & Zou, J. (2024). How is ChatGPT's behavior changing over time? <em>Harvard Data Science Review, 6</em>(2). <a href="https://doi.org/10.1162/99608f92.5317da47">https://doi.org/10.1162/99608f92.5317da47</a></li>
+<li>Regulation (EU) 2016/679 (General Data Protection Regulation), Article 20: Right to data portability. <em>Official Journal of the European Union</em>, L 119, 4 May 2016.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.pewresearch.org/chart/chatgpt-tops-the-list-of-chatbots-americans-use/">Pew Research Center: ChatGPT tops the list of chatbots Americans use (Feb 2026 survey)</a></li>
+<li><a href="https://eseospace.com/blog/mcp-statistics/">eSEOspace: MCP statistics 2026 (Oct 2026)</a></li>
+<li><a href="https://dev.to/amareswer/the-mcp-registry-by-the-numbers-38nc">DEV: The MCP Registry by the numbers</a></li>
+<li><a href="https://pypi.org/project/ha-mcp/4.14.2/">PyPI: ha-mcp, the Home Assistant MCP server</a></li>
+<li><a href="https://www.home-assistant.io/integrations/mcp%5Fserver/">Home Assistant: Model Context Protocol Server</a></li>
+<li><a href="https://www.techradar.com/ai-platforms-assistants/claude-ai-is-catching-up-fast-with-memory-for-pro-users-and-it-plays-nicely-with-chatgpt-and-gemini">TechRadar: Claude memory, with import and export</a></li>
+</ul>
+<section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Build your own AI assistant, and never start over</cite>. <b>lowob</b> RESEARCH. Published 3 December 2026, updated 3 December 2026. <a href="/research/personal-os/03-own-the-core/">https://lowob.com/research/personal-os/03-own-the-core/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026ownthecorerentthepartsho,
+  author = {Wells, Chris},
+  title = {Own the core, rent the parts: how to build your own AI assistant},
+  organization = {lowob},
+  date = {2026-12-03},
+  url = {https://lowob.com/research/personal-os/03-own-the-core/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link (for example <a href="#figure-1">https://lowob.com/research/personal-os/03-own-the-core/#figure-1</a>). If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-day-the-assistant-changed">The day the assistant changed</a></li><li><a href="#why-not-just-pick-the-best-assistant">Why not just pick the best assistant?</a></li><li><a href="#whats-in-the-core">What's in the core</a></li><li><a href="#what-you-rent-and-how-it-plugs-in">What you rent, and how it plugs in</a></li><li><a href="#the-three-build-levels">The three build levels</a></li><li><a href="#choosing-the-main-assistant">Choosing the main assistant</a></li><li><a href="#three-worked-builds">Three worked builds</a></li><li><a href="#the-traps">The traps</a></li><li><a href="#what-does-a-swap-actually-look-like">What does a swap actually look like?</a></li><li><a href="#where-do-people-lock-themselves-in-without-noticing">Where do people lock themselves in without noticing?</a></li><li><a href="#which-level-should-you-pick">Which level should you pick?</a></li><li><a href="#how-long-does-each-level-take-to-set-up-and-keep-running">How long does each level take to set up and keep running?</a></li><li><a href="#how-will-you-know-the-core-is-really-yours">How will you know the core is really yours?</a></li><li><a href="#three-ways-to-own-the-core">Three ways to own the core</a></li><li><a href="#tools-for-this-chapter">Tools for this chapter</a></li><li><a href="#scenario">Scenario</a></li><li><a href="#more-from-lowob-research">More from lowob RESEARCH</a></li><li><a href="#what-the-research-says-in-plain-english">What the research says, in plain English</a></li><li><a href="#if-you-already-know-this">If you already know this:</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#worksheet-core-and-parts">Worksheet: core and parts</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#changelog">Changelog</a></li><li><a href="#references">References</a></li><li><a href="#sources">Sources</a></li><li><a href="#cite-this-heading">How to cite this</a></li></ol><aside class="r2-box r2-series dec-tools" aria-label="Tools for this chapter"><p class="r2-eyebrow">Tools for this chapter</p><ul><li><a href="/cortex/stack/ai-personal-assistants/">AI Personal Assistants</a></li><li><a href="/cortex/stack/notes-and-documents/">Notes Apps and Document Tools</a></li><li><a href="/cortex/builder/">Build your stack with <span class="lk"><b>lowob</b> CORTEX</span></a></li><li><a href="/research/ground-control/directory/#gc-cortex-tools">Browse the CORTEX directory</a></li><li><a href="/contact/?offer=review&amp;source=personal-os">Suggest a tool</a></li></ul></aside></div></aside></div></article><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-personal-os-03-own-the-core">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

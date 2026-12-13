@@ -1,4 +1,4 @@
-# LLM Observability Pricing Compared (November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog
+# LLM Observability Pricing Compared for 2027 (Checked November 2026): Langfuse, LangSmith, Arize, Braintrust, Datadog
 
 Source: https://lowob.com/research/llm-observability-pricing-compared/
 Publisher: lowob (https://lowob.com/)

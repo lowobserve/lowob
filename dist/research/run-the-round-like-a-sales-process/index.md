@@ -15,13 +15,13 @@ Treat investors as accounts. Pick them for fit, research each one, get in warm, 
 
 Start with fit, not fame. A fund is a fit if it has made investments at your stage, in your category, recently, and has room in its current fund. Check their last 12 months of announced deals, not their homepage.
 
-The "room in the fund" test matters more this year. The Q3 2026 PitchBook-NVCA Venture Monitor found US venture funds raised $108.5 billion through September, with funds of $500 million or more taking 78.1% of it while making up 6.0% of funds closed. Only 81 first-time funds closed, on pace for a decade low. PitchBook's midyear outlook noted that emerging managers who raised in 2021 or 2022 had likely used most of their dry powder. A fund that last raised four years ago may still take meetings while reserving what it has left for its existing portfolio.
+The "room in the fund" test matters more going into 2027. The Q3 2026 PitchBook-NVCA Venture Monitor found US venture funds raised $108.5 billion through September, with funds of $500 million or more taking 78.1% of it while making up 6.0% of funds closed. Only 81 first-time funds closed, on pace for a decade low. PitchBook's midyear outlook noted that emerging managers who raised in 2021 or 2022 had likely used most of their dry powder. A fund that last raised four years ago may still take meetings while reserving what it has left for its existing portfolio.
 
 | Investor type | What it wants | What to check first |
 | --- | --- | --- |
 | Crypto-native fund | Protocol and token fit, ecosystem fluency | Recent deals at your stage, token allocation terms |
 | Generalist with a crypto practice | A business that would work without the token cycle | Which partner leads crypto, and how often they lead |
-| Ecosystem fund or foundation | Deployment on their chain | Whether the chain is the right GTM choice, not just the right cheque |
+| Ecosystem fund or foundation | Deployment on their chain | Whether the chain is the right GTM choice, not just the right check |
 | AI infrastructure fund | Compute, tooling, model-layer economics | Whether it has backed applications at all |
 | AI application fund | Workflow ownership, retention, margin | Recent application deals in your buyer's category |
 

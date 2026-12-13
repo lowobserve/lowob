@@ -1,5 +1,7 @@
 # What Is a Vector Database?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-a-vector-database/
 Publisher: lowob (https://lowob.com)
 Published: 2026-06-18 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 A vector database stores data as embeddings, lists of numbers that capture meaning, and finds the items whose meaning is closest to a query. This lets an AI system find a proposal about "customer churn" when the user asked about "clients leaving", even though the words differ. It is the usual index behind retrieval-augmented generation. Vector search is now a feature in many standard databases, so for most mid-size firms the question is which existing system to switch it on in, not which new product to buy.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What a vector database means
 
@@ -26,7 +27,7 @@ A vector database stores those vectors and answers one main question quickly: wh
 
 ## How it works
 
-Comparing a query against every stored vector is exact but slow at scale. Most systems therefore use approximate nearest neighbour (ANN) indexes. The best known is HNSW, Hierarchical Navigable Small World graphs, introduced by Malkov and Yashunin in 2016. It builds layered graphs of connected points, so a search starts with long jumps across the top layer and narrows down through the lower ones.
+Comparing a query against every stored vector is exact but slow at scale. Most systems therefore use approximate nearest neighbor (ANN) indexes. The best known is HNSW, Hierarchical Navigable Small World graphs, introduced by Malkov and Yashunin in 2016. It builds layered graphs of connected points, so a search starts with long jumps across the top layer and narrows down through the lower ones.
 
 The Postgres extension pgvector shows the trade-offs plainly. By default it performs exact search, with perfect recall. Adding an HNSW index gives better speed-recall trade-offs but takes longer to build and uses more memory. An IVFFlat index builds faster and uses less memory but queries less efficiently. Its documentation warns that results may change after an approximate index is added.
 
@@ -43,7 +44,7 @@ For most firms with 20 to 500 people, the honest answer is that you need vector 
 | Your AI assistant or CRM offers built-in document search | Use the vendor's index; rent the wiring |
 | Millions of items, strict latency needs, dedicated team | Evaluate a native vector database |
 
-Three mistakes recur. The first is relying on similarity alone. Similarity search returns near-misses: a query for one error code can return a neighbouring one. Practitioners now pair vectors with keyword search, metadata filters and reranking, an approach Anthropic's retrieval research also supports. The second is indexing everything. Duplicate and outdated documents sit close together in vector space and crowd out the current version. The third is treating the index as memory. A vector database finds similar text; it does not know which proposal was approved, who owns the account or what was decided.
+Three mistakes recur. The first is relying on similarity alone. Similarity search returns near-misses: a query for one error code can return a neighboring one. Practitioners now pair vectors with keyword search, metadata filters and reranking, an approach Anthropic's retrieval research also supports. The second is indexing everything. Duplicate and outdated documents sit close together in vector space and crowd out the current version. The third is treating the index as memory. A vector database finds similar text; it does not know which proposal was approved, who owns the account or what was decided.
 
 In **lowob**'s model, the vector index sits in the wiring stage. It helps the right material reach the model. The record of decisions, with reason, owner and status, belongs in a system you own, and the index should point to it rather than replace it.
 
@@ -70,7 +71,7 @@ A traditional database matches exact values. A vector database stores embeddings
 
 ### What is HNSW?
 
-Hierarchical Navigable Small World, a graph-based index for fast approximate nearest neighbour search, introduced in 2016 and used by many vector databases.
+Hierarchical Navigable Small World, a graph-based index for fast approximate nearest neighbor search, introduced in 2016 and used by many vector databases.
 
 ## Sources and notes
 

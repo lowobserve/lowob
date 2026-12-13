@@ -1,5 +1,7 @@
 # What Is Revenue Intelligence?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-revenue-intelligence/
 Publisher: lowob (https://lowob.com)
 Published: 2026-10-21 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 Revenue intelligence is software that captures what sellers and buyers actually do, such as emails, meetings and calls, joins it to CRM data and uses it to score deals, flag risks and support the forecast. It tests whether a deal is as healthy as the seller says. Gartner now files it within a wider market, revenue action orchestration, which adds AI assistants and agents that act on the signals.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What revenue intelligence means
 

@@ -1,5 +1,7 @@
 # What Is a Closed-Lost Reason, and Why Does It Matter for AI?
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/what-is-a-closed-lost-reason/
 Publisher: lowob (https://lowob.com)
 Published: 2026-07-15 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 A closed-lost reason is the value recorded in the CRM to explain why an opportunity was lost, usually chosen from a fixed list with a short note. It is the field that connects an outcome to a cause. For AI systems that score, forecast or recommend, it is the difference between knowing that deals are lost and knowing why, and without it they can only learn correlation.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 ## What a closed-lost reason is
 

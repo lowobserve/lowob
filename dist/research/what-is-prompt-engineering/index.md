@@ -1,5 +1,7 @@
 # What Is Prompt Engineering?
 
+[The Build Order](/research/#the-build-order) · The context layer
+
 Source: https://lowob.com/research/what-is-prompt-engineering/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-21 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 Prompt engineering is the practice of writing, structuring and testing the instructions an AI model works from, so that its output is accurate, consistent and in the format a team needs. It covers the role, the task, the examples, the order of material and the output format. Small wording and formatting changes can move results a long way, so a prompt is only as good as the tests run against it. It is one part of context engineering, which decides everything else the model sees.
 
-*Figure: Where this piece sits in The Build Order: the context layer.*
 
 ## What prompt engineering means
 

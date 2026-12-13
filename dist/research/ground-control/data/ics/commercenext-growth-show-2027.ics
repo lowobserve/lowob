@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:commercenext-growth-show-2027@lowob.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:CommerceNext Growth Show 2027
+URL:https://lowob.com/research/ground-control/events/#commercenext-growth-show-2027
+DESCRIPTION:North Javits Center, New York
+END:VEVENT
+END:VCALENDAR

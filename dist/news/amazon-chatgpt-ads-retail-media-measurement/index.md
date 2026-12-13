@@ -1,15 +1,14 @@
 # Amazon Ran ChatGPT Ads While Blocking OpenAI's Crawler. The Measurement Question Is Who Gets Credit
 
 Source: https://lowob.com/news/amazon-chatgpt-ads-retail-media-measurement/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-27
-Function: Growth
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Digiday reports Amazon bought Black Friday placements in ChatGPT while restricting crawler access. Brands paying for AI discovery and marketplace ads face double credit.
+> Summary: Digiday reports Amazon bought ChatGPT ads while restricting OpenAI's crawler. Brands buying AI and marketplace ads risk paying twice for one sale.
 
 **IN SHORT:** Digiday reported Amazon ran US Black Friday ads in ChatGPT that sent users to Amazon, while restricting OpenAI's crawler. Brands that pay for AI discovery and again for marketplace placement risk paying twice for one sale.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,10 +31,29 @@ Blocking a crawler and buying ads on the same platform aren't contradictory. One
 
 Related: [Programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) · [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+## Go deeper
+
+* [How to Measure Retail Media at the SKU Level](https://lowob.com/research/the-shelf-is-now-an-advertising-platform/)
+* [ChatGPT review](https://lowob.com/cortex/tools/chatgpt/) on **lowob** CORTEX
+
 ## Sources
 
-- [Digiday](https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/)
-- [Amazon Ads announcement](https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration)
-- [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
+* [Digiday](https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/)
+* [Amazon Ads announcement](https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration)
+* [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)[Event, Newsletter, and Podcast Sponsorships Explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)

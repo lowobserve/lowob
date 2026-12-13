@@ -1,15 +1,14 @@
 # Mastercard Accept Lets Debit Cardholders Take Payments in Their Banking App
 
 Source: https://lowob.com/news/mastercard-accept-issuer-distribution/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-17
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Mastercard Accept lets participating issuers give debit and prepaid cardholders payment acceptance in apps they already use. Banks should measure repeat use.
 
 **IN SHORT:** Mastercard introduced Mastercard Accept, which lets participating issuers and acquirers enable eligible debit and prepaid cardholders to receive contactless and QR payments in an existing banking or payments app.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -23,7 +22,7 @@ A bank already has the customer's attention, but an icon in an app isn't a segme
 
 1. Pick one segment that regularly gets asked to take card payments.
 2. Test the full journey: enable, take a payment, see it settle, get help on a dispute.
-3. Measure repeat payees, support effort and settlement, not downloads.
+3. Measure repeat payees, support effort and settlement. Downloads say little about adoption.
 4. Agree with distribution partners which data both sides can see before setting incentives.
 
 ## If you already know this
@@ -32,8 +31,26 @@ Issuers also need to decide where this fits next to their existing acquiring pro
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [When Should a Bank Add Payment Acceptance to Its App?](https://lowob.com/research/bank-app-payment-acceptance-pilot/)
+
 ## Sources
 
-- [Mastercard](https://www.mastercard.com/us/en/news-and-trends/press/2026/november/Introducing-Mastercard-Accept.html)
+* [Mastercard](https://www.mastercard.com/us/en/news-and-trends/press/2026/november/Introducing-Mastercard-Accept.html)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

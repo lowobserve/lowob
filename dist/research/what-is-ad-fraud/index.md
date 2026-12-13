@@ -13,12 +13,12 @@ Ad fraud is any scheme that generates fake advertising activity (impressions, cl
 
 | Form | How it works | Where it shows up | First control |
 | --- | --- | --- | --- |
-| Invalid traffic | Bots and scripts load pages, view ads and click; ranges from crude data-centre traffic to hijacked residential devices | Impressions, clicks, video views | Pre-bid verification from an MRC-accredited vendor |
+| Invalid traffic | Bots and scripts load pages, view ads and click; ranges from crude data-center traffic to hijacked residential devices | Impressions, clicks, video views | Pre-bid verification from an MRC-accredited vendor |
 | Made-for-advertising sites | Pages built only to host ads, filled with cheap or scraped content and fed with bought traffic | Low CPMs, high viewability, no outcomes | Inclusion lists |
-| Domain and app spoofing | Low-quality inventory misrepresented in the auction as a premium publisher or app | Premium prices for junk | Buy only from sellers authorised in ads.txt and sellers.json |
+| Domain and app spoofing | Low-quality inventory misrepresented in the auction as a premium publisher or app | Premium prices for junk | Buy only from sellers authorized in ads.txt and sellers.json |
 | Ad stacking and pixel stuffing | Many ads layered in one slot, or an ad rendered in a one-pixel frame | Impressions nobody could have seen | Viewability measurement |
 | Click and install fraud | Fake clicks, click injection that claims credit for organic installs, device farms | Cost-per-click and cost-per-install campaigns | Attribution windows and install validation |
-| Lead and affiliate fraud | Fabricated form submissions, stolen identities, cookie stuffing, coupon-code abuse | Lead and affiliate programmes | Validation periods and checks in your own systems |
+| Lead and affiliate fraud | Fabricated form submissions, stolen identities, cookie stuffing, coupon-code abuse | Lead and affiliate programs | Validation periods and checks in your own systems |
 
 The Media Rating Council's invalid traffic guidelines, first issued in 2015, give the industry its working vocabulary. General invalid traffic (GIVT) is what routine, list-based filtering catches: known bots, spiders, crawlers and non-browser traffic. Sophisticated invalid traffic (SIVT) needs "advanced analytics, multipoint corroboration, human intervention" to find, and includes hijacked devices, adware, malware and misappropriated content. The distinction matters to a buyer because a vendor that filters only GIVT will report a clean campaign that is not clean.
 
@@ -31,7 +31,7 @@ Estimates vary by method and vary widely, which is itself informative.
 | Estimate | Figure | What it measures | Caveat |
 | --- | --- | --- | --- |
 | TAG, US Fraud Benchmark 2024 | Invalid traffic under 1% | Impressions in TAG Certified channels, January to June 2024 | Covers only channels that meet TAG's standards |
-| TAG, October 2024 analysis | $10.8 billion saved in 2023 | Losses avoided by industry anti-fraud programmes | Industry body estimate |
+| TAG, October 2024 analysis | $10.8 billion saved in 2023 | Losses avoided by industry anti-fraud programs | Industry body estimate |
 | Juniper Research | $84 billion, 22% of online ad spend, in 2023 | Global losses across 45 countries | Analyst model; far above certified-channel rates |
 
 The range is the point. A buyer that works only through certified, verified channels with inclusion lists is close to the bottom of it. A buyer on the open exchange with no verification is nearer the top. The number that matters is not the global one. It is the share of your own buy that verification rejected, and if you do not have that figure, assume it is not small.
@@ -42,19 +42,19 @@ Newer channels are not immune. Industry reporting on the IAB's 2026 video study 
 
 ## How it is detected
 
-Third-party verification vendors accredited by the MRC measure invalid traffic, viewability and placement quality, pre-bid where possible and post-bid otherwise. TAG's benchmark, run by The 614 Group, analysed all impressions from agency holding companies and their MRC-accredited vendors across display, video, mobile, in-app and CTV.
+Third-party verification vendors accredited by the MRC measure invalid traffic, viewability and placement quality, pre-bid where possible and post-bid otherwise. TAG's benchmark, run by The 614 Group, analyzed all impressions from agency holding companies and their MRC-accredited vendors across display, video, mobile, in-app and CTV.
 
-Platforms filter the crude forms themselves and report the invalid activity they caught; they are less forthcoming about what they missed. IAB Tech Lab's ads.txt, sellers.json and SupplyChain object make spoofing harder by letting buyers see whether the seller of an impression was authorised. Affiliate networks apply validation periods and fraud scoring to conversions.
+Platforms filter the crude forms themselves and report the invalid activity they caught; they are less forthcoming about what they missed. IAB Tech Lab's ads.txt, sellers.json and SupplyChain object make spoofing harder by letting buyers see whether the seller of an impression was authorized. Affiliate networks apply validation periods and fraud scoring to conversions.
 
 The company's own analytics, compared with partner reports, is the final check. Outcomes a partner claims that the company's systems cannot see are the signal. Our piece on [lead source attribution](https://lowob.com/research/what-is-lead-source-attribution/) covers how to record where each lead came from in a way that can be reconciled against partner claims.
 
 ## The practical controls
 
-Buy through inclusion lists, not blocklists. Require pre-bid verification on every programmatic buy and read the rejection report. Optimise towards outcomes further down the funnel than clicks or installs; fraud is cheapest at the top. Validate every paid outcome in your own systems before paying for it, with a delay long enough to catch reversals.
+Buy through inclusion lists, not blocklists. Require pre-bid verification on every programmatic buy and read the rejection report. Optimize towards outcomes further down the funnel than clicks or installs; fraud is cheapest at the top. Validate every paid outcome in your own systems before paying for it, with a delay long enough to catch reversals.
 
 Watch for the tells: conversion rates too good, traffic from unexpected geographies, activity at unusual hours, a partner whose numbers never fluctuate. Cap any single partner or placement so that one bad source cannot swamp the rest. And pay attention when a cheap channel suddenly scales.
 
-For affiliate and referral programmes the controls are contractual as well as technical: a validation window before commission is paid, the right to claw back reversed conversions, and a ban on brand-term bidding and coupon sites unless agreed. Our piece on [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) sets out where those programmes lose value and how to close each gap.
+For affiliate and referral programs the controls are contractual as well as technical: a validation window before commission is paid, the right to claw back reversed conversions, and a ban on brand-term bidding and coupon sites unless agreed. Our piece on [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) sets out where those programs lose value and how to close each gap.
 
 ## Why the fee structure matters here too
 

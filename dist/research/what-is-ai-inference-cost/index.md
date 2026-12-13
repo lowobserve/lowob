@@ -1,4 +1,4 @@
-# AI Inference Cost: Price per 1M Tokens (November 2026) and What a Task Really Costs
+# AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs
 
 Source: https://lowob.com/research/what-is-ai-inference-cost/
 Publisher: lowob (https://lowob.com/)

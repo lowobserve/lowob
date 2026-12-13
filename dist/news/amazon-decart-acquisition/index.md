@@ -1,14 +1,14 @@
 # Amazon Agrees to Buy Decart, the AI Model Optimization Startup
 
 Source: https://lowob.com/news/amazon-decart-acquisition/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-25
-Research checked: 2026-11-28
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Amazon is acquiring the technology and team of Decart, whose software helps models run efficiently across NVIDIA, Amazon and Google chips. Price undisclosed; reports say about $7.5 billion.
+> Summary: Amazon is acquiring Decart's technology and team, whose software runs models efficiently across NVIDIA, Amazon and Google chips. Reported at about $7.5B.
 
 **IN SHORT:** Amazon is acquiring the technology and team of Decart, whose software helps models run efficiently across NVIDIA, Amazon and Google chips. Price undisclosed; reports say about $7.5 billion.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -23,8 +23,21 @@ Clouds and chip makers are buying the layer that makes inference cheaper. Expect
 1. If you build on Decart's models or API, ask now about access and pricing after close.
 2. If you sell inference optimization, sharpen why a customer should buy you rather than wait for their cloud to bundle it.
 
+## Go deeper
+
+* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+
 ## Sources
 
-- [Analytics Insight, Nov 24](https://www.analyticsinsight.net/news/amazon-acquires-israeli-startup-in-reported-usd-75-billion-deal-2)
+* [Analytics Insight, Nov 24](https://www.analyticsinsight.net/news/amazon-acquires-israeli-startup-in-reported-usd-75-billion-deal-2)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** News Desk.*
+*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [Sources](#sources)

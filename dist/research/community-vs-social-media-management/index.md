@@ -17,11 +17,11 @@ The job is to represent the company on its own social accounts. Plan and publish
 
 The response part of the job is now an expectation with a clock on it. Sprout Social's 2025 Index found about three-quarters of consumers expect a brand to respond within 24 hours or sooner, and its Q4 2025 Pulse survey found 51% of people who reach out publicly expect a public acknowledgement before being moved to a private message. Those are vendor surveys, but the direction is clear: the public feed generates a queue, and the queue has a deadline.
 
-The temperament is editorial. Good social managers are writers and editors who understand format, timing and platform behaviour. They are producing a publication. Our playbook on [content with a job](https://lowob.com/research/content-with-a-job/) applies to their output: every post should have a reader, a purpose and a next action.
+The temperament is editorial. Good social managers are writers and editors who understand format, timing and platform behavior. They are producing a publication. Our playbook on [content with a job](https://lowob.com/research/content-with-a-job/) applies to their output: every post should have a reader, a purpose and a next action.
 
 ## Community management: an institution
 
-The job is to build and maintain a group of people who participate with one another, in spaces the company hosts or convenes: a Discord, a forum, a customer group, an ambassador programme, working sessions, events. Welcome new members, design the ways people can contribute, moderate, resolve conflicts, surface what members are saying to the company and recognise contribution.
+The job is to build and maintain a group of people who participate with one another, in spaces the company hosts or convenes: a Discord, a forum, a customer group, an ambassador program, working sessions, events. Welcome new members, design the ways people can contribute, moderate, resolve conflicts, surface what members are saying to the company and recognize contribution.
 
 The measures are about members, not the company: returning active members, member-to-member interaction against staff-to-member, unique contributors, time to first useful response, movement up the participation ladder, and knowledge or value created by members.
 
@@ -33,7 +33,7 @@ The temperament is hosting. Good community managers are facilitators who are com
 | --- | --- | --- |
 | Whose voice | The company's | The members' |
 | Where | The company's own accounts on public platforms | Spaces the company hosts or convenes |
-| Daily work | Plan, write, publish, reply, monitor | Welcome, moderate, connect, recognise, escalate |
+| Daily work | Plan, write, publish, reply, monitor | Welcome, moderate, connect, recognize, escalate |
 | Core measures | Reach, engagement, relevant follower growth, traffic, response time | Returning members, member-to-member help, contributors, time to first useful response |
 | Time horizon | Days and weeks | Quarters |
 | Temperament | Editor | Host |
@@ -47,7 +47,7 @@ The measures pull in different directions. A social manager is rewarded for the 
 
 The skills rarely coincide. The editor who writes a sharp thread is not automatically the host who makes a quiet member feel welcome, and the host who can calm an argument is not automatically the writer who can make a product launch land on five platforms.
 
-The staffing data makes the risk concrete. CMX found around 30% of community teams are a single person, and 17% of respondents said no one in their organisation works full time on community, the highest share the survey has recorded. Marketing was the most common reporting line at 31%, ahead of customer success and support at 19%. A one-person community function reporting into marketing is the role most likely to be asked to "also run social", and the least able to absorb it.
+The staffing data makes the risk concrete. CMX found around 30% of community teams are a single person, and 17% of respondents said no one in their organization works full time on community, the highest share the survey has recorded. Marketing was the most common reporting line at 31%, ahead of customer success and support at 19%. A one-person community function reporting into marketing is the role most likely to be asked to "also run social", and the least able to absorb it.
 
 > When one person holds both jobs, which one gets done depends on their temperament, not on what the company needs.
 

@@ -13,7 +13,7 @@ Marketing teams have argued about brand versus performance for as long as both w
 
 ## The two, defined
 
-**Performance marketing** is spending aimed at a measurable outcome in a short window: a click, a lead, an account, a purchase, attributed to the spend that produced it. It is judged in days or weeks, on cost per outcome. Its tools are the auction platforms, affiliate, creator programmes on cost-per-outcome terms, programmatic optimised to conversions. Our piece on [performance marketing as a way of paying](https://lowob.com/research/performance-marketing-way-of-paying/) sets out when those terms hold.
+**Performance marketing** is spending aimed at a measurable outcome in a short window: a click, a lead, an account, a purchase, attributed to the spend that produced it. It is judged in days or weeks, on cost per outcome. Its tools are the auction platforms, affiliate, creator programs on cost-per-outcome terms, programmatic optimized to conversions. Our piece on [performance marketing as a way of paying](https://lowob.com/research/performance-marketing-way-of-paying/) sets out when those terms hold.
 
 **Brand marketing** is spending aimed at changing what people know, believe or feel about the company, so that future outcomes become more likely and cheaper. It is judged over months or years, on recall, consideration, preference and, eventually, on the falling cost of performance marketing. Its tools are content, earned media, events, sponsorship, design, consistent presence and advertising that explains rather than asks.
 
@@ -30,7 +30,7 @@ Marketing teams have argued about brand versus performance for as long as both w
 
 They compete for the same budget and report on different clocks. In any given quarter, performance marketing can show what it produced and brand marketing cannot. The finance team, reasonably, funds what it can see.
 
-Binet and Field's work on the IPA Databank, the UK's archive of effectiveness award entries, shows why the clocks differ. In their analysis, rational, activation-style messaging produced a large direct sales effect that "decays quickly"; emotional brand priming produced a smaller effect that decayed slowly and built over time. The share of emotional campaigns reporting very large profit effects rose from 13% at one year to 30% at two years and 43% at three or more. For rational campaigns the figures were 10%, 20% and 23%. A quarterly report will always favour activation.
+Binet and Field's work on the IPA Databank, the UK's archive of effectiveness award entries, shows why the clocks differ. In their analysis, rational, activation-style messaging produced a large direct sales effect that "decays quickly"; emotional brand priming produced a smaller effect that decayed slowly and built over time. The share of emotional campaigns reporting very large profit effects rose from 13% at one year to 30% at two years and 43% at three or more. For rational campaigns the figures were 10%, 20% and 23%. A quarterly report will always favor activation.
 
 Over several quarters, the reverse problem appears. Performance marketing on its own gets more expensive: the easiest customers are found first, the auctions get more crowded, and the company is buying every customer from scratch because nobody has heard of it. The rising cost per outcome is the bill for the brand work that was not done.
 
@@ -38,7 +38,7 @@ Over several quarters, the reverse problem appears. Performance marketing on its
 
 ## How they interact
 
-Brand lowers the cost of performance. People who recognise a company click more, convert more and cost less to acquire. Binet and Field's B2B summary makes the same point: brand memories make later activation more effective, which is why brand results need a longer measurement window. Their consumer analysis also found brands with more very large brand effects saw larger reductions in price sensitivity.
+Brand lowers the cost of performance. People who recognize a company click more, convert more and cost less to acquire. Binet and Field's B2B summary makes the same point: brand memories make later activation more effective, which is why brand results need a longer measurement window. Their consumer analysis also found brands with more very large brand effects saw larger reductions in price sensitivity.
 
 The mechanism is reach into future demand. The Ehrenberg-Bass Institute's John Dawes estimates that only about 5% of business buyers are in the market for a typical category in a given quarter, derived from companies changing key suppliers roughly once every five years. Performance marketing competes for the 5%. Brand work reaches the 95% who will be in the market later, so the company is familiar when they arrive.
 

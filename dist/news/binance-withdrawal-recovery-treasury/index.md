@@ -1,15 +1,14 @@
 # Binance Says Withdrawal Recovery Is Complete After Its $6.3 Billion Theft. What Treasury Should Check
 
 Source: https://lowob.com/news/binance-withdrawal-recovery-treasury/
-Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
-Event: 2026-11-26
-Function: Distribution
-Research checked: 2026-11-29
+Publisher: lowob (https://lowob.com)
+Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route, not the exchange-wide status.
+> Summary: Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route. The exchange-wide status can hide it.
 
 **IN SHORT:** Binance said it completed recovery work for withdrawals tied to its October 29 security incident, which Reuters reported as a theft of about $6.3 billion followed by about two days of suspended withdrawals.
+
+*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -32,10 +31,28 @@ Recovery of service, customer balances, loss recovery and revised controls each 
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+## Go deeper
+
+* [Binance Hack 2026 Explained: $6.3B, TraderTraitor](https://lowob.com/research/binance-hack-2026-explained/)
+
 ## Sources
 
-- [Cointelegraph on the completed recovery](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack)
-- [Binance incident update](https://www.binance.com/en/blog/community/3229153443759566763)
-- [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
+* [Cointelegraph on the completed recovery](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack)
+* [Binance incident update](https://www.binance.com/en/blog/community/3229153443759566763)
+* [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
 
-*Written by Chris Wells for **lowob** News Desk.*
+*Written by Chris Wells for **lowob** NEWSDESK.*
+
+[All News](https://lowob.com/news/)
+
+## Content List
+
+1. [What happened](#what-happened)
+2. [Why it matters](#why-it-matters)
+3. [What we'd do](#what-wed-do)
+4. [If you already know this](#if-you-already-know-this)
+5. [Sources](#sources)
+
+### Related reading
+
+[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

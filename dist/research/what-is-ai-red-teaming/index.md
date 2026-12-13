@@ -1,5 +1,7 @@
 # What Is AI Red Teaming?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-ai-red-teaming/
 Publisher: lowob (https://lowob.com)
 Published: 2026-09-20 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Strategy
 
 AI red teaming is a structured testing exercise in which people, sometimes helped by automated tools, deliberately try to make an AI system fail: leak data, take an action it should not, produce harmful content or ignore its rules. NIST describes it as probing an AI system to find flaws and vulnerabilities. It differs from ordinary evaluation because the tester behaves like an adversary, and it is most useful when aimed at what the system can actually reach and do.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What AI red teaming means
 
@@ -28,7 +29,7 @@ NIST's *Artificial Intelligence Risk Management Framework: Generative Artificial
 
 ### What the testers attack
 
-OWASP's GenAI Red Teaming Guide, announced on 22 January 2025, frames coverage as running from model-level vulnerabilities, such as toxicity and bias, to system-level pitfalls, such as API misuse and data exposure. It pairs a threat-modelling step with a blueprint of test categories, including agentic AI, and recommends continuous monitoring with input from security, AI and legal teams.
+OWASP's GenAI Red Teaming Guide, announced on 22 January 2025, frames coverage as running from model-level vulnerabilities, such as toxicity and bias, to system-level pitfalls, such as API misuse and data exposure. It pairs a threat-modeling step with a blueprint of test categories, including agentic AI, and recommends continuous monitoring with input from security, AI and legal teams.
 
 In practice, a red team for an AI application tries prompt injection through documents and emails, attempts to extract other customers' data, pushes the system to exceed its business rules, and checks what happens when tools return unexpected output.
 

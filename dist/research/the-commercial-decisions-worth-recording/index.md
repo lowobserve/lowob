@@ -1,5 +1,7 @@
 # The Ten Commercial Decisions Worth Recording
 
+[The Build Order](/research/#the-build-order) · The commercial line
+
 Source: https://lowob.com/research/the-commercial-decisions-worth-recording/
 Publisher: lowob (https://lowob.com)
 Published: 2026-08-01 · Updated: 2026-11-17
@@ -9,7 +11,6 @@ Function: Revenue
 
 The record is the part of the brain a company must own, and it pays back fastest where decisions are frequent, similar, quickly graded and later defended. On the commercial line, ten decision classes meet that test, from discount exceptions and lead qualification to campaign spend and closed-lost reasons. Each record needs five fields (the decision, its reason, owner, status, and an expected outcome with a date to check), plus a sixth, the outcome, written back when it arrives. Start with one class, not ten.
 
-*Figure: Where this piece sits: the commercial line, where the build starts.*
 
 Every firm loses deals for reasons it has seen before. A pitch is lost on price; six months later a similar pitch is lost the same way. Nobody connects the two, because neither decision was recorded anywhere a person or an agent could find it. The context layer can now retrieve the proposal, the emails and the invoice. It cannot retrieve a reason nobody wrote down.
 
@@ -29,7 +30,7 @@ We published the test in *Where judgment arrives first*: a decision layer earns 
 | 4 | Pricing a proposal | Weekly | One sales cycle | Account owner and finance |
 | 5 | Campaign spend and reallocation | Monthly | A quarter | Budget holder |
 | 6 | Partner or channel selection | Quarterly | Two quarters | Revenue leader |
-| 7 | Account prioritisation for the quarter | Quarterly | A quarter | Revenue leader |
+| 7 | Account prioritization for the quarter | Quarterly | A quarter | Revenue leader |
 | 8 | Approving a public or marketing claim | Weekly | Weeks, or at audit | Marketing and compliance |
 | 9 | Follow-up timing and next step on key deals | Daily | Weeks | Account owner |
 | 10 | Why a deal was won or lost | Weekly | Already known | Head of sales |
@@ -62,7 +63,7 @@ Choose the place already open when the decision is made.
 | Option | Good for | Watch for |
 | --- | --- | --- |
 | A custom object or fields in the CRM | Discounts, pursue or pass, win-loss | Keep it to the six fields; avoid free text only |
-| A shared table (Airtable, a sheet, a database) | Campaign spend, partner selection, prioritisation | Needs a clear owner and an export path |
+| A shared table (Airtable, a sheet, a database) | Campaign spend, partner selection, prioritization | Needs a clear owner and an export path |
 | A document workspace (Notion or similar) | Claims approvals with attached evidence | Structure must stay consistent enough to query |
 
 Whichever you choose, apply the three tests from *Buy context, own judgment*: can every record and its history be exported in a documented format, will it survive a change of vendor, and does the company control retention and deletion?
@@ -73,7 +74,7 @@ Records fail when they depend on memory. Attach capture to moments that already 
 
 - **At approval.** A discount or price exception cannot be approved without its reason and expected outcome.
 - **At stage change.** Moving a deal to won or lost requires the reason.
-- **At the weekly review.** Pursue-or-pass and prioritisation calls are recorded in the meeting, not after it.
+- **At the weekly review.** Pursue-or-pass and prioritization calls are recorded in the meeting, not after it.
 - **At the check date.** The owner gets a reminder to record the outcome.
 
 The data shows why capture must be designed rather than requested. Validity's 2025 survey found 37% of CRM users reporting revenue lost to poor data quality, and 37% reporting colleagues fabricating data to satisfy decision-makers. Records filled in to satisfy a review are worse than no records.
@@ -120,7 +121,7 @@ A structured entry for an important decision: what was decided, why, who owns it
 
 ### Which sales decisions should be recorded?
 
-Those that are frequent, similar, quickly graded and defended: discount and price exceptions, lead qualification, pursue-or-pass on pitches, proposal pricing, campaign spend, partner selection, account prioritisation, claims approvals, follow-up timing on key deals, and win-loss reasons.
+Those that are frequent, similar, quickly graded and defended: discount and price exceptions, lead qualification, pursue-or-pass on pitches, proposal pricing, campaign spend, partner selection, account prioritization, claims approvals, follow-up timing on key deals, and win-loss reasons.
 
 ### Where should decision records live?
 

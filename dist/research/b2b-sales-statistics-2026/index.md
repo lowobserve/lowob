@@ -1,12 +1,13 @@
-# B2B Sales Statistics 2026: Cycle Length, Win Rates, Buying Groups and AI
+# B2B Sales Statistics for 2027 Planning: Cycle Length, Win Rates, Buying Groups and AI
 
 Source: https://lowob.com/research/b2b-sales-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
+Published: 2026-11-29
 Function: Revenue
 Research checked: 2026-11-28
 
-> Summary: Sourced B2B sales statistics for 2026: sales cycle length, win rates, buying group size, quota misses and how AI is changing each. Every row dated and linked.
+> Summary: Sourced B2B sales statistics to plan 2027 on: sales cycle length, win rates, buying group size, quota misses and how AI changes each. Every row dated and linked.
 
 <section id="answer">
 

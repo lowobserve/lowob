@@ -1,15 +1,16 @@
 # What Is LLM Observability?
 
+[The Build Order](/research/#the-build-order) · Agents
+
 Source: https://lowob.com/research/what-is-llm-observability/
 Publisher: lowob (https://lowob.com)
 Published: 2026-05-31 · Updated: 2026-11-17
 Function: Strategy
 
-> Summary: LLM observability extends application monitoring to systems whose outputs vary from run to run. It rests on traces of each request, cost and latency data, and evaluations of quality. OpenTelemetry is standardising the format, but the conventions are still in development.
+> Summary: LLM observability extends application monitoring to systems whose outputs vary from run to run. It rests on traces of each request, cost and latency data, and evaluations of quality. OpenTelemetry is standardizing the format, but the conventions are still in development.
 
 LLM observability is the practice of recording what an AI application did on every run, including the prompts, model responses, tool and retrieval steps, tokens, cost, latency and quality scores, so a team can see why it behaved as it did. Ordinary monitoring tells you a service is up. Observability for LLMs tells you whether the answer was right, what it cost and which step went wrong.
 
-*Figure: Agents are the reasoning layer, and they touch every stage of the build.*
 
 ## What LLM observability means
 
@@ -29,7 +30,7 @@ It has three layers.
 
 **Content capture.** The conventions keep prompts and completions out of span attributes and make content capture opt-in. That matters for a commercial team: a trace of a sales agent may contain client names, pricing and email text. Decide what is retained, for how long and who can read it before turning capture on.
 
-**Evaluations.** Langfuse lists model-based evaluations, user feedback and manual labelling as the main methods. The model-based approach, often called LLM-as-a-judge, was studied by Zheng and colleagues in 2023. Strong judges matched human preferences over 80% of the time, about the level at which humans agree with each other. The same paper documents position, verbosity and self-enhancement biases, so automated scores need periodic checks against human review.
+**Evaluations.** Langfuse lists model-based evaluations, user feedback and manual labeling as the main methods. The model-based approach, often called LLM-as-a-judge, was studied by Zheng and colleagues in 2023. Strong judges matched human preferences over 80% of the time, about the level at which humans agree with each other. The same paper documents position, verbosity and self-enhancement biases, so automated scores need periodic checks against human review.
 
 **Security.** The UK NCSC recommends logging LLM inputs and outputs and tool or API calls in enough detail to spot suspicious activity. The trace that helps an engineer debug is the same one that helps a security team investigate a prompt injection.
 
@@ -84,7 +85,7 @@ Yes. It has GenAI semantic conventions for model calls, tools and agents, though
 
 ## Related research
 
-- [Top 5 LLM Observability and Evaluation Platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Top 10 LLM Observability and Evaluation Platforms (2027)](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
 - [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
 - [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
 - [What Is Synthetic Data?](https://lowob.com/research/what-is-synthetic-data/)
