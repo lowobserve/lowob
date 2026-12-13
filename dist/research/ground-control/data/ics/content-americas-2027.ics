@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Content Americas 2027
+BEGIN:VEVENT
+UID:content-americas-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270122
+SUMMARY:Content Americas 2027
+LOCATION:Hilton Miami Downtown\, Miami\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.c21media.net/department/marketing/content-americas-2027-confirms-dates
+ -and-opens-for-registrations-with-54-off-super-earlybird-rate/XXX/\nDeta
+ ils: https://lowob.com/research/ground-control/events/content-americas-2
+ 027/
+URL:https://lowob.com/research/ground-control/events/content-americas-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

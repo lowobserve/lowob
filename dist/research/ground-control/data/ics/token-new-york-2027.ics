@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TOKEN2049 New York 2027
+BEGIN:VEVENT
+UID:token-new-york-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:TOKEN2049 New York 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //www.token2049.com/\nDetails: https://lowob.com/research/ground-control
+ /events/token-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/token-new-york-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

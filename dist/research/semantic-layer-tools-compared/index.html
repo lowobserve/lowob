@@ -55,7 +55,7 @@
 <figure class="bo-figure handoff-figure" id="figure-1"><img alt="Key numbers: $40 Cube Starter, $40 per developer per month plus compute; $100 Starter, $100 per user per month, 5,000 queried metrics a month" decoding="async" loading="lazy" src="/assets/research/visuals/semantic-layer-tools-compared-at-a-glance.svg" width="1200" height="492"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: the key facts in this piece.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
 
 <h2 id="what-is-a-semantic-layer-in-one-paragraph">What is a semantic layer, in one paragraph?</h2>
-<p>It's a translation layer between your tables and your questions. You write down, once, that "net revenue" means a sum of one column minus refunds, joined to customers on a key, sliced by month. Every tool then asks the layer for "net revenue by month" and the layer writes the SQL. Without one, each dashboard writes its own logic and the numbers drift. Our explainer on <a href="/research/what-is-a-semantic-layer/">what a semantic layer is</a> goes slower.</p>
+<p>It's a translation layer between your tables and your questions. You write down, once, that "net revenue" means a sum of one column minus refunds, joined to customers on a key, sliced by month. Every tool then asks the layer for "net revenue by month" and the layer writes the SQL. Without one, each dashboard writes its own logic and the numbers drift. The explainer on <a href="/research/what-is-a-semantic-layer/">what a semantic layer is</a> goes slower.</p>
 <p>For AI, this matters more. An agent writing SQL against raw tables guesses at business rules. An agent asking a semantic layer for a named metric can't redefine it.</p>
 <h2 id="semantic-layer-tools-compared">Semantic layer tools compared</h2>
 <div id="compare">
@@ -115,7 +115,7 @@
 <td>Power BI, Tableau, Sigma</td>
 <td>Inside Databricks</td>
 <td>Billed through Databricks use; no separate list price found</td>
-<td>Not covered in the docs we checked</td>
+<td>Not covered in the docs checked</td>
 </tr>
 <tr>
 <td><strong>Looker (LookML)</strong></td>
@@ -225,7 +225,7 @@
 </tr>
 </tbody>
 </table>
-<p>The safest pattern we've seen documented is AtScale's <code>get_outbound_queries</code> and Cube's tool-level token scopes: you can see the SQL behind an answer and restrict what an agent may touch. Whatever you pick, start agents on read-only tools.</p>
+<p>The safest pattern documented so far is AtScale's <code>get_outbound_queries</code> and Cube's tool-level token scopes: you can see the SQL behind an answer and restrict what an agent may touch. Whatever you pick, start agents on read-only tools.</p>
 <h2 id="how-wed-test-it">How we'd test it</h2>
 <p>Run the same five checks on your top two candidates for two weeks:</p>
 <ol>
@@ -236,7 +236,7 @@
 <li><strong>Exit cost:</strong> export the definitions and check you could rebuild them elsewhere.</li>
 </ol>
 <h2 id="our-verdict-by-use-case">Our verdict, by use case</h2>
-<p>We score each tool on five criteria, one point each: open or exportable definitions, breadth of query APIs, documented MCP access, public pricing, and hosting flexibility. A point is awarded only where the vendor's own documentation shows it.</p>
+<p>Each tool is scored on five criteria, one point each: open or exportable definitions, breadth of query APIs, documented MCP access, public pricing, and hosting flexibility. A point is awarded only where the vendor's own documentation shows it.</p>
 <table>
 <thead>
 <tr>
@@ -275,7 +275,7 @@
 <td>Databricks metric views</td>
 <td>2/5</td>
 <td>Databricks-only shops using Genie</td>
-<td>Agent access outside Databricks (MCP not documented in what we checked)</td>
+<td>Agent access outside Databricks (MCP not documented in the docs checked)</td>
 </tr>
 <tr>
 <td>Looker</td>
@@ -285,7 +285,7 @@
 </tr>
 </tbody>
 </table>
-<p>Our read: <strong>for most commercial teams with a modern stack, it's dbt versus Cube.</strong> Pick dbt if your analysts already live in a dbt project. Pick Cube if you need APIs for products, or a self-hosted open core.</p>
+<p>The <b>lowob</b> read: <strong>for most commercial teams with a modern stack, it's dbt versus Cube.</strong> Pick dbt if your analysts already live in a dbt project. Pick Cube if you need APIs for products, or a self-hosted open core.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
 <li>List your five most disputed metrics and who currently defines each.</li>
@@ -300,7 +300,7 @@ Pick dbt if your models already live in dbt and your team writes YAML in that pr
 Yes, with limits. Cube Core is open source, and Cube Cloud has a free tier with 1,000 daily requests. dbt's MetricFlow engine is Apache 2.0, but defining and querying metrics through the hosted dbt Semantic Layer needs a Starter or Enterprise plan.</p><h3>Do I need a separate semantic layer if I use Snowflake or Databricks?</h3><p>
 Not always. Snowflake semantic views and Databricks metric views keep definitions inside the warehouse. A separate layer earns its place when you run more than one warehouse or need many BI tools and APIs served the same way.</p><h3>How do AI agents use a semantic layer?</h3><p>
 Through an API or an MCP server. The agent asks for a named metric with dimensions and filters, and the layer writes the SQL. That's safer than letting a model write SQL against raw tables, because the business logic is fixed.</p><h3>Which semantic layer tools have an MCP server?</h3><p>
-dbt (self-hosted and remote), Cube (hosted, all plans), AtScale, Snowflake (managed server with a Cortex Analyst tool) and Looker (managed server). We didn't find an MCP server for Databricks metric views in the docs we checked.</p><h3>What does a semantic layer cost?</h3><p>
+dbt (self-hosted and remote), Cube (hosted, all plans), AtScale, Snowflake (managed server with a Cortex Analyst tool) and Looker (managed server). No MCP server for Databricks metric views turned up in the docs checked.</p><h3>What does a semantic layer cost?</h3><p>
 dbt Starter is $100 per user per month with 5,000 queried metrics. Cube Cloud runs from free to $80 per developer per month before compute. AtScale prices per deployed semantic object and doesn't publish rates. Warehouse-native options bill through warehouse use.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Write down your five most disputed metrics this week and define one of them in dbt or Cube. Then read how a semantic layer differs from a <a href="/research/semantic-layer-vs-knowledge-graph/">knowledge graph</a> and where both fit in a <a href="/research/what-is-a-context-graph/">context graph</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside><section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
 <li><a href="https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl">dbt docs: About the dbt Semantic Layer</a></li>
 <li><a href="https://docs.getdbt.com/docs/build/about-metricflow">dbt docs: About MetricFlow</a></li>

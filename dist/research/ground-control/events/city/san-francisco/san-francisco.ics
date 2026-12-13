@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in San Francisco\, 2027
+BEGIN:VEVENT
+UID:rsac-2027-conference@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:RSAC 2027 Conference
+LOCATION:Moscone Center (747 Howard St) and Yerba Buena Center for the Ar
+ ts\, San Francisco\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.rsaconference.com/usa\nDetails: https://lowob.com/research/ground-cont
+ rol/events/rsac-conference-2027/
+URL:https://lowob.com/research/ground-control/events/rsac-conference-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atlassian-team-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Atlassian Team '27
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.atlassian.com/company/events/team\nDetails: https://lowob.com/research
+ /ground-control/events/atlassian-team-2027/
+URL:https://lowob.com/research/ground-control/events/atlassian-team-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270606
+SUMMARY:NAACL 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://20
+ 27.naacl.org/\nDetails: https://lowob.com/research/ground-control/events
+ /naacl-2027/
+URL:https://lowob.com/research/ground-control/events/naacl-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-build-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:Microsoft Build 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://bu
+ ild.microsoft.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/microsoft-build-2027/
+URL:https://lowob.com/research/ground-control/events/microsoft-build-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:databricks-data-ai-summit@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Data + AI Summit 2027
+LOCATION:Moscone Center (North\, West and South)\, San Francisco\, United
+  States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.databricks.com/dataaisummit\nDetails: https://lowob.com/research/groun
+ d-control/events/data-ai-summit-2027/
+URL:https://lowob.com/research/ground-control/events/data-ai-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-engineer-world-s-fair@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:AI Engineer World's Fair 2027
+LOCATION:Moscone West\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ai.engineer/worldsfair/2027\nDetails: https://lowob.com/research/groun
+ d-control/events/ai-engineer-worlds-fair-2027/
+URL:https://lowob.com/research/ground-control/events/ai-engineer-worlds-f
+ air-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-breakpoint-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Solana Breakpoint 2027
+LOCATION:Pier 48\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://so
+ lana.com/breakpoint\nDetails: https://lowob.com/research/ground-control/
+ events/solana-breakpoint-2027/
+URL:https://lowob.com/research/ground-control/events/solana-breakpoint-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dreamforce-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Dreamforce 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground
+ -control/events/dreamforce-2027/
+URL:https://lowob.com/research/ground-control/events/dreamforce-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

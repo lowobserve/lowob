@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NexTech Week Tokyo 2027 Spring (incl. AI EXPO TOKYO)
+BEGIN:VEVENT
+UID:nextech-week-tokyo-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:NexTech Week Tokyo 2027 Spring (incl. AI EXPO TOKYO)
+LOCATION:Tokyo Big Sight\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.nextech-week.jp/en\nDetails: https://lowob.com/research/ground-control
+ /events/nextech-week-tokyo-spring-2027/
+URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-s
+ pring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SusHi Tech Tokyo 2027
+BEGIN:VEVENT
+UID:sushi-tech-tokyo-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:SusHi Tech Tokyo 2027
+LOCATION:Tokyo Big Sight\, West Exhibition Halls 1-4\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://su
+ shitech-startup.metro.tokyo.lg.jp/en/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/sushi-tech-tokyo-2027/
+URL:https://lowob.com/research/ground-control/events/sushi-tech-tokyo-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

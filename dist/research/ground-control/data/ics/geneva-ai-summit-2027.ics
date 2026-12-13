@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geneva AI Summit 2027
+BEGIN:VEVENT
+UID:geneva-ai-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270623
+SUMMARY:Geneva AI Summit 2027
+LOCATION:Palexpo\, Geneva\, Switzerland
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.bakom.admin.ch/en/geneva-ai-summit-2027-international-summit-on-artifi
+ cial-intelligence-in-geneva\nDetails: https://lowob.com/research/ground-
+ control/events/geneva-ai-summit-2027/
+URL:https://lowob.com/research/ground-control/events/geneva-ai-summit-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Latitude59 2027
+BEGIN:VEVENT
+UID:latitude59-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:Latitude59 2027
+LOCATION:Kultuurikatel\, Tallinn\, Estonia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://la
+ titude59.ee/\nDetails: https://lowob.com/research/ground-control/events/
+ latitude59-2027/
+URL:https://lowob.com/research/ground-control/events/latitude59-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

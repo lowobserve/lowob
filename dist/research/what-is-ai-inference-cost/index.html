@@ -21,7 +21,7 @@
 </thead>
 <tbody>
 <tr id="fact-1">
-<td>Cheapest current model we price</td>
+<td>Cheapest current model priced here</td>
 <td>Claude Haiku 5.5: $0.10 input, $0.50 output per 1M tokens (prompts up to 100,000 tokens)</td>
 </tr>
 <tr id="fact-2">
@@ -110,7 +110,7 @@
 </tbody>
 </table></div>
 <h2 id="how-much-does-ai-inference-cost-per-1m-tokens">How much does AI inference cost per 1M tokens?</h2>
-<p>These are list prices from each provider's own pricing page, standard tier, US dollars per million tokens, checked November 28, 2026. Providers change prices often; their pages win. Two Google prices change within weeks of this check, so we show the new price and note the current one.</p>
+<p>These are list prices from each provider's own pricing page, standard tier, US dollars per million tokens, checked November 28, 2026. Providers change prices often; their pages win. Two Google prices change within weeks of this check, so the new price is shown and the current one noted.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -221,7 +221,7 @@
 <p>Prices per token have collapsed. Stanford's AI Index 2025 found the cost of GPT-3.5-level performance (64.8% on the MMLU benchmark) fell from $20 per million tokens in November 2022 to $0.07 in October 2024, more than 280-fold. Epoch AI estimated declines of 9 to 900 times a year, depending on the task and the performance level.</p>
 <p>But usage per task has climbed. An agent re-reads its instructions, tools and history on every step. Reasoning settings add thinking tokens billed as output. Anthropic reported in June 2025 that its agents used about 4 times the tokens of chat, and its multi-agent research system about 15 times, and that token usage alone explained 80% of the variance in performance on a browsing evaluation. More tokens often means better answers, which is exactly why bills grow.</p>
 <h2 id="what-does-a-real-task-cost-four-worked-examples">What does a real task cost? Four worked examples</h2>
-<p>All token counts below are illustrative; the prices are the list prices above. We ignore cache-write charges and taxes to keep the math readable.</p>
+<p>All token counts below are illustrative; the prices are the list prices above. Cache-write charges and taxes are ignored to keep the math readable.</p>
 <p><strong>1. Overnight CRM enrichment.</strong> 2,000 records a night, each 3,000 input and 200 output tokens. That's 6 million input and 400,000 output tokens.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
@@ -377,7 +377,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Our view:</strong> the biggest saving is rarely a better price. It's not sending a hard model an easy job, and not re-sending the same 20,000 tokens of context uncached. Fix those two before you negotiate.</p>
+<p><strong><b>lowob</b>'s view:</strong> the biggest saving is rarely a better price. It's not sending a hard model an easy job, and not re-sending the same 20,000 tokens of context uncached. Fix those two before you negotiate.</p>
 <p><strong>Checklist for a cost review:</strong></p>
 <ul>
 <li>[ ] Tokens in and out logged per task, as well as per day</li>
@@ -395,7 +395,7 @@
 <li>Turn on caching for repeated prefixes and move non-urgent jobs to batch.</li>
 <li>Report cost per useful result monthly, and plan next year's budget from it.</li>
 </ol>
-<section class="bo-faq"><p class="tool-inline">Our <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> works out cost per task and gross margin under four pricing models. It's free. <a href="/tools/">More free tools</a>.</p>
+<section class="bo-faq"><p class="tool-inline">The <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> works out cost per task and gross margin under four pricing models. It's free. <a href="/tools/">More free tools</a>.</p>
 <h2 id="common-questions">Common questions</h2><h3>What is AI inference cost?</h3><p>
 The recurring cost of running an AI model each time it answers a request. For API models it's billed per token: you pay one rate for the tokens the model reads (input) and a higher rate for the tokens it writes (output).</p><h3>How much does AI inference cost per 1M tokens?</h3><p>
 As of November 28, 2026, list prices for current models range from $0.10 input and $0.50 output (Claude Haiku 5.5, short prompts) to $8 input and $40 output (top-tier models from Anthropic and OpenAI). Mid-tier models such as Claude Sonnet 5.5 and gpt-6.2-sol cost $2 input and $10 output.</p><h3>What is the difference between AI training cost and inference cost?</h3><p>

@@ -1,14 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 IAB NewFronts
 BEGIN:VEVENT
 UID:iab-newfronts-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270326
-SUMMARY:IAB NewFronts 2027
-URL:https://lowob.com/research/ground-control/events/#iab-newfronts-2027
-DESCRIPTION:Presentations at partner venues across New York City; IAB Stage on Mar 24, New York City
+SUMMARY:2027 IAB NewFronts
+LOCATION:New York\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.iab.com/events/2027-iab-newfronts/\nDetails: https://lowob.com/researc
+ h/ground-control/events/iab-newfronts-2027/
+URL:https://lowob.com/research/ground-control/events/iab-newfronts-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

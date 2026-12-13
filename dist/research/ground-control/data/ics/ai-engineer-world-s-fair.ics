@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI Engineer World's Fair 2027
 BEGIN:VEVENT
 UID:ai-engineer-world-s-fair@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
-SUMMARY:AI Engineer World's Fair
-URL:https://lowob.com/research/ground-control/events/#ai-engineer-world-s-fair
-DESCRIPTION:Moscone West\, San Francisco
+SUMMARY:AI Engineer World's Fair 2027
+LOCATION:Moscone West\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ai.engineer/worldsfair/2027\nDetails: https://lowob.com/research/groun
+ d-control/events/ai-engineer-worlds-fair-2027/
+URL:https://lowob.com/research/ground-control/events/ai-engineer-worlds-f
+ air-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

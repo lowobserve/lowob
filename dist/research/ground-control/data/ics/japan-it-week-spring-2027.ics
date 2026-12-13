@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan IT Week Spring 2027
+BEGIN:VEVENT
+UID:japan-it-week-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Japan IT Week Spring 2027
+LOCATION:Tokyo Big Sight\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.japan-it.jp/spring/en-gb.html\nDetails: https://lowob.com/research/gro
+ und-control/events/japan-it-week-spring-2027/
+URL:https://lowob.com/research/ground-control/events/japan-it-week-spring
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

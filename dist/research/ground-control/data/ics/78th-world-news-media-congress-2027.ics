@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:78th World News Media Congress 2027
+BEGIN:VEVENT
+UID:wan-ifra-world-news-media-congress-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:78th World News Media Congress 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://wa
+ n-ifra.org/event_categories/conferences/\nDetails: https://lowob.com/res
+ earch/ground-control/events/78th-world-news-media-congress-2027/
+URL:https://lowob.com/research/ground-control/events/78th-world-news-medi
+ a-congress-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

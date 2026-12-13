@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Summit Brazil 2027
+BEGIN:VEVENT
+UID:south-summit-brazil-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:South Summit Brazil 2027
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.southsummit.io/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/south-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/south-summit-brazil-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

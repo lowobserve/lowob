@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cybertech Global Tel Aviv 2027
+BEGIN:VEVENT
+UID:cybertech-global-tel-aviv-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Cybertech Global Tel Aviv 2027
+LOCATION:EXPO Tel Aviv\, Israel
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.cybertechisrael.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/cybertech-global-tel-aviv-2027/
+URL:https://lowob.com/research/ground-control/events/cybertech-global-tel
+ -aviv-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GISEC Global 2027
+BEGIN:VEVENT
+UID:gisec-global-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:GISEC Global 2027
+LOCATION:Dubai Exhibition Centre (DEC)\, Expo City Dubai\, per the page b
+ ody\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gisec.ae/about-the-show\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/gisec-global-2027/
+URL:https://lowob.com/research/ground-control/events/gisec-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

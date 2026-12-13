@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Money20/20 Asia 2027
 BEGIN:VEVENT
 UID:money20-20-asia@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
-SUMMARY:Money20/20 Asia
-URL:https://lowob.com/research/ground-control/events/#money20-20-asia
-DESCRIPTION:Queen Sirikit National Convention Center\, Bangkok
+SUMMARY:Money20/20 Asia 2027
+LOCATION:Bangkok\, Thailand
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
+ ia.money2020.com/attend/thailand-bkk\nDetails: https://lowob.com/researc
+ h/ground-control/events/money20-20-asia-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-asia-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,14 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UNBOUND 2027 (HubSpot\; formerly INBOUND)
 BEGIN:VEVENT
 UID:hubspot-unbound-2027-formerly-inbound@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
-SUMMARY:HubSpot UNBOUND 2027 (formerly INBOUND)
-URL:https://lowob.com/research/ground-control/events/#hubspot-unbound-2027-formerly-inbound
-DESCRIPTION:Boston, MA
+SUMMARY:UNBOUND 2027 (HubSpot\; formerly INBOUND)
+LOCATION:Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://un
+ bound.hubspot.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/unbound-2027/
+URL:https://lowob.com/research/ground-control/events/unbound-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,14 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SXSW 2027
 BEGIN:VEVENT
-UID:sxsw-2027@lowob.com
-DTSTAMP:20261209T000000Z
+UID:sxsw-2027-podcast-festival-with-podcast-movement-evolutions@lowob.com
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
 SUMMARY:SXSW 2027
-URL:https://lowob.com/research/ground-control/events/#sxsw-2027
-DESCRIPTION:Venues across downtown Austin, Austin
+LOCATION:Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sx
+ sw.com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/sxsw-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

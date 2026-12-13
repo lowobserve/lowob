@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CPDP 2027 (Computers\, Privacy and Data Protection)\, 20th e
+ dition
+BEGIN:VEVENT
+UID:cpdp-20th-edition-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:CPDP 2027 (Computers\, Privacy and Data Protection)\, 20th editio
+ n
+LOCATION:Brussels\, Belgium
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.cpdpconferences.org/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/cpdp-20th-edition-2027/
+URL:https://lowob.com/research/ground-control/events/cpdp-20th-edition-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

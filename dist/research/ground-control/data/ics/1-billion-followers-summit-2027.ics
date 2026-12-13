@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1 Billion Followers Summit 2027
+BEGIN:VEVENT
+UID:1-billion-followers-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:1 Billion Followers Summit 2027
+LOCATION:Jumeirah Emirates Towers\, DIFC and Museum of the Future\, Dubai
+ \, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.1billionsummit.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/1-billion-followers-summit-2027/
+URL:https://lowob.com/research/ground-control/events/1-billion-followers-
+ summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

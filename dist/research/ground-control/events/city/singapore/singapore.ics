@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Singapore\, 2027
+BEGIN:VEVENT
+UID:black-hat-asia-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270304
+SUMMARY:Black Hat Asia 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
+ -control/events/black-hat-asia-2027/
+URL:https://lowob.com/research/ground-control/events/black-hat-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:campaign360-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:Campaign360 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.campaignasia.com/events\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/campaign360-2027/
+URL:https://lowob.com/research/ground-control/events/campaign360-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asia-tech-x-singapore-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Asia Tech x Singapore (ATxSG) 2027
+LOCATION:Singapore EXPO (ATxEnterprise) and Capella Singapore (ATxSummit)
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
+ iatechxsg.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/asia-tech-x-singapore-2027/
+URL:https://lowob.com/research/ground-control/events/asia-tech-x-singapor
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-asia-pacific-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:NRF 2027: Retail's Big Show Asia Pacific
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://nr
+ fbigshowapac.nrf.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/nrf-asia-pacific-2027/
+URL:https://lowob.com/research/ground-control/events/nrf-asia-pacific-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:SuperAI 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.superai.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/superai-2027/
+URL:https://lowob.com/research/ground-control/events/superai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sibos-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Sibos 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.sibos.com/about/future-sibos\nDetails: https://lowob.com/research/grou
+ nd-control/events/sibos-2027/
+URL:https://lowob.com/research/ground-control/events/sibos-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:token2049-singapore@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:TOKEN2049 Singapore 2027
+LOCATION:Marina Bay Sands\, 10 Bayfront Avenue\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://to
+ ken2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/token-singapore-2027/
+URL:https://lowob.com/research/ground-control/events/token-singapore-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-international-cyber-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Singapore International Cyber Week (SICW) 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://si
+ cw.gov.sg/\nDetails: https://lowob.com/research/ground-control/events/si
+ ngapore-international-cyber-week-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-internatio
+ nal-cyber-week-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechfestival.sg/\nDetails: https://lowob.com/research/ground-contro
+ l/events/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fe
+ stival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

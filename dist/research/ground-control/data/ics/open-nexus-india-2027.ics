@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Open Nexus India 2027 (incl. KubeCon + CloudNativeCon India\
+ , PyTorch Conference\, AGNTSummit)
+BEGIN:VEVENT
+UID:open-nexus-india-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+SUMMARY:Open Nexus India 2027 (incl. KubeCon + CloudNativeCon India\, PyT
+ orch Conference\, AGNTSummit)
+LOCATION:Bengaluru\, India
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
+ ents.linuxfoundation.org/kubecon-cloudnativecon-india/\nDetails: https:/
+ /lowob.com/research/ground-control/events/open-nexus-india-2027/
+URL:https://lowob.com/research/ground-control/events/open-nexus-india-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

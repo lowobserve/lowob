@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events\, November 2027
+BEGIN:VEVENT
+UID:hong-kong-fintech-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Hong Kong FinTech Week x StartmeupHK 2027
+LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\,
+  Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/hong-kong-fintech-week-x-startmeuphk-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-we
+ ek-x-startmeuphk-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-saudi-arabia-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Seamless Saudi Arabia 2027
+LOCATION:Riyadh Front\, Saudi Arabia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-saudi-arabia/index.stm\nDetails: htt
+ ps://lowob.com/research/ground-control/events/seamless-saudi-arabia-2027
+ /
+URL:https://lowob.com/research/ground-control/events/seamless-saudi-arabi
+ a-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vidcon-x-lions-creators-at-insight-to-impact@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:VidCon 2027
+LOCATION:Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.vidcon.com/\nDetails: https://lowob.com/research/ground-control/events
+ /vidcon-2027/
+URL:https://lowob.com/research/ground-control/events/vidcon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brandweek-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271111
+SUMMARY:Brandweek 2027
+LOCATION:Omni Frisco Hotel at The Star\, Frisco\, Dallas area (Frisco)\, 
+ TX\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
+ ent.adweek.com/brandweek\nDetails: https://lowob.com/research/ground-con
+ trol/events/brandweek-2027/
+URL:https://lowob.com/research/ground-control/events/brandweek-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kubecon-cloudnativecon-north-america-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:KubeCon + CloudNativeCon North America 2027
+LOCATION:New Orleans\, LA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
+ ents.linuxfoundation.org/kubecon-cloudnativecon-north-america/\nDetails:
+  https://lowob.com/research/ground-control/events/kubecon-cloudnativecon
+ -north-america-2027/
+URL:https://lowob.com/research/ground-control/events/kubecon-cloudnativec
+ on-north-america-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://we
+ bsummit.com\nDetails: https://lowob.com/research/ground-control/events/w
+ eb-summit-2027/
+URL:https://lowob.com/research/ground-control/events/web-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketingprofs-b2b-forum-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:MarketingProfs B2B Forum 2027
+LOCATION:Omni Boston Hotel at the Seaport\, Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mp
+ b2b.marketingprofs.com/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/marketingprofs-b2b-forum-2027/
+URL:https://lowob.com/research/ground-control/events/marketingprofs-b2b-f
+ orum-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechfestival.sg/\nDetails: https://lowob.com/research/ground-contro
+ l/events/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fe
+ stival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b-marketing-expo-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:B2B Marketing Expo 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.b2bmarketingexpo.co.uk/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/b2b-marketing-expo-2027/
+URL:https://lowob.com/research/ground-control/events/b2b-marketing-expo-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-future-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271122
+SUMMARY:Dubai Future Week 2027
+LOCATION:Emirates Towers and the Museum of the Future\, Dubai\, United Ar
+ ab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.dubaifutureweek.com/en\nDetails: https://lowob.com/research/ground-con
+ trol/events/dubai-future-week-2027/
+URL:https://lowob.com/research/ground-control/events/dubai-future-week-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-for-retail-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271124
+SUMMARY:Tech for Retail 2027
+LOCATION:Paris\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.techforretail.com/en\nDetails: https://lowob.com/research/ground-contr
+ ol/events/tech-for-retail-2027/
+URL:https://lowob.com/research/ground-control/events/tech-for-retail-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

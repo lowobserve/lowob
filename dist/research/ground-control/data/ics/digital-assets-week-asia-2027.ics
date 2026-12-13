@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digital Assets Week Asia 2027 (Hong Kong)
+BEGIN:VEVENT
+UID:digital-assets-week-asia-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Digital Assets Week Asia 2027 (Hong Kong)
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://da
+ week.org/\nDetails: https://lowob.com/research/ground-control/events/dig
+ ital-assets-week-asia-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-
+ asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

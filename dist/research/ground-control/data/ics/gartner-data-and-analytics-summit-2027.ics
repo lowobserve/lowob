@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Data & Analytics Summit 2027
+BEGIN:VEVENT
+UID:gartner-data-analytics-summit@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:Gartner Data & Analytics Summit 2027
+LOCATION:Gaylord Palms Resort & Convention Center\, Orlando\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/na/data-analytics-us\nDetails: https://lowo
+ b.com/research/ground-control/events/gartner-data-and-analytics-summit-2
+ 027/
+URL:https://lowob.com/research/ground-control/events/gartner-data-and-ana
+ lytics-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Money20/20 Europe 2027
 BEGIN:VEVENT
 UID:money20-20-europe@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
-SUMMARY:Money20/20 Europe
-URL:https://lowob.com/research/ground-control/events/#money20-20-europe
-DESCRIPTION:RAI\, Amsterdam
+SUMMARY:Money20/20 Europe 2027
+LOCATION:RAI Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://eu
+ rope.money2020.com/\nDetails: https://lowob.com/research/ground-control/
+ events/money20-20-europe-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-europe-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

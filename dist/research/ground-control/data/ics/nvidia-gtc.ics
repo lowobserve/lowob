@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NVIDIA GTC 2027
 BEGIN:VEVENT
 UID:nvidia-gtc@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
-SUMMARY:NVIDIA GTC
-URL:https://lowob.com/research/ground-control/events/#nvidia-gtc
-DESCRIPTION:San Jose
+SUMMARY:NVIDIA GTC 2027
+LOCATION:San Jose McEnery Convention Center and other venues around downt
+ own San Jose\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/nvidia-gtc-2027/
+URL:https://lowob.com/research/ground-control/events/nvidia-gtc-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

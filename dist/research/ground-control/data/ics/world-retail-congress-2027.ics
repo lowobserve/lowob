@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:World Retail Congress 2027
+BEGIN:VEVENT
+UID:world-retail-congress-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:World Retail Congress 2027
+LOCATION:Marriott\, Milan\, Italy
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.worldretailcongress.com/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/world-retail-congress-2027/
+URL:https://lowob.com/research/ground-control/events/world-retail-congres
+ s-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

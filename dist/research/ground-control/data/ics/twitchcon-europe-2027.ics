@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TwitchCon Europe 2027 (Berlin)
 BEGIN:VEVENT
 UID:twitchcon-europe-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
-SUMMARY:TwitchCon Europe 2027
-URL:https://lowob.com/research/ground-control/events/#twitchcon-europe-2027
-DESCRIPTION:Messe Berlin, Berlin, Germany
+SUMMARY:TwitchCon Europe 2027 (Berlin)
+LOCATION:Messe Berlin\, Germany
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://tw
+ itchcon.com/\nDetails: https://lowob.com/research/ground-control/events/
+ twitchcon-europe-2027/
+URL:https://lowob.com/research/ground-control/events/twitchcon-europe-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

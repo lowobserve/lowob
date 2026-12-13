@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IAB Public Policy & Legal Summit 2027
+BEGIN:VEVENT
+UID:iab-public-policy-and-legal-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:IAB Public Policy & Legal Summit 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:These dates come from an organizer announcement. They are not
+  yet on the event's own page.\nOrganizer: https://www.iab.com/news/iab-a
+ nnounces-2027-events/\nDetails: https://lowob.com/research/ground-contro
+ l/events/iab-public-policy-and-legal-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iab-public-policy-an
+ d-legal-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

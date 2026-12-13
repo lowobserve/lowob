@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digital Assets Week Dubai 2027
+BEGIN:VEVENT
+UID:digital-assets-week-dubai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Digital Assets Week Dubai 2027
+LOCATION:Dubai Exhibition Centre\, United Arab Emirates
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //daweek.org/dubai\nDetails: https://lowob.com/research/ground-control/e
+ vents/digital-assets-week-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-
+ dubai-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

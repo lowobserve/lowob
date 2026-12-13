@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INCYBER Forum Europe 2027 (formerly FIC)
+BEGIN:VEVENT
+UID:incyber-forum-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:INCYBER Forum Europe 2027 (formerly FIC)
+LOCATION:Lille Grand Palais\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://eu
+ rope.forum-incyber.com/en/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/incyber-forum-europe-2027/
+URL:https://lowob.com/research/ground-control/events/incyber-forum-europe
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

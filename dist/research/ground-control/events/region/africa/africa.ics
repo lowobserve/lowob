@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Africa\, 2027
+BEGIN:VEVENT
+UID:africa-tech-summit-nairobi-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Africa Tech Summit Nairobi 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://af
+ ricatechsummit.com/\nDetails: https://lowob.com/research/ground-control/
+ events/africa-tech-summit-nairobi-2027/
+URL:https://lowob.com/research/ground-control/events/africa-tech-summit-n
+ airobi-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adopting-bitcoin-cape-town-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:Adopting Bitcoin Cape Town 2027
+LOCATION:Workshop17 Watershed\, V&A Waterfront\, Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://za
+ 27.adoptingbitcoin.org/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/adopting-bitcoin-cape-town-2027/
+URL:https://lowob.com/research/ground-control/events/adopting-bitcoin-cap
+ e-town-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gitex-africa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:GITEX Africa 2027
+LOCATION:Marrakech\, Morocco
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //gitexafrica.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/gitex-africa-2027/
+URL:https://lowob.com/research/ground-control/events/gitex-africa-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deep-learning-indaba-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270717
+SUMMARY:Deep Learning Indaba 2027
+LOCATION:University of the Witwatersrand\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://de
+ eplearningindaba.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/deep-learning-indaba-2027/
+URL:https://lowob.com/research/ground-control/events/deep-learning-indaba
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fipp-world-media-congress-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:FIPP World Media Congress 2027
+LOCATION:Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
+ ppcongress.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/fipp-world-media-congress-2027/
+URL:https://lowob.com/research/ground-control/events/fipp-world-media-con
+ gress-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-africa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271027
+SUMMARY:Seamless Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-africa/index.stm\nDetails: https://l
+ owob.com/research/ground-control/events/seamless-africa-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-africa-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

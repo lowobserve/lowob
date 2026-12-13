@@ -1,0 +1,530 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Asia Pacific\, 2027
+BEGIN:VEVENT
+UID:liquidity-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Liquidity 2027 (LTP Liquidity Summit)
+LOCATION:JW Marriott Hotel Hong Kong\, Admiralty\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://lu
+ ma.com/4pzt6bkv\nDetails: https://lowob.com/research/ground-control/even
+ ts/liquidity-2027/
+URL:https://lowob.com/research/ground-control/events/liquidity-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:consensus-hong-kong@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:Consensus Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong SAR\, Chi
+ na
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://co
+ nsensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/grou
+ nd-control/events/consensus-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-fintech-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270306
+SUMMARY:Japan Fintech Week 2027
+LOCATION:Multiple venues (partner events)\, Tokyo and other cities in Jap
+ an
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fsa.go.jp/policy/japanfintechweek/2027/index_en.html\nDetails: https:/
+ /lowob.com/research/ground-control/events/japan-fintech-week-2027/
+URL:https://lowob.com/research/ground-control/events/japan-fintech-week-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:black-hat-asia-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270304
+SUMMARY:Black Hat Asia 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
+ -control/events/black-hat-asia-2027/
+URL:https://lowob.com/research/ground-control/events/black-hat-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-assets-week-asia-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Digital Assets Week Asia 2027 (Hong Kong)
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://da
+ week.org/\nDetails: https://lowob.com/research/ground-control/events/dig
+ ital-assets-week-asia-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-
+ asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cybersecurity-and-risk-management-summit-australia-2027@lowob
+ .com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270317
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Australia)
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/apac/security-risk-management-australia\nDe
+ tails: https://lowob.com/research/ground-control/events/gartner-cybersec
+ urity-and-risk-management-summit-australia-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurit
+ y-and-risk-management-summit-australia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adfest-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:ADFEST 2027
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.adfest.com/\nDetails: https://lowob.com/research/ground-control/events
+ /adfest-2027/
+URL:https://lowob.com/research/ground-control/events/adfest-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:milken-institute-global-investors-symposium-hong-kong-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Milken Institute Global Investors' Symposium Hong Kong 2027
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mi
+ lkeninstitute.org/events\nDetails: https://lowob.com/research/ground-con
+ trol/events/milken-institute-global-investors-symposium-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/milken-institute-glo
+ bal-investors-symposium-hong-kong-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-commerce-and-store-week-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:E-commerce & Store Week Spring 2027 (within Japan IT Week Spring)
+LOCATION:Tokyo Big Sight\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.japan-it.jp/ec-store/en-gb/about.html\nDetails: https://lowob.com/rese
+ arch/ground-control/events/e-commerce-and-store-week-spring-2027/
+URL:https://lowob.com/research/ground-control/events/e-commerce-and-store
+ -week-spring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-it-week-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Japan IT Week Spring 2027
+LOCATION:Tokyo Big Sight\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.japan-it.jp/spring/en-gb.html\nDetails: https://lowob.com/research/gro
+ und-control/events/japan-it-week-spring-2027/
+URL:https://lowob.com/research/ground-control/events/japan-it-week-spring
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-web3-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Hong Kong Web3 Festival 2027
+LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong S
+ AR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.web3festival.org/\nDetails: https://lowob.com/research/ground-control/
+ events/hong-kong-web3-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festi
+ val-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nextech-week-tokyo-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:NexTech Week Tokyo 2027 Spring (incl. AI EXPO TOKYO)
+LOCATION:Tokyo Big Sight\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.nextech-week.jp/en\nDetails: https://lowob.com/research/ground-control
+ /events/nextech-week-tokyo-spring-2027/
+URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-s
+ pring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-asia@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Money20/20 Asia 2027
+LOCATION:Bangkok\, Thailand
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
+ ia.money2020.com/attend/thailand-bkk\nDetails: https://lowob.com/researc
+ h/ground-control/events/money20-20-asia-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-asia-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mumbrella360-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:Mumbrella360 2027
+LOCATION:Carriageworks\, Eveleigh\, Sydney\, Australia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mu
+ mbrella.com.au/mumbrella360\nDetails: https://lowob.com/research/ground-
+ control/events/mumbrella360-2027/
+URL:https://lowob.com/research/ground-control/events/mumbrella360-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:campaign360-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:Campaign360 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.campaignasia.com/events\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/campaign360-2027/
+URL:https://lowob.com/research/ground-control/events/campaign360-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sushi-tech-tokyo-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:SusHi Tech Tokyo 2027
+LOCATION:Tokyo Big Sight\, West Exhibition Halls 1-4\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://su
+ shitech-startup.metro.tokyo.lg.jp/en/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/sushi-tech-tokyo-2027/
+URL:https://lowob.com/research/ground-control/events/sushi-tech-tokyo-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asia-tech-x-singapore-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Asia Tech x Singapore (ATxSG) 2027
+LOCATION:Singapore EXPO (ATxEnterprise) and Capella Singapore (ATxSummit)
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
+ iatechxsg.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/asia-tech-x-singapore-2027/
+URL:https://lowob.com/research/ground-control/events/asia-tech-x-singapor
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-asia-pacific-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:NRF 2027: Retail's Big Show Asia Pacific
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://nr
+ fbigshowapac.nrf.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/nrf-asia-pacific-2027/
+URL:https://lowob.com/research/ground-control/events/nrf-asia-pacific-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:computex-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027
+LOCATION:Taipei World Trade Center Hall 1 named\, Taiwan
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //www.computextaipei.com.tw/\nDetails: https://lowob.com/research/ground
+ -control/events/computex-2027/
+URL:https://lowob.com/research/ground-control/events/computex-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:online-retailer-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:Online Retailer 2027
+LOCATION:ICC Sydney\, Darling Harbour\, Australia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.onlineretailer.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/online-retailer-2027/
+URL:https://lowob.com/research/ground-control/events/online-retailer-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270814
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligen
+ ce)
+LOCATION:Kyoto\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ijcai.org/future_conferences\nDetails: https://lowob.com/research/grou
+ nd-control/events/ijcai-2027/
+URL:https://lowob.com/research/ground-control/events/ijcai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acl-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270823
+SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computationa
+ l Linguistics)
+LOCATION:Kyoto\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://20
+ 27.aclweb.org/\nDetails: https://lowob.com/research/ground-control/event
+ s/acl-2027/
+URL:https://lowob.com/research/ground-control/events/acl-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coinfest-asia-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270821
+SUMMARY:Coinfest Asia 2027
+LOCATION:Bali\, Indonesia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://co
+ infest.asia/\nDetails: https://lowob.com/research/ground-control/events/
+ coinfest-asia-2027/
+URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:webx-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:WebX 2027
+LOCATION:Tokyo Big Sight (Tokyo International Exhibition Center)\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://20
+ 27.webx-asia.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/webx-2027/
+URL:https://lowob.com/research/ground-control/events/webx-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:techsauce-global-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Techsauce Global Summit 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Tha
+ iland
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://su
+ mmit.techsauce.co/\nDetails: https://lowob.com/research/ground-control/e
+ vents/techsauce-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/techsauce-global-sum
+ mit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bitcoin-hong-kong-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+SUMMARY:Bitcoin Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong SAR\, Chi
+ na
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
+ ia.b.tc/\nDetails: https://lowob.com/research/ground-control/events/bitc
+ oin-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/bitcoin-hong-kong-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-fintech-fest-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:Global Fintech Fest 2027
+LOCATION:Jio World Centre (page also lists Trident BKC)\, Mumbai\, India
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.globalfintechfest.com/\nDetails: https://lowob.com/research/ground-con
+ trol/events/global-fintech-fest-2027/
+URL:https://lowob.com/research/ground-control/events/global-fintech-fest-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:SuperAI 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.superai.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/superai-2027/
+URL:https://lowob.com/research/ground-control/events/superai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-nexus-india-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+SUMMARY:Open Nexus India 2027 (incl. KubeCon + CloudNativeCon India\, PyT
+ orch Conference\, AGNTSummit)
+LOCATION:Bengaluru\, India
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
+ ents.linuxfoundation.org/kubecon-cloudnativecon-india/\nDetails: https:/
+ /lowob.com/research/ground-control/events/open-nexus-india-2027/
+URL:https://lowob.com/research/ground-control/events/open-nexus-india-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sibos-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Sibos 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.sibos.com/about/future-sibos\nDetails: https://lowob.com/research/grou
+ nd-control/events/sibos-2027/
+URL:https://lowob.com/research/ground-control/events/sibos-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iccv-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271009
+SUMMARY:ICCV 2027 (International Conference on Computer Vision)
+LOCATION:Hong Kong\, China (Hong Kong SAR)
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
+ cv.thecvf.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/iccv-2027/
+URL:https://lowob.com/research/ground-control/events/iccv-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:token2049-singapore@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:TOKEN2049 Singapore 2027
+LOCATION:Marina Bay Sands\, 10 Bayfront Avenue\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://to
+ ken2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/token-singapore-2027/
+URL:https://lowob.com/research/ground-control/events/token-singapore-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-international-cyber-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Singapore International Cyber Week (SICW) 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://si
+ cw.gov.sg/\nDetails: https://lowob.com/research/ground-control/events/si
+ ngapore-international-cyber-week-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-internatio
+ nal-cyber-week-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-fintech-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Hong Kong FinTech Week x StartmeupHK 2027
+LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\,
+  Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/hong-kong-fintech-week-x-startmeuphk-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-we
+ ek-x-startmeuphk-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechfestival.sg/\nDetails: https://lowob.com/research/ground-contro
+ l/events/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fe
+ stival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

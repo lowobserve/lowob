@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Web Summit Qatar 2027
 BEGIN:VEVENT
 UID:web-summit-qatar-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270204
 SUMMARY:Web Summit Qatar 2027
-URL:https://lowob.com/research/ground-control/events/#web-summit-qatar-2027
-DESCRIPTION:Doha Exhibition and Convention Center (DECC), Doha
+LOCATION:Doha Exhibition and Convention Center (DECC)\, Qatar
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://qa
+ tar.websummit.com\nDetails: https://lowob.com/research/ground-control/ev
+ ents/web-summit-qatar-2027/
+URL:https://lowob.com/research/ground-control/events/web-summit-qatar-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

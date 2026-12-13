@@ -1,14 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IBC2027
 BEGIN:VEVENT
 UID:ibc2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270914
 SUMMARY:IBC2027
-URL:https://lowob.com/research/ground-control/events/#ibc2027
-DESCRIPTION:Amsterdam
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sh
+ ow.ibc.org/\nDetails: https://lowob.com/research/ground-control/events/i
+ bc-2027/
+URL:https://lowob.com/research/ground-control/events/ibc-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

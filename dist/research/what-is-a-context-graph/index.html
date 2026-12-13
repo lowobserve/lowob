@@ -116,9 +116,9 @@
 </tr>
 </tbody>
 </table></div>
-<p>Neo4j frames the three layers as a progression: a graph tells you what's connected, a knowledge graph tells you what the connections mean, and a context graph tells you what matters right now for a given task. Glean puts it more sharply: in its design, the nodes of a context graph are actions, and it sits on a knowledge graph because raw activity is too noisy to interpret on its own. For more on the base layer, see our guide to <a href="/research/what-is-a-knowledge-graph/">what a knowledge graph is</a>.</p>
+<p>Neo4j frames the three layers as a progression: a graph tells you what's connected, a knowledge graph tells you what the connections mean, and a context graph tells you what matters right now for a given task. Glean puts it more sharply: in its design, the nodes of a context graph are actions, and it sits on a knowledge graph because raw activity is too noisy to interpret on its own. For more on the base layer, see the guide to <a href="/research/what-is-a-knowledge-graph/">what a knowledge graph is</a>.</p>
 <h2 id="how-do-vendors-define-a-context-graph">How do vendors define a context graph?</h2>
-<p>Differently, and the differences matter when you're buying. Here's how each source uses the term.</p>
+<p>Differently, and the differences matter when you're buying. Each source uses the term as follows.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -167,7 +167,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Two things stand out. First, IBM's version is much narrower: a prompt-assembly structure, far short of a company-wide decision record. Second, Glean's version is about aggregated behavior (who did what, in which apps, in what order), which is useful but is not the same as recording why an exception was approved. None of these claims has been independently tested that we know of, and most products capture actions more reliably than outcomes.</p>
+<p>Two things stand out. First, IBM's version is much narrower: a prompt-assembly structure, far short of a company-wide decision record. Second, Glean's version is about aggregated behavior (who did what, in which apps, in what order), which is useful but is not the same as recording why an exception was approved. None of these claims has been independently tested as far as <b>lowob</b> knows, and most products capture actions more reliably than outcomes.</p>
 <h2 id="is-a-context-graph-the-same-as-a-decision-record">Is a context graph the same as a decision record?</h2>
 <p>No. A context graph captures part of a decision automatically. A decision record holds the parts only a person can supply. Here's the split, field by field.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
@@ -236,7 +236,7 @@
 <li><strong>Where do the traces live, and can you export them?</strong> Arize argues for open formats in a data lake; ask every vendor.</li>
 <li><strong>What permissions apply?</strong> A trace that cites a confidential deal is itself confidential.</li>
 </ol>
-<p>For a full question set to send vendors, use our <a href="/research/enterprise-brain-rfp-guide/">enterprise brain RFP guide</a>.</p>
+<p>For a full question set to send vendors, use the <a href="/research/enterprise-brain-rfp-guide/">enterprise brain RFP guide</a>.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
 <li>List the three decisions your team makes most often that involve an exception or an approval.</li>

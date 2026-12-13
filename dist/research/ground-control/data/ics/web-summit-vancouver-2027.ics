@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Web Summit Vancouver 2027
+BEGIN:VEVENT
+UID:web-summit-vancouver@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:Web Summit Vancouver 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://va
+ ncouver.websummit.com/web-summit-vancouver-2027/\nDetails: https://lowob
+ .com/research/ground-control/events/web-summit-vancouver-2027/
+URL:https://lowob.com/research/ground-control/events/web-summit-vancouver
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

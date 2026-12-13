@@ -229,7 +229,7 @@ if part.function_call:
 <td>One call per turn</td>
 <td><code>disable_parallel_tool_use</code></td>
 <td><code>parallel_tool_calls: false</code></td>
-<td>Not a single flag in the docs we read</td>
+<td>Not a single flag in the docs reviewed</td>
 </tr>
 <tr>
 <td>Vendor-run tools</td>
@@ -299,7 +299,7 @@ if part.function_call:
 </tbody>
 </table></div>
 <p>Both big API vendors now let a remote MCP server stand in for your own tool code. OpenAI's Responses API takes a tool of type <code>mcp</code> with a <code>server_url</code>, an <code>allowed_tools</code> list and a <code>require_approval</code> setting, and by default asks for approval before sending data to the server. Anthropic's Messages API takes an <code>mcp_servers</code> list plus an <code>mcp_toolset</code> entry in <code>tools</code>. It's in beta, supports only the tool part of MCP, and only reaches remote servers over HTTPS.</p>
-<p>Our view: start with plain function calling for your first two or three tools. Move to MCP when the same tool (say, a CRM lookup) is needed by more than one assistant, because that's when rewriting definitions per vendor starts to cost you. More on that trade-off in <a href="/research/mcp-vs-api-integrations/">MCP vs API integrations</a>.</p>
+<p>The <b>lowob</b> view: start with plain function calling for your first two or three tools. Move to MCP when the same tool (say, a CRM lookup) is needed by more than one assistant, because that's when rewriting definitions per vendor starts to cost you. More on that trade-off in <a href="/research/mcp-vs-api-integrations/">MCP vs API integrations</a>.</p>
 <h2 id="why-does-function-calling-matter-for-a-commercial-team">Why does function calling matter for a commercial team?</h2>
 <p>It turns an assistant from something that writes into something that does. That's where the value and the risk both come from.</p>
 <ul>

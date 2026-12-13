@@ -1,135 +1,349 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>Seat-Based Pricing for AI: Prices, Limits, Seat vs Usage | lowob</title><link href="https://lowob.com/research/what-is-seat-based-pricing-for-ai/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/what-is-seat-based-pricing-for-ai/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A seat charges per user, however much they use. Dated AI seat prices from Microsoft and Anthropic, the seat vs usage math, and when to move to hybrid."/><meta content="Chris Wells" name="author"/><meta content="Seat-Based Pricing for AI: Prices, Limits, Seat vs Usage" name="twitter:title"/><meta content="A seat charges per user, however much they use. Dated AI seat prices from Microsoft and Anthropic, the seat vs usage math, and when to move to hybrid." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-seat-based-pricing-for-ai.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Seat-Based Pricing for AI: Prices, Limits, Seat vs Usage" property="og:title"/><meta content="A seat charges per user, however much they use. Dated AI seat prices from Microsoft and Anthropic, the seat vs usage math, and when to move to hybrid." property="og:description"/><meta content="https://lowob.com/research/what-is-seat-based-pricing-for-ai/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-seat-based-pricing-for-ai.jpg" property="og:image"/><meta content="Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-18" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid", "description": "Seat-based pricing charges a fixed fee per user. Dated AI seat prices from Microsoft and Anthropic, seat vs usage math, and how to move to hybrid.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-seat-based-pricing-for-ai/", "url": "https://lowob.com/research/what-is-seat-based-pricing-for-ai/", "citation": ["https://www.microsoft.com/en-us/microsoft-365-copilot/pricing", "https://www.microsoft.com/en-us/microsoft-365-copilot/enterprise", "https://claude.com/pricing", "https://chatgpt.com/pricing", "https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence", "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html"], "datePublished": "2026-09-18", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-seat-based-pricing-for-ai.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "dateModified": "2026-12-08", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid", "item": "https://lowob.com/research/what-is-seat-based-pricing-for-ai/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is seat-based pricing?", "acceptedAnswer": {"@type": "Answer", "text": "A pricing model where you pay a fixed fee per named user, usually per month, whether that person uses the product a lot or not at all. It's also called per-seat or per-user pricing."}}, {"@type": "Question", "name": "How much does an AI seat cost?", "acceptedAnswer": {"@type": "Answer", "text": "As of November 28, 2026, Microsoft lists Microsoft 365 Copilot at $30 per user per month paid yearly for enterprise, and the Copilot Business add-on at $21 list ($18 under an offer that ends December 31, 2026) paid yearly. Anthropic lists Claude Team standard seats at $20 per month annually or $25 monthly."}}, {"@type": "Question", "name": "Is seat-based or usage-based pricing better for AI?", "acceptedAnswer": {"@type": "Answer", "text": "Seats suit tools people use every day, because the cost is predictable. Usage suits agents and automations whose value grows with volume rather than headcount. Many contracts now combine both."}}, {"@type": "Question", "name": "Why are vendors moving away from per-seat pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Because AI agents do work for many people, so the number of users no longer tracks the value delivered. Gartner says agentic AI breaks the link between user growth and revenue growth for many enterprise software vendors."}}, {"@type": "Question", "name": "How many AI seats should we buy?", "acceptedAnswer": {"@type": "Answer", "text": "Enough for the first defined workflow and the people who do it. The rest of the company can wait. Expand on measured weekly use and results, and check promotional prices before renewal."}}, {"@type": "Question", "name": "Is monthly or annual billing better for AI seats?", "acceptedAnswer": {"@type": "Answer", "text": "Annual is cheaper per seat, by 20% to 25% on the plans we checked, but it locks in the seat count before use is proven. Start a pilot monthly, then move proven seats to annual."}}, {"@type": "Question", "name": "Are AI seat plans really fixed price?", "acceptedAnswer": {"@type": "Answer", "text": "Often not. Many include usage limits, and Microsoft meters some advanced Copilot features in Copilot Credits on top of the license. Anthropic's Enterprise plan is a seat fee plus usage billed at API rates."}}, {"@type": "Question", "name": "How does a vendor move from seats to hybrid pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Measure usage per seat first, pick a value metric customers understand, include an allowance in the seat price, price usage above it, protect existing customers for a period, and move agent work to usage or outcome pricing."}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/18"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-seat-based-pricing-for-ai/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/18"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-seat-based-pricing-for-ai/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-seat-based-pricing-for-ai" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-seat-based-pricing-for-ai" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-seat-based-pricing-for-ai.svg" alt="" width="420" height="201" decoding="async"/><h1>Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-18">18 Sep 2026</time> · <a href="#changelog">What changed</a> · 10-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-seat-based-pricing-for-ai" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>Seat-based pricing charges a fixed monthly fee for each named user, however much they use the product.</strong> It's predictable and still the default for AI assistants such as Microsoft 365 Copilot and Claude Team. But a seat measures access, not work, so it fits agents poorly, and many AI seat plans already include usage limits or metered extras.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Seat-Based Pricing: How It Works, Where AI Breaks It | lowob</title><link href="https://lowob.com/research/what-is-seat-based-pricing-for-ai/" rel="canonical"/><link href="/research/what-is-seat-based-pricing-for-ai/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Seat-based pricing charges a fixed fee per named user. See dated AI seat prices, what each seat includes, and the usage level where a flat $20 seat loses money."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Seat-Based Pricing: How It Works, Where AI Breaks It" property="og:title"/><meta content="A seat is a fixed fee per named user. Here is what AI seats list for in December 2026, what each one includes, and the usage level where a flat $20 seat goes underwater." property="og:description"/><meta content="https://lowob.com/research/what-is-seat-based-pricing-for-ai/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-seat-based-pricing-for-ai.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Seat-Based Pricing: How It Works and Where AI Breaks It" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-18" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Seat-Based Pricing: How It Works, Where AI Breaks It" name="twitter:title"/><meta content="A seat is a fixed fee per named user. Here is what AI seats list for in December 2026, what each one includes, and the usage level where a flat $20 seat goes underwater." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-seat-based-pricing-for-ai.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Seat-Based Pricing: How It Works and Where AI Breaks It", "description": "Seat-based pricing charges a fixed fee per named user. See dated AI seat prices, what each seat includes, and the usage level where a flat $20 seat loses money.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-seat-based-pricing-for-ai/", "url": "https://lowob.com/research/what-is-seat-based-pricing-for-ai/", "citation": ["https://claude.com/pricing", "https://support.claude.com/en/articles/9266767-what-is-the-team-plan", "https://support.claude.com/en/articles/11526368", "https://support.claude.com/en/articles/15424964", "https://openai.com/index/premium-seats-chatgpt-business/", "https://learn.chatgpt.com/docs/pricing", "https://www.microsoft.com/en-us/copilot/pricing/business", "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise", "https://workspace.google.com/pricing", "https://www.notion.com/pricing", "https://docs.github.com/en/copilot/get-started/plans", "https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/", "https://docs.grok.com/x-subscription/pricing", "https://www.intercom.com/pricing", "https://www.zendesk.com/pricing/", "https://www.salesforce.com/agentforce/pricing/", "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/", "https://www.salesforce.com/news/press-releases/2025/05/15/agentforce-flexible-pricing-news/", "https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence", "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html", "https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/", "https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026", "https://www.iconiq.com/growth/insights/state-of-ai-2026"], "datePublished": "2026-09-18", "dateModified": "2026-12-13", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-seat-based-pricing-for-ai.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Seat-Based Pricing: How It Works and Where AI Breaks It", "item": "https://lowob.com/research/what-is-seat-based-pricing-for-ai/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is seat-based pricing?", "acceptedAnswer": {"@type": "Answer", "text": "A pricing model where the customer pays a fixed fee for each named user per period, usually a month, whether that person uses the product heavily or never opens it."}}, {"@type": "Question", "name": "Is per-seat pricing the same as per-user pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Vendors use \"per user\", \"per seat\", \"per agent\" and \"per granted seat\" for the same idea, a license assigned to one person."}}, {"@type": "Question", "name": "How much does an AI seat cost?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 12 and 13, 2026, Claude Team Standard, ChatGPT Business Standard and Notion Business each list at $20 per seat per month. GitHub Copilot Business is $19, and Microsoft 365 Copilot Business is $21 paid yearly. Premium assistant seats from Anthropic and OpenAI are $100 on annual billing."}}, {"@type": "Question", "name": "Why is seat-based pricing a problem for AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "The vendor's cost follows usage, and a seat charges the same for every user. In the illustrative example on this page, a $20 seat priced against API list rates loses money past 333 tasks a month."}}, {"@type": "Question", "name": "What are the limitations of seat-based pricing?", "acceptedAnswer": {"@type": "Answer", "text": "For buyers, it charges for access whether or not the seat is used, and many AI seats carry limits or a meter the headline price leaves out. For sellers, a few heavy users can cost more to serve than their seats bring in."}}, {"@type": "Question", "name": "Are AI seat plans really flat-rate?", "acceptedAnswer": {"@type": "Answer", "text": "Rarely. In the lowob AI Pricing Index, 11 of 26 tracked products pair a seat with a meter and 3 publish a seat with no meter. Most of the seats in the table above have a usage limit, a credit pool or usage billed on top."}}, {"@type": "Question", "name": "Is seat-based pricing going away?", "acceptedAnswer": {"@type": "Answer", "text": "It is being combined with meters more than it is being dropped. GitHub kept its seat prices and attached credits to them. Bain found about one in five AI-native software companies still relies mostly on per-seat licensing."}}, {"@type": "Question", "name": "Is monthly or annual billing cheaper per seat?", "acceptedAnswer": {"@type": "Answer", "text": "Annual. Claude Team and ChatGPT Business seats cost $20 on annual billing and $25 monthly, so monthly is 25% more. Annual billing locks the seat count for the year."}}, {"@type": "Question", "name": "What is a seat minimum?", "acceptedAnswer": {"@type": "Answer", "text": "The smallest number of seats a plan can be bought with. Claude Enterprise has a 20-seat minimum, and Claude Team runs from 2 to 150 seats."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-seat-based-pricing-for-ai" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-seat-based-pricing-for-ai" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-seat-based-pricing-for-ai.svg" alt="" width="420" height="201" decoding="async"/><h1>Seat-Based Pricing: How It Works and Where AI Breaks It</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-18">18 Sep 2026</time> · <a href="#changelog">What changed</a> · 13-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-seat-based-pricing-for-ai" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Seat-based pricing charges a fixed fee for each named user per period, the same whether that person uses the product all day or never logs in. It's also called per-seat or per-user pricing. The model holds up when every user costs the vendor about the same to serve. AI usage doesn't behave that way: in the illustrative example on this page, a $20 seat priced against API list rates breaks even at 333 tasks a month, and 11 of the 26 products in this site's AI Pricing Index now pair the seat with a meter.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> Seats are easy to budget and easy to waste. Buy them for one workflow, track weekly use per seat, and read the usage terms, because most AI "seat" plans are already hybrids. If you sell software, expect pressure to add a usage component as agents do more of the work.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A seat is the simplest price in software: headcount times price equals the bill. For AI products the seat survives, but it rarely stands alone. Most published AI seats carry a usage limit, a credit pool or a meter on top, because a heavy user can cost more to serve than the seat brings in. If you sell on seats, know your break-even usage per seat. If you buy them, read what the seat includes before you read the price.</p>
 <p class="research-data-link">The <a href="/research/ai-pricing-index/">AI Pricing Index</a> compares the pricing models of 26 AI products going into 2027.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col"></th>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
 </tr>
 </thead>
 <tbody>
 <tr id="fact-1">
-<td>What it is</td>
-<td>A fixed fee per named user per month</td>
+<td>Definition</td>
+<td>A fixed fee per named user per period, whatever the person uses. Also called per-seat or per-user pricing</td>
 </tr>
 <tr id="fact-2">
-<td>Microsoft 365 Copilot (enterprise)</td>
-<td>$30.00 per user per month paid yearly; $31.50 paid monthly on an annual commitment</td>
+<td>Common list price</td>
+<td>Claude Team Standard, ChatGPT Business Standard, Claude Enterprise and Notion Business each list at $20 per seat per month (<a href="https://claude.com/pricing">Anthropic</a>, <a href="https://openai.com/index/premium-seats-chatgpt-business/">OpenAI</a>, <a href="https://www.notion.com/pricing">Notion</a>; checked December 12 and 13, 2026)</td>
 </tr>
 <tr id="fact-3">
-<td>Microsoft 365 Copilot Business add-on</td>
-<td>$21.00 per user per month paid yearly (shown at $18.00 under a first-year offer for sign-ups between July 1 and December 31, 2026); $25.20 paid monthly</td>
+<td>Premium seats</td>
+<td>Claude Team Premium and ChatGPT Business Premium list at $100 a month on annual billing, five times the standard seat for five times the usage (<a href="https://claude.com/pricing">Anthropic</a>, <a href="https://openai.com/index/premium-seats-chatgpt-business/">OpenAI</a>; checked December 12, 2026)</td>
 </tr>
 <tr id="fact-4">
-<td>Claude Team</td>
-<td>Standard seat $20 per month annually or $25 monthly; premium seat $100 or $125, with 5x standard usage</td>
+<td>Monthly billing</td>
+<td>$25 instead of $20 at Claude Team and ChatGPT Business, which is 25% more per seat</td>
 </tr>
 <tr id="fact-5">
-<td>Claude Enterprise</td>
-<td>$20 per seat per month, billed annually, 20-seat minimum, plus usage at API rates</td>
+<td>Seat limits</td>
+<td>Claude Team 2 to 150 seats; Claude Enterprise 20-seat minimum; Microsoft 365 Copilot Business up to 300 users (<a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan">Anthropic</a>, <a href="https://www.microsoft.com/en-us/copilot/pricing/business">Microsoft</a>)</td>
 </tr>
 <tr id="fact-6">
-<td>Monthly vs annual premium</td>
-<td>20% (Copilot Business) to 25% (Claude Team) more per seat for monthly billing</td>
+<td>Confirmed move to seat plus credits</td>
+<td>GitHub Copilot, announced April 27, 2026 and effective June 1, 2026. Seat prices stayed the same; on Business ($19, 1,900 credits) and Enterprise ($39, 3,900 credits) the included credits equal the seat price at the $0.01 overage rate (<a href="https://docs.github.com/en/copilot/get-started/plans">GitHub Docs</a>, checked December 13, 2026; <a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>)</td>
 </tr>
 <tr id="fact-7">
-<td>Exposure to agents</td>
-<td>Up to $234 billion of enterprise application spend exposed through 2030, about 20% of that SaaS spend (Gartner, July 1, 2026)</td>
+<td>Worked break-even (illustrative)</td>
+<td>A $20 seat against usage at $0.06 a task breaks even at 333 tasks a month. API list price is used as a stated proxy for cost</td>
 </tr>
 <tr id="fact-8">
-<td>Shift forecast</td>
-<td>At least 40% of enterprise SaaS spend moving toward usage, agent or outcome pricing by 2030 (Gartner, cited by Deloitte)</td>
+<td>Seat plus a meter</td>
+<td>11 of 26 products in the <a href="/research/ai-pricing-index/"><strong>lowob</strong> AI Pricing Index</a>, counted December 13, 2026. Seat only: 3</td>
+</tr>
+<tr id="fact-9">
+<td>Exposure to agents</td>
+<td>Gartner puts up to $234 billion of enterprise application spending as exposed to "agentic arbitrage" between now and 2030 (<a href="https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence">Gartner, July 1, 2026</a>)</td>
 </tr>
 </tbody>
 </table></div>
-<p>All prices are list prices in US dollars, checked November 28, 2026. Vendors change them; their own pages win.</p>
+<p>All prices are US list prices in dollars, before tax. Each carries the date it was read. Vendors change them, and their own pages win.</p>
+<h2 id="what-changed-since-november-28">What changed since November 28</h2>
+<ul>
+<li><strong>ChatGPT Business prices are now on the page.</strong> The November version said no price was shown. OpenAI lists a Standard seat at $20 a month on annual billing or $25 monthly, and a Premium seat at $100 or $125.</li>
+<li><strong>Microsoft's monthly-billed prices are gone from this page.</strong> The November version listed monthly prices for the Copilot plans. The Microsoft pages read for this update show yearly terms only, so those figures could not be confirmed and were removed.</li>
+<li><strong>GitHub is now the worked case</strong> of a vendor moving from seats to seats plus credits, and the break-even example takes the seller's side, with the arithmetic shown.</li>
+</ul>
 <h2 id="what-is-seat-based-pricing">What is seat-based pricing?</h2>
-<p>You pay a set amount for each person who has access, usually per month, billed annually or monthly. One person, one seat. A heavy user and someone who logged in once cost the same.</p>
-<p>That's the model most business software has used for two decades, and it's how most AI assistants launched. It's simple for finance: headcount times price equals budget. It's simple for the vendor: revenue grows as the customer hires.</p>
-<p>The catch with AI is that the cost to serve isn't flat. A person who runs hundreds of long prompts a day costs the vendor far more in compute than a light user. So vendors protect themselves with usage limits inside the seat, and the "flat" price isn't quite flat.</p>
-<h2 id="what-do-ai-seats-cost-dated-list-prices">What do AI seats cost? Dated list prices</h2>
+<p>Seat-based pricing is a fixed fee for each named user per period. One person, one seat. Someone who works in the product eight hours a day and someone who logged in once in March cost the same.</p>
+<p>No regulator or standards body defines the term, and vendors use several names for one idea. Microsoft and OpenAI say "per user". Anthropic and Notion say "per seat". So does <a href="https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/">Fin (formerly Intercom, now part of Salesforce)</a>, whose pricing page still carries the Intercom name; plan names on this page (Intercom Essential, Intercom Copilot and so on) are given as that page prints them. Zendesk says "per agent", meaning a human support agent, and GitHub says "per granted seat". They all mean a license assigned to a person.</p>
+<p>The appeal is the arithmetic. A buyer's budget is seats times price times months. Fifty Claude Team Standard seats at $20 a month on annual billing come to 50 × $20 × 12 = $12,000 a year, and the number only moves when headcount does. Deloitte's <a href="https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html">2026 predictions</a> describe seat pricing as relatively straightforward and predictable, and usage pricing as less so. The vendor gets the same benefit in reverse, since revenue grows as the customer adds people.</p>
+<p>Seat prices and flat prices differ, and AI products show the gap. Published AI seats carry limits. A Claude Team Standard seat has per-session and weekly usage limits. A ChatGPT Business Standard seat has five-hour limits and 15 Pro-model messages a month. A GitHub Copilot seat comes with a credit pool. Of the seats on this page, only the Intercom Copilot add-on describes itself as "unlimited usage", and Salesforce sells its Agentforce add-ons as unmetered.</p>
+<h2 id="how-do-software-companies-set-a-per-seat-price">How do software companies set a per-seat price?</h2>
+<p>No vendor on this page publishes its method. Two things can be sourced: what companies say drives AI pricing, and what the price lists show.</p>
+<p>On the first, Kyle Poyar's <a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">2026 monetization poll</a> of 230 B2B software and AI companies found 54% rank internal costs and margins as the top factor in AI pricing decisions, and 36% put market or competitor pricing first. One disclosure: his newsletter is sponsored by Metronome, a billing vendor now owned by Stripe.</p>
+<p>On the second, the price lists converge. Anthropic, OpenAI and Notion all list a business seat at $20, and Anthropic and OpenAI both list a $100 premium seat on annual billing. That pattern is consistent with vendors anchoring on each other. It's an observation from the lists, and none of the three says so.</p>
+<p>Beyond the headline number, a seat price is tuned with four levers that show up on the pages:</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Product and seat</th>
-<th scope="col">Paid yearly</th>
-<th scope="col">Paid monthly</th>
-<th scope="col">What's not included</th>
+<th scope="col">Lever</th>
+<th scope="col">Published example</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Microsoft 365 Copilot</strong> (enterprise add-on)</td>
-<td>$30.00 per user per month</td>
-<td>$31.50 (annual commitment)</td>
-<td>Metered pricing for agents is mentioned, with no rates on the page</td>
+<td>Billing term</td>
+<td>Claude Team and ChatGPT Business: $20 on annual billing, $25 monthly. Google prints "save 16%" for a one-year commitment; Notion prints "save up to 20% with yearly"</td>
 </tr>
 <tr>
-<td><strong>Microsoft 365 Copilot Business</strong> (add-on)</td>
-<td>$21.00 list; $18.00 under the first-year offer (ends December 31, 2026)</td>
-<td>$25.20</td>
-<td>Copilot Cowork, Copilot Autopilot and the Work IQ API for third-party agents are billed by usage in Copilot Credits</td>
+<td>Seat tiers by usage</td>
+<td>Anthropic and OpenAI premium seats cost five times the standard seat and carry five times the usage, so revenue per unit of usage stays level across both seats</td>
 </tr>
 <tr>
-<td><strong>Microsoft 365 Business Standard with Copilot</strong></td>
-<td>$23.50</td>
-<td>$28.20</td>
-<td>Same metered features</td>
+<td>Minimums and ceilings</td>
+<td>Claude Team runs from 2 to 150 seats; Claude Enterprise starts at 20 seats; Copilot Business and Google Workspace Business stop at 300 users</td>
 </tr>
 <tr>
-<td><strong>Microsoft 365 Business Premium with Copilot</strong></td>
-<td>$32.00</td>
-<td>$38.40</td>
-<td>Same metered features</td>
-</tr>
-<tr>
-<td><strong>Claude Team, standard seat</strong></td>
-<td>$20 per seat per month</td>
-<td>$25</td>
-<td>Usage limits apply; teams of 2 to 150</td>
-</tr>
-<tr>
-<td><strong>Claude Team, premium seat</strong></td>
-<td>$100</td>
-<td>$125</td>
-<td>5x standard usage; seats can be mixed</td>
-</tr>
-<tr>
-<td><strong>Claude Enterprise</strong></td>
-<td>$20 seat fee, annual only</td>
-<td>Not offered</td>
-<td>Usage billed separately at API rates; 20-seat minimum</td>
-</tr>
-<tr>
-<td><strong>ChatGPT Business</strong></td>
-<td>No price shown on OpenAI's pricing page when we checked</td>
-<td>No price shown</td>
-<td>Business plans can buy credits for more access; annual plans get credits yearly</td>
+<td>What sits inside the seat</td>
+<td>An allowance (GitHub's 1,900 credits), a rate limit (Claude Team's weekly limit), or nothing at all (Claude Enterprise, where all usage is billed on top)</td>
 </tr>
 </tbody>
 </table></div>
-<p>Two things stand out. First, monthly billing costs 20% to 25% more per seat on the Microsoft and Anthropic plans above. Second, both vendors' business plans already meter some usage on top of the seat. Microsoft says everyday chat and Copilot in its apps are included; the newer agent features are not. Claude Enterprise is explicitly a hybrid: a seat fee plus usage.</p>
-<h2 id="seat-vs-usage-the-math">Seat vs usage: the math</h2><figure class="bo-figure handoff-figure"><img alt="Illustrative chart: monthly cost per user against tasks per month. A $40 seat is flat; usage at $0.10 a task rises in a straight line and crosses the seat at 400 tasks; the hybrid ($20 with 150 tasks included, then $0.08 a task) sits between them." decoding="async" height="560" loading="lazy" src="/research/what-is-seat-based-pricing-for-ai/lowob-seat-vs-usage-breakeven.svg" width="960"/></figure>
-<p>Here's the same team priced three ways. <strong>All numbers below are illustrative</strong>, not any vendor's prices, so you can see how the models behave.</p>
-<p>A 100-person team uses an AI tool. Usage is uneven, as it usually is:</p>
+<p>The fourth lever is the one that matters for AI, and most of this page is about it. Choosing the price level and the unit is a longer subject, covered in <a href="/research/how-to-price-an-ai-product/">AI Pricing: How AI Products Are Priced and How to Price One</a> and <a href="/research/what-is-a-value-metric/">what a value metric is</a>.</p>
+<h2 id="what-do-ai-seats-cost-today">What do AI seats cost today?</h2>
+<p>Standard workplace-assistant seats list between $14 and $30 a month, with a premium tier at $100 from Anthropic, OpenAI and xAI. Support and CRM seats run higher, from $29 to $175. The table gives each list price with what the seat includes and the date the vendor's page was read.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">User group</th>
-<th scope="col">People</th>
-<th scope="col">Tasks per person per month</th>
+<th scope="col">Category</th>
+<th scope="col">Product and seat</th>
+<th scope="col">List price per month</th>
+<th scope="col">Term</th>
+<th scope="col">Limits and what's metered</th>
+<th scope="col">Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assistant</td>
+<td><a href="https://workspace.google.com/pricing">Google Workspace</a> Business Standard</td>
+<td>$14 per user</td>
+<td>Billed monthly; page says a 1-year commitment saves 16%</td>
+<td>Gemini bundled; maximum 300 users. The copy shows an introductory $7 from November 10, 2026 to February 10, 2027</td>
+<td>Dec 13, from a stored copy dated Oct 27, 2026</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://claude.com/pricing">Claude Team</a> Standard</td>
+<td>$20 per seat</td>
+<td>Annual; $25 monthly</td>
+<td>2 to 150 seats; per-session and weekly limits per member; extra usage at API rates if the admin turns it on</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://openai.com/index/premium-seats-chatgpt-business/">ChatGPT Business</a> Standard</td>
+<td>$20 per user</td>
+<td>Annual; $25 monthly</td>
+<td>Five-hour limits; 15 Pro-model messages a month; workspace can buy credits</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://support.claude.com/en/articles/11526368">Claude Enterprise</a></td>
+<td>$20 per seat</td>
+<td>Annual only</td>
+<td>20-seat minimum; no allowance, all usage billed at API rates</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://www.notion.com/pricing">Notion Business</a></td>
+<td>$20 per seat</td>
+<td>Page price; up to 20% off yearly</td>
+<td>1,500 Standard and 500 Select credits per seat a month; price of extra credits not shown</td>
+<td>Dec 13</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://www.microsoft.com/en-us/copilot/pricing/business">Microsoft 365 Copilot Business</a> add-on</td>
+<td>$21 per user</td>
+<td>Paid yearly</td>
+<td>Up to 300 users; needs an eligible Microsoft 365 Business plan. See the note on the first-year offer below</td>
+<td>Dec 13</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise">Microsoft 365 Copilot</a> enterprise add-on</td>
+<td>$30 per user</td>
+<td>Paid yearly</td>
+<td>Needs a qualifying Microsoft 365 plan; Copilot Cowork listed as metered, no rates on the page</td>
+<td>Dec 13, from a stored copy dated Sep 23, 2026</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td><a href="https://docs.grok.com/x-subscription/pricing">Grok Teams</a> Premium / Super / Ultra</td>
+<td>$30 / $100 / $200 per seat</td>
+<td>Monthly</td>
+<td>One weekly usage pool per seat, size not published; third-party models billed at API list price</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td>Claude Team Premium</td>
+<td>$100 per seat</td>
+<td>Annual; $125 monthly</td>
+<td>Five times a Standard seat; can be mixed with Standard seats</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Assistant</td>
+<td>ChatGPT Business Premium</td>
+<td>$100 per user</td>
+<td>Annual; $125 monthly</td>
+<td>Five times a Standard seat; 50 Pro-model messages a week</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Coding</td>
+<td><a href="https://docs.github.com/en/copilot/get-started/plans">GitHub Copilot</a> Business</td>
+<td>$19 per granted seat</td>
+<td>Monthly</td>
+<td>1,900 AI Credits per user a month, pooled; then $0.01 a credit</td>
+<td>Dec 13</td>
+</tr>
+<tr>
+<td>Coding</td>
+<td>GitHub Copilot Enterprise</td>
+<td>$39 per granted seat</td>
+<td>Monthly</td>
+<td>3,900 AI Credits per user a month, pooled; then $0.01 a credit</td>
+<td>Dec 13</td>
+</tr>
+<tr>
+<td>Support</td>
+<td><a href="https://www.intercom.com/pricing">Intercom</a> Essential / Advanced / Expert</td>
+<td>$29 / $85 / $132 per seat</td>
+<td>Billed annually</td>
+<td>Essential shown at $19 for new customers; the Fin AI Agent is charged per outcome on top</td>
+<td>Dec 13</td>
+</tr>
+<tr>
+<td>Support</td>
+<td>Intercom Copilot add-on</td>
+<td>$29 per teammate</td>
+<td>Per month</td>
+<td>Page says "unlimited usage"; free for 10 Copilot conversations per agent a month</td>
+<td>Dec 13</td>
+</tr>
+<tr>
+<td>Support</td>
+<td><a href="https://www.zendesk.com/pricing/">Zendesk</a> Copilot</td>
+<td>$50 per agent</td>
+<td>Per month</td>
+<td>Inclusions not itemized in the pages read</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>Support</td>
+<td>Zendesk Suite Professional</td>
+<td>$115 per agent</td>
+<td>Billed annually</td>
+<td>10 automated resolutions per agent a month, then charged per resolution</td>
+<td>Dec 12</td>
+</tr>
+<tr>
+<td>CRM agents</td>
+<td><a href="https://www.salesforce.com/agentforce/pricing/">Salesforce Agentforce</a> add-ons</td>
+<td>$150 per user; Industries $175</td>
+<td>Per month</td>
+<td>Sold as unmetered</td>
+<td>Dec 12</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Four AI assistant seats from three vendors list at exactly $20. Dot plot of 22 list prices per seat per month in four categories, from $14 for Google Workspace Business Standard to $200 for Grok Teams Ultra." decoding="async" height="884" loading="lazy" src="/assets/research/batch-b/what-is-seat-based-pricing-for-ai-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: vendor pricing pages and docs, read Dec 12 and 13, 2026 (two older stored copies marked)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>Four notes on reading the table.</p>
+<p>Two rows come from older stored copies of the vendor page. The Microsoft 365 Copilot enterprise price is from a copy dated September 23, 2026, and the Google Workspace price is from a copy labeled October 27, 2026. Check both on the live pages before quoting them. Google's page also describes its introductory price inconsistently: a banner refers to the first three months, and a footnote refers to new customers, the first 20 users and 12 months.</p>
+<p>Microsoft's page showed Copilot Business at $18.00 a user for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026. The offer is first-year only. For anything bought after December 31, 2026, and for year two of anything bought during the window, budget at the $21.00 list price unless Microsoft's page shows a new offer.</p>
+<p>OpenAI's own pages disagree on the smallest ChatGPT Business workspace. The pricing page says 1 to 200 seats and the <a href="https://learn.chatgpt.com/docs/pricing">Codex pricing doc</a> says "2+ users".</p>
+<p>ChatGPT Enterprise and Google Workspace Enterprise don't publish a seat price. Both are sold through sales.</p>
+<p>For the plans side by side with their limits, see <a href="/research/ai-assistant-pricing-compared-2026/">AI assistant pricing compared</a> and the <a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">four-vendor plan comparison</a>.</p>
+<h2 id="why-does-ai-strain-per-seat-pricing">Why does AI strain per-seat pricing?</h2>
+<p>A seat price assumes each user costs the vendor about the same to serve. With AI features, cost follows usage, and usage varies a great deal from one person to the next and from one model to the next.</p>
+<p>Start with the model. Vendors don't publish their cost to serve, so the only primary number available is API list price: what a product built on someone else's model pays before discounts. Take one task as a single model call with 20,000 input tokens and 2,000 output tokens. At Anthropic's <a href="https://claude.com/pricing">list prices</a>, checked December 12, 2026, it costs 0.02 × $2 + 0.002 × $10 = $0.06 on Sonnet 5.5, $0.003 on Haiku 5.5, $0.12 on Opus 5.5 and $0.24 on Fable 5.2. The full table is in <a href="/research/how-to-price-an-ai-product/">AI Pricing: How AI Products Are Priced and How to Price One</a>. The same task costs 80 times more on the top model than on the cheapest one ($0.24 ÷ $0.003). An agent that makes ten calls of that size to finish one job multiplies each figure by ten, so $0.06 becomes $0.60. A seat price can't see either difference.</p>
+<p>GitHub said as much when it changed Copilot's billing. Its <a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">April 27, 2026 post</a> says agentic usage brings much higher compute and inference costs, and that its earlier premium-request model was no longer sustainable.</p>
+<p>Then there's the spread between people. No primary dataset on how usage divides between heavy and light seats turned up in the research for this page, so treat any distribution you see, including the one below, as illustrative. Two sourced statements exist. Poyar offers his own estimate that the top 10% of power users drive more than 70% of token consumption. ICONIQ's <a href="https://www.iconiq.com/growth/insights/state-of-ai-2026">2026 State of AI report</a> carries one anecdote: at a company with unlimited tokens, top engineers "run up to $8,000 a day".</p>
+<p>The second strain comes from agents, which do work without a named user. Gartner's July 2026 release says agentic AI breaks the link between user growth and revenue growth for many enterprise software vendors. It puts up to $234 billion of enterprise application spending as exposed to what it calls agentic arbitrage between now and 2030, roughly 20% of enterprise application SaaS spending by that year. That is exposed spend. Gartner doesn't call it a forecast of lost revenue, and George Brocklehurst, a managing vice president there, put it this way: "This is less an apocalypse and more of a metamorphosis." Deloitte makes the related point that agents could give one user the power of many and reduce the seats a customer needs.</p>
+<p>Seats haven't disappeared under that pressure. Bain's <a href="https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/">August 2026 analysis</a> of public pricing at about 200 B2B SaaS companies found about one in five AI-native software companies still relies mostly on per-seat licensing, often with usage entitlements attached.</p>
+<h2 id="at-what-usage-does-a-flat-seat-lose-money">At what usage does a flat seat lose money?</h2>
+<p>In the worked example below, a $20 seat loses money past 333 tasks a month, and the number moves with the model and the size of the task.</p>
+<p>This example is illustrative. The cost side uses API list price as a stated proxy for cost to serve. A lab running its own models has a lower real cost that it doesn't publish.</p>
+<ul>
+<li>Seat price: $20 a month, the annual list price of a Claude Team or ChatGPT Business Standard seat.</li>
+<li>Cost per task: $0.06 at Sonnet 5.5 list, as above, with no caching or batch discount.</li>
+<li>Margin per seat = $20 − $0.06 × tasks.</li>
+<li>Break-even = $20 ÷ $0.06 = 333 tasks a month, about 15 per working day at 22 working days.</li>
+</ul>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tasks per seat per month</th>
+<th scope="col">Usage at API list</th>
+<th scope="col">Margin per seat</th>
+<th scope="col">Margin as a share of the $20 seat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>$0</td>
+<td>$20.00</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>$6</td>
+<td>$14.00</td>
+<td>70%</td>
+</tr>
+<tr>
+<td>200</td>
+<td>$12</td>
+<td>$8.00</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>333</td>
+<td>$20</td>
+<td>$0.00</td>
+<td>0% (break-even)</td>
+</tr>
+<tr>
+<td>500</td>
+<td>$30</td>
+<td>−$10.00</td>
+<td>−50%</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>$60</td>
+<td>−$40.00</td>
+<td>−200%</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>$120</td>
+<td>−$100.00</td>
+<td>−500%</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="In this example a $20 seat breaks even at 333 tasks a month. Illustrative line chart of vendor margin per seat, falling from $20 at zero tasks to minus $100 at 2,000 tasks, with usage priced at Sonnet 5.5 API list price." decoding="async" height="535" loading="lazy" src="/assets/research/batch-b/what-is-seat-based-pricing-for-ai-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example; API list price from claude.com/pricing, checked Dec 12, 2026</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Change the model and the line moves a long way. With the same task and the same $20 seat, break-even is 6,667 tasks at Haiku 5.5 list ($20 ÷ $0.003), 167 at Opus 5.5 ($20 ÷ $0.12) and 83 at Fable 5.2 ($20 ÷ $0.24), which is under four tasks a working day. A ten-call agentic task at Sonnet list costs $0.60, and $20 ÷ $0.60 is 33 tasks a month. A $100 premium seat at Sonnet list breaks even at 1,667 tasks ($100 ÷ $0.06).</p>
+<p>Now put a team on it. This team example is illustrative and comes from no real account. It combines two examples: the user mix this page has used since November (100 seats: 20 power users at 1,000 tasks a month, 50 regular users at 200 and 30 light users at 20) and the $20 seat and $0.06 task from the break-even example above. Total tasks are 20 × 1,000 + 50 × 200 + 30 × 20 = 20,000 + 10,000 + 600 = 30,600, and the 20 power users account for 65.4% of them (20,000 ÷ 30,600).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Group (illustrative)</th>
+<th scope="col">Seats</th>
+<th scope="col">Tasks each</th>
+<th scope="col">Group tasks</th>
+<th scope="col">Group revenue (seats × $20)</th>
+<th scope="col">Group cost (group tasks × $0.06)</th>
+<th scope="col">Group margin (revenue − cost)</th>
 </tr>
 </thead>
 <tbody>
@@ -137,166 +351,221 @@
 <td>Power users</td>
 <td>20</td>
 <td>1,000</td>
+<td>20,000</td>
+<td>$400</td>
+<td>$1,200</td>
+<td>−$800</td>
 </tr>
 <tr>
 <td>Regular users</td>
 <td>50</td>
 <td>200</td>
+<td>10,000</td>
+<td>$1,000</td>
+<td>$600</td>
+<td>$400</td>
 </tr>
 <tr>
 <td>Light users</td>
 <td>30</td>
 <td>20</td>
+<td>600</td>
+<td>$600</td>
+<td>$36</td>
+<td>$564</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>100</td>
+<td></td>
+<td>30,600</td>
+<td>$2,000</td>
+<td>$1,836</td>
+<td>$164</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Model A, seats only:</strong> $40 per user per month.
-<strong>Model B, usage only:</strong> $0.10 per task, no seat fee.
-<strong>Model C, hybrid:</strong> $20 per seat including 150 tasks, then $0.08 per extra task.</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Model</th>
-<th scope="col">Power users (20)</th>
-<th scope="col">Regular users (50)</th>
-<th scope="col">Light users (30)</th>
-<th scope="col">Monthly total</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A: seats</td>
-<td>20 × $40 = $800</td>
-<td>50 × $40 = $2,000</td>
-<td>30 × $40 = $1,200</td>
-<td><strong>$4,000</strong></td>
-</tr>
-<tr>
-<td>B: usage</td>
-<td>20 × $100 = $2,000</td>
-<td>50 × $20 = $1,000</td>
-<td>30 × $2 = $60</td>
-<td><strong>$3,060</strong></td>
-</tr>
-<tr>
-<td>C: hybrid</td>
-<td>20 × ($20 + 850 × $0.08) = $1,760</td>
-<td>50 × ($20 + 50 × $0.08) = $1,200</td>
-<td>30 × $20 = $600</td>
-<td><strong>$3,560</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p>What it shows:</p>
+<p>The account clears $2,000 − $1,836 = $164, a margin of $164 ÷ $2,000 = 8.2%. The 80 regular and light seats earn $400 + $564 = $964, which covers the power users' −$800. If the power users double to 2,000 tasks each, their group cost becomes 40,000 × $0.06 = $2,400, total cost becomes $2,400 + $600 + $36 = $3,036, and the account sits at $2,000 − $3,036 = −$1,036. Nothing about the seat count changed.</p>
+<p>Vendors' published terms show how they answer that exposure:</p>
 <ul>
-<li><strong>Seats overcharge light users and undercharge heavy ones.</strong> Under Model A, the 30 light users cost $1,200 for 600 tasks, or $2 per task. The 20 power users cost $0.04 per task.</li>
-<li><strong>The break-even is simple.</strong> A $40 seat equals $0.10 usage at 400 tasks a month. Anyone below that line is cheaper on usage; anyone above it is cheaper on a seat.</li>
-<li><strong>Hybrid sits in the middle on purpose.</strong> It gives the buyer a predictable floor and the vendor revenue that grows with heavy use.</li>
-<li><strong>Usage is cheapest here, but least predictable.</strong> If power users double their tasks next quarter, Model B's bill rises by $2,000 a month. Model A's doesn't move.</li>
+<li><strong>GitHub sets the allowance equal to the seat price on its organization plans.</strong> The $19 Copilot Business seat includes 1,900 credits and the $39 Enterprise seat 3,900, worth $19 and $39 at the $0.01 overage price. Past the pool, usage is billed.</li>
+<li><strong>Anthropic and OpenAI scale the seat with the usage.</strong> The premium seat is five times the price for five times the usage.</li>
+<li><strong>Anthropic moved its most expensive model outside the standard seat.</strong> Since July 20, 2026, Fable is billed at API rates for Pro and Team Standard, and capped at 50% of the weekly limit on Premium seats (<a href="https://support.claude.com/en/articles/15424964">Anthropic</a>).</li>
+<li><strong>Salesforce prices the unmetered seat high.</strong> A $150 add-on equals 30,000 Flex Credits at $0.005 each, or 1,500 standard actions a month at 20 credits apiece, about 70 every working day. Above that level the unmetered seat earns Salesforce less than credits would.</li>
 </ul>
-<p>To run this on your own team, you need one number you probably don't have yet: tasks (or messages, or credits) per person per month. Get it from the vendor's admin reports before you choose.</p>
-<h2 id="when-is-seat-based-pricing-the-right-choice">When is seat-based pricing the right choice?</h2>
-<p>When value tracks people. Seats work well for assistants that people use every day in their own work: writing, research, summarizing, coding help. The person is the unit of value, so the person is a fair unit of price.</p>
-<p>Seats work badly for agents. An agent that resolves support tickets or processes invoices works for the whole company and might have no named user at all. Gartner's July 2026 release says agentic AI breaks the link between user growth and revenue growth for many enterprise software vendors, and puts up to $234 billion of enterprise application spend at risk through 2030. Deloitte's 2026 predictions make the related point that agents could let one user do the work of many, cutting the seats a customer needs.</p>
+<h2 id="what-are-the-limits-of-seat-based-pricing-for-buyers">What are the limits of seat-based pricing for buyers?</h2>
+<p>For a buyer, the limit of a seat is that it charges for access whether or not anyone uses it, and in AI products the seat price often leaves out part of the bill. Four things are worth checking before a seat count goes into a contract.</p>
+<ol>
+<li><strong>The meter behind the seat.</strong> In the <strong>lowob</strong> AI Pricing Index, 11 of 26 products pair a seat with a meter and only 3 publish a seat with no meter at all. The 11 include usage billed at API rates and per-outcome charges as well as credits.</li>
+<li><strong>Pooling.</strong> GitHub pools credits across the organization, so light users subsidize heavy ones inside your own account. Claude Team limits are per member and Grok Teams pools are per seat, so one person's unused allowance helps nobody else.</li>
+<li><strong>The term.</strong> Monthly billing costs 25% more per seat at Anthropic and OpenAI ($25 against $20). Annual billing fixes the seat count before you know who will use the tool.</li>
+<li><strong>Minimums and ceilings.</strong> A 20-seat minimum or a 150-seat ceiling decides which plan you can buy at all.</li>
+</ol>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="11 of 26 tracked AI products pair a seat with a meter. Bar chart of this site's AI Pricing Index, Q1 2027: seat plus a meter 11, no per-seat price 8, no public price 4, seat only 3. A count of tracked products." decoding="async" height="362" loading="lazy" src="/assets/research/batch-b/what-is-seat-based-pricing-for-ai-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> AI Pricing Index data file, Q1 2027, counted Dec 13, 2026</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>The index counts 26 products this site chose to track and doesn't measure the whole market. The three seat-only rows are two meeting-notes tools and Google Workspace Business Standard, which bundles Gemini into the seat. Four more products publish no price.</p>
+<p>No primary statistic on unused AI seats (shelfware) turned up in the research, so none is quoted. Your own admin report is the better source.</p>
+<p>The budgeting side of this choice, including caps, commits and how monthly spend swings under each model, is covered in <a href="/research/seat-vs-consumption-pricing-budget-predictability/">Flat seat vs consumption pricing for AI tools: which is easier to budget?</a></p>
+<h2 id="when-is-a-seat-still-the-right-unit">When is a seat still the right unit?</h2>
+<p><strong>lowob</strong>'s view is that a seat is the right unit when two things hold: the value arrives through a named person doing their own work, and the cost of serving that person has a ceiling the vendor can live with.</p>
+<p>That describes a daily assistant for writing, research or coding help with a rate limit inside the seat. It also describes a narrow add-on where usage per person is naturally bounded. The Intercom Copilot add-on at $29 with "unlimited usage" fits there, since a human support agent can only handle so many conversations in a shift. Salesforce's $150 unmetered add-on shows the other way to do it, with the price set high enough to absorb heavy use.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Situation</th>
-<th scope="col">Seats</th>
-<th scope="col">Usage</th>
-<th scope="col">Hybrid</th>
+<th scope="col">Seat</th>
+<th scope="col">Seat plus a meter</th>
+<th scope="col">Usage or outcome only</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Daily assistant for knowledge workers</td>
-<td>Best fit</td>
+<td>Fits</td>
+<td>Fits if the allowance covers a regular user</td>
 <td>Hard to budget</td>
-<td>Fine if the allowance is generous</td>
 </tr>
 <tr>
-<td>Agent doing work for many people</td>
+<td>A few power users running long agentic jobs</td>
+<td>Loses money for the seller</td>
+<td>Fits</td>
+<td>Fits</td>
+</tr>
+<tr>
+<td>Agent doing work with no named user</td>
 <td>Poor fit</td>
-<td>Best fit</td>
-<td>Good: platform fee plus usage</td>
+<td>Platform fee plus usage fits</td>
+<td>Fits</td>
 </tr>
 <tr>
-<td>Uneven usage across the team</td>
-<td>Wasteful for light users</td>
-<td>Fairer</td>
-<td>Good</td>
-</tr>
-<tr>
-<td>Finance needs a fixed annual number</td>
-<td>Best fit</td>
+<td>Buyer needs one fixed annual number</td>
+<td>Fits</td>
+<td>Fits with a cap</td>
 <td>Risky</td>
-<td>Good, with a cap</td>
 </tr>
 <tr>
 <td>Pilot with unproven demand</td>
-<td>Risky if annual</td>
-<td>Good</td>
-<td>Fine</td>
+<td>Risky on an annual term</td>
+<td>Fits</td>
+<td>Fits</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="how-do-you-migrate-from-seats-to-hybrid-pricing">How do you migrate from seats to hybrid pricing?</h2>
-<p>If you sell software priced per seat, this is the order we'd move in. Deloitte expects hybrid models mixing licenses with usage, value or outcome pricing to become standard, and cites a Maxio survey finding 83% of AI-native SaaS companies offer usage-based pricing, so buyers will increasingly expect it.</p>
+<p>A seat is the wrong unit for an agent that resolves tickets or processes invoices for the whole company. There's no person to count, and the vendor's cost grows with volume while seat revenue stands still. It's also wrong for a seller who can't measure usage per seat, because that seller has no idea where its own break-even sits. The full choice between models is in <a href="/research/seats-usage-or-outcomes/">seats, usage or outcomes</a>.</p>
+<h2 id="how-do-companies-move-from-seats-to-hybrid-pricing">How do companies move from seats to hybrid pricing?</h2>
+<p>The confirmed pattern is to keep the seat price and make the usage inside it explicit. GitHub is the clearest example on record.</p>
+<p>On April 27, 2026, GitHub announced that Copilot's premium request units would be replaced by GitHub AI Credits, consumed by token usage at published API rates per model. The change took effect June 1, 2026. "Starting June 1, your Copilot usage will consume GitHub AI Credits," the post said. Seat prices didn't move: Pro stayed $10, Pro+ $39, Business $19 and Enterprise $39. On Business and Enterprise, the included monthly credits equal the seat price at the $0.01 rate charged beyond the pool: 1,900 credits for $19 and 3,900 for $39. The individual plans list different allowances on GitHub's plans page, checked December 13, 2026: 1,500 credits a month on the $10 Pro plan and 7,000 on the $39 Pro+ plan, each counting base and "flex" credits, and that page gives no overage rate for them. Existing Business and Enterprise customers received promotional credits of $30 and $70 in June, July and August.</p>
+<p>Other vendors have made moves in the same direction, each documented on the vendor's own pages:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">What changed</th>
+<th scope="col">Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://support.claude.com/en/articles/15424964">Anthropic</a></td>
+<td>Fable moved to pay-as-you-go credits for Pro and Team Standard; it stays included, with a cap, on Max and Team Premium</td>
+<td>July 20, 2026</td>
+</tr>
+<tr>
+<td><a href="https://support.claude.com/en/articles/11526368">Anthropic</a></td>
+<td>Claude Enterprise became a single $20 seat fee plus all usage at API rates; older Enterprise seat types convert at renewal</td>
+<td>Date not found on the page</td>
+</tr>
+<tr>
+<td><a href="https://openai.com/index/premium-seats-chatgpt-business/">OpenAI</a></td>
+<td>Premium seats added to ChatGPT Business beside Standard seats, with a shared credit pool the workspace can buy</td>
+<td>August 10, 2026</td>
+</tr>
+<tr>
+<td><a href="https://docs.grok.com/x-subscription/pricing">xAI</a></td>
+<td>The Grok "Business" plan was replaced by per-seat Teams with a weekly pool and prepaid top-ups</td>
+<td>October 12, 2026</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td>Seat licenses sit beside Copilot Credits for metered agent features</td>
+<td>No dated announcement was read</td>
+</tr>
+</tbody>
+</table></div>
+<p>Salesforce is sometimes put on this list, and it belongs on a different one. Its <a href="https://www.salesforce.com/news/press-releases/2025/05/15/agentforce-flexible-pricing-news/">May 15, 2025 release</a> introduced Flex Credits at $500 per 100,000 alongside the existing $2 per conversation price, and added user licenses and add-ons in the same announcement. That was a move from per-conversation pricing to credits plus seats.</p>
+<p>If you sell on seats and expect to follow, this is the order <strong>lowob</strong> would work in.</p>
 <ol>
-<li><strong>Instrument usage per seat.</strong> You can't price usage you don't measure. Log tasks, messages or compute per account and per user for at least one quarter.</li>
-<li><strong>Pick a value metric customers understand.</strong> Tasks completed, documents processed or conversations handled beat tokens. If customers can't predict it, they can't budget it.</li>
-<li><strong>Put an allowance in the seat.</strong> Size it so most regular users never hit it. In the illustration above, 150 tasks covers the regular users with room to spare.</li>
-<li><strong>Price usage above the allowance.</strong> Set the overage rate from your cost to serve plus margin, and publish it.</li>
-<li><strong>Separate agents from seats.</strong> Charge agent work with a platform fee plus usage, or per outcome, rather than inventing "agent seats."</li>
-<li><strong>Protect existing customers.</strong> Keep current seat prices for a fixed period, and give caps and alerts on day one so nobody gets a surprise bill.</li>
-<li><strong>Review quarterly.</strong> Check where customers sit against the allowance and adjust before renewal season.</li>
+<li>Measure usage per seat for at least a quarter. Log tasks or tokens per user and per account.</li>
+<li>Work out your own break-even with the formula above, using your real cost per task in place of list price.</li>
+<li>Pick the allowance. Setting it equal to the seat price at your overage rate, as GitHub did on its Business and Enterprise seats, is the simplest rule to explain.</li>
+<li>Publish the overage rate, and give customers caps and alerts from the first day.</li>
+<li>Hold existing customers' seat price steady through the change, and consider a credit bridge like GitHub's three months of promotional credits.</li>
+<li>Price agent work separately, by usage or outcome, and leave seats for people.</li>
 </ol>
-<p>If you're a buyer, the mirror of this is simple: ask every vendor for usage per seat from your pilot, the allowance, the overage rate and whether you can cap it.</p>
+<p>Metering and invoicing a seat plus credits takes a billing system that can count usage, which is its own buying decision. See <a href="/research/usage-based-billing-platforms/">Usage-Based Billing Platforms Compared for AI Products</a>. For how the combined model is put together, see <a href="/research/what-is-hybrid-pricing-for-ai/">what hybrid pricing for AI looks like</a>.</p>
 <h2 id="what-wed-do">What we'd do</h2>
 <ol>
-<li>Name the workflow each AI seat serves, and who does that workflow.</li>
-<li>Start a pilot on monthly billing; move proven seats to annual once weekly use is clear.</li>
-<li>Read the usage limits and metered features before you sign. Write down what's billed outside the seat.</li>
-<li>Track weekly active users per seat and cut seats unused for 30 days.</li>
-<li>Put promotional end dates in your renewal calendar. Microsoft's Copilot Business offer is first-year only and closes to new sign-ups on December 31, 2026, so plan year two at $21.</li>
+<li>Selling on seats: pull tasks per seat for your top 20 accounts and mark each one against your break-even line. If more than a handful of seats sit past it, add an allowance before the next renewal cycle.</li>
+<li>Don't sell an unmetered AI seat unless usage per person is bounded by the job, or the price is high enough to cover your heaviest decile.</li>
+<li>Buying seats: for every quote, write down what's inside the seat, what's billed outside it, and whether the allowance is pooled.</li>
+<li>Start a pilot on monthly billing even where it costs more (25% more at Anthropic and OpenAI). Move proven seats to annual once weekly use is clear.</li>
+<li>Put promotional end dates in the renewal calendar. Microsoft's $18 Copilot Business price applied only to the first year of sign-ups made between July 1 and December 31, 2026; the list price on its page, read December 13, 2026, is $21.</li>
 </ol>
-<section class="bo-faq"><p class="tool-inline">To see which pricing model holds its margin on your heaviest customers, run the <a href="/research/ai-pricing-calculator/">AI pricing calculator</a>. <a href="/tools/">More free tools</a>.</p>
-<h2 id="common-questions">Common questions</h2><h3>What is seat-based pricing?</h3><p>
-A pricing model where you pay a fixed fee per named user, usually per month, whether that person uses the product a lot or not at all. It's also called per-seat or per-user pricing.</p><h3>How much does an AI seat cost?</h3><p>
-As of November 28, 2026, Microsoft lists Microsoft 365 Copilot at $30 per user per month paid yearly for enterprise, and the Copilot Business add-on at $21 list ($18 under an offer that ends December 31, 2026) paid yearly. Anthropic lists Claude Team standard seats at $20 per month annually or $25 monthly.</p><h3>Is seat-based or usage-based pricing better for AI?</h3><p>
-Seats suit tools people use every day, because the cost is predictable. Usage suits agents and automations whose value grows with volume rather than headcount. Many contracts now combine both.</p><h3>Why are vendors moving away from per-seat pricing?</h3><p>
-Because AI agents do work for many people, so the number of users no longer tracks the value delivered. Gartner says agentic AI breaks the link between user growth and revenue growth for many enterprise software vendors.</p><h3>How many AI seats should we buy?</h3><p>
-Enough for the first defined workflow and the people who do it. The rest of the company can wait. Expand on measured weekly use and results, and check promotional prices before renewal.</p><h3>Is monthly or annual billing better for AI seats?</h3><p>
-Annual is cheaper per seat, by 20% to 25% on the plans we checked, but it locks in the seat count before use is proven. Start a pilot monthly, then move proven seats to annual.</p><h3>Are AI seat plans really fixed price?</h3><p>
-Often not. Many include usage limits, and Microsoft meters some advanced Copilot features in Copilot Credits on top of the license. Anthropic's Enterprise plan is a seat fee plus usage billed at API rates.</p><h3>How does a vendor move from seats to hybrid pricing?</h3><p>
-Measure usage per seat first, pick a value metric customers understand, include an allowance in the seat price, price usage above it, protect existing customers for a period, and move agent work to usage or outcome pricing.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI pricing</p><ul><li class="r2-hub"><a href="/research/seats-usage-or-outcomes/">Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</a><span>Choosing a model: hub</span></li><li><a href="/research/how-to-price-an-ai-product/">How to Price an AI Product</a><span>How-to</span></li><li><a href="/research/what-is-usage-based-pricing-for-ai/">Usage-Based Pricing for AI</a><span>Usage-based</span></li><li><a href="/research/what-is-outcome-based-pricing-for-ai/">What Is Outcome-Based Pricing for AI?</a><span>Outcome-based</span></li><li><a href="/research/what-is-hybrid-pricing-for-ai/">What Is Hybrid Pricing for AI Products?</a><span>Hybrid</span></li><li><a href="/research/what-is-a-value-metric/">What Is a Value Metric in Pricing? Examples, Tests and AI Metrics</a><span>Value metric</span></li><li><a href="/research/per-resolution-vs-per-outcome-pricing/">Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check</a><span>Per-resolution vs per-outcome</span></li><li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a><span>Credits</span></li><li><a href="/research/ai-credit-cost-calculator/">AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</a><span>Calculator</span></li><li><a href="/research/what-are-ai-credit-overages/">What Are AI Credit Overages? What Happens When Credits Run Out</a><span>Overages</span></li><li><a href="/research/ai-pricing-statistics-2026/">AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage</a><span>Statistics</span></li><li><a href="/research/ai-agent-pricing-teardown-2026/">How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)</a><span>Teardown of 20 companies</span></li></ul></aside>
-<aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Pull last month's usage per seat from your AI tool's admin report this week and plot it against the break-even line. Then read <a href="/research/what-is-hybrid-pricing-for-ai/">what hybrid pricing for AI looks like</a> and <a href="/research/seats-usage-or-outcomes/">seats, usage or outcomes</a> to choose the model.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing">Microsoft: Microsoft 365 Copilot plans and pricing (business)</a></li>
-<li><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/enterprise">Microsoft: Microsoft 365 Copilot for enterprise</a></li>
-<li><a href="https://claude.com/pricing">Anthropic: Claude pricing</a></li>
-<li><a href="https://chatgpt.com/pricing">OpenAI: ChatGPT pricing</a></li>
-<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence">Gartner: $234 billion in enterprise application software spend is at risk from agentic AI (July 1, 2026)</a></li>
-<li><a href="https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html">Deloitte Insights: TMT Predictions 2026, SaaS and AI agents</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<p>To see which model holds its margin on your heaviest customers, run the <a href="/research/ai-pricing-calculator/">AI pricing calculator</a>.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><p class="tool-inline">To see which pricing model holds its margin on your heaviest customers, run the <a href="/research/ai-pricing-calculator/">AI pricing calculator</a>. <a href="/tools/">More free tools</a>.</p><h2 id="common-questions">Common questions</h2><h3>What is seat-based pricing?</h3><p>A pricing model where the customer pays a fixed fee for each named user per period, usually a month, whether that person uses the product heavily or never opens it.</p><h3>Is per-seat pricing the same as per-user pricing?</h3><p>Yes. Vendors use "per user", "per seat", "per agent" and "per granted seat" for the same idea, a license assigned to one person.</p><h3>How much does an AI seat cost?</h3><p>As of December 12 and 13, 2026, Claude Team Standard, ChatGPT Business Standard and Notion Business each list at $20 per seat per month. GitHub Copilot Business is $19, and Microsoft 365 Copilot Business is $21 paid yearly. Premium assistant seats from Anthropic and OpenAI are $100 on annual billing.</p><h3>Why is seat-based pricing a problem for AI tools?</h3><p>The vendor's cost follows usage, and a seat charges the same for every user. In the illustrative example on this page, a $20 seat priced against API list rates loses money past 333 tasks a month.</p><h3>What are the limitations of seat-based pricing?</h3><p>For buyers, it charges for access whether or not the seat is used, and many AI seats carry limits or a meter the headline price leaves out. For sellers, a few heavy users can cost more to serve than their seats bring in.</p><h3>Are AI seat plans really flat-rate?</h3><p>Rarely. In the <strong>lowob</strong> AI Pricing Index, 11 of 26 tracked products pair a seat with a meter and 3 publish a seat with no meter. Most of the seats in the table above have a usage limit, a credit pool or usage billed on top.</p><h3>Is seat-based pricing going away?</h3><p>It is being combined with meters more than it is being dropped. GitHub kept its seat prices and attached credits to them. Bain found about one in five AI-native software companies still relies mostly on per-seat licensing.</p><h3>Is monthly or annual billing cheaper per seat?</h3><p>Annual. Claude Team and ChatGPT Business seats cost $20 on annual billing and $25 monthly, so monthly is 25% more. Annual billing locks the seat count for the year.</p><h3>What is a seat minimum?</h3><p>The smallest number of seats a plan can be bought with. Claude Enterprise has a 20-seat minimum, and Claude Team runs from 2 to 150 seats.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI pricing</p><ul><li class="r2-hub"><a href="/research/seats-usage-or-outcomes/">Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</a><span>Choosing a model: hub</span></li><li><a href="/research/how-to-price-an-ai-product/">How to Price an AI Product</a><span>How-to</span></li><li><a href="/research/what-is-usage-based-pricing-for-ai/">Usage-Based Pricing for AI</a><span>Usage-based</span></li><li><a href="/research/what-is-outcome-based-pricing-for-ai/">What Is Outcome-Based Pricing for AI?</a><span>Outcome-based</span></li><li><a href="/research/what-is-hybrid-pricing-for-ai/">What Is Hybrid Pricing for AI Products?</a><span>Hybrid</span></li><li><a href="/research/what-is-a-value-metric/">What Is a Value Metric in Pricing? Examples, Tests and AI Metrics</a><span>Value metric</span></li><li><a href="/research/per-resolution-vs-per-outcome-pricing/">Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check</a><span>Per-resolution vs per-outcome</span></li><li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a><span>Credits</span></li><li><a href="/research/ai-credit-cost-calculator/">AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</a><span>Calculator</span></li><li><a href="/research/what-are-ai-credit-overages/">What Are AI Credit Overages? What Happens When Credits Run Out</a><span>Overages</span></li><li><a href="/research/ai-pricing-statistics-2026/">AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage</a><span>Statistics</span></li><li><a href="/research/ai-agent-pricing-teardown-2026/">How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)</a><span>Teardown of 20 companies</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Sellers: pull last month's usage per seat for one large account and mark each seat against your break-even. Buyers: pull the same report from your vendor's admin console and count the seats that did nothing.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchb-bb-r05"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchb-bb-r05">Or book <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchb-bb-r05">Book <strong>lowob</strong> READ</a> for a one-hour look at your pricing or your AI spend, or <a href="/contact/?offer=synapse&amp;source=batchb-bb-r05">Book <strong>lowob</strong> SYNAPSE</a> to connect your tools. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchb-bb-r05">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://claude.com/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Claude pricing</a></li>
+<li><a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan" rel="noopener noreferrer" target="_blank">Anthropic Help: What is the Team plan</a></li>
+<li><a href="https://support.claude.com/en/articles/11526368" rel="noopener noreferrer" target="_blank">Anthropic Help: Claude Enterprise seat and usage billing</a></li>
+<li><a href="https://support.claude.com/en/articles/15424964" rel="noopener noreferrer" target="_blank">Anthropic Help: Fable usage on paid plans</a></li>
+<li><a href="https://openai.com/index/premium-seats-chatgpt-business/" rel="noopener noreferrer" target="_blank">OpenAI: Premium seats in ChatGPT Business (August 10, 2026)</a></li>
+<li><a href="https://learn.chatgpt.com/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI: Codex pricing doc</a></li>
+<li><a href="https://www.microsoft.com/en-us/copilot/pricing/business" rel="noopener noreferrer" target="_blank">Microsoft: Copilot for business pricing</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise" rel="noopener noreferrer" target="_blank">Microsoft: Microsoft 365 Copilot enterprise pricing (stored copy dated September 23, 2026)</a></li>
+<li><a href="https://workspace.google.com/pricing" rel="noopener noreferrer" target="_blank">Google: Workspace pricing (stored copy dated October 27, 2026)</a></li>
+<li><a href="https://www.notion.com/pricing" rel="noopener noreferrer" target="_blank">Notion: Pricing</a></li>
+<li><a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener noreferrer" target="_blank">GitHub Docs: Plans for GitHub Copilot</a></li>
+<li><a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener noreferrer" target="_blank">GitHub: GitHub Copilot is moving to usage-based billing (April 27, 2026)</a></li>
+<li><a href="https://docs.grok.com/x-subscription/pricing" rel="noopener noreferrer" target="_blank">xAI: Grok subscription pricing</a></li>
+<li><a href="https://www.intercom.com/pricing" rel="noopener noreferrer" target="_blank">Intercom: Pricing</a></li>
+<li><a href="https://www.zendesk.com/pricing/" rel="noopener noreferrer" target="_blank">Zendesk: Pricing</a></li>
+<li><a href="https://www.salesforce.com/agentforce/pricing/" rel="noopener noreferrer" target="_blank">Salesforce: Agentforce pricing</a></li>
+<li><a href="https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/" rel="noopener noreferrer" target="_blank">Salesforce: Salesforce completes acquisition of Fin (September 10, 2026)</a></li>
+<li><a href="https://www.salesforce.com/news/press-releases/2025/05/15/agentforce-flexible-pricing-news/" rel="noopener noreferrer" target="_blank">Salesforce: Agentforce flexible pricing release (May 15, 2025)</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence" rel="noopener noreferrer" target="_blank">Gartner: $234 billion in enterprise application software spend is at risk from agentic AI (July 1, 2026)</a></li>
+<li><a href="https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html" rel="noopener noreferrer" target="_blank">Deloitte: TMT Predictions 2026, SaaS and AI agents</a></li>
+<li><a href="https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/" rel="noopener noreferrer" target="_blank">Bain &amp; Company: AI Pricing: A Reality Check on Effort, Usage and Outcomes (August 10, 2026)</a></li>
+<li><a href="https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026" rel="noopener noreferrer" target="_blank">Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026; sponsored by Metronome)</a></li>
+<li><a href="https://www.iconiq.com/growth/insights/state-of-ai-2026" rel="noopener noreferrer" target="_blank">ICONIQ: 2026 State of AI Report</a></li>
+<li><a href="/research/ai-pricing-index/"><strong>lowob</strong> AI Pricing Index, Q1 2027</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid</cite>. <b>lowob</b> RESEARCH. Published 18 September 2026, updated 28 November 2026. <a href="/research/what-is-seat-based-pricing-for-ai/">https://lowob.com/research/what-is-seat-based-pricing-for-ai/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Seat-Based Pricing: How It Works and Where AI Breaks It</cite>. <b>lowob</b> RESEARCH. Published 18 September 2026, updated 13 December 2026. <a href="/research/what-is-seat-based-pricing-for-ai/">https://lowob.com/research/what-is-seat-based-pricing-for-ai/</a></p>
 <details>
 <summary>BibTeX</summary>
-<pre><code>@online{lowob2026whatisseatbasedpricingfo,
+<pre><code>@online{lowob2026whatisseatbasedpricingforai,
   author  = {Wells, Chris},
-  title   = {Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid},
-  organization = {lowob},
-  date    = {2026-09-18},
-  urldate = {2026-11-28},
+  title   = {Seat-Based Pricing: How It Works and Where AI Breaks It},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/what-is-seat-based-pricing-for-ai/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>28 Nov 2026: Edited and fact-checked before launch: rechecked every Microsoft, Anthropic, OpenAI, Gartner and Deloitte figure against the source; corrected the list of Copilot features billed in Copilot Credits (removed "custom agents", which the page doesn't list); added the December 31, 2026 end of Microsoft's first-year offer; clarified what ChatGPT Business shows; added a break-even chart and visual direction.</li>
-<li>28 Nov 2026: Added dated list prices for Microsoft 365 Copilot (enterprise and business plans) and Claude Team and Enterprise; a seat vs usage vs hybrid worked example with a break-even; a fit table; a seven-step migration path to hybrid; Gartner's 20% exposure figure; expanded FAQ.</li>
-<li>17 Nov 2026: Updated.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-seat-based-pricing">What is seat-based pricing?</a></li><li><a href="#what-do-ai-seats-cost-dated-list-prices">What do AI seats cost? Dated list prices</a></li><li><a href="#seat-vs-usage-the-math">Seat vs usage: the math</a></li><li><a href="#when-is-seat-based-pricing-the-right-choice">When is seat-based pricing the right choice?</a></li><li><a href="#how-do-you-migrate-from-seats-to-hybrid-pricing">How do you migrate from seats to hybrid pricing?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/seats-usage-or-outcomes/" style="--next-signal:#39FF14"><div><h2>Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-seat-based-pricing-for-ai">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>
+<li>December 13, 2026: Rebuilt around the general definition of seat-based pricing. Added ChatGPT Business prices ($20 and $100 seats), which the November version said were not shown. Removed Microsoft's monthly-billed prices and the 20% Microsoft monthly premium, which could not be confirmed on the pages read. Narrowed the list of metered Microsoft features to what the page lists. Added a dated seat table across four categories, GitHub's April 2026 move to seats plus credits, a seller's break-even example with arithmetic, the index count of seat-plus-meter products and three charts. Rewrote the note on Microsoft's first-year offer so it stays correct after December 31, 2026. GitHub's "credits equal to the seat price" narrowed to Business and Enterprise, where it holds; the team example now shows full arithmetic and is labeled illustrative; the cost-per-task table now lives on the AI pricing page.</li>
+<li>November 28, 2026: Edited and fact-checked. Rechecked Microsoft, Anthropic, OpenAI, Gartner and Deloitte figures; added the December 31, 2026 end of Microsoft's first-year offer; added a break-even chart.</li>
+<li>November 28, 2026: Added dated list prices for Microsoft 365 Copilot and Claude Team and Enterprise, a seat vs usage vs hybrid worked example, a fit table and a migration path to hybrid.</li>
+<li>November 17, 2026: Updated.</li>
+<li>September 18, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/how-to-price-an-ai-product/">AI Pricing: How AI Products Are Priced and How to Price One</a></li>
+<li><a href="/research/seat-vs-consumption-pricing-budget-predictability/">Flat seat vs consumption pricing for AI tools: which is easier to budget?</a></li>
+<li><a href="/research/usage-based-billing-platforms/">Usage-Based Billing Platforms Compared for AI Products</a></li>
+<li><a href="/research/seats-usage-or-outcomes/">Seats, usage or outcomes?</a></li>
+<li><a href="/research/what-is-hybrid-pricing-for-ai/">What is hybrid pricing for AI products?</a></li>
+<li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a></li>
+<li><a href="/research/per-resolution-vs-per-seat-ai-support-pricing/">Per-resolution vs per-seat pricing for AI customer support at 2,000 tickets a month</a></li>
+<li><a href="/research/ai-pricing-index/">AI Pricing Index</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-changed-since-november-28">What changed since November 28</a></li><li><a href="#what-is-seat-based-pricing">What is seat-based pricing?</a></li><li><a href="#how-do-software-companies-set-a-per-seat-price">How do software companies set a per-seat price?</a></li><li><a href="#what-do-ai-seats-cost-today">What do AI seats cost today?</a></li><li><a href="#why-does-ai-strain-per-seat-pricing">Why does AI strain per-seat pricing?</a></li><li><a href="#at-what-usage-does-a-flat-seat-lose-money">At what usage does a flat seat lose money?</a></li><li><a href="#what-are-the-limits-of-seat-based-pricing-for-buyers">What are the limits of seat-based pricing for buyers?</a></li><li><a href="#when-is-a-seat-still-the-right-unit">When is a seat still the right unit?</a></li><li><a href="#how-do-companies-move-from-seats-to-hybrid-pricing">How do companies move from seats to hybrid pricing?</a></li><li><a href="#what-wed-do">What we'd do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/seats-usage-or-outcomes/" style="--next-signal:#39FF14"><div><h2>Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-seat-based-pricing-for-ai">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script></body></html>

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:POSSIBLE 2027 (Miami)
+BEGIN:VEVENT
+UID:possible-miami-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:POSSIBLE 2027 (Miami)
+LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, Unit
+ ed States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://po
+ ssibleevent.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/possible-2027/
+URL:https://lowob.com/research/ground-control/events/possible-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

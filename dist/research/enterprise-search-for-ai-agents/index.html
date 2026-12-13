@@ -132,7 +132,7 @@
 </table></div>
 </div>
 <h2 id="where-the-agent-cost-hides">Where the agent cost hides</h2>
-<p><strong>Seat prices cover people; agents are billed on top.</strong> Glean says seat coverage is for normal human-scale use and machine-scale API volume costs extra. Every vendor we checked meters agent work separately:</p>
+<p><strong>Seat prices cover people; agents are billed on top.</strong> Glean says seat coverage is for normal human-scale use and machine-scale API volume costs extra. Every vendor checked for this page meters agent work separately:</p>
 <ul>
 <li><strong>Glean:</strong> reasoning modes, Deep Research and the Chat and Agents APIs draw on a Model Hub commit, charged at listed model rates (for example, $2.00 input and $10.00 output per million tokens for Claude Sonnet 5.5 on the Nov 24 table). Some Gemini 4 model rates double on December 1, 2026.</li>
 <li><strong>Amazon Quick:</strong> agent hours, with 8 per user on Professional and 18 on Enterprise, then $3 an hour, metered per second.</li>
@@ -167,7 +167,7 @@
 </tr>
 <tr>
 <td>Amazon Quick Professional</td>
-<td>250 × $20 × 12, plus $250 × 12 account fee (we read the fee as monthly; confirm)</td>
+<td>250 × $20 × 12, plus $250 × 12 account fee (the fee is read here as monthly; confirm)</td>
 <td>$63,000</td>
 </tr>
 <tr>
@@ -184,7 +184,7 @@
 </table></div>
 <p>The spread is small. Fit matters more: if half your knowledge sits outside the suite, the cheap option returns half the answers.</p>
 <h2 id="security-review-questions-to-ask-every-vendor">Security review questions to ask every vendor</h2>
-<p>Use these in the RFP, and send the full list in our <a href="/research/ai-vendor-security-questionnaire/">AI vendor security questionnaire</a>:</p>
+<p>Use these in the RFP, and send the full list in the <a href="/research/ai-vendor-security-questionnaire/">AI vendor security questionnaire</a>:</p>
 <ul>
 <li>[ ] How are source permissions synced, and what's the worst-case delay between a change in the source and in search results?</li>
 <li>[ ] Is there a live permission check at query time, and for which connectors?</li>
@@ -205,7 +205,7 @@
 <li><strong>Cost test.</strong> Multiply the trial's credits, agent hours or tokens out to a year.</li>
 </ol>
 <h2 id="our-verdict-by-use-case">Our verdict, by use case</h2>
-<p>Scores are on a 5-point <strong>lowob</strong> scale across four criteria we can judge from documentation: permission controls described, agent access (API and MCP), connector breadth, and price transparency. They aren't hands-on test results.</p>
+<p>Scores are on a 5-point <strong>lowob</strong> scale across four criteria that can be judged from documentation: permission controls described, agent access (API and MCP), connector breadth, and price transparency. They aren't hands-on test results.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -236,7 +236,7 @@
 </tr>
 <tr>
 <td>Amazon Quick</td>
-<td>AWS-heavy teams; the live permission check is the clearest stale-permission answer we found</td>
+<td>AWS-heavy teams; the live permission check is the clearest stale-permission answer found</td>
 <td>Companies outside AWS</td>
 <td>3.5 / 5</td>
 </tr>
@@ -266,8 +266,8 @@
 <li>If 80% or more sits in one suite, start with that suite's search and its retrieval API before buying anything new.</li>
 <li>If it's spread across many vendors, shortlist Glean and one alternative, and send both the security questions above in week one.</li>
 <li>Run the permission test before anything else. A tool that fails it is out, whatever the demo looked like.</li>
-<li>Price the agent usage, not just the seats: credits, agent hours or model tokens for a realistic month.</li>
-<li>Read our <a href="/research/how-to-build-a-company-knowledge-base-for-ai/">company knowledge base for AI</a> guide first; search finds bad documents faster, it doesn't fix them.</li>
+<li>Price the agent usage as well as the seats: credits, agent hours or model tokens for a realistic month.</li>
+<li>Read the <a href="/research/how-to-build-a-company-knowledge-base-for-ai/">company knowledge base for AI</a> guide first; search finds bad documents faster, it doesn't fix them.</li>
 </ol>
 <section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is the best Glean alternative?</h3><p>
 It depends on where your documents already live. If you're mostly on Microsoft 365, Copilot's index and Retrieval API come with the license. If you're on Google Workspace, Gemini Enterprise. If you need a self-hosted option, Onyx. Glean stays strongest when your data is spread across many vendors.</p><h3>How much does Glean cost?</h3><p>

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Content Europe 2027
+BEGIN:VEVENT
+UID:content-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Content Europe 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.c21media.net/news/content-europe-announces-2027-dates-with-internation
+ al-format-awards-gala-final-to-take-place-during-event/\nDetails: https:
+ //lowob.com/research/ground-control/events/content-europe-2027/
+URL:https://lowob.com/research/ground-control/events/content-europe-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

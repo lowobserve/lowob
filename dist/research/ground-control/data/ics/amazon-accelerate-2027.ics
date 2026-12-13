@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Amazon Accelerate 2027
 BEGIN:VEVENT
 UID:amazon-accelerate-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:Amazon Accelerate 2027
-URL:https://lowob.com/research/ground-control/events/#amazon-accelerate-2027
-DESCRIPTION:Seattle
+LOCATION:Seattle\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://se
+ ll.amazon.com/events\nDetails: https://lowob.com/research/ground-control
+ /events/amazon-accelerate-2027/
+URL:https://lowob.com/research/ground-control/events/amazon-accelerate-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

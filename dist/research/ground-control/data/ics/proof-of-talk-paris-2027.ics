@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proof of Talk Paris 2027
+BEGIN:VEVENT
+UID:proof-of-talk-paris-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Proof of Talk Paris 2027
+LOCATION:Musee des Arts Decoratifs\, Louvre Palace\, Paris\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://pr
+ oofoftalk.io/paris/\nDetails: https://lowob.com/research/ground-control/
+ events/proof-of-talk-paris-2027/
+URL:https://lowob.com/research/ground-control/events/proof-of-talk-paris-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

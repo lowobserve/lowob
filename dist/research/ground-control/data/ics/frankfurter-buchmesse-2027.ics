@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Frankfurter Buchmesse 2027
+BEGIN:VEVENT
+UID:frankfurter-buchmesse-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271011
+SUMMARY:Frankfurter Buchmesse 2027
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.buchmesse.de/en\nDetails: https://lowob.com/research/ground-control/ev
+ ents/frankfurter-buchmesse-2027/
+URL:https://lowob.com/research/ground-control/events/frankfurter-buchmess
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
