@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IPI World Congress and Media Innovation Festival 2027
+BEGIN:VEVENT
+UID:ipi-world-congress-and-media-innovation-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:IPI World Congress and Media Innovation Festival 2027
+LOCATION:Budapest\, Hungary
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ip
+ i.media/ipinetwork/ipi-world-congress-media-innovation-festival-budapest
+ -2027/\nDetails: https://lowob.com/research/ground-control/events/ipi-wo
+ rld-congress-and-media-innovation-festival-2027/
+URL:https://lowob.com/research/ground-control/events/ipi-world-congress-a
+ nd-media-innovation-festival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

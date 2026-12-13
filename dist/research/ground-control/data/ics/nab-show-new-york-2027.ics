@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NAB Show New York 2027
+BEGIN:VEVENT
+UID:nab-show-new-york-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:NAB Show New York 2027
+LOCATION:Javits Center\, New York\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://na
+ bshow.com/\nDetails: https://lowob.com/research/ground-control/events/na
+ b-show-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/nab-show-new-york-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

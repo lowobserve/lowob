@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAP Sapphire 2027 (Barcelona)
+BEGIN:VEVENT
+UID:sap-sapphire-barcelona-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:SAP Sapphire 2027 (Barcelona)
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.sap.com/events.html\nDetails: https://lowob.com/research/ground-contro
+ l/events/sap-sapphire-barcelona-2027/
+URL:https://lowob.com/research/ground-control/events/sap-sapphire-barcelo
+ na-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

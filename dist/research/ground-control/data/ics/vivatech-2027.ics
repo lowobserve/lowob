@@ -1,14 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VivaTech 2027
 BEGIN:VEVENT
 UID:vivatech-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270620
 SUMMARY:VivaTech 2027
-URL:https://lowob.com/research/ground-control/events/#vivatech-2027
-DESCRIPTION:Paris Expo Porte de Versailles, Paris
+LOCATION:Paris Expo Porte de Versailles\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://vi
+ vatech.com\nDetails: https://lowob.com/research/ground-control/events/vi
+ vatech-2027/
+URL:https://lowob.com/research/ground-control/events/vivatech-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

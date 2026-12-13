@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EBAday 2027
+BEGIN:VEVENT
+UID:ebaday-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270617
+SUMMARY:EBAday 2027
+LOCATION:Roma Convention Center La Nuvola\, Rome\, Italy
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ebaday.com/\nDetails: https://lowob.com/research/ground-control/events
+ /ebaday-2027/
+URL:https://lowob.com/research/ground-control/events/ebaday-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:E-commerce Berlin Expo 2027
+BEGIN:VEVENT
+UID:e-commerce-berlin-expo-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270219
+SUMMARY:E-commerce Berlin Expo 2027
+LOCATION:Messe Berlin (South Entrance)\, Germany
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ecommerceberlin.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/e-commerce-berlin-expo-2027/
+URL:https://lowob.com/research/ground-control/events/e-commerce-berlin-ex
+ po-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

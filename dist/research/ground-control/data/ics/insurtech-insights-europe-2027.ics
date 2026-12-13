@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Insurtech Insights Europe 2027
+BEGIN:VEVENT
+UID:insurtech-insights-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:Insurtech Insights Europe 2027
+LOCATION:InterContinental London - The O2\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.insurtechinsights.com/europe/\nDetails: https://lowob.com/research/gro
+ und-control/events/insurtech-insights-europe-2027/
+URL:https://lowob.com/research/ground-control/events/insurtech-insights-e
+ urope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

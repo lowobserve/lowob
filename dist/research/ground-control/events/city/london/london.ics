@@ -1,0 +1,356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in London\, 2027
+BEGIN:VEVENT
+UID:itc-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:ITC London 2027
+LOCATION:The Brewery\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://it
+ c-vegas.helpscoutdocs.com/article/97-upcoming-events\nDetails: https://l
+ owob.com/research/ground-control/events/itc-london-2027/
+URL:https://lowob.com/research/ground-control/events/itc-london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tok27-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:TOK27: Tokenisation\, Stablecoins and the Future of Global Market
+ s
+LOCATION:London\, United Kingdom
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //www.cityandfinancialglobal.com/tok27\nDetails: https://lowob.com/resea
+ rch/ground-control/events/tok27-2027/
+URL:https://lowob.com/research/ground-control/events/tok27-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-assets-forum-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270203
+SUMMARY:Digital Assets Forum London 2027 (DAF4)
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.tickettailor.com/events/europeanblockchainconvention/2031272\nDetails:
+  https://lowob.com/research/ground-control/events/digital-assets-forum-l
+ ondon-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-forum
+ -london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-and-big-data-expo-global-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:AI & Big Data Expo Global 2027
+LOCATION:Olympia London\, United Kingdom
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //www.ai-expo.net/global\nDetails: https://lowob.com/research/ground-con
+ trol/events/ai-and-big-data-expo-global-2027/
+URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo
+ -global-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-engineer-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AI Engineer Europe 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ai.engineer/europe/2027\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/ai-engineer-europe-2027/
+URL:https://lowob.com/research/ground-control/events/ai-engineer-europe-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insurtech-insights-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:Insurtech Insights Europe 2027
+LOCATION:InterContinental London - The O2\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.insurtechinsights.com/europe/\nDetails: https://lowob.com/research/gro
+ und-control/events/insurtech-insights-europe-2027/
+URL:https://lowob.com/research/ground-control/events/insurtech-insights-e
+ urope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-show-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Tech Show London 2027 (incl. Big Data & AI World\, Cloud & Cyber 
+ Security Expo)
+LOCATION:Excel London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://te
+ chshowlondon.co.uk\nDetails: https://lowob.com/research/ground-control/e
+ vents/tech-show-london-2027/
+URL:https://lowob.com/research/ground-control/events/tech-show-london-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-london-book-fair-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:The London Book Fair 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.londonbookfair.co.uk/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/the-london-book-fair-2027/
+URL:https://lowob.com/research/ground-control/events/the-london-book-fair
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-week-live-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Retail Week LIVE 2027
+LOCATION:Convene 155 Bishopsgate\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://li
+ ve.retail-week.com/\nDetails: https://lowob.com/research/ground-control/
+ events/retail-week-live-2027/
+URL:https://lowob.com/research/ground-control/events/retail-week-live-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:advertising-week-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Advertising Week Europe 2027
+LOCATION:180 Studios\, The Strand\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ad
+ vertisingweek.com/aweurope-2027/home/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/advertising-week-europe-2027/
+URL:https://lowob.com/research/ground-control/events/advertising-week-eur
+ ope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iapp-uk-intensive-ai-governance-global-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:IAPP UK Intensive + AI Governance Global 2027
+LOCATION:Hilton London Metropole\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
+ pp.org/conference/iapp-uk-intensive\nDetails: https://lowob.com/research
+ /ground-control/events/iapp-uk-intensive-ai-governance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai
+ -governance-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-technology-show-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:Retail Technology Show 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.retailtechnologyshow.com/\nDetails: https://lowob.com/research/ground-
+ control/events/retail-technology-show-2027/
+URL:https://lowob.com/research/ground-control/events/retail-technology-sh
+ ow-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-podcast-show-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:The Podcast Show 2027
+LOCATION:Business Design Centre\, Islington\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.thepodcastshowlondon.com/\nDetails: https://lowob.com/research/ground-
+ control/events/the-podcast-show-2027/
+URL:https://lowob.com/research/ground-control/events/the-podcast-show-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sxsw-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270530
+SUMMARY:SXSW London 2027
+LOCATION:Multiple venues in Shoreditch\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.sxswlondon.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/sxsw-london-2027/
+URL:https://lowob.com/research/ground-control/events/sxsw-london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-marketing-symposium-xpo-emea-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Gartner Marketing Symposium/Xpo 2027 (EMEA)
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/hub/marketing-conferences\nDetails: https:/
+ /lowob.com/research/ground-control/events/gartner-marketing-symposium-xp
+ o-emea-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-sy
+ mposium-xpo-emea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cso-sales-leader-conference-emea-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:Gartner CSO & Sales Leader Conference 2027 (EMEA\, London)
+LOCATION:Park Plaza Westminster Bridge\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/emea/sales-emea\nDetails: https://lowob.com
+ /research/ground-control/events/gartner-cso-and-sales-leader-conference-
+ emea-london-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cso-and-sale
+ s-leader-conference-emea-london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infosecurity-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Infosecurity Europe 2027
+LOCATION:Excel London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.infosecurityeurope.com\nDetails: https://lowob.com/research/ground-con
+ trol/events/infosecurity-europe-2027/
+URL:https://lowob.com/research/ground-control/events/infosecurity-europe-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-london@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:The AI Summit London 2027
+LOCATION:Tobacco Dock\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://lo
+ ndon.theaisummit.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/the-ai-summit-london-2027/
+URL:https://lowob.com/research/ground-control/events/the-ai-summit-london
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mad-fest-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:MAD//Fest London 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.madfestlondon.com/\nDetails: https://lowob.com/research/ground-control
+ /events/mad-fest-london-2027/
+URL:https://lowob.com/research/ground-control/events/mad-fest-london-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cybersecurity-and-risk-management-summit-uk-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (UK)
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: htt
+ ps://lowob.com/research/ground-control/events/gartner-cybersecurity-and-
+ risk-management-summit-uk-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurit
+ y-and-risk-management-summit-uk-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecommerce-expo-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:eCommerce Expo 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ecommerceexpo.co.uk/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/ecommerce-expo-2027/
+URL:https://lowob.com/research/ground-control/events/ecommerce-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forrester-b2b-summit-emea-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Forrester B2B Summit EMEA 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.forrester.com/event/b2b-summit-emea/\nDetails: https://lowob.com/resea
+ rch/ground-control/events/forrester-b2b-summit-emea-2027/
+URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit
+ -emea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b-marketing-expo-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:B2B Marketing Expo 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.b2bmarketingexpo.co.uk/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/b2b-marketing-expo-2027/
+URL:https://lowob.com/research/ground-control/events/b2b-marketing-expo-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

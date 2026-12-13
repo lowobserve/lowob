@@ -1,0 +1,365 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol Fintech events 2027
+BEGIN:VEVENT
+UID:itc-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:ITC London 2027
+LOCATION:The Brewery\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://it
+ c-vegas.helpscoutdocs.com/article/97-upcoming-events\nDetails: https://l
+ owob.com/research/ground-control/events/itc-london-2027/
+URL:https://lowob.com/research/ground-control/events/itc-london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-meetup-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:Fintech Meetup 2027
+LOCATION:The Venetian Resort\, Las Vegas\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
+ ntechmeetup.com/overview\nDetails: https://lowob.com/research/ground-con
+ trol/events/fintech-meetup-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-fintech-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270306
+SUMMARY:Japan Fintech Week 2027
+LOCATION:Multiple venues (partner events)\, Tokyo and other cities in Jap
+ an
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fsa.go.jp/policy/japanfintechweek/2027/index_en.html\nDetails: https:/
+ /lowob.com/research/ground-control/events/japan-fintech-week-2027/
+URL:https://lowob.com/research/ground-control/events/japan-fintech-week-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insurtech-insights-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:Insurtech Insights Europe 2027
+LOCATION:InterContinental London - The O2\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.insurtechinsights.com/europe/\nDetails: https://lowob.com/research/gro
+ und-control/events/insurtech-insights-europe-2027/
+URL:https://lowob.com/research/ground-control/events/insurtech-insights-e
+ urope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:merchant-payments-ecosystem-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Merchant Payments Ecosystem (MPE) 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.merchantpaymentsecosystem.com/\nDetails: https://lowob.com/research/gr
+ ound-control/events/merchant-payments-ecosystem-2027/
+URL:https://lowob.com/research/ground-control/events/merchant-payments-ec
+ osystem-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-americas-miami-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Fintech Americas Miami 2027
+LOCATION:Miami Beach Convention Center\, Miami Beach\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechamericas.co/\nDetails: https://lowob.com/research/ground-contro
+ l/events/fintech-americas-miami-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-americas-mia
+ mi-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smarter-faster-payments-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270415
+SUMMARY:Smarter Faster Payments 2027
+LOCATION:Gaylord National Harbor Resort & Convention Center\, National Ha
+ rbor\, MD (Washington\, DC area)\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://pa
+ yments.nacha.org/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/smarter-faster-payments-2027/
+URL:https://lowob.com/research/ground-control/events/smarter-faster-payme
+ nts-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-asia@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Money20/20 Asia 2027
+LOCATION:Bangkok\, Thailand
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
+ ia.money2020.com/attend/thailand-bkk\nDetails: https://lowob.com/researc
+ h/ground-control/events/money20-20-asia-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-asia-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finovatespring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:FinovateSpring 2027
+LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, 
+ United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://in
+ formaconnect.com/finovatespring/\nDetails: https://lowob.com/research/gr
+ ound-control/events/finovatespring-2027/
+URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-fintech-middle-east-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Fintech Middle East 2027
+LOCATION:Dubai World Trade Centre\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-asia/index.stm\nDetails: https://low
+ ob.com/research/ground-control/events/seamless-fintech-middle-east-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-fintech-mid
+ dle-east-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-europe@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Money20/20 Europe 2027
+LOCATION:RAI Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://eu
+ rope.money2020.com/\nDetails: https://lowob.com/research/ground-control/
+ events/money20-20-europe-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-europe-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ebaday-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270617
+SUMMARY:EBAday 2027
+LOCATION:Roma Convention Center La Nuvola\, Rome\, Italy
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ebaday.com/\nDetails: https://lowob.com/research/ground-control/events
+ /ebaday-2027/
+URL:https://lowob.com/research/ground-control/events/ebaday-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:point-zero-forum-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:Point Zero Forum 2027
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.pointzeroforum.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/point-zero-forum-2027/
+URL:https://lowob.com/research/ground-control/events/point-zero-forum-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-meetup-europe-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270708
+SUMMARY:Fintech Meetup Europe 2027
+LOCATION:Paris\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
+ ntechmeetup.com/overview\nDetails: https://lowob.com/research/ground-con
+ trol/events/fintech-meetup-europe-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-europ
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:febraban-tech-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //febrabantech.febraban.org.br/\nDetails: https://lowob.com/research/gro
+ und-control/events/febraban-tech-2027/
+URL:https://lowob.com/research/ground-control/events/febraban-tech-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-fintech-fest-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:Global Fintech Fest 2027
+LOCATION:Jio World Centre (page also lists Trident BKC)\, Mumbai\, India
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.globalfintechfest.com/\nDetails: https://lowob.com/research/ground-con
+ trol/events/global-fintech-fest-2027/
+URL:https://lowob.com/research/ground-control/events/global-fintech-fest-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finovatefall-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:FinovateFall 2027
+LOCATION:New York Marriott Marquis\, Times Square\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://in
+ formaconnect.com/finovatefall/\nDetails: https://lowob.com/research/grou
+ nd-control/events/finovatefall-2027/
+URL:https://lowob.com/research/ground-control/events/finovatefall-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-middle-east-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Money20/20 Middle East 2027
+LOCATION:Riyadh Exhibition and Convention Center (RECC)\, Malham\, Riyadh
+  (Malham)\, Saudi Arabia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mo
+ ney2020middleeast.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/money20-20-middle-east-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-middle-ea
+ st-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sibos-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Sibos 2027
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.sibos.com/about/future-sibos\nDetails: https://lowob.com/research/grou
+ nd-control/events/sibos-2027/
+URL:https://lowob.com/research/ground-control/events/sibos-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-vegas-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:ITC Vegas 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://it
+ c-vegas.helpscoutdocs.com/article/97-upcoming-events\nDetails: https://l
+ owob.com/research/ground-control/events/itc-vegas-2027/
+URL:https://lowob.com/research/ground-control/events/itc-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-usa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Money20/20 USA 2027
+LOCATION:Las Vegas Convention Center and Resorts World\, Las Vegas\, NV\,
+  United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://us
+ .money2020.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/money20-20-usa-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-usa-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-africa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271027
+SUMMARY:Seamless Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-africa/index.stm\nDetails: https://l
+ owob.com/research/ground-control/events/seamless-africa-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-africa-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-fintech-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Hong Kong FinTech Week x StartmeupHK 2027
+LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\,
+  Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/hong-kong-fintech-week-x-startmeuphk-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-we
+ ek-x-startmeuphk-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.fintechfestival.sg/\nDetails: https://lowob.com/research/ground-contro
+ l/events/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fe
+ stival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

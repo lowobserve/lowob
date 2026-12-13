@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TOKEN2049 Singapore 2027
 BEGIN:VEVENT
 UID:token2049-singapore@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271008
-SUMMARY:TOKEN2049 Singapore
-URL:https://lowob.com/research/ground-control/events/#token2049-singapore
-DESCRIPTION:Marina Bay Sands\, Singapore
+SUMMARY:TOKEN2049 Singapore 2027
+LOCATION:Marina Bay Sands\, 10 Bayfront Avenue\, Singapore
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://to
+ ken2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/token-singapore-2027/
+URL:https://lowob.com/research/ground-control/events/token-singapore-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

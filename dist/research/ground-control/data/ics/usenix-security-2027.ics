@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USENIX Security '27 (36th USENIX Security Symposium)
+BEGIN:VEVENT
+UID:usenix-security-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270814
+SUMMARY:USENIX Security '27 (36th USENIX Security Symposium)
+LOCATION:Hyatt Regency Denver at Colorado Convention Center\, Denver\, CO
+ \, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.usenix.org/conference/usenixsecurity27/call-for-papers\nDetails: https
+ ://lowob.com/research/ground-control/events/usenix-security-2027/
+URL:https://lowob.com/research/ground-control/events/usenix-security-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

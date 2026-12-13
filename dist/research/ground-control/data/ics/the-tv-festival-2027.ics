@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The TV Festival 2027 (formerly Edinburgh TV Festival)
+BEGIN:VEVENT
+UID:the-tv-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:The TV Festival 2027 (formerly Edinburgh TV Festival)
+LOCATION:St. John's\, Manchester\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.thetvfestival.com/\nDetails: https://lowob.com/research/ground-control
+ /events/the-tv-festival-2027/
+URL:https://lowob.com/research/ground-control/events/the-tv-festival-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

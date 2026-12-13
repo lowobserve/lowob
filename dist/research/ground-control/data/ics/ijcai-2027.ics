@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IJCAI-27 (International Joint Conference on Artificial Intel
+ ligence)
+BEGIN:VEVENT
+UID:ijcai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270814
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligen
+ ce)
+LOCATION:Kyoto\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ijcai.org/future_conferences\nDetails: https://lowob.com/research/grou
+ nd-control/events/ijcai-2027/
+URL:https://lowob.com/research/ground-control/events/ijcai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

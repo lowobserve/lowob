@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Data + AI Summit 2027
+BEGIN:VEVENT
+UID:databricks-data-ai-summit@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Data + AI Summit 2027
+LOCATION:Moscone Center (North\, West and South)\, San Francisco\, United
+  States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.databricks.com/dataaisummit\nDetails: https://lowob.com/research/groun
+ d-control/events/data-ai-summit-2027/
+URL:https://lowob.com/research/ground-control/events/data-ai-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

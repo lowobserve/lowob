@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LEAP 2027
 BEGIN:VEVENT
 UID:leap-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270416
 SUMMARY:LEAP 2027
-URL:https://lowob.com/research/ground-control/events/#leap-2027
-DESCRIPTION:Riyadh Exhibition and Convention Center, Malham, Riyadh
+LOCATION:Riyadh Exhibition and Convention Center (RECC)\, Malham\, Riyadh
+  (Malham)\, Saudi Arabia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://on
+ egiantleap.com\nDetails: https://lowob.com/research/ground-control/event
+ s/leap-2027/
+URL:https://lowob.com/research/ground-control/events/leap-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

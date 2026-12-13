@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Podcast Show 2027
+BEGIN:VEVENT
+UID:the-podcast-show-london-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:The Podcast Show 2027
+LOCATION:Business Design Centre\, Islington\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.thepodcastshowlondon.com/\nDetails: https://lowob.com/research/ground-
+ control/events/the-podcast-show-2027/
+URL:https://lowob.com/research/ground-control/events/the-podcast-show-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

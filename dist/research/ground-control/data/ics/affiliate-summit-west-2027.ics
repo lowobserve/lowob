@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Affiliate Summit West 2027
+BEGIN:VEVENT
+UID:affiliate-summit-west-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Affiliate Summit West 2027
+LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.affiliatesummit.com/west\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/affiliate-summit-west-2027/
+URL:https://lowob.com/research/ground-control/events/affiliate-summit-wes
+ t-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

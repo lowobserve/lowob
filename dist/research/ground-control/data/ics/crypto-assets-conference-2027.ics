@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crypto Assets Conference 2027 (CAC27)
+BEGIN:VEVENT
+UID:crypto-assets-conference-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Crypto Assets Conference 2027 (CAC27)
+LOCATION:Frankfurt School of Finance & Management\, Adickesallee 32-34\, 
+ Frankfurt am Main\, Germany
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.crypto-assets-conference.de/\nDetails: https://lowob.com/research/grou
+ nd-control/events/crypto-assets-conference-2027/
+URL:https://lowob.com/research/ground-control/events/crypto-assets-confer
+ ence-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

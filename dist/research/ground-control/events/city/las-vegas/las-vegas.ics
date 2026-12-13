@@ -1,0 +1,283 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Las Vegas\, 2027
+BEGIN:VEVENT
+UID:ces-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Multiple Las Vegas venues\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ces.tech/\nDetails: https://lowob.com/research/ground-control/events/c
+ es-2027/
+URL:https://lowob.com/research/ground-control/events/ces-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:affiliate-summit-west-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Affiliate Summit West 2027
+LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.affiliatesummit.com/west\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/affiliate-summit-west-2027/
+URL:https://lowob.com/research/ground-control/events/affiliate-summit-wes
+ t-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:manifest-vegas-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Manifest Vegas 2027
+LOCATION:The Venetian\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.manife.st/\nDetails: https://lowob.com/research/ground-control/events/
+ manifest-vegas-2027/
+URL:https://lowob.com/research/ground-control/events/manifest-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-meetup-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:Fintech Meetup 2027
+LOCATION:The Venetian Resort\, Las Vegas\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
+ ntechmeetup.com/overview\nDetails: https://lowob.com/research/ground-con
+ trol/events/fintech-meetup-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:humanx@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:HumanX 2027
+LOCATION:Mandalay Bay\, Las Vegas\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.humanx.co/\nDetails: https://lowob.com/research/ground-control/events/
+ humanx-2027/
+URL:https://lowob.com/research/ground-control/events/humanx-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shoptalk-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Shoptalk Spring 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp
+ ring.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/shoptalk-spring-2027/
+URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nab-show-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270408
+SUMMARY:NAB Show 2027
+LOCATION:Las Vegas Convention Center\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://na
+ bshow.com/\nDetails: https://lowob.com/research/ground-control/events/na
+ b-show-2027/
+URL:https://lowob.com/research/ground-control/events/nab-show-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-cloud-next@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Google Cloud Next '27
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://cl
+ oud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-regist
+ ration-is-open\nDetails: https://lowob.com/research/ground-control/event
+ s/google-cloud-next-2027/
+URL:https://lowob.com/research/ground-control/events/google-cloud-next-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:servicenow-knowledge-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:ServiceNow Knowledge 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.servicenow.com/knowledge\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/servicenow-knowledge-2027/
+URL:https://lowob.com/research/ground-control/events/servicenow-knowledge
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cso-sales-leader-conference-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:Gartner CSO & Sales Leader Conference 2027
+LOCATION:Caesars Palace\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/na/sales-us\nDetails: https://lowob.com/res
+ earch/ground-control/events/gartner-cso-and-sales-leader-conference-2027
+ /
+URL:https://lowob.com/research/ground-control/events/gartner-cso-and-sale
+ s-leader-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dell-technologies-world-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Dell Technologies World 2027
+LOCATION:The Venetian Expo\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.dell.com/en-us/learn/events/lp/dell-technologies-world/faq\nDetails: h
+ ttps://lowob.com/research/ground-control/events/dell-technologies-world-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/dell-technologies-wo
+ rld-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cisco-live-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270611
+SUMMARY:Cisco Live 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ciscolive.com/global/cisco-live-2027.html\nDetails: https://lowob.com/
+ research/ground-control/events/cisco-live-2027/
+URL:https://lowob.com/research/ground-control/events/cisco-live-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:identiverse-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:Identiverse 2027
+LOCATION:Mandalay Bay Resort & Casino\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
+ ents.identiverse.com/2027\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/identiverse-2027/
+URL:https://lowob.com/research/ground-control/events/identiverse-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:black-hat-usa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270806
+SUMMARY:Black Hat USA 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
+ -control/events/black-hat-usa-2027/
+URL:https://lowob.com/research/ground-control/events/black-hat-usa-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai4-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270806
+SUMMARY:Ai4 2027
+LOCATION:The Venetian\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ai
+ 4.com/register/\nDetails: https://lowob.com/research/ground-control/even
+ ts/ai4-2027/
+URL:https://lowob.com/research/ground-control/events/ai4-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:def-con-35@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270809
+SUMMARY:DEF CON 35
+LOCATION:Las Vegas Convention Center\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://de
+ fcon.org\nDetails: https://lowob.com/research/ground-control/events/def-
+ con-35-2027/
+URL:https://lowob.com/research/ground-control/events/def-con-35-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:groceryshop-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Groceryshop 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://gr
+ oceryshop.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/groceryshop-2027/
+URL:https://lowob.com/research/ground-control/events/groceryshop-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-vegas-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:ITC Vegas 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://it
+ c-vegas.helpscoutdocs.com/article/97-upcoming-events\nDetails: https://l
+ owob.com/research/ground-control/events/itc-vegas-2027/
+URL:https://lowob.com/research/ground-control/events/itc-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-usa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Money20/20 USA 2027
+LOCATION:Las Vegas Convention Center and Resorts World\, Las Vegas\, NV\,
+  United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://us
+ .money2020.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/money20-20-usa-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-usa-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

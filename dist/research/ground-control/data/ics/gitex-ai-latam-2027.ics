@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GITEX AI LATAM 2027
+BEGIN:VEVENT
+UID:gitex-ai-latam-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:GITEX AI LATAM 2027
+LOCATION:Centro de Convenciones Anhembi (Distrito Anhembi)\, São Paulo\,
+  Brazil
+DESCRIPTION:Dates not yet confirmed by the organizer.\nDetails: https://l
+ owob.com/research/ground-control/events/gitex-ai-latam-2027/
+URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

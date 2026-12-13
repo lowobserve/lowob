@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Dubai\, 2027
+BEGIN:VEVENT
+UID:1-billion-followers-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:1 Billion Followers Summit 2027
+LOCATION:Jumeirah Emirates Towers\, DIFC and Museum of the Future\, Dubai
+ \, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.1billionsummit.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/1-billion-followers-summit-2027/
+URL:https://lowob.com/research/ground-control/events/1-billion-followers-
+ summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blockdown-dubai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:BlockDown Dubai 2027
+LOCATION:The Plaza\, Uptown Dubai (open air)\, United Arab Emirates
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //dmcc.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-
+ uptown-dubai-in-2027\nDetails: https://lowob.com/research/ground-control
+ /events/blockdown-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/blockdown-dubai-2027
+ /
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:step-dubai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Step Dubai 2027
+LOCATION:Dubai Internet City\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://st
+ epconference.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/step-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/step-dubai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-assets-week-dubai-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Digital Assets Week Dubai 2027
+LOCATION:Dubai Exhibition Centre\, United Arab Emirates
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //daweek.org/dubai\nDetails: https://lowob.com/research/ground-control/e
+ vents/digital-assets-week-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-
+ dubai-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:token2049-dubai@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:TOKEN2049 Dubai 2027
+LOCATION:Madinat Jumeirah\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://to
+ ken2049.com/dubai\nDetails: https://lowob.com/research/ground-control/ev
+ ents/token-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/token-dubai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-fintech-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Dubai FinTech Summit 2027
+LOCATION:Dubai World Trade Centre\, United Arab Emirates
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //dubaifintechsummit.com/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/dubai-fintech-summit-2027/
+URL:https://lowob.com/research/ground-control/events/dubai-fintech-summit
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-digital-commerce-middle-east-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Digital Commerce Middle East 2027
+LOCATION:Dubai World Trade Centre\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-middle-east/index.stm\nDetails: http
+ s://lowob.com/research/ground-control/events/seamless-digital-commerce-m
+ iddle-east-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-digital-com
+ merce-middle-east-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-fintech-middle-east-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Fintech Middle East 2027
+LOCATION:Dubai World Trade Centre\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-asia/index.stm\nDetails: https://low
+ ob.com/research/ground-control/events/seamless-fintech-middle-east-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-fintech-mid
+ dle-east-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gisec-global-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:GISEC Global 2027
+LOCATION:Dubai Exhibition Centre (DEC)\, Expo City Dubai\, per the page b
+ ody\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gisec.ae/about-the-show\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/gisec-global-2027/
+URL:https://lowob.com/research/ground-control/events/gisec-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-future-week-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271122
+SUMMARY:Dubai Future Week 2027
+LOCATION:Emirates Towers and the Museum of the Future\, Dubai\, United Ar
+ ab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.dubaifutureweek.com/en\nDetails: https://lowob.com/research/ground-con
+ trol/events/dubai-future-week-2027/
+URL:https://lowob.com/research/ground-control/events/dubai-future-week-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

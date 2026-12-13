@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:E-commerce & Store Week Spring 2027 (within Japan IT Week Sp
+ ring)
+BEGIN:VEVENT
+UID:e-commerce-and-store-week-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:E-commerce & Store Week Spring 2027 (within Japan IT Week Spring)
+LOCATION:Tokyo Big Sight\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.japan-it.jp/ec-store/en-gb/about.html\nDetails: https://lowob.com/rese
+ arch/ground-control/events/e-commerce-and-store-week-spring-2027/
+URL:https://lowob.com/research/ground-control/events/e-commerce-and-store
+ -week-spring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

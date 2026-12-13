@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol: IAPP 2027
+BEGIN:VEVENT
+UID:iapp-global-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:IAPP Global Summit 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, Unite
+ d States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
+ pp.org/conference/iapp-global-summit\nDetails: https://lowob.com/researc
+ h/ground-control/events/iapp-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-global-summit-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iapp-uk-intensive-ai-governance-global-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:IAPP UK Intensive + AI Governance Global 2027
+LOCATION:Hilton London Metropole\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
+ pp.org/conference/iapp-uk-intensive\nDetails: https://lowob.com/research
+ /ground-control/events/iapp-uk-intensive-ai-governance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai
+ -governance-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iapp-privacy-security-risk-ai-governance-global-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancou
+ ver
+LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
+ pp.org/conference/iapp-ai-governance-global-north-america\nDetails: http
+ s://lowob.com/research/ground-control/events/iapp-privacy-security-risk-
+ ai-governance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-privacy-securit
+ y-risk-ai-governance-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

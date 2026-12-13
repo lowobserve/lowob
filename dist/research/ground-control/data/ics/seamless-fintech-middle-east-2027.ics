@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seamless Fintech Middle East 2027
+BEGIN:VEVENT
+UID:seamless-fintech-middle-east-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Fintech Middle East 2027
+LOCATION:Dubai World Trade Centre\, United Arab Emirates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.terrapinn.com/exhibition/seamless-asia/index.stm\nDetails: https://low
+ ob.com/research/ground-control/events/seamless-fintech-middle-east-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-fintech-mid
+ dle-east-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

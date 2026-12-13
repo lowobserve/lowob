@@ -1,14 +1,24 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Forrester B2B Summit North America 2027
 BEGIN:VEVENT
 UID:forrester-b2b-summit-north-america-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270505
 SUMMARY:Forrester B2B Summit North America 2027
-URL:https://lowob.com/research/ground-control/events/#forrester-b2b-summit-north-america-2027
-DESCRIPTION:Phoenix Convention Center, Phoenix, AZ
+LOCATION:Phoenix Convention Center\, 100 North Third Street\, Phoenix\, A
+ Z 85004\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.forrester.com/event/b2b-summit-north-america/\nDetails: https://lowob.
+ com/research/ground-control/events/forrester-b2b-summit-north-america-20
+ 27/
+URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit
+ -north-america-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

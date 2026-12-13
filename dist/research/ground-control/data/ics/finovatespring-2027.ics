@@ -1,14 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FinovateSpring 2027
 BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:FinovateSpring 2027
-URL:https://lowob.com/research/ground-control/events/#finovatespring-2027
-DESCRIPTION:Gaylord Pacific Resort and Convention Center, San Diego
+LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, 
+ United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://in
+ formaconnect.com/finovatespring/\nDetails: https://lowob.com/research/gr
+ ound-control/events/finovatespring-2027/
+URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

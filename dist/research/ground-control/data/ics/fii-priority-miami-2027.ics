@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FII PRIORITY Miami 2027
+BEGIN:VEVENT
+UID:fii-priority-miami-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:FII PRIORITY Miami 2027
+LOCATION:Faena Hotel Miami Beach\, Miami Beach\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
+ i-institute.org/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/fii-priority-miami-2027/
+URL:https://lowob.com/research/ground-control/events/fii-priority-miami-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

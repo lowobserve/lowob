@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events\, December 2027
+BEGIN:VEVENT
+UID:slush-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271203
+SUMMARY:Slush 2027
+LOCATION:Helsinki\, Finland
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.slush.org/\nDetails: https://lowob.com/research/ground-control/events/
+ slush-2027/
+URL:https://lowob.com/research/ground-control/events/slush-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

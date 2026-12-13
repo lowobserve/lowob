@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stablecon 2027 (US)
+BEGIN:VEVENT
+UID:stablecon-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Stablecon 2027 (US)
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.stablecon.com\nDetails: https://lowob.com/research/ground-control/even
+ ts/stablecon-2027/
+URL:https://lowob.com/research/ground-control/events/stablecon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

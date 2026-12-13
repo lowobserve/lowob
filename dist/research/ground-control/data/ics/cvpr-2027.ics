@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Patter
+ n Recognition)
+BEGIN:VEVENT
+UID:cvpr-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270625
+SUMMARY:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Rec
+ ognition)
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://cv
+ pr.thecvf.com/Conferences/2027/Dates\nDetails: https://lowob.com/researc
+ h/ground-control/events/cvpr-2027/
+URL:https://lowob.com/research/ground-control/events/cvpr-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

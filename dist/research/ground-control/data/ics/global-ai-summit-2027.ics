@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global AI Summit 2027 (fourth edition\, Riyadh)
+BEGIN:VEVENT
+UID:global-ai-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Global AI Summit 2027 (fourth edition\, Riyadh)
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //globalaisummit.org/\nDetails: https://lowob.com/research/ground-contro
+ l/events/global-ai-summit-2027/
+URL:https://lowob.com/research/ground-control/events/global-ai-summit-202
+ 7/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

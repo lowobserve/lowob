@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Point Zero Forum 2027
+BEGIN:VEVENT
+UID:point-zero-forum-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:Point Zero Forum 2027
+LOCATION:Zurich\, Switzerland
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.pointzeroforum.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/point-zero-forum-2027/
+URL:https://lowob.com/research/ground-control/events/point-zero-forum-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

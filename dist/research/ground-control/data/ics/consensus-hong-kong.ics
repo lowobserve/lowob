@@ -1,14 +1,23 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Consensus Hong Kong 2027
 BEGIN:VEVENT
 UID:consensus-hong-kong@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
-SUMMARY:Consensus Hong Kong
-URL:https://lowob.com/research/ground-control/events/#consensus-hong-kong
-DESCRIPTION:Hong Kong Convention and Exhibition Centre
+SUMMARY:Consensus Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong SAR\, Chi
+ na
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://co
+ nsensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/grou
+ nd-control/events/consensus-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,14 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DEF CON 35
 BEGIN:VEVENT
 UID:def-con-35@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270809
 SUMMARY:DEF CON 35
-URL:https://lowob.com/research/ground-control/events/#def-con-35
-DESCRIPTION:Las Vegas Convention Center, Las Vegas
+LOCATION:Las Vegas Convention Center\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://de
+ fcon.org\nDetails: https://lowob.com/research/ground-control/events/def-
+ con-35-2027/
+URL:https://lowob.com/research/ground-control/events/def-con-35-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

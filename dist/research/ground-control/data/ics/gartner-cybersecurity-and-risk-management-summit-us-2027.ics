@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Cybersecurity & Risk Management Summit 2027 (US)
+BEGIN:VEVENT
+UID:gartner-cybersecurity-risk-management-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (US)
+LOCATION:National Harbor\, MD\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/na/security-risk-management-us\nDetails: ht
+ tps://lowob.com/research/ground-control/events/gartner-cybersecurity-and
+ -risk-management-summit-us-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurit
+ y-and-risk-management-summit-us-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

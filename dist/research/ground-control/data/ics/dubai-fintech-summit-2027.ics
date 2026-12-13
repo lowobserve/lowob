@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dubai FinTech Summit 2027
+BEGIN:VEVENT
+UID:dubai-fintech-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Dubai FinTech Summit 2027
+LOCATION:Dubai World Trade Centre\, United Arab Emirates
+DESCRIPTION:These dates come from press coverage of the organizer's annou
+ ncement. The event's own page has not confirmed them.\nOrganizer: https:
+ //dubaifintechsummit.com/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/dubai-fintech-summit-2027/
+URL:https://lowob.com/research/ground-control/events/dubai-fintech-summit
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

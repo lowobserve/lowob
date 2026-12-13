@@ -1,14 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//lowob//Ground Control//EN
+PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shoptalk Fall 2027
 BEGIN:VEVENT
 UID:shoptalk-fall-2027@lowob.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:Shoptalk Fall 2027
-URL:https://lowob.com/research/ground-control/events/#shoptalk-fall-2027
-DESCRIPTION:Nashville
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fa
+ ll.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/shoptalk-fall-2027/
+URL:https://lowob.com/research/ground-control/events/shoptalk-fall-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

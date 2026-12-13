@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Marketing Symposium/Xpo 2027 (Americas)
+BEGIN:VEVENT
+UID:gartner-marketing-symposium-xpo-americas-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:Gartner Marketing Symposium/Xpo 2027 (Americas)
+LOCATION:Denver\, CO\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/hub/marketing-conferences\nDetails: https:/
+ /lowob.com/research/ground-control/events/gartner-marketing-symposium-xp
+ o-americas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-sy
+ mposium-xpo-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

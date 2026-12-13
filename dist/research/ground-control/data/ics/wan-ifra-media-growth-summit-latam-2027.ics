@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WAN-IFRA Media Growth Summit LATAM 2027
+BEGIN:VEVENT
+UID:wan-ifra-media-growth-summit-latam-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:WAN-IFRA Media Growth Summit LATAM 2027
+LOCATION:Bogotá\, Colombia
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://wa
+ n-ifra.org/event_categories/conferences/\nDetails: https://lowob.com/res
+ earch/ground-control/events/wan-ifra-media-growth-summit-latam-2027/
+URL:https://lowob.com/research/ground-control/events/wan-ifra-media-growt
+ h-summit-latam-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

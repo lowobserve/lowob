@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
+BEGIN:VEVENT
+UID:gartner-cybersecurity-and-risk-management-summit-brazil-2027@lowob.co
+ m
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270805
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: htt
+ ps://lowob.com/research/ground-control/events/gartner-cybersecurity-and-
+ risk-management-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurit
+ y-and-risk-management-summit-brazil-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
