@@ -1,116 +1,17 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>AI Inference Cost per 1M Tokens: 2027 Price Guide | lowob</title><link href="https://lowob.com/research/what-is-ai-inference-cost/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/what-is-ai-inference-cost/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="AI inference cost explained: a dated price-per-1M-tokens table for Anthropic, OpenAI and Google, worked costs per task, and the levers that cut the bill."/><meta content="Chris Wells" name="author"/><meta content="AI Inference Cost per 1M Tokens: 2027 Price Guide" name="twitter:title"/><meta content="AI inference cost explained: a dated price-per-1M-tokens table for Anthropic, OpenAI and Google, worked costs per task, and the levers that cut the bill." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-ai-inference-cost.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="AI Inference Cost per 1M Tokens: 2027 Price Guide" property="og:title"/><meta content="AI inference cost explained: a dated price-per-1M-tokens table for Anthropic, OpenAI and Google, worked costs per task, and the levers that cut the bill." property="og:description"/><meta content="https://lowob.com/research/what-is-ai-inference-cost/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-ai-inference-cost.jpg" property="og:image"/><meta content="AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-16" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs", "description": "AI inference cost explained: a dated price-per-1M-tokens table for Anthropic, OpenAI and Google, worked costs per task, and the levers that cut the bill.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-ai-inference-cost/", "url": "https://lowob.com/research/what-is-ai-inference-cost/", "citation": ["https://platform.claude.com/docs/en/about-claude/pricing", "https://developers.openai.com/api/docs/pricing", "https://aistudio.google.com/docs/pricing", "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts", "https://epoch.ai/data-insights/ai-inference-price-trends", "https://www.anthropic.com/engineering/multi-agent-research-system"], "datePublished": "2026-09-16", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-ai-inference-cost.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "dateModified": "2026-12-09", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs", "item": "https://lowob.com/research/what-is-ai-inference-cost/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI inference cost?", "acceptedAnswer": {"@type": "Answer", "text": "The recurring cost of running an AI model each time it answers a request. For API models it's billed per token: you pay one rate for the tokens the model reads (input) and a higher rate for the tokens it writes (output)."}}, {"@type": "Question", "name": "How much does AI inference cost per 1M tokens?", "acceptedAnswer": {"@type": "Answer", "text": "As of November 28, 2026, list prices for current models range from $0.10 input and $0.50 output (Claude Haiku 5.5, short prompts) to $8 input and $40 output (top-tier models from Anthropic and OpenAI). Mid-tier models such as Claude Sonnet 5.5 and gpt-6.2-sol cost $2 input and $10 output."}}, {"@type": "Question", "name": "What is the difference between AI training cost and inference cost?", "acceptedAnswer": {"@type": "Answer", "text": "Training is the one-off cost of building a model, paid by its developer. Inference is the recurring cost of running it on every request, paid by whoever uses it. For a business buying AI, inference is the bill that grows with usage."}}, {"@type": "Question", "name": "Why is my AI bill going up if token prices are falling?", "acceptedAnswer": {"@type": "Answer", "text": "Because usage per task is rising faster than prices fall. Agents re-read their context at every step, reasoning is billed as output, and more work is being automated. Anthropic found agents used about 4 times the tokens of chat, and multi-agent systems about 15 times."}}, {"@type": "Question", "name": "How do I estimate inference cost for an AI agent?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply tokens read and written per step by the number of steps, then by the provider's per-million prices. Divide by the share of runs that succeed to get cost per useful result."}}, {"@type": "Question", "name": "How much does prompt caching save?", "acceptedAnswer": {"@type": "Answer", "text": "A lot, if the same long prefix repeats. Anthropic bills cache reads on Sonnet 5.5 at $0.10 per million tokens against $2 for normal input, and Google's Gemini 3.1 Flash-Lite charges $0.025 for cached input against $0.25 (Google adds a storage fee). Any change to the cached prefix breaks the cache."}}, {"@type": "Question", "name": "Is batch processing worth it?", "acceptedAnswer": {"@type": "Answer", "text": "For anything that doesn't need an answer right away, yes. Anthropic, Google and OpenAI all take 50% off input and output for batch jobs. Overnight enrichment, classification and report generation are the obvious candidates."}}, {"@type": "Question", "name": "Does the same text always cost the same number of tokens?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each provider tokenizes differently, and Anthropic notes its 4.7 and later models use a tokenizer that produces about 30% more tokens for the same text. Compare cost per task as well as price per token."}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/16"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-ai-inference-cost/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-ai-inference-cost" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-ai-inference-cost" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-ai-inference-cost.svg" alt="" width="420" height="201" decoding="async"/><h1>AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-16">Sep 16, 2026</time> · <a href="#changelog">What changed</a> · 11-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-ai-inference-cost" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>AI inference cost is what you pay each time a model answers a request, billed per million tokens read (input) and written (output).</strong> As of November 28, 2026, current list prices run from $0.10 input and $0.50 output to $8 and $40. What matters is cost per finished task: tokens per step, times steps, divided by success rate.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>AI Inference Cost per Token by Model (Dec 2026) | lowob</title><link href="https://lowob.com/research/what-is-ai-inference-cost/" rel="canonical"/><link href="/research/what-is-ai-inference-cost/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="AI inference costs $0.10 to $8 per 1M input tokens and $0.50 to $40 per 1M output tokens as of December 13, 2026. Compare 15 models and price a real task."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="AI Inference Cost per Token by Model (Dec 2026)" property="og:title"/><meta content="One million output tokens costs $0.50 on the cheapest current models and $40 on the top tier. Here is the December 2026 price table, four worked tasks, and what cuts the bill." property="og:description"/><meta content="https://lowob.com/research/what-is-ai-inference-cost/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-ai-inference-cost.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="AI Inference Cost: Price per Token by Model (Dec 2026)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-16" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="AI Inference Cost per Token by Model (Dec 2026)" name="twitter:title"/><meta content="One million output tokens costs $0.50 on the cheapest current models and $40 on the top tier. Here is the December 2026 price table, four worked tasks, and what cuts the bill." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-ai-inference-cost.jpg" name="twitter:image"/><meta name="citation_title" content="AI Inference Cost: Price per Token by Model (Dec 2026)"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/16"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-ai-inference-cost/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Inference Cost: Price per Token by Model (Dec 2026)", "description": "AI inference costs $0.10 to $8 per 1M input tokens and $0.50 to $40 per 1M output tokens as of December 13, 2026. Compare 15 models and price a real task.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-ai-inference-cost/", "url": "https://lowob.com/research/what-is-ai-inference-cost/", "citation": ["https://platform.claude.com/docs/en/about-claude/pricing", "https://developers.openai.com/api/docs/pricing", "https://aistudio.google.com/docs/pricing", "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts", "https://epoch.ai/data-insights/ai-inference-price-trends", "https://www.anthropic.com/engineering/multi-agent-research-system", "https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030"], "datePublished": "2026-09-16", "dateModified": "2026-12-13", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-ai-inference-cost.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI Inference Cost: Price per Token by Model (Dec 2026)", "item": "https://lowob.com/research/what-is-ai-inference-cost/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI inference cost?", "acceptedAnswer": {"@type": "Answer", "text": "The recurring cost of running an AI model each time it answers a request. For API models it's billed per token: one rate for the tokens the model reads (input) and a higher rate for the tokens it writes (output)."}}, {"@type": "Question", "name": "How much does AI inference cost per token?", "acceptedAnswer": {"@type": "Answer", "text": "On December 13, 2026, list prices run from $0.10 per million input tokens and $0.50 per million output (Claude Haiku 5.5, gpt-6-luna) to $8 and $40 (Claude Fable 5.2, gpt-6.3-astra). Per single token that's $0.0000001 to $0.000008 for input."}}, {"@type": "Question", "name": "What is the cheapest AI inference right now?", "acceptedAnswer": {"@type": "Answer", "text": "In this table, Claude Haiku 5.5 (prompts up to 100,000 tokens) and gpt-6-luna tie at $0.10 input and $0.50 output per million tokens, and batch halves both to $0.05 and $0.25. Cheapest per token isn't always cheapest per task, so test on your own work."}}, {"@type": "Question", "name": "What is the difference between AI training cost and inference cost?", "acceptedAnswer": {"@type": "Answer", "text": "Training is the cost of building a model, paid by its developer. Inference is the recurring cost of running it on every request, paid by whoever uses it. For a business buying AI, inference is the bill that grows with usage."}}, {"@type": "Question", "name": "Why is my AI bill going up if token prices are falling?", "acceptedAnswer": {"@type": "Answer", "text": "Because usage per task is climbing faster than prices fall. Agents re-read their context at every step and reasoning adds tokens. Anthropic found agents used about 4 times the tokens of chat, and multi-agent systems about 15 times."}}, {"@type": "Question", "name": "How do I estimate inference cost for an AI agent?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply tokens read and written per step by the number of steps, then by the provider's per-million prices. Divide by the share of runs that succeed to get cost per useful result. The AI pricing calculator does the math."}}, {"@type": "Question", "name": "Why are output tokens more expensive than input tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Providers set output at a fixed multiple of input: 5 times on Anthropic's and OpenAI's current models, 5 to 6 times on Google's. That multiple is why short, structured outputs save money."}}, {"@type": "Question", "name": "How much does prompt caching save?", "acceptedAnswer": {"@type": "Answer", "text": "A lot, if the same long prefix repeats. Claude Sonnet 5.5 cache reads are $0.10 per million against $2 for normal input, and Gemini 3.1 Flash-Lite charges $0.025 against $0.25 plus a storage fee. Any change to the cached prefix breaks the cache."}}, {"@type": "Question", "name": "Is batch processing worth it?", "acceptedAnswer": {"@type": "Answer", "text": "For anything that doesn't need an answer right away, yes. Anthropic, Google and OpenAI all take 50% off input and output for batch jobs."}}, {"@type": "Question", "name": "Does the same text always cost the same number of tokens?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each provider tokenizes differently, and Anthropic says its 4.7 and later models produce about 30% more tokens for the same text. Compare cost per task as well as price per token."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-ai-inference-cost" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-ai-inference-cost" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-ai-inference-cost.svg" alt="" width="420" height="201" decoding="async"/><h1>AI Inference Cost: Price per Token by Model (Dec 2026)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-16">Sep 16, 2026</time> · Updated <time datetime="2026-12-13">Dec 13, 2026</time> · 13-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-ai-inference-cost" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>AI inference cost is what you pay each time a model reads a prompt and writes an answer, billed per million tokens. On December 13, 2026, list prices at Anthropic, OpenAI and Google run from $0.10 input and $0.50 output per million tokens (Claude Haiku 5.5 and gpt-6-luna) to $8 input and $40 output (Claude Fable 5.2 and gpt-6.3-astra). The number to budget on is cost per finished task: tokens per step, times steps, divided by the share of runs that succeed.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> Per-token prices keep falling, but agents read and write far more tokens per task, so bills rise. Price your real tasks, put routine steps on small models, cache repeated context, batch what can wait, and measure cost per useful result.</p>
-<p class="for-2027"><strong>What this means for 2027:</strong> Budget 2027 on cost per finished task, not price per token: tokens per step, times steps, times retries. Re-check list prices every quarter, since a 2027 budget will outlive the prices it was built on.</p>
-<h2 id="key-facts">Key facts</h2>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col"></th>
-<th scope="col"></th>
-</tr>
-</thead>
-<tbody>
-<tr id="fact-1">
-<td>Cheapest current model priced here</td>
-<td>Claude Haiku 5.5: $0.10 input, $0.50 output per 1M tokens (prompts up to 100,000 tokens)</td>
-</tr>
-<tr id="fact-2">
-<td>Mid-tier price point</td>
-<td>$2 input, $10 output (Claude Sonnet 5.5, gpt-6.2-sol)</td>
-</tr>
-<tr id="fact-3">
-<td>Top-tier price point</td>
-<td>$8 input, $40 output (Claude Fable 5.2 and Mythos 5.2, gpt-6.2-astra)</td>
-</tr>
-<tr id="fact-4">
-<td>Output vs input</td>
-<td>5 times input on the Anthropic and OpenAI models listed; 5 to 6 times on the Gemini models listed</td>
-</tr>
-<tr id="fact-5">
-<td>Batch discount</td>
-<td>50% off input and output (Anthropic, Google, OpenAI)</td>
-</tr>
-<tr id="fact-6">
-<td>Cache reads</td>
-<td>2.5% to 10% of input price on current Anthropic models</td>
-</tr>
-<tr id="fact-7">
-<td>Long-run price trend</td>
-<td>GPT-3.5-level performance fell from $20 to $0.07 per 1M tokens, Nov 2022 to Oct 2024 (Stanford AI Index)</td>
-</tr>
-<tr id="fact-8">
-<td>Agent token use</td>
-<td>About 4 times chat; multi-agent about 15 times (Anthropic, June 2025)</td>
-</tr>
-<tr id="fact-9">
-<td>Prices checked</td>
-<td>November 28, 2026</td>
-</tr>
-</tbody>
-</table></div>
-<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Key numbers: $0.10 Claude Haiku 5.5: $0.10 input, $0.50 output per 1M tokens (prompts up to 100,000 tokens); $2 $2 input, $10 output (Claude Sonnet 5.5, gpt-6.2-sol); $8 $8 input, $40 output (Claude Fable 5.2 and Mythos 5.2, gpt-6.2-astra); 50% 50% off input and output (Anthropic, Google, OpenAI)" decoding="async" loading="lazy" src="/assets/research/visuals/what-is-ai-inference-cost-at-a-glance.svg" width="1200" height="570"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: the key facts in this piece.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
-
-<h2 id="what-does-ai-inference-cost-mean">What does AI inference cost mean?</h2>
-<p>Inference is the model doing work: reading your prompt and writing an answer. Training is building the model, which the developer pays for once. Inference is paid on every call, which is why it's the line on your bill that grows with success.</p>
-<p>For API models, the bill has a few parts:</p>
-<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Component</th>
-<th scope="col">What drives it</th>
-<th scope="col">Provider detail (checked November 28, 2026)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Input tokens</td>
-<td>Instructions, documents, history, tool definitions</td>
-<td>Charged on every call, including re-reads</td>
-</tr>
-<tr>
-<td>Output tokens</td>
-<td>Answer length</td>
-<td>5 times input on Anthropic's and OpenAI's current models</td>
-</tr>
-<tr>
-<td>Reasoning tokens</td>
-<td>Thinking before answering</td>
-<td>Billed as output (Google says its output price includes thinking)</td>
-</tr>
-<tr>
-<td>Cached input</td>
-<td>A repeated prompt prefix</td>
-<td>Anthropic cache reads cost 2.5% to 10% of input on current models; OpenAI and Google publish separate cached rates</td>
-</tr>
-<tr>
-<td>Tool overhead</td>
-<td>Tool definitions and server tools</td>
-<td>Anthropic adds 286 system tokens per request with tools (automatic tool choice) on its 5.5 models; web search $10 per 1,000 searches</td>
-</tr>
-<tr>
-<td>Processing tier</td>
-<td>Batch, standard or faster tiers</td>
-<td>Anthropic, Google and OpenAI batch at 50% off; OpenAI's Fast mode costs 2 times standard; its Ultrafast tier costs 3 times standard on gpt-6.2 models through February 28, 2027, then 6 times</td>
-</tr>
-<tr>
-<td>Regional processing</td>
-<td>Data residency</td>
-<td>Anthropic 1.1 times for US-only inference on 4.6 and later; OpenAI 10% uplift on regional endpoints for models released on or after March 5, 2026</td>
-</tr>
-</tbody>
-</table></div>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The price of GPT-3.5-level performance fell more than 280-fold from November 2022 to October 2024, per Stanford, but agents read and write far more tokens per task than chat does, so bills rise anyway. Price your real tasks, put routine steps on small models, cache the context you send again and again, batch whatever can wait, and track cost per useful result.</p>
 <h2 id="how-much-does-ai-inference-cost-per-1m-tokens">How much does AI inference cost per 1M tokens?</h2>
-<p>These are list prices from each provider's own pricing page, standard tier, US dollars per million tokens, checked November 28, 2026. Providers change prices often; their pages win. Two Google prices change within weeks of this check, so the new price is shown and the current one noted.</p>
+<p>These are list prices from each provider's own pricing page, standard tier, US dollars per million tokens, checked December 13, 2026. A <strong>token</strong> is the unit a model reads and writes, a chunk of text that is often part of a word (<a href="/research/what-is-a-token-in-ai/">what a token is</a>). <strong>Input</strong> is everything you send. <strong>Output</strong> is everything the model writes back. A <strong>cached input</strong> read is a repeated prompt prefix the provider has stored and bills at a lower rate.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -129,7 +30,15 @@
 <td>$8.00</td>
 <td>$0.20</td>
 <td>$40.00</td>
-<td>Top tier</td>
+<td>Mythos 5.2 is the same price (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic</a>)</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>gpt-6.3-astra</td>
+<td>$8.00</td>
+<td>$0.40</td>
+<td>$40.00</td>
+<td>Top of OpenAI's Standard table (<a href="https://developers.openai.com/api/docs/pricing">OpenAI</a>)</td>
 </tr>
 <tr>
 <td>Anthropic</td>
@@ -137,6 +46,22 @@
 <td>$4.00</td>
 <td>$0.20</td>
 <td>$20.00</td>
+<td></td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Gemini 4 Carbon</td>
+<td>$4.00</td>
+<td>$0.20</td>
+<td>$20.00</td>
+<td>Implicit caching only (<a href="https://aistudio.google.com/docs/pricing">Google</a>)</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Gemini 4 Neon</td>
+<td>$3.00</td>
+<td>$0.15</td>
+<td>$15.00</td>
 <td></td>
 </tr>
 <tr>
@@ -148,12 +73,36 @@
 <td></td>
 </tr>
 <tr>
-<td>Anthropic</td>
-<td>Claude Haiku 5.5</td>
+<td>OpenAI</td>
+<td>gpt-6.2-sol</td>
+<td>$2.00</td>
 <td>$0.10</td>
-<td>$0.01</td>
-<td>$0.50</td>
-<td>Prompts up to 100,000 tokens; $0.50 input and $2.50 output above</td>
+<td>$10.00</td>
+<td></td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Gemini 3.1 Pro Preview</td>
+<td>$2.00</td>
+<td>$0.20</td>
+<td>$12.00</td>
+<td>Prompts up to 200,000 tokens; $4 input and $18 output above</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Gemini 4 Hydrogen</td>
+<td>$1.50</td>
+<td>$0.075</td>
+<td>$7.50</td>
+<td></td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>gpt-6.1-terra</td>
+<td>$1.00</td>
+<td>$0.05</td>
+<td>$5.00</td>
+<td></td>
 </tr>
 <tr>
 <td>Anthropic</td>
@@ -164,44 +113,12 @@
 <td>Previous small model, for comparison</td>
 </tr>
 <tr>
-<td>OpenAI</td>
-<td>gpt-6.2-astra</td>
-<td>$8.00</td>
-<td>$0.40</td>
-<td>$40.00</td>
-<td>Top tier</td>
-</tr>
-<tr>
-<td>OpenAI</td>
-<td>gpt-6.2-sol</td>
-<td>$2.00</td>
-<td>$0.10</td>
-<td>$10.00</td>
-<td></td>
-</tr>
-<tr>
-<td>Google</td>
-<td>Gemini 4 Carbon</td>
-<td>$4.00</td>
-<td>$0.20</td>
-<td>$20.00</td>
-<td>Google's most capable reasoning model. Price from December 1, 2026; $2 input and $10 output before that</td>
-</tr>
-<tr>
-<td>Google</td>
-<td>Gemini 3.1 Pro Preview</td>
-<td>$2.00</td>
-<td>$0.20</td>
-<td>$12.00</td>
-<td>Prompts up to 200,000 tokens; $4 and $18 above. Preview model</td>
-</tr>
-<tr>
 <td>Google</td>
 <td>Gemini 3.8 Flash</td>
-<td>$1.50</td>
-<td>$0.15</td>
-<td>$7.50</td>
-<td>Price from January 1, 2027; $0.75 input and $3.75 output through December 31, 2026</td>
+<td>$0.75</td>
+<td>$0.075</td>
+<td>$3.75</td>
+<td>Through December 31, 2026; $1.50, $0.15 and $7.50 from January 1, 2027</td>
 </tr>
 <tr>
 <td>Google</td>
@@ -211,24 +128,145 @@
 <td>$1.50</td>
 <td>Text, image and video input</td>
 </tr>
+<tr>
+<td>Anthropic</td>
+<td>Claude Haiku 5.5</td>
+<td>$0.10</td>
+<td>$0.01</td>
+<td>$0.50</td>
+<td>Prompts up to 100,000 tokens; $0.50 input and $2.50 output above</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>gpt-6-luna</td>
+<td>$0.10</td>
+<td>$0.01</td>
+<td>$0.50</td>
+<td></td>
+</tr>
 </tbody>
 </table></div>
-<p>Batch prices: Anthropic and Google take 50% off input and output (for example, Haiku 5.5 at $0.05 and $0.25). OpenAI's Batch tier is also half price on gpt-6.2 models, and it separately offers 30% off standard for eligible background requests that can wait up to 2 hours and 40% off for up to 8 hours.</p>
-<blockquote>
-<p><strong>If you already know this:</strong> list price per token isn't comparable across providers, because tokenizers differ. Anthropic says its 4.7 and later models produce about 30% more tokens for the same text than earlier ones. Run your own prompts through each provider's token counter before you compare.</p>
-</blockquote>
-<h2 id="why-do-unit-prices-fall-while-bills-rise">Why do unit prices fall while bills rise?</h2>
-<p>Prices per token have collapsed. Stanford's AI Index 2025 found the cost of GPT-3.5-level performance (64.8% on the MMLU benchmark) fell from $20 per million tokens in November 2022 to $0.07 in October 2024, more than 280-fold. Epoch AI estimated declines of 9 to 900 times a year, depending on the task and the performance level.</p>
-<p>But usage per task has climbed. An agent re-reads its instructions, tools and history on every step. Reasoning settings add thinking tokens billed as output. Anthropic reported in June 2025 that its agents used about 4 times the tokens of chat, and its multi-agent research system about 15 times, and that token usage alone explained 80% of the variance in performance on a browsing evaluation. More tokens often means better answers, which is exactly why bills grow.</p>
+<p>Want your own number? The free <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> works out cost per task and gross margin, and the <a href="/research/ai-meter-budget-planner/">AI meter budget planner</a> turns usage into a monthly cap.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Output list prices run from $0.50 to $40 per 1M tokens. Bar chart of standard output prices for 15 models on December 13, 2026, from $40 for Claude Fable 5.2 and gpt-6.3-astra down to $0.50 for Claude Haiku 5.5 and gpt-6-luna." decoding="async" height="690" loading="lazy" src="/assets/research/batch-c/what-is-ai-inference-cost-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Anthropic, OpenAI and Google API pricing pages, checked Dec 13, 2026</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>The spread between the top and bottom rows is 80 times on both input ($8 against $0.10) and output ($40 against $0.50). In <b>lowob</b>'s view most production work doesn't need the top row, and the table makes that cheap to test.</p>
+<p>Two notes on the table. OpenAI's Standard table now lists gpt-6.3-astra at the top; gpt-6.2-astra still appears in its Ultrafast and background lists, but this page could not confirm it is still sold at Standard tier. Google's page shows Gemini 4 Carbon at $4 and $20 and no longer shows its earlier price; <b>lowob</b> NEWSDESK covered <a href="/news/gemini-carbon-price-doubles-amazon-ergo/">the Gemini 4 Carbon price change</a>, and every December move is in <a href="/research/ai-pricing-changes-december-2026/">what changed in AI pricing in December 2026</a>.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail (checked December 13, 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Cheapest current models priced here</td>
+<td>Claude Haiku 5.5 and gpt-6-luna, both $0.10 input and $0.50 output per 1M tokens (Haiku 5.5 on prompts up to 100,000 tokens)</td>
+</tr>
+<tr id="fact-2">
+<td>Mid-tier price point</td>
+<td>$2 input, $10 output (Claude Sonnet 5.5, gpt-6.2-sol)</td>
+</tr>
+<tr id="fact-3">
+<td>Top-tier price point</td>
+<td>$8 input, $40 output (Claude Fable 5.2 and Mythos 5.2, gpt-6.3-astra)</td>
+</tr>
+<tr id="fact-4">
+<td>Output vs input</td>
+<td>5 times input on every Anthropic and OpenAI model listed and on the Gemini 4 models and 3.8 Flash; 6 times on Gemini 3.1 Pro Preview and Flash-Lite</td>
+</tr>
+<tr id="fact-5">
+<td>Batch discount</td>
+<td>50% off input and output at Anthropic, Google and OpenAI</td>
+</tr>
+<tr id="fact-6">
+<td>Cache reads</td>
+<td>2.5% to 10% of the input price on current Claude models (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Long-run price trend</td>
+<td>GPT-3.5-level performance fell from $20 to $0.07 per 1M tokens, November 2022 to October 2024 (<a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts">Stanford HAI</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Agent token use</td>
+<td>About 4 times chat; multi-agent systems about 15 times (<a href="https://www.anthropic.com/engineering/multi-agent-research-system">Anthropic, June 13, 2025</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-ai-inference-cost">What is AI inference cost?</h2>
+<p>Inference is the model doing work: reading your prompt and writing an answer. Training is building the model, which the developer pays for. Inference is paid on every call by whoever runs it, which is why it's the line on an AI budget that grows with success.</p>
+<p>For API models, the meter is tokens. You pay one rate per million tokens read and a higher rate per million written. Everything else on the bill (caching, tools, tiers, regions) adjusts one of those two rates or adds a fee on top. A subscription product such as a chat seat hides this meter from you; the vendor pays it underneath. The credit version of the same problem is covered in <a href="/research/ai-credits-explained/">AI credits explained</a>.</p>
+<p>This page is for teams paying API bills directly or through a gateway. If you only buy seats, the table still tells you what your vendor pays, which helps in a renewal conversation, but your contract is the price that matters.</p>
+<h2 id="what-makes-up-an-inference-bill">What makes up an inference bill?</h2>
+<p>Seven parts, and two of them (input and output) do most of the damage. Each row below is what the provider's page states, checked December 13, 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Component</th>
+<th scope="col">What drives it</th>
+<th scope="col">Provider detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input tokens</td>
+<td>Instructions, documents, chat history, tool definitions</td>
+<td>Charged on every call, including every re-read of the same context</td>
+</tr>
+<tr>
+<td>Output tokens</td>
+<td>Answer length</td>
+<td>5 times input on Anthropic's and OpenAI's current models; 5 to 6 times on Google's</td>
+</tr>
+<tr>
+<td>Reasoning (thinking) tokens</td>
+<td>The model working before it answers</td>
+<td>Google states its output prices include thinking tokens (<a href="https://aistudio.google.com/docs/pricing">Google</a>)</td>
+</tr>
+<tr>
+<td>Cached input</td>
+<td>A repeated prompt prefix</td>
+<td>Anthropic cache reads are 0.025 times input on Fable and Mythos 5.2 and 5.1, 0.05 times on Opus 5.5 and Sonnet 5.5, 0.1 times on all other models</td>
+</tr>
+<tr>
+<td>Tool overhead</td>
+<td>Tool definitions and server tools</td>
+<td>Anthropic adds a 286-token tool system prompt on Opus, Sonnet and Haiku 5.5 with automatic tool choice (406 on Haiku 5.5 when a tool is forced); web search is $10 per 1,000 searches plus tokens at Anthropic and $10 per 1,000 calls at OpenAI</td>
+</tr>
+<tr>
+<td>Processing tier</td>
+<td>How fast you need the answer</td>
+<td>Batch is 50% off at all three. OpenAI's Fast tier (renamed from Priority on July 30, 2026) is about 2 times Standard</td>
+</tr>
+<tr>
+<td>Region and residency</td>
+<td>Where the model runs</td>
+<td>Anthropic charges 1.1 times on all token categories for US-only inference on Claude 4.6 and later; OpenAI adds 10% for regional processing on models released on or after March 5, 2026, another 10% for FedRAMP, and 40% for Private Inference (alpha)</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>tier</strong> is a speed and price setting for the same model. OpenAI has the most of them. Its Ultrafast tier costs 3 times Standard on 6.2 Astra ($24 and $120) and 6.2 Sol ($6 and $30) on promotional pricing through February 28, 2027, and 6 times Standard from March 1, 2027. It also sells background requests at 30% below Standard if you can wait up to 2 hours, and 40% below for up to 8 hours (<a href="https://developers.openai.com/api/docs/pricing">OpenAI</a>). Anthropic's fast mode on Fable and Mythos 5.2 is $16 input and $80 output, twice standard, and can't be combined with batch.</p>
+<p>Two smaller costs catch people out. Failed web searches aren't billed at Anthropic, but successful ones add $10 per 1,000 on top of the tokens the results bring in. And tool overhead is per request. At 1 million requests a month on Sonnet 5.5, 286 extra tokens is 286 million input tokens, or 286 × $2 = $572 a month before the model reads a word of your prompt (illustrative volume).</p>
+<h2 id="why-are-output-tokens-more-expensive-than-input">Why are output tokens more expensive than input?</h2>
+<p>Because the providers price them that way, at a fixed multiple. Every Anthropic and OpenAI model in the table charges exactly 5 times as much per output token as per input token. Google's Gemini 4 models and 3.8 Flash also sit at 5 times; Gemini 3.1 Pro Preview and Flash-Lite at 6 times. This page doesn't guess at a reason; the bill follows the multiple either way.</p>
+<p>What matters for your bill is volume. Most business tasks read far more than they write, so input usually dominates the total even at the lower rate. In the CRM example below, Sonnet 5.5 reads 6 million tokens ($12) and writes 400,000 ($4). Input is 75% of the bill. Long answers and heavy reasoning flip that. If the model thinks for 5,000 tokens before writing a 300-token answer, and Google counts thinking as output, you're paying the output rate on 5,300 tokens.</p>
+<p>So the practical rule has two halves. Ask for short, structured output (fields, labels, a score) when that's all the next step needs, because output is the expensive token. Then go after input, because that's usually where the volume is.</p>
+<h2 id="why-do-bills-rise-while-per-token-prices-fall">Why do bills rise while per-token prices fall?</h2>
+<p>Unit prices have collapsed. Stanford's AI Index 2025 found the cost of GPT-3.5-level performance, defined as 64.8% on the MMLU benchmark, fell from $20 per million tokens in November 2022 to $0.07 in October 2024, via Gemini-1.5-Flash-8B. Stanford calls that "more than 280-fold" (<a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts">Stanford HAI, April 7, 2025</a>).</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="GPT-3.5-level performance fell from $20 to $0.07 per 1M tokens. Two bars from Stanford AI Index 2025: $20.00 per million tokens in November 2022 and $0.07 in October 2024, a drop Stanford puts at more than 280-fold." decoding="async" height="324" loading="lazy" src="/assets/research/batch-c/what-is-ai-inference-cost-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Stanford HAI, AI Index 2025, State of AI in 10 Charts (Apr 7, 2025)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Epoch AI looked at six benchmarks over about three years and estimated that the price of reaching a fixed level of performance fell between 9 and 900 times a year, depending on the milestone. GPT-4-level performance on the GPQA Diamond benchmark fell about 40 times a year. Epoch adds that the fastest drops came in the most recent year and it's less clear they'll persist (<a href="https://epoch.ai/data-insights/ai-inference-price-trends">Epoch AI, March 12, 2025</a>).</p>
+<p>Usage per task has climbed faster. An agent re-reads its instructions, tool definitions (see <a href="/research/what-is-function-calling/">what function calling is</a>) and history at every step, and reasoning adds tokens before each answer. Anthropic reported in June 2025 that its agents used about 4 times the tokens of chat, and its multi-agent research system about 15 times. On the BrowseComp browsing evaluation, token usage alone explained 80% of the variance in performance, and 95% together with tool calls and model choice. Its multi-agent setup, with Opus 4 leading and Sonnet 4 subagents, beat single-agent Opus 4 by 90.2% on an internal research evaluation (<a href="https://www.anthropic.com/engineering/multi-agent-research-system">Anthropic, June 13, 2025</a>).</p>
+<p>More tokens often buys better answers, which is exactly why spend grows. Gartner expects costs to climb: it predicts that by 2030 the generative AI cost per resolution in customer service will exceed $3, citing higher data center costs, vendors moving from subsidized growth to profit, and more complex, token-heavy use cases (<a href="https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030">Gartner, January 26, 2026</a>). That's a forecast. The list prices in this table are facts for today only. How support vendors turn that cost into a price per result is in <a href="/research/what-is-outcome-based-pricing-for-ai/">outcome-based pricing for AI: prices, examples and risks</a>.</p>
 <h2 id="what-does-a-real-task-cost-four-worked-examples">What does a real task cost? Four worked examples</h2>
-<p>All token counts below are illustrative; the prices are the list prices above. Cache-write charges and taxes are ignored to keep the math readable.</p>
-<p><strong>1. Overnight CRM enrichment.</strong> 2,000 records a night, each 3,000 input and 200 output tokens. That's 6 million input and 400,000 output tokens.</p>
+<p>All token counts below are illustrative; the prices are the December 13 list prices above. Cache-write charges and taxes are left out to keep the math readable, and each example says where that matters.</p>
+<h3>1. Overnight CRM enrichment</h3>
+<p>2,000 records a night, each 3,000 input tokens and 200 output tokens. That's 6 million input and 400,000 (0.4 million) output tokens a night.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Model</th>
-<th scope="col">Standard</th>
-<th scope="col">Batch</th>
+<th scope="col">Standard (per night)</th>
+<th scope="col">Batch (per night)</th>
 </tr>
 </thead>
 <tbody>
@@ -238,19 +276,41 @@
 <td>$0.40</td>
 </tr>
 <tr>
+<td>gpt-6-luna</td>
+<td>6 × $0.10 + 0.4 × $0.50 = $0.80</td>
+<td>$0.40</td>
+</tr>
+<tr>
 <td>Gemini 3.1 Flash-Lite</td>
 <td>6 × $0.25 + 0.4 × $1.50 = $2.10</td>
 <td>$1.05</td>
 </tr>
 <tr>
+<td>Gemini 3.8 Flash (through December 31, 2026)</td>
+<td>6 × $0.75 + 0.4 × $3.75 = $6.00</td>
+<td>$3.00</td>
+</tr>
+<tr>
+<td>gpt-6.1-terra</td>
+<td>6 × $1 + 0.4 × $5 = $8.00</td>
+<td>$4.00</td>
+</tr>
+<tr>
+<td>Gemini 4 Hydrogen, or 3.8 Flash from January 1, 2027</td>
+<td>6 × $1.50 + 0.4 × $7.50 = $12.00</td>
+<td>$6.00</td>
+</tr>
+<tr>
 <td>Claude Sonnet 5.5 or gpt-6.2-sol</td>
 <td>6 × $2 + 0.4 × $10 = $16.00</td>
-<td>$8.00 (Sonnet)</td>
+<td>$8.00</td>
 </tr>
 </tbody>
 </table></div>
-<p>The large model costs 20 times the small one for the same job. Test the small one first.</p>
-<p><strong>2. Support answers with retrieved documents.</strong> 10,000 conversations a month, each 8,000 input tokens (6,000 of them a repeated system prompt and policy pack) and 400 output tokens, on Claude Sonnet 5.5.</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Mid-tier models cost 20 times as much for the same overnight CRM job. Illustrative cost per night for 6M input and 0.4M output tokens: $0.80 on Claude Haiku 5.5 and gpt-6-luna, up to $16.00 on Claude Sonnet 5.5 and gpt-6.2-sol; batch halves each." decoding="async" height="558" loading="lazy" src="/assets/research/batch-c/what-is-ai-inference-cost-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Anthropic, OpenAI and Google pricing pages (Dec 13, 2026); </em><em>lowob</em><em> worked example</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>The mid-tier models cost 20 times the small ones for the same job ($16.00 against $0.80). Over a 30-night month that's $480 against $24 at standard, or $240 against $12 on batch. If a small model gets the fields right on your real records, the larger one is buying nothing. Test the small one first, on 30 or so real records, before you decide.</p>
+<h3>2. Support answers with retrieved documents</h3>
+<p>10,000 conversations a month on Claude Sonnet 5.5. Each one sends 8,000 input tokens, 6,000 of which are the same system prompt and policy pack, and gets 400 output tokens back.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -272,31 +332,36 @@
 </tr>
 </tbody>
 </table></div>
-<p>Caching cuts the bill by more than half here, because the repeated part dominates input.</p>
-<p><strong>3. A 20-step agent run.</strong> Each step reads 15,000 tokens of context and writes 500. That's 300,000 input and 10,000 output tokens per run, on Claude Opus 5.5.</p>
+<p>Caching cuts the bill by 57% here, because the repeated part is three quarters of the input. The ignored cost is the cache write, which on Sonnet 5.5 is $2.50 per million tokens for a five-minute cache and $4 for one hour. A write happens each time the cached prefix has expired and has to be stored again, so a busy queue pays it rarely and a quiet one pays it often.</p>
+<h3>3. A 20-step agent run</h3>
+<p>Each step reads 15,000 tokens of context and writes 500. That's 300,000 input and 10,000 output tokens per run, on Claude Opus 5.5.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Setup</th>
 <th scope="col">Cost per run</th>
-<th scope="col">Cost per useful result at 50% success</th>
+<th scope="col">Per useful result at 50% success</th>
+<th scope="col">At 80% success</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>No caching</td>
 <td>0.3 × $4 + 0.01 × $20 = $1.40</td>
-<td>$2.80</td>
+<td>$1.40 ÷ 0.5 = $2.80</td>
+<td>$1.40 ÷ 0.8 = $1.75</td>
 </tr>
 <tr>
 <td>90% of input served from cache</td>
 <td>0.03 × $4 + 0.27 × $0.20 + 0.01 × $20 = $0.37</td>
-<td>$0.75</td>
+<td>$0.37 ÷ 0.5 = $0.75</td>
+<td>$0.37 ÷ 0.8 = $0.47</td>
 </tr>
 </tbody>
 </table></div>
-<p>The success rate matters as much as the price. Raising success from 50% to 80% cuts cost per useful result as much as a big discount would.</p>
-<p><strong>4. Summarizing a 150,000-token document.</strong> 150,000 input and 2,000 output tokens, once.</p>
+<p>(The cached run is $0.374 before rounding; the per-result figures use that.) Caching cuts the run cost by about three quarters. Lifting success from 50% to 80% cuts cost per useful result by 37.5% on its own, about what you'd expect from a big negotiated discount, and no vendor has to agree to it. For agents that chain many models, the <a href="/research/the-model-gateway-economics-spreadsheet/">model gateway economics spreadsheet</a> tracks cost per accepted task.</p>
+<h3>4. Summarizing a 150,000-token document</h3>
+<p>150,000 input and 2,000 output tokens, once. Long prompts move some models into a higher price tier.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -307,7 +372,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Claude Haiku 5.5 (above-100k tier)</td>
+<td>Claude Haiku 5.5 (above-100,000 tier)</td>
 <td>0.15 × $0.50 + 0.002 × $2.50</td>
 <td>About $0.08</td>
 </tr>
@@ -317,15 +382,30 @@
 <td>About $0.32</td>
 </tr>
 <tr>
-<td>Gemini 3.1 Pro Preview (up to 200k)</td>
+<td>Gemini 3.1 Pro Preview (up to 200,000)</td>
 <td>0.15 × $2 + 0.002 × $12</td>
 <td>About $0.32</td>
 </tr>
+<tr>
+<td>Gemini 4 Carbon</td>
+<td>0.15 × $4 + 0.002 × $20</td>
+<td>About $0.64</td>
+</tr>
 </tbody>
 </table></div>
-<p>Long inputs are where small models' price tiers bite. Haiku 5.5's input price rises fivefold above 100,000 tokens and is still the cheapest option here.</p>
+<p>Haiku 5.5's input price rises fivefold above 100,000 tokens, and Anthropic counts cache reads and writes toward that prompt length. It's still the cheapest option in this set. Anthropic says its other Claude 4.6 and later models include the full 1 million token context at standard price, which is why Sonnet 5.5 has no long-prompt row.</p>
+<h2 id="how-much-do-caching-and-batch-save">How much do caching and batch save?</h2>
+<p>Batch saves exactly half, and caching saves up to 97.5% on the cached part. They stack on different parts of the bill, so most teams should use both where the workload allows.</p>
+<p><strong>Batch</strong> means you submit jobs and get results later instead of in real time. Anthropic, Google and OpenAI all take 50% off input and output for it. Sonnet 5.5 drops to $1 and $5; Haiku 5.5 to $0.05 and $0.25 (or $0.25 and $1.25 above 100,000 tokens); OpenAI's astra, sol, terra and luna to $4 and $20, $1 and $5, $0.50 and $2.50, and $0.05 and $0.25. Overnight enrichment, classification and report generation are the obvious candidates. Chat and anything a customer is waiting on are not. OpenAI's Flex tier is the same half price, but its page says Astra, 6.2 Astra and 6.2 Sol don't support Flex.</p>
+<p><strong>Prompt caching</strong> stores a repeated prefix so later calls read it cheaply (<a href="/research/what-is-prompt-caching/">what prompt caching is</a>). On Sonnet 5.5, a cache read is $0.10 per million against $2 for normal input, and a five-minute write is $2.50. Per million tokens, one write costs $0.50 more than sending the prefix normally, and each read saves $1.90. So a prefix read even once inside the cache window has paid for itself (illustrative arithmetic from Anthropic's list prices).</p>
+<p>Google's rules differ. Gemini 3.1 Flash-Lite charges $0.025 for cached input against $0.25, plus a storage fee Google lists at $1.00 per hour. Gemini 3.1 Pro Preview's storage is $4.50 per million tokens per hour, and 3.8 Flash's goes from $0.50 to $1.00 per hour on January 1, 2027. Gemini 4 Carbon has implicit caching only, meaning Google applies it automatically. From January 12, 2027, Google's page says Gemini 4 cache writes will cost 1.25 times base input and reads 0.05 times, with a default five-minute time to live and an opt-out for writes. The cached prices in the table above already work out to 0.05 times input on the three Gemini 4 models, so on the prices shown the new line on the bill is the write charge. Google's page describes reads as dropping to 0.05 times, so re-check the read price in January.</p>
+<p>Any change to the cached prefix breaks the cache. Put the stable parts (instructions, policies, tool definitions) first and the parts that change last.</p>
+<h2 id="does-the-same-text-cost-the-same-number-of-tokens-on-every-model">Does the same text cost the same number of tokens on every model?</h2>
+<p>No. Each provider splits text into tokens its own way, and even one provider can change. Anthropic says Claude 4.7 and later models, and Mythos Preview, use a tokenizer that produces about 30% more tokens for the same text (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic</a>).</p>
+<p>That changes the comparison. Take text that comes to 1 million tokens on Claude Haiku 4.5, which predates the change. On Haiku 5.5 it's about 1.3 million tokens. At $0.10 per million, that's about $0.13 of input against $1.00 on Haiku 4.5 (illustrative). Haiku 5.5 is still far cheaper, but its real discount is about 87% where the list prices suggest 90%.</p>
+<p>Across providers, the gap can't be read off a pricing page at all. Run 20 or so of your own prompts through each provider's token counter, then compare cost per task. That's also the honest way to compare a $2 model against a $1.50 one.</p>
 <h2 id="how-do-you-control-inference-cost">How do you control inference cost?</h2>
-<p>Use the lever that matches the waste. Most bills have one or two dominant causes.</p>
+<p>Use the lever that matches the waste. Most bills have one or two dominant causes, and a cost log will show you which.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -351,6 +431,11 @@
 <td>Results aren't immediate</td>
 </tr>
 <tr>
+<td>Background or Flex tiers (OpenAI)</td>
+<td>Jobs that can wait 2 to 8 hours</td>
+<td>Not available on every model</td>
+</tr>
+<tr>
 <td>Trimmed context</td>
 <td>Every call</td>
 <td>Dropping data the task needs</td>
@@ -361,31 +446,32 @@
 <td>Output is the expensive token</td>
 </tr>
 <tr>
-<td>Spend and step caps</td>
-<td>Every agent</td>
-<td>Set per agent, ideally through an LLM gateway</td>
-</tr>
-<tr>
 <td>Lower reasoning effort</td>
 <td>Lookups and simple drafts</td>
 <td>Quality on hard steps</td>
 </tr>
 <tr>
+<td>Spend and step caps</td>
+<td>Every agent</td>
+<td>Set per agent, ideally through a gateway</td>
+</tr>
+<tr>
 <td>Model routing</td>
 <td>Mixed workloads</td>
-<td>Routing mistakes cost quality; see <a href="/research/what-is-model-routing/">what model routing is</a></td>
+<td>Routing mistakes cost quality</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong><b>lowob</b>'s view:</strong> the biggest saving is rarely a better price. It's not sending a hard model an easy job, and not re-sending the same 20,000 tokens of context uncached. Fix those two before you negotiate.</p>
-<p><strong>Checklist for a cost review:</strong></p>
+<p><strong>Model routing</strong> sends each request to the cheapest model that can handle it (<a href="/research/what-is-model-routing/">what model routing is</a>). An <strong>LLM gateway</strong> is a proxy that sits between your apps and the providers, where you can log tokens, set caps and route (<a href="/research/what-is-an-llm-gateway/">what an LLM gateway is</a>; <a href="/research/best-llm-gateways/">LLM gateways compared</a>; the <a href="/synapse/stack/model-gateways-and-inference/">model gateways and inference stack</a>).</p>
+<p><b>lowob</b>'s view: the biggest saving is rarely a better price. It's sending a hard model only the hard jobs, and not re-sending the same 20,000 tokens of context uncached on every call. Fix those two before you negotiate. Who this is NOT for: if your monthly API bill is a few hundred dollars and stable, a routing layer will cost more in engineering time than it saves. Turn on caching and batch, and stop there.</p>
+<p>A cost review checklist:</p>
 <ul>
 <li>[ ] Tokens in and out logged per task, as well as per day</li>
 <li>[ ] Success rate measured per task</li>
 <li>[ ] Cache hit rate checked for any prompt over a few thousand tokens</li>
 <li>[ ] Batch used for anything that can wait an hour</li>
 <li>[ ] Per-agent spend caps set</li>
-<li>[ ] Model versions and prices reviewed quarterly</li>
+<li>[ ] Model versions and prices reviewed quarterly (OpenAI moved its top model from gpt-6.2-astra to gpt-6.3-astra between November 28 and December 13)</li>
 </ul>
 <h2 id="what-wed-do">What <b>lowob</b> would do</h2>
 <ol>
@@ -393,46 +479,46 @@
 <li>Rank tasks by monthly cost and pick the top three.</li>
 <li>Test each on a smaller model with 30 real cases; switch where quality holds.</li>
 <li>Turn on caching for repeated prefixes and move non-urgent jobs to batch.</li>
-<li>Report cost per useful result monthly, and plan next year's budget from it.</li>
+<li>Report cost per useful result monthly, and set next year's number with the <a href="/research/ai-inference-budget-2027/">AI inference budget for 2027</a>.</li>
+<li>Put the dates in the calendar: Gemini 3.8 Flash doubles on January 1, Gemini 4 caching changes on January 12, and OpenAI Ultrafast goes to 6 times on March 1, 2027.</li>
 </ol>
-<section class="bo-faq"><p class="tool-inline">The <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> works out cost per task and gross margin under four pricing models. It's free. <a href="/tools/">More free tools</a>.</p>
-<h2 id="common-questions">Common questions</h2><h3>What is AI inference cost?</h3><p>
-The recurring cost of running an AI model each time it answers a request. For API models it's billed per token: you pay one rate for the tokens the model reads (input) and a higher rate for the tokens it writes (output).</p><h3>How much does AI inference cost per 1M tokens?</h3><p>
-As of November 28, 2026, list prices for current models range from $0.10 input and $0.50 output (Claude Haiku 5.5, short prompts) to $8 input and $40 output (top-tier models from Anthropic and OpenAI). Mid-tier models such as Claude Sonnet 5.5 and gpt-6.2-sol cost $2 input and $10 output.</p><h3>What is the difference between AI training cost and inference cost?</h3><p>
-Training is the one-off cost of building a model, paid by its developer. Inference is the recurring cost of running it on every request, paid by whoever uses it. For a business buying AI, inference is the bill that grows with usage.</p><h3>Why is my AI bill going up if token prices are falling?</h3><p>
-Because usage per task is rising faster than prices fall. Agents re-read their context at every step, reasoning is billed as output, and more work is being automated. Anthropic found agents used about 4 times the tokens of chat, and multi-agent systems about 15 times.</p><h3>How do I estimate inference cost for an AI agent?</h3><p>
-Multiply tokens read and written per step by the number of steps, then by the provider's per-million prices. Divide by the share of runs that succeed to get cost per useful result.</p><h3>How much does prompt caching save?</h3><p>
-A lot, if the same long prefix repeats. Anthropic bills cache reads on Sonnet 5.5 at $0.10 per million tokens against $2 for normal input, and Google's Gemini 3.1 Flash-Lite charges $0.025 for cached input against $0.25 (Google adds a storage fee). Any change to the cached prefix breaks the cache.</p><h3>Is batch processing worth it?</h3><p>
-For anything that doesn't need an answer right away, yes. Anthropic, Google and OpenAI all take 50% off input and output for batch jobs. Overnight enrichment, classification and report generation are the obvious candidates.</p><h3>Does the same text always cost the same number of tokens?</h3><p>
-No. Each provider tokenizes differently, and Anthropic notes its 4.7 and later models use a tokenizer that produces about 30% more tokens for the same text. Compare cost per task as well as price per token.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Take your highest-volume AI task, count its tokens, and price it on two models from the table this week. Then route the easy cases with <a href="/research/what-is-model-routing/">model routing</a> and set next year's number with the <a href="/research/ai-inference-budget-2027/">AI inference budget for 2027</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic: Pricing (Claude API docs)</a></li>
-<li><a href="https://developers.openai.com/api/docs/pricing">OpenAI: API pricing</a></li>
-<li><a href="https://aistudio.google.com/docs/pricing">Google: Gemini API pricing</a></li>
-<li><a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts">Stanford HAI: AI Index 2025, State of AI in 10 Charts, April 2025</a></li>
-<li><a href="https://epoch.ai/data-insights/ai-inference-price-trends">Epoch AI: LLM inference prices have fallen rapidly but unequally across tasks, March 12, 2025</a></li>
-<li><a href="https://www.anthropic.com/engineering/multi-agent-research-system">Anthropic: How we built our multi-agent research system, June 13, 2025</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<section class="bo-faq" aria-labelledby="common-questions"><p class="tool-inline">The <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> works out cost per task and gross margin under four pricing models. It's free. <a href="/tools/">More free tools</a>.</p><h2 id="common-questions">Common questions</h2><h3>What is AI inference cost?</h3><p>The recurring cost of running an AI model each time it answers a request. For API models it's billed per token: one rate for the tokens the model reads (input) and a higher rate for the tokens it writes (output).</p><h3>How much does AI inference cost per token?</h3><p>On December 13, 2026, list prices run from $0.10 per million input tokens and $0.50 per million output (Claude Haiku 5.5, gpt-6-luna) to $8 and $40 (Claude Fable 5.2, gpt-6.3-astra). Per single token that's $0.0000001 to $0.000008 for input.</p><h3>What is the cheapest AI inference right now?</h3><p>In this table, Claude Haiku 5.5 (prompts up to 100,000 tokens) and gpt-6-luna tie at $0.10 input and $0.50 output per million tokens, and batch halves both to $0.05 and $0.25. Cheapest per token isn't always cheapest per task, so test on your own work.</p><h3>What is the difference between AI training cost and inference cost?</h3><p>Training is the cost of building a model, paid by its developer. Inference is the recurring cost of running it on every request, paid by whoever uses it. For a business buying AI, inference is the bill that grows with usage.</p><h3>Why is my AI bill going up if token prices are falling?</h3><p>Because usage per task is climbing faster than prices fall. Agents re-read their context at every step and reasoning adds tokens. Anthropic found agents used about 4 times the tokens of chat, and multi-agent systems about 15 times.</p><h3>How do I estimate inference cost for an AI agent?</h3><p>Multiply tokens read and written per step by the number of steps, then by the provider's per-million prices. Divide by the share of runs that succeed to get cost per useful result. The <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> does the math.</p><h3>Why are output tokens more expensive than input tokens?</h3><p>Providers set output at a fixed multiple of input: 5 times on Anthropic's and OpenAI's current models, 5 to 6 times on Google's. That multiple is why short, structured outputs save money.</p><h3>How much does prompt caching save?</h3><p>A lot, if the same long prefix repeats. Claude Sonnet 5.5 cache reads are $0.10 per million against $2 for normal input, and Gemini 3.1 Flash-Lite charges $0.025 against $0.25 plus a storage fee. Any change to the cached prefix breaks the cache.</p><h3>Is batch processing worth it?</h3><p>For anything that doesn't need an answer right away, yes. Anthropic, Google and OpenAI all take 50% off input and output for batch jobs.</p><h3>Does the same text always cost the same number of tokens?</h3><p>No. Each provider tokenizes differently, and Anthropic says its 4.7 and later models produce about 30% more tokens for the same text. Compare cost per task as well as price per token.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Take your highest-volume AI task, count its tokens, and price it on two models from the table this week. If the gap is anything like the 20 times in the CRM example, route the easy cases first.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batchc-bc-08"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p><a href="/contact/?offer=synapse&amp;source=batchc-bc-08">Book <b>lowob</b> SYNAPSE</a> to connect your models through a gateway with logging, caps and routing in place. Prefer to do it yourself? Start with the free <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> and <a href="/tools/">more free tools</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Pricing (Claude API docs)</a>, checked December 13, 2026</li>
+<li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI: API pricing</a>, checked December 13, 2026</li>
+<li><a href="https://aistudio.google.com/docs/pricing" rel="noopener noreferrer" target="_blank">Google: Gemini API pricing</a>, checked December 13, 2026</li>
+<li><a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts" rel="noopener noreferrer" target="_blank">Stanford HAI: AI Index 2025, State of AI in 10 Charts, April 7, 2025</a></li>
+<li><a href="https://epoch.ai/data-insights/ai-inference-price-trends" rel="noopener noreferrer" target="_blank">Epoch AI: LLM inference prices have fallen rapidly but unequally across tasks, March 12, 2025</a></li>
+<li><a href="https://www.anthropic.com/engineering/multi-agent-research-system" rel="noopener noreferrer" target="_blank">Anthropic engineering: the multi-agent research system, June 13, 2025</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030" rel="noopener noreferrer" target="_blank">Gartner: GenAI cost per resolution for customer service will exceed offshore human agent costs by 2030, January 26, 2026</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs</cite>. <b>lowob</b> RESEARCH. Published September 16, 2026, updated November 28, 2026. <a href="/research/what-is-ai-inference-cost/">https://lowob.com/research/what-is-ai-inference-cost/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>AI Inference Cost: Price per Token by Model (Dec 2026)</cite>. <b>lowob</b> RESEARCH. Published September 16, 2026, updated December 13, 2026. <a href="/research/what-is-ai-inference-cost/">https://lowob.com/research/what-is-ai-inference-cost/</a></p>
 <details>
 <summary>BibTeX</summary>
 <pre><code>@online{lowob2026whatisaiinferencecost,
   author  = {Wells, Chris},
-  title   = {AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs},
-  organization = {lowob},
-  date    = {2026-09-16},
-  urldate = {2026-11-28},
+  title   = {AI Inference Cost: Price per Token by Model (Dec 2026)},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/what-is-ai-inference-cost/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.</li>
-<li>Nov 28, 2026: Edited and fact-checked before launch: rechecked every Anthropic, OpenAI and Google price against the providers' pages; replaced Gemini 3.5 Flash (no longer on Google's price list) with Gemini 3.8 Flash and added Gemini 4 Carbon, both with their scheduled December 2026 and January 2027 price changes; updated the Google pricing URL to its new address; added OpenAI's 50% batch rate, Fast mode and the Ultrafast change in March 2027; switched the caching FAQ example to Gemini 3.1 Flash-Lite; added visual direction.</li>
-<li>Nov 28, 2026: Replaced the pricing section with a dated cost-per-1M-tokens table covering Anthropic, OpenAI and Google; added four worked examples by task (enrichment, support, agent run, long document); updated batch, caching, tier and regional details; added a cost-review checklist, routing and budget links and an expanded FAQ.</li>
-<li>Nov 16, 2026: Previous update.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-ai-inference-cost-mean">What does AI inference cost mean?</a></li><li><a href="#how-much-does-ai-inference-cost-per-1m-tokens">How much does AI inference cost per 1M tokens?</a></li><li><a href="#why-do-unit-prices-fall-while-bills-rise">Why do unit prices fall while bills rise?</a></li><li><a href="#what-does-a-real-task-cost-four-worked-examples">What does a real task cost? Four worked examples</a></li><li><a href="#how-do-you-control-inference-cost">How do you control inference cost?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-model-routing/" style="--next-signal:#39FF14"><div><h2>What Is Model Routing?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-ai-inference-cost">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+<li>December 13, 2026: Rebuilt around the price table, now in the first screen. All prices re-checked December 13. OpenAI's top Standard model corrected from gpt-6.2-astra to gpt-6.3-astra. Added gpt-6.1-terra, gpt-6-luna, Gemini 4 Neon and Gemini 4 Hydrogen; gpt-6-luna now ties Claude Haiku 5.5 as cheapest. Gemini 4 Carbon shown at $4 and $20 without the earlier price. Gemini 3.8 Flash shows its current price until January 1, 2027. Added Gemini 4 cache pricing from January 12, 2027, Anthropic cache-read multipliers and write prices, Haiku 5.5's 406-token forced-tool overhead, OpenAI FedRAMP and Private Inference uplifts, the Gartner forecast, three charts, sections on output pricing, caching and batch, and tokenizers, and a Gemini 4 Carbon row in the long-document example.</li>
+<li>November 28, 2026: Prices checked.</li>
+<li>September 16, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-a-token-in-ai/">What is a token in AI?</a></li>
+<li><a href="/research/what-is-prompt-caching/">What is prompt caching?</a></li>
+<li><a href="/research/what-is-model-routing/">What is model routing?</a></li>
+<li><a href="/research/ai-inference-budget-2027/">AI inference budget for 2027</a></li>
+<li><a href="/research/ai-pricing-changes-december-2026/">What changed in AI pricing: December 2026</a></li>
+<li><a href="/news/gemini-4-neon-pricing/">Gemini 4 Neon pricing: $3 in, $15 out</a></li>
+<li><a href="/research/ai-credit-cost-benchmarks-2027/">How much does an AI credit cost? 2027 benchmarks</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#how-much-does-ai-inference-cost-per-1m-tokens">How much does AI inference cost per 1M tokens?</a></li><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-ai-inference-cost">What is AI inference cost?</a></li><li><a href="#what-makes-up-an-inference-bill">What makes up an inference bill?</a></li><li><a href="#why-are-output-tokens-more-expensive-than-input">Why are output tokens more expensive than input?</a></li><li><a href="#why-do-bills-rise-while-per-token-prices-fall">Why do bills rise while per-token prices fall?</a></li><li><a href="#what-does-a-real-task-cost-four-worked-examples">What does a real task cost? Four worked examples</a></li><li><a href="#how-much-do-caching-and-batch-save">How much do caching and batch save?</a></li><li><a href="#does-the-same-text-cost-the-same-number-of-tokens-on-every-model">Does the same text cost the same number of tokens on every model?</a></li><li><a href="#how-do-you-control-inference-cost">How do you control inference cost?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-model-routing/" style="--next-signal:#39FF14"><div><h2>What Is Model Routing?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-ai-inference-cost">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
 </body></html>

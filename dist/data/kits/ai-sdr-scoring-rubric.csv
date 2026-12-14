@@ -1,0 +1,35 @@
+type,section,ref,item,weight,what_earns_a_high_score_or_pass_mark,tool_1,tool_2,tool_3,notes
+info,How to use,,"Score each criterion 0 to 5 from the vendor's own pricing and help pages. A feature missing from the docs scores 0. The weighted total is out of 5, the same scale as the published lowob scores.",,"Source: lowob.com/research/top-5-ai-sdr-tools/ (published November 29, 2026; vendor pages checked November 28, 2026)",,,,
+input,Rubric,R0,Tool name,,Type each tool name in the tool columns,,,,
+score,Rubric,R1,Approval gates,0.3,"Every message can be held for a person; approve the first touch only, or all steps; bulk approve and edit",,,,Score 0 to 5
+score,Rubric,R2,Deliverability controls,0.25,"Daily caps, bounce checks before send, separate sending domains or mailboxes, warmup, send windows",,,,Score 0 to 5
+score,Rubric,R3,Pricing transparency,0.15,A public price per contact or action to budget against,,,,Score 0 to 5
+score,Rubric,R4,Reply handling,0.15,"Clear rules for objections, opt-outs and handing off to a person",,,,Score 0 to 5
+score,Rubric,R5,Auditability,0.15,Scheduled messages are visible and can be cancelled; logs show what the agent did,,,,Score 0 to 5
+total,Rubric,R6,Weighted score out of 5,=SUM(E4:E8),Weights must sum to 1.00,"=IF(COUNT(G4:G8)=0,"""",ROUND(SUMPRODUCT($E$4:$E$8,G4:G8),1))","=IF(COUNT(H4:H8)=0,"""",ROUND(SUMPRODUCT($E$4:$E$8,H4:H8),1))","=IF(COUNT(I4:I8)=0,"""",ROUND(SUMPRODUCT($E$4:$E$8,I4:I8),1))",
+rule,Rubric,R7,Absent means zero,,"If a feature is not in the vendor's own docs, score it as absent",,,,
+check,Before buying,C1,"Every message can be held for approval, as a permanent per-campaign setting",,Pass: Yes,,,,Yes or No
+check,Before buying,C2,Daily caps per mailbox are documented,,Pass: Yes,,,,Yes or No
+check,Before buying,C3,Bounce checks run before sending,,Pass: Yes,,,,Yes or No
+check,Before buying,C4,Opt-outs sync back to the CRM,,Pass: Yes,,,,Yes or No
+check,Before buying,C5,A real price per contact is available in writing,,Pass: Yes,,,,Yes or No
+check,Before buying,C6,Two current customers of a similar size have been called,,Pass: Yes,,,,Yes or No
+red_flag,Demo red flags,F1,"No approval mode, or approval only during onboarding",,Pass: No (flag absent),,,,Yes if the flag is present
+red_flag,Demo red flags,F2,"The vendor says it handles deliverability but gives no numbers for daily caps per mailbox, warmup length or bounce checks",,Pass: No (flag absent),,,,Yes if the flag is present
+red_flag,Demo red flags,F3,Sends from the main company domain by default,,Pass: No (flag absent),,,,Yes if the flag is present
+red_flag,Demo red flags,F4,Opt-outs do not sync back to the CRM,,Pass: No (flag absent),,,,Yes if the flag is present
+red_flag,Demo red flags,F5,Customer logos that cannot be verified,,Pass: No (flag absent),,,,Yes if the flag is present
+setup,Two-week trial,S1,Trial size and length,,"One segment of 200 contacts for two weeks, with approval on for every message",,,,Yes when in place
+setup,Two-week trial,S2,Sending domain,,"A separate outbound domain with SPF, DKIM and DMARC checked",,,,Yes when in place
+setup,Two-week trial,S3,New contacts per day,,25 to 50 per mailbox for the first two weeks,,,,Yes when in place
+setup,Two-week trial,S4,One play,,"One segment, one signal, one offer",,,,Yes when in place
+setup,Two-week trial,S5,Named approver,,A named person approves every message,,,,Yes when in place
+metric,Two-week trial,M1,Edit rate (share of drafts a person changed),,Under 20% by week two,,,,Enter the measured value
+metric,Two-week trial,M2,Factual errors in a sample of 50 drafts,,Zero. Any wrong fact about a prospect blocks auto-send,,,,Enter the measured value
+metric,Two-week trial,M3,Spam complaint rate in Postmaster Tools,,"Below 0.10%; never 0.30% or higher (Google sender guidelines, read December 13, 2026)",,,,Enter the measured value
+metric,Two-week trial,M4,Bounce rate per mailbox,,Record per mailbox; no pass mark is published on the review page,,,,Enter the measured value
+metric,Two-week trial,M5,"Replies: positive, negative and unsubscribe",,Compare against the team's human-written sequence,,,,Enter the measured value
+input,Two-week trial,M6a,"Total spend, including mailboxes and seats ($)",,Enter for the trial period,,,,
+input,Two-week trial,M6b,Contacts reached,,Enter for the trial period,,,,
+result,Two-week trial,M6,Cost per contact ($),,Total spend divided by contacts reached,"=IF(OR(G32="""",G33="""",G33=0),"""",ROUND(G32/G33,2))","=IF(OR(H32="""",H33="""",H33=0),"""",ROUND(H32/H33,2))","=IF(OR(I32="""",I33="""",I33=0),"""",ROUND(I32/I33,2))",
+rule,Decision,D1,Loosen approval only when edits are rare,,Keep approval on for every new campaign until a few hundred messages have been seen and the edit rate has dropped,,,,

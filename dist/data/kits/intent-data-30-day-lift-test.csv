@@ -1,0 +1,42 @@
+type,section,ref,item,value,example_illustrative,how_to_calculate_or_rule,notes
+info,How to use,,Fill in the value column. The example column repeats the illustrative numbers from the review page so the formulas can be checked. Ratios are opportunity rates within one fixed account list.,,,"Source: lowob.com/research/top-5-intent-data-providers/ (published November 29, 2026; vendor pages checked November 28, 2026)",
+input,Before you start,P1,Closed-won accounts in the last 24 months,,,Count them. Under 50: stop and use first-party data,
+result,Before you start,P1r,Go or stop,"=IF(E3="""","""",IF(E3<50,""Stop: use first-party data"",""Go""))",,Under about 50 closed-won deals there is no baseline to measure lift against,
+input,Before you start,P2,Topics agreed with sales,,,5 to 15 topics close to the product; check each exists in the vendor catalog,
+result,Before you start,P2r,Topic count check,"=IF(E5="""","""",IF(AND(E5>=5,E5<=15),""OK"",""Use 5 to 15 topics""))",,,
+check,Before you start,P3,A fixed account list; the vendor adds no accounts during the test,,,Yes or No (P5: enter the name),
+check,Before you start,P4,Opportunity creation dates in the CRM that the team trusts,,,Yes or No (P5: enter the name),
+check,Before you start,P5,A named person who keeps the holdout clean,,,Yes or No (P5: enter the name),
+step,30-day plan,W1,Week 1: Send the vendor the target account list plus closed-won and closed-lost accounts from the last 12 to 24 months; ask for intent history on the topics,,,Output: A backtest file,Enter the date done
+step,30-day plan,W1b,Week 1: Check how many won deals showed intent in the 90 days before the opportunity opened,,,Output: Coverage,Enter the date done
+step,30-day plan,W2,Week 2: Take this month's surging accounts and randomly split them in half: treated and holdout,,,Output: A fair comparison,Enter the date done
+step,30-day plan,W3,Weeks 2 to 4: Sales and ads act on the treated half only; nobody treats the holdout differently,,,Output: Action lift,Enter the date done
+step,30-day plan,W4,"Week 4: Compare meetings and opportunities across treated, holdout and non-surging accounts",,,Output: The lift score,Enter the date done
+input,Inputs,I1,Target accounts on the fixed list,,10000,,Example from the review page
+input,Inputs,I2,Surging accounts,,1000,,Example from the review page
+input,Inputs,I3,Surging accounts that opened an opportunity,,40,,Example from the review page
+input,Inputs,I4,Non-surging accounts,,9000,,Example from the review page
+input,Inputs,I5,Non-surging accounts that opened an opportunity,,90,,Example from the review page
+input,Inputs,I6,Won deals in the period,,,,
+input,Inputs,I7,Won deals that showed intent in the 90 days before the opportunity opened,,,,
+input,Inputs,I8,Treated surging accounts,,,,
+input,Inputs,I9,Treated surging accounts that opened an opportunity,,,,
+input,Inputs,I10,Holdout surging accounts,,,,
+input,Inputs,I11,Holdout surging accounts that opened an opportunity,,,,
+input,Inputs,I12,Annual contract price ($),,,,
+result,Lift score,O1,"Opportunity rate, surging","=IF(OR(E16="""",E16=0),"""",E17/E16)","=IF(OR(F16="""",F16=0),"""",F17/F16)",Surging with an opportunity / surging accounts,
+result,Lift score,O2,"Opportunity rate, non-surging","=IF(OR(E18="""",E18=0),"""",E19/E18)","=IF(OR(F18="""",F18=0),"""",F19/F18)",Non-surging with an opportunity / non-surging accounts,
+result,Lift score,O3,Predictive lift,"=IF(OR(E16="""",E18="""",E19=0),"""",ROUND((E17/E16)/(E19/E18),2))","=IF(OR(F16="""",F18="""",F19=0),"""",ROUND((F17/F16)/(F19/F18),2))",Rate of surging / rate of non-surging. 1.0 means the signal is noise,Example: 4.0
+result,Lift score,O4,Coverage,"=IF(OR(E20="""",E20=0),"""",ROUND(E21/E20,2))","=IF(OR(F20="""",F20=0),"""",ROUND(F21/F20,2))",Won deals with intent before the opportunity / all won deals,"Counts won deals, as the review defines it; the review's opportunity example does not give a coverage figure, so take both numbers from the week 1 backtest"
+result,Lift score,O5,Action lift,"=IF(OR(E22="""",E24="""",E25=0),"""",ROUND((E23/E22)/(E25/E24),2))","=IF(OR(F22="""",F24="""",F25=0),"""",ROUND((F23/F22)/(F25/F24),2))",Rate of treated surging / rate of holdout surging. 1.0 means acting on the signal changed nothing,
+result,Lift score,O6,Opportunities expected from surging accounts without the signal,"=IF(OR(E16="""",E18=""""),"""",ROUND(E16*E19/E18,1))","=IF(OR(F16="""",F18=""""),"""",ROUND(F16*F19/F18,1))",Surging accounts x non-surging rate,Example: 10
+result,Lift score,O7,Extra opportunities,"=IF(OR(E16="""",E18=""""),"""",ROUND(E17-E16*E19/E18,1))","=IF(OR(F16="""",F18=""""),"""",ROUND(F17-F16*F19/F18,1))",Surging opportunities minus expected,Example: 30
+result,Lift score,O8,Contract cost for one quarter ($),"=IF(E26="""","""",ROUND(E26/4,0))","=IF(F26="""","""",ROUND(F26/4,0))",Annual price / 4,
+result,Lift score,O9,Cost per extra opportunity ($),"=IF(OR(E26="""",E16="""",E18=""""),"""",IF(E17-E16*E19/E18<=0,""No extra opportunities"",ROUND((E26/4)/(E17-E16*E19/E18),0)))","=IF(OR(F26="""",F16="""",F18=""""),"""",IF(F17-F16*F19/F18<=0,""No extra opportunities"",ROUND((F26/4)/(F17-F16*F19/F18),0)))","Quarterly cost / extra opportunities, before the team's time",
+result,Decision,D1,Buy?,"=IF(OR(E29="""",E31=""""),"""",IF(AND(E29>2,E31>1),""Buy: negotiate a 6-month term or an exit clause tied to these numbers"",""Do not buy on this test""))",,Buy only if predictive lift is above about 2 and action lift is above 1,"If action lift is about 1, the signal predicts buying but outreach is not changing it"
+check,Vendor documentation score,V1,The source of signal is clearly disclosed,,,One point per Yes,Documentation only; a low score means more questions in the sales process
+check,Vendor documentation score,V2,The match method is described,,,One point per Yes,Documentation only; a low score means more questions in the sales process
+check,Vendor documentation score,V3,A refresh cadence of weekly or faster is documented,,,One point per Yes,Documentation only; a low score means more questions in the sales process
+check,Vendor documentation score,V4,A public or credibly reported price exists,,,One point per Yes,Documentation only; a low score means more questions in the sales process
+check,Vendor documentation score,V5,"The docs give something to test with, such as history to backtest against",,,One point per Yes,Documentation only; a low score means more questions in the sales process
+total,Vendor documentation score,V6,Documentation score out of 5,"=COUNTIF(E37:E41,""Yes"")",,,"The review page scores Bombora 4, 6sense 3, Demandbase 4, G2 3, Informa TechTarget 2"

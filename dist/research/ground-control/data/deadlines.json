@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-12-13",
  "items": [
   {
    "date": "2026-09-14",
    "name": "TOKEN2049 NEXUS startup competition",
-   "org": "TOKEN2049 · Singapore, 7 to 8 Oct",
+   "org": "TOKEN2049 · Singapore, Oct 7 to 8",
    "kind": "pitch",
    "conf": "confirmed",
    "market": "web3",
@@ -20,7 +20,7 @@
    "kind": "accel",
    "conf": "confirmed",
    "market": "both",
-   "detail": "Final deadline 6 Oct, cohort joins 9 Oct. Includes an agentic and AI-native track. Fee-based with a standard warrant.",
+   "detail": "Final deadline Oct 6, cohort joins Oct 9. Includes an agentic and AI-native track. Fee-based with a standard warrant.",
    "url": "https://fi.co/program",
    "id": "2026-09-15-founder-institute-fall-2026-early-deadline",
    "checked": "2026-09-09"
@@ -28,11 +28,11 @@
   {
    "date": "2026-09-17",
    "name": "Korea Blockchain Week, General Pass tier closes",
-   "org": "KBW · Seoul, 29 Sep to 1 Oct",
+   "org": "KBW · Seoul, Sep 29 to Oct 1",
    "kind": "event",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "General Pass $699, tier ends 17 Sep 06:00 UTC. Student Pass $99. 29 Sep is an invite-only institutional summit.",
+   "detail": "General Pass $699, tier ends 17 Sep 06:00 UTC. Student Pass $99. Sep 29 is an invite-only institutional summit.",
    "url": "https://tickets.koreablockchainweek.com/en",
    "id": "2026-09-17-korea-blockchain-week-general-pass-tier-closes",
    "checked": "2026-09-09"
@@ -40,11 +40,11 @@
   {
    "date": "2026-09-18",
    "name": "ICLR 2027 abstract deadline",
-   "org": "ICLR · full paper 25 Sep",
+   "org": "ICLR · full paper Sep 25",
    "kind": "research",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Abstract 18 Sep, full paper 25 Sep, both anywhere on earth. New 2027 policies on co-authorship, reciprocal reviewing and AI use.",
+   "detail": "Abstract Sep 18, full paper Sep 25, both anywhere on earth. New 2027 policies on co-authorship, reciprocal reviewing and AI use.",
    "url": "https://iclr.cc/Conferences/2027/CallForPapers",
    "id": "2026-09-18-iclr-2027-abstract-deadline",
    "checked": "2026-09-09"
@@ -52,11 +52,11 @@
   {
    "date": "2026-09-23",
    "name": "Alliance ALL19, early deadline",
-   "org": "Alliance DAO · regular deadline 18 Nov",
+   "org": "Alliance DAO · regular deadline Nov 18",
    "kind": "accel",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "$800k: $400k on admission plus $400k seed follow-on, SAFE at $4M post with a 1:1 token side letter. Ten weeks from 11 Jan 2027, New York bookends.",
+   "detail": "$800k: $400k on admission plus $400k seed follow-on, SAFE at $4M post with a 1:1 token side letter. Ten weeks from Jan 11, 2027, New York bookends.",
    "url": "https://alliance.xyz/apply",
    "id": "2026-09-23-alliance-all19-early-deadline",
    "checked": "2026-09-09"
@@ -64,7 +64,7 @@
   {
    "date": "2026-09-29",
    "name": "Korea Blockchain Week speaker and side-event applications",
-   "org": "KBW · Seoul, 29 Sep to 1 Oct",
+   "org": "KBW · Seoul, Sep 29 to Oct 1",
    "kind": "event",
    "conf": "tba",
    "market": "web3",
@@ -92,7 +92,7 @@
    "kind": "grant",
    "conf": "estimated",
    "market": "web3",
-   "detail": "The successor to the $10M Audit Program passed an off-chain vote on 20 Aug 2026, with applications targeted for 1 Oct.",
+   "detail": "The successor to the $10M Audit Program passed an off-chain vote on Aug 20, 2026, with applications targeted for Oct 1.",
    "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program/31207",
    "id": "2026-10-01-arbitrum-security-program-applications-expected-to-open",
    "checked": "2026-09-09"
@@ -140,19 +140,19 @@
    "kind": "pitch",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "Online hackathon 14 Sep to 12 Oct. Selected teams enter the accelerator at $250k on a SAFE plus token warrant.",
+   "detail": "Online hackathon Sep 14 to Oct 12. Selected teams enter the accelerator at $250k on a SAFE plus token warrant.",
    "url": "https://colosseum.com/hackathon",
    "id": "2026-10-12-colosseum-crypto-world-s-fair-submission-close",
    "checked": "2026-09-09"
   },
   {
    "date": "2026-10-18",
-   "name": "Money20/20 USA startup pitch programme",
-   "org": "Money20/20 · Las Vegas, 18 to 21 Oct",
+   "name": "Money20/20 USA startup pitch program",
+   "org": "Money20/20 · Las Vegas, Oct 18 to 21",
    "kind": "pitch",
    "conf": "tba",
    "market": "both",
-   "detail": "11,000+ senior attendees and 3,400+ companies. Startup programme and live pitch referenced; no public deadline.",
+   "detail": "11,000+ senior attendees and 3,400+ companies. Startup program and live pitch referenced; no public deadline.",
    "url": "https://us.money2020.com/",
    "id": "2026-10-18-money20-20-usa-startup-pitch-programme",
    "checked": "2026-09-09"
@@ -164,7 +164,7 @@
    "kind": "research",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Conference 6 to 13 Dec across three cities. Paper, workshop and tutorial gates all closed in mid-2026.",
+   "detail": "Conference Dec 6 to 13 across three cities. Paper, workshop and tutorial gates all closed in mid-2026.",
    "url": "https://neurips.cc/Conferences/2026/Dates",
    "id": "2026-10-30-neurips-2026-early-registration",
    "checked": "2026-09-09"
@@ -172,7 +172,7 @@
   {
    "date": "2026-11-01",
    "name": "a16z SPEEDRUN SR008, priority window",
-   "org": "a16z · SF · window 12 Oct to 1 Nov",
+   "org": "a16z · SF · window Oct 12 to Nov 1",
    "kind": "accel",
    "conf": "confirmed",
    "market": "ai",
@@ -188,7 +188,7 @@
    "kind": "accel",
    "conf": "confirmed",
    "market": "both",
-   "detail": "Deadline 8pm PT, decisions by 11 December, batch Jan to Mar 2027 in San Francisco.",
+   "detail": "Deadline 8pm PT, decisions by December 11, batch Jan to Mar 2027 in San Francisco.",
    "url": "https://www.ycombinator.com/apply",
    "id": "2026-11-02-y-combinator-w27",
    "checked": "2026-09-09"
@@ -196,11 +196,11 @@
   {
    "date": "2026-11-03",
    "name": "Devcon 8",
-   "org": "Ethereum Foundation · Mumbai, 3 to 6 Nov",
+   "org": "Ethereum Foundation · Mumbai, Nov 3 to 6",
    "kind": "event",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "10,000+ builders across nine tracks at Jio World Centre. Speaker applications closed 6 August.",
+   "detail": "10,000+ builders across nine tracks at Jio World Center. Speaker applications closed August 6.",
    "url": "https://blog.ethereum.org/2026/07/14/devcon8-tickets",
    "id": "2026-11-03-devcon-8",
    "checked": "2026-09-09"
@@ -224,7 +224,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Phase I up to $305k, Phase II $1.25M. Project Pitch invitation required first. Further windows 4 Mar and 7 Jul 2027.",
+   "detail": "Phase I up to $305k, Phase II $1.25M. Project Pitch invitation required first. Further windows Mar 4 and Jul 7, 2027.",
    "url": "https://seedfund.nsf.gov/solicitations/",
    "id": "2026-11-04-nsf-sbir-sttr-phase-i-first-fy27-window",
    "checked": "2026-09-09"
@@ -236,7 +236,7 @@
    "kind": "accel",
    "conf": "confirmed",
    "market": "both",
-   "detail": "A$120k on a SAFE at A$1.5M post. 25 Jan to 29 Apr 2027, hybrid with three in-person weeks.",
+   "detail": "A$120k on a SAFE at A$1.5M post. Jan 25 to Apr 29, 2027, hybrid with three in-person weeks.",
    "url": "https://www.startmate.com/accelerator/program",
    "id": "2026-11-08-startmate-winter-26",
    "checked": "2026-09-09"
@@ -256,7 +256,7 @@
   {
    "date": "2026-11-09",
    "name": "Web Summit PITCH",
-   "org": "Web Summit · Lisbon, 9 to 12 Nov",
+   "org": "Web Summit · Lisbon, Nov 9 to 12",
    "kind": "pitch",
    "conf": "tba",
    "market": "both",
@@ -268,7 +268,7 @@
   {
    "date": "2026-11-10",
    "name": "CVPR 2027 paper registration",
-   "org": "CVPR · submission 16 Nov",
+   "org": "CVPR · submission Nov 16",
    "kind": "research",
    "conf": "confirmed",
    "market": "ai",
@@ -280,7 +280,7 @@
   {
    "date": "2026-11-13",
    "name": "SXSW Pitch 2027, final entry",
-   "org": "SXSW · Austin, 16 to 17 Mar 2027",
+   "org": "SXSW · Austin, Mar 16 to 17, 2027",
    "kind": "pitch",
    "conf": "confirmed",
    "market": "both",
@@ -292,7 +292,7 @@
   {
    "date": "2026-11-15",
    "name": "Solana Breakpoint",
-   "org": "Solana Foundation · London, 15 to 17 Nov",
+   "org": "Solana Foundation · London, Nov 15 to 17",
    "kind": "event",
    "conf": "tba",
    "market": "web3",
@@ -308,7 +308,7 @@
    "kind": "grant",
    "conf": "estimated",
    "market": "ai",
-   "detail": "Up to $40k a year plus conference and compute budget. No 2027 round announced; the last cycle closed 16 Nov 2025.",
+   "detail": "Up to $40k a year plus conference and compute budget. No 2027 round announced; the last cycle closed Nov 16, 2025.",
    "url": "https://www.cooperativeai.com/calls-for-proposals/cooperative-ai-phd-fellowships",
    "checked": "2026-11-16",
    "id": "2026-11-16-cooperative-ai-phd-fellowship-2027"
@@ -316,7 +316,7 @@
   {
    "date": "2026-11-18",
    "name": "Alliance ALL19, regular deadline",
-   "org": "Alliance DAO · cohort starts 11 Jan 2027",
+   "org": "Alliance DAO · cohort starts Jan 11, 2027",
    "kind": "accel",
    "conf": "confirmed",
    "market": "web3",
@@ -328,7 +328,7 @@
   },
   {
    "date": "2026-11-18",
-   "name": "Techstars Spring 2027, all programmes",
+   "name": "Techstars Spring 2027, all programs",
    "org": "Techstars · global",
    "kind": "accel",
    "conf": "confirmed",
@@ -367,11 +367,11 @@
   {
    "date": "2026-12-04",
    "name": "Consensus Hong Kong 2027",
-   "org": "CoinDesk · 1 to 3 Feb, HKCEC",
+   "org": "CoinDesk · Feb 1 to 3, HKCEC",
    "kind": "event",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "Event runs 1 to 3 Feb 2027 in Hong Kong. Speaker submissions close 4 Dec 2026.",
+   "detail": "Event runs Feb 1 to 3, 2027 in Hong Kong. Speaker submissions close Dec 4, 2026.",
    "url": "https://consensus-hongkong.coindesk.com/speaker-application/",
    "status": "open",
    "checked": "2026-11-28",
@@ -424,7 +424,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "Season 3 pools: Frontier for AI and agent infrastructure (capped at $15k), Anchor for products with 5,000+ daily transactions, Boost by referral. Frontier funds are running low.",
+   "detail": "Season 3 pools: Frontier for AI and agent infrastructure, Anchor for products with 5,000+ daily transactions, Boost by referral. Frontier funds are running low.",
    "url": "https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714",
    "status": "open",
    "checked": "2026-11-16",
@@ -437,7 +437,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Health-related small-business R&D including AI and ML diagnostics. Next window 5 Apr 2027.",
+   "detail": "Health-related small-business R&D including AI and ML diagnostics. Next window Apr 5, 2027.",
    "url": "https://sbir.cancer.gov/funding/opportunities/omnibussolicitation",
    "checked": "2026-11-16",
    "id": "2027-01-05-nih-sbir-sttr-omnibus"
@@ -449,7 +449,7 @@
    "kind": "accel",
    "conf": "estimated",
    "market": "both",
-   "detail": "$210k from the SkyDeck Fund, roughly 20 startups every six months. Batch 23 closed 21 Aug 2026; Batch 24 window not yet published.",
+   "detail": "$210k from the SkyDeck Fund, roughly 20 startups every six months. Batch 23 closed Aug 21, 2026; Batch 24 window not yet published.",
    "url": "https://skydeck.berkeley.edu/program",
    "checked": "2026-11-16",
    "id": "2027-01-15-berkeley-skydeck-batch-24-applications-open"
@@ -461,7 +461,7 @@
    "kind": "pitch",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Live pitch at HumanX Las Vegas, 8 to 10 Mar 2027. Pre-seed to Series A, founded 2021 or later, under $10M raised. Semi-finalists must exhibit.",
+   "detail": "Live pitch at HumanX Las Vegas, Mar 8 to 10, 2027. Pre-seed to Series A, founded 2021 or later, under $10M raised. Semi-finalists must exhibit.",
    "url": "https://www.humanx.co/us/pitch-competitions",
    "status": "open",
    "checked": "2026-11-16",
@@ -474,7 +474,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "both",
-   "detail": "2027 work programme adopted 5 Nov 2026. Full-proposal cut-offs 20 Jan, 17 Mar, 1 Sep and 4 Nov 2027. Short proposals accepted any time.",
+   "detail": "2027 work program adopted Nov 5, 2026. Full-proposal cut-offs Jan 20, Mar 17, Sep 1 and Nov 4, 2027. Short proposals accepted any time.",
    "url": "https://eic.ec.europa.eu/eic-accelerator_en",
    "status": "open",
    "checked": "2026-11-16",
@@ -487,7 +487,7 @@
    "kind": "accel",
    "conf": "estimated",
    "market": "both",
-   "detail": "$400k for 7% on a SAFE plus $600k guaranteed in the next round. Semi-annual cadence.",
+   "detail": "South Park Commons describes a $1M Founder Fellowship, run twice a year. Spring 2027 is not open yet (checked December 13, 2026).",
    "url": "https://www.southparkcommons.com/",
    "checked": "2026-11-16",
    "id": "2027-02-01-south-park-commons-spring-2027-fellowship"
@@ -505,15 +505,15 @@
    "checked": "2026-09-09"
   },
   {
-   "date": "2027-02-08",
+   "date": "2027-02-15",
    "name": "Y Combinator Spring 2027 (X27) application deadline",
    "org": "Y Combinator",
    "kind": "accel",
    "market": "both",
-   "detail": "Estimated from previous cycles. Use the organizer’s announcement when available.",
-   "conf": "estimated",
-   "url": "https://www.roundfunded.com/en/blogs/yc-application-deadlines-2026-2027",
-   "checked": "2026-11-28",
+   "detail": "Applications due February 15, 2027 at 8pm PT; decisions March 5, per Y Combinator's apply page.",
+   "conf": "confirmed",
+   "url": "https://www.ycombinator.com/apply",
+   "checked": "2026-12-13",
    "closes_this_week": false,
    "id": "2027-02-08-y-combinator-spring-2027-x27-application-deadline"
   },
@@ -537,7 +537,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Up to $305k per Phase I project; a Project Pitch invitation is required first. Final FY27 window 7 Jul 2027.",
+   "detail": "Up to $305k per Phase I project; a Project Pitch invitation is required first. Final FY27 window Jul 7, 2027.",
    "url": "https://nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation",
    "checked": "2026-11-16",
    "id": "2027-03-04-nsf-sbir-sttr-phase-i-second-fy27-window"
@@ -549,7 +549,7 @@
    "kind": "event",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Event runs 15 to 18 Mar 2027 in San Jose. The poster call for submissions closed 10 Nov 2026.",
+   "detail": "Event runs Mar 15 to 18, 2027 in San Jose. The poster call for submissions closed Nov 10, 2026.",
    "url": "https://www.nvidia.com/gtc/call-for-submissions/",
    "status": "closed",
    "checked": "2026-11-16",
@@ -562,7 +562,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "About €139M across four topics: Frontier AI (€44M), Apply-AI (€42M), AI robotics (€18M), federated AI data processing (€35M). Call opens 17 Nov 2026.",
+   "detail": "About €139M across four topics: Frontier AI (€44M), Apply-AI (€42M), AI robotics (€18M), federated AI data processing (€35M). Call opens Nov 17, 2026.",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
    "id": "2027-03-18-horizon-europe-ai-cluster-four-topics-one-cut-off",
    "checked": "2026-09-09"
@@ -570,11 +570,11 @@
   {
    "date": "2027-03-19",
    "name": "Consensus Miami 2027",
-   "org": "CoinDesk · Miami Beach, 4 to 6 May",
+   "org": "CoinDesk · Miami Beach, May 4 to 6",
    "kind": "event",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "Event runs 4 to 6 May 2027 in Miami. Speaker applications close 19 Mar 2027.",
+   "detail": "Event runs May 4 to 6, 2027 in Miami. Speaker applications close Mar 19, 2027.",
    "url": "https://consensus.coindesk.com/speaker-application/",
    "status": "open",
    "checked": "2026-11-16",
@@ -587,7 +587,7 @@
    "kind": "grant",
    "conf": "estimated",
    "market": "web3",
-   "detail": "$24,000 over one year, nine to ten fellowships. No 2027 wave announced yet.",
+   "detail": "$24,000 over one year; the 2026 round funded seven to eight fellowships. No 2027 round announced (checked December 13, 2026).",
    "url": "https://esp.ethereum.foundation/",
    "checked": "2026-11-16",
    "id": "2027-03-20-ethereum-foundation-phd-fellowship-2027"
@@ -607,11 +607,11 @@
   {
    "date": "2027-04-12",
    "name": "EthCC[10]",
-   "org": "Ethereum Community Conference · Cannes, 12 to 15 Apr",
+   "org": "Ethereum Community Conference · Cannes, Apr 12 to 15",
    "kind": "event",
    "conf": "tba",
    "market": "web3",
-   "detail": "Tenth edition, 12 to 15 Apr 2027 at the Palais des Festivals. Speaker application form is on the site; no deadline published.",
+   "detail": "Tenth edition, Apr 12 to 15, 2027 at the Palais des Festivals. Speaker application form is on the site; no deadline published.",
    "url": "https://ethcc.io/forms/speakers",
    "checked": "2026-11-16",
    "id": "2027-04-12-ethcc-10"
@@ -623,7 +623,7 @@
    "kind": "grant",
    "conf": "estimated",
    "market": "ai",
-   "detail": "$14M to $28M main round in 2026, closed 22 Apr. No 2027 round announced. Speculation grants are rolling.",
+   "detail": "For 2026, SFF estimated $20MM to $40MM; the finalized 2026 main round was $63.64MM. No 2027 round announced (checked December 13, 2026). Speculation grants are rolling.",
    "url": "https://survivalandflourishing.fund/",
    "checked": "2026-11-16",
    "id": "2027-04-22-survival-and-flourishing-fund-2027-main-round"
@@ -635,7 +635,7 @@
    "kind": "pitch",
    "conf": "estimated",
    "market": "ai",
-   "detail": "RAISE 2027 runs 6 to 8 Jul in Paris. The competition page still shows the prior cycle; 2027 deadline not yet posted.",
+   "detail": "RAISE 2027 runs Jul 6 to 8 in Paris. The competition page still shows the prior cycle; 2027 deadline not yet posted.",
    "url": "https://www.raisesummit.com/",
    "checked": "2026-11-16",
    "id": "2027-06-05-raise-the-stakes-2027"
@@ -643,7 +643,7 @@
   {
    "date": "2027-06-16",
    "name": "VivaTech 2027 Startup Challenges",
-   "org": "VivaTech · Paris, 16 to 19 Jun",
+   "org": "VivaTech · Paris, Jun 16 to 19",
    "kind": "pitch",
    "conf": "estimated",
    "market": "both",
@@ -659,7 +659,7 @@
    "kind": "grant",
    "conf": "confirmed",
    "market": "ai",
-   "detail": "Rolling abstracts to 22 Jun 2027; full proposals by invitation only. Needs SAM.gov registration before any award.",
+   "detail": "Rolling abstracts to Jun 22, 2027; full proposals by invitation only. Needs SAM.gov registration before any award.",
    "url": "https://simpler.grants.gov/opportunity/4ec76651-17d7-47fd-ac5e-377e8673b3a4",
    "status": "open",
    "checked": "2026-11-16",
@@ -680,11 +680,11 @@
   {
    "date": "2027-08-15",
    "name": "Slush 100 2027, applications open",
-   "org": "Slush · Helsinki, Nov 2027",
+   "org": "Slush · Helsinki, Dec 1 to 2, 2027",
    "kind": "pitch",
    "conf": "estimated",
    "market": "both",
-   "detail": "€500,000 at 0% equity. The 2026 cycle opened 12 Aug and closed 7 Sep.",
+   "detail": "€500,000 at 0% equity. The 2026 cycle opened Aug 12 and closed Sep 7.",
    "url": "https://www.slush.org/",
    "checked": "2026-11-16",
    "id": "2027-08-15-slush-100-2027-applications-open"
@@ -889,7 +889,7 @@
    "name": "Arbitrum Audit Program",
    "org": "Arbitrum Foundation",
    "amount": "$10M ARB over 12 months",
-   "detail": "Audit Program applications closed 31 Jul 2026. The successor Arbitrum Security Program runs 12 more months on rolling applications from the remaining budget.",
+   "detail": "Audit Program applications closed Jul 31, 2026. The successor Arbitrum Security Program runs 12 more months on rolling applications from the remaining budget.",
    "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program/31207",
    "market": "web3",
    "kind": "grant",
@@ -915,9 +915,9 @@
    "kind": "event",
    "conf": "tba",
    "market": "web3",
-   "detail": "Dates not announced. The 2026 event ran February 17 to 21.",
+   "detail": "ETHDenver 2027 runs March 24 to 25 at the Colorado Convention Center (ethdenver.com, read December 13, 2026). Application dates are not announced.",
    "url": "https://www.ethdenver.com/",
-   "checked": "2026-11-28",
+   "checked": "2026-12-13",
    "id": "2026-11-20-ethdenver-2027-applications-expected-to-open"
   },
   {

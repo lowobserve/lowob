@@ -1,0 +1,64 @@
+/* groundcontrol tie-in, December 13, 2026. New file, loaded last on the groundcontrol pages in this pack.
+   No existing rule is changed. Every rule is scoped to a class added in this pack, or to .gc-page on phones. */
+
+/* Event pages: "Plan the trip" block (replaces the single REACH booking card) */
+.evd-plan h2{margin:0 0 12px;font:500 clamp(22px,2.1vw,28px)/1.15 Arial,Helvetica,sans-serif;letter-spacing:-.02em;color:#f3f3ef}
+.evd-plan-links{margin:0 0 22px;padding:0 0 0 20px;max-width:80ch}
+.evd-plan-links li{margin:0 0 8px;color:#c9c9c5;font-size:17px;line-height:1.55}
+.evd-plan-links a{color:#f3f3ef;text-underline-offset:3px}
+.evd-plan-links a:hover{text-decoration-color:#39ff14}
+.evd-plan-offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.evd .evd-plan-offers .cxb{align-content:flex-start;height:100%;box-sizing:border-box}
+.evd .evd-plan-offers .cxb>div{flex-basis:100%}
+@media(max-width:900px){.evd-plan-offers{grid-template-columns:1fr}}
+@media(max-width:759px){.evd-plan-links li{font-size:16px;margin:0 0 14px}.evd-plan-links a{display:inline;padding:10px 0}}
+
+/* Empty state: shown only when the filters leave no visible row (CSS :has, no script change) */
+.gc-empty{display:none;margin:0;padding:26px clamp(22px,4vw,52px);border-bottom:1px solid var(--line,#232323);color:#c9c9c5;font-size:17px;line-height:1.5}
+.gc-empty a{color:#fff;text-underline-offset:3px}
+.gc-section:has([data-ev-row]):not(:has([data-ev-row]:not([hidden])))+.gc-empty,
+.gc-section:has([data-gc-row]):not(:has([data-gc-row]:not([hidden])))+.gc-empty{display:block}
+
+/* Deadlines: the closed archive now lists its rows */
+.gc-closed-list .gc-row{opacity:.75}
+
+/* Deadlines, directory, regulation: research links and the READ offer */
+.gc-promo{padding:0 0 28px}
+.gc-promo .gc-h2{text-transform:none;letter-spacing:-.01em;color:#f3f3ef;font:500 28px/1.15 Arial,Helvetica,sans-serif;padding:26px clamp(22px,4vw,52px) 12px}
+.gc-promo-links{margin:0;padding:0 clamp(22px,4vw,52px) 0 calc(clamp(22px,4vw,52px) + 20px);max-width:80ch}
+.gc-promo-links li{margin:0 0 8px;color:#c9c9c5;font-size:17px;line-height:1.5}
+.gc-promo-links a{color:#f3f3ef;text-underline-offset:3px}
+.gc-promo-offer{margin:18px clamp(22px,4vw,52px) 0;padding:22px 24px;border:1px solid rgba(57,255,20,.45);border-radius:12px;background:#0b0b0b;max-width:760px}
+.gc-promo-offer p{margin:0 0 6px;color:#c9c9c5;font-size:16px;line-height:1.5}
+.gc-promo-offer .gc-promo-k{font-size:14px;color:#929290}
+.gc-promo-offer .gc-promo-h{font:500 clamp(20px,2vw,24px)/1.2 Arial,Helvetica,sans-serif;color:#f3f3ef;letter-spacing:-.02em}
+.gc-promo-a{display:inline-flex;align-items:center;min-height:46px;margin-top:10px;padding:0 20px;border-radius:8px;background:#39ff14;color:#080808;font-weight:650;font-size:16px;text-decoration:none;white-space:nowrap}
+.gc-promo-a:hover{filter:brightness(1.1)}
+@media(max-width:759px){.gc-promo-links li{font-size:16px;margin:0 0 14px}.gc-promo-links a{display:inline;padding:10px 0}}
+
+/* Hub: one-line definition and the "From lowob" strip */
+.gcv-hero p.gcv-what{color:#f3f3ef}
+.gc-from-sub{margin:0 0 18px;color:#c9c9c5;font-size:17px;line-height:1.5;max-width:72ch}
+.gc-from-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gc-from-grid li{display:flex;flex-direction:column;gap:8px;padding:20px;border:1px solid #2c2c2c;border-radius:10px;background:#0b0b0b}
+.gc-from-grid p{margin:0;color:#c9c9c5;font-size:15px;line-height:1.5;flex:1}
+.gc-from-n{color:#f3f3ef;text-decoration:none;font-size:18px}
+.gc-from-a{color:#fff;font-size:15px;text-decoration:none;border-bottom:1px solid #39ff14;align-self:flex-start;min-height:32px;display:inline-flex;align-items:center}
+@media(max-width:1100px){.gc-from-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gc-from-grid{grid-template-columns:1fr}.gc-from-a{min-height:44px}}
+
+/* Phones: filters as one swipeable row per group, so the list starts on the second screen, not the third.
+   Skipped on pages that carry update 16's own phone filter styles (#gc-filters-phone): events, deadlines, directory. */
+@media(max-width:759px){
+ html:not(:has(#gc-filters-phone)) .gc-page .gc-filters{gap:8px}
+ html:not(:has(#gc-filters-phone)) .gc-page .gc-filter{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+ html:not(:has(#gc-filters-phone)) .gc-page .gc-filter::-webkit-scrollbar{display:none}
+ html:not(:has(#gc-filters-phone)) .gc-page .gc-filter>span{flex:0 0 auto;min-width:56px}
+ html:not(:has(#gc-filters-phone)) .gc-page .gc-filter a,html:not(:has(#gc-filters-phone)) .gc-page .gc-filter button{flex:0 0 auto;white-space:nowrap;min-height:44px}
+ /* the two-line funding H1 filled the first screen at 390 wide */
+ .gc-page .gc-hero:not(.evd-hero):not(.gcv-hero) h1{font-size:clamp(38px,11vw,52px);line-height:1}
+}
+
+/* Deadlines: "Closes this week" says so when nothing is left in it (the list is hidden by master-v2-dates.js once its items pass) */
+.gc-week-empty{display:none;margin:0;padding:0 clamp(22px,4vw,52px) 18px;color:#c9c9c5;font-size:16px}
+.gc-mini[hidden]+.gc-week-empty,.gc-mini:not(:has(li:not([hidden])))+.gc-week-empty{display:block}

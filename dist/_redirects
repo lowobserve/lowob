@@ -42,6 +42,23 @@
 /research/referral-partner-program-setup /research/affiliate-vs-partner-vs-referral/ 301
 /research/referral-partner-program-setup/index.html /research/affiliate-vs-partner-vs-referral/ 301
 /research/referral-partner-program-setup/index.md /research/affiliate-vs-partner-vs-referral/ 301
+/research/what-is-entity-resolution/ /research/what-is-a-golden-record/ 301
+/research/what-is-entity-resolution /research/what-is-a-golden-record/ 301
+/research/what-is-entity-resolution/index.html /research/what-is-a-golden-record/ 301
+/research/what-is-entity-resolution/index.md /research/what-is-a-golden-record/ 301
+/research/how-to-detect-model-drift/ /research/what-is-model-drift/ 301
+/research/how-to-detect-model-drift /research/what-is-model-drift/ 301
+/research/how-to-detect-model-drift/index.html /research/what-is-model-drift/ 301
+/research/how-to-detect-model-drift/index.md /research/what-is-model-drift/ 301
+/research/how-to-run-a-marketing-rfp/ /research/marketing-rfp-template/ 301
+/research/how-to-run-a-marketing-rfp /research/marketing-rfp-template/ 301
+/research/how-to-run-a-marketing-rfp/index.html /research/marketing-rfp-template/ 301
+/research/how-to-run-a-marketing-rfp/index.md /research/marketing-rfp-template/ 301
+/research/how-to-write-a-b2b-press-release/ /research/what-is-a-press-release/ 301
+/research/how-to-write-a-b2b-press-release /research/what-is-a-press-release/ 301
+/research/how-to-write-a-b2b-press-release/index.html /research/what-is-a-press-release/ 301
+/research/how-to-write-a-b2b-press-release/index.md /research/what-is-a-press-release/ 301
+/assets/research/batch-a/ai-credit-benchmarks-2027.csv /research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv 301
 
 /index.html / 301
 /about /about/ 301
@@ -554,8 +571,6 @@
 /research/how-to-read-a-creator-media-kit/index.html /research/how-to-read-a-creator-media-kit/ 301
 /research/how-to-read-a-media-plan /research/how-to-read-a-media-plan/ 301
 /research/how-to-read-a-media-plan/index.html /research/how-to-read-a-media-plan/ 301
-/research/how-to-run-a-marketing-rfp /research/how-to-run-a-marketing-rfp/ 301
-/research/how-to-run-a-marketing-rfp/index.html /research/how-to-run-a-marketing-rfp/ 301
 /research/how-to-write-an-icp /research/how-to-write-an-icp/ 301
 /research/how-to-write-an-icp/index.html /research/how-to-write-an-icp/ 301
 /research/human-in-the-loop-vs-human-on-the-loop /research/human-in-the-loop-vs-human-on-the-loop/ 301
@@ -1206,8 +1221,6 @@
 /research/what-is-decision-precedent-in-ai/index.html /research/what-is-decision-precedent-in-ai/ 301
 /research/what-is-ecosystem-led-growth /research/what-is-ecosystem-led-growth/ 301
 /research/what-is-ecosystem-led-growth/index.html /research/what-is-ecosystem-led-growth/ 301
-/research/what-is-entity-resolution /research/what-is-entity-resolution/ 301
-/research/what-is-entity-resolution/index.html /research/what-is-entity-resolution/ 301
 /research/what-is-excessive-agency /research/what-is-excessive-agency/ 301
 /research/what-is-excessive-agency/index.html /research/what-is-excessive-agency/ 301
 /research/what-is-fine-tuning /research/what-is-fine-tuning/ 301
@@ -1521,8 +1534,6 @@
 /research/top-100-crypto-voices-2027/index.html /research/top-100-crypto-voices-2027/ 301
 /research/stablecoin-yield-ban-explained /research/stablecoin-yield-ban-explained/ 301
 /research/stablecoin-yield-ban-explained/index.html /research/stablecoin-yield-ban-explained/ 301
-/research/how-to-write-a-b2b-press-release /research/how-to-write-a-b2b-press-release/ 301
-/research/how-to-write-a-b2b-press-release/index.html /research/how-to-write-a-b2b-press-release/ 301
 /research/prediction-markets-explained /research/prediction-markets-explained/ 301
 /research/prediction-markets-explained/index.html /research/prediction-markets-explained/ 301
 /research/zapier-ai-agents-survey-2026 /news/zapier-ai-agents-survey-2026/ 301
@@ -1579,8 +1590,6 @@
 /research/binance-hack-2026-explained/index.html /research/binance-hack-2026-explained/ 301
 /research/marketing-mix-modeling-tools-compared /research/marketing-mix-modeling-tools-compared/ 301
 /research/marketing-mix-modeling-tools-compared/index.html /research/marketing-mix-modeling-tools-compared/ 301
-/research/how-to-detect-model-drift /research/how-to-detect-model-drift/ 301
-/research/how-to-detect-model-drift/index.html /research/how-to-detect-model-drift/ 301
 /research/open-source-llm-observability-tools /research/open-source-llm-observability-tools/ 301
 /research/open-source-llm-observability-tools/index.html /research/open-source-llm-observability-tools/ 301
 /research/outbound-sales-2027 /research/outbound-sales-2027/ 301

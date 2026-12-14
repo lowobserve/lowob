@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>SR 11-7 Checklist for AI and LLM Models (After SR 26-2) | lowob</title><link href="https://lowob.com/research/sr-11-7-checklist-for-ai-models/" rel="canonical"/><link href="/research/sr-11-7-checklist-for-ai-models/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="SR 11-7 was superseded on April 17, 2026, yet its sections still make a usable frame. A 24-check list for an LLM use case: build, validation, inventory, vendor."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="SR 11-7 Checklist for AI and LLM Models (After SR 26-2)" property="og:title"/><meta content="SR 11-7 is superseded, but its five sections still make a clean frame for governing an LLM. 24 checks across development, validation, inventory and vendors, each tied to the text it comes from." property="og:description"/><meta content="https://lowob.com/research/sr-11-7-checklist-for-ai-models/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="SR 11-7 Checklist for AI and LLM Models (After SR 26-2)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="SR 11-7 Checklist for AI and LLM Models (After SR 26-2)" name="twitter:title"/><meta content="SR 11-7 is superseded, but its five sections still make a clean frame for governing an LLM. 24 checks across development, validation, inventory and vendors, each tied to the text it comes from." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><meta name="citation_title" content="SR 11-7 Checklist for AI and LLM Models (After SR 26-2)"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/13"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/sr-11-7-checklist-for-ai-models/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SR 11-7 Checklist for AI and LLM Models (After SR 26-2)", "description": "SR 11-7 was superseded on April 17, 2026, yet its sections still make a usable frame. A 24-check list for an LLM use case: build, validation, inventory, vendor.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/sr-11-7-checklist-for-ai-models/", "url": "https://lowob.com/research/sr-11-7-checklist-for-ai-models/", "citation": ["https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm", "https://www.federalreserve.gov/supervisionreg/srletters/sr1107.pdf", "https://www.frbsf.org/wp-content/uploads/2011-0525.pdf", "https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm", "https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf", "https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm", "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html", "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html", "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf", "https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf", "https://platform.claude.com/docs/en/about-claude/model-deprecations"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "SR 11-7 Checklist for AI and LLM Models (After SR 26-2)", "item": "https://lowob.com/research/sr-11-7-checklist-for-ai-models/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is SR 11-7 still in effect?", "acceptedAnswer": {"@type": "Answer", "text": "The Federal Reserve's SR 26-2 letter, dated April 17, 2026, says it supersedes SR 11-7. The OCC rescinded its copy, Bulletin 2011-12, the same day. The old SR 11-7 web page doesn't say so (checked December 13, 2026)."}}, {"@type": "Question", "name": "What is SR 11-7 compliance?", "acceptedAnswer": {"@type": "Answer", "text": "A phrase for aligning a model risk program with the 2011 guidance. Since that guidance is superseded, what a given policy, contract or audit means by it is for the bank and its counsel to read. This page draws no conclusion about legal effect."}}, {"@type": "Question", "name": "What replaced SR 11-7?", "acceptedAnswer": {"@type": "Answer", "text": "SR 26-2, \"Revised Guidance on Model Risk Management,\" April 17, 2026. The OCC issued Bulletin 2026-13, \"Model Risk Management: Revised Guidance,\" the same day. The details are in SR 11-7 vs SR 26-2 ."}}, {"@type": "Question", "name": "What are the three elements of model validation in SR 11-7?", "acceptedAnswer": {"@type": "Answer", "text": "Evaluation of conceptual soundness, ongoing monitoring and outcomes analysis. The letter mentions benchmarking under monitoring and back-testing under outcomes analysis. The 2026 guidance keeps all three."}}, {"@type": "Question", "name": "Does SR 11-7 apply to AI?", "acceptedAnswer": {"@type": "Answer", "text": "SR 11-7 is superseded. Its letter defines a model as a quantitative method turning input data into quantitative estimates, so an AI tool was in or out on that test. The 2026 guidance applies to non-generative, non-agentic AI and places generative and agentic AI outside its scope."}}, {"@type": "Question", "name": "Does SR 11-7 apply to LLMs?", "acceptedAnswer": {"@type": "Answer", "text": "SR 11-7 itself is superseded, so the live question is whether your own policy, if it was built on SR 11-7, covers LLMs. An LLM producing a score or classification fits the 2011 definition more easily than one drafting text, and a generative model falls under footnote 3's exclusion in 2026. Record the decision either way."}}, {"@type": "Question", "name": "How often does SR 11-7 require model validation?", "acceptedAnswer": {"@type": "Answer", "text": "The letter calls for periodic review of each model \"at least annually but more frequently if warranted.\" The 2026 guidance sets no fixed frequency."}}, {"@type": "Question", "name": "Does SR 11-7 cover vendor models?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The letter says validation applies equally to in-house and vendor models. The FDIC exam module adds that banks should get developmental evidence from the vendor and validate their own use."}}, {"@type": "Question", "name": "What is effective challenge in model risk management?", "acceptedAnswer": {"@type": "Answer", "text": "The letter defines it as \"critical analysis by objective, informed parties.\" It says its effectiveness depends on incentives, competence and influence."}}, {"@type": "Question", "name": "Is there an official SR 11-7 checklist?", "acceptedAnswer": {"@type": "Answer", "text": "No agency published one. The checklist on this page is lowob 's, built on the letter's sections and the FDIC exam module, and each item names its source."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#a879ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-sr-11-7-checklist-for-ai-models" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-sr-11-7-checklist-for-ai-models" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>SR 11-7 Checklist for AI and LLM Models (After SR 26-2)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Template</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">Dec 13, 2026</time> · 12-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="sr-11-7-checklist-for-ai-models" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>SR 11-7 has been superseded: the Federal Reserve's SR 26-2 letter of April 17, 2026 says it supersedes SR 11-7, and the OCC rescinded its copy the same day. Its structure still works as a checklist for an LLM use case: purpose and testing during development, independent validation built on conceptual soundness, ongoing monitoring and outcomes analysis, an inventory entry and documentation, and evidence from the vendor. Treat that checklist as internal governance. The 2026 guidance puts generative and agentic AI outside its scope, so these checks are not a compliance claim against any agency text.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> If your model risk policy still follows SR 11-7's headings, you can run an LLM through it without rewriting the policy. The 24 checks below are grouped under the letter's own sections, and each names the text it comes from. For the background on model risk management, start at the hub, <a href="/research/what-is-model-risk-management/">what is model risk management</a>. For what replaced the 2011 letter and how the two texts differ, read <a href="/research/sr-26-2-vs-sr-11-7/">SR 11-7 vs SR 26-2</a> and <a href="/research/what-is-sr-26-2/">SR 26-2 explained</a>. This page doesn't repeat them.</p>
+<p>This page reports what published supervisory documents say. It isn't legal or compliance advice.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>SR 11-7</td>
+<td>"Guidance on Model Risk Management," April 4, 2011, Federal Reserve with the OCC (<a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm">Federal Reserve</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Status</td>
+<td>Superseded by SR 26-2, dated April 17, 2026, which also supersedes SR 21-8 (<a href="https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm">Federal Reserve</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>OCC copy</td>
+<td>Bulletin 2011-12 rescinded by OCC Bulletin 2026-13, April 17, 2026 (<a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html">OCC</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Old page warning</td>
+<td>The SR 11-7 page shows no superseded notice; footer says last updated August 19, 2011 (checked December 13, 2026)</td>
+</tr>
+<tr id="fact-5">
+<td>Generative and agentic AI</td>
+<td>Outside the 2026 guidance's scope, by footnote 3 (<a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf">guidance PDF</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Validation elements, 2011</td>
+<td>Conceptual soundness, ongoing monitoring, outcomes analysis (letter pp. 3-4)</td>
+</tr>
+<tr id="fact-7">
+<td>Review frequency, 2011</td>
+<td>"at least annually but more frequently if warranted"</td>
+</tr>
+<tr id="fact-8">
+<td>Vendor models, 2011</td>
+<td>Validation applies "equally" to in-house and vendor models (letter p. 3)</td>
+</tr>
+<tr id="fact-9">
+<td>OCC AI framework</td>
+<td>Bulletin 2026-54, November 4, 2026, an examiner resource (<a href="https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html">OCC</a>)</td>
+</tr>
+<tr id="fact-10">
+<td>Interagency request for information on model risk and AI</td>
+<td>Planned, per OCC Bulletin 2026-13; none found in a search on December 13, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="is-sr-11-7-still-in-force-in-2027">Is SR 11-7 still in force in 2027?</h2>
+<p>The agencies say it has been replaced. The Federal Reserve's <a href="https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm">SR 26-2 letter</a>, dated April 17, 2026 and signed by Randall D. Guynn, says it supersedes SR 11-7 and SR 21-8, the 2021 statement on BSA/AML models. The OCC's <a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html">Bulletin 2026-13</a> rescinds Bulletin 2011-12, the OCC's copy of the 2011 guidance, along with the Comptroller's Handbook booklet on model risk and Bulletin 1997-24 on credit scoring models.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="SR 11-7 lasted 15 years before SR 26-2 superseded it in April 2026. Timeline: SR 11-7 April 4, 2011; SR 21-8 April 9, 2021; FDIC exam module October 2025 still citing SR 11-7; SR 26-2 April 17, 2026; OCC 2026-54 November 4, 2026." decoding="async" height="334" loading="lazy" src="/assets/research/batch-d/sr-11-7-checklist-for-ai-models-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Federal Reserve SR 11-7 and SR 26-2; OCC Bulletins 2026-13 and 2026-54; FDIC exam module rc-mrm (dated 10/25), checked December 13, 2026</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>Two traps catch people who search "SR 11-7." The <a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm">SR 11-7 page</a> itself carries no superseded or inactive notice, and its footer gives a last update of August 19, 2011. And the Fed's <a href="https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm">FRRS page</a> titled "Supervisory Guidance on Model Risk Management," the name of the 2011 attachment, now shows the 2026 text. Anyone looking for the 2011 attachment through that URL now gets the 2026 version.</p>
+<p>One older document hasn't caught up. The FDIC's examination module "<a href="https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf">Model Risk Management: Core Analysis Procedures</a>," dated October 2025, still cites FIL-22-2017 and SR 11-7 and doesn't mention the 2026 revision, in the copy read for this page. The FDIC may have updated it since. This page uses that module for its practical detail on how the 2011 guidance was applied, and marks each such item.</p>
+<p>So why build a checklist on a superseded letter? Footnote 3 of the <a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf">2026 guidance</a> (p. 3) says generative and agentic AI are outside its scope because they are novel and changing fast, and that banks should still use their own risk management and governance to set controls for the tools it doesn't cover. In <b>lowob</b>'s view, if your existing policy is organized the way SR 11-7 was, that policy is the obvious place to put those controls.</p>
+<h2 id="what-does-sr-11-7-actually-ask-for-section-by-section">What does SR 11-7 actually ask for, section by section?</h2>
+<p>The letter has five sections: Model Risk Management; Model Development, Implementation, and Use; Model Validation; Governance, Policies, and Controls; and Contacts (<a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.pdf">letter PDF</a>). The 21-page attachment could not be opened for this page, because the Fed, OCC and FDIC copies all returned errors. Everything below comes from the letter and, where marked, the FDIC module.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Letter section</th>
+<th scope="col">What the letter says</th>
+<th scope="col">Checklist part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model Risk Management</td>
+<td>A model is a quantitative method, system or approach that processes input data into quantitative estimates. Model risk comes from fundamental errors and from incorrect or inappropriate use, including misunderstanding limitations. "Effective challenge" is "critical analysis by objective, informed parties" (p. 2)</td>
+<td>Scope decision; part 1</td>
+</tr>
+<tr>
+<td>Model Development, Implementation, and Use</td>
+<td>Testing should show the model performs as intended and is accurate and stable, among other qualities. Uncertainty can be handled with conservative adjustments, less reliance on the output, or use alongside other models (p. 3)</td>
+<td>Part 1</td>
+</tr>
+<tr>
+<td>Model Validation</td>
+<td>Done generally by staff not responsible for development or use. Three core elements. Periodic review "at least annually." Applies equally to vendor models (pp. 3-4)</td>
+<td>Parts 2 and 4</td>
+</tr>
+<tr>
+<td>Governance, Policies, and Controls</td>
+<td>Board keeps model risk within tolerance; senior management mitigates limitations; internal audit assesses the framework. Documentation for "parties unfamiliar with a model." An inventory of models in use, in development or recently retired (pp. 4-5)</td>
+<td>Part 3</td>
+</tr>
+<tr>
+<td>Contacts</td>
+<td>Who to call at the Fed</td>
+<td>None</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scale was built in from the start. The letter applied to Fed-supervised banking organizations according to their size, nature, complexity and extent of model use, and stated no asset threshold (<a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm">Federal Reserve</a>). The 2026 letter, by contrast, says the guidance is "expected to be most relevant to banking organizations with over $30 billion in total assets."</p>
+<h2 id="does-an-llm-count-as-a-model-under-sr-11-7s-definition">Does an LLM count as a "model" under SR 11-7's definition?</h2>
+<p>Sometimes, and you have to decide and write down why. The letter's test is a quantitative method that turns input data into quantitative estimates (p. 2). An LLM that scores a complaint for severity, classifies a transaction or estimates a probability fits that wording more easily than one that drafts a customer email. A chat assistant that only writes prose is a harder fit, and <b>lowob</b>'s view is that a policy which forces it through the definition will produce paperwork without much control.</p>
+<p>In 2026 the question has a second layer. On <b>lowob</b>'s reading, a chat assistant built on a generative model falls under footnote 3's exclusion from the revised guidance, whatever your old definition says. So the record you keep should answer two questions: is this a model under your internal policy, and is it inside or outside the 2026 guidance's scope? Both answers go in the inventory entry. The UK statement handles the definition differently, covered in <a href="/research/pra-ss1-23-ai-models/">PRA SS1/23 and AI models</a>.</p>
+<p>The FDIC module offers a cleaner way to see an LLM use case. It splits any model into three components: an information input component, a processing component that turns inputs into estimates, and a reporting component that turns estimates into business information (<a href="https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf">FDIC module</a>, p. 1).</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="In an LLM use case, the vendor model is only the processing part. Diagram of three boxes: input (prompt, retrieved documents, user data), processing (vendor model plus orchestration), reporting (output shown to a user or acted on)." decoding="async" height="397" loading="lazy" src="/assets/research/batch-d/sr-11-7-checklist-for-ai-models-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: FDIC, Model Risk Management: Core Analysis Procedures (dated 10/25), p. 1; </em><em>lowob</em><em> reading, illustrative</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>That split matters because, in <b>lowob</b>'s view, many of the failures a bank would care about sit outside the vendor model. A stale retrieval index is an input problem. A screen that presents a guess as a fact is a reporting problem. Both are yours to own, and the vendor's evaluation results won't test either.</p>
+<h2 id="checklist-part-1-what-to-check-during-development-and-use-of-an-llm">Checklist part 1: what to check during development and use of an LLM</h2>
+<p>Six checks, drawn from the letter's development section and the FDIC module. The right-hand column is <b>lowob</b>'s reading of what each looks like for an LLM.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Check</th>
+<th scope="col">For an LLM use case</th>
+<th scope="col">Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Purpose and intended use are written down, with uses that are out of bounds</td>
+<td>"Drafts replies for agent review; never sends to customers directly"</td>
+<td>FDIC module p. 4; letter p. 2 (inappropriate use)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Alternative approaches considered are recorded</td>
+<td>A rules engine, a conventional classifier, a different LLM, or no model</td>
+<td>FDIC module p. 4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Inputs, processing and reporting are mapped</td>
+<td>Prompt, retrieved documents, user data; vendor model plus orchestration; the output shown or acted on</td>
+<td>FDIC module p. 1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Testing shows the model performs as intended and is accurate and stable</td>
+<td>Labeled test cases from real work; the same prompt run repeatedly to see whether answers hold</td>
+<td>Letter p. 3</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Small input changes are tested for their effect on outputs</td>
+<td>Reworded prompts, reordered retrieved documents, typos in user text</td>
+<td>FDIC module p. 10</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Limitations are named, with a way to handle the uncertainty</td>
+<td>Conservative use, less reliance on the output (human review), or a second model alongside</td>
+<td>Letter p. 3</td>
+</tr>
+</tbody>
+</table></div>
+<p>Check 6 deserves more time than it usually gets. The letter offers three ways to handle uncertainty, and for an LLM the second, relying less on the output, usually means human review. Write down the point at which a reviewer must step in, because "a human checks it" with no threshold is the limitation restated.</p>
+<p>In <b>lowob</b>'s view, check 5 is where an LLM test plan needs the most cases. The input is free text, and a customer can phrase the same request a hundred ways, so the FDIC module's test of small input changes becomes a core test.</p>
+<h2 id="checklist-part-2-what-to-check-in-validation">Checklist part 2: what to check in validation</h2>
+<p>Seven checks. The letter names the three core validation elements: evaluation of conceptual soundness, including review of documentation and empirical evidence; ongoing monitoring, where benchmarking can be used; and outcomes analysis, including back-testing (pp. 3-4).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Check</th>
+<th scope="col">For an LLM use case</th>
+<th scope="col">Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td>The validator isn't responsible for development or use</td>
+<td>Someone outside the team that wrote the prompts and owns the workflow</td>
+<td>Letter p. 3</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Every component is validated: inputs, processing, outputs, reports</td>
+<td>Retrieval sources and the output screen, as well as the model</td>
+<td>Letter p. 3; <a href="https://www.frbsf.org/wp-content/uploads/2011-0525.pdf">FRBSF copy</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Conceptual soundness: documentation and empirical evidence reviewed</td>
+<td>Vendor model or system card, your prompt and retrieval design, and the fit between the task and the model's documented limits</td>
+<td>Letter pp. 3-4</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Ongoing monitoring, with benchmarking and process verification</td>
+<td>Sampled output quality, compared with a second model or a simple baseline; a check that retrieval and tools still run as designed</td>
+<td>Letter pp. 3-4; FDIC module p. 9</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Outcomes analysis on a sample not used in development</td>
+<td>A held-out labeled set never used to tune prompts</td>
+<td>Letter pp. 3-4; FRBSF copy</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Effective challenge is on the record</td>
+<td>Written findings from objective, informed reviewers, and the owner's response</td>
+<td>Letter p. 2</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Periodic review "at least annually but more frequently if warranted"</td>
+<td>Plus a review on any vendor model version change, prompt change or retrieval change</td>
+<td>Letter p. 3; FRBSF copy</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Validation holds 7 of the 24 checks, the most of the four areas. Bar chart of checks per area in this page's checklist: development and use 6, validation 7, governance, inventory and documentation 6, vendor 5." decoding="async" height="330" loading="lazy" src="/assets/research/batch-d/sr-11-7-checklist-for-ai-models-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> count of the checklist on this page, not an agency count</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Back-testing, in the letter's sense, compares actual outcomes with model forecasts over a sample period not used in development (<a href="https://www.frbsf.org/wp-content/uploads/2011-0525.pdf">FRBSF copy</a>). The LLM version of check 11 keeps the second half of that definition strictly. If the cases you score the model on are the same cases you used to tune the prompt, the result tells you how well you tuned the prompt to those cases. How many cases you need, and how to read an error rate, is the subject of <a href="/research/how-to-validate-an-llm-for-model-risk/">how to validate an LLM under model risk rules</a>.</p>
+<p>Check 13 is the one most likely to be wrong in an old policy. An annual cycle made sense for a model that changed when the bank changed it. A vendor LLM changes when the vendor ships a new version or retires the old one. The OCC's AI framework makes the same point in examiner terms: retraining, prompt changes and vendor updates can change behavior (<a href="https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf">OCC framework</a>). The 2026 guidance sets no fixed frequency and ties timing to purpose, methodology, how often the model changes and data limits (pp. 7-8). Drift detection is covered in <a href="/research/what-is-model-drift/#how-do-you-detect-model-drift">how to detect model drift</a>.</p>
+<p>Check 12 is easy to fake. The letter says effective challenge depends on incentives, competence and influence. A reviewer who reports to the use-case owner, or who can't stop a launch, gives you a signature and not much else.</p>
+<h2 id="checklist-part-3-what-governance-inventory-and-documentation-to-have">Checklist part 3: what governance, inventory and documentation to have</h2>
+<p>Six checks from the letter's governance section, with inventory fields from the FDIC module.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Check</th>
+<th scope="col">For an LLM use case</th>
+<th scope="col">Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14</td>
+<td>An inventory entry lists purpose, intended use, risk level, implementation status, validation dates and owners</td>
+<td>Add the vendor, the exact model version string, the prompt and template version, and the retrieval sources</td>
+<td>FDIC module pp. 3-4; <b>lowob</b> addition</td>
+</tr>
+<tr>
+<td>15</td>
+<td>The inventory covers models in use, in development and recently retired</td>
+<td>Pilots and retired prompts included</td>
+<td>Letter p. 5</td>
+</tr>
+<tr>
+<td>16</td>
+<td>The scope decision is recorded</td>
+<td>In or out of your model policy, and in or out of footnote 3 of the 2026 guidance, with the reason</td>
+<td>Letter p. 2; 2026 guidance p. 3</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Documentation lets "parties unfamiliar with a model" understand how it works and its limits</td>
+<td>A reader outside the build team can follow the prompt, the retrieval design and the limits</td>
+<td>Letter p. 4</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Roles are clear: board tolerance, senior management mitigation, internal audit review</td>
+<td>Name who accepts the residual risk of the use case and who audits the framework</td>
+<td>Letter p. 4</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Work by outside parties follows "a clearly written and agreed-upon scope of work"</td>
+<td>A consultant's red-team or validation engagement has a written scope</td>
+<td>Letter p. 4</td>
+</tr>
+</tbody>
+</table></div>
+<p>The model version string in check 14 is the field most worth adding. Vendors retire models on their own schedule, and an entry that says only "GPT" or "Claude" can't tell you which validation applies to what's running. The template in the <a href="/research/ai-inventory-template/">AI inventory template</a> has the full field list. For the documentation file itself, see <a href="/research/how-to-document-an-ai-model-for-regulators/">how to document an AI model for regulators</a>. If you track these entries in a tool, the options are compared in <a href="/research/model-risk-management-software/">model risk management software</a>.</p>
+<h2 id="checklist-part-4-what-to-get-from-the-llm-vendor">Checklist part 4: what to get from the LLM vendor</h2>
+<p>Five checks. The letter says validation applies "equally to models developed in-house and to those purchased from or developed by vendors" (p. 3). The FDIC module sets out what that meant in practice.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Check</th>
+<th scope="col">For an LLM use case</th>
+<th scope="col">Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>Your policy gives vendor models no exemption from validation</td>
+<td>The same checks 7 to 13 apply to a hosted LLM</td>
+<td>Letter p. 3</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Developmental evidence from the vendor explains components, design and intended use</td>
+<td>Model or system card, published evaluation results</td>
+<td>FDIC module p. 3</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Your own customization, data and assumptions are documented</td>
+<td>System prompt, any fine-tune, retrieval sources and settings</td>
+<td>FDIC module p. 3</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Your own use is validated, including sensitivity analysis and benchmarking</td>
+<td>Prompt-variation tests and a comparison against a second model</td>
+<td>FDIC module p. 3</td>
+</tr>
+<tr>
+<td>24</td>
+<td>The vendor's deprecation and retirement terms are on file</td>
+<td>Notice period and what "deprecated" and "retired" mean</td>
+<td><b>lowob</b> addition</td>
+</tr>
+</tbody>
+</table></div>
+<p>Check 24 is a <b>lowob</b> addition with no basis in SR 11-7. A hosted model can stop working on a date you don't set. As one example, Anthropic's <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations">model deprecations page</a> says it gives "at least 60 days' notice" before retiring a publicly released model. A deprecated model still works but is no longer recommended and has a retirement date. A retired model fails requests (checked December 13, 2026). Sixty days is a short window for a re-validation that an annual cycle never planned for. The <a href="/research/model-retirement-playbook/">model retirement playbook</a> and <a href="/research/how-to-migrate-off-a-deprecated-ai-model/">how to migrate off a deprecated AI model</a> cover the switch itself.</p>
+<p>Vendors selling into banks can work from the other side of this list. The <a href="/research/ai-evidence-file-for-bank-vendors/">AI evidence file for bank vendors</a> sets out the documents a bank's reviewer will ask for.</p>
+<h2 id="what-did-sr-26-2-change-for-this-checklist">What did SR 26-2 change for this checklist?</h2>
+<p>Two changes matter most for an LLM, in <b>lowob</b>'s reading. The full comparison is in <a href="/research/sr-26-2-vs-sr-11-7/">SR 11-7 vs SR 26-2</a>. The validation points that touch this checklist:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">SR 11-7 letter (2011)</th>
+<th scope="col">2026 guidance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conceptual soundness</td>
+<td>Yes; documentation and empirical evidence</td>
+<td>Yes; design, assumptions, data, developmental testing; benchmarking to other models</td>
+</tr>
+<tr>
+<td>Ongoing monitoring</td>
+<td>Yes; benchmarking</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Outcomes analysis</td>
+<td>Yes; back-testing</td>
+<td>Yes; back-testing or outlier analysis</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td>"at least annually"</td>
+<td>No fixed schedule</td>
+</tr>
+<tr>
+<td>Vendor models</td>
+<td>Validation applies equally</td>
+<td>Principles apply despite limited vendor transparency</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources: <a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.pdf">SR 11-7 letter</a>; <a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf">2026 guidance</a>, pp. 3, 7-13.</p>
+<p>The first change is the scope footnote, covered above. The second is review timing. In 2026 validation generally happens before first use, an urgent need may allow earlier use with added controls, and no fixed frequency is set: timing depends on purpose, methodology, how often the model changes and data limits (pp. 7-8). In <b>lowob</b>'s view that fits a vendor LLM better than "at least annually," which is why check 13 adds event triggers.</p>
+<p>A few other 2026 points bear on the checklist. The 2026 text drops formal tiering and asks for materiality based on exposure and purpose, and immaterial models still need identifying and monitoring for changes in materiality (p. 4). It says validation quality depends on the rigor of the review rather than on organizational structure (p. 8). Its vendor section (VII, pp. 11-13) accepts that a bank may not get a vendor's code, data or methodology, and still expects the bank to understand the vendor model's conceptual soundness, design, development data and performance, and to document, justify and evaluate customizations. The section doesn't mention contingency planning. The 2026 inventory expectation is information enough to understand model risk one model at a time and in aggregate (p. 11). The OCC bulletin adds that the guidance "does not set forth enforceable standards or prescriptive requirements" (<a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html">OCC</a>). A 24-item checklist built on the 2026 text alone is on <a href="/research/what-is-sr-26-2/">SR 26-2 explained</a>.</p>
+<h2 id="where-does-the-occs-ai-framework-pick-up-what-sr-26-2-left-out">Where does the OCC's AI framework pick up what SR 26-2 left out?</h2>
+<p>For national banks, at the examiner's desk. OCC Bulletin 2026-54, "Super Intelligence: Supervisory Framework," dated November 4, 2026, is an examiner resource that "does not establish supervisory expectations for banks" (<a href="https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html">OCC</a>). Footnote 1 of the framework says Bulletin 2026-13's model risk principles apply to non-generative, non-agentic models, and that the framework is more applicable to generative and agentic systems (<a href="https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf">framework PDF</a>; page numbers approximate).</p>
+<p>So an LLM use case at a national bank has two references to line up against: this checklist for your own governance, and the OCC framework for what an examiner may look at. The pillars and tiers are explained in <a href="/research/occ-bulletin-2026-54-explained/">OCC Bulletin 2026-54 explained</a>, and the <a href="/research/ai-model-risk-crosswalk/">AI model risk crosswalk</a> maps controls across the frameworks.</p>
+<p>One more document may arrive. The OCC bulletin says the agencies plan "to issue in the near future a request for information" on model risk management, with attention to AI including generative and agentic AI. No such request from the three agencies was found in a search on December 13, 2026. If it appears, the scope of footnote 3 is the first thing to recheck.</p>
+<h2 id="what-wed-do">What <b>lowob</b> would do</h2>
+<ol>
+<li>Run the scope test first (check 16) and record both answers. It decides how much of the rest applies.</li>
+<li>Put the model version string and prompt version in the inventory before anything else goes live. Every later check depends on knowing what was tested.</li>
+<li>Build the held-out test set (check 11) before tuning prompts, and lock it. Built afterward, it's hard to show that no tuning case slipped in.</li>
+<li>Replace "at least annually" with "annually, and on any vendor version, prompt or retrieval change" in the policy wording for LLMs.</li>
+<li>File the vendor's deprecation terms with the inventory entry and plan the next re-validation inside that notice window.</li>
+</ol>
+<p>This checklist is for a bank or lender with a model risk policy already organized the old way. If you're a small team with one internal chat tool and no model policy, start with the inventory template and skip the rest until the tool touches a customer or a decision.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Is SR 11-7 still in effect?</h3><p>The Federal Reserve's SR 26-2 letter, dated April 17, 2026, says it supersedes SR 11-7. The OCC rescinded its copy, Bulletin 2011-12, the same day. The old SR 11-7 web page doesn't say so (checked December 13, 2026).</p><h3>What is SR 11-7 compliance?</h3><p>A phrase for aligning a model risk program with the 2011 guidance. Since that guidance is superseded, what a given policy, contract or audit means by it is for the bank and its counsel to read. This page draws no conclusion about legal effect.</p><h3>What replaced SR 11-7?</h3><p>SR 26-2, "Revised Guidance on Model Risk Management," April 17, 2026. The OCC issued Bulletin 2026-13, "Model Risk Management: Revised Guidance," the same day. The details are in <a href="/research/sr-26-2-vs-sr-11-7/">SR 11-7 vs SR 26-2</a>.</p><h3>What are the three elements of model validation in SR 11-7?</h3><p>Evaluation of conceptual soundness, ongoing monitoring and outcomes analysis. The letter mentions benchmarking under monitoring and back-testing under outcomes analysis. The 2026 guidance keeps all three.</p><h3>Does SR 11-7 apply to AI?</h3><p>SR 11-7 is superseded. Its letter defines a model as a quantitative method turning input data into quantitative estimates, so an AI tool was in or out on that test. The 2026 guidance applies to non-generative, non-agentic AI and places generative and agentic AI outside its scope.</p><h3>Does SR 11-7 apply to LLMs?</h3><p>SR 11-7 itself is superseded, so the live question is whether your own policy, if it was built on SR 11-7, covers LLMs. An LLM producing a score or classification fits the 2011 definition more easily than one drafting text, and a generative model falls under footnote 3's exclusion in 2026. Record the decision either way.</p><h3>How often does SR 11-7 require model validation?</h3><p>The letter calls for periodic review of each model "at least annually but more frequently if warranted." The 2026 guidance sets no fixed frequency.</p><h3>Does SR 11-7 cover vendor models?</h3><p>Yes. The letter says validation applies equally to in-house and vendor models. The FDIC exam module adds that banks should get developmental evidence from the vendor and validate their own use.</p><h3>What is effective challenge in model risk management?</h3><p>The letter defines it as "critical analysis by objective, informed parties." It says its effectiveness depends on incentives, competence and influence.</p><h3>Is there an official SR 11-7 checklist?</h3><p>No agency published one. The checklist on this page is <b>lowob</b>'s, built on the letter's sections and the FDIC exam module, and each item names its source.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one live LLM use case and run checks 14 and 16 this week: the inventory entry and the scope decision. If either takes longer than an hour, the gap is the finding. For the wider picture, go back to <a href="/research/what-is-model-risk-management/">what is model risk management</a> and <a href="/research/what-is-sr-26-2/">SR 26-2 explained</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchd-bd-09"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span></div><p><a href="/contact/?offer=read&amp;source=batchd-bd-09">Book <b>lowob</b> READ</a> for a one-hour diagnosis of how your AI use cases sit against your model risk policy.</p><p>The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with calendar files to download, on the <a href="/research/ground-control/regulation/">groundcontrol by <b>lowob</b> BETA regulatory dates</a> page.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm" rel="noopener noreferrer" target="_blank">Federal Reserve: SR 11-7, Guidance on Model Risk Management (web page)</a></li>
+<li><a href="https://www.federalreserve.gov/supervisionreg/srletters/sr1107.pdf" rel="noopener noreferrer" target="_blank">Federal Reserve: SR 11-7 letter (PDF)</a></li>
+<li><a href="https://www.frbsf.org/wp-content/uploads/2011-0525.pdf" rel="noopener noreferrer" target="_blank">Federal Reserve Bank of San Francisco: copy of SR 11-7 letter</a></li>
+<li><a href="https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm" rel="noopener noreferrer" target="_blank">Federal Reserve: SR 26-2, Revised Guidance on Model Risk Management</a></li>
+<li><a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf" rel="noopener noreferrer" target="_blank">Federal Reserve: Revised Guidance on Model Risk Management (PDF attachment)</a></li>
+<li><a href="https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm" rel="noopener noreferrer" target="_blank">Federal Reserve FRRS: Supervisory Guidance on Model Risk Management</a></li>
+<li><a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html" rel="noopener noreferrer" target="_blank">OCC: Bulletin 2026-13, Model Risk Management: Revised Guidance</a></li>
+<li><a href="https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html" rel="noopener noreferrer" target="_blank">OCC: Bulletin 2026-54, Super Intelligence: Supervisory Framework</a></li>
+<li><a href="https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf" rel="noopener noreferrer" target="_blank">OCC: Super Intelligence Supervisory Framework (PDF)</a></li>
+<li><a href="https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf" rel="noopener noreferrer" target="_blank">FDIC: Model Risk Management: Core Analysis Procedures (dated 10/25)</a></li>
+<li><a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" rel="noopener noreferrer" target="_blank">Anthropic: Model deprecations</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>SR 11-7 Checklist for AI and LLM Models (After SR 26-2)</cite>. <b>lowob</b> RESEARCH. Published December 13, 2026. <a href="/research/sr-11-7-checklist-for-ai-models/">https://lowob.com/research/sr-11-7-checklist-for-ai-models/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026sr117checklistforaimodels,
+  author  = {Wells, Chris},
+  title   = {SR 11-7 Checklist for AI and LLM Models (After SR 26-2)},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/sr-11-7-checklist-for-ai-models/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-model-risk-management/">What is model risk management</a></li>
+<li><a href="/research/sr-26-2-vs-sr-11-7/">SR 11-7 vs SR 26-2: what replaced SR 11-7 and what changed</a></li>
+<li><a href="/research/what-is-sr-26-2/">SR 26-2 explained: scope, expectations and a checklist</a></li>
+<li><a href="/research/how-to-validate-an-llm-for-model-risk/">How to validate an LLM under model risk rules</a></li>
+<li><a href="/research/pra-ss1-23-ai-models/">PRA SS1/23 and AI models</a></li>
+<li><a href="/research/ai-explainability-adverse-action/">AI credit decisions: explainability and adverse action</a></li>
+<li><a href="/research/occ-bulletin-2026-54-explained/">OCC Bulletin 2026-54 explained</a></li>
+<li><a href="/research/ai-inventory-template/">AI inventory template</a></li>
+<li><a href="/research/ai-model-risk-crosswalk/">AI model risk crosswalk</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#is-sr-11-7-still-in-force-in-2027">Is SR 11-7 still in force in 2027?</a></li><li><a href="#what-does-sr-11-7-actually-ask-for-section-by-section">What does SR 11-7 actually ask for, section by section?</a></li><li><a href="#does-an-llm-count-as-a-model-under-sr-11-7s-definition">Does an LLM count as a "model" under SR 11-7's definition?</a></li><li><a href="#checklist-part-1-what-to-check-during-development-and-use-of-an-llm">Checklist part 1: what to check during development and use of an LLM</a></li><li><a href="#checklist-part-2-what-to-check-in-validation">Checklist part 2: what to check in validation</a></li><li><a href="#checklist-part-3-what-governance-inventory-and-documentation-to-have">Checklist part 3: what governance, inventory and documentation to have</a></li><li><a href="#checklist-part-4-what-to-get-from-the-llm-vendor">Checklist part 4: what to get from the LLM vendor</a></li><li><a href="#what-did-sr-26-2-change-for-this-checklist">What did SR 26-2 change for this checklist?</a></li><li><a href="#where-does-the-occs-ai-framework-pick-up-what-sr-26-2-left-out">Where does the OCC's AI framework pick up what SR 26-2 left out?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-model-risk-management/" style="--next-signal:#39FF14"><div><h2>What is model risk management</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-sr-11-7-checklist-for-ai-models">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"66aa42d9d0084817a4231f9d34349369","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script defer="" src="/assets/handoff-article.js"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
+</body></html>

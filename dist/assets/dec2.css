@@ -84,7 +84,7 @@ html body nav.detail-system > a:hover > span {
 .research-article-body .research-review { color: #b8b8b5; font-size: .9rem; margin-top: 0; }
 .research-series-label {
   margin: 12px 0;
-  font: .75rem/1.5 var(--mono, monospace);
+  font: .75rem/1.5 var(--mono, Arial,Helvetica,sans-serif);
 }
 .research-series-label a,
 .research-series-pager a { color: var(--lime, #39ff14); }

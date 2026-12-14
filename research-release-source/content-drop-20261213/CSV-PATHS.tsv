@@ -1,0 +1,16 @@
+file	url_path
+data/ai-credit-cost-index-q1-2027.csv	/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv
+data/ai-deal-log-2026.csv	/research/ai-deal-log-2026/data/ai-deal-log-2026.csv
+data/ai-governance-privacy-security-events-2027.csv	/assets/research/batch-e/ai-governance-privacy-security-events-2027.csv
+data/ai-sdr-pricing-index-q1-2027.csv	/research/ai-sdr-pricing-compared/data/ai-sdr-pricing-index-q1-2027.csv
+data/ai-sdr-scoring-rubric.csv	/data/kits/ai-sdr-scoring-rubric.csv
+data/funding-deadlines-q1-2027.csv	/research/ground-control/data/funding-deadlines-q1-2027.csv
+data/groundcontrol-events-index-q1-2027.csv	/research/ground-control/data/groundcontrol-events-index-q1-2027.csv
+data/intent-data-30-day-lift-test.csv	/data/kits/intent-data-30-day-lift-test.csv
+data/marketing-advertising-events-2027.csv	/assets/research/batch-e/marketing-advertising-events-2027.csv
+data/media-publishing-events-2027.csv	/assets/research/batch-e/media-publishing-events-2027.csv
+data/stack-audit-workbook-kit.csv	/data/kits/stack-audit-workbook-kit.csv
+data/startup-investor-events-2027.csv	/assets/research/batch-e/startup-investor-events-2027.csv
+data/top-100-ai-companies-2027.csv	/data/top100/top-100-ai-companies-2027.csv
+data/top-100-ai-gtm-tools-2027.csv	/data/top100/top-100-ai-gtm-tools-2027.csv
+data/top-100-fintech-companies-2027.csv	/data/top100/top-100-fintech-companies-2027.csv

@@ -1,308 +1,331 @@
-# What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist
+# NIST AI RMF: Functions, SI RMF 2.0 Draft and a Checklist
 
 Source: https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-13 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-13
+Updated: 2026-12-13
+Function: Strategy
 
-> Summary: The NIST AI RMF is voluntary US guidance built on four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start.
+> Summary: The NIST AI Risk Management Framework (AI RMF 1.0, January 26, 2023) is voluntary guidance from the US National Institute of Standards and Technology for managing AI risk through four functions (Govern, Map, Measure, Manage), 19 categories and 72 subcategories. On December 9, 2026 NIST released an initial public draft of its successor, renamed the Super Intelligence Risk Management Framework (SI RMF 2.0, NIST SP 2400-101 ipd), after Executive Order 14434 told agencies to say super intelligence in place of artificial intelligence. The draft keeps the four functions and the same counts, lists eight trustworthiness characteristics instead of seven, and takes comments until February 8, 2027.
 
-**The NIST AI Risk Management Framework (AI RMF) is voluntary guidance from the US National Institute of Standards and Technology, released January 26, 2023, for managing the risks of building or using AI.** It organizes the work into four functions: Govern, Map, Measure and Manage. It isn't a law and you can't be certified against it.
+<section id="answer">
 
-**IN SHORT:** The AI RMF gives you a shared vocabulary and a structure for AI risk: who decides, what each AI use is, how you check it, and what you do when something's wrong. Nobody forces you to use it, but banks, public agencies and large buyers increasingly ask vendors whether they do. A small company can meet its spirit with a one-page policy, an inventory and a quarterly review.
+**The NIST AI Risk Management Framework (AI RMF 1.0), released January 26, 2023, is voluntary guidance from the US National Institute of Standards and Technology that organizes AI risk work into 4 functions, 19 categories and 72 subcategories. On December 9, 2026 NIST published the initial public draft of its successor, now called the Super Intelligence Risk Management Framework (SI RMF 2.0). The draft keeps the same four functions with the same counts, adds an eighth trustworthiness characteristic, and is open for comment until February 8, 2027.**
 
-To see how this lines up with the other frameworks, use the [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/): SR 26-2, OCC 2026-54, NIST AI RMF and the EU AI Act on one page.
+</section>
+
+**IN SHORT:** The AI RMF gives you a shared vocabulary for AI risk: who decides (Govern), what each AI use is (Map), how you check it (Measure) and what you do about what you find (Manage). The new name comes from a September 29, 2026 executive order that moved federal wording from "AI" to "SI", so "NIST AI RMF" and "SI RMF" are the same line of documents. The draft keeps the four functions and says its changes are "intended to be backwards compatible". In **lowob**'s view, a mid-size company can cover the core with an inventory, a one-page policy, a monthly output sample and a quarterly review.
 
 ## Key facts
 
-|  |  |
-| --- | --- |
+| Fact | Detail (checked December 13, 2026) |
+|---|---|
 | Published by | NIST, the US National Institute of Standards and Technology |
-| Version | AI RMF 1.0, released January 26, 2023 |
-| Status | Voluntary guidance; neither a law nor certifiable |
-| Structure | 4 functions, 19 categories, 72 subcategories |
-| The four functions | Govern, Map, Measure, Manage |
-| Generative AI Profile | NIST AI 600-1, July 26, 2024; 12 risks |
-| In progress | A revision of AI RMF 1.0; a critical infrastructure profile (concept note April 7, 2026); a Cyber AI Profile |
-| Companion materials | Playbook, Roadmap, Crosswalks, the Trustworthy and Responsible AI Resource Center (launched March 30, 2023) |
-| Cost | Free |
+| Latest final version | AI RMF 1.0, released January 26, 2023, "for voluntary use" ([NIST](https://www.nist.gov/itl/ai-risk-management-framework)) |
+| Successor draft | SI RMF 2.0, NIST SP 2400-101 ipd (initial public draft), dated December 9, 2026 ([NIST draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)) |
+| Comment deadline | February 8, 2027, to SIframework@nist.gov, subject "Public Comment on SI RMF 2.0 IPD" ([NIST](https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-engage)) |
+| Structure | 4 functions, 19 categories, 72 subcategories in 1.0; the draft keeps the same per-function counts ([NIST AIRC](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)) |
+| The four functions | Govern, Map, Measure, Manage; Govern is "a cross-cutting function" |
+| Trustworthiness characteristics | 7 in 1.0; 8 in the 2.0 draft, which adds "Accurate with Systematic Error Managed" |
+| Generative AI Profile | NIST AI 600-1, July 26, 2024; 12 risks. The 2.0 draft doesn't mention it |
+| Why the rename | Executive Order 14434, signed September 29, 2026, tells agencies to use "Super Intelligence" in place of "Artificial Intelligence" ([White House](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/)) |
+| Also in progress | Critical infrastructure profile (concept note April 7, 2026); Cyber AI Profile, NIST IR 8596 (preliminary draft, NIST "Reviewing Comments") |
 
-*Chart:* *lowob* *RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+## What is the NIST AI Risk Management Framework?
 
-## What is the AI RMF, and what isn't it?
+The AI RMF is a set of outcomes for managing the risks of building or using AI, published by a US standards agency. NIST's framework page calls it guidelines "for voluntary use", and dates the 1.0 release to January 26, 2023 ([NIST](https://www.nist.gov/itl/ai-risk-management-framework), checked December 13, 2026).
 
-| It is | It is not |
-| --- | --- |
-| Voluntary guidance from a US standards agency | A law or regulation |
-| A shared vocabulary and structure for AI risk | A certifiable standard (that's ISO/IEC 42001) |
-| For both builders and users of AI | Only for model developers |
-| Supported by a Playbook and profiles | A one-time checklist |
+In **lowob**'s reading it's as useful to a company buying AI as to one building it: a bank using a vendor chatbot has the same four questions to answer as a lab training models.
 
-The practical value is the vocabulary. When a bank's vendor questionnaire asks how you "map" and "measure" AI risk, it's quoting this framework. Answering in its terms saves a round of questions.
+Three terms to know:
 
-## What are the four functions?
+- **Function.** One of the four top-level areas of work: Govern, Map, Measure and Manage.
+- **Category and subcategory.** Each function splits into categories (19 in total), and each category into subcategories (72 in total). A subcategory is a single outcome, cited by number, such as "Govern 1.6".
+- **Profile.** A version of the framework applied to one setting, such as generative AI or critical infrastructure.
 
-Govern sits across the other three: it sets the culture, roles and rules that Map, Measure and Manage run on.
+It suits a company that wants a structure for AI risk and has nobody asking for a certificate yet. It's a poor fit if a customer has asked for an audited certificate, because the framework doesn't provide one; that need points to ISO/IEC 42001, covered below.
 
-| Function | Question it answers | Size (categories / subcategories) | What it looks like at a 50-person firm (illustrative) |
-| --- | --- | --- | --- |
-| **Govern** | Who decides, and under what rules? | 6 / 19 | A one-page AI policy, a named owner per tool, an approval matrix |
-| **Map** | What is this use, and what could go wrong? | 5 / 18 | An inventory entry per AI use: purpose, data, users, client exposure |
-| **Measure** | How well is it working, and how risky is it? | 4 / 22 | A monthly sample of outputs scored for accuracy and problems |
-| **Manage** | What are we doing about the risks? | 4 / 13 | An autonomy level per use, a named person who can switch it off, an incident log |
+## What changed in December 2026?
 
-### Govern: who decides
+NIST published a draft successor to the framework and renamed it. The draft is the **Super Intelligence Risk Management Framework (SI RMF 2.0)**, NIST Special Publication 2400-101, initial public draft (ipd), dated December 9, 2026. Its cover calls it the successor to AI RMF 1.0 ([NIST draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf), checked December 13, 2026).
 
-Policies, roles and accountability. The test is whether someone outside the team could find out who approved an AI use and on what basis. Concrete actions: name an accountable executive, write down which uses need approval, train the people using the tools, and cover third-party AI in vendor reviews.
+What the draft and NIST's pages say, document by document:
 
-### Map: what it is and what could go wrong
+- **Status.** The draft stays voluntary (more below) and doesn't use the word "supersedes" ([draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)).
+- **Why now.** NIST calls it the first update to the 2023 framework and says it responds to the July 2025 White House AI Action Plan ([NIST SI RMF page](https://www.nist.gov/itl/si-risk-management-framework)).
+- **Comments.** Due February 8, 2027, by email to SIframework@nist.gov with the subject line "Public Comment on SI RMF 2.0 IPD". NIST has scheduled a webinar on the draft for December 15, 2026 ([NIST engage page](https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-engage)).
+- **Compatibility.** The draft says its changes are "intended to be backwards compatible", with crosswalks.
+- **What happens to 1.0.** NIST's SI RMF page doesn't say whether 1.0 stays in effect. It still links the 1.0 PDF and the Playbook ([NIST SI RMF page](https://www.nist.gov/itl/si-risk-management-framework)).
 
-Context before measurement. For each AI use, record its purpose, who uses it, what data it touches, who's affected and what the worst plausible outcome is. Map ends in a go or no-go decision. Most companies discover in this step that they have more AI in use than they thought, because features inside existing software count.
+One oddity: that same NIST page says AI RMF 1.0 was published to manage the risks of "super intelligence (SI)". The 1.0 document's own title says artificial intelligence. Read the page as mid-rename.
 
-### Measure: how well it's working
+**Worked example: the comment window.** From December 9, 2026 to February 8, 2027 is 22 days left in December (31 minus 9), plus 31 in January, plus 8 in February: 61 days. From today, December 13, it's 18 plus 31 plus 8, or 57 days. If your company wants to comment, that's roughly eight weeks, with the year-end holidays in the middle.
 
-Testing and monitoring, with numbers where you can get them and structured review where you can't. For a model you build, that's evaluation on a fixed test set. For a tool you buy, it's sampling real outputs and scoring them. The framework accepts quantitative, qualitative or mixed methods; what it doesn't accept is not looking.
+![NIST released the SI RMF 2.0 draft Dec 9, 2026; comments close Feb 8. Timeline from AI RMF 1.0 in January 2023 through AI 600-1, the Cyber AI Profile workshop, the concept note, EO 14434 and the draft, to the February 8, 2027 deadline.](/assets/research/batch-c/what-is-the-nist-ai-risk-management-framework-2.svg)
+*Chart: **lowob** RESEARCH. Source: [NIST](https://www.nist.gov/itl/ai-risk-management-framework), [NCCoE](https://www.nccoe.nist.gov/node/2581), [White House](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/), [NIST SP 2400-101 ipd](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf), checked Dec 13, 2026.*
 
-### Manage: what you do about it
+### Why is it called "super intelligence" now?
 
-Prioritize the risks you found, decide how to treat each, and plan for when things go wrong. This is where autonomy limits, human approval steps, kill switches and incident response live.
+Because of Executive Order 14434, "Inaugurating the Era of Super Intelligence," signed September 29, 2026 ([White House](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/), checked December 13, 2026). What the order says, section by section:
 
-## What does "trustworthy AI" mean in the framework?
+| Section | What the order says |
+|---|---|
+| Sec. 1 | Agencies use "Super Intelligence" or "SI" in place of "Artificial Intelligence" or "AI" |
+| Sec. 2(a) | This applies to correspondence, websites, reports and other non-statutory documents "to the maximum extent permitted by law" |
+| Sec. 2(b) | Existing regulations, contracts and historical documents need not change |
+| Sec. 3(a) | The legal meaning of the term is unchanged, tied to 15 U.S.C. 9401(3) |
+| Sec. 3(b) | A proposed legislative definition is due within 60 days |
 
-The AI RMF describes seven characteristics a trustworthy AI system should have. They're the yardstick the four functions measure against.
+That 60-day window ended around November 28, 2026. No outcome was found as of December 13. NIST's resource center now appears in its page metadata as the "SI Resource Center (SIRC)".
 
-| Characteristic | Plain meaning |
-| --- | --- |
-| Valid and reliable | It does what it's meant to, consistently |
-| Safe | It doesn't endanger people or property |
-| Secure and resilient | It withstands attacks and recovers from failure |
-| Accountable and transparent | You can tell who's responsible and how it works |
-| Explainable and interpretable | You can understand why it gave an output |
-| Privacy-enhanced | It protects personal data |
-| Fair, with harmful bias managed | It doesn't disadvantage groups unjustly |
+The Playbook, Roadmap and crosswalks still use the 1.0 names, according to a [Cloud Security Alliance research note](https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-0-draft-20261211-csa-styled/) from December 11, 2026. This page uses "AI RMF" for 1.0 and "SI RMF 2.0" for the draft.
 
-These pull against each other. A more explainable model may be less accurate; more logging may mean less privacy. The framework asks you to make those trade-offs on purpose and write them down.
+## Is the NIST AI RMF mandatory, and can you be certified?
+
+It isn't mandatory as published. NIST's page calls 1.0 guidelines "for voluntary use" ([NIST](https://www.nist.gov/itl/ai-risk-management-framework)), and the 2.0 draft says it remains voluntary and can be adopted in whole or in part ([draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)). On certification, the framework describes outcomes to aim for, and none of the NIST pages cited here describes a NIST certificate or certification scheme.
+
+Voluntary describes what NIST requires of you. It doesn't describe what a customer can put in a contract or a questionnaire. In **lowob**'s experience, enterprise security questionnaires increasingly carry an AI section, and its questions often borrow the four function names. That is an observation from client work; no survey backs it. On the draft, law firm Foley & Lardner writes that board and executive accountability and third-party transparency are more explicit than in 1.0 ([Foley & Lardner](https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/), Peter Z. Stockburger, December 11, 2026).
+
+None of this is legal advice. If a contract cites the framework, read what the contract asks for.
+
+## What are the four functions, and how big is each?
+
+The AI RMF Core has four functions. Govern is "a cross-cutting function" that runs through the other three; Map, Measure and Manage are the work on each AI use ([NIST AIRC, Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/), checked December 13, 2026). The SI RMF 2.0 draft keeps all four with the same counts in Tables 2 to 5 (pp. 27 to 34). Those draft counts were tallied from the tables; the draft itself states no totals.
+
+![Measure holds 22 of the 72 subcategories, more than any other function. Bar chart of subcategories per function: Govern 19, Map 18, Measure 22, Manage 13, the same in AI RMF 1.0 and the SI RMF 2.0 draft.](/assets/research/batch-c/what-is-the-nist-ai-risk-management-framework-1.svg)
+*Chart: **lowob** RESEARCH. Source: [NIST AIRC, AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/); [NIST SP 2400-101 ipd](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf), Tables 2 to 5, checked Dec 13, 2026.*
+
+The "question it answers" and the 50-person column are **lowob**'s plain-language gloss. The sizes are NIST's.
+
+| Function | Question it answers | Categories / subcategories | Share of the 72 | What it looks like at a 50-person firm (illustrative) |
+|---|---|---|---|---|
+| Govern | Who decides, and under what rules? | 6 / 19 | 26% | A one-page AI policy, a named owner per tool, an approval matrix |
+| Map | What is this use, and what could go wrong? | 5 / 18 | 25% | An inventory entry per AI use: purpose, data, users, client exposure |
+| Measure | How well is it working, and how risky is it? | 4 / 22 | 31% | A monthly sample of outputs, scored and kept |
+| Manage | What are you doing about the risks? | 4 / 13 | 18% | An autonomy level per use, a named person who can switch it off, an incident log |
+
+The shares are the subcategory counts divided by 72 and rounded: 19/72 is 26.4%, 18/72 is 25.0%, 22/72 is 30.6% and 13/72 is 18.1%.
+
+**Govern.** Policies, roles and accountability. The test **lowob** uses: could someone outside the team find out who approved an AI use and on what basis? In practice: an accountable executive, a written rule for which uses need approval, training, and third-party AI in vendor reviews.
+
+**Map.** Context before measurement. For each AI use, record its purpose, who uses it, what data it touches, who's affected and the worst plausible outcome. In **lowob**'s experience, companies find more AI in use than they expected at this step, because AI features inside software they already pay for count too.
+
+**Measure.** Testing and monitoring. For a model you build, that's evaluation on a fixed test set. For a tool you buy, it's sampling real outputs and scoring them.
+
+**Manage.** Prioritize what Map and Measure found, decide how to treat each risk, and plan for failure. Autonomy limits, human approval steps, kill switches and incident response sit here.
+
+### Which categories carry the most detail?
+
+One category dominates. Measure 2 has 13 subcategories, which is 59% of Measure's 22 (13 divided by 22) and 18% of all 72. The next largest are Govern 1 with 7 and Map 1 with 6.
+
+![Measure 2 alone holds 13 of the 72 subcategories. Bar chart of subcategories in each of the 19 AI RMF 1.0 categories, from 2 to 7 each except Measure 2 with 13.](/assets/research/batch-c/what-is-the-nist-ai-risk-management-framework-3.svg)
+*Chart: **lowob** RESEARCH. Source: [NIST AIRC, AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/), checked Dec 13, 2026.*
+
+| Function | Subcategories per category (1.0) |
+|---|---|
+| Govern | G1: 7, G2: 3, G3: 2, G4: 3, G5: 2, G6: 2 |
+| Map | M1: 6, M2: 3, M3: 5, M4: 2, M5: 2 |
+| Measure | MS1: 3, MS2: 13, MS3: 3, MS4: 3 |
+| Manage | MG1: 4, MG2: 4, MG3: 2, MG4: 3 |
+
+These per-category counts are for 1.0. The draft's function totals match, but its category-level counts weren't checked for this page.
+
+### Did any subcategories change in the 2.0 draft?
+
+According to the [Cloud Security Alliance note](https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-0-draft-20261211-csa-styled/) (December 11, 2026), the numbering is preserved but several subcategories have new content. CSA lists four: MEASURE 3.3 adds tracking of overrides; MEASURE 2.12 shifts from environmental impact to resource efficiency; GOVERN 4.1 drops "safety-first"; and MANAGE 2.1 drops the language on non-AI alternatives. That list is CSA's reading and hasn't been checked against the draft text for this page. If you cite subcategory numbers in your own documents, check those four against the draft before you rely on the old wording.
+
+## What does "trustworthy AI" mean in 1.0, and what does the 2.0 draft add?
+
+Trustworthiness characteristics are the qualities the four functions measure against. AI RMF 1.0 lists seven. It treats valid and reliable as the base, "a necessary condition", and says accountable and transparent relates to all the others ([NIST AIRC, characteristics](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/), checked December 13, 2026). The 2.0 draft lists eight, in sections 3.1 to 3.8 on pages 17 to 22 ([draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)).
+
+| Characteristic | AI RMF 1.0 | SI RMF 2.0 draft | Plain meaning (**lowob** gloss) |
+|---|---|---|---|
+| Valid and reliable | Yes | Yes (3.1) | It does what it's meant to, consistently |
+| Safe | Yes | Yes (3.2) | It doesn't endanger people or property |
+| Secure and resilient | Yes | Yes (3.3) | It withstands attacks and recovers from failure |
+| Accountable and transparent | Yes | Yes (3.4) | You can tell who's responsible and how it works |
+| Explainable and interpretable | Yes | Yes (3.5) | You can understand why it gave an output |
+| Privacy-enhanced | Yes | Yes (3.6) | It protects personal data |
+| Fair | Yes, as "fair with harmful bias managed" | Yes, as "Fair" (3.7) | It doesn't disadvantage groups unjustly |
+| Accurate with systematic error managed | No | New (3.8, p. 22) | See the draft section |
+
+The table records the labels only. What NIST means by the shorter fairness label and the new characteristic sits in the draft text, so read sections 3.7 and 3.8 before rewriting a policy.
+
+The draft also does three other things worth knowing about. It sets out a five-stage lifecycle: Plan and Design; Collect and Process Data; Build or Use; Deploy; Operate and Monitor (pp. 14 to 15). Section 3.3 says agentic systems may be designed with clear scope limits, traceable logging and permission controls (p. 19). Appendix B says more guidance may be needed for generative and agentic risks (p. 40). The live version of this page said there was no NIST profile for AI agents. That's still true as far as this update found, but the draft now addresses agents directly in those two places.
+
+Foley & Lardner describes the draft as pro-adoption, and writes that NIST cautions that trying to eliminate risk entirely can be counterproductive ([Foley & Lardner](https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/)).
+
+In **lowob**'s view, the characteristics pull against each other in practice. More logging for accountability can mean more personal data held, and a simpler model that's easier to explain may be less accurate. Write the trade-off down when you make it.
 
 ## What is the Generative AI Profile (NIST AI 600-1)?
 
-A profile applies the framework to a particular setting. NIST AI 600-1, published July 26, 2024, does it for generative AI. It names 12 risks that are new with generative AI or made worse by it, and suggests actions under each function.
+NIST AI 600-1, the Generative AI Profile, applies the framework to generative AI. NIST published it July 26, 2024, and it lists 12 risks that are new with generative AI or made worse by it ([NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), pp. 4 to 5).
 
-| # | Risk | In plain words |
-| --- | --- | --- |
+| # | Risk | In plain words (**lowob** gloss) |
+|---|---|---|
 | 1 | CBRN information or capabilities | Easier access to chemical, biological, radiological or nuclear weapons information |
 | 2 | Confabulation | Confident, false output (often called hallucination) |
 | 3 | Dangerous, violent or hateful content | Output that incites or instructs harm |
 | 4 | Data privacy | Leaking or inferring personal data |
 | 5 | Environmental impacts | Energy and resource use of training and running models |
-| 6 | Harmful bias and homogenization | Skewed or samey outputs across groups |
-| 7 | Human-AI configuration | Over-reliance, misplaced trust, emotional entanglement |
+| 6 | Harmful bias or homogenization | Skewed or samey outputs across groups |
+| 7 | Human-AI configuration | Over-reliance and misplaced trust |
 | 8 | Information integrity | Misinformation and deepfakes at scale |
 | 9 | Information security | New attack surfaces such as prompt injection |
 | 10 | Intellectual property | Infringing or exposing protected work |
-| 11 | Obscene, degrading or abusive content | Including non-consensual imagery |
+| 11 | Obscene, degrading and/or abusive content | Including non-consensual imagery |
 | 12 | Value chain and component integration | Risk from third-party models, data and tools you don't control |
 
-For a company buying AI tools rather than building models, risks 2, 4, 7, 9, 10 and 12 are the ones that show up in daily work.
+What happens to it under 2.0 is unclear. The draft doesn't mention AI 600-1 ([draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)). No NIST page read for this update says AI 600-1 is withdrawn, and NIST's SI RMF page lists a "generative SI profile" in its resource center. Whether that's AI 600-1 under a new name couldn't be confirmed. As of December 13, 2026, AI 600-1 is still the generative AI profile NIST has published.
 
-## What has changed since 2023?
+For a company buying AI tools rather than building models, **lowob** sees risks 2, 4, 7, 9, 10 and 12 come up in daily work most often.
 
-* **March 30, 2023:** NIST launched the Trustworthy and Responsible AI Resource Center, which hosts the Playbook and crosswalks.
-* **July 26, 2024:** the Generative AI Profile (NIST AI 600-1).
-* **January 2026:** a NIST workshop on the preliminary draft Cyber AI Profile (NIST IR 8596), which applies cybersecurity practice to AI. The workshop summary is a separate document, NIST IR 8607, published August 3, 2026. Trade press reported in May 2026 that NIST was aiming for a summer release of the guidelines; finalization is expected in 2027.
-* **April 7, 2026:** a concept note for an AI RMF profile on trustworthy AI in critical infrastructure.
-* **Ongoing:** NIST says AI RMF 1.0 itself is being revised as part of the White House AI Action Plan. No date has been given.
-
-If you already know this: there's no NIST profile for AI agents yet. Until there is, the Generative AI Profile's "human-AI configuration" and "value chain" risks are the closest fit.
-
-## How does it fit with ISO 42001 and the EU AI Act?
-
-This table is **lowob**'s own simplification. No official crosswalk exists. NIST publishes formal crosswalks in its resource center.
-
-|  | NIST AI RMF | ISO/IEC 42001 | EU AI Act |
-| --- | --- | --- | --- |
-| What it is | Voluntary guidance | Certifiable management system standard | Law |
-| Who it binds | Nobody, unless a contract says so | Those who choose to certify | Providers and deployers of AI in the EU |
-| Proof | Your own documentation | Third-party audit and certificate | Conformity assessment for high-risk systems |
-| Cost | Free | Standard purchase plus audit fees | Compliance cost; fines for breach |
-| Key dates | Revision in progress | Published 2023 | High-risk rules from December 2, 2027 (Annex III) |
-
-A workable order: use the AI RMF to organize the work, add ISO 42001 if buyers want a certificate, and check the EU AI Act if you sell into Europe. Work done for one carries over: an AI inventory, a risk assessment per use and a record of decisions satisfy the core of all three. See [NIST AI RMF vs ISO 42001](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/) and [the EU AI Act after the Omnibus](https://lowob.com/research/eu-ai-act-after-the-omnibus/).
-
-## Who actually asks for it?
-
-* **Regulated buyers.** Banks, insurers and healthcare groups put AI RMF questions in vendor due diligence.
-* **Public sector.** US agencies and their contractors use it as the common reference.
-* **Enterprise procurement.** Security questionnaires now carry an AI section, often organized by the four functions.
-* **Your own board or investors**, who want to know that someone owns AI risk.
-
-If none of these apply yet, the framework is still a cheap way to avoid the common failure: nobody knows what AI is in use or who approved it.
-
-## A proportionate checklist for a mid-size company
-
-* [ ] **Govern:** write a one-page AI policy and name an accountable executive
-* [ ] **Govern:** set which AI uses need approval, and by whom
-* [ ] **Map:** list every AI use, including AI features inside software you already pay for
-* [ ] **Map:** for each, record purpose, data touched, users and client exposure
-* [ ] **Map and Measure:** review each use against the 12 generative AI risks; note the ones that apply
-* [ ] **Measure:** sample outputs monthly and score them; keep the results
-* [ ] **Manage:** set an autonomy level and an approver for each use
-* [ ] **Manage:** name who can switch each tool off, and test that they can
-* [ ] **Govern and Manage:** record decisions, incidents and outcomes; review quarterly
-* [ ] **All:** keep one page that answers a buyer's "how do you manage AI risk?" in the framework's four words
+<a id="nist-playbook"></a>
 
 ## What is the NIST AI RMF Playbook?
 
-The AI RMF itself describes outcomes: what good AI risk management looks like. The Playbook suggests actions that help you reach those outcomes, mapped to each subcategory of the framework ([NIST AIRC](https://airc.nist.gov/airmf-resources/playbook)). It's voluntary, and NIST encourages you to borrow as many or as few suggestions as fit your situation.
+The Playbook is NIST's list of suggested actions for reaching the outcomes in the Core, aligned to each subcategory. NIST says it's "neither a checklist nor set of steps" to follow in full; you use as many or as few suggestions as fit ([NIST AIRC, Playbook](https://airc.nist.gov/airmf-resources/playbook), checked December 13, 2026).
 
-Three things trip people up:
+NIST updates it "approximately twice per year" and says it will be updated after the AI RMF is revised. The page was last updated June 18, 2026, so it still reflects 1.0. Feedback goes to AIframework@nist.gov.
 
-1. **There's no certificate.** Nobody certifies you against NIST AI RMF. If you need a certificate, look at ISO/IEC 42001 (see [NIST AI RMF vs ISO 42001](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/)).
-2. **It's a menu.** Doing every item is neither expected nor useful.
-3. **It will change.** NIST says it updates the Playbook roughly twice a year and will update it after the framework revision ([NIST AIRC](https://airc.nist.gov/airmf-resources/playbook)).
+Who it's for: the person who has to turn "Map 1.1" into a task on Monday. Who it isn't for: anyone hoping to tick every item. Pick the actions that fit your highest-risk uses and record why you chose them.
 
-## A minimum Playbook version you can run in a month
+## How does it compare with ISO/IEC 42001 and the EU AI Act?
 
-This is our proposal. NIST doesn't make it. It's what we'd put in place first for a company with a handful of AI systems.
+The three do different jobs. The AI RMF is voluntary guidance. ISO/IEC 42001:2023 is what ISO calls a management system standard: Edition 1, published December 18, 2023, 51 pages, priced at CHF 225 on ISO's page, with no revision listed ([ISO](https://www.iso.org/standard/42001), checked December 13, 2026). The EU AI Act is EU legislation, and the AI Omnibus moved its dates.
 
-**Week 1: Govern**
+This table is **lowob**'s own simplification. NIST has not published it as one of its crosswalks.
 
-* Write a one-page AI use policy: what's allowed, what needs approval, what's banned.
-* Name one accountable owner for AI risk overall and one owner per system.
-* Build an inventory: every AI system or AI feature in use, internal and vendor-supplied.
+| | NIST AI RMF | ISO/IEC 42001 | EU AI Act |
+|---|---|---|---|
+| What it is | Voluntary guidance | A management system standard that organizations can have audited | EU legislation, amended by the AI Omnibus |
+| Current text | AI RMF 1.0, January 26, 2023 | Edition 1, December 18, 2023; 51 pages; CHF 225 | As amended; Omnibus in the Official Journal July 24, 2026 (per FPF) |
+| What's next | SI RMF 2.0 draft (December 9, 2026); comments due February 8, 2027 | No revision listed by ISO | Per FPF: Annex III high-risk obligations from December 2, 2027; from August 2, 2028 for products listed in Annex I. |
 
-**Week 2: Map (for your top three systems by risk)**
+The EU dates come from the [Future of Privacy Forum](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus) (July 28, 2026, updated August 5, 2026), which reports that the Omnibus moved the Annex III date from August 2, 2026, and the date from August 2, 2027 for products listed in Annex I. FPF also reports that from December 2, 2026 a new prohibition on AI generating child sexual abuse material and non-consensual intimate imagery applied, along with Article 50(2) synthetic-content transparency items. Those December 2, 2026 items have now passed. This page relies on FPF's summary; the EUR-Lex text wasn't read. See the [EU AI Act after the Omnibus](/research/eu-ai-act-after-the-omnibus/) for the detail and [regulation dates on groundcontrol](/research/ground-control/regulation/) for the calendar.
 
-* For each, write intended purpose, who uses it, who's affected by its outputs, and the worst realistic failure.
-* Note what data it uses and whether that includes personal data.
+A workable order, in **lowob**'s view: use the AI RMF to organize the work, add ISO/IEC 42001 if buyers want an audited management system, and check the EU AI Act if you sell into Europe. An AI inventory, a risk assessment per use and a record of decisions serve all three. The full comparison is in [NIST AI RMF vs ISO/IEC 42001](/research/nist-ai-rmf-vs-iso-42001/), and the control-by-control map is in the [AI model risk crosswalk](/research/ai-model-risk-crosswalk/).
 
-**Week 3: Measure**
+## What other NIST AI profiles are coming?
 
-* Define two or three tests per system: accuracy on a sample, a check for harmful or wrong outputs, and drift monitoring if it's a predictive model (see [how to detect model drift](https://lowob.com/research/how-to-detect-model-drift/)).
-* Run them and save the results with a date.
+Two are in progress, and neither has a date.
 
-**Week 4: Manage**
+**Critical infrastructure.** NIST released a concept note, "Artificial Intelligence Risk Management Framework: Trustworthy AI in Critical Infrastructure Profile," on April 7, 2026. It covers AI in IT, operational technology (OT) and industrial control systems, and names sector needs such as deterministic behavior, explainability, graceful degradation and adversarial robustness. Engagement runs through a community of interest, and no deadlines are given ([NIST concept note](https://www.nist.gov/document/draft-concept-note-artificial-intelligence-risk-management-framework-trustworthy-ai), checked December 13, 2026).
 
-* For each risk you found, record a decision: fix, accept with a reason, or stop using.
-* Set a review date for each system and a way to report incidents.
+**Cyber AI Profile.** The NCCoE (NIST's National Cybersecurity Center of Excellence) is building NIST IR 8596, now also called the "Cyber SI Profile". As of December 13, 2026, it's still an initial preliminary draft with status "Reviewing Comments", and no next-draft date is listed ([NCCoE](https://www.nccoe.nist.gov/node/2581)). NIST held workshops on April 3, 2025 and January 14, 2026, virtual sessions on August 19 and 26 and September 2, 2025, and spring working sessions on April 28, May 5 and May 12, 2026. NIST IR 8607, published August 3, 2026, summarizes the January 2026 workshop and also updates the SP 800-53 Control Overlays for Securing AI Systems (COSAiS). It gives no timing for the next draft either ([NIST IR 8607](https://www.nist.gov/node/1917811)).
 
-At the end you have an inventory, three system profiles, dated test results and a decision log. That's a credible start. In our experience it also covers most of what a buyer's security questionnaire asks for.
+## What should a mid-size company do first?
 
-If you already know this: look hardest at the Playbook's Govern actions on third-party AI. That's where we usually find the biggest gaps. If your AI comes from vendors, ask them for model cards, evaluation results and their own incident process, and record what you got. Our [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/) has the questions.
+Start with the inventory, because every function depends on it. Here is a proportionate checklist, then a four-week plan. Both are **lowob** proposals; NIST doesn't make them.
 
-## What we'd do
+**Checklist**
 
-1. Do the inventory first. An afternoon with finance's software list and a short survey finds most AI in use.
-2. Write the one-page policy and name the owner the same week.
-3. Pick your three riskiest uses and run them through the 12 risks.
-4. Start a monthly output sample for those three.
-5. Put a quarterly review in the calendar, and bring the decision record to it.
+- [ ] Govern: write a one-page AI policy and name an accountable executive
+- [ ] Govern: set which AI uses need approval, and by whom
+- [ ] Map: list every AI use, including AI features inside software you already pay for
+- [ ] Map: for each, record purpose, data touched, users and client exposure
+- [ ] Map and Measure: review your top uses against the 12 generative AI risks in AI 600-1
+- [ ] Measure: sample outputs monthly and score them; keep the results with a date
+- [ ] Manage: set an autonomy level and an approver for each use
+- [ ] Manage: name who can switch each tool off, and test that they can
+- [ ] Govern and Manage: record decisions, incidents and outcomes; review quarterly
+- [ ] All: keep one page that answers a buyer's "how do you manage AI risk?" in the four function names
+
+**Worked example (illustrative): how big is the first pass?** Say the inventory finds 14 AI uses and you take the 3 riskiest into review. Checking each against the 12 generative AI risks is 3 × 12 = 36 yes-or-no judgments. At an assumed 10 minutes each, that's 360 minutes, or 6 hours. Checking the same 3 uses against all 72 subcategories would be 3 × 72 = 216 judgments, six times as many (216 ÷ 36). The 14, the 3 and the 10 minutes are assumptions for illustration; the 12 and the 72 are NIST's. Start with the 36.
+
+**Four weeks**
+
+1. **Week 1, Govern.** Write the one-page AI use policy: what's allowed, what needs approval, what's banned. Name one owner for AI risk overall and one per system. Build the inventory, internal and vendor-supplied.
+2. **Week 2, Map.** For your top three systems by risk, write the intended purpose, who uses it, who's affected by its outputs, the worst realistic failure, and what data it uses, including whether that's personal data.
+3. **Week 3, Measure.** Define two or three tests per system: accuracy on a sample, a check for harmful or wrong outputs, and drift monitoring if it's a predictive model (see [how do you detect model drift?](/research/what-is-model-drift/#how-do-you-detect-model-drift)). Run them and save the dated results.
+4. **Week 4, Manage.** For each risk found, record a decision: fix, accept with a reason, or stop using. Set a review date per system and a way to report incidents.
+
+At the end you have an inventory, three system profiles, dated test results and a decision log. In **lowob**'s experience that covers most of what a buyer's AI questionnaire asks. If your AI comes from vendors, look hardest at Govern's third-party actions: ask vendors for model cards, evaluation results and their incident process, and record what you got. The [AI vendor security questionnaire](/research/ai-vendor-security-questionnaire/) has the questions, and [what is a decision record](/research/what-is-a-decision-record/) covers the log.
+
+## What **lowob** would do
+
+1. Do the inventory and the one-page policy in the same week, starting from finance's software list and a short staff survey.
+2. Keep your documents in 1.0 terms for now, and add a dated note that SI RMF 2.0 is in draft. The draft keeps the four functions and the same subcategory counts, and CSA reports that the numbering is preserved, so nothing should need renumbering yet.
+3. Run your three riskiest uses through the 12 AI 600-1 risks, and start a monthly output sample for those three.
+4. Before February 8, 2027, compare your policy's wording with the draft's eight characteristics and the four subcategories CSA flags, and decide whether to comment.
+5. Put a quarterly review in the calendar, and bring the decision record to it. Recheck NIST's SI RMF page after the comment period closes.
 
 ## Common questions
 
 ### What is the NIST AI Risk Management Framework?
-
-It's voluntary guidance from the US National Institute of Standards and Technology, released January 26, 2023, for managing AI risk through four functions: Govern, Map, Measure and Manage.
+Voluntary guidance from the US National Institute of Standards and Technology, released January 26, 2023, for managing AI risk through four functions: Govern, Map, Measure and Manage. It has 19 categories and 72 subcategories.
 
 ### What does NIST AI RMF stand for?
+NIST is the National Institute of Standards and Technology, a US standards agency. AI RMF is the Artificial Intelligence Risk Management Framework. The latest final version is AI RMF 1.0; the December 9, 2026 successor draft is called SI RMF 2.0.
 
-NIST is the National Institute of Standards and Technology, a US standards agency. AI RMF is the Artificial Intelligence Risk Management Framework. People also write it as NIST AI RMF 1.0.
+### What is SI RMF 2.0?
+The Super Intelligence Risk Management Framework, NIST SP 2400-101 ipd, an initial public draft dated December 9, 2026. Its cover calls it the successor to AI RMF 1.0. It keeps the four functions and the same subcategory counts and lists eight trustworthiness characteristics. Comments are due February 8, 2027.
+
+### Why did NIST change AI to SI?
+Executive Order 14434, signed September 29, 2026, tells agencies to use "Super Intelligence" or "SI" in place of "Artificial Intelligence" or "AI" in correspondence, websites, reports and other non-statutory documents "to the maximum extent permitted by law". The order says the legal meaning is unchanged.
 
 ### Is the NIST AI RMF mandatory?
-
-No. NIST says it's intended for voluntary use. Contracts, sector regulators and enterprise customers can still ask you to show that you follow it, which makes it mandatory in practice for some vendors.
+NIST calls it guidelines for voluntary use, and the 2.0 draft says it remains voluntary. Customers and contracts can still ask you to show how you follow it.
 
 ### Can you get certified to the NIST AI RMF?
-
-No. There's no certification scheme. If a buyer wants a certificate, the usual route is ISO/IEC 42001, which is a certifiable management system standard.
+None of the NIST pages cited here describes a NIST certificate for it. If a buyer wants an audited management system, the usual reference is ISO/IEC 42001, which ISO calls a management system standard.
 
 ### What are the four functions of the NIST AI RMF?
-
-Govern (who decides, under what rules), Map (what the AI use is and what could go wrong), Measure (how well it's working and how risky it is) and Manage (what you do about the risks). Govern cuts across the other three.
+Govern (who decides, under what rules), Map (what the AI use is and what could go wrong), Measure (how well it's working and how risky it is) and Manage (what you do about the risks). Govern cuts across the other three. Measure is the largest, with 22 of the 72 subcategories.
 
 ### What is NIST AI 600-1?
+The Generative AI Profile, published July 26, 2024. It lists 12 risks specific to or made worse by generative AI. The SI RMF 2.0 draft doesn't mention it, and no NIST page read for this update says it's withdrawn.
 
-The Generative AI Profile of the AI RMF, published July 26, 2024. It lists 12 risks that are specific to or made worse by generative AI and suggests actions for each.
-
-### Is the NIST AI RMF being updated?
-
-Yes. NIST's page says AI RMF 1.0 is being revised as part of the White House AI Action Plan, with no date given. A critical infrastructure profile and a Cyber AI Profile are also in progress.
+### What is the NIST AI RMF Playbook?
+NIST's suggested actions for each subcategory. NIST says it's "neither a checklist nor set of steps" to follow in full, updates it about twice a year, and will update it after the framework is revised.
 
 ### How is the NIST AI RMF different from ISO 42001?
-
-The AI RMF is free, voluntary guidance with no audit. ISO/IEC 42001 is a paid standard you can be audited and certified against. Many companies use the RMF to organize the work and ISO 42001 to prove it.
-
-In this series · AI governance
-
-* [What Is AI Governance?](https://lowob.com/research/what-is-ai-governance/)Definition hub
-* [AI Governance Framework Template for Mid-Size Financial Firms](https://lowob.com/research/ai-governance-framework-template/)Template
-* [What Is an AI Audit Trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)Definition: audit trail
-* [AI Audit Trail Checklist: What to Log for Every AI Decision](https://lowob.com/research/ai-audit-trail-checklist/)Checklist
-* [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)Tools
-* [What Is an AI Impact Assessment?](https://lowob.com/research/what-is-an-ai-impact-assessment/)Impact assessment
-
-On the calendar · **groundcontrol**
-
-* 2 Dec 2026[EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article)Rule
-* 1 Jan 2027[Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec)Rule
-
-[See every date →](https://lowob.com/research/ground-control/)
+The AI RMF is voluntary guidance. ISO/IEC 42001:2023 is a management system standard, published December 18, 2023, that organizations can have audited; ISO lists it at CHF 225. See [NIST AI RMF vs ISO/IEC 42001](/research/nist-ai-rmf-vs-iso-42001/).
 
 ## Next move
 
-List every AI tool and AI feature your company uses, with one owner next to each. That inventory is the Map function, and everything else hangs off it. Then use our [AI governance framework template](https://lowob.com/research/ai-governance-framework-template/) and see [what a decision record is](https://lowob.com/research/what-is-a-decision-record/).
+List every AI tool and AI feature your company uses, with one owner next to each. That inventory is the Map function, and everything else hangs off it. Then use the [AI governance framework template](/research/ai-governance-framework-template/) to turn it into a policy.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-02) for a one-hour look at your AI risk setup and what the SI RMF 2.0 draft changes for it. Starts with a free one-hour consultation.
+
+## Related research
+
+- [NIST AI RMF vs ISO/IEC 42001](/research/nist-ai-rmf-vs-iso-42001/)
+- [AI model risk crosswalk: SR 26-2, OCC 2026-54, NIST AI RMF and the EU AI Act](/research/ai-model-risk-crosswalk/)
+- [The EU AI Act after the Omnibus](/research/eu-ai-act-after-the-omnibus/)
+- [What is AI governance?](/research/what-is-ai-governance/)
+- [AI governance framework template](/research/ai-governance-framework-template/)
+- [What is an AI audit trail?](/research/what-is-an-ai-audit-trail/)
+- [AI audit trail checklist](/research/ai-audit-trail-checklist/)
+- [Top 5 AI governance and audit-trail tools](/research/top-5-ai-governance-and-audit-trail-tools/)
+- [What is an AI impact assessment?](/research/what-is-an-ai-impact-assessment/)
+- [What is model drift?](/research/what-is-model-drift/)
 
 ## Sources
 
-* [NIST: AI Risk Management Framework (page updated August 13, 2026)](https://www.nist.gov/itl/ai-risk-management-framework)
-* [NIST AI Resource Center: AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
-* [NIST AI 600-1: Generative Artificial Intelligence Profile, July 26, 2024](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
-* [NIST: Workshop summary report for Cyber AI Profile hybrid workshop (NIST IR 8607), August 3, 2026](https://www.nist.gov/node/1917811)
-* [Washington Technology: NIST aims for summer release of AI cyber guidelines, May 15, 2026](https://washingtontechnology.com/companies/2026/05/nist-aims-summer-release-ai-cyber-guidelines/413590/)
+- [NIST: AI Risk Management Framework (page modified December 9, 2026)](https://www.nist.gov/itl/ai-risk-management-framework)
+- [NIST AIRC: AI RMF Core (section 5)](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
+- [NIST AIRC: AI RMF trustworthiness characteristics (section 3)](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/)
+- [NIST AIRC: AI RMF Playbook (updated June 18, 2026)](https://airc.nist.gov/airmf-resources/playbook)
+- [NIST AI 600-1: Generative Artificial Intelligence Profile, July 26, 2024](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+- [NIST SP 2400-101 ipd: Super Intelligence Risk Management Framework (SI RMF 2.0), initial public draft, December 9, 2026](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)
+- [NIST: SI Risk Management Framework](https://www.nist.gov/itl/si-risk-management-framework)
+- [NIST: SI Risk Management Framework, engage](https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-engage)
+- [White House: Executive Order 14434, Inaugurating the Era of Super Intelligence, September 29, 2026](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/)
+- [NIST: Concept note, Trustworthy AI in Critical Infrastructure Profile, April 7, 2026](https://www.nist.gov/document/draft-concept-note-artificial-intelligence-risk-management-framework-trustworthy-ai)
+- [NCCoE: Cyber AI Profile, NIST IR 8596](https://www.nccoe.nist.gov/node/2581)
+- [NIST IR 8607: Cyber AI Profile workshop summary, August 3, 2026](https://www.nist.gov/node/1917811)
+- [Cloud Security Alliance: research note on the SI RMF 2.0 draft, December 11, 2026 (third-party)](https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-0-draft-20261211-csa-styled/)
+- [Foley & Lardner: From AI to SI, December 11, 2026 (law firm analysis)](https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/)
+- [ISO: ISO/IEC 42001:2023](https://www.iso.org/standard/42001)
+- [Future of Privacy Forum: The AI Act implementation timeline under the AI Omnibus, July 28, 2026, updated August 5, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+## Changelog
 
-## How to cite this
+- December 13, 2026: Rebuilt around the SI RMF 2.0 initial public draft (NIST SP 2400-101 ipd, December 9, 2026), with the comment deadline (February 8, 2027), the December 15 webinar and the Executive Order 14434 rename. Replaced "revision in progress, no date given" throughout. Added the eighth trustworthiness characteristic in the draft, the draft's lifecycle and agentic-system passages, the per-category subcategory counts, and three charts. Noted that the draft doesn't mention AI 600-1. Removed the trade press line on a summer 2026 Cyber AI Profile release and 2027 finalization, and the unverified March 30, 2023 resource center date. Changed the ISO/IEC 42001 description to ISO's own term and added its edition, page count and price. Put the EU AI Act's December 2, 2026 items in the past tense, and added the August 2, 2028 date for products listed in Annex I. Recast the "who asks for it" claims as **lowob**'s experience. Retargeted the model drift link to the detection section of [what is model drift](/research/what-is-model-drift/#how-do-you-detect-model-drift), which now holds the former detection guide. Corrected the NIST source date to December 9, 2026.
+- November 28, 2026: Added the size of each function, the seven trustworthy AI characteristics, the 12 generative AI risks, a timeline, a comparison with ISO 42001 and the EU AI Act, a 10-point checklist and four more common questions.
+- November 17, 2026: Updated.
+- August 13, 2026: Published.
 
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-**Cite as:** Wells, C. (2026). What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist. **lowob** RESEARCH. Published 13 August 2026, updated 28 November 2026. [https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)
-
-BibTeX
-
-```
-@online{lowob2026whatisthenistairiskmanag,
-  author  = {Wells, Chris},
-  title   = {What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist},
-  organization = {lowob},
-  date    = {2026-08-13},
-  urldate = {2026-11-28},
-  url     = {https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/}
-}
-```
-
-Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-Changelog
-
-* 28 Nov 2026: Added the size of each function (19 categories, 72 subcategories), the seven trustworthy AI characteristics, the full list of 12 generative AI risks, a timeline of changes since 2023, a comparison with ISO 42001 and the EU AI Act, a 10-point checklist and four more common questions. Clarified that NIST IR 8596 is the draft Cyber AI Profile and NIST IR 8607 is the workshop summary.
-* 17 Nov 2026: Updated.
-* 13 Aug 2026: Published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What is the AI RMF, and what isn't it?](#what-is-the-ai-rmf-and-what-isnt-it)
-3. [What are the four functions?](#what-are-the-four-functions)
-4. [What does "trustworthy AI" mean in the framework?](#what-does-trustworthy-ai-mean-in-the-framework)
-5. [What is the Generative AI Profile (NIST AI 600-1)?](#what-is-the-generative-ai-profile-nist-ai-600-1)
-6. [What has changed since 2023?](#what-has-changed-since-2023)
-7. [How does it fit with ISO 42001 and the EU AI Act?](#how-does-it-fit-with-iso-42001-and-the-eu-ai-act)
-8. [Who actually asks for it?](#who-actually-asks-for-it)
-9. [A proportionate checklist for a mid-size company](#a-proportionate-checklist-for-a-mid-size-company)
-10. [What we'd do](#what-wed-do)
-11. [Common questions](#common-questions)
-12. [Next move](#next-move)
-13. [Sources](#sources)
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

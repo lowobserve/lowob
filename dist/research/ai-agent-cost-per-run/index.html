@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>How to Track the Cost of Each AI Agent Run (2027) | lowob</title><link href="https://lowob.com/research/ai-agent-cost-per-run/" rel="canonical"/><link href="/research/ai-agent-cost-per-run/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Give every agent run an ID, tag each model and tool call with it, and total tokens, tool fees and retries. A worked run costs $0.300, or $0.153 with caching."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="How to Track the Cost of Each AI Agent Run (2027)" property="og:title"/><meta content="A single agent run is many billed calls plus tool fees and retries. How to tag runs, where the numbers come from, and a worked example from $0.300 to $0.153 a run." property="og:description"/><meta content="https://lowob.com/research/ai-agent-cost-per-run/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="How to Track the Cost of Each AI Agent Run" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="How to Track the Cost of Each AI Agent Run (2027)" name="twitter:title"/><meta content="A single agent run is many billed calls plus tool fees and retries. How to tag runs, where the numbers come from, and a worked example from $0.300 to $0.153 a run." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><meta name="citation_title" content="How to Track the Cost of Each AI Agent Run"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/13"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/ai-agent-cost-per-run/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Track the Cost of Each AI Agent Run", "description": "Give every agent run an ID, tag each model and tool call with it, and total tokens, tool fees and retries. A worked run costs $0.300, or $0.153 with caching.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/ai-agent-cost-per-run/", "url": "https://lowob.com/research/ai-agent-cost-per-run/", "citation": ["https://platform.claude.com/docs/en/about-claude/pricing", "https://platform.claude.com/docs/en/build-with-claude/usage-cost-api", "https://developers.openai.com/api/docs/pricing", "https://docs.litellm.ai/docs/proxy/cost_tracking", "https://langfuse.com/docs/observability/features/token-and-cost-tracking", "https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html", "https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How to Track the Cost of Each AI Agent Run", "item": "https://lowob.com/research/ai-agent-cost-per-run/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate the cost of an AI agent run?", "acceptedAnswer": {"@type": "Answer", "text": "Add up every model call in the run (input tokens × input price + output tokens × output price, with cached tokens at the cache price), plus tool fees such as web searches and container time, plus retries. In the illustrative example here that's $0.300 without caching and $0.153 with it on Claude Sonnet 5.5."}}, {"@type": "Question", "name": "How do you track AI cost per product or feature?", "acceptedAnswer": {"@type": "Answer", "text": "Tag each run with a feature or product label at the gateway or wrapper, keep the label list short, and sum cost per run by that tag. On Bedrock, AWS recommends low-cardinality cost allocation tags such as feature or application on inference profiles."}}, {"@type": "Question", "name": "What is LLM cost observability?", "acceptedAnswer": {"@type": "Answer", "text": "Recording the tokens, tool fees and cost of each model call alongside the trace of the run, so cost can be broken down by run, feature, customer or model. It's one part of LLM observability ."}}, {"@type": "Question", "name": "What is the difference between cost per run and cost per successful task?", "acceptedAnswer": {"@type": "Answer", "text": "Cost per run is what one attempt costs. Cost per successful task divides that by your success rate, because failed runs still bill. At $0.300 a run and 50% success, each finished task costs $0.600."}}, {"@type": "Question", "name": "Can the Anthropic usage API show cost per run?", "acceptedAnswer": {"@type": "Answer", "text": "No. Its listed dimensions are API key, workspace, model, service tier, context window, data residency and speed, and the cost endpoint is daily by workspace. You need your own run ID in a gateway, tracing tool or request metadata."}}, {"@type": "Question", "name": "Does LiteLLM track cost per request?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Its spend logs record cost per request with key, user, team and tags, and you can add custom metadata through metadata.spend_logs_metadata or a header. The /spend/logs endpoint returns at most 10,000 rows."}}, {"@type": "Question", "name": "How does Langfuse calculate cost?", "acceptedAnswer": {"@type": "Answer", "text": "It uses the cost you send, or infers it from the usage you send and a model price definition. It doesn't estimate tokens from text, so no usage means no cost. Keep usage buckets exclusive to avoid double counting."}}, {"@type": "Question", "name": "Do retried or failed AI calls cost money?", "acceptedAnswer": {"@type": "Answer", "text": "Failed runs bill like any other, and a retried call is another billed call. No source read here says whether a request that errors partway through is billed, so this page's example assumes a retry bills in full. Anthropic's pricing page states that failed web searches are not billed."}}, {"@type": "Question", "name": "How do you tag Amazon Bedrock costs by application?", "acceptedAnswer": {"@type": "Answer", "text": "Tag application inference profiles for billing, activate the tags in Billing, and allow up to 24 hours for them to appear. Put session or trace IDs in request metadata, up to 16 entries per call."}}, {"@type": "Question", "name": "What should you alert on for AI agent costs?", "acceptedAnswer": {"@type": "Answer", "text": "Cost per run above your 95th percentile, calls per run, retry rate, untagged spend and weekly cost per successful task, plus hard budgets at the gateway."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#a879ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-ai-agent-cost-per-run" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-ai-agent-cost-per-run" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>How to Track the Cost of Each AI Agent Run</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>How To</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">Dec 13, 2026</time> · 11-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="ai-agent-cost-per-run" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To track the cost of each AI agent run, give every run its own ID, attach that ID to every model call, tool call and retry, and total the cost per run in a gateway or tracing tool. Anthropic's usage and cost reports group spend by API key, workspace and model, so they can't show a single run on their own. In an illustrative eight-call run on Claude Sonnet 5.5 at December 13, 2026 list prices, one run costs $0.300, or $0.153 with prompt caching. Divide cost per run by your success rate to get cost per successful task.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An agent run is one task handled end to end, and it's billed as many separate calls. Your provider's bill tells you what a model cost this month. It can't tell you what one customer request, one product feature or one failed attempt cost, because nothing on the bill knows which calls belong together. That join is your job. Put a run ID on the request path, keep cost tags few and stable, and reconcile against the invoice.</p>
+<p>This page is part of the <b>lowob</b> RESEARCH cluster on <a href="/research/what-is-llm-observability/">LLM observability</a>, the practice of recording what an AI system did on each request so you can debug, score and price it. If your question is what a tracing tool will charge you to store those runs, use the <a href="/research/llm-observability-cost-calculator/">LLM observability cost calculator</a> instead. For per-token prices across providers, see <a href="/research/what-is-ai-inference-cost/">AI inference cost per 1M tokens</a>. This page covers the part in between: attributing model spend to each run so you can report cost per run, per feature and per product.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail (checked December 13, 2026 unless noted)</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Claude Sonnet 5.5 list price</td>
+<td>$2 input, $10 output per million tokens; Opus 5.5 $4 and $20; Haiku 5.5 $0.10 and $0.50 up to 100,000-token prompts (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Claude prompt caching</td>
+<td>5-minute cache write 1.25x input, 1-hour write 2x; cache read 0.05x on Opus 5.5 and Sonnet 5.5 (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Web search fees</td>
+<td>$10 per 1,000 searches at Anthropic and $10 per 1,000 calls at OpenAI, plus search content tokens (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a>, <a href="https://developers.openai.com/api/docs/pricing">OpenAI pricing</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Anthropic usage report</td>
+<td>Groups by API key, workspace, model and more, in 1-minute, 1-hour or 1-day buckets; data typically appears about 30 minutes after a request (<a href="https://platform.claude.com/docs/en/build-with-claude/usage-cost-api">Anthropic docs</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Anthropic cost report</td>
+<td>USD by workspace and description, daily buckets only, excludes Priority Tier (<a href="https://platform.claude.com/docs/en/build-with-claude/usage-cost-api">Anthropic docs</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>LiteLLM gateway</td>
+<td>Logs spend per key, user, team, end user and request tags (<a href="https://docs.litellm.ai/docs/proxy/cost_tracking">LiteLLM docs</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Langfuse</td>
+<td>Cost is ingested or inferred from usage; it's only calculated if usage is ingested (<a href="https://langfuse.com/docs/observability/features/token-and-cost-tracking">Langfuse docs</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Amazon Bedrock</td>
+<td>Up to 16 request metadata entries per call; cost allocation tags take up to 24 hours to appear and are not retroactive (<a href="https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html">AWS docs</a>, stored copy dated December 10, 2026)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-goes-into-the-cost-of-one-agent-run">What goes into the cost of one agent run?</h2>
+<p>Four things: input tokens, output tokens, tool fees and repeated work. A token is the unit a model bills by, roughly a word fragment. Input tokens are everything the model reads on a call, and output tokens are what it writes.</p>
+<p>An agent works in a loop: it reads, decides, calls a tool, reads the result and calls the model again (the <a href="/research/what-is-an-agent-loop/">agent loop explainer</a> walks through it). Each turn of that loop is a separate billed call, and each call re-sends most of what came before. System prompt, tool definitions, policy text and earlier results all go back in as input, every time. Tool definitions carry their own overhead too. Anthropic's pricing page states that tool use adds a system prompt of 286 tokens on Opus 5.5, Sonnet 5.5 and Haiku 5.5 with <code>auto</code> or <code>none</code> tool choice, and 406 on Haiku 5.5 with <code>any</code> or <code>tool</code> (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a>).</p>
+<p>Then come fees that aren't tokens at all: per-search charges, container time for code, file search calls. Last is repeated work, meaning retries and runs that fail and still bill. A cost model that only multiplies tokens by price will undercount every one of these.</p>
+<h2 id="why-does-the-average-cost-per-call-hide-the-real-bill">Why does the average cost per call hide the real bill?</h2>
+<p>Because the call is the wrong unit. In the worked example on this page, one model call costs $0.030 without caching (12,000 input tokens at $2 per million is $0.024, plus 600 output tokens at $10 per million is $0.006). The run costs $0.300, ten times that, once you add seven more calls, three searches and a retry.</p>
+<p>A per-call average also stays flat when runs get longer. If the same agent loops and makes 20 calls instead of 8 (illustrative), model calls alone come to 20 × $0.030 = $0.600, and the average per call hasn't moved a cent. That's why the <a href="/research/ai-agent-monitoring-checklist/">AI agent monitoring checklist</a> tracks tokens per run and cost per completed task, and why the useful dashboard view is a distribution of cost per run with its most expensive runs visible.</p>
+<p><b>lowob</b>'s view: report the median run and the 95th percentile run side by side. The median tells you what a normal task costs. The 95th percentile tells you what your loops and retries cost, and it moves first when something breaks.</p>
+<h2 id="what-do-tool-calls-searches-and-code-sandboxes-add">What do tool calls, searches and code sandboxes add?</h2>
+<p>Each built-in tool has its own meter, on top of the tokens its results add to the next call.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Anthropic (checked Dec 13, 2026)</th>
+<th scope="col">OpenAI (checked Dec 13, 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web search</td>
+<td>$10 per 1,000 searches plus tokens for search content; failed searches are not billed</td>
+<td>$10 per 1,000 calls plus search content tokens at model rates</td>
+</tr>
+<tr>
+<td>Web fetch</td>
+<td>No extra charge beyond tokens</td>
+<td>Not covered in the source read</td>
+</tr>
+<tr>
+<td>Code execution or containers</td>
+<td>1,550 free hours per organization per month, then $0.05 per container-hour, 5-minute minimum; free when used with the 2026-02-09 or later web search or fetch tools</td>
+<td>$0.03 (1 GB) to $1.92 (64 GB) per 20-minute session, or per minute with a 5-minute minimum for eligible sessions</td>
+</tr>
+<tr>
+<td>File search</td>
+<td>Not covered in the source read</td>
+<td>$2.50 per 1,000 calls (Responses API); storage $0.10 per GB per day, 1 GB free</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources: <a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a>, <a href="https://developers.openai.com/api/docs/pricing">OpenAI pricing</a>.</p>
+<p>Searches are easy to miss. Three searches at $10 per 1,000 is $0.030, as much as one full model call in the example below. The search results then come back as input tokens on the next call, so a search is paid for twice: once as a fee and again as context.</p>
+<p>Container minimums matter for short jobs. At Anthropic, a one-minute code run past the free hours still bills the 5-minute minimum, which works out to 5/60 × $0.05, about $0.004 (illustrative arithmetic). Small, but it scales with every run that touches code.</p>
+<h2 id="how-much-do-retries-and-failed-runs-add">How much do retries and failed runs add?</h2>
+<p>In the worked example, one retried call adds $0.030 to a clean run of $0.270, about 11%. With caching it adds $0.011 to $0.142, about 8%. Those are illustrative numbers, and one assumption sits under them. No source read for this piece says whether a provider bills a request that errors partway through a response, so the example assumes a retried call bills in full.</p>
+<p>Failed runs are the bigger cost. A run that ends in a wrong answer or a handoff to a person used the same tokens as one that succeeded, and the invoice can't tell them apart. Retries also hide in plain sight when your client library retries automatically. If the retry doesn't carry the same run ID and an attempt number, your per-run total will show the first attempt and drop the rest.</p>
+<p>Fallbacks add a wrinkle. LiteLLM's cost tracking page says that with fallbacks, admission checks the requested model while accounting uses the routed model group (<a href="https://docs.litellm.ai/docs/proxy/cost_tracking">LiteLLM docs</a>). So when a run falls back, the budget check and the recorded cost can refer to different models, and a per-run report should show the model that was actually billed.</p>
+<h2 id="which-ids-and-tags-should-every-run-carry">Which IDs and tags should every run carry?</h2>
+<p>One ID that's unique to the run, and a short list of stable labels that describe it. This is <b>lowob</b>'s recommended set; none of it is a vendor requirement.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">Example</th>
+<th scope="col">Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Run ID (or trace ID)</td>
+<td>a UUID per task</td>
+<td>Joins every call, tool fee and retry into one total</td>
+</tr>
+<tr>
+<td>Agent name and version</td>
+<td><code>support-research</code>, <code>v14</code></td>
+<td>Shows when a prompt or model change moves cost</td>
+</tr>
+<tr>
+<td>Feature or product</td>
+<td><code>refund-assist</code></td>
+<td>Answers "what does AI cost per product?"</td>
+</tr>
+<tr>
+<td>Customer or tenant</td>
+<td>a hashed ID</td>
+<td>Cost to serve per account</td>
+</tr>
+<tr>
+<td>Environment</td>
+<td><code>prod</code>, <code>staging</code></td>
+<td>Keeps test traffic out of unit economics</td>
+</tr>
+<tr>
+<td>Attempt number</td>
+<td><code>1</code>, <code>2</code></td>
+<td>Makes retries visible</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td><code>resolved</code>, <code>escalated</code>, <code>failed</code></td>
+<td>Turns cost per run into cost per successful task</td>
+</tr>
+</tbody>
+</table></div>
+<p>If your prompts live in a registry, record the prompt version as well; <a href="/research/prompt-management-tools/">prompt management tools: versioning, rollback and lock-in</a> covers how each tool labels versions.</p>
+<p>The split that matters is cardinality, meaning how many distinct values a field has. AWS's Bedrock guidance spells it out: use low-cardinality cost allocation tag keys such as team, environment, feature, application and costCenter, and keep high-cardinality IDs such as session or trace in request metadata only (<a href="https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html">AWS docs</a>). The same rule works everywhere. Keep billing tags to a few dozen values each. Run IDs live in logs and traces, where millions of values are fine.</p>
+<p>Keep personal data out of both. The same AWS page says request metadata is written to invocation logs, so keep PII out and use a hashed user ID. If you trace with OpenTelemetry, the open standard for traces and spans, the <a href="/research/opentelemetry-genai-semantic-conventions-explained/">GenAI semantic conventions explainer</a> covers the standard attribute names, and <a href="/research/what-are-traces-and-spans-in-llm-apps/">traces and spans explained</a> covers how one run becomes one trace. Check the source before you copy metric names: the opentelemetry.io GenAI metrics page now says it has moved to the semantic-conventions-genai repository and is no longer maintained (<a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/">OpenTelemetry</a>).</p>
+<h2 id="where-do-you-get-the-numbers-provider-apis-gateways-or-tracing-tools">Where do you get the numbers: provider APIs, gateways or tracing tools?</h2>
+<p>You'll usually need two: a per-run source for attribution and the provider's own report for the invoice total.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Neither Anthropic report splits cost by run; the other three can. Matrix of five cost data sources by whether their docs list per-run, key, team or user, and custom-tag splits, plus the smallest time grain each reports." decoding="async" height="496" loading="lazy" src="/assets/research/batch-d/ai-agent-cost-per-run-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Anthropic usage and cost API docs, LiteLLM cost tracking docs, Langfuse token and cost tracking docs (December 13, 2026); AWS Bedrock cost best practices (stored copy December 10, 2026)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Splits spend by</th>
+<th scope="col">Smallest time grain</th>
+<th scope="col">Per run?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anthropic usage endpoint</td>
+<td>API key, workspace, model, service tier, context window, data residency, speed</td>
+<td>1 minute</td>
+<td>No, needs your run ID elsewhere</td>
+</tr>
+<tr>
+<td>Anthropic cost endpoint</td>
+<td>Workspace, description</td>
+<td>1 day</td>
+<td>No</td>
+</tr>
+<tr>
+<td>LiteLLM gateway</td>
+<td>Key, user, team, end user, tags</td>
+<td>Per request (spend logs)</td>
+<td>Yes, via tags or metadata</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>Model, tags, users, per trace and observation</td>
+<td>Per observation</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Amazon Bedrock</td>
+<td>Inference profile tags, IAM principal and session tags, request metadata</td>
+<td>Per request in invocation logs; billing via CUR</td>
+<td>Yes, via request metadata in logs</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Provider reports.</strong> Anthropic's Usage and Cost Admin API has a usage endpoint that reports uncached input, cached input, cache creation and output tokens plus server tool use, and a cost endpoint that returns dollars in daily buckets (<a href="https://platform.claude.com/docs/en/build-with-claude/usage-cost-api">Anthropic docs</a>). It needs an Admin API key; workspace-scoped keys don't work. Both endpoints are marked legacy, and Anthropic points new integrations to a Usage and Cost Analytics API. Reading the listed dimensions, nothing in them identifies a single run. Use these reports for reconciliation. OpenAI's usage API reference couldn't be read for this piece, so its dimensions aren't described here.</p>
+<p><strong>Gateways.</strong> An <a href="/research/what-is-an-llm-gateway/">LLM gateway</a> is a proxy that every model call passes through, which makes it the natural place to stamp a run ID. <a href="/synapse/tools/litellm/">LiteLLM</a> logs spend per API key, <code>user_id</code>, <code>team_id</code>, the legacy <code>user</code> field and <code>request_tags</code> (<a href="https://docs.litellm.ai/docs/proxy/cost_tracking">LiteLLM docs</a>). Tags go in <code>metadata.tags</code>, which the docs mark as enterprise, or in the <code>x-litellm-tags</code> header; custom fields go in <code>metadata.spend_logs_metadata</code> or the <code>x-litellm-spend-logs-metadata</code> header. Two cautions from the same page. End users can send their own <code>user</code> value and shift cost, so issue per-user keys for backend calls. And <code>/spend/logs</code> returns at most 10,000 rows per request, so export on a schedule. For other options, see <a href="/research/best-llm-gateways/">best LLM gateways</a>.</p>
+<p><strong>Tracing tools.</strong> Langfuse either takes the cost you send (ingested) or infers it from usage and a model price definition, and ingested cost wins (<a href="https://langfuse.com/docs/observability/features/token-and-cost-tracking">Langfuse docs</a>). Langfuse no longer estimates tokens from text, so if usage isn't sent, no cost is calculated. Its docs flag two double-counting traps: usage buckets must be exclusive (<code>input</code> must exclude cached tokens), and reasoning tokens counted in both <code>output</code> and <code>output_reasoning_tokens</code> are counted twice. Price changes apply only to newly ingested data, so a price fix won't rewrite last month. To size what tracing itself will cost, <a href="/research/how-to-count-spans-per-agent-run/">count spans per agent run</a> first.</p>
+<p>A gateway is a fit if many teams or apps call models and you need budgets per key or team. A tracing tool is a fit if you already trace runs for debugging and want cost on the same tree. Neither is a fit for a single prototype with one key, where the provider report is enough.</p>
+<h2 id="how-do-you-attribute-cost-on-a-cloud-platform-such-as-bedrock">How do you attribute cost on a cloud platform such as Bedrock?</h2>
+<p>Two layers: tags for billing, metadata for runs. AWS's guidance is to tag application inference profiles so per-application dollars flow to Cost Explorer and CUR 2.0, AWS's billing report, and to put per-request detail in request metadata (<a href="https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html">AWS docs</a>).</p>
+<p>The page lists limits worth planning around. Request metadata takes up to 16 entries per call, with 256 characters per key and value. IAM caller identity is captured on every call automatically, and principals support up to 50 tags. Cost allocation tags must be activated in Billing, aren't retroactive and take up to 24 hours to appear, so tag before launch.</p>
+<p>Bedrock does not reject untagged calls. The page recommends enforcing tags through a shared wrapper or gateway, and reconciling log-derived costs against CUR. Without that wrapper, any service that forgets the tags shows up as untagged spend, with no owner.</p>
+<h2 id="what-does-a-worked-example-look-like">What does a worked example look like?</h2>
+<p>Here's one support-research agent run on Claude Sonnet 5.5, priced at list on December 13, 2026. The run shape is illustrative; no source read for this piece publishes a benchmark of tokens or calls per agent run.</p>
+<p>The assumptions: 8 model calls. Each call sends 12,000 input tokens, of which 10,000 are a repeated prefix (system prompt, tool definitions including the 286-token tool overhead, and policy text) and 2,000 are new. Each call returns 600 output tokens. The run makes 3 web searches, and search result tokens are counted inside the input figures. One call is retried once in full. For the caching column, all calls are assumed to land inside the five-minute cache window.</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Caching takes this run from $0.300 to $0.153, mostly on input. Illustrative bar chart of one eight-call agent run on Claude Sonnet 5.5: input, output, web searches and one retried call, with and without prompt caching." decoding="async" height="476" loading="lazy" src="/assets/research/batch-d/ai-agent-cost-per-run-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Claude pricing page, checked December 13, 2026; </em><em>lowob</em><em> worked example</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Component</th>
+<th scope="col">No caching</th>
+<th scope="col">Arithmetic</th>
+<th scope="col">With 5-minute caching</th>
+<th scope="col">Arithmetic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input tokens</td>
+<td>$0.192</td>
+<td>96,000 × $2/M</td>
+<td>$0.064</td>
+<td>Call 1: 10,000 × $2.50/M + 2,000 × $2/M = $0.029. Calls 2 to 8: 7 × (10,000 × $0.10/M + 2,000 × $2/M) = 7 × $0.005 = $0.035</td>
+</tr>
+<tr>
+<td>Output tokens</td>
+<td>$0.048</td>
+<td>4,800 × $10/M</td>
+<td>$0.048</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Web searches</td>
+<td>$0.030</td>
+<td>3 × $10/1,000</td>
+<td>$0.030</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Clean run</td>
+<td>$0.270</td>
+<td></td>
+<td>$0.142</td>
+<td></td>
+</tr>
+<tr>
+<td>One retried call</td>
+<td>$0.030</td>
+<td>12,000 × $2/M + 600 × $10/M</td>
+<td>$0.011</td>
+<td>10,000 × $0.10/M + 2,000 × $2/M + 600 × $10/M</td>
+</tr>
+<tr>
+<td>Total per run</td>
+<td>$0.300</td>
+<td></td>
+<td>$0.153</td>
+<td></td>
+</tr>
+<tr>
+<td>50,000 runs a month</td>
+<td>$15,000</td>
+<td>$0.300 × 50,000</td>
+<td>$7,650</td>
+<td>$0.153 × 50,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>The cache write price is $2.50 per million on Sonnet 5.5 and the read is $0.10 (<a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a>). So the first call costs a little more than an uncached call, and every later call reads the prefix at a twentieth of the input price. At 50,000 runs a month the gap is $7,350. The <a href="/research/what-is-prompt-caching/">prompt caching explainer</a> covers what breaks a cache.</p>
+<p>On OpenAI, gpt-6.2-sol has the same $2 and $10 list price and the same $10 per 1,000 web search calls, so the no-caching column comes out the same (<a href="https://developers.openai.com/api/docs/pricing">OpenAI pricing</a>). OpenAI lists cached input at $0.10 per million for that model, but the page as read didn't mention a cache-write premium, so no OpenAI caching figure is given here.</p>
+<h2 id="how-do-you-turn-cost-per-run-into-cost-per-successful-task">How do you turn cost per run into cost per successful task?</h2>
+<p>Divide cost per run by the share of runs that succeed. Failed runs still bill, so their cost lands on the ones that work.</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="At 50% success a finished task costs $0.600, twice the run price. Illustrative grouped bar chart of cost per successful task at 50%, 70%, 80% and 90% success, without caching ($0.300 a run) and with caching ($0.153 a run)." decoding="async" height="481" loading="lazy" src="/assets/research/batch-d/ai-agent-cost-per-run-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example on Claude pricing page list prices, December 13, 2026</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Success rate</th>
+<th scope="col">No caching ($0.300 a run)</th>
+<th scope="col">With caching ($0.153 a run)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50%</td>
+<td>$0.600</td>
+<td>$0.306</td>
+</tr>
+<tr>
+<td>70%</td>
+<td>$0.429</td>
+<td>$0.219</td>
+</tr>
+<tr>
+<td>80%</td>
+<td>$0.375</td>
+<td>$0.191</td>
+</tr>
+<tr>
+<td>90%</td>
+<td>$0.333</td>
+<td>$0.170</td>
+</tr>
+</tbody>
+</table></div>
+<p>Arithmetic: $0.300 ÷ 0.5 = $0.600; $0.300 ÷ 0.7 = $0.429; $0.300 ÷ 0.8 = $0.375; $0.300 ÷ 0.9 = $0.333. With caching: $0.153 ÷ 0.5 = $0.306; ÷ 0.7 = $0.219; ÷ 0.8 = $0.191; ÷ 0.9 = $0.170.</p>
+<p>In this example, the cached agent at 50% success ($0.306) already costs less per finished task than the uncached agent at 90% ($0.333). Price and quality both move the number, and you need the outcome field on each run to see either. Success has to be defined per task, written down, and recorded against the run ID by a score, a human label or a downstream event such as a closed ticket. <a href="/research/llm-evaluation-metrics/">LLM evaluation metrics: which predict production quality</a> covers which scores hold up.</p>
+<p>This is the number that belongs in pricing and margin work. <a href="/research/agentic-company-margins-cost-to-serve/">Agentic company margins and cost to serve</a> shows how it feeds gross margin, and <a href="/research/ai-buying-committee-cost-per-task/">cost per task for the AI buying committee</a> shows how to present it to buyers. For the full budget of an agent, including build and people, see <a href="/research/how-much-does-an-ai-agent-cost/">how much an AI agent costs</a>.</p>
+<h2 id="what-should-you-alert-on">What should you alert on?</h2>
+<p>Alert on run shape and unit cost, then reconcile totals daily. <b>lowob</b> would set these, with thresholds taken from two weeks of your own data:</p>
+<ul>
+<li><strong>Cost per run above your 95th percentile.</strong> Catches loops and context blowups on the day they start.</li>
+<li><strong>Model and tool calls per run.</strong> A run that exceeds its expected call count is usually looping; the <a href="/research/ai-agent-monitoring-checklist/">monitoring checklist</a> covers loop signals and the OWASP guidance on limits.</li>
+<li><strong>Retry rate by model and tool.</strong> A provider or tool having a bad day shows up here before it shows up in spend.</li>
+<li><strong>Cost per successful task, weekly.</strong> The one number to report upward.</li>
+<li><strong>Untagged spend.</strong> Any cost with no run ID or feature tag means a code path bypassed the wrapper.</li>
+<li><strong>Hard budgets.</strong> LiteLLM supports <code>max_budget</code> with <code>budget_duration</code> on keys or teams, and <code>model_max_budget</code> per model (<a href="https://docs.litellm.ai/docs/proxy/cost_tracking">LiteLLM docs</a>).</li>
+</ul>
+<p>Real-time alerts need the gateway or tracing tool. Anthropic's docs say usage data typically appears about 30 minutes after a request, and the cost endpoint reports in daily buckets (<a href="https://platform.claude.com/docs/en/build-with-claude/usage-cost-api">Anthropic docs</a>). Use those for the daily reconciliation, and expect small gaps between your per-run totals and the invoice when prices change mid-month or a cost was ingested twice.</p>
+<h2 id="what-wed-do">What <b>lowob</b> would do</h2>
+<ol>
+<li>Generate a run ID at the start of every task and pass it, with an attempt number, on every model and tool call.</li>
+<li>Route all model traffic through one wrapper or gateway that refuses untagged calls, since Bedrock doesn't reject them on its own and the provider reports can't tie a call to a run.</li>
+<li>Keep billing tags to five or fewer low-cardinality keys (feature, agent, environment, team, tenant tier). Put everything else in metadata or traces.</li>
+<li>Record an outcome on every run, then report cost per run (median and 95th percentile) and cost per successful task by feature each week.</li>
+<li>Reconcile per-run totals against the provider cost report daily and the cloud bill monthly, and investigate any gap above a few percent.</li>
+<li>Re-check model and tool prices quarterly. Every price on this page changes, and a stale price table silently corrupts every inferred cost.</li>
+</ol>
+<p>This setup is overkill for one prototype on one API key. It's for teams running agents in production for customers, where cost per run feeds pricing.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>How do you calculate the cost of an AI agent run?</h3><p>Add up every model call in the run (input tokens × input price + output tokens × output price, with cached tokens at the cache price), plus tool fees such as web searches and container time, plus retries. In the illustrative example here that's $0.300 without caching and $0.153 with it on Claude Sonnet 5.5.</p><h3>How do you track AI cost per product or feature?</h3><p>Tag each run with a feature or product label at the gateway or wrapper, keep the label list short, and sum cost per run by that tag. On Bedrock, AWS recommends low-cardinality cost allocation tags such as feature or application on inference profiles.</p><h3>What is LLM cost observability?</h3><p>Recording the tokens, tool fees and cost of each model call alongside the trace of the run, so cost can be broken down by run, feature, customer or model. It's one part of <a href="/research/what-is-llm-observability/">LLM observability</a>.</p><h3>What is the difference between cost per run and cost per successful task?</h3><p>Cost per run is what one attempt costs. Cost per successful task divides that by your success rate, because failed runs still bill. At $0.300 a run and 50% success, each finished task costs $0.600.</p><h3>Can the Anthropic usage API show cost per run?</h3><p>No. Its listed dimensions are API key, workspace, model, service tier, context window, data residency and speed, and the cost endpoint is daily by workspace. You need your own run ID in a gateway, tracing tool or request metadata.</p><h3>Does LiteLLM track cost per request?</h3><p>Yes. Its spend logs record cost per request with key, user, team and tags, and you can add custom metadata through <code>metadata.spend_logs_metadata</code> or a header. The <code>/spend/logs</code> endpoint returns at most 10,000 rows.</p><h3>How does Langfuse calculate cost?</h3><p>It uses the cost you send, or infers it from the usage you send and a model price definition. It doesn't estimate tokens from text, so no usage means no cost. Keep usage buckets exclusive to avoid double counting.</p><h3>Do retried or failed AI calls cost money?</h3><p>Failed runs bill like any other, and a retried call is another billed call. No source read here says whether a request that errors partway through is billed, so this page's example assumes a retry bills in full. Anthropic's pricing page states that failed web searches are not billed.</p><h3>How do you tag Amazon Bedrock costs by application?</h3><p>Tag application inference profiles for billing, activate the tags in Billing, and allow up to 24 hours for them to appear. Put session or trace IDs in request metadata, up to 16 entries per call.</p><h3>What should you alert on for AI agent costs?</h3><p>Cost per run above your 95th percentile, calls per run, retry rate, untagged spend and weekly cost per successful task, plus hard budgets at the gateway.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick your highest-volume agent, add a run ID and an outcome field this week, and price a week of real runs. Then compare what tracing them will cost in the <a href="/research/llm-observability-cost-calculator/">LLM observability cost calculator</a>, or start from the <a href="/research/what-is-llm-observability/">LLM observability hub</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batchd-bd-06"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p><a href="/contact/?offer=synapse&amp;source=batchd-bd-06">Book <b>lowob</b> SYNAPSE</a> to wire run IDs, a gateway and cost dashboards into the tools you already use. Every engagement starts with a free one-hour consultation.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Claude pricing</a> (checked December 13, 2026)</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/usage-cost-api" rel="noopener noreferrer" target="_blank">Anthropic: Usage and Cost API</a> (checked December 13, 2026)</li>
+<li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI: API pricing</a> (checked December 13, 2026)</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/cost_tracking" rel="noopener noreferrer" target="_blank">LiteLLM: Cost tracking</a> (checked December 13, 2026)</li>
+<li><a href="https://langfuse.com/docs/observability/features/token-and-cost-tracking" rel="noopener noreferrer" target="_blank">Langfuse: Token and cost tracking</a> (checked December 13, 2026)</li>
+<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html" rel="noopener noreferrer" target="_blank">AWS: Amazon Bedrock cost management best practices</a> (stored copy dated December 10, 2026)</li>
+<li><a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/" rel="noopener noreferrer" target="_blank">OpenTelemetry: GenAI metrics page</a> (states it has moved to the semantic-conventions-genai repository; checked December 13, 2026)</li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>How to Track the Cost of Each AI Agent Run</cite>. <b>lowob</b> RESEARCH. Published December 13, 2026. <a href="/research/ai-agent-cost-per-run/">https://lowob.com/research/ai-agent-cost-per-run/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026aiagentcostperrun,
+  author  = {Wells, Chris},
+  title   = {How to Track the Cost of Each AI Agent Run},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/ai-agent-cost-per-run/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/llm-observability-cost-calculator/">LLM observability cost calculator</a></li>
+<li><a href="/research/how-to-count-spans-per-agent-run/">How to count spans per agent run</a></li>
+<li><a href="/research/what-is-ai-inference-cost/">AI inference cost per 1M tokens</a></li>
+<li><a href="/research/ai-agent-monitoring-checklist/">AI agent monitoring checklist</a></li>
+<li><a href="/research/llm-observability-multi-step-agents/">LLM observability for multi-step agents</a></li>
+<li><a href="/research/what-is-an-llm-gateway/">What is an LLM gateway?</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-goes-into-the-cost-of-one-agent-run">What goes into the cost of one agent run?</a></li><li><a href="#why-does-the-average-cost-per-call-hide-the-real-bill">Why does the average cost per call hide the real bill?</a></li><li><a href="#what-do-tool-calls-searches-and-code-sandboxes-add">What do tool calls, searches and code sandboxes add?</a></li><li><a href="#how-much-do-retries-and-failed-runs-add">How much do retries and failed runs add?</a></li><li><a href="#which-ids-and-tags-should-every-run-carry">Which IDs and tags should every run carry?</a></li><li><a href="#where-do-you-get-the-numbers-provider-apis-gateways-or-tracing-tools">Where do you get the numbers: provider APIs, gateways or tracing tools?</a></li><li><a href="#how-do-you-attribute-cost-on-a-cloud-platform-such-as-bedrock">How do you attribute cost on a cloud platform such as Bedrock?</a></li><li><a href="#what-does-a-worked-example-look-like">What does a worked example look like?</a></li><li><a href="#how-do-you-turn-cost-per-run-into-cost-per-successful-task">How do you turn cost per run into cost per successful task?</a></li><li><a href="#what-should-you-alert-on">What should you alert on?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/llm-observability-cost-calculator/" style="--next-signal:#39FF14"><div><h2>LLM observability cost calculator</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-ai-agent-cost-per-run">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"66aa42d9d0084817a4231f9d34349369","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script defer="" src="/assets/handoff-article.js"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
+</body></html>

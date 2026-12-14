@@ -2342,10 +2342,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:snowflake-summit@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
 SUMMARY:Snowflake Summit 27
-LOCATION:Moscone Center\, United States
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
 DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
  w.snowflake.com/en/summit/\nDetails: https://lowob.com/research/ground-c
  ontrol/events/snowflake-summit-2027/
@@ -2492,10 +2493,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-risk-management-summit-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (US)
-LOCATION:National Harbor\, MD\, United States
+LOCATION:Gaylord National Resort & Convention Center\, National Harbor\, 
+ MD\, United States
 DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
  w.gartner.com/en/conferences/na/security-risk-management-us\nDetails: ht
  tps://lowob.com/research/ground-control/events/gartner-cybersecurity-and
@@ -2536,16 +2539,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:token-new-york-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:TOKEN2049 New York 2027
-LOCATION:New York\, NY\, United States
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.token2049.com/\nDetails: https://lowob.com/research/ground-control
- /events/token-new-york-2027/
+LOCATION:Javits Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.token2049.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/token-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/token-new-york-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2729,16 +2732,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:signal-week-formerly-paris-blockchain-week@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
-LOCATION:Palais des Congres de Paris\, France
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //signalweek.com\nDetails: https://lowob.com/research/ground-control/eve
- nts/signal-week-2027/
+LOCATION:Palais des Congrès de Paris\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://si
+ gnalweek.com\nDetails: https://lowob.com/research/ground-control/events/
+ signal-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3940,6 +3943,21 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
  w.slush.org/\nDetails: https://lowob.com/research/ground-control/events/
  slush-2027/
 URL:https://lowob.com/research/ground-control/events/slush-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:techcrunch-disrupt-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:TechCrunch Disrupt 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://te
+ chcrunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/rese
+ arch/ground-control/events/techcrunch-disrupt-2027/
+URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

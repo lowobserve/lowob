@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, Inter, 'Helvetica Neue', sans-serif"><title id="t">Four Will Churn accounts take $200,000 out of the quarter's forecast</title><desc id="d">Illustrative cohort by forecast category: ARR due vs forecast amount. 30 Will Renew, 6 Will Contract, 4 Will Churn accounts. ARR due: Will Renew $1,500,000, Will Contract $300,000, Will Churn $200,000 (total $2,000,000). Forecast: Will Renew $1,500,000, Will Contract $240,000, Will Churn $0 (total $1,740,000).</desc><rect width="880" height="404" fill="#0e100e" />
+<rect x="0.5" y="0.5" width="879" height="403" fill="none" stroke="#1c1f1c" /><text x="32" y="44" font-size="20" font-weight="700" fill="#f2f2ee">Four Will Churn accounts take $200,000 out of the quarter's forecast</text>
+<text x="32" y="68" font-size="13" fill="#a8aaa4">Illustrative cohort by forecast category: ARR due vs forecast amount. 30 Will Renew, 6 Will Contract, 4 Will Churn accounts</text>
+<text x="136" y="139" font-size="14" fill="#f2f2ee" text-anchor="end">ARR due</text>
+<rect x="150.0" y="110" width="435.0" height="44" fill="#f2f2ee" />
+<text x="367.5" y="137" font-size="13" font-weight="600" fill="#080a08" text-anchor="middle">$1,500,000</text>
+<rect x="585.0" y="110" width="87.0" height="44" fill="#9a9d97" />
+<rect x="672.0" y="110" width="58.0" height="44" fill="#39FF14" />
+<text x="740.0" y="137" font-size="14" font-weight="700" fill="#f2f2ee">$2,000,000</text>
+<text x="136" y="229" font-size="14" fill="#f2f2ee" text-anchor="end">Forecast</text>
+<rect x="150.0" y="200" width="435.0" height="44" fill="#f2f2ee" />
+<text x="367.5" y="227" font-size="13" font-weight="600" fill="#080a08" text-anchor="middle">$1,500,000</text>
+<rect x="585.0" y="200" width="69.6" height="44" fill="#9a9d97" />
+<text x="664.6" y="227" font-size="14" font-weight="700" fill="#f2f2ee">$1,740,000</text>
+<text x="701.0" y="137" font-size="13" font-weight="600" fill="#080a08" text-anchor="middle">$200k</text>
+<text x="628.5" y="137" font-size="13" font-weight="600" fill="#080a08" text-anchor="middle">$300k</text>
+<text x="619.8" y="227" font-size="13" font-weight="600" fill="#080a08" text-anchor="middle">$240k</text>
+<rect x="150" y="308" width="14" height="14" fill="#f2f2ee" />
+<text x="170" y="320" font-size="13" fill="#f2f2ee">Will Renew</text>
+<rect x="263.01" y="308" width="14" height="14" fill="#9a9d97" />
+<text x="283.01" y="320" font-size="13" fill="#f2f2ee">Will Contract</text>
+<rect x="384.69" y="308" width="14" height="14" fill="#39FF14" />
+<text x="404.69" y="320" font-size="13" fill="#f2f2ee">Will Churn ($0 in forecast)</text>
+<line x1="32" y1="360" x2="848" y2="360" stroke="#232623" />
+<text x="32" y="385" font-size="13" fill="#7d807a">Chart: lowob RESEARCH. Source: lowob worked example (illustrative); categories from GitLab's handbook</text>
+</svg>

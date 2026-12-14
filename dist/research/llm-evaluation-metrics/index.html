@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>LLM Evaluation Metrics: Which Predict Production Quality | lowob</title><link href="https://lowob.com/research/llm-evaluation-metrics/" rel="canonical"/><link href="/research/llm-evaluation-metrics/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="No study found here ties LLM eval scores to production quality. What exact match, BLEU, judges, faithfulness and pass^k miss, and how many test cases to run."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="LLM Evaluation Metrics: Which Predict Production Quality" property="og:title"/><meta content="Which LLM eval metrics track real quality? The published evidence, metric by metric, plus why 100 test cases leave an 80% pass rate uncertain by almost 8 points." property="og:description"/><meta content="https://lowob.com/research/llm-evaluation-metrics/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="LLM Evaluation Metrics: Which Predict Production Quality" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="LLM Evaluation Metrics: Which Predict Production Quality" name="twitter:title"/><meta content="Which LLM eval metrics track real quality? The published evidence, metric by metric, plus why 100 test cases leave an 80% pass rate uncertain by almost 8 points." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><meta name="citation_title" content="LLM Evaluation Metrics: Which Predict Production Quality"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/13"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/llm-evaluation-metrics/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "LLM Evaluation Metrics: Which Predict Production Quality", "description": "No study found here ties LLM eval scores to production quality. What exact match, BLEU, judges, faithfulness and pass^k miss, and how many test cases to run.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/llm-evaluation-metrics/", "url": "https://lowob.com/research/llm-evaluation-metrics/", "citation": ["https://developers.openai.com/api/docs/guides/evaluation-best-practices", "https://direct.mit.edu/coli/article/44/3/393/1598/A-Structured-Review-of-the-Validity-of-BLEU", "https://arxiv.org/abs/2306.05685", "https://arxiv.org/abs/2303.16634", "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/", "https://arxiv.org/abs/2107.03374", "https://arxiv.org/abs/2406.12045", "https://www.anthropic.com/research/statistical-approach-to-model-evals"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "LLM Evaluation Metrics: Which Predict Production Quality", "item": "https://lowob.com/research/llm-evaluation-metrics/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are LLM evaluation metrics?", "acceptedAnswer": {"@type": "Answer", "text": "Rules that turn a model's output into a comparable score. OpenAI's guide groups them as metric-based (exact match, string match, BLEU and ROUGE, function call accuracy, executable tests), human, and LLM-as-judge."}}, {"@type": "Question", "name": "Which LLM evaluation metric best predicts production quality?", "acceptedAnswer": {"@type": "Answer", "text": "None, on the evidence found. The research for this page found no study tying offline eval scores to live LLM app outcomes. A judge validated against your own human labels is the closest proxy for open-ended quality, and task success on the final state is the closest for agents."}}, {"@type": "Question", "name": "Is BLEU a good metric for LLMs?", "acceptedAnswer": {"@type": "Answer", "text": "Not for single outputs. A review of 284 BLEU correlations found them mostly medium or high only for system-level machine translation, low for individual texts and poor for other generation tasks."}}, {"@type": "Question", "name": "How accurate is LLM-as-a-judge?", "acceptedAnswer": {"@type": "Answer", "text": "In Zheng et al. (2023), a GPT-4 judge agreed with human preferences over 80% of the time, about the rate at which humans agree with each other. It showed position, verbosity and self-enhancement bias, so measure agreement on your own labeled cases."}}, {"@type": "Question", "name": "What is faithfulness in RAG evaluation?", "acceptedAnswer": {"@type": "Answer", "text": "The share of claims in an answer that the retrieved context supports, scored 0 to 1. In Ragas, one supported claim out of two scores 0.5. It doesn't check whether the source itself is correct."}}, {"@type": "Question", "name": "What is the difference between pass@k and pass^k?", "acceptedAnswer": {"@type": "Answer", "text": "pass@k is the chance at least one of k tries succeeds; pass^k is the chance all k succeed. At 60% per try with independent tries, pass@8 is 99.9% and pass^8 is 1.7%."}}, {"@type": "Question", "name": "How many test cases do you need for an LLM eval?", "acceptedAnswer": {"@type": "Answer", "text": "Enough that the confidence interval is narrower than the change you care about. In an illustrative pass/fail eval at 80%, 100 independent cases give about ±7.8 points and 1,000 give about ±2.5."}}, {"@type": "Question", "name": "Should you report error bars on eval scores?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anthropic's 2024 note recommends a standard error with every score, clustered when questions share a source, since clustered errors can be over three times the naive ones."}}, {"@type": "Question", "name": "What is the best LLM evaluation platform?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you want scores billed and whether you need to self-host. Five platforms are compared on those terms in LLM evaluation platforms compared ."}}, {"@type": "Question", "name": "What does an AI observability and evaluation platform do?", "acceptedAnswer": {"@type": "Answer", "text": "It records traces of your model calls and runs scores on them, offline on test sets and online on live traffic. See what LLM observability is and the top LLM observability and evaluation platforms ."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#a879ff"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-llm-evaluation-metrics" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-llm-evaluation-metrics" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>LLM Evaluation Metrics: Which Predict Production Quality</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">Dec 13, 2026</time> · 12-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="llm-evaluation-metrics" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>The research for this page found no published study showing that any LLM evaluation metric predicts production quality directly. What the research shows is agreement with human raters, and it varies a lot by metric: a GPT-4 judge matched human preferences over 80% of the time in a 2023 study, while BLEU's correlation with human ratings swung from about -0.43 to 0.90 on similar translation tasks. Use string checks for regressions, a judge you've checked against your own labels for open-ended quality, faithfulness for RAG answers and repeated-trial success for agents, and put cost, latency and a confidence interval next to every score.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Each metric family misses something specific. String checks miss correct answers phrased differently. BLEU says little about a single output. Judges carry position and length bias. Faithfulness can't tell when the source document is wrong, and a single pass rate hides how often an agent fails on the next try. The number of test cases matters as much as the metric: at 100 cases, an 80% pass rate is only known to about plus or minus 7.8 points. If you're new to evals, start with <a href="/research/what-are-ai-evals/">what AI evals are</a>, then come back here to choose what to score.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Metric families</td>
+<td>Metric-based (exact match, string match, ROUGE and BLEU, function call accuracy, executable evals such as text-to-SQL), human, and LLM-as-judge (pairwise, single-answer, reference-guided) (<a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices">OpenAI</a>, checked December 13, 2026)</td>
+</tr>
+<tr id="fact-2">
+<td>BLEU validity</td>
+<td>Review of 284 correlations from 34 papers; about -0.43 to 0.90 on similar WMT tasks; one study tested real task outcomes, with low or negative results (<a href="https://direct.mit.edu/coli/article/44/3/393/1598/A-Structured-Review-of-the-Validity-of-BLEU">Computational Linguistics</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>GPT-4 as judge</td>
+<td>Over 80% agreement with human preferences, the same level as humans agree with each other (<a href="https://arxiv.org/abs/2306.05685">Zheng et al., 2023</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>G-Eval</td>
+<td>Spearman 0.514 with human judgments on summarization (<a href="https://arxiv.org/abs/2303.16634">Liu et al., 2023</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Ragas Faithfulness</td>
+<td>Supported claims divided by total claims, scored 0 to 1 (<a href="https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/">Ragas</a>, checked December 13, 2026)</td>
+</tr>
+<tr id="fact-6">
+<td>Codex on HumanEval</td>
+<td>28.8% of problems solved; 70.2% with 100 samples per problem (<a href="https://arxiv.org/abs/2107.03374">Chen et al., 2021</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>τ-bench agents</td>
+<td>Under 50% of tasks solved; pass^8 below 25% in retail (<a href="https://arxiv.org/abs/2406.12045">Yao et al., 2024</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Error bars</td>
+<td>95% interval = score ± 1.96 × standard error; clustered standard errors can be over three times the naive ones (<a href="https://www.anthropic.com/research/statistical-approach-to-model-evals">Anthropic</a>, checked December 13, 2026)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-an-llm-evaluation-metric">What is an LLM evaluation metric?</h2>
+<p>An LLM evaluation metric is a rule that turns a model's output into a score you can compare across prompts, models and releases. The rule can be a string comparison, a formula, a person's rating or another model's verdict. What it can't be is a guarantee: each one is a proxy for the thing you care about, which is whether the output did its job for a real user.</p>
+<p><a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices">OpenAI's evaluation best practices guide</a> sorts evals into three groups. Metric-based evals include exact match, string match, ROUGE and BLEU, function call accuracy and executable evals such as text-to-SQL. Human evals use people. LLM-as-judge evals use a model, either comparing two answers (pairwise), scoring one answer alone (single-answer) or scoring against a reference answer (reference-guided). The guide says metric-based evals suit regression testing but may miss nuance.</p>
+<p>The same guide lists the mistakes it sees most: overly generic metrics such as perplexity or BLEU on its own, test sets that don't look like production traffic, "vibe-based" evals and ignoring human feedback. It also says to log everything during development so real cases can become eval cases, and to run evals on every change.</p>
+<p>Now the uncomfortable part. The title asks which metrics predict production quality, and the honest answer is that the research for this page found no published study correlating offline eval scores with live production outcomes such as user satisfaction or resolution rates for LLM apps. The evidence that exists measures agreement with human raters, which is one step removed. The <a href="https://direct.mit.edu/coli/article/44/3/393/1598/A-Structured-Review-of-the-Validity-of-BLEU">BLEU review</a> found just one study that tested BLEU against real task outcomes, and that one came out low or negative.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Family</th>
+<th scope="col">Examples</th>
+<th scope="col">Fits</th>
+<th scope="col">What it misses</th>
+<th scope="col">Published figure in the sources read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact and string match</td>
+<td>Exact match, string match, function call accuracy</td>
+<td>Labels, IDs, extracted fields, tool calls</td>
+<td>Correct answers worded differently</td>
+<td>None cited in the sources read</td>
+</tr>
+<tr>
+<td>Executable</td>
+<td>Text-to-SQL, code tests</td>
+<td>Queries and code</td>
+<td>Anything the tests don't check</td>
+<td>Codex: 28.8% vs 70.2% with 100 samples</td>
+</tr>
+<tr>
+<td>Overlap</td>
+<td>BLEU, ROUGE-L</td>
+<td>System-level translation comparisons</td>
+<td>Meaning and facts in a single output</td>
+<td>BLEU: about -0.43 to 0.90 on similar tasks</td>
+</tr>
+<tr>
+<td>Judge and rubric</td>
+<td>Pairwise, single-answer, G-Eval</td>
+<td>Open-ended quality</td>
+<td>Position, length and self-preference bias</td>
+<td>Over 80% agreement; Spearman 0.514</td>
+</tr>
+<tr>
+<td>Groundedness</td>
+<td>Ragas Faithfulness, HHEM-2.1-Open</td>
+<td>RAG answers</td>
+<td>Whether the source itself is right</td>
+<td>None cited in the sources read</td>
+</tr>
+<tr>
+<td>Task success</td>
+<td>pass@k, pass^k</td>
+<td>Code and agents</td>
+<td>Cost of getting there</td>
+<td>τ-bench: under 50% of tasks</td>
+</tr>
+<tr>
+<td>Cost and latency</td>
+<td>Cost per run, response time</td>
+<td>Trade-offs between variants</td>
+<td>Quality itself</td>
+<td>No standard eval metric found</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="when-are-exact-match-and-string-checks-enough">When are exact match and string checks enough?</h2>
+<p>They're enough when there is one right answer and you can write it down. <strong>Exact match</strong> means the output equals the expected answer character for character. <strong>String match</strong> is looser: the output contains, starts with or matches a pattern. <strong>Function call accuracy</strong> checks that a model picked the right tool and passed valid arguments.</p>
+<p>These fit classification labels, extracted fields such as an invoice number, routing decisions and tool calls. An <strong>executable eval</strong> goes one step further: for text-to-SQL, you run the generated query and check what it returns. Each gives the same answer every time you run it, and OpenAI's guide names metric-based evals as the fit for regression testing.</p>
+<p>They're not for summaries, emails, support replies or anything else where two different wordings can both be right. A string check will fail a correct answer that says "Nov. 3" instead of "November 3," and it will pass a confident answer that contains the right keyword in the wrong sentence. Executable evals have their own blind spot: a query can run and return rows and still answer a slightly different question than the user asked, and no test catches what nobody wrote a test for.</p>
+<p>The <b>lowob</b> view: put string and executable checks in every eval set first, for every field that has a right answer, and spend judge calls only on what's left.</p>
+<h2 id="do-bleu-and-rouge-predict-quality">Do BLEU and ROUGE predict quality?</h2>
+<p>BLEU mostly doesn't, outside system-level translation comparisons, and the sources read for this page include no equivalent review for ROUGE. <strong>BLEU</strong> scores how many word sequences in an output overlap with one or more reference texts, and was built for machine translation. <strong>ROUGE</strong> is a similar overlap family used for summaries; ROUGE-L looks at the longest shared sequence of words.</p>
+<p>The best evidence on BLEU is "A Structured Review of the Validity of BLEU," published in <a href="https://direct.mit.edu/coli/article/44/3/393/1598/A-Structured-Review-of-the-Validity-of-BLEU">Computational Linguistics</a>. It pooled 284 correlations between BLEU and human judgments from 34 papers. At the system level in machine translation, where you compare one translation system against another across many sentences, correlations were mostly medium or high, so the review treats BLEU as useful there as a diagnostic. At the level of individual texts, correlations were low. For other kinds of language generation they were poor, and the review says the evidence does not support using BLEU to judge individual texts. Even on similar WMT translation tasks, correlations ran from about -0.43 to 0.90.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="BLEU's human correlation spans -0.43 to 0.90 on similar WMT tasks. Chart of published agreement with humans: BLEU on similar WMT tasks -0.43 to 0.90, G-Eval with GPT-4 Spearman 0.514 on summaries, and a GPT-4 judge over 80% agreement with human preferences." decoding="async" height="484" loading="lazy" src="/assets/research/batch-d/llm-evaluation-metrics-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: A Structured Review of the Validity of BLEU (Computational Linguistics); Liu et al., 2023; Zheng et al., 2023</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>A correlation from -0.43 to 0.90 on similar tasks means you can't know in advance which end your task sits on. OpenAI's guide lists "BLEU alone" as an anti-pattern. Its own illustrative target for a summarization eval does use ROUGE-L, at 0.40 or above on 1,000 held-out pairs, but pairs it with a G-Eval coherence score of at least 80%. Those are OpenAI's examples and should be read as such, since the guide doesn't present them as benchmarks.</p>
+<p>Who BLEU and ROUGE are for: teams comparing translation or summarization systems over a large set, as a cheap early warning. They're not for scoring one support reply or one sales email, and they're not a quality bar on their own.</p>
+<h2 id="how-reliable-are-rubric-scores-and-llm-as-judge-metrics">How reliable are rubric scores and LLM-as-judge metrics?</h2>
+<p>Reasonably close to human ratings in the published studies, with known biases you have to test for. An <strong>LLM-as-judge</strong> metric asks one model to grade another's output, usually against a <strong>rubric</strong>, a written list of what a good answer contains.</p>
+<p>The study most often cited is Zheng et al., <a href="https://arxiv.org/abs/2306.05685">"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena"</a> (June 2023, revised December 2023). It found a GPT-4 judge reached over 80% agreement with human preferences, the same level at which humans agree with each other. It also named the biases: <strong>position bias</strong> (favoring the answer shown first), <strong>verbosity bias</strong> (favoring longer answers), <strong>self-enhancement bias</strong> (favoring answers from the judge's own model) and limited reasoning ability.</p>
+<p><a href="https://arxiv.org/abs/2303.16634">G-Eval</a> (Liu et al., March 2023) used GPT-4 with step-by-step reasoning and a form to fill in, and reached a <strong>Spearman correlation</strong> of 0.514 with human judgments on summarization, beating earlier methods. Spearman measures how well two rankings agree, from -1 (opposite order) to 1 (same order), so 0.514 beat the earlier methods in that study and is still a long way from a human stand-in. The authors also flag a possible bias toward text written by LLMs.</p>
+<p>OpenAI's guide gives the working rules: watch for position and verbosity bias, prefer pairwise comparisons or pass/fail over fine-grained scores, control for length, and ask the judge for its reasoning before its score. It says to scale a judge only once it consistently agrees with human labels.</p>
+<p>Both studies date from 2023 and used GPT-4. Your judge, your rubric and your domain differ, so the 80% figure tells you a judge can work, and says nothing about whether yours does. The tests to run are covered in <a href="/research/llm-as-a-judge-explained/">LLM-as-a-judge explained</a>, and the cost of judge calls and the validation file in <a href="/research/llm-as-a-judge-cost-and-validation/">what judge calls cost and how to validate a judge</a>.</p>
+<h2 id="how-do-you-measure-groundedness-in-rag-answers">How do you measure groundedness in RAG answers?</h2>
+<p>Break the answer into claims and check each one against the retrieved context. <strong>Groundedness</strong>, which Ragas calls <strong>faithfulness</strong>, asks whether an answer sticks to the documents a <a href="/research/what-is-retrieval-augmented-generation/">retrieval-augmented generation (RAG)</a> system pulled in.</p>
+<p><a href="https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/">Ragas defines Faithfulness</a> as the number of claims in the response supported by the retrieved context, divided by the total number of claims, scored from 0 to 1. The response is split into claims and each claim is checked against the context. In Ragas's own example, one of two claims is supported, so the score is 0.5. Ragas also offers a version that swaps the LLM check for Vectara's HHEM-2.1-Open, a T5-based classifier trained to spot hallucinations. Related Ragas metrics cover the retrieval step and the answer's fit: Context Precision, Context Recall, Context Entities Recall, Noise Sensitivity and Response Relevancy. The Ragas page says its legacy API is slated for deprecation in version 0.4 and removal in 1.0 (checked December 13, 2026), so pin your version.</p>
+<p>For targets, OpenAI's guide gives an illustrative Q&amp;A example: context recall of at least 0.85 and context precision above 0.7. Treat those as OpenAI's examples, since no published study shows they mark good production quality.</p>
+<p>What faithfulness misses follows from the definition. It measures consistency with the retrieved context, so an answer that faithfully repeats an out-of-date price list scores 1. It also can't tell you the retriever skipped the one document that mattered; that's what the context metrics are for. Score faithfulness and retrieval separately, and keep a few cases where the right answer is "the documents don't say." For how invented facts arise in the first place, see <a href="/research/what-is-ai-hallucination/">what AI hallucination is</a>.</p>
+<h2 id="how-should-you-score-agents-task-success-pass-k-or-pass-k">How should you score agents: task success, pass@k or pass^k?</h2>
+<p>Score the final outcome, and score it over repeated tries. <strong>Task success</strong> means the agent left the system in the state you wanted: refund issued, record updated, ticket closed. <strong>pass@k</strong> is the chance that at least one of k tries succeeds. <strong>pass^k</strong> is the chance that all k tries succeed.</p>
+<p>The two come from different settings. In code generation, Chen et al. (<a href="https://arxiv.org/abs/2107.03374">2021</a>) reported that Codex solved 28.8% of HumanEval problems, and 70.2% when it drew 100 samples per problem. That kind of repeated sampling is the idea behind pass@k, and it makes sense when a person or a test suite picks the one good answer. For agents, Yao et al. introduced pass^k in <a href="https://arxiv.org/abs/2406.12045">τ-bench</a> (June 2024) to measure reliability over repeated trials. State-of-the-art function-calling agents such as gpt-4o succeeded on under 50% of tasks, and pass^8 was below 25% in the retail domain.</p>
+<p>The gap between the two numbers gets wide fast. This illustrative example assumes a 60% chance of success on each try and independent tries.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tries (k)</th>
+<th scope="col">pass@k = 1 − 0.4^k</th>
+<th scope="col">pass^k = 0.6^k</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>60.0%</td>
+<td>60.0%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1 − 0.16 = 84.0%</td>
+<td>0.36 = 36.0%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1 − 0.0256 = 97.4%</td>
+<td>0.1296 = 13.0%</td>
+</tr>
+<tr>
+<td>8</td>
+<td>1 − 0.00066 = 99.9%</td>
+<td>0.0168 = 1.7%</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="At 60% per try, all eight tries succeed only 1.7% of the time. Illustrative grouped bar chart of pass@k and pass^k at k of 1, 2, 4 and 8 for a 60% per-try success rate: pass@k rises to 99.9% while pass^k falls to 1.7%." decoding="async" height="505" loading="lazy" src="/assets/research/batch-d/llm-evaluation-metrics-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example, illustrative; pass^k as introduced in Yao et al., τ-bench (2024)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>The same agent looks nearly perfect on one number and unusable on the other. For an agent that acts without a person choosing among attempts, pass^k is the number to report. Nobody picks the best of several tries: each customer gets whichever try comes out, and pass^k shows how often the agent gets the same task right every time. pass@k fits a coding assistant where a developer reviews several drafts. How to build the task set and graders is in <a href="/research/how-to-evaluate-an-ai-agent/">how to evaluate an AI agent</a>, and a worked set of business tasks is in <a href="/research/agent-evaluation-with-twenty-real-commercial-tasks/">agent evaluation with twenty real commercial tasks</a>.</p>
+<h2 id="why-do-cost-and-latency-belong-in-the-scorecard">Why do cost and latency belong in the scorecard?</h2>
+<p>Because a quality score on its own rewards spending. If a variant wins by sampling more, calling a bigger model or looping longer, the quality metric goes up and nothing on the scorecard shows what that cost.</p>
+<p>The Codex numbers show the mechanism. Going from 28.8% to 70.2% took 100 samples per problem, which means roughly 100 times the generation of a single answer, plus the work of picking the winner. Agent retries and judge calls work the same way: each one is real tokens. None of the primary sources read for this page defines a standard latency metric for LLM evals, so there's no official definition to cite here. Measure the time a user actually waits for the whole task, and record cost per run from the same traces you score.</p>
+<p>Report three columns side by side for every variant: the quality metric, cost per run and time to complete. <a href="/research/ai-agent-cost-per-run/">How to track the cost of each AI agent run</a> covers the cost side, including retries and tool fees. Teams running a single low-volume internal prompt can skip this; it matters once volume makes a few cents per call add up.</p>
+<h2 id="how-many-test-cases-do-you-need">How many test cases do you need?</h2>
+<p>Enough that the score's uncertainty is smaller than the change you want to detect. That usually means more cases than teams expect, and a confidence interval reported with every score.</p>
+<p>Anthropic's research note <a href="https://www.anthropic.com/research/statistical-approach-to-model-evals">"A statistical approach to model evaluations"</a> (November 19, 2024, with the paper "Adding Error Bars to Evals," arXiv 2411.00640) recommends reporting the <strong>standard error of the mean</strong> with each score, so a 95% <strong>confidence interval</strong> is the score plus or minus 1.96 times the standard error. It adds four practices:</p>
+<ul>
+<li><strong>Cluster</strong> standard errors when questions share a source, such as several questions about the same document. On popular evals, clustered standard errors can be over three times the naive ones.</li>
+<li><strong>Resample</strong> answers to the same question to cut the noise that comes from the model's own randomness.</li>
+<li><strong>Compare models with paired differences</strong>, question by question, since question scores correlate between 0.3 and 0.7 across frontier models.</li>
+<li><strong>Use power analysis</strong> to choose the number of questions before running the eval.</li>
+</ul>
+<p>For a pass/fail metric, the arithmetic looks like this. The illustrative example uses an 80% pass rate and assumes independent cases, with half-width = 1.96 × √(0.8 × 0.2 ÷ n).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Test cases (n)</th>
+<th scope="col">Standard error</th>
+<th scope="col">95% interval</th>
+<th scope="col">Arithmetic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50</td>
+<td>0.0566</td>
+<td>±11.1 points</td>
+<td>√(0.16 ÷ 50) = 0.0566; × 1.96 = 0.111</td>
+</tr>
+<tr>
+<td>100</td>
+<td>0.0400</td>
+<td>±7.8 points</td>
+<td>√(0.16 ÷ 100) = 0.040; × 1.96 = 0.078</td>
+</tr>
+<tr>
+<td>200</td>
+<td>0.0283</td>
+<td>±5.5 points</td>
+<td>√(0.16 ÷ 200) = 0.0283; × 1.96 = 0.055</td>
+</tr>
+<tr>
+<td>400</td>
+<td>0.0200</td>
+<td>±3.9 points</td>
+<td>√(0.16 ÷ 400) = 0.020; × 1.96 = 0.039</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>0.0126</td>
+<td>±2.5 points</td>
+<td>√(0.16 ÷ 1,000) = 0.0126; × 1.96 = 0.025</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="With 100 test cases, an 80% pass rate is only known to plus or minus 7.8 points. Illustrative bars of 95% interval half-widths: 50 cases 11.1 points, 100 cases 7.8, 200 cases 5.5, 400 cases 3.9, 1,000 cases 2.5." decoding="async" height="450" loading="lazy" src="/assets/research/batch-d/llm-evaluation-metrics-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example, illustrative; method from Anthropic, A statistical approach to model evaluations (2024)</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>At 100 cases, an 80% score means somewhere from about 72% to 88%. A prompt change that moves the score five points sits well inside that range. If your cases cluster and the standard error comes out three times the naive figure, the 100-case half-width becomes about ±23 points (7.8 × 3 = 23.4). For comparing two variants, Anthropic's note recommends paired differences on the same questions over comparing two separate scores.</p>
+<p>Small sets still have a job. A few dozen hand-picked cases catch obvious breakage and are where every eval set starts; <a href="/research/how-to-evaluate-an-ai-agent/">how to evaluate an AI agent</a> covers starting sizes. They're not enough to rank two good variants against each other, and a dashboard that shows a score without its interval invites exactly that mistake.</p>
+<h2 id="which-metrics-should-a-production-team-track">Which metrics should a production team track?</h2>
+<p>A short scorecard, layered by cost, with every row tied to a decision. The table is <b>lowob</b>'s synthesis of the sources above.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Layer</th>
+<th scope="col">Metric</th>
+<th scope="col">Grader</th>
+<th scope="col">When to run</th>
+<th scope="col">Who it's not for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hard checks</td>
+<td>Exact match, function call accuracy, executable tests</td>
+<td>Code</td>
+<td>Every change, every case</td>
+<td>Nobody; always worth it</td>
+</tr>
+<tr>
+<td>Open-ended quality</td>
+<td>Pass/fail or pairwise judge on a rubric</td>
+<td>LLM judge, checked against human labels</td>
+<td>Every release; a sample of live traffic</td>
+<td>Teams without labeled examples to validate against</td>
+</tr>
+<tr>
+<td>RAG</td>
+<td>Faithfulness plus context recall and precision</td>
+<td>LLM or classifier</td>
+<td>Every release</td>
+<td>Apps with no retrieval step</td>
+</tr>
+<tr>
+<td>Agents</td>
+<td>Task success and pass^k</td>
+<td>Code on the final state</td>
+<td>Every release, several tries per task</td>
+<td>Single-call apps</td>
+</tr>
+<tr>
+<td>Reliability of the number</td>
+<td>95% interval, clustered where needed</td>
+<td>Arithmetic</td>
+<td>Every reported score</td>
+<td>Nobody</td>
+</tr>
+<tr>
+<td>Trade-offs</td>
+<td>Cost per run, time to complete</td>
+<td>Traces</td>
+<td>Every variant compared</td>
+<td>One low-volume internal prompt</td>
+</tr>
+<tr>
+<td>Reality check</td>
+<td>Human review of a sample</td>
+<td>People</td>
+<td>Monthly, or after any judge change</td>
+<td>Nobody</td>
+</tr>
+</tbody>
+</table></div>
+<p>The platforms that run these checks are compared in <a href="/research/llm-evaluation-platforms-compared/">LLM evaluation platforms compared</a>, and teams leaving OpenAI's own tooling can start with <a href="/research/openai-evals-alternatives/">OpenAI Evals alternatives</a>. The full tool list sits in the <a href="/synapse/stack/observability-and-evals/">observability and evals stack</a>, and <a href="/research/prompt-management-tools/">prompt management tools: versioning, rollback and lock-in</a> covers tying each score to the prompt version that produced it.</p>
+<h2 id="what-wed-do">What <b>lowob</b> would do</h2>
+<ol>
+<li>Write the one production outcome you care about for each task, such as "ticket resolved without reopening," before choosing any metric.</li>
+<li>Cover every field with a single right answer using string or executable checks, and keep BLEU and ROUGE out of release gates.</li>
+<li>Label 100 real cases by hand, run the judge on them, and record agreement before letting the judge score live traffic.</li>
+<li>Report pass^k for agents, with at least three tries per task, and an interval next to every score.</li>
+<li>Put cost per run and time to complete beside quality for every variant, and once a quarter compare eval scores with the outcome from step 1 to see whether they move together.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What are LLM evaluation metrics?</h3><p>Rules that turn a model's output into a comparable score. OpenAI's guide groups them as metric-based (exact match, string match, BLEU and ROUGE, function call accuracy, executable tests), human, and LLM-as-judge.</p><h3>Which LLM evaluation metric best predicts production quality?</h3><p>None, on the evidence found. The research for this page found no study tying offline eval scores to live LLM app outcomes. A judge validated against your own human labels is the closest proxy for open-ended quality, and task success on the final state is the closest for agents.</p><h3>Is BLEU a good metric for LLMs?</h3><p>Not for single outputs. A review of 284 BLEU correlations found them mostly medium or high only for system-level machine translation, low for individual texts and poor for other generation tasks.</p><h3>How accurate is LLM-as-a-judge?</h3><p>In Zheng et al. (2023), a GPT-4 judge agreed with human preferences over 80% of the time, about the rate at which humans agree with each other. It showed position, verbosity and self-enhancement bias, so measure agreement on your own labeled cases.</p><h3>What is faithfulness in RAG evaluation?</h3><p>The share of claims in an answer that the retrieved context supports, scored 0 to 1. In Ragas, one supported claim out of two scores 0.5. It doesn't check whether the source itself is correct.</p><h3>What is the difference between pass@k and pass^k?</h3><p>pass@k is the chance at least one of k tries succeeds; pass^k is the chance all k succeed. At 60% per try with independent tries, pass@8 is 99.9% and pass^8 is 1.7%.</p><h3>How many test cases do you need for an LLM eval?</h3><p>Enough that the confidence interval is narrower than the change you care about. In an illustrative pass/fail eval at 80%, 100 independent cases give about ±7.8 points and 1,000 give about ±2.5.</p><h3>Should you report error bars on eval scores?</h3><p>Yes. Anthropic's 2024 note recommends a standard error with every score, clustered when questions share a source, since clustered errors can be over three times the naive ones.</p><h3>What is the best LLM evaluation platform?</h3><p>It depends on how you want scores billed and whether you need to self-host. Five platforms are compared on those terms in <a href="/research/llm-evaluation-platforms-compared/">LLM evaluation platforms compared</a>.</p><h3>What does an AI observability and evaluation platform do?</h3><p>It records traces of your model calls and runs scores on them, offline on test sets and online on live traffic. See <a href="/research/what-is-llm-observability/">what LLM observability is</a> and the <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top LLM observability and evaluation platforms</a>.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Take your current eval set, count the cases and put a 95% interval on this week's score. If the interval is wider than the last change you shipped on, add cases before trusting the next comparison. New to the method? Start with <a href="/research/what-are-ai-evals/">what AI evals are</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batchd-bd-07"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p><a href="/contact/?offer=synapse&amp;source=batchd-bd-07">Book <b>lowob</b> SYNAPSE</a> to wire evals, traces and cost per run into one scorecard. Mapping the rest of your stack? Try the free <a href="/synapse/stack/">stack builder</a>.</p><p>Building a tool that belongs here? <a href="/contact/?offer=review&amp;source=batchd-bd-07">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices" rel="noopener noreferrer" target="_blank">OpenAI: Evaluation best practices</a> (checked December 13, 2026)</li>
+<li><a href="https://direct.mit.edu/coli/article/44/3/393/1598/A-Structured-Review-of-the-Validity-of-BLEU" rel="noopener noreferrer" target="_blank">A Structured Review of the Validity of BLEU, Computational Linguistics, vol. 44, issue 3</a></li>
+<li><a href="https://arxiv.org/abs/2306.05685" rel="noopener noreferrer" target="_blank">Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, arXiv 2306.05685</a></li>
+<li><a href="https://arxiv.org/abs/2303.16634" rel="noopener noreferrer" target="_blank">Liu et al., G-Eval, arXiv 2303.16634</a></li>
+<li><a href="https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/" rel="noopener noreferrer" target="_blank">Ragas: Faithfulness</a> (checked December 13, 2026)</li>
+<li><a href="https://arxiv.org/abs/2107.03374" rel="noopener noreferrer" target="_blank">Chen et al., Evaluating Large Language Models Trained on Code, arXiv 2107.03374</a></li>
+<li><a href="https://arxiv.org/abs/2406.12045" rel="noopener noreferrer" target="_blank">Yao et al., τ-bench, arXiv 2406.12045</a></li>
+<li><a href="https://www.anthropic.com/research/statistical-approach-to-model-evals" rel="noopener noreferrer" target="_blank">Anthropic: A statistical approach to model evaluations</a> (checked December 13, 2026; paper: Adding Error Bars to Evals, arXiv 2411.00640)</li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>LLM Evaluation Metrics: Which Predict Production Quality</cite>. <b>lowob</b> RESEARCH. Published December 13, 2026. <a href="/research/llm-evaluation-metrics/">https://lowob.com/research/llm-evaluation-metrics/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026llmevaluationmetrics,
+  author  = {Wells, Chris},
+  title   = {LLM Evaluation Metrics: Which Predict Production Quality},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/llm-evaluation-metrics/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-are-ai-evals/">What are AI evals?</a></li>
+<li><a href="/research/how-to-evaluate-an-ai-agent/">How to evaluate an AI agent</a></li>
+<li><a href="/research/llm-as-a-judge-explained/">LLM-as-a-judge explained</a></li>
+<li><a href="/research/llm-as-a-judge-cost-and-validation/">LLM-as-a-judge: what judge calls cost and how to validate a judge</a></li>
+<li><a href="/research/llm-evaluation-platforms-compared/">LLM evaluation platforms compared</a></li>
+<li><a href="/research/ai-agent-cost-per-run/">How to track the cost of each AI agent run</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-an-llm-evaluation-metric">What is an LLM evaluation metric?</a></li><li><a href="#when-are-exact-match-and-string-checks-enough">When are exact match and string checks enough?</a></li><li><a href="#do-bleu-and-rouge-predict-quality">Do BLEU and ROUGE predict quality?</a></li><li><a href="#how-reliable-are-rubric-scores-and-llm-as-judge-metrics">How reliable are rubric scores and LLM-as-judge metrics?</a></li><li><a href="#how-do-you-measure-groundedness-in-rag-answers">How do you measure groundedness in RAG answers?</a></li><li><a href="#how-should-you-score-agents-task-success-pass-k-or-pass-k">How should you score agents: task success, pass@k or pass^k?</a></li><li><a href="#why-do-cost-and-latency-belong-in-the-scorecard">Why do cost and latency belong in the scorecard?</a></li><li><a href="#how-many-test-cases-do-you-need">How many test cases do you need?</a></li><li><a href="#which-metrics-should-a-production-team-track">Which metrics should a production team track?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-are-ai-evals/" style="--next-signal:#39FF14"><div><h2>What are AI evals?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-llm-evaluation-metrics">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"66aa42d9d0084817a4231f9d34349369","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script defer="" src="/assets/handoff-article.js"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
+</body></html>

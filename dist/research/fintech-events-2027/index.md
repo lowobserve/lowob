@@ -1,110 +1,269 @@
 # Fintech Events 2027: The 10 Worth the Trip
 
-**IN SHORT:** The 10 fintech events worth the trip in 2027 are Fintech Meetup (Feb 22 to 24, Las Vegas), Money20/20 Asia (Apr 27 to 29, Bangkok), FinovateSpring (May 3 to 5, San Diego), Money20/20 Europe (Jun 8 to 10, Amsterdam), FinovateFall (Sep 13 to 15, New York), Money20/20 Middle East (Sep 14 to 16, Riyadh region) and Sibos (Sep 20 to 23, Singapore). The fall closes with Money20/20 USA (Oct 19 to 21, Las Vegas), Hong Kong FinTech Week (dates not announced; 2026 ran Nov 2 to 6) and the Singapore FinTech Festival (Nov 10 to 12).
+Source: https://lowob.com/research/fintech-events-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-08
+Updated: 2026-12-13
+Function: Strategy
+
+> Summary: As of December 13, 2026, the fintech events most worth the trip in 2027 are Money20/20 USA (October 19 to 21, Las Vegas), Money20/20 Europe (June 8 to 10, Amsterdam) and Fintech Meetup (February 22 to 24, Las Vegas). All ten on the list have 2027 dates on the organizer's own page. Six of the ten fall between September 13 and November 12. Only one publishes a 2027 price: the Singapore FinTech Festival's Super Early Bird delegate pass is S$499 until January 15, 2027. The largest attendance claim is the Singapore FinTech Festival's 70,000+ participants for 2026; organizer figures are not audited.
+
+<section id="answer">
+
+**The fintech events most worth the trip in 2027 are Money20/20 USA (October 19 to 21, Las Vegas), Money20/20 Europe (June 8 to 10, Amsterdam) and Fintech Meetup (February 22 to 24, Las Vegas). All ten on this list have 2027 dates on the organizer's own page as of December 13, 2026. Pick by format first: a large trade show, a pre-booked meetings event, or a regulator-led week.**
+
+</section>
+
+**IN SHORT:** The ten come in three kinds. The four Money20/20 shows are large payments and banking trade shows on four continents. Fintech Meetup and the two Finovate events are built around scheduled meetings or live demos, which suits a small team. The Singapore FinTech Festival, Sibos and Hong Kong FinTech Week are run by or with regulators and market infrastructure, so the room skews to central banks and large institutions. Six of the ten fall between September 13 and November 12. Only one, the Singapore FinTech Festival, publishes a 2027 price. Each event links to its page on the [groundcontrol by **lowob** BETA calendar](/research/ground-control/events/).
 
 ## Key facts
 
 | Fact | Detail |
 |---|---|
-| Events on the list | 10 |
-| First on the calendar | Fintech Meetup 2027, Feb 22 to 24, 2027 |
-| Dates confirmed | 9 of 10, each on the organizer's own site |
-| Dates checked | December 9, 2026 |
-| Ticket prices | Not listed here; they change by tier and date, so check each official site |
+| Events on the list | 10, ranked; dates confirmed on the organizer's page for all 10 |
+| First on the calendar | Fintech Meetup, February 22 to 24, 2027, The Venetian Resort, Las Vegas |
+| Busiest stretch | September 13 to November 12: six of the ten |
+| Only published 2027 price | Singapore FinTech Festival Super Early Bird delegate pass, S$499, until January 15, 2027 ([SFF](https://www.fintechfestival.sg/)) |
+| Largest attendance claim | Singapore FinTech Festival, 70,000+ participants in 2026 (organizer) |
+| Money20/20 USA | About 11,000 senior attendees, 3,000+ companies, one in three C-suite (organizer; year not stated) ([Money20/20 USA](https://us.money2020.com/)) |
+| Second Fintech Meetup | Fintech Meetup Europe, July 5 to 7, 2027, Paris ([Fintech Meetup](https://fintechmeetup.com/get-your-ticket)) |
+| Dates checked | December 13, 2026 |
 
-## How did we rank them?
+## What changed for 2027
 
-We ranked each event on who attends, especially bank, payments and regulator decision makers, and on whether real business gets done through meetings, demos or partnerships. We also weighed the cost and effort for a small team, favoring events where a few people can book a full calendar and come home with pipeline. Dates for Hong Kong FinTech Week 2027 aren't announced yet; the table shows last year's dates for those.
+- **Money20/20 USA moves venue.** The October 19 to 21 show is "moving to the Las Vegas Convention Center (LVCC) and Resorts World," per [Money20/20](https://us.money2020.com/). Plan meetings around the walk between the two.
+- **Fintech Meetup adds Europe.** Its ticket page lists the US show (February 22 to 24, Las Vegas) and a European edition (July 5 to 7, Paris). It also runs a "Signal Week with Fintech Meetup" track at Signal Week in Paris on July 6 to 7, per [Signal Week](https://signalweek.com/) (read December 13, 2026).
+- **FinovateSpring moves to a new venue,** the Gaylord Pacific Resort and Convention Center in San Diego, per its [groundcontrol page](/research/ground-control/events/finovatespring-2027/).
+- **Hong Kong FinTech Week merged with StartmeupHK** into one week, November 1 to 5, with Finoverse as the appointed organizer ([groundcontrol](/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/)).
+- **Sibos names its next hosts.** After Singapore in 2027, [Swift lists](https://www.sibos.com/about/future-sibos) Paris for 2028, its 50th anniversary, and Dubai for 2029.
+- **The first 2027 price is out.** The Singapore FinTech Festival sells a S$499 Super Early Bird delegate pass until January 15, 2027.
 
-## The 2027 list, in date order
+## All ten at a glance
 
-| Our rank | Event | Dates (2027) | City and venue | Best for |
-|---|---|---|---|---|
-| 3 | Fintech Meetup 2027 | Feb 22 to 24, 2027 | Las Vegas, The Venetian Resort Las Vegas | Founders and sales leads who want pre-booked meetings with banks, credit unions and investors |
-| 6 | Money20/20 Asia 2027 | Apr 27 to 29, 2027 | Bangkok, Queen Sirikit National Convention Center | Payments and digital banking teams expanding into Southeast Asia |
-| 9 | FinovateSpring 2027 | May 3 to 5, 2027 | San Diego, Gaylord Pacific Resort and Convention Center | Early-stage fintechs that want to demo in front of bank and credit union buyers |
-| 2 | Money20/20 Europe 2027 | Jun 8 to 10, 2027 | Amsterdam, RAI Amsterdam | Fintechs, banks and payments teams working in the UK and EU |
-| 10 | FinovateFall 2027 | Sep 13 to 15, 2027 | New York, New York Marriott Marquis, Times Square | Fintechs selling to East Coast banks and capital markets firms |
-| 8 | Money20/20 Middle East 2027 | Sep 14 to 16, 2027 | Malham (Riyadh region), Saudi Arabia, RECC, Malham | Fintechs and payments firms seeking Saudi and Gulf partners or licenses |
-| 5 | Sibos 2027 | Sep 20 to 23, 2027 | Singapore, Marina Bay Sands | Vendors and infrastructure teams selling to transaction banks and market infrastructures |
-| 1 | Money20/20 USA 2027 | Oct 19 to 21, 2027 | Las Vegas, Las Vegas Convention Center and Resorts World | Payments companies, banks and fintech founders selling into US financial institutions |
-| 4 | Singapore FinTech Festival 2027 | Nov 10 to 12, 2027 | Singapore | Teams working with Asian regulators, central banks and tokenization or stablecoin projects |
-| 7 | Hong Kong FinTech Week 2027 | Not announced (2026 ran Nov 2 to 6) | Hong Kong | Stablecoin, virtual asset and wealth tech teams targeting Hong Kong and mainland China |
+Sizes are each organizer's own claim, read December 13, 2026, and are not audited. Ticket prices were checked December 13, 2026.
 
-All of these events are in the [**lowob** groundcontrol events calendar](https://lowob.com/research/ground-control/events/), with a calendar file for each one.
+| Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range | Buyer it suits | Dates confirmed |
+|---|---|---|---|---|---|---|---|
+| 1 | [Money20/20 USA](/research/ground-control/events/money20-20-usa-2027/) | Oct 19 to 21 | Las Vegas | ~11,000 senior attendees | Not published | US payments companies, banks, issuers | Y |
+| 2 | [Money20/20 Europe](/research/ground-control/events/money20-20-europe-2027/) | Jun 8 to 10 | Amsterdam | 7,400+ attendees | Not published (€900 off until Jan 22) | UK and EU payments and banking teams | Y |
+| 3 | [Fintech Meetup](/research/ground-control/events/fintech-meetup-2027/) | Feb 22 to 24 | Las Vegas | 5,000 attendees, 50,000 meetings | Not published (nine ticket types) | Founders and sellers who need bank meetings | Y |
+| 4 | [Singapore FinTech Festival](/research/ground-control/events/singapore-fintech-festival-2027/) | Nov 10 to 12 | Singapore | 70,000+ participants (2026) | S$499 Super Early Bird | Teams working with Asian regulators | Y |
+| 5 | [Sibos](/research/ground-control/events/sibos-2027/) | Sep 20 to 23 | Singapore | Not published | Not published | Vendors to transaction banks | Y |
+| 6 | [Money20/20 Asia](/research/ground-control/events/money20-20-asia-2027/) | Apr 27 to 29 | Bangkok | 5,000+ attendees (2026) | Not published | Payments teams entering Southeast Asia | Y |
+| 7 | [Hong Kong FinTech Week x StartmeupHK](/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/) | Nov 1 to 5 | Hong Kong | 45,000+ attendees | Not published (early bird running) | Teams seeking Hong Kong licenses or partners | Y |
+| 8 | [Money20/20 Middle East](/research/ground-control/events/money20-20-middle-east-2027/) | Sep 14 to 16 | Malham (Riyadh region) | 600+ investors, 350+ brands (no total) | Not published | Fintechs seeking Saudi partners | Y |
+| 9 | [FinovateSpring](/research/ground-control/events/finovatespring-2027/) | May 3 to 5 | San Diego | 1,200+ senior-level attendees | Not published | Early fintechs ready to demo | Y |
+| 10 | [FinovateFall](/research/ground-control/events/finovatefall-2027/) | Sep 13 to 15 | New York | 2,000+ attendees | Not published | Fintechs selling to East Coast banks | Y |
 
-## Why each event made the list
+![Singapore FinTech Festival claims 70,000+, the largest figure. Bar chart of organizer-claimed attendance for eight 2027 fintech events, from 70,000+ at the Singapore festival down to 1,200+ at FinovateSpring](/assets/research/batch-e/fintech-events-2027-1.svg)
+*Chart: **lowob** RESEARCH. Source: organizer pages via groundcontrol event pages and us.money2020.com (Dec 13, 2026); organizer figures; not audited*
 
-**1. Money20/20 USA 2027** (Oct 19 to 21, 2027, Las Vegas). This is the largest annual gathering of the US payments and banking ecosystem, and most of the deal flow for the year runs through its meeting rooms. Founders, card networks, issuers, processors and stablecoin teams all book weeks of meetings in advance, so it pays off most when you arrive with a full calendar. *Watch out:* New venue for 2027 across two connected sites, so plan meetings around the walk or the Loop between them; Las Vegas hotel and ticket costs add up fast for a small team.
+## How the ten were ranked
 
-**2. Money20/20 Europe 2027** (Jun 8 to 10, 2027, Amsterdam). Europe's largest fintech show brings banks, regulators, payment schemes and fintechs into one hall for three days. It is the best single trip for teams working on open banking, instant payments, MiCA compliance or euro stablecoins. *Watch out:* Amsterdam hotels sell out early for show week; book rooms as soon as you commit.
+Each event is ranked on who attends, especially bank, payments and regulator decision makers, and on whether business gets done through meetings, demos or partnerships. Cost and effort for a small team also count, favoring events where a few people can book a full calendar. The ranking is **lowob**'s judgment with no survey behind it, and it is unchanged since December 8, 2026. Crypto-native shows are ranked separately in [crypto conferences 2027](/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/), and digital asset events in Asia in [tokenization events in Asia 2027](/research/digital-asset-tokenization-events-asia-2027/).
 
-**3. Fintech Meetup 2027** (Feb 22 to 24, 2027, Las Vegas). The event is built around scheduled one-to-one meetings, which makes it one of the most efficient trips of the year for a small team chasing bank and credit union partners. It also opens the calendar in February, so deals started here can close in the first half. *Watch out:* The value depends on the meetings program, so set up your profile and requests early; a stage presence matters less here.
+## Money20/20 shows
 
-**4. Singapore FinTech Festival 2027** (Nov 10 to 12, 2027, Singapore). Run with the Monetary Authority of Singapore, the festival draws central bankers, regulators and large institutions from across Asia and beyond. It is where tokenized deposits, cross-border payments and stablecoin policy get discussed by the people who write the rules. *Watch out:* Venue not yet named on the organizer page; the crowd is large and policy heavy, so plan side events and meetings ahead.
+- What kind of event: Large payments and banking trade shows run by Money20/20 on four continents, with an expo floor, stages and weeks of pre-booked meetings around them. Most of the value is in the meeting rooms.
+- What changed for 2027: The US show moves to the Las Vegas Convention Center and Resorts World. Europe offers €900 off until January 22. The Middle East edition is hosted with Saudi financial-sector bodies and lists 600+ investors. No edition publishes a 2027 price on the pages read December 13, 2026.
+- Three tests for whether it's worth the trip: First, are your buyers' regulators and banks in that region? Pick the edition by geography before brand. Second, can you fill a calendar before you land? These shows reward teams that book meetings four to six weeks out. Third, compare the pass with the meetings you'll get. A show that claims about 11,000 senior attendees is only worth it if 15 of them are your buyers.
 
-**5. Sibos 2027** (Sep 20 to 23, 2027, Singapore). Swift's annual conference is where global transaction banking, correspondent banking and market infrastructure leaders meet. For teams building cross-border payment rails, ISO 20022 tooling or tokenized settlement, it puts the bank decision makers in one building. *Watch out:* Audience is mostly large banks and Swift members; passes are expensive, and early-stage startups may get more from the side events.
+### 1. Money20/20 USA (October 19 to 21, Las Vegas Convention Center and Resorts World)
 
-**6. Money20/20 Asia 2027** (Apr 27 to 29, 2027, Bangkok). The Asian edition of Money20/20 focuses on Southeast Asia's fast growing wallets, QR payments and digital banks. It is a strong trip for teams looking for local partners and licensing paths in Thailand, Indonesia, Vietnam and the Philippines. *Watch out:* The organizer homepage lists Apr 27 to 29, 2027, while one attend page still carries 2026 dates in its headings; we used the homepage.
+- What it's for: payments companies, banks and fintech founders selling into US financial institutions.
+- Key figure: about 11,000 senior attendees, 3,000+ companies, one in three C-suite and 600+ speakers, per [Money20/20 USA](https://us.money2020.com/) (year not stated, read December 13, 2026).
+- Choose it if your buyers are US issuers, processors, card networks or banks.
+- Skip it if you can't book meetings in advance; the floor alone is hard to work for a small team.
+- Status: dates confirmed; prices not published.
 
-**7. Hong Kong FinTech Week 2027** (Not announced (2026 ran Nov 2 to 6), Hong Kong). Hong Kong's government-backed week brings together the HKMA, the SFC and the city's banks at a time when its stablecoin and virtual asset rules are taking effect. Teams seeking licenses or bank partners in Hong Kong get direct access to the regulators and institutions involved. *Watch out:* 2027 dates are not yet announced; the 2026 edition ran the week before Singapore FinTech Festival, so check both before booking.
+### 2. Money20/20 Europe (June 8 to 10, RAI Amsterdam)
 
-**8. Money20/20 Middle East 2027** (Sep 14 to 16, 2027, Malham (Riyadh region), Saudi Arabia). Hosted with Saudi financial regulators and the Financial Sector Development Program, it is the main fintech meeting point for the Kingdom's push to grow its payments and digital banking sector. Teams looking at the Gulf can meet regulators, banks and sovereign-backed investors in one trip. *Watch out:* Young event with heavy government involvement; the venue sits outside central Riyadh, and dates overlap with FinovateFall and fall a week before Sibos.
+- What it's for: fintechs, banks and payments teams in the UK and EU, including open banking, instant payments and euro stablecoins.
+- Key figure: 7,400+ attendees, 2,300+ companies, 100+ countries, about one in three C-suite, per the organizer as recorded by [groundcontrol](/research/ground-control/events/money20-20-europe-2027/) on December 13, 2026. A banner offers €900 off until January 22.
+- Choose it if Europe is your main market.
+- Skip it if your team has no European buyers yet.
+- Status: dates confirmed.
 
-**9. FinovateSpring 2027** (May 3 to 5, 2027, San Diego). Finovate's short live demo format puts new products in front of bank and credit union innovation teams, analysts and investors. It is a focused, smaller room where a young company can get noticed faster than at the large shows. *Watch out:* Demo slots carry a fee; the value is highest for companies with a product ready to show live.
+### 6. Money20/20 Asia (April 27 to 29, Bangkok)
 
-**10. FinovateFall 2027** (Sep 13 to 15, 2027, New York). The New York edition of Finovate draws bank executives and investors from the East Coast financial center. It suits teams that want a demo slot and meetings with large US banks without the scale and cost of a Las Vegas show. *Watch out:* Overlaps with Money20/20 Middle East; Manhattan hotel rates in September are high.
+- What it's for: payments and digital banking teams looking for partners in Southeast Asia.
+- Key figure: 5,000+ attendees from 1,900+ companies and 95+ countries in 2026, per the organizer ([groundcontrol](/research/ground-control/events/money20-20-asia-2027/), read December 13, 2026). Venue not yet named.
+- Choose it if Thailand, Indonesia, Vietnam or the Philippines are on your 2027 plan.
+- Skip it if Singapore is your Asian base; the Singapore FinTech Festival covers more regulators.
+- Status: dates confirmed.
+
+### 8. Money20/20 Middle East (September 14 to 16, Riyadh Exhibition and Convention Center, Malham)
+
+- What it's for: fintechs and payments firms seeking Saudi and Gulf partners or licenses.
+- Key figure: 350+ brands, 350+ speakers, 600+ investors and 150 startups, with no attendee total, per the organizer ([groundcontrol](/research/ground-control/events/money20-20-middle-east-2027/), read December 13, 2026).
+- Choose it if Gulf investors or institutions are your target for 2027.
+- Skip it if FinovateFall (September 13 to 15) is your US priority; the dates overlap.
+- Status: dates confirmed. The venue sits in Malham, outside central Riyadh.
+
+## Meetings and demo formats
+
+- What kind of event: Smaller, structured events where the format does the selling: Fintech Meetup schedules one-to-one meetings between banks, fintechs and investors, and Finovate puts companies on stage for short live demos in front of bank and credit union buyers.
+- What changed for 2027: Fintech Meetup now runs a second edition in Paris (July 5 to 7). FinovateSpring moves to the Gaylord Pacific in San Diego. Fintech Meetup lists nine ticket types by attendee group, without prices.
+- Three tests for whether it's worth the trip: First, how many meetings can you request, and how early? Fintech Meetup's organizer cites 50,000 meetings among 5,000 attendees, and a profile set up late gets whatever slots are left. Second, is your product ready to show live? A demo slot only pays if it works on stage. Third, are the banks in the room your size? Finovate draws community banks and credit unions alongside large banks.
+
+### 3. Fintech Meetup (February 22 to 24, The Venetian Resort, Las Vegas)
+
+- What it's for: founders and sales leads who want pre-booked meetings with banks, credit unions and investors.
+- Key figure: 5,000 attendees and 50,000 meetings, per the organizer ([groundcontrol](/research/ground-control/events/fintech-meetup-2027/), year not stated). Ticket types include banks and credit unions, fintechs, investors and startups ([Fintech Meetup](https://fintechmeetup.com/get-your-ticket), prices not shown on December 13, 2026).
+- Choose it if you need bank partners in the first half of 2027.
+- Skip it if you want a stage; the value is in the meetings.
+- Status: dates confirmed. Same dates as B2BMX.
+
+### 9. FinovateSpring (May 3 to 5, Gaylord Pacific Resort and Convention Center, San Diego)
+
+- What it's for: early fintechs that want to demo in front of bank and credit union buyers.
+- Key figure: 1,200+ senior-level attendees and 60+ live demos, per [Finovate](https://informaconnect.com/finovatespring/) as recorded by groundcontrol (year not stated, read December 13, 2026).
+- Choose it if you have a product ready to show and want a smaller room.
+- Skip it if your buyers are only top-ten banks.
+- Status: dates confirmed.
+
+### 10. FinovateFall (September 13 to 15, New York Marriott Marquis, Times Square)
+
+- What it's for: fintechs selling to East Coast banks, wealth managers and capital markets firms.
+- Key figure: 2,000+ attendees, two in three of them executives, per the organizer ([groundcontrol](/research/ground-control/events/finovatefall-2027/), read December 13, 2026). Demo applications are open.
+- Choose it if you want demo time and meetings with large US banks without a Las Vegas trip.
+- Skip it if Money20/20 Middle East (September 14 to 16) is in your plan.
+- Status: dates confirmed.
+
+## Regulator and market infrastructure weeks
+
+- What kind of event: Weeks run by or with central banks, governments or market infrastructure. The Monetary Authority of Singapore co-runs the Singapore FinTech Festival, Swift runs Sibos, and Hong Kong's government bodies with the HKMA and SFC run Hong Kong FinTech Week.
+- What changed for 2027: Hong Kong FinTech Week merged with StartmeupHK. The Singapore FinTech Festival published a S$499 Super Early Bird until January 15, 2027. Sibos confirmed Marina Bay Sands and named Paris (2028) and Dubai (2029) as later hosts.
+- Three tests for whether it's worth the trip: First, do you need something from a regulator, such as a license, a sandbox or a policy view? These weeks put the rule writers on stage. Second, can you handle the size? The Singapore festival claims 70,000+ participants in 2026, so plan meetings and side events ahead. Third, can you combine trips? Hong Kong ends November 5 and Singapore starts November 10, and Sibos is in Singapore seven weeks earlier.
+
+### 4. Singapore FinTech Festival (November 10 to 12, Singapore)
+
+- What it's for: teams working with Asian regulators, central banks, tokenization or stablecoin projects.
+- Key figure: 70,000+ participants from 154 countries and regions, 600+ speakers and 500+ sponsors and exhibitors in 2026; another block on the page says 142 countries. Super Early Bird delegate pass S$499 until January 15, 2027 ([SFF](https://www.fintechfestival.sg/), read December 13, 2026).
+- Choose it if policy and regulator access matter to your 2027 plan.
+- Skip it if you need a quiet room; the scale is the point.
+- Status: dates confirmed; the 2027 venue is not yet named (2026 was at Singapore EXPO).
+
+### 5. Sibos (September 20 to 23, Marina Bay Sands, Singapore)
+
+- What it's for: vendors and infrastructure teams selling to transaction banks, correspondent banks and market infrastructures.
+- Key figure: no price or attendance on the [Sibos future events page](https://www.sibos.com/about/future-sibos), which says more information comes "in early 2027."
+- Choose it if you build cross-border payment rails, ISO 20022 tooling or tokenized settlement.
+- Skip it if you're an early startup without a bank champion; Swift members dominate the room.
+- Status: dates confirmed.
+
+### 7. Hong Kong FinTech Week x StartmeupHK (November 1 to 5, Hong Kong)
+
+- What it's for: stablecoin, virtual asset and wealth tech teams seeking licenses or bank partners in Hong Kong.
+- Key figure: 45,000+ attendees, 1,000+ speakers and 120+ economies, per the organizer ([groundcontrol](/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/), year not stated, read December 13, 2026). An early-bird offer is running with no end date shown.
+- Choose it if Hong Kong or the Greater Bay Area is your Asian entry point.
+- Skip it if you can do only one Asian trip and need Southeast Asian regulators; pick Singapore.
+- Status: dates confirmed. Venues include Hong Kong's convention and exhibition center (HKCEC).
+
+![Six of the ten run between September 13 and November 12. Timeline of ten 2027 fintech events from Fintech Meetup in February to the Singapore FinTech Festival in November, with the September to November stretch shaded.](/assets/research/batch-e/fintech-events-2027-2.svg)
+*Chart: **lowob** RESEARCH. Source: organizer pages via groundcontrol event pages (Dec 13, 2026)*
+
+## Pick by situation
+
+- **First trip:** Fintech Meetup. The meetings program fills your calendar for you, and February leaves time to close deals in the first half.
+- **Selling to enterprise buyers (banks):** Money20/20 USA for US institutions, Sibos for transaction banks, FinovateFall for East Coast banks.
+- **Investors:** Fintech Meetup, which sells an investor ticket type, and Money20/20 Middle East, which lists 600+ investors.
+- **Builders:** FinovateSpring, where 60+ products demo live. Money20/20 Europe for open banking and instant payments teams.
+- **Budget under $5,000:** The Singapore FinTech Festival is the only event here with a published 2027 price, S$499 until January 15, 2027. For the others, get the pass price first, then price flights and hotels with the [trip budget guide](/research/conference-trip-budget/) before you commit.
+
+## Which weeks clash?
+
+- **February 22 to 24:** Fintech Meetup shares its dates with B2BMX in Carlsbad.
+- **September 13 to 16:** FinovateFall (New York) and Money20/20 Middle East (Malham) overlap, and Sibos follows in Singapore on September 20.
+- **November 1 to 12:** Hong Kong FinTech Week, then the Singapore FinTech Festival five days later. Many teams plan one two-city trip.
+
+## Also on the 2027 calendar
+
+- **Fintech Americas Miami:** March 16 to 18, Miami Beach Convention Center, for Latin American banking ([groundcontrol](/research/ground-control/events/fintech-americas-miami-2027/)).
+- **Smarter Faster Payments (Nacha):** April 11 to 14, Gaylord National Harbor; early rates advertised until December 17 ([groundcontrol](/research/ground-control/events/smarter-faster-payments-2027/)).
+- **Point Zero Forum:** June 28 to 30, Zurich; 2,000+ at the 2026 edition ([groundcontrol](/research/ground-control/events/point-zero-forum-2027/)).
+- **Fintech Meetup Europe:** July 5 to 7, Paris; venue not yet named ([groundcontrol](/research/ground-control/events/fintech-meetup-europe-2027/)).
+- **ITC Vegas:** September 21 to 23, Mandalay Bay, for insurers and insurtech ([groundcontrol](/research/ground-control/events/itc-vegas-2027/)).
+
+## What a trip costs, and how to judge it
+
+Ticket prices are mostly unpublished, so build the budget from the other lines first. **lowob**'s [conference trip budget guide](/research/conference-trip-budget/) prices passes, hotel, meals, flights and staff time line by line; in its illustrative two-person trip, staff time is $6,000 of $11,250. Then set a cost per qualified conversation and test it in the [groundcontrol conference ROI tool](/research/ground-control/conference-roi/).
+
+## What **lowob** would do
+
+1. Pick the two events where your buyers spend their own time, and skip the rest.
+2. Book meetings before you book a booth. At Fintech Meetup, set up your profile the week registration opens.
+3. If you sell in Asia, plan Hong Kong (November 1 to 5) and Singapore (November 10 to 12) as one trip, and buy the S$499 Singapore pass before January 15, 2027.
+4. Set a cost per qualified conversation before you go, and check it afterward.
+5. Add the dates from groundcontrol so changes reach you.
 
 ## Common questions
 
-### How many of these should we attend?
+### What are the best fintech events in 2027?
+Money20/20 USA (October 19 to 21, Las Vegas), Money20/20 Europe (June 8 to 10, Amsterdam) and Fintech Meetup (February 22 to 24, Las Vegas) rank top three, on who attends, whether business gets done and the cost for a small team.
 
-Two or three that match your buyer usually beat ten that match your feed. Pick by who is in the room, then budget for the side events and meetings around them.
+### When is Money20/20 USA 2027?
+October 19 to 21, 2027 in Las Vegas, across the Las Vegas Convention Center and Resorts World. Money20/20 lists about 11,000 senior attendees, without naming a year.
 
-### Are these dates final?
+### When are the Money20/20 events in 2027?
+Asia April 27 to 29 (Bangkok), Europe June 8 to 10 (Amsterdam), Middle East September 14 to 16 (Malham, Riyadh region) and USA October 19 to 21 (Las Vegas).
 
-Every date marked confirmed was checked on the organizer's own site on December 9, 2026. Organizers do move dates, so check the official page before you book travel.
+### When is Fintech Meetup 2027?
+February 22 to 24, 2027 at The Venetian Resort, Las Vegas. Fintech Meetup Europe runs July 5 to 7, 2027 in Paris.
 
-### Can we suggest an event?
+### When and where is Sibos 2027?
+September 20 to 23, 2027 at Marina Bay Sands, Singapore. Swift lists Paris for 2028 and Dubai for 2029.
 
-Yes. Use the "Get featured" or "Suggest a tool" form and tell us the event, the date and the organizer's page.
+### How much does the Singapore FinTech Festival 2027 cost?
+The Super Early Bird delegate pass is S$499 until January 15, 2027, per the festival's site on December 13, 2026. The festival runs November 10 to 12, 2027.
 
-## What we'd do
+### Which fintech conferences should a stablecoin infrastructure company attend in 2027?
+Money20/20 Europe (June 8 to 10) for euro stablecoins and European banks, Hong Kong FinTech Week (November 1 to 5) and the Singapore FinTech Festival (November 10 to 12) for Asian regulators. For crypto-native events, see [crypto conferences 2027](/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/).
 
-1. Pick the two events where your buyers spend their own time, and skip the rest.
-2. Book meetings before you book the booth; most value comes from scheduled conversations.
-3. Set a cost per qualified conversation before you go, and check it afterward.
-4. Add the dates to your calendar from groundcontrol so changes reach you.
+### What is the biggest fintech conference in 2027?
+By organizer claims, the Singapore FinTech Festival (70,000+ participants in 2026) and Hong Kong FinTech Week (45,000+). Both count a week of events. Money20/20 USA's claim is about 11,000 senior attendees.
 
-## Related research
-
-- [AI Governance, Privacy and Security Events 2027: The 10 Worth the Trip](https://lowob.com/research/ai-governance-privacy-security-events-2027/)
-- [AI Infrastructure and Developer Events 2027: The 10 Worth the Trip](https://lowob.com/research/ai-infrastructure-developer-events-2027/)
-- [B2B SaaS, Sales and GTM Events 2027: The 10 Worth the Trip](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)
-- [Creator Economy, Podcast and Community Events 2027: The 10 Worth the Trip](https://lowob.com/research/creator-podcast-community-events-2027/)
-- [Crypto Events 2027: The 10 Conferences Worth the Trip](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/)
-- [Events in 2027: Which Conferences Pay Back](https://lowob.com/research/events-2027/)
+### Are fintech conference tickets refundable?
+It depends on the organizer, and none of the pages read on December 13, 2026 for this list states a refund policy. Check the terms before you pay.
 
 ## Next move
 
-Bring the event plan and the pipeline target, and we'll tell you which two are worth the trip.
+Choose your two events, then put the dates in your calendar from the [groundcontrol events calendar](/research/ground-control/events/) or the [fintech sector page](/research/ground-control/events/sector/fintech/), which lists every fintech event on it.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=events)
+[Book **lowob** REACH](/contact/?offer=reach&source=batche-be-ev2) to sponsor one of these events or buy the event media around it. To get on a stage or into the press around the event, see [**lowob** VOICE](/voice/). Starts with a free one-hour consultation.
 
-Starts with a free one-hour consultation.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](/contact/?offer=featured&source=batche-be-ev2). Every claim is checked at the source, and listings are never paid for.
 
-[Or see every date in **lowob** groundcontrol →](https://lowob.com/research/ground-control/events/)
+## Related research
 
-## Sources and notes
+- [Top 10 AI conferences for banks and insurers in 2027](/research/top-10-applied-ai-events-nov-2026-jun-2027/)
+- [Crypto conferences 2027](/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/)
+- [Tokenization events in Asia 2027](/research/digital-asset-tokenization-events-asia-2027/)
+- [How to budget a conference trip in 2027, line by line](/research/conference-trip-budget/)
+- [Top 100 fintech and payments companies for 2027](/research/top-100-fintech-companies-2027/)
+- [Event guides 2027](/research/events/)
 
-- [FinovateFall 2027: official site](https://informaconnect.com/finovatefall/)
-- [FinovateSpring 2027: official site](https://informaconnect.com/finovatespring/)
-- [Fintech Meetup 2027: official site](https://fintechmeetup.com/hotel)
-- [Hong Kong FinTech Week 2027: official site](https://www.hongkong-fintech.hk/en/events/events-2026/hong-kong-fintech-week-x-startmeuphk-2026/)
-- [Money20/20 Asia 2027: official site](https://asia.money2020.com/)
-- [Money20/20 Europe 2027: official site](https://europe.money2020.com/attend)
-- [Money20/20 Middle East 2027: official site](https://money2020middleeast.com/)
-- [Money20/20 USA 2027: official site](https://us.money2020.com/money2020-new-home)
-- [Sibos 2027: official site](https://www.swift.com/insights/events/sibos-2027)
-- [Singapore FinTech Festival 2027: official site](https://gftn.co/global-forums/singapore-fintech-festival)
-- Rankings are **lowob**'s judgment, based on who attends, whether business gets done there and the cost for a small team. No survey is behind them.
+## Sources
+
+- [Money20/20 USA](https://us.money2020.com/)
+- [Money20/20 USA: new home](https://us.money2020.com/money2020-new-home)
+- [Money20/20 Europe: attend](https://europe.money2020.com/attend)
+- [Money20/20 Asia: attend](https://asia.money2020.com/attend/thailand-bkk)
+- [Money20/20 Middle East](https://money2020middleeast.com/)
+- [Fintech Meetup: tickets](https://fintechmeetup.com/get-your-ticket)
+- [Fintech Meetup: overview](https://fintechmeetup.com/overview)
+- [FinovateSpring](https://informaconnect.com/finovatespring/)
+- [FinovateFall](https://informaconnect.com/finovatefall/)
+- [Singapore FinTech Festival](https://www.fintechfestival.sg/)
+- [Swift: future Sibos](https://www.sibos.com/about/future-sibos)
+- [Hong Kong FinTech Week](https://www.fintechweek.hk/)
+- [Signal Week](https://signalweek.com/)
+- Other calendar dates: the organizer page linked from each groundcontrol by **lowob** BETA event page, read December 13, 2026
+
+## Changelog
+
+- December 13, 2026 (rebuild): Sorted the ten into three categories, each with what changed and three tests. Added an at-a-glance table with organizer-claimed size, published ticket range and a dates-confirmed column, a pick-by-situation section, a clash section, an "also on the calendar" list, two charts and links to every event's groundcontrol page. Added the Singapore FinTech Festival's S$499 Super Early Bird, Money20/20 USA's attendance claim, Fintech Meetup Europe (July 5 to 7, Paris) and Sibos's 2028 and 2029 hosts. Removed claims that could not be rechecked: that Sibos passes are expensive, that Finovate demo slots carry a fee, and the note that a Money20/20 Asia attend page still carried 2026 headings. Dates rechecked December 13, 2026; none changed. Offer changed to **lowob** REACH and **lowob** VOICE.
+- December 8, 2026: First published.
+
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

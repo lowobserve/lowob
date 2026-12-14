@@ -1,70 +1,69 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/><title>What Is Model Drift? Types, Detection Methods and Tools</title><link href="https://lowob.com/research/what-is-model-drift/" rel="canonical"/>
-<meta content="article" property="og:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/research/what-is-model-drift/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Model drift is when a model's results get worse or change after launch. The five types, how to detect each (PSI, KS, evals), tools, and a monthly routine."/><meta content="Chris Wells" name="author"/><meta content="What Is Model Drift? Types, Detection Methods and Tools" name="twitter:title"/><meta content="Model drift is when a model's results get worse or change after launch. The five types, how to detect each (PSI, KS, evals), tools, and a monthly routine." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-model-drift.jpg" name="twitter:image"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="What Is Model Drift? Types, Detection Methods and Tools" property="og:title"/><meta content="Model drift is when a model's results get worse or change after launch. The five types, how to detect each (PSI, KS, evals), tools, and a monthly routine." property="og:description"/><meta content="https://lowob.com/research/what-is-model-drift/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-model-drift.jpg" property="og:image"/><meta content="What Is Model Drift? Types, Detection Methods and Tools" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-15" property="article:published_time"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Model Drift? Types, Detection Methods and Tools", "description": "Model drift is when a model's results get worse or change after launch. The five types, how to detect each (PSI, KS, evals), tools, and a monthly routine.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-model-drift/", "url": "https://lowob.com/research/what-is-model-drift/", "citation": ["https://arxiv.org/abs/2307.09009v2", "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf", "https://platform.claude.com/docs/en/about-claude/model-deprecations", "https://docs.evidentlyai.com/metrics/customize_data_drift", "https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html", "https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html", "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview"], "datePublished": "2026-09-15", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-model-drift.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Systems", "dateModified": "2026-12-08", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What Is Model Drift? Types, Detection Methods and Tools", "item": "https://lowob.com/research/what-is-model-drift/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Model drift is the gradual or sudden decline, or change, in a model's results after it goes live. It happens because the world, the inputs, or the model itself changes while the job stays the same."}}, {"@type": "Question", "name": "What causes model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Changes in incoming data or what it means, provider updates to the model behind an API, edits to prompts or retrieved documents, and model retirement. Most drift in commercial AI comes from the last three. The data is a smaller cause."}}, {"@type": "Question", "name": "What is the difference between data drift and concept drift?", "acceptedAnswer": {"@type": "Answer", "text": "Data drift is a shift in the inputs, such as a new customer segment. Concept drift is a shift in how inputs relate to outcomes, such as a pricing change that alters which signals predict a win. You can see data drift without labels; concept drift usually needs outcomes."}}, {"@type": "Question", "name": "Do large language models drift?", "acceptedAnswer": {"@type": "Answer", "text": "Their weights don't change on their own, but providers update and retire them, and your prompts and documents change. A 2023 study found GPT-4's accuracy on a prime-number task fell from 84% to 51% between its March and June versions."}}, {"@type": "Question", "name": "How do you detect model drift?", "acceptedAnswer": {"@type": "Answer", "text": "For tabular models, compare recent inputs and predictions with a reference window using statistical tests such as PSI, Kolmogorov-Smirnov or Jensen-Shannon distance. For LLM systems, re-run a fixed set of real tasks on a schedule and track approval and outcome rates."}}, {"@type": "Question", "name": "What PSI value means drift?", "acceptedAnswer": {"@type": "Answer", "text": "There's no universal cut-off. Evidently, a popular open-source library, uses 0.1 as its default PSI threshold. Treat any threshold as a starting point and tune it against cases where you know performance actually dropped."}}, {"@type": "Question", "name": "Can you detect drift without labels?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Input and prediction drift can be measured without labels, and tools such as NannyML estimate classification performance from the model's own confidence scores. Confirm with real outcomes when they arrive."}}, {"@type": "Question", "name": "How often should you check for drift?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly is a sensible default for most commercial AI, plus a re-test before every model or prompt change. High-volume scoring models can justify daily or weekly checks."}}]}</script><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="What Is Model Drift? Types, Detection Methods and Tools"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/15"/><meta name="citation_online_date" content="2026/11/28"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-model-drift/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
 <script src="/assets/series-nav/series-data.js?v=2" defer></script>
 <script src="/assets/series-nav/series-nav.js?v=2" defer></script>
-<meta property="article:modified_time" content="2026-12-08"/><link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
-</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-model-drift" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-model-drift" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-model-drift.svg" alt="" width="420" height="201" decoding="async"/><h1>What Is Model Drift? Types, Detection Methods and Tools</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-15">Sep 15, 2026</time> · <a href="#changelog">What changed</a> · 11-minute read · Systems</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-model-drift" id="article-body"><section class="kol-intro lowob-intro handoff-answer" id="answer">
-<p><strong>Model drift is when a model's results get worse, or simply change, after it goes live, because its inputs, the world it predicts, or the model itself has shifted.</strong> There are five common types. You catch them by comparing recent data with a reference window, re-running a fixed test set, and logging every model, prompt and document change.</p>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>Model Drift: Types, Detection, PSI Thresholds and Tools | lowob</title><link href="https://lowob.com/research/what-is-model-drift/" rel="canonical"/><link href="/research/what-is-model-drift/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Model drift is a live model&#x27;s results changing after launch. Learn the six types, how to detect drift, what PSI value means drift, and which tools watch for it."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Model Drift: Types, Detection, PSI Thresholds and Tools" property="og:title"/><meta content="GPT-4&#x27;s prime-number accuracy fell from 84% to 51% in three months under the same name. Six types of model drift, how to catch each one, and what to do when an alert fires." property="og:description"/><meta content="https://lowob.com/research/what-is-model-drift/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research--what-is-model-drift.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Model Drift: Types, Detection, PSI Thresholds and Tools" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-09-15" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Model Drift: Types, Detection, PSI Thresholds and Tools" name="twitter:title"/><meta content="GPT-4&#x27;s prime-number accuracy fell from 84% to 51% in three months under the same name. Six types of model drift, how to catch each one, and what to do when an alert fires." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research--what-is-model-drift.jpg" name="twitter:image"/><meta name="citation_title" content="Model Drift: Types, Detection, PSI Thresholds and Tools"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/09/15"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-model-drift/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Model Drift: Types, Detection, PSI Thresholds and Tools", "description": "Model drift is a live model's results changing after launch. Learn the six types, how to detect drift, what PSI value means drift, and which tools watch for it.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-model-drift/", "url": "https://lowob.com/research/what-is-model-drift/", "citation": ["https://arxiv.org/abs/2307.09009", "https://platform.claude.com/docs/en/about-claude/model-deprecations", "https://docs.evidentlyai.com/metrics/customize_data_drift", "https://ideas.repec.org/a/rsk/journ5/7725371.html", "https://arxiv.org/abs/2303.01227", "https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html", "https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html", "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview", "https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf", "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf", "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026", "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf", "https://www.nist.gov/itl/si-risk-management-framework", "https://www.gartner.com/en/newsroom/press-releases/2026-05-12-gartner-predicts-40-percent-of-organizations-deploying-ai-will-use-ai-observability-to-monitor-model-performance-by-2028", "https://www.gartner.com/en/documents/7387730"], "datePublished": "2026-09-15", "dateModified": "2026-12-13", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research--what-is-model-drift.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Systems", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Model Drift: Types, Detection, PSI Thresholds and Tools", "item": "https://lowob.com/research/what-is-model-drift/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is model drift?", "acceptedAnswer": {"@type": "Answer", "text": "The change, usually a decline, in a model's results after it goes live. It happens because the inputs, the world the model predicts, or the model itself changes while the job stays the same."}}, {"@type": "Question", "name": "What causes model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Shifts in incoming data, changes in how inputs relate to outcomes, changes in the base rate of the outcome, provider updates to the model behind an API, edits to prompts or retrieved documents, and model retirement."}}, {"@type": "Question", "name": "What is AI drift?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the same thing as model drift, applied to AI systems built on large language models. It covers provider updates, prompt and document changes and retirements as well as data shifts."}}, {"@type": "Question", "name": "What is the difference between data drift and concept drift?", "acceptedAnswer": {"@type": "Answer", "text": "Data drift is a shift in the inputs, such as a new customer segment. Concept drift is a shift in how inputs relate to outcomes, such as a pricing change that alters which signals predict a win. You can see data drift without labels; concept drift usually needs real outcomes."}}, {"@type": "Question", "name": "Do LLMs drift?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A 2023 study found GPT-4's accuracy at identifying prime numbers fell from 84% to 51% between its March and June versions. Providers also retire models on a schedule, and your own prompts and documents change."}}, {"@type": "Question", "name": "How do you detect model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Compare recent inputs and predictions with a reference window using tests such as PSI, Kolmogorov-Smirnov or Jensen-Shannon distance, and track performance against real outcomes. For LLM systems, re-run a fixed eval set and track approval and escalation rates."}}, {"@type": "Question", "name": "What PSI value indicates drift?", "acceptedAnswer": {"@type": "Answer", "text": "By the common rule of thumb, below 0.10 is little change, 0.10 to 0.25 is moderate and above 0.25 is significant. Evidently's default flags drift at 0.1. The bands have no error-rate basis, so tune them."}}, {"@type": "Question", "name": "Can you detect drift without labels?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Input and prediction drift need no labels, and NannyML estimates classification performance from predicted probabilities. Its method assumes no concept drift, though, so confirm with real outcomes when they arrive."}}, {"@type": "Question", "name": "How often should you check for model drift?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly for most commercial AI, weekly or daily for high-volume or customer-facing systems, and before every model, prompt or document change."}}, {"@type": "Question", "name": "What happens when an AI model is retired?", "acceptedAnswer": {"@type": "Answer", "text": "Calls to it stop working. On the Claude API a request to a retired model returns a 404 error. Anthropic gives at least 60 days' notice, so re-run your eval set on the replacement before the cut-off."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-model-drift" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-model-drift" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-is-model-drift.svg" alt="" width="420" height="201" decoding="async"/><h1>Model Drift: Types, Detection, PSI Thresholds and Tools</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-09-15">Sep 15, 2026</time> · Updated <time datetime="2026-12-13">Dec 13, 2026</time> · 14-minute read · Systems</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-model-drift" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Model drift is when a live model's results change, usually for the worse, because its inputs, the world it predicts or the model itself has shifted: GPT-4's accuracy at identifying prime numbers fell from 84% in March 2023 to 51% in June 2023 under the same name (<a href="https://arxiv.org/abs/2307.09009">Chen, Zaharia and Zou</a>). You detect drift by watching the inputs (has the data moved away from a reference window?) and watching the results (are predictions or answers still right?). For LLM systems that means pinned model versions, a change log and a fixed set of real test cases you re-run on a schedule.</strong></p>
 </section>
-<p class="handoff-in-short"><strong>IN SHORT:</strong> Drift is normal. Plan for it. Classic machine learning models drift when data changes; LLM systems drift mostly because providers update models, people edit prompts, and old versions get retired. A pinned version, a fixed eval set and a change log catch most of it.</p>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Drift is normal, so plan for it. Classic machine learning models drift when the data or the world changes. LLM systems also drift when providers update or retire models and when people edit prompts and documents. Pick a threshold for each signal, decide in advance what happens when one trips, and give each system an owner. A drift alert with no agreed response just gets snoozed.</p>
 <p class="research-data-link">For list prices on the same agent workload across six tools, see the <a href="/research/llm-observability-cost-benchmark/">LLM observability cost benchmark</a>.</p>
 <h2 id="key-facts">Key facts</h2>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col"></th>
-<th scope="col"></th>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
 </tr>
 </thead>
 <tbody>
 <tr id="fact-1">
 <td>What it is</td>
-<td>A change in model results after launch, usually a decline</td>
+<td>A change in a model's results after launch, usually a decline</td>
 </tr>
 <tr id="fact-2">
-<td>Common types</td>
-<td>Data, concept, provider change, context, retirement</td>
+<td>Types</td>
+<td>Data, concept, label (prior), provider change, context, retirement</td>
 </tr>
 <tr id="fact-3">
-<td>Documented LLM example</td>
-<td>GPT-4 prime-number accuracy fell from 84% to 51%, March to June 2023</td>
+<td>Documented LLM case</td>
+<td>GPT-4 prime-number accuracy 84% (March 2023) to 51% (June 2023) (<a href="https://arxiv.org/abs/2307.09009">arXiv 2307.09009</a>, v1 July 18, 2023)</td>
 </tr>
 <tr id="fact-4">
-<td>Standard statistical tests</td>
-<td>PSI, Kolmogorov-Smirnov, chi-square, Wasserstein, Jensen-Shannon</td>
+<td>PSI rule of thumb</td>
+<td>Below 0.10 little change, 0.10 to 0.25 moderate, above 0.25 significant (<a href="https://ideas.repec.org/a/rsk/journ5/7725371.html">Yurdakul and Naranjo</a>)</td>
 </tr>
 <tr id="fact-5">
-<td>Typical default thresholds</td>
-<td>p-value 0.05 for tests; distance or PSI 0.1 (Evidently defaults)</td>
+<td>Evidently default thresholds</td>
+<td>PSI 0.1; p-value 0.05 for K-S, chi-square and Z-test; Wasserstein and Jensen-Shannon 0.1 (<a href="https://docs.evidentlyai.com/metrics/customize_data_drift">Evidently docs</a>, checked Dec 13, 2026)</td>
 </tr>
 <tr id="fact-6">
-<td>Notice before a model is retired</td>
-<td>At least 60 days (Anthropic's commitment)</td>
+<td>Retirement notice</td>
+<td>At least 60 days before Anthropic retires a publicly released model (<a href="https://platform.claude.com/docs/en/about-claude/model-deprecations">Anthropic</a>, checked Dec 13, 2026)</td>
 </tr>
 <tr id="fact-7">
-<td>Upcoming retirements</td>
-<td>Claude Sonnet 4.5 on November 30, 2026; Claude Opus 4.5 on January 22, 2027 (Anthropic)</td>
+<td>Next scheduled retirement</td>
+<td>Claude Opus 4.5 on January 22, 2027; Claude Sonnet 4.5 retired November 30, 2026 (same source)</td>
 </tr>
 <tr id="fact-8">
-<td>Governance reference</td>
-<td>NIST AI 600-1, July 2024, action GV-6.2-007 names drift</td>
+<td>Governance references</td>
+<td>NIST AI 600-1 action GV-6.2-007 names drift; SR 26-2 lists ongoing monitoring as a validation component but puts generative and agentic AI outside its scope</td>
 </tr>
 <tr id="fact-9">
-<td>Suggested eval set</td>
-<td>30 to 50 real tasks, re-run monthly</td>
+<td><b>lowob</b> eval set recommendation</td>
+<td>50 real cases, re-run monthly and before every model, prompt or document change</td>
 </tr>
 </tbody>
 </table></div>
-<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Key numbers: A change in model results after launch, usually a decline; Data, concept, provider change, context, retirement; GPT-4 prime-number accuracy fell from 84% to 51%, March to June 2023; PSI, Kolmogorov-Smirnov, chi-square, Wasserstein, Jensen-Shannon" decoding="async" loading="lazy" src="/assets/research/visuals/what-is-model-drift-at-a-glance.svg" width="1200" height="460"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: the key facts in this piece.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
-
 <h2 id="what-is-model-drift">What is model drift?</h2>
 <p>Model drift is the gap that opens between how a model performed when you tested it and how it performs now. Nothing has to break for this to happen. A lead-scoring model trained on last year's buyers will slowly misjudge this year's. An AI drafting agent can start writing longer, more cautious emails because the provider shipped a new version behind the same name.</p>
-<p>Drift matters commercially because it's quiet. The system still runs, the dashboard stays green, and the outcome numbers sag for weeks before anyone links the cause. The fix is rarely clever; it's routine measurement against a fixed baseline.</p>
+<p>Drift matters commercially because it's quiet. The system still runs, the dashboard stays green, and the outcome numbers sag for weeks before anyone links the cause. The fix is rarely clever. It's routine measurement against a fixed baseline, plus a record of what changed and when.</p>
+<p>Two terms come up constantly. A <strong>reference window</strong> is the period of data you trust, usually the one the model was validated on. An <strong>eval set</strong> (evaluation set) is a fixed list of real tasks with known good answers that you re-run to see whether behavior has moved. Some teams call a well-curated one a <a href="/research/what-is-a-golden-dataset/">golden dataset</a>.</p>
 <h2 id="what-are-the-types-of-model-drift">What are the types of model drift?</h2>
-<p>There are five types worth tracking. The first two come from classic machine learning; the last three cause most of the trouble in LLM systems.</p>
+<p>There are six types worth tracking. The first three come from classic machine learning. The last three are where LLM systems tend to change. <b>lowob</b>'s view is that in commercial AI they cause more of the trouble than shifts in the data do. That is a judgment; nobody has measured the share.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -79,15 +78,22 @@
 <tr>
 <td>Data drift (covariate shift)</td>
 <td>The inputs</td>
-<td>A new customer segment sends leads unlike past ones</td>
+<td>A new partner channel sends smaller companies than past leads</td>
 <td>Input distributions move against the reference window</td>
 <td>No</td>
 </tr>
 <tr>
 <td>Concept drift</td>
 <td>How inputs relate to outcomes</td>
-<td>A pricing change alters which signals predict a win</td>
+<td>A lead profile that used to convert at 10% now converts at 4% after a pricing change</td>
 <td>Accuracy falls while inputs look normal</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Label or prior drift</td>
+<td>The base rate of the outcome</td>
+<td>Churn jumps across all customers after a price change</td>
+<td>Track the outcome rate itself</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -113,18 +119,37 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Prediction drift</strong> (the model's outputs shifting) is a useful early signal across all five. If the share of leads scored "hot" jumps from 10% to 25% with no campaign to explain it, something drifted.</p>
-<blockquote>
-<p><strong>If you already know this:</strong> the 2023 Chen, Zaharia and Zou study is the clearest public case of provider drift. Between March and June 2023, GPT-4 became less willing to answer sensitive questions, both GPT-4 and GPT-3.5 made more formatting mistakes in generated code, and the authors traced many changes to GPT-4 following instructions less reliably. Same name, different behavior.</p>
-</blockquote>
+<p>Data drift is the early warning. Concept drift is the one that costs money, because the model keeps producing confident scores that no longer mean what they did.</p>
+<p>Prediction drift, the model's own outputs shifting, is a useful early signal across all six. If the share of leads scored above 70 jumps from 12% to 21% with no campaign to explain it, something drifted. The lead-scoring example below follows that exact case.</p>
+<h2 id="do-large-language-models-drift">Do large language models drift?</h2>
+<p>Yes, and the change often comes from outside the version you tested: providers update and retire models, your prompts get edited, the documents an agent retrieves change, and users start asking new kinds of questions.</p>
+<p>The clearest public case is a 2023 study by Chen, Zaharia and Zou, which compared the March and June 2023 versions of GPT-4 and GPT-3.5 (<a href="https://arxiv.org/abs/2307.09009">arXiv 2307.09009</a>, first posted July 18, 2023; the current version is v3, October 31, 2023). GPT-4's accuracy at identifying prime versus composite numbers fell from 84% to 51%.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="GPT-4's prime-number accuracy fell from 84% to 51% in three months. Horizontal bar chart of GPT-4 accuracy at telling prime from composite numbers: 84% for the March 2023 version and 51% for the June 2023 version." decoding="async" height="265" loading="lazy" src="/assets/research/batch-c/what-is-model-drift-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Chen, Zaharia and Zou, arXiv 2307.09009, abstract (checked Dec 13, 2026)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>The abstract reports more than one number. In June, GPT-4 was less willing to answer sensitive questions and opinion surveys, both models made more formatting mistakes in generated code, and GPT-4 followed instructions less reliably, which the authors name as a common factor behind many of the changes. It wasn't all decline: on multi-hop questions GPT-4 improved while GPT-3.5 got worse, and GPT-3.5 did much better on the prime task in June than in March. The abstract gives no exact GPT-3.5 figure, so the chart leaves it out.</p>
+<p>That mix is the practical lesson for anyone running an agent. A provider update can make one task better and another worse in the same release, so a single overall score hides it.</p>
 <h2 id="how-do-you-detect-model-drift">How do you detect model drift?</h2>
-<p>You detect drift by comparing "now" against a fixed reference, using the right method for the type. Statistical tests work for tabular inputs and scores; eval sets work for LLM output.</p>
+<p>You detect drift by comparing "now" against a fixed reference, using the right method for the type. There are two halves, and you need both.</p>
+<h3>Watch the inputs</h3>
+<p>Compare the distribution of each important input today with its distribution in the reference window. Start with the model's score and the five inputs that matter most to it. Monitoring every column buries the signal.</p>
+<ul>
+<li><strong>Population Stability Index (PSI)</strong> splits a variable into buckets and measures how much the share in each bucket moved. It's <a href="https://arxiv.org/abs/2303.01227">widely used in credit risk scoring</a> for population stability testing (du Pisanie, Allison, Budde and Visagie, March 2023).</li>
+<li><strong>Kolmogorov-Smirnov (K-S) test</strong> checks whether two numeric samples come from the same distribution. With large samples it flags tiny, harmless shifts, so pair it with a size measure such as PSI.</li>
+<li><strong>Category share</strong> works for categorical inputs: track the share of each category month to month.</li>
+</ul>
+<h3>Watch the results</h3>
+<p>Input checks can't tell you the model is wrong. Performance checks can, once real outcomes arrive, and those lag. A churn model learns the truth months later.</p>
+<ul>
+<li>Track the metric you validated on: accuracy, AUC, precision at your decision threshold, or forecast error.</li>
+<li>Check <strong>calibration</strong>, meaning whether predicted probabilities match reality. Of the cases the model scored at 70%, did about 70% happen? A model can rank well and still be badly calibrated.</li>
+<li>Use proxy signals while you wait for outcomes: early-stage conversion for lead scoring, analyst override rates for fraud, thumbs-down and escalations for a support agent.</li>
+</ul>
+<h3>Detection methods and their defaults</h3>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Method</th>
 <th scope="col">What it measures</th>
-<th scope="col">Good for</th>
+<th scope="col">Fits</th>
 <th scope="col">Default threshold (Evidently)</th>
 <th scope="col">Watch out for</th>
 </tr>
@@ -132,36 +157,43 @@
 <tbody>
 <tr>
 <td>Population Stability Index (PSI)</td>
-<td>How much a distribution has shifted, binned</td>
+<td>How much a binned distribution has shifted</td>
 <td>Scores and key features</td>
 <td>0.1</td>
 <td>Sensitive to how you bin</td>
 </tr>
 <tr>
-<td>Kolmogorov-Smirnov (KS) test</td>
+<td>Kolmogorov-Smirnov (K-S) test</td>
 <td>Largest gap between two numeric distributions</td>
-<td>Numeric features, small samples</td>
+<td>Numeric features, up to 1,000 rows</td>
 <td>p-value 0.05</td>
-<td>Flags tiny, harmless shifts on big samples</td>
+<td>Flags tiny shifts on big samples</td>
 </tr>
 <tr>
 <td>Chi-square test</td>
 <td>Shift in category frequencies</td>
-<td>Categorical features, small samples</td>
+<td>Categorical features with more than two labels, up to 1,000 rows</td>
 <td>p-value 0.05</td>
 <td>Needs enough counts per category</td>
 </tr>
 <tr>
+<td>Z-test</td>
+<td>Shift in a binary column</td>
+<td>Yes/no features, up to 1,000 rows</td>
+<td>p-value 0.05</td>
+<td>Binary columns only</td>
+</tr>
+<tr>
 <td>Wasserstein distance (normed)</td>
 <td>How far one distribution moved from another</td>
-<td>Numeric features, large samples</td>
+<td>Numeric features above 1,000 rows</td>
 <td>0.1</td>
-<td>Less intuitive to explain</td>
+<td>Harder to explain to a business owner</td>
 </tr>
 <tr>
 <td>Jensen-Shannon distance</td>
-<td>Similarity of two distributions, 0 to 1</td>
-<td>Categorical or numeric, large samples</td>
+<td>Similarity of two distributions</td>
+<td>Categorical features above 1,000 rows</td>
 <td>0.1</td>
 <td>Needs binning for numeric data</td>
 </tr>
@@ -170,11 +202,11 @@
 <td>Whether a model can tell old text from new</td>
 <td>Prompts, emails, tickets</td>
 <td>ROC AUC 0.55 (absolute version)</td>
-<td>Tells you that text changed, without saying why</td>
+<td>Says text changed, not why</td>
 </tr>
 <tr>
 <td>Fixed eval set</td>
-<td>Task success on 30 to 50 real cases</td>
+<td>Task success on real cases</td>
 <td>LLM agents and drafting tools</td>
 <td>Your own pass mark</td>
 <td>Must stay stable to be comparable</td>
@@ -188,25 +220,33 @@
 </tr>
 </tbody>
 </table></div>
-<p>Evidently's defaults change with sample size: for numeric columns it uses KS up to 1,000 rows and Wasserstein above that; for categorical columns, chi-square (or a Z-test for binary columns) up to 1,000 rows and Jensen-Shannon above. That's a sensible pattern, because p-value tests flag almost everything once samples get large.</p>
-<h2 id="worked-example-a-lead-scoring-model">Worked example: a lead-scoring model</h2>
-<p>Here's an illustration with made-up numbers. A B2B company scores inbound leads 0 to 100 and sends anything above 70 to sales.</p>
+<p>Evidently's defaults switch by sample size, as its <a href="https://docs.evidentlyai.com/metrics/customize_data_drift">documentation</a> describes (checked Dec 13, 2026). Numeric columns use K-S up to 1,000 rows and Wasserstein above. Categorical columns use a Z-test for binary columns and chi-square for more than two labels up to 1,000 rows, then Jensen-Shannon above. Text uses a domain classifier with a hypothesis test up to 1,000 rows and a plain domain classifier above. That's a sensible pattern, because p-value tests flag almost everything once samples get large. Evidently offers 20 drift methods in all, 18 tabular and 2 for text, and flags the whole dataset as drifted by default when at least half its columns drift.</p>
+<h3>How big should an LLM eval set be?</h3>
+<p><b>lowob</b> recommends 50 real cases, each with a written description of a good answer, re-run monthly and before every model, prompt or document change. Two earlier <b>lowob</b> pages said 30 to 50 and 50 to 200; this replaces both.</p>
+<p>The reason is arithmetic. With 50 cases, each one is worth 2 points of pass rate (100 ÷ 50 = 2), so the 5-point rollback threshold in the actions table below means three cases changing result, a 6-point move. With 30 cases, each is worth about 3.3 points and two cases flipping already crosses 5, which is noise as often as signal. Going to 200 halves each case again to half a point, but someone has to build and grade 200 expected answers, and in <b>lowob</b>'s view a set that size tends to stop being maintained. Fifty can come from one week of real work. If the pass rate swings without a change in the log, the set is too small for that system and it's time to add cases.</p>
+<p>Keep the set fixed for at least a quarter. If you rewrite cases every month, you're measuring your edits.</p>
+<h2 id="what-psi-value-means-drift-and-what-thresholds-do-tools-use">What PSI value means drift, and what thresholds do tools use?</h2>
+<p>The common rule of thumb reads PSI below 0.10 as little change, 0.10 to 0.25 as moderate change, and above 0.25 as significant change with action required. Yurdakul and Naranjo, writing in the Journal of Risk Model Validation, point out that these benchmarks are used without reference to error rates, meaning nobody tied them to how often they raise a false alarm or miss a real shift, and they study PSI's statistical properties to fill that gap (<a href="https://ideas.repec.org/a/rsk/journ5/7725371.html">abstract</a>).</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Evidently's default drift alert fires at a PSI of 0.10. Band chart of PSI: below 0.10 little change, 0.10 to 0.25 moderate, above 0.25 significant, with Evidently's default threshold of 0.10 marked in lime." decoding="async" height="339" loading="lazy" src="/assets/research/batch-c/what-is-model-drift-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Yurdakul and Naranjo (abstract); Evidently docs, checked Dec 13, 2026</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Tools pick their own lines. Evidently flags drift when PSI is at or above 0.1, the bottom edge of the "moderate" band, so it will alert earlier than a team reading the rule of thumb literally. Neither is wrong. Treat any threshold as a starting point and tune it against cases where you know performance dropped.</p>
+<h2 id="worked-example-how-does-drift-show-up-in-a-lead-scoring-model">Worked example: how does drift show up in a lead-scoring model?</h2>
+<p>This is an illustration with made-up numbers. A B2B company scores inbound leads 0 to 100 and sends anything above 70 to sales.</p>
 <ol>
-<li><strong>Reference window:</strong> the 5,000 leads from the quarter the model was validated. 12% scored above 70.</li>
-<li><strong>This month:</strong> 1,800 leads. 21% scored above 70.</li>
-<li><strong>Check inputs:</strong> PSI on "company size" comes out at 0.24, well above the 0.1 default. A new partner channel is sending smaller companies.</li>
-<li><strong>Check outcomes:</strong> only 9% of this month's "hot" leads booked a meeting, against 22% in the reference window.</li>
-<li><strong>Diagnosis:</strong> data drift (new segment) causing a calibration problem. The model was never trained on these companies.</li>
+<li><strong>Reference window:</strong> the 5,000 leads from the quarter the model was validated. 12% scored above 70, which is 600 leads (5,000 × 0.12).</li>
+<li><strong>This month:</strong> 1,800 leads. 21% scored above 70, which is 378 leads (1,800 × 0.21). The hot share rose by 9 points with no campaign behind it.</li>
+<li><strong>Check inputs:</strong> PSI on "company size" comes out at 0.24. That's above Evidently's 0.10 default and inside the 0.10 to 0.25 moderate band, just short of 0.25. A new partner channel is sending smaller companies.</li>
+<li><strong>Check outcomes:</strong> 9% of this month's hot leads booked a meeting, about 34 of 378 (378 × 0.09 = 34.02). In the reference window it was 22%, or 132 of 600 (600 × 0.22).</li>
+<li><strong>Diagnosis:</strong> data drift from a new segment, causing a calibration problem. A score of 70 no longer means what it did, because the model never saw these companies in training.</li>
 <li><strong>Fix:</strong> route partner-channel leads through a separate threshold until there are enough outcomes to retrain.</li>
 </ol>
-<p>The lesson: input drift told you where to look, but outcomes told you it mattered.</p>
-<h2 id="worked-example-an-llm-drafting-agent">Worked example: an LLM drafting agent</h2>
-<p>Another illustration. A sales team uses an agent to draft follow-up emails, with a fixed eval set of 40 real deals.</p>
+<p>Under the example thresholds below, a PSI of 0.24 alone would only trigger a check at the monthly review. The outcome check is what turned a "moderate" input shift into a fix this month. Input drift told you where to look; the results told you it mattered.</p>
+<h2 id="worked-example-how-does-drift-show-up-in-an-llm-drafting-agent">Worked example: how does drift show up in an LLM drafting agent?</h2>
+<p>Another illustration with made-up numbers. A sales team uses an agent to draft follow-up emails and keeps a 50-case eval set built from real deals.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Month</th>
-<th scope="col">Model</th>
+<th scope="col">Model and context</th>
 <th scope="col">Eval pass rate</th>
 <th scope="col">Average draft length</th>
 <th scope="col">Rep approval rate</th>
@@ -216,168 +256,203 @@
 <tr>
 <td>Month 1</td>
 <td>Pinned snapshot A</td>
-<td>36 of 40</td>
+<td>45 of 50 (90%)</td>
 <td>140 words</td>
 <td>78%</td>
 </tr>
 <tr>
 <td>Month 2</td>
 <td>Pinned snapshot A, playbook edited</td>
-<td>31 of 40</td>
+<td>39 of 50 (78%)</td>
 <td>145 words</td>
 <td>70%</td>
 </tr>
 <tr>
 <td>Month 3</td>
 <td>Upgraded to snapshot B, playbook restored</td>
-<td>37 of 40</td>
+<td>46 of 50 (92%)</td>
 <td>210 words</td>
 <td>74%</td>
 </tr>
 </tbody>
 </table></div>
-<p>Month 2 was context drift: the change log showed a playbook edit, and reverting it restored scores. Month 3 was a provider change: the pass rate held, but drafts got 50% longer and approval dipped. Without a pinned version and a log, both would have looked like "the AI got worse."</p>
+<p>Month 2 was context drift. The pass rate fell 12 points (90 minus 78), well past a 5-point rollback line, and the change log showed a playbook edit. Reverting it restored the scores.</p>
+<p>Month 3 was a provider change. The pass rate held at 92%, 2 points above month 1, but drafts got 50% longer ((210 - 140) ÷ 140 = 0.50) and rep approval sat 4 points below month 1. A pass-rate-only dashboard would have called month 3 a win. Without a pinned version, a change log and a length column, both months would have looked like "the AI got worse."</p>
 <h2 id="what-tools-detect-model-drift">What tools detect model drift?</h2>
-<p>Pick tools by what you run. This list is based on vendor documentation as of November 2026. The tools were not tested hands-on.</p>
+<p>Pick tools by what you run. This table is based on vendor documentation checked December 13, 2026; none of the tools were tested hands-on.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Tool</th>
 <th scope="col">Type</th>
 <th scope="col">What it does for drift</th>
-<th scope="col">Best for</th>
+<th scope="col">Fits when</th>
 <th scope="col">Note</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Evidently</td>
+<td><a href="https://docs.evidentlyai.com/metrics/customize_data_drift">Evidently</a></td>
 <td>Open-source library and platform</td>
-<td>18 tabular drift methods plus text drift, with size-based defaults</td>
-<td>Teams who want control and transparency</td>
-<td>Defaults are documented, so results are explainable</td>
+<td>20 drift methods (18 tabular, 2 text) with size-based defaults</td>
+<td>You want documented, explainable defaults</td>
+<td>Defaults change with library versions</td>
 </tr>
 <tr>
-<td>NannyML</td>
-<td>Open-source library</td>
-<td>Estimates performance without labels (CBPE for classification, DLE for regression)</td>
-<td>Models where outcomes arrive late</td>
-<td>CBPE works best when probabilities are well calibrated</td>
+<td><a href="https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html">NannyML</a></td>
+<td>Open-source library (docs v0.13.1)</td>
+<td>Estimates performance without labels: CBPE for classification, DLE for regression</td>
+<td>Outcomes arrive late</td>
+<td>Assumes calibrated probabilities and no concept drift</td>
 </tr>
 <tr>
-<td>Amazon SageMaker Model Monitor</td>
+<td><a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html">Amazon SageMaker Model Monitor</a></td>
 <td>Managed AWS service</td>
-<td>Data quality, model quality, bias drift and feature attribution drift</td>
-<td>Existing SageMaker customers</td>
-<td>AWS says it's no longer open to new customers and no new features are planned</td>
+<td>Data quality, model quality, bias drift and feature attribution drift monitors</td>
+<td>You're an existing SageMaker customer</td>
+<td>Closed to new customers; no new features planned</td>
 </tr>
 <tr>
-<td>Google Cloud Model Monitoring</td>
+<td><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview">Google Cloud Model Monitoring</a></td>
 <td>Managed service</td>
-<td>Scheduled or on-demand monitoring jobs for tabular models</td>
-<td>Teams already on Google Cloud</td>
-<td>Now documented under Gemini Enterprise Agent Platform</td>
+<td>On-demand or scheduled monitoring jobs for tabular models</td>
+<td>You're already on Google Cloud</td>
+<td>Documented under Gemini Enterprise Agent Platform</td>
 </tr>
 <tr>
 <td>LLM observability and eval platforms</td>
 <td>Managed or open source</td>
-<td>Traces, eval runs and scores over time for LLM apps</td>
-<td>Agents and drafting tools</td>
+<td>Traces, eval runs and scores over time</td>
+<td>You run agents and drafting tools</td>
 <td>Compared in the <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a></td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The <b>lowob</b> view:</strong> if you run LLM agents and not classic models, you don't need a statistical drift tool first. You need an eval set, pinned versions and a change log. Add statistical monitoring when you have a scoring model that makes thousands of decisions a month.</p>
-<h2 id="how-should-you-manage-model-drift">How should you manage model drift?</h2>
-<p>Managing drift is a routine. These six controls catch most of it.</p>
+<p>A few details matter when choosing. NannyML's CBPE (confidence-based performance estimation) estimates classification performance from the model's predicted probabilities, and its documentation lists the assumptions: well-calibrated probabilities (it can calibrate them on reference data), no concept drift, no shift into input regions never seen in training, and a large enough sample. The no-concept-drift assumption is the big one, since concept drift is the type that hurts most. DLE (direct loss estimation) trains a LightGBM "nanny model" to predict the monitored model's loss on each row, with similar assumptions.</p>
+<p>AWS's SageMaker page carries an undated notice that Model Monitor is no longer open to new customers. Existing customers can keep using it, and AWS says it keeps investing in security and availability but plans no new features. Google's documentation of its specific drift methods and default thresholds wasn't checked for this piece.</p>
+<p>For open-source options on the LLM side, see <a href="/research/open-source-llm-observability-tools/">open-source LLM observability tools</a>. For what they cost on the same workload, see the <a href="/research/llm-observability-cost-benchmark/">LLM observability cost benchmark</a>. If you score production answers with a second model, <a href="/research/llm-as-a-judge-explained/">LLM as a judge</a> covers how that works.</p>
+<p>The <b>lowob</b> view: if you run LLM agents and no classic scoring models, a statistical drift tool isn't the first purchase. An eval set, pinned versions and a change log come first. Add statistical monitoring when you have a scoring model making thousands of decisions a month.</p>
+<h2 id="what-should-happen-when-a-drift-alert-fires">What should happen when a drift alert fires?</h2>
+<p>Decide before it happens, write it down, and give it an owner. These are <b>lowob</b>'s example thresholds, a starting point to tune.</p>
 <div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Control</th>
-<th scope="col">What it involves</th>
-<th scope="col">What it catches</th>
+<th scope="col">Signal</th>
+<th scope="col">Example threshold</th>
+<th scope="col">Action</th>
+<th scope="col">Owner</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Pin versions</td>
-<td>Use a dated model snapshot in place of a floating alias</td>
-<td>Silent provider changes</td>
+<td>PSI on a key input</td>
+<td>0.10 to 0.25</td>
+<td>Check performance at the next monthly review</td>
+<td>Model owner</td>
 </tr>
 <tr>
-<td>Fixed eval set</td>
-<td>30 to 50 real tasks with expected outcomes, re-run monthly, kept stable for at least a quarter</td>
-<td>All five drift types</td>
+<td>PSI on a key input</td>
+<td>Over 0.25</td>
+<td>Investigate within a week; check performance</td>
+<td>Model owner</td>
 </tr>
 <tr>
-<td>Change log</td>
-<td>Dated record of every prompt, document and model change</td>
-<td>Context drift</td>
+<td>Accuracy or AUC</td>
+<td>Drops more than 5% from validation</td>
+<td>Retrain or recalibrate</td>
+<td>Model owner</td>
 </tr>
 <tr>
-<td>Outcome tracking</td>
-<td>Weekly approval, edit and win rates per agent</td>
-<td>Gradual decline</td>
+<td>Calibration</td>
+<td>Predicted vs actual off by more than 10 points in any band</td>
+<td>Recalibrate</td>
+<td>Model owner</td>
 </tr>
 <tr>
+<td>LLM eval set</td>
+<td>Pass rate drops more than 5 points after a change</td>
+<td>Roll back the change</td>
+<td>Whoever made the change</td>
+</tr>
+<tr>
+<td>Escalation rate</td>
+<td>Doubles week over week</td>
+<td>Review recent traffic and prompts</td>
+<td>Agent owner</td>
+</tr>
+<tr>
+<td>Provider deprecation notice</td>
+<td>Any</td>
+<td>Run the eval set on the replacement and book the switch before retirement</td>
 <td>Deprecation owner</td>
-<td>One person watches provider lifecycle pages</td>
-<td>Retirement</td>
-</tr>
-<tr>
-<td>Re-test on upgrade</td>
-<td>Run the eval set before switching versions</td>
-<td>Upgrade regressions</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Retirement is scheduled drift.</strong> Anthropic, for example, lists four lifecycle states (active, legacy, deprecated, retired), gives at least 60 days' notice before retiring a publicly released model, and says requests to retired models fail. On the Claude API, a call to a retired model returns a 404 error. Claude Sonnet 4.5 retires on November 30, 2026, and Claude Opus 4.5, deprecated on November 23, 2026, retires on January 22, 2027. Put those dates in a calendar, not a bookmark, and re-run your eval set on the replacement before the cut-off.</p>
-<p><strong>Governance expects it.</strong> NIST's Generative AI Profile (AI 600-1, July 2024) is voluntary US guidance. Its action GV-6.2-007 names drift and decay among the changes that vendor contracts should account for, including who is liable when a system changes over time.</p>
+<p>The last row is the one teams forget, because retirement is drift on a timetable. Anthropic's <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations">model deprecations page</a> (checked Dec 13, 2026) lists four lifecycle states: Active, Legacy, Deprecated and Retired. It commits to at least 60 days' notice before retiring a publicly released model, plus email to customers with active deployments. On the Claude API, a request to a retired model returns a 404 <code>not_found_error</code>.</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Claude Opus 4.5 retires January 22, 2027, 60 days after deprecation. Timeline of seven Claude API deprecations from Sonnet 3.7 in 2025 to Opus 4.5, each with 60 to 114 days between deprecation and retirement." decoding="async" height="485" loading="lazy" src="/assets/research/batch-c/what-is-model-drift-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Anthropic, Model deprecations, checked Dec 13, 2026</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Claude Sonnet 4.5 (<code>claude-sonnet-4-5-20250929</code>) was deprecated September 30, 2026 and retired November 30, 2026, with <code>claude-sonnet-5-5</code> as the replacement; Anthropic notes it's still available as a deprecated model on Amazon Bedrock. Claude Opus 4.5 (<code>claude-opus-4-5-20251101</code>, also the undated alias) was deprecated November 23, 2026 and retires January 22, 2027, replaced by <code>claude-opus-5-5</code>. As of December 13 it's the only retirement scheduled for 2027. Active models carry "not sooner than" dates instead, such as Opus 4.6 (not sooner than February 5, 2027) and Sonnet 4.6 (not sooner than February 17, 2027).</p>
+<p>In the chart, the gap from deprecation to retirement runs from 60 days to 114 days, and every one is at or above the 60-day minimum. Put those dates in a calendar with a named owner. For the switch itself, see <a href="/research/how-to-migrate-off-a-deprecated-ai-model/">how to migrate off a deprecated AI model</a> and the <a href="/research/model-retirement-playbook/">model retirement playbook</a>.</p>
+<h2 id="how-often-should-you-check-for-drift-and-what-do-regulators-expect">How often should you check for drift, and what do regulators expect?</h2>
+<p><b>lowob</b>'s default is monthly for most commercial AI, plus a re-run of the eval set before every model, prompt or document change. High-volume scoring models, fraud models and customer-facing agents justify weekly or daily checks on their inputs and outcomes. None of the guidance below sets a frequency.</p>
+<p><strong>US banks.</strong> The Federal Reserve's SR 26-2 lists conceptual soundness, outcomes analysis and ongoing monitoring as the components of validation, with no fixed frequency (<a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf">SR 26-2 attachment</a>). Its footnote 3 puts generative and agentic AI models outside its scope, though the letter says banks should still set controls for those tools through their own governance. By that footnote, SR 26-2 doesn't cover LLM monitoring. The OCC framework attached to its 2026-54 bulletin is closer: its performance monitoring covers accuracy, drift, behavioral consistency, vendor and model changes, and feedback loops, and it says adaptive models, retraining, prompt changes and vendor updates can all change behavior, with input drift monitoring able to catch degradation early (<a href="https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf">OCC framework</a>, pp. 9 to 10). More in <a href="/research/what-is-model-risk-management/">what is model risk management</a>, <a href="/research/sr-26-2-vs-sr-11-7/">SR 26-2 vs SR 11-7</a> and <a href="/research/model-risk-management-software/">model risk management software</a>.</p>
+<p><strong>UK financial services.</strong> In the Bank of England and FCA survey "Artificial intelligence in UK financial services - 2026," published October 26, 2026, 42% of firms named ongoing monitoring and drift detection as a governance challenge, the same share that named independent validation and change control (<a href="https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026">Bank of England</a>). 48% always run regression tests on high-materiality vendor updates, and another 25% usually do.</p>
+<p><strong>NIST.</strong> The Generative AI Profile (NIST AI 600-1, July 2024) has an action, GV-6.2-007 on page 22, on reviewing vendor contracts: avoid abrupt or arbitrary termination of critical generative AI services, and watch for terms that expand or delay liability. The factors it lists include clear assignment of liability for incidents and for changes to systems over time, "such as fine-tuning, drift, and decay" (<a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST AI 600-1</a>). On December 9, 2026 NIST released the initial public draft of the Super Intelligence Risk Management Framework (SI RMF 2.0, NIST SP 2400-101 ipd), which its cover calls the successor to AI RMF 1.0. The draft doesn't mention AI 600-1, and AI 600-1 hasn't been withdrawn. Comments are due February 8, 2027 (<a href="https://www.nist.gov/itl/si-risk-management-framework">NIST</a>). The details are in <a href="/research/what-is-the-nist-ai-risk-management-framework/">What is the NIST AI Risk Management Framework (AI RMF)?</a>.</p>
+<p><strong>Market direction.</strong> Gartner predicts that by 2028, 40% of organizations deploying AI will use AI observability tools to monitor model performance, and lists model drift among the risks those tools assess (<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-gartner-predicts-40-percent-of-organizations-deploying-ai-will-use-ai-observability-to-monitor-model-performance-by-2028">Gartner, May 12, 2026</a>). The release gives no current baseline. Gartner's <a href="https://www.gartner.com/en/documents/7387730">Market Guide for AI Evaluation and Observability Platforms</a> was published February 2, 2026.</p>
 <h2 id="what-wed-do">What <b>lowob</b> would do</h2>
 <ol>
-<li>List every model your team relies on, with its exact version string and its provider's retirement date.</li>
-<li>Build a 30 to 50 case eval set from real work this week, with what a good answer looks like.</li>
+<li>List every model and AI app your team relies on, with an owner, its exact version string and its provider's retirement date.</li>
+<li>Build a 50-case eval set from one week of real work, with a written description of a good answer for each case.</li>
 <li>Start a change log: date, what changed (model, prompt, document), who changed it.</li>
-<li>Re-run the eval set monthly and before every upgrade; record pass rate and output length.</li>
-<li>For scoring models, set PSI alerts on the score and your top five features at 0.1, then tune.</li>
+<li>Re-run the eval set monthly and before every change; record pass rate, output length and approval rate side by side.</li>
+<li>For scoring models, set PSI checks on the score and the top five inputs at 0.10, then tune against known drops.</li>
+<li>Copy the actions table above into each system's documentation, with names in the owner column.</li>
 </ol>
-<section class="bo-faq"><h2 id="common-questions">Common questions</h2><h3>What is model drift?</h3><p>
-Model drift is the gradual or sudden decline, or change, in a model's results after it goes live. It happens because the world, the inputs, or the model itself changes while the job stays the same.</p><h3>What causes model drift?</h3><p>
-Changes in incoming data or what it means, provider updates to the model behind an API, edits to prompts or retrieved documents, and model retirement. Most drift in commercial AI comes from the last three. The data is a smaller cause.</p><h3>What is the difference between data drift and concept drift?</h3><p>
-Data drift is a shift in the inputs, such as a new customer segment. Concept drift is a shift in how inputs relate to outcomes, such as a pricing change that alters which signals predict a win. You can see data drift without labels; concept drift usually needs outcomes.</p><h3>Do large language models drift?</h3><p>
-Their weights don't change on their own, but providers update and retire them, and your prompts and documents change. A 2023 study found GPT-4's accuracy on a prime-number task fell from 84% to 51% between its March and June versions.</p><h3>How do you detect model drift?</h3><p>
-For tabular models, compare recent inputs and predictions with a reference window using statistical tests such as PSI, Kolmogorov-Smirnov or Jensen-Shannon distance. For LLM systems, re-run a fixed set of real tasks on a schedule and track approval and outcome rates.</p><h3>What PSI value means drift?</h3><p>
-There's no universal cut-off. Evidently, a popular open-source library, uses 0.1 as its default PSI threshold. Treat any threshold as a starting point and tune it against cases where you know performance actually dropped.</p><h3>Can you detect drift without labels?</h3><p>
-Partly. Input and prediction drift can be measured without labels, and tools such as NannyML estimate classification performance from the model's own confidence scores. Confirm with real outcomes when they arrive.</p><h3>How often should you check for drift?</h3><p>
-Monthly is a sensible default for most commercial AI, plus a re-test before every model or prompt change. High-volume scoring models can justify daily or weekly checks.</p><aside class="research-next-action v2-article-action"><h2 id="next-move">Next move</h2><p>Pick your most-used AI workflow and build its 30-case eval set this week, starting from the guide to <a href="/research/what-is-a-golden-dataset/">what a golden dataset is</a>. Then choose where to run it from the <a href="/research/top-5-llm-observability-and-evaluation-platforms/">top 5 LLM observability and evaluation platforms</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&source=article"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span><a class="v2-secondary" href="/synapse/">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div></aside></section>
-<section class="kol-sources archive-sources"><h2 id="sources">Sources</h2><ul>
-<li><a href="https://arxiv.org/abs/2307.09009v2">Chen, Zaharia and Zou: How is ChatGPT's behavior changing over time? (arXiv, July 2023)</a></li>
-<li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST AI 600-1: Generative Artificial Intelligence Profile, July 2024</a></li>
-<li><a href="https://platform.claude.com/docs/en/about-claude/model-deprecations">Anthropic: Model deprecations</a></li>
-<li><a href="https://docs.evidentlyai.com/metrics/customize_data_drift">Evidently AI docs: customize data drift (methods and defaults)</a></li>
-<li><a href="https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html">NannyML docs: how performance estimation works</a></li>
-<li><a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html">AWS: Amazon SageMaker Model Monitor</a></li>
-<li><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview">Google Cloud: Introduction to Model Monitoring</a></li>
-</ul><p><em>Last checked November 28, 2026. Written by Chris Wells, <strong>lowob</strong>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<p>This is for teams with at least one model or agent in production. If you're still choosing your first AI tool, the eval set is the only part worth doing now.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is model drift?</h3><p>The change, usually a decline, in a model's results after it goes live. It happens because the inputs, the world the model predicts, or the model itself changes while the job stays the same.</p><h3>What causes model drift?</h3><p>Shifts in incoming data, changes in how inputs relate to outcomes, changes in the base rate of the outcome, provider updates to the model behind an API, edits to prompts or retrieved documents, and model retirement.</p><h3>What is AI drift?</h3><p>Usually the same thing as model drift, applied to AI systems built on large language models. It covers provider updates, prompt and document changes and retirements as well as data shifts.</p><h3>What is the difference between data drift and concept drift?</h3><p>Data drift is a shift in the inputs, such as a new customer segment. Concept drift is a shift in how inputs relate to outcomes, such as a pricing change that alters which signals predict a win. You can see data drift without labels; concept drift usually needs real outcomes.</p><h3>Do LLMs drift?</h3><p>Yes. A 2023 study found GPT-4's accuracy at identifying prime numbers fell from 84% to 51% between its March and June versions. Providers also retire models on a schedule, and your own prompts and documents change.</p><h3>How do you detect model drift?</h3><p>Compare recent inputs and predictions with a reference window using tests such as PSI, Kolmogorov-Smirnov or Jensen-Shannon distance, and track performance against real outcomes. For LLM systems, re-run a fixed eval set and track approval and escalation rates.</p><h3>What PSI value indicates drift?</h3><p>By the common rule of thumb, below 0.10 is little change, 0.10 to 0.25 is moderate and above 0.25 is significant. Evidently's default flags drift at 0.1. The bands have no error-rate basis, so tune them.</p><h3>Can you detect drift without labels?</h3><p>Partly. Input and prediction drift need no labels, and NannyML estimates classification performance from predicted probabilities. Its method assumes no concept drift, though, so confirm with real outcomes when they arrive.</p><h3>How often should you check for model drift?</h3><p>Monthly for most commercial AI, weekly or daily for high-volume or customer-facing systems, and before every model, prompt or document change.</p><h3>What happens when an AI model is retired?</h3><p>Calls to it stop working. On the Claude API a request to a retired model returns a 404 error. Anthropic gives at least 60 days' notice, so re-run your eval set on the replacement before the cut-off.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick your most-used AI workflow and write down its first 50 eval cases this week, starting from the guide to <a href="/research/what-is-a-golden-dataset/">what a golden dataset is</a>. If you run a scoring model, calculate PSI for its top five inputs against the validation quarter. Anything over 0.25 is worth a conversation.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchc-bc-01"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span><a class="v2-secondary" href="/contact/?offer=synapse&amp;source=batchc-bc-01">Or connect your tools with <span class="lk"><b>lowob</b> SYNAPSE</span> →</a></div><p><a href="/contact/?offer=read&amp;source=batchc-bc-01">Book <b>lowob</b> READ</a> for a one-hour review of where your models can drift and who owns each alert. Starts with a free one-hour consultation. Or <a href="/contact/?offer=synapse&amp;source=batchc-bc-01">connect your tools with <b>lowob</b> SYNAPSE</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://arxiv.org/abs/2307.09009" rel="noopener noreferrer" target="_blank">Chen, Zaharia and Zou: How is ChatGPT's behavior changing over time? (arXiv 2307.09009, v1 July 18, 2023; v3 October 31, 2023)</a></li>
+<li><a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" rel="noopener noreferrer" target="_blank">Anthropic: Model deprecations (checked Dec 13, 2026)</a></li>
+<li><a href="https://docs.evidentlyai.com/metrics/customize_data_drift" rel="noopener noreferrer" target="_blank">Evidently AI docs: Customize data drift (checked Dec 13, 2026)</a></li>
+<li><a href="https://ideas.repec.org/a/rsk/journ5/7725371.html" rel="noopener noreferrer" target="_blank">Yurdakul and Naranjo: Statistical properties of the population stability index, Journal of Risk Model Validation (abstract)</a></li>
+<li><a href="https://arxiv.org/abs/2303.01227" rel="noopener noreferrer" target="_blank">du Pisanie, Allison, Budde and Visagie: PSI in credit risk scoring (arXiv 2303.01227, March 2, 2023)</a></li>
+<li><a href="https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html" rel="noopener noreferrer" target="_blank">NannyML docs v0.13.1: How performance estimation works</a></li>
+<li><a href="https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html" rel="noopener noreferrer" target="_blank">AWS: Amazon SageMaker Model Monitor</a></li>
+<li><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview" rel="noopener noreferrer" target="_blank">Google Cloud: Model Monitoring overview</a></li>
+<li><a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf" rel="noopener noreferrer" target="_blank">Federal Reserve: SR 26-2 attachment</a></li>
+<li><a href="https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf" rel="noopener noreferrer" target="_blank">OCC: framework attached to bulletin 2026-54</a></li>
+<li><a href="https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026" rel="noopener noreferrer" target="_blank">Bank of England and FCA: Artificial intelligence in UK financial services - 2026 (October 26, 2026)</a></li>
+<li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" rel="noopener noreferrer" target="_blank">NIST AI 600-1: Generative Artificial Intelligence Profile (July 2024)</a></li>
+<li><a href="https://www.nist.gov/itl/si-risk-management-framework" rel="noopener noreferrer" target="_blank">NIST: SI Risk Management Framework (draft SI RMF 2.0, December 9, 2026)</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-12-gartner-predicts-40-percent-of-organizations-deploying-ai-will-use-ai-observability-to-monitor-model-performance-by-2028" rel="noopener noreferrer" target="_blank">Gartner press release: 40% of organizations deploying AI will use AI observability by 2028 (May 12, 2026)</a></li>
+<li><a href="https://www.gartner.com/en/documents/7387730" rel="noopener noreferrer" target="_blank">Gartner: Market Guide for AI Evaluation and Observability Platforms (February 2, 2026)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
 <h2 id="cite-this-heading">How to cite this</h2>
 <p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
-<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>What Is Model Drift? Types, Detection Methods and Tools</cite>. <b>lowob</b> RESEARCH. Published September 15, 2026, updated November 28, 2026. <a href="/research/what-is-model-drift/">https://lowob.com/research/what-is-model-drift/</a></p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Model Drift: Types, Detection, PSI Thresholds and Tools</cite>. <b>lowob</b> RESEARCH. Published September 15, 2026, updated December 13, 2026. <a href="/research/what-is-model-drift/">https://lowob.com/research/what-is-model-drift/</a></p>
 <details>
 <summary>BibTeX</summary>
 <pre><code>@online{lowob2026whatismodeldrift,
   author  = {Wells, Chris},
-  title   = {What Is Model Drift? Types, Detection Methods and Tools},
-  organization = {lowob},
-  date    = {2026-09-15},
-  urldate = {2026-11-28},
+  title   = {Model Drift: Types, Detection, PSI Thresholds and Tools},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
   url     = {https://lowob.com/research/what-is-model-drift/}
 }</code></pre>
 </details>
 <p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
 </section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
-<li>Nov 28, 2026: Added a five-type drift table with detection signals, a detection-methods table with documented default thresholds, two worked examples, a tools table, deprecation dates and an expanded FAQ.</li>
-<li>Nov 28, 2026: Edited and fact-checked before launch: replaced a past retirement example with the next two Anthropic retirements (Sonnet 4.5 on November 30, 2026; Opus 4.5 on January 22, 2027); added the 404 behavior for retired models; confirmed Evidently, NannyML, AWS, Google, NIST and Chen et al. figures against sources; added visual direction.</li>
-<li>Nov 17, 2026: Previous update.</li>
-</ul></details></section>
-</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-model-drift">What is model drift?</a></li><li><a href="#what-are-the-types-of-model-drift">What are the types of model drift?</a></li><li><a href="#how-do-you-detect-model-drift">How do you detect model drift?</a></li><li><a href="#worked-example-a-lead-scoring-model">Worked example: a lead-scoring model</a></li><li><a href="#worked-example-an-llm-drafting-agent">Worked example: an LLM drafting agent</a></li><li><a href="#what-tools-detect-model-drift">What tools detect model drift?</a></li><li><a href="#how-should-you-manage-model-drift">How should you manage model drift?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/top-5-llm-observability-and-evaluation-platforms/" style="--next-signal:#39FF14"><div><h2>LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-model-drift">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+<li>December 13, 2026: Rebuilt and merged with "How to detect model drift," which now redirects here. Claude Sonnet 4.5 moved to the past tense (retired November 30, 2026; still on Amazon Bedrock as deprecated). Added label drift, the inputs-and-results detection method, calibration and proxy signals, and the thresholds-and-actions table, now labeled as example thresholds with an owner column. Sourced the PSI bands to Yurdakul and Naranjo with their error-rate caveat, and added Evidently's 20 methods and dataset drift rule. Replaced two conflicting eval set sizes with one recommendation (50 cases) and the reasoning. Added NannyML's no-concept-drift assumption, the SR 26-2 scope limit, the OCC framework, the UK survey, Gartner's 2028 observability prediction and NIST's December 9 SI RMF 2.0 draft. Removed an 18%-to-60% Gartner figure the merged page cited through a vendor blog, because Gartner's own public material doesn't contain it. Corrected the Chen, Zaharia and Zou citation to v1 July 18, 2023. Labeled the claim that most commercial AI drift comes from provider, context and retirement changes as <b>lowob</b>'s view. Rebuilt all three charts.</li>
+<li>November 28, 2026: Added a five-type drift table, a detection-methods table with documented default thresholds, two worked examples, a tools table, deprecation dates and an expanded FAQ.</li>
+<li>November 17, 2026: Previous update.</li>
+<li>September 15, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-a-golden-dataset/">What is a golden dataset?</a></li>
+<li><a href="/research/top-5-llm-observability-and-evaluation-platforms/">Top 5 LLM observability and evaluation platforms</a></li>
+<li><a href="/research/how-to-migrate-off-a-deprecated-ai-model/">How to migrate off a deprecated AI model</a></li>
+<li><a href="/research/model-retirement-playbook/">Model retirement playbook</a></li>
+<li><a href="/research/what-is-model-risk-management/">What is model risk management?</a></li>
+<li><a href="/research/what-is-the-nist-ai-risk-management-framework/">What is the NIST AI Risk Management Framework (AI RMF)?</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-model-drift">What is model drift?</a></li><li><a href="#what-are-the-types-of-model-drift">What are the types of model drift?</a></li><li><a href="#do-large-language-models-drift">Do large language models drift?</a></li><li><a href="#how-do-you-detect-model-drift">How do you detect model drift?</a></li><li><a href="#what-psi-value-means-drift-and-what-thresholds-do-tools-use">What PSI value means drift, and what thresholds do tools use?</a></li><li><a href="#worked-example-how-does-drift-show-up-in-a-lead-scoring-model">Worked example: how does drift show up in a lead-scoring model?</a></li><li><a href="#worked-example-how-does-drift-show-up-in-an-llm-drafting-agent">Worked example: how does drift show up in an LLM drafting agent?</a></li><li><a href="#what-tools-detect-model-drift">What tools detect model drift?</a></li><li><a href="#what-should-happen-when-a-drift-alert-fires">What should happen when a drift alert fires?</a></li><li><a href="#how-often-should-you-check-for-drift-and-what-do-regulators-expect">How often should you check for drift, and what do regulators expect?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/top-5-llm-observability-and-evaluation-platforms/" style="--next-signal:#39FF14"><div><h2>LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-model-drift">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
 </body></html>

@@ -1,246 +1,282 @@
-# How Much Does an AI Credit Cost? 2027 Benchmarks
+# AI Credit Cost Index, Q1 2027: What One AI Credit and One AI Action Cost
 
 Source: https://lowob.com/research/ai-credit-cost-benchmarks-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
+Updated: 2026-12-13
 Function: Revenue
 
-> Summary: In December 2026 one AI credit costs $0.005 at Salesforce, about $0.008 at Microsoft in a pack ($0.01 pay-as-you-go) and $0.010 at HubSpot, while developer platforms price bigger units at $1 (a Braintrust credit, a LangSmith LSU). Multiplied by burn rates, one AI action costs from under a cent (a Microsoft classic answer) to $2.00 (a Salesforce conversation or a Zendesk pay-as-you-go resolution), and up to $10.00 for a HubSpot content piece. Compare cost per action, not per credit.
+> Summary: The lowob AI Credit Cost Index, Q1 2027 edition (checked December 13, 2026), prices 53 published meters from 12 vendors. One credit lists at $0.005 at Salesforce, $0.008 at Microsoft in a pack ($0.01 pay-as-you-go) and $0.010 at HubSpot, a median of $0.008. A resolved support conversation lists at $0.50 to $2.00, with a median of $0.87 across the four vendors that bill per resolution. The method is fixed, list prices only, and the dataset is a free CSV. Next update April 2027.
 
 <section id="answer">
 
-**One AI credit costs $0.005 at Salesforce, about $0.008 at Microsoft in a pack ($0.01 pay-as-you-go) and $0.010 at HubSpot, as of December 12, 2026. Developer platforms use bigger units: a Braintrust credit and a LangSmith LSU each cost $1. Per action, that works out to $0.008 for a simple answer, $0.50 to $2.00 for a finished support conversation and up to $10.00 for a piece of content.**
+**One AI credit lists at $0.005 at Salesforce, $0.008 at Microsoft in a pack ($0.01 pay-as-you-go) and $0.010 at HubSpot, a median of $0.008, as of December 13, 2026. A resolved support conversation lists at $0.50 to $2.00, with a median of $0.87 across the four vendors that bill per resolution. Developer platforms use bigger units: a Braintrust credit and a LangSmith LSU each cost $1.**
 
 </section>
 
-**IN SHORT:** Credit prices sit in a narrow band and cost per action doesn't. Burn rates (how many credits one action uses) turn sub-cent credits into actions that cost anywhere from $0.008 to $10.00. This page lists every published per-credit price, burn rate and effective cost that could be sourced, with a CSV you can download for your own model.
+**IN SHORT:** The **lowob** AI Credit Cost Index prices the same basket of AI meters every quarter with the same rules: list prices only, read on the vendor's own page, one row per vendor, unit and action. This Q1 2027 edition covers 53 meters from 12 vendors. Credit prices sit in a narrow band. The cost of a finished task does not, because burn rates (how many credits one action uses) turn sub-cent credits into actions that cost from under a cent to $10. The full dataset is a free CSV.
 
 ## Key facts
 
-| Fact | Detail |
-|---|---|
-| Salesforce Flex Credit | $0.005 ($500 per 100,000); 20 per action, 30 per voice action ([Salesforce](https://www.salesforce.com/agentforce/pricing/)) |
-| Salesforce per conversation | $2.00 per conversation, as an alternative to Flex Credits; the two cannot be mixed in one org ([Salesforce](https://www.salesforce.com/agentforce/pricing/)) |
-| Microsoft Copilot Credit | ~$0.008 in a $200, 25,000-credit pack; $0.01 pay-as-you-go ([Microsoft](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)) |
-| HubSpot Credit | $0.010; $10 per 1,000-credit pack ([HubSpot](https://www.hubspot.com/products/artificial-intelligence/credits)) |
-| Braintrust credit | $1 per credit past the plan; Starter includes 10 a month, Pro 100 ([Braintrust](https://www.braintrust.dev/pricing)) |
-| LangSmith LSU | 1 LangChain Standard Unit = $1.00; Tuned Evaluators 0.015 LSU per run ([LangChain](https://www.langchain.com/pricing)) |
-| Outcome prices | Fin $0.99 per outcome; Zendesk AR $1.50 committed, $2.00 pay-as-you-go ([Intercom](https://www.intercom.com/pricing), [Zendesk](https://www.zendesk.com/pricing/)) |
+| Index measure, Q1 2027 | Value | Range | Basis |
+|---|---|---|---|
+| Business-app credit price | $0.008 median | $0.005 to $0.010 | Salesforce, Microsoft, HubSpot, lowest list rate each |
+| Standard agent action | No median (two vendors) | $0.04 to $0.10 | Microsoft agent action at the pack rate, Salesforce standard action |
+| Resolved support conversation | $0.87 median | $0.50 to $2.00 | HubSpot, Help Scout, Fin, Zendesk; Salesforce per conversation shown, not counted |
+| Developer platform unit | $1.00 | $1.00 | Braintrust credit, LangSmith LSU |
+| Most expensive published task | $10.00 | | HubSpot content agent, one piece of content |
+| Meters in this edition | 53 | | 12 vendors, all checked December 13, 2026 |
+
+Sources for every row are in the [CSV](/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv) and under Sources below.
+
+## What changed since December 12
+
+This page was first published on December 12, 2026 as "How Much Does an AI Credit Cost? 2027 Benchmarks". It's now a named quarterly index with a fixed method. Every row was read again on December 13.
+
+- **No price in the December 12 dataset moved.** Salesforce, Microsoft, HubSpot, Fin, Zendesk, Braintrust, LangSmith, Langfuse and Datadog list the same rates as the day before.
+- **Twelve rows added**, bringing the dataset from 41 to 53: Help Scout's AI agent at $0.75 a resolution, Fin's $9.99 qualification outcome, Figma's subscription and pay-as-you-go credits, Clay's data credit, Braintrust's processed-data overage, LangSmith's Agent Server database compute, and a credit-price row for each vendor.
+- **One figure removed.** The December 12 page turned Microsoft's prepurchase discounts into a per-credit range of $0.0095 to $0.008. Microsoft's guide lists the discount tiers but doesn't state the base rate they apply to, so the range is gone and the tiers are quoted as published.
+- **Fin's owner is named in the vendor column.** Fin, the company formerly called Intercom, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Its price list is still separate.
 
 ## How much does one AI credit cost?
 
-Among the three large business-app credit systems, the range is half a cent to one cent.
+Among the three large business-app credit systems, one credit lists at half a cent to one cent. The index value is the median of each vendor's lowest list rate: $0.008.
 
-![One AI credit costs $0.005 to $0.010. Price of one AI credit, December 2026: Salesforce $0.005, Microsoft $0.008 in a pack and $0.010 pay-as-you-go, HubSpot $0.010](/assets/research/batch-a/ai-credit-cost-benchmarks-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: Salesforce Agentforce pricing, Microsoft Copilot Studio licensing guidance, HubSpot Credits page (Dec 12, 2026)*
+![A Salesforce Flex Credit is the cheapest listed credit, at $0.005. Horizontal bar chart of list price per AI credit on December 13, 2026: Salesforce $0.005, Microsoft pack $0.008, Microsoft pay-as-you-go $0.010, HubSpot $0.010, Figma subscription $0.024, Figma pay-as-you-go $0.030.](/assets/research/batch-e/ai-credit-cost-benchmarks-2027-1.svg)
+*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot and Figma pricing pages, checked December 13, 2026*
 
-| Credit | Price per credit | How you buy it |
-|---|---|---|
-| Salesforce Flex Credit | $0.005 | $500 per 100,000; Pre-Purchase, Pre-Commit or PayGo |
-| Microsoft Copilot Credit | ~$0.008 | $200 per 25,000-credit monthly pack, billed annually |
-| Microsoft Copilot Credit | $0.010 | Pay-as-you-go, billed in arrears |
-| HubSpot Credit | $0.010 | Per credit, or $10 per 1,000-credit capacity pack |
+| Credit | Price per credit | How you buy it | Checked |
+|---|---|---|---|
+| Salesforce Flex Credit | $0.005 | $500 per 100,000; Pre-Purchase, Pre-Commit or PayGo ([Salesforce](https://www.salesforce.com/agentforce/pricing/)) | December 13, 2026 |
+| Microsoft Copilot Credit, pack | $0.008 | $200 per 25,000-credit monthly pack ([Microsoft](https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio)) | December 13, 2026 |
+| Microsoft Copilot Credit, pay-as-you-go | $0.010 | Billed in arrears each month, no commitment ([Microsoft Copilot Credits Guide](https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide)) | December 13, 2026 |
+| HubSpot Credit | $0.010 | Per credit, or $10 per 1,000-credit pack ([HubSpot](https://www.hubspot.com/products/artificial-intelligence/credits)) | December 13, 2026 |
+| Figma AI credit, subscription | $0.024 | 5,000 for $120 a month in a shared pool ([Figma](https://www.figma.com/blog/updates-to-ai-credits-in-figma/)) | December 13, 2026 |
+| Figma AI credit, pay-as-you-go | $0.030 | 5,000 for $150, up to a spending limit ([Figma](https://www.figma.com/blog/updates-to-ai-credits-in-figma/)) | December 13, 2026 |
+| Clay data credit | from $0.05 | Published as a starting price; actions are a second currency ([Clay](https://www.clay.com/pricing)) | December 13, 2026 |
 
-Microsoft's rows need two footnotes.
+Per-credit figures for Microsoft packs and Figma are **lowob** arithmetic: pack price divided by credits.
 
-- **Microsoft has a license carve-out.** The billing page lists "No charge" on these meters when a user with a Microsoft 365 Copilot license runs the agent under their own identity in an employee-facing scenario. Customer-facing and autonomous agents still pay.
-- **Microsoft also discounts prepayment.** Its one-year Pre-Purchase Plan takes 5% to 20% off the $0.01 pay-as-you-go rate, depending on the tier. That puts a prepaid credit between $0.0095 and $0.008.
+Three footnotes matter more than the prices.
 
-HubSpot's pack doesn't save you anything. $10 per 1,000 is the same $0.010 per credit, so the pack only helps with budgeting.
+**Microsoft has a license carve-out.** Its billing page lists "No charge" on every meter when a user with a Microsoft 365 Copilot license runs the agent under their own identity in an employee-facing scenario. Customer-facing and autonomously triggered agents still pay ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), updated November 24, 2026).
+
+**Microsoft discounts prepayment by tier.** The one-year P3 prepurchase plan runs from 5% off for 300,000 credits to 20% off for 300 million ([Copilot Credits Guide](https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide)). The guide doesn't say which base rate the discount applies to, so the index doesn't convert the tiers into a per-credit price. Unused P3 credits expire at the end of the annual term.
+
+**HubSpot's pack buys headroom.** $10 per 1,000 is the same $0.010 per credit as overage. What the pack changes is the account limit, which HubSpot sets at 50% above total monthly credits ([HubSpot Knowledge Base](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)).
 
 ## How many credits does each action use?
 
-Burn rates are where vendors differ. These are the published rates as of December 12, 2026.
+Burn rates are where vendors differ. These are the published rates on December 13, 2026.
 
-**Microsoft Copilot Studio** ([billing page](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management) updated November 24, 2026):
+- **Microsoft Copilot Studio** (billing page updated November 24, 2026): classic answer 1 credit, generative answer 2, agent action 5, tenant graph grounding 10 per message, agent flow actions 13 per 100, content processing 8 per page, text and generative AI tools 1 per 10 responses (basic), 15 per 10 (standard) and 10 per 1,000 tokens (premium). Voice costs 10 credits a minute (classic), 35 (generative AI voice) or 75 (premium), with answers and actions included in the minute rate.
+- **Salesforce Agentforce:** 20 Flex Credits per standard action, 30 per voice action. The $2 conversation option has no burn rate, because one conversation is one unit.
+- **HubSpot:** customer agent 50 credits per resolution (messaging) or per minute (voice); prospecting agent 100 per lead; data agent 10 per response; nurture agent 10 per email; knowledge base agent 200 per article; revenue agent 500 per invoice; content agent 1,000 per piece of content.
 
-- Classic answer: 1 credit
-- Generative answer: 2 credits
-- Agent action: 5 credits
-- Tenant graph grounding: 10 credits per message
-- Agent flow actions: 13 credits per 100 actions
-- Content processing: 8 credits per page
-- Text and generative AI tools: 1 credit per 10 responses (basic), 15 per 10 (standard), 10 per 1,000 tokens (premium)
-- Voice: 10 credits per minute (classic), 35 (generative AI voice), 75 (premium), with answers and actions included in the minute rate
+## What does one AI action cost?
 
-**Salesforce Agentforce:** 20 Flex Credits per standard action, 30 per voice action. The $2 conversation option has no burn rate: one conversation is one unit.
+Effective cost is price per unit times units per action. Outcome-priced products are shown at their billed price. Answers are cheap and actions cost more: a Microsoft agent action costs five times a classic answer, and grounding a message in tenant data costs ten times. Content work burns the most, up to $10.00 for one HubSpot content piece.
 
-**HubSpot:** customer agent 50 credits per resolution (messaging) or per minute (voice); prospecting agent 100 per lead; data agent 10 per response; nurture agent 10 per email; knowledge base agent 200 per article; revenue agent 500 per invoice; content agent 1,000 per piece of content.
+The index table has one row per vendor, unit and action. Credit-price rows are in the table above; the other 46 are here, and each matches a row in the CSV.
 
-## What does one AI action actually cost?
+| Component | Vendor | Action | Unit | Price per unit | Units per action | Effective cost |
+|---|---|---|---|---|---|---|
+| Agent action | Salesforce | Agentforce standard action | Flex Credit | $0.005 | 20 | $0.10 |
+| Agent action | Salesforce | Agentforce Voice action | Flex Credit | $0.005 | 30 | $0.15 |
+| Agent action | Microsoft | Classic answer | Copilot Credit (pack) | $0.008 | 1 | $0.008 |
+| Agent action | Microsoft | Generative answer | Copilot Credit (pack) | $0.008 | 2 | $0.016 |
+| Agent action | Microsoft | Agent action | Copilot Credit (pack) | $0.008 | 5 | $0.04 |
+| Agent action | Microsoft | Tenant graph grounding (per message) | Copilot Credit (pack) | $0.008 | 10 | $0.08 |
+| Agent action | Microsoft | Agent flow actions (per 100) | Copilot Credit (pack) | $0.008 | 13 | $0.104 |
+| Agent action | Microsoft | Content processing (per page) | Copilot Credit (pack) | $0.008 | 8 | $0.064 |
+| Agent action | Microsoft | Text and generative AI tools premium (per 1,000 tokens) | Copilot Credit (pack) | $0.008 | 10 | $0.08 |
+| Agent action | Microsoft | Classic answer | Copilot Credit (pay-as-you-go) | $0.01 | 1 | $0.01 |
+| Agent action | Microsoft | Generative answer | Copilot Credit (pay-as-you-go) | $0.01 | 2 | $0.02 |
+| Agent action | Microsoft | Agent action | Copilot Credit (pay-as-you-go) | $0.01 | 5 | $0.05 |
+| Agent action | Microsoft | Tenant graph grounding (per message) | Copilot Credit (pay-as-you-go) | $0.01 | 10 | $0.10 |
+| Agent action | Microsoft | Text and generative AI tools basic (per 10 responses) | Copilot Credit (pack) | $0.008 | 1 | $0.008 |
+| Agent action | Microsoft | Text and generative AI tools standard (per 10 responses) | Copilot Credit (pack) | $0.008 | 15 | $0.12 |
+| Agent action | Microsoft | Classic voice (per minute) | Copilot Credit (pack) | $0.008 | 10 | $0.08 |
+| Agent action | Microsoft | GenAI voice (per minute) | Copilot Credit (pack) | $0.008 | 35 | $0.28 |
+| Agent action | Microsoft | Premium GenAI voice (per minute) | Copilot Credit (pack) | $0.008 | 75 | $0.60 |
+| Agent action | HubSpot | Data agent response | HubSpot Credit | $0.01 | 10 | $0.10 |
+| Agent action | HubSpot | Nurture agent email | HubSpot Credit | $0.01 | 10 | $0.10 |
+| Agent action | HubSpot | Prospecting agent lead | HubSpot Credit | $0.01 | 100 | $1.00 |
+| Support outcome | HubSpot | Resolved conversation (messaging) | HubSpot Credit | $0.01 | 50 | $0.50 |
+| Support outcome | HubSpot | Voice (per minute) | HubSpot Credit | $0.01 | 50 | $0.50 |
+| Support outcome | Help Scout | Resolution | Resolution | $0.75 | 1 | $0.75 |
+| Support outcome | Fin (Salesforce) | Resolution, procedure handoff, disqualification or self-serve routing | Fin outcome | $0.99 | 1 | $0.99 |
+| Support outcome | Fin (Salesforce) | Voice outcome | Fin Voice outcome | $1.99 | 1 | $1.99 |
+| Support outcome | Fin (Salesforce) | Qualification (call booked or trial started) | Fin outcome (qualification) | $9.99 | 1 | $9.99 |
+| Support outcome | Zendesk | Automated resolution | Automated resolution (committed) | $1.50 | 1 | $1.50 |
+| Support outcome | Zendesk | Automated resolution | Automated resolution (pay-as-you-go) | $2.00 | 1 | $2.00 |
+| Support outcome | Salesforce | Conversation (resolved or not) | Conversation | $2.00 | 1 | $2.00 |
+| Content task | HubSpot | Knowledge base agent article | HubSpot Credit | $0.01 | 200 | $2.00 |
+| Content task | HubSpot | Revenue agent invoice | HubSpot Credit | $0.01 | 500 | $5.00 |
+| Content task | HubSpot | Content agent piece of content | HubSpot Credit | $0.01 | 1,000 | $10.00 |
+| Developer meter | Braintrust | One credit past the plan allowance | Braintrust credit (overage) | $1.00 | 1 | $1.00 |
+| Developer meter | Braintrust | Score (Starter) | Score (overage) | $0.0025 | 1 | $0.0025 |
+| Developer meter | Braintrust | Score (Pro) | Score (overage) | $0.0015 | 1 | $0.0015 |
+| Developer meter | Braintrust | Processed data, one GB past 1 GB (Starter) | Processed data (overage) | $4.00 | 1 | $4.00 |
+| Developer meter | Braintrust | Processed data, one GB past 5 GB (Pro) | Processed data (overage) | $3.00 | 1 | $3.00 |
+| Developer meter | LangChain | Tuned Evaluator run | LSU (LangChain Standard Unit) | $1.00 | 0.015 | $0.015 |
+| Developer meter | LangChain | Agent Server runtime compute (per vCPU-hour) | LSU (LangChain Standard Unit) | $1.00 | 0.0675 | $0.0675 |
+| Developer meter | LangChain | Agent Server database compute (per vCPU-hour) | LSU (LangChain Standard Unit) | $1.00 | 0.177 | $0.177 |
+| Developer meter | LangChain | Sandbox compute (per vCPU-hour) | LSU (LangChain Standard Unit) | $1.00 | 0.0576 | $0.0576 |
+| Developer meter | Langfuse | 100,000 units | Unit (overage) | $0.00008 | 100,000 | $8.00 |
+| Developer meter | Datadog | 10,000 extra spans | LLM span (annual overage) | $0.00035 | 10,000 | $3.50 |
+| Developer meter | Datadog | 10,000 extra spans | LLM span (month-to-month overage) | $0.00042 | 10,000 | $4.20 |
+| Developer meter | Datadog | 10,000 extra spans | LLM span (on-demand overage) | $0.0005 | 10,000 | $5.00 |
 
-Multiply price per credit by credits per action. Outcome-priced products are shown at their billed price.
+*Table: **lowob** RESEARCH. Source: vendor pricing and billing pages checked December 13, 2026. Microsoft rows marked "pack" use the $0.008 pack rate. Langfuse and Datadog price blocks of events, so their "action" is a whole block.*
 
-![Cost per AI action runs from $0.008 to $2.00 across 14 actions. Two-panel bar chart, December 2026: eight actions under $0.20, from a Microsoft classic answer at $0.008 to a Salesforce voice action at $0.15, and six at $0.50 and up, from a HubSpot resolved conversation at $0.50 to a Salesforce conversation or Zendesk pay-as-you-go resolution at $2.00](/assets/research/batch-a/ai-credit-cost-benchmarks-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: vendor pricing and billing pages checked Dec 12, 2026; **lowob** calculation*
+## What does a resolved support conversation cost?
 
-Answers are cheap and actions cost more. A Microsoft agent action costs five times a classic answer, and grounding a message in tenant data costs ten times.
+$0.50 to $2.00 at list. Four vendors bill only when the AI finishes the job, and the median of their lowest rates is $0.87.
 
-Support prices converge around results. HubSpot's resolved conversation ($0.50), Fin's outcome ($0.99) and Zendesk's resolution ($1.50 to $2.00) all price a finished job. Salesforce's $2.00 conversation is different, because it counts once the customer sends a first message, resolved or not ([Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)).
+![HubSpot lists the lowest price for a resolved conversation, $0.50. Horizontal bar chart, December 13, 2026: HubSpot $0.50, Help Scout $0.75, Fin $0.99, Zendesk committed $1.50, Zendesk pay-as-you-go $2.00, Salesforce per conversation $2.00.](/assets/research/batch-e/ai-credit-cost-benchmarks-2027-2.svg)
+*Chart: **lowob** RESEARCH. Source: HubSpot, Help Scout, Fin, Zendesk and Salesforce pricing pages, checked December 13, 2026*
 
-Content work burns the most. HubSpot's revenue agent costs $5.00 per invoice and its content agent $10.00 per piece. Both sit off the chart but are in the table below.
+The outcome definitions differ, and that matters as much as the price.
 
-The chart shows 14 of the actions. The full dataset has 41 rows, and each one matches a row in the CSV:
+- **HubSpot** charges 50 credits ($0.50) per resolved conversation on the customer agent.
+- **Help Scout** charges $0.75 per resolution for its AI agent, and new accounts get three months of free unlimited resolutions ([Help Scout](https://www.helpscout.com/pricing/)).
+- **Fin** charges $0.99 per outcome, at most once per conversation, and nothing if Fin can't answer or the customer asks for a person. A qualification (a booked call or a started trial) costs $9.99, and a Fin Voice outcome $1.99. The minimum is $49 a month, which includes 50 outcomes ([Fin](https://fin.ai/pricing)).
+- **Zendesk** lists $1.50 per automated resolution committed and $2.00 pay-as-you-go ([Zendesk](https://www.zendesk.com/pricing/)). Since May 18, 2026, accounts on Zendesk's resolution tiers draw only verified resolutions from their allowance.
+- **Salesforce** charges $2.00 per conversation once the customer sends a first message, resolved or not ([Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)). That makes it a conversation price, so the index shows it beside the outcome prices and leaves it out of the median.
 
-| Vendor | Action | Unit | Price per unit | Units per action | Effective cost |
-|---|---|---|---|---|---|
-| Salesforce Agentforce | Agentforce standard action | Flex Credit | $0.005 | 20 | $0.10 |
-| Salesforce Agentforce | Agentforce Voice action | Flex Credit | $0.005 | 30 | $0.15 |
-| Salesforce Agentforce | Conversation (per-conversation option) | Conversation | $2.00 | 1 | $2.00 |
-| Microsoft Copilot Studio | Classic answer | Copilot Credit (pack) | $0.008 | 1 | $0.008 |
-| Microsoft Copilot Studio | Generative answer | Copilot Credit (pack) | $0.008 | 2 | $0.016 |
-| Microsoft Copilot Studio | Agent action | Copilot Credit (pack) | $0.008 | 5 | $0.04 |
-| Microsoft Copilot Studio | Tenant graph grounding (per message) | Copilot Credit (pack) | $0.008 | 10 | $0.08 |
-| Microsoft Copilot Studio | Agent flow actions (per 100) | Copilot Credit (pack) | $0.008 | 13 | $0.104 |
-| Microsoft Copilot Studio | Content processing (per page) | Copilot Credit (pack) | $0.008 | 8 | $0.064 |
-| Microsoft Copilot Studio | Text and generative AI tools basic (per 10 responses) | Copilot Credit (pack) | $0.008 | 1 | $0.008 |
-| Microsoft Copilot Studio | Text and generative AI tools standard (per 10 responses) | Copilot Credit (pack) | $0.008 | 15 | $0.12 |
-| Microsoft Copilot Studio | Text and generative AI tools premium (per 1,000 tokens) | Copilot Credit (pack) | $0.008 | 10 | $0.08 |
-| Microsoft Copilot Studio | Classic voice (per minute) | Copilot Credit (pack) | $0.008 | 10 | $0.08 |
-| Microsoft Copilot Studio | GenAI voice (per minute) | Copilot Credit (pack) | $0.008 | 35 | $0.28 |
-| Microsoft Copilot Studio | Premium GenAI voice (per minute) | Copilot Credit (pack) | $0.008 | 75 | $0.60 |
-| Microsoft Copilot Studio | Classic answer | Copilot Credit (pay-as-you-go) | $0.010 | 1 | $0.01 |
-| Microsoft Copilot Studio | Generative answer | Copilot Credit (pay-as-you-go) | $0.010 | 2 | $0.02 |
-| Microsoft Copilot Studio | Agent action | Copilot Credit (pay-as-you-go) | $0.010 | 5 | $0.05 |
-| Microsoft Copilot Studio | Tenant graph grounding (per message) | Copilot Credit (pay-as-you-go) | $0.010 | 10 | $0.10 |
-| HubSpot | Customer agent resolved conversation (messaging) | HubSpot Credit | $0.010 | 50 | $0.50 |
-| HubSpot | Customer agent voice (per minute) | HubSpot Credit | $0.010 | 50 | $0.50 |
-| HubSpot | Prospecting agent lead | HubSpot Credit | $0.010 | 100 | $1.00 |
-| HubSpot | Data agent response | HubSpot Credit | $0.010 | 10 | $0.10 |
-| HubSpot | Nurture agent email | HubSpot Credit | $0.010 | 10 | $0.10 |
-| HubSpot | Knowledge base agent article | HubSpot Credit | $0.010 | 200 | $2.00 |
-| HubSpot | Revenue agent invoice | HubSpot Credit | $0.010 | 500 | $5.00 |
-| HubSpot | Content agent piece of content | HubSpot Credit | $0.010 | 1,000 | $10.00 |
-| Intercom | Resolved chat outcome | Fin outcome | $0.99 | 1 | $0.99 |
-| Intercom | Resolved voice outcome | Fin Voice outcome | $1.99 | 1 | $1.99 |
-| Zendesk | Automated resolution | Automated resolution (committed) | $1.50 | 1 | $1.50 |
-| Zendesk | Automated resolution | Automated resolution (pay-as-you-go) | $2.00 | 1 | $2.00 |
-| Braintrust | One credit beyond plan allowance | Braintrust credit (overage) | $1.00 | 1 | $1.00 |
-| Braintrust | Score | Score (Starter overage) | $0.0025 | 1 | $0.0025 |
-| Braintrust | Score | Score (Pro overage) | $0.0015 | 1 | $0.0015 |
-| LangSmith | Tuned Evaluator run | LSU (LangChain Standard Unit) | $1.00 | 0.015 | $0.015 |
-| LangSmith | Agent Server runtime (per vCPU-hour) | LSU (LangChain Standard Unit) | $1.00 | 0.0675 | $0.0675 |
-| LangSmith | Sandbox compute (per vCPU-hour) | LSU (LangChain Standard Unit) | $1.00 | 0.0576 | $0.0576 |
-| Langfuse | 100k units | Unit (overage) | $0.00008 | 100,000 | $8.00 |
-| Datadog | 10k extra spans | LLM span (annual overage) | $0.00035 | 10,000 | $3.50 |
-| Datadog | 10k extra spans | LLM span (monthly overage) | $0.00042 | 10,000 | $4.20 |
-| Datadog | 10k extra spans | LLM span (on-demand overage) | $0.0005 | 10,000 | $5.00 |
+For the full support case with labor costs, see [per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/).
 
-Microsoft rows marked "pack" use the $0.008 pack rate. Langfuse and Datadog rows are priced per block of events (100,000 units and 10,000 spans), so their "action" here is a whole block of events.
+## How do you compare vendors with the index?
 
-## How do you compare vendors with these numbers?
+Price the whole task. Count the actions it takes, then multiply. A worked example, **illustrative**: a support conversation that needs two generated answers and one lookup or update.
 
-Price the whole task. Count the actions it takes, then multiply.
-
-Take a support conversation that needs two generated answers and one lookup or update:
-
-- **Microsoft:** 2 generative answers (4 credits) plus 1 agent action (5 credits) is 9 credits. That is $0.072 at the pack rate and $0.09 pay-as-you-go.
-- **Salesforce Flex Credits:** if the lookup and the reply are 2 standard actions, 40 credits is $0.20.
+- **Microsoft:** 2 generative answers (4 credits) plus 1 agent action (5 credits) is 9 credits. At $0.008 that's $0.072; at $0.01 pay-as-you-go, $0.09.
+- **Salesforce Flex Credits:** if the lookup and the reply are 2 standard actions (an assumption), 40 credits at $0.005 is $0.20.
 - **Salesforce per conversation:** $2.00, however many actions it takes.
-- **HubSpot:** $0.50, but only if the conversation is resolved.
+- **HubSpot:** $0.50, only if the conversation is resolved.
 - **Fin or Zendesk:** $0.99, or $1.50 to $2.00, again only for a resolution.
 
-Which unit to pick depends on the task.
+The unit to pick follows from the task.
 
-- **Pick a metered credit** (Microsoft, Salesforce Flex) when tasks are short and predictable. The unit cost is lowest, but you pay for every step, including the ones that end in an escalation.
-- **Pick an outcome price** (HubSpot, Fin, Zendesk) when you can't predict how many steps a task takes, or when you want the vendor to carry the cost of failed attempts.
-- **Pick a flat per-conversation price** only when conversations are long. At Salesforce list prices, $2.00 buys 400 Flex Credits, which is 20 standard actions. A conversation needs more than 20 actions before the flat price is the cheaper one.
-
-For the support case in full, with labor included, see [per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/).
+- A metered credit (Microsoft, Salesforce Flex) suits short, predictable tasks. The unit cost is lowest, but every step is billed, including steps that end in an escalation.
+- An outcome price (HubSpot, Help Scout, Fin, Zendesk) suits tasks where the number of steps is hard to predict, because the vendor carries the cost of failed attempts.
+- A flat per-conversation price only pays off on long conversations. At list, $2.00 buys 400 Flex Credits, which is 20 standard actions, so a conversation needs more than 20 actions before the flat price is cheaper.
 
 ## Why do AI credit units differ so much?
 
-Each vendor sizes its unit to its own product. Business apps meter many small actions, so they use sub-cent credits. Developer platforms meter compute, data and model calls, so they use larger units, often pegged to $1.
+Each vendor sizes its unit to its own product. Business apps meter many small actions, so they use sub-cent credits. Developer platforms meter compute, data and model calls, so their units are larger, often pegged to $1.
 
-- **Braintrust credit, $1.** Credits cover Loop, Patterns and features that use built-in models, such as Topics and playgrounds. Loop and Patterns use credits even with your own provider key. Starter includes 10 a month, Pro 100, then $1 each.
-- **LangSmith LSU, $1.** The LangChain Standard Unit meters Agent Server runtime (0.0675 LSU per vCPU-hour), sandbox compute (0.0576 LSU per vCPU-hour), Tuned Evaluators (0.015 LSU per run) and Fleet. Fleet includes 7 LSUs per organization a month on Developer and 37 on Plus.
-- **Raw units.** Some tools skip credits and price the event: [Langfuse](https://langfuse.com/pricing) at $8 per 100,000 units past the plan, [Datadog](https://www.datadoghq.com/pricing/?product=llm-observability) at $3.50 per 10,000 extra LLM spans on an annual plan.
+- **Braintrust credit, $1.** Credits cover Loop, Patterns and built-in-model features such as Topics and playgrounds, and Loop and Patterns use credits even with your own provider key. Starter includes 10 a month, Pro ($249 a month) 100, then $1 each ([Braintrust](https://www.braintrust.dev/pricing)).
+- **LangSmith LSU, $1.** The LangChain Standard Unit meters Agent Server runtime (0.0675 LSU per vCPU-hour), database compute (0.177), sandbox compute (0.0576) and Tuned Evaluators (0.015 LSU per run). Fleet includes 7 LSUs per organization a month on Developer and 37 on Plus ([LangChain](https://www.langchain.com/pricing)).
+- **Raw event units.** Some tools skip credits and price the event: Langfuse at $8 per 100,000 units past the plan ([Langfuse](https://langfuse.com/pricing)), Datadog at $3.50 per 10,000 extra LLM spans on an annual plan, $4.20 month to month and $5 on demand ([Datadog](https://www.datadoghq.com/pricing/?product=llm-observability)).
 
-**Converting vendor units to dollars.** One unit, one example action, one effective cost. Checked Dec 12, 2026.
-
-| Vendor | Unit | Price per unit | Example action | Units | Cost |
-|---|---|---|---|---|---|
-| Salesforce | Flex Credit | $0.005 | Agentforce action | 20 | $0.10 |
-| Microsoft | Copilot Credit | ~$0.008 | Agent action | 5 | ~$0.04 |
-| HubSpot | HubSpot Credit | $0.010 | Resolved conversation | 50 | $0.50 |
-| Braintrust | Braintrust credit | $1.00 | Overage credit | 1 | $1.00 |
-| LangSmith | LSU | $1.00 | Tuned Evaluator run | 0.015 | $0.015 |
-| Langfuse | Unit (overage) | $0.00008 | 100k units | 100,000 | $8.00 |
-| Datadog | LLM span (annual) | $0.00035 | 10k extra spans | 10,000 | $3.50 |
-
-*Table: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot, Braintrust, LangChain, Langfuse and Datadog pricing pages*
-
-A $1 credit is not 200 times more expensive than a $0.005 credit, because the two measure different things. The only number that compares across vendors is the cost of a finished task.
+A $1 credit costs 200 times a $0.005 credit and buys a different kind of work, so the only number that compares across vendors is the cost of a finished task. The [LLM observability pricing comparison](/research/llm-observability-pricing-compared/) prices the developer tools at volume.
 
 ## Download the data
 
-The full dataset is a CSV with one row per vendor and action: vendor, unit, price per unit, action, units per action, effective cost, source URL, the date it was checked and a short note.
+The dataset has one row per vendor, unit and action, 53 rows in this edition. Columns: edition, component (credit price, agent action, support outcome, content task, developer meter), vendor, product, unit, price per unit, action, units per action, effective cost, price basis, source URL, date checked, fact tag, change since the December 12 check, and a note.
 
-[Download ai-credit-benchmarks-2027.csv](/assets/research/batch-a/ai-credit-benchmarks-2027.csv)
+[Download ai-credit-cost-index-q1-2027.csv](/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv). Free to use with a link back to this page.
 
-**Method.** Prices come from each vendor's public pricing or billing page, checked December 12, 2026. Effective cost is price per unit times units per action. Microsoft rows use the $0.008 pack rate unless marked pay-as-you-go; the burn rates come from Microsoft Learn and the prices from Microsoft's licensing guidance. Only actions with a published burn rate are listed. Volume discounts, negotiated rates and included credits are excluded, so your effective price may be lower.
+## How the index is built
+
+The method is fixed, so editions can be compared. Any change to it is listed in the changelog before the edition that uses it.
+
+1. **Sources.** Every price comes from the vendor's own pricing page, billing documentation or help center, read on the date in the `checked_date` column. Nothing comes from sales calls, resellers, customer contracts or third-party trackers. Each row carries a tag: CONFIRMED (primary source read on the check date), REPORTED (named press), THIRD-PARTY or NOT PUBLISHED. All 53 rows in this edition are CONFIRMED.
+2. **List prices only.** Volume discounts, negotiated rates and included allowances are left out, so a buyer's real price may be lower.
+3. **Effective cost.** Price per unit times the vendor's published units per action. Only actions with a published burn rate are listed; no burn rate is estimated.
+4. **Headline measures.** Each measure uses one figure per vendor, the lowest list rate (pack or committed, where offered). A median is reported where three or more vendors publish; with fewer, the range is shown instead. Per-conversation prices that bill whether or not the task finishes are shown beside outcome prices and excluded from the outcome median.
+5. **Basket.** The same vendors and actions are rechecked each quarter. New vendors are added at the start of an edition and flagged in the change column; a vendor that withdraws a published price stays in the dataset as NOT PUBLISHED for one edition.
+6. **Cadence.** Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The Q2 2027 edition is due in April 2027 and will report each measure's change from this one.
+
+Read about review standards on [how **lowob** reviews](/how-we-review/). Spotted a price that has changed? [Send a correction](/contact/?offer=review&source=batche-f2a) and the row will be fixed and noted in the changelog.
 
 ## What **lowob** would do
 
 1. List your three highest-volume AI tasks and the actions each one takes.
 2. Price each task with the CSV: actions per task × units per action × price per unit.
 3. Ask each vendor to confirm the burn rate in writing, with notice before it changes.
-4. Recheck prices each quarter. Vendors revise these pages often; the changelog in [AI credits explained](/research/ai-credits-explained/) tracks what moved.
+4. For support, get the outcome definition in the order form, with a way to dispute counts.
+5. Recheck each quarter against the next edition. The rules behind overage and rollover are in [AI credits explained](/research/ai-credits-explained/).
 
 ## Common questions
 
 ### How much does one AI credit cost?
-$0.005 at Salesforce, about $0.008 at Microsoft in a pack, $0.01 at Microsoft pay-as-you-go and $0.010 at HubSpot, as of December 12, 2026.
+$0.005 at Salesforce, $0.008 at Microsoft in a pack, $0.01 at Microsoft pay-as-you-go and $0.010 at HubSpot, as of December 13, 2026. The index median is $0.008.
+
+### How much is 1 AI credit worth in dollars?
+It depends on the vendor. Business-app credits list at half a cent to one cent. Figma's credits list at $0.024 to $0.030, Clay's data credits from $0.05, and developer units such as a Braintrust credit or a LangSmith LSU at $1.
 
 ### What is the cost per AI action?
-Price per credit times credits per action. That is about $0.04 for a Microsoft agent action, $0.10 for a Salesforce standard action, $0.50 for a HubSpot resolved conversation and $0.99 for a Fin outcome.
+Price per credit times credits per action: about $0.04 for a Microsoft agent action at the pack rate, $0.10 for a Salesforce standard action, $0.50 for a HubSpot resolved conversation and $0.99 for a Fin outcome.
+
+### How much does a resolved support conversation cost?
+$0.50 at HubSpot, $0.75 at Help Scout, $0.99 with Fin and $1.50 to $2.00 per Zendesk automated resolution. Salesforce charges $2.00 per conversation, resolved or not.
+
+### What is the cheapest AI action?
+Among single agent responses, a Microsoft classic answer at about $0.008, and nothing when a Microsoft 365 Copilot licensed user runs the agent in an employee-facing scenario. Microsoft agent flow actions cost 13 credits per 100, about a tenth of a cent each.
 
 ### Why does a Braintrust credit cost $1?
-Braintrust sizes its credit to model-backed features like Loop and Patterns, where a business app sizes its credit to one small action. It's a different unit, so the two prices don't compare directly.
+Braintrust sizes its credit to model-backed features like Loop and Patterns, where a business app sizes its credit to one small action. The two prices measure different work.
 
 ### What is a LangSmith LSU?
 A LangChain Standard Unit, priced at $1.00. It meters Agent Server compute, sandboxes, Tuned Evaluators and Fleet.
 
-### What is the cheapest AI action?
-Among single agent responses, a Microsoft classic answer at about $0.008, and nothing when a Microsoft 365 Copilot licensed user runs the agent in an employee-facing scenario. Bulk meters go lower per item: Microsoft agent flow actions cost 13 credits per 100, about a tenth of a cent each.
-
-### How much does a resolved support conversation cost?
-About $0.50 at HubSpot, $0.99 with Fin and $1.50 to $2.00 per Zendesk automated resolution. Salesforce charges $2.00 per conversation, resolved or not.
+### How often is the AI Credit Cost Index updated?
+Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The next update is due in April 2027.
 
 ### Are AI credit prices negotiable?
-List prices rarely move much. Commit level, rollover and overage rates move more. See [AI credits explained](/research/ai-credits-explained/).
+List prices rarely move much. Commit level, rollover and overage rates move more. See [can you negotiate AI credits](/research/can-you-negotiate-ai-credits/).
 
 ## Next move
 
-Download the CSV, price your top task across two vendors, and see which unit is cheaper for your workload.
+Download the CSV, price your top task across two vendors, and see which unit is cheaper for your workload. The [AI Pricing Index](/research/ai-pricing-index/) covers how 26 AI products charge, and the [AI credit cost calculator](/research/ai-credit-cost-calculator/) runs the multiplication for you.
 
-[Book **lowob** READ](/contact/?offer=read&source=batcha-ba-n10) for a second opinion on your AI spend, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n10) to connect the tools you pick. Building a 2027 stack? Start with the free [stack builder](/synapse/stack/).
+[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batche-f2a) to choose and connect the tools that fit those numbers.
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n10).
+Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batche-f2a).
 
 ## Related research
 
 - [AI credits explained: what one costs, how they burn, and how to budget](/research/ai-credits-explained/)
 - [AI credit overages explained: what happens when you run out](/research/what-are-ai-credit-overages/)
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
-- [AI pricing statistics 2026](/research/ai-pricing-statistics-2026/)
-- [Per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/)
-- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
+- [AI SDR Pricing Index, Q1 2027](/research/ai-sdr-pricing-compared/)
+- [Do AI credits roll over?](/research/do-ai-credits-roll-over/)
+- [HubSpot credits explained](/research/hubspot-credits-explained/)
+- [Salesforce Agentforce pricing](/research/salesforce-agentforce-pricing/)
 
 ## Sources
 
+All read December 13, 2026, except the Salesforce Help article on conversation counting, read December 12, 2026.
+
 - [Salesforce: Agentforce pricing](https://www.salesforce.com/agentforce/pricing/)
 - [Salesforce Help: Agentforce Conversations billable usage types](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)
-- [Microsoft Learn: Copilot Studio billing rates and management](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management)
-- [Microsoft: Copilot Studio licensing guidance](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)
+- [Salesforce: Salesforce completes acquisition of Fin (September 10, 2026)](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)
+- [Microsoft Learn: Copilot Studio billing rates and management (updated November 24, 2026)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management)
+- [Microsoft: Copilot Studio pricing](https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio)
+- [Microsoft: Copilot Credits Guide](https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide)
 - [HubSpot: HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits)
-- [Intercom: Pricing](https://www.intercom.com/pricing). Intercom, renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)); its price list is still separate
+- [HubSpot Knowledge Base: Understand HubSpot Credits and billing (updated November 12, 2026)](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
+- [Fin: Pricing](https://fin.ai/pricing)
+- [Intercom Help: Fin pricing and outcome types](https://www.intercom.com/help/en/articles/8205718)
 - [Zendesk: Pricing](https://www.zendesk.com/pricing/)
+- [Help Scout: Pricing](https://www.helpscout.com/pricing/)
+- [Figma: Updates to AI credits in Figma](https://www.figma.com/blog/updates-to-ai-credits-in-figma/)
+- [Clay: Pricing](https://www.clay.com/pricing)
 - [Braintrust: Pricing](https://www.braintrust.dev/pricing)
 - [LangChain: LangSmith pricing](https://www.langchain.com/pricing)
 - [Langfuse: Pricing](https://langfuse.com/pricing)
 - [Datadog: Agent Observability pricing](https://www.datadoghq.com/pricing/?product=llm-observability)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## How to cite this
+
+Wells, C. (2026). *AI Credit Cost Index, Q1 2027*. **lowob** RESEARCH. Published December 12, 2026, updated December 13, 2026. https://lowob.com/research/ai-credit-cost-benchmarks-2027/
+
+## Changelog
+
+- December 13, 2026: Rebuilt as the AI Credit Cost Index, Q1 2027, with a fixed method, headline measures and a new CSV (ai-credit-cost-index-q1-2027.csv, 53 rows). All rows read again; no December 12 price changed. Added Help Scout, Fin qualification, Figma, Clay, Braintrust data overage and LangSmith database compute. Removed the derived Microsoft prepurchase range of $0.0095 to $0.008, because the base rate isn't stated. Next update April 2027.
+- December 12, 2026: First published as "How Much Does an AI Credit Cost? 2027 Benchmarks", with 41 rows.
+
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

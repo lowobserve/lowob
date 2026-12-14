@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>Credit-Based Pricing: How to Design AI Credits That Sell | lowob</title><link href="https://lowob.com/research/credit-based-pricing/" rel="canonical"/><link href="/research/credit-based-pricing/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="How to design a credit system for an AI product: credit value, rates per action, rollover, packs vs pay-as-you-go, caps and billing, with 7 vendor examples."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Credit-Based Pricing: How to Design AI Credits That Sell" property="og:title"/><meta content="Credits let one prepaid pool cover AI features with very different costs. Seven decisions decide whether customers trust them. Seven vendor designs compared." property="og:description"/><meta content="https://lowob.com/research/credit-based-pricing/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Credit-Based Pricing: How to Design AI Credits That Sell" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Credit-Based Pricing: How to Design AI Credits That Sell" name="twitter:title"/><meta content="Credits let one prepaid pool cover AI features with very different costs. Seven decisions decide whether customers trust them. Seven vendor designs compared." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><meta name="citation_title" content="Credit-Based Pricing: How to Design AI Credits That Sell"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/13"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/credit-based-pricing/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Credit-Based Pricing: How to Design AI Credits That Sell", "description": "How to design a credit system for an AI product: credit value, rates per action, rollover, packs vs pay-as-you-go, caps and billing, with 7 vendor examples.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/credit-based-pricing/", "url": "https://lowob.com/research/credit-based-pricing/", "citation": ["https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits", "https://docs.stripe.com/billing/subscriptions/usage-based", "https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026", "https://www.salesforce.com/agentforce/pricing/", "https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio", "https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide", "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management", "https://www.hubspot.com/products/artificial-intelligence/credits", "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing", "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/", "https://www.figma.com/blog/updates-to-ai-credits-in-figma/", "https://www.clay.com/pricing", "https://docs.lovable.dev/introduction/plans-and-credits"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Credit-Based Pricing: How to Design AI Credits That Sell", "item": "https://lowob.com/research/credit-based-pricing/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is credit-based pricing?", "acceptedAnswer": {"@type": "Answer", "text": "A model where customers buy or receive a balance of credits, and each action in the product uses up a published number of them. A rate card turns the credit into a price per action."}}, {"@type": "Question", "name": "How do credits work in software pricing?", "acceptedAnswer": {"@type": "Answer", "text": "The customer holds a balance. Each billable action deducts credits at the rate on the card. When the balance runs out, the product either bills overage, pauses, or lets an admin choose, depending on the seller's rules."}}, {"@type": "Question", "name": "How much should one AI credit cost?", "acceptedAnswer": {"@type": "Answer", "text": "There's no standard. Published list prices on December 13, 2026 ran from $0.005 at Salesforce to data credits from $0.05 at Clay. Peg yours to something easy, such as $0.01, and set the credits per action from your cost to serve."}}, {"@type": "Question", "name": "How do you sell AI credits?", "acceptedAnswer": {"@type": "Answer", "text": "Include a pool with the plan, sell packs or a subscription for more, and offer pay-as-you-go as a safety valve. Publish the rate per action and the expiry rule on the pricing page."}}, {"@type": "Question", "name": "What is an AI credit model?", "acceptedAnswer": {"@type": "Answer", "text": "Another name for credit-based pricing in AI products: a prepaid pool of credits covering several AI features at different rates. Salesforce, Microsoft, HubSpot, Figma, Clay and Lovable all publish one."}}, {"@type": "Question", "name": "Should AI credits expire?", "acceptedAnswer": {"@type": "Answer", "text": "Paid credits should last long enough to survive a quiet month. Lovable lets plan credits roll over for a fixed time and gives top-ups 12 months. Promotional credits usually carry an expiry, which Stripe's rules allow."}}, {"@type": "Question", "name": "Should pay-as-you-go cost more than a credit pack?", "acceptedAnswer": {"@type": "Answer", "text": "At three of the four vendors compared here, it does. Microsoft and Figma charge 25% more for pay-as-you-go, Clay 30% more for top-ups, and HubSpot charges the same for both."}}, {"@type": "Question", "name": "Can Stripe handle prepaid credits?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, through credit grants on metered prices. Grants don't apply to seat prices, one-off invoices or setup fees, and a customer can hold at most 100 unused grants. Stripe recommends Metronome for prepaid credits and burndown."}}, {"@type": "Question", "name": "What happens when a customer runs out of AI credits?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the design. Salesforce bills overage at the contracted rate, HubSpot pauses features at its account limit, Microsoft blocks agents at 125% of prepaid capacity without pay-as-you-go, and GitHub lets admins choose."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#ff6b35"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-credit-based-pricing" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-credit-based-pricing" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>Credit-Based Pricing: How to Design AI Credits That Sell</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">Dec 13, 2026</time> · 12-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="credit-based-pricing" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Credit-based pricing sells customers a prepaid unit, the credit, and each AI action uses up a published number of them. To design one, decide seven things: what a credit is worth, how many credits each action costs, whether unused credits expire, how packs, subscriptions and pay-as-you-go compare, what happens when the balance hits zero, how you'll change rates, and what your billing system has to track. On December 13, 2026, published prices ran from $0.005 a credit at Salesforce to data credits from $0.05 at Clay.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Credits solve a seller's problem. One pool can cover a cheap answer and an expensive agent run, priced differently, without a new line on the invoice for each. They create a buyer's problem, because the unit hides the price of the work. The designs that sell make the conversion easy (a credit pegged to a dollar, or an action that costs a round number), publish the rate per action, say plainly what expires, and put a cap or an alert in front of the customer before the bill does. The buyer's side of the same system is in <a href="/research/ai-credits-explained/">AI credits explained</a>.</p>
+<p>This page is for the seller: a founder, product lead or finance owner building a credit system. If you're the buyer trying to read someone else's, start with <a href="/research/ai-credits-explained/">AI credits explained</a>, the hub for this series, and the per-action numbers in <a href="/research/ai-credit-cost-benchmarks-2027/">AI credit cost benchmarks</a>.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Adoption</td>
+<td>29% of about 230 B2B software and AI companies use AI credits; 33% plan to within 6 to 12 months (<a href="https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Growth Unhinged</a>, survey April to May 2026)</td>
+</tr>
+<tr id="fact-2">
+<td>Lowest list price seen</td>
+<td>Salesforce Flex Credit, $500 per 100,000 ($0.005); one action is 20 credits (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>, checked December 13, 2026)</td>
+</tr>
+<tr id="fact-3">
+<td>Dollar-pegged design</td>
+<td>GitHub AI Credits: included credits equal the seat price in dollars, $19 Business and $39 Enterprise (<a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>, page copy dated December 1, 2026)</td>
+</tr>
+<tr id="fact-4">
+<td>Pack vs pay-as-you-go</td>
+<td>Microsoft $200 per 25,000 credits ($0.008) vs $0.01 pay-as-you-go; HubSpot $10 per 1,000 for both (<a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio">Microsoft</a>, <a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot</a>, checked December 13, 2026)</td>
+</tr>
+<tr id="fact-5">
+<td>Rollover</td>
+<td>Salesforce: none into the next term. HubSpot: expire monthly. Lovable: monthly plan credits roll over for a limited time (<a href="https://docs.lovable.dev/introduction/plans-and-credits">Lovable</a>, checked December 13, 2026)</td>
+</tr>
+<tr id="fact-6">
+<td>Billing system rule</td>
+<td>Stripe credit grants don't expire unless you set an expiry date, and apply only to metered prices (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe</a>, checked December 13, 2026)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-credit-based-pricing-and-why-do-ai-companies-use-it">What is credit-based pricing, and why do AI companies use it?</h2>
+<p>Credit-based pricing is a model where the customer buys or receives a balance of credits, and the product deducts credits each time it does billable work. The credit is the seller's own currency. A rate card (the published list of how many credits each action costs) turns it into a price per action.</p>
+<p>Stripe's billing documentation defines billing credits as prepaid or promotional usage credit given to a customer through a "credit grant", kept separate from the invoice balance and from cash balances (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe</a>). That separation matters later. Stripe's rules tie a credit to usage of your own products, as the billing-system section below sets out.</p>
+<p>AI companies use credits because their actions don't cost the same to serve. Salesforce sells one pool of Flex Credits that covers actions, prompts, translations and voice, with a standard action at 20 credits and a voice action at 30 (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>). One balance, several prices underneath. A new feature can get a rate on the card instead of a new SKU.</p>
+<p>It's spreading. In Kyle Poyar's Growth Unhinged survey of about 230 B2B software and AI companies, run April to May 2026, 29% use AI credits and another 33% plan to within 6 to 12 months (<a href="https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026">Growth Unhinged</a>). The newsletter is sponsored by Metronome, the Stripe product that Stripe recommends for prepaid credits.</p>
+<p>Credits aren't for every product. If your AI does one thing at a roughly even cost, charge for that thing directly, per document or per resolution, and skip the conversion step. Credits earn their complexity when you have three or more actions with costs far apart, or when you expect to add features faster than you can reprice. The wider choice between seats, usage, credits and outcomes is covered in <a href="/research/how-to-price-an-ai-product/">how to price an AI product</a> and <a href="/research/what-is-hybrid-pricing-for-ai/">hybrid pricing for AI</a>.</p>
+<h2 id="should-a-credit-be-worth-a-fixed-dollar-amount-or-an-abstract-unit">Should a credit be worth a fixed dollar amount or an abstract unit?</h2>
+<p>Peg it to a dollar if you can. The buyer does no conversion, finance can read the invoice, and the rate card reads as a price list.</p>
+<p>GitHub went furthest. Its AI Credits are used up by tokens at each model's published API rate, and the included credits equal the seat price in dollars: $19 on Business, $39 on Enterprise (<a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>). The blog post read for this page doesn't state a per-credit rate for usage beyond the pool, so check GitHub's plans page before quoting one.</p>
+<p>Salesforce uses an abstract unit but makes it easy to convert. At $0.005 a credit, one 20-credit action is $0.10. A buyer can hold that number in their head. That's the minimum bar for an abstract credit: at least one common action should land on a round dollar figure.</p>
+<p>Abstract units do give the seller room. You can change what a credit buys without changing what it costs, and you can run two currencies for two kinds of cost. Clay does this, with Actions and Data credits as separate balances. Its plan cards list Launch at 15,000 actions and 2,500 data credits for $167 a month, data credits from $0.05 and actions from under $0.01 (<a href="https://www.clay.com/pricing">Clay</a>, checked December 13, 2026). The cost of that room is trust. Buyers know the unit can move under them, and two currencies double the reading.</p>
+<p>Lovable shows what happens when a unit gets redefined. When it changed its credit system, it converted old balances at $0.25 a credit on Pro and $0.50 on Business (<a href="https://docs.lovable.dev/introduction/plans-and-credits">Lovable</a>). Those are conversion rates, published on the docs page. Lovable's plan prices aren't on that page.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Published credit prices run from $0.005 to $0.05 and up. Bar chart of list price per credit on December 13, 2026: Salesforce $0.005, Microsoft $0.008 pack and $0.010 PAYG, HubSpot $0.010, Figma $0.024 and $0.030, Clay data credits from $0.05." decoding="async" height="478" loading="lazy" src="/assets/research/batch-d/credit-based-pricing-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Salesforce, Microsoft, HubSpot, Figma and Clay pricing pages (checked Dec 13, 2026). Each credit buys different work, so price per credit doesn't compare across vendors; see <a href="/research/ai-credit-cost-benchmarks-2027/">cost per action</a>. Lovable's $0.25 and $0.50 are conversion rates, so they're left off. PAYG means pay-as-you-go.</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>The per-credit prices in the chart, with the arithmetic:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Unit</th>
+<th scope="col">Price per credit (USD)</th>
+<th scope="col">Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salesforce</td>
+<td>Flex Credit</td>
+<td>0.005</td>
+<td>$500 / 100,000</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td>Copilot Credit (pack)</td>
+<td>0.008</td>
+<td>$200 / 25,000</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td>Copilot Credit (pay-as-you-go)</td>
+<td>0.01</td>
+<td>Published</td>
+</tr>
+<tr>
+<td>HubSpot</td>
+<td>HubSpot credit</td>
+<td>0.010</td>
+<td>$10 / 1,000</td>
+</tr>
+<tr>
+<td>Figma</td>
+<td>AI credit (subscription)</td>
+<td>0.024</td>
+<td>$120 / 5,000</td>
+</tr>
+<tr>
+<td>Figma</td>
+<td>AI credit (pay-as-you-go)</td>
+<td>0.030</td>
+<td>$150 / 5,000</td>
+</tr>
+<tr>
+<td>Clay</td>
+<td>Data credit</td>
+<td>from 0.05</td>
+<td>Published "start at" price</td>
+</tr>
+<tr>
+<td>Lovable</td>
+<td>Credit (conversion rate)</td>
+<td>0.25 Pro / 0.50 Business</td>
+<td>Conversion of old balances, not a list price</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-many-credits-should-each-action-cost">How many credits should each action cost?</h2>
+<p>Price each action from its cost to serve plus your margin, then round to a credit count people can remember. Then publish the card.</p>
+<p>The vendors' rate cards show how wide the spread can be inside one product. Microsoft charges from 1 credit for a classic answer up to 10 credits per 1,000 tokens for premium AI tools (<a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn</a>). HubSpot runs from 10 credits for a data agent response or a nurture email up to 1,000 for a content piece (<a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot</a>). Lovable prices by complexity, for example 0.50 credits for a color change and 2.00 for a landing page with images, with Plan mode at 1 credit per message (<a href="https://docs.lovable.dev/introduction/plans-and-credits">Lovable</a>).</p>
+<p>Variable pricing like Lovable's is honest about cost but harder to predict. A fixed count per action, like HubSpot's, is easy to budget and puts the cost risk on you. Pick based on how much your cost per action swings. If the expensive run costs ten times the cheap one and you can't tell in advance which you'll get, a fixed rate either overcharges the cheap run or loses money on the costly one.</p>
+<p>Two smaller choices build trust. Clay doesn't charge for enrichments that return nothing, and a customer who brings their own API key skips data credits, though each run still counts as an action (<a href="https://www.clay.com/pricing">Clay</a>). Both tell the buyer the meter tracks value delivered. For how to define the event you count, see <a href="/research/usage-based-billing-meter-design/">usage-based billing meter design</a>.</p>
+<p>Here's a rate sheet built that way. It is illustrative. The credit is pegged at $0.01, like GitHub's dollar-based design, and the cost to serve each action is <b>lowob</b>'s assumption; no vendor published it.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">Credits charged</th>
+<th scope="col">Price to customer</th>
+<th scope="col">Assumed cost to serve</th>
+<th scope="col">Gross margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short answer</td>
+<td>2</td>
+<td>$0.02</td>
+<td>$0.004</td>
+<td>80%</td>
+</tr>
+<tr>
+<td>Research task</td>
+<td>25</td>
+<td>$0.25</td>
+<td>$0.07</td>
+<td>72%</td>
+</tr>
+<tr>
+<td>Agent workflow run</td>
+<td>100</td>
+<td>$1.00</td>
+<td>$0.35</td>
+<td>65%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Gross margin is (price minus cost) divided by price. Short answer: ($0.02 − $0.004) ÷ $0.02 = 80%. Research task: ($0.25 − $0.07) ÷ $0.25 = 72%. Agent run: ($1.00 − $0.35) ÷ $1.00 = 65%.</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="In this illustrative rate sheet, the agent run earns the least margin. Bar chart of gross margin per action at $0.01 a credit: short answer 80%, research task 72%, agent workflow run 65%. Costs are assumed." decoding="async" height="302" loading="lazy" src="/assets/research/batch-d/credit-based-pricing-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example (illustrative). Cost to serve is an assumption made for the example.</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>The heaviest action earns the thinnest margin, and in many AI products it's also the one usage grows into. Price the agent run with the most care, and recheck it each time the model underneath changes cost. The margin target itself is covered in <a href="/research/how-to-price-an-ai-product/">how to price an AI product</a>.</p>
+<h2 id="should-credits-roll-over-or-expire">Should credits roll over or expire?</h2>
+<p>Let paid credits live long enough that a customer never feels robbed, and expire free or promotional credits on a clear date. Salesforce and HubSpot don't carry unused credits into the next term or month, while Lovable and Clay let some carry over. At Lovable, bought top-ups last longer than plan credits.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Allowance period</th>
+<th scope="col">Unused allowance</th>
+<th scope="col">Bought credits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salesforce</td>
+<td>Contract term</td>
+<td>Doesn't carry into the next term</td>
+<td>Same rule</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td>Monthly packs; annual P3 pre-purchase</td>
+<td>Not stated for packs</td>
+<td>P3 credits expire at the end of the annual term</td>
+</tr>
+<tr>
+<td>HubSpot</td>
+<td>Monthly</td>
+<td>Expires each month</td>
+<td>Packs follow the monthly reset</td>
+</tr>
+<tr>
+<td>Lovable</td>
+<td>Monthly plus daily</td>
+<td>Monthly plan credits roll over: expire 2 months after issue (monthly plans) or 1 month after the annual period (annual); daily credits don't</td>
+<td>Top-ups last 12 months from purchase</td>
+</tr>
+<tr>
+<td>Clay</td>
+<td>Monthly</td>
+<td>Data credits roll over, but the page gives conflicting limits; actions reset</td>
+<td>Top-ups at a 30% premium</td>
+</tr>
+<tr>
+<td>Figma</td>
+<td>Monthly, per seat</td>
+<td>Not stated on the page read</td>
+<td>Subscription pool or pay-as-you-go</td>
+</tr>
+<tr>
+<td>Stripe credit grants (billing system)</td>
+<td>Set by you</td>
+<td>No expiry unless you set one</td>
+<td>Same</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources: <a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>, <a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Microsoft Copilot Credits Guide</a>, <a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing">HubSpot Knowledge Base</a>, <a href="https://docs.lovable.dev/introduction/plans-and-credits">Lovable</a>, <a href="https://www.clay.com/pricing">Clay</a>, <a href="https://www.figma.com/blog/updates-to-ai-credits-in-figma/">Figma</a>, <a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe</a>; all checked December 13, 2026.</p>
+<p>Clay is the warning. Its plan table says Flex keeps up to 1 month of credits and Launch and Growth keep 15% of annual credits. Its FAQ says Launch and Growth can build up to 2× the monthly amount, and Enterprise can roll over up to 15% of prior-year credits when renewing at an equal or higher commitment (<a href="https://www.clay.com/pricing">Clay</a>). Whichever is right, a buyer reading both can't tell. Write the rule once and link to it from everywhere else.</p>
+<p>Lovable's design suits lumpy usage. Plan credits roll over while the subscription is active, with a fixed life, and top-ups get a year. A customer who has a quiet month loses nothing, and the seller still clears old balances on a known schedule.</p>
+<p>Expiry rules go into the billing system as dates. In Stripe, a grant has an effective date and an optional expiry date, and when several grants apply Stripe uses them in this order: priority, then earliest expiry, then promotional before paid, then earliest effective date, then earliest created (<a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe</a>). Using the soonest-to-expire credits first is in the buyer's favor, so say on your pricing page that you do it. The buyer-side rules for 12 vendors are in <a href="/research/do-ai-credits-roll-over/">do AI credits roll over?</a>. How unused prepaid credits are treated in your accounts is a question for your accountant, and this page doesn't cover it.</p>
+<h2 id="how-should-packs-subscriptions-and-pay-as-you-go-be-priced-against-each-other">How should packs, subscriptions and pay-as-you-go be priced against each other?</h2>
+<p>Charge more for flexibility and less for commitment, and keep the gap small enough that pay-as-you-go stays a fair safety valve. On published prices the gap runs from zero to 30%.</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Off-plan credits cost 0% to 30% more; Clay's top-ups are highest. Bar chart of extra cost per credit outside the plan: HubSpot overage vs pack 0%, Microsoft PAYG vs pack 25%, Figma PAYG vs subscription 25%, Clay top-ups 30%." decoding="async" height="346" loading="lazy" src="/assets/research/batch-d/credit-based-pricing-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: HubSpot credits, Microsoft Copilot Studio pricing and Copilot Credits Guide, Figma AI credits blog, Clay pricing (checked Dec 13, 2026). Microsoft: $0.01 vs $0.008. Figma: $0.030 vs $0.024.</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>Each vendor uses the gap differently.</p>
+<ul>
+<li><strong>Microsoft</strong> sells a 25,000-credit monthly pack for $200 ($0.008 a credit) and pay-as-you-go at $0.01, 25% more. Its P3 annual pre-purchase adds a discount ladder from 5% at 300,000 credits to 20% at 300 million (<a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Microsoft Copilot Credits Guide</a>).</li>
+<li><strong>HubSpot</strong> charges $10 per 1,000 credits for packs and the same $0.010 for usage beyond them. Packs buy headroom against the account limit, with no discount (<a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot</a>).</li>
+<li><strong>Figma</strong>, from March 11, 2026, sells a shared monthly AI credits subscription (5,000 for $120, 7,500 for $180, 10,000 for $240) and pay-as-you-go up to a spending limit (5,000 for $150, 7,500 for $225, 10,000 for $300). That's $0.024 against $0.030 a credit (<a href="https://www.figma.com/blog/updates-to-ai-credits-in-figma/">Figma</a>).</li>
+<li><strong>Clay</strong> prices top-ups at a 30% premium on its Flex, Launch and Growth plans, and annual billing saves 10% (<a href="https://www.clay.com/pricing">Clay</a>).</li>
+<li><strong>Salesforce</strong> offers three ways to buy one credit: Pre-Purchase (pay upfront), Pre-Commit (billed monthly in arrears with a true-up at term end) and PayGo, and bills overage at the contracted rate (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>).</li>
+</ul>
+<p>Here's a pack design in the same illustrative rate sheet. Pay-as-you-go is $0.01 a credit. A 10,000-credit pack would cost $100 at that rate, so pricing it at $90 is 10% off ($0.009 a credit). Pay-as-you-go is then ($0.010 − $0.009) ÷ $0.009 = 11% above the pack rate, against 25% at Microsoft and Figma. A customer running 500 agent workflow runs a month uses 50,000 credits: $500 on pay-as-you-go or $450 in five packs. At the pack price the agent run sells for $0.90, and its margin falls from 65% to ($0.90 − $0.35) ÷ $0.90 = 61%.</p>
+<p>A small gap like that keeps pay-as-you-go from feeling like a penalty. A 25% to 30% gap pushes customers into commitments, which helps forecasting, but it also makes every overage feel like a fine. Pick based on whether you'd rather have predictable revenue or happy heavy users in year one. Salesforce's flat overage at the contracted rate sits at one end; Clay's 30% top-up premium sits at the other.</p>
+<h2 id="what-happens-when-a-customer-runs-out">What happens when a customer runs out?</h2>
+<p>Decide this before launch and put the switch in the customer's hands. The vendors read for this page do one of three things at zero: keep billing, pause, or let an admin choose.</p>
+<ul>
+<li><strong>Keep billing.</strong> Salesforce bills usage beyond the entitlement at the contracted rate, with no overage penalty (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>).</li>
+<li><strong>Pause.</strong> HubSpot sets the account limit at monthly credits plus 50%. At the limit, features that use credits pause until the next reset unless auto-upgrade is on, and billing contacts get alerts at 75%, 85% and 90% (<a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing">HubSpot Knowledge Base</a>). Microsoft blocks agents once a tenant reaches 125% of prepaid capacity, unless a pay-as-you-go plan is attached (<a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn</a>). At Lovable, building stops, AI features in deployed apps stop and Cloud-backed apps pause (<a href="https://docs.lovable.dev/introduction/plans-and-credits">Lovable</a>).</li>
+<li><strong>Admin's choice.</strong> GitHub lets admins set budgets at enterprise, cost center and user level, and choose whether to allow overage or cap it (<a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>).</li>
+</ul>
+<p>The admin's choice is the design to copy for business buyers. A hard stop that takes down a customer's live app is the most expensive outcome for both sides, because the customer's own users see it. Lovable softens one edge of this: a check-in pauses a Build message at 20 credits by default, so one long request stops for a check before it spends more.</p>
+<p>Alerts should fire before the money does. HubSpot's 75%, 85% and 90% steps are a fair default. The buyer-side view of overage is in <a href="/research/what-are-ai-credit-overages/">AI credit overages explained</a>, and forecasting a pool month by month is in <a href="/research/ai-credit-burndown/">AI credit burndown</a>.</p>
+<h2 id="how-do-you-change-a-credit-rate-without-breaking-trust">How do you change a credit rate without breaking trust?</h2>
+<p>Give notice and show customers what the change does to their own bill. If balances move to a new unit, convert them at a published rate. In <b>lowob</b>'s view, a surprise costs more trust than the new price does.</p>
+<p>Figma launched its AI credits subscription on March 11, 2026 and started enforcing seat credit limits on March 18, 2026, a week later. The post says plainly that Figma will enforce all seat credit limits (<a href="https://www.figma.com/blog/updates-to-ai-credits-in-figma/">Figma</a>). Customers had a way to buy more before the limit bit. The page doesn't show when it was published, so the actual notice period can't be counted from it.</p>
+<p>Lovable converted old balances into the new credit at stated rates, $0.25 a credit on Pro and $0.50 on Business (<a href="https://docs.lovable.dev/introduction/plans-and-credits">Lovable</a>). Publishing the rate lets a customer check that nothing was taken.</p>
+<p>The rate card itself needs a date on it. If a customer can't see what an action cost last month, they can't tell whether you changed it. For notice periods, shadow bills and grandfathering when moving customers onto a new model, see <a href="/research/seat-to-usage-pricing-migration/">seat to usage pricing migration</a>.</p>
+<h2 id="what-does-your-billing-system-need-to-support-credits">What does your billing system need to support credits?</h2>
+<p>It needs a ledger of grants with dates, a meter that reports usage, rules for which balance burns first, and a view the customer can check. Stripe's documentation shows the constraints a team billing on Stripe will meet.</p>
+<ul>
+<li><strong>Metered prices only.</strong> Stripe credit grants apply only to metered prices that report usage through Meters. They don't apply to licensed (seat) prices, one-off invoices or setup fees.</li>
+<li><strong>Dates and expiry.</strong> Grants can have an effective date and an expiry date. Credits don't expire unless you set the expiry field.</li>
+<li><strong>Burn order.</strong> Priority, then earliest expiry, then promotional before paid, then earliest effective date, then earliest created.</li>
+<li><strong>Timing.</strong> Grants apply after discounts and before tax, and only when an invoice is finalized. A customer can hold at most 100 unused grants. Grants sit on an append-only ledger.</li>
+<li><strong>Allowed uses.</strong> Stripe allows credits for prepayment and for free promotional credit, usually with an expiry. It prohibits using them as gift cards, as stored value not tied to your own products, to pay third parties, or linked to digital wallets.</li>
+</ul>
+<p>All from <a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits">Stripe's billing credits documentation</a>. Those are Stripe's own platform rules, and other billing systems set their own.</p>
+<p>Two consequences follow. Because credits apply at invoice finalization, the balance a customer sees mid-month is best taken from your meter, so build that view yourself. And because grants don't cover seat prices, a hybrid plan (seat plus credits) needs the seat billed one way and the credits another. Stripe also names Metronome, now part of Stripe, as its recommended platform for prepaid credits and credit burndown (<a href="https://docs.stripe.com/billing/subscriptions/usage-based">Stripe</a>). Other options are compared in <a href="/research/usage-based-billing-platforms/">usage-based billing platforms</a>.</p>
+<h2 id="which-credit-designs-should-you-copy">Which credit designs should you copy?</h2>
+<p>Copy the specific feature that fits your buyer.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Design</th>
+<th scope="col">Vendor</th>
+<th scope="col">Copy it if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Credit pegged to a dollar; included credits equal the seat price</td>
+<td>GitHub</td>
+<td>Your buyers are finance-led and you bill model usage at a known rate</td>
+</tr>
+<tr>
+<td>Abstract credit where one action is a round number ($0.10)</td>
+<td>Salesforce</td>
+<td>You need room to add features but want a price a buyer can remember</td>
+</tr>
+<tr>
+<td>Pack price equal to overage price</td>
+<td>HubSpot</td>
+<td>You want packs to set the limit without discounting</td>
+</tr>
+<tr>
+<td>Volume discount ladder for annual prepayment, 5% to 20%</td>
+<td>Microsoft</td>
+<td>You sell to large accounts that want to prepay for a year</td>
+</tr>
+<tr>
+<td>Plan credits that roll over with a fixed life; top-ups last 12 months</td>
+<td>Lovable</td>
+<td>Your usage is lumpy month to month</td>
+</tr>
+<tr>
+<td>No charge when an action returns nothing</td>
+<td>Clay</td>
+<td>Your actions can fail through no fault of the customer</td>
+</tr>
+<tr>
+<td>Admin chooses cap or overage, budgets per user</td>
+<td>GitHub</td>
+<td>Your buyer has many users and one budget owner</td>
+</tr>
+</tbody>
+</table></div>
+<p>Clay also shows what to avoid: rollover rules and prices that disagree on the same page. Its FAQ says Launch is "starting at $185/mo" and Growth "starting at $495/mo", against $167 and $446 on the plan cards (<a href="https://www.clay.com/pricing">Clay</a>, checked December 13, 2026).</p>
+<h2 id="what-wed-do">What <b>lowob</b> would do</h2>
+<ol>
+<li>Peg the credit to a dollar, or make the most common action cost a round amount.</li>
+<li>Build the rate card from cost to serve plus a margin floor, and price the heaviest action with the most care.</li>
+<li>Let paid credits roll over for at least one period with a fixed expiry date, and use soonest-to-expire credits first.</li>
+<li>Keep pay-as-you-go within about 10% to 25% of the pack rate, and say which you chose and why.</li>
+<li>Ship alerts at 75%, 85% and 90%, and let the admin choose between a cap and overage.</li>
+<li>Date every version of the rate card, and convert old balances at a published rate when you change it.</li>
+</ol>
+<p>Test the price on new customers before you move existing ones. The <a href="/research/ai-pricing-calculator/">AI pricing calculator</a> runs the margin math for your own numbers.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is credit-based pricing?</h3><p>A model where customers buy or receive a balance of credits, and each action in the product uses up a published number of them. A rate card turns the credit into a price per action.</p><h3>How do credits work in software pricing?</h3><p>The customer holds a balance. Each billable action deducts credits at the rate on the card. When the balance runs out, the product either bills overage, pauses, or lets an admin choose, depending on the seller's rules.</p><h3>How much should one AI credit cost?</h3><p>There's no standard. Published list prices on December 13, 2026 ran from $0.005 at Salesforce to data credits from $0.05 at Clay. Peg yours to something easy, such as $0.01, and set the credits per action from your cost to serve.</p><h3>How do you sell AI credits?</h3><p>Include a pool with the plan, sell packs or a subscription for more, and offer pay-as-you-go as a safety valve. Publish the rate per action and the expiry rule on the pricing page.</p><h3>What is an AI credit model?</h3><p>Another name for credit-based pricing in AI products: a prepaid pool of credits covering several AI features at different rates. Salesforce, Microsoft, HubSpot, Figma, Clay and Lovable all publish one.</p><h3>Should AI credits expire?</h3><p>Paid credits should last long enough to survive a quiet month. Lovable lets plan credits roll over for a fixed time and gives top-ups 12 months. Promotional credits usually carry an expiry, which Stripe's rules allow.</p><h3>Should pay-as-you-go cost more than a credit pack?</h3><p>At three of the four vendors compared here, it does. Microsoft and Figma charge 25% more for pay-as-you-go, Clay 30% more for top-ups, and HubSpot charges the same for both.</p><h3>Can Stripe handle prepaid credits?</h3><p>Yes, through credit grants on metered prices. Grants don't apply to seat prices, one-off invoices or setup fees, and a customer can hold at most 100 unused grants. Stripe recommends Metronome for prepaid credits and burndown.</p><h3>What happens when a customer runs out of AI credits?</h3><p>It depends on the design. Salesforce bills overage at the contracted rate, HubSpot pauses features at its account limit, Microsoft blocks agents at 125% of prepaid capacity without pay-as-you-go, and GitHub lets admins choose.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Write your rate card on one page this week: credit value, credits per action, cost to serve, margin, expiry rule and what happens at zero. If any line is hard to write, that's the line your customers will ask about. The buyer's side of the same system is in <a href="/research/ai-credits-explained/">AI credits explained</a>.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchd-bd-03"><span class="offer-label">Book <span class="lk"><b>lowob</b> READ</span> →</span></a></span></div><p><a href="/contact/?offer=read&amp;source=batchd-bd-03">Book <b>lowob</b> READ</a> for a one-hour review of your credit design and rate card before it goes live.</p><p>Building a billing or pricing tool that belongs here? <a href="/contact/?offer=review&amp;source=batchd-bd-03">Suggest it for review</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits" rel="noopener noreferrer" target="_blank">Stripe Docs: Billing credits</a> (checked December 13, 2026)</li>
+<li><a href="https://docs.stripe.com/billing/subscriptions/usage-based" rel="noopener noreferrer" target="_blank">Stripe Docs: Usage-based billing</a> (checked December 13, 2026)</li>
+<li><a href="https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026" rel="noopener noreferrer" target="_blank">Growth Unhinged: The state of B2B monetization in 2026</a> (sponsored by Metronome; checked December 13, 2026)</li>
+<li><a href="https://www.salesforce.com/agentforce/pricing/" rel="noopener noreferrer" target="_blank">Salesforce: Agentforce pricing</a> (checked December 13, 2026)</li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio" rel="noopener noreferrer" target="_blank">Microsoft: Copilot Studio pricing</a> (checked December 13, 2026)</li>
+<li><a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide" rel="noopener noreferrer" target="_blank">Microsoft: Copilot Credits Guide</a> (checked December 13, 2026)</li>
+<li><a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management" rel="noopener noreferrer" target="_blank">Microsoft Learn: Copilot Studio billing rates and management (updated November 24, 2026)</a> (checked December 13, 2026)</li>
+<li><a href="https://www.hubspot.com/products/artificial-intelligence/credits" rel="noopener noreferrer" target="_blank">HubSpot: HubSpot Credits</a> (checked December 13, 2026)</li>
+<li><a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing" rel="noopener noreferrer" target="_blank">HubSpot Knowledge Base: Understand HubSpot Credits and billing</a> (checked December 13, 2026)</li>
+<li><a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener noreferrer" target="_blank">GitHub Blog: GitHub Copilot is moving to usage-based billing</a> (page copy dated December 1, 2026)</li>
+<li><a href="https://www.figma.com/blog/updates-to-ai-credits-in-figma/" rel="noopener noreferrer" target="_blank">Figma Blog: Updates to AI credits in Figma</a> (checked December 13, 2026; publication date not shown)</li>
+<li><a href="https://www.clay.com/pricing" rel="noopener noreferrer" target="_blank">Clay: Pricing</a> (checked December 13, 2026)</li>
+<li><a href="https://docs.lovable.dev/introduction/plans-and-credits" rel="noopener noreferrer" target="_blank">Lovable Docs: Plans and credits</a> (checked December 13, 2026)</li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Credit-Based Pricing: How to Design AI Credits That Sell</cite>. <b>lowob</b> RESEARCH. Published December 13, 2026. <a href="/research/credit-based-pricing/">https://lowob.com/research/credit-based-pricing/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026creditbasedpricing,
+  author  = {Wells, Chris},
+  title   = {Credit-Based Pricing: How to Design AI Credits That Sell},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/credit-based-pricing/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a></li>
+<li><a href="/research/ai-credit-cost-benchmarks-2027/">How Much Does an AI Credit Cost? 2027 Benchmarks</a></li>
+<li><a href="/research/do-ai-credits-roll-over/">Do AI Credits Roll Over? Vendor Rollover Rules</a></li>
+<li><a href="/research/how-to-price-an-ai-product/">AI Pricing: How AI Products Are Priced and How to Price</a></li>
+<li><a href="/research/what-is-hybrid-pricing-for-ai/">What Is Hybrid Pricing for AI Products?</a></li>
+<li><a href="/research/usage-based-billing-meter-design/">Usage-Based Billing Starts With Deciding What to Count</a></li>
+<li><a href="/research/seat-to-usage-pricing-migration/">Seat to Usage Pricing: A Migration Plan With Examples</a></li>
+<li><a href="/research/ai-credit-burndown/">AI Credit Burndown: Forecast Before the Overage Bill</a></li>
+<li><a href="/research/reduce-ai-seats-before-renewal/">How to Cut AI Seats Before Renewal: Rules by Vendor</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-credit-based-pricing-and-why-do-ai-companies-use-it">What is credit-based pricing, and why do AI companies use it?</a></li><li><a href="#should-a-credit-be-worth-a-fixed-dollar-amount-or-an-abstract-unit">Should a credit be worth a fixed dollar amount or an abstract unit?</a></li><li><a href="#how-many-credits-should-each-action-cost">How many credits should each action cost?</a></li><li><a href="#should-credits-roll-over-or-expire">Should credits roll over or expire?</a></li><li><a href="#how-should-packs-subscriptions-and-pay-as-you-go-be-priced-against-each-other">How should packs, subscriptions and pay-as-you-go be priced against each other?</a></li><li><a href="#what-happens-when-a-customer-runs-out">What happens when a customer runs out?</a></li><li><a href="#how-do-you-change-a-credit-rate-without-breaking-trust">How do you change a credit rate without breaking trust?</a></li><li><a href="#what-does-your-billing-system-need-to-support-credits">What does your billing system need to support credits?</a></li><li><a href="#which-credit-designs-should-you-copy">Which credit designs should you copy?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/ai-credits-explained/" style="--next-signal:#39FF14"><div><h2>AI Credits Explained: What One Costs, How They Burn, and How to Budget</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-credit-based-pricing">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"66aa42d9d0084817a4231f9d34349369","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script defer="" src="/assets/handoff-article.js"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
+</body></html>

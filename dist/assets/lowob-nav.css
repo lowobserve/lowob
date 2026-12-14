@@ -63,3 +63,9 @@ body.dec2-package .brief footer{color:#8f8f8a}
 body.research-live p.hx-sub a,
 body.gc-page p.gcx-sub a,
 body.gc-page .tool-band>p a{text-decoration:underline;text-underline-offset:3px}
+
+/* monofix 2026-12-13: brand rule, no monospace anywhere on lowob.com.
+   --mono is the old label font token; it now resolves to the site sans on every element.
+   code/kbd/samp/pre/tt use the surrounding font, except real code samples (pre > code.language-bash|python|json|yaml|mermaid). */
+*,::before,::after{--mono:Arial,Helvetica,sans-serif!important}
+:is(code,kbd,samp,pre,tt):not(pre:has(>code:is(.language-bash,.language-python,.language-json,.language-yaml,.language-mermaid))):not(:is(.language-bash,.language-python,.language-json,.language-yaml,.language-mermaid)){font-family:inherit!important}

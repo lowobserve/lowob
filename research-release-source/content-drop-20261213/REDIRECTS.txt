@@ -1,0 +1,21 @@
+301 redirects this drop needs (source -> target). Every one is a single hop.
+Gathered December 13, 2026 from the Batch C logs (what-is-a-golden-record, what-is-model-drift, marketing-rfp-template, what-is-a-press-release), batchc/facts/packet-1.md and packet-4.md, batchd/LIVE-CORRECTIONS.md and batche/logs/ai-credit-cost-benchmarks-2027.log.md. The Batch C, D and E folders have no HANDOFF files. The release HANDOFF files under /home/claude/final and older folders were checked too: none of them lists a 301 for this drop.
+Live status checked with curl the same day: every slash source below still returns 200, and every no-slash source returns 301 to its own slash URL. Repoint the no-slash rules straight to the final target so there's no chain.
+
+# Batch C merges
+/research/what-is-entity-resolution/       -> /research/what-is-a-golden-record/
+/research/what-is-entity-resolution        -> /research/what-is-a-golden-record/
+/research/how-to-detect-model-drift/       -> /research/what-is-model-drift/
+/research/how-to-detect-model-drift        -> /research/what-is-model-drift/
+/research/how-to-run-a-marketing-rfp/      -> /research/marketing-rfp-template/
+/research/how-to-run-a-marketing-rfp       -> /research/marketing-rfp-template/
+/research/how-to-write-a-b2b-press-release/ -> /research/what-is-a-press-release/
+/research/how-to-write-a-b2b-press-release  -> /research/what-is-a-press-release/
+
+# Batch E dataset move (from LIVE-CORRECTIONS and the ai-credit-cost-benchmarks log)
+/assets/research/batch-a/ai-credit-benchmarks-2027.csv -> /research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv
+
+Notes
+- Model drift: the target is the plain URL, matching packet-1 and the Batch C log. In-article links keep #how-do-you-detect-model-drift, which exists.
+- Upload the new CSV first (from /home/claude/batche/x/data/ai-credit-cost-index-q1-2027.csv), then add the CSV redirect, or the redirect will point to a 404.
+- No other URL changes in Batch C, D or E. Every rebuilt page keeps its URL. New pages go on new URLs, and the canonical_candidate in each article's front matter gives the URL.
