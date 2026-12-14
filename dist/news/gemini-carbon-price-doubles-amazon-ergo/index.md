@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-03 · Updated: 2026-12-03
+Published: 2026-12-03
 
 > Summary: Google's strongest model now costs twice what it did last week, while Amazon's new open-weight model costs a fraction of either. The gap between the top.
 
 **IN SHORT:** Google's strongest model now costs twice what it did last week, while Amazon's new open-weight model costs a fraction of either. The gap between the top tier and good enough is widening, and routing work between them is where the savings are.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Pull last week's Carbon usage and reprice it at $4 and $20 today.; Route only the hardest tasks to Carbon.; Test Ergo on one real, high-volume task and compare cost per finished task alongside cost per token.; Have counsel read the Ergo license before you self-host; it's Amazon's own license.](https://lowob.com/assets/news/visuals/gemini-carbon-price-doubles-amazon-ergo-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -20,7 +22,7 @@ On December 1 Amazon released Ergo, its first in-house open-weight model (one wh
 
 If you moved traffic to Carbon at launch, the same workload now costs double, and a model that uses more tokens per task multiplies the price change. Meanwhile, a capable model at $1 and $3 resets what cheap enough means for high-volume agent loops. Your margin depends on sending each task to the cheapest model that does it well.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull last week's Carbon usage and reprice it at $4 and $20 today.
 2. Route only the hardest tasks to Carbon. A gateway makes that a config change.
@@ -33,18 +35,18 @@ Google's cost-per-task comparisons and Amazon's benchmarks are their own claims.
 
 ## Read next
 
-* [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
+- [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
 
 ## Go deeper
 
-* [What Changed in AI Pricing: December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/)
-* [Open-Weight Models vs Open Source AI for Business](https://lowob.com/research/what-is-an-open-weight-model/)
-* [Gemini review](https://lowob.com/cortex/tools/gemini/) on **lowob** CORTEX
+- [What Changed in AI Pricing: December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/)
+- [Open-Weight Models vs Open Source AI for Business](https://lowob.com/research/what-is-an-open-weight-model/)
+- [Gemini review](https://lowob.com/cortex/tools/gemini/) on **lowob** CORTEX
 
 ## Sources
 
-* [Google, Gemini 4 Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
-* [Amazon Web Services, Amazon Ergo](https://aws.amazon.com/products/ergo/)
+- [Google, Gemini 4 Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
+- [Amazon Web Services, Amazon Ergo](https://aws.amazon.com/products/ergo/)
 
 *Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -54,7 +56,7 @@ Google's cost-per-task comparisons and Amazon's benchmarks are their own claims.
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Read next](#read-next)
 6. [Sources](#sources)

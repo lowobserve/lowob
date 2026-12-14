@@ -1,27 +1,32 @@
 # What Is a Sales Engagement Platform?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-a-sales-engagement-platform/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-01 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-01
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A sales engagement platform coordinates a seller's outreach across email, phone and social channels as scheduled sequences, and records activity back to the CRM. Outreach, HubSpot and Salesforce document the core features. Sending limits, mailbox provider rules and CRM sync decide whether a platform helps, and AI features now add drafting that should sit behind an approval gate.
+> Summary: A sales engagement platform runs sellers' outreach as sequences of emails, calls and tasks from one console, synced to the CRM. What it does, how to choose one.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A sales engagement platform is software that runs a seller's outreach as sequences: planned series of emails, calls, social touches and tasks, sent or prompted on a schedule from one console. It logs every activity back to the CRM. It differs from marketing automation, which sends to lists, and from an AI SDR, which also decides what to write and send.
 
+</section>
 
 ## What a sales engagement platform means
 
-A seller working a list of prospects has to remember who to email, who to call and when to follow up. A sales engagement platform turns that into a schedule. The seller enrols a prospect in a sequence, and the platform sends automatic steps and creates tasks for manual ones.
+A seller working a list of prospects has to remember who to email, who to call and when to follow up. A sales engagement platform turns that into a schedule. The seller enrolls a prospect in a sequence, and the platform sends automatic steps and creates tasks for manual ones.
 
 Outreach's documentation lists the usual step types. An automatic email sends "to Prospects at each step's set interval". A manual email creates a task so the seller can personalize the message before sending. A call step creates a call task that completes when the call is logged. Generic tasks cover anything outside the tool, and LinkedIn tasks cover connection requests and messages. A sequence schedule "determines what days the Sequence sends emails or sets due dates for tasks".
 
 The category is easiest to see beside its neighbors.
 
 | Tool | Main job | Who writes the message | Typical unit |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | CRM | System of record for accounts and deals | Not applicable | Record |
 | Marketing automation | Campaigns to lists and segments | Marketer, once for many | Campaign |
 | Sales engagement platform | One-to-one outreach in sequences | Seller, from templates | Sequence step |
@@ -40,7 +45,7 @@ AI features are now standard in the category: drafted emails, suggested next ste
 ## How to choose one
 
 | Criterion | Question to ask |
-| --- | --- |
+|---|---|
 | CRM sync | Do activities, replies and outcomes write back to the CRM as the system of record, in both directions? |
 | Sending controls | Can admins set daily limits per user and per domain? |
 | Deliverability | Does it support authentication checks, one-click unsubscribe and bounce handling? |
@@ -52,9 +57,9 @@ AI features are now standard in the category: drafted emails, suggested next ste
 
 A firm with a few sellers may find the CRM's built-in sequences enough. A dedicated platform earns its cost when several sellers run many sequences and managers need step-level reporting.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **It schedules one-to-one outreach.** Sequences of emails, calls and tasks, not campaigns to lists.
+- **It schedules one-to-one outreach.** Sequences of emails, calls and tasks, aimed at one person at a time.
 - **Volume is the main risk.** Per-user caps and mailbox provider rules both apply.
 - **The CRM stays the record.** The platform should write activity and outcomes back.
 - **Gate the AI steps.** Drafts are low risk; unseen automatic sends need approval first.
@@ -85,6 +90,10 @@ No. A sales engagement platform runs sequences that people design. An AI SDR als
 - [Google Workspace Admin Help, Email sender guidelines](https://support.google.com/a/answer/81126?hl=en-GB), undated. Mailbox provider requirements.
 - [IETF, RFC 8058: Signaling One-Click Functionality for List Email Headers](https://datatracker.ietf.org/doc/html/rfc8058), January 2017. Internet standards document.
 
+## Changelog
+
+- Oct 1, 2026: First published.
+
 ## Related research
 
 - [What Is an AI SDR?](https://lowob.com/research/what-is-an-ai-sdr/)
@@ -96,4 +105,6 @@ No. A sales engagement platform runs sequences that people design. An AI SDR als
 
 Export last month's sequences with sends, replies and unsubscribes per step. Retire any step that produces unsubscribes but no replies, and check that each unsubscribe reached the CRM.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

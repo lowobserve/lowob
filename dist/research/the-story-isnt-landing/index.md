@@ -1,13 +1,25 @@
-# "The Story Isn't Landing"
+# When the Pitch Story Falls Flat
 
 Source: https://lowob.com/research/the-story-isnt-landing/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-07
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: When a pitch story isn't landing, the deck is usually aimed at the wrong audience, built on a category word instead of a buyer, or hiding its evidence too late. Fix those three structural faults before touching anything else. Seed decks now get less than two minutes of reading on average, so the evidence has to come first.
+> Summary: When the story isn't landing, the deck is usually aimed at the wrong audience, built on a category word instead of a buyer, or hiding its evidence too late.
+
+The deck is usually aimed at the wrong audience, built on a category word in place of a buyer, or showing its evidence too late.
+
+<section id="answer">
 
 When the story isn't landing, the deck is usually aimed at the wrong audience, built on a category word instead of a buyer, or hiding its evidence too late. Fix those three before touching anything else. The reading conditions make the third fault the most expensive: DocSend's platform data showed average seed-deck viewing time falling below two minutes in 2023, while time on traction slides rose. Three afternoon fixes, done in order, usually change the questions investors ask within two meetings.
+
+</section>
+
+![Steps: Split the decks. One deck cannot serve both customers and investors; Put proof on slide 2. The best non-founder evidence, with a number and a date, before any market slide.; Replace the category word with a buyer. "We help [buyer] do [thing] so that [outcome]" reads as credible.; Do not reach for cosmetic fixes.](https://lowob.com/assets/research/visuals/the-story-isnt-landing-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What it usually means
 
@@ -20,7 +32,7 @@ The second is the product truth. Read the one-liner on slide 1. If it says "a pl
 The third is evidence placement. The best non-founder proof, a paying customer, a renewal, a partner that shipped, sits on slide 9. By then the reader has sat through market size, trend slides and a vision statement. Attention is gone before the proof arrives.
 
 | Fault | Symptom in meetings | Test | Fix |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Wrong audience | Investors ask about the business; the deck talks about features | Count slides that would matter to a customer but not an investor | A separate investor deck built on one investor belief |
 | Category word, no buyer | "Help me understand what this is" | Can a partner repeat the one-liner without notes? | Rewrite as "we help [buyer] do [thing] so that [outcome]" |
 | Evidence too late | Questions about traction the deck already answers | Which slide holds the best non-founder proof? | Move it to slide 2 |
@@ -33,11 +45,11 @@ The capital is also more concentrated. The PitchBook-NVCA Venture Monitor, as re
 
 ## Where it traces to
 
-This traces to two earlier pieces: [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/) and [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/).
+This traces to two earlier pieces: [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/) and [Raise on Evidence](https://lowob.com/research/raise-against-evidence-not-narrative/).
 
 [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/) said one product truth, one belief per audience, and a claims register. If the deck does not land, check whether the truth has a buyer in it and whether a belief was ever written for the investor. Most decks skip that step and hope the product sells itself.
 
-[Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/) said raise against evidence, not narrative. The evidence log exists so you can lead with the strongest organic proof. If the log is thin, or full of incentivized signals, the deck will feel like narrative no matter how well it is written. That is a different problem, and no rewrite fixes it: the answer is to go and produce better evidence before the next meeting.
+[Raise on Evidence](https://lowob.com/research/raise-against-evidence-not-narrative/) made the case for leading with proof. The evidence log exists so you can lead with the strongest organic proof. If the log is thin, or full of incentivized signals, the deck will feel like narrative no matter how well it is written. That is a different problem, and no rewrite fixes it: the answer is to go and produce better evidence before the next meeting.
 
 > Design makes a clear story cleaner. It cannot find a buyer that is not there.
 
@@ -46,14 +58,14 @@ This traces to two earlier pieces: [One truth, three audiences](https://lowob.co
 Three moves, in order. Each takes an afternoon.
 
 | Move | What changes | Why it works |
-| --- | --- | --- |
+|---|---|---|
 | Evidence to slide 2 | Best non-founder proof follows the title | Reader believes before they are asked to imagine |
 | Rewrite the truth | Remove the category word, insert the buyer and the problem | Investor can repeat it to a partner without notes |
 | One investor belief | A single sentence they must accept to invest | Every slide either proves it or gets cut |
 
-Start with the evidence. Pull the log from [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/). Pick the one item a skeptic would find hardest to dismiss. Put it on slide 2, with a number and a date if you have them, and nothing else on the slide.
+Start with the evidence. Pull the log from [Raise on Evidence](https://lowob.com/research/raise-against-evidence-not-narrative/). Pick the one item a skeptic would find hardest to dismiss. Put it on slide 2, with a number and a date if you have them, and nothing else on the slide.
 
-Then the truth. Write it as "we help [buyer] do [thing] so that [outcome]". Resist the urge to sound bigger. Specific reads as credible. Our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how to choose the buyer and the alternative behind that sentence.
+Then the truth. Write it as "we help [buyer] do [thing] so that [outcome]". Resist the urge to sound bigger. Specific reads as credible. The piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how to choose the buyer and the alternative behind that sentence.
 
 Then the belief. Write it down, then walk the deck and mark each slide as proof, context or filler. Cut the filler. Move the context behind the proof.
 
@@ -73,18 +85,9 @@ Two signs. First, the questions in meetings shift from "help me understand what 
 
 Illustrative example: moving one slide
 
-Decision
-:   Move a named customer's renewal, with its date and contract value band, from slide 9 to slide 2, and cut two market-trend slides.
-
-Reason and owner
-:   Meeting notes from five investor calls showed the first ten minutes spent explaining the category, and two investors asking for traction the deck already contained. Owned by the CEO.
-
-What changed
-:   In the next two meetings the opening questions were about how the company found that customer and whether the pattern repeated.
-
 Illustrative: a composite of a seed-stage B2B software company, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Split the decks.** One deck cannot serve both customers and investors; each reader gets half of what they came for.
 - **Put proof on slide 2.** The best non-founder evidence, with a number and a date, before any market slide.
@@ -121,15 +124,19 @@ Meeting questions shift from "help me understand what this is" to "how do you ge
 ## Sources and notes
 
 - [DocSend, The Startup Fundraising Playbook](https://www.docsend.com/startup-fundraising/). Vendor data from its own deck-sharing platform, mainly 2022 and 2023; not a random sample of investors.
-- [Gompers, Gornall, Kaplan and Strebulaev, How Do Venture Capitalists Make Decisions?](https://corpgov.law.harvard.edu/2019/08/20/how-do-venture-capitalists-make-decisions), Harvard Law School Forum summary, 20 August 2019. Survey of almost 900 VCs; self-reported.
-- [April Dunford, Understanding the Job of a Market Category](https://aprildunford.substack.com/p/understanding-the-job-of-a-market), 11 January 2024. Practitioner's newsletter; method, not data.
-- [SiliconANGLE, PitchBook: US venture funding hits $412.7B in first half as AI deals dominate](https://siliconangle.com/2026/07/09/pitchbook-us-venture-funding-hits-412-7b-first-half-ai-deals-dominate/), 9 July 2026. Secondary report of the PitchBook-NVCA Venture Monitor; US only.
+- [Gompers, Gornall, Kaplan and Strebulaev, How Do Venture Capitalists Make Decisions?](https://corpgov.law.harvard.edu/2019/08/20/how-do-venture-capitalists-make-decisions), Harvard Law School Forum summary, August 20, 2019. Survey of almost 900 VCs; self-reported.
+- [April Dunford, Understanding the Job of a Market Category](https://aprildunford.substack.com/p/understanding-the-job-of-a-market), January 11, 2024. Practitioner's newsletter; a method, with no data.
+- [SiliconANGLE, PitchBook: US venture funding hits $412.7B in first half as AI deals dominate](https://siliconangle.com/2026/07/09/pitchbook-us-venture-funding-hits-412-7b-first-half-ai-deals-dominate/), July 9, 2026. Secondary report of the PitchBook-NVCA Venture Monitor; US only.
 - The fault and move tables, the checklist and the example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Sep 7, 2026: First published.
 
 ## Related research
 
 - [One Truth, Three Audiences](https://lowob.com/research/one-truth-three-audiences/)
-- [Raise Against Evidence, Not Narrative](https://lowob.com/research/raise-against-evidence-not-narrative/)
+- [Raise on Evidence](https://lowob.com/research/raise-against-evidence-not-narrative/)
 - [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/)
 - [What Are TAM, SAM and SOM?](https://lowob.com/research/what-is-tam-sam-som/)
 - ["The Round Has Stalled"](https://lowob.com/research/the-round-has-stalled/)
@@ -138,4 +145,6 @@ Meeting questions shift from "help me understand what this is" to "how do you ge
 
 Write the one-liner as "we help [buyer] do [thing] so that [outcome]", with no category word, and move your best non-founder proof to slide 2. Send that version to your next two meetings only and compare the questions.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

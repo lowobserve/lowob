@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** The National Governors Association published six bipartisan AI principles asking Congress for a shared framework; the UN Secretary-General asked for a global one within a year.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Keep planning around rules with dates: the EU AI Act's marking step and Colorado's rewritten law on January; Track the states where your customers are.; File the UN call under watch.](https://lowob.com/assets/news/visuals/governors-un-ai-oversight-calls-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ On November 22 the National Governors Association, led by governors from both pa
 
 The governors' message is that states want to keep a say, so a single federal law replacing state AI rules isn't coming soon. The UN call sets a direction. It has no date attached.
 
-## What we'd do
+## What **lowob** would do
 
 1. Keep planning around rules with dates: the EU AI Act's marking step and Colorado's rewritten law on January 1, 2027.
 2. Track the states where your customers are.
@@ -26,13 +28,13 @@ The governors' message is that states want to keep a say, so a single federal la
 
 ## Go deeper
 
-* [AI Regulation Tracker 2027: Dates for Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [AI Regulation Tracker 2027: Dates for Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [National Governors Association, Nov 22](https://www.nga.org/news/press-releases/governors-call-for-ai-action/)
-* [Al Jazeera, Nov 24](https://www.aljazeera.com/news/2026/11/24/un-chief-calls-for-world-to-agree-on-ai-oversight-within-a-year)
+- [National Governors Association, Nov 22](https://www.nga.org/news/press-releases/governors-call-for-ai-action/)
+- [Al Jazeera, Nov 24](https://www.aljazeera.com/news/2026/11/24/un-chief-calls-for-world-to-agree-on-ai-oversight-within-a-year)
 
 *Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -42,5 +44,5 @@ The governors' message is that states want to keep a say, so a single federal la
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [Sources](#sources)

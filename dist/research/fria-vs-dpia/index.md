@@ -1,34 +1,21 @@
----
-title: 'FRIA vs DPIA: The EU AI Act''s Fundamental Rights Impact Assessment, Explained'
-seoTitle: 'FRIA vs DPIA: EU AI Act Impact Assessment Explained (2026)'
-slug: fria-vs-dpia
-description: The EU AI Act asks some deployers for a fundamental rights impact assessment
-  (FRIA). How it differs from a GDPR DPIA, who needs one, when, and how to do both
-  at once.
-pillar: Strategy
-type: comparison
-primary_query: eu ai act impact assessment
-gsc_evidence: '''eu ai act impact assessment'' (56), ''ai act impact assessment''
-  (35), ''ai data protection impact assessments'' (25), ''ai impact assessment'' 16
-  impressions at 61. Existing what-is page ranks 24; this targets the EU-specific
-  comparison intent.'
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-29'
-related:
-- /research/what-is-an-ai-impact-assessment/
-- /research/eu-ai-act-logging-requirements/
-- /research/the-eu-ai-act-for-commercial-teams/
-- /research/nist-ai-rmf-playbook/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # FRIA vs DPIA: The EU AI Act's Fundamental Rights Impact Assessment, Explained
 
-*Updated 29 November 2026 · Next review: when the Digital Omnibus on AI is published in the Official Journal · By Chris Wells*
+Source: https://lowob.com/research/fria-vs-dpia/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Strategy
+
+> Summary: The EU AI Act asks some deployers for a fundamental rights impact assessment. How a FRIA differs from a GDPR DPIA, who needs one, and when.
+
+*Updated December 8, 2026 · Next review: when the Digital Omnibus on AI is published in the Official Journal*
+
+<section id="answer">
 
 **IN SHORT:** A DPIA (data protection impact assessment) is a GDPR requirement for processing personal data in ways likely to put people at high risk. A FRIA (fundamental rights impact assessment) is an EU AI Act requirement for certain organizations that deploy high-risk AI, and it looks wider than privacy: discrimination, access to services, fair treatment. If you need both, do them together. The AI Act itself says a FRIA can complement an existing DPIA.
+
+</section>
 
 *Not legal advice. Check with counsel for your situation.*
 
@@ -38,12 +25,15 @@ dateModified: '2026-11-30'
 |---|---|---|
 | The FRIA obligation is in Article 27 of the EU AI Act (Regulation 2024/1689) | 2024 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) |
 | DPIAs are required under Article 35 of the GDPR | 2018 | [GDPR Art. 35](https://gdpr-info.eu/art-35-gdpr/) |
-| Under the May 2026 provisional agreement, stand-alone high-risk AI obligations apply from 2 December 2027 | May 2026 | [Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/) |
-| High-risk AI embedded in regulated products: 2 August 2028 | May 2026 | [Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/) |
-| Colorado's rewritten AI law dropped its own impact-assessment duty for deployers (effective 1 Jan 2027) | May 2026 | [Hunton](https://www.hunton.com/privacy-and-information-security-law/colorado-ai-act-amended-and-effective-date-delayed) |
+| Under the May 2026 provisional agreement, stand-alone high-risk AI obligations apply from December 2, 2027 | May 2026 | [Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/) |
+| High-risk AI embedded in regulated products: August 2, 2028 | May 2026 | [Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/) |
+| Colorado's rewritten AI law dropped its own impact-assessment duty for deployers (effective Jan 1, 2027) | May 2026 | [Hunton](https://www.hunton.com/privacy-and-information-security-law/colorado-ai-act-amended-and-effective-date-delayed) |
 
-![The EU AI Act high-risk clock: Act in force (Aug 2024) 0; Stand-alone high-risk (Dec 2027) 40; Embedded in products (Aug 2028) 48.](/assets/research/charts/fria-vs-dpia-1.svg)
 *Chart: **lowob** RESEARCH. Source: Gibson Dunn on the May 2026 Omnibus agreement.*
+
+![Timeline of EU AI Act dates: in force August 1, 2024; stand-alone high-risk obligations from December 2, 2027; high-risk AI in regulated products from August 2, 2028.](https://lowob.com/assets/research/charts/fria-vs-dpia-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## Side by side
 
@@ -59,7 +49,7 @@ dateModified: '2026-11-30'
 
 ## Who actually needs a FRIA
 
-Most companies selling or using AI won't need one. The FRIA applies to deployers (organizations using a high-risk system under their own authority), not vendors, and only some of them:
+Most companies selling or using AI won't need one. The FRIA applies to deployers (organizations using a high-risk system under their own authority), leaving vendors out, and only to some of them:
 
 - **Public bodies** and private organizations providing public services, using any high-risk system in the Act's Annex III list (with some exceptions, such as critical infrastructure).
 - **Any deployer** using high-risk AI to evaluate creditworthiness or set a credit score, or for risk assessment and pricing in life and health insurance.
@@ -89,9 +79,9 @@ If the same system processes personal data, write one combined assessment. It's 
 
 ## What changed in 2026
 
-The EU agreed in May 2026 to delay the high-risk rules. Stand-alone high-risk systems face obligations from 2 December 2027, and AI embedded in regulated products from 2 August 2028 ([Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)). The FRIA follows the high-risk timeline. Check the final Official Journal text before relying on these dates.
+The EU agreed in May 2026 to delay the high-risk rules. Stand-alone high-risk systems face obligations from December 2, 2027, and AI embedded in regulated products from August 2, 2028 ([Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)). The FRIA follows the high-risk timeline. Check the final Official Journal text before relying on these dates.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Check whether you deploy anything on the Annex III list.** Credit, insurance pricing, hiring, education and access to public services are the common ones.
 2. **If you're a vendor**, build a FRIA input pack for customers: intended purpose, limitations, oversight, logs, accuracy by group.
@@ -100,29 +90,23 @@ The EU agreed in May 2026 to delay the high-risk rules. Stand-alone high-risk sy
 
 ## Common questions
 
-**What is a FRIA under the EU AI Act?**
-A fundamental rights impact assessment that certain deployers of high-risk AI must complete before first use. It looks at risks to people's rights, including discrimination and access to services, not only privacy.
+**What is a FRIA under the EU AI Act?** A fundamental rights impact assessment that certain deployers of high-risk AI must complete before first use. It looks at risks to people's rights, including discrimination and access to services, as well as privacy.
 
-**What's the difference between a FRIA and a DPIA?**
-A DPIA covers data protection risks under GDPR and is triggered by high-risk personal data processing. A FRIA covers broader fundamental rights under the AI Act and is triggered by deploying certain high-risk AI. They can be combined.
+**What's the difference between a FRIA and a DPIA?** A DPIA covers data protection risks under GDPR and is triggered by high-risk personal data processing. A FRIA covers broader fundamental rights under the AI Act and is triggered by deploying certain high-risk AI. They can be combined.
 
-**Who needs to do a fundamental rights impact assessment?**
-Public bodies and private entities providing public services that deploy high-risk AI, and any deployer using high-risk AI for credit scoring or life and health insurance pricing. Most other companies don't.
+**Who needs to do a fundamental rights impact assessment?** Public bodies and private entities providing public services that deploy high-risk AI, and any deployer using high-risk AI for credit scoring or life and health insurance pricing. Most other companies don't.
 
-**When does the FRIA requirement apply?**
-With the high-risk obligations. Under the May 2026 agreement, that's 2 December 2027 for stand-alone high-risk systems.
+**When does the FRIA requirement apply?** With the high-risk obligations. Under the May 2026 agreement, that's December 2, 2027 for stand-alone high-risk systems.
 
-**Do AI vendors need to do a FRIA?**
-No, the FRIA falls on deployers. Vendors have their own provider obligations and should expect customers to ask for information to complete their FRIA.
+**Do AI vendors need to do a FRIA?** No, the FRIA falls on deployers. Vendors have their own provider obligations and should expect customers to ask for information to complete their FRIA.
 
 ## Next move
 
 List every AI system you deploy and tick any that make or support decisions about credit, insurance, hiring, education or public services. If none are ticked, you likely don't need a FRIA. If any are, start the combined assessment now.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **29 Nov 2026:** First published with May 2026 Digital Omnibus dates and Colorado SB 189.
-- **Next review:** on Official Journal publication of the Omnibus text.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -130,3 +114,8 @@ List every AI system you deploy and tick any that make or support decisions abou
 - [GDPR Article 35](https://gdpr-info.eu/art-35-gdpr/)
 - [Gibson Dunn: EU AI Act Omnibus agreement](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)
 - [Hunton: Colorado AI Act amended and delayed](https://www.hunton.com/privacy-and-information-security-law/colorado-ai-act-amended-and-effective-date-delayed)
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review:** on Official Journal publication of the Omnibus text.

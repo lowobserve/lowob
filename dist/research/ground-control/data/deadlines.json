@@ -74,6 +74,18 @@
    "checked": "2026-09-09"
   },
   {
+   "date": "2026-09-29",
+   "name": "Arbitrum Security Program, applications opened",
+   "org": "Arbitrum Foundation · succeeds the Audit Program",
+   "kind": "grant",
+   "conf": "confirmed",
+   "market": "web3",
+   "detail": "The Arbitrum Foundation opened applications on September 29, 2026. They stay open, with no deadline, for the 12-month program; it is listed under Always open.",
+   "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program-is-live-applications-now-open/31522",
+   "id": "2026-10-01-arbitrum-security-program-applications-expected-to-open",
+   "checked": "2026-12-13"
+  },
+  {
    "date": "2026-09-30",
    "name": "Road to Devcon 8 India, University Program",
    "org": "Ethereum Foundation · ESP RFP",
@@ -83,18 +95,6 @@
    "detail": "Up to $500 and five tickets for campus workshops, seminars, student clubs and hackathons. Paid on-chain in ETH.",
    "url": "https://esp.ethereum.foundation/applicants/rfp/rtd8_india_academic",
    "id": "2026-09-30-road-to-devcon-8-india-university-program",
-   "checked": "2026-09-09"
-  },
-  {
-   "date": "2026-10-01",
-   "name": "Arbitrum Security Program, applications expected to open",
-   "org": "Arbitrum Foundation · succeeds the Audit Program",
-   "kind": "grant",
-   "conf": "estimated",
-   "market": "web3",
-   "detail": "The successor to the $10M Audit Program passed an off-chain vote on Aug 20, 2026, with applications targeted for Oct 1.",
-   "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program/31207",
-   "id": "2026-10-01-arbitrum-security-program-applications-expected-to-open",
    "checked": "2026-09-09"
   },
   {
@@ -123,15 +123,15 @@
   },
   {
    "date": "2026-10-11",
-   "name": "500 Global Flagship Batch 36",
-   "org": "500 Global · Palo Alto",
+   "name": "500 Global flagship batch (now the 500 Fellowship)",
+   "org": "500 Global · San Francisco",
    "kind": "accel",
    "conf": "confirmed",
    "market": "both",
-   "detail": "$150k for 6%, four months in person in Silicon Valley. Generalist with heavy AI representation.",
+   "detail": "The flagship program page now describes the 500 Fellowship: up to $50K up front and up to $1M more as companies progress, in person in San Francisco from November 30, 2026 to April 9, 2027.",
    "url": "https://500.co/founders/flagship",
    "id": "2026-10-11-500-global-flagship-batch-36",
-   "checked": "2026-09-09"
+   "checked": "2026-12-13"
   },
   {
    "date": "2026-10-12",
@@ -231,27 +231,27 @@
   },
   {
    "date": "2026-11-08",
-   "name": "Startmate Winter '26",
+   "name": "Startmate Summer '27",
    "org": "Startmate · Australia and New Zealand",
    "kind": "accel",
    "conf": "confirmed",
    "market": "both",
-   "detail": "A$120k on a SAFE at A$1.5M post. Jan 25 to Apr 29, 2027, hybrid with three in-person weeks.",
+   "detail": "A$120k at a A$1.5M post-money valuation, on a SAFE or a priced round. Summer '27 applications are closed; Winter '27 applications open in 2027.",
    "url": "https://www.startmate.com/accelerator/program",
    "id": "2026-11-08-startmate-winter-26",
-   "checked": "2026-09-09"
+   "checked": "2026-12-13"
   },
   {
-   "date": "2026-11-08",
+   "date": "2026-11-09",
    "name": "Stellar Community Fund #46",
    "org": "Stellar Development Foundation",
    "kind": "grant",
    "conf": "confirmed",
    "market": "web3",
-   "detail": "Up to $150,000 in XLM across Open, Integration and RFP tracks.",
+   "detail": "Up to $150,000 in XLM across Open, Integration and RFP tracks. Submissions closed November 9, 2026; the round is in panel review.",
    "url": "https://communityfund.stellar.org/awards",
    "id": "2026-11-08-stellar-community-fund-46",
-   "checked": "2026-09-09"
+   "checked": "2026-12-13"
   },
   {
    "date": "2026-11-09",
@@ -278,16 +278,16 @@
    "checked": "2026-09-09"
   },
   {
-   "date": "2026-11-13",
-   "name": "SXSW Pitch 2027, final entry",
+   "date": "2026-11-11",
+   "name": "SXSW Pitch 2027, entry deadline",
    "org": "SXSW · Austin, Mar 16 to 17, 2027",
    "kind": "pitch",
    "conf": "confirmed",
    "market": "both",
-   "detail": "Eight categories. Final entry $225.",
+   "detail": "Entries closed November 11, 2026 at 11:59 pm PT; the entry fee is $225. Pitch days are March 16 to 17, 2027 in Austin.",
    "url": "https://www.sxsw.com/pitch/",
    "id": "2026-11-13-sxsw-pitch-2027-final-entry",
-   "checked": "2026-09-09"
+   "checked": "2026-12-13"
   },
   {
    "date": "2026-11-15",
@@ -300,18 +300,6 @@
    "url": "https://solana.com/breakpoint",
    "id": "2026-11-15-solana-breakpoint",
    "checked": "2026-09-09"
-  },
-  {
-   "date": "2026-11-16",
-   "name": "Cooperative AI PhD Fellowship 2027",
-   "org": "Cooperative AI Foundation",
-   "kind": "grant",
-   "conf": "estimated",
-   "market": "ai",
-   "detail": "Up to $40k a year plus conference and compute budget. No 2027 round announced; the last cycle closed Nov 16, 2025.",
-   "url": "https://www.cooperativeai.com/calls-for-proposals/cooperative-ai-phd-fellowships",
-   "checked": "2026-11-16",
-   "id": "2026-11-16-cooperative-ai-phd-fellowship-2027"
   },
   {
    "date": "2026-11-18",
@@ -348,7 +336,7 @@
    "detail": "Intake opens October, closes November, awards in December, term from January 2027. Current Kernel grants run $28k to $504k.",
    "url": "https://www.filpgf.io/kernel/",
    "checked": "2026-11-28",
-   "closes_this_week": true,
+   "closes_this_week": false,
    "id": "2026-11-30-filecoin-kernel-fy27-intake-closes"
   },
   {
@@ -375,7 +363,7 @@
    "url": "https://consensus-hongkong.coindesk.com/speaker-application/",
    "status": "open",
    "checked": "2026-11-28",
-   "closes_this_week": true,
+   "closes_this_week": false,
    "id": "2026-12-04-consensus-hong-kong-2027"
   },
   {
@@ -388,8 +376,22 @@
    "conf": "confirmed",
    "url": "https://asia.money2020.com/register-now",
    "checked": "2026-11-28",
-   "closes_this_week": true,
+   "closes_this_week": false,
    "id": "2026-12-04-money20-20-asia-2027-600-off-standard-passes-ends"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Entrepreneur First Bangalore AI Infra 2027",
+   "org": "Entrepreneur First · Bangalore, then SF",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "ai",
+   "detail": "Apply by December 14, 2026. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.",
+   "url": "https://apply.joinef.com/",
+   "status": "open",
+   "checked": "2026-12-13",
+   "closes_this_week": true,
+   "id": "2026-12-14-entrepreneur-first-bangalore-ai-infra-2027"
   },
   {
    "date": "2026-12-17",
@@ -397,11 +399,11 @@
    "org": "Government of Canada",
    "kind": "grant",
    "market": "ai",
-   "detail": "Submit a statement of interest for the AI Compute Access Fund.",
+   "detail": "The current call is limited to Health and Life Sciences projects. Submit a statement of interest by 11:59 pm ET; full applications, by invitation, are due January 4, 2027. Compute costs of $100,000 to $5 million.",
    "conf": "confirmed",
    "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund",
-   "checked": "2026-11-28",
-   "closes_this_week": false,
+   "checked": "2026-12-13",
+   "closes_this_week": true,
    "id": "2026-12-17-canada-ai-compute-access-fund-statement-of-interest"
   },
   {
@@ -414,8 +416,22 @@
    "conf": "confirmed",
    "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
    "checked": "2026-11-28",
-   "closes_this_week": false,
+   "closes_this_week": true,
    "id": "2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "Cooperative AI PhD Fellowship 2027",
+   "org": "Cooperative AI Foundation",
+   "kind": "grant",
+   "conf": "confirmed",
+   "market": "ai",
+   "detail": "The 2027 round is open: apply by 23:59 anywhere on earth on December 20, 2026. Fellows get compute, conference and wellbeing budgets.",
+   "url": "https://www.cooperativeai.com/calls-for-proposals/cooperative-ai-phd-fellowships",
+   "status": "open",
+   "checked": "2026-12-13",
+   "closes_this_week": true,
+   "id": "2026-11-16-cooperative-ai-phd-fellowship-2027"
   },
   {
    "date": "2026-12-29",
@@ -431,6 +447,19 @@
    "id": "2026-12-29-prezenti-grants-round-closes"
   },
   {
+   "date": "2027-01-04",
+   "name": "Entrepreneur First Bangalore Winter 2027",
+   "org": "Entrepreneur First · Bangalore, then SF",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "both",
+   "detail": "Apply by January 4, 2027. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.",
+   "url": "https://apply.joinef.com/",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-01-04-entrepreneur-first-bangalore-winter-2027"
+  },
+  {
    "date": "2027-01-05",
    "name": "NIH SBIR/STTR omnibus",
    "org": "NIH · PA-27-100 / PA-27-102",
@@ -441,6 +470,19 @@
    "url": "https://sbir.cancer.gov/funding/opportunities/omnibussolicitation",
    "checked": "2026-11-16",
    "id": "2027-01-05-nih-sbir-sttr-omnibus"
+  },
+  {
+   "date": "2027-01-10",
+   "name": "Entrepreneur First London Spring 2027",
+   "org": "Entrepreneur First · London, then SF",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "both",
+   "detail": "Apply by January 10, 2027. The program starts in April 2027 in London and spends its last three months in San Francisco.",
+   "url": "https://apply.joinef.com/",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-01-10-entrepreneur-first-london-spring-2027"
   },
   {
    "date": "2027-01-15",
@@ -481,6 +523,32 @@
    "id": "2027-01-20-eic-accelerator-first-2027-cut-off"
   },
   {
+   "date": "2027-01-26",
+   "name": "Founder Institute Spring 2027, early deadline",
+   "org": "Founder Institute · Global Silicon Valley, virtual",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "both",
+   "detail": "Global Silicon Valley Spring 2027 is fully virtual. Final deadline Mar 2, program starts Mar 17, 2027. Includes the Agentic Track, an AI-personalized curriculum. Founders pledge 2.5% to the Equity Collective.",
+   "url": "https://fi.co/program",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-01-26-founder-institute-spring-2027-early-deadline"
+  },
+  {
+   "date": "2027-01-27",
+   "name": "Alliance DAO next cohort, early admission",
+   "org": "Alliance DAO · New York, from May 10",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "web3",
+   "detail": "Alliance lists early admission Jan 27, regular admission Mar 24 and a program start of May 10, in person in New York. The apply page names no cohort and no year. Interview invites go out within a week of applying.",
+   "url": "https://alliance.xyz/apply",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-01-27-alliance-dao-next-cohort-early-admission"
+  },
+  {
    "date": "2027-02-01",
    "name": "South Park Commons Spring 2027 Fellowship",
    "org": "South Park Commons · SF, NYC, Bangalore",
@@ -518,6 +586,19 @@
    "id": "2027-02-08-y-combinator-spring-2027-x27-application-deadline"
   },
   {
+   "date": "2027-02-26",
+   "name": "EDA Build to Scale 2027 applications close",
+   "org": "US Economic Development Administration · EDA-B2S-2027",
+   "kind": "grant",
+   "conf": "confirmed",
+   "market": "both",
+   "detail": "Up to $7 million per award, about $145 million in total for 30 to 40 awards. Applicants are states, tribes, cities, universities, nonprofits and other organizations that support entrepreneurs; individuals are not eligible. Due 4:59 pm ET.",
+   "url": "https://simpler.grants.gov/opportunity/a4cfaa8f-89c1-4f3d-a218-7679759702d8",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-02-26-eda-build-to-scale-2027-applications-close"
+  },
+  {
    "date": "2027-02-28",
    "name": "UK FCA crypto authorization application window closes",
    "org": "Financial Conduct Authority",
@@ -529,6 +610,19 @@
    "checked": "2026-11-28",
    "closes_this_week": false,
    "id": "2027-02-28-uk-fca-crypto-authorization-application-window-closes"
+  },
+  {
+   "date": "2027-03-02",
+   "name": "Founder Institute Spring 2027, final deadline",
+   "org": "Founder Institute · Global Silicon Valley, virtual",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "both",
+   "detail": "Applications close Mar 2, 2027; the fully virtual Global Silicon Valley program starts Mar 17. The early deadline is Jan 26.",
+   "url": "https://fi.co/program",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-03-02-founder-institute-spring-2027-final-deadline"
   },
   {
    "date": "2027-03-04",
@@ -591,6 +685,19 @@
    "url": "https://esp.ethereum.foundation/",
    "checked": "2026-11-16",
    "id": "2027-03-20-ethereum-foundation-phd-fellowship-2027"
+  },
+  {
+   "date": "2027-03-24",
+   "name": "Alliance DAO next cohort, regular admission",
+   "org": "Alliance DAO · New York, from May 10",
+   "kind": "accel",
+   "conf": "confirmed",
+   "market": "web3",
+   "detail": "Regular admission deadline on the Alliance apply page. Early admission closes Jan 27 and the program starts May 10 in New York. The page names no cohort and no year.",
+   "url": "https://alliance.xyz/apply",
+   "status": "open",
+   "checked": "2026-12-13",
+   "id": "2027-03-24-alliance-dao-next-cohort-regular-admission"
   },
   {
    "date": "2027-04-05",
@@ -744,14 +851,14 @@
    "checked": "2026-11-16"
   },
   {
-   "name": "Filecoin Open Grants",
+   "name": "Filecoin grants through ProPGF",
    "org": "Filecoin Foundation",
-   "amount": "Next Step $5k to $10k · Open Grants scoped",
-   "detail": "Three-month review cycle.",
+   "amount": "Set by each ProPGF program",
+   "detail": "fil.org does not take grant requests directly for now: they are reviewed through ProPGF, the Filecoin network's public goods funding program (filpgf.io). Open-source projects, dual-licensed MIT and Apache 2.0.",
    "url": "https://fil.org/grants",
    "market": "web3",
    "kind": "grant",
-   "checked": "2026-11-16"
+   "checked": "2026-12-13"
   },
   {
    "name": "HRF Bitcoin Development Fund",
@@ -814,15 +921,15 @@
    "kind": "grant"
   },
   {
-   "name": "UKRI AIRR: Isambard-AI and Dawn",
+   "name": "UKRI AIRR: Isambard-AI and Zenith",
    "org": "UK Research and Innovation",
    "amount": "Up to 10,000 GPU hours per project",
    "detail": "Gateway route open with no closing date. UK businesses of any size, research bodies and charities eligible. Batched fortnightly; hours run on Isambard-AI and Zenith.",
-   "url": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-dawn-airr-supercomputers-gateway-route/",
+   "url": "https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/",
    "market": "ai",
    "kind": "grant",
    "status": "open",
-   "checked": "2026-11-16"
+   "checked": "2026-12-13"
   },
   {
    "name": "Antler global residencies",
@@ -886,15 +993,15 @@
    "checked": "2026-11-16"
   },
   {
-   "name": "Arbitrum Audit Program",
-   "org": "Arbitrum Foundation",
-   "amount": "$10M ARB over 12 months",
-   "detail": "Audit Program applications closed Jul 31, 2026. The successor Arbitrum Security Program runs 12 more months on rolling applications from the remaining budget.",
-   "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program/31207",
+   "name": "Arbitrum Security Program",
+   "org": "Arbitrum Foundation · succeeds the Audit Program",
+   "amount": "About $7.8M at September 2026 prices (1.76M USDC and 25M ARB)",
+   "detail": "Live since September 29, 2026, with open applications and no deadline for 12 months: AI-assisted screening, audits, the Arbitrum bug bounty and the Security Council. The Audit Program closed to applications Jul 31, 2026.",
+   "url": "https://forum.arbitrum.foundation/t/arbitrum-security-program-is-live-applications-now-open/31522",
    "market": "web3",
    "kind": "grant",
-   "status": "closed",
-   "checked": "2026-11-16"
+   "status": "open",
+   "checked": "2026-12-13"
   },
   {
    "name": "a16z speedrun SR009",
@@ -905,6 +1012,17 @@
    "detail": "Applications are reviewed on a rolling basis. Residency starts in late July 2027. Demo Day is October 5, 2027.",
    "url": "https://speedrun.a16z.com/faq",
    "checked": "2026-11-28"
+  },
+  {
+   "name": "Solo Founders Program",
+   "org": "Solo Founders · San Francisco",
+   "amount": "$100k on an uncapped MFN SAFE, with 2.5% equity to take part",
+   "detail": "For solo technical founders, in person in San Francisco for three months. Applications are reviewed on a rolling basis; the next cohort starts in February 2027.",
+   "url": "https://solofounders.com/program",
+   "market": "both",
+   "kind": "accel",
+   "status": "open",
+   "checked": "2026-12-13"
   }
  ],
  "undated": [
@@ -943,6 +1061,54 @@
    "url": "https://ai.engineer/worldsfair/2027",
    "checked": "2026-11-28",
    "id": "2027-06-30-ai-engineer-worlds-fair-2027"
+  },
+  {
+   "date": null,
+   "name": "Web Summit PITCH 2027",
+   "org": "Web Summit · Nov 8 to 11, 2027",
+   "kind": "pitch",
+   "conf": "tba",
+   "market": "both",
+   "detail": "Applications for PITCH 2027 are open. Web Summit has not published a deadline.",
+   "url": "https://websummit.com/startups/pitch/",
+   "checked": "2026-12-13",
+   "id": "web-summit-pitch-2027"
+  },
+  {
+   "date": null,
+   "name": "Startmate Winter '27",
+   "org": "Startmate · Australia and New Zealand",
+   "kind": "accel",
+   "conf": "tba",
+   "market": "both",
+   "detail": "Winter '27 applications open in 2027; Startmate has not posted the dates. A$120k at a A$1.5M post-money valuation.",
+   "url": "https://www.startmate.com/accelerator/program",
+   "checked": "2026-12-13",
+   "id": "startmate-winter-27"
+  },
+  {
+   "date": null,
+   "name": "500 Fellowship, next batch",
+   "org": "500 Global · San Francisco",
+   "kind": "accel",
+   "conf": "tba",
+   "market": "both",
+   "detail": "500 Global takes applications for the next batch with no deadline posted. Up to $50K up front, with up to $1M more as companies progress.",
+   "url": "https://500.co/founders/flagship",
+   "checked": "2026-12-13",
+   "id": "500-fellowship-next-batch"
+  },
+  {
+   "date": null,
+   "name": "Blue Ridge Labs Catalyst, next cycle",
+   "org": "Robin Hood · New York",
+   "kind": "accel",
+   "conf": "tba",
+   "market": "fintech",
+   "detail": "$100,000 (an investment for companies, a grant for nonprofits) and a 16-week accelerator for ventures that expand economic mobility in New York City. The 2027 cohort is closed; the next cycle opens in spring 2027.",
+   "url": "https://robinhood.org/our-work/blue-ridge-labs/catalyst/",
+   "checked": "2026-12-13",
+   "id": "blue-ridge-labs-catalyst-next-cycle"
   }
  ]
 }

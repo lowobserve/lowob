@@ -1,11 +1,20 @@
 # Why the Cheapest Impressions Can Be the Most Expensive
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 26 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-26
+Function: Distribution
 
+> Summary: A $4 CPM can cost more than an $8 one. Price display buys on impressions that meet every condition at once, and track what nobody could measure.
+
+<section id="answer">
+
+**In short:** Before you buy the cheapest CPM, compare the cost of impressions that are valid, relevant and measurable, all under the same definition. Keep quality-adjusted exposure separate from business results.
+
+</section>
 
 An impression can cost half as much and still be more expensive once you count the audience you meant to buy. Check measurement coverage and inventory (the ad space being sold) scope before you rank proposals on raw CPM (cost per thousand impressions).
-
-**IN SHORT:** Before you buy the cheapest CPM, compare the cost of impressions that are valid, relevant and measurable, all under the same definition. Keep quality-adjusted exposure separate from business results.
 
 **If you already know this:** don't multiply three separate quality percentages together. That assumes they overlap in a way the data may not support. Ask for the overlap at impression level, or say clearly that your figure is an estimate.
 
@@ -19,7 +28,7 @@ The first proposal puts a $4 CPM on page one. The second asks $8. Once the buyer
 | Impressions meeting all agreed criteria | 25,000 | 65,000 |
 | Cost per thousand qualifying impressions | $16.00 | $12.31 |
 
-![With 25,000 and 65,000 qualifying impressions, effective CPMs are $16.00 and $12.31 despite raw CPMs of $4 and $8.](/assets/research/dec26/why-the-cheapest-impressions-can-be-the-most-expensive-1.svg)
+![With 25,000 and 65,000 qualifying impressions, effective CPMs are $16.00 and $12.31 despite raw CPMs of $4 and $8.](https://lowob.com/assets/research/dec26/why-the-cheapest-impressions-can-be-the-most-expensive-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Say Buy B reports 65,000 qualifying impressions and only 80,000 measurable ones.
 
 Give the next round of budget its own price condition. A cheaper qualifying impression can lower delivery cost and still do worse with customers. If the job is brand reach, confirm frequency and deduplication. If it's new demand, watch a suitable result further down the funnel within a qualified scope. Keep the inventory evidence even when business results are thin. It can explain why a buy needs redesigning before the next test.
 
-## What we'd do
+## What **lowob** would do
 
-We'd price impressions that are valid, relevant and measurable all at once, because the cheapest rate often buys the least of those.
+Price impressions that are valid, relevant and measurable all at once, because the cheapest rate often buys the least of those.
 
 1. **Define the overlap you're paying for** before comparing prices.
 2. **Ask what share couldn't be measured** and why.
@@ -62,6 +71,15 @@ The overlap of valid, relevant and measurable impressions at impression level, p
 
 As unknown, separate from impressions known to have failed. Calling them good or bad by assumption changes which buy looks cheaper.
 
+## Sources and notes
+
+- [Media Rating Council standards and guidelines](https://mediaratingcouncil.org/standards-and-guidelines)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 26, 2026: First published.
+
 ## Related research
 
 - [You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)
@@ -75,34 +93,4 @@ Ask to see the impressions that met all the conditions together and the share no
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-068)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Media Rating Council standards and guidelines](https://mediaratingcouncil.org/standards-and-guidelines)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Why the Cheapest Impressions Can Be the Most Expensive. **lowob** RESEARCH. Published 26 November 2026. https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/
-
-```bibtex
-@online{lowob2026whythecheapestimpressionscanbethemostexp,
-  author  = {Wells, Chris},
-  title   = {Why the Cheapest Impressions Can Be the Most Expensive},
-  organization = {lowob},
-  date    = {2026-11-26},
-  urldate = {2026-11-26},
-  url     = {https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 26 November 2026: First published.

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-is-model-risk-management/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-02
+Updated: 2026-12-13
 Function: Revenue
-Research checked: 2026-11-28
 
 > Summary: Model risk management in plain terms: what SR 26-2 changed, what OCC Bulletin 2026-54 adds for AI, how the three lines split the work, and what vendors owe you.
 
@@ -17,10 +17,12 @@ Research checked: 2026-11-28
 
 **IN SHORT:** SR 26-2 is shorter, risk-based and aimed at banks over $30 billion in assets. It leaves generative and agentic AI to a separate OCC examiner framework that tiers AI by consequence and autonomy. Either way, the work splits across three lines (owners, independent challenge, audit), and vendor models get no free pass.
 
+The [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/) maps 12 controls across SR 26-2, OCC 2026-54, the NIST AI RMF and the EU AI Act.
+
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Current US guidance | SR 26-2 / OCC Bulletin 2026-13, issued April 17, 2026 |
 | What it replaced | SR 11-7 (April 4, 2011), SR 21-8 (2021), OCC Bulletin 2011-12 and related OCC issuances |
 | Who it's most relevant to | Banking organizations over $30 billion in total assets |
@@ -38,7 +40,7 @@ Model risk is the chance of loss from a model that's wrong, or from a right mode
 SR 26-2 narrows what counts as a model. It's a complex quantitative method that applies statistical, economic or financial theory to turn input data into estimates. Simple spreadsheet arithmetic and deterministic rule engines without that theory are out.
 
 | Component | What SR 26-2 focuses on | What it looks like in practice |
-| --- | --- | --- |
+|---|---|---|
 | Inventory | Enough information to understand risk, one model at a time and in aggregate | A register with owner, purpose, risk tier and dependencies |
 | Development | Fit with the model's purpose, use and policy | Documented design choices, data sources and testing |
 | Validation | Conceptual soundness, outcomes analysis, ongoing monitoring | Design review, back-testing, outlier checks |
@@ -50,7 +52,7 @@ SR 26-2 narrows what counts as a model. It's a complex quantitative method that 
 SR 11-7 was the reference text for MRM for 15 years, inside and outside banking. The agencies felt it was applied more prescriptively than intended, especially at community banks. SR 26-2 is shorter and principles-based, and states plainly that it doesn't set enforceable standards. A footnote keeps the door open for action where weak MRM leads to legal violations or unsafe practices.
 
 | Topic | SR 11-7 (2011) | SR 26-2 (2026) |
-| --- | --- | --- |
+|---|---|---|
 | Status | Supervisory guidance, widely treated as a rulebook | Principles; noncompliance alone doesn't trigger criticism |
 | Scope threshold | Commonly applied from $1 billion in assets | Most relevant above $30 billion |
 | Model definition | Included mathematical theories | Statistical, economic or financial theory; spreadsheets and rule engines excluded |
@@ -68,10 +70,10 @@ If you already know this: materiality has two parts. Exposure is how much the ou
 
 It fills the gap SR 26-2 left. On November 4, 2026 the OCC issued its Supervisory Framework on Bank Use of Super Intelligence (SI), its term for what used to be called artificial intelligence. It's an examiner tool, not a rulebook: the OCC says it sets no enforceable standards, that examiners shouldn't treat AI as a separate risk category, and that banks needn't set a separate AI risk appetite.
 
-The framework has 16 components in six pillars: purpose, risk, control, oversight, resilience and assurance. Scrutiny scales with consequences, autonomy and human oversight, not with how clever the model is.
+The framework has 16 components in six pillars: purpose, risk, control, oversight, resilience and assurance. Scrutiny scales with consequences, autonomy and human oversight. How clever the model is doesn't change it.
 
 | Tier | OCC examples |
-| --- | --- |
+|---|---|
 | 1, Critical | Autonomous payment agent, real-time credit decisioning, fraud-hold release |
 | 2, High | AI-assisted underwriting, agent-initiated customer messages, AML alert disposition |
 | 3, Moderate | Document summaries for credit memos, agent-assisted research |
@@ -90,7 +92,7 @@ The three lines split MRM into doing, challenging and checking. Neither SR 26-2 
 ![Diagram of model risk management roles: board and senior management on top; first line owners who document and monitor models; second line model risk and validation that tiers and challenges; third line internal audit; and a dashed box showing vendor models sit inside the same principles.](https://lowob.com/research/what-is-model-risk-management/lowob-mrm-three-lines.svg)
 
 | Role | Who | MRM duties | Where the guidance says it |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Board and senior management | Directors, accountable executives | Oversee risk appetite (no separate AI appetite required), name owners, get reporting on material models and AI | OCC AI framework (governance, reporting) |
 | First line | Developers, model owners, business users | Purpose, development, documentation, monitoring, outcome feedback | SR 26-2 (development and use); OCC framework (purpose, monitoring) |
 | Second line | Model risk management, validators | Tiering, validation, effective challenge | SR 26-2 (validation, effective challenge) |
@@ -98,7 +100,7 @@ The three lines split MRM into doing, challenging and checking. Neither SR 26-2 
 
 The IIA's 2020 update says second-line roles are never fully independent of management; only internal audit gives independent assurance to the board. The lines are roles, not a sequence, so in a 50-person firm one person may wear two hats. What can't be shared is the challenger's independence from the thing being challenged.
 
-The catch for AI: the OCC framework wants internal audit independent of the groups that develop, own, validate or monitor AI, with access to documentation, data lineage, vendor contracts, incidents and overrides, not just management summaries.
+The catch for AI: the OCC framework wants internal audit independent of the groups that develop, own, validate or monitor AI, with access to documentation, data lineage, vendor contracts, incidents and overrides. Management summaries alone won't do.
 
 ## What are the obligations for vendor models?
 
@@ -107,7 +109,7 @@ You stay accountable even when a vendor builds or hosts the model. SR 26-2 says 
 The OCC AI framework adds four contract areas for vendor AI:
 
 | Contract point | What to ask for |
-| --- | --- |
+|---|---|
 | Provider agent visibility | Defined limits on what the vendor's agents may access and do in your systems, with monitoring |
 | AI incidents | An agreed incident vocabulary (hallucination, drift, manipulation) and notice timelines |
 | Liability | Who pays for model errors, including customer harm |
@@ -119,14 +121,14 @@ If you sell AI to banks, expect these in procurement; see [the RFP nobody can an
 
 ## What about the UK?
 
-The PRA's SS1/23 applies to UK banks, building societies and PRA-designated investment firms with internal model approval. Its five principles are model identification and classification, governance, development and use, independent validation, and risk mitigants. It covers models built in-house or bought from vendors, regardless of technology, and one sub-principle covers AI used in modeling techniques. The latest version took effect April 23, 2026.
+The PRA's SS1/23 applies to UK banks, building societies and PRA-designated investment firms with internal model approval. Its five principles are model identification and classification, governance, development and use, independent validation, and risk mitigants. It covers models built in-house or bought from vendors, including vendor models. The SS1/23 text itself (2023 and 2026 versions) doesn't name AI or machine learning; the closest wording lets firms weigh "newly advanced approaches or technologies" and explainability, interpretability and bias when they tier a model's complexity. The Bank of England's summary page describes an AI sub-principle that doesn't appear in the PDF. The latest version took effect April 23, 2026.
 
 ## Why it matters outside banking
 
 A 20 to 500 person firm is rarely supervised for model risk. But the discipline fits anywhere AI touches money: pricing, credit terms, which leads sellers call, or a board forecast.
 
 | Habit | The question | Lightweight version |
-| --- | --- | --- |
+|---|---|---|
 | Inventory with materiality | Which AI tools drive decisions, and how much money rides on each? | One sheet: tool, owner, decision, dollars exposed, tier |
 | Effective challenge | Who outside the owning team reviews the output? | A named reviewer with authority to pause it |
 | Outcomes analysis | Did the recommendation turn out right? | Expected and actual results written back to the decision record |
@@ -139,14 +141,14 @@ Outcomes analysis is where most firms are weakest. Comparing what a model predic
 Illustrative. A 120-person B2B lender-adjacent fintech uses three AI tools. Borrowing the OCC's tiering logic (consequence, reversibility, autonomy):
 
 | Tool | Acts or informs? | Reversible? | Money at stake | Tier | Oversight |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Meeting-notes assistant | Informs | Yes | None | 4, Low | Inventory only |
 | Lead-scoring model routing sellers | Informs | Yes, weekly | Seller time, about $40,000 a month of capacity | 3, Moderate | Quarterly outcome check by RevOps |
 | Agent quoting discounts to customers | Acts | Hard, once sent | Margin on every deal | 1 or 2 | Human-in-the-loop, discount cap, monthly review by finance, kill switch |
 
 Three tools, three very different levels of effort. That's the point of tiering.
 
-## What we'd do
+## What **lowob** would do
 
 1. List every model and AI tool that affects a price, credit term, forecast or seller's time. One line each, with an owner.
 2. Tier each one by consequence, reversibility and autonomy. Spend effort only on the top two tiers.
@@ -156,39 +158,57 @@ Three tools, three very different levels of effort. That's the point of tiering.
 
 ## Common questions
 
-**What is model risk management?**
+### What is model risk management?
+
 The practice of keeping an inventory of the models you rely on, validating them, monitoring them and governing them, so a wrong model, or a right model used the wrong way, doesn't cause losses or bad decisions.
 
-**Was SR 11-7 replaced?**
+### Was SR 11-7 replaced?
+
 Yes. On April 17, 2026 the Federal Reserve, OCC and FDIC rescinded it and issued SR 26-2, Revised Guidance on Model Risk Management. The OCC issued the same guidance as Bulletin 2026-13.
 
-**Does SR 26-2 apply to generative AI?**
+### Does SR 26-2 apply to generative AI?
+
 No. A footnote puts generative and agentic AI out of scope as novel and rapidly evolving. Non-generative AI, such as a machine learning credit model, is still covered.
 
-**What is OCC Bulletin 2026-54?**
+### What is OCC Bulletin 2026-54?
+
 The OCC's Supervisory Framework on Bank Use of Super Intelligence, issued November 4, 2026. It tells examiners how to assess banks' generative and agentic AI, using six pillars, 16 components and four risk tiers. It isn't an enforceable standard.
 
-**What are the three lines of defense in model risk management?**
+### What are the three lines of defense in model risk management?
+
 First line: the people who build, own and use models. Second line: independent model risk and validation, which challenges them. Third line: internal audit, which checks the whole program works. The board sits above all three.
 
-**Who is SR 26-2 for?**
+### Who is SR 26-2 for?
+
 It's most relevant to banking organizations with over $30 billion in total assets, up from the $1 billion level the old guidance was commonly applied from. Smaller banks with significant model risk may still find it useful.
 
-**Do vendor models need validating?**
+### Do vendor models need validating?
+
 Yes. SR 26-2 says the principles still apply when a vendor won't share code, data or methodology, and customizations should be documented. The OCC AI framework adds contract points on agent limits, incident notice, liability and change notice.
 
-**Do non-banks need model risk management for AI?**
+### Do non-banks need model risk management for AI?
+
 Usually not by regulation. But any firm letting AI set prices, credit terms, forecasts or where sellers spend time benefits from the same habits: an inventory, an independent reviewer and tracking outcomes.
+
+On the calendar · **groundcontrol**
+
+- Jan 1, 2027 [Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec) Rule
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-Build the one-sheet AI inventory from step 1 this week and tier it. Then read [SR 26-2 vs SR 11-7](https://lowob.com/research/sr-26-2-vs-sr-11-7/) for the line-by-line changes and our explainer on [OCC Bulletin 2026-54](https://lowob.com/news/occ-bulletin-2026-54/).
+Build the one-sheet AI inventory from step 1 this week and tier it. Then read [SR 26-2 vs SR 11-7](https://lowob.com/research/sr-26-2-vs-sr-11-7/) for the line-by-line changes and the explainer on [OCC Bulletin 2026-54](https://lowob.com/news/occ-bulletin-2026-54/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Added OCC Bulletin 2026-54 (AI supervisory framework) with risk tiers, a three lines of defense section and diagram, vendor obligations and contract points, the September 2026 third-party guidance proposal, OCC Bulletin 2026-13 rescissions, a worked tiering example and an expanded FAQ.
-- 2026-11-17: Updated for SR 26-2 and the PRA SS1/23 April 2026 version.
-- 2026-08-02: First published.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+## In the news
+
+- November 4, 2026 · OCC [OCC Bulletin 2026-54: The New AI Examiner Framework for Banks](https://lowob.com/news/occ-bulletin-2026-54/) OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.
+
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources
 
@@ -207,3 +227,10 @@ Build the one-sheet AI inventory from step 1 this week and tier it. Then read [S
 - [The IIA: The Three Lines Model, an update of the Three Lines of Defense](https://www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-english.pdf)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- December 13, 2026: UK section: SS1/23 coverage now follows the SS1/23 text (2023 and April 2026 PDFs), which doesn't name AI or machine learning or say "regardless of technology"; noted the difference from the Bank of England summary page.
+- Nov 28, 2026: Added OCC Bulletin 2026-54 (AI supervisory framework) with risk tiers, a three lines of defense section and diagram, vendor obligations and contract points, the September 2026 third-party guidance proposal, OCC Bulletin 2026-13 rescissions, a worked tiering example and an expanded FAQ.
+- Nov 17, 2026: Updated for SR 26-2 and the PRA SS1/23 April 2026 version.
+- Aug 2, 2026: First published.

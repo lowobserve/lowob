@@ -1,17 +1,29 @@
-# Claude Is Not Your Intern. Build a Repeatable GTM Workflow
+# Run Your GTM Workflows Through Claude
 
 Source: https://lowob.com/research/claude-gtm-operating-system/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-01 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-01
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Most teams use Claude like an intern with amnesia: a blank chat, a vague request, a fresh start tomorrow. Claude's Projects, Skills and connectors, as documented in November 2026, let a team hold commercial context, run named workflows and set approval rules for actions. The advantage is not access to the model but the context, procedures and learning loop a company builds around it.
+> Summary: Use Claude as a GTM operating layer: a maintained context pack in a Project, named workflows as Skills, connectors with approvals, and people on every decision.
+
+A maintained context pack, named workflows as Skills, connectors with approvals, and a person on every decision.
+
+<section id="answer">
 
 Starting from a blank AI chat every day creates a lot of disconnected drafts. The better use is to give Claude maintained product facts, named commercial workflows and a clear human review rule. As documented in November 2026, Claude's Projects hold shared knowledge and instructions, Skills package repeatable procedures, and connectors reach company systems with per-tool approval settings. Those features make the model a context-aware operating layer. The durable advantage is the company-specific context and procedures, because competitors have the same model.
 
+</section>
+
+![Steps: Context before prompts. A short, owned, current context pack in a shared Project.; Name the workflows. Input, sequence, output and approval point, packaged so every seller runs the same one.; Set approvals in the connector. Read tools allowed; write tools need approval.; Write outcomes back. The loop is what competitors cannot copy.](https://lowob.com/assets/research/visuals/claude-gtm-operating-system-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
 Most teams use Claude like a talented intern with amnesia. They open a blank chat, paste a vague request, receive a competent answer and start again the next day. The model never receives a durable picture of the company, the market, the customer, the sales process or the standard by which good work should be judged. The result is helpful output without organizational advantage.
 
-Claude becomes substantially more useful when it is treated as a context-aware operating layer: a system that works from the same commercial source material, follows repeatable procedures, produces standard outputs and knows when human approval is required. This is not specific to Claude. McKinsey's 2025 State of AI survey found the organizations getting most value from AI were nearly three times as likely as others to have redesigned individual workflows, and more likely to have defined when outputs need human validation. The features below are how one assistant supports that work. Our piece [Which AI assistant, which seats](https://lowob.com/research/which-ai-assistant-which-seats/) covers the choice of tool.
+Claude becomes substantially more useful when it is treated as a context-aware operating layer: a system that works from the same commercial source material, follows repeatable procedures, produces standard outputs and knows when human approval is required. This is not specific to Claude. McKinsey's 2025 State of AI survey found the organizations getting most value from AI were nearly three times as likely as others to have redesigned individual workflows, and more likely to have defined when outputs need human validation. The features below are how one assistant supports that work. The **lowob** piece [Which AI assistant, which seats](https://lowob.com/research/which-ai-assistant-which-seats/) covers the choice of tool.
 
 ## Start with a GTM context pack
 
@@ -23,12 +35,12 @@ The foundation is not a clever prompt. It is a maintained set of company knowled
 
 **Commercial operations.** Document pipeline stages, handoffs, content voice, source rules and required approvals. These should be short, current records that a teammate can verify.
 
-Keep each component short enough to maintain. A stale 80-page brand book is less useful than eight precise documents that reflect the current business. Our explainer on [context engineering](https://lowob.com/research/what-is-context-engineering/) covers why the selection matters more than the volume.
+Keep each component short enough to maintain. A stale 80-page brand book is less useful than eight precise documents that reflect the current business. The **lowob** explainer on [context engineering](https://lowob.com/research/what-is-context-engineering/) covers why the selection matters more than the volume.
 
 In Claude, this pack lives in a Project. Anthropic's help center describes Projects as "self-contained workspaces with their own chat histories and knowledge bases", each with its own instructions. On paid plans, retrieval expands project knowledge "by up to 10x" when content nears the context limit. On Team and Enterprise plans, a project can be shared with named people or the whole organization, with "can view" or "can edit" rights. That last point matters: only the people who own the facts should be able to change them.
 
 | Context pack component | Where it lives in Claude | Owner | Review cadence |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Product facts and approved claims | Project knowledge | Product lead | On every release |
 | Segments, triggers, objections, evidence | Project knowledge | Commercial lead | Monthly |
 | Pipeline stages and handoffs | Project knowledge | Revenue operations | Quarterly |
@@ -46,7 +58,7 @@ Start with the work that repeats every week: a market signal brief, an account r
 For a priority account dossier, Claude should not merely "research the account". The workflow should specify what matters.
 
 | Dossier field | What it contains | Verification |
-| --- | --- | --- |
+|---|---|---|
 | Company priorities | Stated goals from filings, results or leadership statements | Source link required |
 | Current initiatives | Projects, launches, hiring patterns | Source link required |
 | Relevant executives | Names and roles tied to the likely problem | Checked against the company's own site |
@@ -54,7 +66,7 @@ For a priority account dossier, Claude should not merely "research the account".
 | Existing stack and partner overlap | Known tools and shared partners | Source or "unknown" |
 | Risk factors | Reasons the account may not buy | Required, even if short |
 | Opening thesis | One sentence the account owner could test | Approved by the account owner |
-| Open questions | What needs verifying before outreach | Listed, not guessed |
+| Open questions | What needs verifying before outreach | Listed from the source, with nothing guessed |
 
 That consistency makes the output comparable across accounts and useful to a team.
 
@@ -65,7 +77,7 @@ Claude's Skills feature is built for this. Anthropic describes skills as "folder
 An operating system needs boundaries.
 
 | Claude can | A person decides |
-| --- | --- |
+|---|---|
 | Propose priority accounts | A commercial lead approves the prioritization |
 | Draft outbound language | The account owner verifies the premise and sends it |
 | Identify patterns in calls | The team decides whether they justify repositioning |
@@ -75,9 +87,9 @@ The principle is simple:
 
 *Automate preparation and pattern recognition before automating consequential decisions.*
 
-This keeps the system fast without allowing plausible but unverified output to enter the market as fact. On **lowob**'s autonomy dial, most GTM work belongs at level 1 (draft) or level 2 (act with approval). Our piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the rule.
+This keeps the system fast without allowing plausible but unverified output to enter the market as fact. On **lowob**'s autonomy dial, most GTM work belongs at level 1 (draft) or level 2 (act with approval). The **lowob** piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the rule.
 
-Connectors are where the boundary is enforced. Anthropic's documentation says connectors "let Claude access your apps and services, retrieve your data, and take actions", and custom connectors can reach any service that supports the Model Context Protocol. "Claude inherits each person's permissions from the connected service", so it cannot see a CRM record the user cannot. On Team and Enterprise plans, admins can set each tool to always allow, needs approval or blocked, with read-only and write or delete tools grouped separately, and users cannot override those limits. A sensible default is read-only tools allowed and every write tool set to needs approval. Our explainer on [AI connectors](https://lowob.com/research/what-is-an-ai-connector/) covers the security questions.
+Connectors are where the boundary is enforced. Anthropic's documentation says connectors "let Claude access your apps and services, retrieve your data, and take actions", and custom connectors can reach any service that supports the Model Context Protocol. "Claude inherits each person's permissions from the connected service", so it cannot see a CRM record the user cannot. On Team and Enterprise plans, admins can set each tool to always allow, needs approval or blocked, with read-only and write or delete tools grouped separately, and users cannot override those limits. A sensible default is read-only tools allowed and every write tool set to needs approval. The **lowob** explainer on [AI connectors](https://lowob.com/research/what-is-an-ai-connector/) covers the security questions.
 
 > The durable advantage is not access to Claude. Competitors have that too. It is the context, procedures and learning loop built around it.
 
@@ -94,15 +106,15 @@ Claude can help maintain continuity across this loop because its role is not lim
 A small company can begin with four workflows, each a Skill working from the same Project.
 
 | When | Workflow | Output | Approved by |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Monday | Market and account signal brief | One page of changes, each with a source | Commercial lead |
 | Before calls | Standard preparation dossier | The dossier fields above | Account owner |
 | After calls | Notes to objections, next steps and CRM-ready fields | Structured fields plus messaging insights | Account owner, before CRM write |
 | Friday | What changed in market, pipeline and customer language | Recommended experiments | Team review |
 
-That alone can improve the quality and continuity of a small GTM team without pretending the model should operate the business autonomously. Our piece on [the commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/) shows how the weekly cadence connects to monthly and quarterly reviews.
+That alone can improve the quality and continuity of a small GTM team without pretending the model should operate the business autonomously. The **lowob** piece on [the commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/) shows how the weekly cadence connects to monthly and quarterly reviews.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Context before prompts.** A short, owned, current context pack in a shared Project.
 - **Name the workflows.** Input, sequence, output and approval point, packaged so every seller runs the same one.
@@ -129,11 +141,15 @@ Not as a starting point. Let it draft and prepare; the account owner verifies th
 
 ## Sources and notes
 
-- [Anthropic, What are projects?](https://support.claude.com/en/articles/9517075), help centre article, accessed November 2026. Vendor documentation; no update date shown; plan details change.
-- [Anthropic, What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills), help centre article, accessed November 2026. Vendor documentation; no update date shown.
-- [Anthropic, About connectors](https://support.claude.com/en/articles/11176164), help centre article, accessed November 2026. Vendor documentation; no update date shown.
-- [McKinsey, The state of AI in 2025: Agents, innovation, and transformation](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), 5 November 2025. 1,993 respondents; self-reported; consultancy research.
+- [Anthropic, What are projects?](https://support.claude.com/en/articles/9517075), help center article, accessed November 2026. Vendor documentation; no update date shown; plan details change.
+- [Anthropic, What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills), help center article, accessed November 2026. Vendor documentation; no update date shown.
+- [Anthropic, About connectors](https://support.claude.com/en/articles/11176164), help center article, accessed November 2026. Vendor documentation; no update date shown.
+- [McKinsey, The state of AI in 2025: Agents, innovation, and transformation](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), November 5, 2025. 1,993 respondents; self-reported; consultancy research.
 - The context pack, dossier specification and weekly system are **lowob**'s method.
+
+## Changelog
+
+- Jul 1, 2026: First published.
 
 ## Related research
 
@@ -142,9 +158,13 @@ Not as a starting point. Let it draft and prepare; the account owner verifies th
 - [The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)
 - [Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.](https://lowob.com/research/claude-voice-of-customer-research/)
 - [In Emerging Tech, the Only Strategy Question Is Which Bets You Can Take Back.](https://lowob.com/research/emerging-tech-reversible-bets/)
+- [What IT and Revenue Leaders Should Both Sign Off on Before an AI Rollout](https://lowob.com/research/it-revenue-ai-workflow-signoff/)
+- [How to Roll Back a Weak AI Rollout Without Losing What You Learned](https://lowob.com/research/roll-back-ai-workflow-keep-learning/)
 
 ## Next move
 
 Write the eight documents of your context pack this week, one page each, with a named owner on every one. Put them in a single shared Project before building any workflow.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

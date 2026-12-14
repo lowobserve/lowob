@@ -4,10 +4,10 @@ Source: https://lowob.com/research/customer-success-platforms-compared/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: Gainsight, Totango (now Odie), Vitally and ChurnZero compared on how each builds a health score, playbooks, AI, CRM sync and price. Plus when a spreadsheet is enough.
+> Summary: Gainsight, Totango, Vitally and ChurnZero compared on health scores, playbooks, AI, CRM sync and price. Plus when a spreadsheet is enough.
 
 <section id="answer">
 
@@ -17,12 +17,14 @@ Research checked: 2026-11-28
 
 **IN SHORT:** All four platforms score health the same basic way: you pick inputs, set thresholds and weight them. They differ on scale (0 to 10, 1 to 10, 0 to 100), how they handle missing data, how cleanly they write back to your CRM, and whether you pay by seat, by customer or by usage. If you can't name your five health inputs yet, a spreadsheet is the right tool for now.
 
-This review is based on vendor documentation and public pricing as of November 2026. We haven't run these products ourselves.
+This review is based on vendor documentation and public pricing as of November 2026. The products haven't been run hands-on.
+
+For a head-to-head on two of these, see [Totango vs Gainsight](https://lowob.com/research/totango-vs-gainsight/).
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Platforms compared | Gainsight CS, Totango (Odie), Vitally, ChurnZero |
 | Health score scales | Gainsight 0 to 100 (or color, grade); Catalyst by Totango 1 to 10; Vitally 0 to 10; ChurnZero 0 to 100, higher is riskier |
 | Published prices | Only Odie: from $500 per month (Knowledge Engine), from $1,500 per month (Customer Operating System) |
@@ -32,14 +34,18 @@ This review is based on vendor documentation and public pricing as of November 2
 | Score refresh | Vitally hourly; ChurnZero once a day |
 | Last checked | November 28, 2026 |
 
+![Key numbers: $500 Only Odie: from $500 per month (Knowledge Engine), from $1,500 per month (Customer Operating System); $44,213 ChurnZero median about $44,213 per year across 102 purchases (Vendr)](https://lowob.com/assets/research/visuals/customer-success-platforms-compared-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## How does each platform build a health score?
 
 The answer is the same for all four: weighted rules over fields you choose. The differences are in the detail, and the detail decides whether your CSMs trust the number.
 
-A health score is a single number per account that summarizes signals like product usage, support tickets, survey results and contract dates. If you want the background first, read our [customer health scoring explainer](https://lowob.com/research/what-is-customer-health-scoring/).
+A health score is a single number per account that summarizes signals like product usage, support tickets, survey results and contract dates. If you want the background first, read the [customer health scoring explainer](https://lowob.com/research/what-is-customer-health-scoring/).
 
 | Platform | Scale | How the score is built | Missing data | Refresh |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | **Gainsight** | 0 to 100, or color or grade bands | Measures roll into measure groups as a weighted average; groups roll into an overall score by weight | Not stated in the calculation article | Not stated there |
 | **Catalyst by Totango** | 1 to 10, plus Healthy, Neutral or At Risk | Up to 10 groups per profile; each input scored 1 to 10; group takes the average, highest or lowest input; group weights in 5% steps that total 100% | Empty inputs are ignored and their weight is spread across the rest | Not stated |
 | **Vitally** | 0 to 10 | Conditions award 0 (Poor), 5 (Concerning) or 10 (Healthy); category scores are averaged; scores are weighted to 100% | Nulls aren't scored and their weight is redistributed, or you can exclude them | Hourly |
@@ -55,10 +61,8 @@ If you already know this: Catalyst's overrides let you force a status (for examp
 
 ## The comparison table
 
-<section id="compare">
-
 | | Gainsight CS | Totango (Odie) | Vitally | ChurnZero |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | **Health scoring** | Scorecards: weighted measures and groups, numeric, color or grade | Catalyst health profiles (1 to 10); Odie's Customer Operating System adds daily account evaluation and predictive renewal-risk models | Weighted 0 to 10 scores, up to 10 scores and 50 properties, segment-specific weights | ChurnScores 0 to 100 (higher is riskier), multiple scores by segment |
 | **Playbooks** | Playbooks, success plans, digital journeys (both editions) | Workflow automation, campaign engine, prebuilt and buildable post-sales agents | Unlimited automations on all plans | Plays and Journeys, paired with alerts |
 | **AI features** | AI insights and automations included in both editions; Staircase AI now included and MCP access no longer charged (Oct 2026); Atlas, launched as AI agents in May 2025, is now described as a services arm that can own long-tail renewals for you | Odie Knowledge Engine with an MCP server for your own LLM; chat copilot and intelligence briefs | Quin assistant included (90 days of history); paid AI+ add-on with meeting recorder (5 seats) and custom summaries | Ask Kit assistant and AI agents; AI CSM and call coaching marked coming soon |
@@ -66,11 +70,9 @@ If you already know this: Catalyst's overrides let you force a status (for examp
 | **Price band** | By quote. Essentials: 10 full users, 100 customers per user. Enterprise: 20 full users, 200 per user. Moving to ARR and customers managed | From $500 per month (Knowledge Engine), from $1,500 per month (Customer Operating System); one-year terms | By quote; three plans (Tech-Touch, Hybrid-Touch, High-Touch) | By quote; Vendr reports a median of about $44,213 per year |
 | **lowob score** | 4 / 5 | 3 / 5 | 4 / 5 | 3.5 / 5 |
 
-</section>
+Prices and features from each vendor's own pages, checked November 28, 2026. The ChurnZero figure comes from third-party reporting. ChurnZero hasn't published it.
 
-Prices and features from each vendor's own pages, checked November 28, 2026. The ChurnZero figure is third-party reporting, not a vendor price.
-
-### How we scored them
+### How they were scored
 
 The **lowob** 5-point score averages five criteria, each scored 1 to 5 from documentation only:
 
@@ -83,7 +85,7 @@ The **lowob** 5-point score averages five criteria, each scored 1 to 5 from docu
 ## Verdict by use case
 
 | If you are | Pick | Why |
-| --- | --- | --- |
+|---|---|---|
 | A CS team of 20+ with complex segments and an admin | **Gainsight** | The deepest scorecard model and the broadest suite (Customer 360, success plans, surveys, and renewal forecasting on Enterprise). The new pricing by ARR and customers managed, rather than seats, may suit you better if many people need access. |
 | A team of 3 to 15 that wants to own its scoring logic | **Vitally** | The best-documented scoring math here: clear thresholds, null handling, hourly refresh and segment weights. Bidirectional Salesforce sync means the score can live where sales sees it. |
 | A mid-market subscription business on HubSpot or Dynamics | **ChurnZero** | Broad CRM coverage and plays tied to scores. Watch the inverted scale. |
@@ -97,7 +99,7 @@ A spreadsheet is enough when you can't yet say which signals predict churn. A pl
 Stay in a sheet if most of these are true:
 
 - [ ] One or two people own all customer accounts.
-- [ ] You manage fewer than about 150 accounts (our rule of thumb, not an industry standard).
+- [ ] You manage fewer than about 150 accounts (a **lowob** rule of thumb, not an industry standard).
 - [ ] Usage data already lands in your CRM or warehouse once a day.
 - [ ] You've had fewer than 10 churned accounts, so there isn't enough history to test weights.
 - [ ] Nobody outside CS needs the score in the CRM yet.
@@ -111,7 +113,7 @@ These numbers are illustrative.
 An account has four inputs. Using Vitally's points system (Poor 0, Concerning 5, Healthy 10):
 
 | Input | Value | Condition | Points | Weight |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Weekly active users vs seats | 45% | Concerning | 5 | 40% |
 | Open priority tickets | 3 | Poor | 0 | 20% |
 | Last NPS response | 9 | Healthy | 10 | 20% |
@@ -123,7 +125,7 @@ Now say the customer never answered the survey. Vitally redistributes the NPS we
 
 In ChurnZero, the same account would need a high number to look risky, because its scale runs the other way.
 
-## How we'd test it
+## How to test it
 
 If you shortlist two of these, run the same test on both:
 
@@ -134,7 +136,7 @@ If you shortlist two of these, run the same test on both:
 5. Time how long an admin takes to change one weight and republish.
 6. Ask each vendor for the AI features in your contract by name, and which are roadmap.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down your five health inputs and your definition of churn this week. If you can't, start with a sheet.
 2. Pull 12 months of churned and renewed accounts and check whether those inputs separate them.
@@ -144,37 +146,45 @@ If you shortlist two of these, run the same test on both:
 
 ## Common questions
 
-**What is the best customer success platform?**
+### What is the best customer success platform?
+
 There isn't one best platform, only a best fit. Gainsight suits large CS teams that need depth, Vitally suits teams that want flexible, transparent scoring, ChurnZero suits mid-market subscription businesses, and Totango (now Odie) suits teams that want AI agents on top of customer data more than a classic CS console.
 
-**What are the main Gainsight alternatives?**
+### What are the main Gainsight alternatives?
+
 The usual shortlist is Totango (rebranded as Odie in September 2026), Vitally and ChurnZero. Each builds a weighted health score from fields you choose, so the real differences are scale, CRM sync, AI features and how you're priced.
 
-**How much does a customer success platform cost?**
+### How much does a customer success platform cost?
+
 Most vendors don't publish prices. Odie lists a starting price of $500 a month for its Knowledge Engine and $1,500 a month for its Customer Operating System. Vendr reports a median ChurnZero contract of about $44,000 a year across 102 purchases.
 
-**What is health score software?**
+### What is health score software?
+
 Software that turns account data such as usage, support tickets, survey scores and renewal dates into one score per customer. Every platform here does it with weighted rules you configure; the score is only as good as the inputs and weights you choose.
 
-**Is a higher ChurnScore good or bad?**
+### Is a higher ChurnScore good or bad?
+
 Bad. ChurnZero's documentation describes ChurnScores on a 0 to 100 scale where higher means greater likelihood of churn. That's the opposite of most health scores, so label it clearly in any shared dashboard.
 
-**When is a spreadsheet enough instead of a CS platform?**
+### When is a spreadsheet enough instead of a CS platform?
+
 When one or two people manage under about 150 accounts and your usage data already lands in your CRM or warehouse. A sheet with five inputs and fixed weights will teach you which signals predict churn before you pay to automate them.
 
-**Do customer success platforms sync with Salesforce and HubSpot?**
+### Do customer success platforms sync with Salesforce and HubSpot?
+
 Yes, but the direction varies. Vitally documents bidirectional sync for accounts and contacts with Salesforce; Gainsight mainly pulls Salesforce data in, with write-back in specific places; ChurnZero lists read and write access on core objects and a 15-minute default sync.
 
-**Did you test these platforms?**
-No. This review is based on each vendor's documentation and public pricing as of November 2026. We explain how we'd test them in the How we'd test it section.
+### Did you test these platforms?
+
+No. This review is based on each vendor's documentation and public pricing as of November 2026. The How to test it section explains how to test them.
 
 ## Next move
 
-Write your five health inputs on one page and test them against last year's churned accounts. Our guides to [customer churn](https://lowob.com/research/what-is-customer-churn/) and [renewals and expansion](https://lowob.com/research/renewals-and-expansion/) show what to measure.
+Write your five health inputs on one page and test them against last year's churned accounts. The guides to [customer churn](https://lowob.com/research/what-is-customer-churn/) and [renewals and expansion](https://lowob.com/research/renewals-and-expansion/) show what to measure.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: rechecked scales, refresh rates, CRM sync, Odie and Gainsight pricing and the Vendr figure against vendor pages (all confirmed) and re-ran the worked example (correct); updated Gainsight's AI row for the October 2026 changes (Staircase AI included, MCP access free, Atlas now a services offer); fixed a mismatched cross-reference in the FAQ.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -198,3 +208,7 @@ Write your five health inputs on one page and test them against last year's chur
 - [Vendr: ChurnZero buyer guide (reported contract values)](https://www.vendr.com/buyer-guides/churnzero)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

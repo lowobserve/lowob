@@ -1,11 +1,20 @@
 # Turn a Funding Database Into a Buyer Timing Map
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 19 November 2026 · 7-minute read · Strategy*
+Source: https://lowob.com/research/turn-a-funding-database-into-a-buyer-timing-map/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-19
+Function: Groundcontrol
 
+> Summary: A funding round says a company has money. It says nothing about when it will buy. Use hiring, launches and migrations to time outreach, and recheck every guess.
+
+<section id="answer">
+
+**In short:** Use funding to identify companies worth researching. Time outreach on independently observable changes that fit a specific offer, a likely owner and a realistic buying window.
+
+</section>
 
 The biggest funding round of the week can be irrelevant to your offer. A smaller company changing how it operates may give you a better reason to investigate today. Record those two signals separately.
-
-**IN SHORT:** Use funding to identify companies worth researching. Time outreach on independently observable changes that fit a specific offer, a likely owner and a realistic buying window.
 
 **If you already know this:** funding is abundant and concentrated, so a funding feed produces a lot of names and few reasons to call. Treat the raise as a research trigger. Treat a relevant operating change, such as a hire or a migration, as the timing signal.
 
@@ -18,7 +27,7 @@ The biggest funding round of the week can be irrelevant to your offer. A smaller
 | AI companies took about $102 billion, or 64%, of third-quarter funding | Q3 2026 | [Crunchbase News](https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/) |
 | US companies raised about $91 billion, or 57%, of the quarter's total | Q3 2026 | [Crunchbase News](https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/) |
 
-![Bar chart: of about $159 billion of global venture funding in Q3 2026, AI companies took about $102 billion and all other companies about $57 billion.](/assets/research/dec26/turn-a-funding-database-into-a-buyer-timing-map-1.svg)
+![Bar chart: of about $159 billion of global venture funding in Q3 2026, AI companies took about $102 billion and all other companies about $57 billion.](https://lowob.com/assets/research/dec26/turn-a-funding-database-into-a-buyer-timing-map-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Crunchbase News, Q3 2026.* [Link to this chart](#figure-1)
 
@@ -46,7 +55,7 @@ Look for corroboration that matches how your buyers make decisions. A funded mig
 | Consumer platform | Larger recent round | Expansion mentioned with no relevant infrastructure evidence | Monitor for a relevant use case |
 | Existing CRM account | Older round | Active renewal with confirmed decision calendar | Work the existing opportunity; do not count a new lead |
 
-![Of fifty companies with funding signals, twelve fit the market, four had relevant operating changes and two had an identifiable buying lead.](/assets/research/dec26/turn-a-funding-database-into-a-buyer-timing-map-2.svg)
+![Of fifty companies with funding signals, twelve fit the market, four had relevant operating changes and two had an identifiable buying lead.](https://lowob.com/assets/research/dec26/turn-a-funding-database-into-a-buyer-timing-map-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-2)
 
@@ -62,7 +71,7 @@ When hiring stops or a change is postponed, change the signal state. Keep the ob
 
 Verify it on your own history. Choose a past cohort (a group that started in the same period) and compare whether acting on funding alone or funding plus relevant operating evidence produced real conversations, using the same qualification window. Store negative cases and keep changes in outreach approach visible.
 
-A small sample may reveal that staffing changes predict one offer better than another. Commission more research when the next decision can use it. [**lowob** groundcontrol](https://lowob.com/research/ground-control/) · [**lowob** commercial decision records](https://lowob.com/research/the-commercial-decisions-worth-recording/)
+A small sample may reveal that staffing changes predict one offer better than another. Commission more research when the next decision can use it. [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/) · [**lowob** commercial decision records](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 
 ## A worked comparison: two quarters of outreach
 
@@ -89,22 +98,22 @@ The second approach contacted fewer accounts and produced more conversations. Th
 
 | Field | Account A | Account B |
 |---|---|---|
-| Funding date and first source | | |
-| Round size (and whether offered or sold) | | |
-| In scope for our offer? Why | | |
-| Operating change observed | | |
-| Source and date for each change | | |
-| New role or backfill? | | |
-| Likely owner | | |
-| Signal state (research / approach / monitor / expired) | | |
-| Recheck date | | |
-| What would move it up or down | | |
+| Funding date and first source | |  |
+| Round size (and whether offered or sold) | |  |
+| In scope for your offer? Why | |  |
+| Operating change observed | |  |
+| Source and date for each change | |  |
+| New role or backfill? | |  |
+| Likely owner | |  |
+| Signal state (research / approach / monitor / expired) | |  |
+| Recheck date | |  |
+| What would move it up or down | |  |
 
 **Rule:** no account moves to "approach" on funding alone.
 
-## What we'd do
+## What **lowob** would do
 
-We'd use funding news to pick who to research and leave the timing of the call to other signals, because the money arrives before the work does.
+Use funding news to pick who to research and leave the timing of the call to other signals, because the money arrives before the work does.
 
 1. **Record the funding date and the source** as their own facts.
 2. **Screen for fit with your offer** before anyone researches further.
@@ -136,12 +145,23 @@ They're useful for confirming that an offering happened and when. They don't tel
 
 Yes, and more so. A small team can't call every funded company. A short, well-sourced list protects its time.
 
+## Sources and notes
+
+- [Crunchbase News: Q3 2026 global startup funding](https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/)
+- [SEC: filing a Form D notice](https://www.sec.gov/resources-small-businesses/exempt-offerings/filing-form-d-notice)
+- [SEC: Form D](https://www.sec.gov/about/forms/formd.pdf)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 19, 2026: First published.
+
 ## Related research
 
-- [groundcontrol: what to watch in 2027](https://lowob.com/research/ground-control/)
+- [Get ahead of 2027.](https://lowob.com/research/ground-control/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The Commercial Opportunity Hidden in a Company's Public Announcements](https://lowob.com/research/the-commercial-opportunity-hidden-in-a-company-s-public-announcements/)
-- [What a Groundcontrol Signal Needs Before It Enters Sales](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)
+- [What a groundcontrol by **lowob** BETA Signal Needs Before It Enters Sales](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)
 - [How Do You Teach an AI to Understand Markets?](https://lowob.com/research/how-do-you-teach-an-ai-to-understand-markets/)
 
 ## Next move
@@ -150,36 +170,4 @@ Put a recheck date on the funding inference and downgrade it when the operating 
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-047)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Crunchbase News: Q3 2026 global startup funding](https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/)
-- [SEC: filing a Form D notice](https://www.sec.gov/resources-small-businesses/exempt-offerings/filing-form-d-notice)
-- [SEC: Form D](https://www.sec.gov/about/forms/formd.pdf)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Turn a Funding Database Into a Buyer Timing Map. **lowob** RESEARCH. Published 19 November 2026. https://lowob.com/research/turn-a-funding-database-into-a-buyer-timing-map/
-
-```bibtex
-@online{lowob2026turnafundingdatabaseintoabuyertimingmap,
-  author  = {Wells, Chris},
-  title   = {Turn a Funding Database Into a Buyer Timing Map},
-  organization = {lowob},
-  date    = {2026-11-19},
-  urldate = {2026-11-19},
-  url     = {https://lowob.com/research/turn-a-funding-database-into-a-buyer-timing-map/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/turn-a-funding-database-into-a-buyer-timing-map/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 19 November 2026: First published.

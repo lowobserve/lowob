@@ -4,10 +4,10 @@ Source: https://lowob.com/research/ad-network-vs-exchange-vs-dsp/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-07-09
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
-> Summary: Ad network vs ad exchange vs DSP: what each middleman does, how it gets paid, a supply-chain diagram, and a sourced fee table showing how much reaches publishers.
+> Summary: Ad network vs ad exchange vs DSP: what each middleman does, how it gets paid, and a sourced fee table showing how much reaches publishers.
 
 <section id="answer">
 
@@ -15,12 +15,12 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Networks sell bundles, exchanges sell single impressions by auction, and DSPs are the tool you use to buy from exchanges. The question that matters isn't which label a partner uses; it's what each layer keeps and whether you can see where the ads ran. Ask for the fee per layer and log-level data before the next invoice.
+**IN SHORT:** Networks sell bundles, exchanges sell single impressions by auction, and DSPs are the tool you use to buy from exchanges. The label a partner uses matters little. What matters is what each layer keeps and whether you can see where the ads ran. Ask for the fee per layer and log-level data before the next invoice.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | UK publisher share of advertiser spend, 2020 | 51% (ISBA/PwC, 15 advertisers, 12 publishers) |
 | Untraceable "unknown delta," 2020 | 15% of spend |
 | UK publisher share, 2022 follow-up | 65%; unknown delta 3% (ISBA/PwC, data Sep to Oct 2022) |
@@ -45,13 +45,15 @@ An ad network is a reseller; an ad exchange is a marketplace. That's the whole d
 **An SSP** (supply-side platform) is the publisher's version: software that offers the publisher's impressions to many exchanges and DSPs and tries to get the best price. Many SSPs run their own exchange, so in practice "SSP" and "exchange" often mean the same company.
 
 | Layer | What it does | Who operates it | How it's paid | What the buyer sees | Where control sits |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Ad network | Bundles and resells publisher inventory | The network | Margin between buy and sell price | Usually a bundle, often without site-level detail | With the network |
 | Ad exchange | Runs a real-time auction per impression | Exchange (often part of an SSP) | Fee on the winning bid | Little, directly | With the auction rules |
 | DSP | Lets a buyer bid, target, verify and report | Advertiser or agency | Percentage of media, plus data and feature fees | Placements, bids and costs, if the contract allows log-level data | With whoever sets the DSP's settings |
 | SSP | Sells a publisher's impressions to many buyers | Publisher | Percentage of the clearing price | Nothing directly | With the publisher's floor prices and rules |
 
 ## How does the programmatic supply chain fit together?
+
+![The programmatic chain runs advertiser, DSP, ad exchange and SSP, publisher. Of $100 entering a DSP, $26.90 goes to transaction costs, $73.20 reaches the publisher and $47.10 lands on impressions that pass ANA's quality bar (ANA Q3 2025, web and mobile)." Keep the ad network line as a caption under the figure: "An ad network replaces the middle of this chain.](https://lowob.com/research/ad-network-vs-exchange-vs-dsp/lowob-programmatic-dollar.svg)
 
 Money flows from left to right, and every box can take a cut. Here's the chain for a typical open-auction buy:
 
@@ -81,10 +83,10 @@ Two things make the chain hard to audit. First, a single impression can pass thr
 
 ## How much does each layer take?
 
-Studies put publishers' share between about half and three quarters of spend, depending on the market, the year and how the study counted. The fee table below uses the ANA's Q3 2025 benchmark, the most recent per-layer breakdown we could open publicly. The ANA has since published quarterly findings for 2026; the public releases give headline numbers but not fees by layer. The Q3 2025 report shows both a cost waterfall (sequential averages) and medians calculated metric by metric. The ANA says the two shouldn't be compared directly, so we show them side by side, not mixed.
+Studies put publishers' share between about half and three quarters of spend, depending on the market, the year and how the study counted. The fee table below uses the ANA's Q3 2025 benchmark, the most recent per-layer breakdown that could be opened publicly. The ANA has since published quarterly findings for 2026; the public releases give headline numbers but not fees by layer. The Q3 2025 report shows both a cost waterfall (sequential averages) and medians calculated metric by metric. The ANA says the two shouldn't be compared directly, so they appear side by side here and are kept separate.
 
 | Fee or share | Waterfall average, web and mobile | Waterfall average, CTV | Median, all |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | DSP platform fee | Not stated separately | 6.0% | 6.1% |
 | DSP data fees | 3.6% | 2.7% | 0.4% |
 | SSP platform fee | 13.2% | 12.8% | 13.0% |
@@ -98,7 +100,7 @@ The newer headline is close. In the ANA's Q2 2026 benchmark, published August 6,
 **How the big studies compare:**
 
 | Study | Market and data period | Publisher share | Untraced or lost | Sample |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | ISBA/PwC, published May 2020 | UK | 51% | 15% "unknown delta" | 15 advertisers, 12 publishers |
 | ISBA/PwC study II, January 2023 | UK, Sep to Oct 2022 | 65% (2020 restated: 57%) | 3% (2020 restated: 17%) | 40+ participants, including 11 advertisers and 10 publishers |
 | ANA, December 2023 | US, 2023 | About 36 cents of each DSP dollar reaches the consumer, per ANA | About 29% transaction costs | 21 advertisers |
@@ -114,13 +116,13 @@ The newer headline is close. In the ANA's Q2 2026 benchmark, published August 6,
 This is an illustration using the ANA Q3 2025 waterfall averages for web and mobile. Your contract will differ.
 
 | Step | Share | Dollars (illustrative) |
-| --- | --- | --- |
+|---|---|---|
 | Budget entering the DSP | 100% | $100,000 |
 | Total transaction costs (DSP, data, SSP) | 26.9% | $26,900 |
 | Reaches the seller (publisher) | 73.2% | $73,200 |
 | Reaches benchmark-qualified impressions (the ANA's TrueAdSpend index) | 47.1% | $47,100 |
 
-Read it this way: about a quarter of the money pays the pipes, and roughly half ends up on impressions that pass the benchmark's quality bar. The gap between $73,200 and $47,100 isn't fees; it's money spent on impressions that didn't qualify. That's where your controls matter most.
+Read it this way: about a quarter of the money pays the pipes, and roughly half ends up on impressions that pass the benchmark's quality bar. The gap between $73,200 and $47,100 is money spent on impressions that didn't qualify. Fees are a separate line. That's where your controls matter most.
 
 ## How do you check who is selling your impressions?
 
@@ -134,24 +136,24 @@ Use the three transparency standards IAB Tech Lab built for this. Together they 
 
 - [ ] Get a fee schedule for every layer: DSP, data, verification, SSP, and any agency fee.
 - [ ] Ask for log-level data (impression-by-impression records) in the contract.
-- [ ] Get a site and app list, not just a category.
+- [ ] Get a site and app list. A category alone hides where the ads ran.
 - [ ] Check that sellers in your logs appear in the publisher's ads.txt and the SSP's sellers.json.
 - [ ] Prefer private marketplace (PMP) deals for important spend. In the ANA's Q4 2025 benchmark, PMPs carried over 92% of median spend and 100% of CTV transactions.
 
 ## Which one are you dealing with?
 
-Most confusion comes from partners who use the language of one layer while operating as another. Use what you can see, not what's on the deck.
+Most confusion comes from partners who use the language of one layer while operating as another. Use what you can see for yourself. The deck is the seller's view.
 
 | What you see | What it probably is | Question to ask |
-| --- | --- | --- |
+|---|---|---|
 | A salesperson sells a bundle of sites and the auction is hidden | Network | Which sites ran the ads, and what did the network pay them? |
 | Software you log into bids on impressions across many sources | DSP, with exchanges behind it | What are the fees per layer, and do we get log-level data? |
 | A "managed service" runs a DSP on your behalf | DSP plus a service margin | What's the margin on top of the DSP fee? |
 | A partner claims premium inventory but can't show placements, fees or rejections | Unknown | Resolve this before the next invoice |
 
-**Our view:** for most mid-sized buyers, a self-serve DSP with private deals and a short site list beats a network, because you can see and change what you're paying for. A network is worth it when it reaches a niche audience you can't assemble yourself, or when your category is restricted on the big platforms and the network has publishers willing to run you. Test both against the same goal.
+**The lowob view:** for most mid-sized buyers, a self-serve DSP with private deals and a short site list beats a network, because you can see and change what you're paying for. A network is worth it when it reaches a niche audience you can't assemble yourself, or when your category is restricted on the big platforms and the network has publishers willing to run you. Test both against the same goal.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull last quarter's invoices and write down every layer you paid, with its fee.
 2. Ask each partner whether they're a network, a DSP or a managed service, and get it in writing.
@@ -161,39 +163,45 @@ Most confusion comes from partners who use the language of one layer while opera
 
 ## Common questions
 
-**What is the difference between an ad network and an ad exchange?**
+### What is the difference between an ad network and an ad exchange?
+
 An ad network buys or aggregates inventory from many publishers and resells it to advertisers as packages, earning a margin. An ad exchange is a marketplace that runs a real-time auction for each impression and charges a fee on the winning bid. A network sells you a bundle; an exchange sells you one impression at a time.
 
-**Where does a DSP fit?**
+### Where does a DSP fit?
+
 A demand-side platform (DSP) is the software an advertiser or agency uses to bid on impressions across many exchanges at once, with targeting, budgets, verification and reporting. It sits on the buyer's side. The supply-side platform (SSP) sits on the publisher's side and connects to the same auctions.
 
-**How much of programmatic ad spend reaches the publisher?**
-It depends on the study. ISBA and PwC found UK publishers received 51% of advertiser spend in their 2020 study and 65% in their 2022 follow-up. The ANA's Q3 2025 benchmark, the latest per-layer breakdown we could open, put average seller revenue at 73.2% of spend for web and mobile and 76.2% for CTV.
+### How much of programmatic ad spend reaches the publisher?
 
-**How much do DSPs and SSPs charge?**
+It depends on the study. ISBA and PwC found UK publishers received 51% of advertiser spend in their 2020 study and 65% in their 2022 follow-up. The ANA's Q3 2025 benchmark, the latest per-layer breakdown that could be opened, put average seller revenue at 73.2% of spend for web and mobile and 76.2% for CTV.
+
+### How much do DSPs and SSPs charge?
+
 In the ANA's Q3 2025 benchmark, the median DSP platform fee was 6.1% of spend and the median SSP fee was 13.0%, with total median transaction costs of 26.0%. Your contract can differ, so ask for your own numbers.
 
-**How do I tell if my ad partner is a network or a DSP?**
+### How do I tell if my ad partner is a network or a DSP?
+
 If someone sells you a bundle of sites and you never see the auction, it's a network. If you operate software that bids across many sources and shows you placements and bids, it's a DSP with exchanges behind it.
 
-**What is sellers.json?**
+### What is sellers.json?
+
 A file that ad systems publish listing the sellers they represent. IAB Tech Lab released it for public comment in April 2019. Combined with ads.txt and the SupplyChain object, it lets a buyer check whether each seller of an impression was authorized.
 
-**Are ad networks still worth using?**
+### Are ad networks still worth using?
+
 Sometimes. A specialist network can reach an audience you can't easily assemble yourself, or accept a category that big platforms reject. The trade-off is less visibility into where ads ran and what the network kept, so ask for a site list and test against a DSP buy.
 
-**What's the difference between a DSP and an SSP?**
+### What's the difference between a DSP and an SSP?
+
 A DSP works for the buyer: it bids on impressions to get the advertiser the best result for the money. An SSP works for the publisher: it offers impressions to many buyers to get the highest price. Both connect to the same exchanges, and each takes a percentage.
 
 ## Next move
 
 Ask your current programmatic partner for a per-layer fee schedule and last month's site list this week. Then compare platforms in [self-serve DSPs compared](https://lowob.com/research/self-serve-dsps-compared/) and sanity-check your reports with [programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: rechecked ISBA/PwC, ANA, Google and IAB Tech Lab figures; added the ANA Q2 2026 benchmark headline (27.2% transaction costs) and noted that Q3 2025 is the latest per-layer fee breakdown we could open; corrected sellers.json to "released for public comment" in April 2019; removed an unsupported "18-month study" detail; added an eighth common question (DSP vs SSP); replaced the ASCII chain with a diagram.
-- 2026-11-28: Merged the duplicate version of this page into this URL. Added a supply-chain diagram, a per-layer fee table from the ANA Q3 2025 benchmark, a study comparison table, Google's reported revenue shares, a worked example, a partner checklist and an expanded FAQ.
-- 2026-11-17: Previous update.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -210,3 +218,9 @@ Ask your current programmatic partner for a per-layer fee schedule and last mont
 - [MarTech: IAB Tech Lab releases sellers.json and SupplyChain object for comment, April 12, 2019](https://martech.org/iab-tech-lab-releases-new-specs-for-ad-seller-transparency-sellers-json-and-supplychain-object)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Edited and fact-checked before launch: rechecked ISBA/PwC, ANA, Google and IAB Tech Lab figures; added the ANA Q2 2026 benchmark headline (27.2% transaction costs) and noted that Q3 2025 is the latest per-layer fee breakdown that could be opened; corrected sellers.json to "released for public comment" in April 2019; removed an unsupported "18-month study" detail; added an eighth common question (DSP vs SSP); replaced the ASCII chain with a diagram.
+- Nov 28, 2026: Merged the duplicate version of this page into this URL. Added a supply-chain diagram, a per-layer fee table from the ANA Q3 2025 benchmark, a study comparison table, Google's reported revenue shares, a worked example, a partner checklist and an expanded FAQ.
+- Nov 17, 2026: Previous update.

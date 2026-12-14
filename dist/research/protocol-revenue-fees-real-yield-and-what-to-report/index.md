@@ -1,15 +1,25 @@
 # Protocol Revenue: What the Protocol Keeps and What to Report
 
 Source: https://lowob.com/research/protocol-revenue-fees-real-yield-and-what-to-report/
-Publisher: lowob (https://lowob.com)
-Published: 2026-05-29 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-05-29
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Report what the protocol keeps, with and without incentives, where it came from and what it cost to get, on one page, monthly, in the same format. TVL is a balance, not revenue; protocol revenue is the fee income retained after suppliers are paid. The SEC's 2026 offering proposal points the same way, asking for token economics and, for larger raises, GAAP financial statements.
+> Summary: Report what the protocol keeps, with and without incentives, where it came from and what it cost to get. One page, monthly, same format every time.
 
-Report what the protocol keeps, with and without incentives, where it came from and what it cost to get. One page, monthly, same format every time. TVL is a balance, not revenue, and gross fees are not revenue either: protocol revenue is what is left after suppliers are paid. The evidence on incentives shows why the "without" column matters: after Arbitrum's airdrop, total fees rose while activity per address fell. And in the US, the SEC's 2026 offering proposal would ask issuers for exactly this kind of consistent economic disclosure.
+<section id="answer">
 
-## TVL is a balance, not revenue
+Report what the protocol keeps, with and without incentives, where it came from and what it cost to get. One page, monthly, same format every time. TVL is a balance. Revenue is something else, and gross fees are not revenue either: protocol revenue is what is left after suppliers are paid. The evidence on incentives shows why the "without" column matters: after Arbitrum's airdrop, total fees rose while activity per address fell. And in the US, the SEC's 2026 offering proposal would ask issuers for exactly this kind of consistent economic disclosure.
+
+</section>
+
+![Steps: Three revenue lines. Gross fees, supplier share and protocol revenue, with your definitions stated.; Two columns for everything. With and without incentives; only the second is the business.; Retention, concentration, cost per sticky dollar. By cohort and source, at 30 and 90 days.; Stablecoin treasury, no APYs.](https://lowob.com/assets/research/visuals/protocol-revenue-fees-real-yield-and-what-to-report-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+## TVL is a balance. Revenue is something else
 
 In crypto, TVL is reach (see [stop reporting reach](https://lowob.com/research/stop-reporting-reach/)). It is a snapshot of money parked, often rented with your own token, and it can leave in an afternoon.
 
@@ -22,7 +32,7 @@ Keep TVL on the page. Just stop leading with it. The same goes for headline valu
 Revenue for a protocol is the fee income the protocol or its treasury keeps. Not the fees that pass through on the way to someone else.
 
 | Line | What it is | Who it belongs to |
-| --- | --- | --- |
+|---|---|---|
 | Gross fees | Everything users paid to use the protocol | Nobody yet |
 | Supplier share | Fees paid out to LPs, lenders, depositors, curators | Them |
 | Protocol revenue | What is left, retained by the protocol or treasury | You |
@@ -67,16 +77,16 @@ Treasury is reported in stablecoin terms. Not in your own token at today's price
 
 ## Where disclosure is heading
 
-The one page is not only good practice. US regulators are moving towards asking for something like it. The SEC's proposed Regulation Crypto Assets, published on 18 August 2026, would create offering exemptions for crypto-related investment contracts. The Congressional Research Service's summary describes principles-based disclosure across ten topics, including token economics: supply, pricing, lockups, release schedules and mechanisms for creating or destroying the asset. The larger fundraising route would require financial statements under US GAAP, audited for its top tier, with annual, semiannual and current reports. Comments closed on 20 October 2026 and the rule is not final. This is not legal advice, but a protocol that already publishes a consistent monthly page will find the disclosure work far smaller.
+The one page is good practice, and US regulators are moving toward asking for something like it. The SEC's proposed Regulation Crypto Assets, published on August 18, 2026, would create offering exemptions for crypto-related investment contracts. The Congressional Research Service's summary describes principles-based disclosure across ten topics, including token economics: supply, pricing, lockups, release schedules and mechanisms for creating or destroying the asset. The larger fundraising route would require financial statements under US GAAP, audited for its top tier, with annual, semiannual and current reports. Comments closed on October 20, 2026 and the rule is not final. This is not legal advice, but a protocol that already publishes a consistent monthly page will find the disclosure work far smaller.
 
 In the EU, MiCA Article 6 bars white papers from making assertions on a token's future value. An APY in marketing sits uncomfortably next to that rule, which is another reason the one page leaves it out.
 
 ## What to stop reporting, and the one page
 
-Stop reporting headline TVL on its own. Stop reporting APYs anywhere (see [the user story before the token story](https://lowob.com/research/the-user-story-before-the-token-story/)). Stop counting markets as progress; ten markets with no retained deposits is a maintenance burden, not traction. Stop announcing partnerships that are not live with money in them.
+Stop reporting headline TVL on its own. Stop reporting APYs anywhere (see [the user story before the token story](https://lowob.com/research/the-user-story-before-the-token-story/)). Stop counting markets as progress; ten markets with no retained deposits is a maintenance burden. Stop announcing partnerships that are not live with money in them.
 
 | Section | Contents |
-| --- | --- |
+|---|---|
 | Revenue | Gross fees, supplier share, protocol revenue |
 | Core metrics | TVL, volume, users and fees, each with and without incentives |
 | Retention | Retained deposits at 30 and 90 days, by cohort and source |
@@ -87,7 +97,7 @@ Stop reporting headline TVL on its own. Stop reporting APYs anywhere (see [the u
 
 Same format every month. A curator reads it to size a listing. An investor reads it to check the business. The community reads it to see whether the team tells the truth when the numbers are down. One page that serves all three is the test of whether the business is real. Build it so someone else can produce it when you are not there (see [build it to run without you](https://lowob.com/research/build-it-to-run-without-you/)), and hold it to the standard of [commercial KPIs a board will trust](https://lowob.com/research/commercial-kpis-a-board-will-trust/).
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Three revenue lines.** Gross fees, supplier share and protocol revenue, with your definitions stated.
 - **Two columns for everything.** With and without incentives; only the second is the business.
@@ -114,12 +124,16 @@ Under the SEC's August 2026 proposal, which is not final, issuers using the larg
 
 ## Sources and notes
 
-- [Congressional Research Service, SEC proposes Regulation Crypto Assets](https://www.everycrsreport.com/reports/LSB11480.html), 10 September 2026. Nonpartisan legal summary of a proposal, via a public mirror.
-- [US Securities and Exchange Commission, Regulation Crypto Assets proposed rule](https://sec.gov/rules-regulations/2026/08/s7-2026-27), 18 August 2026. Proposal; not final.
+- [Congressional Research Service, SEC proposes Regulation Crypto Assets](https://www.everycrsreport.com/reports/LSB11480.html), September 10, 2026. Nonpartisan legal summary of a proposal, via a public mirror.
+- [US Securities and Exchange Commission, Regulation Crypto Assets proposed rule](https://sec.gov/rules-regulations/2026/08/s7-2026-27), August 18, 2026. Proposal; not final.
 - [Messias, Yaish and Livshits, Airdrops: giving money away is harder than it seems](https://arxiv.org/html/2312.02752v4), arXiv, revised 2025. Academic study of nine airdrops.
-- [Keyrock, Airdrops in the barren desert](https://keyrock.com/airdrops-in-the-barren-desert/), 25 September 2024, updated July 2025. Market-maker research; FDV and liquidity figures are its estimates.
+- [Keyrock, Airdrops in the barren desert](https://keyrock.com/airdrops-in-the-barren-desert/), September 25, 2024, updated July 2025. Market-maker research; FDV and liquidity figures are its estimates.
 - [ESMA, Interactive single rulebook: MiCA Article 6, content and form of the white paper](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-6-content-and-form-crypto-asset). EU regulation text.
 - The revenue lines and the one-page format are **lowob**'s framework.
+
+## Changelog
+
+- May 29, 2026: First published.
 
 ## Related research
 
@@ -134,4 +148,6 @@ Under the SEC's August 2026 proposal, which is not final, issuers using the larg
 
 Measure incentive and grant spend per dollar of TVL still present at 90 days. Put that number, the three revenue lines and the top-three concentration on one page, and send it to your investors in the same format next month.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

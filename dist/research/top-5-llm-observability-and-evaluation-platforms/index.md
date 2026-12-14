@@ -4,10 +4,10 @@ Source: https://lowob.com/research/top-5-llm-observability-and-evaluation-platfo
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-20
-Updated: 2026-12-12
+Updated: 2026-12-13
 Function: Strategy
 
-> Summary: The five LLM observability platforms most teams should shortlist for 2027 are Langfuse, LangSmith, Arize, Braintrust and Datadog. Langfuse is the pick for self-hosting and long retention, LangSmith for LangChain and LangGraph builders, Arize for open source first, Braintrust for eval-heavy teams and Datadog for teams already on Datadog. All five accept OpenTelemetry traces, so the deciding factors are hosting, billing unit and retention.
+> Summary: The best LLM observability tools for 2027: Langfuse, LangSmith, Arize, Braintrust and Datadog, compared on self-hosting, OpenTelemetry, evals and Dec 12 prices.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Strategy
 </section>
 
 **IN SHORT:** All five trace model calls, run evaluations and accept OpenTelemetry data, so features rarely decide it. What decides it is where the data lives, what the vendor counts as a billable unit and how long it keeps your traces. Prices below were checked on December 12, 2026. Five more tools, ranked six to ten, cover narrower needs.
+
+What would your workload cost? The [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/) prices six tools at three volumes.
 
 ## Key facts
 
@@ -90,9 +92,9 @@ Arize makes sense if you want to start on open-source Phoenix at no license cost
 
 ### 4. Braintrust: best for eval-heavy teams
 
-Braintrust is built around experiments and scoring. Starter is $0 with 10 credits, 1 GB of processed data, 10k scores and 14 days. Pro is $249 a month with 100 credits, 5 GB, 50k scores and 30 days, extendable to 180 days at $0.50 per GB a month. Users are unlimited on every plan. Self-hosting is an Enterprise option ([Braintrust](https://www.braintrust.dev/pricing)). It accepts OpenTelemetry over HTTP ([Braintrust docs](https://docs.braintrust.dev/integrations/sdk-integrations/opentelemetry/send-traces-and-logs)).
+Braintrust is built around experiments and scoring. Starter is $0 with 10 credits, 1 GB of processed data, 10k scores and 14 days, then $1 per credit, $4 per GB and $2.50 per 1,000 scores. Pro is $249 a month with 100 credits, 5 GB, 50k scores and 30 days, extendable to 180 days at $0.50 per GB a month. Users are unlimited on every plan. Self-hosting is an Enterprise option ([Braintrust](https://www.braintrust.dev/pricing)). It accepts OpenTelemetry over HTTP ([Braintrust docs](https://docs.braintrust.dev/integrations/sdk-integrations/opentelemetry/send-traces-and-logs)).
 
-Braintrust suits teams where experiments and scoring are the daily work and many people need access without a per-seat fee. It gets expensive if you score every production trace, because scores are a priced unit ($1.50 per 1,000 on Pro, after the 50k included). Scoring 600,000 runs once each costs about $825 a month in scores alone. Extra data is $3 per GB and extra credits are $1 each. Qualifying startups can get Pro free for 6 to 12 months.
+Braintrust suits teams where experiments and scoring are the daily work and many people need access without a per-seat fee. It gets expensive if you score every production trace, because scores are a priced unit ($1.50 per 1,000 on Pro, after the 50k included). Scoring 600,000 runs once each costs about $825 a month in scores alone. On Pro, extra data is $3 per GB and extra credits are $1 each. Qualifying startups can get Pro free for 6 to 12 months.
 
 ### 5. Datadog Agent Observability: best if you already run Datadog
 
@@ -106,10 +108,13 @@ Datadog is the pick when your services already report to it and you want LLM tra
 
 Each vendor counts a different thing, so the same workload gets a different bill from each one. The chart below prices three plans at 100k, 1M and 10M units or spans. Langfuse counts every trace, observation and score. Datadog counts model calls only. A tool-heavy agent might create 12 Langfuse units but only 3 Datadog spans per run, so compare on your own run shape.
 
-![At 10M units or spans Langfuse Core lists $821, Datadog $3,625. Grouped bar chart of monthly list cost for Langfuse Core, Langfuse Pro and Datadog Pro annual at 100K, 1M and 10M units or spans](/assets/research/batch-a/top-5-llm-observability-and-evaluation-platforms-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example from Langfuse and Datadog pricing pages, December 12, 2026. Illustrative: Langfuse priced at $8 per 100k units (upper bound); Datadog at $160 including 100k LLM spans plus $3.50 per 10k.*
+![At 10M units or spans Langfuse Core lists $821, Datadog $3,625. Grouped bar chart of monthly list cost for Langfuse Core, Langfuse Pro and Datadog Pro annual at 100K, 1M and 10M units or spans](https://lowob.com/assets/research/batch-a/top-5-llm-observability-and-evaluation-platforms-2.svg)
 
-At 10M, Langfuse Core lists at about $821 and Datadog Pro at about $3,625. But 10M Langfuse units might be only 2.5M Datadog spans for the same agent, which lists at about $1,000 (assuming 12 units and 3 LLM calls per run). The full worked examples, including LangSmith, Arize and Braintrust, are in [LLM observability pricing compared](/research/llm-observability-pricing-compared/).
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example from Langfuse and Datadog pricing pages, December 12, 2026. Illustrative: Langfuse priced at $8 per 100k units (upper bound); Datadog at $160 including 100k LLM spans plus $3.50 per 10k.* [Link to this chart](#figure-1)
+
+At 10M, Langfuse Core lists at about $821 and Datadog Pro at about $3,625. But 10M Langfuse units might be only 2.5M Datadog spans for the same agent, which lists at about $1,000 (assuming 12 units and 3 LLM calls per run). The full worked examples, including LangSmith, Arize and Braintrust, are in [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/).
+
+[**LLM observability cost calculator** See what each of these tools would cost for your own runs, spans and seats.](https://lowob.com/research/llm-observability-cost-calculator/)
 
 ## What about tools six to ten?
 
@@ -126,7 +131,7 @@ Sources: [Opik on GitHub](https://github.com/comet-ml/opik), [Comet pricing](htt
 **Gone or folded in:**
 
 - **Humanloop** sunset its platform after the team joined Anthropic ([Humanloop](https://humanloop.com/)).
-- **Helicone** was acquired by Mintlify on March 3, 2026. The product stays live in maintenance mode, with security fixes and new model support but no shutdown date ([Helicone](https://www.helicone.ai/blog/joining-mintlify)).
+- **Helicone** was acquired by Mintlify on March 3, 2026 and put in maintenance mode, with security fixes and new model support but no shutdown date ([Helicone](https://www.helicone.ai/blog/joining-mintlify)). It was then sold on to Experiential Labs on December 6, 2026 (reported by [Dealroom](https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/)). Existing URLs, keys and SDKs keep working during the migration.
 - **Galileo** was acquired by Cisco and is now sold as Splunk Agent Observability ([Splunk](https://www.splunk.com/en_us/about-splunk/acquisitions/galileo.html)).
 - **OpenAI Evals** shut down on November 30, 2026. The shutdown covered the Evals API and dashboard, datasets, the prompt optimizer and graders. OpenAI points users to Promptfoo ([OpenAI](https://developers.openai.com/api/docs/deprecations)).
 
@@ -148,17 +153,17 @@ Sources: [Opik on GitHub](https://github.com/comet-ml/opik), [Comet pricing](htt
 - **B2B SaaS with customer data in traces:** start with Langfuse self-hosted or an Enterprise plan with masking. Langfuse masks on the client on every plan. Masking at ingestion is for self-hosted deployments and needs an Enterprise license ([Langfuse docs](https://langfuse.com/docs/observability/features/masking), [self-hosted masking](https://langfuse.com/self-hosting/security/data-masking)). LangSmith has `LANGSMITH_HIDE_INPUTS` and `LANGSMITH_HIDE_OUTPUTS` plus rule-based masking. On November 17, 2026 it added controls over who can see trace content, on Enterprise plans only ([LangChain](https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith)).
 - **Small team, low volume:** Langfuse Core at $29 flat or a free tier. Free tiers keep data 14 to 30 days.
 - **Tool-heavy agents at high volume:** Datadog bills model calls only, so price it against Langfuse on your own run shape. Add Datadog's retention fee if you need more than 15 days.
-- **Large team:** per-seat pricing grows with headcount. LangSmith Plus costs $390 a month for 10 people before usage. Langfuse, Braintrust and Arize don't charge per user. See [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/).
+- **Large team:** per-seat pricing grows with headcount. LangSmith Plus costs $390 a month for 10 people before usage. Langfuse, Braintrust and Arize don't charge per user. See [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/).
 
 ## How should you trace multi-step agents and customer-facing apps?
 
-**Multi-step agents** need a span tree, with each plan, model call and tool call as its own span under one trace. A flat log can't show which step failed or what it cost. The OpenTelemetry GenAI conventions now define agent, plan and tool spans, but they are still Development status, so pin your versions. The guide to [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/) covers span design and which platforms show agent graphs well.
+**Multi-step agents** need a span tree, with each plan, model call and tool call as its own span under one trace. A flat log can't show which step failed or what it cost. The OpenTelemetry GenAI conventions now define agent, plan and tool spans, but they are still Development status, so pin your versions. The guide to [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/) covers span design and which platforms show agent graphs well.
 
-**Customer-facing applications** add two needs: masking personal data before it leaves your service, and sampling so evals don't score every conversation. The guide to [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers both.
+**Customer-facing applications** add two needs: masking personal data before it leaves your service, and sampling so evals don't score every conversation. The guide to [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/) covers both.
 
-Instrument with OpenTelemetry where you can, whichever tool you pick. All five accept it, so switching vendors later means changing an endpoint and leaving your code alone. See [OpenTelemetry GenAI semantic conventions explained](/research/opentelemetry-genai-semantic-conventions-explained/) and the [OpenTelemetry for AI agents setup guide](/research/opentelemetry-for-ai-agents-setup-guide/).
+Instrument with OpenTelemetry where you can, whichever tool you pick. All five accept it, so switching vendors later means changing an endpoint and leaving your code alone. See [OpenTelemetry GenAI semantic conventions explained](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) and the [OpenTelemetry for AI agents setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down one real run: traces, spans, model calls, scores and payload size. Price it at each shortlisted vendor at today's volume and at 10x.
 2. Decide retention first. For production agents, plan on at least 90 days, and price it.
@@ -198,21 +203,25 @@ Yes. Datadog now sells the product as Agent Observability, with the same prices.
 
 ### What is the best LLM observability tool for B2B SaaS?
 
-If traces hold customer data, put masking and hosting first. Langfuse self-hosted keeps data in your network. LangSmith's controls over who sees trace content are on Enterprise plans. Otherwise pick by billing unit and retention. The guide to [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers what to log and what to redact.
+If traces hold customer data, put masking and hosting first. Langfuse self-hosted keeps data in your network. LangSmith's controls over who sees trace content are on Enterprise plans. Otherwise pick by billing unit and retention. The guide to [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/) covers what to log and what to redact.
+
+In this series · LLM observability
+
+- [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/) Definition hub
+- [What Are Traces and Spans in LLM Applications?](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/) Concepts
+- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/) Comparison with APM
+- [LLM Observability Pricing Compared (November 2026)](https://lowob.com/research/llm-observability-pricing-compared/) Pricing
+- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/) Head-to-head
+- [OpenTelemetry GenAI Semantic Conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) Standard reference
+- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/) Eval alternatives
 
 ## Next move
 
-Picking an observability stack is one layer of a bigger AI stack decision. **lowob** SYNAPSE maps the stack, prices it at your volume and sets the order of work. [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-r01), or build a free shortlist first with the [stack builder](/synapse/stack/).
+Picking an observability stack is one layer of a bigger AI stack decision. **lowob** SYNAPSE maps the stack, prices it at your volume and sets the order of work. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r01), or build a free shortlist first with the [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-r01).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r01)
 
-## Related research
-
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
-- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
-- [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/)
-- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
-- [OpenTelemetry for AI agents: setup guide](/research/opentelemetry-for-ai-agents-setup-guide/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-r01).
 
 ## Sources
 
@@ -244,15 +253,25 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [HoneyHive pricing](https://www.honeyhive.ai/pricing)
 - [Humanloop](https://humanloop.com/)
 - [Helicone: joining Mintlify](https://www.helicone.ai/blog/joining-mintlify)
+- [Dealroom: Experiential Labs acquires Helicone (December 2026)](https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/)
 - [Splunk: Galileo acquisition](https://www.splunk.com/en_us/about-splunk/acquisitions/galileo.html)
 - [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
 - [OpenTelemetry: GenAI spans](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md)
 
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
+- December 13, 2026: Helicone was sold on to Experiential Labs on December 6, 2026 (reported by Dealroom), after Mintlify bought it on March 3, 2026. Braintrust Starter overage rates added and the Pro overage rates labeled as Pro, per braintrust.dev/pricing read December 13, 2026.
 - December 12, 2026: Rebuilt for 2027. Rechecked all top-five prices. Added "What changed since November 28" (Braintrust credits, LangSmith Developer free through December 31 and the LSU unit, Langfuse plan cards without volume tiers, Arize overage not on its pricing page, Datadog renamed to Agent Observability, Langfuse trace evaluations). Added a capability matrix, a cost-at-volume chart, a fit table, notes on multi-step agents and customer-facing tracing, and HoneyHive details from its pricing page. Corrected the Datadog OpenTelemetry setup note, the Langfuse and LangSmith plan limits on masking and access controls, and the notes on tools six to ten and retired tools; added source links for each ownership change.
 - December 9, 2026: Refocused for 2027 planning; checked tools six to ten.
 - November 28, 2026: Fact-checked prices, added a 600,000-run worked example and the OpenAI Evals shutdown note.
 - October 20, 2026: First published as a top-five list.
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
+- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)
+- [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/)
+- [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/)
+- [OpenTelemetry for AI agents: setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)

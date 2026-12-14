@@ -1,11 +1,20 @@
 # From a Research Article to a Sales Conversation
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 5 December 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/from-a-research-article-to-a-sales-conversation/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-05
+Function: Growth
 
+> Summary: Research articles do most of their work before anyone fills a form. Give each one relevant next step and measure discovery, clicks and conversations separately.
+
+<section id="answer">
+
+**In short:** Give each research article one relevant next step. Measure discovery, action and qualified conversations on their own evidence, then decide whether that editorial path deserves more investment.
+
+</section>
 
 A reader looking up a definition is doing different work from a prospect preparing a brief. Give each one a useful next step, and only count the part of the journey you can see.
-
-**IN SHORT:** Give each research article one relevant next step. Measure discovery, action and qualified conversations on their own evidence, then decide whether that editorial path deserves more investment.
 
 **If you already know this:** each ratio has its own denominator (the bottom of the fraction), and you can't rebuild a person's browsing trail from Search Console's aggregate data. Report each step at the scope your tracking supports.
 
@@ -22,7 +31,7 @@ A definition of AI credits helps someone understand a bill. A companion story ca
 | Briefs from that journey | 8 |
 | Briefs meeting qualification after review | 3 |
 
-![A hypothetical linked journey shows 1,200 visits, 24 service clicks, eight briefs and three qualified briefs.](/assets/research/dec26/from-a-research-article-to-a-sales-conversation-1.svg)
+![A hypothetical linked journey shows 1,200 visits, 24 service clicks, eight briefs and three qualified briefs.](https://lowob.com/assets/research/dec26/from-a-research-article-to-a-sales-conversation-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ For one article, note the target reader and the link or CTA (call to action: the
 
 A reader who clicks a service link is interested in the next page. They haven't necessarily asked to hear from sales. Make the link useful on its own, and use the brief or appointment request as the step where they agree to contact, within the rules that apply. If a rep shares the article privately during an evaluation, record the assist under a stated source rule rather than calling it organic discovery. On a set date, ask whether any buyer could explain why the article helped them decide. Three qualified briefs may be worth more work if the fit is strong. Keep those buyer observations next to the small count, so the next editorial choice has evidence beyond click-through rate.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give each article one useful next step and count only what you can observe.
+**lowob** would give each article one useful next step and count only what you can observe.
 
 1. **Put the next action** next to the decision it helps.
 2. **Agree with sales** what qualified means.
@@ -63,12 +72,23 @@ One action that fits the decision the reader is facing, such as a worksheet or a
 
 Measure discovery, action and qualified conversations as separate steps, each on its own data. Agree with sales what counts as qualified.
 
+## Sources and notes
+
+- [Google Search Console performance report](https://support.google.com/webmasters/answer/7576553)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 5, 2026: First published.
+
 ## Related research
 
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [When SEO Traffic Is the Wrong Growth Target](https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/)
 - [Answer Engine Visibility Needs a Citation Strategy](https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/)
 - [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
+- [Latest Research](https://lowob.com/research/latest/)
+- [AI Answers That Link to Publishers: Who Owns the Reader Relationship?](https://lowob.com/research/publisher-relationship-ai-answer-referrals/)
 
 ## Next move
 
@@ -76,34 +96,4 @@ Give one article a useful next action and measure only the transitions you can s
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-096)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google Search Console performance report](https://support.google.com/webmasters/answer/7576553)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). From a Research Article to a Sales Conversation. **lowob** RESEARCH. Published 5 December 2026. https://lowob.com/research/from-a-research-article-to-a-sales-conversation/
-
-```bibtex
-@online{lowob2026fromaresearcharticletoasalesconversation,
-  author  = {Wells, Chris},
-  title   = {From a Research Article to a Sales Conversation},
-  organization = {lowob},
-  date    = {2026-12-05},
-  urldate = {2026-12-05},
-  url     = {https://lowob.com/research/from-a-research-article-to-a-sales-conversation/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/from-a-research-article-to-a-sales-conversation/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 5 December 2026: First published.

@@ -7,7 +7,7 @@ Published: 2026-12-09
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: The lowob AI SDR Pricing Index, Q1 2027 edition (checked December 13, 2026), covers nine AI SDR products. At 1,000 new contacts a month, published list prices work out to $0.50 per contact for Reply.io Jason AI, $1.00 for HubSpot's Prospecting Agent (plus a HubSpot plan), $1.50 for AiSDR and $3.00 for 11x, whose Growth plan starts at $36,000 a year. The median is $1.25. Regie.ai and Salesforce publish plan or credit prices but no cost per contact, and Artisan, Apollo and Relevance AI publish no price. Next update April 2027.
+> Summary: AI SDR Pricing Index, Q1 2027: published list prices run $0.50 to $3.00 per contact at 1,000 contacts a month. Nine vendors, fixed method, free CSV download.
 
 <section id="answer">
 
@@ -28,13 +28,13 @@ Function: Revenue
 | Tools that publish enough for a cost per contact | 4 of 9 | Reply.io, HubSpot, AiSDR, 11x |
 | Tools that publish no price | 3 of 9 | Artisan, Apollo, Relevance AI |
 
-Every figure was checked on the vendor's own page on December 13, 2026. Sources are in the [CSV](/research/ai-sdr-pricing-compared/data/ai-sdr-pricing-index-q1-2027.csv) and under Sources below.
+Every figure was checked on the vendor's own page on December 13, 2026. Sources are in the [CSV](https://lowob.com/research/ai-sdr-pricing-compared/data/ai-sdr-pricing-index-q1-2027.csv) and under Sources below.
 
 ## What changed since December 9
 
 This page was first published on December 9, 2026 as "AI SDR Pricing Compared". It's now a named quarterly index with a fixed method, and three more tools.
 
-- **11x now publishes a price.** Its Alice Growth plan starts at $36,000 a year, billed annually, for up to 5 end users and 2,000 new prospects a month. Pro and Enterprise are custom ([11x](https://11x.ai/products/alice/pricing)). The December 9 page and the [top 5 AI SDR tools](/research/top-5-ai-sdr-tools/) review both said 11x had no public price.
+- **11x now publishes a price.** Its Alice Growth plan starts at $36,000 a year, billed annually, for up to 5 end users and 2,000 new prospects a month. Pro and Enterprise are custom ([11x](https://11x.ai/products/alice/pricing)). The December 9 page and the [top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/) review both said 11x had no public price.
 - **Reply.io relabeled its Jason AI prices.** The main price set now shows $500 a month for 1,000 contacts as the monthly price and $400 as the annual price, where the December 9 read took $500 as the annual figure. The 10,000-contact tier is $3,000 a month, or $2,400 annual ([Reply.io](https://reply.io/pricing/)).
 - **Regie.ai added a free tier.** Free is $0 with 1,000 one-time credits per person for up to 10 people. Team is $150 a seat a month, or $125 on annual billing ([Regie.ai](https://regie.ai/pricing)).
 - **Salesforce's unmetered add-on is $150.** The Agentforce add-on for Sales is $150 per user per month ([Salesforce](https://www.salesforce.com/agentforce/pricing/)).
@@ -49,20 +49,21 @@ This page was first published on December 9, 2026 as "AI SDR Pricing Compared". 
 | HubSpot Prospecting Agent | Lead recommended for outreach | 100 credits per lead, $0.010 a credit | $1.00 | $1,000 | $2,000 | $200 | Yes, review every email |
 | AiSDR | Person prospected | $1.50 each, charged daily | $1.50 | $1,500 | $3,000 | $300 | Partial |
 | 11x Alice | Annual plan, up to 2,000 prospects a month | From $36,000 a year | $3.00 | $3,000 | $3,000 | Annual plan only | No documented queue |
-| Regie.ai | Credits | Pro $49 a month (5,000 credits); Team $150 a seat (15,000) | Not published | | | | Not documented |
-| Salesforce Agentforce SDR | Action (Flex Credits) | $0.005 a credit, 20 a standard action | Not published | | | | Not documented |
-| Artisan | Not published | "Talk to sales" on every plan | Not published | | | | Yes, per campaign |
-| Apollo | Not published | Plan names, no dollar figures | Not published | | | | Not documented |
-| Relevance AI | Not published | Enterprise via sales | Not published | | | | Not reviewed |
+| Regie.ai | Credits | Pro $49 a month (5,000 credits); Team $150 a seat (15,000) | Not published | |  | | Not documented |
+| Salesforce Agentforce SDR | Action (Flex Credits) | $0.005 a credit, 20 a standard action | Not published | |  | | Not documented |
+| Artisan | Not published | "Talk to sales" on every plan | Not published | |  | | Yes, per campaign |
+| Apollo | Not published | Plan names, no dollar figures | Not published | |  | | Not documented |
+| Relevance AI | Not published | Enterprise via sales | Not published | |  | | Not reviewed |
 
-*Table: **lowob** RESEARCH. Prices checked December 13, 2026 on each vendor's page. Approval gate from the [top 5 AI SDR tools](/research/top-5-ai-sdr-tools/) review, checked November 28, 2026. HubSpot figures are before included credits and the HubSpot subscription.*
+*Table: **lowob** RESEARCH. Prices checked December 13, 2026 on each vendor's page. Approval gate from the [top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/) review, checked November 28, 2026. HubSpot figures are before included credits and the HubSpot subscription.*
 
 ## What does an AI SDR cost per contact?
 
 Four tools publish enough to work it out, and at 1,000 new contacts a month they range from $0.50 to $3.00.
 
-![Reply.io lists the lowest cost per contact at 1,000 a month. Horizontal bar chart of list cost per contact at 1,000 new contacts a month, December 13, 2026: Reply.io Jason AI $0.50, HubSpot Prospecting Agent $1.00 plus a HubSpot plan, AiSDR $1.50, 11x Alice $3.00 on an annual plan.](/assets/research/batch-e/ai-sdr-pricing-compared-1.svg)
-*Chart: **lowob** RESEARCH. Source: Reply.io, HubSpot, AiSDR and 11x pricing pages, checked December 13, 2026*
+![Reply.io lists the lowest cost per contact at 1,000 a month. Horizontal bar chart of list cost per contact at 1,000 new contacts a month, December 13, 2026: Reply.io Jason AI $0.50, HubSpot Prospecting Agent $1.00 plus a HubSpot plan, AiSDR $1.50, 11x Alice $3.00 on an annual plan.](https://lowob.com/assets/research/batch-e/ai-sdr-pricing-compared-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Reply.io, HubSpot, AiSDR and 11x pricing pages, checked December 13, 2026* [Link to this chart](#figure-1)
 
 **Reply.io's Jason AI** sells tiers of active contacts. On monthly billing, 1,000 contacts is $500 ($0.50 each) and 2,000 is $800 ($0.40). Annual billing takes 20% off. The page also shows a second, higher price set ($800 for 1,000 contacts, up to $5,000 for 10,000) without saying when it applies, so check which one your quote uses.
 
@@ -86,8 +87,9 @@ The units aren't interchangeable, and the difference shows up on the invoice.
 
 Only Reply.io publishes a full volume ladder. Its price per contact falls from $0.50 at 1,000 to $0.30 at 5,000 and 10,000 on monthly billing.
 
-![Reply.io's cost per contact falls 40% from 1,000 to 10,000 contacts. Horizontal bar chart of Jason AI list price per active contact by monthly tier, December 13, 2026: 1,000 contacts $0.50, 2,000 $0.40, 3,000 $0.33, 5,000 $0.30, 10,000 $0.30.](/assets/research/batch-e/ai-sdr-pricing-compared-2.svg)
-*Chart: **lowob** RESEARCH. Source: Reply.io pricing page, main price set, checked December 13, 2026*
+![Reply.io's cost per contact falls 40% from 1,000 to 10,000 contacts. Horizontal bar chart of Jason AI list price per active contact by monthly tier, December 13, 2026: 1,000 contacts $0.50, 2,000 $0.40, 3,000 $0.33, 5,000 $0.30, 10,000 $0.30.](https://lowob.com/assets/research/batch-e/ai-sdr-pricing-compared-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Reply.io pricing page, main price set, checked December 13, 2026* [Link to this chart](#figure-2)
 
 HubSpot's rate is flat at 100 credits a lead at any volume. AiSDR's self-serve rate is flat at $1.50, with team pricing on a call. 11x's per-contact cost depends on how much of the 2,000-prospect allowance gets used.
 
@@ -117,13 +119,13 @@ Artisan ranks second in the top 5 review on approval and deliverability controls
 | Salesforce Agentforce SDR | Not published | Actions per contact not published | Salesforce licenses; Flex Credits or the $150 add-on |
 | Artisan, Apollo, Relevance AI | Not published | | Sales call |
 
-On these numbers Reply.io is cheapest per contact, AiSDR is the easiest to start and stop, and HubSpot makes most sense where the CRM is already paid for. The cheapest contact is still the one nobody needed to send to, which is why approval and deliverability controls carry 55% of the weight in the [top 5 review](/research/top-5-ai-sdr-tools/).
+On these numbers Reply.io is cheapest per contact, AiSDR is the easiest to start and stop, and HubSpot makes most sense where the CRM is already paid for. The cheapest contact is still the one nobody needed to send to, which is why approval and deliverability controls carry 55% of the weight in the [top 5 review](https://lowob.com/research/top-5-ai-sdr-tools/).
 
 ## Download the data
 
 One row per tool, nine rows in this edition. Columns: edition, vendor, product, billing unit, published price, price basis, whether a per-contact price is published or derived, cost per contact at 1,000, monthly cost at 1,000 and 2,000 contacts, cost of a 200-contact pilot, platform or minimum, extras, source URL, date checked, fact tag, change since December 9, and a note.
 
-[Download ai-sdr-pricing-index-q1-2027.csv](/research/ai-sdr-pricing-compared/data/ai-sdr-pricing-index-q1-2027.csv). Free to use with a link back to this page.
+[Download ai-sdr-pricing-index-q1-2027.csv](https://lowob.com/research/ai-sdr-pricing-compared/data/ai-sdr-pricing-index-q1-2027.csv). Free to use with a link back to this page.
 
 ## How the index is built
 
@@ -136,7 +138,7 @@ The method is fixed, so editions can be compared. Any change to it is listed in 
 5. **Headline measure.** The median cost per contact across tools with a published or derived figure.
 6. **Cadence.** Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The Q2 2027 edition is due in April 2027 and will report each tool's change from this one.
 
-Review standards are on [how **lowob** reviews](/how-we-review/). Changed your pricing? [Send a correction](/contact/?offer=review&source=batche-f2b) and the row will be fixed and noted in the changelog.
+Review standards are on [how **lowob** reviews](https://lowob.com/how-we-review/). Changed your pricing? [Send a correction](https://lowob.com/contact/?offer=review&source=batche-f2b) and the row will be fixed and noted in the changelog.
 
 ## What **lowob** would do
 
@@ -149,44 +151,46 @@ Review standards are on [how **lowob** reviews](/how-we-review/). Changed your p
 ## Common questions
 
 ### How much does an AI SDR cost?
+
 At 1,000 new contacts a month, published list prices run from $0.50 to $3.00 per contact, a median of $1.25, as of December 13, 2026. Reply.io's Jason AI is $500 a month for 1,000 contacts, HubSpot's Prospecting Agent about $1.00 a lead in credits, AiSDR $1.50 per person and 11x from $36,000 a year.
 
 ### How much does 11x cost?
+
 11x's Alice Growth plan starts at $36,000 a year, billed annually, for up to 5 end users and 2,000 new prospects a month. Pro and Enterprise are custom.
 
 ### How much does Artisan cost?
+
 Artisan doesn't publish prices. Every plan on its pricing page, checked December 13, 2026, says "Talk to sales".
 
 ### How much does AiSDR cost?
+
 $1.50 per person prospected, billed daily, with no monthly fee. Team plans for 1,000 or more contacts a month are priced on a call.
 
 ### How much does Reply.io's Jason AI cost?
+
 $500 a month for 1,000 active contacts on monthly billing, or $400 a month on annual billing. The 10,000-contact tier is $3,000 a month.
 
 ### How much does HubSpot's Prospecting Agent cost?
+
 100 HubSpot Credits per lead, which is $1.00 at $0.010 a credit, on top of a paid HubSpot Professional or Enterprise subscription.
 
 ### What is the cheapest AI SDR?
+
 Per contact at 1,000 a month, Reply.io's Jason AI at $0.50 on list prices. For a small pilot with no commitment, AiSDR at $300 for 200 contacts.
 
 ### How often is the AI SDR Pricing Index updated?
+
 Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The next update is due in April 2027.
 
 ## Next move
 
-Before any demo, read [what an AI SDR is](/research/what-is-an-ai-sdr/) and fix your sending setup with [email deliverability explained](/research/email-deliverability-explained/). Then pick two tools from the index and run the same 200-contact pilot on both. The [AI Pricing Index](/research/ai-pricing-index/) shows how 26 AI products charge, and the [AI Credit Cost Index](/research/ai-credit-cost-benchmarks-2027/) prices the credits underneath.
+Before any demo, read [what an AI SDR is](https://lowob.com/research/what-is-an-ai-sdr/) and fix your sending setup with [email deliverability explained](https://lowob.com/research/email-deliverability-explained/). Then pick two tools from the index and run the same 200-contact pilot on both. The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) shows how 26 AI products charge, and the [AI Credit Cost Index](https://lowob.com/research/ai-credit-cost-benchmarks-2027/) prices the credits underneath.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batche-f2b) to choose and connect the AI SDR that fits your CRM and volume.
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-f2b)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batche-f2b).
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-f2b) to choose and connect the AI SDR that fits your CRM and volume.
 
-## Related research
-
-- [Top 5 AI SDR tools in 2027, ranked by what they actually send](/research/top-5-ai-sdr-tools/)
-- [What is an AI SDR?](/research/what-is-an-ai-sdr/)
-- [Nothing sends without a person](/research/nothing-sends-without-a-person/)
-- [Signal-based outbound](/research/signal-based-outbound/)
-- [HubSpot credits explained](/research/hubspot-credits-explained/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batche-f2b).
 
 ## Sources
 
@@ -205,13 +209,21 @@ All read December 13, 2026, unless noted.
 - [Apollo: Pricing](https://www.apollo.io/pricing)
 - [Relevance AI: Pricing](https://relevanceai.com/pricing)
 
-## How to cite this
-
-Wells, C. (2026). *AI SDR Pricing Index, Q1 2027*. **lowob** RESEARCH. Published December 9, 2026, updated December 13, 2026. https://lowob.com/research/ai-sdr-pricing-compared/
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
 - December 13, 2026: Rebuilt as the AI SDR Pricing Index, Q1 2027, with a fixed method, headline measures, two charts and a CSV (ai-sdr-pricing-index-q1-2027.csv, nine rows). Added 11x's published price ($36,000 a year), Apollo and Relevance AI. Corrected Reply.io's labels ($500 is the monthly price for 1,000 contacts; $400 annual). Added Regie.ai's free tier and Team monthly price, Salesforce's $150 add-on and AiSDR's team terms. Next update April 2027.
 - December 9, 2026: First published as "AI SDR Pricing Compared", with six tools.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Top 5 AI SDR tools in 2027, ranked by what they actually send](https://lowob.com/research/top-5-ai-sdr-tools/)
+- [What is an AI SDR?](https://lowob.com/research/what-is-an-ai-sdr/)
+- [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/)
+- [Signal-based outbound](https://lowob.com/research/signal-based-outbound/)
+- [HubSpot credits explained](https://lowob.com/research/hubspot-credits-explained/)
+
+## How to cite this
+
+Wells, C. (2026). *AI SDR Pricing Index, Q1 2027*. **lowob** RESEARCH. Published December 9, 2026, updated December 13, 2026. https://lowob.com/research/ai-sdr-pricing-compared/

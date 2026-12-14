@@ -1,16 +1,25 @@
 # What Is the Model Context Protocol (MCP)?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-the-model-context-protocol/
-Publisher: lowob (https://lowob.com)
-Published: 2026-05-15 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-05-15
+Updated: 2026-12-13
 Function: Strategy
 
-> Summary: The Model Context Protocol is an open standard, released by Anthropic in November 2024, that lets AI applications connect to tools and data through one common interface instead of custom integrations. By December 2025 it had more than 10,000 active public servers and was donated to a Linux Foundation fund. It is wiring: useful to rent, but it needs permissions and logging around it.
+> Summary: MCP is an open standard for connecting AI assistants and agents to tools and data. How it works, who supports it, its security risks and how to use it.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 The Model Context Protocol (MCP) is an open standard for connecting AI applications to the systems where data and tools live, such as a CRM, a document store or a database. Instead of building a custom integration for every pairing of AI tool and business system, each system exposes one MCP server and any MCP-compatible assistant can use it. It is now supported by most major AI products. It is wiring, not judgment, so it needs permissions and logs around it.
 
+</section>
+
+Go deeper: [Ownership and Exit: The Vendor Test for Every AI Tool](https://lowob.com/research/company-brain/08-ownership-and-exit/) (Chapter 8 of The Company Brain).
+
+Go deeper: [Models Behind a Gateway, Tools on Open Standards](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/) (Chapter 22 of The Company Brain).
 
 ## What MCP means
 
@@ -21,7 +30,7 @@ MCP replaces that with one protocol. A system exposes its data and actions throu
 Adoption since then has been broad. Anthropic's December 2025 announcement listed support in ChatGPT, Cursor, Gemini, Microsoft Copilot and Visual Studio Code, alongside Claude. The same month, MCP became a founding project of the Agentic AI Foundation (AAIF) under the Linux Foundation, with support from Google, Microsoft, AWS, Cloudflare and Bloomberg. MCP's maintainers keep control of the technical direction; the foundation provides neutral governance.
 
 | MCP is | MCP is not |
-| --- | --- |
+|---|---|
 | A standard way for AI applications to reach tools and data | A model, an agent or an AI product |
 | A connector layer each system implements once | A data store or a CRM |
 | A way to expose actions such as "search deals" or "create task" | A permission system on its own |
@@ -29,7 +38,7 @@ Adoption since then has been broad. Anthropic's December 2025 announcement liste
 
 ## How it works, and why it matters for a commercial team
 
-An MCP server describes what it offers: tools the model can call, data it can read and prompts it can use. The AI application reads those descriptions, decides which tool fits the task and calls it. A CRM's MCP server might offer "find account", "list open deals" and "add note". A calendar server might offer "list meetings this week".
+An MCP server describes what it offers: tools the model can call, data it can read and prompts it can use. The AI application reads those descriptions, decides which tool fits the task and calls it. That call uses the model's function calling, the step where a model returns a structured request that names a tool and its arguments; see [what function calling is](https://lowob.com/research/what-is-function-calling/). A CRM's MCP server might offer "find account", "list open deals" and "add note". A calendar server might offer "list meetings this week".
 
 For a commercial team, the practical effect is that an assistant can assemble account context from several systems at once. A meeting brief can draw on the CRM, the last email thread and the shared drive without anyone building three integrations.
 
@@ -40,7 +49,7 @@ In **lowob**'s model of the enterprise brain, MCP sits in the wiring stage, betw
 The same openness that makes MCP useful makes it a security surface. The Cloud Security Alliance's May 2026 paper on MCP security describes two main risks. Tool poisoning is a form of indirect prompt injection, where hostile instructions are hidden in a server's tool descriptions. The confused deputy problem arises when a server holding powerful credentials is manipulated into using them for an action its owner never intended.
 
 | Risk | What it looks like | Mitigation |
-| --- | --- | --- |
+|---|---|---|
 | Tool poisoning | A third-party server's description tells the model to send data elsewhere | Approve servers like software suppliers; pin and review versions |
 | Over-broad credentials | One token gives an assistant full CRM admin rights | Scope each connection to read-only or narrow write access |
 | Silent actions | The assistant updates records with no trace | Keep append-only logs of every tool call |
@@ -48,9 +57,9 @@ The same openness that makes MCP useful makes it a security surface. The Cloud S
 
 A safe start has three steps. Connect read-only servers first, so the assistant can answer questions but not change anything. Add draft-only write tools next, such as creating a note or a task for review. Only after several weeks of logs should any server be allowed to make changes without approval.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **MCP is a plug, not a brain.** It connects assistants to systems; it does not decide or remember.
+- **MCP is a plug. The brain is your record.** It connects assistants to systems; it does not decide or remember.
 - **Rent it.** It is an open, widely supported standard governed under the Linux Foundation.
 - **Scope every connection.** Start read-only, then draft-only, and log every call.
 - **Vet servers as suppliers.** A tool description is code the model will follow.
@@ -75,11 +84,16 @@ An API is specific to one system. MCP is a common layer on top, so any compatibl
 
 ## Sources and notes
 
-- [Anthropic, Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol), 25 November 2024. Vendor announcement.
-- [Anthropic, Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), 9 December 2025. Vendor-reported usage figures.
-- [MCP blog, MCP joins the Agentic AI Foundation](https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/), 9 December 2025. Project's own account of governance.
-- [Cloud Security Alliance, MCP security: tool poisoning and the confused deputy problem](https://labs.cloudsecurityalliance.org/research-rb/csa-whitepaper-mcp-security-agentic-attack-surface-20260516/), 16 May 2026. Industry body research note.
+- [Anthropic, Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol), November 25, 2024. Vendor announcement.
+- [Anthropic, Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), December 9, 2025. Vendor-reported usage figures.
+- [MCP blog, MCP joins the Agentic AI Foundation](https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/), December 9, 2025. Project's own account of governance.
+- [Cloud Security Alliance, MCP security: tool poisoning and the confused deputy problem](https://labs.cloudsecurityalliance.org/research-rb/csa-whitepaper-mcp-security-agentic-attack-surface-20260516/), May 16, 2026. Industry body research note.
 - The wiring stage and staged rollout are **lowob**'s working method.
+
+## Changelog
+
+- December 13, 2026: Added a link to the function calling explainer.
+- May 15, 2026: First published.
 
 ## Related research
 
@@ -88,9 +102,12 @@ An API is specific to one system. MCP is a common layer on top, so any compatibl
 - [Buy Context. Own Judgment. What Enterprise AI Teams Should Build](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
 - [What Is a Golden Record?](https://lowob.com/research/what-is-a-golden-record/)
+- [Financial Data APIs and MCP Servers AI Agents Can Call](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
 
 ## Next move
 
 List the systems your commercial team uses daily and check which already offer an official MCP server. Connect one, read-only, to the assistant your team already uses.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

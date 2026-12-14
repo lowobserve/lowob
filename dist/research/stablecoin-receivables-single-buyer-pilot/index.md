@@ -4,10 +4,10 @@ Source: https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
-> Summary: Pilot stablecoin receivables with one buyer and one invoice pattern. Track three clocks: payment seen, invoice posted and cash usable. Steps and an exception test.
+> Summary: Pilot stablecoin receivables with one buyer and one invoice pattern. Track three clocks: payment seen, invoice posted, cash usable. Steps and a test.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Scope | One buyer, one invoice pattern |
 | Three clocks | Payer acts, provider confirms, finance can use the cash |
 | Test cases | One normal invoice, one missing reference |
 | Compare | Net received, time to usable funds, reconciliation effort |
 | Example service | PNC and Coinbase USDC-to-dollar deposits (confirm eligibility) |
 
-
-![Key facts: Scope: One buyer, one invoice pattern; Three clocks: Payer acts, provider confirms, finance can use the cash; Test cases: One normal invoice, one missing reference](https://lowob.com/assets/research/batch-3/stablecoin-receivables-single-buyer-pilot.svg)
-
 ## How do you test accepting stablecoin payments?
 
-We'd start with one buyer, one invoice pattern and a reason the current payment route is worth improving. When the finance team says the payment arrived, ask whether they mean that they saw a transfer, posted the invoice or can use the proceeds. Those are separate milestones. The last two are where a receivables pilot often earns its value.
+Start with one buyer, one invoice pattern and a reason the current payment route is worth improving. When the finance team says the payment arrived, ask whether they mean that they saw a transfer, posted the invoice or can use the proceeds. Those are separate milestones. The last two are where a receivables pilot often earns its value.
 
 PNC and Coinbase announced an example in which incoming USDC can be converted to dollars and deposited in a designated PNC account. That describes a specific service and eligibility should be confirmed with the provider. Use it to see how a bank can keep the corporate receipt in its existing account experience.
 
@@ -51,7 +48,7 @@ Test one straightforward invoice and one missing-reference case under the provid
 
 For a hypothetical $10,000 invoice, the finance owner should be able to connect the invoice reference to the amount received and explain any variance using approved fee and conversion records. Compare the actual time and manual work against the existing payment route. Add a bank-holiday or cutoff case only within a provider-approved test. An exchange-wide status update can't tell you whether your specific route meets a supplier deadline, so check availability route by route.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick one buyer and one recurring invoice pattern where the current route has a real problem.
 2. Agree the invoice reference and amount both sides will see.
@@ -61,16 +58,20 @@ For a hypothetical $10,000 invoice, the finance owner should be able to connect 
 
 ## Common questions
 
-**Can businesses accept stablecoins and receive dollars?**
+### Can businesses accept stablecoins and receive dollars?
+
 Some bank and provider services convert incoming stablecoins to dollars and deposit them in a business account. Confirm eligibility and terms with the provider.
 
-**When is a stablecoin payment actually received?**
-For finance, when it is posted against the invoice and the cash is usable, not when the transfer confirms onchain.
+### When is a stablecoin payment actually received?
 
-**What should a receivables pilot measure?**
+For finance, when it is posted against the invoice and the cash is usable. An onchain confirmation comes earlier.
+
+### What should a receivables pilot measure?
+
 Net amount received, time to usable funds and the manual reconciliation work, compared with your current route.
 
-**What exception should we test first?**
+### What exception should we test first?
+
 A payment that arrives without the right invoice reference, since that is where reconciliation breaks.
 
 ## Next move
@@ -79,9 +80,19 @@ Pick the one customer whose payments cause your finance team the most work today
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [PNC announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
 - [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** From February 1, 2027, AI tools that read Gmail, Calendar or Drive must go through Google's MCP servers or its CLI. Heavier use is billed from April 1.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Inventory every Workspace API call your product makes, by product and volume.; Work out which tier that traffic falls into and price the April bill.; Put the MCP migration on the Q1 roadmap now.; Tell customers what's changing before a competitor does.](https://lowob.com/assets/news/visuals/google-workspace-mcp-servers-feb-2027-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ Google made eight Workspace MCP servers generally available: Gmail, Calendar, Dr
 
 Whoever holds the data now sets the terms for how agents get in. If you sell a notetaker, a sales assistant or an enterprise search tool that reads a customer's inbox or calendar, your integration, your costs and possibly your pricing change in Q1. Google also gets a clean view of which agents touch its customers' data and how much.
 
-## What we'd do
+## What **lowob** would do
 
 1. Inventory every Workspace API call your product makes, by product and volume.
 2. Work out which tier that traffic falls into and price the April bill.
@@ -31,13 +33,13 @@ Secondary reports disagree on whether agents still calling REST directly get cut
 
 ## Go deeper
 
-* [Google Workspace Feb 1 Rule for AI Notetakers](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/)
-* [The Best MCP Servers for Sales and Marketing Teams](https://lowob.com/research/best-mcp-servers-for-gtm/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Google Workspace Feb 1 Rule for AI Notetakers](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/)
+- [The Best MCP Servers for Sales and Marketing Teams](https://lowob.com/research/best-mcp-servers-for-gtm/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Google Workspace developers: quota and usage tiers](https://developers.google.com/workspace/guides/quota-usage-tiers)
+- [Google Workspace developers: quota and usage tiers](https://developers.google.com/workspace/guides/quota-usage-tiers)
 
 *Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -47,6 +49,6 @@ Secondary reports disagree on whether agents still calling REST directly get cut
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)

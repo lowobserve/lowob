@@ -1,16 +1,21 @@
 # What Is a Mutual Action Plan?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-a-mutual-action-plan/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-22 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-22
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A mutual action plan is a document both buyer and seller can see, listing the steps to a decision and go-live, each with a date and an owner. It exists because buying groups are large and revisit decisions: Gartner found 95% go back at least once. A plan only helps when the buyer has agreed it, dates are real and each change is recorded.
+> Summary: A mutual action plan is a shared, dated list of steps buyer and seller must complete to reach a decision, each with an owner. What it holds and how to run it.
 
-A mutual action plan (MAP) is a shared document, agreed by buyer and seller, that lists the steps to a purchase decision and the start of work, each with a date and a named owner. It turns a close date the seller hopes for into a sequence the buyer has accepted. A plan the buyer never confirmed is a forecast assumption, not a mutual plan.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
 
+<section id="answer">
+
+A mutual action plan (MAP) is a shared document, agreed by buyer and seller, that lists the steps to a purchase decision and the start of work, each with a date and a named owner. It turns a close date the seller hopes for into a sequence the buyer has accepted. A plan the buyer never confirmed is a forecast assumption. A mutual plan needs both sides.
+
+</section>
 
 ## What a mutual action plan means
 
@@ -19,7 +24,7 @@ Deals often slip on steps nobody listed: a security review, a legal redline, a b
 Outreach account executive Ryan Jander, in a 2021 company blog post, calls it "a shared document that helps a buyer and seller collaborate on a shared buying process". His contents list includes a value summary, go-live dates, milestones, deadlines, an owner and outcomes. Aviso's product documentation calls it "a collaborative workspace designed to align buyers and sellers on key milestones", with buyer and seller roles and a due date on each action item.
 
 | A mutual action plan is | It is not |
-| --- | --- |
+|---|---|
 | Agreed with the buyer and visible to them | An internal close plan the buyer never sees |
 | A list of buyer and seller steps, each with an owner | A list of the seller's tasks only |
 | Dated backwards from the buyer's go-live or decision date | Dated forwards from the seller's quarter end |
@@ -40,7 +45,7 @@ In **lowob**'s model, the MAP is a shared record of commitments, and each change
 An illustrative MAP for a services engagement, dated backwards from the buyer's start date:
 
 | Step | Owner | Side | Due | Evidence it is done |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Confirm problem and success measures | Head of operations | Buyer | Week 1 | Written success measures |
 | Scoping workshop | Account lead | Seller | Week 2 | Agreed scope note |
 | Proposal and pricing | Account lead | Seller | Week 3 | Proposal sent |
@@ -53,7 +58,7 @@ Write it with the buyer, not for them, working back from their decision date. Pu
 
 Agents can draft the first version from past deals of the same type. Under **lowob**'s Gateway 1, the draft goes to the account lead before the client sees it, because a MAP sent in error commits the firm to dates the client never agreed.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Mutual means the buyer agreed.** A plan the buyer has not confirmed is an assumption.
 - **List buyer steps first.** Security, legal and budget approvals are where deals slip.
@@ -79,11 +84,15 @@ Vendors say so, but the vendor material reviewed here gives no figures. The clea
 
 ## Sources and notes
 
-- [Outreach, How we're using mutual action plans to transform enterprise sales](https://www.outreach.ai/resources/blog/how-were-using-mutual-action-plans-to-transform-enterprise-sales), Ryan Jander, 26 October 2021, updated 2026. Vendor blog; no outcome figures given.
+- [Outreach, How we're using mutual action plans to transform enterprise sales](https://www.outreach.ai/resources/blog/how-were-using-mutual-action-plans-to-transform-enterprise-sales), Ryan Jander, October 26, 2021, updated 2026. Vendor blog; no outcome figures given.
 - [Aviso documentation, Mutual Action Plan](https://dochelp.aviso.com/mutual-action-plan), undated. Vendor product documentation, cited as a category example.
 - [Trumpet Help Center, View and update mutual action plans in HubSpot](https://intercom.help/trumpet/en/articles/13638431-view-and-update-mutual-action-plans-in-hubspot), undated. Vendor product documentation, cited for CRM sync only.
 - [Gartner, Buyer Enablement](https://gcom.pdo.aws.gartner.com/en/sales/insights/buyer-enablement), undated. Analyst research summary; survey of more than 250 B2B customers, no date given.
-- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict"](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), 7 May 2025. Analyst press release; 632 buyers surveyed August to September 2024.
+- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict"](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), May 7, 2025. Analyst press release; 632 buyers surveyed August to September 2024.
+
+## Changelog
+
+- Oct 22, 2026: First published.
 
 ## Related research
 
@@ -97,4 +106,6 @@ Vendors say so, but the vendor material reviewed here gives no figures. The clea
 
 Pick one late-stage deal and list every step left before signature. Mark which are buyer steps with no named buyer owner, and ask the buyer to fill in those names at your next meeting.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

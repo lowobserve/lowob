@@ -1,11 +1,20 @@
 # The Shelf Is Now an Advertising Platform
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 25 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/the-shelf-is-now-an-advertising-platform/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-25
+Function: Distribution
 
+> Summary: A 5x retail media ROAS can lose money at your own margin. Rebuild results on added sales and line up stock and promotions before renewing.
+
+<section id="answer">
+
+**In short:** Retail media has to earn money at the level of the SKU (a single product variant, such as one size or color) and the brand. Compare extra sales, real contribution (revenue left after the direct costs of each sale), stock and promotions on the same scope before you renew a placement.
+
+</section>
 
 The retailer says the campaign sold well. You still need to look at what was in stock, what was discounted and how much you kept when an extra unit sold.
-
-**IN SHORT:** Retail media has to earn money at the level of the SKU (a single product variant, such as one size or color) and the brand. Compare extra sales, real contribution (revenue left after the direct costs of each sale), stock and promotions on the same scope before you renew a placement.
 
 **If you already know this:** a promotion changes the hurdle as well as the sales. If your margin drops, the extra revenue you need to cover the same media goes up, so get the margin signed off before the readout.
 
@@ -19,7 +28,7 @@ The retailer sends a five-to-one return report. The brand's own numbers tell a l
 | Contribution before media at 40% | $14,000 |
 | Contribution after media | −$6,000 |
 
-![At $20,000 in media, an estimated $35,000 in added net brand revenue at 40% margin contributes $14,000 before media and leaves a $6,000 shortfall.](/assets/research/dec26/the-shelf-is-now-an-advertising-platform-1.svg)
+![At $20,000 in media, an estimated $35,000 in added net brand revenue at 40% margin contributes $14,000 before media and leaves a $6,000 shortfall.](https://lowob.com/assets/research/dec26/the-shelf-is-now-an-advertising-platform-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ The worked example needs $50,000 of extra brand revenue at 40% contribution to c
 
 Ask for stock and promotion data before you commission the next comparison. If the campaign ran during unusual restocking or a retailer price change, write down which markets or products can still be compared. Keep the retailer's observed sales, your own recognized revenue and any estimate of extra sales in separate columns. If the retailer can't explain the scope, approve only the next test it can measure.
 
-## What we'd do
+## What **lowob** would do
 
-We'd judge retail media at the product level, with stock and promotions on the same timeline.
+**lowob** would judge retail media at the product level, with stock and promotions on the same timeline.
 
 1. **Check what the retailer measured:** your product, your brand or the category.
 2. **Use your margin, returns and trade costs** for that scope.
@@ -62,11 +71,23 @@ Results at SKU and week level, plus stock and promotion data for the same period
 
 At each renewal, and whenever a promotion or stock problem changes the numbers. Recheck the margin first, because it moves the hurdle the media has to clear.
 
+## Sources and notes
+
+- [IAB/MRC retail media measurement guidelines](https://www.iab.com/wp-content/uploads/2024/01/IAB_Retail_Media_Measurement_Guidelines_January2024.pdf)
+- [Interactive Advertising Bureau commerce media incrementality guidelines](https://www.iab.com/guidelines/guidelines-for-incremental-measurement-in-commerce-media/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 25, 2026: First published.
+
 ## Related research
 
 - [When Retail Media Is More Than Sponsored Search](https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/)
 - [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
 - [When a Brand Should Pay for Search and When It Should Not](https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/)
+- [How to Read Campaign Results During a Stockout](https://lowob.com/research/ecommerce-channel-reporting-stockout/)
+- [Paid Social vs Google Shopping: How to Compare Without Double-Counting Sales](https://lowob.com/research/paid-social-shopping-reconciliation/)
 
 ## Next move
 
@@ -74,35 +95,4 @@ Put the stock and promotion timeline on the same screen as the contribution esti
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-065)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB/MRC retail media measurement guidelines](https://www.iab.com/wp-content/uploads/2024/01/IAB_Retail_Media_Measurement_Guidelines_January2024.pdf)
-- [Interactive Advertising Bureau commerce media incrementality guidelines](https://www.iab.com/guidelines/guidelines-for-incremental-measurement-in-commerce-media/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Shelf Is Now an Advertising Platform. **lowob** RESEARCH. Published 25 November 2026. https://lowob.com/research/the-shelf-is-now-an-advertising-platform/
-
-```bibtex
-@online{lowob2026theshelfisnowanadvertisingplatform,
-  author  = {Wells, Chris},
-  title   = {The Shelf Is Now an Advertising Platform},
-  organization = {lowob},
-  date    = {2026-11-25},
-  urldate = {2026-11-25},
-  url     = {https://lowob.com/research/the-shelf-is-now-an-advertising-platform/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-shelf-is-now-an-advertising-platform/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 25 November 2026: First published.

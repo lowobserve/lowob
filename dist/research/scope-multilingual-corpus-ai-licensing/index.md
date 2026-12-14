@@ -4,8 +4,8 @@ Source: https://lowob.com/research/scope-multilingual-corpus-ai-licensing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: Count original reporting and translations separately, test local questions by language and quote only the languages a buyer can use. Five review dimensions.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Example archive | 18,000 English, 4,000 Spanish, 2,500 Portuguese |
 | Possible catch | Half the Spanish could be translations |
 | Review dimensions | Depth, independence, rights, quality, freshness |
 | Test tasks | Local question, translated retrieval, correction in one edition |
 | Example benchmark | 30 questions in three groups |
 
-
-![Key facts: Example archive: 18,000 English, 4,000 Spanish, 2,500 Portuguese; Possible catch: Half the Spanish could be translations; Review dimensions: Depth, independence, rights, quality, freshness](https://lowob.com/assets/research/batch-3/scope-multilingual-corpus-ai-licensing.svg)
-
 ## How should publishers describe multilingual content to AI buyers?
 
-If a publisher says it has content in 12 languages, we'd ask how many languages the buyer can actually put to work. Does it have original reporting in each, or translated versions of the same stories? Are the translations up to date? Can a customer in one market find a local institution's name in the form they actually use? The answer changes what the buyer should test and what the publisher can charge for.
+If a publisher says it has content in 12 languages, ask how many languages the buyer can actually put to work. Does it have original reporting in each, or translated versions of the same stories? Are the translations up to date? Can a customer in one market find a local institution's name in the form they actually use? The answer changes what the buyer should test and what the publisher can charge for.
 
 Take an illustrative archive with 18,000 English articles, 4,000 Spanish records and 2,500 Portuguese records. Half of the Spanish material could be translations of the English editions. For a buyer testing local coverage, that distinction matters more than the total. Link translated records to their source and label whether the work was originally reported for that market. Use consistent language tags so buyer-side routing can distinguish the language and, where useful, its local variant.
 
@@ -44,7 +41,7 @@ Take an illustrative archive with 18,000 English articles, 4,000 Spanish records
 | Quality | Sample queries with locally appropriate sources and names |
 | Freshness | Update lag and correction behavior on translated records |
 
-We'd test three buyer tasks separately: answer a genuinely local question, retrieve a translated version of a global story and handle a correction that reached one edition first. Give the buyer examples where the corpus should have no answer. That exposes thin coverage sooner than picking its favorite five stories.
+Test three buyer tasks separately: answer a genuinely local question, retrieve a translated version of a global story and handle a correction that reached one edition first. Give the buyer examples where the corpus should have no answer. That exposes thin coverage sooner than picking its favorite five stories.
 
 Quote for the languages and topics the buyer can demonstrate a product use for. You can add more later once coverage and rights are clear. A smaller pack with strong local reporting makes a better trial than a large one marketed on language count alone.
 
@@ -54,7 +51,7 @@ Count original material and translations separately and link versions in the man
 
 Check identifiers and language tags, then have local reviewers inspect results. Quote a narrower eligible collection if the buyer cannot demonstrate useful coverage across the broader one.
 
-## What we'd do
+## What **lowob** would do
 
 1. Count eligible stories by language, topic and year, splitting original from translated.
 2. Link translations to their source and tag language and regional variant consistently.
@@ -64,16 +61,20 @@ Check identifiers and language tags, then have local reviewers inspect results. 
 
 ## Common questions
 
-**Are translated articles worth licensing to AI companies?**
+### Are translated articles worth licensing to AI companies?
+
 Sometimes, but buyers usually value original local reporting more. Disclose which is which.
 
-**How should languages be tagged?**
+### How should languages be tagged?
+
 With consistent standard language codes, plus a regional variant where it matters to routing.
 
-**What tests show multilingual quality?**
+### What tests show multilingual quality?
+
 Local questions with local sources and names, cross-edition retrieval and correction handling.
 
-**Should we license every language at once?**
+### Should we license every language at once?
+
 No. Start with the languages the buyer can demonstrate a use for and expand once coverage is proven.
 
 ## Next move
@@ -82,8 +83,18 @@ Count your original versus translated articles in each language. Lead your next 
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [IETF language tag registry specification](https://datatracker.ietf.org/doc/rfc5646/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

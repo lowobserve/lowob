@@ -7,11 +7,11 @@ Published: 2026-12-13
 Updated: 2026-12-13
 Function: groundcontrol by lowob BETA
 
-> Summary: The groundcontrol Events Index, Q1 2027 edition, lists 285 conferences, trade shows and summits on the 2027 calendar as of December 13, 2026. 247 have dates confirmed on the organizer's own page, 15 rest on press coverage or announcements and 23 are not yet confirmed (21 of them have no 2027 dates yet). May is the busiest month (42 events). North America holds 109 events and Europe 93. AI (64) and web3 (48) are the largest sectors. Only 50 events publish a price or a free pass; among 30 events with a lowest paid price in US dollars, the median is $1,147, and among 29 with a top tier in US dollars, the median top tier is $3,150. Next update April 2027.
+> Summary: The groundcontrol Events Index, Q1 2027 edition, lists 285 conferences, trade shows and summits on the 2027 calendar as of December 13, 2026. 259 have dates confirmed on the organizer's own page, 9 rest on press coverage or announcements and 17 have no 2027 dates yet. May is the busiest month (42 events). North America holds 109 events and Europe 93. AI (64) and web3 (48) are the largest sectors. Only 50 events publish a price or a free pass; among 30 events with a lowest paid price in US dollars, the median is $1,147, and among 29 with a top tier in US dollars, the median top tier is $3,150. Next update April 2027.
 
 <section id="answer">
 
-**The 2027 calendar in groundcontrol by **lowob** BETA holds 285 conferences, trade shows and summits as of December 13, 2026. 247 of them have dates confirmed on the organizer's own page, 15 rest on press coverage or an announcement, and 23 are not yet confirmed, 21 of them with no 2027 dates yet. May is the busiest month with 42 events. North America (109) and Europe (93) host most of them, and AI (64) and web3 (48) are the largest sectors. Prices are scarce: only 50 events publish a price or a free pass, and across the 30 with a lowest paid price in US dollars the median is $1,147.**
+**The 2027 calendar in groundcontrol by **lowob** BETA holds 285 conferences, trade shows and summits as of December 13, 2026. 259 of them have dates confirmed on the organizer's own page, 9 rest on press coverage or an announcement, and 17 have no 2027 dates yet. May is the busiest month with 42 events. North America (109) and Europe (93) host most of them, and AI (64) and web3 (48) are the largest sectors. Prices are scarce: only 50 events publish a price or a free pass, and across the 30 with a lowest paid price in US dollars the median is $1,147.**
 
 </section>
 
@@ -22,12 +22,12 @@ Function: groundcontrol by lowob BETA
 | Measure | Q1 2027 edition |
 |---|---|
 | Events on the 2027 calendar | 285 |
-| Dates confirmed on the organizer's page | 247 (87%) |
-| Dates from press coverage or an announcement only | 15 |
-| Dates not yet confirmed | 23 (21 with no 2027 dates, 2 with dates from search results only) |
-| Events starting January to March 2027 | 67 |
+| Dates confirmed on the organizer's page | 259 (91%) |
+| Dates from press coverage or an announcement only | 9 |
+| Dates not yet confirmed | 17 (all 17 with no 2027 dates) |
+| Events starting January to March 2027 | 68 |
 | Busiest month | May (42 events) |
-| Cities with the most events | London 25, Las Vegas 20, New York 16, Dubai 10 |
+| Cities with the most events | London 25, Las Vegas 20, New York 16, then Dubai and San Francisco (tied at 10) |
 | Events that publish an organizer attendance figure | 131 |
 | Events that publish a ticket price | 46 (plus 4 that publish only a free pass) |
 | Median lowest paid pass, USD-priced events | $1,147 (30 events) |
@@ -46,49 +46,50 @@ This is the first edition. It starts from every [groundcontrol event page](/rese
 - **ICLR 2027** is placed in North America, as its corrected groundcontrol page now shows.
 - **Snowflake Summit 27** is placed in San Francisco (Moscone Center).
 - **TechCrunch Disrupt 2027** is confirmed for December 6 to 8, 2027 in San Francisco on the organizer's page; its groundcontrol page said the dates were not announced.
+- **Twelve more events** show organizer-confirmed dates after a recheck of every event without them on December 13, 2026: TOK27 (January 26, Royal Garden Hotel, London), AI & Big Data Expo Global (February 3 to 4, Olympia London), Digital Assets Week Dubai (February 4), World AI Cannes Festival (February 10 to 11), eCommerce Day Tour (April 1, opening stop), TEAMZ Summit (April 6 to 7, Happo-en, Tokyo), PAY360 (April 21 to 22, ExCeL London), GITEX Africa (April 26 to 28, Marrakech), Dutch Blockchain Week (May 17 to 23, Amsterdam), COMPUTEX (June 1 to 4, Taipei), HumanX Europe (September 20 to 22, RAI Amsterdam) and AI Expo Africa (October 27 to 28, Sandton Convention Centre, Johannesburg). Three more now carry reported dates and stay marked: Hong Kong Crypto Festival (March 17 to 18, which the organizer lists as to be confirmed), GITEX AI LATAM (March 16 to 17, from the organizer's press release) and the Munich Cyber Security Conference (February 11 to 12, from a press listing).
 - **Gartner Data & Analytics Summit** (USD 4,175 to 5,125), **Gartner CSO & Sales Leader Conference** (USD 3,625 to 4,525, and EUR 3,025 to 3,975 for the EMEA edition in London), **IAB ALM** (USD 3,495 to 4,495) and **IAPP UK Intensive** (from GBP 1,195) show their published prices.
 
 The full list of differences between groundcontrol pages and their sources is under [Where groundcontrol and the sources disagree](#disagreements).
 
 ## How many conferences are on the 2027 calendar each month?
 
-May is the peak, with 42 events starting that month, followed by June (37) and April (34). The second half of the year has a smaller September bump (27) and a quiet July and August, when the calendar drops to 11 and 14 starts. December has two events, Slush (December 1 to 2, Helsinki) and TechCrunch Disrupt (December 6 to 8, San Francisco). Counts below use each event's start date, so an event that runs across two months counts once. The groundcontrol month filters count an event in every month it touches, which is why their totals run higher.
+May is the peak, with 42 events starting that month, followed by June (37) and April (36). The second half of the year has a smaller September bump (27) and a quiet July and August, when the calendar drops to 11 and 14 starts. December has two events, Slush (December 1 to 2, Helsinki) and TechCrunch Disrupt (December 6 to 8, San Francisco). Counts below use each event's start date, so an event that runs across two months counts once. The groundcontrol month filters count an event in every month it touches, which is why their totals run higher.
 
 ![May is the busiest month on the 2027 calendar](/assets/research/batch-e/groundcontrol-events-index-q1-2027-1.svg)
 
 | Start month | Events | Dates confirmed |
 |---|---|---|
-| January | 14 | 12 |
-| February | 22 | 18 |
-| March | 31 | 29 |
-| April | 34 | 32 |
-| May | 42 | 40 |
-| June | 37 | 36 |
+| January | 14 | 13 |
+| February | 22 | 21 |
+| March | 32 | 29 |
+| April | 36 | 36 |
+| May | 42 | 41 |
+| June | 37 | 37 |
 | July | 11 | 10 |
 | August | 14 | 13 |
-| September | 27 | 25 |
-| October | 19 | 19 |
+| September | 27 | 26 |
+| October | 20 | 20 |
 | November | 11 | 11 |
 | December | 2 | 2 |
-| Not announced | 21 | 0 |
-| **Total** | **285** | **247** |
+| Not announced | 17 | 0 |
+| **Total** | **285** | **259** |
 
-In the first quarter, 59 of the 67 events starting January to March have organizer-confirmed dates. Six of the eight without confirmation start in January or February, and all eight rest on press coverage, search results or an organizer announcement.
+In the first quarter, 63 of the 68 events starting January to March have organizer-confirmed dates. Two of the five without confirmation start in January or February, and all five rest on press coverage, an organizer announcement or, for Hong Kong Crypto Festival, an organizer listing marked to be confirmed.
 
 ## Where are 2027's conferences, by region?
 
-North America and Europe hold 202 of the 285 events. Asia Pacific has 38, led by Hong Kong and Singapore with nine each. The Middle East has 19, ten of them in Dubai. Africa has the lowest share of organizer-confirmed dates (5 of 8), then the Middle East (14 of 19).
+North America and Europe hold 202 of the 285 events. Asia Pacific has 38, led by Hong Kong and Singapore with nine each. The Middle East has 19, ten of them in Dubai. The Middle East has the lowest share of organizer-confirmed dates (15 of 19), then Latin America (15 of 18).
 
 ![North America and Europe hold 202 of 285 events](/assets/research/batch-e/groundcontrol-events-index-q1-2027-2.svg)
 
 | Region | Events | Share | Dates confirmed |
 |---|---|---|---|
 | North America | 109 | 38% | 98 |
-| Europe | 93 | 33% | 82 |
-| Asia Pacific | 38 | 13% | 34 |
-| Middle East | 19 | 7% | 14 |
-| Latin America | 18 | 6% | 14 |
-| Africa | 8 | 3% | 5 |
+| Europe | 93 | 33% | 88 |
+| Asia Pacific | 38 | 13% | 36 |
+| Middle East | 19 | 7% | 15 |
+| Latin America | 18 | 6% | 15 |
+| Africa | 8 | 3% | 7 |
 
 Each region has its own calendar page: [North America](/research/ground-control/events/region/north-america/), [Europe](/research/ground-control/events/region/europe/), [Asia Pacific](/research/ground-control/events/region/asia-pacific/), [Middle East](/research/ground-control/events/region/middle-east/), [Latin America](/research/ground-control/events/region/latin-america/) and [Africa](/research/ground-control/events/region/africa/).
 
@@ -106,18 +107,18 @@ Medians below are shown only where at least three USD-priced events exist in the
 
 | Sector | Events | Dates confirmed | With a published price | USD-priced events | Median lowest paid price (USD) | Median highest price (USD) |
 |---|---|---|---|---|---|---|
-| AI | 64 | 52 | 7 | 6 | $1,370 (n=6) | $4,995 (n=5) |
-| Web3 | 48 | 38 | 13 | 9 | $512 (n=8) | $2,097 (n=8) |
+| AI | 64 | 58 | 7 | 6 | $1,370 (n=6) | $4,995 (n=5) |
+| Web3 | 48 | 42 | 13 | 9 | $512 (n=8) | $2,097 (n=8) |
 | Media | 31 | 30 | 6 | 3 | $695 (n=3) | $1,595 (n=3) |
 | Marketing | 26 | 22 | 6 | 4 | $2,343 (n=4) | $4,620 (n=4) |
-| Commerce | 26 | 24 | 2 | 2 | Too few (n=2) | Too few (n=2) |
+| Commerce | 26 | 25 | 2 | 2 | Too few (n=2) | Too few (n=2) |
 | Funding | 26 | 26 | 1 | 1 | Too few (n=1) | Too few (n=1) |
-| Fintech | 25 | 23 | 1 | 0 | No USD price | No USD price |
+| Fintech | 25 | 24 | 1 | 0 | No USD price | No USD price |
 | Cybersecurity | 18 | 17 | 2 | 1 | Too few (n=1) | Too few (n=1) |
 | SaaS | 17 | 14 | 8 | 5 | $1,295 (n=5) | $2,595 (n=5) |
 | GTM | 3 | 0 | 0 | 0 | None published | None published |
 | Business | 1 | 1 | 0 | 0 | None published | None published |
-| **All sectors** | **285** | **247** | **46** | **31** | **$1,147 (n=30)** | **$3,150 (n=29)** |
+| **All sectors** | **285** | **259** | **46** | **31** | **$1,147 (n=30)** | **$3,150 (n=29)** |
 
 Web3 events are the cheapest way in. Their median lowest paid pass is $512, pulled down by festival and community events such as Hong Kong Crypto Festival ($79 early bird) and ETHConf ($149), while the AI median is $1,370. Marketing has the highest median entry price of the sectors with enough data, at $2,343, because the Digiday media-buying summit and the IAB Annual Leadership Meeting start above $3,000.
 
@@ -185,7 +186,7 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 
 ## Q1 2027: every event starting January to March
 
-67 events start in the first quarter. The table gives the full row for each; the [CSV](/research/ground-control/data/groundcontrol-events-index-q1-2027.csv) adds country, venue, organizer, format, ticket notes and the source URL.
+68 events start in the first quarter. The table gives the full row for each; the [CSV](/research/ground-control/data/groundcontrol-events-index-q1-2027.csv) adds country, venue, organizer, format, ticket notes and the source URL.
 
 | Event | Dates (2027) | City | Region | Sector | Dates confirmed | Published ticket range | Organizer-claimed attendance |
 |---|---|---|---|---|---|---|---|
@@ -200,20 +201,20 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [ITC London 2027](/research/ground-control/events/itc-london-2027/) | Jan 25 to 26 | London | Europe | Fintech | Y | Not published | Not published |
 | [Affiliate Summit West 2027](/research/ground-control/events/affiliate-summit-west-2027/) | Jan 26 to 28 | Las Vegas, NV | North America | Marketing | Y | Free option only | 7,000+ attendees and 300+ exhibitors (organizer page, undated) |
 | [BlockDown Dubai 2027](/research/ground-control/events/blockdown-dubai-2027/) | Jan 26 to 27 | Dubai | Middle East | Web3 | N | Not published | 2,000 to 3,000 expected (inaugural edition) (2027) Source: DMCC announcement |
-| [TOK27: Tokenisation, Stablecoins and the Future of Global Markets](/research/ground-control/events/tok27-2027/) | Jan 26 | London | Europe | Web3 | N | Not published | Not published |
+| [TOK27: Tokenisation, Stablecoins and the Future of Global Markets](/research/ground-control/events/tok27-2027/) | Jan 26 | London | Europe | Web3 | Y | Not published | Not published |
 | [Plan B Forum El Salvador 2027](/research/ground-control/events/plan-b-forum-el-salvador-2027/) | Jan 29 to 30 | San Salvador | Latin America | Web3 | Y | Not published | Not published |
 | [Web Summit Qatar 2027](/research/ground-control/events/web-summit-qatar-2027/) | Jan 31 to Feb 3 | Doha | Middle East | Funding | Y | Not published | 30,000+ (organizer's home page; year not given) |
 | [Consensus Hong Kong 2027](/research/ground-control/events/consensus-hong-kong-2027/) | Feb 1 to 3 | Hong Kong | Asia Pacific | Web3 | Y | USD 699 to 3,999 | 10,000+ (year not stated) Source: organizer page meta description |
 | [Digital Assets Forum London 2027 (DAF4)](/research/ground-control/events/digital-assets-forum-london-2027/) | Feb 1 to 2 | London | Europe | Web3 | Y | Not published | Not published |
 | [IAB Annual Leadership Meeting (ALM) 2027](/research/ground-control/events/iab-annual-leadership-meeting-2027/) | Feb 1 to 3 | San Antonio, TX | North America | Marketing | Y | USD 3,495 to 4,495 | Not published |
 | [Liquidity 2027 (LTP Liquidity Summit)](/research/ground-control/events/liquidity-2027/) | Feb 1 | Hong Kong | Asia Pacific | Web3 | Y | Not published | 1,000+ attendees from 400+ institutions expected (2027) Source: organizer's Luma page |
-| [AI & Big Data Expo Global 2027](/research/ground-control/events/ai-and-big-data-expo-global-2027/) | Feb 3 to 4 | London | Europe | AI | N | Not published | Not published |
+| [AI & Big Data Expo Global 2027](/research/ground-control/events/ai-and-big-data-expo-global-2027/) | Feb 3 to 4 | London | Europe | AI | Y | Not published | Not published |
 | [Step Dubai 2027](/research/ground-control/events/step-dubai-2027/) | Feb 3 to 4 | Dubai | Middle East | Funding | Y | Not published | 8,000 attendees a year across Step events (organizer page; not Dubai-only) |
-| [Digital Assets Week Dubai 2027](/research/ground-control/events/digital-assets-week-dubai-2027/) | Feb 4 | Dubai | Middle East | Web3 | N | Not published | Not published |
+| [Digital Assets Week Dubai 2027](/research/ground-control/events/digital-assets-week-dubai-2027/) | Feb 4 | Dubai | Middle East | Web3 | Y | Not published | Not published |
 | [Financial Cryptography and Data Security 2027 (FC'27)](/research/ground-control/events/financial-cryptography-and-data-security-2027/) | Feb 8 to 12 | Christ Church (Barbados) | Latin America | Web3 | Y | Not published | Not published |
 | [Manifest Vegas 2027](/research/ground-control/events/manifest-vegas-2027/) | Feb 8 to 10 | Las Vegas, NV | North America | Commerce | Y | Not published | 8,500+ attendees including 2,000+ shippers and 1,500+ startups and investors (organizer page, edition not labeled) |
 | [Africa Tech Summit Nairobi 2027](/research/ground-control/events/africa-tech-summit-nairobi-2027/) | Feb 10 to 11 | Nairobi | Africa | Funding | Y | Not published | Not published |
-| [World AI Cannes Festival (WAICF) 2027](/research/ground-control/events/world-ai-cannes-festival-2027/) | Feb 10 to 11 | Cannes | Europe | AI | N | Not published | 7,500+ professionals and 200+ speakers expected for 2027 (trade press report of the registration opening, read December 13, 2026) |
+| [World AI Cannes Festival (WAICF) 2027](/research/ground-control/events/world-ai-cannes-festival-2027/) | Feb 10 to 11 | Cannes | Europe | AI | Y | Not published | 7,500+ professionals and 200+ speakers expected for 2027 (trade press report of the registration opening, read December 13, 2026) |
 | [Munich Cyber Security Conference (MCSC) 2027](/research/ground-control/events/munich-cyber-security-conference-2027/) | Feb 11 to 12 | Munich | Europe | Cybersecurity | N | Not published | Not published |
 | [AAAI-27 (41st AAAI Conference on Artificial Intelligence)](/research/ground-control/events/aaai-2027/) | Feb 16 to 23 | Montréal | North America | AI | Y | Not published | Not published |
 | [EuroCIS 2027](/research/ground-control/events/eurocis-2027/) | Feb 16 to 18 | Düsseldorf | Europe | Commerce | Y | Not published | organizer cites visitors from 97 countries and exhibitors from 37 countries (edition year not stated) |
@@ -243,6 +244,7 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [Fintech Americas Miami 2027](/research/ground-control/events/fintech-americas-miami-2027/) | Mar 16 to 18 | Miami Beach, FL | North America | Fintech | Y | Not published | organizer cites a community of 75,000 members and 2,570 financial institutions across 40 countries |
 | [GITEX AI LATAM 2027](/research/ground-control/events/gitex-ai-latam-2027/) | Mar 16 to 17 | São Paulo | Latin America | AI | N | Not published | Not published |
 | [The London Book Fair 2027](/research/ground-control/events/the-london-book-fair-2027/) | Mar 16 to 18 | London | Europe | Media | Y | Not published | 34,000+ publishing professionals (organizer page; not tied to a year) |
+| [Hong Kong Crypto Festival 2027](/research/ground-control/events/hong-kong-crypto-festival-2027/) | Mar 17 to 18 | Hong Kong | Asia Pacific | Web3 | N | USD 79 to 399 | Not published |
 | [ADFEST 2027](/research/ground-control/events/adfest-2027/) | Mar 18 to 20 | To be announced | Asia Pacific | Marketing | Y | Not published | Not published |
 | [Retail Week LIVE 2027](/research/ground-control/events/retail-week-live-2027/) | Mar 18 | London | Europe | Commerce | Y | Not published | 700+ attendees (year not stated) Source: live.retail-week.com |
 | [IAPP Global Summit 2027](/research/ground-control/events/iapp-global-summit-2027/) | Mar 21 to 24 | Washington, DC | North America | AI | Y | from USD 1,545 | Not published |
@@ -262,12 +264,13 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | Event | Dates (2027) | City | Sector | Dates confirmed | Published ticket range |
 |---|---|---|---|---|---|
 | [Social Media Marketing World 2027](/research/ground-control/events/social-media-marketing-world-2027/) | Apr 1 to 3 | Anaheim, CA | Media | Y | Not published |
-| [eCommerce Day Tour 2027](/research/ground-control/events/ecommerce-day-tour-2027/) | Apr 1 | Madrid (opening stop), then 10 Latin American countries | Commerce | N | Not published |
+| [eCommerce Day Tour 2027](/research/ground-control/events/ecommerce-day-tour-2027/) | Apr 1 | Madrid (opening stop), then 10 Latin American countries | Commerce | Y | Not published |
 | [NAB Show 2027](/research/ground-control/events/nab-show-2027/) | Apr 3 to 7 | Las Vegas | Media | Y | Not published |
 | [IAPP UK Intensive + AI Governance Global 2027](/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) | Apr 5 to 8 | London | AI | Y | from GBP 1,195 |
 | [POSSIBLE 2027 (Miami)](/research/ground-control/events/possible-2027/) | Apr 5 to 7 | Miami Beach, FL | Marketing | Y | Not published |
 | [RSAC 2027 Conference](/research/ground-control/events/rsac-conference-2027/) | Apr 5 to 8 | San Francisco, CA | AI | Y | Not published |
 | [DC Blockchain Summit 2027](/research/ground-control/events/dc-blockchain-summit-2027/) | Apr 6 to 7 | Washington, DC | Web3 | Y | Not published |
+| [TEAMZ Summit 2027](/research/ground-control/events/teamz-summit-2027/) | Apr 6 to 7 | Tokyo | Web3 | Y | Not published |
 | [Crypto Assets Conference 2027 (CAC27)](/research/ground-control/events/crypto-assets-conference-2027/) | Apr 7 | Frankfurt am Main | Web3 | Y | Not published |
 | [E-commerce & Store Week Spring 2027 (within Japan IT Week Spring)](/research/ground-control/events/e-commerce-and-store-week-spring-2027/) | Apr 7 to 9 | Tokyo | Commerce | Y | Not published |
 | [Japan IT Week Spring 2027](/research/ground-control/events/japan-it-week-spring-2027/) | Apr 7 to 9 | Tokyo | AI | Y | Not published |
@@ -289,9 +292,10 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [IAB Connected Commerce Summit 2027](/research/ground-control/events/iab-connected-commerce-summit-2027/) | Apr 20 | New York, NY | Commerce | Y | Not published |
 | [GITEX AI Mediterranean / Italy 2027](/research/ground-control/events/gitex-ai-mediterranean-italy-2027/) | Apr 21 to 22 | Rome | AI | Y | Not published |
 | [NexTech Week Tokyo 2027 Spring (incl. AI EXPO TOKYO)](/research/ground-control/events/nextech-week-tokyo-spring-2027/) | Apr 21 to 23 | Tokyo | AI | Y | Not published |
+| [PAY360 2027](/research/ground-control/events/pay360-2027/) | Apr 21 to 22 | London | Fintech | Y | Not published |
 | [Retail Technology Show 2027](/research/ground-control/events/retail-technology-show-2027/) | Apr 21 to 22 | London | Commerce | Y | Free option only |
 | [TOKEN2049 Dubai 2027](/research/ground-control/events/token-dubai-2027/) | Apr 21 to 22 | Dubai | Web3 | Y | Not published |
-| [GITEX Africa 2027](/research/ground-control/events/gitex-africa-2027/) | Apr 26 to 28 | Marrakech | AI | N | Not published |
+| [GITEX Africa 2027](/research/ground-control/events/gitex-africa-2027/) | Apr 26 to 28 | Marrakech | AI | Y | Not published |
 | [ICLR 2027 (Fifteenth International Conference on Learning Representations)](/research/ground-control/events/iclr-2027/) | Apr 26 to 30 | To be announced | AI | Y | Not published |
 | [INMA World Congress of News Media 2027 (97th)](/research/ground-control/events/inma-world-congress-of-news-media-2027/) | Apr 26 to 30 | New York, NY | Media | Y | Not published |
 | [Money20/20 Asia 2027](/research/ground-control/events/money20-20-asia-2027/) | Apr 27 to 29 | Bangkok | Fintech | Y | Not published |
@@ -316,7 +320,7 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [EU-Startups Summit 2027](/research/ground-control/events/eu-startups-summit-2027/) | May 13 to 14 | Valletta | Funding | Y | Not published |
 | [MMA IMPACT Brasil 2027](/research/ground-control/events/mma-impact-brasil-2027/) | May 13 to 14 | To be announced | Marketing | Y | Not published |
 | [Ekoparty Miami 2027](/research/ground-control/events/ekoparty-miami-2027/) | May 14 to 15 | Fort Lauderdale, FL | Cybersecurity | Y | Not published |
-| [Dutch Blockchain Week 2027 (DBW27)](/research/ground-control/events/dutch-blockchain-week-2027/) | May 17 to 23 | Amsterdam | Web3 | N | EUR 149 to 299 |
+| [Dutch Blockchain Week 2027 (DBW27)](/research/ground-control/events/dutch-blockchain-week-2027/) | May 17 to 23 | Amsterdam | Web3 | Y | EUR 149 to 299 |
 | [Gartner CSO & Sales Leader Conference 2027](/research/ground-control/events/gartner-cso-and-sales-leader-conference-2027/) | May 18 to 19 | Las Vegas, NV | SaaS | Y | USD 3,625 to 4,525 |
 | [Next Block Expo 2027 (NBX, Finance Special Edition)](/research/ground-control/events/next-block-expo-2027/) | May 18 to 19 | Warsaw | Web3 | Y | Not published |
 | [Latitude59 2027](/research/ground-control/events/latitude59-2027/) | May 19 to 21 | Tallinn | Funding | Y | Not published |
@@ -337,7 +341,7 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [NFC Summit 2027 (Non Fungible Conference)](/research/ground-control/events/nfc-summit-2027/) | May 27 to 29 | Lisbon | Web3 | Y | Not published |
 | [Black Hat Middle East & Africa 2027](/research/ground-control/events/black-hat-middle-east-and-africa-2027/) | May 31 to Jun 2 | Riyadh | Cybersecurity | Y | Not published |
 | [VTEX DAY 2027](/research/ground-control/events/vtex-day-2027/) | May 31 to Jun 3 | São Paulo | Commerce | Y | Not published |
-| [COMPUTEX 2027](/research/ground-control/events/computex-2027/) | Jun 1 to 4 | Taipei | AI | N | Not published |
+| [COMPUTEX 2027](/research/ground-control/events/computex-2027/) | Jun 1 to 4 | Taipei | AI | Y | Not published |
 | [NAACL 2027](/research/ground-control/events/naacl-2027/) | Jun 1 to 5 | San Francisco, CA | AI | Y | Not published |
 | [NRF 2027: Retail's Big Show Asia Pacific](/research/ground-control/events/nrf-asia-pacific-2027/) | Jun 1 to 3 | Singapore | Commerce | Y | Not published |
 | [SAP Sapphire 2027 (Barcelona)](/research/ground-control/events/sap-sapphire-barcelona-2027/) | Jun 1 to 3 | Barcelona | AI | Y | Not published |
@@ -412,7 +416,7 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancouver](/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) | Sep 14 to 17 | Vancouver, BC | AI | Y | Not published |
 | [Mind The Sec 2027 (a Black Hat event)](/research/ground-control/events/mind-the-sec-2027/) | Sep 14 to 16 | São Paulo | Cybersecurity | Y | Not published |
 | [Money20/20 Middle East 2027](/research/ground-control/events/money20-20-middle-east-2027/) | Sep 14 to 16 | Riyadh (Malham) | Fintech | Y | Not published |
-| [HumanX Europe 2027](/research/ground-control/events/humanx-europe-2027/) | Sep 20 to 22 | Amsterdam | AI | N | Not published |
+| [HumanX Europe 2027](/research/ground-control/events/humanx-europe-2027/) | Sep 20 to 22 | Amsterdam | AI | Y | Not published |
 | [Sibos 2027](/research/ground-control/events/sibos-2027/) | Sep 20 to 23 | Singapore | Fintech | Y | Not published |
 | [Amazon Accelerate 2027](/research/ground-control/events/amazon-accelerate-2027/) | Sep 21 to 23 | Seattle | Commerce | Y | Not published |
 | [Dreamforce 2027](/research/ground-control/events/dreamforce-2027/) | Sep 21 to 23 | San Francisco, CA | SaaS | Y | Not published |
@@ -445,6 +449,7 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [ANA Masters of Marketing Conference 2027](/research/ground-control/events/ana-masters-of-marketing-conference-2027/) | Oct 26 to 29 | Orlando, FL | Marketing | Y | Not published |
 | [MERGE Madrid 2027](/research/ground-control/events/merge-madrid-2027/) | Oct 26 to 28 | Madrid | Web3 | Y | Not published |
 | [SecTor 2027](/research/ground-control/events/sector-2027/) | Oct 26 to 28 | Toronto | Cybersecurity | Y | Not published |
+| [AI Expo Africa 2027](/research/ground-control/events/ai-expo-africa-2027/) | Oct 27 to 28 | Johannesburg | AI | Y | Not published |
 | [Hong Kong FinTech Week x StartmeupHK 2027](/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/) | Nov 1 to 5 | Hong Kong | Fintech | Y | Not published |
 | [Seamless Saudi Arabia 2027](/research/ground-control/events/seamless-saudi-arabia-2027/) | Nov 2 to 3 | Riyadh | Commerce | Y | Free option only |
 | [VidCon 2027](/research/ground-control/events/vidcon-2027/) | Nov 2 to 4 | Nashville, TN | Media | Y | Not published |
@@ -458,7 +463,6 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [Tech for Retail 2027](/research/ground-control/events/tech-for-retail-2027/) | Nov 22 to 23 | Paris | Commerce | Y | Not published |
 | [Slush 2027](/research/ground-control/events/slush-2027/) | Dec 1 to 2 | Helsinki | Funding | Y | Not published |
 | [TechCrunch Disrupt 2027](/research/ground-control/events/techcrunch-disrupt-2027/) | Dec 6 to 8 | San Francisco, CA | Funding | Y | Not published |
-| [AI Expo Africa 2027](/research/ground-control/events/ai-expo-africa-2027/) | Not announced | To be announced | AI | N | Not published |
 | [Advertising Week New York 2027](/research/ground-control/events/advertising-week-new-york-2027/) | Not announced | New York, NY | Marketing | N | Not published |
 | [Bitcoin MENA 2027](/research/ground-control/events/bitcoin-mena-2027/) | Not announced | To be announced | Web3 | N | Not published |
 | [Black Hat Europe 2027](/research/ground-control/events/black-hat-europe-2027/) | Not announced | To be announced | AI | N | Not published |
@@ -468,15 +472,12 @@ Prices rise by date at most of these events. Each price in the CSV is the one sh
 | [Customer Contact Week (CCW) Las Vegas 2027](/research/ground-control/events/customer-contact-week-las-vegas-2027/) | Not announced | Las Vegas, NV | SaaS | N | Not published |
 | [Gong Celebrate 2027](/research/ground-control/events/gong-celebrate-2027/) | Not announced | To be announced | GTM | N | Not published |
 | [Google I/O 2027](/research/ground-control/events/google-i-o-2027/) | Not announced | To be announced | AI | N | Not published |
-| [Hong Kong Crypto Festival 2027](/research/ground-control/events/hong-kong-crypto-festival-2027/) | Not announced | Hong Kong | Web3 | N | USD 79 to 399 |
 | [Korea Blockchain Week 2027 (KBW2027)](/research/ground-control/events/korea-blockchain-week-2027/) | Not announced | Seoul | Web3 | N | Not published |
 | [NeurIPS 2027](/research/ground-control/events/neurips-2027/) | Not announced | To be announced | AI | N | Not published |
-| [PAY360 2027](/research/ground-control/events/pay360-2027/) | Not announced | London | Fintech | N | Not published |
 | [Podcast Movement 2027](/research/ground-control/events/podcast-movement-2027/) | Not announced | New York, NY | Media | N | Not published |
 | [RD Summit 2027](/research/ground-control/events/rd-summit-2027/) | Not announced | São Paulo | SaaS | N | Not published |
 | [SAP Sapphire & ASUG Annual Conference Orlando 2027](/research/ground-control/events/sap-sapphire-and-asug-annual-conference-orlando-2027/) | Not announced | Orlando, FL | SaaS | N | Not published |
 | [SaaStock Europe 2027](/research/ground-control/events/saastock-europe-2027/) | Not announced | To be announced | GTM | N | Not published |
-| [TEAMZ Summit 2027](/research/ground-control/events/teamz-summit-2027/) | Not announced | Tokyo | Web3 | N | Not published |
 | [WFA Global Marketer Week 2027](/research/ground-control/events/wfa-global-marketer-week-2027/) | Not announced | London | Marketing | N | Not published |
 | [eTail Palm Springs 2027](/research/ground-control/events/etail-palm-springs-2027/) | Not announced | Palm Springs area, CA | Commerce | N | Not published |
 
@@ -516,7 +517,8 @@ Found while building this edition, December 13, 2026. The index uses the source 
 | [ICLR 2027](/research/ground-control/events/iclr-2027/) | No region in the facts box | California, United States (North America) | groundcontrol page text |
 | [TechCrunch Disrupt 2027](/research/ground-control/events/techcrunch-disrupt-2027/) | Dates not announced; page not indexed | December 6 to 8, 2027, San Francisco; no venue named | [techcrunch.com](https://techcrunch.com/events/techcrunch-disrupt/) |
 | [eTail Palm Springs 2027](/research/ground-control/events/etail-palm-springs-2027/) | Ticket price field empty | No 2027 dates or prices announced | groundcontrol page text |
-| [Events calendar](/research/ground-control/events/) | "244 have dates confirmed, 17 rest on an announcement or press report, 24 not yet confirmed" (corrected December 13, 2026) | The page and the calendar's own CSV now both give 247 confirmed, 15 resting on an announcement or press report and 23 not yet confirmed (21 with no 2027 dates) | [events-2027.csv](/research/ground-control/data/events-2027.csv) |
+| [Events calendar](/research/ground-control/events/) | 12 events with dates from press only or no 2027 dates | Dates on the organizer's own page for TOK27, AI & Big Data Expo Global, Digital Assets Week Dubai, World AI Cannes Festival, eCommerce Day Tour, TEAMZ Summit, PAY360, GITEX Africa, Dutch Blockchain Week, COMPUTEX, HumanX Europe and AI Expo Africa | organizer pages, linked in the CSV's source_url column |
+| [Events calendar](/research/ground-control/events/) | "244 have dates confirmed, 17 rest on an announcement or press report, 24 not yet confirmed" (corrected December 13, 2026) | The page and the calendar's own CSV now both give 259 confirmed, 9 resting on an announcement or press report and 17 not yet confirmed (all 17 with no 2027 dates), after the recheck of December 13, 2026 | [events-2027.csv](/research/ground-control/data/events-2027.csv) |
 | [Events calendar](/research/ground-control/events/) | 285 events | 244 event pages are in the sitemap; 41 event pages, including TOKEN2049 New York and Signal Week, are missing from it | live sitemap, December 13, 2026 |
 
 </section>
@@ -528,19 +530,19 @@ Use it to cut a long list to a short one before any money moves. Filter the CSV 
 ## Common questions
 
 ### How many conferences are there in 2027?
-groundcontrol lists 285 conferences, trade shows and summits for 2027 as of December 13, 2026. 264 have 2027 dates, and 247 of those dates are confirmed on the organizer's own page.
+groundcontrol lists 285 conferences, trade shows and summits for 2027 as of December 13, 2026. 268 have 2027 dates, and 259 of those dates are confirmed on the organizer's own page.
 
 ### What is the busiest month for conferences in 2027?
-May, with 42 events starting that month. June has 37 and April 34.
+May, with 42 events starting that month. June has 37 and April 36.
 
 ### Which city hosts the most 2027 conferences?
-London, with 25 events, then Las Vegas (20), New York (16) and Dubai (10).
+London, with 25 events, then Las Vegas (20) and New York (16), then Dubai and San Francisco (tied at 10).
 
 ### How much does a 2027 conference ticket cost?
 Among 30 events with a lowest paid price in US dollars, the median lowest paid pass is $1,147. Among 29 with a top tier in US dollars, the median top tier is $3,150. Both were checked December 13, 2026. Most organizers have not published 2027 prices yet.
 
 ### What are the cheapest 2027 crypto conference tickets?
-Among published prices, Hong Kong Crypto Festival starts at $79 early bird (its 2027 dates are not announced yet), BTC Prague at EUR 53 for the expo and Bitcoin Hong Kong at $129 for General Admission Plus. Web3 events have the lowest median entry price of any sector, $512.
+Among published prices, Hong Kong Crypto Festival starts at $79 early bird (the organizer lists March 17 to 18, 2027, still to be confirmed), BTC Prague at EUR 53 for the expo and Bitcoin Hong Kong at $129 for General Admission Plus. Web3 events have the lowest median entry price of any sector, $512.
 
 ### How many crypto conferences are there in 2027?
 48 web3 events are on the groundcontrol calendar. The [Crypto Conferences 2027 calendar](/research/ground-control/events/sector/web3/) lists them all.
@@ -603,5 +605,6 @@ Planning a 2027 event budget, or deciding which three of these deserve the money
 
 - December 13, 2026: First edition (Q1 2027). 285 events. Applied confirmed corrections for TOKEN2049 New York, Signal Week, Bitcoin 2027, Consensus Hong Kong, SXSW, NRF, Money20/20 Europe and ICLR.
 - December 13, 2026: Synced to the corrected groundcontrol pages and the published CSV: status split 247 / 15 / 23 (TechCrunch Disrupt 2027 now confirmed for December 6 to 8 in San Francisco), published prices for Gartner Data & Analytics, both Gartner CSO & Sales Leader editions, IAB ALM and IAPP UK (46 events now publish a price; USD medians $1,147 lowest and $3,150 highest), 131 events with an attendance figure, and Snowflake Summit placed in San Francisco.
+- December 13, 2026: Rechecked the organizer page of every event without confirmed dates. Twelve now show organizer-confirmed dates (status split 259 / 9 / 17, 268 dated events), Hong Kong Crypto Festival carries the organizer's to-be-confirmed dates of March 17 to 18, and GITEX AI LATAM and the Munich Cyber Security Conference move from search results to an organizer release and a press listing. Top cities now name the tie: Dubai and San Francisco at 10 each.
 
 *Last checked December 13, 2026. Next update: April 2027. Written by Chris Wells, **lowob**.*

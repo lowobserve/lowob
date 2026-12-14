@@ -1,9 +1,18 @@
 # How to use AI for content without losing the evidence or your voice
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 7 December 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/ai-content-editorial-guardrails/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-07
+Function: Growth
 
+> Summary: Use AI to organize research and improve drafts while protecting customer data, checking claims and keeping a human responsible for publication.
 
-**IN SHORT:** Use AI to organize cleared material, explore structure, or critique a draft. Put people in charge of the argument, the evidence, the customer promise and the release. A draft is ready when a reader can use it and a reviewer can trace its important claims.
+<section id="answer">
+
+**In short:** Use AI to organize cleared material, explore structure, or critique a draft. Put people in charge of the argument, the evidence, the customer promise and the release. A draft is ready when a reader can use it and a reviewer can trace its important claims.
+
+</section>
 
 **If you already know this:** Google's guidance treats AI-assisted content like any other content and acts against scaled content made to manipulate search. Keep a claims ledger, so every number and promise on the page traces to a source a reviewer has checked.
 
@@ -32,7 +41,7 @@ Read your draft aloud. Keep the moment where someone has to make a choice. Let s
 ## Verify the headline, the number and the button
 
 | Draft element | Question to ask | Review decision |
-| --- | --- | --- |
+|---|---|---|
 | "Cut callouts by 40%" | Do we have a valid comparison and evidence of cause? | Remove the claim if the source cannot carry it |
 | "Free audit" | What exactly happens on the first call? | Use the actual offer and explain what is separately quoted |
 | Case history | Are the details approved and necessary? | Use a cleared real example or label it fictional |
@@ -41,15 +50,15 @@ Read your draft aloud. Keep the moment where someone has to make a choice. Let s
 
 If callouts went from eight to five, that is a 37.5% reduction in the count in those two periods. That arithmetic does not settle whether maintenance caused the change. Check the period, operating hours, asset mix and any other factors before deciding what to claim. A claims ledger gives the reviewer a place to record exactly what the article can say.
 
-![Table: an unsupported 40% claim is removed, a free audit becomes the real offer, case history is cleared or labeled fictional, captions and rights are checked and the button journey is tested before release.](/assets/research/growth/ai-content-editorial-guardrails-1.svg)
+![Table: an unsupported 40% claim is removed, a free audit becomes the real offer, case history is cleared or labeled fictional, captions and rights are checked and the button journey is tested before release.](https://lowob.com/assets/research/growth/ai-content-editorial-guardrails-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
 Google's published guidance asks creators to focus on accuracy, quality and relevance, including where AI was used in metadata or alt text. It distinguishes assistance from scaled content abuse aimed at manipulating search. The practical rule for a small editorial team is to commission the article because it helps the reader make a real decision. [Google Search guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) · [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies)
 
-## What we'd do
+## What **lowob** would do
 
-We'd use AI for structure and critique, and keep people in charge of every claim a customer could act on.
+Use AI for structure and critique, and keep people in charge of every claim a customer could act on.
 
 1. **Build a source pack first:** approved excerpts, the reader and the decision they face.
 2. **Read the draft against the notes,** line by line.
@@ -74,6 +83,22 @@ A named person who checks the headline, every number and the call to action agai
 
 The figures and draft failure illustrate an editorial workflow. Publishing requirements depend on the tool, the material, and the market in which the content appears.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- [Google Search guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
+- [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 7, 2026: First published.
+
 ## Related research
 
 - [How to build a conversion funnel from organic content](https://lowob.com/research/organic-content-conversion-funnel/)
@@ -82,39 +107,6 @@ The figures and draft failure illustrate an editorial workflow. Publishing requi
 
 ## Next move
 
-[Open the claims ledger in the field kit](../field-kit.md) and [edit the offer in the worked case](../cases/02-editorial.md).
+[Open the claims ledger in the field kit](https://lowob.com/research/learn/paid-media/field-kit/)
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=growth-ai-guardrails)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google Search guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
-- [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to use AI for content without losing the evidence or your voice. **lowob** RESEARCH. Published 7 December 2026. https://lowob.com/research/ai-content-editorial-guardrails/
-
-```bibtex
-@online{lowob2026aicontenteditorialguardrails,
-  author  = {Wells, Chris},
-  title   = {How to use AI for content without losing the evidence or your voice},
-  organization = {lowob},
-  date    = {2026-12-07},
-  urldate = {2026-12-07},
-  url     = {https://lowob.com/research/ai-content-editorial-guardrails/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/ai-content-editorial-guardrails/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 7 December 2026: First published.
+[edit the offer in the worked case](https://lowob.com/research/learn/paid-media/monday-file-2-fix-the-path-from-article-to-inquiry/)

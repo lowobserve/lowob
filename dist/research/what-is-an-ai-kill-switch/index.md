@@ -1,16 +1,23 @@
 # What Is an AI Kill Switch?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-an-ai-kill-switch/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-11 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-11
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: An AI kill switch is a control that lets a named person halt one AI agent or all of them quickly. The EU AI Act asks for a stop button on high-risk systems and NIST's AI RMF asks for assigned responsibility to deactivate systems. In practice it is several layers, from pausing one agent to revoking its credentials, and it only counts if it has been tested.
+> Summary: An AI kill switch lets a named person stop an AI agent or every agent at once. What the EU AI Act and NIST expect, the layers of stopping, and how to test it.
 
-An AI kill switch is a control that lets a named person stop an AI agent, or every agent, immediately. It is rarely one button. It is a set of layers: pause the agent, revoke its credentials, cut its tools and cap its spending. A kill switch that has never been tested is an assumption, not a control.
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
 
+<section id="answer">
+
+An AI kill switch is a control that lets a named person stop an AI agent, or every agent, immediately. It is rarely one button. It is a set of layers: pause the agent, revoke its credentials, cut its tools and cap its spending. A kill switch that has never been tested is an assumption. Only a test makes it a control.
+
+</section>
+
+For how kill switches fit into an agent security review, see [The trust tax](https://lowob.com/research/selling-ai-agents-trust-and-security/).
 
 ## What an AI kill switch means
 
@@ -21,7 +28,7 @@ The glossary definition in this library is short: a control that lets a named pe
 Stopping can happen at different depths. Each layer stops something different.
 
 | Layer | What it stops | Example mechanism | What it does not stop |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Pause the agent | New runs of one agent | Deactivate in the agent platform | Runs already queued elsewhere; other agents |
 | Revoke the identity | The agent signing in to anything | Disable its account or agent identity | Tokens already issued, unless revoked too |
 | Cut the tools | Specific actions, such as sending email | Remove the connector or API key | Reading data through other routes |
@@ -48,10 +55,10 @@ That gap is why rate limits matter. OWASP's guidance on excessive agency recomme
 
 An agent register helps. If each agent is listed with its identity, tools, autonomy level and owner, the runbook can be written from the register rather than from memory.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **A kill switch is layers, not a button.** Pause, revoke, cut tools and cap volume.
-- **Name the person.** NIST asks for assigned responsibility, not just a mechanism.
+- **A kill switch is a set of layers.** Pause, revoke, cut tools and cap volume.
+- **Name the person.** NIST asks for assigned responsibility as well as a mechanism.
 - **Caps limit damage before anyone notices.** Set rate and spend limits at launch.
 - **Test it.** Time a drill and record what kept running.
 
@@ -81,6 +88,10 @@ One named person with authority to stop every agent, usually in operations or se
 - [Salesforce CLI Command Reference, agent deactivate](https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_agent_deactivate.html), undated. Vendor developer documentation.
 - [OWASP Gen AI Security Project, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), 2025. Community security standard.
 
+## Changelog
+
+- Sep 11, 2026: First published.
+
 ## Related research
 
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
@@ -92,4 +103,6 @@ One named person with authority to stop every agent, usually in operations or se
 
 Pick one agent in use today and ask its owner to stop it while you time them. Write down how long it took, which steps they had to look up, and what kept running afterwards.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

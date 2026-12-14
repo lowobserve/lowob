@@ -1,11 +1,20 @@
 # The Monday Morning Ad Spend Meeting
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 22 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/the-monday-morning-ad-spend-meeting/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-22
+Function: Growth
 
+> Summary: Run the weekly ad meeting from committed spend. The dashboard comes second. Judge mature results and leave with one decision, an updated limit and a date.
+
+<section id="answer">
+
+**In short:** A weekly ad-spend meeting should end with a named decision, updated spending authority and a review date. Read pacing against committed and owed spend, and judge performance on cohorts that have had time to mature.
+
+</section>
 
 At nine on Monday, the platform says there's room to spend. Finance knows about a bill that hasn't posted yet. A good buying meeting settles who may spend what, and what evidence justifies it.
-
-**IN SHORT:** A weekly ad-spend meeting should end with a named decision, updated spending authority and a review date. Read pacing against committed and owed spend, and judge performance on cohorts that have had time to mature.
 
 **If you already know this:** keep three dates for every change: when it was approved, when delivery started and when it'll be reviewed. A test that never launched isn't a test that failed.
 
@@ -18,7 +27,7 @@ The media buyer gets there first and says there's room to spend. Finance arrives
 | Additional incurred charges awaiting posting | $1,500 |
 | Uncommitted headroom | $2,500 |
 
-![$12,000 is authorized. An $8,000 commitment and $1,500 of separate accruals leave $2,500 uncommitted.](/assets/research/dec26/the-monday-morning-ad-spend-meeting-1.svg)
+![$12,000 is authorized. An $8,000 commitment and $1,500 of separate accruals leave $2,500 uncommitted.](https://lowob.com/assets/research/dec26/the-monday-morning-ad-spend-meeting-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Say a $1,000 retest is approved, but something it depends on fails on Tuesday. T
 
 Write the condition for releasing budget in a line the client can read. "Release $1,000 after the booking test reaches the CRM (the sales team's customer records system) and sales confirms ownership." Attach the evidence when it happens. If the condition fails, leave the money in the authorization ledger. Then the next meeting can deal with a real operating problem instead of arguing about which report describes a test that never ran.
 
-## What we'd do
+## What **lowob** would do
 
-We'd run the Monday meeting to produce one decision with a name and a date on it.
+**lowob** would run the Monday meeting to produce one decision with a name and a date on it.
 
 1. **Read spend against invoices** and accruals as well as the platform.
 2. **Keep delivery, responses, qualified leads and sales** in separate rows.
@@ -65,12 +74,31 @@ The person who approves spend, the person who runs the accounts and someone who 
 
 Decide on the cohorts that have had time to mature, and log what's still pending. An open question with a date beats a guess presented as a result.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- [Google Ads spending limits](https://support.google.com/google-ads/answer/10486637)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 22, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
 - [The Marketing Report That Gets the CEO to Make a Decision](https://lowob.com/research/the-marketing-report-that-gets-the-ceo-to-make-a-decision/)
 - [A Marketing Package That Reaches Past the Ad Account](https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
+- [Latest Research](https://lowob.com/research/latest/)
+- [A Weekly Marketing Report That Ends in a Spend Decision](https://lowob.com/research/weekly-ecommerce-spend-report/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
 
 ## Next move
 
@@ -78,34 +106,4 @@ Open next Monday's meeting with the decision agreed this Monday and what happene
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-056)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google Ads spending limits](https://support.google.com/google-ads/answer/10486637)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Monday Morning Ad Spend Meeting. **lowob** RESEARCH. Published 22 November 2026. https://lowob.com/research/the-monday-morning-ad-spend-meeting/
-
-```bibtex
-@online{lowob2026themondaymorningadspendmeeting,
-  author  = {Wells, Chris},
-  title   = {The Monday Morning Ad Spend Meeting},
-  organization = {lowob},
-  date    = {2026-11-22},
-  urldate = {2026-11-22},
-  url     = {https://lowob.com/research/the-monday-morning-ad-spend-meeting/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-monday-morning-ad-spend-meeting/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 22 November 2026: First published.

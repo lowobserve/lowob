@@ -1,27 +1,32 @@
 # MCP vs A2A: How the Two Agent Protocols Fit Together
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/mcp-vs-a2a/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-11 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-11
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: The Model Context Protocol standardizes how an AI application reaches tools and data; the Agent2Agent protocol standardizes how one agent delegates a task to another. They sit at different layers and are designed to be used together. Both now sit under the Linux Foundation's Agentic AI Foundation, and neither keeps the record of what was decided.
+> Summary: MCP connects an AI agent to tools and data. A2A lets one agent hand a task to another. How the two protocols fit together, and what to ask vendors about each.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 The Model Context Protocol (MCP) is a standard for connecting an AI application to tools and data, such as a CRM search or a document store. The Agent2Agent protocol (A2A) is a standard for one agent to hand a task to another agent, often from a different vendor, and follow its progress. MCP is how an agent uses a tool; A2A is how an agent delegates work. Most multi-agent systems will use both, and neither keeps the record of who decided what.
 
+</section>
 
 ## What the two protocols do
 
-Our explainers on the [Model Context Protocol](https://lowob.com/research/what-is-the-model-context-protocol/) and the [Agent2Agent protocol](https://lowob.com/research/what-is-the-agent2agent-protocol/) cover each in full.
+The explainers on the [Model Context Protocol](https://lowob.com/research/what-is-the-model-context-protocol/) and the [Agent2Agent protocol](https://lowob.com/research/what-is-the-agent2agent-protocol/) cover each in full.
 
-**MCP connects a model to capabilities.** The current specification, dated 28 July 2026, describes three roles that exchange JSON-RPC 2.0 messages. Hosts are the AI applications, clients are the connectors inside them, and servers are services that provide context and capabilities. Servers offer resources (data), prompts (templates) and tools ("functions for the AI model to execute"). The model reads a tool's description and decides when to call it: [function calling](https://lowob.com/research/what-is-function-calling/), standardized across vendors.
+**MCP connects a model to capabilities.** The current specification, dated July 28, 2026, describes three roles that exchange JSON-RPC 2.0 messages. Hosts are the AI applications, clients are the connectors inside them, and servers are services that provide context and capabilities. Servers offer resources (data), prompts (templates) and tools ("functions for the AI model to execute"). The model reads a tool's description and decides when to call it: [function calling](https://lowob.com/research/what-is-function-calling/), standardized across vendors.
 
-**A2A connects an agent to another agent.** Google's April 2025 launch post describes a client agent that formulates a task and a remote agent that acts on it. Agents advertise what they can do in an Agent Card in JSON. A task has a lifecycle and its output is an "artifact". Agents collaborate without sharing memory, tools or context, so the remote agent stays opaque: the caller sees the task and the result, not the internals.
+**A2A connects an agent to another agent.** Google's April 2025 launch post describes a client agent that formulates a task and a remote agent that acts on it. Agents advertise what they can do in an Agent Card in JSON. A task has a lifecycle and its output is an "artifact". Agents collaborate without sharing memory, tools or context, so the remote agent stays opaque: the caller sees the task and the result and nothing of the internals.
 
-|  | MCP | A2A |
-| --- | --- | --- |
+| | MCP | A2A |
+|---|---|---|
 | Connects | An AI application to tools and data | One agent to another agent |
 | The other side is | A server exposing defined functions | An agent that plans its own work |
 | What the caller sees | Tool names, inputs and outputs | An Agent Card, task status and artifacts |
@@ -40,14 +45,14 @@ The Agentic AI Foundation's builder's guide to A2A 1.0 notes that one server can
 
 The boundary is blurring. MCP now has an optional Tasks extension for "asynchronous execution of long-running operations", which overlaps with what A2A tasks do. The useful test for a buyer is what sits on the other side. If it is a function with predictable behavior, it is a tool, and MCP fits. If it is a system that plans its own steps and may ask for more input, it is an agent, and A2A fits.
 
-Governance has converged. Anthropic donated MCP to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI, in December 2025. At that point Anthropic reported more than 10,000 active public MCP servers. The foundation's blog reports that A2A moved into it on 17 August 2026, after version 1.0 froze in March. Both protocols are now vendor-neutral, which lowers lock-in risk.
+Governance has converged. Anthropic donated MCP to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI, in December 2025. At that point Anthropic reported more than 10,000 active public MCP servers. The foundation's blog reports that A2A moved into it on August 17, 2026, after version 1.0 froze in March. Both protocols are now vendor-neutral, which lowers lock-in risk.
 
 ## Which to ask about, and when
 
 Most firms of 20 to 500 people will meet both inside products rather than build on them, so the questions are for procurement.
 
 | Situation | Protocol that matters | Question to ask the vendor |
-| --- | --- | --- |
+|---|---|---|
 | Your assistant needs to read your CRM or drive | MCP | Is there an official server, scoped to read-only? |
 | An assistant should create tasks or notes | MCP | Which tools write, and does the host ask for consent before each call? |
 | A vendor's agent will take work from your agents | A2A | Does it publish an Agent Card, and what authentication does it require? |
@@ -61,11 +66,11 @@ The MCP specification is direct about where responsibility sits. It says hosts m
 
 In **lowob**'s enterprise brain loop of store, wiring, record, reasoning and learning, both protocols are wiring. MCP wires reasoning to the store. A2A wires one reasoning unit to another. Both are open and neutrally governed: rent them.
 
-Neither protocol carries the record. An A2A artifact says what a remote agent produced, not why a discount was approved or who owned the decision. An MCP tool call says what was written, not what outcome was expected. That record lives outside the agents, in a store the firm owns, so the learning stage can compare expectation with result.
+Neither protocol carries the record. An A2A artifact says what a remote agent produced, not why a discount was approved or who owned the decision. An MCP tool call says what was written. The expected outcome isn't recorded. That record lives outside the agents, in a store the firm owns, so the learning stage can compare expectation with result.
 
 Start with MCP, read-only, on one system. Add A2A only when there is a real task to hand to another vendor's agent. See [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/) for what MCP changes beneath the agent.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **MCP is for tools; A2A is for agents.** One reaches functions and data; the other hands off whole tasks.
 - **They are designed to stack.** A delegated agent often uses MCP to do the work it was given.
@@ -93,10 +98,14 @@ Both are projects of the Agentic AI Foundation, a directed fund under the Linux 
 ## Sources and notes
 
 - [Model Context Protocol, Specification, version 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28), July 2026. Official protocol specification.
-- [Google for Developers, Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/), 9 April 2025. Vendor launch post; describes the protocol at launch, before version 1.0.
-- [Agentic AI Foundation, A2A v1.0: a builder's guide, part 1](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-1-discovery-tasks-and-clients), 27 August 2026. Foundation blog by an individual contributor; source of the governance move and task states.
-- [Anthropic, Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), 9 December 2025. Vendor announcement; usage figures are self-reported.
+- [Google for Developers, Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/), April 9, 2025. Vendor launch post; describes the protocol at launch, before version 1.0.
+- [Agentic AI Foundation, A2A v1.0: a builder's guide, part 1](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-1-discovery-tasks-and-clients), August 27, 2026. Foundation blog by an individual contributor; source of the governance move and task states.
+- [Anthropic, Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), December 9, 2025. Vendor announcement; usage figures are self-reported.
 - The renewal example and vendor questions are **lowob**'s working method; the example is illustrative.
+
+## Changelog
+
+- Oct 11, 2026: First published.
 
 ## Related research
 
@@ -105,9 +114,12 @@ Both are projects of the Agentic AI Foundation, a directed fund under the Linux 
 - [What Is a Multi-Agent System?](https://lowob.com/research/what-is-a-multi-agent-system/)
 - [The Permission Problem: When Commercial Context Leaks](https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/)
 - [RAG vs Fine-Tuning: Which One Your Use Case Needs](https://lowob.com/research/rag-vs-fine-tuning/)
+- [Google Moves AI Agents Onto Its Own Workspace Connectors on February 1](https://lowob.com/news/google-workspace-mcp-servers-feb-2027/)
 
 ## Next move
 
 For each AI product your team uses, note whether it supports MCP, A2A or neither, and which systems it can write to. Any product that can write but cannot show a log of its calls goes to the top of the review list.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

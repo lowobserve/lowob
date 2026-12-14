@@ -4,12 +4,16 @@ Source: https://lowob.com/research/ai-compute-power-memory-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-28
 
 > Summary: Chips get the headlines, but electricity and memory decide how fast AI capacity grows in 2027. The forecasts, the shortages, and what they mean for your costs.
 
-**IN SHORT:** The limit on AI growth in 2027 isn't mainly GPUs. It's electricity and memory. US data center power demand is forecast to roughly double between 2025 and 2027, and memory makers say 2027 will be the tightest year yet, with high-bandwidth memory already sold out. If you buy compute or hardware, expect higher prices and longer waits through 2027.
+<section id="answer">
+
+**IN SHORT:** Electricity and memory, more than GPUs, will limit AI growth in 2027. US data center power demand is forecast to roughly double between 2025 and 2027, and memory makers say 2027 will be the tightest year yet, with high-bandwidth memory already sold out. If you buy compute or hardware, expect higher prices and longer waits through 2027.
+
+</section>
 
 ## 1. Power: the grid is the waiting list
 
@@ -19,12 +23,13 @@ The catch is how fast the grid can connect new load. BloombergNEF notes the most
 
 The US Energy Information Administration expects the fastest load growth in two grid regions: ERCOT (most of Texas), averaging about 10% a year, and PJM (13 states including Northern Virginia's data center corridor), about 3% a year, between 2025 and 2027 ([EIA](https://www.eia.gov/TODAYinENERGY/detail.php?id=67344)). It forecasts total US electricity load up 1.9% in 2026 and 2.5% in 2027 ([EIA](https://eia.gov/todayinenergy/detail.php?id=67344)).
 
-If you already know this: utilities themselves warn that interconnection requests far exceed what gets built, which makes demand forecasts hard to trust ([ACEEE, ERCOT forecast paper](https://www.aceee.org/sites/default/files/proceedings/ssb26/pdfs/378_0959_1434_000928.pdf)). Treat the high-end numbers as ceilings, not plans.
+If you already know this: utilities themselves warn that interconnection requests far exceed what gets built, which makes demand forecasts hard to trust ([ACEEE, ERCOT forecast paper](https://www.aceee.org/sites/default/files/proceedings/ssb26/pdfs/378_0959_1434_000928.pdf)). Treat the high-end numbers as ceilings. Plan below them.
 
 **What it means:** in 2027, sites with power win. Expect more on-site generation (gas turbines, batteries), more deals with utilities, and more political attention on who pays for grid upgrades.
 
 ![Bar chart of US data center power demand: 31 gigawatts in 2025 and a forecast 66 gigawatts in 2027. The most data center capacity connected to the US grid in a single year is 7.1 gigawatts.](https://lowob.com/assets/research/2027/ai-compute-power-memory-2027-1.svg)
-*Chart: lowob RESEARCH. Source: Goldman Sachs Commodities Research, May 2026; BloombergNEF.*
+
+*Chart: lowob RESEARCH. Source: Goldman Sachs Commodities Research, May 2026; BloombergNEF.* [Link to this chart](#figure-1)
 
 ## 2. Memory: the quieter shortage
 
@@ -33,7 +38,7 @@ High-bandwidth memory (HBM, a stacked type of memory placed right next to AI chi
 What the makers are saying:
 
 - **SK hynix** CEO Kwak Noh-jung said 2027 will be the "worst year" for the memory shortage, which he expects to last until 2030 ([Tom's Hardware](https://www.tomshardware.com/pc-components/dram/sk-hynix-says-2027-will-be-the-worst-year-for-memory-shortage-forecasts-crunch-to-last-until-2030-ceo-shares-grim-outlook-on-the-day-sk-hynix-gets-listed-on-nasdaq)).
-- **Samsung** said on its 29 October 2026 earnings call that its 2027 HBM supply was already sold out, with tight conditions possibly through 2028 ([eWeek](https://www.eweek.com/news/samsung-ai-memory-chip-shortage-2027-apac/)).
+- **Samsung** said on its October 29, 2026 earnings call that its 2027 HBM supply was already sold out, with tight conditions possibly through 2028 ([eWeek](https://www.eweek.com/news/samsung-ai-memory-chip-shortage-2027-apac/)).
 - **Micron** said in October 2026 that most of its 2027 supply was already committed and the squeeze would tighten through 2028 ([Computerworld](https://computerworld.com/article/4229635/memory-squeeze-set-to-tighten-through-2028-micron-says-3.html)).
 
 What the analysts expect:
@@ -54,7 +59,7 @@ The spending follows the bottleneck. Gartner forecasts AI-optimized server spend
 
 Lawrence Berkeley National Laboratory has written about ways data centers can flex their demand, shifting delay-tolerant computing to times when the grid has spare capacity and using on-site batteries ([LBNL, July 2026](https://eta-publications.lbl.gov/sites/default/files/2026-07/integrading_ai_data_centers_with_the_power_grid.pdf)). That could let more capacity connect sooner. On memory, TrendForce expects new fabs to add 24% supply bit growth in 2027 but says relief will be limited ([TrendForce](https://www.trendforce.com/research/download/RP260728GY)).
 
-Our read: neither constraint clears in 2027. Both ease later, power through flexibility deals and new generation, memory through new fabs coming online in 2028 and beyond.
+The **lowob** read: neither constraint clears in 2027. Both ease later, power through flexibility deals and new generation, memory through new fabs coming online in 2028 and beyond.
 
 ## 5. The global picture
 
@@ -65,9 +70,9 @@ The IEA, the most cited neutral source on energy, published its updated "Key Que
 - Capital spending by just five technology companies, mostly on data centers, now exceeds global investment in oil and gas production ([IEA via ADB](https://asiacleanenergyforum.adb.org/wp-content/uploads/2026/06/Key-questions-on-energy-and-AI.pdf)).
 - The IEA stresses that the pace depends on market sentiment, including expectations for returns on AI investment ([IEA](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary)).
 
-If you already know this: the IEA notes that simple AI text queries use so little energy that replacing all conventional search with them would take under 4 TWh a year. The demand growth comes from training, heavy reasoning and agentic workloads, not from chat.
+If you already know this: the IEA notes that simple AI text queries use so little energy that replacing all conventional search with them would take under 4 TWh a year. The demand growth comes from training, heavy reasoning and agentic workloads. Chat is a small share.
 
-## 6. What the PJM auctions tell us
+## 6. What the PJM auctions show
 
 PJM, the grid operator for 13 states and DC including Northern Virginia, runs capacity auctions that pay power plants to be available years ahead. Its last two auctions are the clearest real-world evidence of the power squeeze.
 
@@ -85,7 +90,8 @@ The policy fight is now about who pays. Consumer groups want new data centers to
 **What it means:** "bring your own power" is becoming the expectation for large data centers in constrained regions. That raises costs for builders and favors sites with on-site generation or flexible load.
 
 ![Bar chart of PJM capacity prices: $333.44 per megawatt-day for 2027/28 at the cap, nearly $530 estimated without the cap, and about $325 for 2028/29 at the cap.](https://lowob.com/assets/research/2027/ai-compute-power-memory-2027-2.svg)
-*Chart: lowob RESEARCH. Source: PJM Interconnection; Utility Dive; S&P Global.*
+
+*Chart: lowob RESEARCH. Source: PJM Interconnection; Utility Dive; S&P Global.* [Link to this chart](#figure-2)
 
 ## 7. The capex wave behind it
 
@@ -99,7 +105,7 @@ That spending is now straining even the strongest balance sheets. S&P Global pro
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | Memory and power stay tight all year; prices rise; capex near $1T | Contract DRAM and HBM prices up through Q4; more on-site power deals |
+| **Base case (lowob view)** | Memory and power stay tight all year; prices rise; capex near $1T | Contract DRAM and HBM prices up through Q4; more on-site power deals |
 | **Upside (for buyers)** | Capex growth slows; memory loosens in H2; grid flexibility deals speed connections | Hyperscaler guidance cuts; falling spot memory prices |
 | **Downside (for buyers)** | Shortages worsen; delayed AI projects; rising cloud prices | Cloud price increases; GPU systems waiting on memory |
 
@@ -113,9 +119,9 @@ That spending is now straining even the strongest balance sheets. S&P Global pro
 | Mid-2027 | PJM next base residual auction | Whether "bring your own power" rules take hold |
 | Through 2027 | IEA updates on data center demand | Neutral check on global forecasts |
 
-## The case against our view
+## The case against this view
 
-Every memory boom has ended in a bust. High prices pull in new capacity, and once it arrives prices fall. The Motley Fool notes TrendForce found conventional server DRAM more profitable to make than HBM since early 2026, which gives makers reason to expand ([Motley Fool](https://fool.com/investing/2026/08/17/why-this-memory-chip-boom-may-have-more-staying-po)). If AI demand disappoints in early 2027, the memory market could flip faster than the forecasts above suggest. On power, flexibility (shifting compute to off-peak hours, on-site batteries) could free up more grid capacity than planners expect. We think both happen, but after 2027.
+Every memory boom has ended in a bust. High prices pull in new capacity, and once it arrives prices fall. The Motley Fool notes TrendForce found conventional server DRAM more profitable to make than HBM since early 2026, which gives makers reason to expand ([Motley Fool](https://fool.com/investing/2026/08/17/why-this-memory-chip-boom-may-have-more-staying-po)). If AI demand disappoints in early 2027, the memory market could flip faster than the forecasts above suggest. On power, flexibility (shifting compute to off-peak hours, on-site batteries) could free up more grid capacity than planners expect. The view here is that both happen, but after 2027.
 
 ## Glossary
 
@@ -129,15 +135,15 @@ Every memory boom has ended in a bust. High prices pull in new capacity, and onc
 
 ## The 2027 call
 
-**Our call:** memory, not GPUs, is the most-cited supply constraint in AI hardware earnings calls through 2027, and contract prices for server memory end 2027 higher than they start it.
+**The call:** memory, rather than GPUs, is the most-cited supply constraint in AI hardware earnings calls through 2027, and contract prices for server memory end 2027 higher than they start it.
 
-**What would prove us wrong:** a sharp fall in AI server orders in the first half of 2027 (for example, if hyperscalers cut capex guidance), which would free memory supply and push prices down by the second half.
+**What would prove this wrong:** a sharp fall in AI server orders in the first half of 2027 (for example, if hyperscalers cut capex guidance), which would free memory supply and push prices down by the second half.
 
-## What we'd do
+## What **lowob** would do
 
 If you buy compute or hardware:
 
-1. **Pull forward any 2027 hardware purchases you're sure of.** Prices are expected to rise, not fall.
+1. **Pull forward any 2027 hardware purchases you're sure of.** Prices are expected to rise.
 2. **Extend refresh cycles where you can.** Stretch laptops and servers another year.
 3. **Lock cloud capacity on longer terms if usage is predictable.**
 
@@ -149,43 +155,69 @@ If you build hardware or infrastructure:
 
 ## Common questions
 
-**How much power will data centers use in 2027?**
+### How much power will data centers use in 2027?
+
 Goldman Sachs forecasts US data center power demand of about 66 GW in 2027, up from 31 GW in 2025. Other forecasts differ, and grid connection speed limits how much actually comes online.
 
-**Why is there a memory shortage in 2027?**
+### Why is there a memory shortage in 2027?
+
 AI chips need high-bandwidth memory, which uses a large share of memory makers' production lines. TrendForce estimates HBM could take about 30% of DRAM capacity in 2027 while producing only 13% of memory bits, which squeezes supply for everything else.
 
-**Will memory prices go down in 2027?**
+### Will memory prices go down in 2027?
+
 Most forecasts say no. SK hynix expects 2027 to be the worst year of the shortage, Samsung says its 2027 HBM is sold out, and Counterpoint sees no scenario where prices correct in the second half of 2027.
 
-**Which US regions have the most data center growth?**
+### Which US regions have the most data center growth?
+
 The EIA expects the fastest load growth in ERCOT (Texas) and PJM (which includes Northern Virginia) through 2027.
 
-**Are GPUs still the main AI bottleneck?**
+### Are GPUs still the main AI bottleneck?
+
 Less than before. In 2027, power availability and memory supply are the tighter constraints for most new capacity.
 
-**How much electricity do data centers use globally?**
+### How much electricity do data centers use globally?
+
 About 485 TWh in 2025, by the IEA's estimate, rising to around 950 TWh by 2030. AI-focused data centers are growing fastest, with demand up about 50% in 2025.
 
-**What happened in the PJM capacity auction?**
+### What happened in the PJM capacity auction?
+
 Prices hit the $333.44/MW-day cap for 2027/2028, and for the first time the whole PJM region fell short of its reliability requirement. Data centers accounted for about 5,100 MW of the 5,250 MW increase in forecast peak load.
 
-**How much are hyperscalers spending on AI infrastructure?**
+### How much are hyperscalers spending on AI infrastructure?
+
 About $725 billion in 2026 for the four largest, per Financial Times compilations, with Moody's expecting close to $1 trillion in 2027 across the big cloud providers.
 
-**Will electricity bills rise because of data centers?**
+### Will electricity bills rise because of data centers?
+
 In some regions, yes. Capacity costs in PJM have hit record highs three auctions in a row, and consumer advocates are pushing for data centers to bring their own capacity.
 
-**When will the memory shortage end?**
+### When will the memory shortage end?
+
 Manufacturers expect it to last at least into 2028, and SK hynix says demand will outpace supply beyond 2030. New fabs add supply from 2027, but most of it goes to AI first.
+
+groundcontrol inline package block. Insert immediately BEFORE
+
+so **lowob** READ stays the last CTA on the page.
+
+groundcontrol · Issue 01 · The 2027 Outlook
+
+Take this call into the room.
+
+This piece is free. Subscribers also get its full-form edition, a ready-to-present deck, and the research package behind it: 22 sources and 2 charts, with the method and limits.
+
+Free. One email a month, checked by hand. [See what's in the package →](https://lowob.com/research/ground-control/2027/) Your email is handled under the [Privacy policy](https://lowob.com/privacy/).
 
 ## Next move
 
 List every hardware purchase in your 2027 plan with its target quarter. Move the certain ones into Q1.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-Power forecasts vary widely by source and method; we cite several to show the range. Memory outlooks come from manufacturer statements and analyst firms (TrendForce, Counterpoint), which can shift quarter to quarter. Manufacturer comments reflect their commercial position. This piece is not investment advice.
+Power forecasts vary widely by source and method; several are cited to show the range. Memory outlooks come from manufacturer statements and analyst firms (TrendForce, Counterpoint), which can shift quarter to quarter. Manufacturer comments reflect their commercial position. This piece is not investment advice.
 
 ## References
 
@@ -202,12 +234,16 @@ Power forecasts vary widely by source and method; we cite several to show the ra
 11. Lawrence Berkeley National Laboratory, Integrating AI data centers with the power grid. https://eta-publications.lbl.gov/sites/default/files/2026-07/integrading_ai_data_centers_with_the_power_grid.pdf
 12. TrendForce, 2027 Global DRAM Outlook. https://www.trendforce.com/research/download/RP260728GY
 13. IEA, Key questions on energy and AI (April 2026). https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary
-14. Enlit, on IEA data center electricity projections. https://www.enlit.world/library/ai-and-data-centre-electricity-use-continue-to-surge-iea-finds
+14. Enlit, on IEA data center electricity projections. https://www.enlit.world/library/ai-and-data-center-electricity-use-continue-to-surge-iea-finds
 15. PJM, 2027/2028 Base Residual Auction results. https://insidelines.pjm.com/pjm-auction-procures-134479-mw-of-generation-resources/
-16. PJM, 2028/2029 Base Residual Auction results (14 July 2026). https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw-of-generation-resources.pdf
-17. Utility Dive, PJM capacity auction and price cap. https://www.utilitydive.com/news/pjm-interconnection-capacity-auction-data-centre/808264/
+16. PJM, 2028/2029 Base Residual Auction results (July 14, 2026). https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw-of-generation-resources.pdf
+17. Utility Dive, PJM capacity auction and price cap. https://www.utilitydive.com/news/pjm-interconnection-capacity-auction-data-center/808264/
 18. Canary Media, PJM record capacity costs. https://www.canarymedia.com/articles/data-centers/pjm-record-capacity-costs-rising-bills
 19. NRDC, PJM auction fails to procure necessary supply. https://www.nrdc.org/press-releases/first-time-history-pjm-auction-fails-procure-necessary-power-supply
 20. Tom's Hardware, citing the Financial Times on 2026 Big Tech capex. https://www.tomshardware.com/tech-industry/big-tech/microsoft-attributed-25-billion-of-its-record-ai-budget-to-memory-chip-costs
 21. DatacenterDynamics, Moody's hyperscaler capex forecast. https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/
 22. Motley Fool, on S&P Global hyperscaler free cash flow projections. https://fool.com/investing/2026/09/06/hyperscalers-driving-ai-capex-cash-flow
+
+## Changelog
+
+- Nov 29, 2026: First published.

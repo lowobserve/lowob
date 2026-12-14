@@ -4,14 +4,14 @@ Source: https://lowob.com/research/agency-types-field-guide/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-02-05
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
-> Summary: The six main types of marketing agency, compared on fee model, best fit and red flags, with US market size, incentive evidence and three questions to ask in a pitch.
+> Summary: The six main types of marketing agency compared on fee model, best fit and red flags, with US market size and three questions to ask in a pitch.
 
 <section id="answer">
 
-**There are six main types of marketing agency business: full-service, performance, media, creative, PR and specialist.** They differ in the job they're built for and how they're paid, and the fee model shapes what they push. Most small and mid-sized companies need one partner who owns distribution and brings in specialists, not a full-service agency.
+**There are six main types of marketing agency business: full-service, performance, media, creative, PR and specialist.** They differ in the job they're built for and how they're paid, and the fee model shapes what they push. Most small and mid-sized companies need one partner who owns distribution and brings in specialists. A full-service agency is usually more than they need.
 
 </section>
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Main agency types | Six: full-service, performance, media, creative, PR, specialist |
 | US advertising agency revenue | About $63.8 billion in 2022 (Census Service Annual Survey, via FRED) |
 | US PR agency revenue | About $19.7 billion in 2022 |
@@ -31,12 +31,16 @@ Research checked: 2026-11-28
 | Marketing budget as share of company revenue | 7.8% in 2026, up from 7.7% in 2025 (Gartner, 401 marketing leaders, May 2026) |
 | Labor-plus-performance pay deals | Up from 9% to 21% over about 15 years (WFA study of 69 multinationals, reported Oct 2026) |
 
+![Key numbers: $63.8B About $63.8 billion in 2022 (Census Service Annual Survey, via FRED); $19.7B About $19.7 billion in 2022; $11.9B About $11.9 billion in 2022; $17.7B About $17.7 billion in 2022](https://lowob.com/assets/research/visuals/agency-types-field-guide-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## What are the types of agency business, compared?
 
-Each type is built around one core job. The table compares them on how they're usually paid, who they suit, and what to watch. Fee models vary by contract; treat these as the common starting point, not a rule.
+Each type is built around one core job. The table compares them on how they're usually paid, who they suit, and what to watch. Fee models vary by contract; treat these as the common starting point and expect variation.
 
 | Agency type | What it does | Usual fee model | Best for | Red flags |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | **Full-service** | Strategy, creative, media, digital and often PR under one contract | Retainer, sometimes plus media commission | Large budgets with broad needs and a team to manage the agency | Every function staffed to an average; junior team after the pitch; hard to unbundle |
 | **Performance** | Paid acquisition, judged on cost per outcome | Percentage of ad spend, flat retainer, or base plus bonus | Categories the ad platforms carry, with clean conversion tracking | Fee rises with spend not results; no plan if platforms restrict your category |
 | **Media** | Planning and buying across channels; access, negotiation, measurement | Historically a percentage of spend, or a negotiated fee | Big multichannel budgets where buying power matters | Undisclosed rebates, buying as principal with markups, vague audit rights |
@@ -56,19 +60,19 @@ A 2026 study by the World Federation of Advertisers (WFA) and Agency Mania Solut
 - Fixed-fee or output-based deals rose from 20% to 33%.
 - For most respondents (between 67% and 80%, depending on agency type), performance pay was still under 20% of total compensation.
 
-That last point is the catch. "Performance-based" usually means a small bonus on a large fixed fee. If you want incentives to bite, the variable share has to be big enough to matter. Our [marketing agency fees guide](https://lowob.com/research/marketing-agency-fees-2026/) has the price ranges by type.
+That last point is the catch. "Performance-based" usually means a small bonus on a large fixed fee. If you want incentives to bite, the variable share has to be big enough to matter. The [marketing agency fees guide](https://lowob.com/research/marketing-agency-fees-2026/) has the price ranges by type.
 
 ## Why do media and performance agencies need the closest reading?
 
 Because they touch your money directly. In 2016 the ANA (the US Association of National Advertisers) commissioned K2 Intelligence to investigate media buying. It interviewed 150 sources and found cash rebates paid to agencies as a share of spend, free inventory given as rebates, "service agreements" used to hide rebates, and media bought as principal and resold with markups of roughly 30% to 90%.
 
-That was ten years ago. The lesson still holds: the contract decides outcomes, not trust. Ask for written disclosure of any rebates, principal-based buying and equity ties to media suppliers, plus audit rights.
+That was ten years ago. The lesson still holds: the contract decides outcomes. Trust doesn't enforce anything. Ask for written disclosure of any rebates, principal-based buying and equity ties to media suppliers, plus audit rights.
 
 Performance agencies have a different risk: platform policy. If the big ad platforms restrict your category, a performance agency's core skill may not apply. Crypto is the clearest example. Google's ad policy runs country by country; in September 2025, for instance, it opened ads for crypto exchanges and wallets targeting Argentina, but only for advertisers on the national securities regulator's registry and certified with Google. An agency that can't explain how it works within rules like these is learning on your budget.
 
 ## Which type of agency do you actually need?
 
-Start from the job, not the label. Use this checklist:
+Start from the job. The label comes last. Use this checklist:
 
 - **You need sales pipeline from paid channels, and the platforms carry your category:** performance agency or specialist.
 - **You spend heavily across TV, digital, audio and out-of-home:** media agency, on a fee-based contract with audit rights.
@@ -88,7 +92,7 @@ At the same time:
 
 - An ANA survey of 162 members in 2023 found 82% had an in-house agency, and those that also used outside agencies handled an average of 61% of their work in-house, up from 58% in 2018.
 - Gartner's 2025 CMO Spend Survey of 402 marketing leaders found marketing budgets flat at 7.7% of company revenue, and 39% of leaders planning to cut agency budgets.
-- Gartner's 2026 survey of 401 leaders found budgets at 7.8% of revenue, with an average of 15.3% of marketing budgets going to AI. Its press release doesn't report agency budgets, so the 39% figure is the latest we have.
+- Gartner's 2026 survey of 401 leaders found budgets at 7.8% of revenue, with an average of 15.3% of marketing budgets going to AI. Its press release doesn't report agency budgets, so the 39% figure is the latest available.
 
 What this means for you: agencies are competing for smaller, more specific scopes. That's good for buyers. You can hire for one job and hold the agency to it.
 
@@ -100,7 +104,7 @@ A 40-person fintech has $60,000 a month to spend on marketing (illustrative numb
 - It has a founder with strong views and a dataset no one else has.
 - It has no in-house marketer beyond one generalist.
 
-A full-service retainer would swallow most of the budget in fees and spread the rest thin. A performance agency would hit platform limits fast. Our pick: one distribution partner on a fixed monthly fee who owns the plan, a PR specialist on a three-month project built around the dataset, and a performance specialist only for the markets and products the platforms allow. Each has one job, one measure, and a contract that can end cleanly.
+A full-service retainer would swallow most of the budget in fees and spread the rest thin. A performance agency would hit platform limits fast. The **lowob** pick: one distribution partner on a fixed monthly fee who owns the plan, a PR specialist on a three-month project built around the dataset, and a performance specialist only for the markets and products the platforms allow. Each has one job, one measure, and a contract that can end cleanly.
 
 ## Three questions to ask any agency in a pitch
 
@@ -108,7 +112,7 @@ A full-service retainer would swallow most of the budget in fees and spread the 
 2. **Can you show a client in a category the platforms restricted?** This separates agencies that can operate under constraints from those that need open platforms.
 3. **What wouldn't you do for us, and who would you bring in instead?** Good agencies know their edges. If the answer is "nothing," expect to pay for learning.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down the one job you need done this year, with a measure and a date.
 2. Match it to a type using the checklist above.
@@ -119,39 +123,51 @@ A full-service retainer would swallow most of the budget in fees and spread the 
 
 ## Common questions
 
-**What are the main types of agency business?**
+### What are the main types of agency business?
+
 Six cover most of the market: full-service, performance, media, creative, PR and specialist (one channel or one vertical). Each is built around a different job and usually a different way of getting paid.
 
-**Do small companies need a full-service agency?**
+### Do small companies need a full-service agency?
+
 Usually not. Most small and mid-sized companies are better served by one partner who owns distribution and brings in specialists as needed. Full-service makes sense when you have broad needs, a large budget and a team that can manage it.
 
-**What's the difference between a media agency and a creative agency?**
+### What's the difference between a media agency and a creative agency?
+
 A creative agency makes the work: identity, campaigns, film. A media agency decides where it runs and buys the space. Creative agencies are usually paid by project or retainer; media agencies have historically been paid a percentage of spend.
 
-**How are marketing agencies paid?**
+### How are marketing agencies paid?
+
 By retainer, project fee, percentage of media spend, time and materials, or a base fee plus a performance bonus. A WFA study of 69 multinationals, reported in October 2026, found labor-plus-performance deals rose from 9% to 21% over about 15 years.
 
-**When is a PR agency poor value?**
+### When is a PR agency poor value?
+
 When you don't have real news or a credible spokesperson. PR agencies sell access and story shaping; without material, a monthly retainer buys activity reports rather than coverage.
 
-**How big is the US agency market?**
+### How big is the US agency market?
+
 The US Census Bureau's Service Annual Survey put 2022 revenue at about $63.8 billion for advertising agencies, $19.7 billion for PR agencies, $11.9 billion for media buying agencies and $17.7 billion for other advertising services.
 
-**What questions should I ask an agency in a pitch?**
+### What questions should I ask an agency in a pitch?
+
 Where most of your revenue comes from, whether you can show a client in a category the ad platforms restrict, and what you wouldn't do for us and who you'd bring in instead. The answers tell you what the agency really is.
 
-**Are companies moving agency work in-house?**
+### Are companies moving agency work in-house?
+
 Gradually. An ANA survey of 162 members in 2023 found 82% had an in-house agency, and those that also used outside agencies did 61% of their work in-house, up from 58% in 2018. Outside agencies are increasingly hired for narrower, specialist scopes.
 
 ## Next move
 
-Write the one job you need done this year in a sentence, then price it by agency type with our [marketing agency fees guide](https://lowob.com/research/marketing-agency-fees-2026/). If you're not sure an agency is the right answer, read [fractional CMO vs agency vs advisor](https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/) first.
+Write the one job you need done this year in a sentence, then price it by agency type with the [marketing agency fees guide](https://lowob.com/research/marketing-agency-fees-2026/). If you're not sure an agency is the right answer, read [fractional CMO vs agency vs advisor](https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/) first.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Merged the duplicate URL into this canonical page. New title for "types of agency business." Added a comparison table (what each type does, fee model, best for, red flags), a fee model section with the WFA figures, a which-type checklist, a worked example, Census revenue for media buying agencies, and three new common questions.
-- 2026-11-28: Edited and fact-checked before launch: confirmed Census, WFA, ANA, Gartner and Google figures against sources; added Gartner's 2026 CMO Spend Survey (7.8% of revenue, 15.3% of budgets to AI) and noted that the 39% agency-cut figure is from 2025; added an eighth FAQ on in-housing; added visual direction.
-- 2026-11-16: Figures checked.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+## In the news
+
+- October 1, 2026 · VideoWeek [WFA study: global brands move away from paying agencies for time](https://lowob.com/news/#2026-10-01-wfa-study-global-brands-move-away-from-paying-agencies-for-) Fees tied to outputs and outcomes are replacing hours. Ask any agency what the fee is tied to before you sign.
+
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources
 
@@ -161,9 +177,15 @@ Write the one job you need done this year in a sentence, then price it by agency
 - [FRED: Total Revenue for Other Services Related to Advertising](https://fred.stlouisfed.org/data/REVEF54189ALLEST)
 - [ANA: In-house agencies no longer a trend, May 2, 2023](https://ana.net/content/show/id/79185)
 - [ANA: media transparency findings (K2 Intelligence), June 7, 2016](https://ana.net/content/show/id/pr-2016-rebates-other)
-- [VideoWeek: Global brands are ditching labour-based agency fees, finds WFA, Oct 1, 2026](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/)
+- [VideoWeek: Global brands are ditching labor-based agency fees, finds WFA, Oct 1, 2026](https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/)
 - [Google Ads policy: cryptocurrency update, September 2025](https://support.google.com/adspolicy/answer/16560115?hl=en)
 - [Gartner: 2025 CMO Spend Survey, May 12, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue)
 - [Gartner: 2026 CMO Spend Survey, May 11, 2026](https://gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Merged the duplicate URL into this canonical page. New title for "types of agency business." Added a comparison table (what each type does, fee model, best for, red flags), a fee model section with the WFA figures, a which-type checklist, a worked example, Census revenue for media buying agencies, and three new common questions.
+- Nov 28, 2026: Edited and fact-checked before launch: confirmed Census, WFA, ANA, Gartner and Google figures against sources; added Gartner's 2026 CMO Spend Survey (7.8% of revenue, 15.3% of budgets to AI) and noted that the 39% agency-cut figure is from 2025; added an eighth FAQ on in-housing; added visual direction.
+- Nov 16, 2026: Figures checked.

@@ -7,7 +7,7 @@ Published: 2026-05-18
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: Outcome-based pricing means you pay only when an AI product delivers a defined result, such as a resolved support conversation. As of December 13, 2026, Fin charges $0.99 per outcome (a resolution, procedure handoff, disqualification or self-serve routing), $9.99 per qualification and $1.99 per voice outcome; HubSpot charges $0.50 per resolved conversation (50 credits) and $1.00 per prospecting lead. Zendesk lists $1.50 per committed automated resolution and $2.00 pay-as-you-go and draws only LLM-verified resolutions from its allowance, and Sierra sets prices per contract. The outcome definition decides the real price, so compare cost per problem that stayed solved and get the definition, an audit right and a cap in writing.
+> Summary: Fin charges $0.99 per outcome and HubSpot $0.50 per resolved chat. How outcome-based AI pricing works, what counts as an outcome, and what to check first.
 
 <section id="answer">
 
@@ -17,7 +17,9 @@ Function: Revenue
 
 **IN SHORT:** Outcome pricing is established in customer service, where a resolved conversation is easy to count. Fin and HubSpot publish per-outcome prices. Since May 18, 2026, only resolutions an LLM has verified draw from Zendesk's resolution allowance, and its pricing page lists $1.50 per committed automated resolution and $2.00 pay-as-you-go, while Sierra prices per contract. Deloitte calls widespread outcome-based pricing "still a long way off," and the published examples sit on a plan or subscription. Before you sign, get the outcome definition in writing, the right to audit the count and a monthly limit.
 
-To test which pricing model holds its margin on your heaviest customers, run the free [AI pricing calculator](/research/ai-pricing-calculator/). List prices for more AI products are in the [AI Pricing Index](/research/ai-pricing-index/).
+To test which pricing model holds its margin on your heaviest customers, run the free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/). List prices for more AI products are in the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/).
+
+For list prices across 26 AI products, see the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/), updated quarterly with a free CSV.
 
 ## Key facts
 
@@ -41,7 +43,7 @@ Outcome-based pricing is a way of charging where the customer pays only when the
 
 Sierra, which sells customer-service agents, [describes it](https://sierra.ai/blog/outcome-based-pricing-for-ai-agents) (December 10, 2024) as paying only when the software achieves a specific, valuable result. Its examples are a resolved support conversation, a saved cancellation, an upsell, a cross-sell, an ecommerce purchase and a saved membership. In most cases an unresolved conversation isn't charged, and escalated cases generally aren't either. Sierra co-founder Bret Taylor put it more bluntly on [Inference by Sequoia](https://inferencebysequoia.substack.com/p/how-ai-is-reinventing-software-business) on May 8, 2025: customers pay when the agent resolves an issue and nothing when it escalates to a human. His phrase for it was paying "for a job well done."
 
-The term gets confused with a few neighbors. A **resolution** is one type of outcome: the customer's issue was handled without a person. **Per-outcome** pricing can bill other results too, which is the subject of [per-resolution vs per-outcome pricing](/research/per-resolution-vs-per-outcome-pricing/). And outcome-based consulting, where an advisor takes a fee tied to a business result, follows the same logic with humans doing the work. This page covers software.
+The term gets confused with a few neighbors. A **resolution** is one type of outcome: the customer's issue was handled without a person. **Per-outcome** pricing can bill other results too, which is the subject of [per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/). And outcome-based consulting, where an advisor takes a fee tied to a business result, follows the same logic with humans doing the work. This page covers software.
 
 Who it's NOT for: products whose value is spread across many small, uncountable moments, such as a writing assistant or a coding tool. Nobody can agree on what one "outcome" is there, so the price would be an argument every month.
 
@@ -51,7 +53,7 @@ Three conditions have to hold before a vendor can sell by the outcome.
 
 First, the result has to be countable. A conversation was resolved or it wasn't. Second, it has to be attributable, meaning it's clear the AI did the work and not a person or another system. Third, it has to happen often enough that both sides can forecast revenue and cost. Customer service meets all three, and most of the published prices on this page come from it.
 
-The billing mechanics then follow a common pattern. The vendor watches each conversation, applies its definition, and either charges a fixed fee or charges nothing. Fin, for example, charges [at most one outcome per conversation](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes), and doesn't bill when the customer explicitly asks for a human, when a procedure fails, or when the conversation escalates through default Fin behavior, workspace escalation rules or standard workflow fallbacks. HubSpot pays its fee in HubSpot Credits, its own billing unit: [50 credits per resolved conversation](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete), which HubSpot prices at $0.50. How credits work in general is in [AI credits explained](/research/ai-credits-explained/).
+The billing mechanics then follow a common pattern. The vendor watches each conversation, applies its definition, and either charges a fixed fee or charges nothing. Fin, for example, charges [at most one outcome per conversation](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes), and doesn't bill when the customer explicitly asks for a human, when a procedure fails, or when the conversation escalates through default Fin behavior, workspace escalation rules or standard workflow fallbacks. HubSpot pays its fee in HubSpot Credits, its own billing unit: [50 credits per resolved conversation](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete), which HubSpot prices at $0.50. How credits work in general is in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 Underneath, most outcome deals sit on a plan. HubSpot's agents are for Pro and Enterprise customers. Zendesk includes AI agent capabilities in all Suite and Support plans with a [starter usage level at no extra cost](https://zendesk.co.uk/newsroom/articles/zendesk-outcome-based-pricing). So the outcome fee is usually one line of the bill, and the plan fee is another.
 
@@ -67,16 +69,17 @@ The short version: seat and usage pricing charge for access or activity, and out
 | Main buyer risk | Unused seats | Bill shock | A loose outcome definition | Paying for estimated value that doesn't arrive |
 | Where it's common | Assistants and suites | Agent platforms and APIs | Customer-service AI | Varies by deal |
 
-**Usage-based vs outcome-based pricing for AI** is a common search. With [usage-based pricing](/research/what-is-usage-based-pricing-for-ai/), a looping agent that takes five steps and still escalates costs you all five steps. With outcome pricing, that failed attempt costs nothing, and the vendor eats the compute. The trade is a higher unit price on the conversations that do succeed. [Seat-based pricing](/research/what-is-seat-based-pricing-for-ai/) sits further away still, because it charges for people whether the AI works or not.
+**Usage-based vs outcome-based pricing for AI** is a common search. With [usage-based pricing](https://lowob.com/research/what-is-usage-based-pricing-for-ai/), a looping agent that takes five steps and still escalates costs you all five steps. With outcome pricing, that failed attempt costs nothing, and the vendor eats the compute. The trade is a higher unit price on the conversations that do succeed. [Seat-based pricing](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) sits further away still, because it charges for people whether the AI works or not.
 
-Value-based pricing is a pricing philosophy rather than a billing unit: the price is set by what the product is worth to the buyer, however it's charged. Outcome pricing is one way to put that philosophy into a meter. More on that in [what is value-based pricing](/research/what-is-value-based-pricing/) and on choosing the unit itself in [what is a value metric](/research/what-is-a-value-metric/). Most real contracts end up as [hybrid pricing](/research/what-is-hybrid-pricing-for-ai/), with a platform fee plus usage or outcome fees.
+Value-based pricing is a pricing philosophy rather than a billing unit: the price is set by what the product is worth to the buyer, however it's charged. Outcome pricing is one way to put that philosophy into a meter. More on that in [what is value-based pricing](https://lowob.com/research/what-is-value-based-pricing/) and on choosing the unit itself in [what is a value metric](https://lowob.com/research/what-is-a-value-metric/). Most real contracts end up as [hybrid pricing](https://lowob.com/research/what-is-hybrid-pricing-for-ai/), with a platform fee plus usage or outcome fees.
 
 ## Which AI companies charge per outcome, and what do they cost?
 
 This page covers four customer-service vendors. Two publish a price.
 
-![A Fin qualification costs $9.99, about ten times a resolution. Published price per outcome, Dec 13, 2026: Fin qualification $9.99, Fin Voice $1.99, HubSpot lead $1.00, Fin resolution $0.99, HubSpot resolution $0.50; Zendesk automated resolution $2.00 pay-as-you-go ($1.50 committed); Sierra not published.](/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-1.svg)
-*Chart: **lowob** RESEARCH. Source: Fin (Intercom) help center, HubSpot company news, Zendesk pricing page and help center, Sierra, checked Dec 13, 2026*
+![A Fin qualification costs $9.99, about ten times a resolution. Published price per outcome, Dec 13, 2026: Fin qualification $9.99, Fin Voice $1.99, HubSpot lead $1.00, Fin resolution $0.99, HubSpot resolution $0.50; Zendesk automated resolution $2.00 pay-as-you-go ($1.50 committed); Sierra not published.](https://lowob.com/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Fin (Intercom) help center, HubSpot company news, Zendesk pricing page and help center, Sierra, checked Dec 13, 2026* [Link to this chart](#figure-1)
 
 | Vendor | Unit | Price (checked Dec 13, 2026) | How the outcome is defined | What sits underneath |
 |---|---|---|---|---|
@@ -89,7 +92,7 @@ Sources: [Fin pricing](https://www.intercom.com/help/en/articles/8205718), [Fin 
 
 The cheapest published rate isn't automatically the cheapest deal. HubSpot's $0.50 needs a HubSpot subscription. Fin's $0.99 covers more than resolutions, so a conversation Fin hands to your team through a configured procedure still costs $0.99. A Fin qualification, meaning a booked call or a started trial, costs $9.99, about ten times a resolution.
 
-Zendesk is the hard one to price from the outside. Its help center explains what it bills and how the allowance works, and its upgrade article mentions placeholder invoices and says to contact sales. Zendesk's [pricing page](https://www.zendesk.com/pricing/) lists $1.50 per committed automated resolution and $2.00 pay-as-you-go on every Suite plan, with 5 or 10 included automated resolutions per agent a month depending on plan (checked December 13, 2026). The help center pages don't repeat those rates. Ask which rate applies to your contract and how Verified resolutions map onto it. Vendor-by-vendor detail is in [Fin AI agent pricing](/research/fin-ai-agent-pricing/), [Zendesk AI agent pricing](/research/zendesk-ai-agent-pricing/) and the [top five AI customer service agents by pricing model](/research/top-5-ai-customer-service-agents-by-pricing-model/).
+Zendesk is the hard one to price from the outside. Its help center explains what it bills and how the allowance works, and its upgrade article mentions placeholder invoices and says to contact sales. Zendesk's [pricing page](https://www.zendesk.com/pricing/) lists $1.50 per committed automated resolution and $2.00 pay-as-you-go on every Suite plan, with 5 or 10 included automated resolutions per agent a month depending on plan (checked December 13, 2026). The help center pages don't repeat those rates. Ask which rate applies to your contract and how Verified resolutions map onto it. Vendor-by-vendor detail is in [Fin AI agent pricing](https://lowob.com/research/fin-ai-agent-pricing/), [Zendesk AI agent pricing](https://lowob.com/research/zendesk-ai-agent-pricing/) and the [top five AI customer service agents by pricing model](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/).
 
 ## What counts as an outcome? (The definition is the price)
 
@@ -130,8 +133,9 @@ The inputs: 10,000 conversations a month. The AI resolves 60%, which is 6,000, b
 | After, total | $5,940 + $48,000 | $53,940 |
 | If 15% of billed resolutions come back (assumption) | 900 × $12 added | $64,740 |
 
-![Illustrative: the monthly support bill falls from $120,000 to $53,940. Bar chart: all human $120,000; AI plus humans $53,940; $64,740 if 900 billed resolutions return. Effective price per problem that stayed solved $1.16 against $0.99 list.](/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); Fin price from Fin help center, checked Dec 13, 2026; $12 human cost is a **lowob** assumption*
+![Illustrative: the monthly support bill falls from $120,000 to $53,940. Bar chart: all human $120,000; AI plus humans $53,940; $64,740 if 900 billed resolutions return. Effective price per problem that stayed solved $1.16 against $0.99 list.](https://lowob.com/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); Fin price from Fin help center, checked Dec 13, 2026; $12 human cost is a **lowob** assumption* [Link to this chart](#figure-2)
 
 On paper the bill falls by $66,060 a month ($120,000 − $53,940). That's the pitch. Now the adjustments.
 
@@ -141,7 +145,7 @@ Run the same 6,000 at HubSpot's rate and the AI line is 6,000 × $0.50 = $3,000.
 
 Three more things shrink the saving. What's left for people is the harder 40%, so their cost per conversation tends to rise. Plan fees, setup and services aren't in the per-outcome price. And the bill is highest in the months the AI performs best, which is fine if the saving is real and a problem if finance budgeted a flat number. Fin's [pricing page](https://www.intercom.com/help/en/articles/8205718) lets you set usage reminders and hard limits in the usage dashboard, which is the first control to switch on.
 
-For the broader cost trend, Gartner [predicted on January 26, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030) that by 2030 GenAI cost per resolution in customer service will exceed $3, more than many B2C offshore human agents. It cites higher data center costs, vendors moving from subsidized growth to profit, and more complex, token-heavy use cases. The token side of that cost is covered in [AI inference cost: price per token by model, and what a real task costs](/research/what-is-ai-inference-cost/). That figure is Gartner's estimate of cost rather than a vendor list price; if it holds, a sub-$1 price per resolution would sit below Gartner's projected 2030 cost. More benchmarks are in [per-resolution pricing benchmarks](/research/per-resolution-pricing-benchmarks/).
+For the broader cost trend, Gartner [predicted on January 26, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030) that by 2030 GenAI cost per resolution in customer service will exceed $3, more than many B2C offshore human agents. It cites higher data center costs, vendors moving from subsidized growth to profit, and more complex, token-heavy use cases. The token side of that cost is covered in [AI inference cost: price per token by model, and what a real task costs](https://lowob.com/research/what-is-ai-inference-cost/). That figure is Gartner's estimate of cost rather than a vendor list price; if it holds, a sub-$1 price per resolution would sit below Gartner's projected 2030 cost. More benchmarks are in [per-resolution pricing benchmarks](https://lowob.com/research/per-resolution-pricing-benchmarks/).
 
 ## What should you check before you sign an outcome-based contract?
 
@@ -179,14 +183,15 @@ The analysts point both ways. Gartner said on [July 1, 2026](https://www.gartner
 
 Deloitte's [TMT Predictions 2026](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html) expects pricing variety and experimentation in 2026 and beyond, says standard practices could take years to emerge, if ever, and calls widespread outcome-based pricing "still a long way off." Deloitte also quotes Gartner as saying that by 2030 at least 40% of enterprise SaaS spend will shift toward usage-, agent- or outcome-based pricing.
 
-The **lowob** view: start with usage or a platform fee, measure outcomes in your own system for two quarters, then add an outcome fee for the one result you can prove. Gartner's prediction that cost per resolution will rise is the reason to keep a floor in the contract. The longer playbooks are [how to price an AI product](/research/how-to-price-an-ai-product/) and [seats, usage or outcomes](/research/seats-usage-or-outcomes/), and the [AI agent pricing teardown](/research/ai-agent-pricing-teardown-2026/) shows how other AI companies chose.
+The **lowob** view: start with usage or a platform fee, measure outcomes in your own system for two quarters, then add an outcome fee for the one result you can prove. Gartner's prediction that cost per resolution will rise is the reason to keep a floor in the contract. The longer playbooks are [how to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/) and [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), and the [AI agent pricing teardown](https://lowob.com/research/ai-agent-pricing-teardown-2026/) shows how other AI companies chose.
 
 ## What changed in 2026?
 
 Both vendors that publish outcome prices changed their terms this year, and Fin changed owner.
 
-![Six of the nine outcome-pricing events shown came in 2026. Timeline from Aug 28, 2024 (Zendesk announces outcome pricing) to Sep 10, 2026 (Salesforce completes Fin deal), with Fin, HubSpot and Zendesk changes between March and May 2026.](/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-3.svg)
-*Chart: **lowob** RESEARCH. Source: Zendesk, Sierra, Inference by Sequoia, Fin (Intercom), HubSpot, Salesforce, read Dec 13, 2026*
+![Six of the nine outcome-pricing events shown came in 2026. Timeline from Aug 28, 2024 (Zendesk announces outcome pricing) to Sep 10, 2026 (Salesforce completes Fin deal), with Fin, HubSpot and Zendesk changes between March and May 2026.](https://lowob.com/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Zendesk, Sierra, Inference by Sequoia, Fin (Intercom), HubSpot, Salesforce, read Dec 13, 2026* [Link to this chart](#figure-3)
 
 | Date | Change | Source |
 |---|---|---|
@@ -211,51 +216,72 @@ Before 2026 the model was mostly announcements. Zendesk [announced outcome-based
 4. Negotiate a monthly cap, a reversal rule for returns and an audit right with raw event export.
 5. Switch on usage limits and alerts on day one, and budget for the good months, because the average will run short.
 
+To see which pricing model holds its margin on your heaviest customers, run the [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/). [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
 ### What is outcome-based pricing?
+
 A way of charging where you pay only when the product delivers a defined result, such as a resolved support conversation, instead of paying per user or per unit of usage. The vendor carries the risk that the AI doesn't work.
 
 ### What is an example of outcome-based pricing in AI?
+
 Fin charges $0.99 per outcome, which covers a resolution, procedure handoff, disqualification or self-serve routing, and HubSpot charges $0.50 per resolved conversation, as of December 13, 2026. Zendesk draws LLM-verified automated resolutions from a resolution allowance, and Sierra bills resolved conversations, saved cancellations and similar results per contract.
 
 ### How much does Fin cost per resolution?
+
 $0.99 per outcome for a resolution, procedure handoff, disqualification or self-serve routing; $9.99 for a qualification; $1.99 for a Fin Voice outcome. At most one outcome is charged per conversation. Checked December 13, 2026, on [Fin's help center](https://www.intercom.com/help/en/articles/8205718).
 
 ### What is the difference between usage-based and outcome-based pricing for AI?
-Usage pricing charges for activity, such as actions, credits or tokens, whether or not the task succeeds. Outcome pricing charges only for a finished result, so failed attempts cost the vendor. See [usage-based pricing for AI](/research/what-is-usage-based-pricing-for-ai/).
+
+Usage pricing charges for activity, such as actions, credits or tokens, whether or not the task succeeds. Outcome pricing charges only for a finished result, so failed attempts cost the vendor. See [usage-based pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/).
 
 ### Which companies use outcome-based pricing for AI agents?
+
 Customer service leads: Fin, HubSpot's Customer Agent, Zendesk and Sierra all charge for results their AI delivers. HubSpot also prices its Prospecting Agent per lead recommended for outreach.
 
 ### What is pay per outcome software?
+
 Software billed per result delivered. In AI it's mostly support agents billed per resolved conversation, plus sales agents billed per qualified lead or booked call, like Fin's $9.99 qualification.
 
 ### What are the risks of outcome-based pricing?
+
 A loose outcome definition, counts that only the vendor's system records, uncapped bills in your best months, plan fees underneath the outcome fee, and definitions that change mid-contract.
 
 ### Is outcome-based pricing the same as value-based pricing?
-No. Value-based pricing sets the price by what the product is worth to the buyer, however it's charged. Outcome-based pricing is a billing unit: per result delivered. See [value-based pricing](/research/what-is-value-based-pricing/).
+
+No. Value-based pricing sets the price by what the product is worth to the buyer, however it's charged. Outcome-based pricing is a billing unit: per result delivered. See [value-based pricing](https://lowob.com/research/what-is-value-based-pricing/).
 
 ### Should an AI startup charge based on outcomes?
+
 Only if the outcome is countable, clearly caused by your product and frequent enough to forecast. Otherwise start with usage or a hybrid, and add an outcome fee once you can measure results reliably.
 
 ### What's the difference between per-resolution and per-outcome pricing?
-A resolution is one kind of outcome. Per-outcome pricing can also bill configured handoffs, qualified leads or saved cancellations. Fin moved from the first to the second on March 12, 2026. See [per-resolution vs per-outcome pricing](/research/per-resolution-vs-per-outcome-pricing/).
+
+A resolution is one kind of outcome. Per-outcome pricing can also bill configured handoffs, qualified leads or saved cancellations. Fin moved from the first to the second on March 12, 2026. See [per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/).
+
+In this series · AI pricing
+
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [How to Price an AI Product](https://lowob.com/research/how-to-price-an-ai-product/) How-to
+- [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
+- [Seat-Based Pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) Seat-based
+- [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
+- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/) Teardown of 20 companies
 
 ## Next move
 
 Pull last month's AI-resolved conversations and check 50 by hand. The share that were really solved is the number to bring to the negotiation, and the effective price that follows from it is the one to compare across vendors.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-05) for a one-hour look at your AI pricing, contract terms and outcome definitions. It starts with a free consultation.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-05)
 
-## Related research
-
-- [Seats, usage or outcomes?](/research/seats-usage-or-outcomes/)
-- [Per-resolution vs per-outcome pricing](/research/per-resolution-vs-per-outcome-pricing/)
-- [Per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/)
-- [AI credits explained](/research/ai-credits-explained/)
-- [What is hybrid pricing for AI?](/research/what-is-hybrid-pricing-for-ai/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-05) for a one-hour look at your AI pricing, contract terms and outcome definitions. It starts with a free consultation.
 
 ## Sources
 
@@ -277,10 +303,18 @@ Pull last month's AI-resolved conversations and check 50 by hand. The share that
 - [Gartner press release, July 1, 2026: $234 billion at risk from agentic AI](https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence)
 - [Deloitte TMT Predictions 2026: SaaS and AI agents](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the questions buyers and founders ask. Fin prices corrected from a flat $0.99 to $0.99, $9.99 and $1.99 by outcome type. HubSpot updated to $0.50 per resolved conversation since April 14, 2026 (was $1.00); the unconfirmed per-credit range removed. Zendesk updated to resolution tiers (May 18, 2026), with only verified resolutions billed; third-party Zendesk rates removed because no Zendesk page read publishes them. Salesforce's Fin acquisition updated from signed to completed (September 10, 2026). The unverified human cost range replaced with a labeled **lowob** assumption and Gartner's January 2026 cost-per-resolution prediction. Gartner and Deloitte statements reworded to match their text. The Fin seats claim removed. Added a value-based comparison, three charts, the effective-price arithmetic, the 2026 timeline and new questions.
 - November 28, 2026: Last checked; prices and sources reviewed.
 - May 18, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Seats, usage or outcomes?](https://lowob.com/research/seats-usage-or-outcomes/)
+- [Per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)
+- [Per-resolution vs per-seat AI support pricing](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/)
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/)
+- [What is hybrid pricing for AI?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/)

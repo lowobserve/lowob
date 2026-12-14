@@ -7,7 +7,7 @@ Published: 2026-08-29
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: Account planning is writing and keeping up a plan to grow one existing customer. Gartner's October 26, 2021 release found 95% of chief sales officers expected higher growth from key accounts than other accounts, while 58% of B2B sales organizations miss quota on them. A useful plan starts from the customer's goals, maps who decides on both sides, sets two to four owned and dated objectives, and is reviewed on a fixed cycle. Pick accounts by growth potential and relationship access, because Gartner found accounts chosen mainly for high current spend were 51% less likely to increase spend.
+> Summary: Account planning is a living plan to grow one existing customer. What goes in it, how to pick accounts, a worked example, the planning cycle and the tools.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** Most sales leaders expect key accounts to grow fastest, and most sales teams miss their number on them anyway. A longer template won't fix that. Pick the accounts by growth potential and access to the people who decide, write the plan with delivery, product and finance in the room, and review it every month. The free [account plan template](/research/account-plan-template/) puts the whole plan on one page.
+**IN SHORT:** Most sales leaders expect key accounts to grow fastest, and most sales teams miss their number on them anyway. A longer template won't fix that. Pick the accounts by growth potential and access to the people who decide, write the plan with delivery, product and finance in the room, and review it every month. The free [account plan template](https://lowob.com/research/account-plan-template/) puts the whole plan on one page.
 
 ## Key facts
 
@@ -59,14 +59,15 @@ A **key account** is a customer your company has decided deserves extra investme
 
 Account-based marketing (ABM) points marketing and sales at a chosen set of target accounts, often before they buy anything. Account planning runs one relationship that already exists. They work in sequence: ABM gets the first contract signed, and account planning grows what comes after.
 
-The two share a habit that helps both. Each treats a single company as the unit of work and names the people inside it. If your ABM program already keeps a list of buying-group contacts for a target, carry that list into the people map when the target becomes a customer. The [ABM explainer](/research/what-is-account-based-marketing/) covers the first half.
+The two share a habit that helps both. Each treats a single company as the unit of work and names the people inside it. If your ABM program already keeps a list of buying-group contacts for a target, carry that list into the people map when the target becomes a customer. The [ABM explainer](https://lowob.com/research/what-is-account-based-marketing/) covers the first half.
 
 ## Why do key account plans fail?
 
 They fail at selection and at coordination, and Gartner's figures show both.
 
-![58% of B2B sales organizations miss quota on key accounts. Bar chart of Gartner figures: 95% of CSOs expect more growth from key accounts, 85% prioritize their returns, 58% miss quota, 46% rebuilt twice, 79% at least once, 66% cite coordination.](/assets/research/batch-c/what-is-account-planning-1.svg)
-*Chart: **lowob** RESEARCH. Source: Gartner press release, Oct 26, 2021; Gartner account growth page (undated, read Dec 13, 2026)*
+![58% of B2B sales organizations miss quota on key accounts. Bar chart of Gartner figures: 95% of CSOs expect more growth from key accounts, 85% prioritize their returns, 58% miss quota, 46% rebuilt twice, 79% at least once, 66% cite coordination.](https://lowob.com/assets/research/batch-c/what-is-account-planning-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Gartner press release, Oct 26, 2021; Gartner account growth page (undated, read Dec 13, 2026)* [Link to this chart](#figure-1)
 
 Start with the gap. In its [October 26, 2021 release](https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g), based on a survey of 69 chief sales officers (CSOs) run in August and September 2021, Gartner said 95% expected higher growth from key accounts than from other accounts, and 85% were prioritizing higher returns on key accounts in 2022. The same release says 58% of B2B sales organizations miss quota on key accounts. It doesn't attribute that 58% to the CSO survey or any other named source, so read it as a Gartner figure without a stated basis.
 
@@ -85,7 +86,7 @@ Gartner's release follows with four recommendations. They are one analyst firm's
 
 ## What goes in an account plan?
 
-Seven sections, each short enough to fit on half a page. This is **lowob**'s structure. The [account plan template](/research/account-plan-template/) lays all seven out on one page.
+Seven sections, each short enough to fit on half a page. This is **lowob**'s structure. The [account plan template](https://lowob.com/research/account-plan-template/) lays all seven out on one page.
 
 | Section | What to write | Common mistake |
 |---|---|---|
@@ -99,7 +100,7 @@ Seven sections, each short enough to fit on half a page. This is **lowob**'s str
 
 Salesforce's Trailhead module covers similar ground. Its sections include an account vision, a SWOT analysis, a section on the customer and one on competitors, and Salesforce doesn't present those as a complete list. Its example (a fictional company called Ursa Major) also has sales and marketing agree on messaging, then upload the approved messaging packet to the account plan. That habit earns its place on accounts where many people on your side talk to the customer, because everyone works from the same words.
 
-Gartner's account growth page gives three rules for the plan itself: keep it current instead of setting and forgetting it, center it on the customer's goals, and use it as the source of truth for the relationship. The last rule needs an owner for the data. Contact roles, open opportunities and renewal dates should come from your CRM, kept clean by whoever runs [revenue operations](/research/what-is-revenue-operations/), so the plan doesn't drift into a second, private database.
+Gartner's account growth page gives three rules for the plan itself: keep it current instead of setting and forgetting it, center it on the customer's goals, and use it as the source of truth for the relationship. The last rule needs an owner for the data. Contact roles, open opportunities and renewal dates should come from your CRM, kept clean by whoever runs [revenue operations](https://lowob.com/research/what-is-revenue-operations/), so the plan doesn't drift into a second, private database.
 
 ## How do you choose which accounts get a plan?
 
@@ -119,7 +120,7 @@ Score each from 1 to 5 and treat 4 or 5 as high. The four combinations get diffe
 
 Gartner's [account growth page](https://www.gartner.com/en/sales/trends/account-growth) warns against selecting on current revenue, size and future spend alone. It suggests weighing growth potential against your ability to capture it, and assessing how deep the relationship goes (senior executives or only functional contacts), the customer's willingness to partner, cross-sell potential and switching costs. It recommends a revenue threshold plus a mix of qualitative and quantitative criteria. The same page says 70% of CSOs call higher returns from key accounts a priority, which is the reason to be choosy about which accounts get the time.
 
-The longer version of this method, including how to run the scoring meeting, is in [account planning for the top twenty](/research/account-planning-for-the-top-twenty/).
+The longer version of this method, including how to run the scoring meeting, is in [account planning for the top twenty](https://lowob.com/research/account-planning-for-the-top-twenty/).
 
 ## What does a finished account plan look like?
 
@@ -163,8 +164,9 @@ Growth potential scores 5: a stated goal to consolidate four tools into one, two
 
 Relationship access depends on how you count, so pick a rule and write it down. **lowob** averages the people who must say yes to the next deal: (VP Operations 4 + CFO 1 + Head of IT 3) / 3 = 8 / 3 = 2.7, rounded to 3. The regional managers matter for the pilot, but they don't sign. Counting only the decider would give 4. Averaging all four rows, with divisions B and C at 0, gives (4 + 1 + 3 + 0) / 4 = 2.0.
 
-![Illustrative: the freight account lands in the access-plan quadrant. A 2x2 of growth potential against relationship access places the fictional freight customer at potential 5, access 3, with hollow dots at 4 and 2.0 for other rules.](/assets/research/batch-c/what-is-account-planning-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** method and worked example (fictional customer)*
+![Illustrative: the freight account lands in the access-plan quadrant. A 2x2 of growth potential against relationship access places the fictional freight customer at potential 5, access 3, with hollow dots at 4 and 2.0 for other rules.](https://lowob.com/assets/research/batch-c/what-is-account-planning-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** method and worked example (fictional customer)* [Link to this chart](#figure-2)
 
 At potential 5 and access 3, the account lands in the access-plan quadrant, and the objectives above are mostly access objectives: a CFO relationship and a foothold in division B. If you scored access on the decider alone, it would look like a full-plan account, and the CFO gap would stay hidden until the deal stalled at $250,000.
 
@@ -187,7 +189,7 @@ Re-tiering is where Gartner's fourth recommendation lives. Every six months, res
 
 The options fall into three groups: a document or spreadsheet built from a template, the account plan feature inside their CRM, or dedicated key account management software. Pick the one your account owners will open every month; a better tool nobody opens loses to a shared document.
 
-**A template.** The [account plan template](/research/account-plan-template/) is free and holds the seven sections on one page. It suits a team with a handful of key accounts and a CRM that already holds the contact and deal data.
+**A template.** The [account plan template](https://lowob.com/research/account-plan-template/) is free and holds the seven sections on one page. It suits a team with a handful of key accounts and a CRM that already holds the contact and deal data.
 
 **Salesforce Account Plans.** According to a [Salesforce Ben article by Andreea Doroftei (August 26, 2024)](https://www.salesforceben.com/get-strategic-with-salesforce-account-plans-new-winter-25-release-feature/), Salesforce released Account Plans in its Winter '25 release for the Enterprise, Performance, Unlimited and Einstein 1 Sales editions. The article describes a plan page with an opportunity dashboard (stage, potential revenue, win rate), a SWOT, fields for customer needs and market conditions, measurable objectives and a Buyer Relationship Map. That's a third-party description; Salesforce's own help page for the feature wasn't read for this page, and edition names change, so check the current editions with Salesforce before you buy. The feature fits a team that already runs on one of those editions and wants the people map tied to live opportunity data.
 
@@ -229,47 +231,52 @@ The first draft is the cheap part. A plan earns its keep in month three, when th
 ## Common questions
 
 ### What is account planning?
+
 Writing and keeping up a plan to grow one existing customer. It starts from the customer's goals, maps the people on both sides, and sets dated objectives with owners. Salesforce's Trailhead module calls the plan a living document.
 
 ### What is an account plan?
-The document account planning produces: customer goals, account vision, people map, assessment, competitive position, two to four objectives and a review log. The free [account plan template](/research/account-plan-template/) has all seven on one page.
+
+The document account planning produces: customer goals, account vision, people map, assessment, competitive position, two to four objectives and a review log. The free [account plan template](https://lowob.com/research/account-plan-template/) has all seven on one page.
 
 ### What is key account planning?
+
 Account planning for the short list of customers your company has chosen for extra investment, usually run by a key account manager. Gartner recommends choosing those accounts on enterprise-driven criteria and re-tiering them by monitoring account health.
 
 ### What should a key account plan include?
+
 The customer's goals in their own words, a map of decision-makers and influencers with strength scores, a SWOT of your position, your competitive position, two to four dated objectives with owners, and a review log.
 
 ### What is the account planning cycle?
+
 The calendar for rewriting, reviewing and re-tiering plans. No standard cycle was found; **lowob** uses an annual rewrite, a quarterly review with the customer, a monthly internal review and a re-tier every six months.
 
 ### How often should account plans be updated?
+
 Monthly for your most important accounts and at least quarterly for the rest (**lowob**'s recommendation). Gartner's undated account growth page says frequently updated plans are 3 times more likely to build customer decision confidence.
 
 ### Which accounts should get a plan?
+
 The ones with the most growth potential and enough access to the people who decide. Those aren't always the biggest spenders: Gartner found accounts chosen mainly for large spend were 51% less likely to increase spend.
 
 ### Why do key account programs fail?
+
 Mostly selection and internal coordination. Gartner's 2021 release says 58% of B2B sales organizations miss quota on key accounts, and its account growth page says 66% of key account managers find internal coordination limits their planning.
 
 ### What tools are used for account planning?
+
 A template suits a few accounts; Salesforce Account Plans, per a 2024 Salesforce Ben article, suits teams on the Enterprise, Performance, Unlimited or Einstein 1 Sales editions; dedicated software suits large programs. Choose the one your owners will open monthly.
 
 ### Is there account planning software for consumer goods?
+
 Yes. Salesforce's Consumer Goods Cloud offers "Customer Business Planning" for volume, cost, baseline and target planning per customer, with pricing on request (checked December 13, 2026).
 
 ## Next move
 
-Ask the owner of your largest account to write the customer's top three priorities in the customer's own words, then drop them into the [account plan template](/research/account-plan-template/). If they can't, ask the customer directly. For choosing which accounts deserve a plan, read [account planning for the top twenty](/research/account-planning-for-the-top-twenty/).
+Ask the owner of your largest account to write the customer's top three priorities in the customer's own words, then drop them into the [account plan template](https://lowob.com/research/account-plan-template/). If they can't, ask the customer directly. For choosing which accounts deserve a plan, read [account planning for the top twenty](https://lowob.com/research/account-planning-for-the-top-twenty/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-10) for a one-hour look at your key account list, your scoring and your first three plans. It starts with a free consultation.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-10)
 
-## Related research
-
-- [Account plan template](/research/account-plan-template/)
-- [Account planning for the top twenty](/research/account-planning-for-the-top-twenty/)
-- [What is account-based marketing?](/research/what-is-account-based-marketing/)
-- [What is revenue operations (RevOps)? Org, stack, metrics](/research/what-is-revenue-operations/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-10) for a one-hour look at your key account list, your scoring and your first three plans. It starts with a free consultation.
 
 ## Sources
 
@@ -279,6 +286,8 @@ Ask the owner of your largest account to write the customer's top three prioriti
 - [Salesforce Ben: Salesforce Account Plans, Winter '25 release feature (third-party, Aug 26, 2024)](https://www.salesforceben.com/get-strategic-with-salesforce-account-plans-new-winter-25-release-feature/)
 - [Salesforce: Consumer Goods Cloud trade promotion management](https://salesforce.com/consumer-goods/trade-promotion-management-software)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around "account planning." Stopped attributing the 58% figure to Gartner's 69-CSO survey (the release names no source for it). Used Gartner's wording for its selection advice (enterprise-driven criteria, re-tiering by account health). Labeled the 10 to 50 account scope and the review cadence as **lowob**'s view. Described Salesforce's Trailhead sections as examples rather than a full list. Dropped the CRM Magazine source, which repeated the Gartner release. Added Gartner's 85%, 70% and 10x figures and four recommendations, the scoring arithmetic and a 2x2 chart for the worked example, and new sections on the planning cycle, tools and consumer goods.
@@ -287,4 +296,9 @@ Ask the owner of your largest account to write the customer's top three prioriti
 - November 17, 2026: Figures checked.
 - August 29, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Account plan template](https://lowob.com/research/account-plan-template/)
+- [Account planning for the top twenty](https://lowob.com/research/account-planning-for-the-top-twenty/)
+- [What is account-based marketing?](https://lowob.com/research/what-is-account-based-marketing/)
+- [What is revenue operations (RevOps)? Org, stack, metrics](https://lowob.com/research/what-is-revenue-operations/)

@@ -1,20 +1,25 @@
 # Thought Leadership That Sales Can Use
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/thought-leadership-that-sales-can-use/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-18 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-18
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Thought leadership earns its cost when it changes what happens in a sales conversation, and most of it never gets there. Gartner finds confident buyers are twice as likely to report a high-quality deal, and Challenger's research attributes around half of lost deals to no decision. Both point to the same use: a firm's point of view should help a buyer decide. This piece shows how to convert one published position into five sales tools, how to feed sales evidence back into the positions, and how to measure the result by position rather than by piece.
+> Summary: Most B2B thought leadership never reaches a sales call. How to turn one position into discovery questions, a diagnostic, a business case and objection answers.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Thought leadership pays when a seller can use it in a conversation to help a buyer decide, and most of it is never used that way. The evidence on buying points to why that use matters: Gartner's 2026 survey found confident buyers were twice as likely to report a high-quality deal, and Challenger's analysis of 2.5 million sales calls found around half of lost deals ended in no decision. A published position becomes usable when it is converted into five things a seller can carry: a discovery question, a diagnostic, a business case line, an objection answer and a first step. The loop closes when what sellers hear flows back into the positions.
 
+</section>
 
 Part 9 gave each piece of content a job. Thought leadership has the hardest job of all: to change how a buyer thinks about a problem before they have decided to buy anything. That makes it the most difficult content to connect to revenue, and the easiest to cut when budgets tighten.
 
-Our explainer [What thought leadership actually is](https://lowob.com/research/what-thought-leadership-actually-is/) sets out the standard a piece has to meet: a specific claim, evidence the audience could not gather alone, a practical consequence and consistency over time. This part assumes that standard is met. Its subject is what happens next: how a position that passes the test reaches the conversations where deals are won and lost.
+The explainer [What thought leadership actually is](https://lowob.com/research/what-thought-leadership-actually-is/) sets out the standard a piece has to meet: a specific claim, evidence the audience could not gather alone, a practical consequence and consistency over time. This part assumes that standard is met. Its subject is what happens next: how a position that passes the test reaches the conversations where deals are won and lost.
 
 ## The gap between the byline and the call
 
@@ -41,8 +46,8 @@ The case for thought leadership in sales rests on how buyers decide, and the rec
 A single published position, if it meets the standard above, contains everything a seller needs. The work is to extract it into forms that fit a conversation.
 
 | Part of the position | Sales tool | Where it is used | Test of whether it works |
-| --- | --- | --- | --- |
-| The claim | A discovery question that tests whether the claim applies to this buyer | First and second meetings | The buyer answers with specifics, not a polite yes |
+|---|---|---|---|
+| The claim | A discovery question that tests whether the claim applies to this buyer | First and second meetings | The buyer answers with specifics, beyond a polite yes |
 | The evidence | A diagnostic the buyer can run on their own numbers | Between meetings, often shared internally | The buyer comes back with a result |
 | The consequence | One line for the business case, with the cost of inaction | Proposal and sponsor's internal pitch | The line appears in the buyer's own documents |
 | The disagreement | An answer to the most likely objection | Whenever a skeptic joins the buying group | The objection stops recurring |
@@ -62,43 +67,34 @@ None of those needs a new piece of content. All of them need someone to do the e
 
 The loop has to run both ways. Positions written from the marketing team's view of the market drift away from what buyers actually say. Positions written from sales evidence stay close to it.
 
-Win-loss evidence is the best source, and it routinely surprises firms. In a 2026 interview published by Showpad, the co-chief executive of win-loss provider Clozd cited its research finding that 85% of CRM loss reasons did not match what buyers said drove their decision, and that 77% of the factors that influenced decisions never came up in sales conversations. Those are vendor figures and should be read as such, but the direction matches the experience of most firms that interview buyers. Our explainer on [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) covers how to run the interviews.
+Win-loss evidence is the best source, and it routinely surprises firms. In a 2026 interview published by Showpad, the co-chief executive of win-loss provider Clozd cited its research finding that 85% of CRM loss reasons did not match what buyers said drove their decision, and that 77% of the factors that influenced decisions never came up in sales conversations. Those are vendor figures and should be read as such, but the direction matches the experience of most firms that interview buyers. The explainer on [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) covers how to run the interviews.
 
 | Input | Who supplies it | How often | What it changes |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Questions buyers ask that the firm cannot yet answer well | Sellers | Weekly, in pipeline review | Candidate topics for new positions |
 | Objections that recur | Sellers and sales leadership | Monthly | The objection answer, or the position itself |
 | Win-loss interview themes | Whoever runs win-loss | Quarterly | Which positions to strengthen, retire or start |
 | Language buyers use for the problem | Call notes and recordings | Ongoing | The words the position and its tools use |
 
-The [founder interview method](https://lowob.com/research/founder-interview-content-engine/) we have described elsewhere is one way to turn this evidence into publishable positions. The point here is the direction of flow: sales evidence in, positions out, tools back to sales.
+The [founder interview method](https://lowob.com/research/founder-interview-content-engine/) described elsewhere is one way to turn this evidence into publishable positions. The point here is the direction of flow: sales evidence in, positions out, tools back to sales.
 
 Each position should sit in a single ledger with its claim, its evidence, its five tools, its owner and its review date. When a position changes, the tools change with it, and the change is recorded like any other commercial decision. That is the practical answer to Gartner's 69% inconsistency figure: one source for what the firm believes, read by marketing and sales alike.
 
-## Measuring by position, not by piece
+## Measuring by position across pieces
 
 Measuring thought leadership by the piece leads back to impressions. Measuring by the position, across every piece and tool that carries it, connects it to deals.
 
 Four signals do most of the work. **Use:** the share of open opportunities where a seller used one of the position's tools, taken from the CRM. **Echo:** whether buyers repeat the position's language in their own emails, briefs or requests for proposal, which is the clearest evidence that it shaped their thinking. **Progression:** whether opportunities where the diagnostic was run moved through the next stage faster. **No-decision rate:** whether deals where the position was used stall less often than those where it was not.
 
-Volumes will be small and the comparison is not a controlled test, so read these over two or three quarters as direction. Part 10 sets out what it would take to test them properly. The aim is modest: to know which positions sellers use and which buyers repeat, so that the next position is chosen on evidence. Our piece [Dissent is the data you are throwing away](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) makes the related case for recording the objections, not just the agreements.
+Volumes will be small and the comparison is not a controlled test, so read these over two or three quarters as direction. Part 10 sets out what it would take to test them properly. The aim is modest: to know which positions sellers use and which buyers repeat, so that the next position is chosen on evidence. The piece [Dissent is the data you are throwing away](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) makes the related case for recording the objections alongside the agreements.
 
 Illustrative example: one position, five tools
 
-Decision
-:   Convert the firm's best-performing published position into a discovery question, a buyer-run diagnostic, a business case line, an objection answer and a mutual plan step, and track use in the CRM for two quarters.
-
-Reason and owner
-:   Sellers shared the article but never used it in meetings, and win-loss interviews showed deals stalling at the sponsor's internal pitch. Owned by the head of marketing, with two senior sellers testing each tool before release.
-
-What changed
-:   The diagnostic became the most attached asset in mid-stage deals, buyers began quoting its result in their own business cases, and two objection answers were rewritten after the first quarter.
-
 Illustrative: a composite of a mid-size B2B advisory and services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Aim at the decision.** A point of view should help the buyer decide, not just admire the firm.
+- **Aim at the decision.** A point of view should help the buyer decide. Admiration for the firm is a side effect.
 - **Extract five tools.** Question, diagnostic, business case line, objection answer and first step.
 - **Build tools that travel.** The diagnostic reaches the buying group members the seller never meets.
 - **Run the loop both ways.** Sales evidence and win-loss themes should choose the next position.
@@ -133,19 +129,29 @@ Buyers stall when they are unsure the problem is real, which approach fits or wh
 
 Sales supplies the questions, objections and buyer language that choose and shape each position; marketing turns positions into tools; both work from a single ledger of what the firm believes.
 
+## In the news
+
+- November 9, 2026 · Edelman [Edelman and LinkedIn on What Executives Do With Thought Leadership](https://lowob.com/news/edelman-linkedin-thought-leadership-2026/) The 2026 Edelman-LinkedIn B2B thought leadership report: 1,135 executives, 84% summarize it with AI, 89% share it privately. What B2B teams should change.
+
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
+
 ## Sources and notes
 
-- [Gartner, 67% of B2B buyers prefer a rep-free experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), 9 March 2026. Survey of 646 B2B buyers, August to September 2025.
-- [Gartner, 61% of B2B buyers prefer a rep-free buying experience](https://gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), 25 June 2025. Survey of 632 B2B buyers.
-- [Gartner, 77% of sellers struggle to complete their assigned tasks efficiently](https://www.gartner.com/en/newsroom/press-releases/2023-11-02-gartner-survey-finds-77-percent-of-sellers-struggle-to-complete-their-assigned-tasks-efficiently), 2 November 2023. Surveys of 501 sellers and 213 sales leaders.
+- [Gartner, 67% of B2B buyers prefer a rep-free experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 9, 2026. Survey of 646 B2B buyers, August to September 2025.
+- [Gartner, 61% of B2B buyers prefer a rep-free buying experience](https://gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), June 25, 2025. Survey of 632 B2B buyers.
+- [Gartner, 77% of sellers struggle to complete their assigned tasks efficiently](https://www.gartner.com/en/newsroom/press-releases/2023-11-02-gartner-survey-finds-77-percent-of-sellers-struggle-to-complete-their-assigned-tasks-efficiently), November 2, 2023. Surveys of 501 sellers and 213 sales leaders.
 - [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/). Analysis of 2.5 million recorded sales calls, 2020; Challenger sells sales training.
-- [6sense via Business Wire, 2024 Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), 9 October 2024. Vendor research; 6sense sells account-based marketing software.
+- [6sense via Business Wire, 2024 Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), October 9, 2024. Vendor research; 6sense sells account-based marketing software.
 - [Edelman and LinkedIn, 2025 B2B Thought Leadership Impact Report](https://www.edelman.com/expertise/business-marketing/2025-b2b-thought-leadership-report), 2025. Survey of nearly 2,000 global professionals; commissioned by LinkedIn, which sells B2B advertising; fielding dates not stated on the page.
-- [Edelman, The Rise of the Hidden Buyer](https://www.edelman.com/index.php/insights/hidden-buyer-b2b), 26 June 2025. Agency summary of the same study; source of the hidden-buyer percentages; self-reported attitudes, not observed behaviour.
-- [Showpad, What buyer win-loss interviews reveal about the sales execution gap](https://www.showpad.com/blog/what-buyer-win-loss-interviews-reveal-about-the-sales-execution-gap), 21 August 2026. Vendor interview with a win-loss vendor; figures are Clozd's proprietary research and not independently verified.
-- [Forrester, The Great Sales Content Disconnect](https://www.forrester.com/blogs/the-great-sales-content-disconnect), 20 April 2022. Analyst blog; underlying sample not stated.
-- [Forrester, The State Of Business Buying, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), 4 December 2024. Press release; sample size not stated.
+- [Edelman, The Rise of the Hidden Buyer](https://www.edelman.com/index.php/insights/hidden-buyer-b2b), June 26, 2025. Agency summary of the same study; source of the hidden-buyer percentages; self-reported attitudes, with no observed behavior.
+- [Showpad, What buyer win-loss interviews reveal about the sales execution gap](https://www.showpad.com/blog/what-buyer-win-loss-interviews-reveal-about-the-sales-execution-gap), August 21, 2026. Vendor interview with a win-loss vendor; figures are Clozd's proprietary research and not independently verified.
+- [Forrester, The Great Sales Content Disconnect](https://www.forrester.com/blogs/the-great-sales-content-disconnect), April 20, 2022. Analyst blog; underlying sample not stated.
+- [Forrester, The State Of Business Buying, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 4, 2024. Press release; sample size not stated.
 - The five-tool table, the feedback table, the worked position and the example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Aug 18, 2026: First published.
 
 ## Related research
 
@@ -159,4 +165,6 @@ Sales supplies the questions, objections and buyer language that choose and shap
 
 Pick the published position your sellers mention most and write its discovery question and diagnostic this week. Give both to two senior sellers, ask them to use each in one meeting, and rewrite whatever they could not say out loud.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,14 +1,25 @@
 # The Website Nobody Has to Ticket
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Growth*
+Source: https://lowob.com/research/renewal-season/10-ai-site-builders/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Updated: 2026-12-13
+Function: Growth
 
-*[Renewal Season](/research/renewal-season/) · Chapter 10 of 25 · Part II: Front office*
+> Summary: Prompt-built sites and apps grew faster than any website builder before them. When Lovable, Framer, Webflow or Squarespace fits, and what breaks after launch.
+
+<section id="answer">
+
+**In short:** Prompt-to-site builders grew faster than any website platform before them. Lovable passed a $600 million revenue run rate in September 2026 at a $13.3 billion valuation, and apps built on it draw more than 900 million visits a month. Webflow, Squarespace, Wix and Framer answered with AI builders of their own. AI builders are fastest for landing pages, prototypes and small apps; established platforms still lead on content management, SEO structure and the edits a marketing team makes every week. Decide by who edits the site after launch.
+
+</section>
+
+*[Renewal Season](https://lowob.com/research/renewal-season/) · Chapter 10 of 25 · Part II: Front office*
 
 The campaign was ready on Monday. The landing page was scheduled for the third week, behind two other requests in the web team's queue. On Tuesday, Sam's product manager described the page to an AI builder in four sentences, connected a form and a payment link, and published it before lunch. On Wednesday, the website platform renewal arrived, along with a question nobody had asked before: why does Halden need a web queue at all?
 
 *Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
-
-**IN SHORT:** Prompt-to-site builders grew faster than any website platform before them. Lovable passed a $600 million revenue run rate in September 2026 at a $13.3 billion valuation, and apps built on it draw more than 900 million visits a month. Webflow, Squarespace, Wix and Framer answered with AI builders of their own. AI builders are fastest for landing pages, prototypes and small apps; established platforms still lead on content management, SEO structure and the edits a marketing team makes every week. Decide by who edits the site after launch.
 
 **If you already know this:** the risks are in "What breaks after launch." The decision is in "Switch, stay or stack."
 
@@ -17,11 +28,11 @@ The campaign was ready on Monday. The landing page was scheduled for the third w
 | Fact | As of | Source |
 |---|---|---|
 | Lovable raised $400 million at a $13.3 billion valuation, double its valuation eight months earlier | Aug 2026 | [VKTR](https://www.vktr.com/ai-platforms/lovable-raises-400-million-at-133-billion-valuation/) |
-| Lovable's run-rate revenue passed $600 million by 24 September 2026, up from $200 million in late 2025 | Sep 2026 | [Value Add VC](https://valueaddvc.com/blog/lovable-vibe-coding-app-builder-company-deep-dive) |
-| More than 70 million projects created; Lovable-built apps get over 900 million visits a month; used at nearly two-thirds of the Fortune 500 | Aug 2026 | [AI Magazine](https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr) |
+| Lovable's run-rate revenue passed $600 million by September 24, 2026, up from $200 million in late 2025 | Sep 2026 | [Value Add VC](https://valueaddvc.com/blog/lovable-vibe-coding-app-builder-company-deep-dive) |
+| More than 60 million projects created and over 900 million visits a month to Lovable-built apps (Lovable); used at nearly two-thirds of the Fortune 500 (AI Magazine) | Aug 2026 | [Lovable](https://lovable.dev/en/blog/series-c), [AI Magazine](https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr) |
 | Webflow's AI site builder now generates multi-page sites with structure, styles and animations | Feb 2026 | [Webflow](https://webflow.com/updates/ai-site-builder-evolved) |
 
-![Lovable's run rate: $100 million in July 2025, $200 million in November 2025, $400 million in February 2026 and more than $600 million in September 2026.](/assets/research/saas/rs-10-1.svg)
+![Lovable's run rate: $100 million in July 2025, $200 million in November 2025, $400 million in February 2026 and more than $600 million in September 2026.](https://lowob.com/assets/research/saas/rs-10-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: VKTR; DEV Community; Value Add VC (2026).* [Link to this chart](#figure-1)
 
@@ -46,7 +57,7 @@ Every established builder shipped AI.
 - **Framer** positions itself as the place to keep an AI-generated site editable on a canvas, with CMS, SEO and hosting in one workflow ([Framer](https://framer.com/compare/)).
 - **Wix and Canva** added AI builders to huge existing user bases; Sacra notes Canva has pushed AI website creation to more than 10 million monthly users ([Sacra](https://sacra.com/chat/h/65801e10-3669-408e-b86f-912bb29b62b8/)).
 
-![Webflow, Squarespace, Framer, Wix and Canva all shipped AI site builders in 2026.](/assets/research/saas/rs-10-2.svg)
+![Webflow, Squarespace, Framer, Wix and Canva all shipped AI site builders in 2026.](https://lowob.com/assets/research/saas/rs-10-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: Webflow; productgrowth.in; Squarespace; Framer; Sacra.* [Link to this chart](#figure-2)
 
@@ -54,10 +65,9 @@ Every established builder shipped AI.
 
 AI builders are fastest on day one. These problems show up on day ninety.
 
-![Five problems after launch: ongoing edits, SEO structure, ownership, security and cost.](/assets/research/saas/rs-10-3.svg)
+![Five problems after launch: ongoing edits, SEO structure, ownership, security and cost.](https://lowob.com/assets/research/saas/rs-10-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: lowob RESEARCH; Lovable.* [Link to this chart](#figure-3)
-
 
 The last point comes from the vendor itself: Lovable's guide notes that its agent mode uses variable credits based on task complexity, making costs less predictable than fixed plans ([Lovable](https://lovable.dev/ja/guides/squarespace-alternatives)).
 
@@ -80,7 +90,7 @@ The last point comes from the vendor itself: Lovable's guide notes that its agen
 
 Halden renewed its website platform for the main site and its content, and approved an AI builder for campaign pages and prototypes, on company accounts, with a monthly credit cap and a security checklist before anything collects data. The web queue for landing pages went from three weeks to a day. Pages were the easy part; the next chapter is about what happens when the same speed reaches outbound sales.
 
-## What we'd do
+## What **lowob** would do
 
 1. Separate your web requests into the main site and short-lived pages.
 2. Let non-engineers build short-lived pages on an AI builder, on company accounts only.
@@ -88,7 +98,9 @@ Halden renewed its website platform for the main site and its content, and appro
 4. Require a data and security check before any generated page collects personal data or payments.
 5. Set a monthly credit cap and review it after the first two months.
 
-> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch10) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](https://lowob.com/contact/?offer=read&source=renewal-ch10) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+The [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) turns your contract list into a keep, rent-short or replace call, with a calendar of notice dates. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -103,10 +115,6 @@ Building software by describing what you want in plain language to an AI tool, w
 ### Are AI-built websites good for SEO?
 
 They can be, if titles, structured data, sitemaps and page structure are controlled. Check those before publishing; generated apps don't always include them by default.
-
-## Next move
-
-Need pages that convert once they're live? **lowob** [REACH](/reach/) runs the ads behind them. Mapping your whole stack? Use the free [2027 stack builder](/synapse/stack/). Building a site builder? [Suggest it for review](/contact/?offer=review&source=renewal-ch10).
 
 ## Sources and notes
 
@@ -123,3 +131,16 @@ Need pages that convert once they're live? **lowob** [REACH](/reach/) runs the a
 - [Sacra: Bundled AI threat to Framer](https://sacra.com/chat/h/65801e10-3669-408e-b86f-912bb29b62b8/)
 - [Product Hunt: Webflow AI site builder](https://www.producthunt.com/p/webflow/webflow-ai-site-builder?page=2)
 - Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.
+
+## Changelog
+
+- December 13, 2026: Lovable project count corrected to more than 60 million, from Lovable's own Series C post (August 12, 2026).
+- Dec 9, 2026: First published.
+
+## Next move
+
+Need pages that convert once they're live? **lowob** [REACH](https://lowob.com/reach/) runs the ads behind them. Mapping your whole stack? Use the free [2027 stack builder](https://lowob.com/synapse/stack/). Building a site builder? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch10).
+
+[REACH](https://lowob.com/reach/)
+
+[2027 stack builder](https://lowob.com/synapse/stack/)

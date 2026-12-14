@@ -1,23 +1,33 @@
 # Membership Is the Job
 
 Source: https://lowob.com/research/membership-is-the-job/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-17 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-17
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: A media audience is a list until it becomes a membership: people who pay, show up, contribute and refer. With only 17% paying for online news across 20 markets in 2026, membership has to offer more than access. Build it on sourcing, peer amplification and peer value, keep it on channels you control, and measure it monthly like a business line.
+> Summary: A media audience is a list until it is a membership; build the membership on sourcing, amplification and peer value, then measure it like a business line.
+
+<section id="answer">
 
 A media audience is a list until it is a membership. Build the membership on sourcing, amplification and peer value, then measure it like a business line. The market makes the case: the Reuters Institute's 2026 Digital News Report found 17% of people across 20 paywall-heavy markets paid for online news, flat on the year, and reach of publishers' own sites and apps down 12 percentage points since 2021.
 
-This is the media chapter of our [guide to building a community that lasts](https://lowob.com/research/building-a-community-that-lasts/).
+</section>
+
+![Steps: Recruit from the list. Subscribers, followers, opens and downloads are the pool a community is recruited from.; Ask for the three contributions. Sourcing, peer amplification and peer value, explicitly.; Run rituals. A weekly call or a Monday members' thread is the mechanism for peer value.; Report like a business line.](https://lowob.com/assets/research/visuals/membership-is-the-job-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+This is the media chapter of the [guide to building a community that lasts](https://lowob.com/research/building-a-community-that-lasts/).
 
 ## The number that is not a community
 
 Media founders report audience numbers because they are easy to count. Subscribers, followers, opens, downloads. None of these are a community. A community is a set of people with a relationship to you and to each other.
 
-Our piece [An audience is not a business](https://lowob.com/research/an-audience-is-not-a-business/) made the point that an audience does not pay the bills on its own. The same logic applies here. An audience is not a community either. It is the pool you recruit a community from.
+The piece [Turning an Audience Into a Media Business](https://lowob.com/research/an-audience-is-not-a-business/) made the point that an audience does not pay the bills on its own. The same logic applies here. An audience is not a community either. It is the pool you recruit a community from.
 
-[Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) defined community as a job with an owner, a budget and a measure. In media the job is membership. The output is people who pay, show up, contribute and refer. If a person does none of those four things, they are a reader, not a member.
+[Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/) defined community as a job with an owner, a budget and a measure. In media the job is membership. The output is people who pay, show up, contribute and refer. If a person does none of those four things, they are a reader.
 
 The pool is harder to convert than it was. The Reuters Institute surveyed 97,520 people in 48 markets for its 2026 report. Across the 20 markets where paywalls are common, 17% paid for online news, with falls of four points in the US and six in Austria. Most payers (81%) cited direct benefits, but 46% also gave values-based reasons, such as supporting journalism. The Membership Puzzle Project, a research collaboration between NYU's Jay Rosen and De Correspondent that ran from 2017 to 2021, defined membership as "a social contract between a news organization and the community it serves", in which members give time, money and ideas. Its review of nearly 100 membership models concluded that "no one has ever become an enthusiastic member of a commodity news site."
 
@@ -40,19 +50,19 @@ Expect the contributions to come from a few. Participation research consistently
 Four decisions, made deliberately.
 
 | Decision | What to decide | What goes wrong without it |
-| --- | --- | --- |
+|---|---|---|
 | What is behind the wall | Things that depend on trust: data, source documents, the editor's working notes, members' questions to each other | The wall becomes a paywall on content readers can get elsewhere |
-| Rituals | A fixed time when members expect each other: a weekly call with an agenda, a Monday thread, an annual gathering | No peer value; members meet the content, not each other |
+| Rituals | A fixed time when members expect each other: a weekly call with an agenda, a Monday thread, an annual gathering | No peer value; members meet the content and never each other |
 | Recognition | Contributors named in the work; access to the editor that readers do not get | The people doing the sourcing stop doing it |
 | A members' council | Six to ten members, rotating, meeting quarterly | Drift goes unnoticed and recruitment has no advocates |
 
-Keep the public layer strong enough to recruit from. Rituals are the mechanism for peer value: without them, the wall is just a paywall. An annual gathering can be twenty people in a borrowed room. Recognition costs attention, not money, and it is the cheapest retention tool you have. The council tells you what the membership wants and when you have drifted, and its members become your first recruiters, because the role gives them something to say about you.
+Keep the public layer strong enough to recruit from. Rituals are the mechanism for peer value: without them, the wall is just a paywall. An annual gathering can be twenty people in a borrowed room. Recognition costs attention rather than money, and it is the cheapest retention tool you have. The council tells you what the membership wants and when you have drifted, and its members become your first recruiters, because the role gives them something to say about you.
 
 ## The first hundred for media
 
 [The first hundred](https://lowob.com/research/the-first-hundred/) argued that the first hundred people set the shape of everything after. For media, the test is simple. The first hundred members are the hundred readers whose job titles you would put in the sponsor deck.
 
-That means recruiting by name, not by funnel. List the hundred. Write to each one. Tell them what the membership is for and why they specifically are on the list. Expect to do this yourself, because nobody else can. The composition of the first hundred becomes your pitch to sponsors later. It also becomes the peer value for the next hundred. Get the roles right before you get the number up.
+That means recruiting people by name, one at a time. List the hundred. Write to each one. Tell them what the membership is for and why they specifically are on the list. Expect to do this yourself, because nobody else can. The composition of the first hundred becomes your pitch to sponsors later. It also becomes the peer value for the next hundred. Get the roles right before you get the number up.
 
 ## Owned channels only
 
@@ -65,17 +75,17 @@ The Reuters Institute data shows why. Social and video networks, at 54%, are now
 Four numbers, reported monthly, replacing the audience numbers you report now.
 
 | Measure | What it tells you |
-| --- | --- |
+|---|---|
 | Member retention | Whether the wall and the rituals are worth paying for |
 | Contribution rate | Share of members who sourced, posted or asked in the period |
 | Member referrals | New members who were introduced by an existing one |
 | Paid revenue from referring members | Whether peer value is funding the business |
 
-The last one matters most. If a growing share of paid revenue comes from members who brought someone, the membership is working. If it stays flat while the list grows, you have a newsletter with a paywall. [Stop reporting reach](https://lowob.com/research/stop-reporting-reach/) covers why reach reporting hides this, and our explainer on [customer churn](https://lowob.com/research/what-is-customer-churn/) sets out how to calculate the retention figure consistently.
+The last one matters most. If a growing share of paid revenue comes from members who brought someone, the membership is working. If it stays flat while the list grows, you have a newsletter with a paywall. [Stop reporting reach](https://lowob.com/research/stop-reporting-reach/) covers why reach reporting hides this, and the explainer on [customer churn](https://lowob.com/research/what-is-customer-churn/) sets out how to calculate the retention figure consistently.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Recruit from the list.** Subscribers, followers, opens and downloads are the pool a community is recruited from, not the community.
+- **Recruit from the list.** Subscribers, followers, opens and downloads are the pool a community is recruited from.
 - **Ask for the three contributions.** Sourcing, peer amplification and peer value, explicitly.
 - **Run rituals.** A weekly call or a Monday members' thread is the mechanism for peer value.
 - **Report like a business line.** Retention, contribution rate, referrals and revenue from referring members, monthly.
@@ -100,16 +110,20 @@ No. A social platform group is fine for recruiting, but members should live on e
 
 ## Sources and notes
 
-- [Reuters Institute, Digital News Report 2026: executive summary](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), 16 June 2026. Online survey of 97,520 people in 48 markets; payment figures are for 20 markets with common paywalls.
+- [Reuters Institute, Digital News Report 2026: executive summary](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), June 16, 2026. Online survey of 97,520 people in 48 markets; payment figures are for 20 markets with common paywalls.
 - [Membership Puzzle Project, The Membership Guide](https://membershippuzzle.org/), project ran 2017 to 2021. Research collaboration of NYU and De Correspondent; practitioner guidance and case studies.
-- [Jay Rosen and Gonzalo del Peon, What your site can learn from our database of nearly 100 membership models](https://membershippuzzle.org/what-your-site-can-learn/), 5 October 2017. Qualitative review; not a survey.
-- [van Mierlo, The 1% Rule in Four Digital Health Social Networks, Journal of Medical Internet Research](https://www.jmir.org/2014/2/e33/), 4 February 2014. Peer-reviewed; health networks, not media memberships.
+- [Jay Rosen and Gonzalo del Peon, What your site can learn from our database of nearly 100 membership models](https://membershippuzzle.org/what-your-site-can-learn/), October 5, 2017. Qualitative review; not a survey.
+- [van Mierlo, The 1% Rule in Four Digital Health Social Networks, Journal of Medical Internet Research](https://www.jmir.org/2014/2/e33/), February 4, 2014. Peer-reviewed; the subjects were health networks, so read across to media memberships with care.
 - The design and measurement tables are **lowob**'s framework.
+
+## Changelog
+
+- Jul 17, 2026: First published.
 
 ## Related research
 
 - [Building a Community That Lasts: The Complete Guide](https://lowob.com/research/building-a-community-that-lasts/)
-- [An Audience Is Not a Business](https://lowob.com/research/an-audience-is-not-a-business/)
+- [Turning an Audience Into a Media Business](https://lowob.com/research/an-audience-is-not-a-business/)
 - [What Is Customer Churn?](https://lowob.com/research/what-is-customer-churn/)
 - [Content With a Job](https://lowob.com/research/content-with-a-job/)
 - [Audience vs Community: What Actually Makes the Difference?](https://lowob.com/research/community-vs-audience/)
@@ -118,4 +132,6 @@ No. A social platform group is fine for recruiting, but members should live on e
 
 List the hundred readers whose job titles you would put in a sponsor deck. Write to the first ten this week, telling each what the membership is for and why they are on the list.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -7,7 +7,7 @@ Published: 2026-11-30
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: A reference list of 100 fintech and payments companies for 2027, grouped into 12 categories from card networks and stablecoin issuers to billing tools and agent payment protocols. Each category opens with what it does, what changed in 2026 and three tests for choosing, and each entry has a dated figure, its owner after 2026's deals, and when to choose or skip it. Six listed companies changed owner in 2026, including Brex, which Capital One bought for $5.15B on April 7. Stripe's tender offer valued it at $159B in February. The list is grouped, numbered for reference only, and is not investment advice.
+> Summary: 100 fintech and payments companies for 2027 in 12 groups, each with a dated figure, its owner after 2026 deals, and when to pick it. Sortable table and CSV.
 
 <section id="answer">
 
@@ -17,7 +17,7 @@ Function: Distribution
 
 **IN SHORT:** Stripe's February tender offer valued it at $159B, and in 2025 businesses on Stripe moved $1.9 trillion, up 34% ([Stripe](https://stripe.com/newsroom/news/stripe-2025-update)). The ownership map moved more than the valuations did. Stripe completed Metronome on January 14, Capital One completed Brex on April 7, and Adyen completed Orb on July 1. If you buy from any of the six companies that changed hands, check that your contract still fits its new owner. Every one of the 100 entries now carries a dated figure and a source, and 27 were rechecked on December 13, 2026.
 
-*If you already know this:* skip to the [sortable table](#all-100-at-a-glance), or download the [CSV](/data/top100/top-100-fintech-companies-2027.csv). Its status column shows which entries were rechecked on December 13 and which still carry the November 30 check.
+*If you already know this:* skip to the [sortable table](#all-100-at-a-glance), or download the [CSV](https://lowob.com/data/top100/top-100-fintech-companies-2027.csv). Its status column shows which entries were rechecked on December 13 and which still carry the November 30 check.
 
 ## Key facts
 
@@ -46,15 +46,17 @@ Incumbents bought the new rails, private marks rose for the leaders, and the rul
 | Listings | 1 | BitGo; Kraken now plans to list no earlier than Q2 2027 |
 | Shutdowns found | 0 | Binance left the EU market after its October hack |
 
-![Six companies on this list changed owner in 2026. Timeline of completed acquisitions: Metronome by Stripe January 14, Brex by Capital One April 7, Orb, m3ter and Reap on July 1, BVNK by Mastercard on August 3.](/assets/research/batch-e/top-100-fintech-companies-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: Stripe, Capital One, Adyen, Salesforce, Finance Magnates, Mastercard (checked November 30 and December 13, 2026)*
+![Six companies on this list changed owner in 2026. Timeline of completed acquisitions: Metronome by Stripe January 14, Brex by Capital One April 7, Orb, m3ter and Reap on July 1, BVNK by Mastercard on August 3.](https://lowob.com/assets/research/batch-e/top-100-fintech-companies-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Stripe, Capital One, Adyen, Salesforce, Finance Magnates, Mastercard (checked November 30 and December 13, 2026)* [Link to this chart](#figure-1)
 
 Three of the six are billing companies, and July 1 alone moved three owners. Only one of the six has a published price: Capital One paid $5.15B for Brex, nearly 60% below Brex's 2021 valuation of $12.3B, per [Banking Dive](https://www.bankingdive.com/news/capital-one-acquire-brex-5-billion-fintech/810335/). Mastercard agreed in March to pay up to $1.8B for BVNK and closed without disclosing final terms.
 
 The listed companies that reported in the last two months mostly grew. Figure, Upstart and Navan grew a headline measure by 40% or more. Expensify was the exception, with revenue down 6% in its third quarter.
 
-![Expensify was the only checked company to shrink year over year. Growth in each company's latest quarter: Figure loan volume up 135%, Upstart originations 44%, Navan revenue 40%, Pagaya 29%, eToro 18%, BILL 13%, Expensify revenue down 6%.](/assets/research/batch-e/top-100-fintech-companies-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: company results releases for Figure, Upstart, Navan, Pagaya, eToro, BILL and Expensify, read December 13, 2026*
+![Expensify was the only checked company to shrink year over year. Growth in each company's latest quarter: Figure loan volume up 135%, Upstart originations 44%, Navan revenue 40%, Pagaya 29%, eToro 18%, BILL 13%, Expensify revenue down 6%.](https://lowob.com/assets/research/batch-e/top-100-fintech-companies-2027-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: company results releases for Figure, Upstart, Navan, Pagaya, eToro, BILL and Expensify, read December 13, 2026* [Link to this chart](#figure-2)
 
 Read the chart as direction only. Each bar uses the company's own headline measure, and Figure's 135% includes $677M of volume from Kiavi, which earlier quarters did not count.
 
@@ -80,20 +82,17 @@ A company is included if it shapes how money moves, is stored, lent or checked i
 
 **Exclusions.** Traditional banks and insurers unless they made a 2026 fintech move; companies that could not be confirmed as operating; and anyone **lowob** advises. Nobody paid to be included, inclusion is not an endorsement, and nothing here is investment, legal or tax advice.
 
-Crypto networks and tokens are covered in the [Top 100 crypto projects](/research/top-100-crypto-projects-2027/); AI billing and payment rails also appear in the [Top 100 AI companies](/research/top-100-ai-companies-2027/).
+Crypto networks and tokens are covered in the [Top 100 crypto projects](https://lowob.com/research/top-100-crypto-projects-2027/); AI billing and payment rails also appear in the [Top 100 AI companies](https://lowob.com/research/top-100-ai-companies-2027/).
 
-![71 of 100 entries were rechecked on December 13, 2026. Stacked bars per category showing entries rechecked on December 13 and entries carrying the November 30 check.](/assets/research/batch-e/top-100-fintech-companies-2027-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** RESEARCH dataset for this list, December 13, 2026*
+![71 of 100 entries were rechecked on December 13, 2026. Stacked bars per category showing entries rechecked on December 13 and entries carrying the November 30 check.](https://lowob.com/assets/research/batch-e/top-100-fintech-companies-2027-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** RESEARCH dataset for this list, December 13, 2026* [Link to this chart](#figure-3)
 
 Neobanks (11 of 11), spend management (9 of 9) and banking infrastructure (3 of 3) are now fully rechecked. Most of the 29 entries still on the November 30 check are dated events, such as launches, IPO prices and quarterly results, and the March 2027 review rechecks them. Klarna and Coinbase keep their November 30 figures: the December Dealroom marks for both look wrong for listed companies and need a manual check.
-
-<a id="all-100-at-a-glance"></a>
 
 ## All 100 at a glance
 
 Every entry in one table, with its key figure, the date of that figure, its owner after 2026's deals and its status. Click a column to sort it; click a name to jump to the entry.
-
-<section class="lowob-sortable" data-csv="/data/top100/top-100-fintech-companies-2027.csv">
 
 | # | Company | Category | Key figure | As of | Owner after 2026 deals | Status |
 |---|---|---|---|---|---|---|
@@ -107,7 +106,7 @@ Every entry in one table, with its key figure, the date of that figure, its owne
 | 8 | [Worldpay](#8-worldpay) | Payments and acquiring | $24B (Dealroom, listed as private) | Dec 2026 | Confirm current owner before signing | Rechecked Dec 13, 2026 |
 | 9 | [Toast](#9-toast) | Payments and acquiring | $19B (Dealroom) | Dec 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 10 | [Mastercard](#10-mastercard) | Payments and acquiring | Completed BVNK acquisition on August 3, 2026 (agreed at up to $1.8B) | Aug 3, 2026 | No 2026 change found; buyer of BVNK (Aug 2026) | Rechecked Dec 13, 2026 |
-| 11 | [Visa](#11-visa) | Payments and acquiring | Card spec for Stripe&#x27;s Machine Payments Protocol | Mar 2026 | No 2026 change found | Checked Nov 30, 2026 |
+| 11 | [Visa](#11-visa) | Payments and acquiring | Card spec for Stripe's Machine Payments Protocol | Mar 2026 | No 2026 change found | Checked Nov 30, 2026 |
 | 12 | [Corpay](#12-corpay) | Payments and acquiring | $38B (Dealroom) | Dec 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 13 | [Circle](#13-circle) | Stablecoin infrastructure | Q3 2026 distribution costs $409.2M against $657.6M reserve income | Q3 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 14 | [Tether](#14-tether) | Stablecoin infrastructure | USDT about 61% of the stablecoin market (Token Terminal via Crypto Briefing) | Dec 10, 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
@@ -120,12 +119,12 @@ Every entry in one table, with its key figure, the date of that figure, its owne
 | 21 | [Kast](#21-kast) | Stablecoin infrastructure | $80M Series A | Mar 2026 | No 2026 change found | Checked Nov 30, 2026 |
 | 22 | [ARQ (formerly DolarApp)](#22-arq-formerly-dolarapp) | Stablecoin infrastructure | $70M raise | Mar 2026 | No 2026 change found | Checked Nov 30, 2026 |
 | 23 | [Reap (Kraken)](#23-reap-kraken) | Stablecoin infrastructure | Kraken closed acquisition | Jul 1, 2026 | Kraken (Payward), since Jul 2026 | Checked Nov 30, 2026 |
-| 24 | [Anchorpoint Financial](#24-anchorpoint-financial) | Stablecoin infrastructure | One of Hong Kong&#x27;s first two licensed issuers | Apr 10, 2026 | No 2026 change found | Checked Nov 30, 2026 |
+| 24 | [Anchorpoint Financial](#24-anchorpoint-financial) | Stablecoin infrastructure | One of Hong Kong's first two licensed issuers | Apr 10, 2026 | No 2026 change found | Checked Nov 30, 2026 |
 | 25 | [Revolut](#25-revolut) | Neobanks and digital banks | $115B valuation, confirmed by Revolut on November 4, 2026 | Nov 4, 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 26 | [Nubank](#26-nubank) | Neobanks and digital banks | $64B (Dealroom); about $115B (The Finanser) | Nov 2026; Jun 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 27 | [Chime](#27-chime) | Neobanks and digital banks | $13B (Dealroom); listed 2025 | Nov 30, 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 28 | [Monzo](#28-monzo) | Neobanks and digital banks | $5.9B (Dealroom); in early sale talks with Nubank at a reported £8B to £10B (Sky News via City A.M., September 26, 2026) | Dec 2026; Sep 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
-| 29 | [Starling](#29-starling) | Neobanks and digital banks | About £1.7B implied by the founder&#x27;s final stake sale (Sky News via IBTimes UK) | Oct 21, 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
+| 29 | [Starling](#29-starling) | Neobanks and digital banks | About £1.7B implied by the founder's final stake sale (Sky News via IBTimes UK) | Oct 21, 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 30 | [Wise](#30-wise) | Neobanks and digital banks | $11B (Dealroom) | Dec 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 31 | [Mercury](#31-mercury) | Neobanks and digital banks | $5.2B valuation after a $200M TCV-led round; $650M annualized revenue (Reuters) | May 20, 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
 | 32 | [SoFi](#32-sofi) | Neobanks and digital banks | $18B (Dealroom) | Dec 2026 | No 2026 change found | Rechecked Dec 13, 2026 |
@@ -198,9 +197,7 @@ Every entry in one table, with its key figure, the date of that figure, its owne
 | 99 | [Visa Trusted Agent Protocol](#99-visa-trusted-agent-protocol) | Agent payments | Announced | Oct 2025 | Visa | Checked Nov 30, 2026 |
 | 100 | [Mastercard Agent Pay](#100-mastercard-agent-pay) | Agent payments | Announced | Apr 29, 2025 | Mastercard | Checked Nov 30, 2026 |
 
-</section>
-
-*The table sorts by any column. [Download the full dataset (CSV)](/data/top100/top-100-fintech-companies-2027.csv), which adds each entry's job, who it suits, open-source status, choose-and-skip lines, source URL and source type.*
+*The table sorts by any column. [Download the full dataset (CSV)](https://lowob.com/data/top100/top-100-fintech-companies-2027.csv), which adds each entry's job, who it suits, open-source status, choose-and-skip lines, source URL and source type.*
 
 ## Payments and acquiring
 
@@ -230,8 +227,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Regulated: Adyen or Worldpay, both built for enterprise due diligence; ask which licensed entity contracts with you in each market.
 - Open source only: none in this group. Payment processing needs a licensed party; Lago (entry 84) is the open-source option for billing around it.
 
-<a id="1-stripe"></a>
-
 ### 1. Stripe
 
 - Job: Online payments, billing and stablecoin rails for businesses of any size.
@@ -239,8 +234,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Choose it if you want payments, billing and stablecoin payouts from one vendor and one contract.
 - Skip it if you need a processor kept apart from your billing and stablecoin stack, since Stripe now owns Bridge, Metronome and agreed to buy OpenRouter (Aug 19, 2026).
 - Status: Rechecked December 13, 2026.
-
-<a id="2-adyen"></a>
 
 ### 2. Adyen
 
@@ -250,8 +243,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Skip it if you are small and need self-serve onboarding; Adyen favors large merchants.
 - Status: Rechecked December 13, 2026.
 
-<a id="3-paypal"></a>
-
 ### 3. PayPal
 
 - Job: Consumer wallet, merchant checkout and the PYUSD stablecoin.
@@ -259,8 +250,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Choose it if your buyers already check out with PayPal and you want PYUSD settlement options.
 - Skip it if you need a single neutral processor; branded checkout growth is the number to watch each quarter.
 - Status: Rechecked December 13, 2026.
-
-<a id="4-block"></a>
 
 ### 4. Block
 
@@ -270,8 +259,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Skip it if you only sell online and want an online-first processor.
 - Status: Rechecked December 13, 2026.
 
-<a id="5-checkout-com"></a>
-
 ### 5. Checkout.com
 
 - Job: Enterprise online payment processing from London.
@@ -279,8 +266,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Choose it if you are a large online merchant running a processor tender against Adyen and Stripe.
 - Skip it if you cannot get a date for its last priced round; ask before you sign.
 - Status: Rechecked December 13, 2026.
-
-<a id="6-airwallex"></a>
 
 ### 6. Airwallex
 
@@ -290,8 +275,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Skip it if most of your volume is domestic; its margins depend on FX spreads that regulators keep pushing down.
 - Status: Rechecked December 13, 2026.
 
-<a id="7-rapyd"></a>
-
 ### 7. Rapyd
 
 - Job: Global payments and payouts network for platforms.
@@ -299,8 +282,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Choose it if you are a platform that needs local payment methods in many countries.
 - Skip it if you cannot get current financials; two sources disagree on value by a factor of two or more.
 - Status: Rechecked December 13, 2026.
-
-<a id="8-worldpay"></a>
 
 ### 8. Worldpay
 
@@ -310,8 +291,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Skip it if you have not confirmed which legal entity you are contracting with; ownership in this business changes often.
 - Status: Rechecked December 13, 2026.
 
-<a id="9-toast"></a>
-
 ### 9. Toast
 
 - Job: Point of sale, payments and payroll for restaurants.
@@ -319,8 +298,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Choose it if you run a restaurant group and want software and payments from one vendor.
 - Skip it if you are outside restaurants; its fortunes follow restaurant spending.
 - Status: Rechecked December 13, 2026.
-
-<a id="10-mastercard"></a>
 
 ### 10. Mastercard
 
@@ -330,8 +307,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Skip it if you are a crypto-native business wary of a card network owning your stablecoin rail.
 - Status: Rechecked December 13, 2026.
 
-<a id="11-visa"></a>
-
 ### 11. Visa
 
 - Job: Card network building verification and card specs for AI agents.
@@ -339,8 +314,6 @@ A good fit passes three tests. The first is the blended rate at your volume: Str
 - Choose it if you want agent purchases to ride on card rails your bank already supports.
 - Skip it if you are betting on crypto-native agent protocols such as x402.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="12-corpay"></a>
 
 ### 12. Corpay
 
@@ -378,8 +351,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Regulated: Paxos, which has operated under an OCC national trust charter since December 12, 2025, for a branded or white-label coin.
 - Open source only: none. Issuers and on-ramps are licensed businesses.
 
-<a id="13-circle"></a>
-
 ### 13. Circle
 
 - Job: Issuer of USDC and builder of the Arc chain.
@@ -387,8 +358,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Choose it if you want the most widely integrated regulated dollar stablecoin for US flows.
 - Skip it if you need an issuer whose revenue does not fall with interest rates.
 - Status: Rechecked December 13, 2026.
-
-<a id="14-tether"></a>
 
 ### 14. Tether
 
@@ -398,8 +367,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Skip it if you serve US users and have not mapped how USDT fits GENIUS Act rules from January 18, 2027.
 - Status: Rechecked December 13, 2026.
 
-<a id="15-bridge-stripe"></a>
-
 ### 15. Bridge (Stripe)
 
 - Job: APIs for moving money in and out of stablecoins.
@@ -407,8 +374,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Choose it if you already use Stripe and want stablecoin accounts and payouts inside it.
 - Skip it if you want a stablecoin vendor separate from your processor.
 - Status: Rechecked December 13, 2026.
-
-<a id="16-bvnk-mastercard"></a>
 
 ### 16. BVNK (Mastercard)
 
@@ -418,8 +383,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Skip it if you are crypto-native and expect pricing to stay as it was before the deal.
 - Status: Rechecked December 13, 2026.
 
-<a id="17-zerohash"></a>
-
 ### 17. Zerohash
 
 - Job: Crypto trading, custody and stablecoin rails behind brokerages and apps.
@@ -427,8 +390,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Choose it if you are a broker or app that wants crypto and stablecoin features without building custody.
 - Skip it if you need a vendor with fully published financials; the round size was not disclosed.
 - Status: Rechecked December 13, 2026.
-
-<a id="18-paxos"></a>
 
 ### 18. Paxos
 
@@ -438,8 +399,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Skip it if you only need to hold or move an existing coin.
 - Status: Rechecked December 13, 2026.
 
-<a id="19-agora"></a>
-
 ### 19. Agora
 
 - Job: Issues the AUSD dollar stablecoin and shares reserve yield with partners.
@@ -447,8 +406,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Choose it if you distribute a stablecoin and want a share of reserve income.
 - Skip it if your counsel has not cleared yield-sharing under GENIUS Act rules.
 - Status: Rechecked December 13, 2026.
-
-<a id="20-ripple"></a>
 
 ### 20. Ripple
 
@@ -458,8 +415,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Skip it if you need a confirmed current valuation; the $50B figure is unconfirmed.
 - Status: Rechecked December 13, 2026.
 
-<a id="21-kast"></a>
-
 ### 21. Kast
 
 - Job: Consumer stablecoin account and card app.
@@ -467,8 +422,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Choose it if you study consumer stablecoin demand in weak-currency markets.
 - Skip it if you need a regulated bank; card-program partners carry the regulatory risk.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="22-arq-formerly-dolarapp"></a>
 
 ### 22. ARQ (formerly DolarApp)
 
@@ -478,8 +431,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Skip it if you need a provider outside Latin America.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="23-reap-kraken"></a>
-
 ### 23. Reap (Kraken)
 
 - Job: Global stablecoin payments and card programs.
@@ -487,8 +438,6 @@ Ask three questions before you pick one. Who supervises the issuer, and will tha
 - Choose it if you want a card program with an exchange's liquidity behind it.
 - Skip it if you want a vendor whose roadmap does not follow an exchange's priorities.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="24-anchorpoint-financial"></a>
 
 ### 24. Anchorpoint Financial
 
@@ -525,8 +474,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Regulated: pick a bank with its own license in your market; Revolut's UK banking license dates from 2026.
 - Open source only: none in this group.
 
-<a id="25-revolut"></a>
-
 ### 25. Revolut
 
 - Job: Global consumer and business neobank.
@@ -534,8 +481,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Choose it if you want multi-currency consumer or business accounts in many countries.
 - Skip it if you need a US bank charter today; it has applied in the US and France.
 - Status: Rechecked December 13, 2026.
-
-<a id="26-nubank"></a>
 
 ### 26. Nubank
 
@@ -545,8 +490,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Skip it if you rely on customer counts; read delinquency numbers first.
 - Status: Rechecked December 13, 2026.
 
-<a id="27-chime"></a>
-
 ### 27. Chime
 
 - Job: Largest US neobank, built on fee-free accounts.
@@ -554,8 +497,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Choose it if you study US consumer banking for lower-income customers.
 - Skip it if you want a model that does not lean on card interchange.
 - Status: Rechecked December 13, 2026.
-
-<a id="28-monzo"></a>
 
 ### 28. Monzo
 
@@ -565,8 +506,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Skip it if you need a confirmed IPO date; none was found.
 - Status: Rechecked December 13, 2026.
 
-<a id="29-starling"></a>
-
 ### 29. Starling
 
 - Job: Profitable UK digital bank that sells its Engine software to banks.
@@ -574,8 +513,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Choose it if you are a bank looking at licensed core banking software.
 - Skip it if you need a figure from a priced round.
 - Status: Rechecked December 13, 2026.
-
-<a id="30-wise"></a>
 
 ### 30. Wise
 
@@ -585,8 +522,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Skip it if you need credit lines from the same provider; confirm what Wise offers in your country.
 - Status: Rechecked December 13, 2026.
 
-<a id="31-mercury"></a>
-
 ### 31. Mercury
 
 - Job: Business banking for startups.
@@ -594,8 +529,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Choose it if you are a venture-backed startup that wants banking built for founders.
 - Skip it if you want a bank whose revenue does not depend on interest income.
 - Status: Rechecked December 13, 2026.
-
-<a id="32-sofi"></a>
 
 ### 32. SoFi
 
@@ -605,8 +538,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Skip it if you want a bank that is not lending-led; watch credit costs.
 - Status: Rechecked December 13, 2026.
 
-<a id="33-kaspi"></a>
-
 ### 33. Kaspi
 
 - Job: Kazakh super-app for payments, marketplace and banking.
@@ -615,8 +546,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Skip it if you need exposure beyond one country.
 - Status: Rechecked December 13, 2026.
 
-<a id="34-webank"></a>
-
 ### 34. WeBank
 
 - Job: Chinese digital bank built on Tencent's user base.
@@ -624,8 +553,6 @@ The strong ones pass three tests. Does the bank hold its own license in your mar
 - Choose it if you need a benchmark for Chinese digital banking.
 - Skip it if you operate in Western markets; there is little overlap.
 - Status: Rechecked December 13, 2026.
-
-<a id="35-safaricom-m-pesa"></a>
 
 ### 35. Safaricom (M-Pesa)
 
@@ -660,8 +587,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Regulated: Brex, now owned by Capital One, for card programs underwritten by a large US bank.
 - Open source only: none in this group.
 
-<a id="36-ramp"></a>
-
 ### 36. Ramp
 
 - Job: Corporate cards, bill pay and spend software.
@@ -669,8 +594,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Choose it if you want cards, bill pay and expense in one product.
 - Skip it if card interchange is a concern for you; regulators keep eyeing it.
 - Status: Rechecked December 13, 2026.
-
-<a id="37-brex-capital-one"></a>
 
 ### 37. Brex (Capital One)
 
@@ -680,8 +603,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Skip it if you are an early startup that relied on Brex's old underwriting; bank ownership usually means tighter terms.
 - Status: Rechecked December 13, 2026.
 
-<a id="38-capital-one"></a>
-
 ### 38. Capital One
 
 - Job: Large US card issuer that now owns Brex.
@@ -689,8 +610,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Choose it if you want a bank-owned corporate card with Brex's software.
 - Skip it if you want a fintech-only vendor.
 - Status: Rechecked December 13, 2026.
-
-<a id="39-deel"></a>
 
 ### 39. Deel
 
@@ -700,8 +619,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Skip it if you only hire in one or two countries; check the ones you need.
 - Status: Rechecked December 13, 2026.
 
-<a id="40-rippling"></a>
-
 ### 40. Rippling
 
 - Job: Payroll, devices, spend and apps around one employee record.
@@ -709,8 +626,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Choose it if you want HR, IT and spend tied to one employee record.
 - Skip it if you want to swap one module later; the bundle is also the lock-in.
 - Status: Rechecked December 13, 2026.
-
-<a id="41-expensify"></a>
 
 ### 41. Expensify
 
@@ -720,8 +635,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Skip it if you want a free corporate card platform; revenue fell 6% year over year.
 - Status: Rechecked December 13, 2026.
 
-<a id="42-bill"></a>
-
 ### 42. Bill
 
 - Job: Accounts payable and receivable for small and mid-sized firms.
@@ -730,8 +643,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Skip it if you want cards-first spend management.
 - Status: Rechecked December 13, 2026.
 
-<a id="43-navan"></a>
-
 ### 43. Navan
 
 - Job: Corporate travel booking with cards and expenses.
@@ -739,8 +650,6 @@ Before you switch, test three things. Who underwrites the card, a bank or the fi
 - Choose it if your team travels and you want booking and expense in one tool.
 - Skip it if you rarely travel; volumes swing with the economy.
 - Status: Rechecked December 13, 2026.
-
-<a id="44-visma"></a>
 
 ### 44. Visma
 
@@ -771,8 +680,6 @@ Judge a lender on three things. Who funds the loans, and what happens to a partn
 - Regulated (a bank or credit union): Upstart or Pagaya, both built to supply loan volume and underwriting to regulated lenders.
 - Open source only: none in this group.
 
-<a id="45-affirm"></a>
-
 ### 45. Affirm
 
 - Job: Buy now, pay later lending at checkout.
@@ -780,8 +687,6 @@ Judge a lender on three things. Who funds the loans, and what happens to a partn
 - Choose it if you sell high-ticket items online and want a profitable BNPL partner.
 - Skip it if funding costs worry you; they drive the margin.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="46-klarna"></a>
 
 ### 46. Klarna
 
@@ -791,8 +696,6 @@ Judge a lender on three things. Who funds the loans, and what happens to a partn
 - Skip it if US BNPL regulation is a risk you cannot carry.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="47-upstart"></a>
-
 ### 47. Upstart
 
 - Job: AI lending marketplace for personal and auto loans.
@@ -801,8 +704,6 @@ Judge a lender on three things. Who funds the loans, and what happens to a partn
 - Skip it if you cannot rely on capital markets to keep buying the loans.
 - Status: Rechecked December 13, 2026.
 
-<a id="48-pagaya"></a>
-
 ### 48. Pagaya
 
 - Job: AI credit network supplying underwriting and funding to lenders.
@@ -810,8 +711,6 @@ Judge a lender on three things. Who funds the loans, and what happens to a partn
 - Choose it if you are a lender that wants second-look approvals funded by a network.
 - Skip it if you cannot read complex funding structures in filings.
 - Status: Rechecked December 13, 2026.
-
-<a id="49-figure"></a>
 
 ### 49. Figure
 
@@ -850,8 +749,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Regulated: Tradeweb or FNZ, for institutions that need market and back-office infrastructure.
 - Open source only: none in this group.
 
-<a id="50-robinhood"></a>
-
 ### 50. Robinhood
 
 - Job: US retail brokerage and crypto trading.
@@ -859,8 +756,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Choose it if you want retail brokerage features with crypto in one app.
 - Skip it if you need steady revenue; crypto revenue fell 55% to $120M in Q3.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="51-wealthfront"></a>
 
 ### 51. Wealthfront
 
@@ -870,8 +765,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Skip it if most of the appeal is the cash rate, which falls with rates.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="52-citadel-securities"></a>
-
 ### 52. Citadel Securities
 
 - Job: Largest US retail market maker and a crypto investor.
@@ -879,8 +772,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Choose it if you track who fills retail orders and who backs crypto venues.
 - Skip it if you are shopping for software; what it sells is order execution.
 - Status: Rechecked December 13, 2026.
-
-<a id="53-tradeweb"></a>
 
 ### 53. Tradeweb
 
@@ -890,8 +781,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Skip it if you trade only equities.
 - Status: Rechecked December 13, 2026.
 
-<a id="54-fnz"></a>
-
 ### 54. FNZ
 
 - Job: Back-office platform for wealth managers and banks.
@@ -899,8 +788,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Choose it if you run a wealth platform and want to outsource the back office.
 - Skip it if you cannot absorb a slow, risky migration.
 - Status: Rechecked December 13, 2026.
-
-<a id="55-groww"></a>
 
 ### 55. Groww
 
@@ -910,8 +797,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Skip it if you need stable rules; India's retail trading rules change often.
 - Status: Rechecked December 13, 2026.
 
-<a id="56-futu"></a>
-
 ### 56. Futu
 
 - Job: Hong Kong broker behind the moomoo app.
@@ -919,8 +804,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Choose it if you study cross-border retail brokerage in Asia and the US.
 - Skip it if you want low regulatory exposure.
 - Status: Rechecked December 13, 2026.
-
-<a id="57-xp"></a>
 
 ### 57. XP
 
@@ -930,8 +813,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Skip it if you want insulation from Brazilian rate and currency moves.
 - Status: Rechecked December 13, 2026.
 
-<a id="58-etoro"></a>
-
 ### 58. eToro
 
 - Job: Multi-asset trading with copy trading.
@@ -939,8 +820,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Choose it if you want social and copy trading across stocks and crypto.
 - Skip it if you want earnings that hold up when crypto trading slows.
 - Status: Rechecked December 13, 2026.
-
-<a id="59-public"></a>
 
 ### 59. Public
 
@@ -950,8 +829,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Skip it if you need a published member count or asset figure; the release gives neither.
 - Status: Rechecked December 13, 2026.
 
-<a id="60-betterment"></a>
-
 ### 60. Betterment
 
 - Job: Automated investing for consumers, advisers and employers.
@@ -960,8 +837,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Skip it if you want a listed company you can read filings for.
 - Status: Rechecked December 13, 2026.
 
-<a id="61-eastmoney"></a>
-
 ### 61. Eastmoney
 
 - Job: Chinese financial portal and brokerage.
@@ -969,8 +844,6 @@ For a platform or partner here, three questions matter. How much revenue rides o
 - Choose it if you need a benchmark for Chinese retail finance.
 - Skip it if you operate outside China.
 - Status: Rechecked December 13, 2026.
-
-<a id="62-deutsche-b-rse"></a>
 
 ### 62. Deutsche Börse
 
@@ -1006,8 +879,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Regulated: Kalshi, for CFTC-regulated event contracts in the US.
 - Open source only: none checked in this group.
 
-<a id="63-coinbase"></a>
-
 ### 63. Coinbase
 
 - Job: Largest US crypto exchange, builder of Base and USDC's main distributor.
@@ -1015,8 +886,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Choose it if you want a US-regulated exchange and USDC rails.
 - Skip it if you need revenue that does not track crypto prices.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="64-kraken-payward"></a>
 
 ### 64. Kraken (Payward)
 
@@ -1026,8 +895,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Skip it if you need a listed company's disclosures now.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="65-binance"></a>
-
 ### 65. Binance
 
 - Job: Largest crypto exchange by volume.
@@ -1035,8 +902,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Choose it if you need the deepest crypto liquidity outside the EU.
 - Skip it if you cannot carry counterparty risk at the biggest venue; it has left the EU market.
 - Status: Rechecked December 13, 2026.
-
-<a id="66-okx"></a>
 
 ### 66. OKX
 
@@ -1046,8 +911,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Skip it if you need US market access; check where it is licensed.
 - Status: Rechecked December 13, 2026.
 
-<a id="67-crypto-com"></a>
-
 ### 67. Crypto.com
 
 - Job: Consumer crypto app with cards and an exchange.
@@ -1055,8 +918,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Choose it if you want a consumer crypto app with a card.
 - Skip it if you need an institutional custodian; it is built for consumers.
 - Status: Rechecked December 13, 2026.
-
-<a id="68-hyperliquid"></a>
 
 ### 68. Hyperliquid
 
@@ -1066,8 +927,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Skip it if you need investor protections; onchain venues sit outside most of them.
 - Status: Rechecked December 13, 2026.
 
-<a id="69-kalshi"></a>
-
 ### 69. Kalshi
 
 - Job: CFTC-regulated prediction market.
@@ -1075,8 +934,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Choose it if you want regulated event contracts in the US.
 - Skip it if state gambling law is a risk for you; Utah filed criminal charges on October 28, 2026.
 - Status: Rechecked December 13, 2026.
-
-<a id="70-polymarket"></a>
 
 ### 70. Polymarket
 
@@ -1086,8 +943,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Skip it if you need a confirmed valuation; the round was reported as forming.
 - Status: Rechecked December 13, 2026.
 
-<a id="71-bitgo"></a>
-
 ### 71. BitGo
 
 - Job: Institutional crypto custody and wallets.
@@ -1095,8 +950,6 @@ Check three things before you route any money to a venue. Who regulates it for y
 - Choose it if you need institutional custody from a listed company.
 - Skip it if one incident would outweigh its record for you; custody runs on trust.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="72-bitmain"></a>
 
 ### 72. Bitmain
 
@@ -1128,8 +981,6 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 - Regulated: DTCC or JPMorgan Kinexys, both run by regulated market firms.
 - Open source only: none checked in this group.
 
-<a id="73-hsbc-redcoin"></a>
-
 ### 73. HSBC (RedCoin)
 
 - Job: Bank-issued Hong Kong stablecoin.
@@ -1137,8 +988,6 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 - Choose it if you want a bank-issued regulated coin in Hong Kong.
 - Skip it if you need USDT or USDC scale.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="74-dtcc-tokenization-service"></a>
 
 ### 74. DTCC Tokenization Service
 
@@ -1148,8 +997,6 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 - Skip it if you are not a DTC participant.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="75-jpmorgan-kinexys"></a>
-
 ### 75. JPMorgan Kinexys
 
 - Job: JPMorgan's blockchain unit and the JPM Coin deposit token.
@@ -1157,8 +1004,6 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 - Choose it if you bank with JPMorgan and want deposit-token payments.
 - Skip it if you want a bank-neutral network.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="76-nasdaq"></a>
 
 ### 76. Nasdaq
 
@@ -1168,8 +1013,6 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 - Skip it if you need something live today; nothing is.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="77-ondo-finance"></a>
-
 ### 77. Ondo Finance
 
 - Job: Tokenized treasuries, and tokenized stocks for non-US investors.
@@ -1177,8 +1020,6 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 - Choose it if you want onchain treasury exposure outside the US.
 - Skip it if you need settled SEC rules for tokenized stocks.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="78-canton-network"></a>
 
 ### 78. Canton Network
 
@@ -1210,8 +1051,6 @@ Pick on three tests. Can the tool model your pricing as it will look in a year, 
 - Regulated: Zuora, for enterprise billing with revenue recognition in one system.
 - Open source only: Lago (AGPLv3), the only open-source tool in this group.
 
-<a id="79-metronome-stripe"></a>
-
 ### 79. Metronome (Stripe)
 
 - Job: Usage billing for AI and API companies, now inside Stripe.
@@ -1219,8 +1058,6 @@ Pick on three tests. Can the tool model your pricing as it will look in a year, 
 - Choose it if you are on Stripe and want prepaid credits, commits and burndown billing; Stripe now recommends it for new usage integrations.
 - Skip it if you want billing kept apart from your processor.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="80-orb-adyen"></a>
 
 ### 80. Orb (Adyen)
 
@@ -1230,8 +1067,6 @@ Pick on three tests. Can the tool model your pricing as it will look in a year, 
 - Skip it if you cannot get roadmap commitments from Adyen in writing.
 - Status: Rechecked December 13, 2026.
 
-<a id="81-m3ter-salesforce"></a>
-
 ### 81. m3ter (Salesforce)
 
 - Job: Usage pricing inside Agentforce Revenue Management.
@@ -1239,8 +1074,6 @@ Pick on three tests. Can the tool model your pricing as it will look in a year, 
 - Choose it if your finance team runs on Salesforce.
 - Skip it if you are outside Salesforce and want a neutral billing tool.
 - Status: Rechecked December 13, 2026.
-
-<a id="82-chargebee"></a>
 
 ### 82. Chargebee
 
@@ -1250,8 +1083,6 @@ Pick on three tests. Can the tool model your pricing as it will look in a year, 
 - Skip it if your meters are complex and untested on it; test before you migrate.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="83-zuora"></a>
-
 ### 83. Zuora
 
 - Job: Enterprise subscription billing and revenue recognition.
@@ -1259,8 +1090,6 @@ Pick on three tests. Can the tool model your pricing as it will look in a year, 
 - Choose it if you are an enterprise that needs billing and revenue recognition in one system.
 - Skip it if you cannot staff a heavy implementation.
 - Status: Rechecked December 13, 2026.
-
-<a id="84-lago"></a>
 
 ### 84. Lago
 
@@ -1289,8 +1118,6 @@ The questions that matter most come in three. Who holds the charter, and is your
 - Regulated: Column, a nationally chartered bank you contract with directly.
 - Open source only: none in this group.
 
-<a id="85-plaid"></a>
-
 ### 85. Plaid
 
 - Job: Connects apps to bank accounts for payments, verification and data.
@@ -1299,8 +1126,6 @@ The questions that matter most come in three. Who holds the charter, and is your
 - Skip it if US open banking rules are a risk you cannot carry; they are still contested.
 - Status: Rechecked December 13, 2026.
 
-<a id="86-column"></a>
-
 ### 86. Column
 
 - Job: Nationally chartered bank serving fintechs through APIs.
@@ -1308,8 +1133,6 @@ The questions that matter most come in three. Who holds the charter, and is your
 - Choose it if you want a chartered bank partner with no middleware layer.
 - Skip it if you want a turnkey program manager to run compliance for you.
 - Status: Rechecked December 13, 2026.
-
-<a id="87-unit"></a>
 
 ### 87. Unit
 
@@ -1342,8 +1165,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Regulated: Alloy or ComplyAdvantage, for bank-grade KYC, KYB and screening.
 - Open source only: none in this group.
 
-<a id="88-trm-labs"></a>
-
 ### 88. TRM Labs
 
 - Job: Blockchain intelligence for agencies and exchanges.
@@ -1351,8 +1172,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Choose it if you trace illicit crypto funds or screen wallets.
 - Skip it if you want steady vendor growth; demand spikes after big hacks.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="89-elliptic"></a>
 
 ### 89. Elliptic
 
@@ -1362,8 +1181,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Skip it if you want the best-funded vendor in the group.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="90-chainalysis"></a>
-
 ### 90. Chainalysis
 
 - Job: Blockchain investigations used widely by governments.
@@ -1371,8 +1188,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Choose it if you run investigations and want the best-known tool in court and government use.
 - Skip it if you need a disclosed recent valuation.
 - Status: Rechecked December 13, 2026.
-
-<a id="91-persona"></a>
 
 ### 91. Persona
 
@@ -1382,8 +1197,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Skip it if you need a 2026 figure; the latest found is from 2025.
 - Status: Rechecked December 13, 2026.
 
-<a id="92-sardine"></a>
-
 ### 92. Sardine
 
 - Job: Device and behavior signals for fraud and AML in payments.
@@ -1392,8 +1205,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Skip it if you need a long published customer list.
 - Status: Rechecked December 13, 2026.
 
-<a id="93-alloy"></a>
-
 ### 93. Alloy
 
 - Job: Identity and fraud decisioning for banks and fintechs.
@@ -1401,8 +1212,6 @@ Run three tests in any evaluation. What is the false-positive rate on your own d
 - Choose it if you want to orchestrate several identity and fraud data sources.
 - Skip it if you want one data source; Alloy's value is the orchestration.
 - Status: Rechecked December 13, 2026.
-
-<a id="94-complyadvantage"></a>
 
 ### 94. ComplyAdvantage
 
@@ -1434,8 +1243,6 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 - Regulated: Visa Trusted Agent Protocol or Mastercard Agent Pay, which run on existing card rules.
 - Open source only: x402 (Linux Foundation) or AP2 (FIDO Alliance).
 
-<a id="95-x402-coinbase-origin"></a>
-
 ### 95. x402 (Coinbase origin)
 
 - Job: Pay-per-request over HTTP, usually in stablecoins.
@@ -1443,8 +1250,6 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 - Choose it if you sell APIs or data and want agents to pay per call.
 - Skip it if your margins depend on fees staying near zero; tiny per-call prices break if they rise.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="96-machine-payments-protocol-stripe-and-tempo"></a>
 
 ### 96. Machine Payments Protocol (Stripe and Tempo)
 
@@ -1454,8 +1259,6 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 - Skip it if you need a protocol governed outside one company.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="97-ap2-agent-payments-protocol"></a>
-
 ### 97. AP2 (Agent Payments Protocol)
 
 - Job: Proof that a user authorized an agent's purchase.
@@ -1463,8 +1266,6 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 - Choose it if disputes and authorization are your biggest worry.
 - Skip it if you need a payment rail; AP2 covers authorization.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="98-agentic-commerce-protocol-acp"></a>
 
 ### 98. Agentic Commerce Protocol (ACP)
 
@@ -1474,8 +1275,6 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 - Skip it if your merchants or platform have not adopted it.
 - Status: Checked November 30, 2026 (original pass; source kept).
 
-<a id="99-visa-trusted-agent-protocol"></a>
-
 ### 99. Visa Trusted Agent Protocol
 
 - Job: Lets merchants tell a trusted shopping agent from a bot.
@@ -1483,8 +1282,6 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 - Choose it if you are a merchant fighting bot traffic and want to admit good agents.
 - Skip it if your agent builders have not adopted it.
 - Status: Checked November 30, 2026 (original pass; source kept).
-
-<a id="100-mastercard-agent-pay"></a>
 
 ### 100. Mastercard Agent Pay
 
@@ -1497,63 +1294,64 @@ To decide which to try first, ask three questions. Who governs the spec, one com
 ## What **lowob** would do
 
 1. **Map your payment stack to owners.** List who now owns each provider you use. Six companies on this list changed hands in 2026, and a contract written for an independent vendor may not suit a card network's or a bank's subsidiary.
-2. **Plan for January 18, 2027.** If you touch stablecoins with US users, read the GENIUS Act rules and ask your issuer and on-ramp, in writing, how they will comply. The [stablecoins in 2027](/research/stablecoins-2027-genius-act/) report covers the detail, and [stablecoin distribution](/research/stablecoin-distribution/) explains who keeps the reserve income.
+2. **Plan for January 18, 2027.** If you touch stablecoins with US users, read the GENIUS Act rules and ask your issuer and on-ramp, in writing, how they will comply. The [stablecoins in 2027](https://lowob.com/research/stablecoins-2027-genius-act/) report covers the detail, and [stablecoin distribution](https://lowob.com/research/stablecoin-distribution/) explains who keeps the reserve income.
 3. **Price stablecoin rails against cards for one corridor.** Pick your most expensive cross-border flow and get quotes from a stablecoin provider and your current processor.
-4. **Test one agent payment path.** If you sell APIs or data, try x402 or the Machine Payments Protocol on a single endpoint. It takes days, and it shows you whether agents will pay. [Agent payment protocols](/research/what-are-agent-payment-protocols/) compares the six.
+4. **Test one agent payment path.** If you sell APIs or data, try x402 or the Machine Payments Protocol on a single endpoint. It takes days, and it shows you whether agents will pay. [Agent payment protocols](https://lowob.com/research/what-are-agent-payment-protocols/) compares the six.
 5. **Ask for the date behind every valuation.** Partners quote old numbers, and a 2021 or 2024 round tells you little about 2027.
 
 ## Common questions
 
 ### What are the biggest fintech companies in 2027?
+
 By private valuation, Stripe ($159B, February 2026 tender) and Revolut ($115B, confirmed by Revolut on November 4, 2026) lead, followed by Ramp at $60B (October 2026). Dealroom lists Robinhood ($84B, November 30 check) and Nubank ($64B, December check) next among companies on this list, though its figures for public companies are not live market caps.
 
 ### Which fintech companies were acquired in 2026?
-Stripe completed Metronome (January 14), Capital One completed Brex for $5.15B (April 7), Adyen completed Orb, Salesforce completed m3ter and Kraken closed Reap (all July 1), and Mastercard completed BVNK (August 3). Stripe also agreed to buy OpenRouter on August 19; completion was reported November 10 by FourWeekMBA, not confirmed by Stripe. The billing and routing deals are also in the [2026 AI deal log](/research/ai-deal-log-2026/).
+
+Stripe completed Metronome (January 14), Capital One completed Brex for $5.15B (April 7), Adyen completed Orb, Salesforce completed m3ter and Kraken closed Reap (all July 1), and Mastercard completed BVNK (August 3). Stripe also agreed to buy OpenRouter on August 19; completion was reported November 10 by FourWeekMBA, not confirmed by Stripe. The billing and routing deals are also in the [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/).
 
 ### Did Capital One complete the Brex acquisition?
+
 Yes. Capital One announced on April 7, 2026 that it had completed the $5.15B stock and cash acquisition, and said Franceschi will continue as CEO of Brex.
 
 ### Is Ramp worth more than Brex?
+
 Yes, by a wide margin. Ramp raised at $60B on October 15, 2026, against the $5.15B Capital One paid for Brex. Ramp says annualized revenue has crossed $2B, with 85,000 customers.
 
 ### Which fintechs are going public?
+
 Klarna, Chime and Wealthfront listed in 2025, and BitGo is among the 2026 listings. Kraken filed confidentially but will not list before Q2 2027. Monzo is in early sale talks with Nubank, with nothing agreed (reported).
 
 ### What is stablecoin infrastructure?
+
 The companies that let businesses issue, hold, send and convert stablecoins: issuers such as Circle, Tether and Paxos, orchestration layers such as Bridge and BVNK, and on-ramps such as Zerohash. Card networks and exchanges now own some of them.
 
 ### When do the GENIUS Act stablecoin rules take effect?
+
 On January 18, 2027. The OCC issued its final rule implementing the law on October 21, 2026, as Decrypt reported.
 
 ### Stripe Billing with Metronome, m3ter or Orb: which fits a growing AI company?
-It depends on which system you already run. Metronome is now part of Stripe and is Stripe's recommended platform for new usage-based integrations. m3ter now lives inside Salesforce's Agentforce Revenue Management, and Orb is owned by Adyen but still sold stand-alone. If you want billing apart from both your processor and your CRM, Chargebee and Lago remain independent. The [AI pricing and billing tools](/research/ai-pricing-and-billing-tools/) comparison goes deeper.
+
+It depends on which system you already run. Metronome is now part of Stripe and is Stripe's recommended platform for new usage-based integrations. m3ter now lives inside Salesforce's Agentforce Revenue Management, and Orb is owned by Adyen but still sold stand-alone. If you want billing apart from both your processor and your CRM, Chargebee and Lago remain independent. The [AI pricing and billing tools](https://lowob.com/research/ai-pricing-and-billing-tools/) comparison goes deeper.
 
 ### Does Metronome, now part of Stripe, support annual commits with drawdown?
+
 Stripe's documentation lists commits and ramps, prepaid credits and credit burndown among the cases Metronome covers. The page read on December 13, 2026 does not mention true-up invoices, so ask Stripe for that in writing.
 
 ### What are agent payments?
-Protocols that let AI agents pay or get paid with proof of authorization: x402, the Machine Payments Protocol, AP2, the Agentic Commerce Protocol, Visa's Trusted Agent Protocol and Mastercard Agent Pay. The [explainer](/research/what-are-agent-payment-protocols/) compares them.
+
+Protocols that let AI agents pay or get paid with proof of authorization: x402, the Machine Payments Protocol, AP2, the Agentic Commerce Protocol, Visa's Trusted Agent Protocol and Mastercard Agent Pay. The [explainer](https://lowob.com/research/what-are-agent-payment-protocols/) compares them.
 
 ### Is this list ranked or investment advice?
+
 Neither. Entries are grouped by category and numbered for reference, and nothing here is a recommendation to buy or sell.
 
 ## Next move
 
 Pick the two categories closest to your business, sort the table by owner, and check each provider you use for an ownership or pricing change since January 2026. If a change touches your contracts or your stablecoin plans, bring it to a call.
 
-[Book **lowob** READ](/contact/?offer=read&source=batche-top-100-fintech-companies-2027) for a one-hour review of your payment and billing stack. It starts with a free consultation.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batche-top-100-fintech-companies-2027)
 
-## Related research
-
-- [Stablecoins in 2027: what changes on January 18](/research/stablecoins-2027-genius-act/)
-- [Stablecoin distribution: whoever holds the customer wins](/research/stablecoin-distribution/)
-- [What are agent payment protocols?](/research/what-are-agent-payment-protocols/)
-- [Tokenization in 2027](/research/tokenization-2027/)
-- [Prediction markets explained](/research/prediction-markets-explained/)
-- [Crypto market structure in 2027](/research/crypto-market-structure-2027/)
-- [AI pricing and billing tools](/research/ai-pricing-and-billing-tools/)
-- [The Top 100 crypto projects for 2027](/research/top-100-crypto-projects-2027/)
-- [The Top 100 AI companies for 2027](/research/top-100-ai-companies-2027/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batche-top-100-fintech-companies-2027) for a one-hour review of your payment and billing stack. It starts with a free consultation.
 
 ## Sources
 
@@ -1621,12 +1419,23 @@ Every entry links its own source above. The sources behind the category blocks, 
 - [Mastercard unveils Agent Pay (Apr 29, 2025)](https://www.mastercard.com/us/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html)
 - [Dealroom: fintech unicorns (read Nov 30, 2026)](https://dealroom.co/unicorns/fintech/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026 (recheck): Rechecked 44 more entries, so 71 of 100 now carry a December 13 check. Updated Dealroom marks (Block, Toast, Corpay, Nubank, Chime, Wise, SoFi, Kaspi, Tradeweb, Groww, Futu, XP, Eastmoney), Revolut's $115B (now confirmed by Revolut), Tether's share, Monzo's sale talks, Starling, Mercury, Binance and Hyperliquid, and moved Adyen, Mastercard, BVNK, Airwallex, Orb and m3ter to primary sources. Klarna and Coinbase keep their November 30 figures pending a manual check of Dealroom's marks.
 - December 13, 2026: Rebuilt. Added a block before each of the 12 categories (what it does, what changed in 2026, three tests, a comparison table and pick-by-situation lines), a "what changed in 2026" section, a sortable table of all 100, and choose, skip and status lines on every entry. Brex close corrected to completed April 7, 2026. Ramp updated to $60B (October 15, 2026) and Polymarket to the reported $21B round. Stripe's $159B now cited from Stripe. Bridge's untraced $1.1B price removed. The 19 entries without figures now carry dated figures; 27 entries rechecked in all. Expensify and Bridge sources corrected. Added ItemList markup, three charts and an updated CSV with job, owner, suits, open-source, choose, skip and source-type columns.
 - November 30, 2026: First published.
+- **Next review, March 2027:** recheck the 29 entries on the November 30 check (including Klarna and Coinbase), the Stripe and OpenRouter close, GENIUS Act implementation after January 18, 2027, Kraken's IPO timing and the Polymarket round.
 
-**Next review, March 2027:** recheck the 29 entries on the November 30 check (including Klarna and Coinbase), the Stripe and OpenRouter close, GENIUS Act implementation after January 18, 2027, Kraken's IPO timing and the Polymarket round.
+## Related research
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+- [Stablecoins in 2027: what changes on January 18](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [Stablecoin distribution: whoever holds the customer wins](https://lowob.com/research/stablecoin-distribution/)
+- [What are agent payment protocols?](https://lowob.com/research/what-are-agent-payment-protocols/)
+- [Tokenization in 2027](https://lowob.com/research/tokenization-2027/)
+- [Prediction markets explained](https://lowob.com/research/prediction-markets-explained/)
+- [Crypto market structure in 2027](https://lowob.com/research/crypto-market-structure-2027/)
+- [AI pricing and billing tools](https://lowob.com/research/ai-pricing-and-billing-tools/)
+- [The Top 100 crypto projects for 2027](https://lowob.com/research/top-100-crypto-projects-2027/)
+- [The Top 100 AI companies for 2027](https://lowob.com/research/top-100-ai-companies-2027/)

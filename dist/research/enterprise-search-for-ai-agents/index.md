@@ -4,8 +4,8 @@ Source: https://lowob.com/research/enterprise-search-for-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-28
 
 > Summary: Glean vs Microsoft 365 Copilot, Gemini Enterprise, Amazon Quick, Atlassian Rovo, Coveo and Onyx: connectors, permissions, agent APIs and pricing, Nov 2026.
 
@@ -15,14 +15,16 @@ Research checked: 2026-11-28
 
 </section>
 
+![How an AI agent reaches company knowledge through enterprise search: the agent calls a search API or MCP server, the search layer checks the user's permissions, retrieves from indexed connectors, and returns passages with source links." 2. Comparison table under "Glean and alternatives compared" gets id="compare](https://lowob.com/research/enterprise-search-for-ai-agents/lowob-agent-retrieval-path.svg)
+
 **IN SHORT:** Enterprise search is now the layer your AI agents read from, so the questions are permissions, agent access and citations. Start with the suite you already pay for, and buy a cross-vendor tool like Glean only when your knowledge is spread across many systems.
 
-> **How this comparison was made:** from each vendor's own pricing pages and documentation as of November 28, 2026. We haven't run these products side by side. See [How we'd test it](#how-wed-test-it).
+> **How this comparison was made:** from each vendor's own pricing pages and documentation as of November 28, 2026. These products haven't been run side by side here. See [How to test it](#how-wed-test-it).
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Glean seat price | Not published; per user per month, plus a Model Hub usage commit (pricing table updated Nov 24, 2026) |
 | Microsoft 365 Copilot Business add-on | $18 per user per month, down from $21, annual, promo runs July 1 to Dec 31, 2026 (first year only) |
 | Gemini Enterprise Business | From $21 per seat per month, teams up to 300 |
@@ -37,8 +39,8 @@ An agent drafting a renewal note needs the contract, the last support tickets an
 
 A person can spot a wrong result and skip it. An agent reads the top results and acts on them. Three things matter more than they did:
 
-1. **Permissions.** Retrieval must run as the user the agent is working for, not as a super-user.
-2. **Agent access.** An API or MCP server (Model Context Protocol, the open standard that lets AI assistants call outside tools) so your agents, not only the vendor's chat window, can query it.
+1. **Permissions.** Retrieval must run as the user the agent is working for. A super-user account would see too much.
+2. **Agent access.** An API or MCP server (Model Context Protocol, the open standard that lets AI assistants call outside tools) so your own agents can query it, as well as the vendor's chat window.
 3. **Citations.** Results that carry the source document, so a person can check the answer.
 
 If you already know this: the 2026 differentiator is permission freshness and whether the API path enforces the same controls.
@@ -55,11 +57,9 @@ Microsoft's Retrieval API enforces existing Microsoft 365 access controls, and G
 
 ## Glean and alternatives compared
 
-<div id="compare">
-
 | Tool | Connectors | Permission-aware retrieval | Agent access | Pricing (public, Nov 2026) |
-| --- | --- | --- | --- | --- |
-| **Glean** | Native connector catalog plus custom connectors; no count given on the docs page | Mirrors source permissions at crawl and incremental update; some connectors need per-user auth | Search, Indexing and Tools APIs in the seat; Chat and Agents APIs use Model Hub; MCP server (usage-based) | Per user per month, not published; Model Hub commit at model API rates |
+|---|---|---|---|---|
+| **Glean** | Native connector catalog plus custom connectors; no count given on the docs page | Mirrors source permissions at crawl and incremental update; some connectors need per-user auth | Search, Indexing and Tools APIs in the seat; Chat and Agents APIs use Model Hub; MCP server (usage-based) | Per user per month, with no published price; Model Hub commit at model API rates |
 | **Microsoft 365 Copilot** | Copilot connectors for external data, included in all three business plans | Enforces Microsoft 365 permissions; Retrieval API needs Files.Read.All and Sites.Read.All | Retrieval API over SharePoint, OneDrive and Copilot connectors; free with a Copilot license, pay-as-you-go preview without | Copilot Business add-on $18 promo ($21 list); Business Standard with Copilot $23.50; Enterprise not listed |
 | **Gemini Enterprise** | 100+ integrations including Microsoft 365, Slack, Salesforce, ServiceNow, GitHub | Runs under each user's existing permissions; audit trail | Agents built inside the product; listed as an MCP host by Glean | Business from $21 per seat; Standard and Plus via sales |
 | **Amazon Quick** | Admin-managed knowledge bases (SharePoint ACLs documented) | Indexed ACLs plus a live check at query time (SharePoint) | Agents in product, metered in agent hours; $3 per extra hour | $3 / $20 / $40 per user plus $250 per account; index storage over allowance $5 per GB |
@@ -67,11 +67,9 @@ Microsoft's Retrieval API enforces existing Microsoft 365 access controls, and G
 | **Coveo** | Native connectors (Salesforce, SAP, ServiceNow, others) plus universal connectors | Document-level security on Service, Website and Workplace | Passage Retrieval API as an add-on | On request; each unit includes 100,000 queries a month |
 | **Onyx** | 40+ app connectors | Permission inheritance, RBAC | Developer APIs; actions via MCP and OpenAPI | Business $20 per user per month annual; Enterprise on request |
 
-</div>
-
 ## Where the agent cost hides
 
-**Seat prices cover people; agents are billed on top.** Glean says seat coverage is for normal human-scale use and machine-scale API volume costs extra. Every vendor we checked meters agent work separately:
+**Seat prices cover people; agents are billed on top.** Glean says seat coverage is for normal human-scale use and machine-scale API volume costs extra. Every vendor checked for this page meters agent work separately:
 
 - **Glean:** reasoning modes, Deep Research and the Chat and Agents APIs draw on a Model Hub commit, charged at listed model rates (for example, $2.00 input and $10.00 output per million tokens for Claude Sonnet 5.5 on the Nov 24 table). Some Gemini 4 model rates double on December 1, 2026.
 - **Amazon Quick:** agent hours, with 8 per user on Professional and 18 on Enterprise, then $3 an hour, metered per second.
@@ -83,11 +81,11 @@ Microsoft's Retrieval API enforces existing Microsoft 365 access controls, and G
 *Illustrative list-price math only, before discounts, add-ons or agent overages.*
 
 | Option | Math | First-year list cost |
-| --- | --- | --- |
+|---|---|---|
 | Microsoft 365 Copilot Business add-on (promo) | 250 × $18 × 12 | $54,000 |
 | Onyx Business | 250 × $20 × 12 | $60,000 |
 | Gemini Enterprise Business | 250 × $21 × 12 | $63,000 |
-| Amazon Quick Professional | 250 × $20 × 12, plus $250 × 12 account fee (we read the fee as monthly; confirm) | $63,000 |
+| Amazon Quick Professional | 250 × $20 × 12, plus $250 × 12 account fee (the fee is read here as monthly; confirm) | $63,000 |
 | Atlassian Rovo | Included if you're already on paid Cloud plans; overage at $0.01 per credit | $0 extra until you pass the allowance |
 | Glean | No public price | Ask for a quote |
 
@@ -95,7 +93,7 @@ The spread is small. Fit matters more: if half your knowledge sits outside the s
 
 ## Security review questions to ask every vendor
 
-Use these in the RFP, and send the full list in our [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/):
+Use these in the RFP, and send the full list in the [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/):
 
 - [ ] How are source permissions synced, and what's the worst-case delay between a change in the source and in search results?
 - [ ] Is there a live permission check at query time, and for which connectors?
@@ -107,7 +105,7 @@ Use these in the RFP, and send the full list in our [AI vendor security question
 - [ ] Can every answer show its source documents, and can we log which documents an agent read?
 - [ ] What happens to machine-scale API volume: hard limit, throttle or overage bill?
 
-## How we'd test it
+## How to test it
 
 Run the same two-week trial on your top two candidates:
 
@@ -116,62 +114,70 @@ Run the same two-week trial on your top two candidates:
 3. **Agent test.** Run the same 20 questions through your own agent via the API or MCP server.
 4. **Cost test.** Multiply the trial's credits, agent hours or tokens out to a year.
 
-## Our verdict, by use case
+## The verdict, by use case
 
-Scores are on a 5-point **lowob** scale across four criteria we can judge from documentation: permission controls described, agent access (API and MCP), connector breadth, and price transparency. They aren't hands-on test results.
+Scores are on a 5-point **lowob** scale across four criteria that can be judged from documentation: permission controls described, agent access (API and MCP), connector breadth, and price transparency. They aren't hands-on test results.
 
 | Tool | Best for | Not for | lowob score |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Glean | Companies whose knowledge is spread across many vendors and who want one index for people and agents | Teams that need a price before a sales call | 4 / 5 |
 | Microsoft 365 Copilot | Microsoft 365 shops; the Retrieval API is the cheapest agent grounding if you already hold licenses | Content mostly outside SharePoint, OneDrive and connected systems | 4 / 5 |
 | Gemini Enterprise | Google Workspace companies wanting agents and search in one bill | Teams needing published prices above the Business edition | 3.5 / 5 |
-| Amazon Quick | AWS-heavy teams; the live permission check is the clearest stale-permission answer we found | Companies outside AWS | 3.5 / 5 |
+| Amazon Quick | AWS-heavy teams; the live permission check is the clearest stale-permission answer found | Companies outside AWS | 3.5 / 5 |
 | Atlassian Rovo | Teams whose working knowledge is in Jira and Confluence | Cross-company search beyond the Atlassian estate | 3 / 5 |
 | Coveo | Customer-facing and support search, where you want passage retrieval for a service agent | Small internal teams; pricing is on request | 3 / 5 |
 | Onyx | Teams that want self-hosting or an open-source codebase at a published price | Buyers who need enterprise SSO and SLAs without an Enterprise contract | 3.5 / 5 |
 
-## What we'd do
+## What **lowob** would do
 
 1. List where your knowledge actually lives: the top 10 apps by documents people search for.
 2. If 80% or more sits in one suite, start with that suite's search and its retrieval API before buying anything new.
 3. If it's spread across many vendors, shortlist Glean and one alternative, and send both the security questions above in week one.
 4. Run the permission test before anything else. A tool that fails it is out, whatever the demo looked like.
-5. Price the agent usage, not just the seats: credits, agent hours or model tokens for a realistic month.
-6. Read our [company knowledge base for AI](https://lowob.com/research/how-to-build-a-company-knowledge-base-for-ai/) guide first; search finds bad documents faster, it doesn't fix them.
+5. Price the agent usage as well as the seats: credits, agent hours or model tokens for a realistic month.
+6. Read the [company knowledge base for AI](https://lowob.com/research/how-to-build-a-company-knowledge-base-for-ai/) guide first; search finds bad documents faster, it doesn't fix them.
 
 ## Common questions
 
-**What is the best Glean alternative?**
+### What is the best Glean alternative?
+
 It depends on where your documents already live. If you're mostly on Microsoft 365, Copilot's index and Retrieval API come with the license. If you're on Google Workspace, Gemini Enterprise. If you need a self-hosted option, Onyx. Glean stays strongest when your data is spread across many vendors.
 
-**How much does Glean cost?**
+### How much does Glean cost?
+
 Glean doesn't publish a seat price. Its docs say the Core Suite is licensed per user per month, and features like the Chat and Agents APIs, Deep Research and reasoning modes draw on a separate Model Hub commit charged at model API rates.
 
-**What is permission-aware retrieval?**
+### What is permission-aware retrieval?
+
 Search that only returns what the person asking is already allowed to see in the source app. It matters more for agents than for people, because an agent will happily summarize a document nobody meant it to read.
 
-**Can an AI agent use enterprise search through MCP?**
+### Can an AI agent use enterprise search through MCP?
+
 Yes, with several of these tools. Glean runs an MCP server with Search, Chat and Read Document tools, and Atlassian lets you connect its MCP server for free and charges credits per enriched call. Check that the MCP route enforces the same user permissions as the main product.
 
-**Is Microsoft 365 Copilot search enough on its own?**
+### Is Microsoft 365 Copilot search enough on its own?
+
 If most of your knowledge is in SharePoint, OneDrive and a few systems with Copilot connectors, often yes. The Retrieval API is free with a Copilot license, but it queries one data source per call and caps results at 25.
 
-**Do enterprise search tools cite their sources?**
+### Do enterprise search tools cite their sources?
+
 Most return links or passages you can show, but don't take that on trust. In a trial, ask 20 questions with known answers and check every citation opens the right document at the right version.
 
-**What should a security review ask an enterprise search vendor?**
+### What should a security review ask an enterprise search vendor?
+
 How permissions are synced and how stale they can get, whether there's a live check at query time, what the vendor stores and for how long, whether your data trains any model, and how admins revoke access for a user or an agent.
 
-**Is there an open-source Glean alternative?**
+### Is there an open-source Glean alternative?
+
 Onyx is the best-known one. It has a public GitHub repository, a $20 per user per month Business plan on annual billing, and on-premise deployment on its Enterprise plan.
 
 ## Next move
 
 This week, run the permission test on whatever search you already have: restrict one document, revoke one user, and time how long it takes to disappear. Then compare the result with the platforms in [the 5 enterprise context platforms ranked for regulated firms](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/) and read [what is permission-aware retrieval](https://lowob.com/research/what-is-permission-aware-retrieval/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: First published. Seven tools compared from vendor documentation and public pricing.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -189,3 +195,7 @@ This week, run the permission test on whatever search you already have: restrict
 - [Onyx: pricing](https://www.onyx.app/pricing)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

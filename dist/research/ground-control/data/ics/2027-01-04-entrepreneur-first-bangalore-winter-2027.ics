@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-04-entrepreneur-first-bangalore-winter-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Entrepreneur First Bangalore Winter 2027
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-entrepreneur-first-bangalore-winter-2027
+DESCRIPTION:Apply by January 4\, 2027. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.
+END:VEVENT
+END:VCALENDAR

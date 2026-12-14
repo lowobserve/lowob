@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** The Neuberger Securitize High Income Tokenized Fund (HINC) went live as collateral on Aave Horizon, letting eligible holders borrow GHO, RLUSD or USDC against it. The fund holds mainly high-yield bonds and CLO tranches.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Compare the loan's all-in cost with redeeming or another funding line.; Find where the collateral price comes from and how often it updates.; Rehearse a stressed case: who adds collateral or repays out of hours, and how liquidation is handled.; Issuers: track onboarding, repeat borrowing and manual exceptions.](https://lowob.com/assets/news/visuals/aave-horizon-hinc-collateral-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ HINC, a tokenized fund issued through Securitize with Neuberger Berman as sub-ad
 
 Collateral use gives investors a concrete reason to hold the tokenized version of a fund. But a borrower near its collateral limit when markets move outside working hours needs to know who can add collateral, which wallets can receive the asset and what happens on liquidation. In a hypothetical position, $120 of collateral against $80 of borrowing starts at 1.50x; a 20% fall in recognized value cuts it to 1.20x.
 
-## What we'd do
+## What **lowob** would do
 
 1. Compare the loan's all-in cost with redeeming or another funding line.
 2. Find where the collateral price comes from and how often it updates.
@@ -33,13 +35,13 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 ## Go deeper
 
-* [A Partner Checklist for Tokenized Collateral Distribution](https://lowob.com/research/tokenized-collateral-partner-checklist/)
+- [A Partner Checklist for Tokenized Collateral Distribution](https://lowob.com/research/tokenized-collateral-partner-checklist/)
 
 ## Sources
 
-* [The Block](https://www.theblock.co/news/markets/2026-11-24-neuberger-berman-tokenized-hinc-fund-aave-horizon-collateral-445391)
-* [Unchained](https://unchainedcrypto.com/securitizes-high-yield-fund-hinc-goes-live-as-collateral-on-aave-horizon/)
-* [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+- [The Block](https://www.theblock.co/news/markets/2026-11-24-neuberger-berman-tokenized-hinc-fund-aave-horizon-collateral-445391)
+- [Unchained](https://unchainedcrypto.com/securitizes-high-yield-fund-hinc-goes-live-as-collateral-on-aave-horizon/)
+- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -49,10 +51,6 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

@@ -1,13 +1,12 @@
-# How lowob RESEARCH Is Made: Sources, Fact Tags, Checks and Corrections
+# How lowob RESEARCH is made
 
 Source: https://lowob.com/research/methods/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Research
 
-> Summary: lowob RESEARCH starts from primary sources, tags every fact as CONFIRMED, REPORTED, THIRD-PARTY or NOT PUBLISHED, dates every price with the day it was checked, and goes through an independent fact check before publishing. Worked examples are labeled illustrative, every page keeps a dated changelog, corrections are fixed and logged, and no vendor pays for a pick, a listing or a place in the research.
+> Summary: How lowob RESEARCH is made: primary sources first, four fact tags, dated price checks, an independent fact check, labeled examples, changelogs and corrections.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: Research
 
 </section>
 
-**IN SHORT:** A reader should be able to see where each number came from, when it was last true, and what changed since. The rules below are the same for definitions, comparisons, lists, indexes and how-to guides. Tool picks follow one extra set of scorecards, published on [How **lowob** reviews tools](/how-we-review/).
+**IN SHORT:** A reader should be able to see where each number came from, when it was last true, and what changed since. The rules below are the same for definitions, comparisons, lists, indexes and how-to guides. Tool picks follow one extra set of scorecards, published on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## The rules at a glance
 
@@ -43,13 +42,13 @@ Every page has a claims log behind it: a table of each factual claim, its source
 - **CONFIRMED.** Read on the primary source on the date shown.
 - **REPORTED.** Published by named press, with the outlet named on the page.
 - **THIRD-PARTY.** From an analyst, review site or other secondary source, marked "(third-party)" in the page's sources.
-- **NOT PUBLISHED.** The organization does not publish the figure. The page says so in those words and does not estimate it. The [AI Pricing Index](/research/ai-pricing-index/), for example, shows "Not published" where a product sells AI credits without a public rate.
+- **NOT PUBLISHED.** The organization does not publish the figure. The page says so in those words and does not estimate it. The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/), for example, shows "Not published" where a product sells AI credits without a public rate.
 
 ## How are prices dated?
 
 Prices change often, so every price on a **lowob** page carries the day it was read. A page footer reads "Last checked" with a date, and price tables and charts show the check date beside the figure. A price is never guessed. When a vendor's page can't be read on a given day, the older figure keeps its older date, and the page says which rows carry it.
 
-Tool reviews describe how a product is priced (per seat, by usage, by credits, free tier or not) and send readers to the vendor's pricing page before they buy, as set out on [How **lowob** reviews tools](/how-we-review/).
+Tool reviews describe how a product is priced (per seat, by usage, by credits, free tier or not) and send readers to the vendor's pricing page before they buy, as set out on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## How is a page checked before it is published?
 
@@ -57,7 +56,7 @@ The writing and the checking are separate steps. After a draft is written, an in
 
 ## How are worked examples marked?
 
-Many pages work through a sample budget, contract or test to show how a number behaves. Those examples are labeled illustrative, and every assumption is written out so a reader can rerun the arithmetic with their own figures. [AI Credits Explained](/research/ai-credits-explained/) uses an illustrative quarter in which a 390,000-credit pool is used up around day 80. The chart's description and the text both say it is illustrative, and both give the weekly usage and growth rate behind it.
+Many pages work through a sample budget, contract or test to show how a number behaves. Those examples are labeled illustrative, and every assumption is written out so a reader can rerun the arithmetic with their own figures. [AI Credits Explained](https://lowob.com/research/ai-credits-explained/) uses an illustrative quarter in which a 390,000-credit pool is used up around day 80. The chart's description and the text both say it is illustrative, and both give the weekly usage and growth rate behind it.
 
 ## What does the changelog record?
 
@@ -65,15 +64,15 @@ Each research page ends with a changelog: dated entries, newest first, saying wh
 
 ## How are corrections handled?
 
-Anyone can report an error or a price that has changed through the [corrections form](/contact/?topic=correction&source=research-methods). A confirmed error is fixed on the page, and the changelog records the date, what was wrong and what replaced it.
+Anyone can report an error or a price that has changed through the [corrections form](https://lowob.com/contact/?topic=correction&source=research-methods). A confirmed error is fixed on the page, and the changelog records the date, what was wrong and what replaced it.
 
 ## Does anyone pay to appear in **lowob** research?
 
-No. There is no paid placement in **lowob** research, the directory or the calendar. No vendor has paid for a pick or a listing, and none of the links in **lowob** tool reviews earn a commission. If **lowob** works with a vendor named in a review, that page says so. When **lowob** recommends a partner it has a relationship with, it says so. [How **lowob** reviews tools](/how-we-review/) sets out the same commitment for **lowob** SYNAPSE and **lowob** CORTEX picks.
+No. There is no paid placement in **lowob** research, the directory or the calendar. No vendor has paid for a pick or a listing, and none of the links in **lowob** tool reviews earn a commission. If **lowob** works with a vendor named in a review, that page says so. When **lowob** recommends a partner it has a relationship with, it says so. [How **lowob** reviews tools](https://lowob.com/how-we-review/) sets out the same commitment for **lowob** SYNAPSE and **lowob** CORTEX picks.
 
 ## How often is research updated?
 
-It depends on the format. Tool picks are reviewed twice a year: the current reviews were last checked on December 8, 2026, and the next review is due in June 2027. Named indexes are quarterly and carry the quarter in their title; the Q2 2027 edition of the [AI Pricing Index](/research/ai-pricing-index/) is due in March 2027. Other pages are rechecked when a source changes, and the changelog shows when.
+It depends on the format. Tool picks are reviewed twice a year: the current reviews were last checked on December 8, 2026, and the next review is due in June 2027. Named indexes are quarterly and carry the quarter in their title; the Q2 2027 edition of the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) is due in March 2027. Other pages are rechecked when a source changes, and the changelog shows when.
 
 ## How to cite **lowob** research
 
@@ -81,17 +80,17 @@ Research pages end with a "How to cite this" block. Quoting and linking are free
 
 > Wells, C. (2026). *Title of the page*. **lowob** RESEARCH. Published date, updated date. URL
 
-Rebuilt pages such as [AI Credits Explained](/research/ai-credits-explained/) also give a BibTeX entry.
+Rebuilt pages such as [AI Credits Explained](https://lowob.com/research/ai-credits-explained/) also give a BibTeX entry.
 
 ## Common questions
 
 ### Who writes **lowob** research?
 
-[Chris Wells](/research/authors/chris-wells/), founder of **lowob**, writes and bylines the research.
+[Chris Wells](https://lowob.com/research/authors/chris-wells/), founder of **lowob**, writes and bylines the research.
 
 ### Are vendors paid or consulted for picks?
 
-No vendor pays for a pick or a listing. Vendors can suggest a tool or a correction through the [review form](/contact/?offer=review&source=research-methods), and the review stays editorial.
+No vendor pays for a pick or a listing. Vendors can suggest a tool or a correction through the [review form](https://lowob.com/contact/?offer=review&source=research-methods), and the review stays editorial.
 
 ### What does "checked" mean next to a price?
 
@@ -103,25 +102,23 @@ The page says "Not published" and does not estimate it.
 
 ### Where are the datasets?
 
-Indexes publish their tables as CSV or JSON, free to use with a link back. The [AI Pricing Index](/research/ai-pricing-index/) and the [2026 AI deal log](/research/ai-deal-log-2026/) are examples.
+Indexes publish their tables as CSV or JSON, free to use with a link back. The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) and the [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/) are examples.
 
 ### How is an error reported?
 
-Use the [corrections form](/contact/?topic=correction&source=research-methods) with the page URL and the figure in question.
+Use the [corrections form](https://lowob.com/contact/?topic=correction&source=research-methods) with the page URL and the figure in question.
 
 ## Next move
 
-To see the method applied to one company's commercial system, **lowob** READ is a written, priced audit: 2 to 3 weeks, from $2,000, starting with a free one-hour consultation. [Book **lowob** READ](/the-read/?source=research-methods).
+To see the method applied to one company's commercial system, **lowob** READ is a written, priced audit: 2 to 3 weeks, from $2,000, starting with a free one-hour consultation. [Book **lowob** READ](https://lowob.com/the-read/?source=research-methods).
 
 ## Related
 
-- [How **lowob** reviews tools](/how-we-review/)
-- [Chris Wells, author profile](/research/authors/chris-wells/)
-- [About **lowob**](/about/)
-- [Definitions](/research/definitions/)
+- [How **lowob** reviews tools](https://lowob.com/how-we-review/)
+- [Chris Wells, author profile](https://lowob.com/research/authors/chris-wells/)
+- [About **lowob**](https://lowob.com/about/)
+- [Definitions](https://lowob.com/research/definitions/)
 
 ## Changelog
 
 - December 13, 2026: First published.
-
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

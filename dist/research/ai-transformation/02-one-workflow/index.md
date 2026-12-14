@@ -1,14 +1,24 @@
 # One Workflow, End to End: Redesigning Work Around Agents
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Strategy*
+Source: https://lowob.com/research/ai-transformation/02-one-workflow/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*[AI Transformation](/research/ai-transformation/) · Chapter 2 of 5*
+> Summary: Chapter 2 of lowob's AI Transformation series: mapping invoice disputes step by step, deciding where agents act and people approve, and measuring it.
+
+<section id="answer">
+
+**In short:** The unit of AI transformation is the workflow, from request to result. Map every step, then decide for each one whether an agent does it, an agent drafts and a person approves, or a person does it. Calloway & Finch redesigned invoice disputes this way and cut average resolution from 11 days to 4, with a person still approving every refund. The steps that disappeared were handoffs; the judgment stayed.
+
+</section>
+
+*[AI Transformation](https://lowob.com/research/ai-transformation/) · Chapter 2 of 5*
 
 Lena Marsh ran payments operations at Calloway & Finch, and she chose the workflow nobody else wanted: invoice disputes. A merchant says a fee was wrong. Someone has to find the transaction, check the contract, check whether the fee schedule changed, decide, refund or explain, and record why. It took eleven days on average, and merchants said so in every renewal conversation.
 
 *Calloway & Finch is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company or survey is cited.*
-
-**IN SHORT:** The unit of AI transformation is the workflow, from request to result. Map every step, then decide for each one whether an agent does it, an agent drafts and a person approves, or a person does it. Calloway & Finch redesigned invoice disputes this way and cut average resolution from 11 days to 4, with a person still approving every refund. The steps that disappeared were handoffs, not judgment.
 
 ## Key facts
 
@@ -39,7 +49,7 @@ For each step they asked one question: who should do this? There were four possi
 3. **Person does it, agent assists.** Negotiations, goodwill credits, anything with a large customer.
 4. **Person does it.** Disputes that suggest fraud or a legal issue.
 
-![Calloway & Finch's invoice dispute steps sorted by who does the work after the redesign: 5 done by the agent, 3 drafted by the agent and approved by a person, 2 done by a person with the agent assisting, and 1 done by a person alone. Illustrative.](/assets/research/at/at-02-1.svg)
+![Calloway & Finch's invoice dispute steps sorted by who does the work after the redesign: 5 done by the agent, 3 drafted by the agent and approved by a person, 2 done by a person with the agent assisting, and 1 done by a person alone. Illustrative.](https://lowob.com/assets/research/at/at-02-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Calloway & Finch, a composite company. Figures are illustrative.* [Link to this chart](#figure-1)
 
@@ -53,7 +63,7 @@ The first two weeks were humbling. The agent was fast and often wrong in a speci
 
 By week six, analysts were overriding about one draft in twelve, mostly on goodwill judgments the policy didn't cover.
 
-![Invoice dispute resolution before and after the redesign: average days to resolve fell from 11 to 4, steps from 14 to 9 and handoffs from 5 to 2. Illustrative.](/assets/research/at/at-02-2.svg)
+![Invoice dispute resolution before and after the redesign: average days to resolve fell from 11 to 4, steps from 14 to 9 and handoffs from 5 to 2. Illustrative.](https://lowob.com/assets/research/at/at-02-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: Calloway & Finch, a composite company. Figures are illustrative.* [Link to this chart](#figure-2)
 
@@ -65,7 +75,7 @@ What didn't change was who decided. Every refund still had a person's name on it
 
 The cost line moved too, though less than the CFO had hoped. The analyst team didn't shrink. It stopped growing, and the two open roles were redefined, which is the subject of chapter 4.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Pick for volume, rules and a visible cost.** Avoid workflows with no agreed measure or with auditors in the loop, at first.
 2. **Map every step and every handoff.** Use the real ticket history. The process document describes the workflow people intended.
@@ -73,7 +83,9 @@ The cost line moved too, though less than the CFO had hoped. The analyst team di
 4. **Pilot narrow, with full approval and full logs.** Review every disagreement weekly.
 5. **Measure the whole workflow.** Cycle time, cost and error rate, end to end, against a baseline.
 
-> **Choosing the first workflow to redesign?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies map a workflow, decide where agents act and where people approve, and connect the tools so the handoffs disappear. [Book a free consultation on AI transformation](/contact/?topic=ai-transformation&source=at-02) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Choosing the first workflow to redesign?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies map a workflow, decide where agents act and where people approve, and connect the tools so the handoffs disappear. [Book a free consultation on AI transformation](https://lowob.com/contact/?topic=ai-transformation&source=at-02) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+The [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/) asks ten yes-or-no questions and tells you which level to fix first. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -89,21 +101,6 @@ No. Start with a person approving every action and a full log. Give the agent mo
 
 About 90 days: two weeks to map, two to four to fix the records it depends on, four to six to pilot, and two to measure and decide.
 
-## Related research
-
-- [AI Transformation: What It Actually Means for an Organization in 2027](https://lowob.com/research/ai-transformation/)
-- [Chapter 1: The Board Slide](https://lowob.com/research/ai-transformation/01-the-board-slide/)
-- [Chapter 3: The Record](https://lowob.com/research/ai-transformation/03-the-record/)
-- [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)
-
-## Next move
-
-Pull last month's tickets for one workflow and count the handoffs. Then let's talk.
-
-[Talk to Chris about your first workflow →](https://lowob.com/contact/?topic=ai-transformation&source=at-02-next)
-
-Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
-
 ## Sources and notes
 
 - [Microsoft News: 2026 Work Trend Index and Frontier Firms](https://news.microsoft.com/source/asia/?p=106158) (June 2026)
@@ -111,12 +108,21 @@ Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
 - [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) (June 2025)
 - Calloway & Finch is a composite company. Its people and numbers are illustrative.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). One Workflow, End to End: Redesigning Work Around Agents. **lowob** RESEARCH. Published 9 December 2026. https://lowob.com/research/ai-transformation/02-one-workflow/
-
 ## Changelog
 
-- 9 December 2026: First published.
+- Dec 9, 2026: First published.
+
+## Related research
+
+- [AI Transformation: What It Actually Means for an Organization in 2027](https://lowob.com/research/ai-transformation/)
+- [The Board Slide: When AI Licenses Don't Show Up in the P&L](https://lowob.com/research/ai-transformation/01-the-board-slide/)
+- [The Record: Why Agents Need a Company That Writes Things Down](https://lowob.com/research/ai-transformation/03-the-record/)
+- [The 2027 Stack Audit: How to Audit Your Tools and Own Your Company's Memory](https://lowob.com/research/the-2027-stack-audit/)
+
+## Next move
+
+Pull last month's tickets for one workflow and count the handoffs. Then talk to **lowob**.
+
+[Talk to Chris about your first workflow →](https://lowob.com/contact/?topic=ai-transformation&source=at-02-next)
+
+[chris@lowob.com](mailto:chris@lowob.com)

@@ -1,13 +1,25 @@
-# Meta Said No. That Is Not the End of Your Distribution Plan.
+# Meta Said No. Here's the Distribution Plan
 
 Source: https://lowob.com/research/distribution-when-ad-platforms-restrict-you/
-Publisher: lowob (https://lowob.com)
-Published: 2026-04-21 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-04-21
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: A rejected ad account is a decision about your category, made by a reviewer who never sees the product. Sort every channel into open, restricted and closed bands for each geography, build first where the answer is already yes, and file restricted-band paperwork with nothing forecast against it. Google, Meta and TikTok all tightened or re-scoped financial and crypto rules in 2025 and 2026, so the map needs a date on it.
+> Summary: A rejected ad account is a decision about your category. Your product may be fine. How to map open, restricted and closed channels and build distribution anyway.
 
-A rejected ad account is the first distribution decision made on your behalf, and it is made by a reviewer who never sees the product. Treat the ad platforms as one band of channels among three, not as the plan. Sort every channel into open, restricted or closed for each geography, build first in the open band, and file the restricted-band paperwork with nothing forecast against it. The rules move often: Google added verification for financial advertisers in 24 European markets in June 2026, and Meta made a special ad category mandatory for US financial ads in January 2025.
+A rejected ad account is a decision about your category. How to map open, restricted and closed channels and keep growing.
+
+<section id="answer">
+
+A rejected ad account is the first distribution decision made on your behalf, and it is made by a reviewer who never sees the product. Treat the ad platforms as one band of channels among three. The plan covers all three. Sort every channel into open, restricted or closed for each geography, build first in the open band, and file the restricted-band paperwork with nothing forecast against it. The rules move often: Google added verification for financial advertisers in 24 European markets in June 2026, and Meta made a special ad category mandatory for US financial ads in January 2025.
+
+</section>
+
+![Steps: Read the rejection as a category decision.; Map three bands per geography, with dates. Open, restricted and closed, checked on the platforms' own pages.; Build where the answer is already yes. Affiliate, creators, owned channels and programmatic first.; Forecast nothing in the restricted band. An approval adds a channel; a refusal costs a form.; Never circumvent review. Google bans accounts for it on detection](https://lowob.com/assets/research/visuals/distribution-when-ad-platforms-restrict-you-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Somewhere in your company there is a screenshot of a rejected ad account.
 
@@ -19,18 +31,18 @@ The instinct is to treat the rejection as an obstacle to be cleared. Resubmit. R
 
 ## The rejection is about your category
 
-Platforms publish the rules that produce most rejections, and those rules are written around categories, documents and geographies rather than products. Google's financial products and services policy says advertisers must complete a verification process to advertise financial services in some locations, typically supplying licenses and registration numbers. On 23 June 2026 Google announced a new wave covering 24 European Economic Area markets, from Austria to Sweden, with rolling enforcement from 23 July 2026. Advertisers that are not directly authorized by a regulator cannot apply in their own right; an authorized firm must apply for them.
+Platforms publish the rules that produce most rejections, and those rules are written around categories, documents and geographies rather than products. Google's financial products and services policy says advertisers must complete a verification process to advertise financial services in some locations, typically supplying licenses and registration numbers. On June 23, 2026 Google announced a new wave covering 24 European Economic Area markets, from Austria to Sweden, with rolling enforcement from July 23, 2026. Advertisers that are not directly authorized by a regulator cannot apply in their own right; an authorized firm must apply for them.
 
 Meta works through targeting rather than only approval. Its developer documentation shows that from January 2025, financial products and services campaigns aimed at US audiences must run in a special ad category, with fixed age ranges, no gender targeting, minimum location radii and no lookalike audiences. A fintech whose plan depended on lookalikes lost that tool on a date it did not choose.
 
-TikTok's financial services policy requires local licensing, disclosures and 18+ targeting for most permitted financial ads, and in many markets crypto advertisers must work with a TikTok sales representative to obtain permission through an application process. None of these steps involve anyone using the product. That is why a rejection says little about whether the product is good, and why rewording rarely changes it. Our explainer on [what a restricted category is](https://lowob.com/research/what-is-a-restricted-category/) covers how the sorting works.
+TikTok's financial services policy requires local licensing, disclosures and 18+ targeting for most permitted financial ads, and in many markets crypto advertisers must work with a TikTok sales representative to obtain permission through an application process. None of these steps involve anyone using the product. That is why a rejection says little about whether the product is good, and why rewording rarely changes it. The explainer on [what a restricted category is](https://lowob.com/research/what-is-a-restricted-category/) covers how the sorting works.
 
 ## Three bands, one honest map
 
 Every channel a company could use sits in one of three bands. The assignment changes by category and geography, so the map is per market, and it carries the date it was checked.
 
-| Band | What it means | Examples (policies checked 16 November 2026) | How to plan |
-| --- | --- | --- | --- |
+| Band | What it means | Examples (policies checked November 16, 2026) | How to plan |
+|---|---|---|---|
 | Open | Carries the category without pre-approval | Affiliate and partner programs, creator distribution with disclosure, clipping networks, owned email and content, much of programmatic display and video | Build here first and forecast against it |
 | Restricted | Carries the category with documentation, licensing or approval | Google financial services verification and crypto certification; Meta's special ad category for US financial ads; TikTok's licensing and permission process for financial and crypto ads | File the paperwork; forecast nothing until it clears |
 | Closed | Will not run the category in this geography today, however the copy is worded | Google's global ban on ads for DeFi trading protocols and initial coin offerings; Google's disapproval of binary options; crypto ads in markets where TikTok lists them as not allowed | Write it down as closed and stop proposing it |
@@ -44,7 +56,7 @@ This sounds backward. It is the most useful hour in the plan.
 List every channel the company would like to use. For each one, record what the platform's published policy says about the category, what documentation it demands, and whether the company can supply it. Where the answer is no, write "closed" and move on. Where the answer is "with paperwork", write down what the paperwork costs in weeks.
 
 | Field | What to record |
-| --- | --- |
+|---|---|
 | Channel and geography | One row per platform per market |
 | Policy page and date checked | The platform's own page, with the date you read it |
 | Band | Open, restricted or closed |
@@ -58,13 +70,13 @@ Two things happen. The plan stops carrying channels that were never going to wor
 
 ## Build in the open band before asking permission
 
-The open band is not a consolation prize. In categories the platforms review, it is the band where the bidding is thinnest, because the companies that would normally crowd it are still refreshing their appeal status. Our piece on [thin bidding](https://lowob.com/research/thin-bidding/) sets out why the unglamorous channels are often the cheap ones.
+The open band is not a consolation prize. In categories the platforms review, it is the band where the bidding is thinnest, because the companies that would normally crowd it are still refreshing their appeal status. The piece on [thin bidding](https://lowob.com/research/thin-bidding/) sets out why the unglamorous channels are often the cheap ones.
 
 A consumer fintech app that cannot get a Meta account approved can still recruit two hundred personal-finance creators on a cost-per-account basis, stand up an affiliate program on a network that already carries its category, and buy programmatic inventory against audiences it defines itself. None of those channels asked for a license. All of them report numbers the company can check.
 
-Open does not mean unregulated. The US Federal Trade Commission's guidance for influencers says any financial, employment, personal or family relationship with a brand must be disclosed, placed with the endorsement itself, and in video stated in the video rather than only in the description. Financial regulators apply their own promotion rules on top. The open band is open to the category, not to loose claims. [Partner channel design](https://lowob.com/research/partner-channel-design/) and [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) cover how to structure the terms so the channel holds.
+Open does not mean unregulated. The US Federal Trade Commission's guidance for influencers says any financial, employment, personal or family relationship with a brand must be disclosed, placed with the endorsement itself, and in video stated in the video rather than only in the description. Financial regulators apply their own promotion rules on top. The open band is open to the category, as long as claims stay accurate. [Partner channel design](https://lowob.com/research/partner-channel-design/) and [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) cover how to structure the terms so the channel holds.
 
-Then, and only then, submit the restricted-band paperwork. If the approval arrives, the company adds a channel to a working system. If it does not, the company has lost a form, not a quarter.
+Then, and only then, submit the restricted-band paperwork. If the approval arrives, the company adds a channel to a working system. If it does not, the company has lost a form and kept its quarter.
 
 ## The plan in four moves
 
@@ -83,9 +95,9 @@ The platforms say so plainly. Google's circumventing systems policy covers cloak
 
 The point is the opposite: know where you cannot be seen, say so, and put the budget where the answer was already yes. Map the three bands, build in the open one, and treat every approval as a bonus rather than a foundation.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Read the rejection as a category decision.** It is made from documents and signals, not from the product in use.
+- **Read the rejection as a category decision.** It is made from documents and signals, without anyone using the product.
 - **Map three bands per geography, with dates.** Open, restricted and closed, checked on the platforms' own pages.
 - **Build where the answer is already yes.** Affiliate, creators, owned channels and programmatic first.
 - **Forecast nothing in the restricted band.** An approval adds a channel; a refusal costs a form.
@@ -107,19 +119,23 @@ Not on Google. Its circumventing systems policy bans new accounts after a suspen
 
 ### How long does financial services verification on Google take?
 
-Google does not publish a fixed timeline. Its June 2026 European wave gave in-scope advertisers notifications and individual enforcement dates from 23 July 2026, so plan in weeks and forecast nothing until it clears.
+Google does not publish a fixed timeline. Its June 2026 European wave gave in-scope advertisers notifications and individual enforcement dates from July 23, 2026, so plan in weeks and forecast nothing until it clears.
 
 ## Sources and notes
 
-- [Google Ads, Financial products and services policy](https://support.google.com/adspolicy/answer/2464998/financial-products-and-services?hl=en-GB), checked 16 November 2026. Platform policy; country lists sit on linked pages and change often.
-- [Google Ads, Introducing new verification requirements for certain financial services advertisers (June 2026)](https://support.google.com/adspolicy/answer/17127726?hl=en), posted 23 June 2026. Platform announcement; covers 24 EEA markets only.
-- [Google Ads, Cryptocurrencies and related products policy](https://support.google.com/adspolicy/answer/14009787?hl=en), checked 16 November 2026. Platform policy; approved markets change through dated updates.
-- [Google Ads, Updates to Cryptocurrencies and related products policy (September 2025)](https://support.google.com/adspolicy/answer/16560115?hl=en), posted 10 September 2025. One of several country-by-country updates; Argentina only.
-- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked 16 November 2026. Developer documentation rather than Meta's advertising standards page, which did not render for review; describes US scope.
-- [TikTok for Business, Financial services ad policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services), checked 16 November 2026. Platform policy; rules vary market by market.
-- [Google Ads, Circumventing systems policy](https://support.google.com/adspolicy/answer/15938075?hl=en), checked 16 November 2026. Platform policy.
+- [Google Ads, Financial products and services policy](https://support.google.com/adspolicy/answer/2464998/financial-products-and-services?hl=en-GB), checked November 16, 2026. Platform policy; country lists sit on linked pages and change often.
+- [Google Ads, Introducing new verification requirements for certain financial services advertisers (June 2026)](https://support.google.com/adspolicy/answer/17127726?hl=en), posted June 23, 2026. Platform announcement; covers 24 EEA markets only.
+- [Google Ads, Cryptocurrencies and related products policy](https://support.google.com/adspolicy/answer/14009787?hl=en), checked November 16, 2026. Platform policy; approved markets change through dated updates.
+- [Google Ads, Updates to Cryptocurrencies and related products policy (September 2025)](https://support.google.com/adspolicy/answer/16560115?hl=en), posted September 10, 2025. One of several country-by-country updates; Argentina only.
+- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked November 16, 2026. Developer documentation rather than Meta's advertising standards page, which did not render for review; describes US scope.
+- [TikTok for Business, Financial services ad policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services), checked November 16, 2026. Platform policy; rules vary market by market.
+- [Google Ads, Circumventing systems policy](https://support.google.com/adspolicy/answer/15938075?hl=en), checked November 16, 2026. Platform policy.
 - [US Federal Trade Commission, Disclosures 101 for social media influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers), current guidance. US only; other jurisdictions apply their own rules.
 - The three-band map and the four moves are **lowob**'s framework.
+
+## Changelog
+
+- Apr 21, 2026: First published.
 
 ## Related research
 
@@ -133,4 +149,6 @@ Google does not publish a fixed timeline. Its June 2026 European wave gave in-sc
 
 Build the band map this week: one row per platform per market, the policy page and the date you read it, the documents required, and whether you can supply them. Then pick the open-band channel most likely to carry the product and write the question its first test must answer.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

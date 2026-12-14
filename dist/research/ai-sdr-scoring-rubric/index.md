@@ -4,10 +4,9 @@ Source: https://lowob.com/research/ai-sdr-scoring-rubric/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: The lowob AI SDR scoring rubric is a free CSV that scores up to three AI SDR tools on five weighted criteria from the lowob top 5 AI SDR review: approval gates 30%, deliverability controls 25%, pricing transparency 15%, reply handling 15% and auditability 15%. Each criterion is scored 0 to 5 from vendor documentation, giving a weighted total out of 5. The sheet adds pre-purchase checks, demo red flags and a two-week, 200-contact trial with pass marks such as an edit rate under 20% by week two.
+> Summary: Score up to three AI SDR tools on approval gates, deliverability, pricing, replies and audit logs, then run a two-week trial with pass marks. Free CSV kit.
 
 <section id="answer">
 

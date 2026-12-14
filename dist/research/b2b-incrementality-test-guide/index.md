@@ -4,8 +4,8 @@ Source: https://lowob.com/research/b2b-incrementality-test-guide/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-28
 
 > Summary: Run a B2B incrementality test on about $10k: one channel, one region split, one outcome you can count. Step plan, worked example and how to read noisy results.
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Test design | Geo holdout: pause one channel in some regions, keep it on in others |
 | Regions needed | At least 10 for a two-group design (Google GeoX guidance) |
 | Pre-period | Around 90 days of weekly or daily history (the GeoLift walkthrough example uses 90 days) |
@@ -40,6 +40,8 @@ The fix is to shrink the question. You aren't trying to measure a 3% lift with p
 
 ## How does a geo holdout test work?
 
+![Line chart of weekly demo requests in two region groups. They move together for about 90 days, then group B pauses ads for 4 to 6 weeks and drops below group A; the extra gap during the test is the lift. A 1 to 2 week cooldown follows. Illustrative shape, not data.](https://lowob.com/research/b2b-incrementality-test-guide/lowob-geo-holdout-timeline.svg)
+
 A geo holdout splits your market into two groups of regions that behave alike, then changes only one thing in one group. In a go-dark test, the change is pausing a channel. Google's GeoX docs describe go-dark, heavy-up and holdback designs; for a small B2B budget, go-dark is the cheapest because it saves money rather than spending more.
 
 You compare each group against its own history. Before the test, group B produced some steady share of group A's demos. During the test, if group B's share drops, that drop is what the ads were doing. Regions work because you can target ads by location and you usually know a lead's state or country from your form or CRM, without any user-level tracking. Google's comparison of its own lift types calls geo splits noisier than user splits, but notes they capture offline conversions and work across channels, which suits B2B.
@@ -47,7 +49,7 @@ You compare each group against its own history. Before the test, group B produce
 ## Which design fits your budget?
 
 | Design | What you do | Cost | Fits when |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Go-dark holdout | Pause the channel in test regions | Saves spend during the test | You already spend on the channel and want to know if it works |
 | Heavy-up | Increase spend in test regions | Extra media | You want to know if more spend would pay |
 | Platform lift study | Ad platform runs the split | Media, plus access requirements | You have a rep and enough volume |
@@ -58,7 +60,7 @@ For a first test on $10,000, go-dark on an existing channel gives the most answe
 ## The step plan
 
 1. **Pick one channel.** Choose the one with the biggest spend and the least certainty, often paid social or non-brand search. Test one at a time, or you won't know which one moved the number.
-2. **Pick one outcome you can count.** Use the earliest stage that matters: demo requests, trial sign-ups or sales-accepted leads. You need the region on every record and enough volume that each group sees dozens per test window, not a handful.
+2. **Pick one outcome you can count.** Use the earliest stage that matters: demo requests, trial sign-ups or sales-accepted leads. You need the region on every record and enough volume that each group sees dozens per test window. A handful won't tell you anything.
 3. **Pull the history.** Get weekly counts by region for at least the last 90 days. The GeoLift tool wants location, date and the outcome as columns, with no gaps.
 4. **Split the regions.** Use at least 10 (US states, metro areas or countries). With 10 to 20, GeoX suggests random assignment; with more, group similar regions first, then randomize within each group. Keep your largest regions out if one would swamp a group.
 5. **Check the fit.** Plot both groups over the pre-period. They should rise and fall together. GeoX recommends an R² (how closely one group predicts the other) of at least 0.8 and warns against going below 0.5. If the fit is poor, re-split.
@@ -68,7 +70,7 @@ For a first test on $10,000, go-dark on an existing channel gives the most answe
 
 ## A worked example
 
-Here's how one test plays out (illustrative numbers throughout).
+One test plays out like this (illustrative numbers throughout).
 
 A software company spends on LinkedIn ads across the US and gets about 120 demo requests a month. LinkedIn reports 60 conversions a month from its ads.
 
@@ -77,14 +79,14 @@ A software company spends on LinkedIn ads across the US and gets about 120 demo 
 **The test.** For six weeks, ads keep running in group A, which spends $10,000. Ads pause in group B.
 
 | Group | Demos during test | Ads |
-| --- | --- | --- |
+|---|---|---|
 | A | 95 | On, $10,000 |
 | B | 70 | Paused |
 
 **The math.**
 
 | Step | Calculation | Result |
-| --- | --- | --- |
+|---|---|---|
 | What A would have done without ads | 70 / 0.95 | 73.7 demos |
 | Incremental demos | 95 minus 73.7 | 21.3 demos |
 | Incremental cost per demo | $10,000 / 21.3 | about $470 |
@@ -95,12 +97,12 @@ So the channel works, but it drives about half of what the platform says, and ea
 
 ## How do you read noisy results?
 
-Read the range around the estimate, not just the estimate. Small counts are noisy, and in B2B that noise is often as big as the effect.
+Read the range around the estimate as well as the estimate. Small counts are noisy, and in B2B that noise is often as big as the effect.
 
 A rough way to size it: treat each count as varying by about its square root (a standard assumption for counts of independent events). In the example, 95 demos vary by about 9.7 and the 73.7 baseline by about 8.8, so the incremental estimate of 21.3 has a standard error of about 13.
 
 | Confidence | Range for incremental demos | Includes zero? |
-| --- | --- | --- |
+|---|---|---|
 | 90% (plus or minus 1.645 x 13) | about -0.3 to 43 | Just |
 | 95% (plus or minus 1.96 x 13) | about -4 to 47 | Yes |
 
@@ -112,11 +114,11 @@ Three rules for noisy results:
 - **Use 90% confidence for go or no-go marketing calls.** GeoLift uses alpha 0.1 as its default. Be stricter only when the decision is expensive to reverse.
 - **Treat the square-root shortcut as a floor on noise.** Real data has more variance (weekly swings, one big account), so actual ranges are wider. If you have the history, run GeoLift's market selection or GeoX to get a proper minimum detectable effect, the smallest lift the test can reliably see. In the GeoLift walkthrough, a 15-day test in two cities had a minimum detectable effect of about 10%.
 
-If the range is too wide to decide anything, don't run it again the same way. Run longer, add regions, or move to a higher-volume outcome. Our guide to [tests that close questions](https://lowob.com/research/tests-that-close-questions/) covers how to size a test so it ends with a decision.
+If the range is too wide to decide anything, don't run it again the same way. Run longer, add regions, or move to a higher-volume outcome. The guide to [tests that close questions](https://lowob.com/research/tests-that-close-questions/) covers how to size a test so it ends with a decision.
 
 ## What can go wrong?
 
-Most failed geo tests fail on contamination, not statistics.
+Most failed geo tests fail on contamination. The statistics are rarely the problem.
 
 - **Ads leak across borders.** Location targeting isn't perfect, and remote buyers can live in one state while their company sits in another. Use company HQ region if that's how you route leads.
 - **Sales behavior changes.** If reps hear about the test and push harder in the dark regions, you'll measure the reps. Tell as few people as possible.
@@ -124,7 +126,7 @@ Most failed geo tests fail on contamination, not statistics.
 - **The outcome is too late.** If you measure closed deals, a six-week test will show almost nothing. Measure the first stage and follow those leads into pipeline afterward.
 - **One region dominates.** If California is a third of your demos, it belongs in neither group, or in its own matched pair.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the channel with the most spend and least certainty, and confirm you can target it by region.
 2. Export 90 days of demo requests (or your earliest real outcome) by region and week.
@@ -135,33 +137,51 @@ Most failed geo tests fail on contamination, not statistics.
 
 ## Common questions
 
-**What is a B2B incrementality test?**
+### What is a B2B incrementality test?
+
 An experiment that measures how many extra leads, demos or deals a channel causes, by comparing a group that sees your ads with a similar group that doesn't. It answers what would have happened anyway, which platform-reported conversions can't.
 
-**Can you run an incrementality test with $10,000?**
+### Can you run an incrementality test with $10,000?
+
 Yes, if you test one channel, split by region, and measure an outcome with enough volume, like demo requests or sign-ups. A go-dark test, where you pause spend in some regions, can even cost less than business as usual.
 
-**How long should a B2B incrementality test run?**
+### How long should a B2B incrementality test run?
+
 Four to six weeks for most B2B tests. Google's GeoX docs use a 28-day example and suggest six to eight weeks for volatile metrics, plus a one to two week cooldown before you read the final numbers.
 
-**How many regions do I need for a geo test?**
+### How many regions do I need for a geo test?
+
 At least 10 for a simple two-group design, according to Google's GeoX guidance. With 10 to 20 regions, assign them at random; with more, group similar regions first and randomize within each group.
 
-**What outcome should a B2B incrementality test measure?**
+### What outcome should a B2B incrementality test measure?
+
 The earliest outcome that matters to revenue and that you can count by region and week: demo requests, trial sign-ups or sales-accepted leads. Closed revenue is too slow and too rare for a small test.
 
-**What if the incrementality test result isn't statistically significant?**
-Read the range, not the verdict. A wide range that still rules out the platform's reported number tells you the platform is overcounting, which is often the decision you needed.
+### What if the incrementality test result isn't statistically significant?
 
-**Can I use LinkedIn or Google's built-in lift tests instead?**
+Read the range. The verdict alone can mislead. A wide range that still rules out the platform's reported number tells you the platform is overcounting, which is often the decision you needed.
+
+### Can I use LinkedIn or Google's built-in lift tests instead?
+
 Sometimes. Google's geography-based Conversion Lift needs an account representative and a feasibility check. LinkedIn's ads testing page describes A/B tests and Brand Lift; ask your rep what conversion lift options your account has. A do-it-yourself region split works either way.
 
-**What's the difference between incrementality and attribution?**
+### What's the difference between incrementality and attribution?
+
 Attribution splits credit for conversions that happened among the touchpoints. Incrementality asks how many of those conversions would have happened without the ad at all. You need an experiment to answer the second.
+
+In this series · Incrementality
+
+- [What Is Incrementality Testing?](https://lowob.com/research/what-is-incrementality-testing/) Definition hub
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/) Comparison
+- [What Is a Geo-Lift Test?](https://lowob.com/research/what-is-a-geo-lift-test/) Method: geo-lift
 
 ## Next move
 
 This week, export 90 days of demo requests by state and plot two random halves against each other. If they track, you have a test. For the background, read [what incrementality testing is](https://lowob.com/research/what-is-incrementality-testing/); to size it so it ends in a decision, read [tests that close questions](https://lowob.com/research/tests-that-close-questions/).
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -172,3 +192,7 @@ This week, export 90 days of demo requests by state and plot two random halves a
 - [LinkedIn Marketing Solutions: Ads testing](https://business.linkedin.com/advertise/ads/testing)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

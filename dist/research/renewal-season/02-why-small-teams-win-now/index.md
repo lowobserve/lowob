@@ -1,14 +1,24 @@
 # Why Small Teams Can Now Take On Giants
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Strategy*
+Source: https://lowob.com/research/renewal-season/02-why-small-teams-win-now/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*[Renewal Season](/research/renewal-season/) · Chapter 2 of 25 · Part I: The crack*
+> Summary: Three changes let small software teams compete with ServiceNow, Salesforce and Zendesk going into 2027: cheap code, agents that need clean data, and open connectors.
+
+<section id="answer">
+
+**In short:** Three changes let small software teams take on entrenched vendors in 2026. Coding agents cut the cost of building and configuring software, which used to be the incumbents' moat. Agents work best on clean, purpose-built data models, which favors new products. Open connectors such as MCP made plugging in and switching cheaper. A small team with the right architecture can now cover in two years what took an incumbent fifteen.
+
+</section>
+
+*[Renewal Season](https://lowob.com/research/renewal-season/) · Chapter 2 of 25 · Part I: The crack*
 
 The incumbent arrived with five people and a 40-slide deck. The challenger arrived with its CTO and a laptop. Tom, Halden's head of IT, gave each of them the same task: a new hire needs access to three tools by Monday, with a manager's approval. The incumbent showed a roadmap. The challenger built the workflow while the room watched, and it ran.
 
 *Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
-
-**IN SHORT:** Three changes let small software teams take on entrenched vendors in 2026. Coding agents cut the cost of building and configuring software, which used to be the incumbents' moat. Agents work best on clean, purpose-built data models, which favors new products. Open connectors such as MCP made plugging in and switching cheaper. A small team with the right architecture can now cover in two years what took an incumbent fifteen.
 
 **If you already know this:** skip to "What the demo can't show you." Speed in a demo is real, and so are the gaps it hides.
 
@@ -21,7 +31,7 @@ The incumbent arrived with five people and a 40-slide deck. The challenger arriv
 | Linear, an issue tracker competing with Jira, was an 80-person company when it was valued at $1.25 billion | Jun 2025 | [Reuters via Dunya News](https://web.dunyanews.tv/en/Technology/888629-atlassian-competitor-linear-raises-funding-at-125billiondollar-valu) |
 | Granola launched an MCP server in February 2026, opening its meeting notes to other AI tools | 2026 | [tl;dv review of Granola](https://tldv.io/ko/blog/granola-review/) |
 
-![Bar chart: Serval's valuation went from about $232 million in August 2025 to $1 billion in December 2025 and $3 billion in October 2026.](/assets/research/saas/rs-02-1.svg)
+![Bar chart: Serval's valuation went from about $232 million in August 2025 to $1 billion in December 2025 and $3 billion in October 2026.](https://lowob.com/assets/research/saas/rs-02-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Reuters (via Yahoo Finance) for 2025; Fortune for 2026.* [Link to this chart](#figure-1)
 
@@ -33,7 +43,7 @@ Investors who backed one of the challengers said so directly. In a memo written 
 
 That's the first change, and it's the biggest one.
 
-![Three changes: configuration got cheap, agents need clean data, and connectors opened up.](/assets/research/saas/rs-02-2.svg)
+![Three changes: configuration got cheap, agents need clean data, and connectors opened up.](https://lowob.com/assets/research/saas/rs-02-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: Redpoint (2025); wetheflywheel (2026); tl;dv and Clay (2026).* [Link to this chart](#figure-2)
 
@@ -67,7 +77,7 @@ Put the three changes together and a small team gets bargaining power it never h
 
 Tom's demo was impressive, and it was also a demo. Four things never show up in one:
 
-![Four things a demo cannot show: breadth, paperwork, the vendor's future and the incumbent's case.](/assets/research/saas/rs-02-3.svg)
+![Four things a demo cannot show: breadth, paperwork, the vendor's future and the incumbent's case.](https://lowob.com/assets/research/saas/rs-02-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: lowob analysis; ServiceNow's argument as quoted by Fortune (Oct 2026).* [Link to this chart](#figure-3)
 
@@ -86,7 +96,7 @@ Tom's demo was impressive, and it was also a demo. Four things never show up in 
 
 Tom didn't switch that week. He asked the challenger to run alongside the existing service desk for one team for 45 days, with the incumbent's records as the source of truth. That pattern, overlay first and replace later, is the subject of chapter 3. The IT service desk renewal itself comes up in chapter 14.
 
-## What we'd do
+## What **lowob** would do
 
 1. Give every vendor in a renewal the same live task, set by you, and watch them do it.
 2. Ask the challenger for a written list of what it doesn't support yet.
@@ -94,7 +104,9 @@ Tom didn't switch that week. He asked the challenger to run alongside the existi
 4. Check what data you can export, in what format, and how often, before you sign anything.
 5. Price the incumbent's configuration backlog in admin hours. That number belongs in the comparison.
 
-> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch02) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](https://lowob.com/contact/?offer=read&source=renewal-ch02) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+Before your next renewal, list the contracts in the free [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/). It sorts them by exposure and gives you the notice dates. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -110,10 +122,6 @@ It carries real risks: acquisition, pricing changes and missing features. Reduce
 
 The Model Context Protocol is an open standard that lets AI tools connect to other software in a consistent way, so one assistant can read from and act in many tools.
 
-## Next move
-
-See which of your tools have credible challengers with the free [2027 stack builder](/synapse/stack/), or book **lowob** SYNAPSE for a stack audit. Building a challenger yourself? [Suggest it for review](/contact/?offer=review&source=renewal-ch02).
-
 ## Sources and notes
 
 - [Fortune: Serval's fight with ServiceNow](https://fortune.com/2026/10/29/serval-servicenow-fight-series-c-3-billion-valuation-sequoia/)
@@ -125,3 +133,15 @@ See which of your tools have credible challengers with the free [2027 stack buil
 - [tl;dv: Granola review](https://tldv.io/ko/blog/granola-review/)
 - [Clay: announcements](https://clay.com/blog/clay-series-c-announcement-the-gtm-engineering-era-begins-now)
 - Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.
+
+## Changelog
+
+- Dec 9, 2026: First published.
+
+## Next move
+
+See which of your tools have credible challengers with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE for a stack audit. Building a challenger yourself? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch02).
+
+[2027 stack builder](https://lowob.com/synapse/stack/)
+
+[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch02)

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/retail-pos-ecommerce-integration-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Test POS and ecommerce together on pickup, cross-location returns, offline mode and end of day before choosing a register. A test table and what to time.
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Tests | Pickup, cross-location return, offline register, end of day |
 | Who runs them | Staff who work the busiest shifts |
 | Compare | Integrated POS vs standalone POS with connector |
 | Example benefit | Ship-from-store stock (Allbirds case) |
 | Hidden cost | Manager time clearing exceptions |
-
-
-![Diagram: Storefront (reserve for pickup); Register (record pickup or return); Finance (match payment and refund)](https://lowob.com/assets/research/batch-3/retail-pos-ecommerce-integration-checklist.svg)
 
 ## How do you make store and online orders work together?
 
@@ -56,7 +53,7 @@ Put the minutes spent on exceptions alongside your software cost. A register tha
 - **Offline registers** where staff don't know what they can promise.
 - **End-of-day gaps** between cash, card refunds and stock changes.
 
-## What we'd do
+## What **lowob** would do
 
 1. Have a Saturday staff member process an online pickup and a return at the other store.
 2. Run the same tests on each POS option you're considering.
@@ -66,16 +63,20 @@ Put the minutes spent on exceptions alongside your software cost. A register tha
 
 ## Common questions
 
-**Should I use Shopify POS if I sell on Shopify?**
+### Should I use Shopify POS if I sell on Shopify?
+
 Include it in the comparison. A specialized POS may still fit better, but test returns, pickups and reconciliation on both.
 
-**What should I test before a second store?**
+### What should I test before a second store?
+
 Online pickup, cross-location returns, offline operation and end-of-day reconciliation.
 
-**Can store stock be sold online?**
+### Can store stock be sold online?
+
 Yes, with ship-from-store or pickup, if staff have time to pick and pack and you decide how much stock to promise.
 
-**What's the hidden cost of a POS?**
+### What's the hidden cost of a POS?
+
 Staff and manager time spent clearing exceptions every day.
 
 ## Next move
@@ -84,9 +85,19 @@ Before signing a POS contract, run one cross-location return during a busy hour 
 
 Related: [Building the commercial system at every size](https://lowob.com/research/building-the-commercial-system-at-every-size/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Shopify POS case study, Allbirds](https://www.shopify.com/ca/case-studies/allbirds)
 - [Shopify POS documentation](https://help.shopify.com/en/manual/sell-in-person)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my store and online handoffs](https://lowob.com/the-read/)

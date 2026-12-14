@@ -1,16 +1,21 @@
 # Prompt Engineering vs Context Engineering
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/prompt-engineering-vs-context-engineering/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-27 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-27
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Prompt engineering is the craft of writing and structuring instructions for a model. Context engineering is the wider job of deciding what the model sees at every step: instructions, retrieved records, tool results and history. Prompting fixes format and tone; context fixes accuracy. For agents and commercial work, context is usually the bigger lever.
+> Summary: Prompt engineering is writing instructions well. Context engineering is choosing everything a model sees at each step. What each fixes, and which you need.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Prompt engineering is the practice of writing and structuring a model's instructions so its output meets a requirement. Context engineering is the wider practice of choosing everything the model sees at each step: instructions, retrieved documents and records, tool results and conversation history. Prompting mostly fixes format, tone and task framing. Context mostly fixes accuracy. A well-written prompt cannot rescue a model that was handed the wrong facts.
 
+</section>
 
 ## What the two terms mean
 
@@ -20,8 +25,8 @@ Prompt engineering is the practice of writing and structuring a model's instruct
 
 The two are nested rather than opposed. Anthropic describes prompt engineering as "methods for writing and organizing LLM instructions" and treats it as one part of the larger job. Even OpenAI's prompt guide crosses the line: it recommends adding proprietary data to the prompt through retrieval, which is a context decision.
 
-|  | Prompt engineering | Context engineering |
-| --- | --- | --- |
+| | Prompt engineering | Context engineering |
+|---|---|---|
 | Question it answers | How should the instruction be written? | What should the model see at this step? |
 | Main inputs | Instructions, examples, output format | Instructions plus retrieved records, tool results, history, memory |
 | Done | Once per template, then revised | At every step of a task |
@@ -37,7 +42,7 @@ The shift came with agents. An agent calls tools and accumulates history across 
 
 More material does not help on its own. Chroma's research team tested 18 models in 2025 and found that "model performance consistently degrades with increasing input length," even on simple tasks. "Even a single distractor reduces performance relative to the baseline." Anthropic calls this context rot and describes a model's attention as a finite budget. A larger [context window](https://lowob.com/research/what-is-a-context-window/) raises the ceiling but does not remove the need to choose.
 
-That is why Anthropic's techniques for long-running agents are context techniques, not wording techniques:
+That is why Anthropic's techniques for long-running agents work on context. Wording matters much less:
 
 - **Just-in-time retrieval:** keep lightweight references, such as record IDs, and load the data only when it is needed.
 - **Compaction:** summarize a long session and continue in a fresh window with the summary.
@@ -51,7 +56,7 @@ None of these change how the instruction is phrased. All of them change what the
 Diagnose the failure before choosing the fix. Anthropic's prompting guide makes the same point: start with "a clear definition of the success criteria" and "some ways to empirically test against those criteria."
 
 | Symptom | Likely cause | Fix with |
-| --- | --- | --- |
+|---|---|---|
 | Right facts, wrong format or tone | Instruction | Prompt: examples and an explicit output format |
 | Ignores part of the instruction | Instruction buried or ambiguous | Prompt: separate sections, put the rule first |
 | States an outdated price or owner | Stale data in context | Context: retrieve from the system of record |
@@ -72,7 +77,7 @@ In **lowob**'s enterprise brain loop of store, wiring, record, reasoning and lea
 
 The highest-value context on the commercial line is usually the decision record: what was agreed, by whom, why and with what expected outcome. A model that sees it will not reopen settled questions or quote a superseded discount. A model that does not see it will, however good the prompt.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Prompts shape the output; context decides its accuracy.** Fix wording problems with prompts and fact problems with context.
 - **Context is nested around the prompt.** The instruction is one input among the records, tool results and history the model reads.
@@ -101,20 +106,27 @@ Check the failures against a test set. Wrong format or tone points to the prompt
 
 - [OpenAI, Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), accessed November 2026. Vendor documentation; techniques are tuned to OpenAI's own models.
 - [Anthropic, Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview), accessed November 2026. Vendor documentation.
-- [Anthropic, Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), 29 September 2025. Vendor engineering guidance.
-- [Chroma, Context rot: how increasing input tokens impacts LLM performance](https://www.trychroma.com/research/context-rot), 14 July 2025. Vendor research; Chroma sells retrieval infrastructure.
+- [Anthropic, Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), September 29, 2025. Vendor engineering guidance.
+- [Chroma, Context rot: how increasing input tokens impacts LLM performance](https://www.trychroma.com/research/context-rot), July 14, 2025. Vendor research; Chroma sells retrieval infrastructure.
 - The symptom table, common mistakes and brain-loop placement are **lowob**'s working method.
+
+## Changelog
+
+- Oct 27, 2026: First published.
 
 ## Related research
 
 - [What Is Context Engineering?](https://lowob.com/research/what-is-context-engineering/)
 - [What Is Prompt Engineering?](https://lowob.com/research/what-is-prompt-engineering/)
 - [A Loop With Good Context](https://lowob.com/research/a-loop-with-good-context/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
-- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/gateway-three-when-commercial-is-ready-to-share-its-brain/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)
+- [What Is a Context Window?](https://lowob.com/research/what-is-a-context-window/)
 
 ## Next move
 
 Take the last ten bad answers your team got from an assistant and sort them into two piles: wrong format or tone, and wrong facts. If the second pile is bigger, stop editing prompts and list the records each task should read.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

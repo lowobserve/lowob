@@ -4,8 +4,8 @@ Source: https://lowob.com/research/agency-project-margin-stack/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: Track agency profit by project from proposal to invoice: planned vs actual labor, subcontractors and direct costs. A worked $40,000 example and what to review.
 
@@ -20,21 +20,18 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Example project | $40,000 |
 | Labor | $14,000 planned, $20,000 actual |
 | Subcontractors | $5,000 planned, $7,000 actual |
 | Contribution before overhead | $19,000 (47.5%) planned, $11,000 (27.5%) actual |
 | Review by | Client, project, team and task |
 
-
-![Diagram: Planned contribution ($19,000); Extra labor and supplier costs (-$8,000); Actual contribution ($11,000)](https://lowob.com/assets/research/batch-3/agency-project-margin-stack.svg)
-
 ## How do agencies track project profitability?
 
 Pull the project everybody calls a win. The client is happy and the invoice is paid. Now open the estimate and look at the actual hours. Would you sell the same work at that price again?
 
-On a $40,000 project, say direct labor went from $14,000 to $20,000 and subcontractors went from $5,000 to $7,000. With other direct costs unchanged at $2,000, contribution before overhead falls from $19,000 to $11,000. That's a move from 47.5% to 27.5%. We'd want to know which of those extra hours we could bill and which ones we should have put in the quote.
+On a $40,000 project, say direct labor went from $14,000 to $20,000 and subcontractors went from $5,000 to $7,000. With other direct costs unchanged at $2,000, contribution before overhead falls from $19,000 to $11,000. That's a move from 47.5% to 27.5%. The next question is which of those extra hours could be billed and which ones should have gone in the quote.
 
 | Example $40,000 project | Planned | Actual |
 |---|---:|---:|
@@ -56,26 +53,30 @@ Review three similar jobs. If senior staff keep doing work you priced for a diff
 - **Subcontractor costs** recorded after the invoice goes out.
 - **Profitable clients** hiding one underpriced repeat service.
 
-## What we'd do
+## What **lowob** would do
 
 1. Assign a project ID at proposal and carry it to the invoice.
 2. Record actual time and external costs against the approved scope version.
-3. Compare planned and actual contribution at milestones, not just at close.
+3. Compare planned and actual contribution at each milestone, as well as at close.
 4. Review three similar jobs for repeating overruns.
 5. Change staffing assumptions or pricing on the next quote.
 
 ## Common questions
 
-**How do agencies measure project profit?**
+### How do agencies measure project profit?
+
 Contribution before overhead: fee minus direct labor, subcontractors and other direct costs, compared with plan.
 
-**Do I need agency management software?**
+### Do I need agency management software?
+
 Not at first. Timesheets and a consistent spreadsheet work until reconciliation is too slow to act on.
 
-**Why can a happy client be unprofitable?**
+### Why can a happy client be unprofitable?
+
 Because extra hours, senior staffing or scope creep weren't priced in.
 
-**What should be reviewed by task?**
+### What should be reviewed by task?
+
 Repeated services, since one underpriced task can hide inside a profitable account.
 
 ## Next move
@@ -84,8 +85,18 @@ Take your favorite project from last quarter and put planned and actual costs si
 
 Related: [Pricing architecture for services firms](https://lowob.com/research/pricing-architecture-for-services-firms/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Harvest profitability report documentation](https://support.getharvest.com/hc/en-us/articles/25342727197581-Profitability-report)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my project margins](https://lowob.com/the-read/)

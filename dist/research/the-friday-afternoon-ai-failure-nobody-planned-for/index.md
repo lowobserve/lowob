@@ -1,11 +1,20 @@
 # The Friday Afternoon AI Failure Nobody Planned For
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 3 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/the-friday-afternoon-ai-failure-nobody-planned-for/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Function: Synapse
 
+> Summary: Write the AI fallback plan before you need it. Stop risky outputs first, size the backlog and close the incident only when customers are looked after.
+
+<section id="answer">
+
+**In short:** Plan the fallback before an AI workflow fails. Stop anything that could do damage, confirm what was affected, and restart only when the known failure and normal work both pass review.
+
+</section>
 
 The vendor is back online. Thirty tickets are still waiting, and some wrong drafts may already have gone out. The incident is over when the business has accounted for the work. A green status light only says the system is running.
-
-**IN SHORT:** Plan the fallback before an AI workflow fails. Stop anything that could do damage, confirm what was affected, and restart only when the known failure and normal work both pass review.
 
 **If you already know this:** recovery speed depends on the surplus. Total capacity matters less. If restored handling barely beats arrivals, a small backlog can take most of an evening to clear.
 
@@ -23,7 +32,7 @@ Decide who can stop publishing or other affected actions, and name the manual ro
 | Restored total capacity | 75 |
 | Net capacity to clear backlog | 15 |
 
-![At 60 arrivals per hour and 45 handled manually, a two-hour outage adds 30 tickets. Restored 75-per-hour capacity clears fifteen per hour above arrivals.](/assets/research/dec26/the-friday-afternoon-ai-failure-nobody-planned-for-1.svg)
+![At 60 arrivals per hour and 45 handled manually, a two-hour outage adds 30 tickets. Restored 75-per-hour capacity clears fifteen per hour above arrivals.](https://lowob.com/assets/research/dec26/the-friday-afternoon-ai-failure-nobody-planned-for-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -43,9 +52,9 @@ If restored handling only reaches 65 tickets an hour while sixty arrive, the sam
 
 Give the person restarting the workflow a clear acceptance record. Show which known failure was tested, which downstream actions were checked and what's still manual. If earlier drafts may have reached users, reconcile and correct those records under the right procedures. Review Monday's service results alongside the system status. A system can be running again while the business still has late or wrong work to put right.
 
-## What we'd do
+## What **lowob** would do
 
-We'd plan the manual fallback before the workflow fails, because Friday afternoon is a bad time to design one.
+Plan the manual fallback before the workflow fails, because Friday afternoon is a bad time to design one.
 
 1. **Name who can stop affected outputs** and the manual route.
 2. **Record what reached customers** and what didn't.
@@ -66,6 +75,15 @@ Who can stop the affected outputs, the manual route, who staffs it, how you reco
 
 When the known failure and a sample of normal work both pass review, and the backlog has a plan. Restored capacity has to beat incoming work by enough to clear the queue.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology SP 800-61 Revision 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 3, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
@@ -79,34 +97,4 @@ Check who can staff the fallback and when the customers affected by the incident
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-088)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology SP 800-61 Revision 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Friday Afternoon AI Failure Nobody Planned For. **lowob** RESEARCH. Published 3 December 2026. https://lowob.com/research/the-friday-afternoon-ai-failure-nobody-planned-for/
-
-```bibtex
-@online{lowob2026thefridayafternoonaifailurenobodyplanned,
-  author  = {Wells, Chris},
-  title   = {The Friday Afternoon AI Failure Nobody Planned For},
-  organization = {lowob},
-  date    = {2026-12-03},
-  urldate = {2026-12-03},
-  url     = {https://lowob.com/research/the-friday-afternoon-ai-failure-nobody-planned-for/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-friday-afternoon-ai-failure-nobody-planned-for/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 3 December 2026: First published.

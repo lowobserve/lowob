@@ -1,11 +1,20 @@
 # How Do You Teach an AI to Understand Markets?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 6 December 2026 · 5-minute read · Strategy*
+Source: https://lowob.com/research/how-do-you-teach-an-ai-to-understand-markets/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-06
+Function: Groundcontrol
 
+> Summary: AI market answers go wrong on definitions and dates as often as on data. Define entities and versions, test hard cases and let the AI say it doesn't know.
+
+<section id="answer">
+
+**In short:** Teach an AI to answer market questions with clearly defined companies, dated evidence and rules you can test. A useful answer says which company, which period and which version of the source it used.
+
+</section>
 
 An assistant counts a parent company and its two subsidiaries as three separate competitors. The answer is fast, tidy and wrong for the question. Teach it which company and which date the reader means before you add more data.
-
-**IN SHORT:** Teach an AI to answer market questions with clearly defined companies, dated evidence and rules you can test. A useful answer says which company, which period and which version of the source it used.
 
 **If you already know this:** an amended figure isn't always the right answer. For a question about what was known at the time, the original filing can be correct. Store when you saw a number and the period it covers as separate dates.
 
@@ -22,7 +31,7 @@ A company, a brand, a subsidiary and a product can all be different things. Buil
 | What figure is current for the same reporting period? | Amendment and the fiscal period it replaces |
 | Which firms started selling after the last review? | Dated availability and the previous inclusion baseline |
 
-![An original quarterly filing shows $100 million. A valid amendment changes the current figure for the same quarter to $98 million.](/assets/research/dec26/how-do-you-teach-an-ai-to-understand-markets-1.svg)
+![An original quarterly filing shows $100 million. A valid amendment changes the current figure for the same quarter to $98 million.](https://lowob.com/assets/research/dec26/how-do-you-teach-an-ai-to-understand-markets-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -34,15 +43,15 @@ Start with a small set of questions whose answers you know from primary evidence
 
 ## Give an owner a way to make corrections
 
-Name who's responsible for definitions, source quality and unusual changes. Keep candidate records out of confirmed counts until they're checked. Corrections should update current views and keep the earlier view where it matters. Use traceable references in AI answers, and limit access to material under your existing policies. A dashboard is easier to trust when the assistant can show which market definition, dataset version and date it used. [**lowob** groundcontrol](https://lowob.com/research/ground-control/) · [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+Name who's responsible for definitions, source quality and unusual changes. Keep candidate records out of confirmed counts until they're checked. Corrections should update current views and keep the earlier view where it matters. Use traceable references in AI answers, and limit access to material under your existing policies. A dashboard is easier to trust when the assistant can show which market definition, dataset version and date it used. [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/) · [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
 
 ## Let the assistant say "not yet" on an unfinished map
 
 Say the current source confirms two regional launches but gives no evidence of availability for a third. Return a count of the confirmed launches and name the open record, rather than giving a confident market total. Check how the answer changes when there are two valid time scopes. A list of what investors knew on the announcement date can be useful, even though a current map uses revised documents. Attach the definition you chose to the result, and make the count reproducible. When sources disagree, give someone the job of resolving the record and tell the operator which decisions should wait. That owner matters as much to market intelligence as the classification scheme.
 
-## What we'd do
+## What **lowob** would do
 
-We'd teach the assistant which company and which date before adding more data, because most wrong market answers start there.
+Teach the assistant which company and which date before adding more data, because most wrong market answers start there.
 
 1. **Define the entity and period** each question needs.
 2. **Record parent and subsidiary links,** and keep unknown ownership visible.
@@ -63,12 +72,22 @@ With the wrong company or the wrong date: a parent mixed up with a subsidiary, o
 
 Say "not yet" and show what's missing, such as unknown ownership. A visible gap is easier to fix than a confident wrong answer.
 
+## Sources and notes
+
+- [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
+- [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 6, 2026: First published.
+
 ## Related research
 
-- [groundcontrol: what to watch in 2027](https://lowob.com/research/ground-control/)
+- [Get ahead of 2027.](https://lowob.com/research/ground-control/)
 - [The Commercial Opportunity Hidden in a Company's Public Announcements](https://lowob.com/research/the-commercial-opportunity-hidden-in-a-company-s-public-announcements/)
 - [Turn a Funding Database Into a Buyer Timing Map](https://lowob.com/research/turn-a-funding-database-into-a-buyer-timing-map/)
-- [What a Groundcontrol Signal Needs Before It Enters Sales](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)
+- [What a groundcontrol by **lowob** BETA Signal Needs Before It Enters Sales](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)
 
 ## Next move
 
@@ -76,35 +95,4 @@ Test one amendment, one ownership change and one record the assistant ought to l
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-098)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
-- [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How Do You Teach an AI to Understand Markets?. **lowob** RESEARCH. Published 6 December 2026. https://lowob.com/research/how-do-you-teach-an-ai-to-understand-markets/
-
-```bibtex
-@online{lowob2026howdoyouteachanaitounderstandmarkets,
-  author  = {Wells, Chris},
-  title   = {How Do You Teach an AI to Understand Markets?},
-  organization = {lowob},
-  date    = {2026-12-06},
-  urldate = {2026-12-06},
-  url     = {https://lowob.com/research/how-do-you-teach-an-ai-to-understand-markets/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-do-you-teach-an-ai-to-understand-markets/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 6 December 2026: First published.

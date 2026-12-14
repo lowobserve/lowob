@@ -1,11 +1,20 @@
 # Build a Publisher Distribution Deal Without Losing the Audience
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 8 November 2026 · 5-minute read · Distribution*
+Source: https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-08
+Function: Distribution
 
+> Summary: Price a publisher deal on what you can use after the campaign: placements, rights, permitted data and qualified conversations. Subscriber counts come last.
+
+<section id="answer">
+
+**In short:** A publisher distribution deal buys defined access to an audience, a placement or a next step readers have agreed to. Write the rights, the delivery proof and the post-campaign handoff into the deal before anyone prices the subscriber count.
+
+</section>
 
 A publisher knows its readers. A sponsor wants a way to reach them. Before you put a price on that relationship, pin down what the advertiser can see, what readers have agreed to share and what happens after the send.
-
-**IN SHORT:** A publisher distribution deal buys defined access to an audience, a placement or a next step readers have agreed to. Write the rights, the delivery proof and the post-campaign handoff into the deal before anyone prices the subscriber count.
 
 **If you already know this:** "engagement data" is the phrase to stop on. Ask for a sample report before signing. Aggregate clicks and named leads are very different products, and readers usually only agreed to the first.
 
@@ -24,7 +33,7 @@ Federal Trade Commission (FTC, the US consumer-protection agency) guidance on na
 | Co-hosted event | Attendance and permission status per agreed reporting scope | Only parties authorized for the specific use |
 | Content reuse | Rights schedule, duration and approved placements | Rights holder or permitted licensee within scope |
 
-![The example produces 400 visits, 25 permitted requests and five qualified conversations. An $8,000 total program cost is $1,600 per qualified conversation.](/assets/research/dec26/build-a-publisher-distribution-deal-without-losing-the-audience-1.svg)
+![The example produces 400 visits, 25 permitted requests and five qualified conversations. An $8,000 total program cost is $1,600 per qualified conversation.](https://lowob.com/assets/research/dec26/build-a-publisher-distribution-deal-without-losing-the-audience-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Before signing, give every reporting item an owner and a date. Ask for a sample 
 
 At renewal, ask whether you want the same placement, a deeper format for the most relevant readers, or a different route to qualified follow-up. A publisher can protect its relationship with readers and still give you real proof. When both sides agree up front what changes hands, nobody has to go digging for more data to explain a disappointing report.
 
-## What we'd do
+## What **lowob** would do
 
-We'd write the rights and the post-campaign handoff into the deal before anyone prices the subscriber count.
+**lowob** would write the rights and the post-campaign handoff into the deal before anyone prices the subscriber count.
 
 1. **Ask what the sponsor can do after the campaign ends,** including who can contact participants again.
 2. **Price the deal on the full cost per qualified conversation,** using the same math you use for other channels.
@@ -63,11 +72,22 @@ Issue-level or send-level reports that tie to the contract: what ran, where and 
 
 Usually the publisher, unless readers agreed to hear from the sponsor. Write down what the sponsor may do with any contacts, and for how long, before the deal is priced.
 
+## Sources and notes
+
+- [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 8, 2026: First published.
+
 ## Related research
 
 - [Media Inventory Packaging for Niche B2B Publishers](https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/)
 - [The Sponsorship That Looked Better in the Media Kit](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/)
 - [Publisher Revenue Diversification Without Inventing Five New Products](https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/)
+- [How Publisher Distribution Deals and AI Licenses Fit Together](https://lowob.com/research/publisher-distribution-ai-license-rights-map/)
+- [AI Answers That Link to Publishers: Who Owns the Reader Relationship?](https://lowob.com/research/publisher-relationship-ai-answer-referrals/)
 
 ## Next move
 
@@ -75,34 +95,4 @@ Make the organizer or publisher walk through what the sponsor can use after the 
 
 [Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=dec26-017)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Build a Publisher Distribution Deal Without Losing the Audience. **lowob** RESEARCH. Published 8 November 2026. https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/
-
-```bibtex
-@online{lowob2026buildapublisherdistributiondealwithoutlo,
-  author  = {Wells, Chris},
-  title   = {Build a Publisher Distribution Deal Without Losing the Audience},
-  organization = {lowob},
-  date    = {2026-11-08},
-  urldate = {2026-11-08},
-  url     = {https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 8 November 2026: First published.

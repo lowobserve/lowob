@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:18-january-2027-fdic-genius-act-final-rule-takes-effect@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:FDIC GENIUS Act rule takes effect with the GENIUS Act
+URL:https://lowob.com/research/ground-control/regulation/#18-january-2027-fdic-genius-act-final-rule-takes-effect
+DESCRIPTION:Test redemption end to end against two business days and remove wording that implies holders get FDIC insurance
+END:VEVENT
+END:VCALENDAR

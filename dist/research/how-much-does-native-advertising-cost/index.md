@@ -7,7 +7,7 @@ Published: 2026-11-30
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: As of December 13, 2026, Outbrain's self-serve CPC campaigns need more than $20 a day and at least $600 a month, MGID needs a $50 campaign budget and a $100 deposit, and Taboola Realize publishes no minimum but recommends at least $50 a day. Click prices are set by auction; MGID's cost page cites a third-party guide putting native clicks at $0.20 to $0.50 and CPM at $5 to $15. Sponsored articles and newsletter sends are flat fees set by the publisher. lowob recommends a test of $1,500 to $3,000 a month, judged on cost per qualified lead.
+> Summary: Outbrain's native ad minimum is $600 a month, MGID's deposit is $100 and Taboola suggests $50 a day. Cited CPC ranges, a $3,000 test and FTC label rules.
 
 <section id="answer">
 
@@ -17,7 +17,7 @@ Function: Distribution
 
 **IN SHORT:** A native network's minimum tells you what it costs to switch a campaign on. It tells you nothing about what it costs to learn something. Outbrain's floor is $600 a month ([Outbrain](https://www.outbrain.com/help/advertisers/cpc-budget/), checked December 13, 2026), Taboola's $50 a day recommendation works out to about $1,500 over 30 days ([Taboola Realize](https://realize.com/help/en/articles/3878086-setting-your-budget-and-pacing)), and MGID recommends a test of 5,000 to 10,000 clicks ([MGID](https://www.mgid.com/blog/how-much-does-native-advertising-cost)). **lowob** plans native tests at $1,500 to $3,000 a month and judges them on cost per qualified lead after 30 days.
 
-Native advertising means paid placements built to look like the content around them: a "recommended for you" link under a news story, a post-shaped unit in a feed, or an article a brand pays a publisher to run. This page is about what those placements cost. For the full list of placement types, examples and disclosure rules across the US, EU and UK, see the sister page on [native ad placements and sponsored content](/research/native-advertising-and-sponsored-content/).
+Native advertising means paid placements built to look like the content around them: a "recommended for you" link under a news story, a post-shaped unit in a feed, or an article a brand pays a publisher to run. This page is about what those placements cost. For the full list of placement types, examples and disclosure rules across the US, EU and UK, see the sister page on [native ad placements and sponsored content](https://lowob.com/research/native-advertising-and-sponsored-content/).
 
 ## Key facts
 
@@ -48,8 +48,9 @@ For what a click costs, the most-quoted source is MGID's own cost page, updated 
 
 Other sources disagree. A Toolsurf article published September 22, 2026 puts native CPM in German-speaking markets at €1 to €5 and CPC at €0.10 to €1.00, climbing to €1 to €3 in finance, insurance and B2B. It credits all of that to an unnamed "June 2026 industry benchmark" ([Toolsurf](https://www.toolsurf.com/buy-native-ads-traffic-2026/)), so it's weak evidence. The two sources don't agree on CPM, and neither shows its underlying data.
 
-![Taboola's $50 a day tip is $1,500 a month, above any stated minimum. Bar chart of published native ad entry budgets, Dec 13, 2026: Outbrain over $20 a day and $600 a month, MGID $50 per campaign and $100 deposit, Taboola $50 a day recommended.](/assets/research/batch-c/how-much-does-native-advertising-cost-1.svg)
-*Chart: **lowob** RESEARCH. Source: Outbrain help center, MGID, Taboola Realize help center, read December 13, 2026. The $1,500 is **lowob**'s 30-day calculation from Taboola's recommendation.*
+![Taboola's $50 a day tip is $1,500 a month, above any stated minimum. Bar chart of published native ad entry budgets, Dec 13, 2026: Outbrain over $20 a day and $600 a month, MGID $50 per campaign and $100 deposit, Taboola $50 a day recommended.](https://lowob.com/assets/research/batch-c/how-much-does-native-advertising-cost-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Outbrain help center, MGID, Taboola Realize help center, read December 13, 2026. The $1,500 is **lowob**'s 30-day calculation from Taboola's recommendation.* [Link to this chart](#figure-1)
 
 The chart makes one point. A minimum is what it costs to start, and a recommendation is what the network thinks you need to get anywhere. Taboola's advice, carried over a month, sits well above the floors Outbrain and MGID set.
 
@@ -60,12 +61,12 @@ The chart makes one point. A minimum is what it costs to start, and a recommenda
 | Format | Where it appears | How it's priced | Published cost examples |
 |---|---|---|---|
 | Content recommendation | "Recommended for you" widgets under articles (Outbrain, Taboola, MGID) | CPC auction, some CPM; self-serve | $0.20 to $0.50 CPC, $5 to $15 CPM, as cited by MGID |
-| In-feed native | Units styled like posts inside social or publisher feeds | CPM or CPC, set by each platform | Varies by platform; see [CPM, CPC, CPA explained](/research/cpm-cpc-cpa-cpl-roas-explained/) |
+| In-feed native | Units styled like posts inside social or publisher feeds | CPM or CPC, set by each platform | Varies by platform; see [CPM, CPC, CPA explained](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/) |
 | Sponsored content and newsletter sends | An article, video or email section produced with or by a publisher | Flat fee per piece, send or package | $5,000 for one sponsored article at INTA Daily News; $10,000 per Snopes newsletter send (see below) |
 
 Recommendation widgets are the cheapest way in and the easiest to waste money on. People click them while browsing, so traffic is plentiful and intent is low. Sponsored content costs far more per piece and reaches fewer people, but the reader is on a site they chose, reading something that looks like the rest of it.
 
-In-feed units on social platforms are priced by those platforms' own auctions, so they belong with your paid social budget more than your native one. The [REACH directory's native and contextual advertising category](/reach/directory/native-and-contextual-advertising/) lists the open-web networks side by side.
+In-feed units on social platforms are priced by those platforms' own auctions, so they belong with your paid social budget more than your native one. The [REACH directory's native and contextual advertising category](https://lowob.com/reach/directory/native-and-contextual-advertising/) lists the open-web networks side by side.
 
 ## What do Outbrain, Taboola and MGID charge, and what are the minimums?
 
@@ -77,9 +78,9 @@ Each of the three publishes a different amount, and only one publishes enough to
 - Spend can run up to 20% over the daily budget, or 35% over on Daily Target pacing.
 - Outbrain charges accrued spend in round amounts. Its own example: $230 spent triggers a $200 charge. A failed charge disables the account.
 
-Formats include standard native, clip, carousel, app install and vertical video. On the corporate side, Outbrain Inc. announced on June 9, 2025 that it had renamed itself Teads Holding Co., trading on Nasdaq as TEAD from June 10, after acquiring Teads in February 2025 ([Teads](https://investors.teads.com/news-releases/news-release-details/outbrain-completes-change-corporate-name-teads)). The release doesn't say whether the Outbrain advertiser platform keeps its name. Its help pages are still live under outbrain.com. Profile: [Outbrain in the REACH directory](/reach/directory/native-and-contextual-advertising/#outbrain).
+Formats include standard native, clip, carousel, app install and vertical video. On the corporate side, Outbrain Inc. announced on June 9, 2025 that it had renamed itself Teads Holding Co., trading on Nasdaq as TEAD from June 10, after acquiring Teads in February 2025 ([Teads](https://investors.teads.com/news-releases/news-release-details/outbrain-completes-change-corporate-name-teads)). The release doesn't say whether the Outbrain advertiser platform keeps its name. Its help pages are still live under outbrain.com. Profile: [Outbrain in the REACH directory](https://lowob.com/reach/directory/native-and-contextual-advertising/#outbrain).
 
-**Taboola** publishes no prices, no minimum CPC and no fees for its self-serve platform, Realize. Taboola's help pages now redirect to realize.com, where the budget article recommends a daily budget of at least $50. That's a recommendation, and Taboola doesn't call it a minimum ([Taboola Realize](https://realize.com/help/en/articles/3878086-setting-your-budget-and-pacing), checked December 13, 2026). Bidding is by CPC or a conversion goal. Formats include native, display, carousel, vertical video, motion and app promotion. Profile: [Taboola Realize in the REACH directory](/reach/directory/native-and-contextual-advertising/#taboola-realize).
+**Taboola** publishes no prices, no minimum CPC and no fees for its self-serve platform, Realize. Taboola's help pages now redirect to realize.com, where the budget article recommends a daily budget of at least $50. That's a recommendation, and Taboola doesn't call it a minimum ([Taboola Realize](https://realize.com/help/en/articles/3878086-setting-your-budget-and-pacing), checked December 13, 2026). Bidding is by CPC or a conversion goal. Formats include native, display, carousel, vertical video, motion and app promotion. Profile: [Taboola Realize in the REACH directory](https://lowob.com/reach/directory/native-and-contextual-advertising/#taboola-realize).
 
 For Taboola click prices, the only figures available are third-party. Moe Kaloub of The Marketing Agency reports about $0.30 per click on mobile and $0.60 on desktop, with some broad placements at $0.10 to $0.30, from his own three months of testing. He also writes that most campaigns need about $300 a day to exit the learning phase, which is about $9,000 over 30 days ([The Marketing Agency](https://themarketingagency.ca/blog/honest-review-taboola/)). The page shows three different dates (published October 22, 2025, "Updated Jul 26, 2026" and "Last updated June 5, 2026"), so read it as one practitioner's experience.
 
@@ -95,11 +96,11 @@ Self-serve networks mostly sell by the click. Publishers selling direct mostly s
 - **CPM** is available for some MGID formats and is the usual unit for in-feed publisher placements. You pay for exposure whether or not anyone clicks. It suits awareness campaigns and buyers who trust the audience more than the click.
 - **Flat fee** is how sponsored articles, videos and newsletter sends are sold. The publisher sets the price in a media kit or rate card, and there's no auction to bid down.
 
-The unit changes who carries the risk. On CPC, a weak headline costs you impressions you never pay for. On CPM or a flat fee, it costs you money. The full set of buying units, including CPA and ROAS, is in [CPM, CPC, CPA, CPL and ROAS explained](/research/cpm-cpc-cpa-cpl-roas-explained/).
+The unit changes who carries the risk. On CPC, a weak headline costs you impressions you never pay for. On CPM or a flat fee, it costs you money. The full set of buying units, including CPA and ROAS, is in [CPM, CPC, CPA, CPL and ROAS explained](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/).
 
 ## What does a sponsored article or newsletter placement cost?
 
-There's no published market range for sponsored content. Each publisher sets its own price, so the only honest answer is a rate card. Two examples recorded on the [native placements and sponsored content page](/research/native-advertising-and-sponsored-content/), not re-checked for this update:
+There's no published market range for sponsored content. Each publisher sets its own price, so the only honest answer is a rate card. Two examples recorded on the [native placements and sponsored content page](https://lowob.com/research/native-advertising-and-sponsored-content/), not re-checked for this update:
 
 | Placement | Price | Basis |
 |---|---|---|
@@ -109,7 +110,7 @@ There's no published market range for sponsored content. Each publisher sets its
 
 The Snopes figure lands inside the $5 to $15 CPM range MGID cites for network native, but you get one trusted send to a known list instead of thousands of widget impressions across sites you didn't pick. The INTA example is the more typical shape for B2B: a trade publication, a fixed fee and a defined audience.
 
-The old version of this page said sponsored content "often" costs $2,000 to $50,000 or more. No source supported that range, so it's gone. For newsletters, podcasts and events priced the same way, see [sponsorships: events, newsletters and podcasts](/research/sponsorships-events-newsletters-podcasts/), and for buying them, the [newsletter advertising](/reach/directory/newsletter-advertising/) and [publisher direct buys](/reach/directory/publisher-direct-buys/) categories in the REACH directory.
+The old version of this page said sponsored content "often" costs $2,000 to $50,000 or more. No source supported that range, so it's gone. For newsletters, podcasts and events priced the same way, see [sponsorships: events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/), and for buying them, the [newsletter advertising](https://lowob.com/reach/directory/newsletter-advertising/) and [publisher direct buys](https://lowob.com/reach/directory/publisher-direct-buys/) categories in the REACH directory.
 
 ## How much budget do you need to test native ads?
 
@@ -136,12 +137,13 @@ A **learning phase** is the period when a network's bidding system is still work
 | Value per sign-up | $150 | 3% become opportunities × 25% close × $20,000 deal |
 | Break-even CPC | $6.00 | $150 × 4% |
 
-![At an assumed $1.20 click, $3,000 buys 100 sign-ups at $30 each. Illustrative funnel: $3,000 budget, 2,500 clicks, 100 sign-ups at 4% conversion, $30 cost per sign-up, against $150 expected value per sign-up.](/assets/research/batch-c/how-much-does-native-advertising-cost-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative. CPC and conversion rates are assumptions.*
+![At an assumed $1.20 click, $3,000 buys 100 sign-ups at $30 each. Illustrative funnel: $3,000 budget, 2,500 clicks, 100 sign-ups at 4% conversion, $30 cost per sign-up, against $150 expected value per sign-up.](https://lowob.com/assets/research/batch-c/how-much-does-native-advertising-cost-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative. CPC and conversion rates are assumptions.* [Link to this chart](#figure-2)
 
 On those assumptions the test pays: $30 spent for $150 of expected value. The break-even line shows how much room there is. At a 4% landing page conversion and $150 per sign-up, you could pay up to $6.00 a click before losing money. If the landing page converts at 1% instead, the break-even CPC drops to $1.50 ($150 × 1%), and the same $1.20 click barely clears it.
 
-That's the reason to fix the landing page before you touch the bid. Native readers are browsing, so a page that asks for a demo straight away tends to lose them. The free [ad budget planner](/reach/planner/) runs this break-even math on your own numbers.
+That's the reason to fix the landing page before you touch the bid. Native readers are browsing, so a page that asks for a demo straight away tends to lose them. The free [ad budget planner](https://lowob.com/reach/planner/) runs this break-even math on your own numbers.
 
 This test isn't for a company without a conversion event it can measure. If you can't count sign-ups, leads or sales from the traffic, a native test will tell you what clicks cost and nothing more.
 
@@ -169,14 +171,15 @@ In the US, the Federal Trade Commission's "Native Advertising: A Guide for Busin
 - Likely inadequate: "Presented by [X]," "Brought to You by [X]," "Promoted by [X]," "Sponsored by [X]."
 - A logo or brand name alone is not likely to be enough.
 
-This summarizes the guide's text and isn't legal advice. Networks apply their own labels on widgets, but the landing page and any sponsored article are yours to get right. Brand safety settings are a separate question; see [brand safety vs suitability](/research/brand-safety-and-suitability/).
+This summarizes the guide's text and isn't legal advice. Networks apply their own labels on widgets, but the landing page and any sponsored article are yours to get right. Brand safety settings are a separate question; see [brand safety vs suitability](https://lowob.com/research/brand-safety-and-suitability/).
 
 ## Is native advertising cheaper than search or social?
 
 Per click, by the benchmarks MGID cites, yes. Whether it's cheaper per customer depends on what the click is worth to you.
 
-![Native, Meta and Search CPC benchmarks, as cited by MGID. Bar chart of average cost per click as cited by MGID: native networks $0.20 to $0.50, Meta Ads $0.78, Google Search $5.42.](/assets/research/batch-c/how-much-does-native-advertising-cost-2.svg)
-*Chart: **lowob** RESEARCH. Source: MGID, citing a third-party guide and WordStream 2026, read December 13, 2026. Secondhand; **lowob** has not read the originals.*
+![Native, Meta and Search CPC benchmarks, as cited by MGID. Bar chart of average cost per click as cited by MGID: native networks $0.20 to $0.50, Meta Ads $0.78, Google Search $5.42.](https://lowob.com/assets/research/batch-c/how-much-does-native-advertising-cost-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: MGID, citing a third-party guide and WordStream 2026, read December 13, 2026. Secondhand; **lowob** has not read the originals.* [Link to this chart](#figure-3)
 
 MGID's page cites WordStream's 2026 figures of about $5.42 per click on Google Search and about $0.78 on Meta, set against the $0.20 to $0.50 native range from its third-party guide. MGID also cites EMARKETER as saying a CTR above 0.4% signals strong native performance in 2026 ([MGID](https://www.mgid.com/blog/how-much-does-native-advertising-cost)). These come from different studies with different methods, and MGID sells native ads, so read the comparison as directional.
 
@@ -191,53 +194,59 @@ A search click comes from someone typing a need into a box. A native click comes
 5. Judge on cost per qualified lead after 30 days, then scale, change the landing page, or stop.
 6. Label every unit and landing page with one of the FTC's likely adequate terms, above the headline.
 
+Work out the most you can pay per click with the free [ad budget planner](https://lowob.com/reach/planner/). It checks your number against five channels. [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
 ### How much does native advertising cost?
+
 On self-serve networks, entry starts at more than $20 a day ($600 a month) on Outbrain, a $50 campaign budget and $100 deposit on MGID, and a recommended $50 a day on Taboola, as of December 13, 2026. MGID cites a third-party guide putting clicks at $0.20 to $0.50 and CPM at $5 to $15. Sponsored articles are flat fees set by each publisher.
 
 ### What is the average CPC for native ads?
+
 MGID's cost page cites $0.20 to $0.50 per click from a third-party guide. One practitioner's Taboola tests found about $0.30 on mobile and $0.60 on desktop. A third-party Toolsurf article, citing an unnamed benchmark, reports €1 to €3 in finance, insurance and B2B in German-speaking markets.
 
 ### What is the average CPM for native advertising?
+
 $5 to $15 per thousand impressions, as cited by MGID. A Toolsurf article reports €1 to €5 for German-speaking markets. The sources disagree and neither publishes its data.
 
 ### What's the minimum budget for Taboola?
+
 Taboola publishes no minimum and no fees. Its Realize help center recommends a daily budget of at least $50, about $1,500 over 30 days.
 
 ### What's the minimum budget for Outbrain?
+
 Self-serve CPC campaigns must exceed $20 per day of flight, and a monthly budget must be at least $600. Card payments add about 3%.
 
 ### How much budget do I need to test native ads?
+
 **lowob** recommends $1,500 to $3,000 a month for one network. MGID suggests 5,000 to 10,000 test clicks, which costs $1,750 to $3,500 at $0.35 a click.
 
 ### What are the pricing models for native advertising?
+
 CPC on most self-serve networks, CPM on some formats and in-feed publisher placements, and a flat fee for sponsored articles, videos and newsletter sends.
 
 ### How much does a sponsored article cost?
+
 There's no published market range. One example: INTA Daily News listed a sponsored article at $5,000 (2026 early-bird rate). Ask each publisher for its media kit.
 
 ### Is native advertising cheaper than Facebook or Google ads?
+
 Per click, by the figures MGID cites: about $0.20 to $0.50 for native vs about $0.78 on Meta and $5.42 on Google Search. Compare cost per qualified lead, since click quality differs a lot.
 
 ### Do native ads need to be labeled?
+
 In the US, the FTC guide says disclosure is needed when an ad's format could mislead, and lists "Ad" and "Sponsored Advertising Content" among likely adequate labels. It calls "Sponsored by [X]" likely inadequate.
 
 ## Next move
 
-Take the one piece of content you'd be happy to put in front of strangers, work out its break-even CPC with the [ad budget planner](/reach/planner/), and compare that number with the ranges above. If the gap is small, fix the landing page before you spend.
+Take the one piece of content you'd be happy to put in front of strangers, work out its break-even CPC with the [ad budget planner](https://lowob.com/reach/planner/), and compare that number with the ranges above. If the gap is small, fix the landing page before you spend.
 
-[Book **lowob** REACH](/contact/?offer=reach&source=batchc-bc-16) to plan and run the test against goals set in a goals audit, from $1,000 a month with ad spend paid by you, directly. Comparing networks first? Start with the [REACH directory](/reach/directory/native-and-contextual-advertising/) or the [**lowob** REACH overview](/reach/).
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batchc-bc-16)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchc-bc-16).
+[Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batchc-bc-16) to plan and run the test against goals set in a goals audit, from $1,000 a month with ad spend paid by you, directly. Comparing networks first? Start with the [REACH directory](https://lowob.com/reach/directory/native-and-contextual-advertising/) or the [**lowob** REACH overview](https://lowob.com/reach/).
 
-## Related research
-
-- [Native ad placements and sponsored content: formats, costs and FTC disclosure rules](/research/native-advertising-and-sponsored-content/)
-- [CPM, CPC, CPA, CPL and ROAS explained](/research/cpm-cpc-cpa-cpl-roas-explained/)
-- [Sponsorships: events, newsletters and podcasts](/research/sponsorships-events-newsletters-podcasts/)
-- [Brand safety vs brand suitability](/research/brand-safety-and-suitability/)
-- [Campaign testing that reaches a decision](/research/campaign-testing-that-reaches-a-decision/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchc-bc-16).
 
 ## Sources
 
@@ -249,7 +258,9 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [The Marketing Agency: Honest review of Taboola (third-party, dates conflict on page)](https://themarketingagency.ca/blog/honest-review-taboola/)
 - [Toolsurf: Buy native ads traffic 2026 (September 22, 2026; third-party, unnamed benchmark)](https://www.toolsurf.com/buy-native-ads-traffic-2026/)
 - [Life360: Life360 to acquire Nativo (headline only)](https://ads.life360.com/newsroom/life360-to-acquire-nativo)
-- [**lowob** RESEARCH: Native ad placements and sponsored content (Snopes and INTA rate-card examples)](/research/native-advertising-and-sponsored-content/)
+- [**lowob** RESEARCH: Native ad placements and sponsored content (Snopes and INTA rate-card examples)](https://lowob.com/research/native-advertising-and-sponsored-content/)
+
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
@@ -257,4 +268,10 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - December 9, 2026: Refocused for 2027 planning. Figures unchanged.
 - November 30, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Native ad placements and sponsored content: formats, costs and FTC disclosure rules](https://lowob.com/research/native-advertising-and-sponsored-content/)
+- [CPM, CPC, CPA, CPL and ROAS explained](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/)
+- [Sponsorships: events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
+- [Brand safety vs brand suitability](https://lowob.com/research/brand-safety-and-suitability/)
+- [Campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)

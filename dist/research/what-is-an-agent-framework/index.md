@@ -1,29 +1,34 @@
 # What Is an Agent Framework?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-an-agent-framework/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-22 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-22
+Updated: 2026-12-13
 Function: Strategy
 
-> Summary: An agent framework handles the plumbing of an AI agent: calling the model, running tools, keeping state between steps, pausing for a person and tracing what happened. LangGraph, the OpenAI Agents SDK, Microsoft Agent Framework and Google's Agent Development Kit are the main options. Choose on state, approvals and tracing, and keep instructions and records outside the framework.
+> Summary: An agent framework is software that runs AI agent loops, keeps state, pauses for approval and logs each step. What it does, the main options and what to check.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 An agent framework is software that runs agent loops for you. It calls the model, executes the tools the model asks for, keeps state between steps, pauses for a person's approval and records what happened. LangGraph, the OpenAI Agents SDK, Microsoft Agent Framework and Google's Agent Development Kit are the best-known options. Choose one on how it handles state, approvals and tracing rather than on demos, and keep your instructions, tests and decision record outside it.
 
+</section>
 
 ## What an agent framework means
 
-Without a framework, a team writes the [agent loop](https://lowob.com/research/what-is-an-agent-loop/) by hand: send the prompt, parse any tool call, run the tool, append the result, handle errors, retry, enforce a turn limit, save state, and log every step. A framework packages that work. Our glossary's definition is short: software that runs agent loops, manages state and pauses for approval.
+Without a framework, a team writes the [agent loop](https://lowob.com/research/what-is-an-agent-loop/) by hand: send the prompt, parse any tool call, run the tool, append the result, handle errors, retry, enforce a turn limit, save state, and log every step. A framework packages that work. The **lowob** glossary's definition is short: software that runs agent loops, manages state and pauses for approval.
 
 It helps to place a framework among the other layers an agent depends on.
 
 | Layer | What it does | Examples |
-| --- | --- | --- |
+|---|---|---|
 | Model | Reads context and decides the next step | Claude, GPT, Gemini |
 | Protocol | Standard way to reach tools or other agents | MCP for tools, A2A for agent-to-agent |
 | Framework | Runs the loop, state, approvals, tracing | LangGraph, OpenAI Agents SDK, Microsoft Agent Framework, Google ADK, Claude Agent SDK |
-| Hosting | Runs agents at scale | Azure AI Foundry, Google Cloud Run, a team's own servers |
+| Hosting | Runs agents at scale | Microsoft Foundry (formerly Azure AI Foundry), Google Cloud Run, a team's own servers |
 | Record | What was decided, why, by whom, and with what result | Yours to keep |
 
 A framework is not a model and not an agent. It is the harness one or more agents run in.
@@ -48,20 +53,20 @@ The main options converge on a similar feature list, with different emphasis.
 
 Most mid-size firms do not need to choose a framework first. An assistant with connectors covers answering and drafting, levels 0 and 1 on **lowob**'s dial. A framework becomes necessary when a firm builds its own agent that acts on systems: updating CRM records, routing approvals, or running overnight jobs at level 3.
 
-The framework is wiring for the reasoning layer. Rent it. What should not live inside it are the things that carry a firm's judgment: the instructions, the precedents, the evaluation cases and the decision record. If those sit in plain files and databases you control, moving from one framework to another is an engineering task, not a loss of history. We compare five production options in [Top 5 agent frameworks for production](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/).
+The framework is wiring for the reasoning layer. Rent it. What should not live inside it are the things that carry a firm's judgment: the instructions, the precedents, the evaluation cases and the decision record. If those sit in plain files and databases you control, moving from one framework to another is an engineering task, and no history is lost. Five production options are compared in [Top 5 agent frameworks for production](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/).
 
 ## What to check before choosing
 
 | Question | Why it matters | What good looks like |
-| --- | --- | --- |
+|---|---|---|
 | Can a run pause for approval and resume days later? | Commercial approvals are slow | Checkpointed state that survives restarts |
 | Can it stop before a named action? | Enforces the autonomy level | Per-tool approval or blocking hooks |
 | Is every step traced and exportable? | Audit and debugging | Standard trace format, exportable logs |
 | Does it support several model providers? | Avoids lock-in to one model | Documented support for more than one |
-| Are tools connected through MCP or OpenAPI? | Keeps tools reusable | Standard interfaces, not custom glue |
+| Are tools connected through MCP or OpenAPI? | Keeps tools reusable | Standard interfaces in place of custom glue |
 | Is there a long-term support commitment? | Frameworks are young and change | Stable release with stated support |
 
-## lowob takeaways
+## What **lowob** would do
 
 - **A framework runs the loop.** It handles state, tools, approvals and tracing.
 - **Most firms need one later than they think.** Assistants with connectors cover answering and drafting.
@@ -86,9 +91,13 @@ Microsoft Agent Framework, announced in October 2025 and released as 1.0 in Apri
 
 - [LangChain, LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview), accessed November 2026. Vendor documentation; named customers are self-reported.
 - [OpenAI, Agents SDK documentation](https://openai.github.io/openai-agents-python/), accessed November 2026. Vendor documentation.
-- [Microsoft, Introducing Microsoft Agent Framework](https://azure.microsoft.com/en-us/blog/introducing-microsoft-agent-framework/), 1 October 2025. Vendor announcement.
-- [Visual Studio Magazine, Microsoft ships production-ready Agent Framework 1.0 for .NET and Python](https://visualstudiomagazine.com/articles/2026/04/06/microsoft-ships-production-ready-agent-framework-1-0-for-net-and-python.aspx), 6 April 2026. Trade press reporting a vendor release.
+- [Microsoft, Introducing Microsoft Agent Framework](https://azure.microsoft.com/en-us/blog/introducing-microsoft-agent-framework/), October 1, 2025. Vendor announcement.
+- [Visual Studio Magazine, Microsoft ships production-ready Agent Framework 1.0 for .NET and Python](https://visualstudiomagazine.com/articles/2026/04/06/microsoft-ships-production-ready-agent-framework-1-0-for-net-and-python.aspx), April 6, 2026. Trade press reporting a vendor release.
 - [Google Cloud, Overview of Agent Development Kit](https://docs.cloud.google.com/agent-builder/agent-development-kit/overview), accessed November 2026. Vendor documentation.
+
+## Changelog
+
+- Oct 22, 2026: First published.
 
 ## Related research
 
@@ -101,4 +110,6 @@ Microsoft Agent Framework, announced in October 2025 and released as 1.0 in Apri
 
 Before anyone picks a framework, write down the first agent's task, its autonomy level and the one action it must never take without approval. Ask each candidate framework to show that pause working.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

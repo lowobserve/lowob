@@ -1,14 +1,24 @@
 # Earned Autonomy: How Agents Get More Room, and Who Decides
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Strategy*
+Source: https://lowob.com/research/ai-transformation/05-earned-autonomy/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*[AI Transformation](/research/ai-transformation/) · Chapter 5 of 5*
+> Summary: Chapter 5 of lowob's AI Transformation series: giving agents more autonomy step by step, the controls that make it safe, and the year-one review.
+
+<section id="answer">
+
+**In short:** Agents should earn autonomy the way a new hire does: narrow scope, close review, more room as the record shows they're right. BCG found that 42% of companies expect agents to act without human approval by 2030, while only 5% have the controls today, and that companies with the full set of controls get about three times the value from agents. A practical ladder runs from draft only, to acting on low-risk cases with sampling, to acting within limits with exception review. Each step needs a measured error rate and a named owner.
+
+</section>
+
+*[AI Transformation](https://lowob.com/research/ai-transformation/) · Chapter 5 of 5*
 
 By September, the dispute agent had drafted more than five thousand decisions. On refunds under $500 with a clear fee-schedule error, analysts had agreed with it 97% of the time. Lena put a proposal to the leadership team: let it act on those cases without waiting for approval, and check a sample afterward. Sam asked the right question. "If it's wrong, who finds out, and how fast?"
 
 *Calloway & Finch is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company or survey is cited.*
-
-**IN SHORT:** Agents should earn autonomy the way a new hire does: narrow scope, close review, more room as the record shows they're right. BCG found that 42% of companies expect agents to act without human approval by 2030, while only 5% have the controls today, and that companies with the full set of controls get about three times the value from agents. A practical ladder runs from draft only, to acting on low-risk cases with sampling, to acting within limits with exception review. Each step needs a measured error rate and a named owner.
 
 ## Key facts
 
@@ -27,7 +37,7 @@ The leadership team didn't vote on "autonomy" in general. They agreed a ladder f
 3. **Act within limits, with exception review.** Refunds under $5,000. Anything unusual routed to a person. Gate: 98% agreement over 3,000 cases, and no customer complaint traced to an agent decision for 60 days.
 4. **Never autonomous.** Suspected fraud, legal issues and the company's largest merchants. Always a person.
 
-![Calloway & Finch's autonomy ladder for the dispute agent: draft only; act under $500 with 1-in-10 sampling after 95% agreement on 1,000 cases; act under $5,000 with exception review after 98% on 3,000 cases; fraud, legal and top merchants always handled by a person. Illustrative.](/assets/research/at/at-05-1.svg)
+![Calloway & Finch's autonomy ladder for the dispute agent: draft only; act under $500 with 1-in-10 sampling after 95% agreement on 1,000 cases; act under $5,000 with exception review after 98% on 3,000 cases; fraud, legal and top merchants always handled by a person. Illustrative.](https://lowob.com/assets/research/at/at-05-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Calloway & Finch, a composite company. Figures are illustrative.* [Link to this chart](#figure-1)
 
@@ -50,7 +60,7 @@ BCG's 2026 research is the strongest argument that this is worth the effort. Com
 
 In December, the leadership team reviewed the first year against the board's original question: which line of the P&L moved?
 
-![Calloway & Finch's first year of AI transformation, before and after: dispute resolution fell from 11 days to 3, cost per dispute from $38 to $17, and merchants citing disputes when they left from 14 to 5 a year. Illustrative.](/assets/research/at/at-05-2.svg)
+![Calloway & Finch's first year of AI transformation, before and after: dispute resolution fell from 11 days to 3, cost per dispute from $38 to $17, and merchants citing disputes when they left from 14 to 5 a year. Illustrative.](https://lowob.com/assets/research/at/at-05-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: Calloway & Finch, a composite company. Figures are illustrative.* [Link to this chart](#figure-2)
 
@@ -68,7 +78,7 @@ Nadia wrote five lessons on the first page of the 2027 plan.
 4. **Autonomy is earned per case type.** Never in general.
 5. **Measure the whole workflow.** Cost, cycle time, errors and customers, end to end.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Write a ladder for each agent.** Steps, scope and a gate for each.
 2. **Set gates in numbers.** Agreement rate, volume of cases and time without complaints.
@@ -76,7 +86,9 @@ Nadia wrote five lessons on the first page of the 2027 plan.
 4. **Keep a stop switch anyone can pull.**
 5. **Review the year against the P&L.** Name the line that moved, or call it a productivity project and move on.
 
-> **Deciding how much autonomy to give your agents?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies design the ladder, the controls and the measures that let agents take on more, safely. [Book a free consultation on AI transformation](/contact/?topic=ai-transformation&source=at-05) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Deciding how much autonomy to give your agents?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies design the ladder, the controls and the measures that let agents take on more, safely. [Book a free consultation on AI transformation](https://lowob.com/contact/?topic=ai-transformation&source=at-05) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+The [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/) asks ten yes-or-no questions and tells you which level to fix first. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -92,21 +104,6 @@ A written scope, a named owner, a log of every action, regular sampling, a stop 
 
 On narrow, low-risk, reversible cases with a strong record, yes, with sampling afterward. Fraud, legal issues and major customers should stay with people.
 
-## Related research
-
-- [AI Transformation: What It Actually Means for an Organization in 2027](https://lowob.com/research/ai-transformation/)
-- [Chapter 1: The Board Slide](https://lowob.com/research/ai-transformation/01-the-board-slide/)
-- [Chapter 4: The People Question](https://lowob.com/research/ai-transformation/04-the-people-question/)
-- [The Company Brain, in 25 Chapters](https://lowob.com/research/company-brain/)
-
-## Next move
-
-Write the ladder for one agent, with numbers on every gate. Then bring it to a conversation.
-
-[Talk to Chris about your AI transformation →](https://lowob.com/contact/?topic=ai-transformation&source=at-05-next)
-
-Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
-
 ## Sources and notes
 
 - [Consulting.us: Nearly half of companies now create value with AI (BCG Applied AI Index 2026)](https://www.consulting.us/news/14058/nearly-half-of-companies-now-create-value-with-ai-bcg-report) (October 2026)
@@ -114,12 +111,21 @@ Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
 - [The Star: Over 40% of agentic AI projects will be scrapped by 2027, Gartner says](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says) (June 2025)
 - Calloway & Finch is a composite company. Its people and numbers are illustrative.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Earned Autonomy: How Agents Get More Room, and Who Decides. **lowob** RESEARCH. Published 9 December 2026. https://lowob.com/research/ai-transformation/05-earned-autonomy/
-
 ## Changelog
 
-- 9 December 2026: First published.
+- Dec 9, 2026: First published.
+
+## Related research
+
+- [AI Transformation: What It Actually Means for an Organization in 2027](https://lowob.com/research/ai-transformation/)
+- [The Board Slide: When AI Licenses Don't Show Up in the P&L](https://lowob.com/research/ai-transformation/01-the-board-slide/)
+- [The People Question: What to Tell a Team When the Board Expects Cuts](https://lowob.com/research/ai-transformation/04-the-people-question/)
+- [Build your company brain in 2027, in 25 chapters](https://lowob.com/research/company-brain/)
+
+## Next move
+
+Write the ladder for one agent, with numbers on every gate. Then bring it to a conversation.
+
+[Talk to Chris about your AI transformation →](https://lowob.com/contact/?topic=ai-transformation&source=at-05-next)
+
+[chris@lowob.com](mailto:chris@lowob.com)

@@ -1,24 +1,30 @@
 # The Build Order for Media and Publishing
 
 Source: https://lowob.com/research/the-build-order-for-media-and-publishing/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-22 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-22
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Media and publishing runs The Build Order as written, with a firewall in the middle: sales context must never reach the newsroom. Search referrals are falling, licensing is a new commercial decision, and the EU AI Act's Article 50 now ties AI-generated text to editorial responsibility. The fastest record to pay back is the subscription retention offer.
+> Summary: How publishers should sequence an AI build: start with ad, sponsorship and subscription decisions, and keep sales context walled off from editorial.
 
-Publishers can run The Build Order as written, provided the context layer is split in two. The commercial line is advertising, sponsorship, subscriptions, events and, increasingly, licensing content to AI companies. The wall is the newsroom: sales context must never reach editorial, and confidential reporting must never reach sales or an outside model. The pressure to build is real. Publishers surveyed by the Reuters Institute in early 2026 expect search referrals to fall by more than 40% over three years, and Chartbeat data in the same report showed organic search traffic to over 2,500 sites down 33% in a year. Pew Research found Google users clicked a traditional result on 8% of visits when an AI summary appeared, against 15% without one. Meanwhile the EU AI Act's transparency rules, in force since 2 August 2026, make attributable editorial responsibility the condition for publishing AI-assisted text without a label.
+<section id="answer">
 
-*Figure: The Build Order, end to end. This piece maps the whole route.*
+Publishers can run The Build Order as written, provided the context layer is split in two. The commercial line is advertising, sponsorship, subscriptions, events and, increasingly, licensing content to AI companies. The wall is the newsroom: sales context must never reach editorial, and confidential reporting must never reach sales or an outside model. The pressure to build is real. Publishers surveyed by the Reuters Institute in early 2026 expect search referrals to fall by more than 40% over three years, and Chartbeat data in the same report showed organic search traffic to over 2,500 sites down 33% in a year. Pew Research found Google users clicked a traditional result on 8% of visits when an AI summary appeared, against 15% without one. Meanwhile the EU AI Act's transparency rules, in force since August 2, 2026, make attributable editorial responsibility the condition for publishing AI-assisted text without a label.
 
-This is the third industry edition of The Build Order. In *The RFP nobody can answer yet* we said the order holds in media and publishing, with one qualification: sales context must be walled off from editorial. In *The same build in four industries* a composite regional publisher, funded mainly by advertising, built exactly that firewall. This piece generalises the case to publishers of every shape (consumer, specialist and business-to-business) at a moment when the economics of the sector are moving under them.
+</section>
+
+The Build Order, end to end. This piece maps the whole route.
+
+This is the third industry edition of The Build Order. *The RFP nobody can answer yet* argued that the order holds in media and publishing, with one qualification: sales context must be walled off from editorial. In *The same build in four industries* a composite regional publisher, funded mainly by advertising, built exactly that firewall. This piece generalizes the case to publishers of every shape (consumer, specialist and business-to-business) at a moment when the economics of the sector are moving under them.
 
 ## Where the commercial line sits
 
 A publisher's commercial line has more strands than most. Each produces decisions that are frequent, similar and graded within a renewal cycle, which is the test set out in *Where judgment arrives first*.
 
 | Lens | What it looks like in media and publishing |
-| --- | --- |
+|---|---|
 | Commercial line | Ad and sponsorship sales, subscription pricing and retention, events, content licensing |
 | Store | CRM, ad server and order management, subscription platform, event registration |
 | Outcome lag | 30 to 90 days for retention offers; a renewal cycle for sponsors; a year or more for licensing |
@@ -43,12 +49,12 @@ Pew Research Center's browsing study of 900 US adults in March 2025 shows the me
 
 The advertising side is moving too. IAB Europe's 2026 report on AI in digital advertising found 86% of respondents reporting widespread AI use in marketing, and 58% expecting agentic ad buying to reach operational use or scale within a year. Advertising-specific AI guidance was less common than general governance. For publishers this means buyers' agents will increasingly meet sellers' systems, and whatever the publisher's agents say about audience and delivery needs to be right.
 
-The direction is clear even where the numbers are uncertain. Referred traffic is a less reliable base. Revenue that depends on a direct relationship (subscriptions, events, sponsorship and licensing) matters more, and each of those runs on commercial decisions a publisher can record. Our piece *What investors fund in media now* covers the strategic side. This piece is about the build.
+The direction is clear even where the numbers are uncertain. Referred traffic is a less reliable base. Revenue that depends on a direct relationship (subscriptions, events, sponsorship and licensing) matters more, and each of those runs on commercial decisions a publisher can record. The piece *What investors fund in media now* covers the strategic side. This piece is about the build.
 
 ## The build order, stage by stage
 
 | Stage | What it means in media and publishing | Main risk |
-| --- | --- | --- |
+|---|---|---|
 | Gateway 0 | Owner on the commercial side, suite, CRM, and an editorial standards lead as data-access approver for anything near the newsroom | A single owner for both commercial and editorial AI |
 | Tooling | Seats for sales, sponsorship, audience and events teams; editorial tooling bought and governed separately | One shared assistant across the building |
 | Context | Commercial layer: CRM, order management, delivery reports, subscription data, rate cards. Editorial layer: separate | Retrieval that crosses the firewall |
@@ -84,11 +90,11 @@ The wall in media runs in both directions.
 
 Gateway 1, nothing sends without a person, is stricter in media for two reasons.
 
-**Native and sponsored content must be identifiable.** The FTC's guidance on native advertising says an ad should not suggest it is anything other than an ad. Terms such as "Ad", "Advertisement" and "Sponsored Advertising Content" are likely to be understood; "Promoted" is described as ambiguous. Disclosures should sit in front of or above the headline and carry over when content is republished. An agent drafting sponsored content must use the approved label every time, and the approver checks the label as well as the copy. Our pieces *Native advertising and sponsored content* and *Brand safety and suitability* cover the commercial practice.
+**Native and sponsored content must be identifiable.** The FTC's guidance on native advertising says an ad should not suggest it is anything other than an ad. Terms such as "Ad", "Advertisement" and "Sponsored Advertising Content" are likely to be understood; "Promoted" is described as ambiguous. Disclosures should sit in front of or above the headline and carry over when content is republished. An agent drafting sponsored content must use the approved label every time, and the approver checks the label as well as the copy. The pieces *Native advertising and sponsored content* and *Brand safety and suitability* cover the commercial practice.
 
-**AI-generated public-interest text needs a named editor or a label.** Article 50(4) of the EU AI Act, applicable since 2 August 2026, requires disclosure when AI-generated or AI-manipulated text is published to inform the public on matters of public interest. There is an exemption where the text has undergone human review and someone holds editorial responsibility. The European Commission's draft guidelines of May 2026, as summarized by Greenberg Traurig, read that exemption narrowly: a person with relevant expertise must review the substance, and an identifiable person or organization with authority to approve, amend or reject the text must be publicly accountable for it. Spelling and grammar checks do not count. For a publisher this has a practical effect. Commercial content drafted with AI, such as a sponsored explainer, needs the same quality of attributable sign-off as editorial copy, or it needs a label.
+**AI-generated public-interest text needs a named editor or a label.** Article 50(4) of the EU AI Act, applicable since August 2, 2026, requires disclosure when AI-generated or AI-manipulated text is published to inform the public on matters of public interest. There is an exemption where the text has undergone human review and someone holds editorial responsibility. The European Commission's draft guidelines of May 2026, as summarized by Greenberg Traurig, read that exemption narrowly: a person with relevant expertise must review the substance, and an identifiable person or organization with authority to approve, amend or reject the text must be publicly accountable for it. Spelling and grammar checks do not count. For a publisher this has a practical effect. Commercial content drafted with AI, such as a sponsored explainer, needs the same quality of attributable sign-off as editorial copy, or it needs a label.
 
-The Digital Omnibus, in force since 27 July 2026, left most Article 50 obligations on their original date and gave generative AI systems already on the market until 2 December 2026 to meet the machine-readable marking requirement, according to White & Case. Publishers should treat 2 August 2026 as the date their own disclosure duties began.
+The Digital Omnibus, in force since July 27, 2026, left most Article 50 obligations on their original date and gave generative AI systems already on the market until December 2, 2026 to meet the machine-readable marking requirement, according to White & Case. Publishers should treat August 2, 2026 as the date their own disclosure duties began.
 
 ## Gateways 2 and 3
 
@@ -98,18 +104,9 @@ The Digital Omnibus, in force since 27 July 2026, left most Article 50 obligatio
 
 Illustrative example: a specialist publisher records its retention offers
 
-Decision
-:   Record every subscription retention offer and every sponsorship rate exception, with reason, value at stake and checks at 30 and 90 days, before connecting any agent.
-
-Reason and owner
-:   Search referrals had fallen and subscriptions and events had become the main revenue lines; nobody knew which retention offers kept subscribers after the discount ended. Owned by the commercial director, with the editor-in-chief's deputy as data-access approver.
-
-What changed
-:   The first agent drafts sponsor renewal briefs from delivery data into a review queue and never reads the editorial content system. After one quarter, the 90-day checks showed the deepest discount retained no more subscribers beyond its term than a smaller one, and the publisher withdrew it.
-
 Illustrative: a composite of a business-to-business specialist publisher of around 120 people, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Split the context layer.** Commercial and editorial each get their own wiring, owner and memory.
 - **Start where outcomes arrive fastest.** Retention offers are graded in weeks; record them first.
@@ -136,7 +133,7 @@ Build two context layers that never meet: one for commercial teams (CRM, deliver
 
 ### Does the EU AI Act require publishers to label AI-generated articles?
 
-Article 50(4), applicable from 2 August 2026, requires disclosure of AI-generated text published to inform the public on matters of public interest, unless it has had human review and someone holds editorial responsibility. The Commission's draft guidelines read that exemption narrowly.
+Article 50(4), applicable from August 2, 2026, requires disclosure of AI-generated text published to inform the public on matters of public interest, unless it has had human review and someone holds editorial responsibility. The Commission's draft guidelines read that exemption narrowly.
 
 ### How much traffic are publishers losing to AI search?
 
@@ -148,19 +145,25 @@ A clerk that drafts sponsor renewal briefs and proposals from delivery data into
 
 ## In the news
 
-- 24 September 2026 · ExchangeWire[IAB Europe: agentic ad buying gains ground](https://lowob.com/news/#2026-09-24-iab-europe-agentic-ad-buying-gains-ground)An industry survey summary without a stated sample size. A signal of direction for publishers, not a measure.
+- November 3, 2026 · Court of Justice summary [EU Court Adviser Says AI Chatbots' Real-Time Use of Press Content May Infringe Publishers' Rights](https://lowob.com/news/eu-ai-retrieval-press-publisher-rights/) An EU Advocate General says real-time AI retrieval of press content may infringe press publishers' rights (Like Company, C-250/25). It's advisory, without the force of a ruling.
+- November 2, 2026 · Digiday [People Inc. Is Building Custom APIs to Deliver Its Journalism to AI Agents](https://lowob.com/news/people-inc-publisher-api-licensing/) People Inc. is moving from crawling and cloud storage to custom APIs that serve article text in Markdown with author and date metadata. The API is an operating offer.
+- September 24, 2026 · ExchangeWire [IAB Europe: agentic ad buying gains ground](https://lowob.com/news/#2026-09-24-iab-europe-agentic-ad-buying-gains-ground) An industry survey summary without a stated sample size. A signal of direction for publishers, short of a measure.
 
-Tracked on the [**lowob** News Desk](https://lowob.com/news/).
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources and notes
 
-- [Reuters Institute, Journalism, media and technology trends and predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026), 12 January 2026. Survey of 280 digital leaders in 51 countries, not a representative sample; includes Chartbeat traffic data.
-- [Pew Research Center, Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), 22 July 2025. Browsing data from 900 US adults in March 2025.
+- [Reuters Institute, Journalism, media and technology trends and predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026), January 12, 2026. Survey of 280 digital leaders in 51 countries; the sample isn't representative; includes Chartbeat traffic data.
+- [Pew Research Center, Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), July 22, 2025. Browsing data from 900 US adults in March 2025.
 - [Federal Trade Commission, Native advertising: a guide for businesses](https://ftc.gov/tips-advice/business-center/guidance/native-advertising-guide-businesses), December 2015. US regulator guidance; other jurisdictions have their own codes.
 - [Greenberg Traurig, European Commission details transparency obligations under the AI Act](https://www.gtlaw.com/es/insights/2026/6/deepfakes-chatbots-ai-generated-text-european-commission-details-transparency-obligations-under-the-ai-act), June 2026. Law firm summary of draft Commission guidelines; final guidelines may differ.
 - [White & Case, EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act), July 2026. Law firm summary of Regulation (EU) 2026/1744.
-- [ExchangeWire on IAB Europe's 2026 AI in digital advertising report](https://www.exchangewire.com/blog/2026/09/24/agentic-ad-buying-gains-ground-in-iab-europes-2026-ai-report/), 24 September 2026. Trade press summary of an industry body survey; sample size not stated in the summary.
-- The specialist publisher is a composite drawn from patterns across **lowob**'s engagements; the retention finding describes a recurring pattern, not a measured study.
+- [ExchangeWire on IAB Europe's 2026 AI in digital advertising report](https://www.exchangewire.com/blog/2026/09/24/agentic-ad-buying-gains-ground-in-iab-europes-2026-ai-report/), September 24, 2026. Trade press summary of an industry body survey; sample size not stated in the summary.
+- The specialist publisher is a composite drawn from patterns across **lowob**'s engagements; the retention finding describes a recurring pattern, with no measured study behind it.
+
+## Changelog
+
+- Sep 22, 2026: First published.
 
 ## Related research
 
@@ -174,4 +177,6 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 
 List every system your commercial team's AI tools can currently read, and mark any that the newsroom also writes to. Each mark is a place the firewall needs to be built before the first agent.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

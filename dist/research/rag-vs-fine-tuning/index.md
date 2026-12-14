@@ -1,27 +1,32 @@
 # RAG vs Fine-Tuning: Which One Your Use Case Needs
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/rag-vs-fine-tuning/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-06 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-06
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Retrieval-augmented generation changes what a model reads when it answers; fine-tuning changes how the model behaves. OpenAI's own guidance treats them as two separate levers, and published comparisons find retrieval better at adding knowledge. For a commercial team, facts belong in the store and the record, not in model weights.
+> Summary: RAG gives a model your documents at answer time; fine-tuning retrains it to behave differently. Use RAG for knowledge, fine-tuning for consistent behavior.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Retrieval-augmented generation (RAG) gives a model relevant passages from your own documents at the moment it answers. Fine-tuning further trains the model on your examples so that it behaves differently every time. RAG is the tool for knowledge: facts, prices, policies and anything that changes. Fine-tuning is the tool for behavior: format, tone and consistency on a narrow, repeated task. Most commercial use cases need RAG first, and many never need fine-tuning at all.
 
+</section>
 
 ## What the two terms mean
 
-RAG is a retrieval step placed in front of the model. A question arrives, a search system finds the most relevant passages in an approved set of documents, and those passages go into the prompt alongside the question. The model answers from what it was handed and can point to the source. Our explainer on [retrieval-augmented generation](https://lowob.com/research/what-is-retrieval-augmented-generation/) covers the mechanics.
+RAG is a retrieval step placed in front of the model. A question arrives, a search system finds the most relevant passages in an approved set of documents, and those passages go into the prompt alongside the question. The model answers from what it was handed and can point to the source. The explainer on [retrieval-augmented generation](https://lowob.com/research/what-is-retrieval-augmented-generation/) covers the mechanics.
 
 Fine-tuning is further training. You give the model hundreds or thousands of example inputs with the outputs you want, and the training run adjusts its weights. OpenAI's documentation lists supervised fine-tuning, which learns from examples of correct responses, and direct preference optimization, which learns from pairs of better and worse responses. The result is a new model version that behaves differently without being told to in every prompt.
 
 The cleanest statement of the difference comes from OpenAI's guide to optimizing accuracy. It says you optimize context when the model lacks knowledge, because it is out of date or the information is proprietary. You optimize the model when results are inconsistent, the formatting is wrong, or the tone and reasoning drift. The guide also notes that the two "stack" rather than compete.
 
 | Dimension | RAG | Fine-tuning |
-| --- | --- | --- |
+|---|---|---|
 | What it changes | What the model reads at answer time | How the model behaves, through its weights |
 | Best for | Facts, policies, prices, account history | Format, tone, a narrow task done the same way each time |
 | Keeping it current | Re-index the changed document | Run a new training job |
@@ -43,13 +48,13 @@ Vendor guidance adds the practical case for fine-tuning: more consistent formatt
 If the answer depends on facts in your documents or systems, use retrieval. If only the shape of the output is wrong, try better prompts and examples first, then consider fine-tuning.
 
 | Use case | Start with | Why |
-| --- | --- | --- |
+|---|---|---|
 | Answer questions from the policy library or product documentation | RAG | Knowledge that changes, and answers need a citation |
 | Brief a seller before a call from CRM, email and tickets | RAG with [permission-aware retrieval](https://lowob.com/research/what-is-permission-aware-retrieval/) | Different users may see different records |
 | Draft proposals in the house structure | Prompt and template | A good template usually fixes format without training |
 | Classify thousands of inbound emails into a fixed taxonomy | Fine-tune a smaller model, if prompting is too slow or costly | Narrow, stable, high volume |
 | Answer with current prices, discounts or terms | RAG from the system of record | Never put a price list in model weights |
-| Match the firm's written tone across all outputs | Prompt with examples; fine-tune only if inconsistency persists | Behavior, not knowledge |
+| Match the firm's written tone across all outputs | Prompt with examples; fine-tune only if inconsistency persists | Behavior over knowledge |
 
 A short checklist before anyone commissions a fine-tuning project:
 
@@ -65,9 +70,9 @@ The enterprise brain is a loop: store, wiring, record, reasoning, learning. RAG 
 
 Commercial facts change weekly: who owns an account, what was agreed, which discount was approved and why. Those belong in the store and in the decision record, with an owner and a date, where they can be superseded rather than overwritten. A fine-tuned model holds a frozen snapshot that nobody can audit line by line. The learning stage writes outcomes back to the record, so the next retrieval improves without retraining.
 
-Rent the model and the retrieval tooling. Own the documents, the record and the evaluation set. As we argue in [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/), the harder problem is usually what the record contains, not how the model reads it.
+Rent the model and the retrieval tooling. Own the documents, the record and the evaluation set. As argued in [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/), the harder problem is usually what the record contains, not how the model reads it.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Knowledge goes to retrieval.** Facts that change belong in documents and records the model reads at answer time.
 - **Behavior goes to prompts first.** Fine-tune only when a narrow task stays inconsistent after good prompting.
@@ -96,11 +101,15 @@ Yes. OpenAI describes the two as stacking, and a 2024 agriculture study found ac
 - [Balaguer et al., RAG vs Fine-tuning: Pipelines, Tradeoffs, and a Case Study on Agriculture](https://arxiv.org/abs/2401.08406), arXiv, January 2024. Preprint; results are for one domain and the authors' own evaluation method.
 - The decision table, checklist and brain-loop placement are **lowob**'s working method.
 
+## Changelog
+
+- Oct 6, 2026: First published.
+
 ## Related research
 
 - [What Is Retrieval-Augmented Generation (RAG)?](https://lowob.com/research/what-is-retrieval-augmented-generation/)
 - [Long Context Windows vs RAG](https://lowob.com/research/long-context-vs-rag/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
 - [What Are Embeddings?](https://lowob.com/research/what-are-embeddings/)
 
@@ -108,4 +117,6 @@ Yes. OpenAI describes the two as stacking, and a 2024 agriculture study found ac
 
 Take the AI use case your team most wants and write one line for it: is the model missing knowledge or getting the behavior wrong? If it is knowledge, list the documents and records it should read, and who owns each one.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

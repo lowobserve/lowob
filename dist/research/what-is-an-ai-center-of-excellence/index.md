@@ -7,7 +7,9 @@ Published: 2026-11-14
 Updated: 2026-12-13
 Function: Strategy
 
-> Summary: An AI center of excellence (AI CoE) is a small internal team that sets a company's AI standards, runs intake and pilots, and builds skills. Microsoft's Cloud Adoption Framework lists eight responsibilities and recommends building on existing teams, starting centralized and moving to an advisory group as maturity grows. McKinsey's August 25, 2026 survey found 44% of respondents say AI is scaling across their enterprise, up from 38%. Deloitte's 2026 survey found 21% of companies planning agentic AI report a mature agent governance model. No survey read for this page publishes the share of companies that have an AI CoE.
+> Summary: An AI center of excellence (AI CoE) sets AI standards, runs intake and pilots, and builds skills. Who's in one, how it's organized, and how small it can be.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
 
 <section id="answer">
 
@@ -52,7 +54,7 @@ Two neighbors get confused with it. A governance committee approves and oversees
 | A source of approved patterns and reusable assets | A queue every request has to wait in |
 | Accountable to an executive sponsor | A side project of the IT helpdesk |
 
-The table above is **lowob**'s framing and carries over from the earlier version of this page. Who this page isn't for: a company with no AI in use and no plans for any. Start with an owner and an [acceptable use policy](/research/what-is-an-ai-acceptable-use-policy/) first.
+The table above is **lowob**'s framing and carries over from the earlier version of this page. Who this page isn't for: a company with no AI in use and no plans for any. Start with an owner and an [acceptable use policy](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/) first.
 
 ## What does an AI CoE do?
 
@@ -63,9 +65,9 @@ The third column below is **lowob**'s illustrative scaling for a firm of 20 to 5
 | Responsibility (Microsoft) | In a large enterprise | In a firm of 20 to 500 people (illustrative) |
 |---|---|---|
 | Define AI strategy | Align AI with business goals and a responsible AI policy | One page on where AI is used first and why |
-| Develop AI skills | Learning pathways and hands-on labs | Role-based briefings and an [AI literacy](/research/what-is-ai-literacy/) record |
+| Develop AI skills | Learning pathways and hands-on labs | Role-based briefings and an [AI literacy](https://lowob.com/research/what-is-ai-literacy/) record |
 | Lead pilot projects | A prioritized set of proofs of concept | One pilot at a time on the commercial line |
-| Define and enforce AI standards | Governance, security, bias and transparency reviews | [Acceptable use policy](/research/what-is-an-ai-acceptable-use-policy/), a data rule, approval rules |
+| Define and enforce AI standards | Governance, security, bias and transparency reviews | [Acceptable use policy](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/), a data rule, approval rules |
 | Create intake and prioritization workflows | Structured intake and an AI backlog | A shared list of requests with a monthly decision |
 | Develop reusable assets | Checklists, templates, code libraries | Approved prompts, a vendor question set, an impact assessment template |
 | Measure and report outcomes | Adoption, compliance and cycle-time measures | A quarterly note to leadership on uses, outcomes and incidents |
@@ -91,8 +93,9 @@ Microsoft's page recommends starting centralized and moving to an advisory appro
 
 McKinsey's [March 12, 2025 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value) shows how companies split the work in practice. Fielded online July 16 to 31, 2024, with 1,491 participants in 101 nations, it found risk and compliance, and data governance, are often fully centralized, for example in a CoE. Tech talent and adoption are most often hybrid or partially centralized. Organizations under $500 million in revenue are more likely to fully centralize tech talent and adoption. McKinsey gives no percentage for that last finding.
 
-![Microsoft's model ends with an advisory group that sets guardrails. Diagram of three AI CoE stages: centralized, where the CoE approves and delivers; hybrid, standards central and delivery in teams; advisory, guardrails and exceptions.](/assets/research/batch-c/what-is-an-ai-center-of-excellence-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** reading of Microsoft Learn, Establish an AI Center of Excellence (page dated April 10, 2026) and McKinsey, March 12, 2025*
+![Microsoft's model ends with an advisory group that sets guardrails. Diagram of three AI CoE stages: centralized, where the CoE approves and delivers; hybrid, standards central and delivery in teams; advisory, guardrails and exceptions.](https://lowob.com/assets/research/batch-c/what-is-an-ai-center-of-excellence-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** reading of Microsoft Learn, Establish an AI Center of Excellence (page dated April 10, 2026) and McKinsey, March 12, 2025* [Link to this chart](#figure-1)
 
 | Stage | Typical model | Sign it's time to move on |
 |---|---|---|
@@ -110,10 +113,11 @@ Stepping back has a precondition. Governance has to live somewhere other than th
 
 There's a reason to plan the exit from day one. Deloitte found the share of workers with sanctioned AI tools rose from under 40% to around 60% in a year. A CoE that personally approves every use won't keep up with that rate of change, and the teams it slows down will route around it.
 
-![Only 21% of agentic AI planners report a mature governance model. Bar chart of Deloitte 2026: about 75% plan agentic AI within two years, 21% of those have mature agent governance, 25% moved 40%+ of pilots, 37% surface use.](/assets/research/batch-c/what-is-an-ai-center-of-excellence-2.svg)
-*Chart: **lowob** RESEARCH. Source: Deloitte, State of AI in the Enterprise 2026 press release, January 21, 2026 (3,235 business and IT leaders, 24 countries, surveyed August to September 2025)*
+![Only 21% of agentic AI planners report a mature governance model. Bar chart of Deloitte 2026: about 75% plan agentic AI within two years, 21% of those have mature agent governance, 25% moved 40%+ of pilots, 37% surface use.](https://lowob.com/assets/research/batch-c/what-is-an-ai-center-of-excellence-2.svg)
 
-Agents raise the stakes. An AI agent is software that takes actions toward a goal, beyond answering questions (see [what is an AI agent](/research/what-is-an-ai-agent/)). Deloitte's survey of 3,235 business and IT leaders found close to three-quarters plan to deploy agentic AI within two years, and 21% of those report a mature model for agent governance.
+*Chart: **lowob** RESEARCH. Source: Deloitte, State of AI in the Enterprise 2026 press release, January 21, 2026 (3,235 business and IT leaders, 24 countries, surveyed August to September 2025)* [Link to this chart](#figure-2)
+
+Agents raise the stakes. An AI agent is software that takes actions toward a goal, beyond answering questions (see [what is an AI agent](https://lowob.com/research/what-is-an-ai-agent/)). Deloitte's survey of 3,235 business and IT leaders found close to three-quarters plan to deploy agentic AI within two years, and 21% of those report a mature model for agent governance.
 
 **Worked example (arithmetic on Deloitte's figures, approximate).** Deloitte's 21% is a share of the planners only. To put it on the same base as the other bars, multiply: about 75% plan agentic AI × 21% with mature governance = 0.75 × 0.21 = 0.1575, or roughly 16 in every 100 respondents. The other 59 or so in every 100 (75 minus 16) plan agents without a mature governance model. The figure is approximate because Deloitte says "close to three-quarters" rather than giving an exact share.
 
@@ -127,8 +131,9 @@ The case for small rests on two published findings. Microsoft says to build on e
 
 Size matters for how fast AI spreads, too. McKinsey's 2026 survey found 54% of respondents at $1 billion-plus organizations say AI is scaling across the enterprise, against about one-third at smaller organizations. On agents the gap is wider: 40% of large organizations are scaling AI agents, up from 27% a year earlier, while smaller organizations stayed flat at 22%.
 
-![54% at $1B+ firms say AI is scaling, vs about a third at smaller ones. Bar chart of McKinsey 2026: all respondents 38% in 2025 and 44% in 2026, smaller organizations about 33%, $1B+ revenue organizations 54%.](/assets/research/batch-c/what-is-an-ai-center-of-excellence-1.svg)
-*Chart: **lowob** RESEARCH. Source: McKinsey, The state of AI in 2026: On the road to ROI, August 25, 2026 (1,719 participants, 97 nations, surveyed May 4 to June 8, 2026)*
+![54% at $1B+ firms say AI is scaling, vs about a third at smaller ones. Bar chart of McKinsey 2026: all respondents 38% in 2025 and 44% in 2026, smaller organizations about 33%, $1B+ revenue organizations 54%.](https://lowob.com/assets/research/batch-c/what-is-an-ai-center-of-excellence-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: McKinsey, The state of AI in 2026: On the road to ROI, August 25, 2026 (1,719 participants, 97 nations, surveyed May 4 to June 8, 2026)* [Link to this chart](#figure-3)
 
 **Worked example (illustrative).** A 200-person firm sets up a three-person CoE inside existing jobs. The hours are **lowob**'s assumptions.
 
@@ -138,7 +143,7 @@ Size matters for how fast AI spreads, too. McKinsey's 2026 survey found 54% of r
 
 That's 8 + 4 + 4 = 16 hours a week. On a 40-hour week, 16 ÷ 40 = 0.4 of one full-time person, spread across three people. If each pilot runs six weeks and only one runs at a time, a 13-week quarter fits two pilots (13 ÷ 6 = 2.2, rounded down), with the spare week used to write up results. If 15 requests arrive in that quarter, the monthly decision meeting turns 15 requests into two pilots, a handful of approved uses under existing standards, and a list of declines with reasons. None of these figures is a benchmark. They show the scale **lowob** would plan for.
 
-The smallest possible version is a single decision before any tool is bought. [Gateway 0](/research/gateway-zero-three-decisions-before-any-ai-tool/), the first step in **lowob**'s Build Order, names an owner before anything else happens. That's a CoE of one, and it's where most mid-size firms should start.
+The smallest possible version is a single decision before any tool is bought. [Gateway 0](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/), the first step in **lowob**'s Build Order, names an owner before anything else happens. That's a CoE of one, and it's where most mid-size firms should start.
 
 ## What's the difference between an AI CoE and an AI governance committee?
 
@@ -146,7 +151,7 @@ A governance committee approves and oversees. A CoE also does work: pilots, reus
 
 Ownership of governance is still often at the top. McKinsey's March 2025 survey found 28% of respondents whose organizations use AI say the CEO oversees AI governance, less common at firms with $500 million or more in revenue, and 17% say the board does. McKinsey's 2026 article says nothing about operating models, CoEs or governance ownership, so there's no newer figure to compare.
 
-In practice the two answer different questions. The committee decides whether a category of use is acceptable and who's accountable. The CoE turns those decisions into a policy people can follow, a template they can reuse, and a pilot that proves a use works. For the policy side, see [what is AI governance](/research/what-is-ai-governance/). For a risk framework the CoE can adopt rather than write from scratch, see the [NIST AI Risk Management Framework](/research/what-is-the-nist-ai-risk-management-framework/) and how it compares with [ISO 42001](/research/nist-ai-rmf-vs-iso-42001/).
+In practice the two answer different questions. The committee decides whether a category of use is acceptable and who's accountable. The CoE turns those decisions into a policy people can follow, a template they can reuse, and a pilot that proves a use works. For the policy side, see [what is AI governance](https://lowob.com/research/what-is-ai-governance/). For a risk framework the CoE can adopt rather than write from scratch, see the [NIST AI Risk Management Framework](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/) and how it compares with [ISO 42001](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/).
 
 A small firm doesn't need both bodies. One leader with a sponsor who reviews the record monthly covers the committee's job.
 
@@ -154,7 +159,7 @@ A small firm doesn't need both bodies. One leader with a sponsor who reviews the
 
 It depends on where the company operates and who it serves. This page covers two documents: the EU AI Act's AI literacy article, and, for US federal agencies only, OMB memo M-25-21. This section reports what the documents and their summaries say. It isn't legal advice.
 
-**EU AI Act Article 4 (AI literacy).** The original Article 4 required providers and deployers of AI systems to take measures to ensure their staff's AI literacy, and applied from February 2, 2025, according to a [third-party summary by trussed.ai](https://trussed.ai/resources/digital-omnibus-eu-ai-act-ai-literacy-obligation) of Commission material. The EU has since amended the Act. [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en), the Digital Omnibus on AI, is dated July 8, 2026, amends Regulation (EU) 2024/1689, and entered into force July 27, 2026. According to law firm [Steptoe](https://www.steptoe.com/en/news-publications/steptechtoe-blog/eu-ai-act-amendments-enter-into-force.html) (July 30, 2026), the provider and deployer duty stays but is softened: no specific level of AI literacy is expected. Steptoe reports that the Commission and Member States, supported by the AI Board, must support those efforts, including Commission practical examples on a single platform. The amended text of Article 4 wasn't read for this page, so treat that as Steptoe's account. For more, see [what is AI literacy](/research/what-is-ai-literacy/).
+**EU AI Act Article 4 (AI literacy).** The original Article 4 required providers and deployers of AI systems to take measures to ensure their staff's AI literacy, and applied from February 2, 2025, according to a [third-party summary by trussed.ai](https://trussed.ai/resources/digital-omnibus-eu-ai-act-ai-literacy-obligation) of Commission material. The EU has since amended the Act. [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en), the Digital Omnibus on AI, is dated July 8, 2026, amends Regulation (EU) 2024/1689, and entered into force July 27, 2026. According to law firm [Steptoe](https://www.steptoe.com/en/news-publications/steptechtoe-blog/eu-ai-act-amendments-enter-into-force.html) (July 30, 2026), the provider and deployer duty stays but is softened: no specific level of AI literacy is expected. Steptoe reports that the Commission and Member States, supported by the AI Board, must support those efforts, including Commission practical examples on a single platform. The amended text of Article 4 wasn't read for this page, so treat that as Steptoe's account. For more, see [what is AI literacy](https://lowob.com/research/what-is-ai-literacy/).
 
 Nothing in the material read for this page ties Article 4 to a CoE or to a training record. In **lowob**'s view, the skills row in Microsoft's list is a sensible home for any AI training record a company chooses to keep. Steptoe also reports other dates from the same amendment: Annex III high-risk obligations delayed to December 2, 2027, high-risk obligations tied to the Act's first annex delayed to August 2, 2028, and a new prohibition on certain AI that generates intimate images or child sexual abuse material from December 2, 2026. Those dates come from the law firm's summary and are listed here for context.
 
@@ -198,51 +203,54 @@ That also answers the "AI center of excellence services" question some buyers ty
 ## Common questions
 
 ### What is an AI center of excellence?
+
 An internal team that sets AI standards, runs intake and pilots, and builds skills, so AI adoption is neither fragmented nor ungoverned. Microsoft's Cloud Adoption Framework lists eight responsibilities for one.
 
 ### What does AI CoE stand for?
+
 AI center of excellence: an internal team that owns AI standards, intake, pilots and skills.
 
 ### What does an AI CoE do?
+
 Microsoft lists strategy, skills, pilots, standards, intake and prioritization, reusable assets, and measuring outcomes, plus managing AI services as an optional eighth.
 
 ### Who should be in an AI center of excellence?
+
 A named leader, an executive sponsor, a steering committee of business and IT leaders, business leads who know the use cases, and technical, security and governance expertise, drawn from existing teams where possible.
 
 ### What is Microsoft's AI center of excellence guidance?
+
 A page in Microsoft's Cloud Adoption Framework, dated April 10, 2026. It recommends building on existing teams, starting centralized and moving to an advisory group that sets guardrails. Microsoft sells AI platforms, so read it as vendor guidance.
 
 ### Does a small company need an AI CoE?
+
 It needs the functions: an owner, an inventory, standards, intake and a record of decisions. In **lowob**'s view two or three people part-time can cover them in a firm of 20 to 500.
 
 ### Should an AI CoE be centralized or federated?
+
 Microsoft recommends starting centralized and moving to advisory. McKinsey's 2025 survey found risk and data governance are often fully centralized, while talent and adoption are most often hybrid. Microsoft's page doesn't use the word "federated".
 
 ### What's the difference between an AI CoE and an AI governance committee?
+
 A governance committee approves and oversees. A CoE also does work: pilots, reusable assets, skills and support for teams.
 
 ### How many companies have an AI center of excellence?
+
 No source read for this page publishes that figure. McKinsey's 2026 survey and Deloitte's 2026 survey don't report a share of companies with a CoE.
 
 ### Does the EU AI Act require an AI center of excellence?
+
 The documents read for this page don't say so. Article 4 concerns staff AI literacy, and Steptoe reports that the July 2026 amendment keeps the duty but expects no specific level.
 
 ## Next move
 
 Write a half-page mandate for your AI CoE this week: its owner, its sponsor, the standards it holds and how requests reach it. Circulate it with the current AI inventory attached, even if the inventory is a short list.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-11) for a one-hour look at your AI mandate, intake and record. It starts with a free consultation.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-11)
 
-The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with calendar files to download, on the [groundcontrol by **lowob** BETA regulatory dates](/research/ground-control/regulation/) page.
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-11) for a one-hour look at your AI mandate, intake and record. It starts with a free consultation.
 
-## Related research
-
-- [What is AI governance?](/research/what-is-ai-governance/)
-- [What is AI literacy, and what does the EU AI Act require?](/research/what-is-ai-literacy/)
-- [What is an AI acceptable use policy?](/research/what-is-an-ai-acceptable-use-policy/)
-- [Gateway 0: three decisions before any AI tool](/research/gateway-zero-three-decisions-before-any-ai-tool/)
-- [NIST AI RMF: Functions, SI RMF 2.0 Draft and a Checklist](/research/what-is-the-nist-ai-risk-management-framework/)
-- [What is an AI agent?](/research/what-is-an-ai-agent/)
+The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with calendar files to download, on the [groundcontrol by **lowob** BETA regulatory dates](https://lowob.com/research/ground-control/regulation/) page.
 
 ## Sources
 
@@ -255,9 +263,18 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [trussed.ai: Digital Omnibus and the EU AI Act AI literacy obligation](https://trussed.ai/resources/digital-omnibus-eu-ai-act-ai-literacy-obligation). Third-party summary of the original Article 4.
 - [OMB: Memorandum M-25-21, Accelerating Federal Use of AI through Innovation, Governance, and Public Trust (April 3, 2025)](https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf). Applies to US Executive Branch departments and agencies.
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the search "ai center of excellence". Added McKinsey's August 25, 2026 survey and Deloitte's 2026 survey with two charts, plus a stage diagram. Updated EU AI Act Article 4 for Regulation (EU) 2026/1744 (in force July 27, 2026), as reported by Steptoe. Replaced the Jones Day summary with OMB memo M-25-21 and added its deadlines as the memo states them. Removed a Microsoft quote ("at the onset accelerates AI adoption") that no longer appears on Microsoft's page and paraphrased the advice. Added McKinsey's 101-nation and July 16 to 31, 2024 fieldwork details and its CEO and board oversight figures. Labeled the team-size view and the stage table as **lowob**'s. Added sections on who sits in a CoE, when it should step back, how small it can be, and the difference from a governance committee, a worked staffing example, and ten common questions.
 - November 14, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is AI governance?](https://lowob.com/research/what-is-ai-governance/)
+- [What is AI literacy, and what does the EU AI Act require?](https://lowob.com/research/what-is-ai-literacy/)
+- [What is an AI acceptable use policy?](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/)
+- [Gateway 0: three decisions before any AI tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
+- [NIST AI RMF: Functions, SI RMF 2.0 Draft and a Checklist](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)
+- [What is an AI agent?](https://lowob.com/research/what-is-an-ai-agent/)

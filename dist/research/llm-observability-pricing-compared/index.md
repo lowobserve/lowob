@@ -4,10 +4,10 @@ Source: https://lowob.com/research/llm-observability-pricing-compared/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Updated: 2026-12-12
+Updated: 2026-12-13
 Function: Revenue
 
-> Summary: As of December 12, 2026, LangSmith Plus costs $39 per seat a month with 10k base traces, Langfuse Core costs $29 a month flat with 100k units, and Datadog Agent Observability Pro costs $160 a month on annual terms with 100k LLM spans. Because each vendor bills a different unit, a 600,000-run production agent lists at about $597 on Langfuse Core, $755 on Datadog and $767 on Langfuse Pro, but about $3,340 on LangSmith at a reported, unconfirmed overage rate.
+> Summary: LangSmith Plus is $39/seat, Langfuse Core $29 flat, Datadog Pro $160 annual. Full Dec 12 price table, worked bills at 8,000 and 600,000 runs, and hidden costs.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Revenue
 </section>
 
 **IN SHORT:** The plan fee is the small part of the bill. What matters is the billing unit: LangSmith counts traces and seats, Langfuse counts every trace, observation and score, Datadog counts only model calls, Arize counts spans and gigabytes, and Braintrust counts gigabytes, scores and credits. Convert your own workload into each unit before you compare. All prices checked December 12, 2026.
+
+For list prices on the same agent workload across six tools, see the [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/).
 
 ## Key facts
 
@@ -93,8 +95,9 @@ Langfuse pricing is flat per plan with unlimited users on Core and above. Core a
 
 Datadog's LLM Observability, now called Agent Observability, has a Free tier with 40k LLM spans a month and 15-day retention. Pro includes 100k LLM spans and costs $160 a month on annual terms, $200 month-to-month or $240 on-demand. Extra spans cost $3.50, $4.20 or $5 per 10k on the same three terms. An LLM span is a single call to a model provider. Tool, retrieval and workflow spans are not billed. The term you sign changes the price:
 
-![Datadog on-demand costs about 43% more than annual at 10M spans. Grouped bar chart of monthly cost at 100K, 1M and 10M units for Langfuse Pro and Datadog Pro on annual, monthly and on-demand terms](/assets/research/batch-a/llm-observability-pricing-compared-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example from Langfuse and Datadog pricing pages, December 12, 2026. Illustrative: list price; Langfuse at $8 per 100k units; Datadog extra 10k LLM spans at $3.50 annual, $4.20 monthly, $5 on-demand.*
+![Datadog on-demand costs about 43% more than annual at 10M spans. Grouped bar chart of monthly cost at 100K, 1M and 10M units for Langfuse Pro and Datadog Pro on annual, monthly and on-demand terms](https://lowob.com/assets/research/batch-a/llm-observability-pricing-compared-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example from Langfuse and Datadog pricing pages, December 12, 2026. Illustrative: list price; Langfuse at $8 per 100k units; Datadog extra 10k LLM spans at $3.50 annual, $4.20 monthly, $5 on-demand.* [Link to this chart](#figure-1)
 
 At 10M LLM spans, annual terms list at $3,625 a month, monthly at $4,358 and on-demand at $5,190. On-demand costs about 43% more than annual at that volume. Those 10M Datadog spans are a much bigger workload than 10M Langfuse units, because Datadog skips tool and retrieval spans. Datadog also includes its Sensitive Data Scanner at 1 GB of scanning per 10k LLM spans.
 
@@ -118,8 +121,9 @@ AX Pro only suits you under about 100k spans a month. Above that, start on Phoen
 
 ## How do the free tiers compare?
 
-![Free tiers range from 5k to 50k a month, in different units. Horizontal bar chart of monthly free-tier allowances: Langfuse Hobby 50k units, Datadog Free 40k LLM spans, Arize AX Free 25k spans, Braintrust Starter 10k scores, LangSmith Developer 5k traces](/assets/research/batch-a/llm-observability-pricing-compared-2.svg)
-*Chart: **lowob** RESEARCH. Source: Langfuse, Datadog, Arize, Braintrust and LangChain pricing pages, December 12, 2026. Units differ by vendor.*
+![Free tiers range from 5k to 50k a month, in different units. Horizontal bar chart of monthly free-tier allowances: Langfuse Hobby 50k units, Datadog Free 40k LLM spans, Arize AX Free 25k spans, Braintrust Starter 10k scores, LangSmith Developer 5k traces](https://lowob.com/assets/research/batch-a/llm-observability-pricing-compared-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Langfuse, Datadog, Arize, Braintrust and LangChain pricing pages, December 12, 2026. Units differ by vendor.* [Link to this chart](#figure-2)
 
 LangSmith's 5k traces looks smallest, but a trace is a whole run. At 12 units per run, Langfuse's 50k units is about 4,200 runs, while LangSmith's 5k traces is 5,000 runs. All free tiers keep data 14 to 30 days, which is fine for building and too short for production.
 
@@ -153,8 +157,9 @@ Retention changes rankings. Matching 90 days on Datadog for 1.8M LLM spans a mon
 
 **Worked example 2, production agent (illustrative).** 600,000 runs a month, 10 users, same run shape: 7.2M Langfuse units, 600k traces, 6M spans, 1.8M LLM spans, 12 GB, 600k scores.
 
-![Langfuse Core lists lowest at about $597 for 600,000 runs. Horizontal bar chart of list-price monthly bills for a 600,000-run agent: Langfuse Core $597, Datadog Pro $755, Langfuse Pro $767, Braintrust Pro $1,095, LangSmith Plus $3,340, Arize AX Pro $4,816](/assets/research/batch-a/llm-observability-pricing-compared-4.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example; vendor pricing pages December 12, 2026; UsagePricing; Arize docs. Illustrative.*
+![Langfuse Core lists lowest at about $597 for 600,000 runs. Horizontal bar chart of list-price monthly bills for a 600,000-run agent: Langfuse Core $597, Datadog Pro $755, Langfuse Pro $767, Braintrust Pro $1,095, LangSmith Plus $3,340, Arize AX Pro $4,816](https://lowob.com/assets/research/batch-a/llm-observability-pricing-compared-4.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example; vendor pricing pages December 12, 2026; UsagePricing; Arize docs. Illustrative.* [Link to this chart](#figure-3)
 
 - **Datadog Pro, annual:** $160 + 170 x $3.50 = about $755. 15 days. With 90-day retention it is $755 + $1,620 = about $2,375.
 - **Langfuse Pro:** $199 + 71 x $8 = about $767 at the flat rate, or about $705 using the FAQ's graduated bands. 3 years. Langfuse Core has the same usage math on a $29 fee: about $597, with 90 days.
@@ -164,6 +169,8 @@ Retention changes rankings. Matching 90 days on Datadog for 1.8M LLM spans a mon
 
 The order depends on the run shape. Datadog lists low here because only 3 of 10 spans are model calls. If every span were a model call, Datadog would bill 6M spans and list at about $2,225. LangSmith's total rests on an unconfirmed rate, so read it as a ceiling to negotiate from.
 
+[**LLM observability cost calculator** Run these prices on your own agent workload: runs a month, spans per run and seats, across six tools.](https://lowob.com/research/llm-observability-cost-calculator/)
+
 ## What costs are not on the pricing page?
 
 - **Judge-model calls.** Each LLM-as-a-judge score is another model call. Illustrative: a judge call of 2,000 input and 200 output tokens on gpt-6.1-terra ($1 in, $5 out per 1M tokens) costs about $0.003. Scoring 600k runs is about $1,800 a month on top of the tool bill ([OpenAI](https://developers.openai.com/api/docs/pricing)). Sample instead.
@@ -172,7 +179,7 @@ The order depends on the run shape. Datadog lists low here because only 3 of 10 
 - **Add-ons.** Langfuse Teams is $300 a month on top of Pro. Datadog retention is $6.50 to $9 per 10k spans a month.
 - **Seat creep.** LangSmith Plus grows $39 with every person who needs access, and that soon includes PMs and support leads as well as engineers.
 - **Self-hosting.** Langfuse's license is free; the database, storage, upgrades and on-call are not. LangSmith self-hosting needs Enterprise.
-- **Exit.** Instrument with OpenTelemetry so you can move. See the [OpenTelemetry for AI agents setup guide](/research/opentelemetry-for-ai-agents-setup-guide/).
+- **Exit.** Instrument with OpenTelemetry so you can move. See the [OpenTelemetry for AI agents setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/).
 
 ## Which plan should you pick?
 
@@ -184,9 +191,9 @@ The order depends on the run shape. Datadog lists low here because only 3 of 10 
 - **LangChain or LangGraph:** LangSmith Plus, with the overage rate in writing.
 - **Open source first:** Arize Phoenix or self-hosted Langfuse. Budget for the infrastructure and the people who run it.
 
-For features beyond price, see the comparison of [LLM observability tools](/research/top-5-llm-observability-and-evaluation-platforms/).
+For features beyond price, see the comparison of [LLM observability tools](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down your run shape: traces, spans, model calls, scores, KB per run.
 2. Convert it into each vendor's unit and price it at today's volume and at 10x.
@@ -210,7 +217,7 @@ Datadog bills only model calls. Free covers 40k LLM spans. Pro is $160 a month a
 
 ### How much does Braintrust cost?
 
-Starter is free with 10 credits, 1 GB and 10k scores. Pro is $249 a month with 100 credits, 5 GB and 50k scores, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Users are unlimited.
+Starter is free with 10 credits, 1 GB and 10k scores, then $1 per credit, $4 per GB and $2.50 per 1,000 scores. Pro is $249 a month with 100 credits, 5 GB and 50k scores, then $1 per credit, $3 per GB and $1.50 per 1,000 scores. Users are unlimited.
 
 ### How much does Arize AX cost?
 
@@ -222,7 +229,7 @@ Developer is $0 for one seat, and the page says it is free for new users until D
 
 ### Which is cheaper, Langfuse or LangSmith?
 
-For teams of two or more, usually Langfuse, because it doesn't charge per seat. See [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/) for team-size math.
+For teams of two or more, usually Langfuse, because it doesn't charge per seat. See [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/) for team-size math.
 
 ### What is the cheapest LLM observability tool at scale?
 
@@ -232,20 +239,23 @@ In the 600,000-run example, Langfuse Core listed lowest at about $597 with 90 da
 
 Judge-model calls, platform evaluators, retention upgrades, seats, add-ons and self-hosting infrastructure. In the 600,000-run example, judge calls alone add about $1,800 a month if every run is scored.
 
+In this series · LLM observability
+
+- [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/) Definition hub
+- [What Are Traces and Spans in LLM Applications?](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/) Concepts
+- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/) Comparison with APM
+- [LLM Observability Tools](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) Tools ranked
+- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/) Head-to-head
+- [OpenTelemetry GenAI Semantic Conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) Standard reference
+- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/) Eval alternatives
+
 ## Next move
 
-The observability bill is one line of your AI stack cost. **lowob** SYNAPSE prices the whole stack at your volume and tells you where to cut. [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-r11), or start with the free [stack builder](/synapse/stack/).
+The observability bill is one line of your AI stack cost. **lowob** SYNAPSE prices the whole stack at your volume and tells you where to cut. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r11), or start with the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-r11).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r11)
 
-## Related research
-
-- [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
-- [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/)
-- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
-- [AI credit overages explained](/research/what-are-ai-credit-overages/)
-- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-r11).
 
 ## Sources
 
@@ -261,11 +271,21 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Braintrust pricing](https://www.braintrust.dev/pricing)
 - [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
 
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
+- December 13, 2026: Braintrust FAQ answer now gives each plan its own overage rates (Starter: $1 per credit, $4 per GB, $2.50 per 1,000 scores; Pro: $1 per credit, $3 per GB, $1.50 per 1,000 scores), per braintrust.dev/pricing read December 13, 2026.
 - December 12, 2026: Rechecked every price. Added "What changed since November 28" (Braintrust credits, LangSmith Developer free through December 31 and LSU pricing, Langfuse plan cards without volume tiers, Arize overage off its pricing page, Datadog renamed Agent Observability). Added per-vendor sections for LangSmith, Langfuse and Datadog pricing, a Datadog billing-term chart, free-tier and retention charts, a recalculated 600,000-run example and new hidden costs (platform evaluators, LangSmith retention upgrades from online evaluators). Added Braintrust and Arize AX pricing sections, Langfuse Core in the 600,000-run example, and the Arize docs overage rate with its source; corrected the Langfuse Pro compliance note.
 - December 9, 2026: Refocused for 2027 planning; figures unchanged.
 - November 28, 2026: Rebuilt as a dated price table; added Datadog overage and retention rates, the reported LangSmith rate and two worked examples.
 - November 16, 2026: First published.
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)
+- [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/)
+- [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/)
+- [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/)
+- [Seat vs consumption pricing and budget predictability](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)

@@ -52,13 +52,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:GITEX AI LATAM 2027
 LOCATION:Centro de Convenciones Anhembi (Distrito Anhembi)\, São Paulo\,
   Brazil
-DESCRIPTION:Dates not yet confirmed by the organizer.\nDetails: https://l
- owob.com/research/ground-control/events/gitex-ai-latam-2027/
+DESCRIPTION:These dates come from the organizer's press release of Octobe
+ r 14\, 2025. They are not yet on an event page of its own.\nOrganizer: h
+ ttps://www.gitex.com/media/gitex-expands-to-latin-america-propelling-us9
+ 50-billion-digital-future\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/gitex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -66,18 +70,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ecommerce-day-tour-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:eCommerce Day Tour 2027
 LOCATION:Varies by country\, Madrid (opening stop)\, then 10 Latin Americ
  an countries\, Multiple
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.ecommerceday.org\nDetails: https://lowob.com/research/ground-contr
- ol/events/ecommerce-day-tour-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ecommerceday.org\nDetails: https://lowob.com/research/ground-control/e
+ vents/ecommerce-day-tour-2027/
 URL:https://lowob.com/research/ground-control/events/ecommerce-day-tour-2
  027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

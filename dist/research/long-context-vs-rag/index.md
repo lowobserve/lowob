@@ -1,16 +1,21 @@
 # Long Context Windows vs RAG
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/long-context-vs-rag/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-04 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-04
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A long context window lets a model read whole documents at once; retrieval-augmented generation (RAG) fetches only the passages a question needs. Research finds long context often scores higher when well resourced, while RAG costs far less, and both degrade in known ways. For a commercial team the deciding factors are corpus size, permissions and how often the content changes.
+> Summary: Long context puts whole documents into the prompt; RAG retrieves only the relevant parts. Research finds trade-offs in accuracy, cost and control.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Long context means putting whole documents directly into the model's prompt and letting it read everything. Retrieval-augmented generation (RAG) means searching a store first and giving the model only the passages that look relevant. Long context is simpler and often more accurate on a bounded set of documents. RAG is cheaper, scales to large and changing collections, and is the natural place to enforce who may see what.
 
+</section>
 
 ## What the two approaches mean
 
@@ -18,8 +23,8 @@ A context window is the amount of text a model can take in one request; **lowob*
 
 RAG adds a retrieval step. Documents are split into passages, indexed, usually as embeddings in a vector store, and searched at question time. The model sees only the top results. Quality then depends on two things: whether retrieval found the right passages, and whether the model used them.
 
-|  | Long context | RAG |
-| --- | --- | --- |
+| | Long context | RAG |
+|---|---|---|
 | What the model sees | Everything loaded, every time | The passages retrieval selects |
 | Setup effort | Low: load and ask | Higher: chunking, indexing, search tuning |
 | Cost per question | High, scales with document size | Low, scales with passages returned |
@@ -40,7 +45,7 @@ Cost has moved too. Anthropic's documentation prices a five-minute cache write a
 ## Which to choose
 
 | Situation | Better fit | Why |
-| --- | --- | --- |
+|---|---|---|
 | One contract, RFP or call transcript, many questions | Long context, with caching | Bounded, and the whole document matters |
 | Comparing a few long documents side by side | Long context | Cross-references are lost when text is chunked |
 | Thousands of help articles, policies or past proposals | RAG | Too large for any window, and changes often |
@@ -50,11 +55,11 @@ Cost has moved too. Anthropic's documentation prices a five-minute cache write a
 
 ## The **lowob** view
 
-**lowob**'s view is that retrieval is rarely the bottleneck, an argument made at length in [Retrieval is not the bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/). In the brain loop, long context and RAG are both choices about the wiring: how material in the store reaches the reasoning step. Neither fixes a store that holds the wrong material, and neither replaces the record.
+**lowob**'s view is that retrieval is rarely the bottleneck, an argument made at length in [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/). In the brain loop, long context and RAG are both choices about the wiring: how material in the store reaches the reasoning step. Neither fixes a store that holds the wrong material, and neither replaces the record.
 
 Two rules follow. First, permissions belong in the wiring, before the model. If a sales rep should not see a client's credit file, it must not enter the prompt. A long window makes that easier to get wrong. Second, the most valuable context is often a past decision with its reason: why a discount was approved, or why a deal was lost. That lives in the record and comes back through retrieval. A bigger window does not supply reasons nobody wrote down.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Long context suits bounded documents.** One contract or transcript, read whole, often with caching.
 - **RAG suits large, changing, permissioned collections.** It is cheaper and can cite its sources.
@@ -82,17 +87,23 @@ Often, on average, when well resourced, according to a 2024 EMNLP study. Accurac
 - [Liu et al., Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172v3), arXiv, July 2023, revised November 2023. Academic preprint; tested models are now superseded.
 - [Anthropic, Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching), accessed November 2026. Vendor documentation; multipliers vary by model and change over time.
 
+## Changelog
+
+- Oct 4, 2026: First published.
+
 ## Related research
 
 - [What Is Retrieval-Augmented Generation (RAG)?](https://lowob.com/research/what-is-retrieval-augmented-generation/)
 - [What Is a Context Window?](https://lowob.com/research/what-is-a-context-window/)
 - [RAG vs Fine-Tuning: Which One Your Use Case Needs](https://lowob.com/research/rag-vs-fine-tuning/)
 - [What Is Permission-Aware Retrieval?](https://lowob.com/research/what-is-permission-aware-retrieval/)
-- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/gateway-three-when-commercial-is-ready-to-share-its-brain/)
+- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)
 - [Vector Database vs Knowledge Graph](https://lowob.com/research/vector-database-vs-knowledge-graph/)
 
 ## Next move
 
 Take the AI use case your team relies on most and write down its corpus size, how often it changes and who may see it. If it is small, static and shared, try long context with caching; if not, keep retrieval and check its permission filters.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

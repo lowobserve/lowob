@@ -1,30 +1,21 @@
----
-title: 'Newsletter Benchmarks 2026: Open Rates, Click Rates, Paid Conversion and Sponsor
-  Prices'
-seoTitle: 'Newsletter Benchmarks for 2027: Opens, Clicks, Paid, CPMs'
-slug: newsletter-benchmarks-2026
-description: Median email open rate 43.46%, click rate 2.09% (MailerLite); paid conversion
-  0.62% (beehiiv); sponsors pay $1.22 to $18.47 per 1,000 subscribers.
-pillar: Growth
-type: list
-primary_query: newsletter benchmarks 2026
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-02
-related:
-- /research/sponsorships-events-newsletters-podcasts/
-- /research/community-owned-audience-2027/
-- /research/owned-channels-email-content/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Newsletter Benchmarks for 2027 Planning: Open Rates, Click Rates, Paid Conversion and Sponsor Prices
 
-*Updated 30 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/newsletter-benchmarks-2026/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Growth
+
+> Summary: Median email open rate 43.46%, click rate 2.09% (MailerLite); paid conversion 0.62% (beehiiv); sponsors pay $1.22 to $18.47 per 1,000 subscribers.
+
+*Updated December 9, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** A typical email gets opened by about 43% of recipients and clicked by about 2%, based on MailerLite's 3.6 million campaigns, but Apple's privacy feature inflates the open number. On paid newsletters, the median beehiiv publication converts 0.62% of free readers to paid at $10 a month. Sponsors pay anywhere from $1.22 per 1,000 subscribers for lifestyle lists to $18.47 for HR newsletters, according to Paved.
+
+</section>
 
 ## Key facts
 
@@ -60,7 +51,7 @@ Older reference point: Mailchimp's benchmark page still shows a 35.63% average o
 
 Apple Mail Privacy Protection (MPP) preloads emails for Apple Mail users, which registers as an open whether or not anyone read it. MailerLite says it plainly: MPP "automatically marks emails sent to Apple Mail clients as opened," so real open rates are lower than reported and real click-to-open rates are higher ([MailerLite](https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks)). Mailchimp carries the same warning.
 
-What we use instead:
+What to use instead:
 
 - **Click rate** for content engagement. MailerLite calls it the most accurate indicator because it doesn't depend on opens.
 - **Replies** for relationship-driven newsletters. Hard to benchmark, easy to count.
@@ -72,7 +63,7 @@ If your open rate jumped after a list import, check how many of the new addresse
 
 About 2% across all senders, and roughly double that for media. Media senders in MailerLite's data averaged 4.10% with a 12.92% click-to-open rate. Software companies averaged 1.15%.
 
-Our rule of thumb (**lowob** RESEARCH, from what we see rather than from a benchmark): if your newsletter is content-led and you're under 2% clicks, the issue is usually that there's only one link worth clicking, or the best link is at the bottom. Move the strongest link to the top third.
+A rule of thumb (**lowob** RESEARCH, from observation rather than from a benchmark): if your newsletter is content-led and you're under 2% clicks, the issue is usually that there's only one link worth clicking, or the best link is at the bottom. Move the strongest link to the top third.
 
 ## How many free subscribers convert to paid?
 
@@ -101,8 +92,11 @@ Two more beehiiv figures worth having: newsletters launched on the platform in 2
 
 Paved, a newsletter sponsorship marketplace, published live marketplace prices for the past 12 months in August 2026, showing only categories with at least 20 completed campaigns ([PPC Land](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/)).
 
-![Newsletter sponsorship price per 1,000 subscribers by category, Paved marketplace data: Human Resources $18.47, Marketing $13.88, Startups $13.28, Education $7.21, Finance $7.11, Self-Improvement $5.73, Health and Wellness $5.60, Business $5.34, Tech $4.76, Family $4.62, Pets $4.17, Travel $3.94, News $2.47, Entertainment $2.28, Lifestyle $1.22.](/assets/research/charts/newsletter-benchmarks-2026-1.svg)
 *Chart: **lowob** RESEARCH. Source: Paved marketplace data via [PPC Land](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/), Aug 2026.*
+
+![Newsletter sponsorship price per 1,000 subscribers by category, Paved marketplace data: Human Resources $18.47, Marketing $13.88, Startups $13.28, Education $7.21, Finance $7.11, Self-Improvement $5.73, Health and Wellness $5.60, Business $5.34, Tech $4.76, Family $4.62, Pets $4.17, Travel $3.94, News $2.47, Entertainment $2.28, Lifestyle $1.22.](https://lowob.com/assets/research/charts/newsletter-benchmarks-2026-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 Two things to understand about these numbers:
 
@@ -121,9 +115,9 @@ If you run a company newsletter rather than a media business, three numbers matt
 | Unsubscribe rate | 0.15 to 0.23% per send | Above that, you're sending too often or the wrong thing |
 | Replies and meetings | Your own baseline | The point of a B2B newsletter |
 
-Paid conversion and sponsor prices only matter if you plan to sell the newsletter itself. For how a newsletter fits next to events and podcasts, see [sponsorships, events, newsletters and podcasts](/research/sponsorships-events-newsletters-podcasts/).
+Paid conversion and sponsor prices only matter if you plan to sell the newsletter itself. For how a newsletter fits next to events and podcasts, see [sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Stop reporting open rate as your headline.** Report clicks, click-to-open and replies.
 2. **Benchmark against your category** rather than the all-sender average. A 1.3% click rate is normal for marketing senders and low for media.
@@ -133,35 +127,27 @@ Paid conversion and sponsor prices only matter if you plan to sell the newslette
 
 ## Common questions
 
-**What is a good newsletter open rate for 2027?**
-About 40 to 45%. MailerLite's data across 3.6 million campaigns put the overall rate at 43.46%, and beehiiv says its newsletters are hitting 41% or more. Apple Mail Privacy Protection inflates these numbers, so treat opens as rough.
+**What is a good newsletter open rate for 2027?** About 40 to 45%. MailerLite's data across 3.6 million campaigns put the overall rate at 43.46%, and beehiiv says its newsletters are hitting 41% or more. Apple Mail Privacy Protection inflates these numbers, so treat opens as rough.
 
-**What is a good newsletter click rate?**
-About 2% overall. MailerLite measured 2.09% across all senders, 4.10% for media and 1.15% for software companies between December 2024 and November 2025.
+**What is a good newsletter click rate?** About 2% overall. MailerLite measured 2.09% across all senders, 4.10% for media and 1.15% for software companies between December 2024 and November 2025.
 
-**What percentage of newsletter subscribers pay?**
-The median on beehiiv is 0.62%, about six paying subscribers per 1,000 free readers. Sports newsletters convert best at 1.93% median; top-decile investing and finance newsletters convert 18 to 20%.
+**What percentage of newsletter subscribers pay?** The median on beehiiv is 0.62%, about six paying subscribers per 1,000 free readers. Sports newsletters convert best at 1.93% median; top-decile investing and finance newsletters convert 18 to 20%.
 
-**How much do paid newsletters charge?**
-The median paid newsletter on beehiiv charges $10 a month or $100 a year, unchanged since 2024. Investing newsletters charge more, a median $27 a month.
+**How much do paid newsletters charge?** The median paid newsletter on beehiiv charges $10 a month or $100 a year, unchanged since 2024. Investing newsletters charge more, a median $27 a month.
 
-**How much should I charge for a newsletter sponsorship?**
-Paved's 2026 marketplace data ranges from $1.22 per 1,000 subscribers for lifestyle lists to $18.47 for HR newsletters. Marketing newsletters average $13.88 and tech $4.76. Professional, niche audiences command the highest rates.
+**How much should I charge for a newsletter sponsorship?** Paved's 2026 marketplace data ranges from $1.22 per 1,000 subscribers for lifestyle lists to $18.47 for HR newsletters. Marketing newsletters average $13.88 and tech $4.76. Professional, niche audiences command the highest rates.
 
-**Does Apple Mail inflate open rates?**
-Yes. Apple Mail Privacy Protection marks emails as opened automatically, so reported open rates are higher than real ones. Click rate is a more reliable engagement measure.
+**Does Apple Mail inflate open rates?** Yes. Apple Mail Privacy Protection marks emails as opened automatically, so reported open rates are higher than real ones. Click rate is a more reliable engagement measure.
 
-**What is a normal email unsubscribe rate?**
-About 0.22% per send across all senders in MailerLite's data. Media senders averaged 0.10%.
+**What is a normal email unsubscribe rate?** About 0.22% per send across all senders in MailerLite's data. Media senders averaged 0.10%.
 
 ## Next move
 
 Pull your last ten sends, calculate click rate and unsubscribe rate for each, and put them next to the MailerLite row for your category. If you're below on clicks, move your best link to the top of the next issue and compare.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. MailerLite 2025 benchmarks by industry, beehiiv paid newsletter data by niche, Paved sponsorship prices by category, Apple MPP caveat.
-- **Next review, Feb 2027:** update with MailerLite's next annual benchmark, beehiiv State of Newsletters 2027, and Paved's next quarterly report.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -170,3 +156,9 @@ Pull your last ten sends, calculate click rate and unsubscribe rate for each, an
 - [beehiiv: The State of Newsletters 2026](https://www.beehiiv.com/blog/the-state-of-newsletters-2026)
 - [PPC Land: Paved finds HR newsletter ad rates run 15 times higher than lifestyle lists](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/)
 - [Mailchimp: Email marketing benchmarks (Dec 2023 data)](https://mailchimp.com/resources/email-marketing-benchmarks/)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** update with MailerLite's next annual benchmark, beehiiv State of Newsletters 2027, and Paved's next quarterly report.

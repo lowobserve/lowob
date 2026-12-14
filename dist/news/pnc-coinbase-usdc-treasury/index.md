@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** PNC said its Corporate and Institutional Banking clients can receive USDC on Ethereum through Coinbase Payment products, automatically converted one-to-one into dollars and deposited into a designated PNC account.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Test with one willing payer and a corridor where today's process has a known problem.; Run a standard payment and one with missing remittance information.; Compare amount received, time to usable funds and manual work with the current route.; Name who handles unsupported payments before a customer finds out.](https://lowob.com/assets/news/visuals/pnc-coinbase-usdc-treasury-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ PNC announced on November 9 that its Corporate and Institutional Banking clients
 
 The design starts from the company's existing bank relationship: payers get a new way to pay, and the receiver keeps working in dollars. That moves the burden to onboarding and reconciliation. A controller needs to know which invoice was paid, how much reached the account and when. If the answer lives in a dashboard nobody opens, the month-end close gets harder.
 
-## What we'd do
+## What **lowob** would do
 
 1. Test with one willing payer and a corridor where today's process has a known problem.
 2. Run a standard payment and one with missing remittance information.
@@ -33,11 +35,11 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 ## Go deeper
 
-* [Stablecoin Receivables Pilot With One Buyer](https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/)
+- [Stablecoin Receivables Pilot With One Buyer](https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/)
 
 ## Sources
 
-* [PNC announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
+- [PNC announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -47,10 +49,6 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

@@ -1,5 +1,14 @@
 # What Is Agentic Commerce? How AI Agents Buy, Pay and Who's Liable
 
+Source: https://lowob.com/research/what-is-agentic-commerce/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-29
+Updated: 2026-12-08
+Function: Revenue
+
+> Summary: Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change.
+
 <section id="answer">
 
 **Agentic commerce is when an AI agent finds, compares and pays for something on a person's behalf, inside limits that person sets.** Instead of you clicking through a store, the agent talks to the merchant through a protocol and pays with a scoped token. The payment plumbing exists; the rules on who's liable when it goes wrong are still being written.
@@ -11,14 +20,18 @@
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it is | AI agents discovering, comparing and buying on a person's behalf |
 | First mainstream checkout | ChatGPT Instant Checkout with US Etsy sellers, announced September 29, 2025 |
 | Main protocols | ACP (Stripe, OpenAI), AP2 (Google), UCP (Google), Visa Trusted Agent Protocol, Mastercard Agent Pay, x402 |
 | AP2 collaborators | More than 60 organizations at launch, September 16, 2025 |
-| How payment usually works | A scoped token limited to a merchant and amount, not the raw card number |
+| How payment usually works | A scoped token limited to a merchant and amount, which keeps the raw card number hidden |
 | UK regulator view | FCA "approach to agentic AI" page, updated November 24, 2026 |
 | Liability for agent mistakes | Unsettled in the UK (as of November 2026) |
+
+![Key numbers: AI agents discovering, comparing and buying on a person's behalf; ChatGPT Instant Checkout with US Etsy sellers, announced September 29, 2025; ACP (Stripe, OpenAI), AP2 (Google), UCP (Google), Visa Trusted Agent Protocol, Mastercard Agent Pay, x402; More than 60 organizations at launch, September 16, 2025](https://lowob.com/assets/research/visuals/what-is-agentic-commerce-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## How is agentic commerce different from online shopping?
 
@@ -50,7 +63,7 @@ AP2 adds a proof layer on top. It uses mandates: cryptographically signed record
 ## Which protocols matter?
 
 | Protocol | Who's behind it | What it does | Status (as published) |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | **Agentic Commerce Protocol (ACP)** | Stripe and OpenAI; Stripe's docs also name Meta | Agent-to-merchant checkout, product feed, delegated payment tokens | Apache 2.0; first implemented in ChatGPT |
 | **Agent Payments Protocol (AP2)** | Google, with 60+ organizations | Signed Intent and Cart Mandates proving what the user approved | Spec and reference code on GitHub; announced September 16, 2025 |
 | **Universal Commerce Protocol (UCP)** | Google | Shopping journey on Google surfaces: cart, checkout, orders, discounts, identity linking, loyalty | Live in AI Mode in Search and Gemini web; works with AP2, A2A and MCP |
@@ -60,7 +73,7 @@ AP2 adds a proof layer on top. It uses mandates: cryptographically signed record
 
 These protocols mostly stack rather than compete. Visa's protocol is about trusting the agent at the door. ACP and UCP are about the checkout conversation. AP2 is about proving the user agreed. x402 is about machines paying machines for small digital purchases.
 
-We cover the protocol layer in more depth in [what agent payment protocols are](https://lowob.com/research/what-are-agent-payment-protocols/).
+The protocol layer is covered in more depth in [what agent payment protocols are](https://lowob.com/research/what-are-agent-payment-protocols/).
 
 ## Who's liable when an agent gets it wrong?
 
@@ -81,8 +94,8 @@ The protocols are partly an answer to this. A signed Cart Mandate is evidence of
 The FCA's [approach to agentic AI](https://lowob.com/news/fca-agentic-ai-approach/) page, updated November 24, 2026, is the most direct UK statement so far. The main points:
 
 | FCA point | What it means in practice |
-| --- | --- |
-| Firms are moving from experimenting with agents to deploying them | The FCA expects real products, not pilots |
+|---|---|
+| Firms are moving from experimenting with agents to deploying them | The FCA expects real products beyond pilots |
 | Calling yourself a technology provider doesn't exempt you from authorization | If your agent does payment services, credit broking, financial promotions or advice, you may need permission |
 | Regulated firms should consider whether to accept payments instructed by an agent, or from an agent-controlled wallet | Banks and payment firms need an explicit policy |
 | Consumer Duty applies, including handling customers' AI agents in chat and complaints | Your service channels must work when the "customer" is software |
@@ -93,7 +106,7 @@ The FCA also plans an Agentic Policy Sprint with firms and tech providers. Its c
 
 ## What do sellers need to change?
 
-If you want agents to buy from you, you need to be readable and trustworthy to software. Here's the checklist we'd work through:
+If you want agents to buy from you, you need to be readable and trustworthy to software. The checklist to work through:
 
 - [ ] **Product feed.** Clean, complete product data an agent can compare: price, stock, shipping, returns.
 - [ ] **Agent checkout.** An ACP endpoint, a UCP integration for Google surfaces, or both, depending on where your buyers' agents live.
@@ -105,10 +118,10 @@ If you want agents to buy from you, you need to be readable and trustworthy to s
 
 ## Worked example (illustrative)
 
-This is an illustration, not a real merchant. A UK online retailer sells 40,000 orders a year, average order £60. It decides to accept agent checkout through ACP and caps agent orders at £150 until it has data.
+This is an illustration of a made-up merchant. A UK online retailer sells 40,000 orders a year, average order £60. It decides to accept agent checkout through ACP and caps agent orders at £150 until it has data.
 
 | Decision | Choice | Why |
-| --- | --- | --- |
+|---|---|---|
 | Channel | ACP first | Its customers already use ChatGPT |
 | Limit | Decline agent orders over £150 | Limits exposure while liability is unsettled |
 | Returns | Same policy as web, but logged by agent | Lets it see if agent orders return more often |
@@ -116,7 +129,7 @@ This is an illustration, not a real merchant. A UK online retailer sells 40,000 
 
 The point: start narrow, measure returns and disputes by channel, then widen.
 
-## What we'd do
+## What **lowob** would do
 
 1. Check whether your product feed is complete enough for an agent to compare you fairly on price, stock and delivery.
 2. Pick one protocol that matches where your buyers' agents are (ChatGPT means ACP; Google surfaces mean UCP) and scope an integration.
@@ -126,30 +139,41 @@ The point: start narrow, measure returns and disputes by channel, then widen.
 
 ## Common questions
 
-**What is agentic commerce?**
+### What is agentic commerce?
+
 Shopping where an AI agent does the finding, comparing and paying for a person, within limits that person sets. The agent talks to merchants through protocols instead of clicking through web pages.
 
-**How does an AI agent pay for something?**
+### How does an AI agent pay for something?
+
 Usually with a scoped token rather than your card number. In ChatGPT's Instant Checkout, Stripe issues a Shared Payment Token limited to one merchant and one cart total, and the merchant charges it.
 
-**Who is liable if an AI agent buys the wrong thing?**
+### Who is liable if an AI agent buys the wrong thing?
+
 In the UK, it isn't settled. Payment providers generally bear liability for unauthorized transactions, but a budget you set for an agent isn't the same as authorizing each purchase. Lawyers at Pinsent Masons describe the question as open.
 
-**What's the difference between ACP, AP2 and UCP?**
+### What's the difference between ACP, AP2 and UCP?
+
 ACP (Stripe and OpenAI) standardizes checkout between an agent and a merchant. AP2 (Google) adds signed mandates that prove what the user approved. UCP (Google) covers the wider shopping journey on Google surfaces and works with AP2.
 
-**What does the FCA say about agentic commerce?**
+### What does the FCA say about agentic commerce?
+
 Its November 24, 2026 page says calling yourself a technology provider doesn't exempt you from authorization, regulated firms should think about whether to accept payments instructed by an agent, and accountability stays with the firm and its senior managers.
 
-**Do merchants need to change anything for AI agents?**
+### Do merchants need to change anything for AI agents?
+
 Yes, if they want agent sales. Expect to publish a clean product feed, expose an agent-ready checkout, decide how to recognize trusted agents versus bots, and update refund and dispute handling.
 
-**Is agentic commerce live today?**
+### Is agentic commerce live today?
+
 In parts. ChatGPT launched Instant Checkout with US Etsy sellers in September 2025, and Google says UCP-powered checkout is live in AI Mode in Search and on Gemini web. Coverage is still narrow.
 
 ## Next move
 
 Open your product feed this week and check that price, stock, shipping and returns are complete for your top 20 products. For the basics, start with [what an AI agent is](https://lowob.com/research/what-is-an-ai-agent/), then the FCA detail in [the FCA's approach to agentic AI](https://lowob.com/news/fca-agentic-ai-approach/).
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -166,3 +190,7 @@ Open your product feed this week and check that price, stock, shipping and retur
 - [Pinsent Masons Out-Law: what new rules for agentic AI payments could look like (Jul 8, 2026)](https://www.pinsentmasons.com/out-law/analysis/what-new-rules-agentic-ai-payments-look-like)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

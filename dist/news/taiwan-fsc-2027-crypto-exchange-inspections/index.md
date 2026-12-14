@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/taiwan-fsc-2027-crypto-exchange-inspections/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-13
 
 > Summary: Taiwan's Financial Supervisory Commission published its 2027 inspection plan, with five focus areas for crypto exchanges and other virtual asset service.
 
 **IN SHORT:** Taiwan's Financial Supervisory Commission published its 2027 inspection plan, with five focus areas for crypto exchanges and other virtual asset service providers.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Taiwan's Financial Supervisory Commission published its 2027 inspection plan on December 8.; If you run or serve an exchange in Taiwan, this is next year's audit checklist.; Check each item against what you do today, starting with asset segregation and listing rules.](https://lowob.com/assets/news/visuals/taiwan-fsc-2027-crypto-exchange-inspections-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,17 +20,17 @@ Taiwan's Financial Supervisory Commission published its 2027 inspection plan on 
 
 If you run or serve an exchange in Taiwan, this is next year's audit checklist.
 
-## What we'd do
+## What **lowob** would do
 
 1. Check each item against what you do today, starting with asset segregation and listing rules.
 
 ## Read next
 
-* [In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)
+- [In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
 ## Sources
 
-* [TokenPost, Dec 8](https://www.tokenpost.com/news/regulation/71099)
+- [TokenPost, Dec 8](https://www.tokenpost.com/news/regulation/71099)
 
 *Checked December 8, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -38,6 +40,6 @@ If you run or serve an exchange in Taiwan, this is next year's audit checklist.
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [Read next](#read-next)
 5. [Sources](#sources)

@@ -1,16 +1,21 @@
 # What Is Sales Velocity?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-sales-velocity/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-28 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-28
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Sales velocity turns four pipeline measures into one figure: revenue produced per day. Its value is diagnostic, because it shows which of the four levers is moving and by how much. This explainer gives the formula and a worked example, explains why recent benchmark data shows all four levers under pressure, and sets out how a mid-size team can use it without gaming it.
+> Summary: Sales velocity is how much revenue a sales pipeline produces per day: opportunities times deal size times win rate, divided by the sales cycle length in days.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Sales velocity is the revenue a sales pipeline produces per day. It multiplies the number of qualified opportunities by average deal size and win rate, then divides by the average sales cycle in days. The single number matters less than its four inputs: velocity shows which lever is moving, and lets a team test whether a change in one is worth a loss in another.
 
+</section>
 
 ## What sales velocity means
 
@@ -18,7 +23,7 @@ The formula, as set out in Pipedrive's guide:
 
 **Sales velocity = (number of opportunities × average deal size × win rate) ÷ sales cycle length in days**
 
-Each input has a precise meaning. Opportunities are qualified deals entering the pipeline in the period, not raw leads. Average deal size is total won value divided by the number of deals won. Win rate is the share of opportunities won. Cycle length is the average time from first contact to close.
+Each input has a precise meaning. Opportunities are qualified deals entering the pipeline in the period. Raw leads don't count. Average deal size is total won value divided by the number of deals won. Win rate is the share of opportunities won. Cycle length is the average time from first contact to close.
 
 Pipedrive's example uses 20 deals, a $5,000 average, a 40% win rate and a 60-day cycle. That gives $40,000 of expected won value divided by 60 days, or about $667 a day.
 
@@ -31,7 +36,7 @@ Velocity is useful because the four levers trade against each other. Moving upma
 The sensitivity is easy to see on Pipedrive's baseline:
 
 | Change (others held constant) | New velocity per day | Change |
-| --- | --- | --- |
+|---|---|---|
 | Baseline | $667 | none |
 | Opportunities +10% (22) | $733 | +10% |
 | Deal size +10% ($5,500) | $733 | +10% |
@@ -48,7 +53,7 @@ Buyer behavior explains part of the cycle effect. Forrester's 2024 survey of mor
 Velocity is easy to inflate. Count unqualified leads as opportunities and it rises. Drop stalled deals from the win-rate denominator and it rises again. The safeguards are mostly about definitions.
 
 | Input | Common distortion | Safeguard |
-| --- | --- | --- |
+|---|---|---|
 | Opportunities | Counting leads or meetings | Count only deals past a written qualification stage |
 | Deal size | Using list price or one large outlier | Use median won value as a cross-check |
 | Win rate | Excluding no-decision losses | Include closed-lost and no-decision in the denominator |
@@ -63,7 +68,7 @@ A practical routine for a 20 to 500 person firm:
 
 In **lowob**'s model, velocity is a reading of the commercial record. An assistant can calculate it in seconds, but it cannot fix stage definitions, missing loss reasons or rolling close dates. Those belong to whoever owns the record.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Four levers, one number.** Velocity combines volume, deal size, win rate and cycle time.
 - **Cycle length bites hardest.** Shortening the cycle helps slightly more than an equal gain elsewhere, and lengthening it hurts more.
@@ -96,6 +101,10 @@ Coverage compares pipeline value with a target at a point in time. Velocity meas
 - [Forrester, The State Of Business Buying: Companies Still Struggle To Meet Buyer Expectations](https://www.forrester.com/blogs/state-of-business-buying-2024/), December 2024, by Barbara Winters. Analyst blog; survey of more than 16,000 global business buyers.
 - [Gartner, Gartner Sales Survey Finds 67% of B2B Buyers Prefer a Rep-Free Experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 B2B buyers, August to September 2025.
 
+## Changelog
+
+- Sep 28, 2026: First published.
+
 ## Related research
 
 - [What Is Pipeline Coverage?](https://lowob.com/research/what-is-pipeline-coverage/)
@@ -107,4 +116,6 @@ Coverage compares pipeline value with a target at a point in time. Velocity meas
 
 Calculate sales velocity for new business over the last 12 months, then again with no-decision losses included in the win rate. If the two figures differ by more than a fifth, your qualification stage needs a written exit rule.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

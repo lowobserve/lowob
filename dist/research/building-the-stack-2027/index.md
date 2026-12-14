@@ -1,46 +1,19 @@
----
-title: 'Building the Stack in 2027: Own the Core, Rent the Parts'
-seoTitle: 'AI Stack Audit 2027: How to Build an Enterprise Brain'
-slug: building-the-stack-2027
-description: 'Every platform now claims to be your company''s brain. A seven-pass audit for 2027: what your company should own, what it should
-  rent, and how to tell the difference.'
-pillar: Strategy
-type: guide
-series: 2027 Outlook
-signature: true
-primary_query: how to build an enterprise brain
-secondary_queries:
-- ai stack audit
-- ai tool audit 2027
-- enterprise ai stack 2027
-- how to audit ai tools
-- build vs buy ai 2027
-- own the core rent the parts
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-05
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/company-brain/
-- /research/company-brain/03-keep-buy-configure-build/
-- /research/personal-os/
-- /research/the-enterprise-brain-is-a-record-not-a-mind/
-- /research/buy-context-own-judgment-what-to-build-at-each-size/
-- /research/ai-consolidation-2027/
-og_image: /assets/research/charts/building-the-stack-2027-og.png
-card_art: /assets/article-art/line-building-the-stack-2027.svg
-published: '2026-12-05'
-updated: '2026-12-05'
----
-
 # Building the stack in 2027: own the core, rent the parts
 
-<p class="research-dek">Every platform now says it's your company's brain. A seven-pass audit to decide what to own and what to rent.</p>
+Source: https://lowob.com/research/building-the-stack-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-05
+Updated: 2026-12-13
+Function: Strategy
 
-*Updated 5 December 2026 · Next review June 2027 · By Chris Wells*
+> Summary: Every platform now claims to be your company's brain. A seven-pass audit for 2027: what your company should own, what it should rent, and how to tell the difference.
 
-**IN SHORT:** The 2027 stack question isn't which AI tools to buy. It's which parts of what your company knows you own, and which parts you rent. Every big platform now sells itself as your company's brain, a long list of independent AI tools changed owners in 2026, and agents have started doing things someone will later ask about. So audit before you buy, in seven passes: inventory, where memory lives, ownership and exit, definitions, permissions, scored tasks and the cost of running it. Then own the core (your definitions, judgment rules, decision records, permissions and tests, kept as plain files) and rent everything else as parts you can swap. For a team of 10 to 50 the audit takes about three weeks, part-time.
+Every platform now says it's your company's brain. A seven-pass audit to decide what to own and what to rent.
+
+*Updated December 13, 2026 · Next review: June 2027*
+
+**IN SHORT:** The 2027 stack question is which parts of what your company knows you own, and which parts you rent. Every big platform now sells itself as your company's brain, a long list of independent AI tools changed owners in 2026, and agents have started doing things someone will later ask about. So audit before you buy, in seven passes: inventory, where memory lives, ownership and exit, definitions, permissions, scored tasks and the cost of running it. Then own the core (your definitions, judgment rules, decision records, permissions and tests, kept as plain files) and rent everything else as parts you can swap. For a team of 10 to 50 the audit takes about three weeks, part-time.
 
 ## Key facts
 
@@ -50,14 +23,14 @@ updated: '2026-12-05'
 | 46.9% of enterprises reported AI spend over budget in the second half of 2026 | 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
 | Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027 | Jun 2025 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
 | Only 18% of organizations use AI evaluation tools; Gartner projects 60% by 2028 | Feb 2026 | [Sayari, citing Gartner](https://sayari.com/blog/gartner-ai-tprm-category/) |
-| Microsoft's Work IQ APIs, a "workplace intelligence layer" for agents, became generally available on 16 June 2026 | Jun 2026 | [Microsoft](https://microsoft.com/en-us/microsoft-365/blog/2026/06/02/announcing-the-new-work-iq-apis) |
-| Writer launched a product named Enterprise Brain, in early access, on 9 September 2026 | Sep 2026 | [CMSWire](https://www.cmswire.com/customer-experience/writer-launches-enterprise-brain-to-unify-ai-agent-context/) |
-| Dynatrace closed its $915 million purchase of Arize, an AI evaluation platform, on 1 October 2026 | Oct 2026 | [The New Stack](https://thenewstack.io/?p=22839306) |
-| EU AI Act high-risk obligations, including logging and human oversight, apply to stand-alone systems from 2 December 2027 | May 2026 | [Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/) |
+| Microsoft's Work IQ APIs, a "workplace intelligence layer" for agents, became generally available on June 16, 2026 | Jun 2026 | [Microsoft](https://microsoft.com/en-us/microsoft-365/blog/2026/06/02/announcing-the-new-work-iq-apis) |
+| Writer launched a product named Enterprise Brain, in early access, on September 9, 2026 | Sep 2026 | [CMSWire](https://www.cmswire.com/customer-experience/writer-launches-enterprise-brain-to-unify-ai-agent-context/) |
+| Dynatrace closed its $915 million purchase of Arize, an AI evaluation platform, on October 1, 2026 | Oct 2026 | [The New Stack](https://thenewstack.io/?p=22839306) |
+| EU AI Act high-risk obligations, including logging and human oversight, apply to stand-alone systems from December 2, 2027 | May 2026 | [Gibson Dunn](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/) |
 
-![What the 2027 stack is up against: 57% of enterprises traced a confident, wrong agent answer to missing context; 46.9% were over AI budget in the second half of 2026; Gartner expects 40% of agentic projects to be canceled by end of 2027; 25% run a governed layer of shared definitions; 18% use AI evaluation tools.](/assets/research/charts/building-the-stack-2027-1.svg)
+![What the 2027 stack is up against: 57% of enterprises traced a confident, wrong agent answer to missing context; 46.9% were over AI budget in the second half of 2026; Gartner expects 40% of agentic projects to be canceled by end of 2027; 25% run a governed layer of shared definitions; 18% use AI evaluation tools.](https://lowob.com/assets/research/charts/building-the-stack-2027-1.svg)
 
-*Chart: **lowob** RESEARCH. Sources: VentureBeat 2026; Futurum 2H 2026; Gartner Jun 2025; Gartner via Sayari Feb 2026.*
+*Chart: **lowob** RESEARCH. Sources: VentureBeat 2026; Futurum 2H 2026; Gartner Jun 2025; Gartner via Sayari Feb 2026.* [Link to this chart](#figure-1)
 
 ## The renewal folder
 
@@ -69,7 +42,7 @@ Two other lines had changed hands. The tool her engineers used to watch their AI
 
 And finance had flagged AI spend as the line that grew fastest, with nobody able to say what it bought.
 
-So Nadia asked her leadership team a question none of them could answer: if we cancelled every one of these tomorrow, what would we still know? Which customers matter most, why we priced the big renewal the way we did, what we never let an agent send. Where does that live?
+So Nadia asked her leadership team a question none of them could answer: if we canceled every one of these tomorrow, what would we still know? Which customers matter most, why we priced the big renewal the way we did, what we never let an agent send. Where does that live?
 
 The honest answer was: in people's heads, in a few documents nobody had opened since spring, and in the memory of tools they were about to renew. That answer is why 2027 is an audit year.
 
@@ -79,7 +52,7 @@ Three things changed in 2026, and together they make most stack plans out of dat
 
 **Every platform now says it's the brain.** Microsoft calls its version Work IQ, a "workplace intelligence layer" that reaches beyond Microsoft 365 into other business systems; its APIs went generally available in June ([Microsoft Learn](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/)). Google built a Knowledge Catalog so every agent reads the same business definitions, announced it in April and put it at the center of its October Gemini at Work event ([Google Cloud](https://cloud.google.com/blog/products/data-analytics/introducing-the-google-cloud-knowledge-catalog); [Futurum](https://futurumgroup.com/insights/google-collapses-enterprise-ai-into-a-single-gemini-agent-at-gemini-at-work-2026/)). Writer sells a product called Enterprise Brain. Constellation Research noted in May that ServiceNow, Salesforce, Microsoft, Workday and AWS were chasing the same goal, and asked whether customers want to be tied to one core platform at all ([Constellation Research](https://www.constellationr.com/insights/news/sap-sapphire-2026-sap-makes-its-case-it-should-your-autonomous-enterprise-platform)). When five vendors each say their system is the ground truth, at most one of them can be right for you, and possibly none.
 
-**The independent tools got bought.** In AI observability alone: ClickHouse bought Langfuse in January, Mintlify bought Helicone in March and put it in maintenance mode, ServiceNow bought Traceloop the same month, and Dynatrace closed its Arize deal on 1 October ([ClickHouse](https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability); [Mintlify](https://mintlify.com/blog/mintlify-acquires-helicone); [Traceloop](https://www.traceloop.com/blog/traceloop-is-joining-servicenow); [Dynatrace](https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/)). Billing went the same way: Stripe bought Metronome, Adyen bought Orb and Salesforce bought m3ter ([MGI Research](https://mgiresearch.com/the-margin/special-edition-monetization-deal-deep-dives/); more in [AI pricing and billing tools](/research/ai-pricing-and-billing-tools/)). A tool you chose for its independence in 2025 may now belong to your CRM, your payment processor or your monitoring vendor. Your exit costs changed even if the product didn't.
+**The independent tools got bought.** In AI observability alone: ClickHouse bought Langfuse in January, Mintlify bought Helicone in March and put it in maintenance mode before it was sold on to Experiential Labs on December 6, 2026 (reported), ServiceNow bought Traceloop the same month, and Dynatrace closed its Arize deal on October 1 ([ClickHouse](https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability); [Mintlify](https://mintlify.com/blog/mintlify-acquires-helicone); [Dealroom](https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/); [Traceloop](https://www.traceloop.com/blog/traceloop-is-joining-servicenow); [Dynatrace](https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/)). Billing went the same way: Stripe bought Metronome, Adyen bought Orb and Salesforce bought m3ter ([MGI Research](https://mgiresearch.com/the-margin/special-edition-monetization-deal-deep-dives/); more in [AI pricing and billing tools](https://lowob.com/research/ai-pricing-and-billing-tools/)). A tool you chose for its independence in 2025 may now belong to your CRM, your payment processor or your monitoring vendor. Your exit costs changed even if the product didn't.
 
 **Agents act now, and someone will ask why.** An agent that drafts is a productivity tool. An agent that sends, prices or routes is making decisions on your behalf. The EU AI Act's logging and oversight rules for high-risk systems arrive in December 2027, and customers' security reviews are already asking the same questions. Meanwhile nearly half of enterprises went over their AI budget in the second half of 2026 ([Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)).
 
@@ -87,7 +60,7 @@ The 2025 audit asked "which AI tool should we add?" The 2027 audit asks "what do
 
 ## What does "own the core, rent the parts" mean for a stack?
 
-Strip out the branding and every company brain has the same four layers ([Chapter 2 of the Company Brain series](/research/company-brain/02-the-four-layers/) covers them in depth):
+Strip out the branding and every company brain has the same four layers ([Chapter 2 of the Company Brain series](https://lowob.com/research/company-brain/02-the-four-layers/) covers them in depth):
 
 | Layer | The question it answers | Where it usually lives today |
 |---|---|---|
@@ -100,13 +73,13 @@ Vendors are good at the record and the actions, and they'll keep getting better 
 
 That's the split this article is built on.
 
-![Own the core, rent the parts: the company owns its definitions, ranking rules, decision records, permissions, scored tasks, prompts, connector map and exportable records. Platforms, models and agents plug in through connectors and stay replaceable.](/assets/research/charts/building-the-stack-2027-2.svg)
+![Own the core, rent the parts: the company owns its definitions, ranking rules, decision records, permissions, scored tasks, prompts, connector map and exportable records. Platforms, models and agents plug in through connectors and stay replaceable.](https://lowob.com/assets/research/charts/building-the-stack-2027-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 **The core is what you own.** It's small, and most of it is writing: one meaning for customer, qualified lead and active client; your rules for ranking opportunities and who owns each contact; short decision records saying why you priced, declined or changed something; a permission table; a set of real tasks with agreed good answers; the prompts your agents run; and a map of what's connected to what. Plus your records, in systems you can export from.
 
-**The parts are what you rent.** The workspace assistant, the CRM's agent, the notetaker, the help desk, the models, the automation tools. Each plugs into the core through a connector, ideally one that speaks an open standard such as the [Model Context Protocol](/research/what-is-the-model-context-protocol/), so any of them can be replaced without starting over.
+**The parts are what you rent.** The workspace assistant, the CRM's agent, the notetaker, the help desk, the models, the automation tools. Each plugs into the core through a connector, ideally one that speaks an open standard such as the [Model Context Protocol](https://lowob.com/research/what-is-the-model-context-protocol/), so any of them can be replaced without starting over.
 
 The test is simple. If your main platform vanished tomorrow, you'd lose convenience but not knowledge. Nadia's company would have failed it.
 
@@ -114,19 +87,19 @@ The test is simple. If your main platform vanished tomorrow, you'd lose convenie
 
 Run these in order. Each pass produces one table, and the seven tables are the audit.
 
-![The audit in seven passes over about three weeks: inventory, where memory lives, ownership and exit, definitions, permissions and gates, scored tasks (the longest), and pricing the run.](/assets/research/charts/building-the-stack-2027-3.svg)
+![The audit in seven passes over about three weeks: inventory, where memory lives, ownership and exit, definitions, permissions and gates, scored tasks (the longest), and pricing the run.](https://lowob.com/assets/research/charts/building-the-stack-2027-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ### Pass 1: what are you already paying for?
 
-List every tool, who owns it, what it costs a year, and what data it holds. Include the AI features inside software you already pay for. Those are the ones nobody counts. Send every team lead one question: "What tools and AI features does your team use, including ones inside software we already have?" Then check it against billing, expenses and single sign-on, because the answers you get back will be incomplete ([Chapter 5](/research/company-brain/05-tool-inventory/) has the five sources).
+List every tool, who owns it, what it costs a year, and what data it holds. Include the AI features inside software you already pay for. Those are the ones nobody counts. Send every team lead one question: "What tools and AI features does your team use, including ones inside software we already have?" Then check it against billing, expenses and single sign-on, because the answers you get back will be incomplete ([Chapter 5](https://lowob.com/research/company-brain/05-tool-inventory/) has the five sources).
 
-When we ran this for a four-partner consultancy, the first version of the table had nine rows of open questions before a single tool was named. Which workspace? Where do contacts live? Which notetaker? Where do 25 years of client files sit? Who drafts proposals, and how is work priced? You can't choose tools until those are answered.
+When **lowob** ran this for a four-partner consultancy, the first version of the table had nine rows of open questions before a single tool was named. Which workspace? Where do contacts live? Which notetaker? Where do 25 years of client files sit? Who drafts proposals, and how is work priced? You can't choose tools until those are answered.
 
 ### Pass 2: where does each layer live?
 
-For each of the four layers, write down where that knowledge sits today. Expect the reasoning row to say "in people's heads" for most decisions that matter. It's your biggest risk and your best opportunity: when the person who knew why leaves, the reason leaves with them ([the transitions that break the brain](/research/the-transitions-that-break-the-brain/)).
+For each of the four layers, write down where that knowledge sits today. Expect the reasoning row to say "in people's heads" for most decisions that matter. It's your biggest risk and your best opportunity: when the person who knew why leaves, the reason leaves with them ([the transitions that break the brain](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)).
 
 ### Pass 3: who owns the vendor, and can you leave?
 
@@ -138,28 +111,28 @@ For every tool that holds memory, answer five questions:
 4. **Does it accept open standards,** such as OpenTelemetry for traces or MCP for agent access?
 5. **What breaks if it disappears next quarter?**
 
-A tool that fails questions 2 and 5 together is a lock-in risk, whatever its feature list says. [Chapter 8](/research/company-brain/08-ownership-and-exit/) turns this into a one-page exit plan per tool.
+A tool that fails questions 2 and 5 together is a lock-in risk, whatever its feature list says. [Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/) turns this into a one-page exit plan per tool.
 
 ### Pass 4: do your teams agree on what words mean?
 
-Ask three teams the same question: "How much new pipeline did we create last quarter?" Three numbers means your definitions disagree, and every agent reading your systems inherits the disagreement. Write one definition for each core term and put it where every tool and agent can read it: a [semantic layer](/research/what-is-a-semantic-layer/) for metrics, a short glossary for everything else ([Chapter 11](/research/company-brain/11-shared-definitions/)). Clean the duplicates while you're in there ([how to deduplicate CRM records](/research/how-to-deduplicate-crm-records/)).
+Ask three teams the same question: "How much new pipeline did we create last quarter?" Three numbers means your definitions disagree, and every agent reading your systems inherits the disagreement. Write one definition for each core term and put it where every tool and agent can read it: a [semantic layer](https://lowob.com/research/what-is-a-semantic-layer/) for metrics, a short glossary for everything else ([Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/)). Clean the duplicates while you're in there ([how to deduplicate CRM records](https://lowob.com/research/how-to-deduplicate-crm-records/)).
 
 ### Pass 5: who may do what?
 
-Write one table of actions and who may take them. This is the one we used at the consultancy:
+Write one table of actions and who may take them. This is the one used at the consultancy:
 
 | Action | Agent alone | Person approves | Person only |
 |---|---|---|---|
-| Search memory, prepare briefs | Yes | | |
-| Draft outreach, emails, deliverables | Yes | | |
-| Send any message | | | Yes |
+| Search memory, prepare briefs | Yes | |  |
+| Draft outreach, emails, deliverables | Yes | |  |
+| Send any message | |  | Yes |
 | Share customer data across accounts | | Yes | |
 | See a colleague's contacts | | Owner consents | |
-| Set price or scope | | | Yes |
+| Set price or scope | |  | Yes |
 | Write corrections or outcomes to memory | | Yes | |
 | Use customer data in a third-party model | | Yes, per contract | |
 
-Every agent also gets a stop-and-ask rule: when confidence is low, when the request touches price or a relationship, or when sources conflict, it hands the decision to a named person. Log every approval with who and when. That log is the start of the [decision traces](/research/what-are-decision-traces/) regulators will expect, and the evidence you'll need later when a workflow asks to be trusted with more ([human gates](/research/company-brain/20-human-gates/)).
+Every agent also gets a stop-and-ask rule: when confidence is low, when the request touches price or a relationship, or when sources conflict, it hands the decision to a named person. Log every approval with who and when. That log is the start of the [decision traces](https://lowob.com/research/what-are-decision-traces/) regulators will expect, and the evidence you'll need later when a workflow asks to be trusted with more ([human gates](https://lowob.com/research/company-brain/20-human-gates/)).
 
 ### Pass 6: can you prove a change helped?
 
@@ -170,7 +143,7 @@ This is the pass most audits skip, and the one that matters most for 2027. Write
 - Turn ten stakeholder interviews into themes, with the quotes that support them.
 - Brief someone on a contact before a first meeting.
 
-Re-run the set after every change to a prompt, tool or model. It turns "the new model feels better" into a score, and it makes switching vendors cheap, because the test comes with you. Fewer than one organization in five uses evaluation tools at all ([Sayari, citing Gartner](https://sayari.com/blog/gartner-ai-tprm-category/)). A 20-person company with its own scored set is ahead of most enterprises. [Chapter 21](/research/company-brain/21-scored-tasks/) shows how to write one, and [how to evaluate an AI agent](/research/how-to-evaluate-an-ai-agent/) covers the method.
+Re-run the set after every change to a prompt, tool or model. It turns "the new model feels better" into a score, and it makes switching vendors cheap, because the test comes with you. Fewer than one organization in five uses evaluation tools at all ([Sayari, citing Gartner](https://sayari.com/blog/gartner-ai-tprm-category/)). A 20-person company with its own scored set is ahead of most enterprises. [Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/) shows how to write one, and [how to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/) covers the method.
 
 ### Pass 7: what will it cost to run?
 
@@ -181,7 +154,7 @@ Building got cheap. Owning didn't. Models get retired, integrations break and pr
 - **A yearly run budget** covering licenses, model usage and support, agreed before go-live.
 - **A monthly cap** per tool and for model usage, with an alert at 80%.
 
-Check the model retirement calendar while you're here. Vendors retire models on their schedule, not yours ([AI model retirement calendar](/research/ai-model-retirement-calendar/)).
+Check the model retirement calendar while you're here. Vendors retire models on their schedule, not yours ([AI model retirement calendar](https://lowob.com/research/ai-model-retirement-calendar/)).
 
 ## Keep, buy, configure or build?
 
@@ -196,7 +169,7 @@ With the seven tables done, sort every component into one of four boxes. Keep, b
 | Definitions, prompts, decision records, scored tasks | Build | This is your judgment, and the part no vendor sells |
 | Ranking and judgment rules (who to call first, what counts as a good fit) | Build on standard plumbing | Import and matching are standard; the ranking is yours |
 
-The build row is small on purpose. It's also the part that makes switching vendors survivable, so everything in it should export as plain files. [Chapter 3](/research/company-brain/03-keep-buy-configure-build/) has the full component table, and [buy context, own judgment](/research/buy-context-own-judgment-what-to-build-at-each-size/) sizes it by company stage.
+The build row is small on purpose. It's also the part that makes switching vendors survivable, so everything in it should export as plain files. [Chapter 3](https://lowob.com/research/company-brain/03-keep-buy-configure-build/) has the full component table, and [buy context, own judgment](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/) sizes it by company stage.
 
 ## How much should you build yourself?
 
@@ -219,15 +192,15 @@ Most companies don't need a platform on day one. Start on the lightest setup tha
 - The data outgrows a single dashboard's database.
 - A customer contract requires a set data location or an audit trail.
 
-When one fires, move. Until then, don't. Your definitions, prompts, rules and scored tasks carry across unchanged, so moving up is a migration of plumbing, not a rebuild ([Chapter 4](/research/company-brain/04-stage-1-to-stage-2/)).
+When one fires, move. Until then, don't. Your definitions, prompts, rules and scored tasks carry across unchanged, so moving up is a migration of plumbing, not a rebuild ([Chapter 4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)).
 
-We get asked about a small server in the office often enough to answer it here. It puts updates, power, backups and remote access on a company with no engineers, it's harder to defend in a customer's security review, and it's a single point of failure. Keep one for prototyping, or for running a local model on material too sensitive for the cloud.
+The question of a small server in the office comes up often enough to answer it here. It puts updates, power, backups and remote access on a company with no engineers, it's harder to defend in a customer's security review, and it's a single point of failure. Keep one for prototyping, or for running a local model on material too sensitive for the cloud.
 
 ## What breaks, and the safeguard for each
 
 | Failure | Safeguard |
 |---|---|
-| Duplicate or wrong records | One record per person and organization; conflicts flagged, never silently overwritten ([supersede, never overwrite](/research/supersede-never-overwrite/)) |
+| Duplicate or wrong records | One record per person and organization; conflicts flagged, never silently overwritten ([supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/)) |
 | Invented or stale signals | No source link, no row; old signals decay weekly so they sink |
 | A scheduled job fails quietly | Every run writes a log line; an alert fires on zero rows or no run |
 | Quality drifts after a change | Re-run the scored tasks before any prompt, tool or model change ships |
@@ -239,7 +212,7 @@ We get asked about a small server in the office often enough to answer it here. 
 
 ## Where should you start building?
 
-With relationship intelligence. It pays off within weeks and runs on data people already hold: their contacts and their sense of who matters. We built it first for an AI company's outreach, then for the consultancy ([Chapter 16](/research/company-brain/16-relationship-intelligence/)).
+With relationship intelligence. It pays off within weeks and runs on data people already hold: their contacts and their sense of who matters. It was built first for an AI company's outreach, then for the consultancy ([Chapter 16](https://lowob.com/research/company-brain/16-relationship-intelligence/)).
 
 1. **Import** everyone's contacts, merged and tagged by sector and owner.
 2. **Sweep** weekly for moments that matter at target organizations: a new leader, a reorganization, a funding round, someone saying in public that they have the exact problem you solve.
@@ -256,7 +229,7 @@ If you bill by the hour, every hour the system saves is revenue you lose, so pri
 
 ## The 2027 tool scorecard
 
-Score every tool that holds or acts on company memory. One point per yes; anything under 6 goes on the review list ([Chapter 9](/research/company-brain/09-tool-scorecard/) goes through each question).
+Score every tool that holds or acts on company memory. One point per yes; anything under 6 goes on the review list ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/) goes through each question).
 
 | # | Question |
 |---|---|
@@ -273,9 +246,9 @@ Score every tool that holds or acts on company memory. One point per yes; anythi
 
 ## Does this apply to your own life too?
 
-Yes, and the logic is the same. Your email, money, health and family logistics are being split across a dozen assistants and apps, each with its own memory of you. The answer is a small core you own (a profile, standing rules, a decision journal, a permission table) with assistants plugged in as parts. Keep it on the other side of a wall from your company's brain. [Build Your Personal OS in 2027](/research/personal-os/) walks through it.
+Yes, and the logic is the same. Your email, money, health and family logistics are being split across a dozen assistants and apps, each with its own memory of you. The answer is a small core you own (a profile, standing rules, a decision journal, a permission table) with assistants plugged in as parts. Keep it on the other side of a wall from your company's brain. [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) walks through it.
 
-## What we'd do
+## What **lowob** would do
 
 1. **This month:** send the inventory question to every team lead and build the Pass 1 table.
 2. **Within three weeks:** finish Passes 2 to 7 and score every tool that holds memory.
@@ -285,34 +258,35 @@ Yes, and the logic is the same. Your email, money, health and family logistics a
 6. **Set the run budget, owner and caps** before go-live, and review failures monthly.
 7. **Revisit pricing** if you bill by the hour.
 
+Want the same sort for your own stack? The [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) takes about ten minutes. [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
-**What is an enterprise brain?**
-A shared, governed memory under all of a company's tools and agents. It holds what happened, why, how things relate and what's next, with shared definitions, permissions and tests on top. Small teams usually call it a company brain. See [what is an enterprise brain](/research/what-is-an-enterprise-brain/).
+**What is an enterprise brain?** A shared, governed memory under all of a company's tools and agents. It holds what happened, why, how things relate and what's next, with shared definitions, permissions and tests on top. Small teams usually call it a company brain. See [what is an enterprise brain](https://lowob.com/research/company-brain/01-what-a-company-brain-is/).
 
-**How do you audit your AI tools?**
-In seven passes: inventory what you pay for, map where memory lives, test ownership and exit, test definitions, set permissions and human gates, build a scored task set, and price the run. Then score each tool on ownership, export, definitions, permissions, logging, testing, standards and cost.
+**How do you audit your AI tools?** In seven passes: inventory what you pay for, map where memory lives, test ownership and exit, test definitions, set permissions and human gates, build a scored task set, and price the run. Then score each tool on ownership, export, definitions, permissions, logging, testing, standards and cost.
 
-**Should we build or buy an enterprise brain in 2027?**
-Neither, entirely. Own the core (definitions, judgment rules, decision records, permissions and scored tasks) and rent the rest. In practice that means keeping the systems you have, buying commodities like meeting capture, configuring a managed memory platform, and building only the core.
+**Should we build or buy an enterprise brain in 2027?** Neither, entirely. Own the core (definitions, judgment rules, decision records, permissions and scored tasks) and rent the rest. In practice that means keeping the systems you have, buying commodities like meeting capture, configuring a managed memory platform, and building only the core.
 
-**Which platform should be our brain: Microsoft, Google, Salesforce or a specialist?**
-Usually the one where most of your records already live, configured to read your definitions and governed by your permission table. Keep your definitions, prompts and tests outside it as exportable files, so you can move if its direction changes.
+**Which platform should be our brain: Microsoft, Google, Salesforce or a specialist?** Usually the one where most of your records already live, configured to read your definitions and governed by your permission table. Keep your definitions, prompts and tests outside it as exportable files, so you can move if its direction changes.
 
-**What changed in 2026 that affects 2027 stack decisions?**
-The major platforms all launched brain-like products, many independent AI tools were bought, and agents moved from drafting to acting. The EU AI Act's high-risk logging and oversight rules also arrive in December 2027.
+**What changed in 2026 that affects 2027 stack decisions?** The major platforms all launched brain-like products, many independent AI tools were bought, and agents moved from drafting to acting. The EU AI Act's high-risk logging and oversight rules also arrive in December 2027.
 
-**How long does an AI stack audit take?**
-About three weeks of part-time work for a company of 10 to 50 people. The scored task set takes longest and is worth the most.
+**How long does an AI stack audit take?** About three weeks of part-time work for a company of 10 to 50 people. The scored task set takes longest and is worth the most.
 
 ## Next move
 
-Write down five tasks your team did last week that you'd want an agent to help with, and what a good answer looked like for each. If you can't describe the good answer, no tool will find it for you. If you can, you've started your scored task set. To go deeper, read [Build Your Company Brain in 2027](/research/company-brain/), starting with [Chapter 1](/research/company-brain/01-what-a-company-brain-is/). For an outside view of your stack against these seven passes, [book **lowob** READ](/contact/?offer=read&source=building-the-stack); to build the core with us, [book **lowob** SYNAPSE](/contact/?offer=synapse&source=building-the-stack). Both start with a free one-hour consultation.
+Write down five tasks your team did last week that you'd want an agent to help with, and what a good answer looked like for each. If you can't describe the good answer, no tool will find it for you. If you can, you've started your scored task set. To go deeper, read [Build Your Company Brain in 2027](https://lowob.com/research/company-brain/), starting with [Chapter 1](https://lowob.com/research/company-brain/01-what-a-company-brain-is/). For an outside view of your stack against these seven passes, [book **lowob** READ](https://lowob.com/contact/?offer=read&source=building-the-stack); to get help building the core, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=building-the-stack). Both start with a free one-hour consultation.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Changelog
 
-- **5 Dec 2026:** Rewritten around owning the core and renting the parts, to match Build Your Company Brain in 2027. Added the opening story, the 2026 observability and billing deals with sources, Microsoft's Work IQ release date, the date of Google's Knowledge Catalog announcement (April, not October), the three build levels, the personal side, and two new charts.
-- **1 Dec 2026:** First drafted, drawing on **lowob**'s 2026 company-brain builds and the 2026 platform launches and acquisitions.
+- **Dec 13, 2026:** Helicone: added that it was sold on to Experiential Labs on December 6, 2026 (reported by Dealroom) after Mintlify put it in maintenance mode.
+- **Dec 5, 2026:** Rewritten around owning the core and renting the parts, to match Build Your Company Brain in 2027. Added the opening story, the 2026 observability and billing deals with sources, Microsoft's Work IQ release date, the date of Google's Knowledge Catalog announcement (April, not October), the three build levels, the personal side, and two new charts.
+- **Dec 1, 2026:** First drafted, drawing on **lowob**'s 2026 company-brain builds and the 2026 platform launches and acquisitions.
 - **Next review, Jun 2027:** vendor ownership, EU AI Act dates and evaluation adoption figures.
 
 ## Sources
@@ -329,6 +303,7 @@ Write down five tasks your team did last week that you'd want an agent to help w
 - [Constellation Research: SAP Sapphire 2026 (May 2026)](https://www.constellationr.com/insights/news/sap-sapphire-2026-sap-makes-its-case-it-should-your-autonomous-enterprise-platform)
 - [ClickHouse: ClickHouse welcomes Langfuse (Jan 2026)](https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability)
 - [Mintlify: Mintlify acquires Helicone (Mar 2026)](https://mintlify.com/blog/mintlify-acquires-helicone)
+- [Dealroom: Experiential Labs acquires LLM observability startup Helicone (Dec 2026)](https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/)
 - [Traceloop: Traceloop is joining ServiceNow (Mar 2026)](https://www.traceloop.com/blog/traceloop-is-joining-servicenow)
 - [Dynatrace: Dynatrace completes acquisition of Arize (Oct 2026)](https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/)
 - [The New Stack: Dynatrace's $915M Arize deal (Oct 2026)](https://thenewstack.io/?p=22839306)

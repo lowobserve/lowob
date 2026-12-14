@@ -520,7 +520,7 @@ def head_block(fm, path, faq, sources_urls, image_url, image_obj):
 STANDARD = ('<header class="research-article-hero', '<div class="research-article-body', '<aside class="research-article-aside', "<h2>Content List</h2>")
 
 
-def build_page(src, dist):
+def build_page(src, dist, twin=True):
     fm, answer, preamble, sections, last_checked, tail_note, byline, md_body = parse(src)
     path = page_path(fm)
     slug_id = path.strip("/").split("/")[-1]
@@ -575,6 +575,23 @@ def build_page(src, dist):
         m = re.search(r'<aside\b[^>]*class="r2-box r2-series"[^>]*>.*?</aside>', old_rest, flags=re.S)
         if m:
             keep["series"] = m.group(0)
+
+    # cover art and share image are picked by file name: research--<path with "--">, or research--<slug>
+    if not cover:
+        names = ["research--" + "--".join(path.strip("/").split("/")[1:]), "research--" + slug_id]
+        for name in names:
+            svg = dist / "assets" / "article-art" / f"{name}.svg"
+            jpg = dist / "assets" / "research" / "master" / f"{name}.jpg"
+            if svg.exists() and jpg.exists():
+                cover = f'<img class="lsn-cover" src="/assets/article-art/{name}.svg" alt="" width="420" height="201" decoding="async"/>'
+                image_url = f"{SITE}/assets/research/master/{name}.jpg"
+                image_obj = {
+                    "@type": "ImageObject", "url": image_url, "width": 1200, "height": 630,
+                    "creator": {"@type": "Organization", "@id": SITE + "/#org", "name": "lowob", "url": SITE + "/"},
+                    "creditText": "lowob RESEARCH", "copyrightNotice": "\u00a9 2026 lowob",
+                    "acquireLicensePage": SITE + "/terms/",
+                }
+                break
 
     body_html, toc, faq, sources_urls, state, related = build_article(
         fm, path, answer, preamble, sections, last_checked, tail_note, dist, keep
@@ -662,7 +679,8 @@ def build_page(src, dist):
     )
     rest_md = "\n".join(md_body.split("\n")[1:]).lstrip("\n")
     rest_md = re.sub(r"^\*[^*\n][^\n]*\*\n+", "", rest_md, count=1)
-    (target.parent / "index.md").write_text(md_out + rest_md.rstrip("\n") + "\n", encoding="utf-8")
+    if twin:
+        (target.parent / "index.md").write_text(md_out + rest_md.rstrip("\n") + "\n", encoding="utf-8")
     kind = "rebuilt" if own_shell else ("rebuilt*" if rebuild else "new")
     return path, kind, label, len(toc), len(faq), state["figures"]
 
@@ -672,12 +690,13 @@ def main():
     ap.add_argument("--src", required=True)
     ap.add_argument("--dist", default="dist")
     ap.add_argument("--only", nargs="*", help="build only these file names (without .md)")
+    ap.add_argument("--no-twin", action="store_true", help="leave the page's index.md as it is")
     args = ap.parse_args()
     dist = Path(args.dist)
     for src in sorted(Path(args.src).glob("*.md")):
         if args.only and src.stem not in args.only:
             continue
-        path, kind, label, toc, faq, figs = build_page(src, dist)
+        path, kind, label, toc, faq, figs = build_page(src, dist, twin=not args.no_twin)
         print(f"{kind:8} {path}  [{label}] sections={toc} faq={faq} charts={figs}")
 
 

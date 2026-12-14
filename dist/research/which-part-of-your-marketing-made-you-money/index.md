@@ -1,11 +1,20 @@
 # Which Part of Your Marketing Made You Money?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 4 December 2026 · 8-minute read · Growth*
+Source: https://lowob.com/research/which-part-of-your-marketing-made-you-money/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-04
+Function: Growth
 
+> Summary: Channel reports often claim more sales than you made. Use the ledger, test what extra spend adds and fund the next dollar on its real margin.
+
+<section id="answer">
+
+**In short:** Use the order ledger to establish what the business earned, attribution to operate campaigns, and credible comparisons to estimate what a spending change added. Allocate on incremental contribution (revenue left after the direct costs of each sale) and its uncertainty.
+
+</section>
 
 The order ledger tells you what sold. It takes a different sort of evidence to decide what you would lose if you took a campaign away, or what you would gain by buying more.
-
-**IN SHORT:** Use the order ledger to establish what the business earned, attribution to operate campaigns, and credible comparisons to estimate what a spending change added. Allocate on incremental contribution (revenue left after the direct costs of each sale) and its uncertainty.
 
 **If you already know this:** attribution assigns credit for sales that happened. Incrementality (whether a sale would have happened without the ads) asks what wouldn't have happened without the spend. Open tools for testing the second question are now free to use. Design discipline is the real barrier.
 
@@ -13,7 +22,7 @@ The order ledger tells you what sold. It takes a different sort of evidence to d
 
 | Fact | As of | Source |
 |---|---|---|
-| Google made Meridian, its open-source marketing mix model (a statistical model of how each channel contributes to sales), available to everyone | 29 January 2025 | [Google blog](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/) |
+| Google made Meridian, its open-source marketing mix model (a statistical model of how each channel contributes to sales), available to everyone | January 29, 2025 | [Google blog](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/) |
 | At that launch, Google listed more than 20 certified measurement partners for Meridian | January 2025 | [Google blog](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/) |
 | Google announced that Meridian GeoX, its open-source tool for geographic experiments that can also calibrate the mix model, is available globally as part of Meridian | September 2026 | [Google announcement](https://business.google.com/us/accelerate/announcements/meridian-updates/) |
 
@@ -46,7 +55,7 @@ Put one allocation through a credible comparison.
 | Point estimate after additional media | −$200 |
 | Whole additional orders needed to cover the media | 34 |
 
-![The illustrative $2,000 buy adds an estimated 30 orders at $60 contribution each, leaving a $200 shortfall before other incremental costs.](/assets/research/dec26/which-part-of-your-marketing-made-you-money-1.svg)
+![The illustrative $2,000 buy adds an estimated 30 orders at $60 contribution each, leaving a $200 shortfall before other incremental costs.](https://lowob.com/assets/research/dec26/which-part-of-your-marketing-made-you-money-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -106,9 +115,9 @@ The third row is the one teams most often misread. "No detectable effect" from a
 
 **Funding rule:** fund the next round of budget only if the lower end of the credible range clears ______ orders.
 
-## What we'd do
+## What **lowob** would do
 
-We'd start from the order ledger, use attribution to run campaigns, and use a proper comparison to decide where the next dollar goes.
+**lowob** would start from the order ledger, use attribution to run campaigns, and use a proper comparison to decide where the next dollar goes.
 
 1. **Reconcile channel reports to the ledger:** dates, refunds and currency.
 2. **Calculate contribution** before media, with new and returning customers kept apart.
@@ -140,23 +149,6 @@ First ask whether the test could have detected one. If it could, reduce or stop 
 
 No. It's still useful for day-to-day campaign management, such as spotting creative that has stopped working. Just don't use it alone to move budget between channels.
 
-## Related research
-
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
-- [When a Brand Should Pay for Search and When It Should Not](https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/)
-- [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
-- [Three Dashboards Claim the Same Sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
-
-## Next move
-
-Calculate the margin required on the next round of budget, then check whether the evidence could distinguish it.
-
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-091)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
 ## Sources and notes
 
 - [Google: Meridian marketing mix model open to everyone](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/)
@@ -165,25 +157,27 @@ Starts with a free one-hour consultation.
 - [Google Meridian: GeoX design methodology](https://developers.google.com/meridian/geox/design-methodology)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Which Part of Your Marketing Made You Money?. **lowob** RESEARCH. Published 4 December 2026. https://lowob.com/research/which-part-of-your-marketing-made-you-money/
-
-```bibtex
-@online{lowob2026whichpartofyourmarketingmadeyoumoney,
-  author  = {Wells, Chris},
-  title   = {Which Part of Your Marketing Made You Money?},
-  organization = {lowob},
-  date    = {2026-12-04},
-  urldate = {2026-12-04},
-  url     = {https://lowob.com/research/which-part-of-your-marketing-made-you-money/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/which-part-of-your-marketing-made-you-money/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 4 December 2026: First published.
+- Dec 4, 2026: First published.
+
+## Related research
+
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [When a Brand Should Pay for Search and When It Should Not](https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/)
+- [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
+- [Three Dashboards Claim the Same Sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
+- [What Is Marketing Mix Modeling (MMM)?](https://lowob.com/research/what-is-marketing-mix-modeling/)
+- [What Did That Ad Campaign Actually Earn? An Order-Level Margin Stack](https://lowob.com/research/ecommerce-order-level-margin-stack/)
+- [Paid Social vs Google Shopping: How to Compare Without Double-Counting Sales](https://lowob.com/research/paid-social-shopping-reconciliation/)
+- [What Is Marketing Mix Modeling (MMM)?](https://lowob.com/research/what-is-marketing-mix-modeling/)
+- [What Did That Ad Campaign Actually Earn? An Order-Level Margin Stack](https://lowob.com/research/ecommerce-order-level-margin-stack/)
+- [Paid Social vs Google Shopping: How to Compare Without Double-Counting Sales](https://lowob.com/research/paid-social-shopping-reconciliation/)
+
+## Next move
+
+Calculate the margin required on the next round of budget, then check whether the evidence could distinguish it.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-091)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

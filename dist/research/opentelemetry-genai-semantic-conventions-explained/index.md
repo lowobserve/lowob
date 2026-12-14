@@ -7,22 +7,24 @@ Published: 2026-11-16
 Updated: 2026-12-12
 Function: Strategy
 
-> Summary: The OpenTelemetry GenAI semantic conventions are shared gen_ai.* names for model calls, agent runs, tool calls and token usage. As of December 12, 2026 they live in the semantic-conventions-genai repo, whose first standalone release v0.1.0 (November 21, 2026) defines create agent, client invoke agent, internal invoke agent, plan and execute tool spans, all at Development status. Target v0.1.0 for new work and pin it, because names changed in that release and more breaking changes are already merged for the next one.
+> Summary: OpenTelemetry's gen_ai.* conventions name every model, agent and tool span. All agent spans are still Development. Target genai v0.1.0 and pin it.
 
 <section id="answer">
 
-**The OpenTelemetry GenAI semantic conventions (OTel GenAI) are a shared set of gen_ai.* names for telemetry from model calls, agent runs, tool calls and token usage, so any compatible backend can read the same traces. As of December 12, 2026 they live in their own repo, semantic-conventions-genai, whose first standalone release, v0.1.0, defines five agent-related span types. Every one of them is still at Development status, so target v0.1.0 for new work and pin it.**
+**The OpenTelemetry GenAI semantic conventions (OTel GenAI) are a shared set of gen_ai.\* names for telemetry from model calls, agent runs, tool calls and token usage, so any compatible backend can read the same traces. As of December 12, 2026 they live in their own repo, semantic-conventions-genai, whose first standalone release, v0.1.0, defines five agent-related span types. Every one of them is still at Development status, so target v0.1.0 for new work and pin it.**
 
 </section>
 
 **IN SHORT:** If you instrument an AI app with these names, you can switch or add observability vendors without re-instrumenting. The standard still moves, though. v0.1.0 merged the workflow span into the agent span, renamed the client agent and tool spans, and split the token metric. More breaking changes are merged and waiting for the next release. Pin the version and keep attribute names in one file. Leave prompt capture off until you've decided who can see it.
 
+For list prices on the same agent workload across six tools, see the [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/).
+
 ## Key facts
 
 | Fact | Detail |
 |---|---|
-| What it is | OpenTelemetry's naming standard for GenAI spans, metrics and events, under the gen_ai.* prefix ([semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai)) |
-| Home | open-telemetry/semantic-conventions-genai, a dedicated repo; the core repo deprecated gen_ai.* in v1.42.0, June 12, 2026 ([core CHANGELOG](https://github.com/open-telemetry/semantic-conventions/blob/main/CHANGELOG.md)) |
+| What it is | OpenTelemetry's naming standard for GenAI spans, metrics and events, under the gen_ai.\* prefix ([semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai)) |
+| Home | open-telemetry/semantic-conventions-genai, a dedicated repo; the core repo deprecated gen_ai.\* in v1.42.0, June 12, 2026 ([core CHANGELOG](https://github.com/open-telemetry/semantic-conventions/blob/main/CHANGELOG.md)) |
 | Current version | v0.1.0, "first standalone release", tagged at a release commit dated November 21, 2026; depends on core v1.45.0, released November 2, 2026 ([CHANGELOG](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md), [v1.45.0](https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.45.0)) |
 | Agent span types | Create agent, client invoke agent, internal invoke agent, plan, execute tool ([agent spans](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md)) |
 | Status | Development for every GenAI span, metric and event; only shared attributes such as error.type, server.address and server.port are Stable ([agent spans](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md)) |
@@ -35,7 +37,7 @@ Function: Strategy
 - **A full December status section on agent spans.** All five span types, their names, kinds and required attributes, with a span tree chart.
 - **invoke_workflow and invoke_runner explained.** Both now live on the internal invoke agent span.
 - **A "which version to target" answer** with the reasoning, and a status timeline through December 12.
-- **A v0.1.0 change list focused on agents:** span renames, new agent metrics, gen_ai.skill.* attributes and the MCP changes.
+- **A v0.1.0 change list focused on agents:** span renames, new agent metrics, gen_ai.skill.\* attributes and the MCP changes.
 - **Rechecked December 12:** v0.1.0 is still the only tag and the schema URL is still "TODO". A new section lists the changes merged since v0.1.0 that are not yet released.
 - **Corrected:** gen_ai.agent.invocation.root is not part of v0.1.0. It was merged afterward and is unreleased, so it is out of the code example and marked as such in the reference chart.
 - **LangSmith and Arize rows updated** to match their current docs.
@@ -60,8 +62,9 @@ The docs also cover embeddings, retrieval, memory, realtime sessions, provider-s
 
 Every agent span below is defined in v0.1.0 and marked Development, and none is Stable. The descriptions follow the v0.1.0 tag.
 
-![Span tree of one agent run: an invoke_workflow root span contains an invoke_agent span with a plan span, inference spans, an execute_tool span and a remote client invoke_agent span; a create_agent span sits in a separate trace.](/assets/research/batch-a/opentelemetry-genai-semantic-conventions-explained-1.svg)
-*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai v0.1.0 docs and CHANGELOG](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md)*
+![Span tree of one agent run: an invoke_workflow root span contains an invoke_agent span with a plan span, inference spans, an execute_tool span and a remote client invoke_agent span; a create_agent span sits in a separate trace.](https://lowob.com/assets/research/batch-a/opentelemetry-genai-semantic-conventions-explained-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai v0.1.0 docs and CHANGELOG](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md)* [Link to this chart](#figure-1)
 
 ### Create agent span
 
@@ -89,7 +92,7 @@ gen_ai.plan.internal, operation plan, INTERNAL. Report it only when planning can
 
 ### Execute tool span
 
-gen_ai.execute_tool, operation execute_tool, INTERNAL. Required: gen_ai.operation.name and gen_ai.tool.name. gen_ai.tool.call.id is conditionally required only when the model or provider supplied an ID. Arguments and results are opt-in because they often hold sensitive data. Refinements cover agent-as-a-tool handoffs (gen_ai.execute_tool.transfer), Agent Skills (load_skill, read_skill_resource, with gen_ai.skill.* attributes) and shell commands (gen_ai.execute_tool.command).
+gen_ai.execute_tool, operation execute_tool, INTERNAL. Required: gen_ai.operation.name and gen_ai.tool.name. gen_ai.tool.call.id is conditionally required only when the model or provider supplied an ID. Arguments and results are opt-in because they often hold sensitive data. Refinements cover agent-as-a-tool handoffs (gen_ai.execute_tool.transfer), Agent Skills (load_skill, read_skill_resource, with gen_ai.skill.\* attributes) and shell commands (gen_ai.execute_tool.command).
 
 ## What changed in v0.1.0?
 
@@ -103,7 +106,7 @@ v0.1.0 lists its changes against core v1.41.0, the last release before the move.
 | Agent metrics | None per run | gen_ai.invoke_agent.duration, .inference_calls, .tool_calls |
 | Framework entry points | Not covered | invoke_runner and the invoke_{framework_entrypoint} pattern |
 | Tool call ID | Looser | Conditionally required only when the provider supplied one |
-| Skills | Not covered | gen_ai.skill.* attributes on execute tool spans |
+| Skills | Not covered | gen_ai.skill.\* attributes on execute tool spans |
 | MCP errors | rpc.response.status_code | rpc.status_code; tool arguments and results opt-in on the MCP server span |
 | Token metric | gen_ai.client.token.usage with gen_ai.token.type | Separate ...inference.operation.input_tokens and .output_tokens histograms |
 | Inference duration | gen_ai.client.operation.duration | gen_ai.client.inference.duration |
@@ -111,8 +114,9 @@ v0.1.0 lists its changes against core v1.41.0, the last release before the move.
 
 Two smaller agent changes matter if you built dashboards on v1.41.0. gen_ai.provider.name is no longer required on the internal invoke agent span, and cache token counts were removed from it, so read cache usage from inference spans instead.
 
-![Release v0.1.0 shipped November 21 and is still Development status. Timeline from June 12 to December 12, 2026: core v1.42.0 deprecates gen_ai.* in the core repo, Arize AX adds native GenAI ingestion on August 11, core v1.45.0 ships November 2, semantic-conventions-genai v0.1.0 ships November 21, and on December 12 everything is still Development.](/assets/research/batch-a/opentelemetry-genai-semantic-conventions-explained-2.svg)
-*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions releases](https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.45.0), [semantic-conventions-genai CHANGELOG](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md), [Arize](https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/)*
+![Release v0.1.0 shipped November 21 and is still Development status. Timeline from June 12 to December 12, 2026: core v1.42.0 deprecates gen_ai.* in the core repo, Arize AX adds native GenAI ingestion on August 11, core v1.45.0 ships November 2, semantic-conventions-genai v0.1.0 ships November 21, and on December 12 everything is still Development.](https://lowob.com/assets/research/batch-a/opentelemetry-genai-semantic-conventions-explained-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions releases](https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.45.0), [semantic-conventions-genai CHANGELOG](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md), [Arize](https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/)* [Link to this chart](#figure-2)
 
 ## What is merged but not yet released?
 
@@ -133,7 +137,7 @@ The docs on the main branch describe the next release. They are not the v0.1.0 d
 
 ## Which version should you target?
 
-Target semantic-conventions-genai v0.1.0 for new work. The gen_ai.* names in the core repo are deprecated, and v0.1.0 is the only release of the new repo. Three cautions:
+Target semantic-conventions-genai v0.1.0 for new work. The gen_ai.\* names in the core repo are deprecated, and v0.1.0 is the only release of the new repo. Three cautions:
 
 1. **Find it by its tag.** v0.1.0 exists as a git tag (commit d0e74ba) and a changelog entry. Record the version and the commit in your own README.
 2. **Your packages may not match it.** The official Python OpenAI instrumentation, opentelemetry-instrumentation-genai-openai 1.3b0 (October 23, 2026), says it uses the latest experimental conventions unconditionally. It shipped four weeks before v0.1.0, and its README still lists mistral_ai and the older gen_ai.system label. The older package, opentelemetry-instrumentation-openai-v2 (last release 2.4b0, May 1, 2026), targets v1.30.0 unless you set OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_latest_experimental.
@@ -141,7 +145,7 @@ Target semantic-conventions-genai v0.1.0 for new work. The gen_ai.* names in the
 
 **Stay on an older version when** your backend's docs name one and your dashboards depend on fields v0.1.0 renamed, such as gen_ai.client.token.usage. Plan the move, but make it one change, tested against the table above.
 
-## gen_ai.* attribute reference
+## gen_ai.\* attribute reference
 
 Requirement levels: Required means always set it. Conditionally required means set it when the condition holds. Recommended means set it if you can. Opt-in means off unless someone turns it on.
 
@@ -202,7 +206,7 @@ with tracer.start_as_current_span("invoke_agent support") as agent_span:
         result = lookup_order(order_id)  # your tool
 ```
 
-lookup_order and order_id are yours to supply. Spans default to INTERNAL kind, which both of these need. Every name in the example is in v0.1.0. Keep attribute names in one constants file, so a rename is one change. For the full setup with an exporter, see the [OpenTelemetry for AI agents setup guide](/research/opentelemetry-for-ai-agents-setup-guide/).
+lookup_order and order_id are yours to supply. Spans default to INTERNAL kind, which both of these need. Every name in the example is in v0.1.0. Keep attribute names in one constants file, so a rename is one change. For the full setup with an exporter, see the [OpenTelemetry for AI agents setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/).
 
 The OpenAI package reads OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT with lowercase values, while the spec names the variable OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT. Check each package's README for the switch it actually reads.
 
@@ -210,7 +214,7 @@ The OpenAI package reads OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT with
 
 Content is off by default. The spec's variable takes four values: NO_CONTENT (default), SPAN_ONLY, EVENT_ONLY and SPAN_AND_EVENT. An invalid value should fall back to NO_CONTENT. The spec also allows upload hooks that store content elsewhere and put only a reference on the span, using attributes such as gen_ai.input.messages_ref.
 
-Prompts and tool arguments often contain customer data. Decide retention, access and redaction before you switch capture on in production. The guide to [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers masking options by tool.
+Prompts and tool arguments often contain customer data. Decide retention, access and redaction before you switch capture on in production. The guide to [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/) covers masking options by tool.
 
 ## Which tools support the GenAI conventions?
 
@@ -218,18 +222,18 @@ Based on vendor documentation as of December 12, 2026. The tools were not tested
 
 | Tool | How to send | GenAI support | Watch for |
 |---|---|---|---|
-| Langfuse | OTLP over HTTP (JSON or protobuf) to /api/public/otel; no gRPC yet | Maps gen_ai.request.model, gen_ai.usage.*, gen_ai.conversation.id (as session) and tool call fields | Auth is a Bearer secret key plus a langfuse-project-id header; add x-langfuse-ingestion-version=4 or data can lag up to 10 minutes |
+| Langfuse | OTLP over HTTP (JSON or protobuf) to /api/public/otel; no gRPC yet | Maps gen_ai.request.model, gen_ai.usage.\*, gen_ai.conversation.id (as session) and tool call fields | Auth is a Bearer secret key plus a langfuse-project-id header; add x-langfuse-ingestion-version=4 or data can lag up to 10 minutes |
 | LangSmith | OTLP over HTTP to your API URL plus /otel | Maps current and deprecated token spellings, request settings and message attributes | Don't add /v1/traces to the base URL: the exporter appends it, and a doubled path returns 404. Langsmith-Project is now the legacy header |
-| Arize AX | OTLP to otlp.arize.com; native GenAI ingestion announced August 11, 2026 | Maps gen_ai.* into OpenInference fields and keeps the original attributes | Leaves span kind unset if it can't classify an operation |
-| Datadog Agent Observability (formerly LLM Observability) | OTLP http/protobuf with dd-otlp-source=llmobs and dd_llmobs_enabled=true | Reads conventions from v1.37 on | Keeps only spans with gen_ai.* (or a few framework) attributes; allow 3 to 5 minutes before traces appear |
+| Arize AX | OTLP to otlp.arize.com; native GenAI ingestion announced August 11, 2026 | Maps gen_ai.\* into OpenInference fields and keeps the original attributes | Leaves span kind unset if it can't classify an operation |
+| Datadog Agent Observability (formerly LLM Observability) | OTLP http/protobuf with dd-otlp-source=llmobs and dd_llmobs_enabled=true | Reads conventions from v1.37 on | Keeps only spans with gen_ai.\* (or a few framework) attributes; allow 3 to 5 minutes before traces appear |
 
-For pricing beyond the conventions, see [LLM observability pricing compared](/research/llm-observability-pricing-compared/).
+For pricing beyond the conventions, see [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Pin your instrumentation packages and write down that you target semantic-conventions-genai v0.1.0.
 2. Add invoke_agent and execute_tool spans by hand where your framework doesn't, using the v0.1.0 names.
-3. Put every gen_ai.* name you set by hand in one constants file.
+3. Put every gen_ai.\* name you set by hand in one constants file.
 4. Start with NO_CONTENT in production and decide content retention in writing.
 5. Send one full agent run to two backends through one Collector, and compare model, tokens, tool calls and parent-child structure field by field.
 6. Read the changelog.d folder before each upgrade. It shows the next release's breaking changes before they ship.
@@ -238,7 +242,7 @@ For pricing beyond the conventions, see [LLM observability pricing compared](/re
 
 ### What are OpenTelemetry GenAI semantic conventions?
 
-They're OpenTelemetry's shared names for telemetry from AI systems: model calls, agent runs, tool calls, token counts and evaluation scores, all under the gen_ai.* prefix. Any backend that reads them can show the same traces.
+They're OpenTelemetry's shared names for telemetry from AI systems: model calls, agent runs, tool calls, token counts and evaluation scores, all under the gen_ai.\* prefix. Any backend that reads them can show the same traces.
 
 ### Are the GenAI agent spans stable in 2026?
 
@@ -246,7 +250,7 @@ No. As of December 12, 2026, every GenAI agent span, metric and event is at Deve
 
 ### What is OpenTelemetry for AI?
 
-It's the OpenTelemetry standard for traces, metrics and logs, plus these GenAI conventions, applied to model calls and agents. The [OpenTelemetry for AI agents setup guide](/research/opentelemetry-for-ai-agents-setup-guide/) walks through a working Python setup.
+It's the OpenTelemetry standard for traces, metrics and logs, plus these GenAI conventions, applied to model calls and agents. The [OpenTelemetry for AI agents setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/) walks through a working Python setup.
 
 ### Do the semantic conventions cover agentic systems?
 
@@ -268,19 +272,23 @@ An operation name for framework entry points that are neither an agent nor a wor
 
 semantic-conventions-genai v0.1.0. It depends on core v1.45.0. Write the version next to your instrumentation, because your backend may still read an older one, and read the spec at the v0.1.0 tag, not on main.
 
+In this series · LLM observability
+
+- [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/) Definition hub
+- [What Are Traces and Spans in LLM Applications?](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/) Concepts
+- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/) Comparison with APM
+- [LLM Observability Tools](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) Tools ranked
+- [LLM Observability Pricing Compared (November 2026)](https://lowob.com/research/llm-observability-pricing-compared/) Pricing
+- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/) Head-to-head
+- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/) Eval alternatives
+
 ## Next move
 
-Install the official instrumentation for your main model client and send one agent run to two backends. If you want the pipeline, attribute map and backends wired for you, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-r04). To see where tracing fits in the rest of your tools, try the free [stack builder](/synapse/stack/).
+Install the official instrumentation for your main model client and send one agent run to two backends. If you want the pipeline, attribute map and backends wired for you, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r04). To see where tracing fits in the rest of your tools, try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-r04).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r04)
 
-## Related research
-
-- [OpenTelemetry for AI agents: a setup guide](/research/opentelemetry-for-ai-agents-setup-guide/)
-- [LLM observability for multi-step agents: what to trace and why](/research/llm-observability-multi-step-agents/)
-- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
-- [Top 5 LLM observability and evaluation platforms](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-r04).
 
 ## Sources
 
@@ -302,10 +310,18 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Arize: Arize AX supports OpenTelemetry GenAI semantic conventions (August 11, 2026)](https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/)
 - [Datadog: Agent Observability OpenTelemetry instrumentation](https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/)
 
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 12, 2026: Added a section on changes merged since v0.1.0 but not yet released; corrected gen_ai.agent.invocation.root, which is unreleased and not part of v0.1.0; updated the LangSmith and Arize rows. Added a December status section covering all five agent span types (create agent, client invoke agent, internal invoke agent including invoke_workflow and invoke_runner, plan, execute tool); an agent-focused v0.1.0 change table; a "which version to target" answer; a span tree, status timeline and attribute reference chart; a manual agent and tool span example; updated Langfuse OTLP auth; rechecked status, tags and schema URL.
-- November 28, 2026: New title; added the gen_ai.* attribute reference, span, metric and event tables, Python examples, a tool support matrix, the v0.1.0 release and its breaking changes, and a dated timeline. Fixed the OpenAI package's content-capture variable, the v1.45.0 date and Datadog's product name.
+- November 28, 2026: New title; added the gen_ai.\* attribute reference, span, metric and event tables, Python examples, a tool support matrix, the v0.1.0 release and its breaking changes, and a dated timeline. Fixed the OpenAI package's content-capture variable, the v1.45.0 date and Datadog's product name.
 - November 16, 2026: First published; spec status checked.
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [OpenTelemetry for AI agents: a setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)
+- [LLM observability for multi-step agents: what to trace and why](https://lowob.com/research/llm-observability-multi-step-agents/)
+- [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/)
+- [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)

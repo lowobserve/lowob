@@ -4,10 +4,10 @@ Source: https://lowob.com/research/small-commerce-holdout-design/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
-> Summary: A holdout tests whether a campaign sells anything you wouldn't have sold anyway. How to choose comparable groups, what to fix in advance and how to read small gaps.
+> Summary: A holdout tests whether a campaign sells anything you wouldn't have sold anyway. Choosing comparable groups, fixing rules in advance, reading small gaps.
 
 <section id="answer">
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it measures | Sales you wouldn't have made without the campaign |
 | Example baseline | About 20 new orders a week per group |
 | Example result | 24 test vs 21 control: likely noise |
 | Write first | Groups, outcome, spend, period, invalidating events |
 | Invalidating events | Stockouts, shipping changes, overlapping campaigns |
-
-
-![Key facts: What it measures: Sales you wouldn't have made without the campaign; Example baseline: About 20 new orders a week per group; Example result: 24 test vs 21 control: likely noise](https://lowob.com/assets/research/batch-3/small-commerce-holdout-design.svg)
 
 ## How does a holdout test work for a small brand?
 
@@ -54,7 +51,7 @@ If one region normally buys twice as often as another, a raw post-test differenc
 
 When the difference is too small to distinguish from noise, report which conditions you verified and what evidence a larger follow-up would need.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick two groups of markets or audiences with similar order history, prices and delivery.
 2. Define the outcome: qualifying new orders or contribution, using one store definition.
@@ -64,16 +61,20 @@ When the difference is too small to distinguish from noise, report which conditi
 
 ## Common questions
 
-**What is a holdout test in marketing?**
+### What is a holdout test in marketing?
+
 A test where one comparable group doesn't get the campaign, so the difference in sales between groups estimates what the campaign added.
 
-**How many orders do I need for a holdout?**
+### How many orders do I need for a holdout?
+
 Enough that the expected difference is larger than normal weekly swings. With around 20 orders a week per group, most realistic lifts are hard to see without a longer test.
 
-**Can I use the ad platform's lift tool?**
+### Can I use the ad platform's lift tool?
+
 If your account is eligible, yes. The design choices still matter: comparable groups, a fixed period and a stable offer.
 
-**What if the result is inconclusive?**
+### What if the result is inconclusive?
+
 Report what you verified and what a larger follow-up would need. Don't present a small raw gap as proven lift.
 
 ## Next move
@@ -82,8 +83,18 @@ Pull 12 weeks of new-order counts for two regions you might compare. If the week
 
 Related: [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

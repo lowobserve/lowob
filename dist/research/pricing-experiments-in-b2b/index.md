@@ -1,16 +1,21 @@
 # Pricing Experiments in B2B
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/pricing-experiments-in-b2b/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-02 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-02
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Price is the strongest profit lever most firms have and the one they test least. A 1992 Harvard Business Review analysis of 2,463 companies found a 1% price improvement lifted operating profit by 11.1%, more than any other lever. B2B firms rarely have the volume or the anonymity for consumer-style A/B tests, so this piece sets out the experiments that do work: cohort changes, packaging tests, discount guardrails and stated-preference research, with the record each one needs and the competition-law line not to cross.
+> Summary: B2B firms rarely have the volume for clean A/B price tests. Which pricing experiments work at 20 to 500 people, how to read them and where the legal limits sit.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A pricing experiment is a deliberate, recorded change to price, packaging or discount rules, made for a defined group of customers or deals, with a measure and a date to judge it. B2B firms seldom have the volume or the anonymity to run consumer-style A/B tests on list price, but they can test price for new cohorts, test packaging, test discount guardrails and run structured buyer research. The payoff is large: Marn and Rosiello's 1992 analysis of 2,463 companies found a 1% price improvement lifted operating profit by 11.1%. The discipline is the same as any test: decide in advance what result would change the decision.
 
+</section>
 
 Most mid-size B2B firms change their prices rarely and test them almost never. A price list is set during a planning cycle, discounts fill the gap between the list and what buyers will pay, and nobody can say afterwards whether the list was right.
 
@@ -25,7 +30,7 @@ Michael Marn and Robert Rosiello's 1992 *Harvard Business Review* article, "Mana
 McKinsey's 2026 analysis of 10-K filings from 140 listed distribution companies reached a similar conclusion in one sector: a 1% price increase was associated with a more than 22% boost in EBITDA margin.
 
 | Lever, 1% improvement | Effect on operating profit (Marn and Rosiello, 1992) |
-| --- | --- |
+|---|---|
 | Price | 11.1% |
 | Variable cost | 7.8% |
 | Volume | 3.3% |
@@ -50,22 +55,22 @@ That points to where a mid-size firm should start. The first experiments are rar
 Consumer firms can show two prices to two random groups and count conversions. Most B2B firms cannot: volumes are too low, buyers compare notes, and showing two customers different prices for the same thing creates a fairness problem that outlasts the test. The methods below are designed around those constraints.
 
 | Method | What it tests | Fits when | Main risk |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | New-cohort price change | A new list price or rate for new customers only, from a set date | Steady flow of new deals; existing contracts protected | Comparison with earlier cohorts is confounded by market changes |
-| Packaging test | A new tier, bundle or add-on, offered alongside the current one | Several offers already exist; buyers choose | Cannibalising the current offer |
+| Packaging test | A new tier, bundle or add-on, offered alongside the current one | Several offers already exist; buyers choose | Cannibalizing the current offer |
 | Discount guardrail test | A tighter discount limit or approval threshold for one segment, team or region | Discounting is frequent and recorded | Sellers route deals around the rule |
 | Staggered renewal increase | A price change applied at renewal in waves | Renewal base is large enough to stagger | Churn in the first wave is read too early |
 | Stated-preference research | Willingness to pay from structured interviews or surveys, such as Van Westendorp or Gabor-Granger questions, or conjoint analysis | Before a launch or major change | What buyers say differs from what they pay |
 
 Four rules make any of these readable.
 
-**Decide the decision first.** Write down what result would lead you to keep, extend or reverse the change, before the test starts. In [*Tests that close questions*](https://lowob.com/research/tests-that-close-questions/) we argued that a test without a pre-stated decision rule rarely ends; it gets reinterpreted.
+**Decide the decision first.** Write down what result would lead you to keep, extend or reverse the change, before the test starts. [*Tests that close questions*](https://lowob.com/research/tests-that-close-questions/) argued that a test without a pre-stated decision rule rarely ends; it gets reinterpreted.
 
 **Pick a comparison.** A hold-out segment, an earlier cohort, or a matched set of deals from the same quarter. A B2B test seldom needs statistical perfection, but it does need a reasonable answer to "compared with what?". The answer matters more than it looks: Gordon, Zettelmeyer and colleagues compared common observational measurement methods with 15 randomized advertising experiments at Facebook and found the observational methods generally overestimated the effect, though sometimes they underestimated it. A before-and-after reading of a price change carries the same risk.
 
 **Do not read the result early.** Fix the check date and hold to it. Johari, Pekelis and Walsh showed that repeatedly checking a test and stopping at the first favorable reading can raise the false positive rate fivefold, even at 10,000 observations. Price tests run on far fewer, so an early reading is even less reliable.
 
-**Measure realized price, not only win rate.** A test that raises win rate while lowering average realized price may have found a discount, not a better price. Track win rate, average discount, realized price and, where the cycle allows, early retention.
+**Measure realized price as well as win rate.** A test that raises win rate while lowering average realized price may have found a discount. A better price raises both. Track win rate, average discount, realized price and, where the cycle allows, early retention.
 
 ## Reading the evidence you already have
 
@@ -83,7 +88,7 @@ Testing your own prices is ordinary commercial practice. Two lines need care.
 
 **Competitors' data.** In November 2025 the US Department of Justice announced a proposed settlement with RealPage, a pricing-software provider, over allegations that pooling competitors' non-public, competitively sensitive data to generate pricing recommendations violated Section 1 of the Sherman Act. Paul, Weiss's analysis of the settlement draws practical lessons: risk is highest where current or forward-looking non-public competitor data feeds recommendations, auto-accept features should be opt-in, and the user should keep the decision. A firm's own data and its own tests are treated differently. The rule for a pricing experiment is simple: its inputs are your own prices, costs and outcomes, and public information.
 
-**Price discrimination.** Charging different customers different prices is lawful in most B2B contexts, but not all. In the US, the Robinson-Patman Act restricts some forms of price discrimination between competing purchasers of goods, which matters for firms selling through resellers or distributors. The FTC's guidance sets out the tests: the Act applies to commodities, not services, to goods of like grade and quality sold to at least two purchasers around the same time, and only where competition may be injured. Its two main defences are a price difference justified by cost and a concession made in good faith to meet a competitor's price. Take advice before testing different prices on customers who compete with each other.
+**Price discrimination.** Charging different customers different prices is lawful in most B2B contexts, but not all. In the US, the Robinson-Patman Act restricts some forms of price discrimination between competing purchasers of goods, which matters for firms selling through resellers or distributors. The FTC's guidance sets out the tests: the Act applies to commodities, not services, to goods of like grade and quality sold to at least two purchasers around the same time, and only where competition may be injured. Its two main defenses are a price difference justified by cost and a concession made in good faith to meet a competitor's price. Take advice before testing different prices on customers who compete with each other.
 
 Fairness is a commercial constraint as well as a legal one. Buyers compare notes, and a customer who learns they paid more for the same thing during a test is a renewal risk. Tests on new cohorts, packaging and internal rules avoid most of that exposure.
 
@@ -95,18 +100,9 @@ The record matters more for pricing than for most decisions because pricing know
 
 Illustrative example: testing a discount guardrail
 
-Decision
-:   For one quarter, require approval for any discount offered before the proposal stage in the mid-market segment; leave the enterprise segment on the existing rule.
-
-Reason and owner
-:   Recorded deals showed early discounts were common in mid-market and win rates were no higher where they were given. Owned by the revenue lead, with finance agreeing the decision rule in advance: keep the change if win rate falls by less than three points and average realized price rises.
-
-What changed
-:   Win rate, average discount and realized price are compared across the two segments at quarter end, and the result is written to the record.
-
 Illustrative: a composite of a mid-size B2B technology firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Price is the strongest lever.** A 1% improvement in realized price beats a 1% gain in volume by a wide margin.
 - **Start with leakage.** Discount rules, overrides and packaging usually matter more than list price.
@@ -119,7 +115,7 @@ Gateway card
 
 - The change, the group affected and the comparison group written down
 - A decision rule agreed with finance before the test starts
-- Realized price and discount tracked, not only win rate
+- Realized price and discount tracked alongside win rate
 - Existing contracts and competing resellers checked for legal or fairness exposure
 - Inputs limited to your own data and public information
 - A check date and an outcome field in the record
@@ -147,13 +143,17 @@ Generally yes, but some rules apply, such as the US Robinson-Patman Act for comp
 - [Federal Trade Commission, Price discrimination: Robinson-Patman violations](https://www.ftc.gov/tips-advice/competition-guidance/guide-antitrust-laws/price-discrimination-robinson-patman), accessed November 2026. Regulator guidance; US only, applies to goods rather than services, and not legal advice.
 - [Michael V. Marn and Robert L. Rosiello, Managing Price, Gaining Profit, Harvard Business Review](https://pages.charlotte.edu/wp-content/uploads/sites/868/2014/12/ManagingPrice.pdf), September to October 1992. University-hosted copy; averages from 2,463 Compustat companies, now dated.
 - [McKinsey, Pricing in distribution: A strategic growth engine](https://www.mckinsey.com/industries/industrials/our-insights/pricing-in-distribution-a-strategic-growth-engine), July 2026. Consultancy analysis of 140 distributors' 10-K filings and client examples.
-- [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/). Vendor dataset of 4.2 million opportunities; associations, not controlled results.
-- [INFORMS, How measurable is online advertising?](https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/How-measurable-is-online-advertising), 20 March 2019. Publisher's release for Gordon, Zettelmeyer, Bhargava and Chapsky in *Marketing Science*; advertising experiments, cited for the general risk of non-randomised comparisons.
+- [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/). Vendor dataset of 4.2 million opportunities; associations, with no controlled results.
+- [INFORMS, How measurable is online advertising?](https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/How-measurable-is-online-advertising), March 20, 2019. Publisher's release for Gordon, Zettelmeyer, Bhargava and Chapsky in *Marketing Science*; advertising experiments, cited for the general risk of non-randomized comparisons.
 - [Johari, Pekelis and Walsh, Always Valid Inference: Continuous Monitoring of A/B Tests](https://ar5iv.arxiv.org/html/1512.04922), arXiv:1512.04922. Academic paper on web A/B tests; the stopping-rule problem applies to any repeatedly checked test.
 - [Everstage, Approval Queue Report](https://www.everstage.com/approval-queue-report), 2026. Vendor survey of 195 North American revenue leaders, July to August 2026; self-reported.
 - [Metronome, 2026 trends from cataloging 50+ AI pricing models](https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models), April 2026. Vendor index of more than 50 companies' pricing models.
 - [Paul, Weiss, Practical takeaways from the DOJ's algorithmic pricing settlement](https://www.paulweiss.com/insights/client-memos/practical-takeaways-from-the-doj-s-algorithmic-pricing-settlement), December 2025. Law firm memo; the settlement was subject to court approval when written. Not legal advice.
 - The methods table and example are **lowob**'s illustrations.
+
+## Changelog
+
+- Nov 2, 2026: First published.
 
 ## Related research
 
@@ -162,9 +162,12 @@ Generally yes, but some rules apply, such as the US Robinson-Patman Act for comp
 - [What Is Usage-Based Pricing for AI?](https://lowob.com/research/what-is-usage-based-pricing-for-ai/)
 - [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
 - [AI Gross Margin Explained: Why AI Products Earn Less Than SaaS](https://lowob.com/research/ai-gross-margin-explained/)
+- [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
 
 ## Next move
 
 Pull last quarter's closed deals and compare list price with realized price for each. Find the segment with the widest band, and write a one-line decision rule for a guardrail test there.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

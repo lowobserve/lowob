@@ -7,7 +7,7 @@ Published: 2026-12-01
 Updated: 2026-12-13
 Function: Growth
 
-> Summary: lowob's 2027 customer support picks, checked December 13, 2026: Fin is the top AI support agent ($0.99 per outcome, owned by Salesforce since September 10, 2026); Zendesk AI agents for Zendesk shops ($1.50 committed or $2.00 pay-as-you-go per resolution); Agentforce for Salesforce shops ($2 per conversation); HubSpot's Customer Agent is the lowest published price at $0.50 per resolved conversation; Help Scout for small teams ($25 per user on annual billing, AI resolutions $0.75); Vapi for voice control and ElevenLabs Agents for voice quality. Run every agent in shadow mode on real tickets first.
+> Summary: The 2027 picks for AI support agents, help desks and voice agents, with the price per resolution checked December 13, 2026, the 2026 deals and a rollout plan.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Growth
 
 </section>
 
-**IN SHORT:** Customer service is where outcome pricing took hold, because a resolved ticket can be counted. That makes the contract's definition of "resolved" the most important line in it. Published prices per resolution ran from $0.50 to $2.00 on December 13, 2026, and Sierra and Decagon still price through sales. One pick changed in this update: Fin replaces Decagon as the top agent pick, to agree with the deeper [AI customer-service agents ranking](/research/top-5-ai-customer-service-agents-by-pricing-model/), where Fin ranks first and Decagon fifth.
+**IN SHORT:** Customer service is where outcome pricing took hold, because a resolved ticket can be counted. That makes the contract's definition of "resolved" the most important line in it. Published prices per resolution ran from $0.50 to $2.00 on December 13, 2026, and Sierra and Decagon still price through sales. One pick changed in this update: Fin replaces Decagon as the top agent pick, to agree with the deeper [AI customer-service agents ranking](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/), where Fin ranks first and Decagon fifth.
 
 ## Key facts
 
@@ -30,11 +30,11 @@ Function: Growth
 
 ## How the picks are made
 
-Every pick passes the stack audit test from [The 2027 Stack Audit](/research/the-2027-stack-audit/). Does a named person own it? Can you export everything in an open format? Does it respect your permissions? Does it log what it did? Does it accept open standards, so you can swap it later? Can you cap what it costs? A tool that fails the export and exit questions stays off the list.
+Every pick passes the stack audit test from [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/). Does a named person own it? Can you export everything in an open format? Does it respect your permissions? Does it log what it did? Does it accept open standards, so you can swap it later? Can you cap what it costs? A tool that fails the export and exit questions stays off the list.
 
 Support adds two checks. Who decides that a conversation counted as billable: the customer's behavior, or the vendor's own model? And can you export your conversation history, help articles and agent settings when you leave? The exit test in the table at the end names the check for each pick.
 
-Each agent pick also has to agree with the deeper [AI customer-service agents ranking](/research/top-5-ai-customer-service-agents-by-pricing-model/), which scores vendors on pricing transparency, what counts as billable, evidence of scale and fit with an existing stack. Help desks and voice agents sit outside that ranking's scope, so those picks rest on the stack audit test alone. Prices come from vendor pages on December 13, 2026.
+Each agent pick also has to agree with the deeper [AI customer-service agents ranking](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/), which scores vendors on pricing transparency, what counts as billable, evidence of scale and fit with an existing stack. Help desks and voice agents sit outside that ranking's scope, so those picks rest on the stack audit test alone. Prices come from vendor pages on December 13, 2026.
 
 ## What changed in 2026
 
@@ -56,59 +56,61 @@ If you run Fin, Ada or Boost.ai, check your contract terms and export options be
 
 Fin, unless your help desk already sells its own agent. Then price that agent first, because switching help desks to get an agent is rarely worth it.
 
-[**Fin**](/research/fin-ai-agent-pricing/) (top pick). The clearest published price and the largest customer base: $0.99 per outcome, charged at most once per conversation, with $9.99 for a qualification (a booked call or a started trial) and $1.99 per Fin Voice outcome ([Fin help center](https://www.intercom.com/help/en/articles/8205718)). Salesforce has owned it since September 10, 2026, and reports more than 30,000 customer companies and a 76% average resolution rate, both company figures ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Model your volume on the new outcome definition. Last year's resolution counts will understate the bill.
+[**Fin**](https://lowob.com/research/fin-ai-agent-pricing/) (top pick). The clearest published price and the largest customer base: $0.99 per outcome, charged at most once per conversation, with $9.99 for a qualification (a booked call or a started trial) and $1.99 per Fin Voice outcome ([Fin help center](https://www.intercom.com/help/en/articles/8205718)). Salesforce has owned it since September 10, 2026, and reports more than 30,000 customer companies and a 76% average resolution rate, both company figures ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Model your volume on the new outcome definition. Last year's resolution counts will understate the bill.
 
-[**Zendesk AI agents**](/research/zendesk-ai-agent-pricing/) (top pick for Zendesk shops). The clearest rule on what is billable: since May 18, 2026, only a verified resolution draws from your allowance, and verification is done by an LLM reading the conversation ([Zendesk](https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers)). The rate is $1.50 per automated resolution committed or $2.00 pay-as-you-go ([Zendesk](https://www.zendesk.com/pricing/)). That verifier is still Zendesk's own model marking Zendesk's own work, so ask for the reopen rate on billed resolutions.
+[**Zendesk AI agents**](https://lowob.com/research/zendesk-ai-agent-pricing/) (top pick for Zendesk shops). The clearest rule on what is billable: since May 18, 2026, only a verified resolution draws from your allowance, and verification is done by an LLM reading the conversation ([Zendesk](https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers)). The rate is $1.50 per automated resolution committed or $2.00 pay-as-you-go ([Zendesk](https://www.zendesk.com/pricing/)). That verifier is still Zendesk's own model marking Zendesk's own work, so ask for the reopen rate on billed resolutions.
 
-[**Salesforce Agentforce**](/research/salesforce-agentforce-pricing/) (top pick for Salesforce shops). Customer-facing agents cost $2 per conversation, or Flex Credits at $500 per 100,000, where a standard action uses 20 credits and a voice action 30. The two models can't be used in the same org, and unused Flex Credits don't roll over ([Salesforce](https://www.salesforce.com/agentforce/pricing/)). Per-conversation pricing bills a conversation whether or not the agent resolves it.
+[**Salesforce Agentforce**](https://lowob.com/research/salesforce-agentforce-pricing/) (top pick for Salesforce shops). Customer-facing agents cost $2 per conversation, or Flex Credits at $500 per 100,000, where a standard action uses 20 credits and a voice action 30. The two models can't be used in the same org, and unused Flex Credits don't roll over ([Salesforce](https://www.salesforce.com/agentforce/pricing/)). Per-conversation pricing bills a conversation whether or not the agent resolves it.
 
-[**HubSpot Customer Agent**](/synapse/tools/hubspot/) (best value for HubSpot shops). $0.50 per resolved conversation since April 14, 2026, paid in HubSpot Credits at 50 credits a resolution, for Pro and Enterprise customers ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)). It is the lowest published rate on this page.
+[**HubSpot Customer Agent**](https://lowob.com/synapse/tools/hubspot/) (best value for HubSpot shops). $0.50 per resolved conversation since April 14, 2026, paid in HubSpot Credits at 50 credits a resolution, for Pro and Enterprise customers ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)). It is the lowest published rate on this page.
 
-Also considered: **Sierra** for large consumer brands that want a fully managed agent; it prices on outcomes through sales ([TNW](https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents)). [**Decagon**](/synapse/tools/decagon/) for enterprises with room to negotiate; it publishes no figures, and a third-party estimate based on Vendr data puts its median annual contract at about $432,750, which is unconfirmed. Both rank behind Fin and Zendesk in the [ranking](/research/top-5-ai-customer-service-agents-by-pricing-model/) because neither publishes a rate.
+Also considered: **Sierra** for large consumer brands that want a fully managed agent; it prices on outcomes through sales ([TNW](https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents)). [**Decagon**](https://lowob.com/synapse/tools/decagon/) for enterprises with room to negotiate; it publishes no figures, and a third-party estimate based on Vendr data puts its median annual contract at about $432,750, which is unconfirmed. Both rank behind Fin and Zendesk in the [ranking](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/) because neither publishes a rate.
 
-![HubSpot's $0.50 is the lowest published price per AI resolution. Bar chart of published prices per resolved conversation or outcome on December 13, 2026: HubSpot $0.50, Help Scout $0.75, Fin $0.99, Zendesk committed $1.50, Fin Voice $1.99, Zendesk pay-as-you-go $2.00, Agentforce $2.00 per conversation; Sierra and Decagon not published.](/assets/research/batch-e/lowob-top-picks-2027-customer-support-1.svg)
-*Chart: **lowob** RESEARCH. Source: HubSpot, Help Scout, Fin, Zendesk and Salesforce pricing pages, checked December 13, 2026*
+![HubSpot's $0.50 is the lowest published price per AI resolution. Bar chart of published prices per resolved conversation or outcome on December 13, 2026: HubSpot $0.50, Help Scout $0.75, Fin $0.99, Zendesk committed $1.50, Fin Voice $1.99, Zendesk pay-as-you-go $2.00, Agentforce $2.00 per conversation; Sierra and Decagon not published.](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-customer-support-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: HubSpot, Help Scout, Fin, Zendesk and Salesforce pricing pages, checked December 13, 2026* [Link to this chart](#figure-1)
 
 ## What does an AI support agent cost at real volume?
 
 Multiply your resolved conversations by the rate, then check what else counts as billable. Here is one illustrative month.
 
-![At 5,000 chats a month, the AI bill runs $1,500 to $10,000. Illustrative bar chart of the monthly AI charge for 5,000 conversations with 3,000 resolved by AI: HubSpot $1,500, Help Scout $2,250, Fin $2,970, Zendesk committed $4,500, Zendesk pay-as-you-go $6,000, Agentforce $10,000.](/assets/research/batch-e/lowob-top-picks-2027-customer-support-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example on list prices checked December 13, 2026*
+![At 5,000 chats a month, the AI bill runs $1,500 to $10,000. Illustrative bar chart of the monthly AI charge for 5,000 conversations with 3,000 resolved by AI: HubSpot $1,500, Help Scout $2,250, Fin $2,970, Zendesk committed $4,500, Zendesk pay-as-you-go $6,000, Agentforce $10,000.](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-customer-support-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example on list prices checked December 13, 2026* [Link to this chart](#figure-2)
 
 The assumptions, labeled illustrative: 5,000 conversations a month, 60% resolved by the AI agent, so 3,000 resolutions. HubSpot: 3,000 × $0.50 = $1,500. Help Scout: 3,000 × $0.75 = $2,250. Fin: 3,000 × $0.99 = $2,970. Zendesk: 3,000 × $1.50 = $4,500 committed, or 3,000 × $2.00 = $6,000 pay-as-you-go. Agentforce per conversation bills all 5,000: 5,000 × $2.00 = $10,000.
 
-Three things move these numbers. Fin also bills procedure handoffs and routings at $0.99, so its real figure sits above $2,970 if many conversations end in a handoff. Zendesk and Help Scout include allowances that this example leaves out. And seats are extra everywhere except where the vendor says otherwise. The seat-based comparison is in [per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/).
+Three things move these numbers. Fin also bills procedure handoffs and routings at $0.99, so its real figure sits above $2,970 if many conversations end in a handoff. Zendesk and Help Scout include allowances that this example leaves out. And seats are extra everywhere except where the vendor says otherwise. The seat-based comparison is in [per-resolution vs per-seat AI support pricing](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/).
 
 ## Which help desk fits a small team?
 
 Help Scout: a simple, human help desk with an AI agent built in, priced per user.
 
-[**Help Scout**](/synapse/tools/help-scout/) (top pick for small teams, and best value). The free plan covers up to 5 users and 25 contacts a month. Standard is $25 per user a month on annual billing or $30 monthly, Plus $45 or $54, and Pro $75 or $90 with a 10-user minimum. Its AI agent, Envoy, costs $0.75 per resolution, and new accounts get three months of unlimited Envoy resolutions free ([Help Scout](https://www.helpscout.com/pricing/)). A 20-person team on Plus pays $1,080 a month on monthly billing (20 × $54) or $900 on annual (20 × $45). Teams that already run Zendesk or HubSpot should price those vendors' agents before moving.
+[**Help Scout**](https://lowob.com/synapse/tools/help-scout/) (top pick for small teams, and best value). The free plan covers up to 5 users and 25 contacts a month. Standard is $25 per user a month on annual billing or $30 monthly, Plus $45 or $54, and Pro $75 or $90 with a 10-user minimum. Its AI agent, Envoy, costs $0.75 per resolution, and new accounts get three months of unlimited Envoy resolutions free ([Help Scout](https://www.helpscout.com/pricing/)). A 20-person team on Plus pays $1,080 a month on monthly billing (20 × $54) or $900 on annual (20 × $45). Teams that already run Zendesk or HubSpot should price those vendors' agents before moving.
 
 ## Which voice agent should take customer calls?
 
 Vapi if developers will build it; ElevenLabs Agents if voice quality and bundled minutes matter most. Both suit narrow, well-defined calls such as booking, status checks and routing, with a clear route to a person.
 
-[**Vapi**](/synapse/tools/vapi/) (top pick for control). Any model, any voice, full developer control. Pay-as-you-go is a $0.05 per minute platform fee with $5 of free credit; Core is $29 a month; Pro is 10% of hosting with a $999 monthly minimum. Speech-to-text, the model, text-to-speech and telephony are billed separately at cost, and HIPAA is a $2,000 a month add-on ([Vapi](https://vapi.ai/pricing)). The $0.05 is only the platform's share of the real per-minute cost.
+[**Vapi**](https://lowob.com/synapse/tools/vapi/) (top pick for control). Any model, any voice, full developer control. Pay-as-you-go is a $0.05 per minute platform fee with $5 of free credit; Core is $29 a month; Pro is 10% of hosting with a $999 monthly minimum. Speech-to-text, the model, text-to-speech and telephony are billed separately at cost, and HIPAA is a $2,000 a month add-on ([Vapi](https://vapi.ai/pricing)). The $0.05 is only the platform's share of the real per-minute cost.
 
-[**ElevenLabs Agents**](/synapse/tools/elevenlabs-agents/) (top pick for voice quality). The product is now branded ElevenAgents. Plans bundle call minutes: free with 15 a month, Starter $6 for 75, Creator $22 for 275, Pro $99 for 1,238 and Business $990 for 12,375. Model costs are billed separately and telephony at cost ([ElevenLabs](https://elevenlabs.io/pricing/agents)). Both the Starter plan ($6 ÷ 75) and the Business plan ($990 ÷ 12,375) work out to $0.08 a bundled minute before model costs.
+[**ElevenLabs Agents**](https://lowob.com/synapse/tools/elevenlabs-agents/) (top pick for voice quality). The product is now branded ElevenAgents. Plans bundle call minutes: free with 15 a month, Starter $6 for 75, Creator $22 for 275, Pro $99 for 1,238 and Business $990 for 12,375. Model costs are billed separately and telephony at cost ([ElevenLabs](https://elevenlabs.io/pricing/agents)). Both the Starter plan ($6 ÷ 75) and the Business plan ($990 ÷ 12,375) work out to $0.08 a bundled minute before model costs.
 
-Also considered: Retell AI, listed in the [Top 100 AI GTM tools](/research/top-100-ai-gtm-tools-2027/); its price wasn't rechecked for this update.
+Also considered: Retell AI, listed in the [Top 100 AI GTM tools](https://lowob.com/research/top-100-ai-gtm-tools-2027/); its price wasn't rechecked for this update.
 
 ## At a glance
 
 | Pick | Best for | Price, checked Dec 13, 2026 | Exit test | In depth |
 |---|---|---|---|---|
-| Fin | A published price on any help desk | $0.99 per outcome; $9.99 per qualification | Export conversations and help content | [Fin pricing guide](/research/fin-ai-agent-pricing/) |
-| Zendesk AI agents | Zendesk shops | $1.50 committed, $2.00 pay-as-you-go per resolution | Audit a sample of verified resolutions | [Zendesk pricing guide](/research/zendesk-ai-agent-pricing/) |
-| Salesforce Agentforce | Salesforce shops | $2 per conversation, or $500 per 100,000 credits | Count unresolved conversations you paid for | [Agentforce pricing guide](/research/salesforce-agentforce-pricing/) |
-| HubSpot Customer Agent | HubSpot shops on a budget | $0.50 per resolved conversation | Credit limit set before launch | [SYNAPSE review](/synapse/tools/hubspot/) |
-| Sierra | Large consumer brands | Outcome pricing through sales | Outcome definition written into the contract | [Customer-service agents ranking](/research/top-5-ai-customer-service-agents-by-pricing-model/) |
-| Decagon | Enterprises negotiating hard | Not published | Same as above | [SYNAPSE review](/synapse/tools/decagon/) |
-| Help Scout | Small teams | $25 per user (annual); AI $0.75 per resolution | Export mailboxes and docs | [SYNAPSE review](/synapse/tools/help-scout/) |
-| Vapi | Developer-built phone agents | $0.05 per minute platform fee, plus providers | Swap one provider without a rebuild | [SYNAPSE review](/synapse/tools/vapi/) |
-| ElevenLabs Agents | Natural voice, bundled minutes | From $6 a month for 75 minutes | Prompts and call logs export | [SYNAPSE review](/synapse/tools/elevenlabs-agents/) |
+| Fin | A published price on any help desk | $0.99 per outcome; $9.99 per qualification | Export conversations and help content | [Fin pricing guide](https://lowob.com/research/fin-ai-agent-pricing/) |
+| Zendesk AI agents | Zendesk shops | $1.50 committed, $2.00 pay-as-you-go per resolution | Audit a sample of verified resolutions | [Zendesk pricing guide](https://lowob.com/research/zendesk-ai-agent-pricing/) |
+| Salesforce Agentforce | Salesforce shops | $2 per conversation, or $500 per 100,000 credits | Count unresolved conversations you paid for | [Agentforce pricing guide](https://lowob.com/research/salesforce-agentforce-pricing/) |
+| HubSpot Customer Agent | HubSpot shops on a budget | $0.50 per resolved conversation | Credit limit set before launch | [SYNAPSE review](https://lowob.com/synapse/tools/hubspot/) |
+| Sierra | Large consumer brands | Outcome pricing through sales | Outcome definition written into the contract | [Customer-service agents ranking](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/) |
+| Decagon | Enterprises negotiating hard | Not published | Same as above | [SYNAPSE review](https://lowob.com/synapse/tools/decagon/) |
+| Help Scout | Small teams | $25 per user (annual); AI $0.75 per resolution | Export mailboxes and docs | [SYNAPSE review](https://lowob.com/synapse/tools/help-scout/) |
+| Vapi | Developer-built phone agents | $0.05 per minute platform fee, plus providers | Swap one provider without a rebuild | [SYNAPSE review](https://lowob.com/synapse/tools/vapi/) |
+| ElevenLabs Agents | Natural voice, bundled minutes | From $6 a month for 75 minutes | Prompts and call logs export | [SYNAPSE review](https://lowob.com/synapse/tools/elevenlabs-agents/) |
 
 ## How to choose in ten minutes
 
@@ -131,35 +133,46 @@ Disclosure: no vendor paid for a pick or a listing, and none of these links earn
 ## Common questions
 
 ### What's the best AI customer support tool in 2027?
+
 Fin for a published price on any help desk ($0.99 per outcome). If you already run Zendesk, Salesforce or HubSpot, price its own agent first. For a small team, Help Scout.
 
 ### What's the best AI support tool for a small business?
+
 Help Scout: a simple help desk with an AI agent built in, free for up to 5 users and 25 contacts a month, then $25 per user on annual billing, with AI resolutions at $0.75 each.
 
 ### How much does an AI customer service agent cost per resolution?
+
 On published rate cards checked December 13, 2026: HubSpot $0.50, Help Scout $0.75, Fin $0.99, Zendesk $1.50 committed or $2.00 pay-as-you-go. Agentforce charges $2 per conversation, resolved or not. Sierra and Decagon price through sales.
 
 ### Is Fin the same as Intercom?
+
 Intercom the company renamed itself Fin on May 12, 2026, and the help desk keeps the Intercom name. Salesforce completed its acquisition of Fin on September 10, 2026.
 
 ### Decagon or Sierra?
+
 Both serve enterprises and price through sales. Sierra emphasizes branded, fully managed agents for consumer brands; Decagon is the challenger with room to negotiate. Test both against your own tickets, and get the billable event written into the contract.
 
 ### What counts as a resolution in Zendesk?
+
 Since May 18, 2026, only a verified resolution is billed: the AI agent resolved the request, the customer asked for nothing more, and an LLM reviewing the conversation confirmed it. Escalations and unverified containments aren't billed.
 
 ### Are voice agents ready for customer calls?
+
 For narrow, well-defined calls such as booking, status checks and routing, yes, with a clear route to a person. Price the whole minute: Vapi's $0.05 platform fee excludes the model, voice and phone costs.
 
 ### What happened to Ada?
+
 Dialpad and Ada announced on November 4, 2026 that they are combining, with closing expected on or about November 12 and terms not disclosed. Dialpad's CEO leads the combined company and Ada's CEO becomes Chief AI Officer.
 
 ### Should we switch help desks to get a better AI agent?
+
 Rarely. Run an agent on top of your current desk first and cut the seats it makes unnecessary at the next renewal.
 
 ## Next move
 
-Price your own volume in the free [community and CX benchmark](/synapse/cx-benchmark/), then [book **lowob** SYNAPSE](/contact/?offer=synapse&source=batche-tp-customer-support) to connect the agent to your help desk, knowledge base and CRM. For the method behind the picks, read [Building the Stack in 2027](/research/building-the-stack-2027/).
+Price your own volume in the free [community and CX benchmark](https://lowob.com/synapse/cx-benchmark/), then [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-tp-customer-support) to connect the agent to your help desk, knowledge base and CRM. For the method behind the picks, read [Building the Stack in 2027](https://lowob.com/research/building-the-stack-2027/).
+
+[book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-tp-customer-support)
 
 ## Sources
 
@@ -179,10 +192,10 @@ Price your own volume in the free [community and CX benchmark](/synapse/cx-bench
 - [Vapi: Pricing](https://vapi.ai/pricing)
 - [ElevenLabs: Agents pricing](https://elevenlabs.io/pricing/agents)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt on the top picks template. Added key facts, prices per resolution checked December 13 on vendor pages, an at-a-glance table with price, exit test and in-depth links, two charts (one an illustrative worked example) and ten-minute steps. Top agent pick changed from Decagon to Fin, to agree with the AI customer-service agents ranking. Added Zendesk, Agentforce and HubSpot's Customer Agent. Corrected the Fin deal: Salesforce completed it on September 10, 2026, where this page had said closing was expected between November 2026 and January 2027. Added Zendesk's November 11 Outcome AI Platform, the Dialpad and Ada closing date and Sierra's November round.
 - December 8, 2026: Facts rechecked.
 - December 1, 2026: First published.
-
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

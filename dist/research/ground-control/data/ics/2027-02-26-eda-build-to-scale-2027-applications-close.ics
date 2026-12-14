@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-26-eda-build-to-scale-2027-applications-close@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:EDA Build to Scale 2027 applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-26-eda-build-to-scale-2027-applications-close
+DESCRIPTION:Up to $7 million per award\, about $145 million in total for 30 to 40 awards. Applicants are states\, tribes\, cities\, universities\, nonprofits and other organizations that support entrepreneurs\; individuals are not eligible. Due 4:59 pm ET.
+END:VEVENT
+END:VCALENDAR

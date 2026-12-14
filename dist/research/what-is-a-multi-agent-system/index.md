@@ -1,23 +1,28 @@
 # What Is a Multi-Agent System?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-a-multi-agent-system/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-13 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-13
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A multi-agent system divides work among several AI agents with their own instructions, tools and context. Anthropic reported a 90.2% gain on research tasks from a lead agent with parallel subagents, at about 15 times the tokens of a chat. Research on 1,600 traces found 14 distinct failure modes, so most commercial teams should start with one agent and split only parallel work.
+> Summary: A multi-agent system splits a task across several AI agents under a lead agent. Where it helps, what it costs, how it fails, and when one agent is better.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 A multi-agent system is a setup in which several AI agents, each with its own instructions, tools and context, work on parts of a task and pass results between them, usually under a lead agent that plans the work and combines the answers. It helps when work splits into independent parts that can run in parallel, such as broad research. It uses far more tokens than a single agent and fails in new ways when agents need to share context. Most commercial teams should start with one agent.
 
+</section>
 
 ## What a multi-agent system means
 
 A single agent runs one [agent loop](https://lowob.com/research/what-is-an-agent-loop/) with one context window. A multi-agent system runs several, and adds a way for them to divide work and exchange results. The common patterns are few.
 
 | Pattern | How it works | Good fit | Main risk |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Orchestrator and workers | A lead agent plans, starts subagents, then merges their findings | Broad research with independent threads | Lead misjudges how to split the work |
 | Handoff | One agent passes the whole task to a specialist | Triage, then a specialist reply | Context lost at the handover |
 | Sequential pipeline | Each agent does one stage, then passes it on | Fixed stages, such as research then draft then check | Errors carried forward |
@@ -49,7 +54,7 @@ Accountability matters too. Each agent should be its own registered identity wit
 3. **Is the cost acceptable?** Budget for roughly 15 times chat-level token use, on Anthropic's figures.
 4. **Who owns the output?** Name one person before the system runs.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Several agents, one task.** A lead agent splits work, subagents run in parallel, results are merged.
 - **Good for breadth.** Independent research threads gain the most.
@@ -72,10 +77,14 @@ Research on more than 1,600 traces found 14 failure modes in three groups: poor 
 
 ## Sources and notes
 
-- [Anthropic, How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system), 13 June 2025. Vendor engineering post; results are on Anthropic's internal evaluation.
-- [Walden Yan, Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents), Cognition, 12 June 2025. Vendor essay; argument, not measurement.
+- [Anthropic, How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system), June 13, 2025. Vendor engineering post; results are on Anthropic's internal evaluation.
+- [Walden Yan, Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents), Cognition, June 12, 2025. Vendor essay; an argument, with no measurement behind it.
 - [Cemri et al., Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657v3), March 2025, revised October 2025. Academic preprint.
-- [Visual Studio Magazine, Microsoft ships production-ready Agent Framework 1.0](https://visualstudiomagazine.com/articles/2026/04/06/microsoft-ships-production-ready-agent-framework-1-0-for-net-and-python.aspx), 6 April 2026. Trade press reporting a vendor release.
+- [Visual Studio Magazine, Microsoft ships production-ready Agent Framework 1.0](https://visualstudiomagazine.com/articles/2026/04/06/microsoft-ships-production-ready-agent-framework-1-0-for-net-and-python.aspx), April 6, 2026. Trade press reporting a vendor release.
+
+## Changelog
+
+- Oct 13, 2026: First published.
 
 ## Related research
 
@@ -89,4 +98,6 @@ Research on more than 1,600 traces found 14 failure modes in three groups: poor 
 
 If a vendor proposes a multi-agent design, ask which parts of the task run independently and what the token cost is per run against a single agent. If neither answer is clear, pilot a single agent first.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

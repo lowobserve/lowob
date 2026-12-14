@@ -1,23 +1,28 @@
 # What Is Value-Based Pricing?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-value-based-pricing/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-10
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Value-based pricing sets a price from the value an offer creates for a defined buyer, measured against that buyer's next best alternative. Pricing research treats it as the strongest approach and finds it the least used. The difficulty is less the arithmetic than measuring value, segmenting by it and holding the price once sellers start to negotiate.
+> Summary: Value-based pricing sets price from the value an offer creates for a buyer against their next best option, ahead of cost or rivals' prices. How it works.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Value-based pricing sets a price from the value an offer creates for a specific buyer, measured against that buyer's next best alternative, rather than from the seller's cost or a competitor's list price. Pricing researchers generally rank it as the strongest of the three main approaches, and the evidence says it is the least used. The arithmetic is simple. The hard parts are measuring value with real customer data and holding the price once a negotiation starts.
 
+</section>
 
 ## What value-based pricing means
 
 Most firms set price in one of three ways. Hinterhuber's review, published in the *Journal of Business Strategy*, averaged nearly two dozen studies of pricing practice across the US, Europe and Asia.
 
 | Approach | Starting point | Share of firms in Hinterhuber's review | Main weakness |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Cost-based | Cost plus a target margin | 37% | Ignores what the buyer would pay |
 | Competition-based | Competitors' prices | 44% | Ignores how the offer differs |
 | Customer value-based | Value to the buyer against the next best alternative | 17% | Needs customer data that is hard to collect |
@@ -29,7 +34,7 @@ Value-based pricing does not mean charging the full value. Cost sets the floor. 
 The method has four steps: name the alternative, list the differences, put a money value on each, and choose where in the band to price. Hinterhuber and Liozu's article in *MIT Sloan Management Review* gives a worked case from a European supermarket chain pricing a private-label yogurt.
 
 | Step | Figure in the published case |
-| --- | --- |
+|---|---|
 | Cost of goods | €1.29 |
 | Original price | €1.99 |
 | Next best alternative: branded yogurt | €2.99 |
@@ -40,7 +45,7 @@ The method has four steps: name the alternative, list the differences, put a mon
 
 The authors report that sales beat volume targets at the higher price and profits were nearly six times the plan. It is one consumer case, reported by its authors. In business markets the differences are usually money the buyer saves or earns.
 
-In B2B, the value estimate should come from customers, not from the seller's slide. Anderson and Narus proposed customer value models built mainly through field value assessments, either for one customer or for a segment. Expert interviews, buyer workshops and conjoint analysis are the usual tools, and [Pricing Experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers how to test a price once it is set.
+In B2B, the value estimate should come from customers. The seller's slide is the weakest source. Anderson and Narus proposed customer value models built mainly through field value assessments, either for one customer or for a segment. Expert interviews, buyer workshops and conjoint analysis are the usual tools, and [Pricing Experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers how to test a price once it is set.
 
 ## Why it matters for a commercial team
 
@@ -57,7 +62,7 @@ Value-based pricing also shapes the value metric. If value appears per completed
 ## How to start
 
 | Test | Question to answer | Warning sign |
-| --- | --- | --- |
+|---|---|---|
 | Alternative | What would this buyer do if you did not exist? | "There is no alternative" |
 | Differences | Which two or three differences matter most to the buyer, in money? | A feature list with no figures |
 | Evidence | Where did each value figure come from? | Only internal estimates |
@@ -67,7 +72,7 @@ Value-based pricing also shapes the value metric. If value appears per completed
 
 In **lowob**'s model a price is a commercial decision like any other. It belongs in the record with its reason, the value estimate behind it, its owner, the expected result and a check date. An agent can draft the value case from call notes and CRM history at autonomy level 1. The price itself stays with a person.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Start from the alternative.** Value is always measured against what the buyer would otherwise do.
 - **Use customer evidence.** Value figures from field interviews hold up in negotiation; internal estimates do not.
@@ -97,8 +102,12 @@ Yes, where the outcome can be described in the client's terms, such as cost avoi
 - [Management and Accounting Web, summary of Hinterhuber, "Customer value-based pricing strategies: why companies resist", Journal of Business Strategy 29(4)](https://maaw.info/ArticleSummaries/ArtSumHinterhuber2008.htm), 2008. Academic summary of a review of 1983 to 2006 studies; shares are averages across differing surveys.
 - [Hinterhuber and Liozu, Setting Prices Based on Customer Value, MIT Sloan Management Review](https://sloanreview.mit.edu/article/setting-prices-based-on-customer-value), 2012. Excerpt from an academic article; the yogurt case is a single example reported by the authors.
 - [Management and Accounting Web, summary of Hinterhuber and Liozu (2012)](https://maaw.info/ArticleSummaries/ArtSumHinterhuberLiozu2012.htm). Academic summary; interview study of 15 US industrial firms, small sample.
-- [Kellogg School of Management, Anderson and Narus, Business Marketing: Understand What Customers Value](https://www.kellogg.northwestern.edu/faculty/research/detail/1998/business-marketing-understand-what-customers-value), Harvard Business Review, 1998. Abstract page only; older work on method, not measured outcomes.
-- [Simon-Kucher, The State of Pricing 2025: Global Pricing Study](https://www.simon-kucher.com/en/insights/global-pricing-study), 2025. Consultancy survey of 2,200+ leaders; realisation figure is self-reported.
+- [Kellogg School of Management, Anderson and Narus, Business Marketing: Understand What Customers Value](https://www.kellogg.northwestern.edu/faculty/research/detail/1998/business-marketing-understand-what-customers-value), Harvard Business Review, 1998. Abstract page only; older work on method, with no measured outcomes.
+- [Simon-Kucher, The State of Pricing 2025: Global Pricing Study](https://www.simon-kucher.com/en/insights/global-pricing-study), 2025. Consultancy survey of 2,200+ leaders; realization figure is self-reported.
+
+## Changelog
+
+- Oct 10, 2026: First published.
 
 ## Related research
 
@@ -106,9 +115,12 @@ Yes, where the outcome can be described in the client's terms, such as cost avoi
 - [Pricing Experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/)
 - [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/)
 - [Discount Governance](https://lowob.com/research/discount-governance/)
+- [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
 
 ## Next move
 
 Pick your most common offer and write down the buyer's next best alternative and the two differences that matter most, each with a money value and its source. Any figure without a customer source is the first interview to book.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

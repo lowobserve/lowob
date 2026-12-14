@@ -57,7 +57,7 @@ data_file: "/assets/research/batch-e/startup-investor-events-2027.csv"
 These are the 2027 changes found on organizer pages, checked December 13, 2026.
 
 - **TechCrunch Disrupt has dates.** December 6 to 8, 2027 in San Francisco, with only a waitlist open. The December 8 version of this page said the dates were not announced.
-- **Slush moves into December.** Slush 2027 runs December 1 to 2 in Helsinki; the 2026 edition ran November 18 to 19. With Disrupt, that puts two of the top three investor events in the same fortnight.
+- **Slush moves into December.** Slush 2027 runs December 1 to 2 in Helsinki; the 2026 edition ran November 18 to 19. With Disrupt, that puts two of the top three investor events in the same two weeks.
 - **SaaStr renames its flagship.** SaaStr AI Annual 2027, which the organizer also calls "Agentfest," runs May 11 to 12 at the San Mateo County Event Center, with 10,000+ attendees projected.
 - **Web Summit is selling 2-for-1.** The Lisbon page offers "50% off 2027" without showing amounts, and the Vancouver page advertises 50% off.
 - **SXSW badge prices rise after January 21, 2027.** Until then the Innovation badge is $1,095 and Platinum $1,595.

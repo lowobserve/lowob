@@ -1,11 +1,20 @@
 # Turn Customer Interviews Into a Defensible ICP
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 5 November 2026 · 5-minute read · Strategy*
+Source: https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-05
+Function: Strategy
 
+> Summary: A useful ICP predicts who buys and when. Interview recent buyers about the trigger, then test the rule on accounts nobody interviewed.
+
+<section id="answer">
+
+**In short:** An ideal customer profile should predict who's likely to buy when a specific condition holds. Interview buyers about real decisions, code the triggers that repeat and the cases that break the pattern, then test the rule on fresh accounts.
+
+</section>
 
 Two companies can look identical in a prospect list. One is three months from an expensive renewal. The other downloaded a checklist. So interview buyers about the week the problem became worth solving, then see whether you can spot that week in an account you've never spoken to.
-
-**IN SHORT:** An ideal customer profile should predict who's likely to buy when a specific condition holds. Interview buyers about real decisions, code the triggers that repeat and the cases that break the pattern, then test the rule on fresh accounts.
 
 **If you already know this:** report the result two ways, per meeting and per account screened. They drive different decisions, and a rule can look strong on one and weak on the other.
 
@@ -25,7 +34,7 @@ Recruit recent wins, losses and no-decisions from the same market. Include relev
 | Observable behavior | Shared renewal date and requested migration scope | Requested a checklist |
 | Working rule | Prioritize when there is an accountable sponsor | Nurture until a buying trigger appears |
 
-![Twenty accounts per cohort yielded four opportunities with a renewal trigger and one without it.](/assets/research/dec26/turn-customer-interviews-into-a-defensible-icp-1.svg)
+![Twenty accounts per cohort yielded four opportunities with a renewal trigger and one without it.](https://lowob.com/assets/research/dec26/turn-customer-interviews-into-a-defensible-icp-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -47,9 +56,9 @@ A rep can confirm a renewal date in discovery. A paid campaign may only be able 
 
 In each round of interviews, ask open questions and collect real examples before you offer your own theory about the trigger. If two people both cite renewal but describe completely different work, check whether the decision date or the cost of migrating matters more. Write down the cases that disagree and come back to them after the next round of customer conversations. [GOV.UK guidance on in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
 
-## What we'd do
+## What **lowob** would do
 
-We'd build the profile from the week buyers decided to act, because that's the moment your team needs to spot in a new account.
+Build the profile from the week buyers decided to act, because that's the moment your team needs to spot in a new account.
 
 1. **Interview recent wins, losses and no-decisions** from the same market, including accounts outside your pipeline.
 2. **Ask buyers to rebuild the sequence.** What changed, when an alternative looked viable and what ruled it out.
@@ -70,6 +79,16 @@ Keep them in the count. Accounts that bought without the trigger are the counter
 
 Test it again whenever a new cohort of accounts closes or a market condition shifts. Keep the old version on file, so you can see whether the trigger still predicts buyers or has stopped working.
 
+## Sources and notes
+
+- [US Small Business Administration market research guidance](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
+- [GOV.UK guidance on in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 5, 2026: First published.
+
 ## Related research
 
 - [Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.](https://lowob.com/research/claude-voice-of-customer-research/)
@@ -83,35 +102,4 @@ Turn the buying trigger into one observable question the next person qualifying 
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-008)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [US Small Business Administration market research guidance](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
-- [GOV.UK guidance on in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Turn Customer Interviews Into a Defensible ICP. **lowob** RESEARCH. Published 5 November 2026. https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/
-
-```bibtex
-@online{lowob2026turncustomerinterviewsintoadefensibleicp,
-  author  = {Wells, Chris},
-  title   = {Turn Customer Interviews Into a Defensible ICP},
-  organization = {lowob},
-  date    = {2026-11-05},
-  urldate = {2026-11-05},
-  url     = {https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 5 November 2026: First published.

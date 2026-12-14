@@ -1,16 +1,21 @@
 # What Are Embeddings?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-are-embeddings/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-23 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-23
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: An embedding is a list of numbers that represents a piece of text, an image or another item, placed so that similar items sit close together. Embeddings power semantic search, recommendations, deduplication and retrieval for AI assistants. They measure similarity, not truth, and no single embedding model is best at every task.
+> Summary: Embeddings turn text or other data into lists of numbers, so similar meanings sit close together. How they power AI search, matching and RAG, and their limits.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 An embedding is a list of numbers that represents a piece of text, an image or another item, arranged so that items with similar meaning sit close together. Comparing those numbers lets software find related content without matching exact words. Embeddings power semantic search, recommendations and retrieval for AI assistants. They measure similarity, not truth, and the right model depends on the task.
 
+</section>
 
 ## What embeddings mean
 
@@ -21,7 +26,7 @@ The model is trained so that position carries meaning. Google's machine learning
 The same course makes a point that matters for buyers: embeddings reflect the task they were trained for. Cereal and breakfast sausage might sit close together in a model organized by time of day and far apart in one organized by vegetarian or not.
 
 | Embeddings are | Embeddings are not |
-| --- | --- |
+|---|---|
 | Numeric representations of meaning | A summary a person can read |
 | A way to measure similarity between items | A check on whether content is true |
 | Produced by a separate, usually cheap, model | The language model that writes answers |
@@ -45,7 +50,7 @@ In **lowob**'s model of the enterprise brain, embeddings sit in the wiring stage
 ## How to evaluate embeddings, and common mistakes
 
 | Check | Why it matters |
-| --- | --- |
+|---|---|
 | Test on your own queries | Public rankings average many tasks that may not match yours |
 | Check language coverage | Performance varies by language and domain vocabulary |
 | Decide chunk size | Whole documents blur meaning; very short passages lose context |
@@ -56,7 +61,7 @@ The MTEB benchmark, published in October 2022 by Muennighoff and colleagues, tes
 
 The most common mistake is treating similarity as relevance. Two contracts can be close in embedding space and differ on the one clause that matters. A second is ignoring security. OWASP's 2025 Top 10 for LLM applications lists vector and embedding weaknesses as a risk category of their own. An assistant that retrieves from a shared store can surface content a user should not see. Apply the same permissions to the vector store as to the source documents.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Embeddings measure closeness of meaning.** They let software find related content without exact words.
 - **They are task-specific.** Test on your own queries before choosing a model.
@@ -88,11 +93,15 @@ They can. OWASP lists vector and embedding weaknesses among its 2025 LLM risks. 
 - [Muennighoff et al., MTEB: Massive Text Embedding Benchmark](https://arxiv.org/abs/2210.07316v3), October 2022, revised March 2023. Academic benchmark; model rankings have since changed.
 - [OWASP, Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/), November 2024. Community security project.
 
+## Changelog
+
+- Aug 23, 2026: First published.
+
 ## Related research
 
 - [What Is a Vector Database?](https://lowob.com/research/what-is-a-vector-database/)
 - [What Is Retrieval-Augmented Generation (RAG)?](https://lowob.com/research/what-is-retrieval-augmented-generation/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
 - [What Is a Customer Data Platform?](https://lowob.com/research/what-is-a-customer-data-platform/)
 
@@ -100,4 +109,6 @@ They can. OWASP lists vector and embedding weaknesses among its 2025 LLM risks. 
 
 Write down 30 questions your team asks of past proposals or case studies, each with the document that should answer it. Use that list to test any search or assistant before you buy.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # Running a Growth Experiment When Attribution Is Incomplete
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 8 November 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-08
+Function: Growth
 
+> Summary: You can test extra ad spend without perfect tracking. Compare a test area with a similar control and agree the result that justifies the money first.
+
+<section id="answer">
+
+**In short:** You can run a useful growth test without complete attribution. Pick a stable business outcome, design a fair comparison and agree how much uncertainty the next budget decision can live with.
+
+</section>
 
 When attribution reports disagree, stop asking them for an answer they can't give. Find one outcome both sides of the test can see, and agree in advance what difference would make the next spend worthwhile.
-
-**IN SHORT:** You can run a useful growth test without complete attribution. Pick a stable business outcome, design a fair comparison and agree how much uncertainty the next budget decision can live with.
 
 **If you already know this:** equal counts before the test are only a first check. Look at several earlier periods, and at whether audiences cross the boundary, before you trust the comparison.
 
@@ -21,9 +30,9 @@ Decide whether you're testing media spend or a change after the click. If the on
 |---|---:|---:|---:|
 | Higher-spend territory | 50 | 62 | +12 |
 | Comparison territory | 50 | 56 | +6 |
-| Difference in changes | | | +6 |
+| Difference in changes | |  | +6 |
 
-![The test territory rose from 50 to 62 qualified inquiries and the comparison rose from 50 to 56. The illustrative difference is six, at $150 per estimated incremental inquiry.](/assets/research/dec26/running-a-growth-experiment-when-attribution-is-incomplete-1.svg)
+![The test territory rose from 50 to 62 qualified inquiries and the comparison rose from 50 to 56. The illustrative difference is six, at $150 per estimated incremental inquiry.](https://lowob.com/assets/research/dec26/running-a-growth-experiment-when-attribution-is-incomplete-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Finance should see three practical branches. A strong result from a credible des
 
 Platform and page reports are useful for delivery and diagnosis. The booking system tracks the agreed outcome. The experiment tells you whether changing the policy changed that outcome. Keep those jobs separate, so an argument about which source gets credit doesn't make you throw away results you can verify. Record anything else that changed, any surprises in lead quality and what each branch did with the money.
 
-## What we'd do
+## What **lowob** would do
 
-We'd run the test on one business outcome both teams can see, because a test built on platform credit will start an argument instead of settling one.
+**lowob** would run the test on one business outcome both teams can see, because a test built on platform credit will start an argument instead of settling one.
 
 1. **Define a qualified inquiry before anything changes** and keep the deduplication rule fixed.
 2. **Pick a comparison area** that has moved in step with the test area in earlier periods.
@@ -62,12 +71,25 @@ Long enough to cover the time it normally takes an inquiry to qualify, plus a fe
 
 Write it down with the date and the area it touched. If it hits one area harder than the other, report the result with that caveat or run the test again.
 
+## Sources and notes
+
+- [Meridian GeoX design methodology](https://developers.google.com/meridian/geox/design-methodology)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 8, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
 - [When a Brand Should Pay for Search and When It Should Not](https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/)
 - [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
+- [What Is Marketing Mix Modeling (MMM)?](https://lowob.com/research/what-is-marketing-mix-modeling/)
+- [Post-Purchase Surveys vs Attribution Reports: How to Use Both](https://lowob.com/research/post-purchase-survey-attribution/)
+- [What Is Marketing Mix Modeling (MMM)?](https://lowob.com/research/what-is-marketing-mix-modeling/)
+- [Post-Purchase Surveys vs Attribution Reports: How to Use Both](https://lowob.com/research/post-purchase-survey-attribution/)
 
 ## Next move
 
@@ -75,34 +97,4 @@ Set the number of additional outcomes that would justify the spend while you can
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-015)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Meridian GeoX design methodology](https://developers.google.com/meridian/geox/design-methodology)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Running a Growth Experiment When Attribution Is Incomplete. **lowob** RESEARCH. Published 8 November 2026. https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/
-
-```bibtex
-@online{lowob2026runningagrowthexperimentwhenattributioni,
-  author  = {Wells, Chris},
-  title   = {Running a Growth Experiment When Attribution Is Incomplete},
-  organization = {lowob},
-  date    = {2026-11-08},
-  urldate = {2026-11-08},
-  url     = {https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 8 November 2026: First published.

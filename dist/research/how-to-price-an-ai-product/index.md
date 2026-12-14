@@ -7,11 +7,11 @@ Published: 2026-11-16
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: Most AI products charge a seat with a meter attached. In lowob's index of 26 AI products, recounted December 13, 2026, 11 charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone. ICONIQ's 2026 survey found 42% of AI builders use consumption pricing as one of an average 1.7 models; Kyle Poyar's poll of 230 companies found 37% on hybrid pricing. To price an AI product, measure cost per finished task, choose a billing unit, set a margin floor near 50% and test on new customers.
+> Summary: AI pricing in 2027: 11 of 26 tracked AI products charge a seat plus a meter. See what seats, usage, credits and outcomes cost, then how to price your own.
 
 <section id="answer">
 
-**Most AI products are priced as a seat with a meter attached. In the 26-product [AI Pricing Index](/research/ai-pricing-index/), recounted on December 13, 2026, 11 products charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone. To price your own AI product, measure what one finished task costs to serve, pick the unit your buyer already counts, set a margin floor, and test the price on new customers first.**
+**Most AI products are priced as a seat with a meter attached. In the 26-product [AI Pricing Index](https://lowob.com/research/ai-pricing-index/), recounted on December 13, 2026, 11 products charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone. To price your own AI product, measure what one finished task costs to serve, pick the unit your buyer already counts, set a margin floor, and test the price on new customers first.**
 
 </section>
 
@@ -19,11 +19,13 @@ Function: Revenue
 
 This page covers how AI software is priced and how to price it. Software that uses AI to set prices for other goods is a different subject and isn't covered here.
 
+How do other AI products charge? The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) tracks 26 of them, including where the meter price is missing.
+
 ## Key facts
 
 | Fact | Detail |
 |---|---|
-| Most common model in the index | Seat plus a meter: 11 of 26 products, 42.3% ([AI Pricing Index](/research/ai-pricing-index/), Q1 2027, recounted December 13, 2026) |
+| Most common model in the index | Seat plus a meter: 11 of 26 products, 42.3% ([AI Pricing Index](https://lowob.com/research/ai-pricing-index/), Q1 2027, recounted December 13, 2026) |
 | Seat only | 3 of 26; another 4 publish no price (same source) |
 | Consumption pricing | Used by 42% of surveyed AI builders as one of an average 1.7 models, up from 35% six months earlier ([ICONIQ](https://www.iconiq.com/growth/insights/state-of-ai-2026), July 2026) |
 | Hybrid pricing | 37% of 230 B2B software and AI companies, up from 25% twelve months earlier ([Kyle Poyar](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), May 2026; newsletter sponsored by Metronome) |
@@ -44,10 +46,11 @@ This page covers how AI software is priced and how to price it. Software that us
 
 Mostly as a seat with a meter on top. That's the finding from the one dataset on this site that counts products one by one, and the 2026 surveys agree on the direction even though they measure different things.
 
-**lowob** tracks 26 AI products in its [AI Pricing Index](/research/ai-pricing-index/). The first edition came out on December 9, 2026, and the model labels in its [data file](https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv) were recounted for this page on December 13.
+**lowob** tracks 26 AI products in its [AI Pricing Index](https://lowob.com/research/ai-pricing-index/). The first edition came out on December 9, 2026, and the model labels in its [data file](https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv) were recounted for this page on December 13.
 
-![Seat plus a meter is the most common model: 11 of 26 products. Bar chart of the 26 indexed AI products by pricing model: seat plus a meter 11, tiered plan 5, no public price 4, seat only 3, credits, usage and outcome 1 each.](/assets/research/batch-b/how-to-price-an-ai-product-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** AI Pricing Index data file, Q1 2027, recounted Dec 13, 2026. The index counts 26 products the site chose to track and does not measure the market*
+![Seat plus a meter is the most common model: 11 of 26 products. Bar chart of the 26 indexed AI products by pricing model: seat plus a meter 11, tiered plan 5, no public price 4, seat only 3, credits, usage and outcome 1 each.](https://lowob.com/assets/research/batch-b/how-to-price-an-ai-product-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** AI Pricing Index data file, Q1 2027, recounted Dec 13, 2026. The index counts 26 products the site chose to track and does not measure the market* [Link to this chart](#figure-1)
 
 | Pricing model | Products | Share of 26 | Examples from the index |
 |---|---|---|---|
@@ -59,7 +62,7 @@ Mostly as a seat with a meter on top. That's the finding from the one dataset on
 | Usage only | 1 | 3.8% | AiSDR |
 | Outcome only | 1 | 3.8% | Fin AI Agent |
 
-Add the rows up and 19 of the 26 meter something. Only 3 sell a plain seat. The same file marks 12 products as publishing their price in full, 10 in part and 4 as publishing none. One caution on the index itself: a few price cells have aged since December 9 (it still shows the Salesforce add-on at $125, for one). The model labels counted here aren't affected.
+Add the rows up and 19 of the 26 meter something. Only 3 sell a plain seat. The same file marks 12 products as publishing their price in full, 10 in part and 4 as publishing none. One caution on the index itself: a few price cells have aged since December 9. The model labels counted here aren't affected.
 
 Twenty-six hand-picked products can't stand in for a market. Two named surveys and one pricing-page study fill in the wider picture, and each needs its sample read before its headline.
 
@@ -69,7 +72,7 @@ Twenty-six hand-picked products can't stand in for a market. Two named surveys a
 | [Kyle Poyar, Growth Unhinged](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), May 13, 2026 | Poll of 230 B2B software and AI companies, fielded April to May 2026. The newsletter is sponsored by Metronome, a billing vendor now owned by Stripe | 37% run hybrid pricing, up from 25% twelve months earlier. 29% use AI credits and 33% more plan to within 6 to 12 months. 29% let customers choose between models, up from 21% |
 | [Bain & Company](https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/), August 10, 2026 | Bain's analysis of publicly available pricing across about 200 B2B SaaS companies, June 2026. Not a survey | About one in five AI-native software companies still relies mostly on per-seat licensing, often with usage entitlements. About four in five vendors introducing AI pricing choose capacity models |
 
-Read the 42% carefully. It is the share of ICONIQ's respondents who use consumption pricing as one of their models. With 1.7 models per company the shares overlap, so they don't add to 100, and ICONIQ publishes no seat share to set beside it. The site's [AI pricing statistics page](/research/ai-pricing-statistics-2026/) carries the same figure and the same caveat applies there. These four sources count different populations, so don't average them.
+Read the 42% carefully. It is the share of ICONIQ's respondents who use consumption pricing as one of their models. With 1.7 models per company the shares overlap, so they don't add to 100, and ICONIQ publishes no seat share to set beside it. The site's [AI pricing statistics page](https://lowob.com/research/ai-pricing-statistics-2026/) carries the same figure and the same caveat applies there. These four sources count different populations, so don't average them.
 
 Bain adds the detail that matters most to a buyer. Much of what gets called usage pricing is prepaid **capacity**: the customer commits to a fixed amount, and unused capacity is neither rolled over nor refunded. In Bain's words, "Capacity, rather than consumption, is emerging as the preferred model."
 
@@ -94,7 +97,7 @@ Two things in that table are easy to miss. Per-conversation pricing looks like o
 
 On naming: Salesforce's September 10, 2026 release calls the company "Fin, formerly Intercom" and states no purchase price. Fin's pricing page is still branded Intercom, at intercom.com, and that page is where the $0.99 figure was read on December 13.
 
-Seat prices themselves have converged. A standard workplace assistant seat lists at $20 to $30 per user a month at Anthropic, OpenAI, Notion, Microsoft and xAI, and three of those vendors sell a premium seat at $100. The full list, with limits, is in [Seat-Based Pricing: How It Works and Where AI Breaks It](/research/what-is-seat-based-pricing-for-ai/). For how credits burn and what one costs, see [AI credits explained](/research/ai-credits-explained/). Longer treatments of the other models: [usage-based](/research/what-is-usage-based-pricing-for-ai/), [outcome-based](/research/what-is-outcome-based-pricing-for-ai/) and [hybrid](/research/what-is-hybrid-pricing-for-ai/).
+Seat prices themselves have converged. A standard workplace assistant seat lists at $20 to $30 per user a month at Anthropic, OpenAI, Notion, Microsoft and xAI, and three of those vendors sell a premium seat at $100. The full list, with limits, is in [Seat-Based Pricing: How It Works and Where AI Breaks It](https://lowob.com/research/what-is-seat-based-pricing-for-ai/). For how credits burn and what one costs, see [AI credits explained](https://lowob.com/research/ai-credits-explained/). Longer treatments of the other models: [usage-based](https://lowob.com/research/what-is-usage-based-pricing-for-ai/), [outcome-based](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) and [hybrid](https://lowob.com/research/what-is-hybrid-pricing-for-ai/).
 
 ## What does it cost to serve one AI task?
 
@@ -113,8 +116,9 @@ Here is that proxy as a worked example. It is illustrative: the task size is an 
 | Opus 5.5 ($4 in, $20 out) | 0.02 x $4 + 0.002 x $20 = $0.08 + $0.04 | $0.12 |
 | Fable 5.2 ($8 in, $40 out) | 0.02 x $8 + 0.002 x $40 = $0.16 + $0.08 | $0.24 |
 
-![The top model tier costs 80 times the low tier for one task. Illustrative bar chart of the cost of one 20,000-token-in, 2,000-token-out call at Anthropic API list prices: Haiku 5.5 $0.003, Sonnet 5.5 $0.06, Fable 5.2 $0.24.](/assets/research/batch-b/how-to-price-an-ai-product-2.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic list prices checked Dec 12, 2026; **lowob** worked example. List price is a proxy for cost to serve, which no vendor publishes*
+![The top model tier costs 80 times the low tier for one task. Illustrative bar chart of the cost of one 20,000-token-in, 2,000-token-out call at Anthropic API list prices: Haiku 5.5 $0.003, Sonnet 5.5 $0.06, Fable 5.2 $0.24.](https://lowob.com/assets/research/batch-b/how-to-price-an-ai-product-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic list prices checked Dec 12, 2026; **lowob** worked example. List price is a proxy for cost to serve, which no vendor publishes* [Link to this chart](#figure-2)
 
 The top tier costs 80 times the low tier for the same task ($0.24 / $0.003). OpenAI's list prices, checked the same day, give the same range: $0.003 on GPT-6 Luna, $0.03 on GPT-6.1 Terra, $0.06 on GPT-6.2 Sol and $0.24 on GPT-6.3 Astra. Model choice is the first pricing decision, made before anyone opens a spreadsheet.
 
@@ -156,13 +160,13 @@ Whatever you pick, write it as one sentence a buyer can repeat:
 - **Platform fee plus credits.** "$X a month, plus credits at $Z per thousand."
 - **Platform fee plus outcome fee.** "$X a month, plus $Z per resolved conversation."
 
-**lowob**'s view is that the tree doesn't apply to a developer API, where a seat only gets in the way. Anthropic and OpenAI both publish per-token price lists for theirs. The buyer's side of the same choice is in [flat seat vs consumption pricing](/research/seat-vs-consumption-pricing-budget-predictability/), and the longer seller's guide is [seats, usage or outcomes](/research/seats-usage-or-outcomes/).
+**lowob**'s view is that the tree doesn't apply to a developer API, where a seat only gets in the way. Anthropic and OpenAI both publish per-token price lists for theirs. The buyer's side of the same choice is in [flat seat vs consumption pricing](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/), and the longer seller's guide is [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/).
 
 ## What gross margin should an AI product target?
 
 About 50% is where the published targets sit, and a price is sound when your heaviest users still clear the floor you set. **Gross margin** is revenue minus the cost of serving it, divided by revenue.
 
-Two sources give numbers. ICONIQ's respondents report an average AI product gross margin of 45% in 2025 and project 53% for 2026 and 59% for 2027. Those are self-reported averages and forecasts, and ICONIQ's own disclaimer says its figures are for illustration. Poyar's poll found a median target of about 50%, with 12% of companies aiming for 80% or more and a similar number aiming for 20% or lower. No primary source for a traditional software margin was read for this page, so no SaaS comparison figure appears here. The background is in [AI gross margin explained](/research/ai-gross-margin-explained/).
+Two sources give numbers. ICONIQ's respondents report an average AI product gross margin of 45% in 2025 and project 53% for 2026 and 59% for 2027. Those are self-reported averages and forecasts, and ICONIQ's own disclaimer says its figures are for illustration. Poyar's poll found a median target of about 50%, with 12% of companies aiming for 80% or more and a similar number aiming for 20% or lower. No primary source for a traditional software margin was read for this page, so no SaaS comparison figure appears here. The background is in [AI gross margin explained](https://lowob.com/research/ai-gross-margin-explained/).
 
 Benchmarks tell you less than your own usage curve does. Take the memo product at $0.50 a memo and price it three ways. Every number below is illustrative and comes from no real company.
 
@@ -182,8 +186,9 @@ Benchmarks tell you less than your own usage curve does. Take the memo product a
 | 200 | $100 | (50 - 100) / 50 = -100% | $190 | (190 - 100) / 190 = 47.4% | 50% |
 | 400 | $200 | -300% | $390 | (390 - 200) / 390 = 48.7% | 50% |
 
-![A flat seat's margin hits zero at 100 memos a month. Illustrative line chart of margin per user from 10 to 200 memos: the seat falls from 90% to minus 100%, the hybrid dips to 37.5% at 50 memos then nears 50%, usage stays at 50%.](/assets/research/batch-b/how-to-price-an-ai-product-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example; illustrative inputs from no real company*
+![A flat seat's margin hits zero at 100 memos a month. Illustrative line chart of margin per user from 10 to 200 memos: the seat falls from 90% to minus 100%, the hybrid dips to 37.5% at 50 memos then nears 50%, usage stays at 50%.](https://lowob.com/assets/research/batch-b/how-to-price-an-ai-product-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example; illustrative inputs from no real company* [Link to this chart](#figure-3)
 
 The seat breaks even at 100 memos ($50 / $0.50) and loses money on every user past that. The hybrid's worst point is the edge of its allowance, 37.5% at 50 memos, and it climbs toward 50% as usage grows. Usage pricing holds 50% at any volume and gives up the 90% a seat earns on light users.
 
@@ -197,7 +202,7 @@ Set it between your cost floor and what the buyer's next best alternative costs,
 
 **Floor = cost per task / (1 - margin floor).** At $0.50 a task and a 50% floor, that's $0.50 / 0.5 = $1.00.
 
-The ceiling is whatever the buyer would pay without you. In support, public prices give you a band to check against. One AI-resolved conversation lists at $0.50 at HubSpot (50 credits at $0.010), $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). A human-handled ticket costs about $9 in the worked example on [per-resolution vs per-seat support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/), which divides a $4,500 loaded monthly agent cost by 500 tickets. Those inputs are that page's assumptions, so swap in your own. Even so, the gap between $2 and $9 shows how far below the human alternative today's outcome prices sit.
+The ceiling is whatever the buyer would pay without you. In support, public prices give you a band to check against. One AI-resolved conversation lists at $0.50 at HubSpot (50 credits at $0.010), $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). A human-handled ticket costs about $9 in the worked example on [per-resolution vs per-seat support pricing](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/), which divides a $4,500 loaded monthly agent cost by 500 tickets. Those inputs are that page's assumptions, so swap in your own. Even so, the gap between $2 and $9 shows how far below the human alternative today's outcome prices sit.
 
 Sellers lean on cost more than on value. In Poyar's poll, 54% of respondents rank internal costs and margins as the single most important factor in AI pricing decisions, and 36% rank market or competitor pricing first. He also found 70% say AI spend comes out of the customer's technology or software budget, so your price usually competes with other software lines before it competes with headcount.
 
@@ -212,7 +217,7 @@ Charge separately when the AI does work a customer would otherwise pay a person 
 | Microsoft | Copilot Chat, at no additional cost with eligible Microsoft 365 plans | Microsoft 365 Copilot at $30 per user a month (enterprise) or $21 list (Business add-on), paid yearly. Microsoft's page, read December 13, 2026, showed the Business add-on at $18 for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026; outside that window, and from year two, the list price is $21 | Dec 13; the enterprise page read was a stored copy dated Sep 23, 2026 |
 | Google | Gemini, bundled into Workspace Business Standard at $14 list ($7 introductory from November 10, 2026 to February 10, 2027) | An "AI Expanded Access" add-on with no price on the page | Dec 13, from a stored copy dated Oct 27, 2026; re-check before relying on it |
 | Notion | AI inside the $20 Business seat, with 1,500 Standard and 500 Select credits per seat a month | Extra credits, price not shown. The $10 Plus plan gets a trial only | Dec 13 |
-| GitHub | Seat prices unchanged; since June 1, 2026 each seat's included usage is a metered pool of AI Credits | Credits beyond the pool at $0.01 each | Dec 13 |
+| GitHub | Seat prices unchanged; since June 1, 2026 each seat's included usage is a metered pool of AI Credits | Business and Enterprise credits beyond the pool at $0.01 each (no rate published for individual plans) | Dec 13 |
 
 Sources: [Microsoft 365 Copilot enterprise pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise), [Microsoft Copilot Business pricing](https://www.microsoft.com/en-us/copilot/pricing/business), [Google Workspace pricing](https://workspace.google.com/pricing), [Notion pricing](https://www.notion.com/pricing), [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans).
 
@@ -229,9 +234,9 @@ This is method. No outside data sits behind it, and the example targets are plac
 - Win rate, time to close, first-90-day usage and margin tracked by account.
 - A stop rule and a review date, written down before the first quote goes out.
 
-Run the candidate price through 90 days of real task counts per account before any customer sees it. The free [AI pricing calculator](/research/ai-pricing-calculator/) compares seat, usage, hybrid and outcome pricing from your cost per task, and [pricing experiments in B2B](/research/pricing-experiments-in-b2b/) covers test designs. If the price needs credits, commits or metering to work, check what your billing system can do first. The options are compared in [Usage-Based Billing Platforms Compared for AI Products](/research/usage-based-billing-platforms/).
+Run the candidate price through 90 days of real task counts per account before any customer sees it. The free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) compares seat, usage, hybrid and outcome pricing from your cost per task, and [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers test designs. If the price needs credits, commits or metering to work, check what your billing system can do first. The options are compared in [Usage-Based Billing Platforms Compared for AI Products](https://lowob.com/research/usage-based-billing-platforms/).
 
-## What we'd do
+## What **lowob** would do
 
 1. This week, calculate cost per finished task for your top three use cases, with human review time in it.
 2. Pull 90 days of usage per account and find what your top 10% of users cost to serve.
@@ -239,61 +244,80 @@ Run the candidate price through 90 days of real task counts per account before a
 4. Rebuild the margin table with your own numbers for light, typical and heavy users, and find the usage level where each option drops under your floor.
 5. Launch to new customers only, with a stop rule and a review date.
 
+Test a price before you publish it with the free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/). It compares seat, usage, hybrid and outcome pricing from your cost per task. [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
 ### What is AI pricing?
+
 How vendors charge for software that runs on AI models. The main units are seats (per user), usage (tokens or runs), credits (a vendor's own unit) and outcomes (a finished result). Most products combine a seat with one of the others.
 
 ### How are AI products priced today?
+
 Mostly as a seat plus a meter. In the 26-product AI Pricing Index, recounted December 13, 2026, 11 charge a seat plus credits, usage or outcomes, 5 sell tiered plans, 4 publish no price and 3 charge a seat alone.
 
 ### How much does AI cost per user?
+
 A standard workplace assistant seat lists at $20 to $30 per user a month at Anthropic, OpenAI, Notion, Microsoft and xAI, as checked on December 12 and 13, 2026. Premium seats at Anthropic, OpenAI and xAI list at $100. Most of those seats carry usage limits or a credit pool.
 
 ### Is usage-based pricing the most common AI pricing model?
+
 No source read for this page says so. ICONIQ found 42% of surveyed AI builders use consumption pricing as one of an average 1.7 models, and says subscription or platform pricing remains the most common. Bain's review of about 200 price pages found most vendors adding AI pricing sell prepaid capacity.
 
 ### How do you price an AI product?
+
 Measure what one finished task costs to serve, pick a billing unit that grows with the customer's value, set the price between your cost floor and the buyer's next best alternative, check margin on your heaviest users, then test on new customers with a written stop rule.
 
 ### What is a good gross margin for an AI product?
+
 Published targets sit near 50%. ICONIQ's respondents report an average of 45% in 2025 and project 53% for 2026. Kyle Poyar's 2026 poll found a median target of about 50%. Both are self-reported.
 
 ### How do I calculate the cost of one AI task?
+
 Add model tokens with retries, retrieval and tool calls, infrastructure and human review time, then divide by tasks finished. At API list prices a 20,000-token-in, 2,000-token-out call runs from $0.003 to $0.24 depending on the model.
 
 ### What does outcome-based AI pricing cost?
+
 Public prices for one resolved support conversation run from $0.50 at HubSpot to $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). Salesforce charges $2 per conversation whether or not it's resolved.
 
 ### Should AI features be priced separately or included?
+
 Charge separately when the AI replaces paid work and its cost varies by customer. Include it when it keeps the core product competitive. Microsoft, Google, Notion and GitHub all include a base level of AI and meter or sell the heavier use.
 
 ### Will falling model prices fix AI margins?
+
 Not by themselves. Two-thirds of ICONIQ's respondents report better per-query economics, but a task that takes 10 model calls costs 10 times one call. Model your margin at today's costs and treat price cuts as upside.
+
+In this series · AI pricing
+
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
+- [Seat-Based Pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) Seat-based
+- [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) Outcome-based
+- [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
+- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/) Teardown of 20 companies
 
 ## Next move
 
 Work out your cost per finished task this week and write your price as one sentence. If the sentence needs a second clause to explain the meter, the packaging needs another pass.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r04) for a one-hour look at your pricing, margins and packaging, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r04) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r04)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r04).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r04)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r04) for a one-hour look at your pricing, margins and packaging, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r04) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [AI Pricing Index, Q1 2027: how 26 AI products charge](/research/ai-pricing-index/)
-- [AI pricing 2027: seats, usage, credits and outcomes](/research/ai-pricing-2027/)
-- [AI pricing statistics for 2027 planning](/research/ai-pricing-statistics-2026/)
-- [Seat-Based Pricing: How It Works and Where AI Breaks It](/research/what-is-seat-based-pricing-for-ai/)
-- [Usage-Based Billing Platforms Compared for AI Products](/research/usage-based-billing-platforms/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](/research/ai-credits-explained/)
-- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](/research/seat-vs-consumption-pricing-budget-predictability/)
-- [AI gross margin explained](/research/ai-gross-margin-explained/)
-- [AI pricing calculator](/research/ai-pricing-calculator/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r04).
 
 ## Sources
 
-- [**lowob** AI Pricing Index, Q1 2027](/research/ai-pricing-index/) and its [data file](https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv), recounted December 13, 2026
+- [**lowob** AI Pricing Index, Q1 2027](https://lowob.com/research/ai-pricing-index/) and its [data file](https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv), recounted December 13, 2026
 - [ICONIQ: 2026 State of AI Report, The Builder's Economy (July 2026)](https://www.iconiq.com/growth/insights/state-of-ai-2026)
 - [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026)](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
 - [Bain & Company: AI Pricing: A Reality Check on Effort, Usage and Outcomes (August 10, 2026)](https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/)
@@ -312,10 +336,23 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Google Workspace pricing (stored copy dated October 27, 2026)](https://workspace.google.com/pricing)
 - [Notion: Pricing](https://www.notion.com/pricing)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
+- December 13, 2026: GitHub Copilot: the $0.01 per credit overage rate is labeled as Business and Enterprise only, as GitHub's plans page states.
 - December 13, 2026: Rebuilt around how AI products are priced today. Added the 26-product index recount, a survey table with samples and sponsors, a cost-per-task example at API list prices, a pure-usage line in the margin example and three charts. Salesforce add-on corrected from $125 to $150 and "Agentforce 1 Editions" to Max Edition. Removed a Microsoft monthly-billing price, a Google price comparison from January 2025 and a vendor review of 50 pricing models, none of which could be confirmed on December 13. Removed the reported price and signing date of the Fin acquisition; the completion date and the name come from Salesforce's own release. Survey table now describes each source's sample as the source does; the developer-API line is labeled as **lowob**'s view; the Microsoft offer note is worded to stay correct after December 31, 2026.
 - November 28, 2026: Added a decision tree, a gross-margin worked example, a pricing-page table and survey figures on pricing-model mix.
 - November 16, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI Pricing Index, Q1 2027: how 26 AI products charge](https://lowob.com/research/ai-pricing-index/)
+- [AI pricing 2027: seats, usage, credits and outcomes](https://lowob.com/research/ai-pricing-2027/)
+- [AI pricing statistics for 2027 planning](https://lowob.com/research/ai-pricing-statistics-2026/)
+- [Seat-Based Pricing: How It Works and Where AI Breaks It](https://lowob.com/research/what-is-seat-based-pricing-for-ai/)
+- [Usage-Based Billing Platforms Compared for AI Products](https://lowob.com/research/usage-based-billing-platforms/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
+- [AI gross margin explained](https://lowob.com/research/ai-gross-margin-explained/)
+- [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/)

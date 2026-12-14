@@ -4,14 +4,14 @@ Source: https://lowob.com/research/seasonal-shipping-promise-audit/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: Check every delivery promise in seasonal ads against handling time, carrier transit and cutoff by destination. A worked table and the switch-date rule.
 
 <section id="answer">
 
-**Audit seasonal shipping promises by adding handling time to carrier transit for each product and destination, then building in a buffer and the order cutoff.** Check what the page, cart, checkout and ad platform each say, and set the date you'll switch time-sensitive creative off, not just the order deadline.
+**Audit seasonal shipping promises by adding handling time to carrier transit for each product and destination, then building in a buffer and the order cutoff.** Check what the page, cart, checkout and ad platform each say, and set the date you'll switch time-sensitive creative off, as well as the order deadline.
 
 </section>
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Ready-to-ship example | 1 business day handling plus 2 to 3 days transit |
 | Personalized example | 4 business days handling plus 2 to 3 days transit |
 | Test checkouts | Two target postal codes and one outside the main area |
 | Key date | When time-sensitive creative switches off |
 | Share rules with | Customer support and the media buyer |
-
-
-![Key facts: Ready-to-ship example: 1 business day handling plus 2 to 3 days transit; Personalized example: 4 business days handling plus 2 to 3 days transit; Test checkouts: Two target postal codes and one outside the main area](https://lowob.com/assets/research/batch-3/seasonal-shipping-promise-audit.svg)
 
 ## How do you make sure delivery promises in ads are true?
 
@@ -54,7 +51,7 @@ In an illustrative promotion, a two-day warehouse delay plus three-day transport
 
 Make the dispatch cutoff, override owner and page update part of the launch checklist. Stop the affected promise when the business can no longer meet it.
 
-## What we'd do
+## What **lowob** would do
 
 1. List each product's handling time and each destination's carrier transit time.
 2. Add a buffer and the order cutoff, and write the latest safe order date per row.
@@ -64,16 +61,20 @@ Make the dispatch cutoff, override owner and page update part of the launch chec
 
 ## Common questions
 
-**How do I set a holiday shipping cutoff?**
+### How do I set a holiday shipping cutoff?
+
 Add handling time to carrier transit for each product and destination, add a buffer for peak delays, and count back from the delivery date.
 
-**What should ads say after the shipping cutoff passes?**
+### What should ads say after the shipping cutoff passes?
+
 Remove arrival promises. Switch to an in-stock alternative with a verified window, or a reason to buy that isn't tied to a date.
 
-**Do personalized products need different cutoffs?**
+### Do personalized products need different cutoffs?
+
 Yes. Longer handling means an earlier cutoff and a distinct message.
 
-**Who should know the shipping rules?**
+### Who should know the shipping rules?
+
 Media, merchandising, fulfillment and customer support should all work from the same table.
 
 ## Next move
@@ -82,9 +83,19 @@ Build the handling-plus-transit table for your two best gift products this week,
 
 Related: [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 - [Google Merchant Center delivery attributes](https://support.google.com/merchants/answer/6324484)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

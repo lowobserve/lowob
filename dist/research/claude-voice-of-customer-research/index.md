@@ -1,19 +1,29 @@
 # Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.
 
 Source: https://lowob.com/research/claude-voice-of-customer-research/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-29 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-29
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: The strongest messaging is recovered from the market, not invented in a workshop, and the evidence sits scattered across calls, tickets, reviews and lost-deal notes. Claude can read that material at scale if the method is disciplined: structured extraction with quoted excerpts first, clustering by buying situation, a disagreement report against internal copy, and a monthly refresh. Research on AI coding shows why quotes matter: models match humans on explicit themes and fall short on interpretive ones.
+> Summary: A method for voice-of-customer research with Claude: extract before summarizing, quote every finding, cluster by buying situation, compare with your copy.
+
+<section id="answer">
 
 Most companies write messaging from the inside out, and sales then discovers that buyers use different language for the problem. The strongest messaging is recovered from the market. Claude is useful as a qualitative research layer across calls, tickets, reviews and lost-deal notes, provided the team uses a disciplined method: extract fields with quoted excerpts before summarizing, cluster by buying situation, and compare customer language with the company's own. A 2024 study found GPT-4 matched human coders on explicit themes but fell short on interpretive ones, which is why every finding needs its quote.
+
+</section>
+
+![Steps: Extract before summarizing. Ten fields per conversation, each with a quote and a source.; Trust explicit, check interpretive. Models match humans on what was said.; Cluster by situation. Triggers explain buying speed better than firmographics.; Run the disagreement report monthly. Your copy against their words, with both sides quoted.](https://lowob.com/assets/research/visuals/claude-voice-of-customer-research-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Most companies write messaging from the inside out. The product team describes what was built. The founder explains the vision. Marketing turns those descriptions into benefits. Sales then discovers that buyers use completely different language for the problem.
 
 The strongest messaging is rarely invented in a workshop. It is recovered from the market. Customers explain what was happening before they searched for a solution, what triggered urgency, what alternatives they tried, what made them skeptical and what outcome finally mattered. The difficulty is that this evidence is scattered across call transcripts, emails, support tickets, community channels, reviews, CRM notes and private conversations.
 
-Claude is particularly useful as a qualitative research layer across that material, provided the team uses a disciplined method rather than asking for a generic summary. Our piece on [positioning vs messaging vs branding](https://lowob.com/research/positioning-vs-messaging-vs-branding/) covers which of the three this work fixes.
+Claude is particularly useful as a qualitative research layer across that material, provided the team uses a disciplined method rather than asking for a generic summary. The **lowob** piece on [positioning vs messaging vs branding](https://lowob.com/research/positioning-vs-messaging-vs-branding/) covers which of the three this work fixes.
 
 ## Build the evidence set
 
@@ -28,14 +38,14 @@ Start with material that records actual customer language:
 
 Remove information the model should not receive, follow the company's data policies, and separate current customers, prospects, churned users and non-buyers. Those groups may describe the same product very differently. If the material comes through connectors, note that Anthropic's documentation says Claude "inherits each person's permissions from the connected service", and that connected services process data under their own terms. The researcher's access sets the boundary of the evidence set, so check it covers what the study needs and nothing it should not.
 
-A Claude Project is a practical container: its knowledge base holds the evidence set and its instructions hold the extraction schema, so every analyst works from the same material and rules. Our explainer on [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) covers how to collect the lost-deal row properly.
+A Claude Project is a practical container: its knowledge base holds the evidence set and its instructions hold the extraction schema, so every analyst works from the same material and rules. The **lowob** explainer on [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) covers how to collect the lost-deal row properly.
 
 ## Do not ask for "key themes" yet
 
 A general theme summary compresses the evidence too early. Begin with structured extraction. For every conversation, ask Claude to record ten fields.
 
 | Field | What to capture |
-| --- | --- |
+|---|---|
 | Situation before | What was happening before they looked for a solution |
 | Trigger | The event that created urgency |
 | Job | What they were trying to get done |
@@ -51,21 +61,21 @@ Require short supporting excerpts and source labels for every field. This allows
 
 The evidence explains why. Elisabeth Kirsten and colleagues compared GPT-3.5 and GPT-4 with human coders on 47 interview transcripts in 2024. On a descriptive coding task, GPT-4 matched the humans' agreement, with a Cohen's kappa of 0.97. On the most interpretive task, the two human coders agreed at 0.63 and GPT-4 reached 0.55 to 0.58. On one task, GPT-3.5 invented 47 codes that were not in the codebook. The study was small and the models are now older, but the shape matches practice: explicit statements extract well, and inferred meaning needs a person.
 
-Anthropic's own prompting guidance points the same way. For long documents it advises asking Claude "to quote relevant parts of the documents first before carrying out its task". Teams building on the API can go further with its Citations feature, which returns the exact passages behind each claim; the documentation says citations "are guaranteed to contain valid pointers to the provided documents". A pointer that resolves still has to be read: it shows where a claim came from, not that the claim is a fair reading.
+Anthropic's own prompting guidance points the same way. For long documents it advises asking Claude "to quote relevant parts of the documents first before carrying out its task". Teams building on the API can go further with its Citations feature, which returns the exact passages behind each claim; the documentation says citations "are guaranteed to contain valid pointers to the provided documents". A pointer that resolves still has to be read: it shows where a claim came from. Whether the claim is a fair reading is a separate check.
 
 > A quote lets a reviewer tell a repeated pattern from a polished inference. Without one, every theme is a guess written well.
 
-## Cluster by buying situation, not demographics
+## Cluster by buying situation. Demographics tell you less.
 
 Teams often segment evidence by company size or industry because those fields are already in the CRM. Those attributes can matter, but they do not necessarily explain behavior. More useful clusters often emerge around the buying situation:
 
 | Buying situation | What it usually changes |
-| --- | --- |
+|---|---|
 | A new executive has been hired | Appetite for change; a short window to act |
 | A product is approaching launch | A fixed deadline and low tolerance for risk |
-| An incumbent vendor failed | Scepticism; proof matters more than vision |
+| An incumbent vendor failed | Skepticism; proof matters more than vision |
 | New regulation changed the risk calculation | Compliance and legal join the buying group |
-| A partnership created unexpected demand | Capacity, not budget, is the constraint |
+| A partnership created unexpected demand | Capacity is the constraint, more than budget |
 | A team is overwhelmed by manual work | Time saved is the outcome that sells |
 | Revenue pressure created a deadline | Speed to value outranks features |
 
@@ -85,7 +95,7 @@ Once the evidence has been reviewed, translate it into five layers.
 
 **Proof.** Match evidence to the buyer's perceived risk.
 
-For example, "AI-powered community intelligence" describes a capability. "See emerging customer complaints across Discord, Reddit and Telegram before they become a launch problem" describes a situation, consequence and outcome a buyer can recognize. Our piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how the architecture sits under a positioning statement.
+For example, "AI-powered community intelligence" describes a capability. "See emerging customer complaints across Discord, Reddit and Telegram before they become a launch problem" describes a situation, consequence and outcome a buyer can recognize. The **lowob** piece on [positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers how the architecture sits under a positioning statement.
 
 ## Create a disagreement report
 
@@ -101,14 +111,14 @@ Each item should cite both sides: the company's sentence and the customers' quot
 
 ## Make voice-of-customer research continuous
 
-Do not conduct this exercise once and declare the positioning complete. Create a monthly workflow in which new calls and community conversations are classified with the same schema, compared with the previous period and reviewed for emerging language. Track which phrases appear in successful deals, which objections are growing and which promised outcomes correlate with retention. Packaging the schema and steps as a Claude Skill keeps the method identical month to month, which is what makes the comparison valid. Our piece [Claude is not your intern](https://lowob.com/research/claude-gtm-operating-system/) shows where this fits in a weekly GTM system.
+Do not conduct this exercise once and declare the positioning complete. Create a monthly workflow in which new calls and community conversations are classified with the same schema, compared with the previous period and reviewed for emerging language. Track which phrases appear in successful deals, which objections are growing and which promised outcomes correlate with retention. Packaging the schema and steps as a Claude Skill keeps the method identical month to month, which is what makes the comparison valid. The **lowob** piece [Claude is not your intern](https://lowob.com/research/claude-gtm-operating-system/) shows where this fits in a weekly GTM system.
 
-The value compounds when the findings update sales enablement, landing pages, product education, content priorities and the questions asked in future calls. Your customers have already written much of your messaging. The job is to listen carefully enough to find it, and exercise enough judgment to know what deserves to become the company's story. Use Claude to increase the surface area of listening, not to replace contact with the market.
+The value compounds when the findings update sales enablement, landing pages, product education, content priorities and the questions asked in future calls. Your customers have already written much of your messaging. The job is to listen carefully enough to find it, and exercise enough judgment to know what deserves to become the company's story. Use Claude to increase the surface area of listening, while keeping direct contact with the market.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Extract before summarizing.** Ten fields per conversation, each with a quote and a source.
-- **Trust explicit, check interpretive.** Models match humans on what was said, not on what it meant.
+- **Trust explicit, check interpretive.** Models match humans on what was said. They fall short on what it meant.
 - **Cluster by situation.** Triggers explain buying speed better than firmographics.
 - **Run the disagreement report monthly.** Your copy against their words, with both sides quoted.
 
@@ -134,21 +144,28 @@ Monthly works for most B2B teams: classify new conversations with the same schem
 
 - [Kirsten et al., Decoding Complexity: Exploring Human-AI Concordance in Qualitative Coding](https://arxiv.org/html/2403.06607v1), March 2024. Preliminary workshop paper; 47 German interview transcripts; GPT-3.5 and GPT-4.
 - [Anthropic, Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct), accessed November 2026. Vendor documentation.
-- [Anthropic, Citations](https://platform.claude.com/docs/en/build-with-claude/citations), accessed November 2026. Vendor API documentation; the guarantee covers pointers to source text, not the accuracy of the claim.
-- [Anthropic, About connectors](https://support.claude.com/en/articles/11176164), help centre article, accessed November 2026. Vendor documentation.
-- [Anthropic, What are projects?](https://support.claude.com/en/articles/9517075), help centre article, accessed November 2026. Vendor documentation.
+- [Anthropic, Citations](https://platform.claude.com/docs/en/build-with-claude/citations), accessed November 2026. Vendor API documentation; the guarantee covers pointers to source text. The accuracy of the claim is yours to check.
+- [Anthropic, About connectors](https://support.claude.com/en/articles/11176164), help center article, accessed November 2026. Vendor documentation.
+- [Anthropic, What are projects?](https://support.claude.com/en/articles/9517075), help center article, accessed November 2026. Vendor documentation.
 - The extraction schema, situation clusters, message architecture and disagreement report are **lowob**'s method.
+
+## Changelog
+
+- Jul 29, 2026: First published.
 
 ## Related research
 
 - [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/)
 - [What Is Win-Loss Analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
 - [Positioning vs Messaging vs Branding: Which Is Broken?](https://lowob.com/research/positioning-vs-messaging-vs-branding/)
-- [Claude Is Not Your Intern. Build a Repeatable GTM Workflow](https://lowob.com/research/claude-gtm-operating-system/)
+- [Run Your GTM Workflows Through Claude](https://lowob.com/research/claude-gtm-operating-system/)
 - [What Is App Store Optimization? Fintech and Crypto Apps](https://lowob.com/research/what-is-app-store-optimization/)
+- [Latest Research](https://lowob.com/research/latest/)
 
 ## Next move
 
 Pull ten recent discovery-call transcripts. Run the ten-field extraction on each with quotes required, then put the "problem in their words" column next to your homepage headline and count how many customers used any of its words.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

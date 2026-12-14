@@ -1,50 +1,29 @@
----
-title: 'Pet Care with AI: Records, Medication and Trackers'
-seoTitle: 'AI for Pet Owners: Vet Records, Meds and Smart Collars'
-slug: personal-os/20-pets
-description: 'Bring your pets into your personal OS: vet records and vaccines, medication schedules, food and supplies, insurance claims, smart
-  collars and feeders, and handoffs to sitters.'
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 20
-part: IV · Life, domain by domain
-primary_query: ai for pet owners
-secondary_queries:
-- pet health records app
-- dog medication reminder
-- smart dog collar ai
-- pet sitter instructions template
-- pet insurance claims organize
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/05-the-life-audit/
-- /research/personal-os/07-devices-and-sensors/
-- /research/personal-os/17-bills-and-spending/
-- /research/personal-os/15-time-travel-errands/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/20-pets-1.svg
----
-
 # Pet care with AI: records, medication and trackers
 
-<p class="research-dek">Vaccines, refills, supplies, insurance claims, the microchip and the sitter's handoff, all in one place.</p>
+Source: https://lowob.com/research/personal-os/20-pets/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-13
+Function: Strategy
 
-*Chapter 20 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part IV: Life, domain by domain*
+> Summary: Bring pets into your personal OS: vet records and vaccines, medication schedules, food and supplies, insurance claims, smart collars and handoffs to sitters.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 20 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part IV: Life, domain by domain*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+Vaccines, refills, supplies, insurance claims, the microchip and the sitter's handoff, all in one place.
+
+*Updated December 13, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+<section id="answer">
 
 **IN SHORT:** Pets generate a surprising amount of life admin: vaccines and boosters, daily medication, food and supply orders, insurance claims, a microchip registration that has to stay current, and the handoff to whoever looks after them when you're away. More and more of it now comes through devices too: collars that track location, sleep and activity, feeders, cameras, and apps that read the vet records you upload. A personal OS pulls it into one **pet file** per animal, a **medication and care schedule**, a **supplies and costs** view, and a **sitter sheet** that writes itself. Most of this domain is low-risk and repetitive, which makes it one of the best places to let the OS do more on its own, while medical decisions stay with you and your vet.
 
-**Go deeper:** The [**lowob** top picks for 2027: pets](/research/lowob-top-picks-2027-pets/) covers trackers and health collars.
+</section>
+
+**Go deeper:** The [**lowob** top picks for 2027: pets](https://lowob.com/research/lowob-top-picks-2027-pets/) covers trackers and health collars.
 
 ## Key facts
 
@@ -55,9 +34,9 @@ chart: /assets/research/personal-os/20-pets-1.svg
 | Multi-pet households, automatic feeders and pet health were major themes of pet tech at CES 2026 | Jan 2026 | [AOL, on CES 2026](https://www.aol.com/lifestyle/ai-collars-cameras-could-catch-150200998.html) |
 | Pet-health apps now offer centralized records of vaccinations, vet visits and medications across clinics | Feb 2026 | [Trend Hunter](https://www.trendhunter.com/trends/snoutly) |
 
-![The pet domain: one pet file, care schedule, supplies and costs, devices, and the sitter sheet.](/assets/research/personal-os/20-pets-1.svg)
+![The pet domain: one pet file, care schedule, supplies and costs, devices, and the sitter sheet.](https://lowob.com/assets/research/personal-os/20-pets-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## The weekend away
 
@@ -103,7 +82,7 @@ Some collar and pet-health apps now read uploaded vet records and invoices for y
 4. **Insurance claims:** after any vet visit, the OS files the invoice and drafts the claim with the visit summary attached; you submit.
 5. **Microchip check** once a year: is the phone number on the registry still yours?
 6. **Travel:** any trip in the calendar triggers a sitter sheet draft and a check on medication supply.
-7. **Health observations** (from collars or your notes) are logged for the vet, not interpreted. Anything unusual goes in the brief as "worth mentioning to the vet."
+7. **Health observations** (from collars or your notes) are logged for the vet, with no interpretation. Anything unusual goes in the brief as "worth mentioning to the vet."
 
 ## What runs daily, weekly and yearly?
 
@@ -117,7 +96,7 @@ Some collar and pet-health apps now read uploaded vet records and invoices for y
 
 ## Which devices are worth connecting?
 
-Pet devices collect continuously and often share data with their makers ([Chapter 7](/research/personal-os/07-devices-and-sensors/)). Before connecting:
+Pet devices collect continuously and often share data with their makers ([Chapter 7](https://lowob.com/research/personal-os/07-devices-and-sensors/)). Before connecting:
 
 - **What it collects:** location, activity, sleep, sometimes audio or video.
 - **Who sees it:** family members, sitters with shared access, the maker, and your vet if you choose.
@@ -136,13 +115,13 @@ This is the domain where the OS can most safely earn autonomy. Supply reorders, 
 
 | Action | OS alone | You approve | Only you |
 |---|---|---|---|
-| Maintain the pet file and schedules | Yes | | |
-| Medication, vaccine, supply and license reminders | Yes | | |
-| File vet invoices and visit summaries | Yes | | |
-| Draft insurance claims and sitter sheets | Yes | | |
+| Maintain the pet file and schedules | Yes | |  |
+| Medication, vaccine, supply and license reminders | Yes | |  |
+| File vet invoices and visit summaries | Yes | |  |
+| Draft insurance claims and sitter sheets | Yes | |  |
 | Book appointments, submit claims, reorder supplies | | Yes | |
 | Share device access with a sitter | | Yes | |
-| Medical decisions, payments | | | Only you (with your vet) |
+| Medical decisions, payments | |  | Only you (with your vet) |
 
 ## How do you build it this weekend?
 
@@ -155,9 +134,9 @@ An hour, mostly gathering what you already have.
 5. **Write the sitter sheet** once and keep it current: routines, feeding, medication, the vet, an emergency contact, and how to use any devices.
 6. **Check the microchip registry** now: is the phone number still yours?
 
-![After a vet visit: the invoice is filed, the claim is drafted, you submit it, the next appointment goes on the calendar and the pet file is updated.](/assets/research/personal-os/20-pets-2.svg)
+![After a vet visit: the invoice is filed, the claim is drafted, you submit it, the next appointment goes on the calendar and the pet file is updated.](https://lowob.com/assets/research/personal-os/20-pets-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 > **The after-the-vet prompt:** "From the visit summary and invoice in my Pets folder: update the pet file (weight, vaccines, medication changes), add the next appointment and any medication schedule to the calendar, and draft the insurance claim with the invoice and summary attached for me to review and submit. Don't interpret any results."
 
@@ -169,7 +148,7 @@ An hour, mostly gathering what you already have.
 - **A microchip registered to an old number.**
 - **A device that holds the only copy** of your pet's history. If the maker shuts down, it's gone.
 - **No sitter sheet** when you travel.
-- **Collar data read as diagnosis.** Trends go to the vet, not to a conclusion.
+- **Collar data read as diagnosis.** Trends go to the vet, who draws the conclusions.
 
 ## What changes for different pets and owners?
 
@@ -183,9 +162,9 @@ An hour, mostly gathering what you already have.
 
 ## How will you know it's working?
 
-![Pets over 90 days: day 30, the pet file and care schedule; day 60, vet emails flowing in and claims drafted after each visit; day 90, no missed doses and a sitter sheet ready.](/assets/research/personal-os/20-pets-3.svg)
+![Pets over 90 days: day 30, the pet file and care schedule; day 60, vet emails flowing in and claims drafted after each visit; day 90, no missed doses and a sitter sheet ready.](https://lowob.com/assets/research/personal-os/20-pets-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ## What objections come up?
 
@@ -197,20 +176,34 @@ An hour, mostly gathering what you already have.
 
 ## Three ways to do it
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The pet file worksheet | [Pet picks](/research/lowob-top-picks-2027-pets/): Tractive, Fi, PetPace | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch20-ways): we set up the pet file, schedule and claims routine with you |
+| What it looks like | The pet file worksheet | [Pet picks](https://lowob.com/research/lowob-top-picks-2027-pets/): Tractive, Fi, PetPace | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch20-ways): the pet file, schedule and claims routine set up with you |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best Pet GPS Trackers and Health Collars for 2027](https://lowob.com/cortex/stack/pet-trackers/)
+- [The Best Family Organizer Apps for 2027](https://lowob.com/cortex/stack/family-organizers/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+The family's dog has a vet schedule, a medication and a GPS collar. The assistant tracks the dates and leaves the health calls to the vet.
+
+Read the portrait: [A Personal OS for Parents of Young Kids](https://lowob.com/research/personal-os-for-parents-of-young-kids/)
 
 ## More from **lowob** RESEARCH
 
-- [**lowob** top picks for 2027: pets](/research/lowob-top-picks-2027-pets/)
-- [What Is an AI Connector?](/research/what-is-an-ai-connector/)
+- [**lowob** top picks for 2027: pets](https://lowob.com/research/lowob-top-picks-2027-pets/)
+- [What Is an AI Connector?](https://lowob.com/research/what-is-an-ai-connector/)
 
 ## If you already know this:
 
 One pet file per animal in your own store, a medication and vaccine schedule with refill and booking reminders, claims drafted after every visit, and a sitter sheet generated from the file. Devices are useful for two signals: lost-pet alerts and trends for the vet.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Write the pet file** for each animal.
 2. **Put medication, vaccines and license dates** on the calendar.
@@ -231,35 +224,29 @@ One pet file per animal in your own store, a medication and vaccine schedule wit
 
 ## Common questions
 
-**Can AI keep track of my pet's health records?**
-Yes. Keep a pet file in your own store, file vet summaries and vaccine certificates as they arrive, and let your OS maintain the schedule. Some collar apps also read uploaded records.
+**Can AI keep track of my pet's health records?** Yes. Keep a pet file in your own store, file vet summaries and vaccine certificates as they arrive, and let your OS maintain the schedule. Some collar apps also read uploaded records.
 
-**How do I never miss my dog's medication?**
-Reminders at exact times with any notes ("with food"), and a refill reminder when 7 days of supply are left.
+**How do I never miss my dog's medication?** Reminders at exact times with any notes ("with food"), and a refill reminder when 7 days of supply are left.
 
-**What should a pet sitter sheet include?**
-Feeding and medication schedule, both vets' numbers, insurance details (shared safely), behavior notes, walk routine, device access and house notes. Your OS can generate it from the pet file.
+**What should a pet sitter sheet include?** Feeding and medication schedule, both vets' numbers, insurance details (shared safely), behavior notes, walk routine, device access and house notes. Your OS can generate it from the pet file.
 
-**Are smart collars worth it?**
-For lost-pet alerts and activity trends to share with your vet, many owners find them useful. Check what they collect and who can see it.
+**Are smart collars worth it?** For lost-pet alerts and activity trends to share with your vet, many owners find them useful. Check what they collect and who can see it.
 
-**Should I connect my pet's collar to my AI assistant?**
-Usually not directly. Export monthly summaries into the pet file for the vet, and let lost-pet alerts come straight to your phone.
+**Should I connect my pet's collar to my AI assistant?** Usually not directly. Export monthly summaries into the pet file for the vet, and let lost-pet alerts come straight to your phone.
 
-**What's the most useful pet document?**
-The sitter sheet: routines, medication, the vet and an emergency contact on one page.
+**What's the most useful pet document?** The sitter sheet: routines, medication, the vet and an emergency contact on one page.
 
 ## Next move
 
-Write the pet file this week, then read [Chapter 21: health and body data](/research/personal-os/21-health-and-body/). To set it up with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch20).
+Write the pet file this week, then read [Chapter 21: health and body data](https://lowob.com/research/personal-os/21-health-and-body/). To set it up with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch20).
 
-*Previous: [Chapter 19: Kids and family](/research/personal-os/19-kids-and-family/) · Next: [Chapter 21: Health and body data](/research/personal-os/21-health-and-body/)*
+*Previous: [Chapter 19: Kids and family](https://lowob.com/research/personal-os/19-kids-and-family/) · Next: [Chapter 21: Health and body data](https://lowob.com/research/personal-os/21-health-and-body/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.
 
-- **3 Dec 2026:** First published as Chapter 20 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.
+- **Dec 3, 2026:** First published as Chapter 20 of The Personal OS.
 
 ## Sources
 

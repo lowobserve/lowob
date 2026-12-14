@@ -4,8 +4,8 @@ Source: https://lowob.com/research/shopify-b2b-vs-wholesale-portal/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Choose between Shopify B2B, a dedicated wholesale portal or ERP-led ordering by testing your messiest real orders. Three routes, pilot cases and who owns what.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Shared Shopify store | Same products and fulfillment, simple wholesale catalogs |
 | Dedicated portal | Different assortment, experience or channel owner |
 | ERP-led ordering | Pricing and approvals already live in the ERP |
 | Test with | Your last 20 wholesale orders and their fixes |
 | Start with | Repeat orders from simple accounts |
 
-
-![Diagram: Shared store (routine replenishment); Dedicated portal (separate trade experience); ERP-led (account terms and approvals)](https://lowob.com/assets/research/batch-3/shopify-b2b-vs-wholesale-portal.svg)
-
 ## Which wholesale ordering setup fits your brand?
 
-If you're taking wholesale orders over email, pull up the last order you had to fix. Maybe a buyer used an old price list. Maybe they ordered twelve units when they meant twelve cases. We'd take those orders into the software demo. The vendor's sample catalog will work beautifully. Yours has to work on a Tuesday when two buyers want the same stock.
+If you're taking wholesale orders over email, pull up the last order you had to fix. Maybe a buyer used an old price list. Maybe they ordered twelve units when they meant twelve cases. Take those orders into the software demo. The vendor's sample catalog will work beautifully. Yours has to work on a Tuesday when two buyers want the same stock.
 
 Picture a pantry brand selling to 25 independent shops and one regional chain. Most of the shops buy the same four cases on repeat. Give that group a way to order again without calling a rep. The chain has negotiated terms and its own purchase-order process. Leave that account with the rep while you work out which approvals and prices have to travel with the order.
 
@@ -44,7 +41,7 @@ Picture a pantry brand selling to 25 independent shops and one regional chain. M
 
 Shopify has options for shared and dedicated stores, and catalog assignment depends on the plan. Before anyone picks one, decide who can change a case pack, approve account terms and promise stock. Then put an actual order through the warehouse. If the price on the invoice differs from what the buyer agreed to pay, you've got more work to do.
 
-Shopify's Macforum case gives you a real retail example. The Swedish Apple Premium Partner added self-service ordering for trade customers. For your own pilot, we'd look for the accounts already ordering in a way the store can handle. They'll tell you quickly whether the channel saves anyone time.
+Shopify's Macforum case gives you a real retail example. The Swedish Apple Premium Partner added self-service ordering for trade customers. For your own pilot, look for the accounts already ordering in a way the store can handle. They'll tell you quickly whether the channel saves anyone time.
 
 Take 20 wholesale orders and mark which ones required a person to intervene. If most of the exceptions belong to two accounts, keep those two on an assisted path. You can still give everyone else a better way to reorder.
 
@@ -55,7 +52,7 @@ Take 20 wholesale orders and mark which ones required a person to intervene. If 
 - **Shared stock.** Wholesale and retail draw on the same units with no reservation rule.
 - **Approvals.** A chain's purchase-order process can't be skipped by a self-service checkout.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull your last 20 wholesale orders and mark which needed a person to fix them.
 2. Decide who can change case packs, approve account terms and promise stock.
@@ -65,16 +62,20 @@ Take 20 wholesale orders and mark which ones required a person to intervene. If 
 
 ## Common questions
 
-**Can Shopify handle wholesale orders?**
+### Can Shopify handle wholesale orders?
+
 Yes, through shared or dedicated store setups depending on your plan. Check catalog assignment, pricing and approval needs against your real orders.
 
-**When do I need a separate wholesale portal?**
+### When do I need a separate wholesale portal?
+
 When wholesale has a different assortment, buyer experience or team running it.
 
-**Should all wholesale accounts self-serve?**
+### Should all wholesale accounts self-serve?
+
 No. Move repeat, simple accounts first and keep chains with negotiated terms with a rep until approvals and pricing are handled.
 
-**What breaks most often in B2B ecommerce?**
+### What breaks most often in B2B ecommerce?
+
 Case pack versus unit confusion, out-of-date price lists and stock promised to two buyers at once.
 
 ## Next move
@@ -83,6 +84,10 @@ Pull the last wholesale order you had to fix by hand and take it to your next so
 
 Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-listings-for-b2b/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Shopify case study directory](https://www.shopify.com/case-studies)
@@ -90,3 +95,9 @@ Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-l
 - [Shopify catalogs](https://help.shopify.com/en/manual/b2b/catalogs)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my wholesale setup](https://lowob.com/the-read/)

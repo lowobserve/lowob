@@ -7,7 +7,7 @@ Published: 2026-10-01
 Updated: 2026-12-13
 Function: Trust
 
-> Summary: An AI BOM, or AI bill of materials, is a structured inventory of the parts of an AI system (models, datasets, software and infrastructure) and how they relate. No document read for this page requires one by that name, and NIST's glossary defines SBOM only. The two formats are CycloneDX 1.7, which calls it an ML-BOM, and SPDX 3.0.1, which has AI and Dataset profiles. In May 2026 CISA and G7 partners published 50 minimum elements that CISA calls not exhaustive or mandatory.
+> Summary: An AI BOM is a structured inventory of an AI system's models, datasets and software. See who uses which name, both formats, the 50 elements and a sample file.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Trust
 </section>
 
 **IN SHORT:** "AI BOM" is a working term with several spellings and no single owner. The file behind it is real and checkable. CycloneDX 1.7 and SPDX 3.0.1 both have fields for models and datasets, and in May 2026 CISA and G7 partners listed 50 minimum elements that CISA says are neither exhaustive nor mandatory. If someone asks you for an AI BOM, ask which format and version they want, then read the sample below.
+
+The [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/) maps 12 controls across SR 26-2, OCC 2026-54, the NIST AI RMF and the EU AI Act.
 
 ## Key facts
 
@@ -68,14 +70,15 @@ Two details are easy to miss. The portion of the CycloneDX guide read for this p
 
 OWASP's project page says OWASP CycloneDX is defining the AIBOM format and attributes. SPDX is not mentioned on that page.
 
-**lowob**'s view is that the label carries no information a reviewer can use. "AI SBOM" in a questionnaire could mean a CycloneDX file, an SPDX file or a spreadsheet. A request that names the format and version, for example "CycloneDX 1.7 with a model card on each model component," can be checked against a schema. A request for "an AI BOM" can't. An older page on this site covers [the three names](/research/ai-sbom-vs-aibom-vs-ml-bom/) on their own.
+**lowob**'s view is that the label carries no information a reviewer can use. "AI SBOM" in a questionnaire could mean a CycloneDX file, an SPDX file or a spreadsheet. A request that names the format and version, for example "CycloneDX 1.7 with a model card on each model component," can be checked against a schema. A request for "an AI BOM" can't. An older page on this site covers [the three names](https://lowob.com/research/ai-sbom-vs-aibom-vs-ml-bom/) on their own.
 
 ## What goes in an AI BOM, field by field?
 
 The fullest public list is the CISA and G7 guidance, which sets out 50 elements in seven clusters. The models cluster is the largest, with 13.
 
-![Models carry the most minimum elements, 13 of 50. Bar chart of elements per cluster in the May 2026 CISA and G7 guidance: Models 13, Metadata 10, Datasets 10, System Level 9, Security 4, Infrastructure 2, Key Performance Indicators 2.](/assets/research/batch-b/what-is-an-ai-bill-of-materials-3.svg)
-*Chart: **lowob** RESEARCH. Source: CISA and G7, "Software Bill of Materials for AI - Minimum Elements" (May 12, 2026), read Dec 13, 2026 via a third-party copy*
+![Models carry the most minimum elements, 13 of 50. Bar chart of elements per cluster in the May 2026 CISA and G7 guidance: Models 13, Metadata 10, Datasets 10, System Level 9, Security 4, Infrastructure 2, Key Performance Indicators 2.](https://lowob.com/assets/research/batch-b/what-is-an-ai-bill-of-materials-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: CISA and G7, "Software Bill of Materials for AI - Minimum Elements" (May 12, 2026), read Dec 13, 2026 via a third-party copy* [Link to this chart](#figure-1)
 
 | Cluster | Count | Elements |
 |---|---|---|
@@ -212,14 +215,15 @@ Read it from the top. `metadata` names the product the file describes and when t
 
 The two entries are tied together by `"datasets": [ { "ref": "data-tickets-2025" } ]` inside the model's `modelParameters`, which points at the dataset's `bom-ref`. The [OWASP CycloneDX guide](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-AI-ML-BOM-en.pdf) describes two ways to link a model to its data: put dataset entries inline in the model card, or point by `bom-ref` to a separate data component, which the guide prefers for security and compliance use. The 1.7 schema accepts both: items in `datasets` can be inline data information or a reference object of the shape `{ "ref": "<bom-ref of a data component>" }`, and the sample uses the second.
 
-A production file would also carry `hashes`, `pedigree` and `externalReferences` on each component, all of which exist in the 1.7 schema. The list of external reference types includes `model-card`, for linking out to a published one. For the full CycloneDX field list, see the [ML-BOM field reference](/research/cyclonedx-ml-bom-fields/), and for the model card itself, [what a model card is](/research/what-is-a-model-card/).
+A production file would also carry `hashes`, `pedigree` and `externalReferences` on each component, all of which exist in the 1.7 schema. The list of external reference types includes `model-card`, for linking out to a published one. For the full CycloneDX field list, see the [ML-BOM field reference](https://lowob.com/research/cyclonedx-ml-bom-fields/), and for the model card itself, [what a model card is](https://lowob.com/research/what-is-a-model-card/).
 
 ## CycloneDX or SPDX: which format should you ask for?
 
 Ask for the one your security tooling already reads. Both formats can describe a model and a dataset, and the field counts are close: 25 named AI and dataset properties in CycloneDX 1.7 against 28 in SPDX 3.0.1, by **lowob**'s grouping.
 
-![The formats differ most on dataset fields. Grouped bars of named properties in CycloneDX 1.7 and SPDX 3.0.1: model description 6 and 6, model-to-data link 1 and 0, performance 2 and 2, limits and risk 7 and 7, dataset description 9 and 13.](/assets/research/batch-b/what-is-an-ai-bill-of-materials-1.svg)
-*Chart: **lowob** RESEARCH. Source: CycloneDX 1.7 JSON schema; SPDX 3.0.1 AIPackage and DatasetPackage pages (read Dec 13, 2026). Grouping by **lowob**; nested sub-fields not counted*
+![The formats differ most on dataset fields. Grouped bars of named properties in CycloneDX 1.7 and SPDX 3.0.1: model description 6 and 6, model-to-data link 1 and 0, performance 2 and 2, limits and risk 7 and 7, dataset description 9 and 13.](https://lowob.com/assets/research/batch-b/what-is-an-ai-bill-of-materials-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: CycloneDX 1.7 JSON schema; SPDX 3.0.1 AIPackage and DatasetPackage pages (read Dec 13, 2026). Grouping by **lowob**; nested sub-fields not counted* [Link to this chart](#figure-2)
 
 The arithmetic is 6 + 1 + 2 + 7 + 9 = 25 for CycloneDX and 6 + 0 + 2 + 7 + 13 = 28 for SPDX. The counts cover top-level property names in each group only. Core fields that both formats use for every kind of component, such as licenses, hashes and suppliers, are left out, because counting them would compare the whole of each specification.
 
@@ -245,8 +249,9 @@ So the choice comes down to what you need recorded. If your reviewers care about
 
 Governments have published guidance, and no rule read for this page requires the file by name. That is the whole of what the documents support.
 
-![The CISA and G7 minimum elements for AI BOMs arrived in May 2026. Timeline of eight releases from CycloneDX 1.5 in June 2023 through SPDX 3.0.1, the G7 vision paper, ECMA-424 and the OWASP guide to the CISA and G7 minimum elements on May 12, 2026.](/assets/research/batch-b/what-is-an-ai-bill-of-materials-2.svg)
-*Chart: **lowob** RESEARCH. Source: CycloneDX history and specification pages, Ecma, SPDX releases, OWASP CycloneDX guide, CISA alert (read Dec 13, 2026)*
+![The CISA and G7 minimum elements for AI BOMs arrived in May 2026. Timeline of eight releases from CycloneDX 1.5 in June 2023 through SPDX 3.0.1, the G7 vision paper, ECMA-424 and the OWASP guide to the CISA and G7 minimum elements on May 12, 2026.](https://lowob.com/assets/research/batch-b/what-is-an-ai-bill-of-materials-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: CycloneDX history and specification pages, Ecma, SPDX releases, OWASP CycloneDX guide, CISA alert (read Dec 13, 2026)* [Link to this chart](#figure-3)
 
 **The CISA and G7 guidance.** CISA announced it on May 12, 2026 with Germany, Canada, France, Italy, Japan, the United Kingdom and the European Union. CISA's alert addresses it to public and private sector stakeholders and calls the elements "not exhaustive or mandatory." The document itself, as read through the third-party copy, says it is not mandatory, that it creates no requirements, standards or legislation, and that it can be refined over time. It adds that some jurisdictions may already require or expect such elements. The document says the work ran from August 2025 to February 2026, and it cites an earlier G7 paper from June 2025 setting out a shared vision on SBOM for AI. France's ANSSI published [a notice](https://cyber.gouv.fr/nous-connaitre/publications/publications-internationales/software-bill-of-materials-sbom-for-artificial-intelligence/) on May 13, 2026 that credits Italy's ACN and Germany's BSI with negotiating the elements inside the G7 cybersecurity working group.
 
@@ -256,7 +261,7 @@ Law firm Morgan Lewis, in a [June 16, 2026 note](https://www.morganlewis.com/pub
 
 **The United States.** No US law or procurement rule requiring an AI BOM turned up in the research for this page. The same Morgan Lewis note describes the federal background for ordinary SBOMs: Executive Order 14028 in May 2021, minimum elements from NTIA that July, later OMB memos on supplier attestations, and an OMB memo in January 2026 that rescinded the mandatory self-attestation memos. It also says section 524B of the FD&C Act requires SBOMs for premarket "cyber devices." None of those items was read at source for this page, and the note does not present any of them as an AI BOM mandate.
 
-The Morgan Lewis note also says voluntary guidance often shapes procurement questionnaires, without calling this guidance a procurement mandate. Nothing here is legal or compliance advice. Whether any rule applies to your product is a question for counsel reading the full text. For how this sits beside bank model risk guidance, see the [AI model risk crosswalk](/research/ai-model-risk-crosswalk/) and [what AI governance covers](/research/what-is-ai-governance/).
+The Morgan Lewis note also says voluntary guidance often shapes procurement questionnaires, without calling this guidance a procurement mandate. Nothing here is legal or compliance advice. Whether any rule applies to your product is a question for counsel reading the full text. For how this sits beside bank model risk guidance, see the [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/) and [what AI governance covers](https://lowob.com/research/what-is-ai-governance/).
 
 ## How do you build an AI BOM for a system you run?
 
@@ -304,7 +309,7 @@ So when a vendor's file arrives, go through it in this order.
 
 Morgan Lewis's note points buyers at the same ground. It suggests checking whether procurement and security reviews ask for AI-specific data such as model source, dataset provenance, third-party components, performance limits and infrastructure dependencies, and considering contract terms that require timely updates when models or datasets change. It also suggests using the files in incident response, to find affected systems. Those are the firm's suggestions and your own counsel should weigh them.
 
-A vendor that can't say which model sits behind its product has told you something no file would. An AI BOM also leaves other evidence in place. The file lists parts and says nothing about how the vendor operates them, which is the territory of reports like the one covered in [SOC 2 for AI vendors](/research/soc-2-for-ai-vendors/).
+A vendor that can't say which model sits behind its product has told you something no file would. An AI BOM also leaves other evidence in place. The file lists parts and says nothing about how the vendor operates them, which is the territory of reports like the one covered in [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/).
 
 ## Which tools generate an AI BOM?
 
@@ -314,9 +319,9 @@ The page leaves three things out. It gives no CycloneDX version for the output, 
 
 The separate OWASP AIBOM project lists open-source tools, validation frameworks and integration guides among its planned deliverables, and its project page names no tool.
 
-No other tool's claims were verified for this page. **lowob**'s roundup of [AI BOM tools](/research/ai-bom-tools/) covers more of them and has not been rechecked in this update, and there is a free [AI BOM generator](/research/ai-bom-generator/) on this site for a first draft. Whatever you use, validate the output against the official schema before it leaves the building.
+No other tool's claims were verified for this page. **lowob**'s roundup of [AI BOM tools](https://lowob.com/research/ai-bom-tools/) covers more of them and has not been rechecked in this update, and there is a free [AI BOM generator](https://lowob.com/research/ai-bom-generator/) on this site for a first draft. Whatever you use, validate the output against the official schema before it leaves the building.
 
-## What we'd do
+## What **lowob** would do
 
 1. When someone asks for "an AI BOM," reply with one question: which format and which version?
 2. Write the file for the one AI system that matters most to your customers, in CycloneDX 1.7 or SPDX 3.0.1, with "unknown" wherever that's the truth.
@@ -324,54 +329,61 @@ No other tool's claims were verified for this page. **lowob**'s roundup of [AI B
 4. Ask your three most important AI vendors which models and datasets are in their product, and how you'll hear when that changes.
 5. Recheck the versions before you put one in a contract. SPDX 3.1 is at release-candidate stage, and the CISA and G7 document says it can be refined over time.
 
+Build a CycloneDX 1.6 file for your own system with the free [AI BOM generator](https://lowob.com/research/ai-bom-generator/). [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
 ### What is an AI BOM?
+
 A structured inventory of an AI system's parts: models, datasets, software and infrastructure, with their sources and relationships. It is usually written as a file in CycloneDX or SPDX format.
 
 ### What does AIBOM stand for?
+
 AI bill of materials. "AIBOM" is the spelling OWASP uses for its project. CycloneDX says AI/ML-BOM or ML-BOM, and CISA and its G7 partners say SBOM for AI.
 
 ### Is an AI BOM the same as an AI SBOM or an ML-BOM?
+
 No source read for this page says they differ, and none says they're identical. The names belong to different bodies. To avoid confusion, ask for a format and version instead of a label.
 
 ### What is the AI equivalent of a software bill of materials?
+
 The AI BOM. CISA and G7 partners call it a "Software Bill of Materials for AI" and say its elements are to be used alongside the general SBOM minimum elements.
 
 ### Is an AI BOM required by law?
+
 No document read for this page requires an "AI BOM" by that name. CISA describes the May 2026 minimum elements as "not exhaustive or mandatory." Annex IV of the EU AI Act asks for technical documentation that covers several of the same things. This is a description of documents and is not legal advice.
 
 ### Does NIST define an AI BOM?
+
 Not in its glossary, as of a search on December 13, 2026. NIST defines the software bill of materials (SBOM), and has entries for AI and AI model.
 
 ### What's the difference between an SBOM and an AI BOM?
+
 An SBOM records the components used to build software. An AI BOM adds entries for models and datasets, covering things like training properties, data provenance and sensitivity.
 
 ### Which CycloneDX version should an AI BOM use?
+
 Version 1.5 or higher, since ML-BOM support starts there. The current version is 1.7, released October 21, 2025, and the OWASP CycloneDX guide's examples use 1.7.
 
 ### What's the difference between an AI BOM and a model card?
-In CycloneDX the model card is one part of the file. It's the `modelCard` object on a model component, holding parameters, performance metrics and considerations. The AI BOM is the whole inventory around it. More in [what a model card is](/research/what-is-a-model-card/).
+
+In CycloneDX the model card is one part of the file. It's the `modelCard` object on a model component, holding parameters, performance metrics and considerations. The AI BOM is the whole inventory around it. More in [what a model card is](https://lowob.com/research/what-is-a-model-card/).
 
 ### Where can I find an AI BOM example?
+
 There's a short CycloneDX 1.7 sample on this page, labeled as illustrative. The OWASP CycloneDX "Guide to AI/ML-BOM" has its own examples in the same version.
 
 ## Next move
 
 Take the sample above, replace the invented names with one real system of yours, and see how many fields you can fill without asking anyone. The gaps are your to-do list.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r01) for a one-hour look at how your AI vendors document what they sell you, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r01) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r01)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r01).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r01)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r01) for a one-hour look at how your AI vendors document what they sell you, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r01) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [AI bill of materials tools: how to generate an AIBOM](/research/ai-bom-tools/)
-- [AI BOM generator: free CycloneDX AIBOM template](/research/ai-bom-generator/)
-- [What is a model card? How buyers should read one](/research/what-is-a-model-card/)
-- [What is AI governance?](/research/what-is-ai-governance/)
-- [SOC 2 for AI vendors](/research/soc-2-for-ai-vendors/)
-- [AI model risk crosswalk](/research/ai-model-risk-crosswalk/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r01).
 
 ## Sources
 
@@ -397,6 +409,8 @@ All read on December 13, 2026. Some pages were read as stored copies, dated wher
 - [Morgan Lewis: US CISA, G7 partners in Europe and Asia release minimum elements for AI software bills of materials (June 16, 2026)](https://www.morganlewis.com/pubs/2026/06/us-cisa-g7-partners-in-europe-and-asia-release-minimum-elements-for-ai-software-bills-of-materials) (law firm commentary)
 - [Erfan, Ryan and Rahman: A Large-Scale Measurement of AI Bill of Materials Completeness in Hugging Face Models, arXiv:2607.17242](https://www.alphaxiv.org/abs/2607.17242.md) (preprint, read via the alphaXiv mirror)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the term and a sample. Added the NIST finding, a table of which body uses which name, the full 50-element list from the CISA and G7 document, current versions (CycloneDX 1.7, SPDX 3.0.1), a field map with counts, three charts and a tools section. Moved the sample to CycloneDX 1.7, linked the model to its dataset with a `ref` in the shape the 1.7 schema accepts, and validated the file against the official CycloneDX 1.7 JSON schema on December 13, 2026 (JSON schema validation only). Replaced "voluntary" with CISA's own wording. Corrected the Security Properties elements and the CycloneDX sensitive-data field. Removed an unverified SPDX licensing line and a citation that was not reread.
@@ -404,4 +418,11 @@ All read on December 13, 2026. Some pages were read as stored copies, dated wher
 - November 17, 2026: Updated.
 - October 1, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI bill of materials tools: how to generate an AIBOM](https://lowob.com/research/ai-bom-tools/)
+- [AI BOM generator: free CycloneDX AIBOM template](https://lowob.com/research/ai-bom-generator/)
+- [What is a model card? How buyers should read one](https://lowob.com/research/what-is-a-model-card/)
+- [What is AI governance?](https://lowob.com/research/what-is-ai-governance/)
+- [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/)
+- [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/)

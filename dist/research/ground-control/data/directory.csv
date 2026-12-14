@@ -1,6 +1,6 @@
 name,types,categories,markets,description,url,tracked,research
 11x,Company,AI agents and dev tools,ai,An AI go-to-market platform whose digital workers automate outbound prospecting and inbound lead handling.,https://www.11x.ai,,
-500 Global,Accelerator,Accelerator,both,,,500 Global Flagship Batch 36,
+500 Global,Accelerator,Accelerator,both,"The flagship program page now describes the 500 Fellowship: up to $50,000 up front, running November 30, 2026 to April 9, 2027 (500.co).",,500 Global Flagship Batch 36,
 a16z,Accelerator,Accelerator,ai,,,"a16z SPEEDRUN SR008, priority window",
 a16z speedrun SR009,Accelerator,Always-open program,ai,,https://speedrun.a16z.com/faq,a16z speedrun SR009,
 a16z speedrun SR009 Demo Day,Event,Event,funding,,https://speedrun.a16z.com/faq,a16z speedrun SR009 Demo Day,
@@ -14,12 +14,12 @@ Anduril,Company,Defense technology and autonomous systems,ai,"A defense-technolo
 Antler,Accelerator,Always-open program,both,,https://www.antler.co/cohort-start-dates,Antler global residencies,
 Aptos Foundation,Funder,Always-open program,web3,,https://aptosnetwork.com/grants/ecosystem,Aptos Ecosystem Grants,
 Arbitrum Foundation,Funder,Always-open program; Grant,web3,,https://forum.arbitrum.foundation/t/arbitrum-security-program/31207,"Arbitrum Security Program, applications expected to open; Arbitrum Audit Program",
-Arize,Vendor,LLM observability and evaluation,ai,,,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/
-AWS re:Invent,Event,Event,ai,,https://aws.amazon.com/events/reinvent/,AWS re:Invent,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
+Arize,Vendor,LLM observability and evaluation,ai,"Dynatrace completed its acquisition of Arize on October 1, 2026 (Dynatrace).",,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/
+AWS re:Invent,Event,Event,ai,The 2026 edition ran November 30 to December 4 in Las Vegas.,https://aws.amazon.com/events/reinvent/,AWS re:Invent,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 Berkeley SkyDeck,Accelerator,Accelerator,both,,,"Berkeley SkyDeck Batch 24, applications open",
-Bitcoin 2027,Event,Event,web3,,https://bitcoinmagazine.com/news/bitcoin-2027-conference-nashville,Bitcoin 2027,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+Bitcoin 2027,Event,Event,web3,,https://conference.b.tc/,Bitcoin 2027,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 Bloomberg,Vendor,Financial data for agents,fintech,,,,https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/
-Bluechip26,Event,Event,web3,,,Bluechip26,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+Bluechip26,Event,Event,web3,"Held November 10 to 11, 2026 in Vienna.",,Bluechip26,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 BNB Chain,Accelerator,Always-open program,web3,,https://www.bnbchain.org/en/programs/mvb,BNB Chain MVB / YZi Labs,
 Braintrust,Vendor; Tool for your company,LLM observability and evaluation,ai,,,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/; https://lowob.com/synapse/tools/braintrust/
 Circleback,Vendor,AI notetakers,ai,,,,https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/
@@ -29,8 +29,8 @@ Cognee,Vendor,Agent memory layers,ai,,,,https://lowob.com/research/the-5-agent-m
 Coinbase Ventures,Accelerator,Always-open program,web3,,https://docs.base.org/get-started/get-funded,Base Ecosystem Fund,
 CoinDesk,Event organiser,Event gate,web3,,,Consensus Hong Kong 2027; Consensus Miami 2027,
 Colosseum,Event organiser,Pitch competition,web3,,,"Colosseum Crypto World's Fair, submission close",
-Consensus Hong Kong,Event,Event,web3,,https://www.coingabbar.com/en/event-details/consensus-hong-kong-2027,Consensus Hong Kong,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
-Consensus Miami,Event,Event,web3,,https://www.coingabbar.com/en/event-details/consensus-miami-2027,Consensus Miami,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+Consensus Hong Kong,Event,Event,web3,,https://consensus-hongkong.coindesk.com/,Consensus Hong Kong,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+Consensus Miami,Event,Event,web3,,https://consensus.coindesk.com/,Consensus Miami,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 Cooperative AI Foundation,Funder,Grant,ai,,,Cooperative AI PhD Fellowship 2027,
 Credo AI,Vendor,AI governance and audit trail,ai,,,,https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/
 CVPR,Event organiser,Research deadline,ai,,,CVPR 2027 paper registration,
@@ -39,23 +39,23 @@ DAS NYC (Blockworks),Event,Event,web3,,https://blockworks.com/news/ethdenver-pla
 Databricks Data + AI Summit,Event,Event,ai,,https://www.databricks.com/dataaisummit,Databricks Data + AI Summit,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 Datadog LLM Observability,Vendor,LLM observability and evaluation,ai,,,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/
 Decagon,Vendor; Tool for your company,AI customer service agents,ai,,,,https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/; https://lowob.com/synapse/tools/decagon/
-DeFi Security Summit,Event,Event,web3,,,DeFi Security Summit,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
-Devcon 8,Event,Event,web3,,https://cryptobriefing.com/devcon-8-mumbai-november-2026/,Devcon 8,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+DeFi Security Summit,Event,Event,web3,"Held November 1 to 2, 2026 in Mumbai, during Devcon week.",,DeFi Security Summit,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+Devcon 8,Event,Event,web3,"Held November 3 to 6, 2026 in Mumbai. The next edition, Devcon IX, runs October 12 to 14, 2027 in Lisbon (devcon.org).",https://devcon.org/,Devcon 8,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 Dust,Vendor,Enterprise context platforms,ai,,,,https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/
 EA Funds,Funder,Always-open program,ai,,https://funds.effectivealtruism.org/funds/transformative-ai,Transformative AI Fund,
 Entrepreneur First,Accelerator,Accelerator,both,,,"Entrepreneur First Bangalore, early deadline",
 EthCC,Event organiser,Event gate,web3,,,EthCC[10],
-EthCC[10],Event,Event,web3,,https://en.palaisdesfestivals.com/offers/ethereum-community-conference-cannes-en-5198662/,EthCC[10],https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+EthCC[10],Event,Event,web3,,https://ethcc.io/,EthCC[10],https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 ETHDenver,Event organiser,Event gate,web3,,,ETHDenver 2027 applications,
 ETHDenver 2027,Event,Event,web3,,https://www.ethdenver.com/,ETHDenver 2027,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 Ethereum Foundation,Event organiser; Funder,Always-open program; Event gate; Grant,web3,,https://esp.ethereum.foundation/applicants,"Road to Devcon 8 India, University Program; Devcon 8; Ethereum Foundation PhD Fellowship 2027; Ethereum Foundation ESP",
 European Commission,Funder,Grant,ai,,,"Horizon Europe Human/AI collaboration, stage 1; Horizon Europe AI cluster, four topics, one cut-off",
 European Innovation Council (EIC),Funder,Grant,both,,,"EIC Accelerator, full proposal cut-off; EIC Accelerator, first 2027 cut-off",
 FactSet,Vendor,Financial data for agents,fintech,,,,https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/
-Fathom,Vendor; Tool for your company,AI notetakers,ai,,,,https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/; https://lowob.com/synapse/tools/fathom/
+Fathom,Vendor; Tool for your company,AI notetakers,ai,"Part of Superhuman since September 14, 2026 (fathom.ai, Superhuman).",,,https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/; https://lowob.com/synapse/tools/fathom/
 Figure AI,Company,AI robotics,ai,An AI robotics company building general-purpose humanoid robots powered by its Helix vision-language-action models.,https://www.figure.ai,,
-Filecoin Foundation,Funder,Always-open program; Grant,web3,,https://fil.org/grants,"Filecoin Kernel FY27, intake closes; Filecoin Open Grants",
-Fin,Vendor,AI customer service agents,ai,,,,https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/
+Filecoin Foundation,Funder,Always-open program; Grant,web3,"fil.org now routes grant requests through ProPGF, the network’s public goods funding program (filpgf.io).",https://fil.org/grants,"Filecoin Kernel FY27, intake closes; Filecoin Open Grants",
+Fin,Vendor,AI customer service agents,ai,"Salesforce completed its acquisition of Fin on September 10, 2026 (Salesforce).",,,https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/
 Financial Conduct Authority,Event organiser,Event gate,web3,,,UK FCA crypto authorization application window closes,
 Fireflies.ai,Vendor,AI notetakers,ai,,,,https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/
 Firelight,Company,DeFi cover and risk protection,web3,An onchain protection and cover marketplace whose staked capital backs defined DeFi protocol-risk coverage.,https://firelight.finance,,
@@ -79,7 +79,7 @@ IBM watsonx.governance,Vendor,AI governance and audit trail,ai,,,,https://lowob.
 ICLR,Event organiser,Research deadline,ai,,,ICLR 2027 abstract deadline,
 INSEAD,Accelerator,Accelerator,ai,,,INSEAD AI Founder Sprint 2027 applications close,
 Korea Blockchain Week,Event organiser,Event gate,web3,,,"Korea Blockchain Week, General Pass tier closes; Korea Blockchain Week speaker and side-event applications",
-Langfuse,Vendor; Tool for your company,LLM observability and evaluation,ai,,,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/; https://lowob.com/synapse/tools/langfuse/
+Langfuse,Vendor; Tool for your company,LLM observability and evaluation,ai,Part of ClickHouse since January 2026. The site now reads Langfuse by ClickHouse.,,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/; https://lowob.com/synapse/tools/langfuse/
 LangGraph,Vendor; Tool for your company,Agent frameworks,ai,,,,https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/; https://lowob.com/synapse/tools/langgraph/
 LangSmith,Vendor,LLM observability and evaluation,ai,,,,https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/
 Letta,Vendor,Agent memory layers,ai,,,,https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/
@@ -87,7 +87,7 @@ LSEG,Vendor,Financial data for agents,fintech,,,,https://lowob.com/research/the-
 Mem0,Vendor; Tool for your company,Agent memory layers,ai,,,,https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/; https://lowob.com/synapse/tools/mem0/
 Microsoft,Accelerator,Always-open program,ai,,https://www.microsoft.com/en-us/startups,Microsoft for Startups Founders Hub,
 Microsoft Agent Framework,Vendor,Agent frameworks,ai,,,,https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/
-Microsoft Ignite,Event,Event,ai,,https://ignite.microsoft.com/,Microsoft Ignite,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
+Microsoft Ignite,Event,Event,ai,The 2026 edition ran November 17 to 20. Dates for 2027 are not posted yet (ignite.microsoft.com).,https://ignite.microsoft.com/,Microsoft Ignite,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 Microsoft Work IQ,Vendor,Enterprise context platforms,ai,,,,https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/
 ModelOp,Vendor,AI governance and audit trail,ai,,,,https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/
 Money20/20,Event organiser,Pitch competition,both,,,Money20/20 USA startup pitch programme,
@@ -109,13 +109,13 @@ RSAC 2027 Conference,Event,Event,ai,,https://moscone.com/events/rsac-2027-confer
 S&P Global,Vendor,Financial data for agents,fintech,,,,https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/
 SaaStr AI Annual,Event,Event,ai,,https://www.saastr.com/2027aievents/,SaaStr AI Annual,
 Salesforce Agentforce,Vendor,AI customer service agents,ai,,,,https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/
-ServiceNow AI Control Tower,Vendor,AI governance and audit trail,ai,,,,https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/
+ServiceNow AI Control Tower,Vendor,AI governance and audit trail,ai,ServiceNow’s product page now calls it Super Intelligence Control Tower.,,,https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/
 Sierra,Vendor,AI customer service agents,ai,,,,https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/
-Signal Week (formerly Paris Blockchain Week),Event,Event,web3,,https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/,Signal Week (formerly Paris Blockchain Week),
+Signal Week (formerly Paris Blockchain Week),Event,Event,web3,,https://signalweek.com/,Signal Week (formerly Paris Blockchain Week),
 Slite,Vendor,Decision log tools,ai,,,,https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/
 Slush,Event organiser,Pitch competition,both,,,"Slush 100 2027, applications open",
 Snowflake Summit,Event,Event,ai,,https://www.snowflake.com/en/summit/,Snowflake Summit,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
-Solana Breakpoint,Event,Event,web3,,https://solanacompass.com/news/solana-breakpoint-2026-comes-to-london-for-the-first-time-november-15-17-at-olympia,Solana Breakpoint,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+Solana Breakpoint,Event,Event,web3,"The 2026 edition ran November 15 to 17 in London. The next one runs September 8 to 10, 2027 at Pier 48, San Francisco (solana.com).",https://solana.com/breakpoint,Solana Breakpoint,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 Solana Foundation,Event organiser; Funder,Always-open program; Event gate,web3,,https://solana.org/grants-funding,Solana Breakpoint; Solana Foundation Grants,
 South Park Commons,Accelerator,Accelerator,both,,,South Park Commons Spring 2027 Fellowship,
 Starknet Foundation,Funder,Always-open program,web3,,https://www.starknet.io/grants/,Starknet Seed and Growth Grants,
@@ -128,14 +128,14 @@ Tana,Vendor,Decision log tools,ai,,,,https://lowob.com/research/top-5-tools-for-
 Techstars,Accelerator,Accelerator,both,,,"Techstars Spring 2027, all programmes",
 The AI Summit London,Event,Event,ai,,https://london.theaisummit.com/,The AI Summit London,https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 TOKEN2049,Event organiser,Pitch competition,web3,,,TOKEN2049 NEXUS startup competition; TOKEN2049 Dubai NEXUS 2027,
-TOKEN2049 Dubai,Event,Event,web3,,https://www.theblock.co/post/393543/token2049-dubai-moved-to-2027,TOKEN2049 Dubai,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
+TOKEN2049 Dubai,Event,Event,web3,,https://token2049.com/dubai,TOKEN2049 Dubai,https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 TOKEN2049 Singapore,Event,Event,web3,,https://token2049.com/singapore/faqs,TOKEN2049 Singapore,
 UK Research and Innovation,Funder,Always-open program,ai,,https://www.ukri.org/opportunity/access-to-isambard-ai-and-dawn-airr-supercomputers-gateway-route/,UKRI AIRR: Isambard-AI and Dawn,
 US National Science Foundation,Funder,Always-open program; Grant,ai,,https://nairrpilot.org/opportunities/allocations,"NSF SBIR/STTR Phase I, first FY27 window; NSF SBIR/STTR Phase I, second FY27 window; NSF SBIR/STTR Phase I, third FY27 window; NAIRR Pilot resource requests",
 ValidMind,Vendor,AI governance and audit trail,ai,,,,https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/
 VivaTech,Event organiser,Pitch competition,both,,,VivaTech 2027 Startup Challenges,
 Web Summit,Event organiser,Pitch competition,both,,,Web Summit PITCH,
-Web Summit Vancouver,Event,Event,ai,,https://innovatebc.ca/websummitvancouver,Web Summit Vancouver,
+Web Summit Vancouver,Event,Event,ai,,https://vancouver.websummit.com/web-summit-vancouver-2027/,Web Summit Vancouver,
 Writer,Vendor,Enterprise context platforms,ai,,,,https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/
 Y Combinator,Accelerator,Accelerator,both,,,Y Combinator W27; Y Combinator Spring 2027 (X27) application deadline,
 Z Fellows,Accelerator,Always-open program,both,,https://www.zfellows.com/,Z Fellows,
@@ -162,7 +162,7 @@ Copilot Studio and Agent 365,Tool for your company,Agents and AI providers,,Agen
 Crunchbase,Tool for your company,Sales generation,,Funding triggers,https://lowob.com/synapse/tools/crunchbase/,,https://lowob.com/synapse/tools/crunchbase/; https://lowob.com/research/lowob-top-picks-2027-sales/
 Cube,Tool for your company,"Data, memory and context",,Semantic layer and metrics,https://lowob.com/synapse/tools/cube/,,https://lowob.com/synapse/tools/cube/; https://lowob.com/research/lowob-top-picks-2027-data-and-memory/
 Grok Build (formerly Cursor),Tool for your company,Agents and AI providers,,AI-first code editor,https://lowob.com/synapse/tools/cursor/,,https://lowob.com/synapse/tools/cursor/; https://lowob.com/research/lowob-top-picks-2027-ai-agents/
-dbt,Tool for your company,"Data, memory and context",,Transformations and metric definitions,https://lowob.com/synapse/tools/dbt/,,https://lowob.com/synapse/tools/dbt/; https://lowob.com/research/lowob-top-picks-2027-data-and-memory/
+dbt,Tool for your company,"Data, memory and context",,"Transformations and metric definitions. dbt Labs and Fivetran completed their merger on June 1, 2026. The combined company is named Fivetran, and the dbt products continue.",https://lowob.com/synapse/tools/dbt/,,https://lowob.com/synapse/tools/dbt/; https://lowob.com/research/lowob-top-picks-2027-data-and-memory/
 DefiLlama,Tool for your company,Web3 go-to-market,,Free DeFi data,https://lowob.com/synapse/tools/defillama/,,https://lowob.com/synapse/tools/defillama/; https://lowob.com/research/lowob-top-picks-2027-web3/
 Descript,Tool for your company,Content creation,,Editing talking content,https://lowob.com/synapse/tools/descript/,,https://lowob.com/synapse/tools/descript/; https://lowob.com/research/lowob-top-picks-2027-content/
 Dify,Tool for your company,Agents and AI providers,,Self-hosted agent builder,https://lowob.com/synapse/tools/dify/,,https://lowob.com/synapse/tools/dify/; https://lowob.com/research/lowob-top-picks-2027-ai-agents/
@@ -185,7 +185,7 @@ HubSpot Prospecting Agent,Tool for your company,Sales generation,,AI SDRs and sa
 Instantly,Tool for your company,Sales generation,,Cold email outreach,https://lowob.com/synapse/tools/instantly/,,https://lowob.com/synapse/tools/instantly/; https://lowob.com/research/lowob-top-picks-2027-sales/
 Klaviyo,Tool for your company,Marketing and distribution,,Email for ecommerce,https://lowob.com/synapse/tools/klaviyo/,,https://lowob.com/synapse/tools/klaviyo/; https://lowob.com/research/lowob-top-picks-2027-marketing/
 Lago,Tool for your company,Run and govern,,Usage billing you control,https://lowob.com/synapse/tools/lago/,,https://lowob.com/synapse/tools/lago/; https://lowob.com/research/lowob-top-picks-2027-ai-governance/
-Lakera,Tool for your company,Run and govern,,Prompt-injection defense for agents,https://lowob.com/synapse/tools/lakera/,,https://lowob.com/synapse/tools/lakera/; https://lowob.com/research/lowob-top-picks-2027-ai-governance/
+Lakera,Tool for your company,Run and govern,,"Prompt-injection defense for agents. Part of Check Point, which announced the acquisition on September 16, 2025.",https://lowob.com/synapse/tools/lakera/,,https://lowob.com/synapse/tools/lakera/; https://lowob.com/research/lowob-top-picks-2027-ai-governance/
 Layer3,Tool for your company,Web3 go-to-market,,Quests for onchain activation,https://lowob.com/synapse/tools/layer3/,,https://lowob.com/synapse/tools/layer3/; https://lowob.com/research/lowob-top-picks-2027-web3/
 lemlist,Tool for your company,Sales generation,,Outreach and sequencing,https://lowob.com/synapse/tools/lemlist/,,https://lowob.com/synapse/tools/lemlist/; https://lowob.com/research/lowob-top-picks-2027-sales/
 LinkedIn Ads,Tool for your company,Marketing and distribution,,B2B paid media,https://lowob.com/synapse/tools/linkedin-ads/,,https://lowob.com/synapse/tools/linkedin-ads/; https://lowob.com/research/lowob-top-picks-2027-marketing/
@@ -200,7 +200,7 @@ n8n,Tool for your company; Tool for your life,Agents and AI providers; Connector
 Nano Banana,Tool for your company,Content creation,,Image generation,https://lowob.com/synapse/tools/nano-banana/,,https://lowob.com/synapse/tools/nano-banana/; https://lowob.com/research/lowob-top-picks-2027-content/
 Gemini Notebook,Tool for your company; Tool for your life,"Content creation; Notes, documents and your store of record",,Research on your own sources. Research over your own sources,https://lowob.com/synapse/tools/notebooklm/,,https://lowob.com/synapse/tools/notebooklm/; https://lowob.com/research/lowob-top-picks-2027-content/; https://lowob.com/cortex/tools/notebooklm/; https://lowob.com/research/lowob-top-picks-2027-personal-notes/
 OpenAI,Tool for your company,Agents and AI providers,,Models with the broadest ecosystem,https://lowob.com/synapse/tools/openai/,,https://lowob.com/synapse/tools/openai/; https://lowob.com/research/lowob-top-picks-2027-ai-agents/
-OpenRouter,Tool for your company,Run and govern,,"Model gateway: one API, one bill",https://lowob.com/synapse/tools/openrouter/,,https://lowob.com/synapse/tools/openrouter/; https://lowob.com/research/lowob-top-picks-2027-ai-governance/
+OpenRouter,Tool for your company,Run and govern,,"Model gateway: one API, one bill. Stripe deal: agreed August 19, 2026; completion reported November 10 by FourWeekMBA, not confirmed by Stripe.",https://lowob.com/synapse/tools/openrouter/,,https://lowob.com/synapse/tools/openrouter/; https://lowob.com/research/lowob-top-picks-2027-ai-governance/
 Opus Clip,Tool for your company,Content creation,,Long videos into short clips,https://lowob.com/synapse/tools/opus-clip/,,https://lowob.com/synapse/tools/opus-clip/; https://lowob.com/research/lowob-top-picks-2027-content/
 PandaDoc,Tool for your company,Sales generation,,Proposals and signatures,https://lowob.com/synapse/tools/pandadoc/,,https://lowob.com/synapse/tools/pandadoc/; https://lowob.com/research/lowob-top-picks-2027-sales/
 Peec AI,Tool for your company,Marketing and distribution,,AI search visibility tracking,https://lowob.com/synapse/tools/peec-ai/,,https://lowob.com/synapse/tools/peec-ai/; https://lowob.com/research/lowob-top-picks-2027-marketing/
@@ -263,7 +263,7 @@ Optery,Tool for your life,"Passwords, security and privacy",,Data broker removal
 Oura,Tool for your life,Health data and wearables,,Wearable,https://lowob.com/cortex/tools/oura/,,https://lowob.com/cortex/tools/oura/; https://lowob.com/research/lowob-top-picks-2027-health/
 PetPace,Tool for your life,Pet tech and records,,Health monitoring for dogs and cats,https://lowob.com/cortex/tools/petpace/,,https://lowob.com/cortex/tools/petpace/; https://lowob.com/research/lowob-top-picks-2027-pets/
 Proton Pass,Tool for your life,"Passwords, security and privacy",,Privacy-first password manager,https://lowob.com/cortex/tools/proton-pass/,,https://lowob.com/cortex/tools/proton-pass/; https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/
-Reclaim.ai,Tool for your life,"Email, messages and calendar",,Protected time,https://lowob.com/cortex/tools/reclaim-ai/,,https://lowob.com/cortex/tools/reclaim-ai/; https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/
+Reclaim.ai,Tool for your life,"Email, messages and calendar",,Protected time. Owned by Dropbox: the site brands it Reclaim.ai from Dropbox.,https://lowob.com/cortex/tools/reclaim-ai/,,https://lowob.com/cortex/tools/reclaim-ai/; https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/
 Rocket Money,Tool for your life,Money apps,,Subscriptions,https://lowob.com/cortex/tools/rocket-money/,,https://lowob.com/cortex/tools/rocket-money/; https://lowob.com/research/lowob-top-picks-2027-personal-money/
 SaneBox,Tool for your life,"Email, messages and calendar",,Filtering low-priority mail,https://lowob.com/cortex/tools/sanebox/,,https://lowob.com/cortex/tools/sanebox/; https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/
 Shortwave,Tool for your life,"Email, messages and calendar",,AI search across mail,https://lowob.com/cortex/tools/shortwave/,,https://lowob.com/cortex/tools/shortwave/; https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/
@@ -275,23 +275,23 @@ Tractive,Tool for your life,Pet tech and records,,GPS tracking for dogs and cats
 WHOOP,Tool for your life,Health data and wearables,,Wearable,https://lowob.com/cortex/tools/whoop/,,https://lowob.com/cortex/tools/whoop/; https://lowob.com/research/lowob-top-picks-2027-health/
 YNAB,Tool for your life,Money apps,,Hands-on budgeting,https://lowob.com/cortex/tools/ynab/,,https://lowob.com/cortex/tools/ynab/; https://lowob.com/research/lowob-top-picks-2027-personal-money/
 DOE SBIR/STTR Phase I topics,Public funding listing,"Public listing, not yet checked",,"US Department of Energy. Phase I topics across 25 areas for small businesses. Closes December 16, 2026.",https://www.energy.gov/technologycommercialization/doe-small-business-innovation-research-sbir-and-small-business,,
-NIDILRR SBIR Phase I,Public funding listing,"Public listing, not yet checked",,"Administration for Community Living. Up to $100,000 for a six-month Phase I on software and assistive technology for people with disabilities. Closes December 16, 2026.",https://simpler.grants.gov/opportunity/474541a4-7569-4d5f-9ca2-b7ecd7aaf9d6,,
+NIDILRR SBIR Phase I,Public funding listing,"Public listing, not yet checked",,"Administration for Community Living. Up to $100,000 for a six-month Phase I on software and assistive technology for people with disabilities. Forecast to close December 16, 2026.",https://simpler.grants.gov/opportunity/474541a4-7569-4d5f-9ca2-b7ecd7aaf9d6,,
 DoD SBIR/STTR FY2027 Release 2,Public funding listing,"Public listing, not yet checked",,"US Department of Defense. Topics include AI, language models, machine learning, cybersecurity and dual-use software. Phase I amounts vary by component. Closes January 6, 2027.",https://www.defensesbirsttr.mil/SBIR-STTR/,,
 NSF SBIR/STTR: Financial Technologies topic (NSF 26-510),Public funding listing,"Public listing, not yet checked",,"National Science Foundation. The fintech and distributed ledger topic of America's Seed Fund. Phase I up to $305,000, Phase II up to $1,250,000. A Project Pitch comes first. Next full proposal window March 4, 2027.",https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation,,
-AI Grant,Public funding listing,"Public listing, not yet checked",,"$250,000 on an uncapped SAFE plus cloud credits, for seed-stage AI-native product startups.",https://aigrant.com/,,
+AI Grant,Public funding listing,"Public listing, not yet checked",,"$250,000 on an uncapped, no-discount MFN SAFE plus cloud credits, for seed-stage AI-native product startups. Batch 4 applications are closed.",https://aigrant.com/,,
 Fetch.ai Startup Accelerator,Public funding listing,"Public listing, not yet checked",,For startups building AI agents and multi-agent systems. Terms not stated on the listing.,https://innovationlab.fetch.ai/startup-accelerator,,
-Fintech AI Innovation Grants (Gen AI Fund),Public funding listing,"Public listing, not yet checked",,"Up to $150,000 for AI startups that build on the sponsoring bank's blockchain platform. Conditional on building on that platform.",https://genaifund.ai/fintech-ai-innovation-grants/,,
+Fintech AI Innovation Grants (Gen AI Fund),Public funding listing,"Public listing, not yet checked",,"Up to $150,000 for AI startups that build or integrate with Avalanche. The last application window ran May 14 to June 30, 2025.",https://genaifund.ai/fintech-ai-innovation-grants/,,
 NIST SBIR (AI-related topics),Public funding listing,"Public listing, not yet checked",,"National Institute of Standards and Technology. Phase I up to $100,000, Phase II up to $400,000, for US small businesses.",https://www.nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology,,
 FinTech Innovation Lab (New York),Public funding listing,"Public listing, not yet checked",,Partnership Fund for New York City. A three-month program pairing early and growth-stage fintech and enterprise tech companies with senior executives at financial institutions for pilots. No equity taken.,https://www.fintechinnovationlab.com/,,
-Maryland Community Investment Venture Fund (MCIV),Public funding listing,"Public listing, not yet checked",,"Maryland Office of Financial Regulation. Up to $100,000 per fintech firm to pilot products that widen access to capital for small businesses in low and moderate income communities.",https://labor.maryland.gov/finance/mciv/,,
+Maryland Community Investment Venture Fund (MCIV),Public funding listing,"Public listing, not yet checked",,"Maryland Office of Financial Regulation. Up to $100,000 per fintech firm to pilot products with a Maryland state-chartered bank or credit union that widen access to capital for small businesses in low and moderate income communities. The state page says the application window opens in November 2026.",https://labor.maryland.gov/finance/mciv/,,
 LaunchKC Grants Competition,Public funding listing,"Public listing, not yet checked",,"Kansas City. $60,000 in cash grants per company, plus office space and mentoring, for early-stage tech founders who build in Kansas City.",https://www.launchkc.org/,,
 Empire State Development accelerators and competitions,Public funding listing,"Public listing, not yet checked",,"New York State. 43North, Luminate, GENIUS NY and others, from $50,000 to $1,000,000, usually tied to building in New York.",https://esd.ny.gov/accelerators-competitions,,
-InvestTN Pitch Competition,Public funding listing,"Public listing, not yet checked",,"Launch Tennessee. A $10,000 prize plus services and consideration for follow-on investment.",https://launchtn.org/pitch-competition-tennessee/,,
+3686 Pitch Competition (Launch Tennessee),Public funding listing,"Public listing, not yet checked",,"Launch Tennessee. A $10,000 cash prize plus in-kind resources. The last round took applications to August 15 and held pitches on September 9, 2025.",https://launchtn.org/pitch-competition-tennessee/,,
 Solo Founders Program,Public funding listing,"Public listing, not yet checked",,"$100,000 on a SAFE plus partner perks, for technical founders building without a co-founder.",https://solofounders.com/program,,
 FoundersBoost pre-accelerator,Public funding listing,"Public listing, not yet checked",,"An equity-free, no-cost pre-accelerator that helps early tech startups prepare for accelerators and investors. No direct funding.",https://www.foundersboost.com/,,
 AlphaLab,Public funding listing,"Public listing, not yet checked",,"Innovation Works, Pittsburgh. $100,000 for startups that can be based in Pittsburgh.",https://www.innovationworks.org/founders/alphalab/,,
 LAUNCH Accelerator,Public funding listing,"Public listing, not yet checked",,"$125,000 for pre-seed and seed startups in any industry.",https://launchaccelerator.co/,,
 Blue Ridge Labs Catalyst,Public funding listing,"Public listing, not yet checked",,"Robin Hood, New York. $100,000 investment or grant for pre-seed startups working on economic mobility, including fintech for underserved users.",https://robinhood.org/our-work/blue-ridge-labs/catalyst/,,
-NIA Start-Up Challenge and Accelerator 2027,Public funding listing,"Public listing, not yet checked",,"National Institutes of Health. Up to $994,000 in prizes plus a five-month accelerator, for first-time founders in healthy aging technology.",https://grantedai.com/grants/2027-nia-start-up-challenge-and-accelerator-national-institutes-of-health-43983dbf,,
-Kentucky SBIR/STTR Matching Funds,Public funding listing,"Public listing, not yet checked",,"Kentucky. Up to $100,000 to match a federal Phase I award and up to $150,000 for Phase II, for companies in Kentucky. Other states run similar matches.",https://soar-ky.org/unlock-funding-and-resources-for-your-startup-the-sbir-sttr-program-and-kentuckys-matching-funds/,,
+NIA Start-Up Challenge and Accelerator 2027,Public funding listing,"Public listing, not yet checked",,"National Institutes of Health. Up to $994,000 in prizes plus a five-month accelerator, for first-time founders in healthy aging technology. Deadline January 15, 2027, per the listing.",https://grantedai.com/grants/2027-nia-start-up-challenge-and-accelerator-national-institutes-of-health-43983dbf,,
+Kentucky SBIR/STTR Matching Funds,Public funding listing,"Public listing, not yet checked",,"Kentucky. Up to $150,000 to match a federal Phase I award and up to $500,000 for Phase II, for companies in Kentucky. Other states run similar matches.",https://soar-ky.org/unlock-funding-and-resources-for-your-startup-the-sbir-sttr-program-and-kentuckys-matching-funds/,,
 EDA Build to Scale 2027,Public funding listing,"Public listing, not yet checked",,"US Economic Development Administration. Up to $7,000,000 for accelerators, universities and local governments that support startups. Not open to individual startups.",https://simpler.grants.gov/opportunity/a4cfaa8f-89c1-4f3d-a218-7679759702d8,,

@@ -1,25 +1,31 @@
 # Building the Commercial System at 20, 50 and 200 People
 
 Source: https://lowob.com/research/building-the-commercial-system-at-every-size/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-08 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-08
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Thirty parts describe a full commercial system. No firm should build all of it at once. This capstone maps each part to three sizes, using lowob's scale ladder: at 20 people the job is to write the founder's system down, at 50 to make words mean the same thing across teams, and at 200 to let reasoning travel without its author. For each size it sets out what to own, what to rent and what to leave until the next rung.
+> Summary: The capstone of The Commercial System: what strategy, growth, distribution and revenue should look like at 20, 50 and 200 people, and what to leave until later.
 
-The commercial system is the same set of decisions at every size: who to sell to, how to reach them, what to charge, what to forecast and how to learn from the result. What changes is the problem it has to solve. At around 20 people, the system lives in the founders' heads and the job is to write it down. At around 50, the same words start to mean different things in different teams, and the job is shared definitions with owners. At around 200, managers make most decisions, and the job is reasoning that travels without its author. Build for the next size, not two sizes up.
+<section id="answer">
 
-*Figure: No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.*
+The commercial system is the same set of decisions at every size: who to sell to, how to reach them, what to charge, what to forecast and how to learn from the result. What changes is the problem it has to solve. At around 20 people, the system lives in the founders' heads and the job is to write it down. At around 50, the same words start to mean different things in different teams, and the job is shared definitions with owners. At around 200, managers make most decisions, and the job is reasoning that travels without its author. Build for the next size. Two sizes up is too far.
 
-Thirty parts ago we set out to describe the commercial system as a whole, from positioning to pricing experiments. Read as a list, it looks like a 500-person firm's operating manual.
+</section>
+
+No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.
+
+Thirty parts ago, this series set out to describe the commercial system as a whole, from positioning to pricing experiments. Read as a list, it looks like a 500-person firm's operating manual.
 
 No firm should build it all at once. A 20-person firm with a revenue operations team, a partner program and a quarterly business review for every account is not mature. It is spending scarce attention on problems it does not yet have, and missing the one it does.
 
 ## The rule: build for the next size
 
-**lowob**'s [*The scale ladder*](https://lowob.com/research/the-scale-ladder/) describes the problems a company meets as it grows: false shared memory at two people, the first stranger at about ten, meaning at about fifty, delegation at about two hundred, and governance at about a thousand. The rungs are approximate. A regulated fintech may meet governance at 80 people; a research-heavy firm may stay at the meaning problem for years. The diagnosis is by problem, not headcount.
+**lowob**'s [*The scale ladder*](https://lowob.com/research/the-scale-ladder/) describes the problems a company meets as it grows: false shared memory at two people, the first stranger at about ten, meaning at about fifty, delegation at about two hundred, and governance at about a thousand. The rungs are approximate. A regulated fintech may meet governance at 80 people; a research-heavy firm may stay at the meaning problem for years. The diagnosis starts from the problem. Headcount is a poor guide.
 
-Its central rule is the one this capstone applies: build the layer the next stage will break, not the one the stage after that. [*Buy context, own judgment*](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/) adds the second rule: rent the context layer as it matures, and own the record of how you decide.
+Its central rule is the one this capstone applies: build the layer the next stage will break, and leave the stage after that for later. [*Buy context, own judgment*](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/) adds the second rule: rent the context layer as it matures, and own the record of how you decide.
 
 Each part of the commercial system has a minimum version and a full version. The question at each size is which one, and the honest answer is usually smaller than the plan.
 
@@ -27,7 +33,7 @@ There is outside evidence that the pressures grow with size. The US Census Burea
 
 ## At around 20 people: write the founder's system down
 
-At 20 people the commercial system usually works, because the founder runs it. The founder knows which customers fit, what the last discount was and why the big deal stalled. The problem the scale ladder names for this stage is the first stranger: people join who were not there for the history, and they cannot ask the founder everything. Our piece [*Ten people: the first stranger*](https://lowob.com/research/ten-people-the-first-stranger/) covers it in detail.
+At 20 people the commercial system usually works, because the founder runs it. The founder knows which customers fit, what the last discount was and why the big deal stalled. The problem the scale ladder names for this stage is the first stranger: people join who were not there for the history, and they cannot ask the founder everything. The piece [*Ten people: the first stranger*](https://lowob.com/research/ten-people-the-first-stranger/) covers it in detail.
 
 The job is therefore to write down a small number of things, in a form a newcomer can use.
 
@@ -47,7 +53,7 @@ What to leave: a revenue operations team, a formal partner program, a key accoun
 
 ## At around 50 people: make the words mean the same thing
 
-At 50 people there are teams, and each team has started to use the commercial vocabulary in its own way. Marketing's qualified lead is not sales' qualified opportunity. "Committed" means one thing in the forecast call and another in the board pack. Our piece [*Fifty people: when words start to mean different things*](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/) describes the pattern.
+At 50 people there are teams, and each team has started to use the commercial vocabulary in its own way. Marketing's qualified lead is not sales' qualified opportunity. "Committed" means one thing in the forecast call and another in the board pack. The piece [*Fifty people: when words start to mean different things*](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/) describes the pattern.
 
 The job at this size is shared meaning, with owners.
 
@@ -67,7 +73,7 @@ What to leave: a full deal desk, a dedicated revenue operations function, a form
 
 ## At around 200 people: let reasoning travel without its author
 
-At 200 people, managers make most commercial decisions, and the founder no longer sees them. The problem the scale ladder names is delegation: the reasons behind decisions must reach people who were not in the room. Our piece [*Two hundred people: reasoning that travels without its author*](https://lowob.com/research/two-hundred-people-reasoning-that-travels-without-its-author/) sets out what breaks.
+At 200 people, managers make most commercial decisions, and the founder no longer sees them. The problem the scale ladder names is delegation: the reasons behind decisions must reach people who were not in the room. The piece [*Two hundred people: reasoning that travels without its author*](https://lowob.com/research/two-hundred-people-reasoning-that-travels-without-its-author/) sets out what breaks.
 
 The job is to turn the habits of the 50-person firm into routines that do not depend on particular people.
 
@@ -90,7 +96,7 @@ What to leave: a platform team, a single enterprise-wide data model, and the gov
 The table maps each part of the series to the three sizes. "Minimum" means the smallest version that does the job; "full" means the version described in the part itself.
 
 | Part of the system | Around 20 people | Around 50 people | Around 200 people |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Positioning and segments (Parts 2, 3, 5) | One-page ICP and positioning | ICP with an owner; one market map | Segment plans with evidence; market map used in account selection |
 | Pricing architecture (Part 4) | One price list, one discount limit | Packages and decision rights | Pricing experiments with a decision rule (Part 29) |
 | Operating rhythm (Part 6) | Weekly meeting | Weekly plus monthly | Weekly, monthly and quarterly |
@@ -103,12 +109,12 @@ The table maps each part of the series to the three sizes. "Minimum" means the s
 | Renewals and handover (Parts 24, 27) | Founder or seller handles both | Handover pack template; renewal dates tracked | Joint handover on large deals; renewal and expansion plays |
 | Win-loss and account planning (Parts 25, 28) | Loss reason with no decision | A few interviews a month; plans for the top eight to ten | Standing program; monthly top-twenty review |
 
-## Own, rent, not yet
+## Own, rent, wait
 
 The second rule, rent context and own judgment, gives each size a short list. It is consistent with the size guide in [*Buy context, own judgment*](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/), applied to the commercial line.
 
 | Size | Rent | Own | Not yet |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Around 20 | A CRM used as it comes; an assistant; transcription | ICP, stage definitions, founders' ledger of commercial calls | Revenue operations team, wiki, integrations beyond the CRM |
 | Around 50 | Meeting and writing tools that export; enrichment | Glossary with owners, decision rights, one home for the record | Ontology, deal desk software, partner portal |
 | Around 200 | Workflow tools that can hold a precedent; forecasting and conversation tools | Decision classes, templates, handover packs, first calibration | Platform team, single enterprise data model |
@@ -120,7 +126,7 @@ Before renting anything that touches decisions, apply the export test from that 
 Headcount is a rough guide. These symptoms are better ones.
 
 | Symptom | What it means | What to build next |
-| --- | --- | --- |
+|---|---|---|
 | New sellers ask the founder the same questions | The first-stranger problem has arrived | Written ICP, stage definitions, ledger |
 | Marketing and sales disagree about lead counts | Meaning has diverged | Definitions with owners |
 | Discounts are negotiated internally deal by deal | Decision rights are missing | Written approval limits |
@@ -132,20 +138,11 @@ The scale ladder suggests revisiting the diagnosis each time headcount roughly d
 
 Illustrative example: a 60-person firm resisting the 200-person build
 
-Decision
-:   Defer a dedicated revenue operations team and deal desk software for a year; instead, give the head of sales operations ownership of definitions and write decision rights for discounts.
-
-Reason and owner
-:   The symptoms present were divergent definitions and negotiated discounts, both 50-person problems. Delegation symptoms were not yet visible. Owned by the chief executive, agreed with the revenue lead.
-
-What changed
-:   A glossary with owners, a discount approval table and one home for commercial decisions. The diagnosis is revisited at the next annual plan.
-
 Illustrative: a composite of a mid-size B2B services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Build for the next size.** The commercial system should solve the problem you are about to meet, not one two rungs away.
+- **Build for the next size.** The commercial system should solve the problem you are about to meet. Problems two rungs away can wait.
 - **At 20, write it down.** ICP, stage definitions, a weekly rhythm and a ledger of commercial calls.
 - **At 50, agree the words.** Definitions with owners, decision rights and one home for the record.
 - **At 200, let reasoning travel.** Decision classes, a deal desk, revenue operations and calibration.
@@ -165,7 +162,7 @@ Gateway card
 
 ### When does a company need a revenue operations team?
 
-In our experience, usually around 200 people, when managers make most commercial decisions and definitions, data and planning need a single owner. Before that, a head of sales operations or a revenue lead owning definitions is often enough.
+In **lowob**'s experience, usually around 200 people, when managers make most commercial decisions and definitions, data and planning need a single owner. Before that, a head of sales operations or a revenue lead owning definitions is often enough.
 
 ### What sales processes does a 20-person company need?
 
@@ -183,11 +180,15 @@ Building the system of the wrong size: too much too early, which wastes time and
 
 - [US Census Bureau, Large firms with at least 20 employees biggest AI users](https://census.gov/library/stories/2026/05/ai-use-businesses.html), May 2026. Business Trends and Outlook Survey, data collected December 2025 to May 2026.
 - [Bessemer Venture Partners, Scaling to $100 Million](https://www.bvp.com/assets/uploads/2021/09/scaling-to-100-million-by-mary-d-onofrio.pdf). Investor analysis of cloud companies, data from 2010 to the first half of 2021; software-specific.
-- [Bain & Company, Barriers and Pathways to Sustainable Growth: Harnessing the Power of the Founder's Mentality](https://www.bain.com/insights/founders-mentality-barriers-and-pathways-to-sustainable-growth/), Chris Zook and James Allen, 19 July 2016. Consultancy research; executive survey, self-reported; companies far larger than 500 people.
-- [Gartner, Gartner Predicts 75% of the Highest Growth Companies Will Deploy a RevOps Model](https://www.gartner.com/en/newsroom/press-releases/2021-05-17-gartner-predicts-75--of-the-highest-growth-companies-), May 2021. Analyst prediction, not a measured outcome.
+- [Bain & Company, Barriers and Pathways to Sustainable Growth: Harnessing the Power of the Founder's Mentality](https://www.bain.com/insights/founders-mentality-barriers-and-pathways-to-sustainable-growth/), Chris Zook and James Allen, July 19, 2016. Consultancy research; executive survey, self-reported; companies far larger than 500 people.
+- [Gartner, Gartner Predicts 75% of the Highest Growth Companies Will Deploy a RevOps Model](https://www.gartner.com/en/newsroom/press-releases/2021-05-17-gartner-predicts-75--of-the-highest-growth-companies-), May 2021. Analyst prediction, with no measured outcome yet.
 - [Forrester, Why Revenue Operations (RevOps) Should Be On Your Radar](https://www.forrester.com/blogs/why-revenue-operations-revops-should-be-on-your-radar), August 2024. Analyst blog; regional focus on Asia-Pacific.
 - [The Bridge Group, 2026 AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics), June 2026. Survey of 158 B2B companies.
 - Size bands follow **lowob**'s scale ladder and are approximate; the map, ownership and symptoms tables are **lowob**'s illustrations.
+
+## Changelog
+
+- Nov 8, 2026: First published.
 
 ## Related research
 
@@ -202,4 +203,6 @@ Building the system of the wrong size: too much too early, which wastes time and
 
 Take the symptoms table to your next leadership meeting and mark which rows are true today. The row with the most agreement is the part of the commercial system to build next.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

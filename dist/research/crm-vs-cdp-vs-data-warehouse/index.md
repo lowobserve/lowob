@@ -1,16 +1,21 @@
 # CRM vs CDP vs Data Warehouse: Which Holds What
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-13 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-13
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A CRM is the working system for relationships and deals. A customer data platform builds unified customer profiles and shares them with other tools. A data warehouse holds current and historical data from every system for analysis. All three are storage, and none of them records why a commercial decision was made.
+> Summary: A CRM runs relationships and pipeline, a CDP unifies customer profiles for marketing and a data warehouse holds history for analysis. Here is what goes where.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A CRM (customer relationship management system) is where a commercial team works: contacts, accounts, interactions and the deal pipeline, mostly entered by people. A customer data platform (CDP) collects customer data from many sources, links it into one profile per customer and shares those profiles with other tools, mainly for marketing. A data warehouse holds current and historical data from all of these systems for analysis and reporting. Most firms of 20 to 500 people need a CRM, many need a warehouse, and fewer need a CDP.
 
+</section>
 
 ## What the three terms mean
 
@@ -21,7 +26,7 @@ A **CDP** is a marketing data system. The CDP Institute's definition has three p
 A **data warehouse** is an analytical system. Google Cloud's definition describes it as an enterprise system for analysis and reporting of structured and semi-structured data from many sources, naming customer relationship management among them. It keeps history, and it runs separately from operational systems so that heavy queries do not slow them down.
 
 | Dimension | CRM | CDP | Data warehouse |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Main job | Run relationships and deals | Unify customer profiles and send them to tools | Analyze and report across systems |
 | Main users | Sellers, account managers, sales managers | Marketing and growth teams | Analysts, finance, RevOps |
 | Typical data | Accounts, contacts, activities, opportunities | Web and app events, email engagement, identities | Copies of every system's data, with history |
@@ -35,11 +40,11 @@ A **data warehouse** is an analytical system. Google Cloud's definition describe
 The useful question is where each kind of data should live. One home per fact avoids three systems reporting three revenue numbers.
 
 | Data | Home | Notes |
-| --- | --- | --- |
+|---|---|---|
 | Account owner, contacts, deal stage and amount | CRM | The working truth for the pipeline |
 | Meeting notes and call activity | CRM | Or a notetaker that writes into the CRM |
 | Website visits and product usage events | CDP, or the warehouse | Too many events for a CRM |
-| One identity per customer across channels | CDP, or the warehouse with [entity resolution](https://lowob.com/research/what-is-entity-resolution/) | The CDP's core job |
+| One identity per customer across channels | CDP, or the warehouse with [entity resolution](https://lowob.com/research/what-is-a-golden-record/) | The CDP's core job |
 | Pipeline snapshots and historical stage changes | Warehouse | CRMs show the current state better than history |
 | Board metrics such as net revenue retention | Warehouse, with a [semantic layer](https://lowob.com/research/what-is-a-semantic-layer/) | One definition, used everywhere |
 | Scores to show sellers inside the CRM | Warehouse, synced back by [reverse ETL](https://lowob.com/research/what-is-reverse-etl/) | Compute in one place, display where people work |
@@ -52,7 +57,7 @@ The last row is the gap. Illustratively, a CRM records that a deal closed at a 1
 For most business-to-business firms in this size range, the sequence is CRM first, warehouse when history across systems matters, and a CDP only when behavioral data and real-time personalization become central.
 
 | Situation | What you need |
-| --- | --- |
+|---|---|
 | Under about 100 people, one CRM and a marketing tool | CRM, with clean stage definitions |
 | Reporting needs data from three or more systems, or history the CRM cannot show | Add a warehouse |
 | Leadership disputes basic numbers each month | A warehouse with a semantic layer, before any new tool |
@@ -70,13 +75,13 @@ Questions to ask before buying any of the three:
 
 ## The **lowob** view
 
-In the brain loop of store, wiring, record, reasoning and learning, all three systems are the store. They hold facts and events. As we argue in [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/), a well-run CRM remembers what happened. It does not hold judgment.
+In the brain loop of store, wiring, record, reasoning and learning, all three systems are the store. They hold facts and events. As argued in [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/), a well-run CRM remembers what happened. It does not hold judgment.
 
 The wiring, often a context layer or a set of connectors, lets assistants and agents read across the three with each user's permissions. The record is the missing piece: commercial decisions with a reason, an owner, a status and an expected outcome. The warehouse then earns a second role in the learning stage, because it is where you measure whether the expected outcome happened. That result is written back to the decision, closing the loop.
 
 Rent the CRM, the warehouse and, if needed, the CDP. Own the definitions and the decision record, because those are what make the data mean the same thing to every person and every agent.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **CRM for work, warehouse for history, CDP for profiles.** Each has a different main user and speed.
 - **One home per fact.** Decide which system owns each number before adding tools.
@@ -100,21 +105,28 @@ Usually not at first. A clean CRM and, once reporting spans several systems, a d
 ## Sources and notes
 
 - [Salesforce, What is CRM?](https://salesforce.com/crm/what-is-crm/), accessed November 2026. Vendor explainer from a CRM provider.
-- [CDP Institute, RealCDP Customer Data Platform Certification Program](https://www.cdpinstitute.org/resources/realcdp-customer-data-platform-certification-program), accessed November 2026. Industry body; certification is a capability checklist, not a performance test.
+- [CDP Institute, RealCDP Customer Data Platform Certification Program](https://www.cdpinstitute.org/resources/realcdp-customer-data-platform-certification-program), accessed November 2026. Industry body; certification is a capability checklist. It doesn't test performance.
 - [Gilbane, Customer Data Platform Definition from the Customer Data Platform Institute](https://gilbane.com/?p=57062), page last modified October 2020. Reproduces the CDP Institute's definition; secondary source.
 - [Google Cloud, What is a data warehouse?](https://cloud.google.com/learn/what-is-a-data-warehouse?lang=en), accessed November 2026. Vendor explainer from a warehouse provider.
 - The data placement table, sequence and brain-loop placement are **lowob**'s working method.
 
+## Changelog
+
+- Oct 13, 2026: First published.
+
 ## Related research
 
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [What Is Reverse ETL?](https://lowob.com/research/what-is-reverse-etl/)
 - [What Is a Semantic Layer (Shared Definitions for AI)?](https://lowob.com/research/what-is-a-semantic-layer/)
 - [What Is a System of Record?](https://lowob.com/research/what-is-a-system-of-record/)
 - [What Is Synthetic Data?](https://lowob.com/research/what-is-synthetic-data/)
+- [What Happens After a Missed Inquiry? CRM for Multi-Location Appointment Businesses](https://lowob.com/research/multi-location-inquiry-to-booking-crm/)
 
 ## Next move
 
 List your ten most reported commercial numbers and write next to each the one system that owns it. Where two systems claim the same number, pick one this week and make the other read from it.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,16 +1,21 @@
 # The First AI Agent Should Be Boring
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/the-first-ai-agent-should-be-boring/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-20 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-20
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Gartner expects over 40% of agentic AI projects to be canceled by 2027, and the riskiest first agents are the most visible ones. A good first job is frequent, checkable, low in blast radius and disliked by people. On the commercial line that is a pipeline clerk that keeps the CRM current and drafts follow-ups into a queue, measured for four weeks before it is given anything else.
+> Summary: Your first sales AI agent should be frequent, checkable and low-risk. Why autonomous outbound is the wrong start, and how to run a pipeline clerk.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 The first agent on the commercial line should be boring: a job that happens often, can be checked quickly, does little damage if it goes wrong, and that people dislike doing. Autonomous outbound, the most requested first agent, fails three of the four tests. A pipeline clerk passes them: it keeps the CRM current, flags stale deals and drafts follow-ups into a queue, and it never sends anything itself. Measure it for four weeks before giving it anything else.
 
+</section>
 
 When a commercial team decides to deploy its first agent, the request is usually ambitious: an AI sales development rep that researches prospects, writes sequences and sends them, or an agent that runs campaigns end to end. These are the most visible jobs and the most likely to fail first.
 
@@ -19,16 +24,16 @@ Gartner's mid-2025 forecast was blunt: more than 40% of agentic AI projects will
 ## Four tests for a first job
 
 | Test | Question | Why it matters |
-| --- | --- | --- |
+|---|---|---|
 | Frequent | Does it happen daily or weekly? | Enough runs to measure within a month |
 | Checkable | Can a person verify the output in under a minute? | Errors are caught before they compound |
 | Low blast radius | If it is wrong, who notices and what does it cost? | A bad first incident ends the program |
-| Disliked | Do people avoid doing it today? | Adoption follows relief, not mandate |
+| Disliked | Do people avoid doing it today? | Adoption follows relief. Mandates rarely stick |
 
 ### How the common candidates score
 
 | Candidate first agent | Frequent | Checkable | Low blast radius | Disliked | Verdict |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Autonomous outbound ("AI SDR") | Yes | No: quality shows weeks later | No: reaches prospects directly | Partly | Not first |
 | Auto-published social content | Yes | Partly | No: public | Partly | Not first |
 | Website chatbot for prospects | Yes | No | No: client-facing | No | Not first |
@@ -46,12 +51,12 @@ The clerk works exactly where commercial time is lost. Salesforce's 2026 State o
 A clerk's specification fits on one page. That is part of the point.
 
 | Element | Specification |
-| --- | --- |
+|---|---|
 | Goal | Keep every open opportunity current, and make sure no follow-up is forgotten |
 | Runs | Overnight for hygiene; on demand for follow-up drafts |
 | Reads | CRM, email and calendar for the commercial cohort; the definitions from Part 5 |
 | Writes (level 3: act and report) | Source tags from a fixed list; activity dates; "stale" flags on deals with no activity in 30 days |
-| Writes (level 1: draft only) | Stage changes suggested, not made; follow-up emails placed in each owner's queue |
+| Writes (level 1: draft only) | Stage changes suggested for a person to make; follow-up emails placed in each owner's queue |
 | Never | Sends email; changes values or close dates; deletes records |
 | Reports | A nightly summary to the build owner: changes made, drafts queued, exceptions |
 | Owner | The head of operations, with each seller approving their own drafts |
@@ -71,16 +76,16 @@ The split between level 3 and level 1 matters. Low-risk, reversible changes (tag
 Measure before giving the clerk anything else. Four weeks is long enough to see a pattern and short enough to keep attention.
 
 | Measure | Baseline from Part 4 | What good looks like after four weeks |
-| --- | --- | --- |
+|---|---|---|
 | Open deals with no activity in 30 days | Counted at clean-up | Down, and every remaining one flagged |
 | Meetings without follow-up in 48 hours | Counted from calendar and email | Close to zero |
 | Draft acceptance rate | n/a | High, with edits; read alongside the checks below |
 | Seller time on CRM updates | Self-reported estimate | Down |
 | Errors found on spot-check | n/a | Few, and none reaching a client |
 
-Draft acceptance on its own is a weak measure. In *Approval rate measures fatigue too* we showed how approval rates rise when reviewers tire, so pair it with a weekly spot-check of a random sample of the clerk's changes.
+Draft acceptance on its own is a weak measure. *Approval rate measures fatigue too* showed how approval rates rise when reviewers tire, so pair it with a weekly spot-check of a random sample of the clerk's changes.
 
-> Choose a first agent whose worst day is an internal annoyance, not a client apology.
+> Choose a first agent whose worst day is an internal annoyance. A client apology is too costly.
 
 ## What comes after the clerk
 
@@ -88,20 +93,11 @@ Once the clerk has four good weeks, the next steps are natural extensions of the
 
 Illustrative example: replacing an "AI SDR" pilot
 
-Decision
-:   Decline an autonomous outbound pilot and deploy a pipeline clerk for the commercial cohort instead.
-
-Reason and owner
-:   The outbound pilot would reach prospects directly with no way to check quality for weeks; the clerk addresses stale deals and missed follow-ups, which the CRM baseline showed were common. Owned by the head of operations.
-
-What changed
-:   After four weeks, missed follow-ups fall sharply and stale deals are all flagged; meeting briefs become the second agent.
-
 Illustrative: a composite of a mid-size services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Pick for the worst day, not the best demo.** A first agent's mistakes should be internal and cheap.
+- **Pick for the worst day. The best demo misleads.** A first agent's mistakes should be internal and cheap.
 - **Use the four tests.** Frequent, checkable, low blast radius, disliked.
 - **Split autonomy by task.** Reversible changes can run and report; anything client-facing stays a draft.
 - **Measure for four weeks.** Then move one notch up the dial, on evidence.
@@ -141,16 +137,22 @@ Gartner cites escalating costs, unclear business value and inadequate risk contr
 - Validity, State of CRM Data 2026, as reported by [MarTech](https://martech.org/marketers-know-ai-is-using-bad-data-to-make-decisions/).
 - The four tests, scoring and clerk specification are **lowob**'s working method.
 
+## Changelog
+
+- Jul 20, 2026: First published.
+
 ## Related research
 
 - [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
-- [Claude Is Not Your Intern. Build a Repeatable GTM Workflow](https://lowob.com/research/claude-gtm-operating-system/)
+- [Run Your GTM Workflows Through Claude](https://lowob.com/research/claude-gtm-operating-system/)
 - [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [How to Choose an AI Agent Platform: A Buyer's Checklist](https://lowob.com/research/how-to-choose-an-ai-agent-platform/)
 
 ## Next move
 
 Write your first agent's specification on one page, including the list of things it must never do. If it does not fit on a page, the job is too big for a first agent.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

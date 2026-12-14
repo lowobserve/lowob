@@ -1,11 +1,20 @@
 # Three Dashboards Claim the Same Sale
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 21 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/three-dashboards-claim-the-same-sale/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-21
+Function: Growth
 
+> Summary: One order can show up in three dashboards. Use the ledger for what sold, platform reports to run channels and a test to see what a channel adds.
+
+<section id="answer">
+
+**In short:** Reconcile sales in the merchant ledger, read each attribution report under its own rules, and run a proper experiment when a budget decision needs evidence of extra sales.
+
+</section>
 
 Open the same receipt in three dashboards and you can get three stories about what sold it. The order ledger tells you the sale happened. The next budget still needs evidence about what you'd lose if one channel went quiet.
-
-**IN SHORT:** Reconcile sales in the merchant ledger, read each attribution report under its own rules, and run a proper experiment when a budget decision needs evidence of extra sales.
 
 **If you already know this:** attribution answers "who touched it." Incrementality (whether a sale would have happened without the ads) answers "what would we lose without it." Only the second one can justify doubling a channel or cutting it.
 
@@ -18,7 +27,7 @@ A buyer pauses over order 421. Paid social claims the sale. Search claims it too
 | Email | $120 | Credit under that report's eligibility rules |
 | Merchant ledger | $120 | One recorded order before refund adjustment |
 
-![Social, search and email each claim $120. The merchant ledger contains one $120 order before refunds.](/assets/research/dec26/three-dashboards-claim-the-same-sale-1.svg)
+![Social, search and email each claim $120. The merchant ledger contains one $120 order before refunds.](https://lowob.com/assets/research/dec26/three-dashboards-claim-the-same-sale-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Put one receipt at the center of the review and ask each owner to explain its cl
 
 Then separate two kinds of change a buyer might approve. Moving creative within a campaign can usually rely on a stable reporting rule. Removing a channel or doubling its budget asks a different question, about extra orders or contribution. Write down which evidence the group agreed to accept. If next month brings a new promotion or a measurement update, you'll still have a record of what made the earlier comparison valid.
 
-## What we'd do
+## What **lowob** would do
 
-We'd reconcile sales against the order ledger before trusting any dashboard's claim, because every platform counts its own way.
+**lowob** would reconcile sales against the order ledger before trusting any dashboard's claim, because every platform counts its own way.
 
 1. **Pull a sample of orders** with stable IDs.
 2. **Match currency, refund treatment and time basis** across reports.
@@ -65,22 +74,11 @@ The merchant ledger for what sold. Attribution reports for how each platform cre
 
 When a budget decision depends on whether a channel created sales that wouldn't have happened anyway, such as doubling it or cutting it. Attribution can't answer that question.
 
-## Related research
+## Learn it step by step
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
-- [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
-- [The Customer Journey After the First Advertisement](https://lowob.com/research/the-customer-journey-after-the-first-advertisement/)
-- [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
 
-## Next move
-
-Reconcile one receipt with each channel owner in the room before aggregating the reports.
-
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-054)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
 
 ## Sources and notes
 
@@ -88,25 +86,23 @@ Starts with a free one-hour consultation.
 - [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Three Dashboards Claim the Same Sale. **lowob** RESEARCH. Published 21 November 2026. https://lowob.com/research/three-dashboards-claim-the-same-sale/
-
-```bibtex
-@online{lowob2026threedashboardsclaimthesamesale,
-  author  = {Wells, Chris},
-  title   = {Three Dashboards Claim the Same Sale},
-  organization = {lowob},
-  date    = {2026-11-21},
-  urldate = {2026-11-21},
-  url     = {https://lowob.com/research/three-dashboards-claim-the-same-sale/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/three-dashboards-claim-the-same-sale/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 21 November 2026: First published.
+- Nov 21, 2026: First published.
+
+## Related research
+
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
+- [The Customer Journey After the First Advertisement](https://lowob.com/research/the-customer-journey-after-the-first-advertisement/)
+- [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
+- [Moving Ad Spend to a New Platform? What to Ask First](https://lowob.com/research/move-campaign-to-new-platform/)
+- [Campaign Tracking Checklist: Events to Verify Before You Spend](https://lowob.com/research/verify-ecommerce-campaign-events/)
+
+## Next move
+
+Reconcile one receipt with each channel owner in the room before aggregating the reports.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-054)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

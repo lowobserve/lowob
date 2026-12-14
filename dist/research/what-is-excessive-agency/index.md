@@ -1,16 +1,21 @@
 # What Is Excessive Agency in AI?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-excessive-agency/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-18 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-18
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: Excessive agency is OWASP's name for AI systems that can do more than their job requires. It has three root causes: too many functions, too many permissions and too little verification. The fix is scoping each agent to its task and putting a person in front of high-impact actions.
+> Summary: Excessive agency means an AI system has more tools, permissions or autonomy than its task needs, so one error or manipulation does real damage. How to scope it.
 
-Excessive agency is the risk that an AI system holds more tools, permissions or freedom to act than its task needs, so that a hallucination or a manipulated input turns into a damaging action. OWASP lists it as LLM06 in its 2025 Top 10 for LLM applications. It is the reason prompt injection becomes a breach rather than a bad answer, and it is fixed by scoping, not by smarter models.
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
 
+<section id="answer">
+
+Excessive agency is the risk that an AI system holds more tools, permissions or freedom to act than its task needs, so that a hallucination or a manipulated input turns into a damaging action. OWASP lists it as LLM06 in its 2025 Top 10 for LLM applications. It is the reason prompt injection becomes a breach rather than a bad answer, and scoping fixes it. Smarter models won't.
+
+</section>
 
 ## What excessive agency means
 
@@ -19,7 +24,7 @@ OWASP describes excessive agency as "the vulnerability that enables damaging act
 OWASP breaks it into three root causes.
 
 | Root cause | What it looks like | OWASP example |
-| --- | --- | --- |
+|---|---|---|
 | Excessive functionality | The agent has tools it does not need | A document reader whose extension can also modify and delete |
 | Excessive permissions | A tool has broader access than its task | A read-only lookup connected with an account that can update and delete |
 | Excessive autonomy | High-impact actions run without verification | A deletion feature that runs without asking the user |
@@ -32,29 +37,29 @@ The same pattern is easy to reproduce in sales and account work. A CRM connector
 
 The agentic list published in December 2025 extends the concern. It includes ASI02, tool misuse and exploitation, and ASI03, identity and privilege abuse, where agents reuse or escalate inherited credentials. Its guiding principle is "least agency": granting agents only the minimum autonomy required to perform safe, bounded tasks. The NCSC adds a related rule: an LLM's privileges should drop to those of the party whose information it is processing.
 
-> Agency is set by what the agent can touch, not by what it is asked to do.
+> Agency is set by what the agent can touch. What it is asked to do doesn't limit it.
 
 ## How to scope an agent
 
 **lowob** treats autonomy as a dial with five settings: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. Excessive agency is any gap between where the dial sits on paper and what the agent's tools and credentials actually allow. OWASP's mitigations map onto a short seven-point review.
 
 | Check | Pass condition |
-| --- | --- |
+|---|---|
 | Tool inventory | Every tool is needed for the current task; unused or abandoned ones are removed |
 | Narrow tools | Purpose-built functions rather than open shell, URL-fetch or "do anything" tools |
 | Permissions | Downstream systems grant the least access, enforced by those systems |
-| User context | The agent acts as a specific user with narrow scopes, not a shared admin account |
+| User context | The agent acts as a specific user with narrow scopes, never through a shared admin account |
 | Approval | A person approves high-impact actions such as sending, paying or deleting |
-| Complete mediation | Authorization is checked in the downstream system, not left to the model |
+| Complete mediation | Authorization is checked in the downstream system, outside the model |
 | Monitoring | Tool calls are logged and rate-limited, to contain damage if the rest fails |
 
-A practical test is to read the agent's job description aloud and then list what its credentials allow. If the job is "summarise inbound requests" and the credentials allow sending, editing contacts and exporting the CRM, the difference is the exposure. Close it before raising the dial.
+A practical test is to read the agent's job description aloud and then list what its credentials allow. If the job is "summarize inbound requests" and the credentials allow sending, editing contacts and exporting the CRM, the difference is the exposure. Close it before raising the dial.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Assume the model will err.** Agency decides whether an error is a bad answer or a bad action.
 - **Check three things.** Functions, permissions and autonomy, each against the task as written.
-- **Enforce outside the model.** Permissions belong in the systems the agent calls, not in its prompt.
+- **Enforce outside the model.** Permissions belong in the systems the agent calls. A prompt can't enforce them.
 - **Raise the dial on evidence.** Grant more agency task by task, after a record of low errors.
 
 ## Common questions
@@ -78,9 +83,13 @@ Remove unneeded tools, narrow each tool's functions, grant least-privilege acces
 ## Sources and notes
 
 - [OWASP Gen AI Security Project, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), 2025. Community standard; the source of the root causes, mitigations and email scenario above.
-- [TechRepublic, OWASP drops first AI agent risk list](https://www.techrepublic.com/article/news-owasp-ai-agent-risk-list/), 19 December 2025. Press summary of the OWASP Top 10 for Agentic Applications, including the least-agency principle.
-- [UK National Cyber Security Centre, Prompt injection is not SQL injection (it may be worse)](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection), 8 December 2025. Government guidance on reducing LLM privileges and relying on deterministic safeguards.
+- [TechRepublic, OWASP drops first AI agent risk list](https://www.techrepublic.com/article/news-owasp-ai-agent-risk-list/), December 19, 2025. Press summary of the OWASP Top 10 for Agentic Applications, including the least-agency principle.
+- [UK National Cyber Security Centre, Prompt injection is not SQL injection (it may be worse)](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection), December 8, 2025. Government guidance on reducing LLM privileges and relying on deterministic safeguards.
 - The autonomy dial and scoping review are **lowob**'s working method.
+
+## Changelog
+
+- Jul 18, 2026: First published.
 
 ## Related research
 
@@ -93,4 +102,6 @@ Remove unneeded tools, narrow each tool's functions, grant least-privilege acces
 
 Pick your most-used AI integration and compare the scopes it was granted with the job it does. Remove any write, send or delete permission it has not needed in the last month.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

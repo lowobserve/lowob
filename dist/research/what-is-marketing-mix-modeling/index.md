@@ -7,7 +7,7 @@ Published: 2026-07-24
 Updated: 2026-12-13
 Function: Growth
 
-> Summary: Marketing mix modeling (MMM) is a regression of weekly sales on weekly spend by channel, with adjustments for carryover (adstock) and diminishing returns (saturation). Its output is a range for each channel. Meta's Robyn guide asks for at least two years of weekly data and Google's Meridian for at least three years for a national model. In a simulated example on this page, fitted by least squares with bootstrap intervals, a channel with on-and-off spend was measured within a narrow range that still narrowly missed the true value, and a channel with nearly flat spend could not be measured.
+> Summary: Marketing mix modeling estimates what each channel caused from weekly totals. See a fitted example with ranges, the data it needs and a readiness test.
 
 <section id="answer">
 
@@ -104,8 +104,9 @@ The model has 13 parameters: four for the baseline (level, trend and a yearly se
 
 ### The fitted curves
 
-![The fitted search curve keeps climbing; the true one flattens. Simulated response curves for three channels, fitted against true. At $50k a week the model credits paid search with $102k of sales where the true figure is $69k.](/assets/research/batch-b/what-is-marketing-mix-modeling-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** simulation, least-squares fit with seeded script, run December 13, 2026. Simulated data.*
+![The fitted search curve keeps climbing; the true one flattens. Simulated response curves for three channels, fitted against true. At $50k a week the model credits paid search with $102k of sales where the true figure is $69k.](https://lowob.com/assets/research/batch-b/what-is-marketing-mix-modeling-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** simulation, least-squares fit with seeded script, run December 13, 2026. Simulated data.* [Link to this chart](#figure-1)
 
 Solid lines are what the model fitted. Dashed lines are the truth. The shaded band in each panel is the range of weekly spend the model saw, taken from the same script: about $15k to $26k for search, $1k to $26k for social and $18k to $31k for video in its flight weeks (video was at zero in dark weeks).
 
@@ -122,8 +123,9 @@ Paid search is the problem. Its spend only ever ran between about $15k and $26k 
 
 ### The decomposition
 
-![Model credits video with over $500k per flight block, $20k when dark. Simulated sales by 12-week block split into fitted baseline, paid search, paid social and online video, with actual sales marked on each block.](/assets/research/batch-b/what-is-marketing-mix-modeling-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** simulation, least-squares fit with seeded script, run December 13, 2026. Simulated data.*
+![Model credits video with over $500k per flight block, $20k when dark. Simulated sales by 12-week block split into fitted baseline, paid search, paid social and online video, with actual sales marked on each block.](https://lowob.com/assets/research/batch-b/what-is-marketing-mix-modeling-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** simulation, least-squares fit with seeded script, run December 13, 2026. Simulated data.* [Link to this chart](#figure-2)
 
 In the first 12-week block the fitted pieces are 2,767 baseline + 543 search + 192 social + 535 video = 4,037, against actual sales of 4,063. The 26 left over is the part the model didn't explain.
 
@@ -149,15 +151,16 @@ Video shows why variation makes a channel measurable. In blocks where it ran, it
 
 Sure about one channel out of three, and slightly wrong about that one.
 
-![Only video gets a tight range, and that range misses the true value. Simulated return per $1 with 90% intervals: paid search 2.39 (1.33 to 12.43), paid social 1.26 (0.72 to 4.92), online video 2.81 (2.55 to 3.07) against a true 2.49.](/assets/research/batch-b/what-is-marketing-mix-modeling-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** simulation, 300 bootstrap replicates with seeded script, run December 13, 2026. Simulated data.*
+![Only video gets a tight range, and that range misses the true value. Simulated return per $1 with 90% intervals: paid search 2.39 (1.33 to 12.43), paid social 1.26 (0.72 to 4.92), online video 2.81 (2.55 to 3.07) against a true 2.49.](https://lowob.com/assets/research/batch-b/what-is-marketing-mix-modeling-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** simulation, 300 bootstrap replicates with seeded script, run December 13, 2026. Simulated data.* [Link to this chart](#figure-3)
 
 | Channel | Estimated return per $1 | 90% interval | True value | Share of sales credited (90% interval; true) |
 |---|---|---|---|---|
 | Paid search | 2.39 | 1.33 to 12.43 | 2.54 | 15.5% (8.6% to 80.4%; 16.4%) |
 | Paid social | 1.26 | 0.72 to 4.92 | 1.95 | 6.0% (3.5% to 23.6%; 9.4%) |
 | Online video | 2.81 | 2.55 to 3.07 | 2.49 | 7.9% (7.1% to 8.6%; 7.0%) |
-| Baseline | | | | 70.7% estimated; 67.2% true |
+| Baseline | |  | | 70.7% estimated; 67.2% true |
 
 **A well-varied channel was measured tightly and still narrowly missed.** Video's range of 2.55 to 3.07 is the only one narrow enough to act on, and the true value, 2.49, sits just outside it. The estimate is 13% high. A 90% interval misses one time in ten by design, and a bootstrap that restarts from the fitted solution, as this one does, tends to understate uncertainty. A tight range says the data was informative and carries no promise that the truth is inside.
 
@@ -167,11 +170,11 @@ Paid social sits between the two. Its range of 0.72 to 4.92 does contain the tru
 
 Now the budget question. Suppose the plan for next quarter is to move $3k a week from search to social. The fitted model predicts weekly incremental sales would fall from 101.0 to 97.2, a change of -3.8. The 90% interval on that change is -7.3 to +0.8, and 13% of the bootstrap replicates say the move helps. If the weekly figure held for a 13-week quarter, that is 13 × -3.8 = -49.4, about -$49k of incremental sales, with a range from about -$95k to +$10k (13 × -7.3 and 13 × +0.8).
 
-Read plainly, the model leans against the move and can't rule it out. Worse, the prediction rests on the search curve, the one the model never identified. The decision the evidence supports is to vary search spend on purpose for a few weeks, or run a holdout, before moving the money. A guide to that kind of test is in [what is incrementality testing](/research/what-is-incrementality-testing/).
+Read plainly, the model leans against the move and can't rule it out. Worse, the prediction rests on the search curve, the one the model never identified. The decision the evidence supports is to vary search spend on purpose for a few weeks, or run a holdout, before moving the money. A guide to that kind of test is in [what is incrementality testing](https://lowob.com/research/what-is-incrementality-testing/).
 
 ## How is MMM different from attribution and incrementality testing?
 
-Attribution counts which touches came before each conversion, an incrementality test measures what one channel caused in one window by holding it back from a group or region, and MMM estimates every channel's contribution over time from weekly totals. Both Robyn and Meridian take lift-test results as calibration inputs. The full comparison is in [attribution vs incrementality](/research/attribution-vs-incrementality/), and a test design for B2B is in the [B2B incrementality test guide](/research/b2b-incrementality-test-guide/).
+Attribution counts which touches came before each conversion, an incrementality test measures what one channel caused in one window by holding it back from a group or region, and MMM estimates every channel's contribution over time from weekly totals. Both Robyn and Meridian take lift-test results as calibration inputs. The full comparison is in [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/), and a test design for B2B is in the [B2B incrementality test guide](https://lowob.com/research/b2b-incrementality-test-guide/).
 
 ## How much data does MMM need?
 
@@ -232,7 +235,7 @@ Sources: the [Meridian](https://github.com/google/meridian), [Robyn](https://git
 
 Which to pick comes down to the feature you need. Meridian fits if you have regional data and experiment results to use as priors. Robyn fits an R team that wants the search over carryover and saturation automated. PyMC-Marketing fits a Python team that already works in Bayesian tools and wants lifetime-value models from the same library.
 
-None of them is free in practice. Robyn's guide says to allow at least four weeks for data collection alone, and **lowob**'s view is that a capable analyst needs several weeks beyond that for a first model worth showing. Paid platforms and a longer comparison are in [marketing mix modeling tools compared](/research/marketing-mix-modeling-tools-compared/).
+None of them is free in practice. Robyn's guide says to allow at least four weeks for data collection alone, and **lowob**'s view is that a capable analyst needs several weeks beyond that for a first model worth showing. Paid platforms and a longer comparison are in [marketing mix modeling tools compared](https://lowob.com/research/marketing-mix-modeling-tools-compared/).
 
 ## Where does MMM go wrong?
 
@@ -250,7 +253,7 @@ In **lowob**'s view, mostly in the data, and often in ways the fit statistics do
 
 **Single numbers.** A return of 2.39 with a range of 1.33 to 12.43 isn't a finding. **lowob**'s rule is to send back any MMM result presented without its range.
 
-## What we'd do
+## What **lowob** would do
 
 1. Put weekly spend by channel and the weekly outcome in one sheet, going back as far as the data is clean.
 2. Run the four readiness checks before choosing a tool. If you fail on history, stop and run tests instead.
@@ -262,51 +265,56 @@ In **lowob**'s view, mostly in the data, and often in ways the fit statistics do
 ## Common questions
 
 ### What is marketing mix modeling?
+
 A statistical method that estimates how much each marketing channel, along with factors like price, promotions and seasonality, contributed to an outcome such as sales. It uses weekly or monthly totals and no user-level tracking.
 
 ### Is it marketing mix modeling or modelling?
+
 Both are correct. One L is the US spelling and two is the UK spelling. They name the same method, and MMM abbreviates either.
 
 ### How does marketing mix modeling work?
+
 It regresses sales on spend by channel plus controls. Each channel's spend is first adjusted for carryover (adstock) and diminishing returns (saturation). The output is each channel's estimated contribution, its return and a response curve, each with a range.
 
 ### How much data do I need for MMM?
+
 Robyn's guide asks for at least two years of weekly data, or four to five years of monthly data, and about 10 observations per variable. Meridian asks for at least two years weekly for geo-level models and at least three years for a national model.
 
 ### Is my company ready for marketing mix modeling?
+
 Check four things: two to three years of weekly history, roughly 10 or more weeks of data per model parameter, spend that has moved in every channel you want measured, and at least one experiment result for calibration.
 
 ### What is adstock in MMM?
+
 The carryover effect of ads. Spend this week still influences sales in later weeks, and the model spreads it forward at a decay rate. In Robyn's geometric version, a theta of 0.75 means 75% of the effect carries into the next period.
 
 ### What is saturation in MMM?
+
 Diminishing returns. Each extra dollar in a channel buys less than the one before, so the model bends the channel's effect into a curve that flattens. Robyn uses a Hill function for this.
 
 ### How accurate is marketing mix modeling?
+
 It depends on the data, and the range around each estimate is the best guide. In the simulation on this page, one channel's 90% range was 2.55 to 3.07 and another's was 1.33 to 12.43 from the same model. No published benchmark gives a typical accuracy.
 
 ### How is MMM different from attribution?
+
 Attribution follows individual users' touches before a conversion and counts presence. MMM uses totals over time and estimates contribution, so it works without user-level tracking and includes offline channels.
 
 ### What is the difference between Meridian and Robyn?
+
 Meridian is Google's Python tool, built on Bayesian causal inference, and it can take experiment results as priors. Robyn is Meta's R package, built on ridge regression with an automated search over carryover and saturation settings, and it uses experiments for calibration.
 
 ## Next move
 
 Open your spend data and compute one number per channel: the standard deviation of weekly spend divided by the average. Channels near the bottom of that list are the ones a model won't be able to measure until you vary them on purpose. Then count your weeks and your parameters.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r07) for a one-hour look at your measurement setup and whether your data can support a model, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r07) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r07)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r07).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r07)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r07) for a one-hour look at your measurement setup and whether your data can support a model, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r07) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Marketing mix modeling tools compared: Meridian, Robyn and paid platforms](/research/marketing-mix-modeling-tools-compared/)
-- [Attribution vs incrementality](/research/attribution-vs-incrementality/)
-- [What is incrementality testing?](/research/what-is-incrementality-testing/)
-- [B2B incrementality test guide](/research/b2b-incrementality-test-guide/)
-- [Marketing measurement in 2027](/research/marketing-measurement-2027/)
-- [Marketing Funnel: Stages, Metrics and B2B Benchmarks](/research/what-is-a-marketing-funnel/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r07).
 
 ## Sources
 
@@ -326,6 +334,8 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [EMARKETER: Nearly half of US marketers plan to invest in MMM over the next year (October 10, 2025)](https://www.emarketer.com/content/nearly-half-of-us-marketers-plan-invest-mmm-over-next-year)
 - **lowob** simulation: 156 weeks of generated data, seeded script, bounded least-squares fit, 300-replicate residual bootstrap, run December 13, 2026
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Corrected the minimum data requirement (Robyn at least two years weekly; Meridian at least three years for national models). Replaced the invented five-channel table with a simulated example that was fitted for real and reports 90% intervals. Added three charts, a readiness test, a data-requirements table and current tool versions. Removed an unverified claim about Robyn's geo support, corrected how PyMC-Marketing uses experiments, and fixed the UK spelling in the FAQ. Title no longer limits the page to small companies.
@@ -333,4 +343,11 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - November 17, 2026: Updated.
 - July 24, 2026: Published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Marketing mix modeling tools compared: Meridian, Robyn and paid platforms](https://lowob.com/research/marketing-mix-modeling-tools-compared/)
+- [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
+- [What is incrementality testing?](https://lowob.com/research/what-is-incrementality-testing/)
+- [B2B incrementality test guide](https://lowob.com/research/b2b-incrementality-test-guide/)
+- [Marketing measurement in 2027](https://lowob.com/research/marketing-measurement-2027/)
+- [Marketing Funnel: Stages, Metrics and B2B Benchmarks](https://lowob.com/research/what-is-a-marketing-funnel/)

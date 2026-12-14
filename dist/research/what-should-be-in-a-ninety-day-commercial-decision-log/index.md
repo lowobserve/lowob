@@ -1,11 +1,20 @@
 # What Should Be in a Ninety-Day Commercial Decision Log?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 4 November 2026 · 5-minute read · Strategy*
+Source: https://lowob.com/research/what-should-be-in-a-ninety-day-commercial-decision-log/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-04
+Function: Strategy
 
+> Summary: A decision log records what changed, who approved it, what the team expected and when it would reverse. What to put in each entry, with a worked example.
+
+<section id="answer">
+
+**In short:** A ninety-day commercial decision log records what changed, who approved it, what the team expected and when it would change course. Every review gets its own dated entry, so the original reasoning survives.
+
+</section>
 
 By week six, everyone remembers why the campaign was paused. The trouble is they remember different reasons. A good decision log lets whoever inherits the account see what the team knew when it moved the money.
-
-**IN SHORT:** A ninety-day commercial decision log records what changed, who approved it, what the team expected and when it would change course. Every review gets its own dated entry, so the original reasoning survives.
 
 **If you already know this:** the most common gap is an entry that points at a live dashboard, so the number it cites changes after the decision. Snapshot the numbers as they stood on the day, or the log quietly rewrites itself as late conversions arrive.
 
@@ -25,7 +34,7 @@ A useful entry fits on one screen and points to its evidence. Put the time and t
 | Review and reversal | Day 42. Consider capped restart if mature cohort reaches at least $9,000 before $9,000 media and a plausible correction is documented. |
 | Evidence | Export snapshot, order ledger, spend report and approved cap in permissioned records. |
 
-![Day 21 pauses a campaign, day 42 records the threshold miss, and a separately capped test addresses a different hypothesis.](/assets/research/dec26/what-should-be-in-a-ninety-day-commercial-decision-log-1.svg)
+![Day 21 pauses a campaign, day 42 records the threshold miss, and a separately capped test addresses a different hypothesis.](https://lowob.com/assets/research/dec26/what-should-be-in-a-ninety-day-commercial-decision-log-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -47,9 +56,9 @@ When two teams use the same metric name, pin down its meaning in the record. The
 
 Treat overdue reviews as seriously as new decisions. If a review needs six more days for conversions to come in, the owner records the new date and whether the spending hold still applies. By the end of the quarter, look for decisions nobody can interpret because the evidence changed or nobody owned them. Fix that handoff before you add more decisions to the log.
 
-## What we'd do
+## What **lowob** would do
 
-We'd keep the log short and start it this week, because the reasoning behind a decision disappears faster than the decision does.
+**lowob** would keep the log short and start it this week, because the reasoning behind a decision disappears faster than the decision does.
 
 1. **Log choices that commit budget, affect customers or need several teams.** Skip the rest.
 2. **Write each entry for the person who inherits it.** Owner, date, the alternative you passed on and what would prove you wrong.
@@ -70,13 +79,22 @@ Anywhere your team already looks every week, with access controls that match the
 
 A few lines is enough: the decision, the owner, the date, the expected result, the alternative you passed on and what would change your mind. If an entry needs a page, the detail belongs in an appendix it links to.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 4, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The Marketing Report That Gets the CEO to Make a Decision](https://lowob.com/research/the-marketing-report-that-gets-the-ceo-to-make-a-decision/)
 - [The Market Entry Memo That Can Kill a Launch](https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/)
-- [When the Company Forgets What It Knows](https://lowob.com/research/when-the-company-forgets-what-it-knows/)
+- [When the Company Forgets What It Knows](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
+- [A Weekly Marketing Report That Ends in a Spend Decision](https://lowob.com/research/weekly-ecommerce-spend-report/)
 
 ## Next move
 
@@ -84,33 +102,4 @@ Write today's decision so a colleague can reverse it next month without having t
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-004)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). What Should Be in a Ninety-Day Commercial Decision Log?. **lowob** RESEARCH. Published 4 November 2026. https://lowob.com/research/what-should-be-in-a-ninety-day-commercial-decision-log/
-
-```bibtex
-@online{lowob2026whatshouldbeinaninetydaycommercialdecisi,
-  author  = {Wells, Chris},
-  title   = {What Should Be in a Ninety-Day Commercial Decision Log?},
-  organization = {lowob},
-  date    = {2026-11-04},
-  urldate = {2026-11-04},
-  url     = {https://lowob.com/research/what-should-be-in-a-ninety-day-commercial-decision-log/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/what-should-be-in-a-ninety-day-commercial-decision-log/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 4 November 2026: First published.

@@ -120,7 +120,7 @@ svg.lowob-mark{display:block;flex:none;width:31px;height:31px;color:var(--ink,#f
 <ol class="next" aria-label="What happens next">
 <li><span>01</span>A reply within two working days.</li>
 <li><span>02</span>A free one-hour call on what's stuck and what you want looked at.</li>
-<li><span>03</span>A fixed quote, or a straight answer that you don't need us.</li>
+<li><span>03</span>A fixed quote, or a straight answer that you don't need <b>lowob</b>.</li>
 </ol>
 </div>
 <form id="brief-form" action="https://formspree.io/f/myeyngpb" method="POST" novalidate="" data-brief-handler="" data-reply-email="chris@lowob.com" data-reply-promise="He reads every brief and replies within two working days.">
@@ -157,9 +157,9 @@ svg.lowob-mark{display:block;flex:none;width:31px;height:31px;color:var(--ink,#f
 <div class="f"><label for="space">What space are you in?</label><select id="space" name="space"><option value="">Choose one</option><option>AI and software</option><option>Web3 and crypto</option><option>Fintech</option><option>Media and entertainment</option><option>Gaming</option><option>Ecommerce and consumer</option><option>Professional services</option><option>Something else</option></select></div>
 <div class="f"><label for="problem">Where do you want to start?</label>
 <select id="problem" name="problem"><option value="the-read">lowob READ (commercial and marketing audit)</option><option value="synapse">lowob SYNAPSE (connect your tools and data)</option><option value="reach">lowob REACH (ads and media buying)</option><option value="voice">lowob VOICE (press, AI search, founder voice, events)</option><option value="cortex">lowob CORTEX (build your Personal OS)</option><option value="raise">Raising a round</option><option value="Embedded commercial support">Ongoing support</option><option value="directory-review">Suggest a tool for review</option><option value="featured">Pitch a story to lowob RESEARCH or NEWSDESK</option><option value="Not sure yet">Not sure yet</option></select>
-<p class="hint" id="hint">Not sure? Pick the closest. We'll sort it out on the call.</p>
+<p class="hint" id="hint">Not sure? Pick the closest. <b>lowob</b> will sort it out on the call.</p>
 </div>
-</div><div class="f"><label for="first_month">What would a good first month look like? (optional)</label><input id="first_month" name="first_month" type="text" placeholder="Leads we can count, a calmer queue, a plan we can defend"/></div></details><style>.more-detail{margin:6px 0 18px;border-top:1px solid #2c2c2c;padding-top:12px}.more-detail summary{cursor:pointer;color:#39FF14;font-weight:600;list-style:none}.more-detail summary::-webkit-details-marker{display:none}.more-detail summary::after{content:" +"}.more-detail[open] summary::after{content:" \2212"}.more-detail[open]{padding-bottom:4px}</style><div class="foot"><p>We reply within two working days.</p><button class="btn" type="submit" id="send">Send brief →</button></div><p class="v2-form-privacy">We use your details only to reply. <a href="/privacy/">Privacy policy</a>.</p>
+</div><div class="f"><label for="first_month">What would a good first month look like? (optional)</label><input id="first_month" name="first_month" type="text" placeholder="Leads we can count, a calmer queue, a plan we can defend"/></div></details><style>.more-detail{margin:6px 0 18px;border-top:1px solid #2c2c2c;padding-top:12px}.more-detail summary{cursor:pointer;color:#39FF14;font-weight:600;list-style:none}.more-detail summary::-webkit-details-marker{display:none}.more-detail summary::after{content:" +"}.more-detail[open] summary::after{content:" \2212"}.more-detail[open]{padding-bottom:4px}</style><div class="foot"><p><b>lowob</b> replies within two working days.</p><button class="btn" type="submit" id="send">Send brief →</button></div><p class="v2-form-privacy"><b>lowob</b> uses your details only to reply. <a href="/privacy/">Privacy policy</a>.</p>
 <div class="status" id="status" role="status" aria-live="polite"></div>
 </form>
 </div></main>
@@ -187,7 +187,7 @@ function update(){
   if(!on.length)return;
   var pick=suggest(on);var msg=document.getElementById('ndMsg');
   var onlySwap=on.length===1&&on[0].dataset.need==='swap';if(onlySwap)pick='Not sure yet';
-  if(onlySwap){msg.textContent='Happy to. Tell us what you\u2019re working on and we\u2019ll find a time.';}
+  if(onlySwap){msg.textContent='Happy to. Tell lowob what you\u2019re working on and lowob will find a time.';}
   else{msg.innerHTML='That sounds like a job for <span class="lk" id="ndStart"><b>lowob</b> '+(names[pick]||'READ')+'</span>.';}
   if(sel&&!userPicked){for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===pick){if(sel.selectedIndex!==i){sel.selectedIndex=i;sel.dispatchEvent(new Event('change'));}break}}}
 }
@@ -197,9 +197,8 @@ function btn(){var r=form.querySelector('input[name=first_step]:checked');if(sen
 function mode(){var hide=sel&&(sel.value==='directory-review'||sel.value==='featured');[].forEach.call(form.querySelectorAll('fieldset.nd'),function(f){f.hidden=hide});}
 if(sel)sel.addEventListener('change',mode);window.addEventListener('load',mode);
 var q=new URLSearchParams(location.search),t=(q.get('topic')||'').toLowerCase();
-var map={'sift-scoping':'queue','swap-notes':'swap','community-cx':'queue','ai-transformation':'ai','ads':'ads','website':'site'};
+var map={'swap-notes':'swap','community-cx':'queue','ai-transformation':'ai','ads':'ads','website':'site'};
 if(map[t]){var c=form.querySelector('[data-need="'+map[t]+'"]');if(c){c.setAttribute('aria-pressed','true');update()}}
-if(t==='sift-scoping'){var b=document.getElementById('brief');if(b&&!b.value)b.value='I\u2019d like to talk about scoping Sift AI for our team.';}
 if(t==='ai-transformation'){var w=form.querySelector('input[value="Team working session"]');if(w){w.checked=true;btn()}}
 })();
 </script></body>

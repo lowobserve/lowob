@@ -1,16 +1,21 @@
 # What Is a Vector Database?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-a-vector-database/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-18 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-18
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A vector database stores numerical representations of text, images or other data, called embeddings, and retrieves the items closest in meaning to a query. It is the usual index behind retrieval-augmented generation. Vector search has become a standard feature of existing databases such as Postgres, so most mid-size firms do not need a separate product.
+> Summary: A vector database stores data as embeddings and finds items by similarity of meaning, beyond exact words.
 
-A vector database stores data as embeddings, lists of numbers that capture meaning, and finds the items whose meaning is closest to a query. This lets an AI system find a proposal about "customer churn" when the user asked about "clients leaving", even though the words differ. It is the usual index behind retrieval-augmented generation. Vector search is now a feature in many standard databases, so for most mid-size firms the question is which existing system to switch it on in, not which new product to buy.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 
+<section id="answer">
+
+A vector database stores data as embeddings, lists of numbers that capture meaning, and finds the items whose meaning is closest to a query. This lets an AI system find a proposal about "customer churn" when the user asked about "clients leaving", even though the words differ. It is the usual index behind retrieval-augmented generation. Vector search is now a feature in many standard databases, so for most mid-size firms the question is which existing system to switch it on in. A new product is rarely needed.
+
+</section>
 
 ## What a vector database means
 
@@ -19,7 +24,7 @@ Traditional databases find records by exact values: a customer ID, a date, a wor
 A vector database stores those vectors and answers one main question quickly: which stored items are nearest to this query vector. Common distance measures include cosine distance, Euclidean distance and inner product. The results are then passed to a language model, as in retrieval-augmented generation, or shown directly as search results.
 
 | A vector database is | A vector database is not |
-| --- | --- |
+|---|---|
 | An index for finding items by similarity of meaning | A system of record for customers or deals |
 | Usually the retrieval layer behind RAG | The AI model that writes answers |
 | Approximate by design, trading some recall for speed | A guarantee that the best match is returned |
@@ -35,10 +40,10 @@ The market has two camps. Forrester's 2024 Wave distinguished native vector data
 
 ## Do you need one: how to evaluate
 
-For most firms with 20 to 500 people, the honest answer is that you need vector search, not necessarily a vector database. If your documents already live in Postgres or a cloud platform that offers vector search, start there.
+For most firms with 20 to 500 people, the honest answer is that you need vector search. A separate vector database is optional. If your documents already live in Postgres or a cloud platform that offers vector search, start there.
 
 | Situation | Sensible choice |
-| --- | --- |
+|---|---|
 | Under about 200,000 tokens of reference material | Possibly no index at all; place it in the prompt |
 | Documents already in Postgres or a cloud data platform | Turn on its vector feature, such as pgvector |
 | Your AI assistant or CRM offers built-in document search | Use the vendor's index; rent the wiring |
@@ -48,9 +53,9 @@ Three mistakes recur. The first is relying on similarity alone. Similarity searc
 
 In **lowob**'s model, the vector index sits in the wiring stage. It helps the right material reach the model. The record of decisions, with reason, owner and status, belongs in a system you own, and the index should point to it rather than replace it.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **It finds meaning, not words.** Embeddings let search match "clients leaving" to "customer churn".
+- **It finds meaning beyond exact words.** Embeddings let search match "clients leaving" to "customer churn".
 - **It is approximate.** Fast indexes such as HNSW trade some recall for speed.
 - **It is usually a feature now.** Check your existing database before buying a new one.
 - **Pair it with keywords and filters.** Hybrid search avoids near-miss answers.
@@ -77,19 +82,25 @@ Hierarchical Navigable Small World, a graph-based index for fast approximate nea
 
 - [Malkov and Yashunin, HNSW paper, arXiv 1603.09320](https://arxiv.org/abs/1603.09320v2), March 2016. Academic paper.
 - [pgvector on PGXN](https://pgxn.org/dist/vector), open-source extension documentation, version 0.8.7 (October 2026).
-- [Forrester, Unleashing the first Forrester Wave for vector databases](https://www.forrester.com/blogs/unleashing-the-first-forrester-wave-for-vector-databases), 1 October 2024. Analyst evaluation; full report is paywalled.
-- [VentureBeat, From shiny object to sober reality: the vector database story, two years later](https://venturebeat.com/infrastructure/from-shiny-object-to-sober-reality-the-vector-database-story-two-years-later), 16 November 2025. Opinion piece by a practitioner.
-- [Anthropic, Introducing Contextual Retrieval](https://anthropic.com/research/contextual-retrieval), 19 September 2024. Vendor research; source of the 200,000-token threshold.
+- [Forrester, Unleashing the first Forrester Wave for vector databases](https://www.forrester.com/blogs/unleashing-the-first-forrester-wave-for-vector-databases), October 1, 2024. Analyst evaluation; full report is paywalled.
+- [VentureBeat, From shiny object to sober reality: the vector database story, two years later](https://venturebeat.com/infrastructure/from-shiny-object-to-sober-reality-the-vector-database-story-two-years-later), November 16, 2025. Opinion piece by a practitioner.
+- [Anthropic, Introducing Contextual Retrieval](https://anthropic.com/research/contextual-retrieval), September 19, 2024. Vendor research; source of the 200,000-token threshold.
+
+## Changelog
+
+- Jun 18, 2026: First published.
 
 ## Related research
 
 - [The 5 Agent Memory Layers Worth Testing, and How to Test Them](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
 - [The 5 Enterprise Context Platforms, Ranked for Regulated Firms](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 
 ## Next move
 
 Check whether the database or platform that already holds your documents offers vector search. If it does, run a pilot there on one document set before evaluating any new product.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

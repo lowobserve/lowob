@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/openai-anthropic-encryption-weakness-statement/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-06 · Updated: 2026-12-06
+Published: 2026-12-06
 
 > Summary: Both labs say their own unreleased models found weaknesses in the math behind some internet encryption, and both moved their post-quantum migration to the.
 
 **IN SHORT:** Both labs say their own unreleased models found weaknesses in the math behind some internet encryption, and both moved their post-quantum migration to the first half of 2027.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Put a dated migration plan on your roadmap.; Start with an inventory of every place you use RSA or elliptic curve keys.](https://lowob.com/assets/news/visuals/openai-anthropic-encryption-weakness-statement-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ In a joint statement on December 5, the two labs said researchers at each compan
 
 If your product signs, encrypts or stores keys with RSA or elliptic curves, and most crypto wallets do, the labs' own timeline is now mid-2027.
 
-## What we'd do
+## What **lowob** would do
 
 1. Put a dated migration plan on your roadmap.
 2. Start with an inventory of every place you use RSA or elliptic curve keys.
@@ -29,12 +31,12 @@ The statement doesn't say which schemes are weakened. Treat that as unknown, and
 
 ## Read next
 
-* [NSA Tells National Security Systems to Move to Post-Quantum Encryption Now. Bitcoin Fell 15%](https://lowob.com/news/nsa-post-quantum-guidance-crypto-selloff/)
-* [AI Regulation Tracker 2027: Every Date That Affects Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
+- [NSA Tells National Security Systems to Move to Post-Quantum Encryption Now. Bitcoin Fell 15%](https://lowob.com/news/nsa-post-quantum-guidance-crypto-selloff/)
+- [AI Regulation Tracker 2027: Every Date That Affects Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
 
 ## Sources
 
-* [OpenAI and Anthropic joint statement, Dec 5](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+- [OpenAI and Anthropic joint statement, Dec 5](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 
 *Checked December 6, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -44,7 +46,7 @@ The statement doesn't say which schemes are weakened. Treat that as unknown, and
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Read next](#read-next)
 6. [Sources](#sources)

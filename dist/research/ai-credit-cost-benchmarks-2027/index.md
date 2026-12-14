@@ -7,7 +7,7 @@ Published: 2026-12-12
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: The lowob AI Credit Cost Index, Q1 2027 edition (checked December 13, 2026), prices 53 published meters from 12 vendors. One credit lists at $0.005 at Salesforce, $0.008 at Microsoft in a pack ($0.01 pay-as-you-go) and $0.010 at HubSpot, a median of $0.008. A resolved support conversation lists at $0.50 to $2.00, with a median of $0.87 across the four vendors that bill per resolution. The method is fixed, list prices only, and the dataset is a free CSV. Next update April 2027.
+> Summary: AI Credit Cost Index, Q1 2027: one business-app AI credit lists at $0.005 to $0.010 and a resolved support chat at $0.50 to $2.00. Fixed method, free CSV.
 
 <section id="answer">
 
@@ -28,7 +28,7 @@ Function: Revenue
 | Most expensive published task | $10.00 | | HubSpot content agent, one piece of content |
 | Meters in this edition | 53 | | 12 vendors, all checked December 13, 2026 |
 
-Sources for every row are in the [CSV](/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv) and under Sources below.
+Sources for every row are in the [CSV](https://lowob.com/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv) and under Sources below.
 
 ## What changed since December 12
 
@@ -43,8 +43,9 @@ This page was first published on December 12, 2026 as "How Much Does an AI Credi
 
 Among the three large business-app credit systems, one credit lists at half a cent to one cent. The index value is the median of each vendor's lowest list rate: $0.008.
 
-![A Salesforce Flex Credit is the cheapest listed credit, at $0.005. Horizontal bar chart of list price per AI credit on December 13, 2026: Salesforce $0.005, Microsoft pack $0.008, Microsoft pay-as-you-go $0.010, HubSpot $0.010, Figma subscription $0.024, Figma pay-as-you-go $0.030.](/assets/research/batch-e/ai-credit-cost-benchmarks-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot and Figma pricing pages, checked December 13, 2026*
+![A Salesforce Flex Credit is the cheapest listed credit, at $0.005. Horizontal bar chart of list price per AI credit on December 13, 2026: Salesforce $0.005, Microsoft pack $0.008, Microsoft pay-as-you-go $0.010, HubSpot $0.010, Figma subscription $0.024, Figma pay-as-you-go $0.030.](https://lowob.com/assets/research/batch-e/ai-credit-cost-benchmarks-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot and Figma pricing pages, checked December 13, 2026* [Link to this chart](#figure-1)
 
 | Credit | Price per credit | How you buy it | Checked |
 |---|---|---|---|
@@ -135,8 +136,9 @@ The index table has one row per vendor, unit and action. Credit-price rows are i
 
 $0.50 to $2.00 at list. Four vendors bill only when the AI finishes the job, and the median of their lowest rates is $0.87.
 
-![HubSpot lists the lowest price for a resolved conversation, $0.50. Horizontal bar chart, December 13, 2026: HubSpot $0.50, Help Scout $0.75, Fin $0.99, Zendesk committed $1.50, Zendesk pay-as-you-go $2.00, Salesforce per conversation $2.00.](/assets/research/batch-e/ai-credit-cost-benchmarks-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: HubSpot, Help Scout, Fin, Zendesk and Salesforce pricing pages, checked December 13, 2026*
+![HubSpot lists the lowest price for a resolved conversation, $0.50. Horizontal bar chart, December 13, 2026: HubSpot $0.50, Help Scout $0.75, Fin $0.99, Zendesk committed $1.50, Zendesk pay-as-you-go $2.00, Salesforce per conversation $2.00.](https://lowob.com/assets/research/batch-e/ai-credit-cost-benchmarks-2027-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: HubSpot, Help Scout, Fin, Zendesk and Salesforce pricing pages, checked December 13, 2026* [Link to this chart](#figure-2)
 
 The outcome definitions differ, and that matters as much as the price.
 
@@ -146,7 +148,7 @@ The outcome definitions differ, and that matters as much as the price.
 - **Zendesk** lists $1.50 per automated resolution committed and $2.00 pay-as-you-go ([Zendesk](https://www.zendesk.com/pricing/)). Since May 18, 2026, accounts on Zendesk's resolution tiers draw only verified resolutions from their allowance.
 - **Salesforce** charges $2.00 per conversation once the customer sends a first message, resolved or not ([Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)). That makes it a conversation price, so the index shows it beside the outcome prices and leaves it out of the median.
 
-For the full support case with labor costs, see [per-resolution vs per-seat AI support pricing](/research/per-resolution-vs-per-seat-ai-support-pricing/).
+For the full support case with labor costs, see [per-resolution vs per-seat AI support pricing](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/).
 
 ## How do you compare vendors with the index?
 
@@ -172,13 +174,13 @@ Each vendor sizes its unit to its own product. Business apps meter many small ac
 - **LangSmith LSU, $1.** The LangChain Standard Unit meters Agent Server runtime (0.0675 LSU per vCPU-hour), database compute (0.177), sandbox compute (0.0576) and Tuned Evaluators (0.015 LSU per run). Fleet includes 7 LSUs per organization a month on Developer and 37 on Plus ([LangChain](https://www.langchain.com/pricing)).
 - **Raw event units.** Some tools skip credits and price the event: Langfuse at $8 per 100,000 units past the plan ([Langfuse](https://langfuse.com/pricing)), Datadog at $3.50 per 10,000 extra LLM spans on an annual plan, $4.20 month to month and $5 on demand ([Datadog](https://www.datadoghq.com/pricing/?product=llm-observability)).
 
-A $1 credit costs 200 times a $0.005 credit and buys a different kind of work, so the only number that compares across vendors is the cost of a finished task. The [LLM observability pricing comparison](/research/llm-observability-pricing-compared/) prices the developer tools at volume.
+A $1 credit costs 200 times a $0.005 credit and buys a different kind of work, so the only number that compares across vendors is the cost of a finished task. The [LLM observability pricing comparison](https://lowob.com/research/llm-observability-pricing-compared/) prices the developer tools at volume.
 
 ## Download the data
 
 The dataset has one row per vendor, unit and action, 53 rows in this edition. Columns: edition, component (credit price, agent action, support outcome, content task, developer meter), vendor, product, unit, price per unit, action, units per action, effective cost, price basis, source URL, date checked, fact tag, change since the December 12 check, and a note.
 
-[Download ai-credit-cost-index-q1-2027.csv](/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv). Free to use with a link back to this page.
+[Download ai-credit-cost-index-q1-2027.csv](https://lowob.com/research/ai-credit-cost-benchmarks-2027/data/ai-credit-cost-index-q1-2027.csv). Free to use with a link back to this page.
 
 ## How the index is built
 
@@ -191,7 +193,7 @@ The method is fixed, so editions can be compared. Any change to it is listed in 
 5. **Basket.** The same vendors and actions are rechecked each quarter. New vendors are added at the start of an edition and flagged in the change column; a vendor that withdraws a published price stays in the dataset as NOT PUBLISHED for one edition.
 6. **Cadence.** Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The Q2 2027 edition is due in April 2027 and will report each measure's change from this one.
 
-Read about review standards on [how **lowob** reviews](/how-we-review/). Spotted a price that has changed? [Send a correction](/contact/?offer=review&source=batche-f2a) and the row will be fixed and noted in the changelog.
+Read about review standards on [how **lowob** reviews](https://lowob.com/how-we-review/). Spotted a price that has changed? [Send a correction](https://lowob.com/contact/?offer=review&source=batche-f2a) and the row will be fixed and noted in the changelog.
 
 ## What **lowob** would do
 
@@ -199,53 +201,55 @@ Read about review standards on [how **lowob** reviews](/how-we-review/). Spotted
 2. Price each task with the CSV: actions per task × units per action × price per unit.
 3. Ask each vendor to confirm the burn rate in writing, with notice before it changes.
 4. For support, get the outcome definition in the order form, with a way to dispute counts.
-5. Recheck each quarter against the next edition. The rules behind overage and rollover are in [AI credits explained](/research/ai-credits-explained/).
+5. Recheck each quarter against the next edition. The rules behind overage and rollover are in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 ## Common questions
 
 ### How much does one AI credit cost?
+
 $0.005 at Salesforce, $0.008 at Microsoft in a pack, $0.01 at Microsoft pay-as-you-go and $0.010 at HubSpot, as of December 13, 2026. The index median is $0.008.
 
 ### How much is 1 AI credit worth in dollars?
+
 It depends on the vendor. Business-app credits list at half a cent to one cent. Figma's credits list at $0.024 to $0.030, Clay's data credits from $0.05, and developer units such as a Braintrust credit or a LangSmith LSU at $1.
 
 ### What is the cost per AI action?
+
 Price per credit times credits per action: about $0.04 for a Microsoft agent action at the pack rate, $0.10 for a Salesforce standard action, $0.50 for a HubSpot resolved conversation and $0.99 for a Fin outcome.
 
 ### How much does a resolved support conversation cost?
+
 $0.50 at HubSpot, $0.75 at Help Scout, $0.99 with Fin and $1.50 to $2.00 per Zendesk automated resolution. Salesforce charges $2.00 per conversation, resolved or not.
 
 ### What is the cheapest AI action?
+
 Among single agent responses, a Microsoft classic answer at about $0.008, and nothing when a Microsoft 365 Copilot licensed user runs the agent in an employee-facing scenario. Microsoft agent flow actions cost 13 credits per 100, about a tenth of a cent each.
 
 ### Why does a Braintrust credit cost $1?
+
 Braintrust sizes its credit to model-backed features like Loop and Patterns, where a business app sizes its credit to one small action. The two prices measure different work.
 
 ### What is a LangSmith LSU?
+
 A LangChain Standard Unit, priced at $1.00. It meters Agent Server compute, sandboxes, Tuned Evaluators and Fleet.
 
 ### How often is the AI Credit Cost Index updated?
+
 Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The next update is due in April 2027.
 
 ### Are AI credit prices negotiable?
-List prices rarely move much. Commit level, rollover and overage rates move more. See [can you negotiate AI credits](/research/can-you-negotiate-ai-credits/).
+
+List prices rarely move much. Commit level, rollover and overage rates move more. See [can you negotiate AI credits](https://lowob.com/research/can-you-negotiate-ai-credits/).
 
 ## Next move
 
-Download the CSV, price your top task across two vendors, and see which unit is cheaper for your workload. The [AI Pricing Index](/research/ai-pricing-index/) covers how 26 AI products charge, and the [AI credit cost calculator](/research/ai-credit-cost-calculator/) runs the multiplication for you.
+Download the CSV, price your top task across two vendors, and see which unit is cheaper for your workload. The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) covers how 26 AI products charge, and the [AI credit cost calculator](https://lowob.com/research/ai-credit-cost-calculator/) runs the multiplication for you.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batche-f2a) to choose and connect the tools that fit those numbers.
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-f2a)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batche-f2a).
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-f2a) to choose and connect the tools that fit those numbers.
 
-## Related research
-
-- [AI credits explained: what one costs, how they burn, and how to budget](/research/ai-credits-explained/)
-- [AI credit overages explained: what happens when you run out](/research/what-are-ai-credit-overages/)
-- [AI SDR Pricing Index, Q1 2027](/research/ai-sdr-pricing-compared/)
-- [Do AI credits roll over?](/research/do-ai-credits-roll-over/)
-- [HubSpot credits explained](/research/hubspot-credits-explained/)
-- [Salesforce Agentforce pricing](/research/salesforce-agentforce-pricing/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batche-f2a).
 
 ## Sources
 
@@ -270,13 +274,22 @@ All read December 13, 2026, except the Salesforce Help article on conversation c
 - [Langfuse: Pricing](https://langfuse.com/pricing)
 - [Datadog: Agent Observability pricing](https://www.datadoghq.com/pricing/?product=llm-observability)
 
-## How to cite this
-
-Wells, C. (2026). *AI Credit Cost Index, Q1 2027*. **lowob** RESEARCH. Published December 12, 2026, updated December 13, 2026. https://lowob.com/research/ai-credit-cost-benchmarks-2027/
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
 - December 13, 2026: Rebuilt as the AI Credit Cost Index, Q1 2027, with a fixed method, headline measures and a new CSV (ai-credit-cost-index-q1-2027.csv, 53 rows). All rows read again; no December 12 price changed. Added Help Scout, Fin qualification, Figma, Clay, Braintrust data overage and LangSmith database compute. Removed the derived Microsoft prepurchase range of $0.0095 to $0.008, because the base rate isn't stated. Next update April 2027.
 - December 12, 2026: First published as "How Much Does an AI Credit Cost? 2027 Benchmarks", with 41 rows.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI credits explained: what one costs, how they burn, and how to budget](https://lowob.com/research/ai-credits-explained/)
+- [AI credit overages explained: what happens when you run out](https://lowob.com/research/what-are-ai-credit-overages/)
+- [AI SDR Pricing Index, Q1 2027](https://lowob.com/research/ai-sdr-pricing-compared/)
+- [Do AI credits roll over?](https://lowob.com/research/do-ai-credits-roll-over/)
+- [HubSpot credits explained](https://lowob.com/research/hubspot-credits-explained/)
+- [Salesforce Agentforce pricing](https://lowob.com/research/salesforce-agentforce-pricing/)
+
+## How to cite this
+
+Wells, C. (2026). *AI Credit Cost Index, Q1 2027*. **lowob** RESEARCH. Published December 12, 2026, updated December 13, 2026. https://lowob.com/research/ai-credit-cost-benchmarks-2027/

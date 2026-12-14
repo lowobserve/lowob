@@ -4,10 +4,10 @@ Source: https://lowob.com/research/claude-agent-sdk-review/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-28
 
-> Summary: What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and our verdict by use case. Based on Anthropic's docs.
+> Summary: What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and the lowob verdict by use case. Based on Anthropic's docs.
 
 <section id="answer">
 
@@ -17,12 +17,12 @@ Research checked: 2026-11-28
 
 **IN SHORT:** The SDK gives you a working agent in a few lines, with tools, sessions, hooks and MCP built in. What it doesn't give you is a production system: you run a long-lived subprocess per session, persist its state, and watch token spend yourself. Good fit for teams with one engineer who can own that plumbing; poor fit if you want a no-code builder.
 
-> **How this review was made:** it's based on Anthropic's own documentation and public pricing as of November 2026. We haven't benchmarked it here. See [How we'd test it](#how-wed-test-it) for the tests we'd run before committing.
+> **How this review was made:** it's based on Anthropic's own documentation and public pricing as of November 2026. It hasn't been benchmarked here. See [How to test it](#how-wed-test-it) for the tests **lowob** would run before committing.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it is | A library that embeds Claude Code's agent loop in your app |
 | Languages | Python 3.10+ and Node.js 18+ (TypeScript) |
 | Packages | `claude-agent-sdk` (pip, uv); `@anthropic-ai/claude-agent-sdk` (npm) |
@@ -34,6 +34,10 @@ Research checked: 2026-11-28
 | Terms | Anthropic's Commercial Terms of Service |
 | Last checked | November 28, 2026 |
 
+![Key numbers: A library that embeds Claude Code's agent loop in your app; Python 3.10+ and Node.js 18+ (TypeScript); claude-agent-sdk (pip, uv); @anthropic-ai/claude-agent-sdk (npm); Claude Code SDK (claude-code-sdk, @anthropic-ai/claude-code)](https://lowob.com/assets/research/visuals/claude-agent-sdk-review-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## What is the Claude Agent SDK?
 
 It's Claude Code as a library. An agent, in Anthropic's definition, plans its own steps and calls tools. The SDK hands your program that loop, plus the tools and context management behind it.
@@ -41,7 +45,7 @@ It's Claude Code as a library. An agent, in Anthropic's definition, plans its ow
 The capabilities come straight from Claude Code:
 
 | Capability | What it does in practice |
-| --- | --- |
+|---|---|
 | Built-in tools | Read, write and edit files, run shell commands, search the web |
 | Hooks | Run your own code at set points, for example before a tool call |
 | Subagents | Spin off a focused agent for one subtask |
@@ -57,7 +61,7 @@ The capabilities come straight from Claude Code:
 Anthropic offers four ways to build, and the choice comes down to who runs the loop.
 
 | You want to | Use | Who runs the loop |
-| --- | --- | --- |
+|---|---|---|
 | Embed an agent in your own app, on your own servers | Agent SDK | You, in a process you operate |
 | Work interactively from a terminal | Claude Code CLI | You, at a keyboard |
 | Call the model directly | Client SDK | You write the loop (or use the beta tool runner) |
@@ -107,14 +111,14 @@ These are designs, not case studies, using only documented features.
 
 **How you'd build it:** point `cwd` at a folder of approved past answers; allow `Read`, `Grep`, `Glob` and `Write`. Use a subagent per RFP section so each one works in a tighter context. Store the session so the bid manager can resume it after legal comments.
 
-See our [Claude GTM operating system](https://lowob.com/research/claude-gtm-operating-system/) for how these sit inside a wider setup.
+See the [Claude GTM operating system](https://lowob.com/research/claude-gtm-operating-system/) for how these sit inside a wider setup.
 
 ## What does it cost to run?
 
 Three costs: tokens, paid tools and hosting. Anthropic's hosting docs say token cost usually dominates container cost by an order of magnitude or more, with a minimal container at roughly $0.05 an hour.
 
 | Cost line | Rate checked November 28, 2026 |
-| --- | --- |
+|---|---|
 | Claude Sonnet 5.5 | $2 input, $10 output per million tokens; cache reads $0.10 |
 | Claude Haiku 5.5 | $0.10 input, $0.50 output per million tokens for prompts up to 100,000 tokens; $0.50 and $2.50 above that |
 | Claude Opus 5.5 | $4 input, $20 output per million tokens |
@@ -139,7 +143,7 @@ At 400 briefs a month that's about $108, before hosting. Long pages and retries 
 The SDK saves you the loop. It doesn't save you production. From the hosting docs:
 
 | Gap | What you have to build |
-| --- | --- |
+|---|---|
 | State on local disk | Transcripts, CLAUDE.md files and working files vanish on restart. Add a `SessionStore` adapter and separate storage for files |
 | One subprocess per session | Size hosts by RAM: agents per host = (RAM minus overhead) ÷ peak per-session RAM |
 | No session timeout | Set `max_turns`; there's no top-level timeout |
@@ -152,30 +156,30 @@ For MCP, note three things: connections time out after 30 seconds by default, th
 ## How does it compare with other agent SDKs?
 
 | | Claude Agent SDK | OpenAI Agents SDK | Google ADK |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Languages | Python, TypeScript | Python-first | Python, TypeScript, Go, Java, Kotlin |
 | Models | Claude (API or cloud providers) | OpenAI by default; other providers via adapters such as LiteLLM | Gemini plus adapters for other models, including Claude |
 | Built-in file and shell tools | Yes | Through its sandbox agents, which list filesystem and shell capabilities | Not described on its overview page |
 | Core ideas | Loop, tools, hooks, subagents, sessions, permissions | Agents, handoffs, guardrails, sessions, tracing | Build, debug and deploy agents; Google Cloud deploy targets |
 | Hosting | You run it; or Anthropic's Managed Agents | You run it | Your own containers or Google Cloud (Cloud Run, GKE, Agent Runtime) |
 
-Pick the Claude Agent SDK when you want Claude working through files and tools with little setup; pick a model-agnostic framework when switching models matters more. Our [agent SDKs comparison](https://lowob.com/research/agent-sdks-compared/) goes deeper.
+Pick the Claude Agent SDK when you want Claude working through files and tools with little setup; pick a model-agnostic framework when switching models matters more. The [agent SDKs comparison](https://lowob.com/research/agent-sdks-compared/) goes deeper.
 
-## How we'd test it
+## How to test it
 
-We'd run each workflow above for two weeks and measure:
+Run each workflow above for two weeks and measure:
 
 1. **Completion rate:** share of runs that end with `subtype: success` within the turn cap.
-2. **Cost per finished task:** from the Usage and Cost API, not the SDK estimate.
+2. **Cost per finished task:** from the Usage and Cost API. The SDK estimate runs low.
 3. **Human edit time:** minutes a rep spends fixing each output.
 4. **Permission misses:** any tool call that should have been blocked.
 
-## Our verdict, by use case
+## The verdict, by use case
 
-We score on five criteria, each worth one point: setup effort, fit for commercial workflows, cost transparency, production readiness, and lock-in risk. A point is awarded when the documentation shows the SDK handles that criterion without major custom work.
+The score uses five criteria, each worth one point: setup effort, fit for commercial workflows, cost transparency, production readiness, and lock-in risk. A point is awarded when the documentation shows the SDK handles that criterion without major custom work.
 
 | Use case | Verdict | **lowob** score | Why |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Research and briefing agents | Use it | 4/5 | Web, file and MCP tools are built in; you still own hosting |
 | Document drafting (RFPs, proposals) | Use it | 4/5 | Sessions and subagents suit multi-day files |
 | CRM writes without review | Not yet | 2/5 | Possible, but permissions and audit are yours to build |
@@ -184,7 +188,7 @@ We score on five criteria, each worth one point: setup effort, fit for commercia
 
 **Overall: 4/5 for internal GTM agents.** It loses a point on production readiness, because state, scaling and multi-tenant isolation are left to you.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick one internal workflow whose output is a file, like the research brief.
 2. Install the SDK, set `max_turns`, `max_budget_usd` and an empty `settingSources` on day one.
@@ -194,37 +198,55 @@ We score on five criteria, each worth one point: setup effort, fit for commercia
 
 ## Common questions
 
-**What is the Claude Agent SDK?**
+### What is the Claude Agent SDK?
+
 A Python and TypeScript library from Anthropic that gives your own application the agent loop, built-in tools, permissions, sessions and hooks that power Claude Code. You write the task and the guardrails; the SDK runs the loop.
 
-**Is the Claude Agent SDK free?**
+### Is the Claude Agent SDK free?
+
 The library itself costs nothing to install. You pay for the model tokens it uses at Claude API rates, plus any paid tools such as web search, plus your own hosting. Anthropic's docs put a minimal container at roughly $0.05 an hour and say tokens usually dominate.
 
-**What's the difference between the Claude Agent SDK and the Claude API?**
+### What's the difference between the Claude Agent SDK and the Claude API?
+
 With the Client SDK you call the API directly and write the tool loop yourself. The Agent SDK ships the loop, file and shell tools, context management and permissions, so you start from a working agent instead of a chat call.
 
-**Is the Claude Agent SDK the same as the Claude Code SDK?**
+### Is the Claude Agent SDK the same as the Claude Code SDK?
+
 Yes. Anthropic renamed the Claude Code SDK to the Claude Agent SDK. The packages changed from @anthropic-ai/claude-code to @anthropic-ai/claude-agent-sdk, and from claude-code-sdk to claude-agent-sdk in Python.
 
-**Can I use my Claude.ai subscription to power an Agent SDK product?**
-No, not unless Anthropic has approved it. The docs say third-party products built on the SDK shouldn't offer claude.ai login or rate limits, and should use API key authentication instead.
+### Can I use my Claude.ai subscription to power an Agent SDK product?
 
-**Does the Claude Agent SDK work with MCP servers?**
+Only if Anthropic has approved it. The docs say third-party products built on the SDK shouldn't offer claude.ai login or rate limits, and should use API key authentication instead.
+
+### Does the Claude Agent SDK work with MCP servers?
+
 Yes. It connects to MCP servers over stdio, HTTP or SSE, and you can define in-process tools in your own code. MCP tools need explicit permission, usually granted with allowedTools.
 
-**Can I run the Claude Agent SDK on Bedrock or Google Cloud?**
+### Can I run the Claude Agent SDK on Bedrock or Google Cloud?
+
 Yes. The quickstart lists Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform and Microsoft Foundry, each switched on with an environment variable and that cloud's credentials.
 
-**When should I not use the Claude Agent SDK?**
+### When should I not use the Claude Agent SDK?
+
 When you need a model-agnostic framework, when your agent is a single API call with one tool, or when you don't want to run long-lived processes. In those cases a client SDK, another framework or Anthropic's hosted Managed Agents may fit better.
+
+In the **groundcontrol** directory
+
+[Claude Agent SDK](https://lowob.com/research/ground-control/directory/#claude-agent-sdk), [Google Agent Development Kit](https://lowob.com/research/ground-control/directory/#google-agent-development-kit)
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
 Build the account research brief agent this week with a 20-turn cap and a $1 budget per run. Then read how it fits into a [Claude GTM operating system](https://lowob.com/research/claude-gtm-operating-system/) and compare it against the field in [agent SDKs compared](https://lowob.com/research/agent-sdks-compared/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: confirmed token prices, hosting, cost-tracking, quickstart and MCP details against Anthropic's docs; corrected Managed Agents' zero data retention status (eligible when self-hosted); added that acceptEdits doesn't approve MCP tools; updated the OpenAI Agents SDK row for its sandbox agents; added visual direction.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -240,3 +262,7 @@ Build the account research brief agent this week with a 20-turn cap and a $1 bud
 - [Google Agent Development Kit (ADK) documentation](https://adk.dev/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

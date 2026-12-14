@@ -1,16 +1,21 @@
 # What Is Pipeline Coverage?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-pipeline-coverage/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-03 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-03
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Pipeline coverage compares the value of open opportunities with the revenue still to be won in a period. The familiar 3x rule only holds at a one-in-three win rate, so firms that copy it often plan with too little or too much pipeline. This explainer sets out the formula, how to derive your own ratio from win rate and cycle length, and how to stop coverage being inflated by deals that will never close.
+> Summary: Pipeline coverage is open pipeline value divided by the revenue target for a period. The right ratio depends on your own win rate. A 3x rule of thumb misleads.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Pipeline coverage is the value of open opportunities expected to close in a period, divided by the revenue target still to be met in that period. A ratio of 3x means there is three times as much pipeline as target. The right ratio is not a constant: it is roughly the inverse of your win rate by value, adjusted for how much of the pipeline can close in time. Coverage is only as reliable as the stage definitions and close dates behind it.
 
+</section>
 
 ## What pipeline coverage means
 
@@ -22,12 +27,12 @@ HubSpot's example is $500,000 of pipeline against a $100,000 quarterly target, a
 
 This explainer is about the ratio and how to set it. The rules that decide what counts as a real opportunity in each stage are covered separately in [What Are Pipeline Stage Definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/). The two depend on each other: coverage built on loose stages measures optimism.
 
-## Why 3x is a rule of thumb, not a target
+## Why 3x is only a rule of thumb
 
 The 3x convention comes from an implicit one-in-three win rate. Jordan's article for Salesforce makes the point directly: the ratio holds only at a 33% win rate and a one-year cycle. A seller who wins 10% of pipeline value needs about ten times their target; one who wins 50% needs about twice. Short cycles change the picture too, because pipeline created during the period can still close within it.
 
 | Win rate by value | Coverage needed (no new pipeline closing in period) |
-| --- | --- |
+|---|---|
 | 50% | 2.0x |
 | 33% | 3.0x |
 | 25% | 4.0x |
@@ -50,13 +55,13 @@ A defensible coverage target takes an afternoon with CRM data:
 
 Gartner's finding that fewer than half of sales leaders trust their forecast points to the same root cause. Its 2020 survey also found only 47% of respondents believed their organization had high-quality data. Coverage inherits that quality.
 
-For **lowob**, coverage is a reading of the record, not a target to hit. When an agent or assistant summarizes pipeline health, it reads the same stages and close dates a person would. If those fields are stale, the agent reports false coverage with confidence. The fix is in the record, not the model.
+For **lowob**, coverage is a reading of the record. Nobody should chase it as a target. When an agent or assistant summarizes pipeline health, it reads the same stages and close dates a person would. If those fields are stale, the agent reports false coverage with confidence. The fix is in the record. The model is fine.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Derive the ratio.** Required coverage is roughly the inverse of your own win rate by value.
 - **Segment it.** New business, expansion and deal size each need their own figure.
-- **Distrust high coverage.** Above about 8x, the pipeline usually needs cleaning, not celebrating.
+- **Distrust high coverage.** Above about 8x, the pipeline usually needs cleaning.
 - **Fix the inputs first.** Stage definitions and close dates decide whether coverage means anything.
 
 ## Common questions
@@ -84,16 +89,22 @@ Coverage is a snapshot of how much pipeline exists against target. Sales velocit
 - [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/), 2024. Vendor dataset of 4.2 million opportunities across 530 companies.
 - [Gartner, Less Than 50% of Sales Leaders Have High Confidence in Forecasting Accuracy](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle), February 2020. Survey; sample size not stated in the release.
 
+## Changelog
+
+- Aug 3, 2026: First published.
+
 ## Related research
 
 - [What Are Pipeline Stage Definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/)
 - [What Is Sales Velocity?](https://lowob.com/research/what-is-sales-velocity/)
 - [What Is CRM Data Hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [Qualification Frameworks Compared](https://lowob.com/research/qualification-frameworks-compared/)
 
 ## Next move
 
 Calculate your win rate by value for the last four quarters, split into new business and expansion. Invert each figure, and compare the result with the coverage ratio your team currently aims for.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

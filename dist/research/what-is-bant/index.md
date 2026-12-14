@@ -1,25 +1,30 @@
 # What Is BANT, and Is It Still Useful?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-bant/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-27 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-27
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: BANT asks four questions about a prospect: is there budget, are we talking to someone with authority, is there a need, and is there a timeline. It is decades old and widely attributed to IBM. This explainer covers what each letter means, why buying groups and self-directed buyers have weakened it for complex sales, and where it still earns its place as a first-pass screen.
+> Summary: BANT is a sales qualification check: Budget, Authority, Need and Timeline. It still works as a fast early screen, but not for complex deals with buying groups.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 BANT is a sales qualification framework that checks four things about a prospect: Budget, Authority, Need and Timeline. It is still useful as a quick screen for inbound leads and smaller, single-buyer sales. It is weak for complex B2B deals, where authority is spread across a buying group and budget is often created after the need is proven. Most teams now use it early in the funnel and switch to a fuller framework such as MEDDICC once a deal is real.
 
+</section>
 
 ## What BANT means
 
 BANT is the oldest widely used qualification checklist. Pipedrive's guide dates it to IBM sales leaders in the 1950s, and Backstory's describes IBM using it to sort opportunities that met its criteria and route them to the right teams. The exact origin is hard to verify from primary records, so it is safest to treat the IBM story as attribution rather than documented history.
 
 | Letter | Question | What a good answer looks like | Where it breaks down |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Budget | Can the buyer pay? | A funded line, or a clear route to funding | New categories often have no budget line yet |
-| Authority | Is this person able to decide? | The decision owner, or a clear path to them | Decisions sit with groups, not individuals |
+| Authority | Is this person able to decide? | The decision owner, or a clear path to them | Decisions sit with groups of people |
 | Need | Is there a problem we solve? | A stated problem with a cost attached | Need and want are easily confused |
 | Timeline | When must they act? | A date tied to an event | Dates without a trigger are wishes |
 
@@ -42,9 +47,9 @@ Pipedrive's guide summarizes the critique: BANT is seen as outdated for modern s
 BANT remains useful where the sale is small, the buyer is one person, or the question is simply whether a lead deserves a seller's time.
 
 | Situation | Use BANT? | Better option if not |
-| --- | --- | --- |
-| Inbound lead routing by a development rep | Yes, as a light screen |  |
-| Small deal, single buyer, short cycle | Yes |  |
+|---|---|---|
+| Inbound lead routing by a development rep | Yes, as a light screen | |
+| Small deal, single buyer, short cycle | Yes | |
 | Mid-market deal, several stakeholders | Partly: need and timeline first | Add economic buyer and champion |
 | Enterprise deal, buying group, procurement | No | MEDDICC or MEDDPICC |
 | New category with no budget line | Not on budget | Qualify on need and cost of inaction |
@@ -58,9 +63,9 @@ Practical adjustments make it more useful:
 
 In **lowob**'s model, BANT answers are early context in the commercial record. They are not judgments about whether to pursue an account. That decision, with its reason and owner, belongs to a person.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **BANT is a screen, not a forecast.** It filters leads well and predicts complex deals poorly.
+- **BANT is a screen. It can't forecast.** It filters leads well and predicts complex deals poorly.
 - **Authority now sits with groups.** With 13 people in the average decision, one contact cannot confirm it.
 - **Lead with need.** Asking about budget first can disqualify good deals and anchor price low.
 - **Graduate to MEDDICC.** Once a deal involves a buying group, switch to a framework that covers criteria, process and competition.
@@ -91,6 +96,10 @@ BANT checks four basic conditions. MEDDICC adds metrics, decision criteria, deci
 - [Forrester, To Master B2B Buying Mayhem, Providers Must Prioritize Buyers' Needs](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 2024. Press release; source of the 89% figure.
 - [Gartner, Gartner Sales Survey Finds 67% of B2B Buyers Prefer a Rep-Free Experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 B2B buyers.
 
+## Changelog
+
+- Aug 27, 2026: First published.
+
 ## Related research
 
 - [What Is MEDDICC?](https://lowob.com/research/what-is-meddicc/)
@@ -102,4 +111,6 @@ BANT checks four basic conditions. MEDDICC adds metrics, decision criteria, deci
 
 Take your last 20 closed-lost deals and mark which BANT question would have flagged each one early. If most were lost for reasons BANT does not ask about, such as competition or decision process, your qualification needs more than BANT.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

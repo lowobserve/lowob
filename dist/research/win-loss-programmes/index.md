@@ -1,20 +1,25 @@
 # Running a Win-Loss Program
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/win-loss-programmes/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-16
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Most firms have tried win-loss once. Few run it as a program, and the evidence suggests seller-recorded loss reasons rarely match what buyers say. This piece sets out the design choices that keep a program alive past its first report: a sampling rule, a neutral interviewer, a fixed coding frame, and a route from each theme to a named owner and a recorded decision.
+> Summary: How a 20- to 500-person firm runs win-loss as a standing program: which deals to sample, who interviews, how to code answers and where findings are decided.
 
-A win-loss program is a standing process that asks buyers why they chose as they did, codes the answers against a fixed frame, and routes each recurring theme to someone who must decide what to change. The one-off study is common; the program is rare. Gartner analyst Todd Berkowitz has argued that no more than a third of sales organizations run win-loss with rigour, and win-loss vendor Clozd reports that buyer and seller loss reasons align only 15% of the time. The fix is less about better interviews than about what happens after them: a sampling rule, a neutral interviewer, and a decision record for every finding.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
 
+<section id="answer">
+
+A win-loss program is a standing process that asks buyers why they chose as they did, codes the answers against a fixed frame, and routes each recurring theme to someone who must decide what to change. The one-off study is common; the program is rare. Gartner analyst Todd Berkowitz has argued that no more than a third of sales organizations run win-loss with rigor, and win-loss vendor Clozd reports that buyer and seller loss reasons align only 15% of the time. The fix is less about better interviews than about what happens after them: a sampling rule, a neutral interviewer, and a decision record for every finding.
+
+</section>
 
 Most firms with more than a handful of sellers have run a win-loss exercise at some point. Someone interviews a dozen buyers, writes a deck, presents it to the leadership team, and the deck is filed. A year later the same losses are being explained in the same way.
 
-The definition is settled and we will not repeat it here: [*What is win-loss analysis?*](https://lowob.com/research/what-is-win-loss-analysis/) covers what it is and how a first round works. This piece is about the harder part, which is keeping it running long enough to change decisions.
+The definition is settled and isn't repeated here: [*What is win-loss analysis?*](https://lowob.com/research/what-is-win-loss-analysis/) covers what it is and how a first round works. This piece is about the harder part, which is keeping it running long enough to change decisions.
 
 ## Why most programs stop after one round
 
@@ -26,7 +31,7 @@ The one-off study fails for structural reasons rather than for lack of effort. T
 
 **It routes to nobody.** The deck names themes ("pricing", "implementation concerns") but not owners. A theme with no owner is an observation, and observations do not get funded.
 
-Gartner research summarized in trade press reports that organizations running rigorous, ongoing programs see up to a 50% improvement in win rates; Clozd quotes the Gartner analyst Todd Berkowitz giving the same figure alongside a 15% to 30% increase in revenue. The baseline and method behind that figure are not published, so we treat it as direction. The direction matters: the benefit is attributed to the ongoing program, not the study. Clozd's 2025 State of Win-Loss report, sponsored with The Alliance and drawing on more than 1,000 professionals, points the same way: 85% of ongoing, cross-functional programs reported positive return on investment, against 55% of project-based ones, and 39% of companies said they ran an ongoing program. Clozd sells win-loss services, so read both figures as vendor-reported.
+Gartner research summarized in trade press reports that organizations running rigorous, ongoing programs see up to a 50% improvement in win rates; Clozd quotes the Gartner analyst Todd Berkowitz giving the same figure alongside a 15% to 30% increase in revenue. The baseline and method behind that figure are not published, so it is treated here as direction. The direction matters: the benefit is attributed to the ongoing program. A one-off study doesn't deliver it. Clozd's 2025 State of Win-Loss report, sponsored with The Alliance and drawing on more than 1,000 professionals, points the same way: 85% of ongoing, cross-functional programs reported positive return on investment, against 55% of project-based ones, and 39% of companies said they ran an ongoing program. Clozd sells win-loss services, so read both figures as vendor-reported.
 
 ## What the evidence says about the reasons you already have
 
@@ -37,7 +42,7 @@ Clozd's figure of 15% alignment is the most quoted. A Showpad interview with Clo
 The no-decision finding is the one most firms are not set up to capture. Matt Dixon and Ted McKenna's analysis of about 2.5 million recorded conversations, summarized by Challenger in 2024, found that 40% to 60% of lost deals ended with the buyer doing nothing. Their explanation is fear of making a mistake rather than preference for a rival. A CRM reason list that offers "lost to competitor" and "price" but not "no decision" will misclassify half the losses before anyone interviews anyone.
 
 | Evidence source | What it gives you | Main weakness | Cost per deal |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | CRM loss reason | Coverage of every deal | Recorded by the seller, often under time pressure | Near zero |
 | Call recordings and transcripts | What was said, verbatim | Misses what the buyer never raised with you | Low once recorded |
 | Post-decision survey | Scale and comparable scores | Low response; shallow answers | Low |
@@ -55,14 +60,14 @@ Five design choices decide whether a program survives. Each has a sensible defau
 
 **The interviewer.** Buyers are more candid with someone who did not sell to them. Clozd's position, unsurprisingly for a third-party provider, is that sellers rarely get honest answers about their own losses. A smaller firm can use a senior person from outside the deal team, such as an operations lead or a partner from another practice. The rule is that the interviewer has no stake in the deal.
 
-**Timing.** Interview within weeks of the decision, while the buyer still remembers the internal discussion. Enrol each eligible deal as it closes rather than batching at quarter end.
+**Timing.** Interview within weeks of the decision, while the buyer still remembers the internal discussion. Enroll each eligible deal as it closes rather than batching at quarter end.
 
 **The coding frame.** Fix a short list of themes before the first interview and code every answer against it. Add themes deliberately, with a date, rather than letting each analyst invent categories. Without a fixed frame, nobody can compare this quarter with last.
 
 **The readout cadence.** Monthly to the revenue leader, quarterly to the leadership team. The monthly note is short: what came up, which themes are rising, which decisions are due for a check.
 
 | Design choice | Around 20 to 50 people | Around 200 people |
-| --- | --- | --- |
+|---|---|---|
 | Sample | Every lost deal above a value threshold, plus every no-decision | Rule by segment, with quotas per outcome |
 | Interviewer | Senior person outside the deal team | Dedicated analyst or third party |
 | Volume | Two to four interviews a month | Enough to reach saturation per segment each half-year |
@@ -74,10 +79,10 @@ Five design choices decide whether a program survives. Each has a sensible defau
 
 The step most programs skip is the one that matters: turning a coded theme into a decision someone owns.
 
-Each recurring theme should produce one entry in the commercial decision record, using the same fields we set out in [*The commercial decisions worth recording*](https://lowob.com/research/the-commercial-decisions-worth-recording/): the decision, the reason, the owner, the status, the expected outcome with a check date, and the outcome written back.
+Each recurring theme should produce one entry in the commercial decision record, using the same fields set out in [*The commercial decisions worth recording*](https://lowob.com/research/the-commercial-decisions-worth-recording/): the decision, the reason, the owner, the status, the expected outcome with a check date, and the outcome written back.
 
 | Recurring theme | Natural owner | Typical decision | What to check, and when |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Buyers could not tell us apart from a rival | Marketing lead | Rewrite the positioning for one segment | Win rate against that rival, two quarters on |
 | Deals stalled after the proposal | Revenue lead | Add a risk-reduction step to the proposal standard | No-decision rate in that segment |
 | Implementation worries late in the cycle | Delivery lead | Introduce delivery staff before the final proposal | Late-stage slippage and early churn |
@@ -102,20 +107,11 @@ For the build order, that makes it the outcome half of the record. A qualificati
 
 Illustrative example: one theme, one decision
 
-Decision
-:   Bring a delivery lead into every proposal meeting above a set deal value for two quarters.
-
-Reason and owner
-:   Six of the last nineteen interviewed losses in the mid-market segment named implementation risk as the deciding factor, and most were recorded in the CRM as price. Owned by the head of delivery, agreed with the revenue lead.
-
-What changed
-:   The proposal standard gained a delivery section; the no-decision rate in the segment is checked at the end of the second quarter.
-
 Illustrative: a composite of a mid-size professional services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Run a program, not a study.** The benefit comes from ongoing collection and regular readouts, not one deck.
+- **Run a program.** The benefit comes from ongoing collection and regular readouts. One deck won't do it.
 - **Sample by rule.** Decide eligible deals in advance and include no-decisions explicitly.
 - **Keep the interviewer neutral.** Someone with no stake in the deal hears the real reason.
 - **Route every theme to an owner.** Each recurring finding becomes a recorded decision with a check date.
@@ -151,16 +147,20 @@ Analysis is the study of why deals were won or lost. A program is the standing p
 
 ## Sources and notes
 
-- [Hennink, Kaiser and Marconi, Code Saturation Versus Meaning Saturation: How Many Interviews Are Enough?](https://pmc.ncbi.nlm.nih.gov/articles/PMC9359070), Qualitative Health Research, 2017. Peer-reviewed; health research interviews, not buyer interviews, and it also summarises Guest, Bunce and Johnson (Field Methods, 2006).
+- [Hennink, Kaiser and Marconi, Code Saturation Versus Meaning Saturation: How Many Interviews Are Enough?](https://pmc.ncbi.nlm.nih.gov/articles/PMC9359070), Qualitative Health Research, 2017. Peer-reviewed; health research interviews, not buyer interviews, and it also summarizes Guest, Bunce and Johnson (Field Methods, 2006).
 - [Clozd, Win-loss analysis guide](https://clozd.com/guides/win-loss-analysis). Vendor guide; source of the 15% alignment, participation and saturation figures. Methodology not published.
-- Gartner, *Tech Go-to-Market: Three Ways Marketers Can Use Data From Win/Loss Analysis to Increase Win Rates and Revenues*, as summarised in [Business 2 Community via Yahoo News](https://news.yahoo.com/gartner-boost-sales-win-rates-50-via-win-133103162.html). Secondary summary; no date, sample or baseline given.
-- [Clozd, 2025 State of Win-Loss Analysis Report](https://www.clozd.com/guides/2025-state-of-win-loss-report), page updated August 2026. Vendor survey sponsored by Clozd and The Alliance; "more than 1,000 professionals", exact count and method not published; the page gives two different prior-year figures for ongoing programmes.
+- Gartner, *Tech Go-to-Market: Three Ways Marketers Can Use Data From Win/Loss Analysis to Increase Win Rates and Revenues*, as summarized in [Business 2 Community via Yahoo News](https://news.yahoo.com/gartner-boost-sales-win-rates-50-via-win-133103162.html). Secondary summary; no date, sample or baseline given.
+- [Clozd, 2025 State of Win-Loss Analysis Report](https://www.clozd.com/guides/2025-state-of-win-loss-report), page updated August 2026. Vendor survey sponsored by Clozd and The Alliance; "more than 1,000 professionals", exact count and method not published; the page gives two different prior-year figures for ongoing programs.
 - [Clozd, Gartner report on the benefits of win-loss analysis](https://clozd.com/blog/gartner-report-benefits-of-win-loss-analysis). Vendor summary quoting Gartner's Todd Berkowitz; no Gartner report title or date given on the page.
 - [Showpad, What buyer win-loss interviews reveal about the sales execution gap](https://www.showpad.com/blog/what-buyer-win-loss-interviews-reveal-about-the-sales-execution-gap), August 2026. Vendor blog presenting Clozd's findings; interview counts not stated.
 - [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/), February 2024. Summary of Dixon and McKenna's research on about 2.5 million sales conversations.
 - [Forrester, Uncovering The Reasons For Wins And Losses](https://www.forrester.com/report/uncovering-the-reasons-for-wins-and-losses/RES184855), July 2025. Analyst best-practice report; full text behind a paywall, only the summary was checked.
 - [HubSpot Knowledge Base, HubSpot's default deal properties](https://knowledge.hubspot.com/properties/hubspots-default-deal-properties). Vendor documentation for the closed-lost reason field.
 - The design table and the theme-to-owner table are **lowob**'s illustrations; volumes and cadences vary by firm.
+
+## Changelog
+
+- Oct 16, 2026: First published.
 
 ## Related research
 
@@ -174,4 +174,6 @@ Analysis is the study of why deals were won or lost. A program is the standing p
 
 Pull last quarter's lost deals and count how many were recorded as no decision. If the answer is close to zero, add the reason this week and interview the next three buyers who chose to do nothing.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

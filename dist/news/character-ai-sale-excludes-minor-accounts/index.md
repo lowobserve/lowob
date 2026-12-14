@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/character-ai-sale-excludes-minor-accounts/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-04 · Updated: 2026-12-04
+Published: 2026-12-04
 
 > Summary: In bankruptcy, Character.AI has a deal to sell what's left of its business for about $32 million, with accounts of users under 18 and their data excluded.
 
 **IN SHORT:** In bankruptcy, Character.AI has a deal to sell what's left of its business for about $32 million, with accounts of users under 18 and their data excluded. Chat logs are an asset in a sale, and buyers of AI services should read what their vendor's terms say about that.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: If you build on an AI vendor, read what its terms say about your data in a sale.; If you are the vendor, decide now what you'd exclude, because regulators will ask.](https://lowob.com/assets/news/visuals/character-ai-sale-excludes-minor-accounts-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,22 +20,22 @@ Character.AI, in bankruptcy, has a deal to sell what's left of its brand and bus
 
 In a sale or bankruptcy, your users' conversations can change hands. Regulators are now watching what goes with the platform.
 
-## What we'd do
+## What **lowob** would do
 
 1. If you build on an AI vendor, read what its terms say about your data in a sale.
 2. If you are the vendor, decide now what you'd exclude, because regulators will ask.
 
 ## Read next
 
-* [What Is a Data Processing Agreement for AI Tools?](https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/)
+- [What Is a Data Processing Agreement for AI Tools?](https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/)
 
 ## Go deeper
 
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Engadget, Dec 3](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/)
+- [Engadget, Dec 3](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/)
 
 *Checked December 4, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -43,6 +45,6 @@ In a sale or bankruptcy, your users' conversations can change hands. Regulators 
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [Read next](#read-next)
 5. [Sources](#sources)

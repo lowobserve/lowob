@@ -1,16 +1,21 @@
 # What Is Context Engineering?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-context-engineering/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-14 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-14
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Context engineering is the practice of curating everything a language model sees when it works: instructions, retrieved documents, tool results and conversation history. Research shows model accuracy falls as context grows, so more is not better. For a commercial team, it means deciding which account facts an assistant needs for each task, and keeping them clean.
+> Summary: Context engineering is choosing what an AI model sees at each step: instructions, data, tools and history. Why it beats prompt tweaking, and how to start.
 
-Context engineering is the practice of choosing and maintaining the information an AI model sees at each step of a task: its instructions, the documents and records retrieved for it, the results of tools it calls and the history of the conversation. It extends prompt engineering from the wording of a request to everything around it. The discipline exists because models get worse, not better, when given too much. The right few facts beat a full data dump.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 
+<section id="answer">
+
+Context engineering is the practice of choosing and maintaining the information an AI model sees at each step of a task: its instructions, the documents and records retrieved for it, the results of tools it calls and the history of the conversation. It extends prompt engineering from the wording of a request to everything around it. The discipline exists because models get worse when given too much. The right few facts beat a full data dump.
+
+</section>
 
 ## What context engineering means
 
@@ -19,7 +24,7 @@ The term spread in mid-2025. Shopify's chief executive Tobi Lütke called it a c
 The difference from prompt engineering is scope. Prompt engineering is about how instructions are written. Context engineering covers the whole state the model works from, including system instructions, tool definitions, retrieved data and message history. For an agent that runs many steps, that state changes at every step, so curation is continuous rather than a one-off.
 
 | Prompt engineering | Context engineering |
-| --- | --- |
+|---|---|
 | Wording one request well | Choosing everything the model sees |
 | Mostly a writing task | A data and systems task |
 | Done once per template | Done at every step of a task |
@@ -40,9 +45,9 @@ This is the wiring stage in **lowob**'s model of the enterprise brain. The store
 Anthropic's guidance describes several techniques for agents working on long tasks. Each has a direct commercial equivalent.
 
 | Technique | What it does | Commercial example |
-| --- | --- | --- |
+|---|---|---|
 | Just-in-time retrieval | Keeps references, such as record IDs or links, and loads data only when needed | An assistant fetches the contract only when asked about terms |
-| Compaction | Summarizes a long session and restarts with the summary | A multi-day deal review carries forward a short summary, not every message |
+| Compaction | Summarizes a long session and restarts with the summary | A multi-day deal review carries forward a short summary in place of every message |
 | Structured notes | The agent writes notes to a file outside its context and reads them later | A running account note of decisions and open questions |
 | Sub-agents | Focused agents work in clean context and return condensed results | One agent reads support tickets and returns a five-line summary for the brief |
 
@@ -50,7 +55,7 @@ Three mistakes are common. The first is connecting every system and letting the 
 
 A good starting exercise is to write down, for one recurring task, the fields and documents a skilled person would actually look at. That list is the first version of the task's context.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Less, chosen well, beats more.** Model accuracy falls as irrelevant context grows.
 - **Design per task.** A renewal brief and a pipeline review need different slices of the same data.
@@ -77,21 +82,28 @@ Pick one recurring task, list the records and documents a skilled person uses fo
 
 ## Sources and notes
 
-- [Anthropic, Effective context engineering for AI agents](https://anthropic.com/research/effective-context-engineering-for-ai-agents), 29 September 2025. Vendor engineering guidance.
-- [Chroma, Context rot: how increasing input tokens impacts LLM performance](https://www.trychroma.com/research/context-rot), 14 July 2025. Vendor research; Chroma sells retrieval infrastructure.
+- [Anthropic, Effective context engineering for AI agents](https://anthropic.com/research/effective-context-engineering-for-ai-agents), September 29, 2025. Vendor engineering guidance.
+- [Chroma, Context rot: how increasing input tokens impacts LLM performance](https://www.trychroma.com/research/context-rot), July 14, 2025. Vendor research; Chroma sells retrieval infrastructure.
 - [Liu et al., Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172v3), arXiv, July 2023 (revised November 2023). Academic paper; tested models of that period.
 - Karpathy and Lütke remarks, June 2025, as reported by [The Decoder](https://the-decoder.com/shopify-ceo-and-ex-openai-researcher-agree-that-context-engineering-beats-prompt-engineering/). Social media posts reported by trade press.
 - The commercial mappings are **lowob**'s working method.
 
+## Changelog
+
+- Jun 14, 2026: First published.
+
 ## Related research
 
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
 - [A Loop With Good Context](https://lowob.com/research/a-loop-with-good-context/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
+- [What Is a Context Window?](https://lowob.com/research/what-is-a-context-window/)
 
 ## Next move
 
 Choose one recurring task, such as preparing for a renewal call, and write the list of fields and documents a senior person actually checks. Give your assistant only that list and compare the result with an unrestricted run.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

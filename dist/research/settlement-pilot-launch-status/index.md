@@ -4,8 +4,8 @@ Source: https://lowob.com/research/settlement-pilot-launch-status/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Use the right status word (demonstration, pilot, limited production, general availability) and keep a claim register so sales doesn't promise what isn't live.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Status words | Demonstration, pilot, limited production, general availability |
 | Always state | Participants, environment, scope, date |
 | Claim register | Claim, proof, approver, review date |
 | Example wording | Completed a test with two participating institutions |
 | Approval | Named partners verify the wording |
 
-
-![Key facts: Status words: Demonstration, pilot, limited production, general availability; Always state: Participants, environment, scope, date; Claim register: Claim, proof, approver, review date](https://lowob.com/assets/research/batch-3/settlement-pilot-launch-status.svg)
-
 ## How should a company describe a pilot publicly?
 
-A team tells us it "launched" an integration. Before putting that word in the headline, we ask who used it, which environment the transaction ran in and whether a customer can use the service today. A well-described pilot stands on its own. Calling it a broader release can hand the sales team a promise nobody has approved.
+A team says it "launched" an integration. Before that word goes in the headline, ask who used it, which environment the transaction ran in and whether a customer can use the service today. A well-described pilot stands on its own. Calling it a broader release can hand the sales team a promise nobody has approved.
 
 Suppose two institutions ran a transaction with prearranged participants. Say which part of the flow they demonstrated and whether they tested the return and exception paths. If external eligibility or operating hours are still under review, leave them out of the commercial promise. Ask the named partners to verify the wording and the evidence they can discuss publicly.
 
@@ -47,11 +44,11 @@ Use the status in the headline and give it a date. In the body, distinguish the 
 
 ## What to check before you commit
 
-**Keep a claim register alongside the announcement.** BTSE Bhutan's in-principle approval from the Gelephu Financial Services Office in May 2026 is a useful example of why "entered the market" can overstate what's known. It wasn't a final license, and conditions still had to be met before regulated activity could start. We'd put the factual claim, its proof and its approver on one sheet. Then ask the sales team to use the same status everywhere, from the deck to a partner page.
+**Keep a claim register alongside the announcement.** BTSE Bhutan's in-principle approval from the Gelephu Financial Services Office in May 2026 is a useful example of why "entered the market" can overstate what's known. It wasn't a final license, and conditions still had to be met before regulated activity could start. Put the factual claim, its proof and its approver on one sheet. Then ask the sales team to use the same status everywhere, from the deck to a partner page.
 
 For an illustrative settlement pilot, write "completed a test with two participating institutions" if that is what the evidence shows. Reserve statements about availability for the people who can verify the approved activity and the operating route. Give every status claim an expiration date or review trigger. A headline written during a pilot can outlive the circumstances that made it accurate.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the status word that matches the evidence and put it in the headline with a date.
 2. Say who participated, in which environment, and whether return and exception paths were tested.
@@ -61,16 +58,20 @@ For an illustrative settlement pilot, write "completed a test with two participa
 
 ## Common questions
 
-**What's the difference between a pilot and a launch?**
+### What's the difference between a pilot and a launch?
+
 A pilot is limited to set participants and scope. A launch means eligible customers can use the service under published terms.
 
-**Why does overstating a pilot matter?**
+### Why does overstating a pilot matter?
+
 Sales and partners repeat the claim, and customers act on it. Correcting it later costs trust.
 
-**What is a claim register?**
+### What is a claim register?
+
 A sheet listing each public claim, its evidence, who approved it and when it must be reviewed.
 
-**Should regulatory approvals be in the headline?**
+### Should regulatory approvals be in the headline?
+
 Only with their real status. A preliminary approval with conditions is not market entry.
 
 ## Next move
@@ -79,8 +80,18 @@ Search your website and sales deck for the word "launched." Check each use again
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [TechNode on BTSE Bhutan's in-principle approval](https://technode.global/2026/05/14/virtual-asset-trading-firm-btse-bhutan-approved-for-financial-services-license-in-gelephu-mindfulness-city/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

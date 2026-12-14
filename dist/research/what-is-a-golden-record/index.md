@@ -7,7 +7,9 @@ Published: 2026-10-02
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A golden record is the single trusted version of one customer, account or product, assembled from matching records in several systems. Entity resolution decides which records are the same entity, usually by scoring each pair against two thresholds (Fellegi and Sunter, 1969). Survivorship rules then pick the winning value for each field by source priority, recency, frequency or trust score, and the source records are kept so every value can be traced. Tools range from built-in CRM duplicate rules and free open source libraries such as Splink to AWS Entity Resolution at $0.25 per 1,000 records processed and Senzing at $58,560 a year for 10 million records (list prices checked December 13, 2026).
+> Summary: A golden record is one trusted version of a customer or account. How entity resolution matches records, how survivorship picks values, and what tools cost.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 
 <section id="answer">
 
@@ -45,11 +47,9 @@ Two things a golden record is often mistaken for. A copy of whichever system loa
 
 In a CRM, the golden record is usually the account: one row per real company, with the legal name, domain, owner, billing address and contract dates each settled. Most firms hold the same account in several places. The CRM has the trading name and the owner, billing has the registered name and invoice address, and support has a web domain. Each is partly right.
 
-This is where the [system of record](/research/what-is-a-system-of-record/) question gets settled field by field. Billing may own the legal name while the CRM owns the account owner. Writing that down is most of the work.
+This is where the [system of record](https://lowob.com/research/what-is-a-system-of-record/) question gets settled field by field. Billing may own the legal name while the CRM owns the account owner. Writing that down is most of the work.
 
-Start with accounts. There are fewer of them than contacts, they carry the contracts, and people change jobs and emails. Contacts hang off a resolved account once it exists. The CRM itself is [the company's memory](/research/company-brain/12-clean-data/), and memory split across three records for one customer reads as three thin histories.
-
-<a id="what-is-entity-resolution"></a>
+Start with accounts. There are fewer of them than contacts, they carry the contracts, and people change jobs and emails. Contacts hang off a resolved account once it exists. The CRM itself is [the company's memory](https://lowob.com/research/company-brain/12-clean-data/), and memory split across three records for one customer reads as three thin histories.
 
 ## What is entity resolution, and how is it different from deduplication?
 
@@ -62,7 +62,7 @@ It covers two jobs:
 
 So deduplication is one part of entity resolution. A CRM's duplicate rules handle the first job well and the second hardly at all. The output of entity resolution is usually a cluster of records with one stable ID. The golden record is built from that cluster.
 
-The business use cases follow from that. Sales and finance get one account view to argue from, and AI agents get one record to act on. Vendors such as Glean describe resolving identities across tools, so that "ACME Inc" and "ACME" become one customer, as a step in building a knowledge graph ([Glean](https://www.glean.com/blog/how-do-you-build-a-context-graph)), which is why the same work sits under a [context graph](/research/what-is-a-context-graph/).
+The business use cases follow from that. Sales and finance get one account view to argue from, and AI agents get one record to act on. Vendors such as Glean describe resolving identities across tools, so that "ACME Inc" and "ACME" become one customer, as a step in building a knowledge graph ([Glean](https://www.glean.com/blog/how-do-you-build-a-context-graph)), which is why the same work sits under a [context graph](https://lowob.com/research/what-is-a-context-graph/).
 
 The fine print is the uncertain middle. A process with no owner for the pairs a method can't call either merges too much or too little, which is how a subsidiary gets merged into its parent or one client gets split across two accounts.
 
@@ -111,8 +111,9 @@ Now compare one CRM account (Acme Holdings Inc, acme.com, 94107, +1 415 555 0100
 | B | Support: Acme Holdings, acme.com, 10001, +1 212 555 0199 | 10.89 + 6.41 − 3.29 − 1.32 | 12.7 | Review |
 | C | CRM: Acme Holdings UK Ltd, acme.co.uk, EC1A 1BB, no phone | −4.32 + 6.41 − 3.29 + 0 | −1.2 | Non-match |
 
-![Only pair B falls in the review band, so a person decides. Illustrative scores for three record pairs: A 22.8 above the upper threshold of 15, B 12.7 between the thresholds, C -1.2 below the lower threshold of 0.](/assets/research/batch-c/what-is-a-golden-record-1.svg)
-*Chart: **lowob** RESEARCH. Source: Fellegi and Sunter (1969) method; **lowob** illustrative m and u values*
+![Only pair B falls in the review band, so a person decides. Illustrative scores for three record pairs: A 22.8 above the upper threshold of 15, B 12.7 between the thresholds, C -1.2 below the lower threshold of 0.](https://lowob.com/assets/research/batch-c/what-is-a-golden-record-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Fellegi and Sunter (1969) method; **lowob** illustrative m and u values* [Link to this chart](#figure-1)
 
 Three things the example shows.
 
@@ -141,7 +142,7 @@ Sources: [Informatica on Trailhead](https://trailhead.salesforce.com/de/content/
 
 ### Keep the lineage
 
-Keep the source records. Informatica stores each source system's record separately, and an edit creates a "patch record" holding only the edited fields, kept per source ([Trailhead](https://trailhead.salesforce.com/de/content/learn/modules/match-merge-and-survivorship/get-started-with-source-records-and-survivorship)). Salesforce uses unified link objects to connect each profile to its source records, which aren't altered, so every value can be traced ([Trailhead](https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/unify-your-data)). Both designs make the golden record traceable and reversible. When a value changes, follow [supersede, never overwrite](/research/supersede-never-overwrite/) and keep the old one as history.
+Keep the source records. Informatica stores each source system's record separately, and an edit creates a "patch record" holding only the edited fields, kept per source ([Trailhead](https://trailhead.salesforce.com/de/content/learn/modules/match-merge-and-survivorship/get-started-with-source-records-and-survivorship)). Salesforce uses unified link objects to connect each profile to its source records, which aren't altered, so every value can be traced ([Trailhead](https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/unify-your-data)). Both designs make the golden record traceable and reversible. When a value changes, follow [supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) and keep the old one as history.
 
 ## How do Salesforce, HubSpot and Informatica build a golden record?
 
@@ -180,7 +181,7 @@ The details that change the decision:
 
 **Zingg** Community is free and open source on GitHub; the Zingg site doesn't name its license. Community IDs are non-persistent and it runs in batch only. Enterprise Lite adds a persistent ZINGG_ID, incremental runs and combined deterministic and probabilistic matching; Enterprise adds explainability, match statistics and nickname dictionaries. An MDM tier is listed as "coming soon". It runs on Spark (Databricks, Microsoft Fabric, AWS, GCP), connects to Snowflake, Redshift and BigQuery, and Enterprise Lite is offered as a Snowflake Native App ([Zingg](https://www.zingg.ai/)).
 
-In **lowob**'s experience, matching is only as good as its strongest field: a clean domain or company registration number does more than any algorithm, and data vendors can fill those in; the [Clay vs Apollo vs ZoomInfo comparison](/research/clay-vs-apollo-vs-zoominfo/) covers what each supplies.
+In **lowob**'s experience, matching is only as good as its strongest field: a clean domain or company registration number does more than any algorithm, and data vendors can fill those in; the [Clay vs Apollo vs ZoomInfo comparison](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/) covers what each supplies.
 
 ### What does it cost? A worked example
 
@@ -192,8 +193,9 @@ In **lowob**'s experience, matching is only as good as its strongest field: a cl
 - **Senzing:** 800,000 records sits below the smallest price Senzing shows (10 million records at $58,560 a year), so you'd ask for a quote.
 - **Splink or Zingg Community:** no license fee. The cost is a data engineer's time to set up blocking, tune thresholds and build the review queue.
 
-![One AWS full run on 10 million records lists at $2,500. Log-scale bars of list prices: AWS full run $200 at 800,000 records, $2,500 at 10 million, $250,000 at 1 billion; Senzing $58,560 and $1,497,000 a year.](/assets/research/batch-c/what-is-a-golden-record-2.svg)
-*Chart: **lowob** RESEARCH. Source: AWS Entity Resolution pricing and Senzing pricing, checked Dec 13, 2026; **lowob** worked example*
+![One AWS full run on 10 million records lists at $2,500. Log-scale bars of list prices: AWS full run $200 at 800,000 records, $2,500 at 10 million, $250,000 at 1 billion; Senzing $58,560 and $1,497,000 a year.](https://lowob.com/assets/research/batch-c/what-is-a-golden-record-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: AWS Entity Resolution pricing and Senzing pricing, checked Dec 13, 2026; **lowob** worked example* [Link to this chart](#figure-2)
 
 Read the chart with care, because the bars price different things. AWS charges per run, so repeated full runs repeat the charge. Senzing is an annual license on loaded records that includes support. Neither figure includes the people who review the uncertain pairs. In **lowob**'s view the software is rarely the expensive part; the weekly review of the middle band is.
 
@@ -216,17 +218,17 @@ In **lowob**'s view, most firms of 20 to 500 people need nothing heavier than a 
 
 ## Why does a golden record matter for AI agents, and what are the common mistakes?
 
-Agents act directly on records. An unresolved duplicate in a dashboard is a reporting error. An unresolved duplicate read by an [AI agent](/research/what-is-an-ai-agent/) becomes two actions: two follow-up emails, two quotes, or a renewal flagged as a new deal. An agent reading the golden record gets one answer and can show where each field came from.
+Agents act directly on records. An unresolved duplicate in a dashboard is a reporting error. An unresolved duplicate read by an [AI agent](https://lowob.com/research/what-is-an-ai-agent/) becomes two actions: two follow-up emails, two quotes, or a renewal flagged as a new deal. An agent reading the golden record gets one answer and can show where each field came from.
 
-**lowob**'s rule: don't let an agent at [autonomy level](/research/what-is-an-ai-autonomy-level/) 2 or above act on an account whose identity isn't resolved.
+**lowob**'s rule: don't let an agent at [autonomy level](https://lowob.com/research/what-is-an-ai-autonomy-level/) 2 or above act on an account whose identity isn't resolved.
 
-A golden record has one hard limit. It is state: it says what is true now, with no record of why a discount was approved or why an account was split. Those reasons belong in a [decision record](/research/what-is-a-decision-record/) linked to the golden account ID.
+A golden record has one hard limit. It is state: it says what is true now, with no record of why a discount was approved or why an account was split. Those reasons belong in a [decision record](https://lowob.com/research/what-is-a-decision-record/) linked to the golden account ID.
 
 The common mistakes:
 
 - **Auto-merge threshold too low.** Subsidiaries get merged into parents, and regional offices disappear.
 - **Deleting merged records.** Emails and invoices still point at the old ID. Mark the losing record as superseded and point it at the survivor.
-- **Treating it as a project.** Duplicates are created every day; see [CRM data hygiene](/research/what-is-crm-data-hygiene/) for keeping them from coming back.
+- **Treating it as a project.** Duplicates are created every day; see [CRM data hygiene](https://lowob.com/research/what-is-crm-data-hygiene/) for keeping them from coming back.
 - **No owner for the review band.** If nobody reviews possible matches, they pile up and the team quietly lowers the threshold.
 - **Trusting the CRM's dedupe for integrations.** In HubSpot, companies created through the API, including from installed third-party sync apps, skip domain deduplication.
 
@@ -244,51 +246,54 @@ The common mistakes:
 ## Common questions
 
 ### What is a golden record in a CRM?
+
 The single trusted version of one account, contact or product, built from the matching records in your CRM and the systems around it, with a written rule for which system wins each field.
 
 ### What is entity resolution in business data?
+
 The process of deciding which records, in one system or across several, refer to the same real company or person. It covers deduplication inside one system and record linkage between systems such as CRM, billing and support.
 
 ### What's the difference between entity resolution and deduplication?
+
 Deduplication finds repeats inside one system. Entity resolution is the broader job: it includes deduplication and also links records across systems that share no common ID.
 
 ### What is the entity resolution process?
+
 Prepare and standardize fields, compare candidate pairs field by field, score each pair, then sort it with two thresholds into match, review or non-match. A person clears the review band, and survivorship rules build the golden record from each matched cluster.
 
 ### What are survivorship rules?
+
 Rules that decide which source value survives into the golden record for each field: source priority, recency, frequency, highest or lowest trust score, or a steward's override.
 
 ### What is the difference between deterministic and probabilistic matching?
+
 Deterministic matching uses fixed rules, such as same email or same domain, so it's easy to explain but misses variants. Probabilistic matching scores agreement across many fields and weighs each by how much it tells you, so it catches near matches and flags the uncertain ones.
 
 ### Who offers solutions for golden record creation in customer data?
+
 CRM vendors cover entry-time duplicates (Salesforce Duplicate Management, HubSpot deduplication). Salesforce Data 360 and Informatica MDM SaaS build unified profiles and master records. AWS Entity Resolution and Senzing are matching services and engines, and Splink and Zingg are open source libraries.
 
 ### What does entity resolution software cost?
+
 From no license fee to seven figures a year. Splink and Zingg Community are free but need engineering time. AWS Entity Resolution charges $0.25 per 1,000 records processed. Senzing lists $58,560 a year for 10 million records and $1,497,000 for 1 billion (checked December 13, 2026).
 
 ### Does a small company need MDM software for a golden record?
+
 Often not. In **lowob**'s view, clear field ownership in the CRM, a warehouse and written survivorship rules are enough for most firms with a few thousand accounts.
 
 ### Why does a golden record matter for AI agents?
+
 Agents act on records directly. Two records for one buyer can mean duplicate outreach, conflicting quotes or a history that looks thinner than it is. Resolve identity before an agent is allowed to act on an account.
 
 ## Next move
 
 Run the domain count on your accounts this week and write the number down. Then pick your twenty largest accounts, compare legal name, domain and billing address across the CRM and billing system, and write down which system should win each field.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchc-bc-03) to connect your CRM and billing data and set up the matching, or [Book **lowob** READ](/contact/?offer=read&source=batchc-bc-03) for a one-hour look at where your account data disagrees. Starts with a free one-hour consultation. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchc-bc-03)
 
-## Related research
+[Or book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-03)
 
-- [What is a system of record?](/research/what-is-a-system-of-record/)
-- [Supersede, never overwrite](/research/supersede-never-overwrite/)
-- [What is CRM data hygiene?](/research/what-is-crm-data-hygiene/)
-- [What is a context graph?](/research/what-is-a-context-graph/)
-- [What is a knowledge graph?](/research/what-is-a-knowledge-graph/)
-- [What is a decision record?](/research/what-is-a-decision-record/)
-- [What is a customer data platform?](/research/what-is-a-customer-data-platform/)
-- Read next in The Build Order: [What is an AI agent, and where does it fit in the brain?](/research/what-is-an-ai-agent/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchc-bc-03) to connect your CRM and billing data and set up the matching, or [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-03) for a one-hour look at where your account data disagrees. Starts with a free one-hour consultation. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
 ## Sources
 
@@ -307,9 +312,20 @@ Run the domain count on your accounts this week and write the number down. Then 
 - [Zingg: open source entity resolution](https://www.zingg.ai/)
 - [Glean: How do you build a context graph?](https://www.glean.com/blog/how-do-you-build-a-context-graph) (vendor writing about its own product)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt and merged with "What Is Entity Resolution?" (published October 28, 2026), which now redirects here. Added the scored worked example and its chart, the deterministic vs probabilistic table, the tool and price table, the cost example and chart, the testing method, the four MDM styles table and the AI agent section. Added TechTarget's own use of "golden record", Informatica's term "best version of the truth", the Salesforce Duplicate Management limits, HubSpot's API and sync-app exception (all installed third-party sync apps, corrected from "some"), Splink 5, the AWS note that ML matching has no automated incremental runs, the Fellegi-Sunter page range, and Senzing's 51-tier note (the smallest price shown is for 10 million records). Re-checked all prices on December 13, 2026. Offer changed to **lowob** SYNAPSE first.
 - October 2, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is a system of record?](https://lowob.com/research/what-is-a-system-of-record/)
+- [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/)
+- [What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
+- [What is a context graph?](https://lowob.com/research/what-is-a-context-graph/)
+- [What is a knowledge graph?](https://lowob.com/research/what-is-a-knowledge-graph/)
+- [What is a decision record?](https://lowob.com/research/what-is-a-decision-record/)
+- [What is a customer data platform?](https://lowob.com/research/what-is-a-customer-data-platform/)
+- Read next in The Build Order: [What is an AI agent, and where does it fit in the brain?](https://lowob.com/research/what-is-an-ai-agent/)

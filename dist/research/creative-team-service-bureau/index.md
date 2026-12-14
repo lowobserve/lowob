@@ -1,33 +1,21 @@
----
-title: How In-House Creative Teams Avoid Becoming a Service Bureau
-seoTitle: How Creative Teams Stop Being a Service Bureau (Intake, Capacity, Strategy)
-slug: creative-team-service-bureau
-description: When an in-house creative or marketing team only fulfills requests, quality
-  and morale fall. How smart teams use intake rules, capacity splits and a strategic
-  agenda to stay valuable.
-pillar: Growth
-type: how-to
-primary_query: how do smart creative orgs avoid becoming a service bureau
-gsc_evidence: 'Conversational query ''how do smart creative orgs avoid becoming a
-  service bureau that just fulfills requests all day'' ranks at position 9: a classic
-  AI-search fan-out query with no direct answer page.'
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-29'
-related:
-- /research/the-modular-gtm-team/
-- /research/one-truth-three-audiences/
-- /research/how-marketing-teams-use-ai/
-- /research/positioning-vs-messaging-vs-branding/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # How In-House Creative Teams Avoid Becoming a Service Bureau
 
-*Updated 29 November 2026 · Next review: December 2027 · By Chris Wells*
+Source: https://lowob.com/research/creative-team-service-bureau/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Growth
+
+> Summary: When an in-house creative team only fulfills requests, quality and morale fall. How intake rules, capacity splits and an agenda keep it valuable.
+
+*Updated December 8, 2026 · Next review: December 2027*
+
+<section id="answer">
 
 **IN SHORT:** A creative team becomes a service bureau when every hour goes to requests from other teams and none to work it chose because it matters most. Pep talks won't fix it. Structure will: a written intake rule, a fixed share of capacity reserved for projects the team picks, a small set of self-serve templates so routine asks don't reach designers, and a quarterly agenda agreed with leadership. AI tools make this easier, because routine production is now cheap.
+
+</section>
 
 ## Key facts
 
@@ -37,13 +25,16 @@ dateModified: '2026-11-30'
 | About half of buy-side marketers were scaling AI in measurement in 2026 | 2026 | [eMarketer, on IAB State of Data 2026](https://www.emarketer.com/content/75--of-marketers-say-measurement-broken-ai-becomes-rebuild-strategy) |
 | Personal profiles receive about 65% of LinkedIn feed distribution; company pages about 5% | 2026 | [SocialPilot, citing van der Blom](https://www.socialpilot.co/es/blog/linkedin-algorithm) |
 
-![A capacity split that protects strategy: Requests 60%; Strategic projects 25%; Systems and templates 15%.](/assets/research/charts/creative-team-service-bureau-1.svg)
 *Chart: **lowob** RESEARCH. Source: **lowob** RESEARCH.*
+
+![A capacity split that protects strategy: Requests 60%; Strategic projects 25%; Systems and templates 15%.](https://lowob.com/assets/research/charts/creative-team-service-bureau-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## How you know it's happening
 
 - The team's backlog is entirely other people's requests.
-- Deadlines are set by the requester, not negotiated.
+- The requester sets deadlines, and nobody negotiates them.
 - Nobody on the team can name the three most important things they'll ship this quarter.
 - Requests arrive by DM, email and hallway, with no single queue.
 - The best people leave for agencies where they get to do "real" work.
@@ -84,9 +75,9 @@ If you already know this: the strongest lever is the "systems" bucket. A team th
 
 ## Where AI changes the picture
 
-Routine production (resizing, first drafts, variations, simple video cuts) is now cheap and fast with AI tools. That's a threat if the team defines itself by production, and an opening if it moves up to the work AI can't do well: positioning, taste, story, deciding what not to make. See [positioning vs messaging vs branding](/research/positioning-vs-messaging-vs-branding/) and [how marketing teams use AI](/research/how-marketing-teams-use-ai/).
+Routine production (resizing, first drafts, variations, simple video cuts) is now cheap and fast with AI tools. That's a threat if the team defines itself by production, and an opening if it moves up to the work AI can't do well: positioning, taste, story, deciding what not to make. See [positioning vs messaging vs branding](https://lowob.com/research/positioning-vs-messaging-vs-branding/) and [how marketing teams use AI](https://lowob.com/research/how-marketing-teams-use-ai/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Launch a single intake form** this month with five required fields.
 2. **Publish a 60/25/15 capacity split** and report against it monthly.
@@ -96,27 +87,27 @@ Routine production (resizing, first drafts, variations, simple video cuts) is no
 
 ## Common questions
 
-**What is a service bureau in marketing?**
-A team that only fulfills requests from other departments, with no time or mandate for work it chooses based on business priorities.
+**What is a service bureau in marketing?** A team that only fulfills requests from other departments, with no time or mandate for work it chooses based on business priorities.
 
-**How do creative teams prioritize requests?**
-With a single intake form that asks for the business reason and success measure, and a published capacity split so requests compete for a fixed share of time.
+**How do creative teams prioritize requests?** With a single intake form that asks for the business reason and success measure, and a published capacity split so requests compete for a fixed share of time.
 
-**How much time should a creative team spend on its own projects?**
-We'd aim for about a quarter of capacity, protected and agreed with leadership, plus time for templates and systems that reduce future requests.
+**How much time should a creative team spend on its own projects?** Aim for about a quarter of capacity, protected and agreed with leadership, plus time for templates and systems that reduce future requests.
 
-**How can AI help in-house creative teams?**
-By handling routine production such as resizing, variations and first drafts, freeing designers and writers for positioning, concepts and high-value campaigns.
+**How can AI help in-house creative teams?** By handling routine production such as resizing, variations and first drafts, freeing designers and writers for positioning, concepts and high-value campaigns.
 
 ## Next move
 
 Count last month's requests by type. The three most common types are your first three templates.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **29 Nov 2026:** First published.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
 - [eMarketer: 75% of marketers say measurement is broken (IAB 2026)](https://www.emarketer.com/content/75--of-marketers-say-measurement-broken-ai-becomes-rebuild-strategy)
 - [SocialPilot: LinkedIn algorithm 2026](https://www.socialpilot.co/es/blog/linkedin-algorithm)
+
+## Changelog
+
+- Nov 30, 2026: First published.

@@ -7,7 +7,7 @@ Published: 2026-05-21
 Updated: 2026-12-13
 Function: Intelligence
 
-> Summary: A semantic layer is one agreed set of business definitions and metric calculations between your data and the dashboards, spreadsheets and AI agents that query it, so every tool asks for a metric by name and gets the same answer. In a November 2023 benchmark, GPT-4 answered 16% of enterprise questions correctly against raw SQL tables and 54% over a knowledge graph of the same data. The dbt Semantic Layer (MetricFlow) and Cube are two options, and both offer MCP servers for agents as of December 13, 2026. Start with five written definitions with owners; add software once several tools query the same warehouse.
+> Summary: A semantic layer defines each metric once for every dashboard and AI agent. dbt and Cube examples, MCP access for agents, Apache Ossie, and where to start.
 
 <section id="answer">
 
@@ -31,7 +31,7 @@ Function: Intelligence
 | Ownership | Fivetran and dbt Labs completed their merger on June 1, 2026 ([Fivetran](https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents)) |
 | Where to start | Five written definitions, each with an owner |
 
-Choosing software already? The side-by-side is in [semantic layer tools compared](/research/semantic-layer-tools-compared/).
+Choosing software already? The side-by-side is in [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/).
 
 ## What is a semantic layer, in simple terms?
 
@@ -63,8 +63,9 @@ For the fluent reader, the distinction that matters is between the **semantic mo
 
 A tool asks the layer for a metric by name, the layer works out the SQL, and the warehouse runs it. The tool never writes SQL against the raw tables.
 
-![Data sources (CRM, billing, product data, support) flow through a semantic layer that defines entities, dimensions, metrics and owners, out to BI dashboards, spreadsheets, AI agents over MCP and embedded apps. Revenue is defined once in the middle.](/research/what-is-a-semantic-layer/lowob-semantic-layer.svg)
-*Diagram: **lowob** RESEARCH*
+![Data sources (CRM, billing, product data, support) flow through a semantic layer that defines entities, dimensions, metrics and owners, out to BI dashboards, spreadsheets, AI agents over MCP and embedded apps. Revenue is defined once in the middle.](https://lowob.com/research/what-is-a-semantic-layer/lowob-semantic-layer.svg)
+
+*Diagram: **lowob** RESEARCH* [Link to this chart](#figure-1)
 
 Step by step, a request moves like this:
 
@@ -83,8 +84,9 @@ Because agents translate words into queries, and business words are ambiguous. A
 
 The evidence most often cited is a benchmark by Juan Sequeda, Dean Allemang and Bryon Jacob, submitted to arXiv on November 13, 2023 ([arXiv](https://arxiv.org/abs/2311.07509v1)). They asked GPT-4, with zero-shot prompts (no worked examples in the prompt), to answer business questions over an enterprise SQL database in the insurance domain. Querying the SQL tables directly, it answered 16% correctly. Querying a knowledge graph representation of the same database, built from an ontology (a formal description of the business concepts) and mappings to the tables, it answered 54% correctly.
 
-![GPT-4 scored 54% over a knowledge graph and 16% on raw SQL tables. Bar chart of enterprise insurance questions answered correctly in a November 2023 benchmark, zero-shot GPT-4: direct SQL 16%, knowledge graph of the same data 54%.](/assets/research/batch-c/what-is-a-semantic-layer-1.svg)
-*Chart: **lowob** RESEARCH. Source: Sequeda, Allemang, Jacob, arXiv:2311.07509v1, November 13, 2023*
+![GPT-4 scored 54% over a knowledge graph and 16% on raw SQL tables. Bar chart of enterprise insurance questions answered correctly in a November 2023 benchmark, zero-shot GPT-4: direct SQL 16%, knowledge graph of the same data 54%.](https://lowob.com/assets/research/batch-c/what-is-a-semantic-layer-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Sequeda, Allemang, Jacob, arXiv:2311.07509v1, November 13, 2023* [Link to this chart](#figure-2)
 
 What that looks like at a hundred questions (illustrative arithmetic on the paper's rates): 16 correct answers against raw tables, 54 with business meaning attached. That's 38 more correct answers per hundred, and 54 ÷ 16 = 3.4 times the accuracy.
 
@@ -180,11 +182,11 @@ Here are the two side by side, from each vendor's docs as checked December 13, 2
 | Agent access | dbt MCP server, local and remote; Semantic Layer API access depends on plan | Hosted MCP server, OAuth or API key, all plans |
 | **lowob**'s read on fit | Teams that already model in dbt | Teams that embed analytics or serve many apps and agents from one model |
 
-The last row is a judgment, and the reason is simple. If your transformations already live in dbt, adding semantic models there keeps definitions next to the code that builds the tables. If you're serving many front ends, Cube's views give you one place to scope what each consumer sees. For more vendors and pricing, see [semantic layer tools compared](/research/semantic-layer-tools-compared/).
+The last row is a judgment, and the reason is simple. If your transformations already live in dbt, adding semantic models there keeps definitions next to the code that builds the tables. If you're serving many front ends, Cube's views give you one place to scope what each consumer sees. For more vendors and pricing, see [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/).
 
 ## How do AI agents query a semantic layer through MCP?
 
-Through an MCP server that the semantic layer vendor runs. MCP, the [Model Context Protocol](/research/what-is-the-model-context-protocol/), is a standard way for AI assistants to discover and call outside tools. A semantic layer with an MCP server lets an agent ask "what metrics exist?" and "give me order total by month" and get the governed answer, without writing SQL.
+Through an MCP server that the semantic layer vendor runs. MCP, the [Model Context Protocol](https://lowob.com/research/what-is-the-model-context-protocol/), is a standard way for AI assistants to discover and call outside tools. A semantic layer with an MCP server lets an agent ask "what metrics exist?" and "give me order total by month" and get the governed answer, without writing SQL.
 
 **dbt.** dbt's MCP server exposes Semantic Layer tools on both its local and remote servers ([dbt](https://docs.getdbt.com/docs/dbt-ai/mcp-available-tools), checked December 13, 2026):
 
@@ -210,8 +212,9 @@ One detail in Cube's docs deserves a careful read. The `chat` tool is annotated 
 
 Apache Ossie is an open, YAML-based specification for describing semantic models, so a metric defined once can be read by tools from different vendors. It started as the Open Semantic Interchange (OSI) in September 2025 and was renamed when it moved toward the Apache Software Foundation ([Apache proposal](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/430408796/OssieProposal)).
 
-![OSI shipped a v0.1 spec in January 2026, four months after launch. Timeline: OSI launched September 2025, repository opened November 2025, v0.1 spec January 2026, proposal updated June 16, 2026, Apache Ossie reported July 15, 2026.](/assets/research/batch-c/what-is-a-semantic-layer-2.svg)
-*Chart: **lowob** RESEARCH. Source: Apache Ossie proposal; TechTarget, September 23, 2025; IT Brief, July 15, 2026; dbt MetricFlow docs*
+![OSI shipped a v0.1 spec in January 2026, four months after launch. Timeline: OSI launched September 2025, repository opened November 2025, v0.1 spec January 2026, proposal updated June 16, 2026, Apache Ossie reported July 15, 2026.](https://lowob.com/assets/research/batch-c/what-is-a-semantic-layer-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Apache Ossie proposal; TechTarget, September 23, 2025; IT Brief, July 15, 2026; dbt MetricFlow docs* [Link to this chart](#figure-3)
 
 The Apache proposal page, last updated June 16, 2026, sets out the history: OSI launched in September 2025, the project repository opened in November 2025, and OSI v0.1 was released in January 2026 under the Apache 2.0 license. The project was renamed Ossie because the OSI name is already used elsewhere, for example by the Open Source Initiative. The proposal names JB Onofré as champion and an initial project committee (PPMC) drawn from Snowflake, Salesforce, dbt Labs and Dremio.
 
@@ -235,13 +238,13 @@ Put them in one document. Give each one an owner. Point every agent and every re
 
 **Worked example (illustrative).** A 60-person firm has a CRM, a billing tool and two AI assistants that answer pipeline questions. One assistant counts a deal as won at contract signature, the other at first invoice. In a quarter where 12 deals are signed and 9 are invoiced, one assistant reports 12 wins and the other reports 9. The gap is 12 - 9 = 3 deals, a quarter of the signed total. Writing "won = contract countersigned, dated at countersignature" and pasting it into both assistants' instructions fixes it the same afternoon. No software needed.
 
-Software becomes worth it when three things are true at once: your data sits in a warehouse, more than one tool or agent queries it, and the same metrics show up in more than one place. Past that point, definitions kept in prose drift away from the SQL that actually runs, and you want them in code that every tool reads. That's the job of the dbt Semantic Layer, Cube and the others in [semantic layer tools compared](/research/semantic-layer-tools-compared/). If your problem is that the same customer appears three times across systems, fix that first with a [golden record](/research/what-is-a-golden-record/), because a metric is only as good as the entity it counts.
+Software becomes worth it when three things are true at once: your data sits in a warehouse, more than one tool or agent queries it, and the same metrics show up in more than one place. Past that point, definitions kept in prose drift away from the SQL that actually runs, and you want them in code that every tool reads. That's the job of the dbt Semantic Layer, Cube and the others in [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/). If your problem is that the same customer appears three times across systems, fix that first with a [golden record](https://lowob.com/research/what-is-a-golden-record/), because a metric is only as good as the entity it counts.
 
 ## Is a semantic layer the same as a knowledge graph?
 
-They overlap, and they solve different problems. A semantic layer fixes how metrics are calculated from tables: what "revenue" sums and how tables join. A [knowledge graph](/research/what-is-a-knowledge-graph/) models entities and the relationships between them more broadly, such as which company owns which subsidiary, who reports to whom, or which product replaced which. The 2023 benchmark above tested a knowledge graph, which is why its numbers shouldn't be read as a metrics-layer result.
+They overlap, and they solve different problems. A semantic layer fixes how metrics are calculated from tables: what "revenue" sums and how tables join. A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) models entities and the relationships between them more broadly, such as which company owns which subsidiary, who reports to whom, or which product replaced which. The 2023 benchmark above tested a knowledge graph, which is why its numbers shouldn't be read as a metrics-layer result.
 
-Many teams end up with both: a semantic layer for numbers and a graph for relationships and context. The longer comparison is in [semantic layer vs knowledge graph](/research/semantic-layer-vs-knowledge-graph/). If you're weighing retrieval options for agents, see [vector database vs knowledge graph](/research/vector-database-vs-knowledge-graph/), and for the record of decisions and events that agents also need, [what is a context graph](/research/what-is-a-context-graph/). The [semantic and context layer](/synapse/stack/semantic-and-context-layer/) page of the **lowob** SYNAPSE stack builder shows where each piece sits.
+Many teams end up with both: a semantic layer for numbers and a graph for relationships and context. The longer comparison is in [semantic layer vs knowledge graph](https://lowob.com/research/semantic-layer-vs-knowledge-graph/). If you're weighing retrieval options for agents, see [vector database vs knowledge graph](https://lowob.com/research/vector-database-vs-knowledge-graph/), and for the record of decisions and events that agents also need, [what is a context graph](https://lowob.com/research/what-is-a-context-graph/). The [semantic and context layer](https://lowob.com/synapse/stack/semantic-and-context-layer/) page of the **lowob** SYNAPSE stack builder shows where each piece sits.
 
 ## What **lowob** would do
 
@@ -256,49 +259,54 @@ Many teams end up with both: a semantic layer for numbers and a graph for relati
 ## Common questions
 
 ### What is a semantic layer in simple terms?
+
 A single agreed set of business definitions and metric calculations that every report, dashboard and AI agent uses, so the same question returns the same answer no matter who or what asks it.
 
 ### How does a semantic layer work?
+
 A tool asks for a metric by name, with dimensions and filters. The layer's engine looks up the definition, works out the joins from the entities, generates SQL and runs it on the warehouse. The tool never writes its own SQL against the raw tables.
 
 ### What is the best tool for building a semantic layer?
-It depends on where your data work already lives. The dbt Semantic Layer fits teams already modeling in dbt; Cube fits teams serving many apps and agents through views. The full comparison is in [semantic layer tools compared](/research/semantic-layer-tools-compared/).
+
+It depends on where your data work already lives. The dbt Semantic Layer fits teams already modeling in dbt; Cube fits teams serving many apps and agents through views. The full comparison is in [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/).
 
 ### What is a semantic layer for AI and BI?
+
 The same layer serves both. BI dashboards and AI agents query the same metric definitions, so a chart and an agent's answer to "revenue last quarter" match. Agents usually connect through an MCP server.
 
 ### Why do AI agents need a semantic layer?
+
 Agents turn words into queries. Without fixed definitions, an agent silently picks one meaning of a term like revenue or active customer, so two agents can report different numbers for the same question.
 
 ### Does a semantic layer improve AI accuracy?
+
 One benchmark suggests business context helps. In a 2023 benchmark, GPT-4 answered enterprise questions correctly 16% of the time against raw SQL tables and 54% of the time when the data carried its meaning in a knowledge graph. That was a 2023 model and a knowledge graph, so treat the numbers as direction.
 
 ### How do AI agents access a semantic layer?
+
 Through MCP servers, where the vendor offers one. dbt's MCP server offers tools such as `list_metrics` and `query_metrics` on local and remote servers. Cube's hosted MCP server connects assistants such as Claude and ChatGPT over OAuth on all Cube plans, as of December 13, 2026.
 
 ### What is the Open Semantic Interchange (OSI)?
+
 An initiative launched in September 2025, which TechTarget reported as a consortium including Snowflake, Salesforce, dbt Labs, Cube and others, to standardize how semantic models are defined. It released a v0.1 spec in January 2026 and was renamed Apache Ossie. IT Brief reported more than 50 supporting organizations in July 2026.
 
 ### Do small companies need semantic layer software?
+
 Usually not at first. Five written definitions, each with an owner and read by every agent and report, cover most commercial questions. Add software when you have a warehouse and several tools asking the same questions.
 
 ### Is a semantic layer the same as a knowledge graph?
+
 They overlap but do different jobs. A semantic layer fixes how metrics are calculated from tables. A knowledge graph models things and the relationships between them more broadly. Many teams end up with both.
 
 ## Next move
 
-Write your five definitions this week and paste them into every assistant your team uses. When you're ready for software, start with [semantic layer tools compared](/research/semantic-layer-tools-compared/), and read [semantic layer vs knowledge graph](/research/semantic-layer-vs-knowledge-graph/) before you buy either.
+Write your five definitions this week and paste them into every assistant your team uses. When you're ready for software, start with [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/), and read [semantic layer vs knowledge graph](https://lowob.com/research/semantic-layer-vs-knowledge-graph/) before you buy either.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchc-bc-07) to connect your warehouse, definitions and AI assistants so they give one answer, or [Book **lowob** READ](/contact/?offer=read&source=batchc-bc-07) for a one-hour look at which metrics to define first. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchc-bc-07)
 
-## Related research
+[Or book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-07)
 
-- [Semantic layer tools compared](/research/semantic-layer-tools-compared/)
-- [Semantic layer vs knowledge graph](/research/semantic-layer-vs-knowledge-graph/)
-- [What is a knowledge graph?](/research/what-is-a-knowledge-graph/)
-- [What is a context graph?](/research/what-is-a-context-graph/)
-- [What is the Model Context Protocol?](/research/what-is-the-model-context-protocol/)
-- [What is a golden record?](/research/what-is-a-golden-record/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchc-bc-07) to connect your warehouse, definitions and AI assistants so they give one answer, or [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-07) for a one-hour look at which metrics to define first. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
 ## Sources
 
@@ -312,10 +320,19 @@ Write your five definitions this week and paste them into every assistant your t
 - [TechTarget: New consortium to aid AI by standardizing semantic modeling, September 23, 2025](https://www.techtarget.com/searchdatamanagement/news/366631576/New-consortium-to-aid-AI-by-standardizing-semantic-modeling)
 - [IT Brief UK: Apache Ossie joins the Apache Incubator, July 15, 2026](https://itbrief.co.uk/story/apache-ossie-joins-incubator-to-standardise-metrics)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Replaced the outdated Cube example with the current one from Cube's docs. Added the Fivetran and dbt Labs merger (June 1, 2026), dbt v1.12+ support for Ossie documents, Cube MCP sign-in, role and tool details, and the note that Ossie's exact incubator entry date isn't published. Added sections on the parts of a semantic layer, how a query works, and Apache Ossie, a benchmark chart, an OSI to Ossie timeline, and links to semantic layer tools compared.
 - November 28, 2026: Previous update.
 - May 21, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/)
+- [Semantic layer vs knowledge graph](https://lowob.com/research/semantic-layer-vs-knowledge-graph/)
+- [What is a knowledge graph?](https://lowob.com/research/what-is-a-knowledge-graph/)
+- [What is a context graph?](https://lowob.com/research/what-is-a-context-graph/)
+- [What is the Model Context Protocol?](https://lowob.com/research/what-is-the-model-context-protocol/)
+- [What is a golden record?](https://lowob.com/research/what-is-a-golden-record/)

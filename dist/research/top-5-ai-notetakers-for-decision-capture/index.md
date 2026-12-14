@@ -1,26 +1,36 @@
 # Top 5 AI Notetakers for Decision Capture
 
 Source: https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-21 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-21
+Updated: 2026-12-13
 Function: Strategy
 
-> Summary: Every notetaker now transcribes well; the difference is whether it helps you capture what was decided and why, whether you own and can export the record, and whether everyone knew they were recorded. Granola ranks first, then Fireflies.ai, Fathom, Circleback and Google Meet with Gemini notes, with prices as listed in November 2026.
+> Summary: Every notetaker transcribes well now. Five ranked on what matters for decisions: extracting what was decided and why, owning the record, and consent.
+
+<section id="answer">
 
 Every notetaker now transcribes well. The difference is what happens next: whether it helps you pull out what was decided and why, whether you own and can export the record, and whether everyone on the call knew they were being recorded. Granola ranks first because it drafts notes you correct, deletes audio after transcription and exposes notes through MCP on every plan. Fireflies.ai, Fathom, Circleback and Google Meet with Gemini notes follow.
 
-A notetaker is the capture end of what our explainer on [conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) describes: software that records, transcribes and summarizes calls. For decision capture the summary is not the point. What matters is getting three things out of the call and into a [decision record](https://lowob.com/research/what-is-a-decision-record/) the same day: what was decided, why, and what would change your mind. **lowob**'s piece on [the reason nobody types](https://lowob.com/research/the-reason-nobody-types/) explains why the reason is the field that goes missing.
+</section>
 
-## How we ranked
+![Steps: Granola ranks first for draft-and-correct notes.; Consent is a legal question.; Ownership means export. Prefer tools with an API, MCP or notes in documents you already hold.; The record beats the transcript. Say the decision and reason aloud, then write them down that day.](https://lowob.com/assets/research/visuals/top-5-ai-notetakers-for-decision-capture-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+A notetaker is the capture end of what the explainer on [conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) describes: software that records, transcribes and summarizes calls. For decision capture the summary is not the point. What matters is getting three things out of the call and into a [decision record](https://lowob.com/research/what-is-a-decision-record/) the same day: what was decided, why, and what would change your mind. **lowob**'s piece on [the reason nobody types](https://lowob.com/research/the-reason-nobody-types/) explains why the reason is the field that goes missing.
+
+## How the list was ranked
 
 | Criterion | Weight | Why it matters |
-| --- | --- | --- |
+|---|---|---|
 | Decision and action extraction | 30% | A transcript is evidence; a decision record is what you use next month. |
 | Ownership and export | 25% | Your meeting history should not be trapped in a vendor. |
-| Consent and security | 25% | Recording without clear consent is now a legal risk, not just a manners question. |
+| Consent and security | 25% | Recording without clear consent is now a legal risk as well as a question of manners. |
 | Price for a small team | 20% | Most useful features sit behind the first paid tier. |
 
-Consent carries a quarter of the weight for a legal reason. Several US states, including California, require the consent of every party to record a confidential conversation. California's section 632 applies to anyone who records "without the consent of all parties to a confidential communication", with fines of up to $2,500 per violation for a first offense. A notetaker that joins a call without everyone knowing is a liability for the person who invited it, whatever the vendor's terms say. This is not legal advice; check the rules where your participants are.
+Consent carries a quarter of the weight for a legal reason. Several US states, including California, require the consent of every party to record a confidential conversation. California's section 632 applies to anyone who records "without the consent of all parties to a confidential communication", with fines of up to USD 2,500 per violation for a first offense. A notetaker that joins a call without everyone knowing is a liability for the person who invited it, whatever the vendor's terms say. This is not legal advice; check the rules where your participants are.
 
 ## The list
 
@@ -44,9 +54,9 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 **Watch out for:** the free tier's shared pool of AI credits covers only a handful of summaries, and the meeting bot is visible, which is good for consent and sometimes awkward with external guests.
 
-**Pricing:** Free; Pro $10 per user a month billed annually ($18 monthly); Business $19 ($29 monthly); Enterprise $39 billed annually (third-party summary of Fireflies' pricing, July 2026; we could not open Fireflies' own pricing page this month).
+**Pricing:** Free; Pro $10 per user a month billed annually ($18 monthly); Business $19 ($29 monthly); Enterprise $39 billed annually (third-party summary of Fireflies' pricing, July 2026; Fireflies' own pricing page could not be opened this month).
 
-**What would change its rank:** stronger decision extraction, not just action items.
+**What would change its rank:** stronger decision extraction, beyond action items.
 
 **3. Fathom**
 
@@ -54,11 +64,11 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 **Why it ranks here:** generous free use, with a choice of bot or bot-free capture on the free plan. Bot-free recording is marked beta and was reported to be Mac-only in 2026.
 
-**Watch out for:** AI action items start on Premium, CRM field sync and deal views need Business, and SSO moved to Enterprise in July 2026. We could not verify Fathom's security certification against a report this month.
+**Watch out for:** AI action items start on Premium, CRM field sync and deal views need Business, and SSO moved to Enterprise in July 2026. Fathom's security certification could not be verified against a report this month.
 
 **Pricing:** Free; Premium $16 a month billed annually ($20 monthly); Team $15 per seat annually, two-seat minimum; Business $25 annually; Enterprise by quote (per a third-party tracker's snapshot of Fathom's pricing page, July 2026, checked October 2026).
 
-**What would change its rank:** a SOC 2 report we can review.
+**What would change its rank:** a SOC 2 report available for review.
 
 **4. Circleback**
 
@@ -86,8 +96,8 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 ## Side by side
 
-|  | Granola | Fireflies.ai | Fathom | Circleback | Google Meet with Gemini |
-| --- | --- | --- | --- | --- | --- |
+| | Granola | Fireflies.ai | Fathom | Circleback | Google Meet with Gemini |
+|---|---|---|---|---|---|
 | Capture | Device audio, no bot | Meeting bot | Bot, or bot-free beta | Bot, or bot-free desktop app | Inside Meet |
 | How notes are made | You jot, AI enhances, you edit | AI summary and action items | AI summary; action items on Premium | AI notes and custom insights | AI notes in Docs |
 | Export and agent access | MCP on all plans; API on Business | CRM integrations | Integrations; CRM sync on Business | API, MCP and CLI from free | Google Docs |
@@ -103,7 +113,7 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 **Read.ai.** Its meeting "engagement scoring" can put attendees off, and enterprise security features sit on its top tier.
 
-**tl;dv.** We could not confirm current prices on its own site.
+**tl;dv.** Current prices could not be confirmed on its own site.
 
 **Zoom AI Companion and Teams Copilot recap.** Good if you are already on those platforms, but tied to one meeting tool.
 
@@ -111,10 +121,10 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 1. **Say at the start of the call that it is being recorded, and why.** With a bot-free tool, this is the only notice anyone gets.
 2. **Before the call ends, say the decision and the reason out loud.** Add who owns it and what would make you revisit it. The notetaker will catch it.
-3. **Copy the decision, reason and "what would change our mind" into your decision record the same day.** Our list of [tools for a founders' decision ledger](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/) covers where to keep it, and our piece on [the founders' ledger](https://lowob.com/research/two-people-the-founders-ledger/) covers the habit.
+3. **Copy the decision, reason and "what would change our mind" into your decision record the same day.** The list of [tools for a founders' decision ledger](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/) covers where to keep it, and the piece on [the founders' ledger](https://lowob.com/research/two-people-the-founders-ledger/) covers the habit.
 4. **Set a retention period for recordings** that matches your policy, and delete the audio once the record exists.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Granola ranks first for draft-and-correct notes.** Audio deleted after transcription, MCP on every plan, but no notice to other attendees.
 - **Consent is a legal question.** All-party consent states such as California make an unannounced recording the host's problem.
@@ -129,7 +139,7 @@ Gateway card
 - The vendor states in writing whether it trains on your meetings
 - Notes export through an API, MCP or documents you already own
 - Recordings have a retention period you can set
-- A security report you can read, not only a badge
+- A security report you can read, beyond a badge
 - The first paid tier includes the features you will actually use
 
 ## Common questions
@@ -140,7 +150,7 @@ This list ranks Granola first for bot-free, draft-and-correct notes that you edi
 
 ### Is it legal to use an AI notetaker without telling people?
 
-Not everywhere. California and several other US states require the consent of all parties to record a confidential conversation, and California's fines run up to $2,500 per violation for a first offense. Tell everyone on the call. This is not legal advice.
+Not everywhere. California and several other US states require the consent of all parties to record a confidential conversation, and California's fines run up to USD 2,500 per violation for a first offense. Tell everyone on the call. This is not legal advice.
 
 ### How much do AI notetakers cost?
 
@@ -152,26 +162,28 @@ Announce the recording and why at the start, state the decision and reason aloud
 
 LISTED HERE, OR SHOULD BE?
 
-## Tell us what is new.
+## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Brief us and we will review it for the next update. We check every claim at the source, and listings are never paid for.
-
-Your emailCompany, program or eventWhat is itProduct or toolEventGrant or programmeFundraising date or deadlineSomething elseLinkWhat should we know?Send for review
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
 
 ## Sources and notes
 
-- [Granola, Granola pricing for teams](https://www.granola.ai/blog/granola-pricing-teams-per-user-enterprise), 16 February 2026. Vendor page; prices rechecked against a November 2026 snapshot.
+- [Granola, Granola pricing for teams](https://www.granola.ai/blog/granola-pricing-teams-per-user-enterprise), February 16, 2026. Vendor page; prices rechecked against a November 2026 snapshot.
 - [Granola, Granola pricing: plans, features and ROI](https://www.granola.ai/blog/granola-pricing-plans-features-roi), accessed November 2026. Vendor page; source of the audio deletion statement.
-- [UsagePricing, Granola pricing blueprint](https://usagepricing.com/blueprint/granola), snapshot of 2 November 2026. Third-party tracker of Granola's pricing page; funding history as recorded there.
+- [UsagePricing, Granola pricing blueprint](https://usagepricing.com/blueprint/granola), snapshot of November 2, 2026. Third-party tracker of Granola's pricing page; funding history as recorded there.
 - [Fireflies.ai, How Fireflies.ai keeps your information safe](https://guide.fireflies.ai/articles/2154538358-policy-on-keeping-information-safe), accessed November 2026. Vendor help article.
-- [Sonix, Fireflies.ai pricing](https://sonix.ai/resources/fireflies-ai-pricing/), 17 July 2026, updated 5 August 2026. Third-party summary written by a competing vendor.
-- [UsagePricing, Fathom pricing blueprint](https://usagepricing.com/blueprint/fathom), snapshot of 22 July 2026, checked 6 October 2026. Third-party tracker of Fathom's pricing page.
+- [Sonix, Fireflies.ai pricing](https://sonix.ai/resources/fireflies-ai-pricing/), July 17, 2026, updated August 5, 2026. Third-party summary written by a competing vendor.
+- [UsagePricing, Fathom pricing blueprint](https://usagepricing.com/blueprint/fathom), snapshot of July 22, 2026, checked October 6, 2026. Third-party tracker of Fathom's pricing page.
 - [Circleback, Pricing](https://circleback.ai/pricing), as listed in November 2026. Vendor pricing page.
 - [Google Workspace Admin Help, AI features and pricing updates for Business editions](https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions), accessed November 2026. Vendor documentation.
 - [Google Workspace, Pricing](https://workspace.google.com/pricing?hl=en_us), accessed November 2026. Vendor pricing page; used for plan feature coverage.
-- [NPR, Class-action suit claims Otter AI secretly records private work conversations](https://www.npr.org/2025/08/15/g-s1-83087/otter-ai-transcription-class-action-lawsuit), 15 August 2025. Independent reporting of allegations, not findings.
+- [NPR, Class-action suit claims Otter AI secretly records private work conversations](https://www.npr.org/2025/08/15/g-s1-83087/otter-ai-transcription-class-action-lawsuit), August 15, 2025. Independent reporting of allegations, with no findings yet.
 - [California Penal Code section 632, via Justia](https://law.justia.com/codes/california/code-pen/part-1/title-15/chapter-1-5/section-632), current code. Statute text; applies to confidential communications.
 - The ranking criteria, weights and decision routine are **lowob**'s framework.
+
+## Changelog
+
+- Oct 21, 2026: First published.
 
 ## Related research
 
@@ -180,9 +192,12 @@ Your emailCompany, program or eventWhat is itProduct or toolEventGrant or progra
 - [Top 5 Tools for a Founders' Decision Ledger](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/)
 - [The Reason Nobody Types](https://lowob.com/research/the-reason-nobody-types/)
 - [Enterprise Brain vs Knowledge Base: What Is the Difference?](https://lowob.com/research/enterprise-brain-vs-knowledge-base/)
+- [AI notetaker pricing 2027: Granola, Otter and Fireflies](https://lowob.com/research/ai-notetaker-pricing-2027/)
 
 ## Next move
 
 At your next three decision meetings, say the decision, the reason and what would change your mind out loud before the call ends. Then check whether your notetaker caught all three, and copy them into one shared record that day.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

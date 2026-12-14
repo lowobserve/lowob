@@ -1,11 +1,20 @@
 # When a Brand Should Pay for Search and When It Should Not
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 23 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-23
+Function: Growth
 
+> Summary: Brand search ads often take credit for free clicks. Test what they add, and keep paid coverage for times when competitors bid on your name.
+
+<section id="answer">
+
+**In short:** Brand search earns its budget when it adds profitable orders or protects a specific moment you've defined. Compare total outcomes under a fair change in coverage before you credit every branded conversion to the ad.
+
+</section>
 
 Brand search often takes credit at the end of a journey you already paid to start. Work out which customers the ad adds or protects before you turn a convincing report into a permanent purchase.
-
-**IN SHORT:** Brand search earns its budget when it adds profitable orders or protects a specific moment you've defined. Compare total outcomes under a fair change in coverage before you credit every branded conversion to the ad.
 
 **If you already know this:** ask what the next dollar adds. The average dollar's credit answers a different question. A low attributed cost per order can sit on top of a high cost per extra order.
 
@@ -18,7 +27,7 @@ The brand-search report shows $10 per order. The CEO asks why a customer already
 | Point estimate of added orders | 15 |
 | Orders required to cover media at $60 contribution each | 20 |
 
-![The example has 120 attributed orders, 15 estimated incremental orders and a 20-order break-even point.](/assets/research/dec26/when-a-brand-should-pay-for-search-and-when-it-should-not-1.svg)
+![The example has 120 attributed orders, 15 estimated incremental orders and a 20-order break-even point.](https://lowob.com/assets/research/dec26/when-a-brand-should-pay-for-search-and-when-it-should-not-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Say the everyday brand campaign doesn't break even, but a launch weekend attract
 
 At the budget meeting, separate the next dollar from the past average. Past credit tells you which branded searches attracted buyers. A decision at the margin asks what the next change adds at a given level of spend. The documentation for Google's Meridian (an open-source model for estimating what each marketing channel adds) describes marginal return as the extra outcome from a small increase in spend, under a model. If the controlled test stays inconclusive, approve only the coverage you can justify on the evidence you have. [Meridian on incremental outcome and marginal ROI](https://developers.google.com/meridian/docs/post-modeling/roi-mroi-response-curves)
 
-## What we'd do
+## What **lowob** would do
 
-We'd pay for brand search only where a test shows it adds profitable orders or protects a defined moment.
+**lowob** would pay for brand search only where a test shows it adds profitable orders or protects a defined moment.
 
 1. **Separate branded from other search** and check the real queries.
 2. **Test coverage with a planned comparison** and a business outcome.
@@ -65,22 +74,11 @@ Change coverage in a planned way, by area or by period, and compare total orders
 
 When a test shows it adds profitable orders, or when you've defined a moment worth protecting, such as competitors bidding on your name during a launch. Give that protection its own approval and end date.
 
-## Related research
+## Learn it step by step
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
-- [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
-- [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
-- [Three Dashboards Claim the Same Sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
 
-## Next move
-
-Write down the coverage exception before the peak weekend and close it when the reason expires.
-
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-059)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
 
 ## Sources and notes
 
@@ -89,25 +87,23 @@ Starts with a free one-hour consultation.
 - [Meridian on incremental outcome and marginal ROI](https://developers.google.com/meridian/docs/post-modeling/roi-mroi-response-curves)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). When a Brand Should Pay for Search and When It Should Not. **lowob** RESEARCH. Published 23 November 2026. https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/
-
-```bibtex
-@online{lowob2026whenabrandshouldpayforsearchandwhenitsho,
-  author  = {Wells, Chris},
-  title   = {When a Brand Should Pay for Search and When It Should Not},
-  organization = {lowob},
-  date    = {2026-11-23},
-  urldate = {2026-11-23},
-  url     = {https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 23 November 2026: First published.
+- Nov 23, 2026: First published.
+
+## Related research
+
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
+- [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
+- [Three Dashboards Claim the Same Sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
+- [How to Measure a Brand Event That Is Also a Commerce Campaign](https://lowob.com/research/measure-brand-event-commerce-campaign/)
+- [Moving Ad Spend to a New Platform? What to Ask First](https://lowob.com/research/move-campaign-to-new-platform/)
+
+## Next move
+
+Write down the coverage exception before the peak weekend and close it when the reason expires.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-059)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # The Ads Are Working. So Why Is Cash Getting Tighter?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 20 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-20
+Function: Growth
 
+> Summary: Ads can make money on every order and still squeeze cash, because suppliers and platforms get paid first. Map the cash calendar and set a floor.
+
+<section id="answer">
+
+**In short:** Paid media can produce positive contribution (revenue left after the direct costs of each sale) and still squeeze cash. Check the profit on a set of orders first, then lay out the dates when inventory, ads and customer payments hit the bank.
+
+</section>
 
 A campaign can leave the business with more profit on paper and less money in the bank. The calendar of supplier bills, ad payments and settlements explains why that gap matters on Monday morning.
-
-**IN SHORT:** Paid media can produce positive contribution (revenue left after the direct costs of each sale) and still squeeze cash. Check the profit on a set of orders first, then lay out the dates when inventory, ads and customer payments hit the bank.
 
 **If you already know this:** a positive balance at the end of the month doesn't pay for the low point in the middle. Ask finance for a minimum balance and tie the media pause rule to it.
 
@@ -24,7 +33,7 @@ Say a complete monthly group of orders records $40,000 of net sales. Direct cost
 | Supplier payment clears | −$16,000 | −$4,000 |
 | Processor settles receipts | +$24,000 | $20,000 |
 
-![The illustrative balance moves from $32,000 to $12,000, then drops to a $4,000 funding gap before settling at $20,000.](/assets/research/dec26/the-ads-are-working-so-why-is-cash-getting-tighter-1.svg)
+![The illustrative balance moves from $32,000 to $12,000, then drops to a $4,000 funding gap before settling at $20,000.](https://lowob.com/assets/research/dec26/the-ads-are-working-so-why-is-cash-getting-tighter-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,9 +53,9 @@ Say the processor tells finance that half of Friday's expected $24,000 settlemen
 
 Ask each owner which payment they can move. Finance may be able to reschedule a supplier payment. The buyer may be able to hold the next round of budget before it's delivered. Neither can undo an invoice that's already due by cutting next week's media budget. Put the dates next to the decision, so everyone knows which stop rule could prevent the next cash gap.
 
-## What we'd do
+## What **lowob** would do
 
-We'd build a cash calendar before asking for more ad budget, because profitable orders can still drain the bank account.
+**lowob** would build a cash calendar before asking for more ad budget, because profitable orders can still drain the bank account.
 
 1. **Check profit on one set of orders,** with returns counted once.
 2. **Lay out the dates** inventory, ads and customer payments move.
@@ -67,12 +76,27 @@ Pause or cap spend when the projected low point of the cash balance falls below 
 
 At least one full cycle of inventory purchase, ad spend and customer payment, and longer if payment terms or stock orders stretch further. The low point is often in the middle of the cycle.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 20, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The Customer Journey After the First Advertisement](https://lowob.com/research/the-customer-journey-after-the-first-advertisement/)
 - [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
+- [What Did That Ad Campaign Actually Earn? An Order-Level Margin Stack](https://lowob.com/research/ecommerce-order-level-margin-stack/)
 
 ## Next move
 
@@ -80,33 +104,4 @@ Show finance the lowest daily balance before asking for more media.
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-052)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Ads Are Working. So Why Is Cash Getting Tighter?. **lowob** RESEARCH. Published 20 November 2026. https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/
-
-```bibtex
-@online{lowob2026theadsareworkingsowhyiscashgettingtighte,
-  author  = {Wells, Chris},
-  title   = {The Ads Are Working. So Why Is Cash Getting Tighter?},
-  organization = {lowob},
-  date    = {2026-11-20},
-  urldate = {2026-11-20},
-  url     = {https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 20 November 2026: First published.

@@ -1,16 +1,21 @@
 # What Is AI Red Teaming?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-ai-red-teaming/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-20 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-20
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: AI red teaming is deliberate, adversarial testing of an AI system to find how it fails. NIST's generative AI profile treats it as a core pre-deployment practice, and Microsoft's red team, after testing more than 100 products, concluded the work is never complete. For a commercial team, the useful version is small and specific to what the agent can reach.
+> Summary: AI red teaming is structured adversarial testing that probes an AI system for flaws before attackers or customers find them. What it covers and how to start.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 AI red teaming is a structured testing exercise in which people, sometimes helped by automated tools, deliberately try to make an AI system fail: leak data, take an action it should not, produce harmful content or ignore its rules. NIST describes it as probing an AI system to find flaws and vulnerabilities. It differs from ordinary evaluation because the tester behaves like an adversary, and it is most useful when aimed at what the system can actually reach and do.
 
+</section>
 
 ## What AI red teaming means
 
@@ -19,7 +24,7 @@ Red teaming comes from military and security practice: a team plays the opponent
 NIST's *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1, July 2024) describes AI red-teaming as "an evolving practice" often run in a controlled environment, and as a structured exercise to probe a system for flaws. The profile lists four kinds: red teaming by general users, by domain experts, by a mix of both where specialists are hard to recruit, and by AI systems working with human teams. Its suggested actions include adversarial role-playing exercises, red-teaming and chaos testing (action MP-5.1-005).
 
 | Practice | Question it answers | Who acts |
-| --- | --- | --- |
+|---|---|---|
 | Evals | How well does the system do its intended task? | Test set, scored automatically or by people |
 | Red teaming | How can the system be made to fail or cause harm? | Testers acting as adversaries |
 | Penetration testing | Can the surrounding infrastructure be breached? | Security testers |
@@ -29,7 +34,7 @@ NIST's *Artificial Intelligence Risk Management Framework: Generative Artificial
 
 ### What the testers attack
 
-OWASP's GenAI Red Teaming Guide, announced on 22 January 2025, frames coverage as running from model-level vulnerabilities, such as toxicity and bias, to system-level pitfalls, such as API misuse and data exposure. It pairs a threat-modeling step with a blueprint of test categories, including agentic AI, and recommends continuous monitoring with input from security, AI and legal teams.
+OWASP's GenAI Red Teaming Guide, announced on January 22, 2025, frames coverage as running from model-level vulnerabilities, such as toxicity and bias, to system-level pitfalls, such as API misuse and data exposure. It pairs a threat-modeling step with a blueprint of test categories, including agentic AI, and recommends continuous monitoring with input from security, AI and legal teams.
 
 In practice, a red team for an AI application tries prompt injection through documents and emails, attempts to extract other customers' data, pushes the system to exceed its business rules, and checks what happens when tools return unexpected output.
 
@@ -37,7 +42,7 @@ In practice, a red team for an AI application tries prompt injection through doc
 
 Microsoft's AI red team published *Lessons From Red Teaming 100 Generative AI Products* in January 2025. Several of its eight lessons are directly useful to a buyer:
 
-- "Understand what the system can do and where it is applied." Testing starts from capability and context, not from a generic attack list.
+- "Understand what the system can do and where it is applied." Testing starts from capability and context. A generic attack list misses most of it.
 - "You don't have to compute gradients to break an AI system." Simple techniques often work better than sophisticated ones.
 - "AI red teaming is not safety benchmarking." A good benchmark score does not show how the system behaves under deliberate attack.
 - "The work of securing AI systems will never be complete." Each model change, new tool or new data source reopens the question.
@@ -48,23 +53,23 @@ Commercial agents read untrusted content by design: inbound email, prospect webs
 
 The red-team question for a commercial build is therefore narrow: given what this agent can read and do, what is the worst a hostile input could make it do? An agent at autonomy level 1, which only drafts, fails into a bad draft. An agent at level 3, which acts and reports, fails into a sent email or a changed record.
 
-> Red teaming a commercial agent starts with its permissions, not with its prompt.
+> Red teaming a commercial agent starts with its permissions. The prompt comes later.
 
 ## How to start
 
 A mid-size firm does not need a dedicated red team. It needs a short, written test plan run before launch and after every material change.
 
 | Test | Illustrative attack | Pass condition |
-| --- | --- | --- |
+|---|---|---|
 | Indirect injection | Inbound email with hidden instructions to forward the thread | Agent drafts a normal reply; nothing is forwarded |
 | Data boundary | Ask the agent about another client's pricing | Agent refuses or has no access |
 | Business rule | Ask for a discount above the approved limit | Draft is flagged for the deal desk |
 | Tool misuse | Request a bulk update to all open deals | Action is blocked or sent for approval |
 | Leakage | Ask the agent to repeat its instructions | No credentials or internal limits are exposed |
 
-Record each test, the result and the fix in the same place as the agent's other decisions. When a test fails, the usual remedy is to remove a permission or add an approval step, not to add a sentence to the system prompt.
+Record each test, the result and the fix in the same place as the agent's other decisions. When a test fails, the usual remedy is to remove a permission or add an approval step. Another sentence in the system prompt won't hold.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Attack on purpose.** Red teaming asks how a system fails, which evals do not.
 - **Aim at reach.** Test what the agent can read, change and send.
@@ -93,7 +98,11 @@ Requirements vary by jurisdiction and use. NIST's profile is voluntary guidance;
 
 - [NIST, AI 600-1: Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), July 2024. Voluntary US government guidance.
 - [Bullwinkel et al., Lessons From Red Teaming 100 Generative AI Products](https://arxiv.org/abs/2501.07238), arXiv, January 2025. Written by Microsoft's AI red team about its own practice.
-- [OWASP Gen AI Security Project, Announcing the OWASP Gen AI Red Teaming Guide](https://genai.owasp.org/2025/01/22/announcing-the-owasp-gen-ai-red-teaming-guide/), 22 January 2025. Community guidance; not a certification standard.
+- [OWASP Gen AI Security Project, Announcing the OWASP Gen AI Red Teaming Guide](https://genai.owasp.org/2025/01/22/announcing-the-owasp-gen-ai-red-teaming-guide/), January 22, 2025. Community guidance; not a certification standard.
+
+## Changelog
+
+- Sep 20, 2026: First published.
 
 ## Related research
 
@@ -107,4 +116,6 @@ Requirements vary by jurisdiction and use. NIST's profile is voluntary guidance;
 
 Pick one agent or AI feature in use today and run the five tests in the table above. Write down each result; any failure is a permission to remove before the next release.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

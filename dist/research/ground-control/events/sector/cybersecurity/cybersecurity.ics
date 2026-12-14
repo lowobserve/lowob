@@ -22,11 +22,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:munich-cyber-security-conference-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270213
 SUMMARY:Munich Cyber Security Conference (MCSC) 2027
 LOCATION:Chamber of Commerce (IHK)\, Munich\, Germany
-DESCRIPTION:Dates not yet confirmed by the organizer.\nOrganizer: https:/
+DESCRIPTION:These dates come from a press event listing (Help Net Securit
+ y). The organizer's own page does not show them yet.\nOrganizer: https:/
  /mcsc.io/\nDetails: https://lowob.com/research/ground-control/events/mun
  ich-cyber-security-conference-2027/
 URL:https://lowob.com/research/ground-control/events/munich-cyber-securit

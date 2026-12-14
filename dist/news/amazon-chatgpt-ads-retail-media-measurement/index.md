@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** Digiday reported Amazon ran US Black Friday ads in ChatGPT that sent users to Amazon, while restricting OpenAI's crawler. Brands that pay for AI discovery and again for marketplace placement risk paying twice for one sale.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Test AI answer ads on a defined product set with a comparison group agreed before launch.; Keep AI placement metrics, marketplace ad spend and total sales in separate columns.; Log prices, promotions and stock during the test, especially around peak days.; If reporting only covers impressions and clicks, keep the budget decision provisional.](https://lowob.com/assets/news/visuals/amazon-chatgpt-ads-retail-media-measurement-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ Digiday reported that Amazon ran Black Friday ads in ChatGPT in the US, even tho
 
 A brand can now pay to appear during discovery in an AI answer and pay again for sponsored placement on the marketplace. Both may do real work, but platform reports can credit both for the same order. In an illustrative test, $4,000 earns 100 platform-credited orders ($40 each), but a holdout suggests only 25 were extra, which is $160 per incremental order. For publishers, crawler policy and paid distribution are separate questions.
 
-## What we'd do
+## What **lowob** would do
 
 1. Test AI answer ads on a defined product set with a comparison group agreed before launch.
 2. Keep AI placement metrics, marketplace ad spend and total sales in separate columns.
@@ -33,14 +35,14 @@ Related: [Programmatic media numbers you can trust](https://lowob.com/research/p
 
 ## Go deeper
 
-* [How to Measure Retail Media at the SKU Level](https://lowob.com/research/the-shelf-is-now-an-advertising-platform/)
-* [ChatGPT review](https://lowob.com/cortex/tools/chatgpt/) on **lowob** CORTEX
+- [How to Measure Retail Media at the SKU Level](https://lowob.com/research/the-shelf-is-now-an-advertising-platform/)
+- [ChatGPT review](https://lowob.com/cortex/tools/chatgpt/) on **lowob** CORTEX
 
 ## Sources
 
-* [Digiday](https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/)
-* [Amazon Ads announcement](https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration)
-* [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
+- [Digiday](https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/)
+- [Amazon Ads announcement](https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration)
+- [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -50,10 +52,6 @@ Related: [Programmatic media numbers you can trust](https://lowob.com/research/p
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)[Event, Newsletter, and Podcast Sponsorships Explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)

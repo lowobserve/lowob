@@ -1,18 +1,23 @@
 # Gateway 0: Three Decisions Before Any AI Tool
 
-[The Build Order](/research/#the-build-order) · Gateway 0
-
 Source: https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-22 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-22
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Gateway 0 is three decisions made before any AI tool is purchased: a named owner with protected time, the suite of record (Google Workspace or Microsoft 365), and a CRM chosen for how people will actually use it. Regulated firms add a fourth: who signs off on data access.
+> Summary: Most stalled AI builds were bought before three questions were answered: who owns it, which suite it lives in, and which CRM people will actually keep current.
 
-Before buying any AI tool, answer three questions. Who owns the build, with protected time each week? Which suite is the company's system of record, Google Workspace or Microsoft 365? And which CRM will people actually keep current? Regulated firms add a fourth: who decides what data the system may see. Most stalled builds we encounter skipped at least one of these, and each is cheaper to answer up front than to unwind later.
+*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
 
+<section id="answer">
 
-*Figure: Gateway 0 is three decisions. Nothing gets bought until all three are answered.*
+Before buying any AI tool, answer three questions. Who owns the build, with protected time each week? Which suite is the company's system of record, Google Workspace or Microsoft 365? And which CRM will people actually keep current? Regulated firms add a fourth: who decides what data the system may see. Most stalled builds **lowob** encounters skipped at least one of these, and each is cheaper to answer up front than to unwind later.
+
+</section>
+
+Gateway 0 is three decisions. Nothing gets bought until all three are answered.
 
 The commonest pattern in a stalled AI build is not a bad tool. It is a good tool bought before anyone decided who would make it work. Licenses arrive, a launch email goes out, and usage settles at a small fraction of seats within weeks.
 
@@ -31,12 +36,12 @@ The owner's first month has four jobs:
 3. Set the single measure that will show it worked, with a review date.
 4. Decide who approves anything the system drafts before it reaches a client.
 
-The owner does not need to be technical. They need to understand the commercial line, have authority to change how people record their work, and have time. In the mid-size firms we work with, four ring-fenced hours a week is usually enough for the first quarter; less than two rarely is. That is a smaller commitment than a steering group assumes and a larger one than most firms actually make.
+The owner does not need to be technical. They need to understand the commercial line, have authority to change how people record their work, and have time. In mid-size firms, in practice, four ring-fenced hours a week is usually enough for the first quarter; less than two rarely is. That is a smaller commitment than a steering group assumes and a larger one than most firms actually make.
 
 ### What the owner is accountable for
 
 | Area | The owner decides | The owner does not need to |
-| --- | --- | --- |
+|---|---|---|
 | Scope | Which workflow comes first, and what waits | Design the architecture |
 | Measure | The one number and its review date | Build dashboards |
 | Data | What may be connected, with any approver in regulated firms | Configure connectors |
@@ -68,7 +73,7 @@ A simpler CRM kept current beats a powerful one maintained by a junior colleague
 
 ## A fourth decision for regulated firms
 
-In financial services, healthcare, and any firm with client-confidentiality or conflict duties, add one more: who signs off on what the system may see. Identity checks, credit files, patient records and conflict files should usually stay outside the commercial build entirely. Name the person who decides this before any connector is switched on, and record their decisions in the same way as any other. Our guide *The pilot that survives security review* covers what reviewers will ask.
+In financial services, healthcare, and any firm with client-confidentiality or conflict duties, add one more: who signs off on what the system may see. Identity checks, credit files, patient records and conflict files should usually stay outside the commercial build entirely. Name the person who decides this before any connector is switched on, and record their decisions in the same way as any other. The guide *The pilot that survives security review* covers what reviewers will ask.
 
 > Seats are a purchase. Use is a project, and projects need an owner.
 
@@ -77,7 +82,7 @@ In financial services, healthcare, and any firm with client-confidentiality or c
 Builds that skip Gateway 0 tend to fail in one of three recognizable ways:
 
 | Skipped decision | What it looks like six months later | Cost to unwind |
-| --- | --- | --- |
+|---|---|---|
 | No owner | Seats unused, renewal questioned, no measure to defend | A relaunch, and lost credibility with staff |
 | No suite decision | Two half-connected suites; an assistant that sees neither well | Re-scoping connectors and permissions |
 | No CRM decision | Confident AI answers drawn from stale, duplicated records | Data clean-up under time pressure, after trust is lost |
@@ -86,18 +91,9 @@ Each is more expensive to fix than the decision would have been to make.
 
 Illustrative example: a Gateway 0 decision
 
-Decision
-:   The head of operations owns the build; Microsoft 365 is the suite of record; the existing CRM stays and is cleaned.
-
-Reason and owner
-:   Email and files already live in Microsoft 365; the CRM is under-used rather than unsuitable. Signed off by the managing partner.
-
-What changed
-:   Unused assistant seats are cut at renewal; the remaining users become the first commercial cohort, with meeting preparation time as the measure.
-
 Illustrative: a composite of a mid-size advisory firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Name an owner before you name a vendor.** One person, protected time, authority over how work is logged.
 - **Let the suite anchor the build.** Pick the one your email lives in; the assistant follows.
@@ -134,22 +130,28 @@ Choose by behavior: automatic capture of email and calendar activity, quick upda
 
 ## Sources and notes
 
-- [Windows Latest, 7 July 2026](https://www.windowslatest.com/2026/07/07/microsoft-365-copilot-adoption-is-under-4-5-after-3-years-only-1-use-it-weekly-yet-prices-went-up/). Industry figures; also describes what the paid Copilot add-on can access.
+- [Windows Latest, July 7, 2026](https://www.windowslatest.com/2026/07/07/microsoft-365-copilot-adoption-is-under-4-5-after-3-years-only-1-use-it-weekly-yet-prices-went-up/). Industry figures; also describes what the paid Copilot add-on can access.
 - [Validity, State of CRM Data Management in 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025). Survey of 602 CRM users and stakeholders.
 - Validity, State of CRM Data 2026, as reported by [MarTech](https://martech.org/marketers-know-ai-is-using-bad-data-to-make-decisions/).
 - Owner time estimates and failure patterns are drawn from **lowob**'s engagements, described in aggregate.
+
+## Changelog
+
+- Jun 22, 2026: First published.
 
 ## Related research
 
 - [Buy Context. Own Judgment. What Enterprise AI Teams Should Build](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)
 - [The Pilot That Survives Security Review](https://lowob.com/research/the-pilot-that-survives-security-review/)
-- [Claude Is Not Your Intern. Build a Repeatable GTM Workflow](https://lowob.com/research/claude-gtm-operating-system/)
-- [Why the Brain Starts at the Commercial Line](https://lowob.com/research/why-the-brain-starts-at-the-commercial-line/)
-- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/gateway-three-when-commercial-is-ready-to-share-its-brain/)
+- [Run Your GTM Workflows Through Claude](https://lowob.com/research/claude-gtm-operating-system/)
+- [Why the Brain Starts at the Commercial Line](https://lowob.com/research/company-brain/16-relationship-intelligence/)
+- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)
 - [Prompt Engineering vs Context Engineering](https://lowob.com/research/prompt-engineering-vs-context-engineering/)
 
 ## Next move
 
 Can you name your build's owner, its suite of record and its CRM in one sentence? If not, that is the first decision to make, before any vendor conversation.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

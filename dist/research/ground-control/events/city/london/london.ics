@@ -21,17 +21,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tok27-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:TOK27: Tokenisation\, Stablecoins and the Future of Global Market
  s
-LOCATION:London\, United Kingdom
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.cityandfinancialglobal.com/tok27\nDetails: https://lowob.com/resea
- rch/ground-control/events/tok27-2027/
+LOCATION:Royal Garden Hotel\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.cityandfinancialglobal.com/tok27\nDetails: https://lowob.com/research/
+ ground-control/events/tok27-2027/
 URL:https://lowob.com/research/ground-control/events/tok27-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -53,17 +53,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ai-and-big-data-expo-global-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270205
 SUMMARY:AI & Big Data Expo Global 2027
 LOCATION:Olympia London\, United Kingdom
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.ai-expo.net/global\nDetails: https://lowob.com/research/ground-con
- trol/events/ai-and-big-data-expo-global-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ai-expo.net/global\nDetails: https://lowob.com/research/ground-control
+ /events/ai-and-big-data-expo-global-2027/
 URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo
  -global-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -169,6 +169,20 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
  /ground-control/events/iapp-uk-intensive-ai-governance-global-2027/
 URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai
  -governance-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pay360-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:PAY360 2027
+LOCATION:ExCeL London\, United Kingdom
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://pa
+ y360event.com\nDetails: https://lowob.com/research/ground-control/events
+ /pay360-2027/
+URL:https://lowob.com/research/ground-control/events/pay360-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

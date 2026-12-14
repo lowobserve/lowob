@@ -1,16 +1,21 @@
 # What Are Pipeline Stage Definitions?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-are-pipeline-stage-definitions/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-08 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-08
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Pipeline stage definitions set out, in writing, what must be true for a deal to sit in each stage of the sales pipeline. Without them, stage names mean different things to different sellers, and forecasts built on stage probabilities drift. This explainer covers what good definitions contain, how CRMs support them, and how to write a set in a week.
+> Summary: Pipeline stage definitions are written rules for what must be true before a deal enters each sales stage. They make forecasts comparable and CRM data usable.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Pipeline stage definitions are the written rules for what must be true before an opportunity enters each stage of the sales pipeline. Good definitions are based on verifiable buyer actions, not seller feelings, and each stage has exit criteria that can be checked in the CRM. They are what make a stage-weighted forecast mean something, and what let an AI system read "stage" as a fact.
 
+</section>
 
 ## What pipeline stage definitions mean
 
@@ -21,7 +26,7 @@ A stage definition has four parts: the stage name, the entry criteria (what must
 HubSpot's documentation shows how CRMs build this in. Its default pipeline runs "Appointment scheduled" (20%), "Qualified to buy" (40%), "Presentation scheduled" (60%), "Decision maker bought-in" (80%), "Contract sent" (90%), then "Closed won" (100%) and "Closed lost" (0%). The board view multiplies each deal's amount by its stage probability to produce a weighted amount. HubSpot also supports conditional stage properties: fields that must be completed before a deal can be moved into a stage.
 
 | Element | Example for a "Qualified" stage | Where it is checked |
-| --- | --- | --- |
+|---|---|---|
 | Entry criteria | Buyer has confirmed a problem we solve | Discovery notes field |
 | Exit criteria | Budget range and decision date confirmed by buyer | Budget and decision date fields filled |
 | Owner action | Next meeting booked with a second stakeholder | Next step and date |
@@ -39,29 +44,29 @@ Some CRMs separate the stage from a forecast category. Microsoft Dynamics 365 Sa
 
 ### AI reads stage as fact
 
-AI forecasting tools and pipeline agents treat the stage field as data. In **lowob**'s model, stage is one of the eight store fields the brain needs. If the definition is loose, the model learns the habits of individual sellers, not the behavior of buyers. Tight definitions are the precondition for any agent that flags at-risk deals or drafts next steps.
+AI forecasting tools and pipeline agents treat the stage field as data. In **lowob**'s model, stage is one of the eight store fields the brain needs. If the definition is loose, the model learns the habits of individual sellers. Buyer behavior gets lost. Tight definitions are the precondition for any agent that flags at-risk deals or drafts next steps.
 
 ## How to write a set in a week
 
-1. **Map the buyer's process first.** List the steps a typical client goes through, from first conversation to signature. Stages should follow buyer milestones, not internal tasks.
+1. **Map the buyer's process first.** List the steps a typical client goes through, from first conversation to signature. Stages should follow buyer milestones. Internal tasks make poor stages.
 2. **Keep the count small.** Five to seven open stages is typical. Each must be distinguishable by evidence.
 3. **Write exit criteria as buyer actions.** "Buyer confirmed budget range" is checkable. "Strong interest" is not.
 4. **Attach a field to every criterion.** If a criterion cannot be checked in the CRM, either add the field or drop the criterion.
-5. **Set probabilities from history.** Use the firm's own stage-to-win conversion over the last four to six quarters, not the CRM defaults.
+5. **Set probabilities from history.** Use the firm's own stage-to-win conversion over the last four to six quarters. CRM defaults are guesses.
 6. **Add an age limit.** Flag any deal that has sat in one stage for more than twice the median time.
 
 | Common mistake | Effect | Fix |
-| --- | --- | --- |
+|---|---|---|
 | Stages named after seller tasks ("Demo done") | Progress without buyer commitment | Rename to buyer milestones |
 | Default probabilities never changed | Forecast weighted by a vendor's guess | Recalculate from own history |
 | No stage for "on hold" | Stalled deals inflate pipeline | Use a forecast category or close them |
-| Criteria in a slide, not the CRM | Nobody checks them | Required fields at stage entry |
+| Criteria in a slide, missing from the CRM | Nobody checks them | Required fields at stage entry |
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Define by buyer action.** Each stage should be entered because the buyer did something verifiable.
 - **Put the criteria in the CRM.** Required fields at stage entry enforce what a slide cannot.
-- **Use your own probabilities.** Defaults are a starting point, not a forecast.
+- **Use your own probabilities.** Defaults are only a starting point.
 - **Separate stage from confidence.** A forecast category stops stage inflation.
 
 ## Common questions
@@ -89,9 +94,13 @@ Calculate the share of deals that reached each stage and went on to win, using t
 - [Gartner, Less Than 50% of Sales Leaders Have High Confidence in Forecasting Accuracy](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle), February 2020.
 - [Forrester Consulting for Clari, Revenue Operations And Intelligence Delivers Predictable Growth](https://pages.clari.com/rs/866-BBG-005/images/forrester-clari-revops-study-2021.pdf), August 2021. Vendor-commissioned survey of 327 US decision-makers.
 
+## Changelog
+
+- Jul 8, 2026: First published.
+
 ## Related research
 
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
 - [Gateway 0: Three Decisions Before Any AI Tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
 - [What Is a Quarterly Business Review (QBR)?](https://lowob.com/research/what-is-a-quarterly-business-review/)
@@ -101,4 +110,6 @@ Calculate the share of deals that reached each stage and went on to win, using t
 
 Ask three sellers to write, independently, what must be true for a deal to be in your "Proposal" stage. Where their answers differ, you have found the first definition to write down.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

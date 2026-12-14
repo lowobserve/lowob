@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-is-generative-engine-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
-> Summary: GEO is the work of getting your content cited in AI answers. Where the term came from, what the '+40%' figure really measured, what the evidence says works, and a checklist.
+> Summary: Generative engine optimization (GEO) means shaping content so AI answers cite it. The evidence says relevant, recent, fact-dense pages win; most GEO tricks don't.
 
 <section id="answer">
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Term introduced | November 2023, arXiv paper "GEO: Generative Engine Optimization" |
 | Published | KDD 2024 (ACM SIGKDD Conference) |
 | Authors' affiliations | Princeton, IIT Delhi, Georgia Tech, Allen Institute for AI |
@@ -29,10 +29,14 @@ Research checked: 2026-11-28
 | What evidence supports | Relevance, recency, specific checkable facts, especially pricing |
 | What evidence doesn't support | llms.txt (97% of files got zero requests); adding schema (no measurable citation effect) |
 
+![Key numbers: November 2023, arXiv paper "GEO: Generative Engine Optimization"; KDD 2024 (ACM SIGKDD Conference); Princeton, IIT Delhi, Georgia Tech, Allen Institute for AI; Mostly a rise in position-adjusted word count, 19.3 to 27.2, for one tactic (adding quotations)](https://lowob.com/assets/research/visuals/what-is-generative-engine-optimization-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## How is GEO different from SEO?
 
 | | SEO | GEO |
-| --- | --- | --- |
+|---|---|---|
 | Goal | Rank a page in a list of links | Be used or cited inside a written answer |
 | Unit that wins | The page | The passage or fact |
 | What helps | Relevance, links, technical health | Relevance, recency, specific dated facts, being mentioned in places AI reads |
@@ -57,7 +61,7 @@ You still need SEO. AI answers retrieve from pages a search system can find. GEO
 7. **Get mentioned where AI reads.** Comparison articles, forums and industry write-ups that cite you.
 8. **Keep the cheap technical layer, and stop there.** A short llms.txt and schema for search features are fine; don't buy more of either as a GEO fix.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the 10 questions in your category you most want to be the answer to.
 2. Ask them in three AI assistants and note who gets cited, and what those pages have that yours don't.
@@ -66,30 +70,41 @@ You still need SEO. AI answers retrieve from pages a search system can find. GEO
 
 ## Common questions
 
-**Is GEO replacing SEO?**
+### Is GEO replacing SEO?
+
 No. AI answers still pull from pages that search systems can find and trust, so the basics of SEO still apply. GEO adds a second question: once you're found, are you the source the answer uses?
 
-**What does GEO actually change on a page?**
+### What does GEO actually change on a page?
+
 Mostly writing: a direct answer near the top, and specific, dated, sourced facts, especially prices. The best controlled evidence says AI answers favor pages that are relevant, recent and full of checkable facts.
 
-**Is the +40% GEO figure real?**
+### Is the +40% GEO figure real?
+
 Not as a general claim. It comes from the 2024 paper that coined the term and mainly measures how much of a simulated answer drew on a page that was already one of five sources. It doesn't measure being found, cited or visited. A July 2026 survey of GEO research rejects it as a general claim.
 
-**Do llms.txt or schema markup help GEO?**
+### Do llms.txt or schema markup help GEO?
+
 Not on current evidence. Ahrefs found 97% of llms.txt files received zero requests, and a matched-control study of pages adding schema found no measurable citation benefit.
 
-**Can I buy my way into AI answers?**
+### Can I buy my way into AI answers?
+
 Not in the organic answer. Some AI products now carry ads, but citations in the answer itself follow the content and its sources.
 
-**How do I measure GEO?**
-Run a fixed set of prompts across the major assistants each month and count how often you're named or cited, alongside referral traffic from AI tools. Treat it as a trend, not a precise score.
+### How do I measure GEO?
 
-**Who coined the term?**
+Run a fixed set of prompts across the major assistants each month and count how often you're named or cited, alongside referral traffic from AI tools. Treat it as a trend. The score isn't precise.
+
+### Who coined the term?
+
 Researchers from Princeton, IIT Delhi, Georgia Tech and the Allen Institute for AI, in a paper first posted in November 2023 and published at KDD 2024.
 
 ## Next move
 
-Ask an AI assistant the question your best customer asks first. If you're not in the answer, look at the pages that are, then read our [2027 outlook on AI search citations](https://lowob.com/research/ai-search-citations-2027/) for the full evidence.
+Ask an AI assistant the question your best customer asks first. If you're not in the answer, look at the pages that are, then read the [2027 outlook on AI search citations](https://lowob.com/research/ai-search-citations-2027/) for the full evidence.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -99,3 +114,7 @@ Ask an AI assistant the question your best customer asks first. If you're not in
 - [Ahrefs (Linehan and Guan): We tracked 1,885 pages adding schema](https://ahrefs.com/blog/schema-ai-citations/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

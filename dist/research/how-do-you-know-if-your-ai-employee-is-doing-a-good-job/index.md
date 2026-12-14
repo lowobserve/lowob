@@ -1,11 +1,20 @@
 # How Do You Know if Your AI Employee Is Doing a Good Job?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 1 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-01
+Function: Synapse
 
+> Summary: Judge an AI agent on accepted work, the review it leaves and its worst mistake. A 90% pass rate can still hide a failure that ends the pilot.
+
+<section id="answer">
+
+**In short:** Judge an AI worker on the work that gets accepted, the review it leaves behind and the most serious failure it can produce. A good average doesn't answer whether it's ready to release.
+
+</section>
 
 Twenty-seven good answers can make a pilot look like a success. The next question is what the other three did, and whether anyone could catch the serious one before it reached a customer.
-
-**IN SHORT:** Judge an AI worker on the work that gets accepted, the review it leaves behind and the most serious failure it can produce. A good average doesn't answer whether it's ready to release.
 
 **If you already know this:** supervision isn't free. Three extra minutes of review on a hundred cases a day is five hours of someone's time, so plan who supplies it before you choose draft mode.
 
@@ -17,7 +26,7 @@ The service manager points to twenty-seven acceptable answers out of thirty. The
 | Rework required, low severity | 2 |
 | Required escalation missed | 1 |
 
-![The thirty-case trial had 27 accepted results, two low-severity revisions and one required escalation missed.](/assets/research/dec26/how-do-you-know-if-your-ai-employee-is-doing-a-good-job-1.svg)
+![The thirty-case trial had 27 accepted results, two low-severity revisions and one required escalation missed.](https://lowob.com/assets/research/dec26/how-do-you-know-if-your-ai-employee-is-doing-a-good-job-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Say what's allowed while an error type hasn't cleared. Draft mode can still be w
 
 Test fixes on new examples of the same failure, plus a sample of routine work. Ask two reviewers to settle one disputed score using the written rubric. If they disagree about what counts as a permitted escalation, tighten the rule before you read anything into a later percentage. The release owner needs the denominator (the bottom of the fraction), the severity and the operating burden together. That's what makes a choice about scope possible, whether it's a limited approval, another test or a hold.
 
-## What we'd do
+## What **lowob** would do
 
-We'd judge an AI worker on accepted work and its worst failure, because a good average can hide the miss that matters.
+**lowob** would judge an AI worker on accepted work and its worst failure, because a good average can hide the miss that matters.
 
 1. **Define a good result,** a good draft and a good escalation.
 2. **Track review time and corrections** beside accepted work.
@@ -62,12 +71,22 @@ Accepted work, the review time and corrections it needs, and the most serious fa
 
 Someone who has seen the worst failure case as well as the average score. They need a real option to say no, or to release it in draft mode only.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 1, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [Agent Evaluation With Twenty Real Commercial Tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
 - [When a Cheaper AI Model Costs More](https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/)
 - [Your Team Has AI. Does It Have More Time?](https://lowob.com/research/your-team-has-ai-does-it-have-more-time/)
+- [How to Set an Escalation Threshold for an AI Agent Task](https://lowob.com/research/agent-task-escalation-threshold/)
 
 ## Next move
 
@@ -75,34 +94,4 @@ Show the approval owner the missed escalation before the average score.
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-084)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How Do You Know if Your AI Employee Is Doing a Good Job?. **lowob** RESEARCH. Published 1 December 2026. https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/
-
-```bibtex
-@online{lowob2026howdoyouknowifyouraiemployeeisdoingagood,
-  author  = {Wells, Chris},
-  title   = {How Do You Know if Your AI Employee Is Doing a Good Job?},
-  organization = {lowob},
-  date    = {2026-12-01},
-  urldate = {2026-12-01},
-  url     = {https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 1 December 2026: First published.

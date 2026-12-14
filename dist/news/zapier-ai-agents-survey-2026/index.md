@@ -6,14 +6,18 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
 
+<section id="answer">
+
 **Zapier's 2026 survey of 513 US enterprise leaders found that 71% of their organizations run AI agents in production, up from 40% in 2025, and 88% use or test them.** But only 30% say agents complete more than 60% of tasks without a person stepping in. Adoption is moving fast; autonomy isn't.
+
+</section>
 
 **IN SHORT:** Most large US companies now run at least one agent, and most still keep a human in the loop. The useful finding for GTM teams is the gap between agents wired into workflows and agents left on their own. Read the year-over-year numbers as directional, because the respondent pool changed.
 
 ## Key facts
 
-|  |  |
-| --- | --- |
+| | |
+|---|---|
 | Sample | 513 completed surveys, US managers and above |
 | Companies | At least 1,000 employees, already using AI at work |
 | Fieldwork | September 16 to 21, 2026, by Centiment for Zapier |
@@ -24,14 +28,16 @@ Published: 2026-11-29 · Updated: 2026-12-08
 | Plan to increase agent spend | 90% (2025: 84%) |
 | Published | November 9, 2026 |
 
-*Chart:* *lowob* *RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+![Key numbers: 1,000 At least 1,000 employees, already using AI at work; 95% About ±4 points at 95% confidence; data unweighted; 71% 71% (2025: 40%); 88% 88% (2025: 72%)](https://lowob.com/assets/news/visuals/zapier-ai-agents-survey-2026-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
 Zapier published the second year of its enterprise AI agents survey on November 9, 2026, updating a report first released in December 2025. Testing fell from 32% to 17% as pilots moved into production.
 
 | Department | 2025 | 2026 | Change |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Operations | 47% | 59% | +12 pts |
 | Customer support | 49% | 57% | +8 pts |
 | DevOps / engineering | 35% | 44% | +9 pts |
@@ -50,7 +56,7 @@ For sales and marketing, adoption still trails operations and support by roughly
 
 **If you already know this:** the year-over-year deltas aren't like for like. Zapier's 2025 release described 525 respondents who were C-suite, presidents, owners or partners. The 2026 write-up cites 514 for 2025 and describes both years as managers and above. A broader pool can shift percentages on its own. The 2025 release also described its 40% as adopters with multiple agents in production, a narrower measure than the 2026 write-up's "in production." And Zapier sells workflow automation, so the workflow finding flatters its product. That doesn't make it wrong. It does make it worth testing on your own data.
 
-## What we'd do
+## What **lowob** would do
 
 1. List every agent or AI step your GTM team runs today, and mark which ones sit inside a defined workflow with a trigger, rules and a human checkpoint.
 2. Pick one repetitive job (lead enrichment, call summaries, data entry into the CRM) and wire it end to end before adding anything new.
@@ -93,22 +99,22 @@ Some do, by leaders' own account. 46% of leaders whose organizations use agents 
 
 ## Next move
 
-Run step 3 above on one agent this week, then compare your number with the wider data in our [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/).
+Run step 3 above on one agent this week, then compare your number with the wider data in the [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/).
 
 ## Changelog
 
-* 2026-11-28: Edited and fact-checked before launch: verified every figure against Zapier's write-up, the 2025 release and CFO Dive; flagged that the 2025 "40% in production" was described as multiple agents in production; added two FAQs; shortened the description; added visual direction.
+- 2026-11-28: Edited and fact-checked before launch: verified every figure against Zapier's write-up, the 2025 release and CFO Dive; flagged that the 2025 "40% in production" was described as multiple agents in production; added two FAQs; shortened the description; added visual direction.
 
 ## Go deeper
 
-* [AI Spending in 2027: Gartner's $4 Trillion Forecast](https://lowob.com/research/ai-budgets-2027/)
-* [Zapier review](https://lowob.com/synapse/tools/zapier/) on **lowob** SYNAPSE
+- [AI Spending in 2027: Gartner's $4 Trillion Forecast](https://lowob.com/research/ai-budgets-2027/)
+- [Zapier review](https://lowob.com/synapse/tools/zapier/) on **lowob** SYNAPSE
 
 ## Sources
 
-* [Zapier: 88% of enterprises now use or test AI agents, but most still need a human in the loop (Nov 9, 2026)](https://zapier.com/blog/ai-agents-survey/)
-* [Zapier via GlobeNewswire: 2025 survey release (Dec 15, 2025)](https://www.globenewswire.com/news-release/2025/12/15/3205351/0/en/Zapier-Survey-Finds-84-of-Enterprises-Plan-to-Boost-AI-Agent-Investment.html)
-* [CFO Dive: finance teams ramp agentic AI adoption (Nov 17, 2026)](https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/)
+- [Zapier: 88% of enterprises now use or test AI agents, but most still need a human in the loop (Nov 9, 2026)](https://zapier.com/blog/ai-agents-survey/)
+- [Zapier via GlobeNewswire: 2025 survey release (Dec 15, 2025)](https://www.globenewswire.com/news-release/2025/12/15/3205351/0/en/Zapier-Survey-Finds-84-of-Enterprises-Plan-to-Boost-AI-Agent-Investment.html)
+- [CFO Dive: finance teams ramp agentic AI adoption (Nov 17, 2026)](https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
@@ -119,7 +125,7 @@ Run step 3 above on one agent this week, then compare your number with the wider
 1. [Key facts](#key-facts)
 2. [What happened](#what-happened)
 3. [Why it matters](#why-it-matters)
-4. [What we'd do](#what-wed-do)
+4. [What **lowob** would do](#what-wed-do)
 5. [Common questions](#common-questions)
 6. [Next move](#next-move)
 7. [Changelog](#changelog)

@@ -1,52 +1,39 @@
----
-title: What Your Devices Know About You
-seoTitle: 'Smart Home and Connected Device Privacy: The Device Audit'
-slug: personal-os/07-devices-and-sensors
-description: 'Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids'' and pets'' devices. What
-  each collects, where it goes, and how it plugs in.'
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 7
-part: II · The life audit
-primary_query: smart home ai privacy
-secondary_queries:
-- what data does my car collect
-- connected car privacy
-- smart speaker privacy
-- wearable data privacy
-- home assistant local ai
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/05-the-life-audit/
-- /research/personal-os/12-connectors-and-mcp/
-- /research/personal-os/21-health-and-body/
-- /research/personal-os/22-home-and-car/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/07-devices-and-sensors-1.svg
----
-
 # What your devices know about you
 
-<p class="research-dek">Your car, watch, doorbell and speakers all collect data. List them, see where it goes, and decide what stays.</p>
+Source: https://lowob.com/research/personal-os/07-devices-and-sensors/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-08
+Function: Strategy
 
-*Chapter 7 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part II: The life audit*
+> Summary: Inventory every device that collects data about you: phone, wearables, speakers, cameras, the car, kids' and pets' devices.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 7 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part II: The life audit*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+Your car, watch, doorbell and speakers all collect data. List them, see where it goes, and decide what stays.
 
-<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Do you know what your car, your watch and your doorbell are sharing about you?</p><p><strong>In this chapter:</strong> how to list every device that collects data about your household, and decide what stays.</p><p><strong>You'll leave with:</strong> a decision for every device: use it, limit it or remove it.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div>
+*Updated December 8, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+Read this first
+
+Do you know what your car, your watch and your doorbell are sharing about you?
+
+**In this chapter:** how to list every device that collects data about your household, and decide what stays.
+
+**You'll leave with:** a decision for every device: use it, limit it or remove it.
+
+New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.
+
+<section id="answer">
 
 **IN SHORT:** Your devices already know more about your days than any assistant: where you went, how you slept, when you left the house, how you drive, when the dog was fed. Most of that data flows to the device maker's cloud, some of it to partners you never chose, and almost none of it to you in a form you can use. The device audit lists every device that collects data about your household (phones, computers, wearables, speakers, cameras, doorbells, thermostats, TVs, the car, kids' devices, pet collars and feeders, health devices), and records what each collects, where it sends it, who else sees it, and how it could plug into your OS. Then you decide for each: **use it** (connect it), **limit it** (change settings), or **remove it**. Prefer devices and hubs that keep data local, and treat the car as the device most likely to be sharing more than you think.
 
-**Go deeper:** [Physical AI in 2027](/research/physical-ai-2027/) covers where devices and AI are heading next.
+</section>
+
+**Go deeper:** [Physical AI in 2027](https://lowob.com/research/physical-ai-2027/) covers where devices and AI are heading next.
 
 ## Key facts
 
@@ -55,12 +42,12 @@ chart: /assets/research/personal-os/07-devices-and-sensors-1.svg
 | About a third of Americans have a smart speaker; smaller shares have AI-enabled doorbells or thermostats | Feb 2026 | [Pew Research Center](https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/?stream=top) |
 | The FTC's final order against GM and OnStar requires affirmative consent for collecting, using or sharing connected-vehicle data for 20 years | Jan 2026 | [PYMNTS](https://www.pymnts.com/?p=3499881) |
 | GM driving data had been sold to data brokers LexisNexis and Verisk, which packaged it into reports for insurers | 2026 | [Techlicious](https://www.techlicious.com/blog/gm-banned-from-sharing-driving-data-with-insurers/) |
-| Maryland, Oregon and Virginia (from 1 July 2026) ban the sale of precise geolocation data | 2026 | [MoneyGeek](https://www.moneygeek.com/insurance/auto/driving-data-insurers-privacy/) |
+| Maryland, Oregon and Virginia (from July 1, 2026) ban the sale of precise geolocation data | 2026 | [MoneyGeek](https://www.moneygeek.com/insurance/auto/driving-data-insurers-privacy/) |
 | A widely used Home Assistant MCP server runs locally, keeping smart-home data on your own network | 2026 | [PyPI: ha-mcp](https://pypi.org/project/ha-mcp/4.14.2/) |
 
-![What a typical household's devices collect: location, sleep and heart rate, voices, video, driving, pet activity.](/assets/research/personal-os/07-devices-and-sensors-1.svg)
+![What a typical household's devices collect: location, sleep and heart rate, voices, video, driving, pet activity.](https://lowob.com/assets/research/personal-os/07-devices-and-sensors-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## The insurance letter
 
@@ -74,7 +61,7 @@ The car is the extreme case. The principle applies to every device in your home:
 
 Accounts are things you signed up for. Devices are things that sign you up: once they're on, they collect continuously, often from everyone in the house, including guests, kids and pets.
 
-They also matter to your OS in a positive way. A device is often the best possible source of a signal: the thermostat knows when you're away, the collar knows when the dog was last walked, the watch knows you slept badly before an important meeting. The goal isn't to remove devices. It's to decide, on purpose, which signals you want, where they should go, and which you'd rather not exist.
+They also matter to your OS in a positive way. A device is often the best possible source of a signal: the thermostat knows when you're away, the collar knows when the dog was last walked, the watch knows you slept badly before an important meeting. The goal is to decide, on purpose, which signals you want, where they should go, and which you'd rather not exist.
 
 ## What goes in the device inventory?
 
@@ -102,10 +89,10 @@ Walk the house, the car and everyone's pockets. List every device that connects 
 | 2 | Where does it send it: local only, the maker's cloud, or third parties? | Privacy policy, "data sharing" settings |
 | 3 | Who else in or outside the house can see it? | Shared-access settings; family accounts |
 | 4 | Can you see, export and delete what it holds? | Account or privacy dashboard |
-| 5 | How could it plug into your OS? Connector, MCP server, a hub like Apple Health or Home Assistant, email, or not at all | The maker's integrations page; [Chapter 12](/research/personal-os/12-connectors-and-mcp/) |
+| 5 | How could it plug into your OS? Connector, MCP server, a hub like Apple Health or Home Assistant, email, or not at all | The maker's integrations page; [Chapter 12](https://lowob.com/research/personal-os/12-connectors-and-mcp/) |
 | 6 | Decision: use, limit or remove? | You |
 
-Add the answers to a Devices file in your core ([Chapter 3](/research/personal-os/03-own-the-core/)), one row per device.
+Add the answers to a Devices file in your core ([Chapter 3](https://lowob.com/research/personal-os/03-own-the-core/)), one row per device.
 
 ## Use, limit or remove
 
@@ -133,8 +120,8 @@ For your own car:
 
 1. Open the car's app and every connected-services account. Read the data-sharing settings and turn off driving-score or insurance programs you didn't knowingly join.
 2. Request a copy of the data the maker holds about you, using the privacy request link in its policy.
-3. If you're in a state with a broker-deletion process (California's DROP, [Chapter 6](/research/personal-os/06-accounts-and-digital-trail/)), include the brokers that buy driving data.
-4. Add the car's service schedule, registration and insurance dates to your OS ([Chapter 22](/research/personal-os/22-home-and-car/)). That's the signal you actually want from it.
+3. If you're in a state with a broker-deletion process (California's DROP, [Chapter 6](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/)), include the brokers that buy driving data.
+4. Add the car's service schedule, registration and insurance dates to your OS ([Chapter 22](https://lowob.com/research/personal-os/22-home-and-car/)). That's the signal you actually want from it.
 
 ## Local first
 
@@ -142,18 +129,18 @@ Where a device or hub offers a choice, prefer local processing and storage:
 
 - Data that never leaves your house can't be sold, breached in someone's cloud or subpoenaed from a third party.
 - Local hubs (Home Assistant on a small home server, for example) also make the house easier to connect to your OS without granting a cloud service access to everything.
-- The trade-off is upkeep. A local hub is a small computer you maintain. That's a [Level 3](/research/personal-os/03-own-the-core/) choice, and worth it mainly if the home domain scored high on pain in your audit.
+- The trade-off is upkeep. A local hub is a small computer you maintain. That's a [Level 3](https://lowob.com/research/personal-os/03-own-the-core/) choice, and worth it mainly if the home domain scored high on pain in your audit.
 
 ## What the OS may do with devices
 
 | Action | OS alone | You approve | Only you |
 |---|---|---|---|
-| Read device states and summaries (sleep last night, house empty, dog walked) | Yes | | |
-| Remind and flag (filter due, collar battery low, car service) | Yes | | |
+| Read device states and summaries (sleep last night, house empty, dog walked) | Yes | |  |
+| Remind and flag (filter due, collar battery low, car service) | Yes | |  |
 | Control low-stakes devices (lights, thermostat) | | Yes, or by rule | |
-| Unlock doors, disarm alarms, open the garage | | | Only you |
-| Share any device data with anyone | | | Only you |
-| Access kids' device data | | | Only you, and only for safety |
+| Unlock doors, disarm alarms, open the garage | |  | Only you |
+| Share any device data with anyone | |  | Only you |
+| Access kids' device data | |  | Only you, and only for safety |
 
 ## What are the red flags on a device?
 
@@ -179,27 +166,41 @@ One evening for most homes: a walk through each room listing what's plugged in, 
 
 ## How will you know it's done?
 
-![The device pass over 90 days: day 30, every device listed with what it collects; day 60, unwanted sharing turned off and the car's data settings checked; day 90, the useful signals routed through one hub.](/assets/research/personal-os/07-devices-and-sensors-3.svg)
+![The device pass over 90 days: day 30, every device listed with what it collects; day 60, unwanted sharing turned off and the car's data settings checked; day 90, the useful signals routed through one hub.](https://lowob.com/assets/research/personal-os/07-devices-and-sensors-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 ## Three ways to do it
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The device inventory below, room by room | One smart-home hub ([home and car picks](/research/lowob-top-picks-2027-home-and-car/)) | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch07-ways): we review your devices and set up a local hub with you |
+| What it looks like | The device inventory below, room by room | One smart-home hub ([home and car picks](https://lowob.com/research/lowob-top-picks-2027-home-and-car/)) | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch07-ways): a review of your devices and a local hub, set up with you |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best Health Hubs and Wearables for 2027](https://lowob.com/cortex/stack/health-hubs-and-wearables/)
+- [The Best Smart Home Hubs and Home Maintenance Apps for 2027](https://lowob.com/cortex/stack/smart-home-and-maintenance/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Marcus learns his father's smartwatch already records falls and heart rate. Deciding who may see that data comes before any assistant reads it.
+
+Read the portrait: [A Personal OS for Caring for an Aging Parent](https://lowob.com/research/personal-os-for-caring-for-an-aging-parent/)
 
 ## More from **lowob** RESEARCH
 
-- [Physical AI in 2027](/research/physical-ai-2027/): robots, devices and sensors.
-- [Security in 2027](/research/security-2027/): the threats that are growing.
-- [What Is Excessive Agency?](/research/what-is-excessive-agency/): why a device or agent shouldn't do more than it needs to.
+- [Physical AI in 2027](https://lowob.com/research/physical-ai-2027/): robots, devices and sensors.
+- [Security in 2027](https://lowob.com/research/security-2027/): the threats that are growing.
+- [What Is Excessive Agency?](https://lowob.com/research/what-is-excessive-agency/): why a device or agent shouldn't do more than it needs to.
 
 ## If you already know this:
 
 Hubs reduce exposure: one well-chosen hub (Apple Health or Health Connect for the body, Home Assistant for the house) beats a dozen app connections. Keep locks, alarms and anything that opens the house out of automatic control. Audit the car's data sharing this month; it's the device most likely to surprise you.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Walk the house and the car** and list every connected device.
 2. **Answer the six questions** for each, starting with the car and cameras.
@@ -211,39 +212,33 @@ Hubs reduce exposure: one well-chosen hub (Apple Health or Health Connect for th
 
 | Device | Room or person | What it collects | Where it goes | Who else sees | Export and delete? | Door to the OS | Use / limit / remove |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| |  | |  | |  | |  |
 
 ## Common questions
 
-**What data does my car collect?**
-Most connected cars collect location, speed, braking and trip data, and some makers have shared it with data brokers and insurers. Check the car's app and connected-services settings, and request a copy of your data from the maker.
+**What data does my car collect?** Most connected cars collect location, speed, braking and trip data, and some makers have shared it with data brokers and insurers. Check the car's app and connected-services settings, and request a copy of your data from the maker.
 
-**Are smart speakers always listening?**
-They listen for a wake word and send audio after it. Check whether recordings are stored, whether humans review them, and delete history you don't want kept.
+**Are smart speakers always listening?** They listen for a wake word and send audio after it. Check whether recordings are stored, whether humans review them, and delete history you don't want kept.
 
-**Should I connect my wearable to an AI assistant?**
-If it helps you, through a hub like Apple Health or Health Connect, read-only, with training on your data turned off. See [Chapter 21](/research/personal-os/21-health-and-body/).
+**Should I connect my wearable to an AI assistant?** If it helps you, through a hub like Apple Health or Health Connect, read-only, with training on your data turned off. See [Chapter 21](https://lowob.com/research/personal-os/21-health-and-body/).
 
-**What is Home Assistant?**
-An open-source smart-home platform that runs on a small computer in your home and connects most devices locally. Its MCP server lets an AI assistant see and control your home without sending everything to the cloud.
+**What is Home Assistant?** An open-source smart-home platform that runs on a small computer in your home and connects most devices locally. Its MCP server lets an AI assistant see and control your home without sending everything to the cloud.
 
-**Should my AI assistant control my smart home?**
-Low-stakes devices like lights and heating, by written rule, yes. Locks, alarms and the garage, never.
+**Should my AI assistant control my smart home?** Low-stakes devices like lights and heating, by written rule, yes. Locks, alarms and the garage, never.
 
-**How do I stop my car sharing driving data?**
-Check the carmaker's app and account settings for data-sharing or driving-score programs, and ask your insurer what it receives.
+**How do I stop my car sharing driving data?** Check the carmaker's app and account settings for data-sharing or driving-score programs, and ask your insurer what it receives.
 
 ## Next move
 
-Do the device walk this week, starting with the car. Then run [Chapter 8: permissions and the scorecard](/research/personal-os/08-permissions-and-scorecard/). To do it with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch07).
+Do the device walk this week, starting with the car. Then run [Chapter 8: permissions and the scorecard](https://lowob.com/research/personal-os/08-permissions-and-scorecard/). To do it with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch07).
 
-*Previous: [Chapter 6: Accounts, subscriptions and your digital trail](/research/personal-os/06-accounts-and-digital-trail/) · Next: [Chapter 8: Permissions and the ten-question scorecard](/research/personal-os/08-permissions-and-scorecard/)*
+*Previous: [Chapter 6: Accounts, subscriptions and your digital trail](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/) · Next: [Chapter 8: Permissions and the ten-question scorecard](https://lowob.com/research/personal-os/08-permissions-and-scorecard/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
 
-- **3 Dec 2026:** First published as Chapter 7 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+- **Dec 3, 2026:** First published as Chapter 7 of The Personal OS.
 
 ## Sources
 

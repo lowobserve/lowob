@@ -1,11 +1,20 @@
 # The Integration Audit That Finds the Broken Handoff
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 14 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-14
+Function: Synapse
 
+> Summary: When leads vanish between systems, trace a lost record and a good one side by side. Fix the first step that dropped it and test before replaying.
+
+<section id="answer">
+
+**In short:** Audit a broken handoff by tracing the same records across every system. Sort events into accepted, deliberately held back and unresolved before you pick a new tool or replay anything.
+
+</section>
 
 The source says it sent the lead. The CRM (the sales team's customer records system) says it never arrived. Take one missing record and one that worked, and follow both before you blame the connector, the data or the sales team.
-
-**IN SHORT:** Audit a broken handoff by tracing the same records across every system. Sort events into accepted, deliberately held back and unresolved before you pick a new tool or replay anything.
 
 **If you already know this:** "received" and "done" aren't the same status. A receiver can acknowledge an event and still never create the business record, so trace all the way to the outcome.
 
@@ -22,7 +31,7 @@ Pick one source record you can confirm went missing and one similar record that 
 | Confirmed destination records | 181 |
 | Still unresolved | 12 |
 
-![From 200 eligible form events, seven were intentionally deduplicated and 181 arrived. Twelve remained unresolved.](/assets/research/dec26/the-integration-audit-that-finds-the-broken-handoff-1.svg)
+![From 200 eligible form events, seven were intentionally deduplicated and 181 arrived. Twelve remained unresolved.](https://lowob.com/assets/research/dec26/the-integration-audit-that-finds-the-broken-handoff-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Start with an isolated test or a dry run. Recreate expected successful, duplicat
 
 At the first operating review, reconcile the sample and agree how to handle the backlog. Count processed, deliberately ignored and unresolved events separately. If audit logs hold sensitive material, limit who can see them and log only what you need to trace the transaction. [**lowob** commercial decision records](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd trace one missing record and one that worked before blaming the connector, the data or the sales team.
+**lowob** would trace one missing record and one that worked before blaming the connector, the data or the sales team.
 
 1. **Pick a record you know went missing** and a similar one that arrived.
 2. **Follow both across every system boundary** with timestamps and IDs.
@@ -63,12 +72,22 @@ Start with one that went missing and one similar record that arrived. Add more o
 
 Not until you know which actions already completed. Test the repair on sample records first, so customers don't get the same email, charge or update twice.
 
+## Sources and notes
+
+- [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 14, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The Automation Incident Log Nobody Wants Until Something Breaks](https://lowob.com/research/the-automation-incident-log-nobody-wants-until-something-breaks/)
 - [Identity Resolution Before You Add Sales Agents](https://lowob.com/research/identity-resolution-before-you-add-sales-agents/)
 - [A Day in the Life of One AI Request](https://lowob.com/research/a-day-in-the-life-of-one-ai-request/)
+- [What an AI Agent Should Hand Off When a CRM Record Is Wrong](https://lowob.com/research/agent-account-record-exception-handoff/)
 
 ## Next move
 
@@ -76,34 +95,4 @@ Find the first boundary that lost the record and prove the repair on controlled 
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-033)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Integration Audit That Finds the Broken Handoff. **lowob** RESEARCH. Published 14 November 2026. https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/
-
-```bibtex
-@online{lowob2026theintegrationauditthatfindsthebrokenhan,
-  author  = {Wells, Chris},
-  title   = {The Integration Audit That Finds the Broken Handoff},
-  organization = {lowob},
-  date    = {2026-11-14},
-  urldate = {2026-11-14},
-  url     = {https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 14 November 2026: First published.

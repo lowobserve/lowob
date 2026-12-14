@@ -1,11 +1,20 @@
 # When a Cheaper AI Model Costs More
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 30 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Function: Synapse
 
+> Summary: A cheaper AI model can cost more once repairs are counted. Compare cost per accepted result on the same tasks and route by type of work.
+
+<section id="answer">
+
+**In short:** Compare models on the total cost of an accepted result. Include retries and repairs, then check that each route meets your speed, coverage and safety requirements on the same work.
+
+</section>
 
 The cheaper model can put a bigger repair bill on someone else's desk. Count the job when it's accepted, and ask which kinds of work still make sense on each route.
-
-**IN SHORT:** Compare models on the total cost of an accepted result. Include retries and repairs, then check that each route meets your speed, coverage and safety requirements on the same work.
 
 **If you already know this:** there's a crossover repair cost where the ranking flips. Below it one model is cheaper, above it the other. Work it out for your own case mix rather than trusting headline unit prices.
 
@@ -19,7 +28,7 @@ The candidate model halves the cost of the first pass. A week later, reviewers h
 | Repair cost at $2 each | $200 | $60 |
 | Included total | $300 | $260 |
 
-![Model A costs $100 up front and $300 after repairs. Model B costs $200 up front and $260 after repairs.](/assets/research/dec26/a-cheaper-ai-model-is-not-always-the-cheaper-choice-1.svg)
+![Model A costs $100 up front and $300 after repairs. Model B costs $200 up front and $260 after repairs.](https://lowob.com/assets/research/dec26/a-cheaper-ai-model-is-not-always-the-cheaper-choice-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -41,9 +50,9 @@ Keep the paired results by task type. Model A might be excellent on routine reco
 
 The $1.43 crossover assumes one shared repair price and the same number of cases. If a failure only Model A makes needs a specialist, the two routes have different repair costs. Confirm severity before you trust a blended rate. Test a controlled change with approved work, keep the decision reversible and give reviewers a clear way to reject a poor result. A good route earns a small part of the workflow first, and only expands when the evidence holds at normal volume.
 
-## What we'd do
+## What **lowob** would do
 
-We'd compare models on the cost of an accepted result, because a cheap model that needs repair can cost more.
+**lowob** would compare models on the cost of an accepted result, because a cheap model that needs repair can cost more.
 
 1. **Give both models the same test set** and deadlines.
 2. **Count failed attempts and staff review** in the cost.
@@ -64,12 +73,23 @@ Give both the same test set, deadlines and acceptance rule, and count failed att
 
 No. Move one task type first and confirm the operating result before changing the default route. Different task types can favor different models.
 
+## Sources and notes
+
+- [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 30, 2026: First published.
+
 ## Related research
 
 - [What Is Model Routing?](https://lowob.com/research/what-is-model-routing/)
 - [The Model Gateway Economics Spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/)
 - [How Do You Know if Your AI Employee Is Doing a Good Job?](https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/)
 - [Agent Evaluation With Twenty Real Commercial Tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
+- [What Account Research Automation Really Costs Per Brief](https://lowob.com/research/account-research-automation-operating-cost/)
+- [Cost Per Task: The Model an AI Buying Committee Needs](https://lowob.com/research/ai-buying-committee-cost-per-task/)
 
 ## Next move
 
@@ -77,34 +97,4 @@ Review the model that needed most repair on the case class causing it before rep
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-079)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). When a Cheaper AI Model Costs More. **lowob** RESEARCH. Published 30 November 2026. https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/
-
-```bibtex
-@online{lowob2026acheaperaimodelisnotalwaysthecheaperchoi,
-  author  = {Wells, Chris},
-  title   = {When a Cheaper AI Model Costs More},
-  organization = {lowob},
-  date    = {2026-11-30},
-  urldate = {2026-11-30},
-  url     = {https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 30 November 2026: First published.

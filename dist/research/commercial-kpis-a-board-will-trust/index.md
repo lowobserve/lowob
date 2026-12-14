@@ -1,16 +1,21 @@
 # Commercial KPIs a Board Will Trust
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/commercial-kpis-a-board-will-trust/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-01 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-01
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Boards discount commercial numbers because definitions drift, sources disagree and forecasts miss. Gartner found only 45% of sales leaders and sellers have high confidence in their forecast accuracy. A trusted KPI passes four tests: one written definition, a reconciliation to the financials, a stable history with restatements recorded, and a named owner. This piece sets out the tests, an eight-measure pack and how to change a definition without losing the board.
+> Summary: A board trusts a commercial KPI when it is defined once, reconciled to finance, stable over time and owned. Eight measures that pass, and how to report them.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A board trusts a commercial KPI when it has one written definition, reconciles to a number finance already reports, keeps the same meaning from quarter to quarter, and has a named owner who can explain a movement. Most commercial packs fail at least one of those tests. Gartner found only 45% of sales leaders and sellers have high confidence in their organization's forecasting accuracy, and only 47% believe their organization has high-quality data. The fix is not more metrics. It is fewer, defined once, with every change of definition recorded like any other commercial decision.
 
+</section>
 
 Part 6 set out the commercial operating rhythm: what gets reviewed weekly, monthly and quarterly. This part covers the numbers that rhythm produces once they leave the building. A sales team can live with rough figures in its own pipeline review, because the people in the room know the caveats. A board cannot. It sees the number without the caveats, compares it with last quarter's, and draws conclusions about strategy, hiring and cash.
 
@@ -18,7 +23,7 @@ Part 6 set out the commercial operating rhythm: what gets reviewed weekly, month
 
 Finance numbers arrive with a reconciliation and an audit trail. Commercial numbers usually arrive with neither. Three failures account for most of the distrust.
 
-**Definitions drift.** "Qualified pipeline" means one thing in January and another in June, because a new sales leader tightened the stage criteria or marketing started counting webinar sign-ups. Nobody restates the history, so the trend line is two different measures joined together. Our explainer on [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/) covers why stage exit criteria have to be written down for this reason alone.
+**Definitions drift.** "Qualified pipeline" means one thing in January and another in June, because a new sales leader tightened the stage criteria or marketing started counting webinar sign-ups. Nobody restates the history, so the trend line is two different measures joined together. The explainer on [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/) covers why stage exit criteria have to be written down for this reason alone.
 
 **Sources disagree.** Marketing reports sourced pipeline from the automation platform, sales reports it from the CRM, and finance reports bookings from the billing system. The three rarely add up, and the board learns to trust none of them. Validity's 2025 survey of 602 CRM users found 76% said less than half of their organization's CRM data was accurate and complete, and 37% reported revenue lost as a direct result of poor data.
 
@@ -28,10 +33,10 @@ The common thread is that commercial numbers are produced by the people being me
 
 ## Four tests a trusted KPI passes
 
-Finance teams already know how to make an adjusted measure credible: define it, reconcile it to the audited figure, and explain any change in how it is calculated. The standard setters say so. The SEC's 2020 guidance on metrics in MD&A expects a clear definition, how the metric is calculated, why it is useful and how management uses it, and notes that effective controls matter when such metrics are material. IFRS 18, effective from 1 January 2027, requires a note for management-defined performance measures that reconciles each one to an IFRS subtotal and explains how it is calculated and any changes to it. Commercial KPIs need the same treatment, expressed as four tests.
+Finance teams already know how to make an adjusted measure credible: define it, reconcile it to the audited figure, and explain any change in how it is calculated. The standard setters say so. The SEC's 2020 guidance on metrics in MD&A expects a clear definition, how the metric is calculated, why it is useful and how management uses it, and notes that effective controls matter when such metrics are material. IFRS 18, effective from January 1, 2027, requires a note for management-defined performance measures that reconciles each one to an IFRS subtotal and explains how it is calculated and any changes to it. Commercial KPIs need the same treatment, expressed as four tests.
 
 | Test | What it means | The failure it prevents | How to check |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Defined once | One written definition, including inclusions, exclusions and the system of record | Two teams reporting the same name for different numbers | Ask two people to calculate it independently |
 | Reconciled | The figure ties to something finance reports, or the gap is explained | Pipeline and bookings that never meet revenue | A reconciliation line in the appendix each quarter |
 | Stable | The definition has not changed, or history has been restated | A trend that is really two measures stitched together | A change log with dates and the restated series |
@@ -46,7 +51,7 @@ The a16z guide to startup metrics shows how often the first test fails in practi
 Most 20- to 500-person B2B firms can run a board pack on eight commercial measures. Services firms will substitute backlog and utilization for some of the recurring-revenue measures; the tests stay the same.
 
 | Measure | Question it answers | Reconciles to | Typical owner | Leading or lagging |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | New bookings | How much new committed value did we sign? | Contract values; revenue as delivered | Head of sales | Lagging |
 | Net revenue retention | Did existing customers grow, net of losses? | Recurring revenue by cohort | Head of account management | Lagging |
 | Gross revenue retention | How much did we keep before expansion? | Recurring revenue by cohort | Head of account management | Lagging |
@@ -62,7 +67,7 @@ Three of these need particular care.
 
 **Pipeline coverage** is the most quoted and least understood. Salesforce's own guidance points out that the common "three times quota" rule holds only when the win rate is 33% and the sales cycle is one year; a seller winning 10% of pipeline revenue needs about ten times coverage. Report coverage alongside the win rate and cycle length that make it meaningful, or the board will apply the rule of thumb to a business it does not fit.
 
-**Forecast accuracy** is the measure that most directly earns or loses trust. Report the forecast made at the start of the quarter, the forecast at mid-quarter and the outcome, every quarter, for eight quarters. A forecast that is consistently 10% optimistic is more useful to a board than one that is right on average and wildly wrong in either direction. Our piece on [calibration](https://lowob.com/research/calibration-is-the-honest-learning-signal/) sets out why the pattern of misses matters more than any single miss.
+**Forecast accuracy** is the measure that most directly earns or loses trust. Report the forecast made at the start of the quarter, the forecast at mid-quarter and the outcome, every quarter, for eight quarters. A forecast that is consistently 10% optimistic is more useful to a board than one that is right on average and wildly wrong in either direction. The piece on [calibration](https://lowob.com/research/calibration-is-the-honest-learning-signal/) sets out why the pattern of misses matters more than any single miss.
 
 > A board will forgive a missed number. It will not forgive a number that changed meaning without anyone saying so.
 
@@ -70,11 +75,11 @@ Three of these need particular care.
 
 The practical form of the first test is a metric dictionary: one document or table listing each measure, its formula, its inclusions and exclusions, its system of record, its owner and the date it was last changed. It does not need special tooling. A shared document with version history is enough for a firm of 50.
 
-Larger firms, or those already running a data warehouse, can put the definitions into code. The dbt documentation describes MetricFlow as a way to define each metric once, centrally, so that analysts do not each write their own version, noting that ad hoc queries "can lead to confusion, inconsistencies, and a headache for data management." Our explainer on [semantic layers](https://lowob.com/research/what-is-a-semantic-layer/) covers this pattern. The principle is the same at any size: the definition lives in one place, and every report reads from it.
+Larger firms, or those already running a data warehouse, can put the definitions into code. The dbt documentation describes MetricFlow as a way to define each metric once, centrally, so that analysts do not each write their own version, noting that ad hoc queries "can lead to confusion, inconsistencies, and a headache for data management." The explainer on [semantic layers](https://lowob.com/research/what-is-a-semantic-layer/) covers this pattern. The principle is the same at any size: the definition lives in one place, and every report reads from it.
 
 The harder work is agreement. McKinsey's 2021 survey of more than 2,500 B2B respondents found that companies using commercial analytics effectively were 1.5 times more likely to achieve above-average growth, and that the first behavior separating them was building cross-functional consensus on where analytics would create value. For KPIs, consensus means sales, marketing and finance signing the dictionary before it reaches the board. Gartner's 2024 finding points the same way: analytics led by the chief sales officer were 2.3 times more likely to achieve higher forecast accuracy, which suggests ownership matters as much as method.
 
-None of this works on a CRM that cannot be trusted. Stage dates, close dates and amounts have to be maintained as a discipline, not cleaned up the week before the board meeting. Our explainer on [CRM data hygiene](https://lowob.com/research/what-is-crm-data-hygiene/) covers the routine.
+None of this works on a CRM that cannot be trusted. Stage dates, close dates and amounts have to be maintained as a discipline, not cleaned up the week before the board meeting. The explainer on [CRM data hygiene](https://lowob.com/research/what-is-crm-data-hygiene/) covers the routine.
 
 ## Changing a definition without losing the board
 
@@ -86,7 +91,7 @@ Treat a definition change as a commercial decision and record it the way Part 9 
 
 1. **Restate history.** Recalculate at least four prior quarters on the new definition, so the trend line compares like with like. If the old data cannot support the new definition, say so and show both series for a transition period.
 2. **Tell the board first.** Flag the change in the pack before the number moves, with the size of the effect. A two-line note in the appendix is enough.
-3. **Keep the old version.** The superseded definition stays in the dictionary, marked as replaced, with the date. Our piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) explains why the history of a definition is evidence in its own right.
+3. **Keep the old version.** The superseded definition stays in the dictionary, marked as replaced, with the date. The piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) explains why the history of a definition is evidence in its own right.
 
 The same discipline applies to targets. A target revised mid-year is a decision with a reason, and the board should see the original target, the revision and why.
 
@@ -96,22 +101,13 @@ The pack itself should be short. One page of commercial measures, with eight qua
 
 Behind the page sits an appendix: the metric dictionary, the change log, and a reconciliation of bookings to recognized revenue. Most board members will never read it. The ones who do are the ones whose trust matters most.
 
-Leave out what the board cannot act on. Our piece [Stop reporting reach](https://lowob.com/research/stop-reporting-reach/) argues the same point for early-stage firms: impressions, follower counts and raw lead volumes belong in the marketing team's own review, not in the pack.
+Leave out what the board cannot act on. The piece [Stop reporting reach](https://lowob.com/research/stop-reporting-reach/) argues the same point for early-stage firms: impressions, follower counts and raw lead volumes belong in the marketing team's own review. Keep them out of the board pack.
 
 Illustrative example: the pipeline restatement
 
-Decision
-:   Redefine qualified pipeline to require a confirmed budget holder and a dated next step, and restate the previous four quarters on the new basis.
-
-Reason and owner
-:   Marketing-sourced and sales-reported pipeline differed by more than a third, and the board had stopped referring to either. Owned by the head of revenue operations; definition signed by the heads of sales and marketing and the finance director.
-
-What changed
-:   Reported pipeline fell by roughly a quarter on restatement, coverage was reported with its win rate for the first time, and the board's questions moved from whether the number was real to whether it was enough.
-
 Illustrative: a composite of a mid-size B2B services firm, built from patterns across engagements; figures are illustrative.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Fewer measures, defined once.** Eight well-defined KPIs beat thirty that nobody can calculate twice.
 - **Reconcile to finance.** Every commercial number should tie to something finance reports, or the gap should be explained.
@@ -150,17 +146,21 @@ Flag it before the number moves, state the size of the effect, restate at least 
 
 ## Sources and notes
 
-- [Gartner, Less Than 50% of Sales Leaders Have High Confidence in Forecasting Accuracy](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle), 12 February 2020. Analyst survey; sample size not stated in the release; older than the other sources here.
+- [Gartner, Less Than 50% of Sales Leaders Have High Confidence in Forecasting Accuracy](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle), February 12, 2020. Analyst survey; sample size not stated in the release; older than the other sources here.
 - [Mi3, Sales analytics disappoints business leaders, Gartner survey reveals](https://mi-3.com.au/07-02-2024/sales-analytics-disappoints-business-leaders-gartner-survey-reveals), February 2024. Trade press report of a Gartner survey of 303 sales leaders.
 - [Validity, The State of CRM Data Management in 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025). Survey of 602 CRM users; Validity sells data-quality software.
 - [Andreessen Horowitz, 16 Startup Metrics](https://a16z.com/16-startup-metrics/), 2015, updated 2024. Investor guidance written for venture-backed startups; definitions apply more widely.
 - [SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), September 2025. Lender's survey of private SaaS firms; only one median quoted in the text.
 - [Salesforce, Pipeline Coverage](https://www.salesforce.com/blog/pipeline-coverage/). Vendor guidance; the formula and caveats are standard arithmetic.
-- [McKinsey, B2B commercial analytics: What outperformers do](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/b2b-commercial-analytics-what-outperformers-do), December 2021. Survey of 2,500+ respondents; correlation, not causation.
+- [McKinsey, B2B commercial analytics: What outperformers do](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/b2b-commercial-analytics-what-outperformers-do), December 2021. Survey of 2,500+ respondents; it shows correlation, which falls short of causation.
 - [dbt Labs documentation, About MetricFlow](https://docs.getdbt.com/docs/build/about-metricflow). Vendor documentation, cited for the define-once pattern.
-- [US Securities and Exchange Commission, Commission Guidance on Management's Discussion and Analysis (Release 33-10751), Federal Register](https://www.govinfo.gov/content/pkg/FR-2020-02-25/html/2020-02296.htm), 30 January 2020, published 25 February 2020. Regulator guidance for US public company filings; applied here by analogy to board reporting.
-- [IFRS Foundation, IFRS 18 webinar slides on management-defined performance measures](https://ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/mpm-webinar-slides.pdf), May to June 2024. Standard setter's summary, not the standard's text; MPMs are a financial statement concept, cited for the reconciliation principle.
+- [US Securities and Exchange Commission, Commission Guidance on Management's Discussion and Analysis (Release 33-10751), Federal Register](https://www.govinfo.gov/content/pkg/FR-2020-02-25/html/2020-02296.htm), January 30, 2020, published February 25, 2020. Regulator guidance for US public company filings; applied here by analogy to board reporting.
+- [IFRS Foundation, IFRS 18 webinar slides on management-defined performance measures](https://ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/mpm-webinar-slides.pdf), May to June 2024. Standard setter's summary, without the standard's full text; MPMs are a financial statement concept, cited for the reconciliation principle.
 - The four tests, the eight-measure table and the example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Aug 1, 2026: First published.
 
 ## Related research
 
@@ -174,4 +174,6 @@ Flag it before the number moves, state the size of the effect, restate at least 
 
 Take the commercial page of your last board pack and ask two people to recalculate every number on it independently. Every measure where they disagree goes into a metric dictionary this month, with an owner and a signed definition.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

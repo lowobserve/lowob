@@ -4,8 +4,8 @@ Source: https://lowob.com/research/crypto-gtm-asia-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
 > Summary: Hong Kong, South Korea, Japan and Singapore in 2027: license status, timelines and what each means for selling crypto products. With an event calendar.
 
@@ -15,12 +15,12 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Asia isn't one market. Each country has its own license, timeline and attitude to offshore firms, and the rules are changing through 2027. Pick one market where your license or partner already works, plan around the dates below, and treat anything not yet law as a scenario, not a plan.
+**IN SHORT:** Asia isn't one market. Each country has its own license, timeline and attitude to offshore firms, and the rules are changing through 2027. Pick one market where your license or partner already works, plan around the dates below, and treat anything that isn't yet law as a scenario.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Hong Kong stablecoins | First two issuer licenses granted to HSBC and Anchorpoint Financial, April 10, 2026 |
 | Hong Kong trading platforms | 11 SFC-licensed virtual asset trading platforms, per Slaughter and May (January 2026) |
 | Hong Kong dealing and custody | Consultation concluded December 2025; bill expected in 2026; hard start date, no transition period |
@@ -35,7 +35,7 @@ Research checked: 2026-11-28
 Here's where each market stands as of November 2026, and what it means if you're selling into it.
 
 | Market | Status | License you need | Timeline | GTM notes |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | **Hong Kong** | Open and licensed, expanding | SFC license for trading platforms; HKMA license for stablecoin issuers; new dealing, custody, advisory and management licenses coming | Stablecoin licenses live since April 2026; dealing and custody bill expected in 2026, start date to be set | Best entry for institutional products; partner with a licensed platform or custodian; budget for capital rules |
 | **South Korea** | Large retail market, law pending | Local filing with regulators today; licensing reported to replace it under the new act | Bill prepared for introduction November 2026; no passage date | Don't market to Korean users without a local route; watch for token-sale and won stablecoin rules |
 | **Japan** | Regulated and mature, moving to securities law | Registration today (the new law raises penalties for unregistered business); FIEA rules once in force | In force within a year of promulgation; tax change expected January 2028 | Expect securities-style disclosure and insider trading rules; spot crypto ETFs could follow |
@@ -54,7 +54,7 @@ The next step is dealing and custody. The government and the SFC concluded their
 - Custody licenses will cover anyone safekeeping private keys, including banks and platforms that do so.
 - The regime will start on a hard date with no transition period, though existing licensed firms get faster approval.
 
-Advisory and management licenses followed: the SFC published its consultation conclusions on May 26, 2026. Firms that don't hold client assets need minimum liquid capital of HKD 100,000; those that do face up to HKD 5 million paid-up and HKD 3 million liquid capital. For the full bill, see our [Hong Kong crypto services bill note](https://lowob.com/news/hong-kong-crypto-services-bill/).
+Advisory and management licenses followed: the SFC published its consultation conclusions on May 26, 2026. Firms that don't hold client assets need minimum liquid capital of HKD 100,000; those that do face up to HKD 5 million paid-up and HKD 3 million liquid capital. For the full bill, see the **lowob** [Hong Kong crypto services bill note](https://lowob.com/news/hong-kong-crypto-services-bill/).
 
 ## South Korea: will token sales come back?
 
@@ -67,13 +67,13 @@ What's reported so far:
 - **Token sales:** Blockhead's follow-up coverage says the bill would bring coin offerings back after nine years.
 - **Tax:** the government backed a fourth delay of crypto taxation to 2029, and the finance minister linked it to the pending bill.
 
-For outside firms, the near-term point is enforcement. Blockhead also linked an October 2026 report that Korea blocked 27 unregistered overseas exchanges. See our [South Korea draft crypto law note](https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/) for the detail.
+For outside firms, the near-term point is enforcement. Blockhead also linked an October 2026 report that Korea blocked 27 unregistered overseas exchanges. See the **lowob** [South Korea draft crypto law note](https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/) for the detail.
 
 ## Japan: what changes when crypto becomes a financial product?
 
 Disclosure and conduct rules get tighter, and taxes get lower. Japan's Diet passed amendments in July 2026 that move crypto from the Payment Services Act to the Financial Instruments and Exchange Act, the law that governs securities, The Block reported. The changes add insider trading rules, require annual disclosure from issuers of certain crypto assets, and raise maximum penalties for unregistered business to 10 years in prison and 10 million yen in fines.
 
-The law takes effect within one year of promulgation, with detail set by cabinet orders and guidelines. A separate tax rate of about 20%, down from up to 55%, is expected from January 2028, with three-year loss carry-forward. Coinpost reported that the Japan Exchange Group is eyeing the first spot crypto ETF listings as early as 2027; treat that as a possibility, not a date. Japan is also working on AI rules; see [Japan's draft AI rules](https://lowob.com/news/japan-draft-ai-rules-harm-reporting/).
+The law takes effect within one year of promulgation, with detail set by cabinet orders and guidelines. A separate tax rate of about 20%, down from up to 55%, is expected from January 2028, with three-year loss carry-forward. Coinpost reported that the Japan Exchange Group is eyeing the first spot crypto ETF listings as early as 2027; treat that as a possibility with no date fixed. Japan is also working on AI rules; see [Japan's draft AI rules](https://lowob.com/news/japan-draft-ai-rules-harm-reporting/).
 
 ## Singapore: open, but not for offshore-only firms
 
@@ -86,17 +86,17 @@ Two Asian events matter most for crypto business development in 2027, plus Dubai
 ![2027 calendar of crypto rules and events in Asia](https://lowob.com/research/crypto-gtm-asia-2027/lowob-asia-crypto-2027-timeline.svg)
 
 | Date | What | Where | Why go, or why it matters |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | February 1 to 3, 2027 | Consensus Hong Kong (expo February 2 to 3) | Hong Kong Convention and Exhibition Center | Organizers expect 10,000+ attendees; tokenization, stablecoins and regulation on the agenda; meet licensed Hong Kong firms |
 | April 21 to 22, 2027 | TOKEN2049 Dubai | Madinat Jumeirah, Dubai | Organizers expect 15,000+; exchanges and offshore business |
-| By about mid-2027 (our estimate) | Japan's FIEA crypto rules in force | Japan | Within one year of promulgation |
+| By about mid-2027 (a **lowob** estimate) | Japan's FIEA crypto rules in force | Japan | Within one year of promulgation |
 | October 6 to 7, 2027 | TOKEN2049 Singapore | Marina Bay Sands | Organizers expect 25,000+ attendees and 7,000+ companies |
-| January 2028 (expected) | Japan's separate crypto tax rate of about 20% | Japan | In our view, a lower rate should help retail demand |
-| Not yet dated | Hong Kong dealing and custody start date; Korea's Digital Asset Basic Act | Hong Kong, Korea | Set your plan to trigger on these, not on rumors |
+| January 2028 (expected) | Japan's separate crypto tax rate of about 20% | Japan | In the **lowob** view, a lower rate should help retail demand |
+| Not yet dated | Hong Kong dealing and custody start date; Korea's Digital Asset Basic Act | Hong Kong, Korea | Set your plan to trigger on these. Rumors don't count |
 
-For the wider list, including Europe and the US, see [the 10 crypto events worth the trip](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/).
+For the wider list, including Europe and the US, see [crypto events 2027](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick one market for the first half of 2027, based on which license you or a partner already hold. For most foreign firms that's Hong Kong.
 2. List the licensed firms in that market that could carry your product: platforms, custodians, and from 2026, stablecoin issuers.
@@ -106,37 +106,53 @@ For the wider list, including Europe and the US, see [the 10 crypto events worth
 
 ## Common questions
 
-**Which Asian country is most crypto-friendly in 2027?**
+### Which Asian country is most crypto-friendly in 2027?
+
 For a licensed business, Hong Kong has the clearest path: SFC-licensed trading platforms, HKMA stablecoin licenses since April 2026 and new dealing and custody licenses on the way. Japan is moving crypto under securities-style rules. Singapore is open only if you serve Singapore customers.
 
-**Can foreign crypto exchanges serve Korean users?**
+### Can foreign crypto exchanges serve Korean users?
+
 Not without meeting Korea's local rules. Blockhead linked an October 2026 report that Korea blocked 27 unregistered overseas exchanges. Plan Korea through a local partner or a local entity that meets the rules.
 
-**Will South Korea allow token sales again?**
+### Will South Korea allow token sales again?
+
 Possibly. The Digital Asset Basic Act was being prepared for introduction in November 2026, and Blockhead's coverage says it would bring coin offerings back after nine years. Nothing is law yet, and the final text can change in the National Assembly.
 
-**What is Hong Kong's new crypto dealing and custody regime?**
+### What is Hong Kong's new crypto dealing and custody regime?
+
 New licenses under the anti-money laundering ordinance for anyone dealing in or safekeeping virtual assets in Hong Kong. Consultation closed in December 2025, a bill was expected in 2026, and it will start on a hard date with no transition period.
 
-**How is Japan changing crypto rules?**
+### How is Japan changing crypto rules?
+
 Japan passed amendments in July 2026 moving crypto under the Financial Instruments and Exchange Act, with insider trading rules and annual disclosure for some issuers. A separate tax rate of about 20% is expected from January 2028, down from up to 55%.
 
-**Can a Singapore company serve only overseas customers?**
+### Can a Singapore company serve only overseas customers?
+
 Not in practice. Since June 30, 2025, digital token service providers serving only customers outside Singapore need a license, and MAS said it would generally not grant one. Firms serving Singapore customers under existing licenses are unaffected.
 
-**Which crypto conferences in Asia matter in 2027?**
+### Which crypto conferences in Asia matter in 2027?
+
 Consensus Hong Kong, February 1 to 3, 2027, and TOKEN2049 Singapore, October 6 to 7, 2027. TOKEN2049 Dubai, April 21 to 22, 2027, is the nearby option for Middle East and offshore business.
 
-**Are won stablecoins allowed in Korea?**
+### Are won stablecoins allowed in Korea?
+
 Not yet. Under the draft Digital Asset Basic Act, won-pegged stablecoins are expected to be issued by bank-led consortiums, but issuer rules and ownership caps were still being argued in November 2026.
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [Filecoin Kernel FY27, intake closes](https://lowob.com/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes) Deadline
+- Dec 4, 2026 [Consensus Hong Kong 2027](https://lowob.com/research/ground-control/deadlines/#2026-12-04-consensus-hong-kong-2027) Deadline
+- Feb 1, 2027 [Consensus Hong Kong](https://lowob.com/research/ground-control/events/#consensus-hong-kong) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-Write down which license your product needs in Hong Kong, and name three licensed firms that could carry it. Then read our notes on the [Hong Kong crypto services bill](https://lowob.com/news/hong-kong-crypto-services-bill/) and [South Korea's draft crypto law](https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/).
+Write down which license your product needs in Hong Kong, and name three licensed firms that could carry it. Then read the **lowob** notes on the [Hong Kong crypto services bill](https://lowob.com/news/hong-kong-crypto-services-bill/) and [South Korea's draft crypto law](https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: First published.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -150,3 +166,7 @@ Write down which license your product needs in Hong Kong, and name three license
 - [TOKEN2049: event listing (llms.txt)](https://www.token2049.com/llms.txt)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

@@ -1,11 +1,20 @@
 # Your Team Has AI. Does It Have More Time?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 28 November 2026 · 7-minute read · AI*
+Source: https://lowob.com/research/your-team-has-ai-does-it-have-more-time/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-28
+Function: Synapse
 
+> Summary: Measure AI time savings after review and corrections, then name where the time goes. Check that the work receiving it improves.
+
+<section id="answer">
+
+**In short:** Measure time recovered after review, exceptions and rework. Then show what the team can accomplish with the recovered capacity before claiming a saving.
+
+</section>
 
 The draft got faster. The QA queue (QA means the quality checks before work ships) got longer. Follow the whole job and then ask what the team can do with the time that's left over.
-
-**IN SHORT:** Measure time recovered after review, exceptions and rework. Then show what the team can accomplish with the recovered capacity before claiming a saving.
 
 **If you already know this:** the best public evidence suggests AI saves real time for people who use it, but the averages are modest and some careful studies find slowdowns. Your own matched measurement, after review, is the only number worth putting in a budget.
 
@@ -17,7 +26,7 @@ The draft got faster. The QA queue (QA means the quality checks before work ship
 | The St. Louis Fed's series on time saved by generative AI stood at 2.16% of all work hours | Q1 2026 | [FRED, series RPSGENAITSALL](https://fred.stlouisfed.org/series/RPSGENAITSALL) |
 | In a randomized trial, 16 experienced developers working on 246 tasks took 19% longer with AI tools, though they had expected a 24% speedup | July 2025 | [METR study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) |
 
-![Bar chart: developers expected AI tools to make them 24% faster, but the measured result was 19% slower.](/assets/research/dec26/your-team-has-ai-does-it-have-more-time-1.svg)
+![Bar chart: developers expected AI tools to make them 24% faster, but the measured result was 19% slower.](https://lowob.com/assets/research/dec26/your-team-has-ai-does-it-have-more-time-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: METR, July 2025.* [Link to this chart](#figure-1)
 
@@ -34,7 +43,7 @@ The demo makes a draft in minutes. Back in the queue, the analyst still checks t
 | Additional correction time not already in review | −40 |
 | Net time recovered | 160 |
 
-![Across twenty cases, 300 minutes of initial effort avoided less 100 of review and 40 of correction leaves 160 minutes recovered.](/assets/research/dec26/your-team-has-ai-does-it-have-more-time-2.svg)
+![Across twenty cases, 300 minutes of initial effort avoided less 100 of review and 40 of correction leaves 160 minutes recovered.](https://lowob.com/assets/research/dec26/your-team-has-ai-does-it-have-more-time-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-2)
 
@@ -66,7 +75,7 @@ Give the operations owner a check after the first month. Include work shifted to
 
 ## A worked month: one support queue
 
-Here's how a month-one review might read. The figures are illustrative.
+A month-one review might read like this. The figures are illustrative.
 
 | Measure | Before | Month one | Read |
 |---|---:|---:|---|
@@ -92,22 +101,22 @@ The saving is real but smaller than the demo suggested, and one measure is movin
 
 | Field | Baseline | Assisted |
 |---|---|---|
-| Queue and definition of an accepted case | | |
-| Cases measured | | |
-| Hands-on minutes per case (drafting) | | |
-| Review minutes per case | | |
-| Correction minutes per case | | |
-| Elapsed time to a usable result | | |
-| Repeat contacts or returns | | |
-| Severe errors | | |
-| Tool and admin cost for the period | | |
-| Where recovered time went | | |
+| Queue and definition of an accepted case | |  |
+| Cases measured | |  |
+| Hands-on minutes per case (drafting) | |  |
+| Review minutes per case | |  |
+| Correction minutes per case | |  |
+| Elapsed time to a usable result | |  |
+| Repeat contacts or returns | |  |
+| Severe errors | |  |
+| Tool and admin cost for the period | |  |
+| Where recovered time went | |  |
 
 **Net time recovered** = drafting minutes avoided − added review − added correction = ______ minutes per case.
 
-## What we'd do
+## What **lowob** would do
 
-We'd measure time saved after review and rework, and then decide where that time goes, before calling it a saving.
+Measure time saved after review and rework, and then decide where that time goes, before calling it a saving.
 
 1. **Pick one queue** and define what an accepted case looks like.
 2. **Time the whole job before and after,** including fixes and waiting.
@@ -125,7 +134,7 @@ It can if the reclaimed time improves something the business values and the incl
 
 ### Why do some studies find AI slows people down?
 
-Checking and fixing output takes time, and experts on familiar work may already be fast. That's why we measure the whole job on your own queue rather than relying on averages.
+Checking and fixing output takes time, and experts on familiar work may already be fast. That's why the whole job is measured on your own queue rather than relying on averages.
 
 ### How many cases do we need to measure?
 
@@ -139,6 +148,19 @@ As a signal, yes. As the number in a budget, no. People tend to feel faster than
 
 Then say what does change, such as faster answers, a smaller backlog or more cases reviewed, and measure that. Those are legitimate returns when they're visible.
 
+## Sources and notes
+
+- [Federal Reserve Bank of St. Louis: the impact of generative AI on work productivity](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity)
+- [FRED: time savings from generative AI as a share of all work hours (RPSGENAITSALL)](https://fred.stlouisfed.org/series/RPSGENAITSALL)
+- [METR: measuring the impact of early-2025 AI on experienced open-source developer productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
+- [NIST: AI 600-1, Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- [FinOps Foundation: unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 28, 2026: First published.
+
 ## Related research
 
 - [How Do You Know if Your AI Employee Is Doing a Good Job?](https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/)
@@ -151,38 +173,4 @@ Choose the queue that gets the recovered time and measure whether its work impro
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-076)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [Federal Reserve Bank of St. Louis: the impact of generative AI on work productivity](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity)
-- [FRED: time savings from generative AI as a share of all work hours (RPSGENAITSALL)](https://fred.stlouisfed.org/series/RPSGENAITSALL)
-- [METR: measuring the impact of early-2025 AI on experienced open-source developer productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
-- [NIST: AI 600-1, Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- [FinOps Foundation: unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Your Team Has AI. Does It Have More Time?. **lowob** RESEARCH. Published 28 November 2026. https://lowob.com/research/your-team-has-ai-does-it-have-more-time/
-
-```bibtex
-@online{lowob2026yourteamhasaidoesithavemoretime,
-  author  = {Wells, Chris},
-  title   = {Your Team Has AI. Does It Have More Time?},
-  organization = {lowob},
-  date    = {2026-11-28},
-  urldate = {2026-11-28},
-  url     = {https://lowob.com/research/your-team-has-ai-does-it-have-more-time/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/your-team-has-ai-does-it-have-more-time/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 28 November 2026: First published.

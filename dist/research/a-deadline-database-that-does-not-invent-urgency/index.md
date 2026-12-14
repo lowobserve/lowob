@@ -1,11 +1,20 @@
 # A Deadline Database Built on Verified Dates
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 19 November 2026 · 4-minute read · Strategy*
+Source: https://lowob.com/research/a-deadline-database-that-does-not-invent-urgency/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-19
+Function: Groundcontrol
 
+> Summary: Store deadlines exactly as the source states them, with time zone and check date. Show uncertainty and only count down to verified, fixed deadlines.
+
+<section id="answer">
+
+**In short:** Store the official cutoff and eligibility rules with their source, when you saw them and their status. Show uncertainty plainly, and only run a countdown for a deadline that's confirmed and fixed.
+
+</section>
 
 The countdown says Friday. The organizer says Thursday afternoon in New York. A good deadline record keeps the original time and time zone visible long enough for someone to catch the difference.
-
-**IN SHORT:** Store the official cutoff and eligibility rules with their source, when you saw them and their status. Show uncertainty plainly, and only run a countdown for a deadline that's confirmed and fixed.
 
 **If you already know this:** never fill in a missing time. If the source gives only a date, store "time unconfirmed." Inventing a midnight cutoff in your own time zone is how teams miss real deadlines.
 
@@ -22,7 +31,7 @@ Record what closes: registration, a completed application, payment or receipt of
 | Rolling or capacity-based | Rolling, with any documented conditions | Recheck status, no arbitrary countdown |
 | Source conflict or purported deadline moved | Conflict or changed status with observation time | Pause firm alerts pending reconfirmation |
 
-![Send timed reminders only for a verified fixed timestamp. Date-only, rolling and conflicting sources need distinct treatments.](/assets/research/dec26/a-deadline-database-that-does-not-invent-urgency-1.svg)
+![Send timed reminders only for a verified fixed timestamp. Date-only, rolling and conflicting sources need distinct treatments.](https://lowob.com/assets/research/dec26/a-deadline-database-that-does-not-invent-urgency-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -36,11 +45,11 @@ If the official page and another message from the organizer disagree, keep both 
 
 ## Treat stale alerts as a quality measure
 
-Look back at recently expired records and count how many reminders were timed against a confirmed source. Track moved deadlines, unresolved conflicts and, where you can measure it fairly, how many users saw out-of-date information. A light weekly sample can catch a time-zone bug or a provider whose records often need rechecking. Check the source again right before any important submission. A good database tells you clearly what's confirmed, and gives you a direct way to check what isn't. [**lowob** groundcontrol](https://lowob.com/research/ground-control/)
+Look back at recently expired records and count how many reminders were timed against a confirmed source. Track moved deadlines, unresolved conflicts and, where you can measure it fairly, how many users saw out-of-date information. A light weekly sample can catch a time-zone bug or a provider whose records often need rechecking. Check the source again right before any important submission. A good database tells you clearly what's confirmed, and gives you a direct way to check what isn't. [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd store the organizer's exact wording and time zone, and show a countdown only when the deadline is verified.
+Store the organizer's exact wording and time zone, and show a countdown only when the deadline is verified.
 
 1. **Record what closes,** in the source's words, with the link.
 2. **Keep eligibility separate** from the deadline.
@@ -61,9 +70,19 @@ Store it exactly as the source states it, with the source's time zone, and conve
 
 Update the record, keep the old date in its history, and update every reminder and export that used it. Treat a stale alert as a quality problem to fix.
 
+## Sources and notes
+
+- [RFC 5545 iCalendar date-time syntax](https://www.rfc-editor.org/rfc/rfc5545#section-3.3.5)
+- [IANA Time Zone Database](https://www.iana.org/time-zones)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 19, 2026: First published.
+
 ## Related research
 
-- [groundcontrol: what to watch in 2027](https://lowob.com/research/ground-control/)
+- [Get ahead of 2027.](https://lowob.com/research/ground-control/)
 - [The Conference Calendar as a Commercial Intelligence System](https://lowob.com/research/the-conference-calendar-as-a-commercial-intelligence-system/)
 - [The Travel and Calendar Assistant That Knows When to Ask](https://lowob.com/research/the-travel-and-calendar-assistant-that-knows-when-to-ask/)
 - [How Do You Teach an AI to Understand Markets?](https://lowob.com/research/how-do-you-teach-an-ai-to-understand-markets/)
@@ -74,35 +93,4 @@ Recheck the organizer's actual cutoff before letting the database tell someone w
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-049)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [RFC 5545 iCalendar date-time syntax](https://www.rfc-editor.org/rfc/rfc5545#section-3.3.5)
-- [IANA Time Zone Database](https://www.iana.org/time-zones)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Deadline Database Built on Verified Dates. **lowob** RESEARCH. Published 19 November 2026. https://lowob.com/research/a-deadline-database-that-does-not-invent-urgency/
-
-```bibtex
-@online{lowob2026adeadlinedatabasethatdoesnotinventurgenc,
-  author  = {Wells, Chris},
-  title   = {A Deadline Database Built on Verified Dates},
-  organization = {lowob},
-  date    = {2026-11-19},
-  urldate = {2026-11-19},
-  url     = {https://lowob.com/research/a-deadline-database-that-does-not-invent-urgency/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-deadline-database-that-does-not-invent-urgency/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 19 November 2026: First published.

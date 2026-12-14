@@ -1,11 +1,20 @@
 # The Lifecycle Email Map for a High-Consideration Purchase
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 7 November 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-07
+Function: Growth
 
+> Summary: For big purchases, trigger each email from something the buyer did. Map signals to messages, stop nurture during live sales and measure next steps.
+
+<section id="answer">
+
+**In short:** Build your emails around the next question in a real buying process. Define what qualifies someone for each message, what ends the sequence and which handoff sales will accept.
+
+</section>
 
 The buyer has already seen the demo. Her colleague needs a deployment checklist, and your email is inviting her to the introductory webinar. Good lifecycle email (emails timed to where a customer is in their relationship with you) starts with the next useful thing the buyer needs to do.
-
-**IN SHORT:** Build your emails around the next question in a real buying process. Define what qualifies someone for each message, what ends the sequence and which handoff sales will accept.
 
 **If you already know this:** the order of events changes what a rate means. Don't build a funnel from two totals. Record the path each buyer took.
 
@@ -22,7 +31,7 @@ Ask sales or support to walk through a few recent purchases. Write down the ques
 | Books scoping | Send preparation items and owner contact | Stop generic nurture while the person is in an active sales process |
 | Chooses later follow-up or opts out | Honor the stated preference | Record the disposition in the appropriate source of truth |
 
-![Of eighty eligible contacts, twenty requested a specification and six booked scoping. The specification-to-scoping rate depends on the actual overlap and event order.](/assets/research/dec26/the-lifecycle-email-map-for-a-high-consideration-purchase-1.svg)
+![Of eighty eligible contacts, twenty requested a specification and six booked scoping. The specification-to-scoping rate depends on the actual overlap and event order.](https://lowob.com/assets/research/dec26/the-lifecycle-email-map-for-a-high-consideration-purchase-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Run a set of test records through the workflow. One buyer books scoping before t
 
 Name someone to maintain the documents. A rep should be able to tell which version a buyer received and swap it when a deployment promise or pricing assumption changes. Before you expand a sequence, compare it with the rate and quality of follow-up you had before. If you need to know what the emails caused, use a fair comparison with the same response window. People who enter a sequence tend to be more interested already, even when the emails change very little.
 
-## What we'd do
+## What **lowob** would do
 
-We'd rebuild the email sequence around the next question a buyer has to answer, then find or write content for it.
+**lowob** would rebuild the email sequence around the next question a buyer has to answer, then find or write content for it.
 
 1. **Ask sales to walk through three recent purchases.** Write down the question that moved each one forward.
 2. **Trigger each email from an event you can see,** such as a specification request. Elapsed time alone is a weak trigger.
@@ -63,11 +72,21 @@ A sales handoff that's been accepted, a clear no, or a stretch with no activity 
 
 Follow individual paths and count how many eligible contacts reached the next step in the buying process. Open and click rates show attention. They don't show whether a buyer moved.
 
+## Sources and notes
+
+- [FTC compliance guidance](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 7, 2026: First published.
+
 ## Related research
 
 - [The B2B Content Brief That Starts With a Sales Objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
 - [The Customer Journey After the First Advertisement](https://lowob.com/research/the-customer-journey-after-the-first-advertisement/)
 - [How to Test a New Segment With Fifty Real Accounts](https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/)
+- [How to Design a Referral Program for High-Consideration Luxury Products](https://lowob.com/research/referral-test-considered-purchase/)
 
 ## Next move
 
@@ -75,34 +94,4 @@ Find the email that treats a buying decision as a reminder and replace it with e
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-014)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [FTC compliance guidance](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Lifecycle Email Map for a High-Consideration Purchase. **lowob** RESEARCH. Published 7 November 2026. https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/
-
-```bibtex
-@online{lowob2026thelifecycleemailmapforahighconsideratio,
-  author  = {Wells, Chris},
-  title   = {The Lifecycle Email Map for a High-Consideration Purchase},
-  organization = {lowob},
-  date    = {2026-11-07},
-  urldate = {2026-11-07},
-  url     = {https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 7 November 2026: First published.

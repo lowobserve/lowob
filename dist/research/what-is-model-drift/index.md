@@ -7,7 +7,7 @@ Published: 2026-09-15
 Updated: 2026-12-13
 Function: Systems
 
-> Summary: Model drift is when a live model's results change, usually for the worse, because its inputs, the world it predicts or the model itself has shifted. GPT-4's accuracy at identifying prime numbers fell from 84% in March 2023 to 51% in June 2023 under the same name. Detect drift two ways: watch the inputs with tests such as PSI (Evidently flags drift at 0.10 by default) and watch the results against real outcomes or a fixed eval set. For LLM systems, pin model versions, keep a change log and re-run a 50-case eval set monthly and before every change. Providers retire models on a schedule: Anthropic gives at least 60 days' notice, and Claude Opus 4.5 retires January 22, 2027.
+> Summary: Model drift is a live model's results changing after launch. Learn the six types, how to detect drift, what PSI value means drift, and which tools watch for it.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Systems
 </section>
 
 **IN SHORT:** Drift is normal, so plan for it. Classic machine learning models drift when the data or the world changes. LLM systems also drift when providers update or retire models and when people edit prompts and documents. Pick a threshold for each signal, decide in advance what happens when one trips, and give each system an owner. A drift alert with no agreed response just gets snoozed.
+
+For list prices on the same agent workload across six tools, see the [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/).
 
 ## Key facts
 
@@ -37,7 +39,7 @@ Model drift is the gap that opens between how a model performed when you tested 
 
 Drift matters commercially because it's quiet. The system still runs, the dashboard stays green, and the outcome numbers sag for weeks before anyone links the cause. The fix is rarely clever. It's routine measurement against a fixed baseline, plus a record of what changed and when.
 
-Two terms come up constantly. A **reference window** is the period of data you trust, usually the one the model was validated on. An **eval set** (evaluation set) is a fixed list of real tasks with known good answers that you re-run to see whether behavior has moved. Some teams call a well-curated one a [golden dataset](/research/what-is-a-golden-dataset/).
+Two terms come up constantly. A **reference window** is the period of data you trust, usually the one the model was validated on. An **eval set** (evaluation set) is a fixed list of real tasks with known good answers that you re-run to see whether behavior has moved. Some teams call a well-curated one a [golden dataset](https://lowob.com/research/what-is-a-golden-dataset/).
 
 ## What are the types of model drift?
 
@@ -62,8 +64,9 @@ Yes, and the change often comes from outside the version you tested: providers u
 
 The clearest public case is a 2023 study by Chen, Zaharia and Zou, which compared the March and June 2023 versions of GPT-4 and GPT-3.5 ([arXiv 2307.09009](https://arxiv.org/abs/2307.09009), first posted July 18, 2023; the current version is v3, October 31, 2023). GPT-4's accuracy at identifying prime versus composite numbers fell from 84% to 51%.
 
-![GPT-4's prime-number accuracy fell from 84% to 51% in three months. Horizontal bar chart of GPT-4 accuracy at telling prime from composite numbers: 84% for the March 2023 version and 51% for the June 2023 version.](/assets/research/batch-c/what-is-model-drift-1.svg)
-*Chart: **lowob** RESEARCH. Source: Chen, Zaharia and Zou, arXiv 2307.09009, abstract (checked Dec 13, 2026)*
+![GPT-4's prime-number accuracy fell from 84% to 51% in three months. Horizontal bar chart of GPT-4 accuracy at telling prime from composite numbers: 84% for the March 2023 version and 51% for the June 2023 version.](https://lowob.com/assets/research/batch-c/what-is-model-drift-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Chen, Zaharia and Zou, arXiv 2307.09009, abstract (checked Dec 13, 2026)* [Link to this chart](#figure-1)
 
 The abstract reports more than one number. In June, GPT-4 was less willing to answer sensitive questions and opinion surveys, both models made more formatting mistakes in generated code, and GPT-4 followed instructions less reliably, which the authors name as a common factor behind many of the changes. It wasn't all decline: on multi-hop questions GPT-4 improved while GPT-3.5 got worse, and GPT-3.5 did much better on the prime task in June than in March. The abstract gives no exact GPT-3.5 figure, so the chart leaves it out.
 
@@ -117,8 +120,9 @@ Keep the set fixed for at least a quarter. If you rewrite cases every month, you
 
 The common rule of thumb reads PSI below 0.10 as little change, 0.10 to 0.25 as moderate change, and above 0.25 as significant change with action required. Yurdakul and Naranjo, writing in the Journal of Risk Model Validation, point out that these benchmarks are used without reference to error rates, meaning nobody tied them to how often they raise a false alarm or miss a real shift, and they study PSI's statistical properties to fill that gap ([abstract](https://ideas.repec.org/a/rsk/journ5/7725371.html)).
 
-![Evidently's default drift alert fires at a PSI of 0.10. Band chart of PSI: below 0.10 little change, 0.10 to 0.25 moderate, above 0.25 significant, with Evidently's default threshold of 0.10 marked in lime.](/assets/research/batch-c/what-is-model-drift-2.svg)
-*Chart: **lowob** RESEARCH. Source: Yurdakul and Naranjo (abstract); Evidently docs, checked Dec 13, 2026*
+![Evidently's default drift alert fires at a PSI of 0.10. Band chart of PSI: below 0.10 little change, 0.10 to 0.25 moderate, above 0.25 significant, with Evidently's default threshold of 0.10 marked in lime.](https://lowob.com/assets/research/batch-c/what-is-model-drift-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Yurdakul and Naranjo (abstract); Evidently docs, checked Dec 13, 2026* [Link to this chart](#figure-2)
 
 Tools pick their own lines. Evidently flags drift when PSI is at or above 0.1, the bottom edge of the "moderate" band, so it will alert earlier than a team reading the rule of thumb literally. Neither is wrong. Treat any threshold as a starting point and tune it against cases where you know performance dropped.
 
@@ -159,13 +163,13 @@ Pick tools by what you run. This table is based on vendor documentation checked 
 | [NannyML](https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html) | Open-source library (docs v0.13.1) | Estimates performance without labels: CBPE for classification, DLE for regression | Outcomes arrive late | Assumes calibrated probabilities and no concept drift |
 | [Amazon SageMaker Model Monitor](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html) | Managed AWS service | Data quality, model quality, bias drift and feature attribution drift monitors | You're an existing SageMaker customer | Closed to new customers; no new features planned |
 | [Google Cloud Model Monitoring](https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview) | Managed service | On-demand or scheduled monitoring jobs for tabular models | You're already on Google Cloud | Documented under Gemini Enterprise Agent Platform |
-| LLM observability and eval platforms | Managed or open source | Traces, eval runs and scores over time | You run agents and drafting tools | Compared in the [top 5 LLM observability and evaluation platforms](/research/top-5-llm-observability-and-evaluation-platforms/) |
+| LLM observability and eval platforms | Managed or open source | Traces, eval runs and scores over time | You run agents and drafting tools | Compared in the [top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) |
 
 A few details matter when choosing. NannyML's CBPE (confidence-based performance estimation) estimates classification performance from the model's predicted probabilities, and its documentation lists the assumptions: well-calibrated probabilities (it can calibrate them on reference data), no concept drift, no shift into input regions never seen in training, and a large enough sample. The no-concept-drift assumption is the big one, since concept drift is the type that hurts most. DLE (direct loss estimation) trains a LightGBM "nanny model" to predict the monitored model's loss on each row, with similar assumptions.
 
 AWS's SageMaker page carries an undated notice that Model Monitor is no longer open to new customers. Existing customers can keep using it, and AWS says it keeps investing in security and availability but plans no new features. Google's documentation of its specific drift methods and default thresholds wasn't checked for this piece.
 
-For open-source options on the LLM side, see [open-source LLM observability tools](/research/open-source-llm-observability-tools/). For what they cost on the same workload, see the [LLM observability cost benchmark](/research/llm-observability-cost-benchmark/). If you score production answers with a second model, [LLM as a judge](/research/llm-as-a-judge-explained/) covers how that works.
+For open-source options on the LLM side, see [open-source LLM observability tools](https://lowob.com/research/open-source-llm-observability-tools/). For what they cost on the same workload, see the [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/). If you score production answers with a second model, [LLM as a judge](https://lowob.com/research/llm-as-a-judge-explained/) covers how that works.
 
 The **lowob** view: if you run LLM agents and no classic scoring models, a statistical drift tool isn't the first purchase. An eval set, pinned versions and a change log come first. Add statistical monitoring when you have a scoring model making thousands of decisions a month.
 
@@ -185,22 +189,23 @@ Decide before it happens, write it down, and give it an owner. These are **lowob
 
 The last row is the one teams forget, because retirement is drift on a timetable. Anthropic's [model deprecations page](https://platform.claude.com/docs/en/about-claude/model-deprecations) (checked Dec 13, 2026) lists four lifecycle states: Active, Legacy, Deprecated and Retired. It commits to at least 60 days' notice before retiring a publicly released model, plus email to customers with active deployments. On the Claude API, a request to a retired model returns a 404 `not_found_error`.
 
-![Claude Opus 4.5 retires January 22, 2027, 60 days after deprecation. Timeline of seven Claude API deprecations from Sonnet 3.7 in 2025 to Opus 4.5, each with 60 to 114 days between deprecation and retirement.](/assets/research/batch-c/what-is-model-drift-3.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic, Model deprecations, checked Dec 13, 2026*
+![Claude Opus 4.5 retires January 22, 2027, 60 days after deprecation. Timeline of seven Claude API deprecations from Sonnet 3.7 in 2025 to Opus 4.5, each with 60 to 114 days between deprecation and retirement.](https://lowob.com/assets/research/batch-c/what-is-model-drift-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic, Model deprecations, checked Dec 13, 2026* [Link to this chart](#figure-3)
 
 Claude Sonnet 4.5 (`claude-sonnet-4-5-20250929`) was deprecated September 30, 2026 and retired November 30, 2026, with `claude-sonnet-5-5` as the replacement; Anthropic notes it's still available as a deprecated model on Amazon Bedrock. Claude Opus 4.5 (`claude-opus-4-5-20251101`, also the undated alias) was deprecated November 23, 2026 and retires January 22, 2027, replaced by `claude-opus-5-5`. As of December 13 it's the only retirement scheduled for 2027. Active models carry "not sooner than" dates instead, such as Opus 4.6 (not sooner than February 5, 2027) and Sonnet 4.6 (not sooner than February 17, 2027).
 
-In the chart, the gap from deprecation to retirement runs from 60 days to 114 days, and every one is at or above the 60-day minimum. Put those dates in a calendar with a named owner. For the switch itself, see [how to migrate off a deprecated AI model](/research/how-to-migrate-off-a-deprecated-ai-model/) and the [model retirement playbook](/research/model-retirement-playbook/).
+In the chart, the gap from deprecation to retirement runs from 60 days to 114 days, and every one is at or above the 60-day minimum. Put those dates in a calendar with a named owner. For the switch itself, see [how to migrate off a deprecated AI model](https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/) and the [model retirement playbook](https://lowob.com/research/model-retirement-playbook/).
 
 ## How often should you check for drift, and what do regulators expect?
 
 **lowob**'s default is monthly for most commercial AI, plus a re-run of the eval set before every model, prompt or document change. High-volume scoring models, fraud models and customer-facing agents justify weekly or daily checks on their inputs and outcomes. None of the guidance below sets a frequency.
 
-**US banks.** The Federal Reserve's SR 26-2 lists conceptual soundness, outcomes analysis and ongoing monitoring as the components of validation, with no fixed frequency ([SR 26-2 attachment](https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf)). Its footnote 3 puts generative and agentic AI models outside its scope, though the letter says banks should still set controls for those tools through their own governance. By that footnote, SR 26-2 doesn't cover LLM monitoring. The OCC framework attached to its 2026-54 bulletin is closer: its performance monitoring covers accuracy, drift, behavioral consistency, vendor and model changes, and feedback loops, and it says adaptive models, retraining, prompt changes and vendor updates can all change behavior, with input drift monitoring able to catch degradation early ([OCC framework](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf), pp. 9 to 10). More in [what is model risk management](/research/what-is-model-risk-management/), [SR 26-2 vs SR 11-7](/research/sr-26-2-vs-sr-11-7/) and [model risk management software](/research/model-risk-management-software/).
+**US banks.** The Federal Reserve's SR 26-2 lists conceptual soundness, outcomes analysis and ongoing monitoring as the components of validation, with no fixed frequency ([SR 26-2 attachment](https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf)). Its footnote 3 puts generative and agentic AI models outside its scope, though the letter says banks should still set controls for those tools through their own governance. By that footnote, SR 26-2 doesn't cover LLM monitoring. The OCC framework attached to its 2026-54 bulletin is closer: its performance monitoring covers accuracy, drift, behavioral consistency, vendor and model changes, and feedback loops, and it says adaptive models, retraining, prompt changes and vendor updates can all change behavior, with input drift monitoring able to catch degradation early ([OCC framework](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf), pp. 9 to 10). More in [what is model risk management](https://lowob.com/research/what-is-model-risk-management/), [SR 26-2 vs SR 11-7](https://lowob.com/research/sr-26-2-vs-sr-11-7/) and [model risk management software](https://lowob.com/research/model-risk-management-software/).
 
 **UK financial services.** In the Bank of England and FCA survey "Artificial intelligence in UK financial services - 2026," published October 26, 2026, 42% of firms named ongoing monitoring and drift detection as a governance challenge, the same share that named independent validation and change control ([Bank of England](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026)). 48% always run regression tests on high-materiality vendor updates, and another 25% usually do.
 
-**NIST.** The Generative AI Profile (NIST AI 600-1, July 2024) has an action, GV-6.2-007 on page 22, on reviewing vendor contracts: avoid abrupt or arbitrary termination of critical generative AI services, and watch for terms that expand or delay liability. The factors it lists include clear assignment of liability for incidents and for changes to systems over time, "such as fine-tuning, drift, and decay" ([NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)). On December 9, 2026 NIST released the initial public draft of the Super Intelligence Risk Management Framework (SI RMF 2.0, NIST SP 2400-101 ipd), which its cover calls the successor to AI RMF 1.0. The draft doesn't mention AI 600-1, and AI 600-1 hasn't been withdrawn. Comments are due February 8, 2027 ([NIST](https://www.nist.gov/itl/si-risk-management-framework)). The details are in [What is the NIST AI Risk Management Framework (AI RMF)?](/research/what-is-the-nist-ai-risk-management-framework/).
+**NIST.** The Generative AI Profile (NIST AI 600-1, July 2024) has an action, GV-6.2-007 on page 22, on reviewing vendor contracts: avoid abrupt or arbitrary termination of critical generative AI services, and watch for terms that expand or delay liability. The factors it lists include clear assignment of liability for incidents and for changes to systems over time, "such as fine-tuning, drift, and decay" ([NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)). On December 9, 2026 NIST released the initial public draft of the Super Intelligence Risk Management Framework (SI RMF 2.0, NIST SP 2400-101 ipd), which its cover calls the successor to AI RMF 1.0. The draft doesn't mention AI 600-1, and AI 600-1 hasn't been withdrawn. Comments are due February 8, 2027 ([NIST](https://www.nist.gov/itl/si-risk-management-framework)). The details are in [What is the NIST AI Risk Management Framework (AI RMF)?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/).
 
 **Market direction.** Gartner predicts that by 2028, 40% of organizations deploying AI will use AI observability tools to monitor model performance, and lists model drift among the risks those tools assess ([Gartner, May 12, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-12-gartner-predicts-40-percent-of-organizations-deploying-ai-will-use-ai-observability-to-monitor-model-performance-by-2028)). The release gives no current baseline. Gartner's [Market Guide for AI Evaluation and Observability Platforms](https://www.gartner.com/en/documents/7387730) was published February 2, 2026.
 
@@ -218,49 +223,54 @@ This is for teams with at least one model or agent in production. If you're stil
 ## Common questions
 
 ### What is model drift?
+
 The change, usually a decline, in a model's results after it goes live. It happens because the inputs, the world the model predicts, or the model itself changes while the job stays the same.
 
 ### What causes model drift?
+
 Shifts in incoming data, changes in how inputs relate to outcomes, changes in the base rate of the outcome, provider updates to the model behind an API, edits to prompts or retrieved documents, and model retirement.
 
 ### What is AI drift?
+
 Usually the same thing as model drift, applied to AI systems built on large language models. It covers provider updates, prompt and document changes and retirements as well as data shifts.
 
 ### What is the difference between data drift and concept drift?
+
 Data drift is a shift in the inputs, such as a new customer segment. Concept drift is a shift in how inputs relate to outcomes, such as a pricing change that alters which signals predict a win. You can see data drift without labels; concept drift usually needs real outcomes.
 
 ### Do LLMs drift?
+
 Yes. A 2023 study found GPT-4's accuracy at identifying prime numbers fell from 84% to 51% between its March and June versions. Providers also retire models on a schedule, and your own prompts and documents change.
 
 ### How do you detect model drift?
+
 Compare recent inputs and predictions with a reference window using tests such as PSI, Kolmogorov-Smirnov or Jensen-Shannon distance, and track performance against real outcomes. For LLM systems, re-run a fixed eval set and track approval and escalation rates.
 
 ### What PSI value indicates drift?
+
 By the common rule of thumb, below 0.10 is little change, 0.10 to 0.25 is moderate and above 0.25 is significant. Evidently's default flags drift at 0.1. The bands have no error-rate basis, so tune them.
 
 ### Can you detect drift without labels?
+
 Partly. Input and prediction drift need no labels, and NannyML estimates classification performance from predicted probabilities. Its method assumes no concept drift, though, so confirm with real outcomes when they arrive.
 
 ### How often should you check for model drift?
+
 Monthly for most commercial AI, weekly or daily for high-volume or customer-facing systems, and before every model, prompt or document change.
 
 ### What happens when an AI model is retired?
+
 Calls to it stop working. On the Claude API a request to a retired model returns a 404 error. Anthropic gives at least 60 days' notice, so re-run your eval set on the replacement before the cut-off.
 
 ## Next move
 
-Pick your most-used AI workflow and write down its first 50 eval cases this week, starting from the guide to [what a golden dataset is](/research/what-is-a-golden-dataset/). If you run a scoring model, calculate PSI for its top five inputs against the validation quarter. Anything over 0.25 is worth a conversation.
+Pick your most-used AI workflow and write down its first 50 eval cases this week, starting from the guide to [what a golden dataset is](https://lowob.com/research/what-is-a-golden-dataset/). If you run a scoring model, calculate PSI for its top five inputs against the validation quarter. Anything over 0.25 is worth a conversation.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-01) for a one-hour review of where your models can drift and who owns each alert. Starts with a free one-hour consultation. Or [connect your tools with **lowob** SYNAPSE](/contact/?offer=synapse&source=batchc-bc-01).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-01)
 
-## Related research
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchc-bc-01)
 
-- [What is a golden dataset?](/research/what-is-a-golden-dataset/)
-- [Top 5 LLM observability and evaluation platforms](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [How to migrate off a deprecated AI model](/research/how-to-migrate-off-a-deprecated-ai-model/)
-- [Model retirement playbook](/research/model-retirement-playbook/)
-- [What is model risk management?](/research/what-is-model-risk-management/)
-- [What is the NIST AI Risk Management Framework (AI RMF)?](/research/what-is-the-nist-ai-risk-management-framework/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-01) for a one-hour review of where your models can drift and who owns each alert. Starts with a free one-hour consultation. Or [connect your tools with **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchc-bc-01).
 
 ## Sources
 
@@ -280,6 +290,8 @@ Pick your most-used AI workflow and write down its first 50 eval cases this week
 - [Gartner press release: 40% of organizations deploying AI will use AI observability by 2028 (May 12, 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-05-12-gartner-predicts-40-percent-of-organizations-deploying-ai-will-use-ai-observability-to-monitor-model-performance-by-2028)
 - [Gartner: Market Guide for AI Evaluation and Observability Platforms (February 2, 2026)](https://www.gartner.com/en/documents/7387730)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt and merged with "How to detect model drift," which now redirects here. Claude Sonnet 4.5 moved to the past tense (retired November 30, 2026; still on Amazon Bedrock as deprecated). Added label drift, the inputs-and-results detection method, calibration and proxy signals, and the thresholds-and-actions table, now labeled as example thresholds with an owner column. Sourced the PSI bands to Yurdakul and Naranjo with their error-rate caveat, and added Evidently's 20 methods and dataset drift rule. Replaced two conflicting eval set sizes with one recommendation (50 cases) and the reasoning. Added NannyML's no-concept-drift assumption, the SR 26-2 scope limit, the OCC framework, the UK survey, Gartner's 2028 observability prediction and NIST's December 9 SI RMF 2.0 draft. Removed an 18%-to-60% Gartner figure the merged page cited through a vendor blog, because Gartner's own public material doesn't contain it. Corrected the Chen, Zaharia and Zou citation to v1 July 18, 2023. Labeled the claim that most commercial AI drift comes from provider, context and retirement changes as **lowob**'s view. Rebuilt all three charts.
@@ -287,4 +299,11 @@ Pick your most-used AI workflow and write down its first 50 eval cases this week
 - November 17, 2026: Previous update.
 - September 15, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is a golden dataset?](https://lowob.com/research/what-is-a-golden-dataset/)
+- [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [How to migrate off a deprecated AI model](https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/)
+- [Model retirement playbook](https://lowob.com/research/model-retirement-playbook/)
+- [What is model risk management?](https://lowob.com/research/what-is-model-risk-management/)
+- [What is the NIST AI Risk Management Framework (AI RMF)?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)

@@ -1,15 +1,21 @@
 # How to Measure AI ROI in a Commercial Team
 
 Source: https://lowob.com/research/how-to-measure-ai-roi/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-22 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-22
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Most firms cannot show a return on AI: 56% of CEOs in PwC's 2026 survey report no significant financial benefit. The usual reason is that they measure activity rather than money. In a commercial team, return is measured at the level of decisions: value at stake, realized value against a comparison, and the cost of the people who review the output.
+> Summary: Measure AI ROI in sales and marketing by valuing the decisions AI informs, writing back outcomes against a comparison, and netting off tool and review time.
+
+<section id="answer">
 
 AI return on investment in a commercial team is the money gained from decisions and work the AI informed, minus what it cost to run, including the time people spend reviewing its output. It cannot be read from seats activated or hours saved. It is measured by attaching a value at stake to each decision when it is made, writing back the realized value later against a comparison, and netting off tool cost and review time. That is Gateway 2 in **lowob**'s Build Order.
 
-*Figure: The Build Order, end to end. This piece maps the whole route.*
+</section>
+
+The Build Order, end to end. This piece maps the whole route.
 
 ## What AI ROI means in a commercial team
 
@@ -18,7 +24,7 @@ The arithmetic of return on investment is simple: gain minus cost, divided by co
 So measurement stalls. Teams report what is easy to count, and finance discounts it, because a draft is not revenue.
 
 | Level of measure | Example | What it tells you | Will finance accept it? |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Adoption | Seats active, prompts sent | People are using the tool | No |
 | Time saved | Self-reported hours saved per week | Possible capacity released | Rarely; it is an estimate and the time is not banked |
 | Output | Drafts produced, briefs written | Volume of work | No, unless tied to an outcome |
@@ -39,7 +45,7 @@ If about half of generative AI spending sits in sales and marketing, as the MIT 
 The method is set out in full in [Gateway 2: Put a Dollar Figure on Every Commercial Decision](https://lowob.com/research/gateway-two-a-dollar-figure-on-every-commercial-decision/). In brief, it needs four things.
 
 | Step | What it involves | Who owns it |
-| --- | --- | --- |
+|---|---|---|
 | 1. Record the decision | The commercial decisions the AI informs, with reason, owner and expected outcome | Deal or account owner |
 | 2. Set value at stake | One number when the decision is made, using a definition agreed with finance per decision class | Finance defines, owner fills in |
 | 3. Write back against a comparison | Realized value at the check date, compared with a matched group of similar decisions | Revenue operations |
@@ -56,13 +62,13 @@ Three points make the difference between a number finance accepts and one it ign
 ## Common mistakes
 
 1. **Counting hours saved as money.** Hours saved are only money if they are redeployed to something measured, or if headcount changes.
-2. **Crediting the agent.** The record shows a decision was informed by the AI's preparation, not that the AI caused the outcome. Credit the decision.
+2. **Crediting the agent.** The record shows a decision was informed by the AI's preparation. It can't show the AI caused the outcome. Credit the decision.
 3. **Changing the definition every quarter.** Keep each value-at-stake definition stable for at least two quarters, or comparisons reset.
 4. **Tying pay to it too early.** If individual pay depends on recorded value in the first year, people choose which decisions to record.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Measure decisions, not activity.** Seats and prompts describe adoption, not return.
+- **Measure decisions.** Seats and prompts describe adoption. Return needs decisions and outcomes.
 - **Value at stake first.** Set one number when the decision is made, defined with finance.
 - **Always compare.** Realized value means little without a matched group.
 - **Net off the people.** Review time is part of the cost and often the largest part.
@@ -87,9 +93,13 @@ Expect two quarters of recorded decisions and outcomes before a credible figure.
 
 ## Sources and notes
 
-- [PwC, PwC 2026 Global CEO Survey](https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-global-ceo-survey.html), 19 January 2026. Self-reported survey of 4,454 CEOs in 95 countries and territories.
-- [IBM, IBM Study: CEOs Double Down on AI While Navigating Enterprise Hurdles](https://newsroom.ibm.com/2025-05-06-ibm-study-ceos-double-down-on-ai-while-navigating-enterprise-hurdles), 6 May 2025. Vendor-run survey with Oxford Economics; IBM sells AI services.
-- MIT NANDA, The GenAI Divide: State of AI in Business 2025, as reported by [The Register](https://www.theregister.com/2025/08/18/generative_ai_zero_return_95_percent), 18 August 2025. Small sample; secondary report of the study.
+- [PwC, PwC 2026 Global CEO Survey](https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-global-ceo-survey.html), January 19, 2026. Self-reported survey of 4,454 CEOs in 95 countries and territories.
+- [IBM, IBM Study: CEOs Double Down on AI While Navigating Enterprise Hurdles](https://newsroom.ibm.com/2025-05-06-ibm-study-ceos-double-down-on-ai-while-navigating-enterprise-hurdles), May 6, 2025. Vendor-run survey with Oxford Economics; IBM sells AI services.
+- MIT NANDA, The GenAI Divide: State of AI in Business 2025, as reported by [The Register](https://www.theregister.com/2025/08/18/generative_ai_zero_return_95_percent), August 18, 2025. Small sample; secondary report of the study.
+
+## Changelog
+
+- Aug 22, 2026: First published.
 
 ## Related research
 
@@ -103,4 +113,6 @@ Expect two quarters of recorded decisions and outcomes before a credible figure.
 
 Pick one commercial decision class that your AI tools touch, such as discount exceptions. Agree with finance this week how its value at stake is defined, and start recording it on every new decision.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

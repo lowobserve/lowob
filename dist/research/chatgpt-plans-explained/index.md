@@ -4,10 +4,9 @@ Source: https://lowob.com/research/chatgpt-plans-explained/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: In December 2026 ChatGPT is sold as Free, Go ($8 a month), Plus ($20) and Pro at $100, $200 or $500, with Business seats at $25 or $125 per user and Enterprise by contract. Free and Go may show ads; Plus and above are ad-free. Plus is the first plan with the Work agent on every device and full Codex. The three Pro tiers remove the five-hour limit and differ in an allowance OpenAI does not publish, in Ultrafast speed and in monthly API credit. OpenAI publishes per-five-hour message ranges for Plus only, such as 18 to 150 on GPT-6.3 Astra, and no weekly size for any plan.
+> Summary: Every ChatGPT plan in December 2026: Free, Go at $8, Plus at $20, Pro at $100, $200 and $500, and Business seats. Limits, ads and who should not upgrade.
 
 <section id="answer">
 
@@ -49,14 +48,15 @@ There are four individual plans, one of which comes in three sizes, and two kind
 
 Sources: OpenAI's [pricing page](https://chatgpt.com/pricing), [Codex pricing doc](https://learn.chatgpt.com/docs/pricing) and [Pro tiers article](https://help.openai.com/articles/9793128), read December 13, 2026; the [Business limits article](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) and [Premium seats post](https://openai.com/index/premium-seats-chatgpt-business/), read December 12.
 
-OpenAI sells Pro as one plan with "your choice of 3 usage tiers" and prices it "from"; this page calls the tiers Pro 100, Pro 200 and Pro 500. For how this ladder sits beside the other assistants, see [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
+OpenAI sells Pro as one plan with "your choice of 3 usage tiers" and prices it "from"; this page calls the tiers Pro 100, Pro 200 and Pro 500. For how this ladder sits beside the other assistants, see [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
 
 ## What does each ChatGPT plan cost?
 
 These are US prices before tax. The dollar figures didn't load from chatgpt.com/pricing on either day it was read, so they come from OpenAI's [Codex pricing doc](https://learn.chatgpt.com/docs/pricing) and [Pro tiers article](https://help.openai.com/articles/9793128).
 
-![Dot plot of ChatGPT monthly prices in December 2026 on a log axis: Free $0, Go $8, Plus $20, Pro 100 $100, Pro 200 $200, Pro 500 $500, Business Standard seats $20 annual or $25 monthly, Premium seats $100 annual or $125 monthly.](/assets/research/batch-b/chatgpt-plans-explained-1.svg)
-*Chart: **lowob** RESEARCH. Source: OpenAI Codex pricing doc, Pro tiers help article and Premium seats post, checked Dec 13, 2026*
+![Dot plot of ChatGPT monthly prices in December 2026 on a log axis: Free $0, Go $8, Plus $20, Pro 100 $100, Pro 200 $200, Pro 500 $500, Business Standard seats $20 annual or $25 monthly, Premium seats $100 annual or $125 monthly.](https://lowob.com/assets/research/batch-b/chatgpt-plans-explained-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenAI Codex pricing doc, Pro tiers help article and Premium seats post, checked Dec 13, 2026* [Link to this chart](#figure-1)
 
 The pricing page lists monthly plans for Go, Plus and Business and annual plans for Business and Enterprise only; Pro is monthly only, with no multi-month prepay, and no annual price for Plus or Go was found. OpenAI's [Go launch post](https://openai.com/index/introducing-chatgpt-go) says Go's price is localized in some markets and lists no local prices.
 
@@ -74,7 +74,7 @@ The launch post promised ten times Free's messages, file uploads and image creat
 
 Go's card carries a line that the plan may include ads. Memory is a plain yes, where Free's is "limited". Work, Codex and deep research stay limited, as on Free, and Work runs in the desktop app only. The pricing page read on December 12 also listed longer memory, scheduled tasks and voice with video for Go.
 
-**lowob**'s view: Go fits someone who keeps running out of messages, uploads or images on Free and is fine with ads. It's the wrong plan for anyone paying for the stronger models, the agent or the coding tool, which all start at Plus. See also the [ChatGPT Go review](/cortex/tools/chatgpt-go/).
+**lowob**'s view: Go fits someone who keeps running out of messages, uploads or images on Free and is fine with ads. It's the wrong plan for anyone paying for the stronger models, the agent or the coding tool, which all start at Plus. See also the [ChatGPT Go review](https://lowob.com/cortex/tools/chatgpt-go/).
 
 ## What does Plus add over Free and Go?
 
@@ -97,7 +97,7 @@ The words "limited", "expanded" and "maximum" are the vendor's, and the page put
 
 Context grows with the plan: the pricing page read on December 12 listed about 320 pages of input and 256K tokens in total on Plus, and about 680 pages and 400K on Pro. A token is the unit a model reads and writes in, a piece of a word.
 
-In **lowob**'s reading, Go to Plus is the step that changes what the product is: GPT-6.3 Astra, deep research without the "limited" label, Work on web and mobile, full Codex and no ads, for 2.5 times the price ($20 ÷ $8). The [ChatGPT review](/cortex/tools/chatgpt/) covers the product itself.
+In **lowob**'s reading, Go to Plus is the step that changes what the product is: GPT-6.3 Astra, deep research without the "limited" label, Work on web and mobile, full Codex and no ads, for 2.5 times the price ($20 ÷ $8). The [ChatGPT review](https://lowob.com/cortex/tools/chatgpt/) covers the product itself.
 
 ## How do ChatGPT limits work, and what happens when you hit one?
 
@@ -122,14 +122,15 @@ For Plus and Business Standard seats, OpenAI publishes estimates of local messag
 
 *Table: **lowob** RESEARCH. Source: [OpenAI Codex pricing doc](https://learn.chatgpt.com/docs/pricing), read Dec 13, 2026 (stored copy of Dec 12). Estimated local messages per five hours, Plus and Business Standard.*
 
-![Range bars of OpenAI's estimated messages per five hours on ChatGPT Plus by model, from 5 to 45 on GPT-6 Astra to 350 to 3,000 on GPT-6 Luna, with 18 to 150 on GPT-6.3 Astra. Rows for Free, Go, the Pro tiers and weekly limits are empty.](/assets/research/batch-b/chatgpt-plans-explained-2.svg)
-*Chart: **lowob** RESEARCH. Source: OpenAI Codex pricing doc and Pro tiers help article, read Dec 13, 2026*
+![Range bars of OpenAI's estimated messages per five hours on ChatGPT Plus by model, from 5 to 45 on GPT-6 Astra to 350 to 3,000 on GPT-6 Luna, with 18 to 150 on GPT-6.3 Astra. Rows for Free, Go, the Pro tiers and weekly limits are empty.](https://lowob.com/assets/research/batch-b/chatgpt-plans-explained-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenAI Codex pricing doc and Pro tiers help article, read Dec 13, 2026* [Link to this chart](#figure-2)
 
 The ranges are wide. On GPT-6.3 Astra the top is about eight times the bottom (150 ÷ 18), so the size of each request matters more than the plan label. Image generation draws on the same limits, 3 to 5 times faster on average. Speed modes cost more again: Fast uses the allowance at 2 to 2.5 times the Standard rate, and Ultrafast at 6 to 8 times.
 
 At a limit, active turns can finish. After that you wait for the reset shown in the app or switch model; support can't reset a limit. Plus and Pro users can buy credits without upgrading, Business, Edu and flexible-pricing Enterprise workspaces buy workspace credits, and included usage is used first. Anyone can run extra local Codex chats on an API key.
 
-OpenAI doesn't print a credit price for individuals; the doc says prices "depend on plan or agreement", so the cost of running out can't be looked up before you subscribe. Prepaid credit in general is covered in [AI credits explained](/research/ai-credits-explained/).
+OpenAI doesn't print a credit price for individuals; the doc says prices "depend on plan or agreement", so the cost of running out can't be looked up before you subscribe. Prepaid credit in general is covered in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 ## What is reported about a December merge of ChatGPT and Codex limits?
 
@@ -156,10 +157,11 @@ Allowance size, speed and API credit. None has a five-hour limit, and OpenAI giv
 
 What all three share: the Pro models, Extra High reasoning, maximum deep research and memory, unlimited faster image creation, and unlimited voice. The monthly API credit equals the plan price and, per the API credits article, doesn't cover Codex through an API key or raise ChatGPT limits. Ultrafast draws on the allowance at 6 to 8 times the Standard rate, and the Pro tiers article says buying credits doesn't add it to Pro 100.
 
-Press reports are the only source for a multiple. [TechCrunch](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/) reported the $100 tier in April 2026 at 5x Plus's Codex usage, with the $200 tier at 20x. [The New Stack](https://thenewstack.io/openai-halves-200-plan/) reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI cancelled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. Press also put Pro 200's Pro-model cap at 200 messages a week; OpenAI's page prints no number.
+Press reports are the only source for a multiple. [TechCrunch](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/) reported the $100 tier in April 2026 at 5x Plus's Codex usage, with the $200 tier at 20x. [The New Stack](https://thenewstack.io/openai-halves-200-plan/) reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI canceled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. Press also put Pro 200's Pro-model cap at 200 messages a week; OpenAI's page prints no number.
 
-![Bar chart of the price multiple between neighboring ChatGPT plans in December 2026: Go to Plus 2.5x, Plus to Pro 100 5.0x, Pro 100 to Pro 200 2.0x, Pro 200 to Pro 500 2.5x. The step from Plus to Pro 100 is the largest.](/assets/research/batch-b/chatgpt-plans-explained-3.svg)
-*Chart: **lowob** RESEARCH. Source: OpenAI Codex pricing doc and Pro tiers help article, checked Dec 13, 2026; **lowob** arithmetic*
+![Bar chart of the price multiple between neighboring ChatGPT plans in December 2026: Go to Plus 2.5x, Plus to Pro 100 5.0x, Pro 100 to Pro 200 2.0x, Pro 200 to Pro 500 2.5x. The step from Plus to Pro 100 is the largest.](https://lowob.com/assets/research/batch-b/chatgpt-plans-explained-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenAI Codex pricing doc and Pro tiers help article, checked Dec 13, 2026; **lowob** arithmetic* [Link to this chart](#figure-3)
 
 The price steps are the only ratios on firm ground, and the largest is the 5x from Plus to Pro 100 ($100 ÷ $20).
 
@@ -174,9 +176,9 @@ A second test puts a floor under each plan: divide the monthly fee by OpenAI's p
 
 *Table: **lowob** RESEARCH, illustrative arithmetic. Books = tokens × 0.75 words ÷ 90,000.*
 
-A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the allowance; [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/) sets it beside outside measurements.
+A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the allowance; [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/) sets it beside outside measurements.
 
-Switching between tiers happens under Settings > My Plan, or in the Apple or Google store if you bought there. On a move from Pro 200 to Pro 100 the same weekly window continues, and usage already counted is measured against the smaller allowance. The article doesn't describe proration or exact effective dates. Cancelling keeps access to the end of the paid period and can be undone before then.
+Switching between tiers happens under Settings > My Plan, or in the Apple or Google store if you bought there. On a move from Pro 200 to Pro 100 the same weekly window continues, and usage already counted is measured against the smaller allowance. The article doesn't describe proration or exact effective dates. Canceling keeps access to the end of the paid period and can be undone before then.
 
 **lowob**'s view: Pro 100 fits someone whose work on Plus keeps stopping at the five-hour limit, the one difference from Plus that OpenAI states plainly. Pro 200 and Pro 500 are harder to justify on paper, since the page gives "more" and "highest" and no figure. Pro 500's one stated extra, Ultrafast on GPT-6 Astra and GPT-6.1 Sol, empties the allowance 6 to 8 times faster.
 
@@ -188,7 +190,7 @@ The article says a US test began February 9, 2026 and is rolling out to select r
 
 The current chat is always used for ad context; with personalization on, past chats and memory can be used too, and advertisers get aggregate data only. OpenAI's [Health article](https://help-lb.openai.com/en/articles/20001036-health-in-chatgpt) says health conversations and connected health data aren't used for ads.
 
-On the pricing page copy read December 13, only the Go card carried a "may include ads" line, so the ads article is the source for Free. For the advertiser's side of this, see the [ChatGPT ads guide](/research/chatgpt-ads-guide/).
+On the pricing page copy read December 13, only the Go card carried a "may include ads" line, so the ads article is the source for Free. For the advertiser's side of this, see the [ChatGPT ads guide](https://lowob.com/research/chatgpt-ads-guide/).
 
 ## How do Business and Enterprise seats differ from Plus?
 
@@ -215,7 +217,7 @@ Seat limits are per seat; the pooled part is purchased credit. The workspace own
 
 December's limits are a poor basis for sizing a team: Business seats get Fast mode at the Standard rate through December 31, 2026, and workspaces created between November 23 and December 7 get double weekly usage through the same date.
 
-**lowob**'s view: a Standard seat is Plus with a workspace around it, bought for the data default and SSO, and a poor fit for people who want the Pro models, at 15 messages a month. A side-by-side with a rival team plan is in [ChatGPT Business vs Claude Team](/research/chatgpt-business-vs-claude-team/).
+**lowob**'s view: a Standard seat is Plus with a workspace around it, bought for the data default and SSO, and a poor fit for people who want the Pro models, at 15 messages a month. A side-by-side with a rival team plan is in [ChatGPT Business vs Claude Team](https://lowob.com/research/chatgpt-business-vs-claude-team/).
 
 ## Which plans include agents, coding tools and health features?
 
@@ -223,7 +225,7 @@ Every individual plan has some access to the agent and the coding tool. Free and
 
 The Codex pricing doc says other agentic features join the Work and Codex allowance as their pricing takes effect, with ChatGPT for Excel on Plus and Pro the current example. Sites, ChatGPT's hosting feature, is on a dated schedule in the same doc: hosting is free through January 31, 2027, a usage display arrives January 1, 2027, and charges above the allowance begin February 1, 2027 for Plus, Pro and Business.
 
-**Health in ChatGPT** is on Free, Go, Plus and Pro, in the US only, on web and iOS, in a gradual rollout. The [Health article](https://help-lb.openai.com/en/articles/20001036-health-in-chatgpt) says it connects to Apple Health, supported US medical-record portals, One Medical and Function Health. Health content is kept out of foundation-model training and out of ads, whatever your training setting. The article says Health is not HIPAA-eligible and comes with no business associate agreement, states no plan-specific Health limits and doesn't mention Business or Enterprise. OpenAI describes the feature as support for medical care and no substitute for it; this page gives no health advice, and the [ChatGPT Health review](/cortex/tools/chatgpt-health/) has more.
+**Health in ChatGPT** is on Free, Go, Plus and Pro, in the US only, on web and iOS, in a gradual rollout. The [Health article](https://help-lb.openai.com/en/articles/20001036-health-in-chatgpt) says it connects to Apple Health, supported US medical-record portals, One Medical and Function Health. Health content is kept out of foundation-model training and out of ads, whatever your training setting. The article says Health is not HIPAA-eligible and comes with no business associate agreement, states no plan-specific Health limits and doesn't mention Business or Enterprise. OpenAI describes the feature as support for medical care and no substitute for it; this page gives no health advice, and the [ChatGPT Health review](https://lowob.com/cortex/tools/chatgpt-health/) has more.
 
 ## How often do ChatGPT plans change?
 
@@ -238,7 +240,7 @@ Often enough that a plan choice should be re-checked on the day you buy. The rec
 | August 10, 2026 | Business Premium seats announced | OpenAI post |
 | August 25, 2026 | Five-hour limit restored for Plus | Press: TechRepublic |
 | September 29, 2026 | Pro 500 launched; cut to Pro 200 announced for October 30 | Press: The New Stack, [Digital Trends](https://digitaltrends.com/computing/openai-wants-500-a-month-for-chatgpt) |
-| October 29, 2026 | Pro 200 cut cancelled; Pro 100 and Pro 500 allowances doubled | OpenAI Pro tiers article |
+| October 29, 2026 | Pro 200 cut canceled; Pro 100 and Pro 500 allowances doubled | OpenAI Pro tiers article |
 | December 2026 | Shared ChatGPT and Codex allowance due; not confirmed live | Press only |
 | December 31, 2026 | Business Fast-at-Standard promotion ends | OpenAI Codex pricing doc |
 | February 1, 2027 | Sites charges begin | OpenAI Codex pricing doc |
@@ -267,7 +269,7 @@ Who should not upgrade:
 - A Pro 100 user moving on the strength of "more usage". Watch the weekly meter for a month first.
 - A solo user who wants privacy and nothing else. The training opt-out exists on consumer plans.
 
-## What we'd do
+## What **lowob** would do
 
 1. Start on Plus if you want the tools, or Go if you only want more chat. Both are monthly.
 2. In the first week, open the usage view at the same time each day and note what you did and what the meter showed.
@@ -280,54 +282,56 @@ Who should not upgrade:
 ## Common questions
 
 ### What ChatGPT plans are there?
+
 Free, Go ($8), Plus ($20) and Pro at $100, $200 or $500 a month for individuals. Teams buy Business seats at $25 (Standard) or $125 (Premium) per user monthly, and Enterprise and Edu are sold by contract.
 
 ### ChatGPT Go vs Plus: what's the difference?
+
 Go is $8, may show ads, and adds memory, more messages with tools and more uploads over Free. Plus is $20, ad-free, and adds GPT-6.3 Astra and GPT-6.2 Sol, Work on web and mobile, full Codex and deep research without the "limited" label.
 
 ### What is the difference between ChatGPT Pro 100, Pro 200 and Pro 500?
+
 Mainly the size of the Work and Codex allowance, which OpenAI doesn't publish. None has a five-hour limit. Ultrafast speed is absent on Pro 100, limited to GPT-6.2 Sol in Codex on Pro 200, and included for GPT-6 Astra and GPT-6.1 Sol on Pro 500. The monthly API credit is $100, $200 or $500.
 
 ### Is ChatGPT Pro unlimited?
+
 Only everyday chat, within abuse guardrails. Work and Codex have a weekly allowance of unpublished size, and Pro models are capped separately.
 
 ### How many messages do you get with ChatGPT Plus?
+
 Everyday chat limits are not numbered. For Work and Codex, OpenAI estimates 18 to 150 messages per five hours on GPT-6.3 Astra and 350 to 3,000 on GPT-6 Luna, and says these are not guarantees.
 
 ### Does ChatGPT Plus have ads?
+
 No. OpenAI's ads article, read December 12, 2026, lists Plus, Pro, Business, Enterprise and Edu as ad-free. Free and Go may show ads.
 
 ### Is there an annual ChatGPT Plus plan or a student discount?
+
 No annual price is listed for Plus, Go or Pro; annual billing exists for Business and Enterprise. A US student offer of four free monthly periods of Plus closed to new claims on October 31, 2026, and no standing student price was found.
 
 ### What happens when you hit a ChatGPT limit?
+
 The current turn can finish. After that you wait for the reset shown in the app, switch model, or buy credits. Plus and Pro users can buy credits without upgrading, and OpenAI doesn't print the price.
 
 ### Does ChatGPT train on my chats?
+
 On consumer plans, yes, unless you opt out. Business, Enterprise, Edu and API content isn't used for training by default. Health content is kept out of foundation-model training regardless of the setting.
 
 ### Are ChatGPT and Codex limits being merged?
+
 Press reports say so. The New Stack and TechRepublic reported in November 2026 that Plus, Pro and Business would move to one shared token allowance starting in December. OpenAI's pages read on December 13 didn't confirm it, and no size has been disclosed.
 
 ## Next move
 
 Open the usage view in ChatGPT today and note where the meter stands. Do it again in seven days. If you never came near a limit, you're on a big enough plan, and possibly too big a one.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-n02) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-n02) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-n02)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-n02).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n02)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n02) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n02) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
-- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/)
-- [ChatGPT Business vs Claude Team](/research/chatgpt-business-vs-claude-team/)
-- [ChatGPT ads guide](/research/chatgpt-ads-guide/)
-- [AI credits explained: what one costs, how they burn, and how to budget](/research/ai-credits-explained/)
-- [Claude plans explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)](/research/claude-plans-explained/)
-- [Grok plans explained: what replaced SuperGrok (December 2026)](/research/grok-plans-explained/)
-- [Muse vs Muse Code vs Meta One: which plan is which? (December 2026)](/research/muse-vs-muse-code-vs-meta-one/)
-- **lowob** CORTEX reviews: [ChatGPT](/cortex/tools/chatgpt/), [ChatGPT Go](/cortex/tools/chatgpt-go/), [ChatGPT Health](/cortex/tools/chatgpt-health/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-n02).
 
 ## Sources
 
@@ -347,8 +351,20 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [OpenAI: API pricing](https://developers.openai.com/api/docs/pricing) (read Dec 12, 2026)
 - Press, attributed in the text: [The New Stack on shared ChatGPT and Codex limits (Nov 2, 2026)](https://thenewstack.io/openai-chatgpt-codex-shared-limits/), [TechRepublic on shared usage limits (Nov 27, 2026)](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/), [TechCrunch on the $100 Pro tier (Apr 9, 2026)](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/), [The New Stack on Pro 500 (Sep 29, 2026)](https://thenewstack.io/openai-halves-200-plan/), [Digital Trends on Pro 500 (Sep 29, 2026)](https://digitaltrends.com/computing/openai-wants-500-a-month-for-chatgpt), [TechRepublic on the Plus five-hour limit (Aug 26, 2026)](https://www.techrepublic.com/article/news-openai-five-hour-codex-limit-chatgpt-plus/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published. Prices and limits checked December 13, 2026; ads, Business limits and API credit facts carried from pages read December 12.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
+- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/)
+- [ChatGPT Business vs Claude Team](https://lowob.com/research/chatgpt-business-vs-claude-team/)
+- [ChatGPT ads guide](https://lowob.com/research/chatgpt-ads-guide/)
+- [AI credits explained: what one costs, how they burn, and how to budget](https://lowob.com/research/ai-credits-explained/)
+- [Claude plans explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)](https://lowob.com/research/claude-plans-explained/)
+- [Grok plans explained: what replaced SuperGrok (December 2026)](https://lowob.com/research/grok-plans-explained/)
+- [Muse vs Muse Code vs Meta One: which plan is which? (December 2026)](https://lowob.com/research/muse-vs-muse-code-vs-meta-one/)
+- **lowob** CORTEX reviews: [ChatGPT](https://lowob.com/cortex/tools/chatgpt/), [ChatGPT Go](https://lowob.com/cortex/tools/chatgpt-go/), [ChatGPT Health](https://lowob.com/cortex/tools/chatgpt-health/)

@@ -1,16 +1,21 @@
 # What Is a Model Card?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-a-model-card/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-17 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-17
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A model card is a short document published with an AI model that sets out what it is for, how it was evaluated, where it performs poorly and what it was trained on. The format comes from a 2019 paper by Mitchell and colleagues and is now standard on model hubs. It describes the model, not the use a buyer puts it to.
+> Summary: A model card is a short document describing an AI model's intended use, performance, limits and training data. What it covers, and how a buyer should read one.
 
-A model card is a short document that accompanies an AI model and reports what it is intended for, how it was evaluated, how it performs across different groups and conditions, what data it was trained on, and its known limits. The idea was proposed by Margaret Mitchell and colleagues in 2019 and is now the default format on model hubs. For a business buyer it is the first thing to read about a model, and the last word on nothing: it describes the model, not your use of it.
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
 
+<section id="answer">
+
+A model card is a short document that accompanies an AI model and reports what it is intended for, how it was evaluated, how it performs across different groups and conditions, what data it was trained on, and its known limits. The idea was proposed by Margaret Mitchell and colleagues in 2019 and is now the default format on model hubs. For a business buyer it is the first thing to read about a model, and the last word on nothing: it describes the model and says nothing about your use of it.
+
+</section>
 
 ## What a model card means
 
@@ -19,7 +24,7 @@ The original paper made a simple argument. Trained models were being released wi
 The nine sections the paper proposed are still the core.
 
 | Section (Mitchell et al., 2019) | What it records |
-| --- | --- |
+|---|---|
 | Model details | Developer, version, type, training approach, license, contact |
 | Intended use | Primary uses and users, and uses out of scope |
 | Factors | Groups, instruments and conditions that may affect performance |
@@ -43,7 +48,7 @@ Some model providers also publish longer "system cards" for their largest models
 A 20-to-500-person firm rarely chooses a model directly. It chooses a tool that uses one. The model card still matters, because the tool inherits the model's limits.
 
 | Look for | Why it matters | Warning sign |
-| --- | --- | --- |
+|---|---|---|
 | Out-of-scope uses | Your use may be listed as unsuitable | Your use case appears on the list |
 | Evaluation data | Results on unlike data say little about yours | Only public benchmarks, none near your domain |
 | Disaggregated results | Averages hide weak groups or languages | One headline number |
@@ -51,19 +56,19 @@ A 20-to-500-person firm rarely chooses a model directly. It chooses a tool that 
 | Version and date | Cards describe one version | Card older than the model you are calling |
 | License | Governs commercial use, especially for [open-weight models](https://lowob.com/research/what-is-an-open-weight-model/) | License differs from the vendor's claim |
 
-Two limits apply to every card. It is written by the developer, so it is a disclosure, not an audit. And it says nothing about your prompts, your data or your process. Testing that is your job; see [What are AI evals?](https://lowob.com/research/what-are-ai-evals/).
+Two limits apply to every card. It is written by the developer, so it is a disclosure. Nobody independent audited it. And it says nothing about your prompts, your data or your process. Testing that is your job; see [What are AI evals?](https://lowob.com/research/what-are-ai-evals/).
 
-US banks have a separate documentation regime. SR 26-2, issued by the Federal Reserve, OCC and FDIC on 17 April 2026, replaced SR 11-7 as model risk guidance; see [What is model risk management?](https://lowob.com/research/what-is-model-risk-management/) for its scope.
+US banks have a separate documentation regime. SR 26-2, issued by the Federal Reserve, OCC and FDIC on April 17, 2026, replaced SR 11-7 as model risk guidance; see [What is model risk management?](https://lowob.com/research/what-is-model-risk-management/) for its scope.
 
 ## The **lowob** view
 
 A model card describes the model. A firm also needs a record of each use: which tool, which model and version, what it is allowed to do, at what autonomy level, who approves its output and what outcome is expected. **lowob** keeps that as a line in the AI inventory, linked to the vendor's card. When the card changes because the model changed, the use line is where the firm decides whether its own approval still holds.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Read the out-of-scope section first.** It is the quickest way to rule a model out.
 - **Distrust single numbers.** Useful cards report results by group and condition.
-- **It is a disclosure, not an audit.** The developer wrote it; test your own use.
+- **It is a disclosure. Nobody independent audited it.** The developer wrote it; test your own use.
 - **Track the version.** A card describes one model version, and vendors change models.
 
 ## Common questions
@@ -86,22 +91,29 @@ Not by that name. Annex XII requires general-purpose AI model providers to give 
 
 ## Sources and notes
 
-- [Mitchell et al., Model Cards for Model Reporting, arXiv:1810.03993](https://arxiv.org/abs/1810.03993v2), revised 14 January 2019. Peer-reviewed conference paper, FAT\* 2019; the origin of the format.
+- [Mitchell et al., Model Cards for Model Reporting, arXiv:1810.03993](https://arxiv.org/abs/1810.03993v2), revised January 14, 2019. Peer-reviewed conference paper, FAT\* 2019; the origin of the format.
 - [Hugging Face, Annotated model card template](https://huggingface.co/docs/hub/en/model-card-annotated), accessed November 2026. Platform documentation from a model hub vendor.
 - [European Commission AI Act Service Desk, Annex XII](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-12), accessed November 2026. Primary legal text on information owed to downstream providers.
-- [OWASP CycloneDX, Authoritative Guide to AI/ML-BOM](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-AI-ML-BOM-en.pdf), First Edition Revision 1, 10 June 2026. Open standard guidance; covers model cards inside an ML-BOM.
-- [Federal Reserve, SR 26-2: Revised guidance on model risk management](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm), 17 April 2026. Primary supervisory letter; applies to US banking organisations.
+- [OWASP CycloneDX, Authoritative Guide to AI/ML-BOM](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-AI-ML-BOM-en.pdf), First Edition Revision 1, June 10, 2026. Open standard guidance; covers model cards inside an ML-BOM.
+- [Federal Reserve, SR 26-2: Revised guidance on model risk management](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm), April 17, 2026. Primary supervisory letter; applies to US banking organizations.
+
+## Changelog
+
+- Oct 17, 2026: First published.
 
 ## Related research
 
 - [What Is an AI Bill of Materials?](https://lowob.com/research/what-is-an-ai-bill-of-materials/)
 - [What Are AI Evals?](https://lowob.com/research/what-are-ai-evals/)
 - [What Is an Open-Weight Model?](https://lowob.com/research/what-is-an-open-weight-model/)
-- [The Model Is Not the Product](https://lowob.com/research/the-model-is-not-the-product/)
+- [Sell the Finished Job](https://lowob.com/research/the-model-is-not-the-product/)
 - [What Is an AI Center of Excellence?](https://lowob.com/research/what-is-an-ai-center-of-excellence/)
+- [NVIDIA Buying Hugging Face: What Happens to Open Models, the Hub and Its Users](https://lowob.com/research/nvidia-hugging-face-acquisition/)
 
 ## Next move
 
 For your two most-used AI tools, ask the vendor which model and version each feature calls, and find that model's card. Note any out-of-scope use that matches yours on your AI inventory.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

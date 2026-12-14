@@ -59,8 +59,14 @@
   const markets = new Map(marketButtons.filter(b => b.dataset.libraryMarket)
     .map(b => [token(b.dataset.libraryMarket), b.dataset.libraryMarket]));
   if (markets.has("crypto")) markets.set("web3", markets.get("crypto"));
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
-  function readHash() {
+  function scrollToLibrary(smooth) {
+    const target = root.querySelector("#all") || root;
+    target.scrollIntoView({ block: "start", behavior: smooth && !reduceMotion.matches ? "smooth" : "auto" });
+  }
+
+  function readHash(event) {
     const hash = location.hash.slice(1).toLowerCase();
     if (hash === "all" || hash === "featured" || !hash) {
       view = hash === "all" || !canShowFeatured ? "all" : "featured";
@@ -76,6 +82,7 @@
     if (topic) topic.value = "";
     limit = pageSize;
     render();
+    if (commercialFunction || market) scrollToLibrary(Boolean(event));
   }
 
   function writeHash() {

@@ -4,10 +4,9 @@ Source: https://lowob.com/research/newsletter-sponsorship-rates/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Distribution
 
-> Summary: Most newsletter sponsorships are sold as a flat fee per send, set from a price per 1,000 subscribers. Paved tells new newsletters to charge 2.5% to 5% of their subscriber count per placement ($250 to $500 at 10,000 subscribers), and its listed primary placements run from $135 at Hacker News Digest to $6,000 at Fast Company. Snopes publishes $10,000 per send at about 1 million subscribers. PPC Land reports Paved marketplace averages of $1.22 to $18.47 per 1,000 subscribers by category. Secondary slots sell for about 50% to 65% of the primary price and classifieds for 25% to 35%. The beehiiv Ad Network starts campaigns at $15,000; Paved states no minimum. Read December 13, 2026.
+> Summary: Paved lists newsletter placements from $135 to $6,000; Snopes charges $10,000 a send. How CPMs and flat fees work, tier ratios, network minimums, how to test.
 
 <section id="answer">
 
@@ -17,7 +16,7 @@ Function: Distribution
 
 **IN SHORT:** A newsletter rate is the price of one slot in one issue. Before you compare two prices, find out what each is per (subscriber, open, click or engaged subscriber), which slot it buys, and what the minimum is. Paved's guidance puts a secondary slot at 50% to 65% of the primary price and a classified at 25% to 35%. Testing three small newsletters can cost a few hundred dollars each. The beehiiv Ad Network starts campaigns at $15,000.
 
-This page is the rate card companion to [newsletter benchmarks for 2027](/research/newsletter-benchmarks-2026/), which covers open, click and paid conversion rates and carries the same Paved category figures used here. For how a newsletter placement compares with an event or a podcast as a channel, start with [event, newsletter and podcast sponsorships explained](/research/sponsorships-events-newsletters-podcasts/). The networks themselves are compared in the [newsletter ad network directory](/reach/directory/newsletter-advertising/).
+This page is the rate card companion to [newsletter benchmarks for 2027](https://lowob.com/research/newsletter-benchmarks-2026/), which covers open, click and paid conversion rates and carries the same Paved category figures used here. For how a newsletter placement compares with an event or a podcast as a channel, start with [event, newsletter and podcast sponsorships explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/). The networks themselves are compared in the [newsletter ad network directory](https://lowob.com/reach/directory/newsletter-advertising/).
 
 ## Key facts
 
@@ -41,14 +40,15 @@ Mostly as a flat fee per send, on the rate cards read here, even when the seller
 - **CPM per open, or CPC per click.** The beehiiv Ad Network pays its publishers on CPM, counted per 1,000 unique opens, or on CPC (cost per click), counted per "payable click", with the model set offer by offer ([beehiiv Ad Network FAQ](https://www.beehiiv.com/support/article/17507491038231-Ad-Network-FAQ), updated Dec 3, 2026). Paved's help page says most traditional email sponsorships land between $1 and $5 per click ([Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising)).
 - **CPA per engaged subscriber.** SparkLoop's partner programs charge an advertiser per engaged subscriber gained, a cost per acquisition (CPA). That buys new subscribers for your own newsletter, so it's a growth purchase rather than a sponsorship. SparkLoop's help page uses a $3 example and a $5 worked case: 100 engaged subscribers for $500 ([SparkLoop](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa)).
 
-A flat fee puts the delivery risk on you as the buyer. If the issue underperforms, you've still paid. Per-click pricing moves that risk to the publisher. For the general difference between these units, see [CPM, CPC, CPA, CPL and ROAS explained](/research/cpm-cpc-cpa-cpl-roas-explained/).
+A flat fee puts the delivery risk on you as the buyer. If the issue underperforms, you've still paid. Per-click pricing moves that risk to the publisher. For the general difference between these units, see [CPM, CPC, CPA, CPL and ROAS explained](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/).
 
 ## What do newsletters charge per 1,000 subscribers, by category?
 
-PPC Land reports that Paved's marketplace averaged $1.22 per 1,000 subscribers for lifestyle newsletters and $18.47 for human resources newsletters, across 12 months of live data to August 2026. Paved included only categories with at least 20 completed campaigns. Paved's full report sits behind a form, so these figures come from [PPC Land's write-up](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/) of August 30, 2026, which says Paved restated them in its own newsletter on August 27. They match the figures on the [benchmarks page](/research/newsletter-benchmarks-2026/#what-do-sponsors-pay-per-1-000-subscribers).
+PPC Land reports that Paved's marketplace averaged $1.22 per 1,000 subscribers for lifestyle newsletters and $18.47 for human resources newsletters, across 12 months of live data to August 2026. Paved included only categories with at least 20 completed campaigns. Paved's full report sits behind a form, so these figures come from [PPC Land's write-up](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/) of August 30, 2026, which says Paved restated them in its own newsletter on August 27. They match the figures on the [benchmarks page](https://lowob.com/research/newsletter-benchmarks-2026/#what-do-sponsors-pay-per-1-000-subscribers).
 
-![Paved price per 1,000 subscribers by category, as PPC Land reported. Bar chart of 15 category averages over 12 months to August 2026, from Human Resources at $18.47 to Lifestyle at $1.22, from Paved data reported by PPC Land.](/assets/research/batch-d/newsletter-sponsorship-rates-1.svg)
-*Chart: **lowob** RESEARCH. Source: Paved marketplace data via PPC Land, Aug 30, 2026 (read Dec 13, 2026)*
+![Paved price per 1,000 subscribers by category, as PPC Land reported. Bar chart of 15 category averages over 12 months to August 2026, from Human Resources at $18.47 to Lifestyle at $1.22, from Paved data reported by PPC Land.](https://lowob.com/assets/research/batch-d/newsletter-sponsorship-rates-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Paved marketplace data via PPC Land, Aug 30, 2026 (read Dec 13, 2026)* [Link to this chart](#figure-1)
 
 | Category | Price per 1,000 subscribers | Average list size |
 |---|---|---|
@@ -76,8 +76,9 @@ These are averages of what booked. They tell you where a category's market clear
 
 Paved's help page gives seven primary sponsorship listings from $135 to $6,000, and Snopes publishes $10,000 per send. Those are the only named per-placement prices found for this page. Paved says the average sponsorship is "around $5K", with independent newsletters' spots starting from about $100 ([Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising)).
 
-![Snopes's $10,000 per send is the top of eight published prices. Bar chart of one placement's price read December 13, 2026: Snopes $10,000, Fast Company $6,000, MoneyWeek $2,429, Internet is Beautiful $900, down to Hacker News Digest at $135.](/assets/research/batch-d/newsletter-sponsorship-rates-2.svg)
-*Chart: **lowob** RESEARCH. Source: Snopes partner rate card; Paved help center, read Dec 13, 2026*
+![Snopes's $10,000 per send is the top of eight published prices. Bar chart of one placement's price read December 13, 2026: Snopes $10,000, Fast Company $6,000, MoneyWeek $2,429, Internet is Beautiful $900, down to Hacker News Digest at $135.](https://lowob.com/assets/research/batch-d/newsletter-sponsorship-rates-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Snopes partner rate card; Paved help center, read Dec 13, 2026* [Link to this chart](#figure-2)
 
 Paved also lists an estimated cost per click for each of its examples. Dividing the price by those click prices gives the clicks Paved's estimate implies. That division is **lowob** arithmetic, and it inherits whatever assumptions sit behind Paved's estimates.
 
@@ -95,7 +96,7 @@ Read the table this way. Internet is Beautiful's $900 slot is estimated to deliv
 
 Snopes publishes the most complete public rate card found for this page. It charges $10,000 per send from 1.0M to 1.09M subscribers (it reports 1,009,433 as of September 29, 2026), which works out to $9.91 per 1,000 subscribers. Lists of 1.1M and up start at $11,000, plus $1,000 for each extra 100,000 subscribers. At the May 2026 tier the price was $5,000 per send ([Snopes](https://partners.snopes.com/rate-card-brief.html)).
 
-Several large sellers don't publish prices. TLDR builds custom proposals ([TLDR](https://advertise.tldr.tech/)). Dupple keeps rates in a gated media kit ([Dupple](https://dupple.com/advertise/newsletter-advertising-rates)). Poynter gives prices on request ([Poynter](https://www.poynter.org/advertise/)). No per-placement price was found for Morning Brew or 1440 either. If you need a list of B2B, AI and crypto titles to ask, the [top 100 B2B newsletters and podcasts for 2027](/research/top-100-b2b-newsletters-podcasts-2027/), grouped by topic, is a place to start.
+Several large sellers don't publish prices. TLDR builds custom proposals ([TLDR](https://advertise.tldr.tech/)). Dupple keeps rates in a gated media kit ([Dupple](https://dupple.com/advertise/newsletter-advertising-rates)). Poynter gives prices on request ([Poynter](https://www.poynter.org/advertise/)). No per-placement price was found for Morning Brew or 1440 either. If you need a list of B2B, AI and crypto titles to ask, the [top 100 B2B newsletters and podcasts for 2027](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/), grouped by topic, is a place to start.
 
 ## How do primary, secondary and classified placements differ in price?
 
@@ -112,15 +113,16 @@ TLDR publishes what each slot contains, though no prices. Its Primary placement 
 
 Here are Paved's ratios applied to one list.
 
-**Worked example (illustrative).** A 25,000-subscriber marketing newsletter at Paved's reported marketing average of $13.88 per 1,000 subscribers prices its primary slot at 25 × $13.88 = $347. That is the same figure the [benchmarks page](/research/newsletter-benchmarks-2026/) uses.
+**Worked example (illustrative).** A 25,000-subscriber marketing newsletter at Paved's reported marketing average of $13.88 per 1,000 subscribers prices its primary slot at 25 × $13.88 = $347. That is the same figure the [benchmarks page](https://lowob.com/research/newsletter-benchmarks-2026/) uses.
 
 - Secondary at 50% to 65%: $347 × 0.50 = $174 (rounded) and $347 × 0.65 = $226.
 - Classified at 25% to 35%: $347 × 0.25 = $87 and $347 × 0.35 = $121.
 - Dedicated send at 2 to 5 times: $347 × 2 = $694 and $347 × 5 = $1,735.
 - Paved's starter rule on the same list: 2.5% × 25,000 = $625 and 5% × 25,000 = $1,250.
 
-![Illustrative: Paved's tier ratios applied to a 25,000-subscriber list. Range chart for an invented marketing list: classified $87 to $121, secondary $174 to $226, primary $347, starter rule $625 to $1,250, dedicated send $694 to $1,735.](/assets/research/batch-d/newsletter-sponsorship-rates-3.svg)
-*Chart: **lowob** RESEARCH. Source: Paved blog (Jul 29, 2026) and Paved data via PPC Land (Aug 30, 2026); **lowob** worked example*
+![Illustrative: Paved's tier ratios applied to a 25,000-subscriber list. Range chart for an invented marketing list: classified $87 to $121, secondary $174 to $226, primary $347, starter rule $625 to $1,250, dedicated send $694 to $1,735.](https://lowob.com/assets/research/batch-d/newsletter-sponsorship-rates-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Paved blog (Jul 29, 2026) and Paved data via PPC Land (Aug 30, 2026); **lowob** worked example* [Link to this chart](#figure-3)
 
 The two primary prices disagree, and both come from Paved. The starter rule asks 1.8 to 3.6 times the category average ($625 ÷ $347 and $1,250 ÷ $347). The category average is what advertisers actually paid across many marketing lists, large and small. The starter rule is advice on where a publisher should open. Expect to be quoted the second and to settle somewhere toward the first, unless the audience is unusually senior.
 
@@ -140,7 +142,7 @@ Networks differ most on the minimum and on who does the buying.
 
 Sources, all checked December 13, 2026: [beehiiv](https://www.beehiiv.com/i-want-to/advertise) (stored copy of October 26), [beehiiv Ad Network FAQ](https://www.beehiiv.com/support/article/17507491038231-Ad-Network-FAQ), [Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising), [SparkLoop](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa), [Dupple](https://dupple.com/advertise/newsletter-advertising-rates), [Poynter](https://www.poynter.org/advertise/) (stored copy of December 3).
 
-beehiiv says its network reaches "100M+ readers" across "thousands of vetted newsletters", with monthly readers by vertical of 15M+ in business, 12M+ in technology, 10M+ in finance, 8M+ in AI, 6M+ in marketing and 5M+ in health. It doesn't say on that page whether advertisers buy on CPM, CPC or a flat fee beyond "flexible pricing models". On the publisher side, beehiiv pays on the 20th for the prior month, reports results 96 hours after a send, and requires a paid beehiiv plan and Stripe Express. Publishers weighing the platform itself can read the [beehiiv review](/synapse/tools/beehiiv/).
+beehiiv says its network reaches "100M+ readers" across "thousands of vetted newsletters", with monthly readers by vertical of 15M+ in business, 12M+ in technology, 10M+ in finance, 8M+ in AI, 6M+ in marketing and 5M+ in health. It doesn't say on that page whether advertisers buy on CPM, CPC or a flat fee beyond "flexible pricing models". On the publisher side, beehiiv pays on the 20th for the prior month, reports results 96 hours after a send, and requires a paid beehiiv plan and Stripe Express. Publishers weighing the platform itself can read the [beehiiv review](https://lowob.com/synapse/tools/beehiiv/).
 
 Paved says it adds no markup for advertisers and charges its commission to the publisher. You pay when a placement is booked and scheduled. SparkLoop doesn't state its own fee on the page read.
 
@@ -158,7 +160,7 @@ Because only part of a list opens, the same placement always shows a lower CPM p
 
 As an illustration, take Paved's reported marketing average of $13.88 per 1,000 subscribers and a list that reports a 48% open rate, the figure TLDR publishes for TLDR Tech. The price per 1,000 opens is $13.88 ÷ 0.48 = $28.92. Same placement, same money, about twice the headline CPM.
 
-Open counts also overstate reading, and the [benchmarks page explains why](/research/newsletter-benchmarks-2026/#why-open-rates-aren-t-trustworthy). When you compare a newsletter CPM with a paid social CPM, convert both to cost per click or cost per lead first.
+Open counts also overstate reading, and the [benchmarks page explains why](https://lowob.com/research/newsletter-benchmarks-2026/#why-open-rates-aren-t-trustworthy). When you compare a newsletter CPM with a paid social CPM, convert both to cost per click or cost per lead first.
 
 ## How should a new newsletter set its rate?
 
@@ -174,7 +176,7 @@ Once a list is larger, Paved switches to the CPM formula. Its own example: 20,00
 
 Two cautions. First, the starter rule equals $25 to $50 per 1,000 subscribers, and Paved's CPM example uses $35 to $40. Both sit above every category average PPC Land reports from Paved's own marketplace, the highest of which is $18.47. A new publisher quoting the rule should expect pushback from buyers who've seen the averages. Second, growth moves price fast. Snopes went from $5,000 to $10,000 per send between its May 2026 tier and Q3 2026 as the list grew.
 
-The starter rule is for a publisher with a defined reader. In **lowob**'s view, a general-interest list of 10,000 will find $500 a harder sell than a list of 10,000 buyers in one function. If you're selling your first slots, [treat your first ten sponsors as design partners](/research/your-first-ten-sponsors-are-design-partners/) and agree the test and the report before money moves. Once more than one person sells, track every slot so two reps can't sell the same one, as set out in [publisher sponsorship inventory](/research/publisher-sponsorship-inventory-operations-stack/). For the editorial side of running a newsletter, see [newsletters and educational content](/system/growth/newsletters-and-educational-content/).
+The starter rule is for a publisher with a defined reader. In **lowob**'s view, a general-interest list of 10,000 will find $500 a harder sell than a list of 10,000 buyers in one function. If you're selling your first slots, [treat your first ten sponsors as design partners](https://lowob.com/research/your-first-ten-sponsors-are-design-partners/) and agree the test and the report before money moves. Once more than one person sells, track every slot so two reps can't sell the same one, as set out in [publisher sponsorship inventory](https://lowob.com/research/publisher-sponsorship-inventory-operations-stack/). For the editorial side of running a newsletter, see [newsletters and educational content](https://lowob.com/system/growth/newsletters-and-educational-content/).
 
 ## How do you test newsletter sponsorships on a small budget?
 
@@ -189,7 +191,7 @@ To keep the three results comparable:
 - Count what happens after the click, such as sign-ups or booked calls that are still active 30 days later.
 - Write down before you book what result would justify a second round.
 
-The [niche newsletter audience fit test](/research/niche-newsletter-audience-fit-test/) walks through how to read a small result, such as 120 visits and two conversations. Paved states no minimum and says independent spots start around $100, so its marketplace fits a test this size.
+The [niche newsletter audience fit test](https://lowob.com/research/niche-newsletter-audience-fit-test/) walks through how to read a small result, such as 120 visits and two conversations. Paved states no minimum and says independent spots start around $100, so its marketplace fits a test this size.
 
 This approach is wrong for brand campaigns that need reach in a short window. Three small lists won't give you a million readers in a week, and that's where a network or a large list like Snopes earns its price.
 
@@ -209,11 +211,11 @@ Ask for the terms that make the price comparable, and get them in writing.
 | When you pay, and what happens if the send slips | Paved charges when a placement is booked and scheduled |
 | When reporting arrives, and what it includes | beehiiv publishers get reports 96 hours after a send |
 
-The media kit is the seller's case, and a contract decides what you actually get. [The sponsorship that looked better in the media kit](/research/the-sponsorship-that-looked-better-in-the-media-kit/) covers how to turn a kit into deliverables and remedies.
+The media kit is the seller's case, and a contract decides what you actually get. [The sponsorship that looked better in the media kit](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/) covers how to turn a kit into deliverables and remedies.
 
 ## What **lowob** would do
 
-1. Pick the audience first. Find three newsletters whose readers are your buyers, using the [top 100 list](/research/top-100-b2b-newsletters-podcasts-2027/) or your own customers' inboxes.
+1. Pick the audience first. Find three newsletters whose readers are your buyers, using the [top 100 list](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) or your own customers' inboxes.
 2. Convert every quote to price per 1,000 subscribers and check it against Paved's category row as reported by PPC Land. A quote at three times the category average needs a reason, such as a senior audience.
 3. Ask for click history on past sponsors, and use Paved's CPC estimates as a sanity check where a newsletter is listed.
 4. Test with secondary or primary slots across three lists before buying a dedicated send. A dedicated send costs 2 to 5 times the primary.
@@ -223,51 +225,54 @@ The media kit is the seller's case, and a contract decides what you actually get
 ## Common questions
 
 ### How much does a newsletter sponsorship cost?
+
 Paved lists primary placements from $135 (Hacker News Digest) to $6,000 (Fast Company) and puts the average around $5,000. Snopes charges $10,000 per send at about 1 million subscribers. Checked December 13, 2026.
 
 ### What is the average CPM for a newsletter sponsorship?
+
 PPC Land reports Paved marketplace averages from $1.22 per 1,000 subscribers for lifestyle lists to $18.47 for HR lists. Marketing averaged $13.88 and tech $4.76. These are per subscriber; the price per open is higher.
 
 ### How much should a newsletter charge for a sponsorship?
+
 Paved's guidance for new newsletters is 2.5% to 5% of your subscriber count per placement: $75 to $150 at 3,000 subscribers and $250 to $500 at 10,000. Paved puts high-net-worth audiences at the higher end.
 
 ### How much is a newsletter sponsorship per subscriber?
+
 At Paved's reported category averages, between about 0.1 cents and 1.8 cents a subscriber ($1.22 to $18.47 per 1,000). Paved's starter rule for new lists is 2.5 to 5 cents a subscriber.
 
 ### How much does a newsletter ad cost per click?
+
 Paved says most traditional email sponsorships run $1 to $5 per click. Its listed estimates run from $1.22 to $1.65 at Internet is Beautiful up to $47.87 to $64.76 at Fast Company.
 
 ### What does a secondary placement cost compared with a primary?
+
 About 50% to 65% of the primary price, according to Paved. Classifieds run about 25% to 35%, and a dedicated email 2 to 5 times the primary.
 
 ### What is the minimum spend on the beehiiv Ad Network?
+
 beehiiv's advertiser page says campaigns start at $15,000, with typical first buys of $15,000 to $30,000 over four to six weeks, managed by a beehiiv specialist. That page was a stored copy of October 26, 2026.
 
 ### Does Paved have a minimum spend?
+
 Paved's help page states no minimum, no monthly fee or subscription, and no markup to advertisers. Paved takes its commission from the publisher.
 
 ### How much does it cost to sponsor TLDR?
+
 TLDR sends custom proposals and publishes no prices. Its page lists TLDR Tech at 1.6 million subscribers with a 48% open rate and limits each newsletter to three advertisers.
 
 ### Are newsletter ads worth it for B2B?
+
 On **lowob**'s reading, it works best when a newsletter's readers are your buyers by job or industry. HR and marketing lists also price highest in Paved's data, as PPC Land reports it. Test three lists with tracked links before committing to a network.
 
 ## Next move
 
-Pick three newsletters your buyers read and ask each for a price, the slot and click history on past sponsors. Then convert the quotes with the table above. For the bigger question of whether a newsletter is the right channel, read [event, newsletter and podcast sponsorships explained](/research/sponsorships-events-newsletters-podcasts/), and compare networks in the [newsletter ad network directory](/reach/directory/newsletter-advertising/).
+Pick three newsletters your buyers read and ask each for a price, the slot and click history on past sponsors. Then convert the quotes with the table above. For the bigger question of whether a newsletter is the right channel, read [event, newsletter and podcast sponsorships explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/), and compare networks in the [newsletter ad network directory](https://lowob.com/reach/directory/newsletter-advertising/).
 
-[Book **lowob** REACH](/contact/?offer=reach&source=batchd-bd-27) to pick the newsletters, negotiate the slots and run a three-list test with tracking you can read.
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batchd-bd-27)
 
-Weighing a newsletter against an event sponsorship? The [groundcontrol by **lowob** BETA 2027 conference calendar](/research/ground-control/events/) lists 285 events by month and market (checked December 13, 2026).
+[Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batchd-bd-27) to pick the newsletters, negotiate the slots and run a three-list test with tracking you can read.
 
-## Related research
-
-- [Newsletter benchmarks for 2027: opens, clicks, paid, CPMs](/research/newsletter-benchmarks-2026/)
-- [Event, newsletter and podcast sponsorships explained](/research/sponsorships-events-newsletters-podcasts/)
-- [How to test audience fit with a niche newsletter sponsorship](/research/niche-newsletter-audience-fit-test/)
-- [Top 100 B2B, AI and crypto newsletters and podcasts 2027](/research/top-100-b2b-newsletters-podcasts-2027/)
-- [How to evaluate sponsorship rights before you buy](/research/the-sponsorship-that-looked-better-in-the-media-kit/)
-- [Newsletter ad network directory](/reach/directory/newsletter-advertising/)
+Weighing a newsletter against an event sponsorship? The [groundcontrol by **lowob** BETA 2027 conference calendar](https://lowob.com/research/ground-control/events/) lists 285 events by month and market (checked December 13, 2026).
 
 ## Sources
 
@@ -282,8 +287,17 @@ Weighing a newsletter against an event sponsorship? The [groundcontrol by **lowo
 - [Poynter: Advertise](https://www.poynter.org/advertise/), stored copy December 3, 2026
 - [SparkLoop Help: Setting your partner program CPA](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa), read December 13, 2026
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published with Paved's category averages (as reported by PPC Land), eight named placement prices, Paved's tier ratios and starter rule, network minimums, three charts and three worked examples.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Newsletter benchmarks for 2027: opens, clicks, paid, CPMs](https://lowob.com/research/newsletter-benchmarks-2026/)
+- [Event, newsletter and podcast sponsorships explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
+- [How to test audience fit with a niche newsletter sponsorship](https://lowob.com/research/niche-newsletter-audience-fit-test/)
+- [Top 100 B2B, AI and crypto newsletters and podcasts 2027](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [How to evaluate sponsorship rights before you buy](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/)
+- [Newsletter ad network directory](https://lowob.com/reach/directory/newsletter-advertising/)

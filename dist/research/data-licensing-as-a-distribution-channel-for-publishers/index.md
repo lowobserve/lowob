@@ -1,11 +1,20 @@
 # Data Licensing as a Distribution Channel for Publishers
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 10 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/data-licensing-as-a-distribution-channel-for-publishers/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-10
+Function: Distribution
 
+> Summary: Data licensing can pay publishers if the rights are clear. Check which fields you can license, price corrections and build the exit into the deal.
+
+<section id="answer">
+
+**In short:** A publisher can earn revenue by licensing its data into a product buyers already use. Prove which fields you can license, define how they'll be used downstream, and build corrections and expiry into the product itself.
+
+</section>
 
 A buyer asks to put your research inside its product. The commercial appeal is obvious. The harder work is deciding which fields you're allowed to license, what you can keep current and what happens when a record changes.
-
-**IN SHORT:** A publisher can earn revenue by licensing its data into a product buyers already use. Prove which fields you can license, define how they'll be used downstream, and build corrections and expiry into the product itself.
 
 **If you already know this:** rights attach to each field, so one file can hold fields with different terms. A compilation often mixes staff work with contributor material licensed only for internal use, and only the clean subset is sellable.
 
@@ -22,7 +31,7 @@ Ask the buyer to show you where the data will appear. An internal research scree
 | Derived category statistic | Input rights, method and privacy scope | Include only after specific review |
 | Corrected or removed record | Version and propagation requirements | Deliver correction with stable record ID |
 
-![A $4,000 weekly-feed subscription leaves $1,800 monthly contribution after $2,200 in costs. A $900 increase in correction effort lowers contribution to $900.](/assets/research/dec26/data-licensing-as-a-distribution-channel-for-publishers-1.svg)
+![A $4,000 weekly-feed subscription leaves $1,800 monthly contribution after $2,200 in costs. A $900 increase in correction effort lowers contribution to $900.](https://lowob.com/assets/research/dec26/data-licensing-as-a-distribution-channel-for-publishers-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ If personal data is involved, guidance from the UK Information Commissioner's Of
 
 Set an expiry date and name the person on the buyer's side who'll confirm the data is switched off. Agree what happens to derived reports, backups and copies already delivered. Before you raise the price at renewal, check the buyer's usage against the fields and surfaces you allowed. A mature data product knows what to do when a contributor won't renew or a popular field becomes restricted. Send the buyer a correction notice, and an alternative where there is one.
 
-## What we'd do
+## What **lowob** would do
 
-We'd rehearse a correction and a removal with the buyer before signing, because those are what a license buyer depends on.
+**lowob** would rehearse a correction and a removal with the buyer before signing, because those are what a license buyer depends on.
 
 1. **Document ownership and permitted use** for every field group.
 2. **Send a small sample** and ask the buyer's engineer to load it.
@@ -63,11 +72,22 @@ The buyer stops using the data and confirms it in writing, and a named person ch
 
 Price the full cost of preparing, correcting and supporting the feed, plus the value of the use you're allowing. Faster updates and broader rights are different products, so price them separately.
 
+## Sources and notes
+
+- [ICO guidance on data sharing agreements](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/data-sharing-agreements/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 10, 2026: First published.
+
 ## Related research
 
 - [A Commercial Term Sheet for Data Partnerships](https://lowob.com/research/a-commercial-term-sheet-for-data-partnerships/)
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
 - [Media Inventory Packaging for Niche B2B Publishers](https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/)
+- [How to Build an AI Licensing Sample Pack for Buyers](https://lowob.com/research/ai-licensing-sample-pack/)
+- [Licensing an Archive With Third-Party Material: What to Check](https://lowob.com/research/ai-licensing-third-party-material-inventory/)
 
 ## Next move
 
@@ -75,34 +95,4 @@ Test one correction and one removal before asking a buyer to depend on the feed.
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-023)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [ICO guidance on data sharing agreements](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/data-sharing-agreements/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Data Licensing as a Distribution Channel for Publishers. **lowob** RESEARCH. Published 10 November 2026. https://lowob.com/research/data-licensing-as-a-distribution-channel-for-publishers/
-
-```bibtex
-@online{lowob2026datalicensingasadistributionchannelforpu,
-  author  = {Wells, Chris},
-  title   = {Data Licensing as a Distribution Channel for Publishers},
-  organization = {lowob},
-  date    = {2026-11-10},
-  urldate = {2026-11-10},
-  url     = {https://lowob.com/research/data-licensing-as-a-distribution-channel-for-publishers/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/data-licensing-as-a-distribution-channel-for-publishers/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 10 November 2026: First published.

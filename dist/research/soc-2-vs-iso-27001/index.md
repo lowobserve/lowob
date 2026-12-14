@@ -4,10 +4,10 @@ Source: https://lowob.com/research/soc-2-vs-iso-27001/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-06
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-28
 
-> Summary: SOC 2 vs ISO 27001: attestation vs certification, reported cost and timeline side by side, what each misses for AI vendors, and which one your buyers will ask for.
+> Summary: SOC 2 vs ISO 27001: attestation vs certification, cost and timeline side by side, what each misses for AI vendors, and which buyers ask for.
 
 <section id="answer">
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | SOC 2 | Attestation by a CPA firm against the AICPA Trust Services Criteria |
 | ISO/IEC 27001 | Certification by an accredited body; current edition 2022 |
 | Reported audit cost | SOC 2 Type 1 about $10,000 to $20,000; Type 2 about $30,000 to $60,000; ISO 27001 audit about $10,000 to $50,000 (Secureframe, December 2024) |
@@ -30,6 +30,10 @@ Research checked: 2026-11-28
 | 2013 edition deadline | Clients had to move to ISO/IEC 27001:2022 by October 31, 2025 |
 | AI coverage | Neither AI-specific; AICPA proposed AI points of focus on October 28, 2026; comments close January 15, 2027 |
 
+![Key numbers: $10,000 SOC 2 Type 1 about $10,000 to $20,000; Type 2 about $30,000 to $60,000; 80% About 80%, per Secureframe citing the AICPA mapping](https://lowob.com/assets/research/visuals/soc-2-vs-iso-27001-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## What is the difference between SOC 2 and ISO 27001?
 
 SOC 2 tests your controls; ISO 27001 certifies your management system. That one difference drives everything else in the table.
@@ -37,7 +41,7 @@ SOC 2 tests your controls; ISO 27001 certifies your management system. That one 
 A SOC 2 report is an attestation. You describe your system and design controls that meet the criteria you chose. A CPA firm tests them and writes a detailed report, usually shared under NDA. ISO/IEC 27001 is a certification. You build an information security management system (ISMS: the policies, risk process and reviews that run security as an ongoing program), and an accredited certification body checks it. You get a certificate that states the scope.
 
 | Dimension | SOC 2 | ISO/IEC 27001 |
-| --- | --- | --- |
+|---|---|---|
 | Type of assurance | Attestation report by a CPA firm | Certification by an accredited certification body |
 | Criteria owner | AICPA Trust Services Criteria | ISO and IEC |
 | What is assessed | Controls for a described system, against chosen categories | A management system for a defined scope |
@@ -51,10 +55,10 @@ If you already know this: the practical difference for a reviewer is that a SOC 
 
 ## How much do SOC 2 and ISO 27001 cost?
 
-Both run to tens of thousands of dollars in year one, and the audit fee is only part of it. Neither the AICPA nor ISO publishes prices; these are compliance-software vendors' estimates, so treat them as ranges, not quotes.
+Both run to tens of thousands of dollars in year one, and the audit fee is only part of it. Neither the AICPA nor ISO publishes prices; these are compliance-software vendors' estimates, so treat them as ranges and get quotes.
 
 | Cost line | SOC 2 | ISO/IEC 27001 | Source |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Audit fee | Type 1 about $10,000 to $20,000; Type 2 about $30,000 to $60,000 | Certification audit about $10,000 to $50,000 | Secureframe |
 | Stage 1 and stage 2 audits together | Not applicable | $14,000 to $16,000 | Vanta |
 | Gap analysis | Not separately estimated | $5,000 to $8,000 by an external auditor | Vanta |
@@ -70,7 +74,7 @@ The cost people miss is internal time. Vanta estimates continuous monitoring at 
 A first SOC 2 Type 2 takes longer than ISO 27001 because of the observation window: the period over which the auditor watches your controls run. These are Secureframe's estimates for a team without an automation platform.
 
 | Phase | SOC 2 Type 1 | SOC 2 Type 2 | ISO/IEC 27001 |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Preparation | About 3 months | About 4 months | About 4 months of readiness |
 | Audit | About 2 months | 3 to 12 month observation window | Stage 1 and stage 2, averaging about 6 months in total |
 | Report or certificate | Included above | About 1 more month | Included above |
@@ -83,10 +87,10 @@ How the ISO cycle runs, per Amtivo: stage 1 checks you're ready, stage 2 assesse
 
 ## Which should you get first?
 
-Get the one your buyers name. Here's how we'd decide.
+Get the one your buyers name. This is how to decide.
 
 | Situation | What to get, or ask a vendor for |
-| --- | --- |
+|---|---|
 | US enterprise buyers, or procurement that names SOC 2 | SOC 2 Type 2, period ending within 12 months |
 | International buyers, or tenders that name ISO | ISO/IEC 27001:2022 certificate and scope statement |
 | You hold client confidential data | Either, with Confidentiality in SOC 2 scope |
@@ -104,7 +108,7 @@ Three gaps show up again and again:
 - **Model providers.** Third-party model providers sit outside your controls, so the report leans on their own SOC 2 or ISO status. CSA notes auditors now ask for documentation of this subprocessor risk.
 - **Model behavior.** Accuracy, drift and bias are untested under both frameworks as written.
 
-The AICPA's October 28, 2026 exposure draft adds AI points of focus covering model monitoring, prompt manipulation, data poisoning and training data management. If approved in 2027, they apply to engagements beginning on or after December 31, 2027, with early adoption allowed. Comments are open until January 15, 2027. Our [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) page has the criterion-by-criterion detail and an ISO 42001 crosswalk.
+The AICPA's October 28, 2026 exposure draft adds AI points of focus covering model monitoring, prompt manipulation, data poisoning and training data management. If approved in 2027, they apply to engagements beginning on or after December 31, 2027, with early adoption allowed. Comments are open until January 15, 2027. The [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) page has the criterion-by-criterion detail and an ISO 42001 crosswalk.
 
 ## How to review either one: checklist
 
@@ -115,7 +119,7 @@ The AICPA's October 28, 2026 exposure draft adds AI points of focus covering mod
 - [ ] SOC 2: read exceptions and complementary user entity controls
 - [ ] Record what you accepted and why
 
-## What we'd do
+## What **lowob** would do
 
 1. Ask your last ten prospects or customers which they require. Count the answers.
 2. Get that one first, and design controls so evidence maps to both from day one.
@@ -125,39 +129,58 @@ The AICPA's October 28, 2026 exposure draft adds AI points of focus covering mod
 
 ## Common questions
 
-**What is the main difference between SOC 2 and ISO 27001?**
+### What is the main difference between SOC 2 and ISO 27001?
+
 SOC 2 is an attestation: a CPA firm reports on whether your controls meet the AICPA Trust Services Criteria. ISO/IEC 27001 is a certification: an accredited body confirms you run an information security management system for a defined scope.
 
-**Which is better, SOC 2 or ISO 27001?**
+### Which is better, SOC 2 or ISO 27001?
+
 Neither in general. US enterprise buyers usually ask for SOC 2; international buyers and public tenders usually name ISO 27001. Let your next ten customers decide.
 
-**How much does SOC 2 cost compared with ISO 27001?**
-Secureframe estimates a SOC 2 Type 2 audit at about $30,000 to $60,000 and an ISO 27001 certification audit at about $10,000 to $50,000. Vanta puts total ISO 27001 cost at $6,000 to over $40,000. These are vendor estimates, not price lists.
+### How much does SOC 2 cost compared with ISO 27001?
 
-**How long does SOC 2 take compared with ISO 27001?**
+Secureframe estimates a SOC 2 Type 2 audit at about $30,000 to $60,000 and an ISO 27001 certification audit at about $10,000 to $50,000. Vanta puts total ISO 27001 cost at $6,000 to over $40,000. These are vendor estimates. Get quotes.
+
+### How long does SOC 2 take compared with ISO 27001?
+
 Secureframe estimates a first SOC 2 Type 2 at about 4 months of preparation, a 3 to 12 month observation window and about a month for the report. It puts ISO 27001 at about 4 months of readiness and an average of 6 months for the two audits.
 
-**Does ISO 27001 replace SOC 2?**
+### Does ISO 27001 replace SOC 2?
+
 Not for buyers who require SOC 2. A certificate states scope but carries no test results or exceptions, which is what a SOC 2 report gives a reviewer.
 
-**How much do SOC 2 and ISO 27001 overlap?**
+### How much do SOC 2 and ISO 27001 overlap?
+
 A lot. Secureframe, citing the AICPA mapping, puts the overlap at about 80%. Overlap means you can reuse evidence, not that one report substitutes for the other.
 
-**How long is an ISO 27001 certificate valid?**
+### How long is an ISO 27001 certificate valid?
+
 Three years, with annual surveillance audits and a recertification audit at the end. Certificates on the 2013 edition had to transition to the 2022 edition by October 31, 2025.
 
-**Do SOC 2 or ISO 27001 cover AI risks?**
+### Do SOC 2 or ISO 27001 cover AI risks?
+
 Not specifically today. The AICPA proposed AI points of focus for SOC 2 in October 2026, and ISO/IEC 42001 is the separate management system standard for AI.
+
+On the calendar · **groundcontrol**
+
+- Dec 2, 2026 [EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article) Rule
+- Jan 1, 2027 [Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec) Rule
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-List each AI vendor you rely on and note whether it holds SOC 2, ISO/IEC 27001:2022 or both, and whether the AI features you use are in scope. Send any out-of-scope vendor our [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/), and read [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) for the AI-specific gaps.
+List each AI vendor you rely on and note whether it holds SOC 2, ISO/IEC 27001:2022 or both, and whether the AI features you use are in scope. Send any out-of-scope vendor the [AI vendor security questionnaire](https://lowob.com/research/ai-vendor-security-questionnaire/), and read [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) for the AI-specific gaps.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: verified Secureframe and Vanta cost and timeline estimates, the INAB transition deadline, the 93 Annex A controls and the AICPA exposure draft; added the January 15, 2027 comment deadline and early adoption; reworded the model provider gap to match what the CSA note says; added visual direction.
-- 2026-11-28: New title, description and answer block aimed at "soc 2 vs iso 27001"; added cost and timeline comparison tables from vendor estimates, an illustrative 18-month plan, a review checklist and FAQ on cost, time and overlap.
-- 2026-11-17: Updated for the AICPA exposure draft.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+## In the news
+
+- October 28, 2026 · AICPA and CIMA [AICPA proposes updated SOC 2 trust services criteria](https://lowob.com/news/#2026-10-28-aicpa-proposes-updated-soc-2-trust-services-criteria) An exposure draft, so the criteria can still change. AI vendors in security review should know it is coming.
+
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources
 
@@ -173,3 +196,9 @@ List each AI vendor you rely on and note whether it holds SOC 2, ISO/IEC 27001:2
 - [Cloud Security Alliance: research note on the SOC 2 AI controls gap, August 30, 2026](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Edited and fact-checked before launch: verified Secureframe and Vanta cost and timeline estimates, the INAB transition deadline, the 93 Annex A controls and the AICPA exposure draft; added the January 15, 2027 comment deadline and early adoption; reworded the model provider gap to match what the CSA note says; added visual direction.
+- Nov 28, 2026: New title, description and answer block aimed at "soc 2 vs iso 27001"; added cost and timeline comparison tables from vendor estimates, an illustrative 18-month plan, a review checklist and FAQ on cost, time and overlap.
+- Nov 17, 2026: Updated for the AICPA exposure draft.

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/multichannel-inventory-source-of-truth/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Prevent overselling by giving one system authority over sellable stock. Stock events, owners, pools vs shared counts, bundles and the tests to run.
 
@@ -20,21 +20,18 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Sellable formula | Physical minus reserved minus buffer |
 | Example | 10 units, 3 reserved, 2 buffer: 5 to sell |
 | Options | Channel pools or a shared count |
 | Bundles | One calculation reaching every channel |
 | Tests | Two checkouts for the last unit, a cancellation, a bundle |
 
-
-![Diagram: Warehouse (physically sellable stock); Inventory owner (subtract reservations and buffer); Channels (display the approved quantity)](https://lowob.com/assets/research/batch-3/multichannel-inventory-source-of-truth.svg)
-
 ## How do you stop overselling across channels?
 
 There's one unit left and two people check out a few seconds apart. Who gets it? If the warehouse, storefront and marketplace have different answers, there's no point arguing over which dashboard looks more current. One system needs the authority to make a promise.
 
-If ten units are physically sellable, three are reserved and two are held back as a buffer, there are five to offer. You can divide the five into channel pools or share them. Pools can leave a unit sitting on the wrong channel. A shared number works only as well as the reservation updates. We'd decide how much cancellation risk the team can actually absorb before choosing.
+If ten units are physically sellable, three are reserved and two are held back as a buffer, there are five to offer. You can divide the five into channel pools or share them. Pools can leave a unit sitting on the wrong channel. A shared number works only as well as the reservation updates. Decide how much cancellation risk the team can actually absorb before choosing.
 
 | Stock event | Candidate record owner | Failure to rehearse |
 |---|---|---|
@@ -56,7 +53,7 @@ Run two checkouts for the last unit, a canceled order and a bundle with a missin
 - **A stalled connector** while a marketplace keeps selling.
 - **Bundles** that each channel calculates differently from component stock.
 
-## What we'd do
+## What **lowob** would do
 
 1. Name which system owns each stock event: receipt, damage, order, cancellation, availability.
 2. Choose pools or a shared count based on how much cancellation risk you can absorb.
@@ -66,16 +63,20 @@ Run two checkouts for the last unit, a canceled order and a bundle with a missin
 
 ## Common questions
 
-**Why do I keep overselling on Amazon and Shopify?**
+### Why do I keep overselling on Amazon and Shopify?
+
 Usually because channels update stock at different speeds or one connector stalls. One source of sellable stock and a pause rule help.
 
-**Should each channel get its own stock?**
+### Should each channel get its own stock?
+
 Pools prevent overselling but can strand units on the wrong channel. Shared counts need fast, reliable updates.
 
-**How big should a safety buffer be?**
+### How big should a safety buffer be?
+
 Big enough to cover the time your slowest channel takes to update, given your sales rate.
 
-**Who should be able to pause sales?**
+### Who should be able to pause sales?
+
 A named person watching sync queues, with a clear threshold for doing it.
 
 ## Next move
@@ -84,9 +85,19 @@ Time how long a stock change in your warehouse system takes to appear on every c
 
 Related: [Building the commercial system at every size](https://lowob.com/research/building-the-commercial-system-at-every-size/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Shopify case study directory, Brownie](https://www.shopify.com/case-studies)
 - [Shopify order routing](https://help.shopify.com/en/manual/fulfillment/setup/order-routing)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Map my inventory ownership](https://lowob.com/the-read/)

@@ -269,13 +269,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:GITEX AI LATAM 2027
 LOCATION:Centro de Convenciones Anhembi (Distrito Anhembi)\, São Paulo\,
   Brazil
-DESCRIPTION:Dates not yet confirmed by the organizer.\nDetails: https://l
- owob.com/research/ground-control/events/gitex-ai-latam-2027/
+DESCRIPTION:These dates come from the organizer's press release of Octobe
+ r 14\, 2025. They are not yet on an event page of its own.\nOrganizer: h
+ ttps://www.gitex.com/media/gitex-expands-to-latin-america-propelling-us9
+ 50-billion-digital-future\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/gitex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -308,6 +312,22 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
 URL:https://lowob.com/research/ground-control/events/the-london-book-fair
  -2027/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-crypto-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Hong Kong Crypto Festival 2027
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:The organizer's event listing gives March 17 to 18\, 2027 and
+  marks the dates as to be confirmed. The venue is to be announced.\nOrga
+ nizer: https://luma.com/1m4fxhgq\nDetails: https://lowob.com/research/gr
+ ound-control/events/hong-kong-crypto-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-fes
+ tival-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

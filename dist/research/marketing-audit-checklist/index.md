@@ -4,10 +4,10 @@ Source: https://lowob.com/research/marketing-audit-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-28
 
-> Summary: A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist we use, by area.
+> Summary: A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist lowob uses, by area.
 
 <section id="answer">
 
@@ -15,17 +15,21 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Most audits list problems. A useful one ranks them by what they cost you and what fixing them is worth. Below are the 60 checks we work through, grouped so you can run the first pass yourself.
+**IN SHORT:** Most audits list problems. A useful one ranks them by what they cost you and what fixing them is worth. Below are the 60 checks **lowob** works through, grouped so you can run the first pass yourself.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Areas | 6 |
 | Checks | 60 |
 | Typical duration | 2 to 3 weeks |
 | Output | Ranked fixes with evidence, cost and expected effect |
 | First thing to ask for | Access to analytics, CRM, ad accounts and the last 12 months of spend |
+
+![Key numbers: 6; 60; 2 to 3 weeks; Ranked fixes with evidence, cost and expected effect](https://lowob.com/assets/research/visuals/marketing-audit-checklist-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## 1. Positioning (10 checks)
 
@@ -38,16 +42,16 @@ Research checked: 2026-11-28
 - [ ] Pricing page matches the positioning
 - [ ] Founder, brand and community voices are distinct
 - [ ] Competitor claims mapped, with your answer to each
-- [ ] Positioning has changed in the last year for a reason, not by drift
+- [ ] Positioning has changed in the last year for a stated reason
 
 ## 2. Audience and demand (10 checks)
 
-- [ ] Segments ranked by evidence, not preference
+- [ ] Segments ranked by evidence
 - [ ] Buying committee roles known for each segment
 - [ ] Search demand measured for your category terms
 - [ ] Share of voice in AI answers for your top questions
 - [ ] Owned audience size and growth (email, community)
-- [ ] Engagement quality, not just reach
+- [ ] Engagement quality as well as reach
 - [ ] Content mapped to questions buyers ask
 - [ ] First-party data collected and usable
 - [ ] Intent signals used, or knowingly ignored
@@ -61,7 +65,7 @@ Research checked: 2026-11-28
 - [ ] Partner and ecosystem channels mapped
 - [ ] Paid media fees and incentives understood
 - [ ] Platform restrictions and their workarounds
-- [ ] Events judged on pipeline, not badge scans
+- [ ] Events judged on pipeline, with badge scans ignored
 - [ ] Creator and KOL spend measured on outcomes
 - [ ] Website technical health and indexing
 - [ ] Site readable by AI assistants (crawlers allowed, answers and facts on the page)
@@ -111,24 +115,36 @@ Score each finding on cost of the problem today and cost to fix, then sort. Fix 
 
 ## Common questions
 
-**How long does a proper audit take?**
-Two to three weeks for most companies we work with: a week of access and interviews, a week of analysis, and time to write it up and walk through it.
+### How long does a proper audit take?
 
-**What should I get at the end?**
+Two to three weeks for most client companies: a week of access and interviews, a week of analysis, and time to write it up and walk through it.
+
+### What should I get at the end?
+
 A ranked list of fixes with the expected effect and cost of each, the evidence behind every finding, and the three decisions you should make first.
 
-**Who should run it?**
+### Who should run it?
+
 Someone without a stake in the answer. An agency auditing its own channels has a conflict; so does a team auditing its own plan.
 
-**What's the most common finding?**
+### What's the most common finding?
+
 Spend that can't be tied to any outcome, usually because tracking and pipeline definitions don't agree.
 
 ## Next move
 
-Run section 5 yourself this week. If more than a fifth of spend can't be tied to an outcome, a full audit will pay for itself. Ours is [lowob READ](https://lowob.com/the-read/).
+Run section 5 yourself this week. If more than a fifth of spend can't be tied to an outcome, a full audit will pay for itself. The full version is [**lowob** READ](https://lowob.com/the-read/).
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
-- [lowob: lowob READ](https://lowob.com/the-read/)
+- [lowob: **lowob** READ](https://lowob.com/the-read/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

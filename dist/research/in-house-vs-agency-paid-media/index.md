@@ -1,9 +1,18 @@
 # Manage paid media in-house or hire an agency? Start with the work
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 8 December 2026 · 5-minute read · Distribution*
+Source: https://lowob.com/research/in-house-vs-agency-paid-media/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-08
+Function: Distribution
 
+> Summary: Decide what to manage yourself, when to hire a specialist, and how agency scope changes across local services, B2B, ecommerce and regulated markets.
 
-**IN SHORT:** Run enough of the process yourself to learn what the business should buy, what it can afford and what makes a lead valuable. Bring in specialist help when a defined job is beyond your capacity. Hire a wider group when the work spans media, content, pages and follow-up and someone needs to coordinate those dependencies.
+<section id="answer">
+
+**In short:** Run enough of the process yourself to learn what the business should buy, what it can afford and what makes a lead valuable. Bring in specialist help when a defined job is beyond your capacity. Hire a wider group when the work spans media, content, pages and follow-up and someone needs to coordinate those dependencies.
+
+</section>
 
 **If you already know this:** compare total monthly cost, including the internal hours you keep for oversight. A fee against a salary is the wrong comparison. Buy a scoped fix when you can name the failure, and ongoing execution when you can define what accepted work looks like.
 
@@ -18,7 +27,7 @@ Even if you bring help in early, retain an internal owner who can describe the o
 ## Match the provider to a failure you can describe
 
 | What is going wrong? | Useful first hire | What would count as done? |
-| --- | --- | --- |
+|---|---|---|
 | Confirmed forms vanish before sales receives them | CRM or measurement specialist | One record per submission, backup routing and a tested recovery procedure |
 | Tests stall and nobody is available to watch the account | Paid-media operator or agency | Pacing, test schedule, change log and cover when the primary buyer is away |
 | Landing pages, offer, content and nurture are inconsistent | Integrated digital group | A working acquisition path, with explicit owners across delivery |
@@ -32,7 +41,7 @@ Suppose the in-house operator spends ten hours a month at a loaded cost of $75 a
 
 The fee can make sense if the partner runs more useful tests, improves coverage, or frees time for work the company values. Agree what you expect to see in 30 days. A sales cycle that takes three months calls for early checks on execution and pipeline quality. It would be premature to expect a mature customer acquisition cost at the first monthly meeting.
 
-![Bar chart: the illustrative in-house option costs $950 a month and the agency option $2,025 a month, a difference of $1,075.](/assets/research/growth/in-house-vs-agency-paid-media-1.svg)
+![Bar chart: the illustrative in-house option costs $950 a month and the agency option $2,025 a month, a difference of $1,075.](https://lowob.com/assets/research/growth/in-house-vs-agency-paid-media-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -46,9 +55,9 @@ The fee can make sense if the partner runs more useful tests, improves coverage,
 
 **Regulated offers.** Name a company approval owner for claims, data and targeting. Ask providers to explain who checks platform and market requirements before release and how the approval is recorded. [Google Ads restricted targeting](https://support.google.com/adspolicy/answer/143465)
 
-## What we'd do
+## What **lowob** would do
 
-We'd run the first few weeks yourself, then buy help for a specific failure you can describe.
+The **lowob** advice: run the first few weeks yourself, then buy help for a specific failure you can describe.
 
 1. **Sit through the weekly review** and learn what a good lead looks like.
 2. **Name the first problem** you want a provider to solve.
@@ -73,46 +82,31 @@ Use total monthly cost on the same scope, including the internal hours you keep 
 
 Fees and operating costs are illustrative. Compare your own loaded time, tools, launch work and internal coordination with the actual scope and cost of the offer.
 
-## Related research
+## Learn it step by step
 
-- [How to manage paid media and build the stack behind it](https://lowob.com/research/paid-media-management-stack/)
-- [How to build a conversion funnel from organic content](https://lowob.com/research/organic-content-conversion-funnel/)
-- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
 
-## Next move
-
-[Compare the two proposals in the Monday case](../cases/05-ownership.md). Write down the first problem you want solved and the evidence that would let you accept the work.
-
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=growth-in-house-agency)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
 
 ## Sources and notes
 
 - [Google Ads restricted targeting](https://support.google.com/adspolicy/answer/143465)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Manage paid media in-house or hire an agency? Start with the work. **lowob** RESEARCH. Published 8 December 2026. https://lowob.com/research/in-house-vs-agency-paid-media/
-
-```bibtex
-@online{lowob2026inhousevsagencypaidmedia,
-  author  = {Wells, Chris},
-  title   = {Manage paid media in-house or hire an agency? Start with the work},
-  organization = {lowob},
-  date    = {2026-12-08},
-  urldate = {2026-12-08},
-  url     = {https://lowob.com/research/in-house-vs-agency-paid-media/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/in-house-vs-agency-paid-media/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 8 December 2026: First published.
+- Dec 8, 2026: First published.
+
+## Related research
+
+- [How to manage paid media and build the stack behind it](https://lowob.com/research/paid-media-management-stack/)
+- [How to build a conversion funnel from organic content](https://lowob.com/research/organic-content-conversion-funnel/)
+- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
+- [What a $1,000 Media Test Can Actually Tell a Small Brand](https://lowob.com/research/1000-dollar-media-test/)
+- [How In-House Creative Teams Avoid Becoming a Service Bureau](https://lowob.com/research/creative-team-service-bureau/)
+
+## Next move
+
+[Compare the two proposals in the Monday case](https://lowob.com/research/learn/paid-media/monday-file-5-hire-for-the-work-you-can-describe/)
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=growth-in-house-agency)

@@ -1,11 +1,20 @@
 # How to Test a New Segment With Fifty Real Accounts
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 7 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-07
+Function: Growth
 
+> Summary: Fifty screened accounts can tell you whether a segment deserves a bigger test. Freeze the list, give buyers the same offer and count every result.
+
+<section id="answer">
+
+**In short:** Freeze a list of fifty screened accounts, give similar buyers the same scoped offer and record what happens with every one. Follow interest through to a buyer action someone owns before you commit to a wider launch.
+
+</section>
 
 Fifty accounts can tell you a lot, as long as you remember the ones that never answered. The denominator is part of the story. It tells you which market you can reach before you decide whether your offer works.
-
-**IN SHORT:** Freeze a list of fifty screened accounts, give similar buyers the same scoped offer and record what happens with every one. Follow interest through to a buyer action someone owns before you commit to a wider launch.
 
 **If you already know this:** the trigger here was observed in the field. Nobody assigned it at random. A gap between the two groups supports a hypothesis about who to prioritize. It doesn't prove the trigger caused it.
 
@@ -24,7 +33,7 @@ Freeze the list and the qualification criteria. If an account turns out to be in
 | Substantive meeting | 6 | 3 |
 | Scoped follow-up accepted | 3 | 1 |
 
-![Twenty-five prospects in each cohort produced six and three substantive meetings. Three and one accepted scoped follow-ups.](/assets/research/dec26/how-to-test-a-new-segment-with-fifty-real-accounts-1.svg)
+![Twenty-five prospects in each cohort produced six and three substantive meetings. Three and one accepted scoped follow-ups.](https://lowob.com/assets/research/dec26/how-to-test-a-new-segment-with-fifty-real-accounts-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Write the decision after the observation window, with the cost of the next test 
 
 If the fifty produce almost no relevant contacts, fix your sourcing or your route into the segment before you rewrite the positioning. If people meet but can't point to a funded decision, change the commercial question or qualify earlier. If buyers commit but delivery costs blow through the cap, use what you learned to narrow the offer. That's the value of a small test: each way it can fail points to a clearly different next step.
 
-## What we'd do
+## What **lowob** would do
 
-We'd freeze fifty accounts before the first email goes out, because the ones that never answer are part of the result.
+**lowob** would freeze fifty accounts before the first email goes out, because the ones that never answer are part of the result.
 
 1. **Build the list from criteria a second person could apply.** Split it into accounts with and without a documented buying trigger.
 2. **Send both groups the same offer,** sender, cadence and observation window.
@@ -65,12 +74,22 @@ Count it as interest and keep going until someone takes a step you can verify, s
 
 No. Changing the list mid-test changes what the result means. Start a second list with its own dates if new accounts look promising.
 
+## Sources and notes
+
+- [US Small Business Administration market research and competitive analysis](https://www.sba.gov/counseling/plan-your-business/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 7, 2026: First published.
+
 ## Related research
 
 - [Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.](https://lowob.com/research/claude-voice-of-customer-research/)
 - [Turn Customer Interviews Into a Defensible ICP](https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/)
 - [The Lifecycle Email Map for a High-Consideration Purchase](https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
+- [How to Choose Your Next 20 Commercial Accounts](https://lowob.com/research/choose-next-20-commercial-accounts/)
 
 ## Next move
 
@@ -78,34 +97,4 @@ Freeze the list before outreach and keep the accounts you couldn't reach in the 
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-013)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [US Small Business Administration market research and competitive analysis](https://www.sba.gov/counseling/plan-your-business/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to Test a New Segment With Fifty Real Accounts. **lowob** RESEARCH. Published 7 November 2026. https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/
-
-```bibtex
-@online{lowob2026howtotestanewsegmentwithfiftyrealaccount,
-  author  = {Wells, Chris},
-  title   = {How to Test a New Segment With Fifty Real Accounts},
-  organization = {lowob},
-  date    = {2026-11-07},
-  urldate = {2026-11-07},
-  url     = {https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 7 November 2026: First published.

@@ -4,14 +4,14 @@ Source: https://lowob.com/research/collective-vs-direct-ai-licensing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: Decide AI licensing routes title by title and use by use. How collective schemes compare with direct deals on coverage, upside, control and operations.
 
 <section id="answer">
 
-**Publishers should choose between collective and direct AI licensing title by title and use by use, not once for the whole business.** Collective schemes can suit older or broad catalogs without bespoke negotiation. Direct deals suit fresh, specialist feeds with a buyer ready to trial. Confirm with counsel which can coexist.
+**Publishers should choose between collective and direct AI licensing title by title and use by use. One choice for the whole business rarely fits.** Collective schemes can suit older or broad catalogs without bespoke negotiation. Direct deals suit fresh, specialist feeds with a buyer ready to trial. Confirm with counsel which can coexist.
 
 </section>
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
-| Decision level | Title and use, not the whole business |
+|---|---|
+| Decision level | Title and use only, leaving the rest of the business out |
 | Collective example | Voluntary scheme from PLS with CLA and ALCS (UK) |
 | Collective suits | Older or broad catalogs |
 | Direct suits | Fresh specialist feeds with a ready buyer |
 | Check before promising | Which arrangements can overlap |
 
-
-![Key facts: Decision level: Title and use, not the whole business; Collective example: Voluntary scheme from PLS with CLA and ALCS (UK); Collective suits: Older or broad catalogs](https://lowob.com/assets/research/batch-3/collective-vs-direct-ai-licensing.svg)
-
 ## Should a publisher license AI rights collectively or directly?
 
-If we're advising a publisher with several titles, we wouldn't choose one route for the entire business in the first meeting. Start with the part of the archive and the use a buyer wants. A collection that needs broad representation can have different economics from a niche, current feed with a buyer already willing to run a trial.
+For a publisher with several titles, don't choose one route for the entire business in the first meeting. Start with the part of the archive and the use a buyer wants. A collection that needs broad representation can have different economics from a niche, current feed with a buyer already willing to run a trial.
 
 Publishers' Licensing Services describes a voluntary collective scheme developed with CLA and ALCS and identifies choices involving customer type and uses such as training, fine-tuning and retrieval-augmented generation. The actual scope and reporting depend on the applicable terms. Treat the scheme's guidance as a starting point for review rather than a substitute for the agreement.
 
@@ -53,7 +50,7 @@ A publisher may want a collective route for older titles and a direct pilot for 
 
 Use three hypothetical revenue cases and count account management and delivery time. Have qualified rights reviewers confirm which arrangements can coexist before booking any upside.
 
-## What we'd do
+## What **lowob** would do
 
 1. Map titles and uses (training, fine-tuning, retrieval) that buyers are asking about.
 2. For each, compare expected collective receipts with what a direct deal could earn after sales and delivery costs.
@@ -63,16 +60,20 @@ Use three hypothetical revenue cases and count account management and delivery t
 
 ## Common questions
 
-**What is collective licensing for AI?**
+### What is collective licensing for AI?
+
 A scheme where a licensing body offers standard terms to AI users across many publishers' works, and distributes payments to participating rights holders.
 
-**Is direct AI licensing more profitable?**
+### Is direct AI licensing more profitable?
+
 It can be for content a buyer values highly, but it carries sales, delivery, account management and renewal costs.
 
-**Can a publisher use both routes?**
+### Can a publisher use both routes?
+
 Often, for different titles or uses, depending on the scheme terms. Confirm before promising overlapping rights.
 
-**What should a publisher decide first?**
+### What should a publisher decide first?
+
 Which titles and uses are in demand, and which they want to keep for direct negotiation.
 
 ## Next move
@@ -81,8 +82,18 @@ List your titles in rows and AI uses in columns. Mark each cell collective, dire
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Press Gazette on the PLS collective AI license](https://pressgazette.co.uk/news/new-ai-licensing-scheme-helps-smaller-publishers-strike-deals-with-platforms/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

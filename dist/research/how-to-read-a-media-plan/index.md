@@ -1,21 +1,31 @@
 # How to Read a Media Plan Before You Approve It
 
 Source: https://lowob.com/research/how-to-read-a-media-plan/
-Publisher: lowob (https://lowob.com)
-Published: 2026-04-23 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-04-23
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: A media plan says where a marketing budget will be spent, over what period, in what proportions, and what each part should produce. Before approving one, read the objective, the expected outcomes and the cost basis, check the programmatic supply path, and ask what the plan assumes, what happens when a channel fails, and who owns the data afterwards.
+> Summary: A media plan says where a budget goes, when and why. What a good one contains, what the columns mean, and what to ask before signing off.
+
+<section id="answer">
 
 A media plan is the document that says where a marketing budget will be spent, over what period, in what proportions, and what each part is expected to produce. It is the point at which strategy turns into money, and it is usually approved by people who have not been told how to read one. Read three things first: the objective, the expected outcomes and the cost basis. Then check where programmatic money actually goes, since the ANA found the average campaign in its 2023 study ran on about 44,000 websites.
 
+</section>
+
+![Steps: Read the promise and the cost basis together.; Check where programmatic money goes.; Ask for the half-budget version. It shows which channels the planner believes in.; Keep measurement and account access verifiable by your company. The plan ends; the data should stay.](https://lowob.com/assets/research/visuals/how-to-read-a-media-plan-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
 ## What a good plan contains
 
-**The objective, in one sentence,** stated as an outcome the company can observe: funded accounts, qualified leads, activated users, at a cost per outcome and a volume. A plan whose objective is "awareness" or "reach" should say what awareness is expected to lead to and how anyone will know. Our piece on [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/) covers what a brand objective can be measured against.
+**The objective, in one sentence,** stated as an outcome the company can observe: funded accounts, qualified leads, activated users, at a cost per outcome and a volume. A plan whose objective is "awareness" or "reach" should say what awareness is expected to lead to and how anyone will know. The **lowob** piece on [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/) covers what a brand objective can be measured against.
 
 **The audience,** defined precisely enough that a channel can be chosen for it. Who, where, what they are doing when they might be reached, and what they need to believe.
 
-**The channel mix,** listed with the share of budget for each and the reason each is there. The reason should connect to the audience and the objective, not to the channel's availability.
+**The channel mix,** listed with the share of budget for each and the reason each is there. The reason should connect to the audience and the objective. Channel availability is no reason.
 
 **The flighting:** when each channel runs, at what weight, over the plan period. A plan that spends evenly across every channel for every week has not made any decisions. It has also made the plan impossible to measure later: a [marketing mix model](https://lowob.com/research/what-is-marketing-mix-modeling/) cannot separate channels whose spend never moved.
 
@@ -30,7 +40,7 @@ A media plan is the document that says where a marketing budget will be spent, o
 Most plans are a table.
 
 | Column | What it says | What to check |
-| --- | --- | --- |
+|---|---|---|
 | Channel and placement or partner | Where the money goes | Named sellers, not "run of network" |
 | Format and audience | What runs, to whom | Whether the audience can actually be targeted in this category |
 | Dates and weight | Flighting | Variation that later analysis can read |
@@ -40,7 +50,7 @@ Most plans are a table.
 | Share of budget | Priorities | Whether it matches the stated reasons |
 | Fees | What the partner earns | In dollars, and what makes them rise |
 
-The two columns to interrogate are expected outcomes and the cost basis. Expected outcomes are the plan's promise; ask where each number came from. The cost basis tells you what the channel is being bought on. A channel bought on CPM with an expected number of customers attached has done a conversion calculation somewhere, and the assumptions in that calculation are the plan's real content. Our explainer on [CPM, CPC, CPA, CPL and ROAS](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/) covers what each basis hides.
+The two columns to interrogate are expected outcomes and the cost basis. Expected outcomes are the plan's promise; ask where each number came from. The cost basis tells you what the channel is being bought on. A channel bought on CPM with an expected number of customers attached has done a conversion calculation somewhere, and the assumptions in that calculation are the plan's real content. The **lowob** explainer on [CPM, CPC, CPA, CPL and ROAS](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/) covers what each basis hides.
 
 Check what "impressions" means. The Media Rating Council's viewability standard counts a display impression as viewable when half its pixels are on screen for one second. A plan's gross impressions may be well above the viewable, human ones.
 
@@ -50,7 +60,7 @@ Programmatic lines deserve a separate look, because the supply chain between the
 
 The ANA's recommendations translate directly into plan questions: favor inclusion lists over exclusion lists, buy the fewest properties through the most direct path, and work only with sites where viewability, fraud and brand safety can be measured.
 
-IAB Tech Lab's supply-chain standards give a way to investigate the seller path. ads.txt lets a publisher list who is authorized to sell its inventory. sellers.json, published by each ad system, discloses the legal entity paid under each seller ID and whether it is a publisher or an intermediary. The SupplyChain object lists every node that touched a bid request. Together they let a buyer ask who is in the path and why. They do not replace independent outcome measurement. Our piece on [programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) covers the verification side.
+IAB Tech Lab's supply-chain standards give a way to investigate the seller path. ads.txt lets a publisher list who is authorized to sell its inventory. sellers.json, published by each ad system, discloses the legal entity paid under each seller ID and whether it is a publisher or an intermediary. The SupplyChain object lists every node that touched a bid request. Together they let a buyer ask who is in the path and why. They do not replace independent outcome measurement. The **lowob** piece on [programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) covers the verification side.
 
 > A channel bought on CPM with an expected number of customers attached has done a conversion calculation somewhere. The assumptions in that calculation are the plan's real content.
 
@@ -62,13 +72,13 @@ IAB Tech Lab's supply-chain standards give a way to investigate the seller path.
 4. **What does the plan look like at half the budget?** The answer reveals which channels the planner actually believes in.
 5. **For programmatic lines: how many domains, on an inclusion list or not, and through which sellers?**
 6. **Who owns the accounts, the tracking and the data when the plan ends?**
-7. **What is the fee, in dollars, and what makes it go up?** Our piece on [percent-of-spend fees](https://lowob.com/research/how-marketing-services-are-priced/) explains why this question matters.
+7. **What is the fee, in dollars, and what makes it go up?** The **lowob** piece on [percent-of-spend fees](https://lowob.com/research/how-marketing-services-are-priced/) explains why this question matters.
 
 ## The plan for a company that cannot buy the usual channels
 
 For a company the ad platforms restrict, a conventional media plan is mostly lines that will not run. The plan that works starts from the band map, allocates the first weeks to cheap measurement across the open-band channels, commits the bulk of the budget only after something reads, and files the restricted-band approvals with nothing forecast against them.
 
-That plan looks less complete than a spreadsheet with every channel filled in. It is also the only one with numbers anyone should believe. Our piece on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to size the measurement weeks so they produce a result.
+That plan looks less complete than a spreadsheet with every channel filled in. It is also the only one with numbers anyone should believe. The **lowob** piece on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to size the measurement weeks so they produce a result.
 
 Gateway card
 
@@ -82,7 +92,7 @@ Gateway card
 - Accounts, tracking and data in the company's name
 - Fees stated in dollars
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Read the promise and the cost basis together.** The conversion assumptions between them are what you are approving.
 - **Check where programmatic money goes.** Domain counts, inclusion lists and the seller path, using ads.txt and sellers.json.
@@ -105,16 +115,20 @@ The schedule of when each channel runs and at what weight across the plan period
 
 ### What are ads.txt and sellers.json?
 
-IAB Tech Lab standards. ads.txt lists who a publisher authorizes to sell its inventory; sellers.json discloses who each ad system pays under each seller ID. They show the supply path, not whether the ads worked.
+IAB Tech Lab standards. ads.txt lists who a publisher authorizes to sell its inventory; sellers.json discloses who each ad system pays under each seller ID. They show the supply path. Whether the ads worked is a separate question.
 
 ## Sources and notes
 
-- [ANA, "First Look" at in-depth programmatic media transparency study](https://ana.net/content/show/id/pr-2023-06-programmaticstudy), 19 June 2023. Trade association study; 21 advertisers, $123 million of spend.
+- [ANA, "First Look" at in-depth programmatic media transparency study](https://ana.net/content/show/id/pr-2023-06-programmaticstudy), June 19, 2023. Trade association study; 21 advertisers, $123 million of spend.
 - [ANA Programmatic Media Supply Chain Transparency Study, First Look](https://info.adtheorent.com/hubfs/Gated-Downloads/ANA%20Programmatic%20Media%20Supply%20Chain%20Transparency%20Study%202023.pdf), June 2023. Study document hosted by a vendor; source of the recommendations and domain comparison.
-- [Marketing Dive, 15% of programmatic ad spend disappears in the supply chain, study says](https://www.marketingdive.com/news/15-of-programmatic-ad-spend-disappears-in-the-supply-chain-study-says/577525/), 7 May 2020. Trade press report of ISBA and PwC's UK study; only 15 advertisers shared data and 290 supply chains were matched.
+- [Marketing Dive, 15% of programmatic ad spend disappears in the supply chain, study says](https://www.marketingdive.com/news/15-of-programmatic-ad-spend-disappears-in-the-supply-chain-study-says/577525/), May 7, 2020. Trade press report of ISBA and PwC's UK study; only 15 advertisers shared data and 290 supply chains were matched.
 - [IAB Tech Lab, sellers.json specification](https://github.blesdmm.dns-dynamic.net/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/sellers-json.md). Standards body specification; adoption and accuracy depend on each ad system.
 - [ANA, Media Rating Council updates viewable ad impression measurement guidelines](https://ana.net/content/show/id/36327), August 2015. Industry standard summary.
 - The column table, the question list and the checklist are **lowob**'s framework.
+
+## Changelog
+
+- Apr 23, 2026: First published.
 
 ## Related research
 
@@ -123,9 +137,12 @@ IAB Tech Lab standards. ads.txt lists who a publisher authorizes to sell its inv
 - [You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)
 - [Percent of Spend Is a Conflict of Interest With a Logo on It.](https://lowob.com/research/how-marketing-services-are-priced/)
 - [How Marketing Tracking Works: Pixels to Server-Side](https://lowob.com/research/how-marketing-tracking-works/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
 
 ## Next move
 
 Before the next plan is approved, ask the planner for two things: the conversion assumption behind each expected-outcome figure, and the same plan at half the budget. Approve nothing whose assumptions nobody can explain.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,13 +1,23 @@
 # "We Shipped Everything and the Number Went Down"
 
 Source: https://lowob.com/research/we-shipped-everything-and-the-number-went-down/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-24 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-24
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: If the product is proven and the core number still fell, the problem has moved to distribution. Most shipped features are rarely used and most ideas do not move the metric, so more releases are not the fix. Stop building for sixty days, name one lead story you can prove, work one channel, usually partners who already have your buyer, and report the number with and without incentives.
+> Summary: The product is proven and the number still fell, so the problem has moved to distribution; stop building, name one story, and work one channel.
+
+<section id="answer">
 
 The product is proven and the number still fell, so the problem has moved to distribution; stop building, name one story, and work one channel. Shipping more is rarely the fix. Pendo's analysis of 615 software products found 80% of features were rarely or never used, and at Microsoft only about a third of tested ideas improved the metric they targeted. Supply went up. Demand did not follow, because nobody was working demand.
+
+</section>
+
+![Steps: Read the falling number as a distribution signal.; Most shipped features go unused. Supply without a lead story and a channel adds cost and no demand.; Freeze, name, work. Sixty days without new features, one provable story; Split the number. With and without incentives, every week, so nobody mistakes bought growth for demand.](https://lowob.com/assets/research/visuals/we-shipped-everything-and-the-number-went-down-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What it usually means
 
@@ -32,18 +42,18 @@ The evidence on shipped features is consistent. Pendo, a product analytics vendo
 Controlled experiments say the same about ideas in general. Kohavi and Thomke reported in *Harvard Business Review* in 2017 that about a third of Microsoft's experiments improved their target metric, a third were neutral and a third made it worse. At Google and Bing the positive share was 10% to 20%. Those teams measure each change. A team that ships twelve unmeasured changes in a month has no way to know which of them hurt, and some probably did.
 
 | Signal | What it suggests |
-| --- | --- |
+|---|---|
 | Churned users say the product works | The product objection is dead |
 | Three audiences hear three stories | No lead story; messages cancel out |
 | Releases up, core number flat or down | Supply added without demand work |
 | New markets or integrations with no named partner behind them | Releases went out into no channel |
-| Number moves only when incentives run | The market will take it, not pay for it |
+| Number moves only when incentives run | The market will take it free and won't pay for it |
 
 ## Where it traces to
 
 This traces to [Part 1](https://lowob.com/research/you-dont-have-three-problems/) and [Part 8](https://lowob.com/research/distribution-when-the-platforms-are-closed/).
 
-[Part 1](https://lowob.com/research/you-dont-have-three-problems/) asked for one system, not three problems. One named buyer, one calendar, one owner. A team running three stories has skipped this. The shipping cadence filled the gap where the buyer definition should have been.
+[Part 1](https://lowob.com/research/you-dont-have-three-problems/) asked for one system in place of three problems. One named buyer, one calendar, one owner. A team running three stories has skipped this. The shipping cadence filled the gap where the buyer definition should have been.
 
 [Part 8](https://lowob.com/research/distribution-when-the-platforms-are-closed/) covered distribution when platforms are closed. The channel sort (open, restricted, closed) was meant to be done before the roadmap was set. If it was never done, releases went out into no channel at all.
 
@@ -53,7 +63,7 @@ In AI it traces to [Part 13](https://lowob.com/research/developers-marketplaces-
 
 ## The first move this week
 
-Stop building for sixty days. Fixes and security work continue. New features do not. Put it in writing so the team knows it is a decision, not a mood.
+Stop building for sixty days. Fixes and security work continue. New features do not. Put it in writing so the team knows it is a decision. Moods change.
 
 Name one lead story. Not the best one, the one you can prove. Write it in a sentence a partner could repeat without you in the room.
 
@@ -66,7 +76,7 @@ Pick one channel band and work it exclusively. For most teams at this point it i
 Report the core number two ways from this week on.
 
 | Line | What it shows |
-| --- | --- |
+|---|---|
 | With incentives and free tier | What the market will take when paid to take it |
 | Without incentives and free tier | What the market will pay for |
 
@@ -88,21 +98,12 @@ Two signs. The core number without incentives moves up, even slightly, within th
 
 Illustrative example: sixty days without a release
 
-Decision
-:   Freeze new features for sixty days, lead with one story about settlement speed, and work twenty payment partners who already served the target merchants.
-
-Reason and owner
-:   Eleven releases in a quarter had coincided with a fall in paying accounts, and churned users cited price and fit, not defects. Owned by the CEO, with the head of partnerships running the list.
-
-What changed
-:   Three partners began referring merchants without prompting by week seven. Paying accounts without incentives rose slightly while the incentivized total was flat, which showed the earlier growth had been bought.
-
 Illustrative: a composite of an early-stage fintech infrastructure company, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Read the falling number as a distribution signal.** If the product works and the number fell, building more will not fix it.
-- **Most shipped features go unused.** Supply without a lead story and a channel adds cost, not demand.
+- **Most shipped features go unused.** Supply without a lead story and a channel adds cost and no demand.
 - **Freeze, name, work.** Sixty days without new features, one provable story, one channel band and a list of twenty.
 - **Split the number.** With and without incentives, every week, so nobody mistakes bought growth for demand.
 
@@ -137,9 +138,13 @@ In Pendo's 2019 vendor analysis of 615 products, about 80% of features were rare
 
 - [Pendo, The 2019 Feature Adoption Report](https://www.pendo.io/resources/the-2019-feature-adoption-report/), 2019. Vendor analysis of 615 of its own customers' products over three months; "feature" is Pendo's tagging unit.
 - [Kohavi and Thomke, The surprising power of online experiments](https://web-docs.stern.nyu.edu/executive/The%20Surprising%20Power%20of%20Online%20Experiments.pdf), *Harvard Business Review*, September to October 2017. Large technology firms; hosted copy.
-- [Canalys, IT spending forecasts 2025](https://canalys.com/insights/it-spending-forecasts-2025), November 2024. Analyst forecast of partner-delivered share; covers IT broadly, not crypto or early-stage AI.
-- [Gauntlet, Uniswap liquidity mining analysis](https://gov.uniswap.org/t/uniswap-liquidity-mining-analysis/21416), 6 June 2023. Paid risk consultant to the protocol; five pools, post-programme data one week after rewards ended.
+- [Canalys, IT spending forecasts 2025](https://canalys.com/insights/it-spending-forecasts-2025), November 2024. Analyst forecast of partner-delivered share; covers IT broadly, so read across to crypto or early-stage AI with care.
+- [Gauntlet, Uniswap liquidity mining analysis](https://gov.uniswap.org/t/uniswap-liquidity-mining-analysis/21416), June 6, 2023. Paid risk consultant to the protocol; five pools, post-program data one week after rewards ended.
 - The signal table, two-line report and example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Sep 24, 2026: First published.
 
 ## Related research
 
@@ -153,4 +158,6 @@ In Pendo's 2019 vendor analysis of 615 products, about 80% of features were rare
 
 Stop building new features for sixty days, name one lead story you can prove, and work one channel band, often partners who already have your buyer, starting with a list of twenty.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -7,7 +7,7 @@ Published: 2026-11-30
 Updated: 2026-12-13
 Function: Strategy
 
-> Summary: The top 100 AI companies for 2027 fall into ten groups: frontier labs, compute and inference, chips, data and evals, apps, agents, coding, physical AI, vertical AI and AI billing. OpenAI ($1.25T) and Anthropic ($965B) lead officechai's November 14, 2026 valuations. In 2026, 17 of the 100 closed, agreed or announced a sale, 10 of them in evals, observability and billing, so the owner of each vendor matters as much as its size.
+> Summary: 100 AI companies to watch in 2027 in ten groups, from OpenAI and Anthropic to GPU clouds, evals and AI billing, with 2026 deals and status checks for each.
 
 <section id="answer">
 
@@ -31,8 +31,9 @@ Function: Strategy
 | Cerebras raised $5.55B in its Nasdaq IPO, about $40B at the IPO price | May 14, 2026 | [Dealroom](https://dealroom.co/news/128936-cerebras-raises-5-55b-in-biggest-us-ipo-of-2026/) |
 | Gartner published its first Magic Quadrant for AI Governance Platforms | Jun 16, 2026 | [Gartner](https://www.gartner.com/en/documents/8006369) |
 
-![OpenAI alone is worth more than the next 28 AI startups combined. Bars from officechai, November 14, 2026: OpenAI $1,250B, ranks 3 to 30 combined $1,098B, Anthropic $965B, xAI $250B.](/assets/research/batch-e/top-100-ai-companies-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: [officechai](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/), figures as of November 14, 2026; Cursor is a reported deal price.*
+![OpenAI alone is worth more than the next 28 AI startups combined. Bars from officechai, November 14, 2026: OpenAI $1,250B, ranks 3 to 30 combined $1,098B, Anthropic $965B, xAI $250B.](https://lowob.com/assets/research/batch-e/top-100-ai-companies-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [officechai](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/), figures as of November 14, 2026; Cursor is a reported deal price.* [Link to this chart](#figure-1)
 
 ## What changed in 2026?
 
@@ -44,8 +45,9 @@ The year moved the ownership column more than the valuation column. Clouds, chip
 - **Busiest buyers:** Salesforce (m3ter, Fin, and Braze agreed), Stripe (Metronome, and OpenRouter agreed), SpaceX (xAI and Cursor) and NVIDIA (Hugging Face agreed, after a $20B Groq license in December 2025).
 - **Second sales:** Helicone, bought by Mintlify on March 3, passed to Experiential Labs on December 6 (reported).
 
-![Evals and billing were the most-bought layers of 2026. Share of each group sold or agreed in 2026: data and evals 6 of 12, money rails 4 of 8, agents 1 of 6, compute 2 of 16, apps and vertical AI none.](/assets/research/batch-e/top-100-ai-companies-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** RESEARCH count of this list, statuses checked December 13, 2026 against each entry's source.*
+![Evals and billing were the most-bought layers of 2026. Share of each group sold or agreed in 2026: data and evals 6 of 12, money rails 4 of 8, agents 1 of 6, compute 2 of 16, apps and vertical AI none.](https://lowob.com/assets/research/batch-e/top-100-ai-companies-2027-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** RESEARCH count of this list, statuses checked December 13, 2026 against each entry's source.* [Link to this chart](#figure-2)
 
 If you already know this: read the owner column before the figure column. A tool bought by a cloud or a CRM keeps working the day the deal closes. The pricing, the roadmap and which competitors it still supports are what change in the following year.
 
@@ -63,16 +65,14 @@ If you already know this: read the owner column before the figure column. A tool
 
 - **What gets a company in:** it shapes what buyers, builders or investors do in 2027, through its scale, through a layer others depend on, or as the clearest test case for its category.
 - **Order:** grouped by job, then roughly by scale inside each group. The numbers are for reference; number 40 isn't worse than number 39 if they sit in different groups.
-- **Figures:** one dated figure per company, from the source linked in its status line. Deal dates and prices also appear, with sources, in the [2026 AI deal log](/research/ai-deal-log-2026/). A private valuation is the last reported round or deal price and can be months old. Tags follow the [**lowob** review method](/how-we-review/): figures from a company's own page are stated plainly, press figures are attributed in the sentence.
+- **Figures:** one dated figure per company, from the source linked in its status line. Deal dates and prices also appear, with sources, in the [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/). A private valuation is the last reported round or deal price and can be months old. Tags follow the [**lowob** review method](https://lowob.com/how-we-review/): figures from a company's own page are stated plainly, press figures are attributed in the sentence.
 - **Status checks:** 94 entries were checked against their source on December 13, 2026, 2 carry a November 30 check that could not be redone (Reflection AI and IBM), and 4 are described without a figure. The four token market caps were rechecked on December 13 and move daily.
 - **Left out:** companies that couldn't be confirmed as operating in 2026, companies that shut down, pure consulting firms, and any company **lowob** advises.
 - **Not an endorsement:** no company paid to be listed, listing isn't a recommendation, and nothing here is investment advice. This list was researched with the help of an Anthropic model, and Anthropic is entry 2.
 
 ## All 100 at a glance
 
-Sort by any column, or [download the dataset (CSV)](/data/top100/top-100-ai-companies-2027.csv).
-
-<section class="lowob-sortable" id="all-entries" data-csv="/data/top100/top-100-ai-companies-2027.csv">
+Sort by any column, or [download the dataset (CSV)](https://lowob.com/data/top100/top-100-ai-companies-2027.csv).
 
 | # | Company | Group | Key figure | As of | Status | Owner after 2026 deals | Checked |
 |---|---|---|---|---|---|---|---|
@@ -177,11 +177,9 @@ Sort by any column, or [download the dataset (CSV)](/data/top100/top-100-ai-comp
 | 99 | [Venice](#rank-99) | Money rails and decentralized AI | $1.16B (VVV) | Dec 2026 | token | n/a | Dec 13 |
 | 100 | [Render Network](#rank-100) | Money rails and decentralized AI | $588M (RENDER) | Dec 2026 | token | n/a | Dec 13 |
 
-</section>
-
 ## Frontier labs: who builds the models
 
-Frontier labs train the large models everyone else rents through an API or downloads as open weights, meaning [published model files](/research/what-is-an-open-weight-model/) you run yourself. SpaceX closed its purchase of xAI in February 2026 and now runs it as SpaceXAI. Zhipu and MiniMax listed in Hong Kong on January 8 and 9. Cohere signed to combine with Aleph Alpha on September 16. Anthropic filed publicly for its IPO on October 26.
+Frontier labs train the large models everyone else rents through an API or downloads as open weights, meaning [published model files](https://lowob.com/research/what-is-an-open-weight-model/) you run yourself. SpaceX closed its purchase of xAI in February 2026 and now runs it as SpaceXAI. Zhipu and MiniMax listed in Hong Kong on January 8 and 9. Cohere signed to combine with Aleph Alpha on September 16. Anthropic filed publicly for its IPO on October 26.
 
 Three tests separate a good lab from a bad fit:
 
@@ -214,17 +212,13 @@ Pick by situation, for labs:
 - Regulated: Cohere or Mistral if an EU or Canadian vendor matters.
 - Open source only: Qwen, DeepSeek or Llama open weights, then read each license before you ship.
 
-<a id="rank-1"></a>
-
 ### 1. OpenAI
 
 - Job: Makes the GPT models and ChatGPT, and sells API access to both.
 - Key figure: $1.25T valuation (officechai); flagship API model gpt-6.3-astra lists at $8 in and $40 out per million tokens (checked Dec 13, 2026).
 - Choose it if you want the model vendor most other vendors benchmark against, with the widest tool support.
 - Skip it if you want your model supplier to stay out of your test tooling. OpenAI announced on March 9, 2026 that it would buy Promptfoo.
-- Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/) · [**lowob** SYNAPSE review](/synapse/tools/openai/)
-
-<a id="rank-2"></a>
+- Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/openai/)
 
 ### 2. Anthropic
 
@@ -232,9 +226,7 @@ Pick by situation, for labs:
 - Key figure: $965B valuation (officechai); filed publicly to go public on October 26, 2026 under the ticker ANT, with $16.3B of revenue in the first half of 2026 (TechCrunch).
 - Choose it if coding and long documents are the main jobs. Claude Sonnet 5.5 lists at $2 in and $10 out per million tokens (checked Dec 13, 2026).
 - Skip it if you need a supplier whose disclosures and governance won't shift in 2027. A listing brings both. Disclosure: this list was researched with the help of an Anthropic model.
-- Status: private, IPO filed · checked Dec 13, 2026 · [source (TechCrunch, Oct 26, 2026)](https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/) · [**lowob** SYNAPSE review](/synapse/tools/anthropic/)
-
-<a id="rank-3"></a>
+- Status: private, IPO filed · checked Dec 13, 2026 · [source (TechCrunch, Oct 26, 2026)](https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/anthropic/)
 
 ### 3. Google DeepMind
 
@@ -244,8 +236,6 @@ Pick by situation, for labs:
 - Skip it if you want a model vendor with no cloud or ads business attached.
 - Status: part of Alphabet · checked No figure to check
 
-<a id="rank-4"></a>
-
 ### 4. xAI (SpaceX)
 
 - Job: Makes the Grok models. Since February 2026 it has been a SpaceX division called SpaceXAI.
@@ -253,8 +243,6 @@ Pick by situation, for labs:
 - Choose it if you use Grok Build (formerly Cursor) and want the house model behind it.
 - Skip it if you want the model vendor to be independent of the coding tool you buy. SpaceX owns both.
 - Status: acquired · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-5"></a>
 
 ### 5. Meta Superintelligence Labs
 
@@ -264,8 +252,6 @@ Pick by situation, for labs:
 - Skip it if you need a permissive license. The Llama 2 license requires a separate license above 700 million monthly active users.
 - Status: part of Meta · checked Dec 13, 2026 · [source (TechRadar, Dec 31, 2025)](https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race)
 
-<a id="rank-6"></a>
-
 ### 6. DeepSeek
 
 - Job: Chinese lab known for low-cost open-weight models.
@@ -273,8 +259,6 @@ Pick by situation, for labs:
 - Choose it if you self-host and want a price floor to test other vendors against.
 - Skip it if customers or regulators restrict Chinese-origin models or hosting.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-7"></a>
 
 ### 7. Moonshot AI
 
@@ -284,8 +268,6 @@ Pick by situation, for labs:
 - Skip it if the same hosting and data questions as DeepSeek rule it out.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-8"></a>
-
 ### 8. Thinking Machines Lab
 
 - Job: Research lab founded by former OpenAI leaders.
@@ -293,8 +275,6 @@ Pick by situation, for labs:
 - Choose it if you track where senior research talent and capital go.
 - Skip it if you need a shipped product today. The product record is short.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-9"></a>
 
 ### 9. Safe Superintelligence (SSI)
 
@@ -304,8 +284,6 @@ Pick by situation, for labs:
 - Skip it if you need anything to buy. Its last verified valuation is from 2025.
 - Status: private · checked Dec 13, 2026 · [source (TechCrunch, Apr 12, 2025)](https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b)
 
-<a id="rank-10"></a>
-
 ### 10. Reflection AI
 
 - Job: NVIDIA-backed US lab building open frontier models.
@@ -313,8 +291,6 @@ Pick by situation, for labs:
 - Choose it if you want a US-based open-model lab to watch.
 - Skip it if you need released models now. Releases lagged the funding as of November 30.
 - Status: private · checked Nov 30, 2026 (not rechecked) · [source (Dealroom, 2026)](https://app.dealroom.co/news/note/reflection-ai-targets-25b-valuation-in-nvidia-backed-open-source-ai-push)
-
-<a id="rank-11"></a>
 
 ### 11. Cohere
 
@@ -324,8 +300,6 @@ Pick by situation, for labs:
 - Skip it if you'd rather not buy from a company in the middle of a merger.
 - Status: private, merger pending · checked Dec 13, 2026 · [source (The Next Web, Sep 16, 2026)](https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai)
 
-<a id="rank-12"></a>
-
 ### 12. Mistral AI
 
 - Job: France's leading model company, selling open and commercial models.
@@ -333,8 +307,6 @@ Pick by situation, for labs:
 - Choose it if you want an EU-based model vendor.
 - Skip it if you have no EU hosting need. Most of the case for Mistral rests on where it is.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-13"></a>
 
 ### 13. Zhipu (Z.ai)
 
@@ -344,8 +316,6 @@ Pick by situation, for labs:
 - Skip it if you want a calm stock. Caixin reported the shares up more than 1,600% from the IPO price by late May.
 - Status: public (HKEX) · checked Dec 13, 2026 · [source (Caixin, Jun 1, 2026)](https://www.caixinglobal.com/2026-06-01/minimax-eyes-shanghai-listing-as-china-ai-firms-chase-capital-102449938.html)
 
-<a id="rank-14"></a>
-
 ### 14. MiniMax
 
 - Job: Chinese lab with text, video and voice models.
@@ -354,15 +324,13 @@ Pick by situation, for labs:
 - Skip it if China hosting rules out its models for your customers.
 - Status: public (HKEX) · checked Dec 13, 2026 · [source (Caixin, Jun 1, 2026)](https://www.caixinglobal.com/2026-06-01/minimax-eyes-shanghai-listing-as-china-ai-firms-chase-capital-102449938.html)
 
-<a id="rank-15"></a>
-
 ### 15. Alibaba (Qwen)
 
 - Job: Alibaba's Qwen model family, one of the most used open-weight lines.
 - Key figure: qwen3.8-max lists at $2 in and $6 out per million tokens in Alibaba Cloud's Singapore region (checked Dec 13, 2026).
 - Choose it if you want open weights to self-host, or a low-cost hosted flagship.
 - Skip it if China-hosting questions apply, or you need one price across regions. Alibaba prices differ by region.
-- Status: part of Alibaba · checked Dec 13, 2026 · [source (Alibaba Cloud, checked Dec 13, 2026)](https://www.alibabacloud.com/help/en/model-studio/model-pricing) · [**lowob** SYNAPSE review](/synapse/tools/qwen/)
+- Status: part of Alibaba · checked Dec 13, 2026 · [source (Alibaba Cloud, checked Dec 13, 2026)](https://www.alibabacloud.com/help/en/model-studio/model-pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/qwen/)
 
 ## Compute, neoclouds and inference
 
@@ -399,8 +367,6 @@ By situation, the compute picks are:
 - Regulated: Nscale for UK hosting, or Nebius for a listed supplier with European roots.
 - Open source only: Hugging Face for models and Ray (Anyscale) for scaling, both now under pending deals.
 
-<a id="rank-16"></a>
-
 ### 16. CoreWeave
 
 - Job: The largest GPU cloud outside the big three clouds, and owner of Weights & Biases.
@@ -408,8 +374,6 @@ By situation, the compute picks are:
 - Choose it if you need reserved capacity at frontier scale.
 - Skip it if customer concentration worries you. A few large labs hold most of the backlog, per the November 30 edition.
 - Status: public (NASDAQ) · checked Dec 13, 2026 · [source (Stocktwits, Nov 10, 2026)](https://stocktwits.com/news-articles/markets/equity/crwv-stock-climbs-6-after-hours-as-132-b-revenue-backlog-reinforces-ai-compute-demand-nbis-iren-tick-higher/cNGuwW0R9JL)
-
-<a id="rank-17"></a>
 
 ### 17. Databricks
 
@@ -419,8 +383,6 @@ By situation, the compute picks are:
 - Skip it if you only need model serving. Smaller inference hosts do that alone.
 - Status: private · checked Dec 13, 2026 · [source (TechCrunch, Jul 17, 2026)](https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/)
 
-<a id="rank-18"></a>
-
 ### 18. Nebius
 
 - Job: European-rooted GPU cloud and owner of Tavily.
@@ -428,8 +390,6 @@ By situation, the compute picks are:
 - Choose it if you want a listed alternative to CoreWeave with European roots.
 - Skip it if you want a supplier whose spending isn't running far ahead of its revenue.
 - Status: public (NASDAQ) · checked Dec 13, 2026 · [source (Webull, Nov 12, 2026)](https://www.webull.com/news/15911150097712128)
-
-<a id="rank-19"></a>
 
 ### 19. Crusoe
 
@@ -439,8 +399,6 @@ By situation, the compute picks are:
 - Skip it if your workload fits on rented GPUs by the hour.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-20"></a>
-
 ### 20. VAST Data
 
 - Job: Storage and data platform that sits inside large GPU clusters.
@@ -448,8 +406,6 @@ By situation, the compute picks are:
 - Choose it if you run clusters where data movement limits throughput.
 - Skip it if you buy inference by the token and never see the hardware.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-21"></a>
 
 ### 21. Baseten
 
@@ -459,8 +415,6 @@ By situation, the compute picks are:
 - Skip it if your volume is small enough that a model API costs less.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-22"></a>
-
 ### 22. Fluidstack
 
 - Job: London-founded GPU cloud building large clusters for labs.
@@ -468,8 +422,6 @@ By situation, the compute picks are:
 - Choose it if you need frontier-scale capacity from an independent.
 - Skip it if you need anything smaller than a cluster.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-23"></a>
 
 ### 23. Fireworks AI
 
@@ -479,8 +431,6 @@ By situation, the compute picks are:
 - Skip it if you want the lowest commodity token price. The field is crowded and prices move.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-24"></a>
-
 ### 24. fal
 
 - Job: Inference for image, video and audio generation.
@@ -488,8 +438,6 @@ By situation, the compute picks are:
 - Choose it if you generate media in a product or in ads.
 - Skip it if your workload is text only.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-25"></a>
 
 ### 25. Modal
 
@@ -499,8 +447,6 @@ By situation, the compute picks are:
 - Skip it if you run a steady load around the clock, where reserved capacity usually costs less.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-26"></a>
-
 ### 26. Nscale
 
 - Job: UK AI cloud aiming to be Europe's sovereign option.
@@ -508,8 +454,6 @@ By situation, the compute picks are:
 - Choose it if you need UK or EU-hosted capacity.
 - Skip it if you need a long operating record from your supplier.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-27"></a>
 
 ### 27. Together AI
 
@@ -519,8 +463,6 @@ By situation, the compute picks are:
 - Skip it if you must burn down a big committed spend at one of the large clouds.
 - Status: private · checked Dec 13, 2026 · [source (TechCrunch, Jul 1, 2026)](https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation)
 
-<a id="rank-28"></a>
-
 ### 28. Lambda
 
 - Job: GPU cloud long popular with researchers.
@@ -528,8 +470,6 @@ By situation, the compute picks are:
 - Choose it if you want on-demand GPUs with a research-friendly setup.
 - Skip it if you need certainty on ownership. The listing plan is unconfirmed.
 - Status: private · checked Dec 13, 2026 · [source (DatacenterDynamics, 2026)](https://datacenterdynamics.com/en/news/ai-cloud-lambda-seeks-3bn-funding-round-ahead-of-ipo-plans-report)
-
-<a id="rank-29"></a>
 
 ### 29. Hugging Face
 
@@ -539,8 +479,6 @@ By situation, the compute picks are:
 - Skip it if chip-vendor neutrality is a hard requirement. Watch the terms when the deal closes.
 - Status: acquisition agreed · checked Dec 13, 2026 · [source (NVIDIA, Sep 3, 2026)](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/)
 
-<a id="rank-30"></a>
-
 ### 30. Anyscale
 
 - Job: The company behind Ray, the open-source framework for scaling training and inference.
@@ -548,8 +486,6 @@ By situation, the compute picks are:
 - Choose it if you scale training or inference on Ray.
 - Skip it if you want managed Ray from a vendor with no cloud of its own.
 - Status: acquisition agreed · checked Dec 13, 2026 · [source (TechCrunch, Jul 30, 2026)](https://techcrunch.com/2026/07/30/nscale-buys-anyscale-as-it-seeks-to-own-more-of-the-ai-compute-stack/)
-
-<a id="rank-31"></a>
 
 ### 31. Amazon Web Services
 
@@ -589,8 +525,6 @@ Chip picks by situation:
 - Regulated: buy through a cloud that holds the attestations your auditor asks for, and track export rules.
 - Open source only: none of the chips here are open; Modular says its stack keeps targeting CPUs, GPUs, NPUs and custom silicon under Qualcomm.
 
-<a id="rank-32"></a>
-
 ### 32. NVIDIA
 
 - Job: The dominant AI chip vendor, now buying Hugging Face.
@@ -598,8 +532,6 @@ Chip picks by situation:
 - Choose it if you plan compute and need the reference supplier.
 - Skip it if your goal for 2027 is less dependence on one chip vendor.
 - Status: public (NASDAQ) · checked Dec 13, 2026 · [source (FourWeekMBA, Nov 18, 2026)](https://fourweekmba.com/?p=310887)
-
-<a id="rank-33"></a>
 
 ### 33. Cerebras
 
@@ -609,8 +541,6 @@ Chip picks by situation:
 - Skip it if you need a long public record before you commit.
 - Status: public (NASDAQ) · checked Dec 13, 2026 · [source (Dealroom, May 14, 2026)](https://dealroom.co/news/128936-cerebras-raises-5-55b-in-biggest-us-ipo-of-2026/)
 
-<a id="rank-34"></a>
-
 ### 34. AMD
 
 - Job: The main GPU alternative to NVIDIA.
@@ -618,8 +548,6 @@ Chip picks by situation:
 - Choose it if you want a second GPU supplier.
 - Skip it if your stack depends on software that only runs well on NVIDIA.
 - Status: public (NASDAQ) · checked Dec 13, 2026 · [source (eWeek, Sep 29, 2026)](https://www.eweek.com/news/amd-acquire-world-labs-8-2b-ai-partnership/) · [close (AMD release via HPCwire, Nov 16, 2026)](https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/)
-
-<a id="rank-35"></a>
 
 ### 35. Etched
 
@@ -629,8 +557,6 @@ Chip picks by situation:
 - Skip it if you think model architectures will change. A narrow chip can age fast.
 - Status: private · checked Dec 13, 2026 · [source (SiliconANGLE, Aug 18, 2026)](https://siliconangle.com/2026/08/18/inference-chip-startup-etched-raises-another-700m-at-21b-valuation/)
 
-<a id="rank-36"></a>
-
 ### 36. Groq
 
 - Job: Fast inference chips and the GroqCloud service.
@@ -638,8 +564,6 @@ Chip picks by situation:
 - Choose it if you use GroqCloud for low-latency inference today.
 - Skip it if you need a roadmap commitment past 2027. Key engineers moved to NVIDIA.
 - Status: independent; licensed to NVIDIA · checked Dec 13, 2026 · [source (Tom's Hardware, Dec 29, 2025)](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-confirms-20-billion-groq-deal-to-bolster-ai-inference-dominance)
-
-<a id="rank-37"></a>
 
 ### 37. Broadcom
 
@@ -649,8 +573,6 @@ Chip picks by situation:
 - Skip it if you buy compute by the hour and never see the chip.
 - Status: public (NASDAQ) · checked No figure to check
 
-<a id="rank-38"></a>
-
 ### 38. TSMC
 
 - Job: Makes most leading AI chips, NVIDIA's included.
@@ -658,8 +580,6 @@ Chip picks by situation:
 - Choose it if you plan capacity and want the upstream signal.
 - Skip it if you want a supplier to buy from. TSMC sells to chip designers.
 - Status: public (NYSE, TWSE) · checked No figure to check
-
-<a id="rank-39"></a>
 
 ### 39. Modular (Qualcomm)
 
@@ -669,8 +589,6 @@ Chip picks by situation:
 - Skip it if you want your compiler stack independent of a chip maker.
 - Status: acquired · checked Dec 13, 2026 · [source (Qualcomm, Jul 29, 2026)](https://www.qualcomm.com/news/releases/2026/07/qualcomm-completes-acquisition-of-modular)
 
-<a id="rank-40"></a>
-
 ### 40. SambaNova
 
 - Job: Inference chips and systems for enterprises.
@@ -678,8 +596,6 @@ Chip picks by situation:
 - Choose it if you want an inference system from someone other than the GPU makers.
 - Skip it if you need a large-company balance sheet behind your supplier.
 - Status: private · checked Dec 13, 2026 · [source (Intel, Feb 24, 2026)](https://www.intel.com/content/www/us/en/newsroom/news/data-center/intel-and-sambanova-planning-multi-year-collaboration-for-xeon-based-ai-inference.html)
-
-<a id="rank-41"></a>
 
 ### 41. Intel
 
@@ -721,9 +637,7 @@ Picks for data and evals by situation:
 - Regulated: Truyo, a Leader in Gartner's 2026 AI governance Magic Quadrant, for inventory and policy.
 - Open source only: Langfuse self-hosted, Arize Phoenix, OpenLLMetry or the Promptfoo CLI.
 
-For the full tool comparison, see [LLM observability tools for 2027](/research/top-5-llm-observability-and-evaluation-platforms/), which ranks Langfuse first.
-
-<a id="rank-42"></a>
+For the full tool comparison, see [LLM observability tools for 2027](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/), which ranks Langfuse first.
 
 ### 42. Scale AI
 
@@ -733,8 +647,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Skip it if you compete with Meta.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-43"></a>
-
 ### 43. Mercor
 
 - Job: Connects labs with domain experts who write training and evaluation data.
@@ -742,8 +654,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Choose it if you need lawyers, doctors or engineers to grade model output.
 - Skip it if generic labeling is enough.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-44"></a>
 
 ### 44. Surge AI
 
@@ -753,8 +663,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Skip it if diligence needs a confirmed recent valuation. This figure is from talks.
 - Status: private · checked Dec 13, 2026 · [source (Bloomberg, Jul 30, 2025)](https://www.bloomberg.com/news/articles/2025-07-30/scale-rival-surge-ai-in-talks-for-funding-at-25-billion-value)
 
-<a id="rank-45"></a>
-
 ### 45. ClickHouse
 
 - Job: Fast analytics database that bought Langfuse.
@@ -763,17 +671,13 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Skip it if you only want a tracing tool and no database vendor.
 - Status: private · checked Dec 13, 2026 · [source (ClickHouse, Jan 16, 2026)](https://clickhouse.com/fr/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres)
 
-<a id="rank-46"></a>
-
 ### 46. Langfuse
 
 - Job: Open-source tracing, evals and prompt management for LLM apps.
 - Key figure: Core plan $29 a month for 100,000 units with unlimited users; owned by ClickHouse since January 16, 2026 (checked Dec 13, 2026).
 - Choose it if you want open source you can self-host plus a low-cost cloud tier. **lowob**'s observability comparison ranks it first.
 - Skip it if you want vendor SLAs at low spend. Enterprise is $2,499 a month on a yearly commitment.
-- Status: acquired · checked Dec 13, 2026 · [source (Langfuse, checked Dec 13, 2026)](https://langfuse.com/pricing) · [**lowob** SYNAPSE review](/synapse/tools/langfuse/)
-
-<a id="rank-47"></a>
+- Status: acquired · checked Dec 13, 2026 · [source (Langfuse, checked Dec 13, 2026)](https://langfuse.com/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/langfuse/)
 
 ### 47. Arize AI (Dynatrace)
 
@@ -783,8 +687,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Skip it if you want a standalone vendor. Dynatrace says Arize will be folded into its platform over time.
 - Status: acquired · checked Dec 13, 2026 · [source (Dynatrace, Oct 1, 2026)](https://dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize)
 
-<a id="rank-48"></a>
-
 ### 48. Weights & Biases (CoreWeave)
 
 - Job: Experiment tracking and the Weave LLM tooling.
@@ -792,8 +694,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Choose it if your training team already tracks experiments in it.
 - Skip it if you run on another cloud and want a neutral owner.
 - Status: acquired · checked Dec 13, 2026 · [source (CoreWeave, May 5, 2025)](https://coreweave.com/news/coreweave-completes-acquisition-of-weights-biases-2)
-
-<a id="rank-49"></a>
 
 ### 49. Promptfoo (OpenAI)
 
@@ -803,8 +703,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Skip it if you test rival models and want a neutral owner.
 - Status: acquisition announced · checked Dec 13, 2026 · [source (OpenAI, Mar 9, 2026)](https://openai.com/index/openai-to-acquire-promptfoo/)
 
-<a id="rank-50"></a>
-
 ### 50. Galileo (Cisco)
 
 - Job: Evaluation and guardrails, now part of Splunk Observability.
@@ -812,8 +710,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Choose it if you're a Splunk shop.
 - Skip it if you don't use Splunk.
 - Status: acquired · checked Dec 13, 2026 · [source (Cisco, May 22, 2026)](https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/galileo/index.html)
-
-<a id="rank-51"></a>
 
 ### 51. Traceloop (ServiceNow)
 
@@ -823,8 +719,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Skip it if you want a hosted tracing product with no ServiceNow tie.
 - Status: acquisition announced · checked Dec 13, 2026 · [source (Traceloop, Mar 2026)](https://www.traceloop.com/blog/traceloop-is-joining-servicenow)
 
-<a id="rank-52"></a>
-
 ### 52. Tavily (Nebius)
 
 - Job: Web search API built for AI agents.
@@ -832,8 +726,6 @@ For the full tool comparison, see [LLM observability tools for 2027](/research/t
 - Choose it if your agents need fresh web results through one API.
 - Skip it if you want a search API with no cloud owner.
 - Status: acquired · checked Dec 13, 2026 · [source (Nebius 6-K, SEC)](https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126238/nbis-ex99d2.htm) · [announcement (Nebius, Feb 10, 2026)](https://nebius.com/newsroom/nebius-announces-agreement-to-acquire-tavily-to-add-agentic-search-to-its-ai-cloud-platform)
-
-<a id="rank-53"></a>
 
 ### 53. Truyo
 
@@ -870,8 +762,6 @@ App picks by situation:
 - Regulated: Microsoft Copilot inside an existing Microsoft 365 tenant.
 - Open source only: none of the apps in this group is open source.
 
-<a id="rank-54"></a>
-
 ### 54. Perplexity
 
 - Job: AI answer engine that cites its sources.
@@ -880,17 +770,13 @@ App picks by situation:
 - Skip it if you need search across your own company's apps. Glean does that.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-55"></a>
-
 ### 55. ElevenLabs
 
 - Job: Text to speech, dubbing and voice agents.
 - Key figure: $22B valuation (officechai); Starter $6 a month, Creator $22, Business $990 with 10 seats (checked Dec 13, 2026).
 - Choose it if you need natural voice for content, support or sales calls.
 - Skip it if you can't manage consent for voice cloning.
-- Status: private · checked Dec 13, 2026 · [source (ElevenLabs, checked Dec 13, 2026)](https://elevenlabs.io/pricing) · [**lowob** SYNAPSE review](/synapse/tools/elevenlabs/)
-
-<a id="rank-56"></a>
+- Status: private · checked Dec 13, 2026 · [source (ElevenLabs, checked Dec 13, 2026)](https://elevenlabs.io/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/elevenlabs/)
 
 ### 56. Microsoft Copilot
 
@@ -898,9 +784,7 @@ App picks by situation:
 - Key figure: Microsoft 365 Copilot Business lists at $21 a user a month, $18 on annual terms from July 1 to December 31, 2026 for existing customers, $25.20 billed monthly (Microsoft, page copy dated Sep 23, 2026).
 - Choose it if you're on a Microsoft 365 Business plan with 300 users or fewer.
 - Skip it if you're not on Microsoft 365. The add-on needs a qualifying plan.
-- Status: part of Microsoft · checked Dec 13, 2026 · [source (Microsoft, copy dated Sep 23, 2026)](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing-b) · [**lowob** SYNAPSE review](/synapse/tools/copilot-studio-and-agent-365/)
-
-<a id="rank-57"></a>
+- Status: part of Microsoft · checked Dec 13, 2026 · [source (Microsoft, copy dated Sep 23, 2026)](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing-b) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/)
 
 ### 57. Glean
 
@@ -908,9 +792,7 @@ App picks by situation:
 - Key figure: $150M Series F at $7.2B, June 10, 2025 (Glean); seat price not published (checked Dec 13, 2026).
 - Choose it if people waste time hunting across many apps.
 - Skip it if you need a published price. Glean also bills Model Hub usage on top of seats.
-- Status: private · checked Dec 13, 2026 · [source (Glean, Jun 10, 2025)](https://www.glean.com/blog/glean-series-f-announcement?=undefined) · [**lowob** SYNAPSE review](/synapse/tools/glean/)
-
-<a id="rank-58"></a>
+- Status: private · checked Dec 13, 2026 · [source (Glean, Jun 10, 2025)](https://www.glean.com/blog/glean-series-f-announcement?=undefined) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/glean/)
 
 ### 58. Manus (Meta)
 
@@ -920,8 +802,6 @@ App picks by situation:
 - Skip it if sharing task data with Meta is a problem for you.
 - Status: acquired · checked Dec 13, 2026 · [source (TechRadar, Dec 31, 2025)](https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race)
 
-<a id="rank-59"></a>
-
 ### 59. Runway
 
 - Job: Video generation and editing for creators and studios.
@@ -929,8 +809,6 @@ App picks by situation:
 - Choose it if video for ads and production is a weekly job.
 - Skip it if you make video now and then. Model labs bundle video tools.
 - Status: private · checked Dec 13, 2026 · [source (Bloomberg Government, Feb 10, 2026)](https://news.bgov.com/private-equity/ai-video-startup-runway-valued-at-5-3-billion-with-new-funding)
-
-<a id="rank-60"></a>
 
 ### 60. Suno
 
@@ -966,9 +844,7 @@ Agent picks by situation:
 - Regulated: ServiceNow, for agents that act inside approvals you already run.
 - Open source only: none of these vendors is open source.
 
-Pricing models compared side by side: [AI customer service agents by pricing model](/research/top-5-ai-customer-service-agents-by-pricing-model/).
-
-<a id="rank-61"></a>
+Pricing models compared side by side: [AI customer service agents by pricing model](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/).
 
 ### 61. Sierra
 
@@ -978,17 +854,13 @@ Pricing models compared side by side: [AI customer service agents by pricing mod
 - Skip it if you want self-serve signup and a published price list.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-62"></a>
-
 ### 62. Decagon
 
 - Job: AI support agents, a direct rival to Sierra.
 - Key figure: $250M round at $4.5B, triple its prior valuation (Bloomberg); no prices published (checked Dec 13, 2026).
 - Choose it if you're running an enterprise bake-off against Sierra.
 - Skip it if you need published pricing to budget.
-- Status: private · checked Dec 13, 2026 · [source (Bloomberg, Jan 28, 2026)](https://www.bloomberg.com/news/articles/2026-01-28/ai-customer-support-startup-decagon-valued-at-4-5-billion) · [**lowob** SYNAPSE review](/synapse/tools/decagon/)
-
-<a id="rank-63"></a>
+- Status: private · checked Dec 13, 2026 · [source (Bloomberg, Jan 28, 2026)](https://www.bloomberg.com/news/articles/2026-01-28/ai-customer-support-startup-decagon-valued-at-4-5-billion) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/decagon/)
 
 ### 63. Fin
 
@@ -998,8 +870,6 @@ Pricing models compared side by side: [AI customer service agents by pricing mod
 - Skip it if you want your support agent independent of Salesforce.
 - Status: acquired · checked Dec 13, 2026 · [source (Salesforce, Sep 10, 2026)](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)
 
-<a id="rank-64"></a>
-
 ### 64. Salesforce (Agentforce)
 
 - Job: The CRM company selling AI agents to its customer base.
@@ -1008,8 +878,6 @@ Pricing models compared side by side: [AI customer service agents by pricing mod
 - Skip it if you don't. Most of the value comes from the CRM data underneath.
 - Status: public (NYSE) · checked Dec 13, 2026 · [source (Salesforce, Oct 20, 2026)](https://salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze)
 
-<a id="rank-65"></a>
-
 ### 65. ServiceNow
 
 - Job: Workflow software for IT, HR and service teams, adding agents and agent tracing.
@@ -1017,8 +885,6 @@ Pricing models compared side by side: [AI customer service agents by pricing mod
 - Choose it if your IT or HR service runs on ServiceNow and you want agents inside existing approvals.
 - Skip it if you aren't on ServiceNow.
 - Status: public (NYSE) · checked Dec 13, 2026 · [source (Traceloop, Mar 2026)](https://www.traceloop.com/blog/traceloop-is-joining-servicenow)
-
-<a id="rank-66"></a>
 
 ### 66. IBM (watsonx)
 
@@ -1056,9 +922,7 @@ Coding picks by situation:
 - Regulated: choose enterprise tiers that list SSO and audit controls; Replit Enterprise lists SSO, SCIM and single tenancy, and Lovable Enterprise lists SCIM and audit logs.
 - Open source only: Supabase.
 
-Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tools-2026/).
-
-<a id="rank-67"></a>
+Per-tool prices and limits: [best AI coding tools](https://lowob.com/research/best-ai-coding-tools-2026/).
 
 ### 67. Grok Build (formerly Cursor)
 
@@ -1066,9 +930,7 @@ Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tool
 - Key figure: SpaceX closed its $60B purchase on August 14, 2026 (The Next Web); renamed Grok Build (MacObserver, Nov 30, 2026); Plus $8 a month, Premium $30, Super $100, Ultra $200 on a usage pool shared with Grok Chat and the Grok API (checked Dec 13, 2026).
 - Choose it if you want an AI editor bundled with Grok models. Models from Anthropic, Google and open-source providers are still available.
 - Skip it if you need a team price up front. The Teams tab showed no price on December 13.
-- Status: acquired · checked Dec 13, 2026 · [source (Grok pricing, checked Dec 13, 2026)](https://grok.com/pricing) · [**lowob** SYNAPSE review](/synapse/tools/cursor/)
-
-<a id="rank-68"></a>
+- Status: acquired · checked Dec 13, 2026 · [source (Grok pricing, checked Dec 13, 2026)](https://grok.com/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/cursor/)
 
 ### 68. Cognition
 
@@ -1078,17 +940,13 @@ Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tool
 - Skip it if you only want autocomplete in an editor.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-69"></a>
-
 ### 69. Lovable
 
 - Job: Builds apps from plain-language prompts.
 - Key figure: $13.3B valuation (officechai); Pro $25 a month for 100 credits, Business $50 (checked Dec 13, 2026).
 - Choose it if non-engineers need working prototypes fast.
 - Skip it if cost per change matters. Lovable's own examples run $0.50 to $1.70 per edit.
-- Status: private · checked Dec 13, 2026 · [source (Lovable, checked Dec 13, 2026)](https://lovable.dev/pricing) · [**lowob** SYNAPSE review](/synapse/tools/lovable/)
-
-<a id="rank-70"></a>
+- Status: private · checked Dec 13, 2026 · [source (Lovable, checked Dec 13, 2026)](https://lovable.dev/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/lovable/)
 
 ### 70. Replit
 
@@ -1096,9 +954,7 @@ Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tool
 - Key figure: $400M round at $9B (SiliconANGLE, Mar 12, 2026); Core $20 a month, Pro $100 a month for up to 15 collaborators (checked Dec 13, 2026).
 - Choose it if you want to build and host in one place from a browser.
 - Skip it if your team is over 15 people. Pro caps collaborators there.
-- Status: private · checked Dec 13, 2026 · [source (Replit, checked Dec 13, 2026)](https://replit.com/pricing) · [**lowob** SYNAPSE review](/synapse/tools/replit/)
-
-<a id="rank-71"></a>
+- Status: private · checked Dec 13, 2026 · [source (Replit, checked Dec 13, 2026)](https://replit.com/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/replit/)
 
 ### 71. Supabase
 
@@ -1106,9 +962,7 @@ Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tool
 - Key figure: $500M Series F at $10B before the money (TechCrunch, Jun 5, 2026); Pro from $25 per organization a month (checked Dec 13, 2026).
 - Choose it if you need a Postgres backend for an AI-built app.
 - Skip it if you need SOC 2 reports and SSO on a small budget. Those start on Team, from $599 a month.
-- Status: private · checked Dec 13, 2026 · [source (Supabase, checked Dec 13, 2026)](https://supabase.com/pricing) · [**lowob** SYNAPSE review](/synapse/tools/supabase/)
-
-<a id="rank-72"></a>
+- Status: private · checked Dec 13, 2026 · [source (Supabase, checked Dec 13, 2026)](https://supabase.com/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/supabase/)
 
 ### 72. Vercel
 
@@ -1116,9 +970,7 @@ Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tool
 - Key figure: Pro $20 per developer seat a month with a $20 usage credit; no verified 2026 valuation (checked Dec 13, 2026).
 - Choose it if you deploy AI-built front ends.
 - Skip it if usage swings a lot. The default on-demand budget is $200.
-- Status: private · checked Dec 13, 2026 · [source (Vercel, checked Dec 13, 2026)](https://vercel.com/pricing) · [**lowob** SYNAPSE review](/synapse/tools/vercel/)
-
-<a id="rank-73"></a>
+- Status: private · checked Dec 13, 2026 · [source (Vercel, checked Dec 13, 2026)](https://vercel.com/pricing) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/vercel/)
 
 ### 73. Poolside
 
@@ -1127,8 +979,6 @@ Per-tool prices and limits: [best AI coding tools](/research/best-ai-coding-tool
 - Choose it if you need a coding model you can run privately.
 - Skip it if you need published terms before a pilot.
 - Status: private · checked Dec 13, 2026 · [source (TNW, Aug 21, 2026)](https://thenextweb.com/news/nvidia-poolside-6bn-model-factory-licence)
-
-<a id="rank-74"></a>
 
 ### 74. Mintlify
 
@@ -1170,8 +1020,6 @@ Physical AI picks by situation:
 - Regulated or public sector: Palantir for data platforms, Anduril or Shield AI for autonomy.
 - Open source only: none of these companies claims an open-source product.
 
-<a id="rank-75"></a>
-
 ### 75. Waymo
 
 - Job: Alphabet's self-driving unit, running paid robotaxi service.
@@ -1179,8 +1027,6 @@ Physical AI picks by situation:
 - Choose it if you want the clearest proof that physical AI earns revenue.
 - Skip it if you need it in a city it doesn't serve yet.
 - Status: Alphabet subsidiary · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-76"></a>
 
 ### 76. Figure
 
@@ -1190,8 +1036,6 @@ Physical AI picks by situation:
 - Skip it if you need proven paid deployments at scale. The valuation is from 2025.
 - Status: private · checked Dec 13, 2026 · [source (Figure, Sep 16, 2025)](https://figure.ai/news/series-c)
 
-<a id="rank-77"></a>
-
 ### 77. Skild AI
 
 - Job: A general model meant to run many robot bodies.
@@ -1199,8 +1043,6 @@ Physical AI picks by situation:
 - Choose it if you build robots and want a software layer to license.
 - Skip it if you need field-proven results now.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-78"></a>
 
 ### 78. Physical Intelligence
 
@@ -1210,8 +1052,6 @@ Physical AI picks by situation:
 - Skip it if you need a closed round. The figure is from talks.
 - Status: private · checked Dec 13, 2026 · [source (Bloomberg Law, Mar 27, 2026)](https://news.bloomberglaw.com/artificial-intelligence/ai-robotics-lab-in-talks-to-nab-1-billion-at-11-billion-value)
 
-<a id="rank-79"></a>
-
 ### 79. Wayve
 
 - Job: End-to-end learned driving software backed by carmakers.
@@ -1219,8 +1059,6 @@ Physical AI picks by situation:
 - Choose it if you want a driving stack that can move between countries.
 - Skip it if you need a robotaxi service running today.
 - Status: private · checked Dec 13, 2026 · [source (Tech.eu, Feb 25, 2026)](https://tech.eu/2026/02/25/wayve-raises-12b-at-86b-valuation-to-scale-embodied-ai-for-autonomous-driving/)
-
-<a id="rank-80"></a>
 
 ### 80. Applied Intuition
 
@@ -1230,8 +1068,6 @@ Physical AI picks by situation:
 - Skip it if you need audited revenue. This is an estimate.
 - Status: private · checked Dec 13, 2026 · [source (Sacra, May 4, 2026)](https://sacra.com/research/applied-intuition-at-830m-year/)
 
-<a id="rank-81"></a>
-
 ### 81. World Labs (AMD)
 
 - Job: Generates 3D environments for robots and simulation.
@@ -1239,8 +1075,6 @@ Physical AI picks by situation:
 - Choose it if you need generated 3D worlds for training or testing.
 - Skip it if you want a supplier independent of a chip maker.
 - Status: acquired · checked Dec 13, 2026 · [source (AMD release via HPCwire, Nov 16, 2026)](https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/)
-
-<a id="rank-82"></a>
 
 ### 82. Anduril
 
@@ -1250,8 +1084,6 @@ Physical AI picks by situation:
 - Skip it if your revenue can't wait on government budgets.
 - Status: private · checked Dec 13, 2026 · [source (TechCrunch, May 13, 2026)](https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/)
 
-<a id="rank-83"></a>
-
 ### 83. Palantir
 
 - Job: Data and AI software for governments and companies.
@@ -1259,8 +1091,6 @@ Physical AI picks by situation:
 - Choose it if you want the public benchmark for AI software growth, or a platform for operational data.
 - Skip it if you want a light tool to try in a week.
 - Status: public (NASDAQ) · checked Dec 13, 2026 · [source (Palantir, Nov 2, 2026)](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)
-
-<a id="rank-84"></a>
 
 ### 84. Shield AI
 
@@ -1270,8 +1100,6 @@ Physical AI picks by situation:
 - Skip it if you can't wait through long procurement cycles.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-85"></a>
-
 ### 85. Helsing
 
 - Job: Munich defense AI company, Europe's largest.
@@ -1279,8 +1107,6 @@ Physical AI picks by situation:
 - Choose it if you're a European defense buyer or partner.
 - Skip it if export rules block your market.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-86"></a>
 
 ### 86. Saronic
 
@@ -1316,8 +1142,6 @@ Vertical AI picks by situation:
 - Regulated: every company here sells into a regulated field; Abridge for clinical notes, Harvey or Legora for legal work.
 - Open source only: none of these is open source.
 
-<a id="rank-87"></a>
-
 ### 87. Harvey
 
 - Job: AI platform for law firms and legal teams.
@@ -1325,8 +1149,6 @@ Vertical AI picks by situation:
 - Choose it if you want the most widely adopted legal AI name for a firm-wide rollout.
 - Skip it if you're a small firm that wants a short pilot before any commitment.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
-
-<a id="rank-88"></a>
 
 ### 88. OpenEvidence
 
@@ -1336,8 +1158,6 @@ Vertical AI picks by situation:
 - Skip it if pharma ads in a clinical tool is a problem for you.
 - Status: private · checked Dec 13, 2026 · [source (officechai, Nov 14, 2026)](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)
 
-<a id="rank-89"></a>
-
 ### 89. Isomorphic Labs
 
 - Job: Alphabet's drug-design spinout, built on the AlphaFold work.
@@ -1345,8 +1165,6 @@ Vertical AI picks by situation:
 - Choose it if you're a pharma company looking for a design partner.
 - Skip it if you need clinical results soon. Drug timelines are long.
 - Status: private, Alphabet-backed · checked Dec 13, 2026 · [source (Fierce Biotech, Nov 17, 2026)](https://www.fiercebiotech.com/biotech/isomorphic-labs-raises-5b-series-c-months-after-21b-round)
-
-<a id="rank-90"></a>
 
 ### 90. Legora
 
@@ -1356,8 +1174,6 @@ Vertical AI picks by situation:
 - Skip it if you need a long US track record.
 - Status: private · checked Dec 13, 2026 · [source (TechCrunch, Mar 10, 2026)](https://techcrunch.com/2026/03/10/legora-reaches-5-55-billion-valuation-as-ai-legaltech-boom-endures/)
 
-<a id="rank-91"></a>
-
 ### 91. Abridge
 
 - Job: AI scribe that writes clinical notes from doctor and patient conversations.
@@ -1365,8 +1181,6 @@ Vertical AI picks by situation:
 - Choose it if your clinicians spend hours on notes.
 - Skip it if you need a valuation from 2026. This one is from 2025.
 - Status: private · checked Dec 13, 2026 · [source (MobiHealthNews, Jun 25, 2025)](https://www.mobihealthnews.com/news/abridge-secures-300m-boosts-valuation-53b)
-
-<a id="rank-92"></a>
 
 ### 92. Hippocratic AI
 
@@ -1402,11 +1216,9 @@ Billing and routing picks by situation:
 - Under 20 people: Stripe Billing, where Metronome is now the recommended usage platform.
 - Salesforce shop: m3ter inside Agentforce Revenue Management.
 - Regulated: keep raw usage records in your own warehouse whichever biller you pick.
-- Open source only: Lago, the self-hostable billing option (see [AI pricing and billing tools](/research/ai-pricing-and-billing-tools/)).
+- Open source only: Lago, the self-hostable billing option (see [AI pricing and billing tools](https://lowob.com/research/ai-pricing-and-billing-tools/)).
 
-Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](/research/best-llm-gateways/).
-
-<a id="rank-93"></a>
+Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](https://lowob.com/research/best-llm-gateways/).
 
 ### 93. OpenRouter (Stripe)
 
@@ -1414,9 +1226,7 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Key figure: 5.5% fee on credit purchases across 700+ models (checked Dec 13, 2026); Stripe agreed to buy it on August 19, 2026 without stating a price, and press reports put the deal above $7B.
 - Choose it if you want many models on one bill.
 - Skip it if you need strict data retention. Check provider pinning first, after the November 2026 zero data retention incident.
-- Status: acquisition agreed August 19, 2026; completion reported November 10 by FourWeekMBA, not confirmed by Stripe · checked Dec 13, 2026 · [source (Stripe, Aug 19, 2026; OpenRouter pricing, Dec 13, 2026)](https://stripe.com/ae/newsroom/news/stripe-agrees-to-acquire-openrouter) · [**lowob** SYNAPSE review](/synapse/tools/openrouter/)
-
-<a id="rank-94"></a>
+- Status: acquisition agreed August 19, 2026; completion reported November 10 by FourWeekMBA, not confirmed by Stripe · checked Dec 13, 2026 · [source (Stripe, Aug 19, 2026; OpenRouter pricing, Dec 13, 2026)](https://stripe.com/ae/newsroom/news/stripe-agrees-to-acquire-openrouter) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/openrouter/)
 
 ### 94. Metronome (Stripe)
 
@@ -1424,9 +1234,7 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Key figure: Stripe's recommended platform for new usage-based integrations (Stripe docs, copy dated Dec 9, 2026); purchase completed January 14, 2026 (November 30 edition).
 - Choose it if you already process payments on Stripe.
 - Skip it if you compete with Stripe or want billing kept apart from your processor.
-- Status: acquired · checked Dec 13, 2026 · [source (Stripe docs, copy dated Dec 9, 2026)](https://docs.stripe.com/billing/subscriptions/usage-based) · [**lowob** SYNAPSE review](/synapse/tools/stripe/)
-
-<a id="rank-95"></a>
+- Status: acquired · checked Dec 13, 2026 · [source (Stripe docs, copy dated Dec 9, 2026)](https://docs.stripe.com/billing/subscriptions/usage-based) · [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/stripe/)
 
 ### 95. Orb (Adyen)
 
@@ -1436,8 +1244,6 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Skip it if you want a standalone billing product. Adyen's closing release doesn't say Orb stays separate.
 - Status: acquired · checked Dec 13, 2026 · [source (Adyen, Jul 1, 2026)](https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates)
 
-<a id="rank-96"></a>
-
 ### 96. m3ter (Salesforce)
 
 - Job: Usage metering and pricing, now part of Agentforce Revenue Management.
@@ -1445,8 +1251,6 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Choose it if your finance team runs quote to cash in Salesforce.
 - Skip it if you don't use Salesforce.
 - Status: acquired · checked Dec 13, 2026 · [source (Salesforce, Jun 8, 2026 (editor's note on close))](https://salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/)
-
-<a id="rank-97"></a>
 
 ### 97. Bittensor
 
@@ -1456,8 +1260,6 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Skip it if you want revenue-backed numbers. KuCoin News reported subsidies outpacing organic revenue.
 - Status: token · checked Dec 13, 2026 · [source (CoinGecko, Dec 13, 2026)](https://www.coingecko.com/en/coins/bittensor)
 
-<a id="rank-98"></a>
-
 ### 98. Worldcoin (World)
 
 - Job: Uses iris scans to prove a user is human.
@@ -1466,8 +1268,6 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Skip it if privacy regulators in your markets are reviewing it.
 - Status: token · checked Dec 13, 2026 · [source (CoinGecko, Dec 13, 2026)](https://www.coingecko.com/en/coins/worldcoin)
 
-<a id="rank-99"></a>
-
 ### 99. Venice
 
 - Job: Privacy-focused AI chat app with its own token.
@@ -1475,8 +1275,6 @@ Gateways compared, including OpenRouter's provider pinning: [best LLM gateways](
 - Choose it if you want a private chat app and accept a token model.
 - Skip it if you expect token price to track app usage.
 - Status: token · checked Dec 13, 2026 · [source (CoinGecko, Dec 13, 2026)](https://www.coingecko.com/en/coins/venice-token)
-
-<a id="rank-100"></a>
 
 ### 100. Render Network
 
@@ -1502,7 +1300,7 @@ Among private AI companies, OpenAI at $1.25T, then Anthropic at $965B, on office
 
 ### Which AI companies were acquired in 2026?
 
-Closed: xAI and Cursor (SpaceX), Langfuse (ClickHouse), Galileo (Cisco), Modular (Qualcomm), Orb (Adyen), m3ter and Fin (Salesforce), Metronome (Stripe), Arize (Dynatrace), Tavily (Nebius) and World Labs (AMD). Agreed: Hugging Face (NVIDIA), Anyscale (Nscale) and OpenRouter (Stripe, completion reported November 10 by FourWeekMBA, not confirmed by Stripe). Announced: Promptfoo (OpenAI) and Traceloop (ServiceNow). The **lowob** RESEARCH [2026 AI deal log](/research/ai-deal-log-2026/) lists each deal with its dates, price and source.
+Closed: xAI and Cursor (SpaceX), Langfuse (ClickHouse), Galileo (Cisco), Modular (Qualcomm), Orb (Adyen), m3ter and Fin (Salesforce), Metronome (Stripe), Arize (Dynatrace), Tavily (Nebius) and World Labs (AMD). Agreed: Hugging Face (NVIDIA), Anyscale (Nscale) and OpenRouter (Stripe, completion reported November 10 by FourWeekMBA, not confirmed by Stripe). Announced: Promptfoo (OpenAI) and Traceloop (ServiceNow). The **lowob** RESEARCH [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/) lists each deal with its dates, price and source.
 
 ### Is Cursor still called Cursor?
 
@@ -1522,7 +1320,7 @@ Yes, because their open-weight models set a price floor everyone else is compare
 
 ### Which LLM observability companies are still independent?
 
-None of the five tooling companies on this list. Langfuse belongs to ClickHouse, Arize to Dynatrace and Galileo to Cisco, while OpenAI and ServiceNow have announced deals for Promptfoo and Traceloop. The [LLM observability comparison](/research/top-5-llm-observability-and-evaluation-platforms/) covers independent options too.
+None of the five tooling companies on this list. Langfuse belongs to ClickHouse, Arize to Dynatrace and Galileo to Cisco, while OpenAI and ServiceNow have announced deals for Promptfoo and Traceloop. The [LLM observability comparison](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) covers independent options too.
 
 ### Is this list ranked?
 
@@ -1538,20 +1336,11 @@ The next full review is in March 2027. Deal closes and new rounds will be added 
 
 ## Next move
 
-Download the dataset, filter for acquired, agreed and announced, and check which of your AI vendors are on it. If two or more are, [book **lowob** READ](/contact/?offer=read&source=batche-top100-ai) for a one-hour review of your vendor and contract risk before renewal season.
+Download the dataset, filter for acquired, agreed and announced, and check which of your AI vendors are on it. If two or more are, [book **lowob** READ](https://lowob.com/contact/?offer=read&source=batche-top100-ai) for a one-hour review of your vendor and contract risk before renewal season.
 
-Prefer to work from the data first? [Download the CSV](/data/top100/top-100-ai-companies-2027.csv).
+[book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batche-top100-ai)
 
-## Related research
-
-- [Top 100 AI GTM tools for 2027](/research/top-100-ai-gtm-tools-2027/)
-- [Top 100 fintech and payments companies for 2027](/research/top-100-fintech-companies-2027/)
-- [LLM observability tools for 2027: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [Best LLM gateways for 2027](/research/best-llm-gateways/)
-- [Best AI coding tools](/research/best-ai-coding-tools-2026/)
-- [Anthropic IPO explained](/research/anthropic-ipo-what-we-know/)
-- [AI compute, power and memory in 2027](/research/ai-compute-power-memory-2027/)
-- [AI budgets for 2027](/research/ai-budgets-2027/)
+Prefer to work from the data first? [Download the CSV](https://lowob.com/data/top100/top-100-ai-companies-2027.csv).
 
 ## Sources
 
@@ -1631,10 +1420,21 @@ Prefer to work from the data first? [Download the CSV](/data/top100/top-100-ai-c
 - [Salesforce, Jun 8, 2026 (editor's note on close): m3ter (Salesforce)](https://salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/)
 - [CoinGecko, Nov 30, 2026: Bittensor](https://www.coingecko.com/)
 
+*Next review: March 2027, covering the Hugging Face, Anyscale, OpenRouter and Braze closes, Anthropic's listing, the Cohere and Aleph Alpha close, Grok Build team pricing, and every entry marked "not rechecked". Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026 (recheck): World Labs (AMD, November 16) and Tavily (Nebius, February 19, about $189.4M) moved to acquired, so the 17 sales split 12 closed, 3 agreed and 2 announced. Weights & Biases dated to CoreWeave's May 5, 2025 close. Added figures for Poolside (reported NVIDIA license) and Saronic (Series D), refreshed four token market caps to December 13, and stopped calling xAI's $250B a deal price. Reflection AI and IBM keep the November 30 label.
 - December 13, 2026: Rebuilt. Added a category block to all ten groups (what it does, 2026 changes with dates, three tests, a comparison table and picks by situation), a choose and skip line and a status for every company, a sortable table of all 100, a what-changed section and a second chart. Rechecked 87 entries against their sources. Corrected Fin and Arize to acquired, Cerebras's IPO valuation, and Promptfoo, Traceloop and Tavily to announced or agreed. Renamed Cursor to Grok Build (formerly Cursor). Updated Mintlify for Helicone's December 6 sale, Nebius, Suno, Copilot pricing and the Anthropic and Cohere entries. Replaced deal-log citations with primary sources and removed four claims that couldn't be confirmed. No companies added or removed.
 - November 30, 2026: First published. 100 companies in 10 groups, 2 charts, dataset at /data/top100/top-100-ai-companies-2027.csv.
 
-*Next review: March 2027, covering the Hugging Face, Anyscale, OpenRouter and Braze closes, Anthropic's listing, the Cohere and Aleph Alpha close, Grok Build team pricing, and every entry marked "not rechecked". Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Top 100 AI GTM tools for 2027](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
+- [Top 100 fintech and payments companies for 2027](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [LLM observability tools for 2027: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [Best LLM gateways for 2027](https://lowob.com/research/best-llm-gateways/)
+- [Best AI coding tools](https://lowob.com/research/best-ai-coding-tools-2026/)
+- [Anthropic IPO explained](https://lowob.com/research/anthropic-ipo-what-we-know/)
+- [AI compute, power and memory in 2027](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [AI budgets for 2027](https://lowob.com/research/ai-budgets-2027/)

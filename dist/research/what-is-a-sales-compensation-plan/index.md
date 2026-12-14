@@ -1,23 +1,28 @@
 # What Is a Sales Compensation Plan?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-a-sales-compensation-plan/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-28 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-28
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A sales compensation plan is the written set of rules that turns a seller's results into pay. Its main parts are target pay, the split between base and incentive, the upside for over-performance, the measures, the quota and the payout curve. Survey data from WorldatWork and the Alexander Group shows typical choices, and field research shows that design changes behavior in predictable ways.
+> Summary: A sales compensation plan sets how sellers are paid: base and incentive mix, upside, measures, quota, payout curve and crediting rules. What each part does.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A sales compensation plan is the written set of rules that decides how a seller's results turn into pay. It fixes target earnings, the split between base salary and incentive, the upside available for over-performance, which results count, the quota, and how payout rises or falls with attainment. Sellers read the plan more closely than any strategy document, so the plan is where strategy either reaches the field or does not.
 
+</section>
 
 ## What a sales compensation plan means
 
 Every plan answers the same questions.
 
 | Component | Question it answers | Common practice in the survey data |
-| --- | --- | --- |
+|---|---|---|
 | Target total compensation | What does a seller earn at 100% of quota? | Set from the labor market for the role |
 | Pay mix | How much is base, how much at risk? | 54/46 for field new-account sellers; 66/34 for first-line managers (WorldatWork, 2022) |
 | Upside (leverage ratio) | What can a top performer earn? | Often three times the target incentive (Alexander Group) |
@@ -34,7 +39,7 @@ The Alexander Group defines mix as the relationship between base salary and the 
 A worked example from the Alexander Group shows how the numbers fit.
 
 | Performance | Base | Incentive | Total |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Target pay, 70/30 mix | $70,000 | $30,000 | $100,000 |
 | Poor performer | $70,000 | $0 | $70,000 |
 | At quota | $70,000 | $30,000 | $100,000 |
@@ -58,12 +63,12 @@ The 2023 Alexander Group survey, reported by WorldatWork, found a gap of 18 poin
 
 The same survey found 71% of respondents included profitability in sales manager or seller plans, mostly as a modifier. A plan that pays on bookings alone rewards discounting. Linking pay to realized price is one of the controls set out in [Discount Governance](https://lowob.com/research/discount-governance/).
 
-> Sellers follow the plan, not the strategy deck. If the two disagree, the plan wins.
+> Sellers follow the plan. The strategy deck has little pull. If the two disagree, the plan wins.
 
 ## How to check your plan
 
 | Test | Warning sign |
-| --- | --- |
+|---|---|
 | Can a seller calculate their own pay from the plan document? | Payouts need a finance query |
 | Do measures match the strategy for the year? | Strategy says retention; plan pays only new bookings |
 | Is renewal and expansion ownership stated? | Two roles both expect credit; see [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/) |
@@ -72,7 +77,7 @@ The same survey found 71% of respondents included profitability in sales manager
 
 In **lowob**'s model the plan is one of the yearly decisions worth recording, with its reasoning, owner and expected attainment, and graded at year end. Credit disputes and windfall rulings are smaller decisions of the same kind. An agent can draft commission statements and flag disputes at autonomy level 1 or 2. Who gets paid what stays with a person.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **The plan is a set of rules.** Mix, upside, measures, quota, curve and crediting all need writing down.
 - **Design shapes effort.** Caps, bonus timing and tiers change what each group of sellers does.
@@ -101,8 +106,12 @@ Two or three is the norm: 71% of organizations in WorldatWork's 2022 survey used
 
 - [WorldatWork and SalesGlobe, 2022 Sales Compensation Programs and Practices](https://worldatwork.org/media/CDN/dist/CDN2/documents/pdf/resources/research/WorldatWork_RSCH_Sales-Comp-Programs-and-Practices_2022.pdf), August 2022. Professional association survey of 693 practitioners; sample sizes vary by question.
 - [Alexander Group, What is a Variable Compensation Plan?](https://alexandergroup.com/?p=3350), undated. Consultancy guidance; the worked example is illustrative.
-- [WorldatWork, 2023 Sales Compensation Investment Grows During Turbulent Times](https://worldatwork.org/resources/publications/workspan-daily/2023-sales-compensation-investment-grows-during-turbulent-times), 21 September 2023. Reports an Alexander Group survey of 350+ executives; self-reported projections.
+- [WorldatWork, 2023 Sales Compensation Investment Grows During Turbulent Times](https://worldatwork.org/resources/publications/workspan-daily/2023-sales-compensation-investment-grows-during-turbulent-times), September 21, 2023. Reports an Alexander Group survey of 350+ executives; self-reported projections.
 - [Darden School of Business, One Size Does Not Fit All When Motivating a Sales Force](https://news.darden.virginia.edu/2012/07/18/1-size-does-not-fit-all-when-motivating-sales-force/), July 2012. University summary of Steenburgh and Ahearne's Harvard Business Review research; one company's field data.
+
+## Changelog
+
+- Oct 28, 2026: First published.
 
 ## Related research
 
@@ -116,4 +125,6 @@ Two or three is the norm: 71% of organizations in WorldatWork's 2022 survey used
 
 Give your plan document to one seller and ask them to calculate last quarter's payout without help. Every question they need to ask is a rule the plan has not written down.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

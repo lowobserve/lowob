@@ -1,25 +1,30 @@
 # What Is a Knowledge Graph (for AI)?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-a-knowledge-graph/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-12 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-12
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A knowledge graph represents information as entities, such as accounts, people and contracts, joined by named relationships. It lets an AI system answer questions that need connections across many documents, which plain vector search handles poorly. Microsoft's GraphRAG showed language models can build such graphs from text, but a graph is only as current as the facts written into it.
+> Summary: A knowledge graph stores facts as entities and their relationships, so AI can follow connections that text search misses. How it works and when it helps.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 A knowledge graph stores information as entities, such as companies, people, products and contracts, connected by named relationships, such as "works at", "signed" or "replaced". For AI, it gives a model a map of how facts connect, so it can answer questions that need several hops across sources. Text search finds similar passages; a graph follows links. Graphs help most where relationships matter and least where nobody maintains them.
 
+</section>
 
 ## What a knowledge graph means
 
-A knowledge graph is a way of storing facts as a network. Each node is an entity, a thing with an identity. Each edge is a relationship with a name. For example, the sentence "a mid-size logistics client renewed its contract on 1 March" becomes a set of linked facts: the client, the contract, the renewal, the date, and the person who signed it.
+A knowledge graph is a way of storing facts as a network. Each node is an entity, a thing with an identity. Each edge is a relationship with a name. For example, the sentence "a mid-size logistics client renewed its contract on March 1" becomes a set of linked facts: the client, the contract, the renewal, the date, and the person who signed it.
 
 The idea is older than the current AI wave. The W3C's Resource Description Framework (RDF) standardizes the basic unit; its 1.1 version, a 2014 W3C Recommendation, states that an RDF triple consists of a subject, a predicate and an object, and that a graph is a set of triples. Google's Knowledge Graph, launched in May 2012, made the idea familiar to search users. Its launch post described a graph of more than 500 million objects and over 3.5 billion facts and relationships, designed to understand "real-world entities and their relationships to one another: things, not strings."
 
 | Knowledge graph | Vector index | Relational database |
-| --- | --- | --- |
+|---|---|---|
 | Stores entities and named relationships | Stores embeddings of text chunks | Stores rows in fixed tables |
 | Answers "how is A connected to B" | Answers "what text is similar to this" | Answers "which rows match these values" |
 | Good for multi-step, relational questions | Good for finding relevant passages | Good for transactions and reporting |
@@ -38,7 +43,7 @@ Microsoft's post set out the weakness of standard RAG it was designed to address
 Commercial questions are often relational: which open deals depend on a partner whose contract ends this quarter, or which proposal superseded which. Text search struggles because the answer is not written in any single document.
 
 | Use a knowledge graph when | Avoid one when |
-| --- | --- |
+|---|---|
 | Questions follow relationships across records | Questions are answered by finding one passage |
 | Entities are stable and well defined, such as accounts and contracts | Entities are vague or change meaning often |
 | Someone owns keeping relationships current | Nobody will maintain it after the build |
@@ -48,7 +53,7 @@ The common mistake is to treat a graph built once by a language model as a sourc
 
 In **lowob**'s model, the most valuable graph on the commercial line is a small one: decisions linked to the accounts, owners and outcomes they concern, with each decision able to supersede an earlier one rather than overwrite it. That is the record stage of the enterprise brain. Rent the extraction tools if useful; own the record of what was decided.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Graphs store connections.** Entities and named relationships let AI follow links that text search misses.
 - **They complement vectors.** Use similarity search to find passages and a graph to answer how things relate.
@@ -75,21 +80,28 @@ Usually not a large one. A small graph linking decisions to accounts, owners and
 
 ## Sources and notes
 
-- [Google, Introducing the Knowledge Graph: things, not strings](https://blog.google/products/search/introducing-knowledge-graph-things-not/), 16 May 2012. Vendor announcement; figures are from launch.
-- [W3C, RDF 1.1 Concepts and Abstract Syntax](https://w3.org/TR/rdf11-concepts/), 25 February 2014. Standards body Recommendation.
-- [Microsoft Research blog, GraphRAG announcement](https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/), 13 February 2024. Vendor research.
+- [Google, Introducing the Knowledge Graph: things, not strings](https://blog.google/products/search/introducing-knowledge-graph-things-not/), May 16, 2012. Vendor announcement; figures are from launch.
+- [W3C, RDF 1.1 Concepts and Abstract Syntax](https://w3.org/TR/rdf11-concepts/), February 25, 2014. Standards body Recommendation.
+- [Microsoft Research blog, GraphRAG announcement](https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/), February 13, 2024. Vendor research.
 - [Edge et al., From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130v1), arXiv, April 2024. Microsoft-authored paper; results on the authors' own test sets.
 - The decision graph and usage guidance are **lowob**'s working method.
+
+## Changelog
+
+- Jul 12, 2026: First published.
 
 ## Related research
 
 - [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
-- [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [The Enterprise Brain Is a Record](https://lowob.com/research/company-brain/13-capturing-reasoning/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [What Is a Semantic Layer?](https://lowob.com/research/what-is-a-semantic-layer/)
 
 ## Next move
 
 Write down five questions your team asks that need more than one record to answer, such as which deals depend on a single contact. If most of them involve relationships, sketch the entities and links a small graph would need.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

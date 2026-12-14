@@ -1,11 +1,20 @@
 # When SEO Traffic Is the Wrong Growth Target
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 6 November 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-06
+Function: Growth
 
+> Summary: High-traffic pages often produce few leads, and that can be fine. Give educational and buying pages different jobs and judge each on the right number.
+
+<section id="answer">
+
+**In short:** Use traffic to measure discovery, and judge lead quality by landing-page cohort (a group that started in the same period) in the CRM (the sales team's customer records system). Give educational, evaluation and decision pages different goals, so a traffic gain is judged against the job the page does.
+
+</section>
 
 One page fills the traffic report. Another keeps coming up in serious sales calls. Both can be doing useful work. To decide what to fund next, ask what each page helps the reader do.
-
-**IN SHORT:** Use traffic to measure discovery, and judge lead quality by landing-page cohort (a group that started in the same period) in the CRM (the sales team's customer records system). Give educational, evaluation and decision pages different goals, so a traffic gain is judged against the job the page does.
 
 **If you already know this:** Search Console tells you which questions a page attracts across many people. It can't tell you who searched before a deal. Only join search, analytics and CRM data where your own tracking supports it.
 
@@ -21,7 +30,7 @@ A definition page introduces a problem or explains the vocabulary. A comparison 
 | Implementation comparison | 1,000 | 18 | 9 | 9.0 |
 | Scoping guide | 400 | 12 | 6 | 15.0 |
 
-![The definition page leads on sessions. The scoping guide leads on qualified conversations per 1,000 sessions.](/assets/research/dec26/when-seo-traffic-is-the-wrong-growth-target-1.svg)
+![The definition page leads on sessions. The scoping guide leads on qualified conversations per 1,000 sessions.](https://lowob.com/assets/research/dec26/when-seo-traffic-is-the-wrong-growth-target-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -47,9 +56,9 @@ A specialist site may produce too few opportunities for monthly ratios to mean m
 
 When sales can name the article a buyer forwarded, record it as an assist and tag the evidence. When a lead source is missing, sample the records and check whether the gaps cluster in one channel, device or form before you compare conversion rates. An "unknown" bucket is better than handing every missing deal to a familiar channel. And if a paid test runs at the same time as an organic refresh, report both changes. Don't credit a combined trend to either one.
 
-## What we'd do
+## What **lowob** would do
 
-We'd stop treating traffic as the goal and give every page a job, because a traffic gain on the wrong page can hide a drop in good leads.
+**lowob** would stop treating traffic as the goal and give every page a job, because a traffic gain on the wrong page can hide a drop in good leads.
 
 1. **Label each page by job:** educational, evaluation or decision.
 2. **Pick one reader action per page that fits its job.** Measure that action. Visits are only the way in.
@@ -70,12 +79,23 @@ Keep the same decision rule and show the gap. Extend the window and keep small n
 
 Decision pages that answer a question sales hears in live deals, where the team can supply the evidence. They reach fewer people and tend to produce the qualified conversations a traffic report misses.
 
+## Sources and notes
+
+- [Search Console performance reports](https://support.google.com/webmasters/answer/10268906)
+- [GA4 traffic acquisition](https://support.google.com/analytics/answer/12923437)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 6, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [From a Research Article to a Sales Conversation](https://lowob.com/research/from-a-research-article-to-a-sales-conversation/)
 - [The B2B Content Brief That Starts With a Sales Objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
 - [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
+- [Moving Ad Spend to a New Platform? What to Ask First](https://lowob.com/research/move-campaign-to-new-platform/)
 
 ## Next move
 
@@ -83,35 +103,4 @@ Choose one educational page and one buying page. Give each a reader action worth
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-010)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Search Console performance reports](https://support.google.com/webmasters/answer/10268906)
-- [GA4 traffic acquisition](https://support.google.com/analytics/answer/12923437)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). When SEO Traffic Is the Wrong Growth Target. **lowob** RESEARCH. Published 6 November 2026. https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/
-
-```bibtex
-@online{lowob2026whenseotrafficisthewronggrowthtarget,
-  author  = {Wells, Chris},
-  title   = {When SEO Traffic Is the Wrong Growth Target},
-  organization = {lowob},
-  date    = {2026-11-06},
-  urldate = {2026-11-06},
-  url     = {https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 6 November 2026: First published.

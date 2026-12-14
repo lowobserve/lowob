@@ -4,12 +4,16 @@ Source: https://lowob.com/research/community-owned-audience-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
-> Summary: Organic social reach is low, platform traffic is falling, and AI answers cite community sites first. Why owned channels and real communities matter more in 2027.
+> Summary: Organic reach is low, platform traffic is falling and AI answers cite community sites first. Why owned channels and real communities matter in 2027.
+
+<section id="answer">
 
 **IN SHORT:** Social platforms still reach people, but your organic posts reach few of them, and traffic from social to websites has fallen hard. Meanwhile, AI answers cite community sites like Reddit and LinkedIn more than almost anything else. In 2027, the brands that grow own a direct line to their audience (email, a real community) and show up where communities talk.
+
+</section>
 
 ## 1. The feed is rented, and the rent went up
 
@@ -24,7 +28,8 @@ Traffic from social to websites has fallen further. Chartbeat found clients' tra
 If you already know this: reach isn't dead everywhere. Recommendation-driven platforms can still give small accounts big distribution. The point is that you can't plan on it, because you don't control it.
 
 ![Chart of typical organic reach: Facebook Groups reach 20 to 40% of members, Facebook Pages 1 to 6% of followers, LinkedIn company pages about 1.6% of followers.](https://lowob.com/assets/research/2027/community-owned-audience-2027-1.svg)
-*Chart: lowob RESEARCH. Source: SocialPilot (citing 2026 benchmark studies); van der Blom, Algorithm InSights 2025.*
+
+*Chart: lowob RESEARCH. Source: SocialPilot (citing 2026 benchmark studies); van der Blom, Algorithm InSights 2025.* [Link to this chart](#figure-1)
 
 ## 2. Communities are what AI reads
 
@@ -34,7 +39,7 @@ Here's the twist. The same community spaces that are hard to reach through feeds
 - Semrush's 325,000-prompt study found LinkedIn cited in 14.3% of ChatGPT Search responses and 13.5% of Google AI Mode responses ([Contently, citing Semrush](https://contently.com/2026/04/29/top-sources-llms-cite/)).
 - SE Ranking found domains with millions of brand mentions on Reddit averaged 7 ChatGPT citations versus 1.8 for those with little Reddit presence ([Contently, citing SE Ranking](https://contently.com/2026/04/29/top-sources-llms-cite/)).
 
-One caution: Contently notes that Wikipedia, Reddit, LinkedIn and YouTube combined rarely top 5% of all citations, with the rest spread across thousands of domains ([Contently](https://contently.com/2026/04/29/top-sources-llms-cite/)). So community presence helps, but it's not the only route. Our [AI search piece](https://lowob.com/research/ai-search-citations-2027/) covers the rest.
+One caution: Contently notes that Wikipedia, Reddit, LinkedIn and YouTube combined rarely top 5% of all citations, with the rest spread across thousands of domains ([Contently](https://contently.com/2026/04/29/top-sources-llms-cite/)). So community presence helps, but it's not the only route. The [AI search piece](https://lowob.com/research/ai-search-citations-2027/) covers the rest.
 
 **What it means:** what real people say about you in public communities now feeds the answers buyers get from AI. That's word of mouth, recorded and repeated by machines.
 
@@ -48,7 +53,7 @@ Community-led brands trade reach for depth, moving from broadcast posting to Dis
 
 ## 4. What a good community looks like in 2027
 
-From what we see working, a community worth running has four traits:
+From what **lowob** sees working, a community worth running has four traits:
 
 1. **A reason to show up that isn't you.** Members come for each other, for access to experts, or for useful data. Not for product updates.
 2. **A clear owner and rhythm.** Someone runs it daily. There's a weekly or monthly beat people can count on.
@@ -68,10 +73,11 @@ LinkedIn matters most for B2B, and its 2026 numbers are the starkest example of 
 
 LinkedIn rebuilt its feed around large language models in 2026, ranking on meaning and depth (saves, private shares, thoughtful comments) rather than quick reactions ([Oktopost](https://www.oktopost.com/blog/linkedin-semantic-feed-ai-b2b-social/)).
 
-**What it means:** on LinkedIn, the brand is the people. A company page with 50,000 followers reaching 1.6% is talking to 800 people. Ten employees posting useful things reach far more. That's a community strategy, not a social media one.
+**What it means:** on LinkedIn, the brand is the people. A company page with 50,000 followers reaching 1.6% is talking to 800 people. Ten employees posting useful things reach far more. That's a community strategy. Social media is a different job.
 
 ![Bar chart of LinkedIn declines: views down about 47%, engagement down about 39%, follower growth down about 42%, and company page reach down at least 60%.](https://lowob.com/assets/research/2027/community-owned-audience-2027-2.svg)
-*Chart: lowob RESEARCH. Source: van der Blom, Algorithm InSights 2025, via SocialPilot.*
+
+*Chart: lowob RESEARCH. Source: van der Blom, Algorithm InSights 2025, via SocialPilot.* [Link to this chart](#figure-2)
 
 ## 6. Reddit: the community AI reads is under pressure too
 
@@ -87,7 +93,7 @@ The strongest data on owned audiences comes from email platforms, so read it wit
 
 beehiiv's State of Newsletters 2026 found publishers on its platform sent about 28 billion emails in 2025, reaching roughly 255 million unique readers, with average open rates rising from 37.98% in 2024 to 41.24% in 2025 ([Chief Marketer, on beehiiv](https://www.chiefmarketer.com/what-makes-a-newsletter-worth-opening)). Paid subscription revenue on the platform grew from $8 million in 2024 to $19 million in 2025 ([ClickMinded, on beehiiv](https://www.clickminded.com/newsletter-statistics/)).
 
-If you already know this: open rates are inflated by Apple Mail Privacy Protection, which auto-loads emails ([beehiiv](https://www.beehiiv.com/blog/the-state-of-newsletters-2026.md)). Track clicks, replies and conversions instead. And beehiiv's data covers its own 65,000+ newsletters, not the whole market.
+If you already know this: open rates are inflated by Apple Mail Privacy Protection, which auto-loads emails ([beehiiv](https://www.beehiiv.com/blog/the-state-of-newsletters-2026.md)). Track clicks, replies and conversions instead. And beehiiv's data covers its own 65,000+ newsletters, a slice of the whole market.
 
 ## 8. A simple audience model for 2027
 
@@ -105,7 +111,7 @@ Most companies over-invest in the outer ring and under-invest in the inner one. 
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | Organic reach stays low; personal and community voices win; email lists grow in value | Company page reach flat or falling; more B2B firms running employee programs |
+| **Base case (lowob view)** | Organic reach stays low; personal and community voices win; email lists grow in value | Company page reach flat or falling; more B2B firms running employee programs |
 | **Upside** | Platforms reward depth, so good community content regains reach | LinkedIn and others publicly boosting expert content |
 | **Downside** | AI answers summarize communities so well that fewer people visit them | Falling community site traffic despite rising AI citations |
 
@@ -118,9 +124,9 @@ Most companies over-invest in the outer ring and under-invest in the inner one. 
 | January 2027 | beehiiv State of Newsletters 2027 | Owned-audience benchmarks |
 | Through 2027 | AI licensing renewals with community platforms | Whether communities keep feeding AI answers |
 
-## The case against our view
+## The case against this view
 
-Recommendation-driven feeds can still give a single post enormous reach, and a strong video can do more in a day than a newsletter does in a year. Some brands will keep winning on rented platforms because they're simply better at them. And owned channels have their own decay: email lists age and communities go quiet without constant work. The point isn't that rented reach is worthless. It's that you shouldn't build your base on ground you don't own.
+Recommendation-driven feeds can still give a single post enormous reach, and a strong video can do more in a day than a newsletter does in a year. Some brands will keep winning on rented platforms because they're simply better at them. And owned channels have their own decay: email lists age and communities go quiet without constant work. Rented reach still has its uses. The point is that you shouldn't build your base on ground you don't own.
 
 ## Glossary
 
@@ -133,57 +139,83 @@ Recommendation-driven feeds can still give a single post enormous reach, and a s
 
 ## The 2027 call
 
-**Our call:** in 2027, more B2B companies report email list size and community membership to their boards as primary audience metrics than report social follower counts.
+**The call:** in 2027, more B2B companies report email list size and community membership to their boards as primary audience metrics than report social follower counts.
 
-**What would prove us wrong:** a major platform materially increasing organic reach for business accounts, or AI tools sharply cutting citations of community sites (ChatGPT did reduce Reddit and Wikipedia citations for a period in late 2025, per [Semrush](https://www.semrush.com/blog/most-cited-domains-ai/), so this can move).
+**What would prove this wrong:** a major platform materially increasing organic reach for business accounts, or AI tools sharply cutting citations of community sites (ChatGPT did reduce Reddit and Wikipedia citations for a period in late 2025, per [Semrush](https://www.semrush.com/blog/most-cited-domains-ai/), so this can move).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Count what you own.** Email subscribers, active community members, event attendees. That's your real audience number.
 2. **Put one email sign-up on every property.** Site, social bios, community spaces, event pages.
-3. **Find the three communities where your buyers already talk.** Subreddits, LinkedIn groups, Slack or Discord servers. Show up as a useful person, not a brand account.
+3. **Find the three communities where your buyers already talk.** Subreddits, LinkedIn groups, Slack or Discord servers. Show up as a useful person. Brand accounts get ignored.
 4. **Turn your best community answers into public pages.** That's how community knowledge reaches search and AI.
 5. **Move some social budget to creators.** Pay for reach from people your audience trusts.
 
 ## Common questions
 
-**Is organic social media reach still declining in 2026?**
+### Is organic social media reach still declining in 2026?
+
 For business pages, yes. Facebook Page organic reach sits around 1% to 2% in 2026 benchmarks, while Groups reach 20% to 40% of members.
 
-**Why does Reddit matter for AI search?**
+### Why does Reddit matter for AI search?
+
 Because AI tools cite it heavily. Peec AI's March 2026 analysis of 30 million citations found Reddit was the most-cited domain across five major AI search tools.
 
-**What is an owned audience?**
+### What is an owned audience?
+
 People you can reach directly without a platform deciding: email subscribers, members of a community you run, event attendees. No algorithm change can take them away.
 
-**Should brands still post on social media in 2027?**
+### Should brands still post on social media in 2027?
+
 Yes, for awareness and to feed creators and communities. But don't treat social followers as an audience you own, and route people to your email list or community.
 
-**How do you build a community that lasts?**
+### How do you build a community that lasts?
+
 Give members a reason to come that isn't your product, assign a daily owner, keep a reliable rhythm, publish some of the output publicly, and connect every touchpoint to your email list.
 
-**How much reach does a LinkedIn company page get?**
+### How much reach does a LinkedIn company page get?
+
 Very little: organic company page posts reach about 1.6% of followers, and company page reach fell 60% to 66% between 2024 and 2026. Personal profiles get about 65% of feed distribution.
 
-**Do links hurt LinkedIn reach?**
+### Do links hurt LinkedIn reach?
+
 Yes. Van der Blom's analysis found one external link in the post body reduces median reach by 18.8%. Put links in comments or on your profile.
 
-**Are email newsletters still worth it?**
+### Are email newsletters still worth it?
+
 Yes. beehiiv publishers reached about 255 million unique readers in 2025 with average open rates around 41%. Open rates are inflated by Apple's privacy features, so measure clicks and replies.
 
-**Is Reddit losing traffic?**
+### Is Reddit losing traffic?
+
 In the US, slightly. Reddit's US daily users fell from 53.2 million to 50.7 million between Q2 and Q3 2026, and management warned search referrals were falling, even as revenue grew 53%.
 
-**What should a B2B company measure instead of followers?**
+### What should a B2B company measure instead of followers?
+
 Owned audience (email subscribers, active community members), earned mentions (including in AI answers), and direct signals like replies and inbound requests.
+
+groundcontrol inline package block. Insert immediately BEFORE
+
+so **lowob** READ stays the last CTA on the page.
+
+groundcontrol · Issue 01 · The 2027 Outlook
+
+Take this call into the room.
+
+This piece is free. Subscribers also get its full-form edition, a ready-to-present deck, and the research package behind it: 18 sources and 2 charts, with the method and limits.
+
+Free. One email a month, checked by hand. [See what's in the package →](https://lowob.com/research/ground-control/2027/) Your email is handled under the [Privacy policy](https://lowob.com/privacy/).
 
 ## Next move
 
 Write down three numbers today: email subscribers, active community members, and social followers. If the third is much bigger than the first two, that's your 2027 plan.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-Reach and engagement benchmarks come from social media tool vendors and agencies, which measure differently. Citation studies use different engines, regions and time windows, and results shift as AI tools change their sourcing. Our four traits come from practice, not a controlled study.
+Reach and engagement benchmarks come from social media tool vendors and agencies, which measure differently. Citation studies use different engines, regions and time windows, and results shift as AI tools change their sourcing. The four traits come from practice. No controlled study tested them.
 
 ## References
 
@@ -205,3 +237,7 @@ Reach and engagement benchmarks come from social media tool vendors and agencies
 16. sec-api.io, Reddit Q3 2026 10-Q analysis. https://sec-api.io/insights/reddit-rddt-q3-2026-earnings-revenue-53-as-us-daily-users-fall-and-search-referrals-drop-sec-filing-analysis
 17. Chief Marketer, on beehiiv State of Newsletters 2026. https://www.chiefmarketer.com/what-makes-a-newsletter-worth-opening
 18. beehiiv, The State of Newsletters 2026. https://www.beehiiv.com/blog/the-state-of-newsletters-2026
+
+## Changelog
+
+- Nov 29, 2026: First published.

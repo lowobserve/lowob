@@ -1,24 +1,34 @@
 # "40,000 Members and Nobody Does Anything"
 
 Source: https://lowob.com/research/40-000-members-and-nobody-does-anything/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-18 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-18
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: A large, silent community was usually recruited for a payout and never given a job. Pick one job, recruit thirty people by name, ask them for judgment on a real decision, close the loop in public, and count who stays when incentives stop.
+> Summary: A large, silent community was recruited for a payout and never given a job.
 
-A large, silent community was recruited for a payout and never given a job. Pick one job, recruit thirty people by name, ask for judgment, close the loop, and count who stays when the incentives stop. Some silence is normal: most people in any online group read without posting. But a group of 40,000 where nobody acts has a design problem, not a participation problem.
+<section id="answer">
 
-This is the turnaround chapter of our [guide to building a community that lasts](https://lowob.com/research/building-a-community-that-lasts/).
+A large, silent community was recruited for a payout and never given a job. Pick one job, recruit thirty people by name, ask for judgment, close the loop, and count who stays when the incentives stop. Some silence is normal: most people in any online group read without posting. But a group of 40,000 where nobody acts has a design problem. More participation drives won't fix it.
+
+</section>
+
+![Steps: Read silence correctly. Most members of any group lurk; a group with no active core has a design problem.; Assign one job. Testing, teaching or referring, matched to what the product needs this quarter.; Start from thirty. Hand-recruit people who asked real questions, filed bugs or helped others.; Stop paying for activity. Do not buy members, run another quest or announce a token to wake the group up.](https://lowob.com/assets/research/visuals/40-000-members-and-nobody-does-anything-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+This is the turnaround chapter of the [guide to building a community that lasts](https://lowob.com/research/building-a-community-that-lasts/).
 
 ## How much silence is normal
 
 Not all silence is failure. Jakob Nielsen's 2006 analysis of participation inequality described the 90-9-1 pattern: about 90% of people in an online community read without contributing, 9% contribute occasionally and 1% produce most of the content. A 2014 study of four digital health networks with 63,990 members found fewer than a quarter had ever posted, and the top 1% wrote 74.7% of posts. Discord's Server Insights guidance suggests about 30% of members posting as a healthy goal for a server.
 
-On those patterns, a 40,000-member group should have hundreds of regular contributors and a few thousand occasional ones. If it has almost none, the group is not merely skewed. Something stopped people acting, or nothing ever asked them to.
+On those patterns, a 40,000-member group should have hundreds of regular contributors and a few thousand occasional ones. If it has almost none, skew alone doesn't explain it. Something stopped people acting, or nothing ever asked them to.
 
 | Signal | Normal inequality | A group with no job |
-| --- | --- | --- |
+|---|---|---|
 | Share who have ever posted | A minority, often a quarter or less | A tiny fraction, mostly asking about dates |
 | What the active core does | Answers, builds, tests, argues | Little beyond reacting to announcements |
 | Activity between announcements | Steady | Near zero |
@@ -39,7 +49,7 @@ A community is a group of people doing a job together. This group was never give
 
 ## Where it traces to
 
-[Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) set out five jobs: test, teach, refer, build, govern. If none of those was ever assigned, the community has nothing to do. Silence is the correct response to no job.
+[Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/) set out five jobs: test, teach, refer, build, govern. If none of those was ever assigned, the community has nothing to do. Silence is the correct response to no job.
 
 [The first hundred](https://lowob.com/research/the-first-hundred/) said the first hundred are recruited by name, asked for judgment, given a job and shown what happened to their input. The forty thousand skipped the first hundred. The foundation was never laid.
 
@@ -59,7 +69,7 @@ There is also a newcomer problem. Kraut and colleagues' study of online groups f
 
 **Close the loop in public.** Tell the wider channel what the thirty said, what you decided and why. This is the moment a list starts becoming a community. People see that input leads somewhere.
 
-**Switch incentives off for a month.** No points, no quests, no rewards for activity. Count who is still present at the end. That number is your real community. Build from it. Treat the month as a test with a decision written in advance; our piece on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to set one up so the result means something.
+**Switch incentives off for a month.** No points, no quests, no rewards for activity. Count who is still present at the end. That number is your real community. Build from it. Treat the month as a test with a decision written in advance; the piece on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to set one up so the result means something.
 
 **Move the record to channels you own.** An email list, a members' directory, a database of who did what. The rented platform can stay as the venue. The record leaves.
 
@@ -69,7 +79,7 @@ There is also a newcomer problem. Kraut and colleagues' study of online groups f
 
 **Do not run another quest campaign.** It will produce a spike in activity and then exactly the same quiet, with a larger list.
 
-**Do not announce a token to wake it up.** A token is an incentive. You have just learned what incentives recruit. It also creates a promise you will have to keep in public, under worse conditions. Our piece on [airdrops and points](https://lowob.com/research/airdrops-points-community-incentives/) sets out what any incentive teaches a community to value.
+**Do not announce a token to wake it up.** A token is an incentive. You have just learned what incentives recruit. It also creates a promise you will have to keep in public, under worse conditions. The piece on [airdrops and points](https://lowob.com/research/airdrops-points-community-incentives/) sets out what any incentive teaches a community to value.
 
 ## How you know it worked
 
@@ -77,18 +87,9 @@ Two signs. First, the thirty are still active thirty days after the incentives s
 
 Illustrative example: from 40,000 to 30
 
-Decision
-:   A DeFi protocol with a large, quiet Discord paused its points program for a month and invited 30 members, chosen from the channel history, to judge the order of two planned features.
+Illustrative: a composite of patterns across crypto communities, drawn from no single project.
 
-Reason and owner
-:   The server had grown after a points campaign, but almost every question was about token dates. The head of growth owned the change.
-
-What changed
-:   Twenty-two of the thirty took part. The team shipped in the order they chose and explained why in the announcements channel. A month later, most of the thirty were still answering newcomers' questions, and the team started its member record from them.
-
-Illustrative: a composite of patterns across crypto communities, not a single project.
-
-## lowob takeaways
+## What **lowob** would do
 
 - **Read silence correctly.** Most members of any group lurk; a group with no active core has a design problem.
 - **Assign one job.** Testing, teaching or referring, matched to what the product needs this quarter.
@@ -115,20 +116,24 @@ No. A token is an incentive, and incentives recruit people who leave when they s
 
 ## Sources and notes
 
-- [Nielsen Norman Group, Participation Inequality: The 90-9-1 Rule](https://www.nngroup.com/articles/participation-inequality/), 8 October 2006. Practitioner analysis; ratios are a rule of thumb.
-- [van Mierlo, The 1% Rule in Four Digital Health Social Networks, Journal of Medical Internet Research](https://www.jmir.org/2014/2/e33/), 4 February 2014. Peer-reviewed; health networks, not crypto communities.
-- [Discord, Getting to Know Your Server With Server Insights](https://discord.com/community/understanding-server-insights), undated. Platform documentation; the 30% goal is guidance, not research.
+- [Nielsen Norman Group, Participation Inequality: The 90-9-1 Rule](https://www.nngroup.com/articles/participation-inequality/), October 8, 2006. Practitioner analysis; ratios are a rule of thumb.
+- [van Mierlo, The 1% Rule in Four Digital Health Social Networks, Journal of Medical Internet Research](https://www.jmir.org/2014/2/e33/), February 4, 2014. Peer-reviewed; the subjects were health networks, so read across to crypto communities with care.
+- [Discord, Getting to Know Your Server With Server Insights](https://discord.com/community/understanding-server-insights), undated. Platform documentation; the 30% goal is guidance with no research behind it.
 - [Messias, Yaish and Livshits, Airdrops: Giving Money Away Is Harder Than It Seems, arXiv](https://arxiv.org/html/2312.02752v4), revised July 2025. Academic preprint; nine airdrops; exchange flows used as a proxy for selling.
 - [Dune, The Uniswap Airdrop: Lessons for the Industry](https://community.dune.com/blog/uni-airdrop-analysis), late 2022. Community analysis on Dune's analytics platform; one airdrop.
-- [Kraut, Wang, Butler, Joyce and Burke, Beyond Information: Developing the Relationship between the Individual and the Group in Online Communities](https://www.dhi.ac.uk/san/waysofbeing/data/communication-zangana-kraut-2008.pdf), manuscript dated 18 April 2008. Working paper; Usenet groups.
+- [Kraut, Wang, Butler, Joyce and Burke, Beyond Information: Developing the Relationship between the Individual and the Group in Online Communities](https://www.dhi.ac.uk/san/waysofbeing/data/communication-zangana-kraut-2008.pdf), manuscript dated April 18, 2008. Working paper; Usenet groups.
 - The diagnostic table and example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Sep 18, 2026: First published.
 
 ## Related research
 
 - [Building a Community That Lasts: The Complete Guide](https://lowob.com/research/building-a-community-that-lasts/)
 - [Community That Survives the Airdrop](https://lowob.com/research/community-that-survives-the-airdrop/)
 - [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)
-- [Discord Is Not a Community Strategy. Neither Is Telegram.](https://lowob.com/research/discord-telegram-community-strategy/)
+- [Community Strategy for Discord and Telegram](https://lowob.com/research/discord-telegram-community-strategy/)
 - [What Is Customer Churn?](https://lowob.com/research/what-is-customer-churn/)
 - [What Is UGC, and Why Brands Now Pay for It](https://lowob.com/research/what-is-ugc/)
 
@@ -136,4 +141,6 @@ No. A token is an incentive, and incentives recruit people who leave when they s
 
 Pick one job, hand-recruit thirty people by name, ask them for judgment on a real decision, then report back publicly what they said and what you decided.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-26-founder-institute-spring-2027-early-deadline@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Founder Institute Spring 2027\, early deadline
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-26-founder-institute-spring-2027-early-deadline
+DESCRIPTION:Global Silicon Valley Spring 2027 is fully virtual. Final deadline Mar 2\, program starts Mar 17\, 2027. Includes the Agentic Track\, an AI-personalized curriculum. Founders pledge 2.5% to the Equity Collective.
+END:VEVENT
+END:VCALENDAR

@@ -1,16 +1,21 @@
 # What Is a Sales Playbook?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-a-sales-playbook/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-13 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-13
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A sales playbook sets out how a team handles specific selling situations, from first contact to close. Forrester research found playbooks among the least used and least influential sales assets, largely because they live outside the seller's workflow. This explainer covers what a playbook contains, why most go unused, and how to build one that sits where sellers work and improves from evidence.
+> Summary: A sales playbook is a written guide to how a team sells in set situations: who to target, what to ask, what to say and what to do next. How to make one work.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 A sales playbook is a written guide to how a team sells in defined situations: which buyers to pursue, what to ask, what to say, what evidence to share and what to do next at each stage. Its purpose is to make good practice repeatable across sellers. Most playbooks fail because they are long documents kept outside the CRM; the ones that work are short, situation-specific and built into the tools sellers already use.
 
+</section>
 
 ## What a sales playbook means
 
@@ -19,7 +24,7 @@ A playbook answers the question a seller has at a specific moment: what do I do 
 A useful playbook usually covers a small number of named situations, each with the same structure:
 
 | Section | What it contains | Example |
-| --- | --- | --- |
+|---|---|---|
 | Situation | When this play applies | Inbound lead from a regulated firm with 50 to 200 staff |
 | Buyer | Who is involved and what they care about | Operations lead, compliance officer, finance approver |
 | Questions | What to ask to qualify and diagnose | Current process, trigger for change, decision deadline |
@@ -52,9 +57,9 @@ Gartner's 2026 buyer survey found 67% of B2B buyers prefer a rep-free experience
 
 AI changes delivery more than content. An assistant can surface the right play on a deal record or draft follow-up from it. In **lowob**'s terms, that is autonomy level 1, draft: the seller decides what is sent, and nothing sends without a person.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Write plays for situations, not for the whole sale.** A seller needs the next move, not the full manual.
+- **Write plays for situations.** A seller needs the next move. The full manual is too much.
 - **Keep it in the workflow.** A playbook in a shared drive competes with hundreds of other assets.
 - **Build from evidence.** Win-loss interviews and call reviews show what actually works.
 - **Revise it on a cadence.** A playbook that never changes is describing last year's buyers.
@@ -79,10 +84,14 @@ Common reasons are length, location outside the CRM and content that does not ma
 
 ## Sources and notes
 
-- [Forrester, The Great Sales Content Disconnect](https://www.forrester.com/blogs/the-great-sales-content-disconnect), April 2022. Analyst blog summarising Forrester survey research; sample not stated in the post.
+- [Forrester, The Great Sales Content Disconnect](https://www.forrester.com/blogs/the-great-sales-content-disconnect), April 2022. Analyst blog summarizing Forrester survey research; sample not stated in the post.
 - [Gartner, Gartner Survey Finds 77% of Sellers Struggle to Complete Their Assigned Tasks Efficiently](https://www.gartner.com/en/newsroom/press-releases/2023-11-02-gartner-survey-finds-77-percent-of-sellers-struggle-to-complete-their-assigned-tasks-efficiently), November 2023. Surveys of 501 sellers and 213 sales leaders.
 - [Gartner, Gartner Sales Survey Finds 67% of B2B Buyers Prefer a Rep-Free Experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 B2B buyers, August to September 2025.
 - [HubSpot Knowledge Base, Use playbooks](https://knowledge.hubspot.com/playbooks/use-playbooks). Vendor product documentation; some question types require Enterprise plans.
+
+## Changelog
+
+- Jul 13, 2026: First published.
 
 ## Related research
 
@@ -95,4 +104,6 @@ Common reasons are length, location outside the CRM and content that does not ma
 
 Ask your two best sellers what they do in the first ten minutes of a discovery call with your most common buyer. Write it on one screen and attach it to that deal stage in the CRM.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

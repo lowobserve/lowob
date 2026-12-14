@@ -1,32 +1,21 @@
----
-title: 'Ads in Google AI Mode and AI Overviews: How They''re Served and What You Can
-  Control (2026)'
-seoTitle: 'Google AI Mode and AI Overviews Ads: 2027 Guide'
-slug: google-ai-mode-ads
-description: Ads show in AI Overviews in 12 English-language markets and in AI Mode
-  for 1B+ monthly users. Eligibility, campaign types, and what you can and can't control.
-pillar: Distribution
-type: explainer
-primary_query: ads in google ai mode
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-29'
-nextReview: 2027-02
-related:
-- /research/advertising-2027-ai-answers/
-- /research/ai-search-citations-2027/
-- /research/how-to-measure-ai-search-visibility/
-- /research/what-seo-is-now/
-- /research/what-is-a-geo-lift-test/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Ads in Google AI Mode and AI Overviews: How They're Served and What You Can Control (2027 Guide)
 
-*Updated 29 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/google-ai-mode-ads/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Distribution
+
+> Summary: Ads show in AI Overviews in 12 English-language markets and in AI Mode for 1B+ monthly users. Eligibility, campaign types, and what you can and can't control.
+
+*Updated December 9, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** There's no AI Mode or AI Overviews campaign type. Your existing Search, Shopping and Performance Max campaigns become eligible, mainly through broad match, AI Max or Performance Max, and Google decides when to show them. You can't opt out of AI Overviews placements, you can't target them directly, and Google Ads doesn't report them separately: they're counted as top-of-page ads. AI Overviews reach more than 2.5 billion monthly users and AI Mode more than 1 billion.
+
+</section>
 
 ## Key facts
 
@@ -89,7 +78,7 @@ Sources: [Search Engine Land](https://searchengineland.com/google-ai-mode-ads-ev
 
 Not strictly, and Google has given mixed signals. At Google Marketing Live in May 2026, the message was that the new AI Search experiences need AI Max for Search or Performance Max with text customization ([PPC Land](https://ppc.land/google-marketing-live-2026-every-announcement-that-actually-matters)). Google's Ads Liaison then clarified that broad match campaigns remain eligible and you "don't necessarily need AI Max" ([Search Engine Land](https://searchengineland.com/ginny-marvin-clarifies-ai-max-ai-search-ads-and-what-advertisers-should-prioritize-after-gml-479838)). In September, Google confirmed a small test letting exact and phrase match text ads serve in AI Mode for queries with "explicit and direct user intent" ([PPC Land](https://ppc.land/exact-and-phrase-match-keywords-gain-ai-mode-ads-in-google-test/)).
 
-Our reading: basic text ads are reachable from broad match today, and possibly from tighter match types soon. The newer, richer formats (Highlighted Answers, Conversational Discovery) are reserved for AI Max and Performance Max. If those formats matter to you, AI Max is the price of entry.
+The **lowob** reading: basic text ads are reachable from broad match today, and possibly from tighter match types soon. The newer, richer formats (Highlighted Answers, Conversational Discovery) are reserved for AI Max and Performance Max. If those formats matter to you, AI Max is the price of entry.
 
 If you already know this: exact and phrase match used to be the way to keep spend out of AI surfaces. If the September test expands, the query decides AI placement regardless of match type, and you lose that lever.
 
@@ -114,8 +103,11 @@ One watch-out: pinned headlines aren't respected with certain asset optimization
 
 Google says so. At Google Marketing Live it reported that advertisers using AI Max or Performance Max see 15% more conversions at a similar return on ad spend, and cited IKEA (65% more non-branded clicks, 28% higher incremental ROAS) and Lufthansa Group (24% higher ROAS) ([PPC Land](https://ppc.land/google-marketing-live-2026-every-announcement-that-actually-matters)). These are Google's own claims, unaudited. Advertisers have also pushed back that AI Max routes specific product queries to generic landing pages.
 
-![Google-reported lifts from AI Max and Performance Max: IKEA non-branded clicks 65%, IKEA incremental ROAS 28%, Lufthansa ROAS 24%, all AI Max or PMax advertisers 15% more conversions.](/assets/research/charts/google-ai-mode-ads-1.svg)
 *Chart: **lowob** RESEARCH. Source: Google, Google Marketing Live, May 2026, via [PPC Land](https://ppc.land/google-marketing-live-2026-every-announcement-that-actually-matters). Vendor-reported.*
+
+![Google-reported lifts from AI Max and Performance Max: IKEA non-branded clicks 65%, IKEA incremental ROAS 28%, Lufthansa ROAS 24%, all AI Max or PMax advertisers 15% more conversions.](https://lowob.com/assets/research/charts/google-ai-mode-ads-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## A worked example: a B2B software advertiser
 
@@ -129,47 +121,41 @@ Say you sell accounting software in the US and run exact-match Search plus a bro
 | In Highlighted Answers? | Only if you run AI Max or PMax |
 | How will I know? | You won't see it as a separate line. Watch top-of-page impression share, search terms and conversion rate shifts, and test with a holdout |
 
-Measurement is the bigger problem. Because AI placements are blended into top-of-page reporting, the only clean read is an experiment: run AI Max on a share of budget or regions and compare against a control (see [geo lift tests](/research/what-is-a-geo-lift-test/)).
+Measurement is the bigger problem. Because AI placements are blended into top-of-page reporting, the only clean read is an experiment: run AI Max on a share of budget or regions and compare against a control (see [geo lift tests](https://lowob.com/research/what-is-a-geo-lift-test/)).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Decide your stance on AI placements by campaign.** Broad and AI Max for prospecting, exact for core brand and high-margin terms.
 2. **Audit landing pages before turning on AI Max.** Text customization and Final URL Expansion draw from your site; weak pages produce weak ads.
 3. **Set brand, URL and location exclusions** before launch, and write an AI Brief once it's available in your account.
 4. **Run AI Max as a split test** for four to six weeks before any account-wide switch.
-5. **Track organic citation in AI Overviews separately** with [AI search visibility measurement](/research/how-to-measure-ai-search-visibility/). Paid and organic presence in AI answers are different problems.
+5. **Track organic citation in AI Overviews separately** with [AI search visibility measurement](https://lowob.com/research/how-to-measure-ai-search-visibility/). Paid and organic presence in AI answers are different problems.
+
+Work out the most you can pay per click with the free [ad budget planner](https://lowob.com/reach/planner/). It checks your number against five channels. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
-**Can you buy ads in Google AI Mode?**
-Not directly. There's no AI Mode campaign type. Ads from eligible Search (mainly broad match or AI Max), Shopping and Performance Max campaigns can show in AI Mode when Google detects commercial intent.
+**Can you buy ads in Google AI Mode?** Not directly. There's no AI Mode campaign type. Ads from eligible Search (mainly broad match or AI Max), Shopping and Performance Max campaigns can show in AI Mode when Google detects commercial intent.
 
-**Can I opt out of ads in AI Overviews?**
-No. Google says you can't opt out of ads in AI Overviews and can't target that placement directly. The only lever is your campaign setup, such as using exact match, which has historically limited AI placement eligibility.
+**Can I opt out of ads in AI Overviews?** No. Google says you can't opt out of ads in AI Overviews and can't target that placement directly. The only lever is your campaign setup, such as using exact match, which has historically limited AI placement eligibility.
 
-**Which countries show ads inside AI Overviews?**
-In English in 12 markets: Australia, Canada, India, Indonesia, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines, Singapore and the US. Ads above and below AI Overviews can run in all 200+ markets where AI Overviews exist.
+**Which countries show ads inside AI Overviews?** In English in 12 markets: Australia, Canada, India, Indonesia, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines, Singapore and the US. Ads above and below AI Overviews can run in all 200+ markets where AI Overviews exist.
 
-**Do I need AI Max to show in AI Mode?**
-Not for basic text ads: broad match campaigns are eligible, and exact and phrase match are in a small test. Newer formats such as Highlighted Answers are limited to AI Max and Performance Max.
+**Do I need AI Max to show in AI Mode?** Not for basic text ads: broad match campaigns are eligible, and exact and phrase match are in a small test. Newer formats such as Highlighted Answers are limited to AI Max and Performance Max.
 
-**Can I see how my ads perform in AI Overviews?**
-No separate report exists. Ads in AI Overviews are reported as Top Ads, and AI Mode ads are blended with other top-of-page ads. Google says it is evaluating reporting.
+**Can I see how my ads perform in AI Overviews?** No separate report exists. Ads in AI Overviews are reported as Top Ads, and AI Mode ads are blended with other top-of-page ads. Google says it is evaluating reporting.
 
-**Which industries can't show ads inside AI Overviews?**
-Sensitive categories including adult, alcohol, gambling, finance, healthcare and politics are excluded from in-overview ads. They can still appear above or below the overview.
+**Which industries can't show ads inside AI Overviews?** Sensitive categories including adult, alcohol, gambling, finance, healthcare and politics are excluded from in-overview ads. They can still appear above or below the overview.
 
-**What happens to Dynamic Search Ads?**
-Google said Dynamic Search Ads automatically upgrade to AI Max starting September 2026. Check your account for the change and review URL and brand settings.
+**What happens to Dynamic Search Ads?** Google said Dynamic Search Ads automatically upgrade to AI Max starting September 2026. Check your account for the change and review URL and brand settings.
 
 ## Next move
 
 Open your Google Ads search terms report, filter for queries of eight words or more, and check what landing pages they hit. Long conversational queries are the AI Mode audience; if they're landing on your homepage, fix that before you change any bidding.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **29 Nov 2026:** First published. Eligibility, markets, formats, controls, reporting gaps, worked example.
-- **Next review, Feb 2027:** check for AI Mode reporting segments, expansion of the exact/phrase test, new in-overview markets (especially the UK).
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -179,3 +165,9 @@ Open your Google Ads search terms report, filter for queries of eight words or m
 - [Search Engine Land: Ginny Marvin clarifies AI Max, AI search ads and priorities after GML](https://searchengineland.com/ginny-marvin-clarifies-ai-max-ai-search-ads-and-what-advertisers-should-prioritize-after-gml-479838)
 - [PPC Land: Google Marketing Live 2026, every announcement that matters](https://ppc.land/google-marketing-live-2026-every-announcement-that-actually-matters)
 - [PPC Land: Exact and phrase match keywords gain AI Mode ads in Google test](https://ppc.land/exact-and-phrase-match-keywords-gain-ai-mode-ads-in-google-test/)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** check for AI Mode reporting segments, expansion of the exact/phrase test, new in-overview markets (especially the UK).

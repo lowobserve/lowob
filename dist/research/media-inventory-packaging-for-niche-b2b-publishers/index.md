@@ -1,11 +1,20 @@
 # Media Inventory Packaging for Niche B2B Publishers
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 10 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-10
+Function: Distribution
 
+> Summary: Sell only the ad slots you can deliver. Count real inventory, hold a makegood slot, price on delivery cost and write the sponsor's proof into the package.
+
+<section id="answer">
+
+**In short:** Sell only the media inventory you can deliver again and again. Define the audience, the scarce units, the production effort and the proof the sponsor will get, then price within your real capacity.
+
+</section>
 
 A premium newsletter slot means one thing to the editor and another to the seller. Ask both of them to point to it on the schedule before you take the sponsor's money.
-
-**IN SHORT:** Sell only the media inventory you can deliver again and again. Define the audience, the scarce units, the production effort and the proof the sponsor will get, then price within your real capacity.
 
 **If you already know this:** a makegood reserve isn't free. Every slot you hold back is a slot you didn't sell, so compare holding it with offering a credit or a later replacement.
 
@@ -22,7 +31,7 @@ The opening slot is scarce because the editors allow one per issue. Count the is
 | Reserve for a makegood or schedule change | 1 |
 | Premium slots safe to sell at planning | 2 |
 
-![Four confirmed issues each have one slot. One is reserved for an internal promotion and one for a makegood, leaving two safe to sell.](/assets/research/dec26/media-inventory-packaging-for-niche-b2b-publishers-1.svg)
+![Four confirmed issues each have one slot. One is reserved for an internal promotion and one for a makegood, leaving two safe to sell.](https://lowob.com/assets/research/dec26/media-inventory-packaging-for-niche-b2b-publishers-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Send a report the buyer can match to the contract. Show delivery by issue and pl
 
 On the publisher's side, compare what each scarce slot earns with the subscription or editorial work competing for the same space. Rebook a sponsor when they understand the outcome and the publication can deliver it without eroding reader trust. A renewal that depends on repeated custom work may need a higher minimum price or a different scope. [**lowob**'s monetization practice](https://lowob.com/system/strategy/monetization/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd count what the publication can deliver without changing the product before quoting a sponsor.
+**lowob** would count what the publication can deliver without changing the product before quoting a sponsor.
 
 1. **List confirmed issues and slots.** Hold back internal placements and a makegood reserve.
 2. **Package an audience and a purpose,** with clear reporting and follow-up rights.
@@ -63,11 +72,22 @@ Start from the full cost of delivering it, including production, ad operations a
 
 Each issue or placement as delivered, matched line by line to the contract, plus the follow-up the sponsor is allowed to take. If something underdelivered, say so in the report along with the makegood.
 
+## Sources and notes
+
+- [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 10, 2026: First published.
+
 ## Related research
 
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
 - [Publisher Revenue Diversification Without Inventing Five New Products](https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/)
 - [The Sponsorship That Looked Better in the Media Kit](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/)
+- [Paid Newsletter, Paywall or Both? Where to Manage Reader Access](https://lowob.com/research/publisher-paid-newsletter-paywall-access-stack/)
+- [The Publisher Stack for Selling Sponsorships Without Overselling Inventory](https://lowob.com/research/publisher-sponsorship-inventory-operations-stack/)
 
 ## Next move
 
@@ -75,34 +95,4 @@ Reconcile the sponsor quote to the actual number of placements the publication c
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-022)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Media Inventory Packaging for Niche B2B Publishers. **lowob** RESEARCH. Published 10 November 2026. https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/
-
-```bibtex
-@online{lowob2026mediainventorypackagingfornicheb2bpublis,
-  author  = {Wells, Chris},
-  title   = {Media Inventory Packaging for Niche B2B Publishers},
-  organization = {lowob},
-  date    = {2026-11-10},
-  urldate = {2026-11-10},
-  url     = {https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 10 November 2026: First published.

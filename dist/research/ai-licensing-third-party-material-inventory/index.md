@@ -4,8 +4,8 @@ Source: https://lowob.com/research/ai-licensing-third-party-material-inventory/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: Before exporting an archive to an AI buyer, inventory staff, syndicated, image and translated components, quarantine uncertain items and test the export.
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Components | Staff reporting, syndicated copy, images and charts, translations |
 | Per record | Eligibility decision, evidence, owner, review date |
 | Default for syndicated copy | Quarantine pending supplier and counsel review |
 | Export tests | Orphaned captions, template boxes, failed lookups |
-| Ambiguous cases | Resolved by counsel, not by default |
-
-
-![Key facts: Components: Staff reporting, syndicated copy, images and charts, translations; Per record: Eligibility decision, evidence, owner, review date; Default for syndicated copy: Quarantine pending supplier and counsel review](https://lowob.com/assets/research/batch-3/ai-licensing-third-party-material-inventory.svg)
+| Ambiguous cases | Resolved by counsel, case by case |
 
 ## How do you clear an archive that includes other people's work?
 
@@ -43,7 +40,7 @@ Take an illustrative archive containing original analysis, syndicated wire stori
 | Image, chart or embed | Exclude from a text-only export unless cleared | Component classification and test export |
 | Translation | Check source and translated work separately | Decision naming the eligible version and use |
 
-We'd test the export with purposely difficult records. Check that removing an image doesn't leave an unlicensed caption, that a story template doesn't append a third-party box and that a failed eligibility lookup keeps the record out. Give the buyer a reason code for exclusions where useful without disclosing the underlying contracts.
+Test the export with purposely difficult records. Check that removing an image doesn't leave an unlicensed caption, that a story template doesn't append a third-party box and that a failed eligibility lookup keeps the record out. Give the buyer a reason code for exclusions where useful without disclosing the underlying contracts.
 
 Make eligibility part of the delivery system and put one person in charge of unresolved questions. That lets the commercial team quote a credible body of material today, with a clean route for adding more when review is complete.
 
@@ -53,7 +50,7 @@ A record may have cleared text, an uncleared image and a caption supplied with t
 
 Have counsel resolve an ambiguous example rather than treating default eligibility as permission. Include a regression check for withdrawn material in the next routine export.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick representative articles and list who supplied each part.
 2. Build an inventory at the most specific level you can run, with a decision, evidence and owner per record.
@@ -63,16 +60,20 @@ Have counsel resolve an ambiguous example rather than treating default eligibili
 
 ## Common questions
 
-**Can a publisher license wire stories to AI companies?**
+### Can a publisher license wire stories to AI companies?
+
 Only if the supplier agreement allows that use. Hold syndicated copy out until the supplier terms have been reviewed.
 
-**Do image rights cover AI training?**
+### Do image rights cover AI training?
+
 Not automatically. Image licenses are often limited to display. Exclude images from text exports unless cleared.
 
-**What about translations?**
+### What about translations?
+
 Check the source work and the translation separately; the rights can differ.
 
-**Should buyers see why records were excluded?**
+### Should buyers see why records were excluded?
+
 A simple reason code helps, without disclosing the underlying contracts.
 
 ## Next move
@@ -81,8 +82,18 @@ Open five articles from your archive and list every contributor and component. I
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

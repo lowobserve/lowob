@@ -4,14 +4,18 @@ Source: https://lowob.com/research/marketing-2027-local-services/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
-> Summary: Nearly half of consumers ask AI for local picks, Local Services Ads moved into Google Ads, and missed calls still lose jobs. How local businesses should plan 2027.
+> Summary: Nearly half of consumers ask AI for local picks, Local Services Ads moved into Google Ads, and missed calls lose jobs. Planning local marketing in 2027.
+
+<section id="answer">
 
 **IN SHORT:** Local service businesses (home services, clinics, studios, salons, repair and professional services) face three changes in 2027. Consumers are asking AI tools for recommendations: BrightLocal found that share rose from 6% to 45% in a year. Google moved Local Services Ads into Google Ads as Performance Max campaigns and removed manual bidding. And the oldest leak in local marketing hasn't closed: in home services, a person answers only about half of inbound calls. The local business that grows in 2027 has fresh reviews, accurate details everywhere AI looks, clear pricing, and someone or something answering every lead within minutes.
 
-This is one of six sector pieces in our 2027 marketing outlook. The [ecommerce piece](https://lowob.com/research/marketing-2027-ecommerce/) covers the budget and measurement data that applies to every sector. Our pieces on the [field services inquiry-to-dispatch stack](https://lowob.com/research/field-services-inquiry-to-dispatch-stack/) and [multi-location inquiry-to-booking CRM](https://lowob.com/research/multi-location-inquiry-to-booking-crm/) cover the systems behind this plan.
+</section>
+
+This is one of six sector pieces in the 2027 marketing outlook. The [ecommerce piece](https://lowob.com/research/marketing-2027-ecommerce/) covers the budget and measurement data that applies to every sector. The pieces on the [field services inquiry-to-dispatch stack](https://lowob.com/research/field-services-inquiry-to-dispatch-stack/) and [multi-location inquiry-to-booking CRM](https://lowob.com/research/multi-location-inquiry-to-booking-crm/) cover the systems behind this plan.
 
 ## The short version, in numbers
 
@@ -26,7 +30,7 @@ This is one of six sector pieces in our 2027 marketing outlook. The [ecommerce p
 | Inbound home services calls answered by a person | 52% (65% of calls over 15 seconds) | Invoca, July 2026 |
 | Local Services Ads | Moving into Google Ads as Performance Max pay-per-lead from August 2026 | Google |
 
-Read together: buyers decide fast, from a short list, mostly on reviews, clear information and price. AI tools now build that short list for many of them, and they name very few businesses. Then half the calls go unanswered. In 2027 the cheapest growth for most local businesses is fixing what happens before and after the click, not buying more clicks.
+Read together: buyers decide fast, from a short list, mostly on reviews, clear information and price. AI tools now build that short list for many of them, and they name very few businesses. Then half the calls go unanswered. In 2027 the cheapest growth for most local businesses is fixing what happens before and after the click. Buying more clicks costs more.
 
 If you already know this: BrightLocal's surveys are US-based and recent. The direction applies elsewhere, but check local platforms (Apple Maps, regional directories) for your market.
 
@@ -36,9 +40,10 @@ BrightLocal's 2026 survey of 1,002 US adults found the share of consumers using 
 
 AI tools are selective. SOCi's 2026 Local Visibility Index found AI assistants recommend only 1% to 11% of locations, that fewer than half of the brands leading Google local visibility also lead in AI results, and that business details were only about 68% accurate on ChatGPT and Perplexity against 100% on Gemini, which draws on Google Maps ([Search Engine Land, on SOCi](https://searchengineland.com/ai-local-visibility-report-2026-468085)). Whitespark found informational local queries trigger AI Overviews 92% of the time, and price, cost and buy queries more than 80% ([Search Engine Journal, on Whitespark](https://www.searchenginejournal.com/ai-overviews-now-answer-most-local-searches-how-to-get-your-business-cited/)).
 
-**What it means:** being in the map pack is no longer enough. The AI answer draws on your website, your reviews and directory listings. If your site doesn't state your services, area, hours and prices plainly, the AI has nothing to repeat, or repeats something wrong. Our [AI search outlook](https://lowob.com/research/ai-search-citations-2027/) covers what gets cited.
+**What it means:** being in the map pack is no longer enough. The AI answer draws on your website, your reviews and directory listings. If your site doesn't state your services, area, hours and prices plainly, the AI has nothing to repeat, or repeats something wrong. The [AI search outlook](https://lowob.com/research/ai-search-citations-2027/) covers what gets cited.
 
 ![Bar chart of the share of US consumers using AI tools for local business recommendations: 6% in 2025 and 45% in 2026.](https://lowob.com/assets/research/2027/marketing-2027-local-services-1.png)
+
 *Chart: **lowob** RESEARCH. Source: BrightLocal, Local Consumer Review Survey 2026.*
 
 ## 2. Reviews are the gate, and they expire
@@ -48,13 +53,14 @@ AI tools are selective. SOCi's 2026 Local Visibility Index found AI assistants r
 **What it means:** a steady flow of recent reviews is a marketing channel, and it's mostly free. Ask after every completed job, make it one tap, and reply to every review. Publish pricing, even as a range or a starting price. Those three things move the decision more than most ads.
 
 ![Bar chart of the top factors US consumers weigh when choosing a local business to contact: clear and complete information 32%, best or most reviews 30%, clear pricing 29%.](https://lowob.com/assets/research/2027/marketing-2027-local-services-2.png)
+
 *Chart: **lowob** RESEARCH. Source: BrightLocal, Consumer Search Behavior Survey 2026.*
 
 ## 3. Local Services Ads changed underneath you
 
 Google is moving Local Services Ads into Google Ads as a Performance Max campaign type built for pay-per-lead goals. You still pay per valid lead and ads still show on Search and Maps, but manual bidding, including a maximum cost per lead, is no longer supported ([Google](https://support.google.com/google-ads/answer/17213585)). The migration began in August 2026 ([Search Engine Journal](https://www.searchenginejournal.com/google-is-bringing-local-services-ads-into-google-ads/)). Historical reports don't carry over, so advertisers lose their baseline at the same time they lose their bidding controls ([KEYT, on WebFX](https://keyt.com/stacker-business-economy/2026/09/16/google-local-services-ads-transition-to-performance-max-what-to-save-before-your-account-migrates/)).
 
-**What it means:** download your lead history before migration, set a target cost per lead from your own booked-job value, and track booked jobs, not leads, in your own system. With fewer controls inside Google, your call answering and follow-up decide whether the leads you pay for turn into work.
+**What it means:** download your lead history before migration, set a target cost per lead from your own booked-job value, and track booked jobs in your own system. Leads overstate results. With fewer controls inside Google, your call answering and follow-up decide whether the leads you pay for turn into work.
 
 ## 4. The unanswered phone is still the biggest leak
 
@@ -63,6 +69,7 @@ Invoca's July 2026 home services benchmark found a person answered 52% of all in
 **What it means:** before you raise ad spend, measure your answer rate by hour and day. If one call in three goes unanswered, a third of your paid leads are wasted before anyone speaks to them. Fix it with call routing, overflow to a service, text-back on missed calls, or an AI receptionist that books into your calendar. Then measure booked jobs per lead.
 
 ![Bar chart of inbound home services calls answered by a person: 52% of all calls and 65% of calls longer than 15 seconds.](https://lowob.com/assets/research/2027/marketing-2027-local-services-3.png)
+
 *Chart: **lowob** RESEARCH. Source: Invoca home services benchmark, July 2026, via Stealth Agents.*
 
 ## 5. Buyers decide fast, from a short list
@@ -107,7 +114,7 @@ These are illustrative inputs. Use your own job data, and keep the repeat line o
 
 Give a starting price or a typical range for your most common jobs. Clear pricing is one of the top three factors in choosing a business, and price queries are where AI Overviews appear most.
 
-### Track booked jobs, not leads
+### Track booked jobs over leads
 
 Use call tracking and your job management system to tie each booked job to its source. Review cost per booked job weekly in peak season and monthly otherwise.
 
@@ -126,7 +133,7 @@ Use call tracking and your job management system to tie each booked job to its s
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | AI recommendations grow; reviews and clear pricing decide more choices; Google automates local ads further | More AI Overviews on local queries; fewer manual controls in Google Ads |
+| **Base case (lowob view)** | AI recommendations grow; reviews and clear pricing decide more choices; Google automates local ads further | More AI Overviews on local queries; fewer manual controls in Google Ads |
 | **Upside** | AI receptionists and booking tools close the answer gap cheaply for small operators | Answer rates above 85% in home services benchmarks |
 | **Downside** | Paid placements crowd out organic local results and AI answers favor large brands | Rising cost per lead; fewer independents named in AI answers |
 
@@ -140,7 +147,7 @@ Use call tracking and your job management system to tie each booked job to its s
 | May 2027 | Google I/O | Changes to AI Mode, Maps and local ads |
 | Peak seasons | Your own answer rate and booking rate | The numbers that decide your year |
 
-## The case against our view
+## The case against this view
 
 The strongest objection is that most local businesses are capacity-constrained, not demand-constrained: a plumber with a full calendar doesn't need more leads or better AI visibility. That's often true, and for those businesses the plan is mostly pricing, scheduling and keeping existing customers. But capacity is seasonal, and the businesses that keep reviews fresh and answer every call can raise prices and choose better jobs when demand is high. That's still marketing, even if no ad budget changes.
 
@@ -156,11 +163,11 @@ The strongest objection is that most local businesses are capacity-constrained, 
 
 ## The 2027 call
 
-**Our call:** in 2027, the share of US consumers using AI tools for local business recommendations in BrightLocal's survey rises above half, and the home services answer rate in published call benchmarks improves as AI answering spreads.
+**The call:** in 2027, the share of US consumers using AI tools for local business recommendations in BrightLocal's survey rises above half, and the home services answer rate in published call benchmarks improves as AI answering spreads.
 
-**What would prove us wrong:** a fall in AI use for local recommendations in BrightLocal's 2027 survey, which would suggest AI tools aren't trusted for local choices, or flat answer rates despite the new tools.
+**What would prove this wrong:** a fall in AI use for local recommendations in BrightLocal's 2027 survey, which would suggest AI tools aren't trusted for local choices, or flat answer rates despite the new tools.
 
-## What we'd do
+## What **lowob** would do
 
 If you run a local service business:
 
@@ -173,33 +180,57 @@ If you run a local service business:
 
 ## Common questions
 
-**How are people finding local businesses in 2027?**
+### How are people finding local businesses in 2027?
+
 Most still start on Google, but 75% use more than one channel, and BrightLocal found 45% of US consumers used AI tools for local recommendations in 2026, up from 6% a year earlier.
 
-**How many reviews does a local business need?**
+### How many reviews does a local business need?
+
 BrightLocal found 47% of consumers won't use a business with fewer than 20 reviews, and 74% only care about reviews from the last three months. Aim for a steady flow every month.
 
-**Do AI tools recommend small local businesses?**
+### Do AI tools recommend small local businesses?
+
 Selectively. SOCi found AI assistants recommend only 1% to 11% of locations, and business details were often inaccurate outside Google's own AI. A clear website and consistent listings improve your chances.
 
-**What changed with Google Local Services Ads?**
+### What changed with Google Local Services Ads?
+
 They're moving into Google Ads as Performance Max campaigns with pay-per-lead goals. You still pay per lead, but manual bidding is gone and historical reports don't migrate, so download them first.
 
-**How many calls do local businesses miss?**
+### How many calls do local businesses miss?
+
 In home services, Invoca found a person answered 52% of all inbound calls in mid-2026, and 65% of calls longer than 15 seconds. Measure your own rate by hour.
 
-**Should local businesses publish prices?**
+### Should local businesses publish prices?
+
 Usually, yes, at least a starting price. Clear pricing is one of the top three factors consumers use to choose a local business, and AI Overviews appear most often on price questions.
 
-**What should a local business spend on marketing?**
+### What should a local business spend on marketing?
+
 Work backward from a booked job: margin on the first job, any repeat value your records support, and what you want left. That gives a ceiling per customer and per lead.
 
-**Is an AI receptionist worth it for a small business?**
+### Is an AI receptionist worth it for a small business?
+
 If you miss more than a few calls a week, often yes. Compare its monthly cost with the value of the jobs you lose to unanswered calls.
+
+groundcontrol inline package block. Insert immediately BEFORE
+
+so **lowob** READ stays the last CTA on the page.
+
+groundcontrol · Issue 01 · The 2027 Outlook
+
+Take this call into the room.
+
+This piece is free. Subscribers also get its full-form edition, a ready-to-present deck, and the research package behind it: 14 sources and 3 charts, with the method and limits.
+
+Free. One email a month, checked by hand. [See what's in the package →](https://lowob.com/research/ground-control/2027/) Your email is handled under the [Privacy policy](https://lowob.com/privacy/).
 
 ## Next move
 
-Call your own business at 8am, noon and 6pm tomorrow. Note whether a person or a booking system answered, and how long it took. If any call went to voicemail, that's where your 2027 plan starts. If you want an outside read on the plan, that's what [lowob READ](https://lowob.com/the-read/) is for.
+Call your own business at 8am, noon and 6pm tomorrow. Note whether a person or a booking system answered, and how long it took. If any call went to voicemail, that's where your 2027 plan starts. If you want an outside read on the plan, that's what [**lowob** READ](https://lowob.com/the-read/) is for.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Method and limits
 
@@ -221,3 +252,7 @@ Consumer data comes from BrightLocal's US surveys (February and July 2026) and S
 12. JustCall, Missed call statistics (citing Invoca 2026). https://justcall.io/blog/missed-call-statistics.html
 13. Carly, Missed call statistics (citing Quo 2026 and Jobber 2026). https://www.usecarly.com/blog/missed-call-statistics/
 14. eMarketer, Consumers are starting local searches on Google, then scattering. https://www.emarketer.com/content/consumers-starting-local-searches-on-google--then-scattering
+
+## Changelog
+
+- Nov 29, 2026: First published.

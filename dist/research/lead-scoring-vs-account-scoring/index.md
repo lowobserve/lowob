@@ -1,25 +1,30 @@
 # Lead Scoring vs Account Scoring
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/lead-scoring-vs-account-scoring/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-07
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Lead scoring ranks individual people by fit and engagement so sales can work the best leads first. Account scoring ranks companies, combining firmographic fit with the activity of everyone engaged from that company. B2B purchases involve groups, so most firms need both, with the account score deciding priority and the lead score deciding who to contact.
+> Summary: Lead scoring ranks individual people; account scoring ranks companies by fit and buying-group engagement. How they differ, and how to combine the two.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Lead scoring ranks individual people by how well they fit your ideal customer and how engaged they are. Account scoring ranks companies, combining how well the company fits with the engagement of everyone you know there. Lead scores answer "who should we call?"; account scores answer "which companies should we work on?". Because B2B purchases are made by groups, most firms should let the account score set priority and the lead score pick the person.
 
+</section>
 
 ## What the two terms mean
 
-**Lead scoring** assigns points to a person for fit, such as role, seniority and company size, and for engagement, such as visits, form fills and meetings. Our explainer on [lead scoring](https://lowob.com/research/what-is-lead-scoring/) covers rules-based and predictive versions and how to test them.
+**Lead scoring** assigns points to a person for fit, such as role, seniority and company size, and for engagement, such as visits, form fills and meetings. The explainer on [lead scoring](https://lowob.com/research/what-is-lead-scoring/) covers rules-based and predictive versions and how to test them.
 
 **Account scoring** moves the unit from the person to the company. Fit is scored on firmographics: industry, size, region, technology used, and match to your [ICP](https://lowob.com/research/how-to-write-an-icp/). Engagement is scored on the combined activity of every known contact at the account, sometimes with third-party intent added. Salesforce's Account Engagement product shows the predictive form: Einstein Key Accounts Identification gives each account a tier from A to D, where A indicates the highest likelihood of an opportunity being created within the next six months.
 
 | Dimension | Lead scoring | Account scoring |
-| --- | --- | --- |
+|---|---|---|
 | Unit | One person | One company and its known contacts |
 | Answers | Who to contact next | Which companies to work on |
 | Fit inputs | Role, seniority, company attributes | Industry, size, region, technology, ICP match |
@@ -37,7 +42,7 @@ Account scoring is not free of choices. The most consequential one is how contac
 An illustrative comparison of two accounts, each scored on contact engagement:
 
 | Account | Contacts and engagement points | Sum | Average | Maximum |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Account A | Three contacts at 20 points each | 60 | 20 | 20 |
 | Account B | One contact at 50 points | 50 | 50 | 50 |
 
@@ -48,7 +53,7 @@ The second choice is data volume. Predictive account models need history. Salesf
 ## Which to use, and how to combine them
 
 | Situation | What fits |
-| --- | --- |
+|---|---|
 | High-volume, low-price sales to individuals or very small firms | Lead scoring alone |
 | Several people per deal and named target accounts | Account scoring for priority, lead scoring for contact choice |
 | Fewer than about 200 won and 200 lost accounts in two years | Rules-based account scoring |
@@ -67,9 +72,9 @@ A working combination for most B2B firms:
 
 In the brain loop of store, wiring, record, reasoning and learning, a score is a piece of context. It is computed from the store, often in a warehouse, and synced to where sellers work. It is not a decision. An agent can calculate account scores, draft the account brief and suggest the first contact. A person decides to commit sales time to the account.
 
-That decision, the reason and the expected outcome belong in the record, alongside the score at the time. The learning step then checks whether prioritized accounts produced opportunities and writes the result back, which is how the weights improve. Without that write-back, scoring rules set in a workshop stay unchanged for years. Our piece on [the commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) treats account prioritization as one of them.
+That decision, the reason and the expected outcome belong in the record, alongside the score at the time. The learning step then checks whether prioritized accounts produced opportunities and writes the result back, which is how the weights improve. Without that write-back, scoring rules set in a workshop stay unchanged for years. The piece on [the commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) treats account prioritization as one of them.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Choose the unit deliberately.** Lead scores pick people; account scores pick companies.
 - **The roll-up rule decides the ranking.** Sum favors buying groups; average and maximum favor single enthusiasts.
@@ -96,11 +101,15 @@ It varies by tool. Salesforce recommends at least 200 accounts with won and 200 
 
 ## Sources and notes
 
-- [Forrester, Saying Goodbye To MQLs: A Parting That Is All Sweet And No Sorrow](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), 21 November 2023. Analyst blog; some conversion figures are from Forrester clients.
-- [Forrester, To Master B2B Buying Mayhem, Providers Must Prioritize Buyers' Needs](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), 4 December 2024. Press release on Forrester's own survey; sample size not stated on the page.
+- [Forrester, Saying Goodbye To MQLs: A Parting That Is All Sweet And No Sorrow](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 21, 2023. Analyst blog; some conversion figures are from Forrester clients.
+- [Forrester, To Master B2B Buying Mayhem, Providers Must Prioritize Buyers' Needs](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 4, 2024. Press release on Forrester's own survey; sample size not stated on the page.
 - [HubSpot Knowledge Base, Build lead scores](https://knowledge.hubspot.com/scoring/build-lead-scores), accessed November 2026. Vendor documentation; available score types depend on subscription.
 - [Salesforce, Account Engagement Einstein Implementation Guide](https://resources.docs.salesforce.com/244/latest/en-us/sfdc/pdf/pardot_einstein_implementation_guide.pdf). Vendor documentation for one release; thresholds may change.
 - The comparison table, roll-up example and brain-loop placement are **lowob**'s working method.
+
+## Changelog
+
+- Nov 7, 2026: First published.
 
 ## Related research
 
@@ -114,4 +123,6 @@ It varies by tool. Salesforce recommends at least 200 accounts with won and 200 
 
 Take your 50 highest-scoring leads from last quarter and group them by account. Count how many accounts had two or more engaged people, and compare their opportunity rate with accounts that had only one.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

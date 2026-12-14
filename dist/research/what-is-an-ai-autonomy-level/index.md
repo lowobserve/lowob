@@ -1,45 +1,50 @@
 # What Is an AI Autonomy Level?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-an-ai-autonomy-level/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-20 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-20
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: An AI autonomy level is a design setting for how much an agent may do without a person, chosen per task and separate from model capability. lowob uses a five-step dial from answer to act alone. Usage data shows autonomy drifts upward as people get used to an agent, so the level should be set and changed on evidence.
+> Summary: An AI autonomy level states how much an agent may do without a person. lowob's five-step dial, how it compares with other scales, and how to set one per task.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 An AI autonomy level is a setting that states how much an AI system may do without a person: answer a question, draft work, act once approved, act and report afterwards, or act alone. It is a design decision made for each task, separate from how capable the model is. **lowob** uses a five-step dial from 0 to 4. Most commercial value today sits at levels 1 to 3, and anything that reaches a client stays at level 2 or below until there is evidence to move it.
 
+</section>
 
 ## What an autonomy level means
 
 The idea comes from driving. SAE International's J3016 standard, last revised in 2021, defines six levels of driving automation, from 0 to 5, by who performs the driving task and whether a human must respond when asked. **lowob**'s dial asks the same of work: what the agent may do before a person is involved.
 
-*Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
+Autonomy is a dial you can turn up or down. Client-facing work stays at level 2 or below until there is evidence to move it.
 
 | Level | What the agent does | What the person does | Commercial example |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | 0. Answer | Responds to a question | Decides and acts | "What did we quote this client last year?" |
 | 1. Draft | Prepares work in a queue | Reviews, edits and sends | A renewal email waiting for the account owner |
 | 2. Act with approval | Acts once a named person approves | Approves each action | Moves deal stages after a manager signs off |
 | 3. Act and report | Acts within fixed bounds, then reports | Reads the report, can reverse | Tags lead sources overnight and sends a summary |
 | 4. Act alone | Acts with no review inside hard limits | Monitors and can switch off | Rare in commercial work today |
 
-The level belongs to a task, not to an agent. One agent can answer pricing questions at level 0 and update CRM fields at level 3.
+The level belongs to a task. Agents don't have one. One agent can answer pricing questions at level 0 and update CRM fields at level 3.
 
 ## How it compares with other scales
 
 Other frameworks map onto the dial only roughly. The Knight Institute paper, by Kevin Feng, David McDonald and Amy Zhang, defines five levels by the user's role, from operator to observer, where the only control left is an emergency off-switch. It also proposes "autonomy certificates" stating the maximum level an agent may operate at. AWS's matrix, built for security teams, pairs each scope with the controls it needs.
 
 | **lowob** dial | Nearest AWS scope | What AWS says the scope means |
-| --- | --- | --- |
+|---|---|---|
 | 0 Answer, 1 Draft | Scope 1: No agency | Read-only; recommends but cannot change systems without a person acting |
 | 2 Act with approval | Scope 2: Prescribed agency | Proposes and prepares changes; a person approves each one before it runs |
 | 3 Act and report | Scope 3: Supervised agency | Acts within set limits without per-action approval; needs monitoring and shutoff |
 | 4 Act alone | Scope 4: Full agency | Self-initiating, continuous, minimal oversight; needs the most advanced controls |
 
-The mapping is **lowob**'s reading of the AWS definitions, not an AWS equivalence.
+The mapping is **lowob**'s reading of the AWS definitions. AWS doesn't publish it.
 
 ## Why it matters for a commercial team
 
@@ -49,15 +54,15 @@ The same study shows where commercial risk concentrates. Across nearly a million
 
 ## How to set and change a level
 
-1. **List tasks, not agents.** Record each task's level, owner and what the agent may touch. Our [agent task directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/) rates sixty commercial tasks this way.
+1. **List tasks. Agents come later.** Record each task's level, owner and what the agent may touch. The [agent task directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/) rates sixty commercial tasks this way.
 2. **Start low.** Most first agents belong at level 1.
 3. **Promote on evidence.** Set a review date and a test, such as four weeks of logs with edits to drafts below an agreed rate. Approval rate alone is weak, because reviewers tire.
 4. **Demote on incident.** One wrong client-facing action resets the task to level 1.
 5. **Keep a switch.** From level 3 up, someone must be able to stop the agent at once.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Autonomy is a dial, not a switch.** Five levels, set per task.
+- **Autonomy is a dial you can turn up or down.** Five levels, set per task.
 - **Capability does not set the level.** A strong model can still run at level 1.
 - **Habit raises autonomy quietly.** Usage data shows auto-approval doubling with experience.
 - **Client-facing work stays at level 2 or below.** Promote only on logged evidence.
@@ -78,11 +83,15 @@ No. Capability is what an agent can do; autonomy is what it is allowed to do wit
 
 ## Sources and notes
 
-- [Feng, McDonald and Zhang, Levels of Autonomy for AI Agents](https://knightcolumbia.org/content/levels-of-autonomy-for-ai-agents-1), Knight First Amendment Institute, 28 July 2025. Academic working paper; the certificate idea is a proposal, not a standard.
+- [Feng, McDonald and Zhang, Levels of Autonomy for AI Agents](https://knightcolumbia.org/content/levels-of-autonomy-for-ai-agents-1), Knight First Amendment Institute, July 28, 2025. Academic working paper; the certificate idea is a proposal that no standard has adopted.
 - [AWS, Agentic AI Security Scoping Matrix](https://aws.amazon.com/ai/security/agentic-ai-scoping-matrix/), undated web page, accessed November 2026. Vendor framework.
-- [Anthropic, Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy), 18 February 2026. Vendor research on its own products; human-involvement figures are stated as upper bounds.
+- [Anthropic, Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy), February 18, 2026. Vendor research on its own products; human-involvement figures are stated as upper bounds.
 - [ANSI blog, SAE levels of driving automation, J3016-2021](https://blog.ansi.org/sae-levels-driving-automation-j-3016-2021/). Secondary summary of a paid standard.
 - The five-level dial and the promotion rules are **lowob**'s working method.
+
+## Changelog
+
+- Oct 20, 2026: First published.
 
 ## Related research
 
@@ -95,4 +104,6 @@ No. Capability is what an agent can do; autonomy is what it is allowed to do wit
 
 Take every AI tool your commercial team uses and write one line per task: the autonomy level it runs at today, and who decided that. Any task without a named decider is your first review.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # Why Enterprise Deals Stall After the Demo
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 11 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-11
+Function: Revenue
 
+> Summary: Enterprise deals stall when nobody inside the buyer owns the next review. End every demo with an owner, the evidence needed and a date.
+
+<section id="answer">
+
+**In short:** An enterprise demo earns a place in the forecast when it leads to a decision step the buyer owns, with evidence, authority and a date. Find the review the buyer has to pass, and help them pass it.
+
+</section>
 
 The demo ends with a request for the recording. A week later the sponsor is still trying to get a review on the calendar. Find the person who can clear the next step, and give them what they need to see.
-
-**IN SHORT:** An enterprise demo earns a place in the forecast when it leads to a decision step the buyer owns, with evidence, authority and a date. Find the review the buyer has to pass, and help them pass it.
 
 **If you already know this:** don't let reps fill the milestone date. A date the buyer agreed to and a date added to tidy the dashboard look identical in the CRM and mean very different things.
 
@@ -23,7 +32,7 @@ An executive sponsor, a reviewer and a user can all say yes to the product and m
 | When will it be reviewed? | A dated intake or decision meeting accepted by the buyer |
 | What could change the plan? | An unresolved permission or a procurement calendar conflict |
 
-![Four of twelve illustrative demos achieved a dated buyer-owned step. Three were waiting on security materials and five lacked a funded initiative.](/assets/research/dec26/why-enterprise-deals-stall-after-the-demo-1.svg)
+![Four of twelve illustrative demos achieved a dated buyer-owned step. Three were waiting on security materials and five lacked a funded initiative.](https://lowob.com/assets/research/dec26/why-enterprise-deals-stall-after-the-demo-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Look at the count by buyer segment, buying situation and sales motion. People wh
 
 Before offering a second call, ask the sponsor to confirm what they need to get done before the next approval. If nothing can move until next quarter, set a follow-up tied to that trigger and move the deal to the right stage or a watchlist. If implementation proof is what decides it, keep the next meeting to that hard question and put the reviewer on the invite. At the next sales meeting, look at the dated steps reached and the reasons for delay before you change stage rules or commission new content.
 
-## What we'd do
+## What **lowob** would do
 
-We'd judge a demo by the meeting it makes possible inside the buyer's company. How well it went matters less.
+**lowob** would judge a demo by the meeting it makes possible inside the buyer's company. How well it went matters less.
 
 1. **Ask the sponsor who approves the next step** and what they need to see.
 2. **Give the sponsor something they can forward.** Check that it reached the reviewer.
@@ -62,12 +71,21 @@ The buyer. A date the sponsor agreed to tells you something about the deal. A da
 
 Ask the sponsor one direct question about the review they have to pass, and offer something they can forward. If there's still no buyer step by the agreed date, mark the deal as stalled.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 11, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The B2B Content Brief That Starts With a Sales Objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
 - [Stop Forecasting Pipeline From First Meetings](https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/)
 - [Map Competitors From the Deals You Lost](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/)
+- [How to Quote and Invoice Software, Implementation and Support in One Deal](https://lowob.com/research/saas-services-quote-to-cash-stack/)
 
 ## Next move
 
@@ -75,33 +93,4 @@ Ask the sponsor which internal meeting the demo made possible and who will own i
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-025)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Why Enterprise Deals Stall After the Demo. **lowob** RESEARCH. Published 11 November 2026. https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/
-
-```bibtex
-@online{lowob2026whyenterprisedealsstallafterthedemo,
-  author  = {Wells, Chris},
-  title   = {Why Enterprise Deals Stall After the Demo},
-  organization = {lowob},
-  date    = {2026-11-11},
-  urldate = {2026-11-11},
-  url     = {https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 11 November 2026: First published.

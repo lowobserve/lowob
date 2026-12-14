@@ -1,11 +1,20 @@
 # The Travel and Calendar Assistant That Knows When to Ask
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 18 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/the-travel-and-calendar-assistant-that-knows-when-to-ask/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-18
+Function: Cortex
 
+> Summary: Let an AI travel assistant gather options and draft messages, then approve fares and anything sent to others yourself. A worked delay example.
+
+<section id="answer">
+
+**In short:** Let a travel assistant gather options, work out the effect on your schedule and draft messages. Have the traveler approve the exact fare, terms and any outside changes before it acts.
+
+</section>
 
 A travel assistant can find the flight and put a better option in front of you. Buying it, canceling the old ticket and telling a client about the change are each separate decisions with different consequences.
-
-**IN SHORT:** Let a travel assistant gather options, work out the effect on your schedule and draft messages. Have the traveler approve the exact fare, terms and any outside changes before it acts.
 
 **If you already know this:** recheck the fare and terms right before purchase. Prices move while people review options, and an approval only covers what the traveler saw.
 
@@ -21,7 +30,7 @@ Separate finding options, holding time, buying travel, canceling bookings and te
 | Take earlier alternative | $180 | Dinner remains possible assuming on-time arrival |
 | Keep flight and propose another dinner time | $0 | Requires approval of recipients, time and wording |
 
-![The example compares keeping the delayed flight, paying $180 for an alternate or proposing a new time without changing the ticket.](/assets/research/dec26/the-travel-and-calendar-assistant-that-knows-when-to-ask-1.svg)
+![The example compares keeping the delayed flight, paying $180 for an alternate or proposing a new time without changing the ticket.](https://lowob.com/assets/research/dec26/the-travel-and-calendar-assistant-that-knows-when-to-ask-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -37,9 +46,9 @@ If someone answers a scheduling poll before the traveler sees it, the assistant 
 
 Test an itinerary that crosses midnight, an option that disappears and an approved invitation whose recipient list has changed. If an airline temporarily loses track of the original booking, keep the decision record and avoid buying twice. Separate "confirmation received" from "request sent," so the traveler can see what's still open. A useful assistant shows the current state, the approval still needed and the fallback if the last option expires. [**lowob** CORTEX](https://lowob.com/cortex/) gives the wider personal-assistant context for separating workflows you own from permission to act.
 
-## What we'd do
+## What **lowob** would do
 
-We'd let the assistant find and compare options freely, and stop it at the point where money or other people get involved.
+Let the assistant find and compare options freely, and stop it at the point where money or other people get involved.
 
 1. **Split the jobs:** find options, hold time, buy, cancel, tell others.
 2. **Show one approval card** with the fare, total price, terms and affected meetings.
@@ -60,6 +69,15 @@ The exact fare, total price, change and cancellation terms, the times in local t
 
 The assistant checks again before buying and asks again if anything differs. An approval covers what the traveler saw and nothing more.
 
+## Sources and notes
+
+- [RFC 5545 iCalendar date-time syntax](https://www.rfc-editor.org/rfc/rfc5545#section-3.3.5)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 18, 2026: First published.
+
 ## Related research
 
 - [A Week With a Personal AI That Stays in Its Lane](https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/)
@@ -72,34 +90,4 @@ Give the traveler the option, total price, affected commitment and current terms
 
 [See **lowob** CORTEX →](https://lowob.com/cortex/?source=dec26-044)
 
-Your Personal OS, set up with you.
-
 [Or try the Personal OS Builder →](https://lowob.com/cortex/builder/)
-
-## Sources and notes
-
-- [RFC 5545 iCalendar date-time syntax](https://www.rfc-editor.org/rfc/rfc5545#section-3.3.5)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Travel and Calendar Assistant That Knows When to Ask. **lowob** RESEARCH. Published 18 November 2026. https://lowob.com/research/the-travel-and-calendar-assistant-that-knows-when-to-ask/
-
-```bibtex
-@online{lowob2026thetravelandcalendarassistantthatknowswh,
-  author  = {Wells, Chris},
-  title   = {The Travel and Calendar Assistant That Knows When to Ask},
-  organization = {lowob},
-  date    = {2026-11-18},
-  urldate = {2026-11-18},
-  url     = {https://lowob.com/research/the-travel-and-calendar-assistant-that-knows-when-to-ask/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-travel-and-calendar-assistant-that-knows-when-to-ask/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 18 November 2026: First published.

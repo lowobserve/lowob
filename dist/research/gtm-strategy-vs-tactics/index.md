@@ -1,13 +1,25 @@
-# Your Startup Needs a GTM Strategy, Not Just a List of Tactics
+# From a List of Tactics to a GTM Strategy
 
 Source: https://lowob.com/research/gtm-strategy-vs-tactics/
-Publisher: lowob (https://lowob.com)
-Published: 2026-04-25 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-04-25
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A list of channels and campaigns is not a go-to-market strategy. A strategy makes four connected decisions (market, message, motion and measurement) and every tactic then has a specific job inside them. This playbook sets out the decisions, a coherence test and seven questions to answer before approving another campaign.
+> Summary: A GTM strategy makes four connected decisions: market, message, motion and measurement. A coherence test, seven questions, and why a list of tactics is not one.
+
+Four connected decisions on market, message, motion and measurement, with a coherence test you can run this week.
+
+<section id="answer">
 
 A go-to-market plan connects the right buyer, a useful promise, a credible channel and measurable customer behavior. Most startup plans are lists of tactics instead: launch the site, hire a seller, post, sponsor, build a Discord. A tactic answers what the team will do. A strategy answers why these actions should create an advantage for this company, with this customer, at this moment. The test is coherence: four decisions on market, message, motion and measurement that reinforce one another.
+
+</section>
+
+![Steps: Choose the buyer and problem before picking channels.; Test for coherence. Write one sentence per decision and check the motion can carry the trust this buyer needs.; Give every campaign a job. Each tactic should trace to one of the four decisions and to a commercial outcome.; Stop funding activity that cannot show why it matters. Choosing what not to do is the strategy.](https://lowob.com/assets/research/visuals/gtm-strategy-vs-tactics-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Most startup go-to-market plans look reassuring in a slide deck.
 
@@ -54,7 +66,7 @@ Impressions and followers can be useful leading indicators, but they are not aut
 Write one sentence for each of the four decisions. Then ask whether they reinforce one another.
 
 | If the market is... | ...and the motion or measure is... | The incoherence |
-| --- | --- | --- |
+|---|---|---|
 | Risk-conscious institutional buyers | Viral social content and an anonymous Discord | The channel cannot carry the trust the buyer needs |
 | A developer community | Executive sales meetings as the only measure | The evidence is being looked for in the wrong place |
 | Not urgent | Ever more refined messaging | No message creates a buying event that does not exist |
@@ -73,7 +85,7 @@ That is not a slogan. It is a theory of how a market turns into revenue.
 Before approving another campaign, force the team to answer seven questions. Each maps to one of the four decisions and has a place to find the answer.
 
 | Question | Decision | Where the evidence usually is |
-| --- | --- | --- |
+|---|---|---|
 | 1. Which customer has the most expensive version of the problem? | Market | Won deals, deal size and retention by segment |
 | 2. What event makes solving it urgent now? | Market | Discovery notes; the trigger behind the last five wins |
 | 3. Who feels the problem, who approves the change, and who can block it? | Motion | Contacts on won and lost deals |
@@ -82,7 +94,7 @@ Before approving another campaign, force the team to answer seven questions. Eac
 | 6. Which channel can transfer enough trust to earn the next step? | Motion | Source of each customer, and what it cost |
 | 7. What observable behavior would prove the thesis is working? | Measurement | The one weekly number the team agrees on |
 
-Only after those answers are clear should the team select channels, content, events, partners, and campaign tactics. Each tactic then gets a job written against one of the four decisions. Our piece [The commercial system: what it is](https://lowob.com/research/the-commercial-system-what-it-is/) describes how those decisions are recorded so the team keeps them, and [Positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers questions 4 and 5 in depth.
+Only after those answers are clear should the team select channels, content, events, partners, and campaign tactics. Each tactic then gets a job written against one of the four decisions. The piece [The commercial system: what it is](https://lowob.com/research/the-commercial-system-what-it-is/) describes how those decisions are recorded so the team keeps them, and [Positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers questions 4 and 5 in depth.
 
 ## The uncomfortable conclusion
 
@@ -92,18 +104,9 @@ Many companies do not have a marketing problem or a sales problem. They have a c
 
 Illustrative example: cutting the calendar to fit the thesis
 
-Decision
-:   Stop three planned tactics (a general conference sponsorship, a community launch and paid social) and fund research-led outreach to 40 named institutions plus a structured technical diligence pack.
-
-Reason and owner
-:   The coherence test showed the market was risk-conscious institutions, while two-thirds of the planned spend went to channels those buyers did not use to evaluate suppliers. Owned by the CEO, with the head of growth.
-
-What changed
-:   The team measured qualified evaluations and stakeholders engaged per account instead of impressions, and could say which activity produced each evaluation.
-
 Illustrative: a composite of an early-stage infrastructure company, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Choose the buyer and problem before picking channels.** Market is the first decision, and it constrains the other three.
 - **Test for coherence.** Write one sentence per decision and check the motion can carry the trust this buyer needs.
@@ -132,9 +135,13 @@ Which customer has the most expensive problem, what makes it urgent now, who app
 
 - [Michael E. Porter, What Is Strategy?](https://rogerswannell.com/wp-content/uploads/2023/11/whatisstrategy_porter_96.pdf), *Harvard Business Review*, November to December 1996. Third-party hosted copy of the original article; written for established firms.
 - [McKinsey Quarterly, Strategy's strategist: An interview with Richard Rumelt](https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Strategy%20and%20Corporate%20Finance/Our%20Insights/Strategys%20strategist%20An%20interview%20with%20Richard%20Rumelt/Strategys%20strategist%20An%20interview%20with%20Richard%20Rumelt.pdf), August 2007. Interview; opinion of a leading strategy scholar, about large corporations.
-- [Forrester, The State Of Business Buying, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), 4 December 2024. Analyst press release; sample size not stated in the release.
-- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict"](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), 7 May 2025. Survey of 632 B2B buyers, August to September 2024.
+- [Forrester, The State Of Business Buying, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 4, 2024. Analyst press release; sample size not stated in the release.
+- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict"](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), May 7, 2025. Survey of 632 B2B buyers, August to September 2024.
 - The coherence table, the seven-question table and the example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Apr 25, 2026: First published.
 
 ## Related research
 
@@ -148,4 +155,6 @@ Which customer has the most expensive problem, what makes it urgent now, who app
 
 Take your current GTM plan and label every tactic with the one decision it serves: market, message, motion or measurement. Pause any tactic that cannot be labeled, and write the seven answers before funding it again.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,13 +1,23 @@
 # Self-Serve vs Managed Desk vs Agency: Who Runs Your Media?
 
 Source: https://lowob.com/research/self-serve-vs-managed-media/
-Publisher: lowob (https://lowob.com)
-Published: 2026-02-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-02-16
+Updated: 2026-12-13
 Function: Distribution
 
-> Summary: Self-serve suits small budgets in welcome categories, if the buyer refuses the platform's defaults. A flat-fee managed desk suits budgets past the fee floor, restricted categories and channels beyond the platforms, and an agency suits large multi-channel spend. Whatever you choose, the accounts, tracking and data stay in your name.
+> Summary: Self-serve platforms, a flat-fee desk or an agency on a percentage: what each way of buying media costs, what it asks of you, and when each is right.
+
+<section id="answer">
 
 Self-serve suits small budgets in categories the platforms welcome, provided someone refuses the defaults, which are designed around the platform's revenue. A flat-fee managed desk suits budgets past the fee floor, restricted categories and channels beyond the self-serve platforms. An agency suits large, multi-channel spend where buying power and planning matter more than fee structure. Whatever you choose, the ad accounts, conversion tracking, pixel history and analytics stay in your company's name.
+
+</section>
+
+![Steps: Refuse the defaults. Self-serve settings are designed around the platform's revenue; A flat fee removes the spend incentive. Below a certain budget, though, the fee is too large a share.; Agencies suit scale, with contracts that keep accounts yours. State the fee in dollars.; Hold admin rights yourself.](https://lowob.com/assets/research/visuals/self-serve-vs-managed-media-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Every media platform now offers a self-serve interface. Anyone with a card can open an account, upload creative, choose an audience and spend money within an hour. That raises a fair question: why pay anyone to do it for you?
 
@@ -21,7 +31,7 @@ The advantages are obvious. No fee. Full control. Direct access to the data. The
 
 The defaults are documented. Google's auto-apply recommendations, once switched on, can add broad match keywords, add audiences, turn on Display Expansion and change CPA and ROAS targets without a person approving each change. Google's own page says auto-apply does not raise budgets. Until October 2026, Search campaigns with Display Expansion used unspent search budget on the Display Network with a backend 50% allocation that advertisers could neither see nor change; Google has since added a visible priority setting and will move these campaigns to channel prioritization automatically from February 2027. A self-serve buyer has to know these settings exist to refuse them.
 
-Self-serve also stops at the platform's edge. Programmatic buying at any scale, creator programs, affiliate networks and cross-channel measurement are not self-serve products. And if the category is restricted, the self-serve interface is where you will find that out, usually after building an account you cannot use. Our explainer on [restricted categories](https://lowob.com/research/what-is-a-restricted-category/) covers how platforms review them.
+Self-serve also stops at the platform's edge. Programmatic buying at any scale, creator programs, affiliate networks and cross-channel measurement are not self-serve products. And if the category is restricted, the self-serve interface is where you will find that out, usually after building an account you cannot use. The **lowob** explainer on [restricted categories](https://lowob.com/research/what-is-a-restricted-category/) covers how platforms review them.
 
 ## Option two: a managed desk at a flat fee
 
@@ -29,18 +39,18 @@ A desk is a small team that runs the accounts on your behalf, in your name, for 
 
 The fee does not change with spend, which means the desk earns nothing extra by spending more. That is the point. It also means there is a floor: below a certain monthly budget, the fee is a large share of the total and the arrangement stops making sense.
 
-Where the floor sits is a unit-economics question: our piece on [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers how to set a budget from cost per qualified opportunity and payback. A desk is right when the budget is past the floor, the channels include programmatic or anything beyond the self-serve platforms, and you want the accounts, the data and the history to stay yours. Our guide to [pricing architecture for services firms](https://lowob.com/research/pricing-architecture-for-services-firms/) covers how fixed-fee models are structured more generally.
+Where the floor sits is a unit-economics question: the **lowob** piece on [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers how to set a budget from cost per qualified opportunity and payback. A desk is right when the budget is past the floor, the channels include programmatic or anything beyond the self-serve platforms, and you want the accounts, the data and the history to stay yours. The **lowob** guide to [pricing architecture for services firms](https://lowob.com/research/pricing-architecture-for-services-firms/) covers how fixed-fee models are structured more generally.
 
 ## Option three: an agency on a percentage
 
 A traditional agency arrangement bundles planning, buying, creative and reporting for a percentage of media spend, sometimes with the agency fronting the spend and billing you afterwards.
 
-It scales well for large budgets and complex, multi-channel plans. It also creates the incentive problem discussed in our piece on [percent-of-spend fees](https://lowob.com/research/how-marketing-services-are-priced/): the agency earns more when you spend more, and an agency that fronts spend controls the account history and platform relationships that should belong to you. The ANA's 2022 compensation study found 19% of marketers still paid commissions for media planning and buying, nearly three times the rate for agency services overall.
+It scales well for large budgets and complex, multi-channel plans. It also creates the incentive problem discussed in the **lowob** piece on [percent-of-spend fees](https://lowob.com/research/how-marketing-services-are-priced/): the agency earns more when you spend more, and an agency that fronts spend controls the account history and platform relationships that should belong to you. The ANA's 2022 compensation study found 19% of marketers still paid commissions for media planning and buying, nearly three times the rate for agency services overall.
 
 The largest advertisers have been moving the other way. The ANA's 2023 in-house agency survey found 82% of members had in-house agencies, up from 42% in 2008, and 54% of those handled some media planning or buying. Owning and protecting first-party data was a key driver. Those who had not brought media in-house most often called it "too complex", which is the gap a desk or a specialist partner fills.
 
-|  | Self-serve | Managed desk, flat fee | Agency, percentage |
-| --- | --- | --- | --- |
+| | Self-serve | Managed desk, flat fee | Agency, percentage |
+|---|---|---|---|
 | Cost structure | No fee; your time | Fixed monthly fee per account | Share of media spend |
 | Incentive | Platform defaults favor platform revenue | Fee unchanged by spend | Fee rises with spend |
 | Channels | Platform's own inventory | Platforms, programmatic, creators, affiliates | Full multi-channel |
@@ -56,15 +66,15 @@ The largest advertisers have been moving the other way. The ANA's 2023 in-house 
 
 **Spending past the floor, or in a category the platforms review, or needing programmatic and other channels beyond self-serve:** a managed desk on a flat fee, with the accounts in your name.
 
-**Spending at a scale where buying power and multi-channel planning matter more than fee structure:** an agency, with a contract that keeps the accounts yours and states the fee in dollars rather than as a percentage. Our guide to [running a marketing RFP](https://lowob.com/research/how-to-run-a-marketing-rfp/) covers how to compare proposals.
+**Spending at a scale where buying power and multi-channel planning matter more than fee structure:** an agency, with a contract that keeps the accounts yours and states the fee in dollars rather than as a percentage. The guide to [running a marketing RFP](https://lowob.com/research/marketing-rfp-template/) covers how to compare proposals.
 
 ## The one thing to keep in every case
 
 Whoever runs the media, the ad accounts, the conversion tracking, the pixel history and the analytics should be in your company's name.
 
-This is a matter of platform mechanics, not only principle. Google Ads' access documentation says that if a manager account has ownership of your account, its admins can edit user access, managers and product links within your account. It also recommends having more than one admin, because access to tags can be lost if the only admin becomes unavailable. The company should hold admin rights itself and grant partners standard access. Our piece on [how marketing tracking works](https://lowob.com/research/how-marketing-tracking-works/) lists the rest of the measurement layer to keep.
+This is a matter of platform mechanics as well as principle. Google Ads' access documentation says that if a manager account has ownership of your account, its admins can edit user access, managers and product links within your account. It also recommends having more than one admin, because access to tags can be lost if the only admin becomes unavailable. The company should hold admin rights itself and grant partners standard access. The **lowob** piece on [how marketing tracking works](https://lowob.com/research/how-marketing-tracking-works/) lists the rest of the measurement layer to keep.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Refuse the defaults.** Self-serve settings are designed around the platform's revenue; know which ones apply changes without approval.
 - **A flat fee removes the spend incentive.** Below a certain budget, though, the fee is too large a share.
@@ -95,20 +105,28 @@ Your company. Hold admin rights and give the partner standard access. If a partn
 - [Google Ads Help, About Display Expansion on Search campaigns](https://support.google.com/google-ads/answer/7193800). Platform documentation; source of the October 2026 and February 2027 changes.
 - [PPC Land, Google Ads search campaigns lose 50% Display budget split in February 2027](https://ppc.land/google-ads-search-campaigns-lose-50-display-budget-split-in-february-2027/). Trade press; source of the backend 50% allocation before October 2026.
 - [Google Ads Help, About access levels in your Google Ads account](https://support.google.com/google-ads/answer/9978556?hl=en). Platform documentation on admin rights and manager account ownership.
-- [ANA, In-house agencies no longer a trend, they're here to stay](https://ana.net/content/show/id/79185), 2 May 2023. Trade association survey of 162 members; large US advertisers.
+- [ANA, In-house agencies no longer a trend, they're here to stay](https://ana.net/content/show/id/79185), May 2, 2023. Trade association survey of 162 members; large US advertisers.
 - [MediaPost, ANA finds commissions persist, more for media than other services](https://www.mediapost.com/publications/article/380651/ana-finds-commissions-persist-more-for-media-than.html), 2022. Trade press report of the ANA's 2022 compensation study.
 - The comparison table and decision thresholds are **lowob**'s guidance.
+
+## Changelog
+
+- December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
+- Feb 16, 2026: First published.
 
 ## Related research
 
 - [Percent of Spend Is a Conflict of Interest With a Logo on It.](https://lowob.com/research/how-marketing-services-are-priced/)
 - [Pricing Architecture for Services Firms](https://lowob.com/research/pricing-architecture-for-services-firms/)
 - [How to Read a Media Plan Before You Approve It](https://lowob.com/research/how-to-read-a-media-plan/)
-- [How to Run a Marketing RFP Without Wasting a Quarter](https://lowob.com/research/how-to-run-a-marketing-rfp/)
+- [Marketing RFP Template: How to Write One and Score It](https://lowob.com/research/marketing-rfp-template/)
 - [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
 
 ## Next move
 
 Open each ad account's access settings this week. Confirm a company employee holds admin rights, that no partner's manager account holds ownership, and that auto-apply is on only for changes you have chosen.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

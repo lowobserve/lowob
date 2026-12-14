@@ -1,16 +1,21 @@
 # AI Agent vs Chatbot: The Difference That Matters to a Buyer
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/ai-agent-vs-chatbot/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-22 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-22
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A chatbot answers questions in a conversation; an AI agent pursues a goal and takes actions through tools. OpenAI's own guide says simple chatbots are not agents. For a buyer the difference is what the system can change, who is liable when it is wrong, and what evidence it leaves behind.
+> Summary: A chatbot answers in a conversation. An AI agent works toward a goal and acts in your systems. For a buyer, the difference is liability, controls and price.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 A chatbot is a conversational interface that answers a person's questions, from a script or a language model. An AI agent is given a goal and works toward it, choosing its next step and acting through tools such as a CRM, a billing system or email. For a buyer, the useful question is what the system is allowed to change, because that sets the risk, the controls and the price.
 
+</section>
 
 ## What the two terms mean
 
@@ -20,8 +25,8 @@ An agent holds a goal. OpenAI defines agents as "systems that independently acco
 
 The line is not the interface. Many agents are reached through a chat window. The line is whether the system can change something outside the conversation: issue a refund, update a record, send an email.
 
-|  | Chatbot | AI agent |
-| --- | --- | --- |
+| | Chatbot | AI agent |
+|---|---|---|
 | Starts from | A message | A goal, from a person or a trigger |
 | Output | A reply | A completed task, or a task handed back |
 | Touches other systems | Reads, if at all | Reads and writes through tools |
@@ -45,7 +50,7 @@ The line is not the interface. Many agents are reached through a chat window. Th
 Vendors use "agent" loosely; the pattern is covered in [What is agent washing?](https://lowob.com/research/what-is-agent-washing/). Five questions settle most claims in one demo.
 
 | Question to ask | Chatbot answer | Agent answer |
-| --- | --- | --- |
+|---|---|---|
 | Which systems can it write to, with whose credentials? | None | A named list, with scoped service accounts |
 | Does the path change for a different case? | No, same flow every time | Yes, steps vary with the input |
 | What happens when a step fails? | Hands off to a person | Retries within a limit, then hands off |
@@ -56,9 +61,9 @@ Vendors use "agent" loosely; the pattern is covered in [What is agent washing?](
 
 **lowob** treats both as parts of one loop: store, wiring, record, reasoning and learning. A chatbot sits on the reasoning step and draws on the store through retrieval; it rarely writes anything back. An agent touches every step. It reads through the wiring and acts. It should then leave a record of what it decided, on what evidence, who approved it and what was expected. The outcome flows back so the next run learns.
 
-So the buying decision is about permissions, not labels. A system that only answers can start at dial level 0, with a clear handoff to a person. Anything that writes to a customer record, a price or an outbound message starts at level 1 or 2, with a person approving before it sends. Move up one notch at a time, on evidence from the record.
+So the buying decision is about permissions. Labels tell you little. A system that only answers can start at dial level 0, with a clear handoff to a person. Anything that writes to a customer record, a price or an outbound message starts at level 1 or 2, with a person approving before it sends. Move up one notch at a time, on evidence from the record.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **The test is what it can change.** A system that only replies is a chatbot, whatever the label says.
 - **Liability stays with the firm.** A tribunal has already held a company responsible for its chatbot's answers.
@@ -82,10 +87,14 @@ Only for tasks where actions can be scoped, checked and approved. Keep the answe
 ## Sources and notes
 
 - [OpenAI, A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf), 2025. Vendor guide; definitions and guardrail patterns.
-- [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do), 14 February 2024. Primary small-claims decision; not binding outside its tribunal.
-- [Consumer Financial Protection Bureau, Issue spotlight analyzes "artificial intelligence" chatbots in banking](https://www.consumerfinance.gov/about-us/newsroom/cfpb-issue-spotlight-analyzes-artificial-intelligence-chatbots-in-banking), 6 June 2023. US regulator report, since archived; the 37% figure is an estimate for 2022.
-- [Gartner, Agentic AI will autonomously resolve 80% of common customer service issues without human intervention by 2029](https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290), 5 March 2025. Analyst prediction, not a measured outcome.
+- [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do), February 14, 2024. Primary small-claims decision; not binding outside its tribunal.
+- [Consumer Financial Protection Bureau, Issue spotlight analyzes "artificial intelligence" chatbots in banking](https://www.consumerfinance.gov/about-us/newsroom/cfpb-issue-spotlight-analyzes-artificial-intelligence-chatbots-in-banking), June 6, 2023. US regulator report, since archived; the 37% figure is an estimate for 2022.
+- [Gartner, Agentic AI will autonomously resolve 80% of common customer service issues without human intervention by 2029](https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290), March 5, 2025. Analyst prediction, with no measured outcome yet.
 - The autonomy dial and the five vendor questions are **lowob**'s framework.
+
+## Changelog
+
+- Oct 22, 2026: First published.
 
 ## Related research
 
@@ -99,4 +108,6 @@ Only for tasks where actions can be scoped, checked and approved. Keep the answe
 
 List every chatbot or agent your customers or staff can reach and note the systems each one can write to. Anything with write access and no named approver is the first thing to fix.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

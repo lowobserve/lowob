@@ -1,16 +1,21 @@
 # Segment Selection With Evidence
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/segment-selection-with-evidence/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-10
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Most firms choose segments by the size of the market and the size of the logos. The evidence for where to compete is usually already in the CRM: win rates, deal sizes, cycle lengths and retention by segment. This piece sets out a scoring method that combines them, a bottom-up check on whether the chosen segment is large enough, what to do with too little data, and how to record the choice and its disqualifiers so it can be graded.
+> Summary: Choose target segments from win rate, deal size, cycle length and retention. Market size misleads.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Segment selection is the decision about which groups of buyers the firm pursues first, which it serves when they arrive, and which it declines. Most firms make it on market size and logo appeal. The better evidence is usually in the CRM already: win rate, deal size, cycle length and retention by segment, combined into a value per opportunity. Gartner's research on key accounts found that customers elevated mainly for their large spend were 51% less likely to increase it over time, a reminder that size is not the same as potential. Choose on evidence, check the chosen segment is large enough from the bottom up, and record the choice with its disqualifiers and a review date.
 
+</section>
 
 Part 2 of this series argued that a position starts with a named buyer. This piece is about choosing that buyer from evidence. It is the most consequential decision in the Strategy part of the commercial system, because every later part inherits it: Growth targets the segment, Distribution chooses partners who reach it and Revenue qualifies against it.
 
@@ -18,14 +23,14 @@ A segment, here, is a group of potential buyers who share the characteristics th
 
 ## Why most segment choices are made on size
 
-The usual process starts with a market report, a total addressable market figure and a slide showing the firm's share of it. That process answers a real question, whether the segment is big enough to matter, but it is the second question, not the first.
+The usual process starts with a market report, a total addressable market figure and a slide showing the firm's share of it. That process answers a real question, whether the segment is big enough to matter, but it is the second question. Fit comes first.
 
 Wing VC's guide to market sizing describes top-down sizing as starting from public industry data and narrowing with filters, and notes that industry sources are not always available or current in fast-moving markets. For emerging technology firms that caveat is often decisive. The category may not exist in any report yet.
 
 The bias toward size also distorts account choice. Gartner research reported in 2021 found that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase that spend over time, and that 58% of B2B sales organizations missed key-account quota. Large is attractive. It is not evidence of fit.
 
 | Question | Top-down sizing answers it | Win-loss and CRM evidence answers it |
-| --- | --- | --- |
+|---|---|---|
 | Does the segment exist and is it large? | Yes | Partly |
 | Can we win there? | No | Yes |
 | How fast do deals close? | No | Yes |
@@ -53,7 +58,7 @@ Combine the four numbers into a single figure: expected value per opportunity-mo
 Expected value per opportunity-month = win rate × first-year value × gross retention ÷ cycle length in months.
 
 | Segment (illustrative) | Win rate | First-year value | Gross retention | Cycle (months) | Value per opportunity-month |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | A: mid-size operators with a regulatory trigger | 30% | $40,000 | 90% | 4 | $2,700 |
 | B: large enterprises, central IT buyer | 18% | $90,000 | 85% | 9 | $1,530 |
 | C: small firms, founder buyer | 40% | $15,000 | 70% | 2 | $2,100 |
@@ -71,7 +76,7 @@ Once a segment ranks well, check it is large enough. Bottom-up sizing starts fro
 A worked check for segment A:
 
 | Step | Figure (illustrative) | Source |
-| --- | --- | --- |
+|---|---|---|
 | Accounts meeting the segment filters | 1,200 | Company registry or data provider, filtered |
 | Share showing the trigger in a year | 25%, or 300 accounts | Trigger tracking, past deal history |
 | Accounts the team can engage in a year | 100 | Seller capacity and channel reach |
@@ -85,10 +90,10 @@ If $1.2m of new business a year meets the plan, the segment is sufficient. If no
 
 Firms with fewer than ten customers cannot rank segments statistically. That is normal for early emerging technology firms, and the answer is not to choose on size by default. It is to treat the choice as a hypothesis with a test that could disprove it ([First customers in a market that doesn't exist yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)).
 
-A useful test has a fixed budget, a fixed period and a pre-agreed result that would change the decision. Our piece on testing sets out how to design one ([Tests that close questions](https://lowob.com/research/tests-that-close-questions/)).
+A useful test has a fixed budget, a fixed period and a pre-agreed result that would change the decision. The piece on testing sets out how to design one ([Tests that close questions](https://lowob.com/research/tests-that-close-questions/)).
 
 | Evidence available | What to do |
-| --- | --- |
+|---|---|
 | Fewer than 10 customers | Choose one segment as a hypothesis; run 20 to 30 qualified conversations; record why each did or did not progress |
 | 10 to 30 customers | Rank segments on win rate and cycle length; treat retention as provisional |
 | More than 30 customers with a year of history | Use the full score, with cost to serve and reach |
@@ -106,20 +111,11 @@ This is where segment selection meets The Build Order. Agents that score inbound
 
 Illustrative example: choosing the smaller deals
 
-Decision
-:   Make mid-size operators with a regulatory trigger the primary segment for the next two quarters, and stop outbound to large enterprises with a central IT buyer.
-
-Reason and owner
-:   Segment scoring on six quarters of CRM data showed almost twice the value per opportunity-month, driven by a shorter cycle and higher win rate. Owned by the commercial lead; agreed by the founders.
-
-What changed
-:   Outbound lists, partner briefs and qualification criteria were rewritten; enterprise deals that arrive inbound are taken as recorded exceptions; the review is set for two quarters out.
-
 Illustrative: a composite of an 80-person emerging technology firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Size tells you a segment exists, not that you can win it.** Rank on win rate, deal size, cycle length and retention.
+- **Size tells you a segment exists. Winning it is a separate question.** Rank on win rate, deal size, cycle length and retention.
 - **Score value per seller-month.** It exposes segments with large deals that consume the team.
 - **Size from the bottom up.** Accounts, triggers, capacity and win rate show whether the segment is big enough and which assumption to test.
 - **Record what you decline.** Disqualifiers and recorded exceptions are the evidence for the next review.
@@ -163,6 +159,10 @@ Treat it as a hypothesis. Pick one segment, run a fixed number of qualified conv
 - [Forrester, Saying Goodbye to MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 2023. Analyst blog citing Forrester client data.
 - The scoring formula and both worked tables are **lowob**'s illustration; segment figures are invented for the example.
 
+## Changelog
+
+- Jul 10, 2026: First published.
+
 ## Related research
 
 - [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
@@ -175,4 +175,6 @@ Treat it as a hypothesis. Pick one segment, run a fixed number of qualified conv
 
 Export the last six quarters of closed deals, tag each with a segment, and calculate win rate and cycle length for each. If the ranking surprises the team, that is the conversation to have before the next planning cycle.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

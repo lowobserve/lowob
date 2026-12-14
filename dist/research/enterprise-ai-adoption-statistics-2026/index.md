@@ -4,10 +4,10 @@ Source: https://lowob.com/research/enterprise-ai-adoption-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
+Updated: 2026-12-09
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: Enterprise AI adoption statistics to plan 2027 on, from McKinsey, Census, Ramp, Menlo, KPMG, Gallup and Zapier, each with sample and date. Refreshed monthly.
+> Summary: The Census counts 19.8% of US firms using AI; big-company surveys say 57% to 94%. McKinsey finds 44% scaling and 6% profiting. Every stat dated.
 
 <section id="answer">
 
@@ -15,19 +15,21 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Adoption is near universal in big companies and still a minority habit across all US businesses. The gap that matters in 2026 isn't use, it's scale and measured return. Always quote the population and the date with any figure, because the samples below measure very different things.
+**IN SHORT:** Adoption is near universal in big companies and still a minority habit across all US businesses. In 2026 nearly everyone uses AI. The gap that matters is scale and measured return. Always quote the population and the date with any figure, because the samples below measure very different things.
+
+**What this means for 2027:** The gap to plan around in 2027 is in scaling rather than use. Most large companies use AI, far fewer scale it, and only about 6% get 5% or more of EBIT from it (McKinsey). Budget for moving pilots into production rather than for more pilots.
 
 ## Key facts
 
 | Statistic | Figure | Source and date |
-| --- | --- | --- |
+|---|---|---|
 | US employer businesses using AI | 19.8% | Census BTOS, as of May 3, 2026 |
 | Organizations using AI regularly in at least one function | Nearly nine in ten | McKinsey, published August 25, 2026 |
 | Saying AI is scaling across the enterprise | 44% (up from 38%) | McKinsey, August 2026 |
-| Attributing any EBIT impact to AI | 37% (essentially unchanged) | McKinsey, August 2026 |
+| Attributing any EBIT impact to AI | 37% (barely changed) | McKinsey, August 2026 |
 | US businesses paying for AI | 56.8% (up 13.3 points in a year) | Ramp AI Index, October 2026 |
-| US enterprise adoption | 65% (up from 55%) | Menlo Ventures, fielded September 2026 |
-| US enterprise AI spend, 2026 | $176.8 billion as of September (5.4x 2025's $33 billion) | Menlo Ventures, November 3, 2026 |
+| US enterprise adoption | 65% (up from 55%) | Arial,Helvetica,sans-serif Ventures, fielded September 2026 |
+| US enterprise AI spend, 2026 | $176.8 billion as of September (5.4x 2025's $33 billion) | Arial,Helvetica,sans-serif Ventures, November 3, 2026 |
 | US workers using AI a few times a week or more | 32% | Gallup, August 2026 |
 | Large-firm leaders with agents in production | 71% (up from 40%) | Zapier, fielded September 2026 |
 | Last checked | November 28, 2026 | Refreshed monthly |
@@ -36,10 +38,10 @@ Research checked: 2026-11-28
 
 It's a range, and the range comes from who gets surveyed. Government data counts every employer business, including the four-person contractor. Vendor surveys ask executives at large companies. Spend data counts card transactions.
 
-![Bar chart of 2026 AI adoption by survey population: Census all US firms 19.8%, Census firms with 250+ staff 40.7% (reported), Gallup workers whose org integrated AI 49%, Ramp businesses paying for AI 56.8%, Menlo enterprises 65%, McKinsey via Stanford HAI 88% (2025), Zapier executives 94%.](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/lowob-adoption-by-population.svg)
+![Bar chart of 2026 AI adoption by survey population: Census all US firms 19.8%, Census firms with 250+ staff 40.7% (reported), Gallup workers whose org integrated AI 49%, Ramp businesses paying for AI 56.8%, Arial,Helvetica,sans-serif enterprises 65%, McKinsey via Stanford HAI 88% (2025), Zapier executives 94%.](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/lowob-adoption-by-population.svg)
 
 | Source | Who was counted | What counts as "using AI" | Figure |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Census Bureau BTOS | US employer businesses, about 200,000 asked every two weeks | AI in any business function | 19.8% (May 3, 2026); 17% to 20% from December 2025 to May 2026 |
 | Gallup | US workers on the Gallup Panel | Worker says the organization has integrated AI | 49% (August 2026), up from 47% in May |
 | Ramp AI Index | 85,000+ US businesses on Ramp | A paid AI transaction that month | 56.8% (October 2026) |
@@ -58,16 +60,16 @@ Yes, and it's the strongest pattern in the government data. The Census Bureau fo
 
 A Census working paper from April 2026 makes the point sharper. Counted by firm, 18% used AI in a business function over November 2025 to January 2026; weighted by employment, the figure is 32%, because big employers adopt first. Very large firms in information, professional services and finance show 50% to 60% use.
 
-McKinsey sees the same gradient in scaling, not just use: 54% of organizations with more than $1 billion in revenue report enterprise-wide scaling, against about a third of smaller ones. For agents, the gap is wider. Large organizations scaling AI agents rose to 40% from 27%, while smaller ones stayed flat at 22%.
+McKinsey sees the same gradient in scaling as well as in use: 54% of organizations with more than $1 billion in revenue report enterprise-wide scaling, against about a third of smaller ones. For agents, the gap is wider. Large organizations scaling AI agents rose to 40% from 27%, while smaller ones stayed flat at 22%.
 
-Ramp is the exception: mid-market customers lead (66.7%), ahead of enterprise (59.0%). That reflects Ramp's customer base, not the national picture.
+Ramp is the exception: mid-market customers lead (66.7%), ahead of enterprise (59.0%). That reflects Ramp's customer base. The national picture may differ.
 
 ## Which industries use AI the most?
 
 Information and finance lead. As of May 3, 2026, the Census Bureau put information at 39.7% and finance and insurance at 33.9%, against 19.8% nationally and about 14% in retail. Both leading sectors expect to climb further within six months (about 42% and 39%).
 
 | Sector | Current use | Expected within six months |
-| --- | --- | --- |
+|---|---|---|
 | Information | 39.7% | About 42% |
 | Finance and insurance | 33.9% | About 39% |
 | All US employer businesses | 19.8% | 20% to 23% |
@@ -81,13 +83,13 @@ Inside firms, the Census working paper finds the most common functions among ado
 
 About half, occasionally; about a third, regularly. Gallup's August 2026 reading found 53% of US workers using AI a few times a year or more, 32% a few times a week or more, and 16% daily. Pew's September 2025 survey of 5,010 workers found 21% doing at least some of their work with AI, while 65% said they didn't use it much or at all. The two aren't directly comparable (different questions, a year apart), but together they show use is spreading and shallow.
 
-In big companies, KPMG's Q3 2026 Pulse of 314 leaders at $1 billion-plus US firms found 44% reporting significant workforce adoption, up from 23% a quarter earlier. That's executive self-report: direction, not headcount.
+In big companies, KPMG's Q3 2026 Pulse of 314 leaders at $1 billion-plus US firms found 44% reporting significant workforce adoption, up from 23% a quarter earlier. That's executive self-report: it shows direction, with no headcount behind it.
 
-## How many enterprises have scaled AI, not just piloted it?
+## How many enterprises have scaled AI past the pilot?
 
 Fewer than half. McKinsey's 2026 survey found 44% saying AI is scaling across the enterprise (up from 38%) and 56% using it in three or more functions (up from 51%). Chatbots are the most scaled tool, at 47%. Agents trail: about two in ten organizations are scaling AI agents.
 
-Large-firm surveys look more aggressive. Zapier's September 2026 survey of 513 US managers at 1,000-plus staff firms found 88% using or testing agents (up from 72%) and 71% with agents in production (up from 40%). KPMG found 62% building or deploying agents. For the full agent dataset, see our [AI agent statistics 2026](https://lowob.com/research/ai-agent-statistics-2026/) and our read on the [Zapier AI agents survey](https://lowob.com/news/zapier-ai-agents-survey-2026/).
+Large-firm surveys look more aggressive. Zapier's September 2026 survey of 513 US managers at 1,000-plus staff firms found 88% using or testing agents (up from 72%) and 71% with agents in production (up from 40%). KPMG found 62% building or deploying agents. For the full agent dataset, see the [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/) and the read on the [Zapier AI agents survey](https://lowob.com/news/zapier-ai-agents-survey-2026/).
 
 Failure is part of the story. S&P Global's 451 Research found 42% of companies abandoning most AI initiatives, up from 17%, and 46% of proofs of concept scrapped before production (fieldwork late 2024).
 
@@ -96,7 +98,7 @@ Failure is part of the story. S&P Global's 451 Research found 42% of companies a
 A lot, and it's concentrating. Menlo Ventures estimates US enterprise AI spend at $176.8 billion as of September 2026, 5.4 times 2025's $33 billion, with average spend per enterprise at 4.7 times the prior year against a plan of 1.9 times. Stanford HAI puts global corporate AI investment at a record $581.69 billion in 2025.
 
 | Spend signal | Figure | Source and date |
-| --- | --- | --- |
+|---|---|---|
 | Spending more than 10% of ICT budget on AI | 28% | McKinsey, August 2026 |
 | Expecting to raise AI investment next year | 60% | McKinsey, August 2026 |
 | Planned AI investment, next 12 months (average) | $210 million, up from $186 million in Q1 | KPMG Global, September 2026 |
@@ -106,11 +108,11 @@ Cost is now a constraint. About a fifth of McKinsey respondents say operating co
 
 ## Is enterprise AI adoption producing returns?
 
-For a minority, and the minority isn't growing much. McKinsey finds 37% attributing any EBIT impact to AI, essentially unchanged, and about 6% qualifying as high performers (5% or more of EBIT from AI). The difference isn't tool access. Nearly three-quarters of high performers fundamentally redesigned workflows, against about a quarter of everyone else.
+For a minority, and the minority isn't growing much. McKinsey finds 37% attributing any EBIT impact to AI, barely changed, and about 6% qualifying as high performers (5% or more of EBIT from AI). The difference isn't tool access. Nearly three-quarters of high performers fundamentally redesigned workflows, against about a quarter of everyone else.
 
 KPMG's global Pulse of 2,131 leaders found only 12% consistently assess AI value against cost, rising to 48% among those already reporting returns. In KPMG's US Pulse, nearly six in ten report measurable value, mostly productivity (55%).
 
-Our read: individual productivity gains are real (80% of McKinsey respondents report them), but margin only moves when someone changes the process, the pricing or the hiring plan. See [how to measure AI ROI](https://lowob.com/research/how-to-measure-ai-roi/).
+The read here: individual productivity gains are real (80% of McKinsey respondents report them), but margin only moves when someone changes the process, the pricing or the hiring plan. See [how to measure AI ROI](https://lowob.com/research/how-to-measure-ai-roi/).
 
 ## Worked example: picking the right benchmark
 
@@ -125,9 +127,9 @@ So the useful answer is: "Using AI is table stakes in our peer group. The questi
 
 ## How we keep this page current
 
-Monthly. In the first week of each month we recheck Ramp, Gallup, Census and any new McKinsey, KPMG, Menlo or Zapier release, and log changes below. Next check: first week of December 2026.
+Monthly. In the first week of each month Ramp, Gallup, Census and any new McKinsey, KPMG, Menlo or Zapier release are rechecked, and changes are logged below. Next check: first week of December 2026.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the one benchmark whose population matches your company's size and sector, and quote it with its date.
 2. List every AI tool you pay for and, next to each, the workflow it changed. If the answer is "none," that's your gap.
@@ -135,41 +137,55 @@ Monthly. In the first week of each month we recheck Ramp, Gallup, Census and any
 4. Set a cost review and a usage budget for AI spend before renewals, as most large firms now do.
 5. Define one profit metric per AI use case (hours saved converted to dollars, conversion lift, cost per ticket) and record it monthly.
 
+The [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/) asks ten yes-or-no questions and tells you which level to fix first. [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
-**What percentage of companies use AI in 2026?**
+### What percentage of companies use AI in 2026?
+
 It depends on who was asked. The Census Bureau put it at 19.8% of all US employer businesses as of May 3, 2026. McKinsey's 2026 survey found nearly nine in ten organizations using AI regularly in at least one function. Ramp found 56.8% of its customers paying for AI in October 2026.
 
-**What percentage of large enterprises use AI?**
+### What percentage of large enterprises use AI?
+
 Most of them, by every measure. Menlo Ventures reports enterprise adoption rose from 55% to 65% in 2026, Ramp shows 59.0% of its enterprise customers paying for AI, and Census charts show about 41% of US firms with 250 or more staff using AI in October 2026.
 
-**How many enterprises have scaled AI, not just piloted it?**
+### How many enterprises have scaled AI past the pilot?
+
 Fewer than half. McKinsey's 2026 survey found 44% saying AI is scaling across the enterprise, up from 38%, and about two in ten scaling AI agents.
 
-**Which industries adopt AI the most?**
+### Which industries adopt AI the most?
+
 Information leads at 39.7%, followed by finance and insurance at 33.9%, against 19.8% nationally and about 14% in retail, per the Census Bureau as of May 3, 2026.
 
-**How many employees use AI at work?**
+### How many employees use AI at work?
+
 About half at least occasionally. Gallup found 53% of US workers using AI a few times a year or more in August 2026, 32% a few times a week or more, and 16% daily.
 
-**Is enterprise AI adoption producing ROI?**
+### Is enterprise AI adoption producing ROI?
+
 For a minority. McKinsey finds 37% attributing any EBIT impact to AI and about 6% getting 5% or more of EBIT from it. KPMG finds only 12% of global organizations consistently assess AI value against cost.
 
-**How many companies use AI agents?**
+### How many companies use AI agents?
+
 Among large US firms, most now say they do. Zapier's September 2026 survey found 88% using or testing agents and 71% with agents in production; KPMG found 62% building, deploying or developing agents.
 
-**How often is this page updated?**
-Monthly. We recheck every source in the first week of each month and log changes in the changelog, with the date each figure was checked.
+### How often is this page updated?
+
+Monthly. Every source is rechecked in the first week of each month and changes are logged in the changelog, with the date each figure was checked.
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-Write down which AI benchmark your board should use (population, figure, date) and which one workflow you'll redesign this quarter. Then compare your agent plans with our [AI agent statistics 2026](https://lowob.com/research/ai-agent-statistics-2026/) and the [Zapier AI agents survey](https://lowob.com/news/zapier-ai-agents-survey-2026/).
+Write down which AI benchmark your board should use (population, figure, date) and which one workflow you'll redesign this quarter. Then compare your agent plans with the [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/) and the [Zapier AI agents survey](https://lowob.com/news/zapier-ai-agents-survey-2026/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: New title, meta and answer block. Added Gallup, the Census working paper and size-band update, Zapier agents survey, KPMG agent and cost figures and Menlo spend; new spend section, worked example, population chart, Dataset schema and monthly refresh. Stanford HAI line now uses the 2023 comparison on its economy page.
-- 2026-11-17: Minor edits.
-- 2026-11-16: First published.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -192,6 +208,10 @@ Write down which AI benchmark your board should use (population, figure, date) a
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
-## Files
+## Changelog
 
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.
+- Nov 28, 2026: New title, meta and answer block. Added Gallup, the Census working paper and size-band update, Zapier agents survey, KPMG agent and cost figures and Menlo spend; new spend section, worked example, population chart, Dataset schema and monthly refresh. Stanford HAI line now uses the 2023 comparison on its economy page.
+- Nov 17, 2026: Minor edits.
+- Nov 16, 2026: First published.
 - [Download CSV](https://lowob.com/data/enterprise-ai-adoption-statistics-2026.csv)

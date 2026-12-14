@@ -4,10 +4,10 @@ Source: https://lowob.com/research/b2b-sales-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-09
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: Sourced B2B sales statistics to plan 2027 on: sales cycle length, win rates, buying group size, quota misses and how AI changes each. Every row dated and linked.
+> Summary: Sourced B2B sales statistics to plan 2027 on: sales cycle length, win rates, buying group size, quota misses and how AI changes each.
 
 <section id="answer">
 
@@ -15,12 +15,14 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** The numbers below come from eight reports we opened, each dated and linked. Several are run by vendors that sell sales or marketing software, and we've labeled those. The pattern is consistent across them: buyers research alone for most of the cycle, use AI to do it, and arrive with a favorite.
+**IN SHORT:** The numbers below come from eight reports, each opened, dated and linked. Several are run by vendors that sell sales or marketing software, and those are labeled. The pattern is consistent across them: buyers research alone for most of the cycle, use AI to do it, and arrive with a favorite.
+
+**What this means for 2027:** Plan 2027 pipeline on long cycles (about 10.3 months) and big buying groups (about 13 people). Buyers usually pick a favorite before they call sales, so the content they find early matters as much as outbound.
 
 ## Key facts
 
 | Stat | Value | Date | Source |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Average buying cycle (buyer view) | About 10.3 months | Nov 2026 | 6sense (vendor-run), n=4,611 |
 | Buyers who choose their pre-contact favorite | 82% | Nov 2026 | 6sense (vendor-run) |
 | Average new-business sales cycle (seller CRM view) | 91 days | Mar 2025 | Ebsta with Pavilion (vendor-run) |
@@ -40,18 +42,20 @@ The difference is the part you don't see. Most of the buyer's cycle happens befo
 
 ## When do buyers decide?
 
+![Timeline of a 10.3 month B2B buying cycle. Roughly the first 60% is buyer research before any seller contact. Buyers pick their favored vendor before contact 82% of the time. Source: 6sense 2026 Global B2B Buyer Experience Report, 4,611 buyers, vendor-run.](https://lowob.com/research/b2b-sales-statistics-2026/lowob-b2b-buying-timeline-2026.svg)
+
 Before they talk to you, most of the time. 6sense's 2026 report found buyers spend roughly 60% of the cycle in selection before first seller contact, and that they buy from the vendor they favored before contact 82% of the time. Its 2025 report found 94% of buying groups had ranked preferred vendors before first contact, and that the preferred vendor won 80% of deals.
 
 Gartner's March 2026 release adds the buyer's preference: 67% of B2B buyers said they'd prefer a rep-free experience, based on 646 buyers surveyed in August and September 2025.
 
-If you already know this: "rep-free preference" isn't the same as rep-free buying. 6sense found buyers averaged 16 interactions per person with the winning vendor in 2025. They want fewer sales calls, not no contact.
+If you already know this: "rep-free preference" isn't the same as rep-free buying. 6sense found buyers averaged 16 interactions per person with the winning vendor in 2025. They want fewer sales calls, while still wanting contact.
 
 ## How big is the buying committee?
 
 Bigger than the room you're selling to. Forrester's State of Business Buying 2026, from a survey of nearly 18,000 buyers, found 13 internal stakeholders and nine external participants influence a typical decision. Ebsta's data shows sellers actively engage about eight stakeholders on new opportunities and five on expansion.
 
 | Measure | Number | Source |
-| --- | --- | --- |
+|---|---|---|
 | Internal stakeholders influencing the decision | 13 | Forrester, Jan 2026 |
 | External participants (peers, consultants, analysts) | 9 | Forrester, Jan 2026 |
 | Stakeholders sellers engage, new business | 8 | Ebsta, Mar 2025 |
@@ -71,14 +75,14 @@ A few findings from that dataset say what moves the number:
 - Win rates fall as late-stage deals slip; the report puts the drop at 113% (its own relative measure) when slippage runs past two months.
 - 52% of new revenue came from existing accounts.
 
-Read these as one vendor's benchmark from its own customer data, not an industry census. Still, a 19% new-business rate is a useful check: if your forecast assumes one in three, ask why.
+Read these as one vendor's benchmark from its own customer data. It falls well short of an industry census. Still, a 19% new-business rate is a useful check: if your forecast assumes one in three, ask why.
 
 ## How is AI changing B2B buying and selling?
 
 On the buyer side, AI is now standard in research, and it makes groups bigger for AI purchases. The headline AI-use numbers differ because the questions differ:
 
 | Stat | Value | Source |
-| --- | --- | --- |
+|---|---|---|
 | Buyers using AI during the buying process | 94% | Forrester, Jan 2026 |
 | Buyers using an LLM somewhere in evaluation | 81% (down from 94% a year earlier) | 6sense, Nov 2026 |
 | Buyers using LLMs to discover vendors | 26% | 6sense, Nov 2026 |
@@ -98,7 +102,7 @@ And yet sellers still spend only 40% of their time selling, per Salesforce. AI h
 Every row is a single stat with its value, date and source. Vendor-run research is marked. A CSV of this table is available for download.
 
 | Stat | Value | Unit | Published | Source | Vendor-run |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Average buying cycle | 10.3 | months | 2026-11-02 | 6sense 2026 | Yes |
 | Share of cycle before first seller contact | ~60 | % | 2026-11-02 | 6sense 2026 | Yes |
 | Buyers choosing pre-contact favorite | 82 | % | 2026-11-02 | 6sense 2026 | Yes |
@@ -124,49 +128,63 @@ Every row is a single stat with its value, date and source. Vendor-run research 
 
 ## How to use these numbers (illustrative example)
 
-Use them to pressure-test your own plan, not to set it. Illustrative numbers: say you need $2 million in new business at a $40,000 average deal. That's 50 wins. At the 19% benchmark win rate, you need about 263 qualified opportunities. If your cycle runs close to Ebsta's 91 days, opportunities created after early October won't close this calendar year. And if buyers arrive 60% of the way through their process with a favorite already picked, the real question is whether you're on their shortlist before the opportunity exists. To turn this into a single number, see [sales velocity](https://lowob.com/research/what-is-sales-velocity/).
+Use them to pressure-test your own plan. Set the plan from your own numbers. Illustrative numbers: say you need $2 million in new business at a $40,000 average deal. That's 50 wins. At the 19% benchmark win rate, you need about 263 qualified opportunities. If your cycle runs close to Ebsta's 91 days, opportunities created after early October won't close this calendar year. And if buyers arrive 60% of the way through their process with a favorite already picked, the real question is whether you're on their shortlist before the opportunity exists. To turn this into a single number, see [sales velocity](https://lowob.com/research/what-is-sales-velocity/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Pull your own three numbers this week:** new-business win rate, median days to close, and contacts engaged per won deal. Put them next to the benchmarks above.
-2. **Count the gap in the room.** For your last five lost deals, list every stakeholder you met. If it's under eight, that's likely your problem, not price.
+2. **Count the gap in the room.** For your last five lost deals, list every stakeholder you met. If it's under eight, that's likely your problem. Price probably isn't.
 3. **Get on the shortlist before the call.** Publish the answers buyers check alone: pricing logic, security, integrations, comparisons. That's the 60% of the cycle you're not in.
 4. **Check what AI tools say about you.** Ask two assistants to compare you with your top competitor. Fix what's wrong on your own site first.
 5. **Bring the risk owner in early on AI deals.** Groups double for AI purchases. Have the security and data answers ready before the second meeting.
 
 ## Common questions
 
-**How long is the average B2B sales cycle in 2026?**
+### How long is the average B2B sales cycle in 2026?
+
 About 10.3 months from the buyer's side, per 6sense's 2026 survey of 4,611 recent buyers. From the seller's CRM, Ebsta's most recent benchmark put new-business deals at 91 days. The gap is the research buyers do before they ever talk to you.
 
-**What is a good B2B win rate?**
+### What is a good B2B win rate?
+
 Ebsta's 2025 benchmark of 655,000 opportunities put the average at 19% for new business and 45% for expansion deals. Compare yourself to the right one, because expansion deals win more than twice as often.
 
-**How many people are in a B2B buying group?**
+### How many people are in a B2B buying group?
+
 Forrester's 2026 survey found an average of 13 internal stakeholders plus nine external participants influencing a decision. Ebsta found sellers actively engage about eight stakeholders on a new deal. Influencers outnumber the people you actually meet.
 
-**Do B2B buyers decide before talking to sales?**
+### Do B2B buyers decide before talking to sales?
+
 Mostly, yes. 6sense's 2026 survey found buyers pick the vendor they favored before first contact 82% of the time, and first contact comes roughly 60% of the way through the cycle.
 
-**How many B2B buyers use AI when buying?**
+### How many B2B buyers use AI when buying?
+
 It depends on the question asked. Forrester found 94% use AI somewhere in buying, 6sense found 81% use a large language model in evaluation, and Gartner found 45% used AI on a recent purchase.
 
-**Does AI make buying groups bigger?**
+### Does AI make buying groups bigger?
+
 For AI products, yes. Forrester found purchases with generative AI features involve 14 buying group members on average, against seven for purchases without them. More people means more questions about data, security and risk.
 
-**How many sellers miss quota?**
+### How many sellers miss quota?
+
 Ebsta's 2025 benchmark reported that 78% of sellers missed quota, up from 69% the year before. That's one vendor's dataset, so treat it as a signal of a hard market rather than a universal rate.
 
-**How often will this page be updated?**
+### How often will this page be updated?
+
 Monthly. Each refresh checks every row against its source, adds new reports as they publish, and logs the change in the changelog at the bottom of the page.
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
 Put your own win rate, cycle length and contacts-per-deal next to the table above before your next pipeline review. Then map the people you're missing with [what a buying committee is](https://lowob.com/research/what-is-a-buying-committee/) and price the delay with [sales velocity](https://lowob.com/research/what-is-sales-velocity/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: First published with 22 sourced rows from eight reports. Next refresh due late December 2026.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -181,6 +199,8 @@ Put your own win rate, cycle length and contacts-per-deal next to the table abov
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
-## Files
+## Changelog
 
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.
+- Nov 29, 2026: First published.
 - [Download CSV](https://lowob.com/data/b2b-sales-statistics-2026.csv)

@@ -7,7 +7,7 @@ Published: 2026-03-20
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: An affiliate program pays outside publishers a commission on the sales they send. A referral program rewards existing customers for introducing people they know. A partner program pays other companies that sell, build or implement alongside the vendor. In program terms read December 13, 2026, Amazon Associates pays 0% to 10% of a sale, four software affiliate programs pay 20% to 50% of a customer's first year, referral rewards run from 500 MB of storage to $23 per user, and Shopify's partner program pays 20% of a store's subscription fee for four years. US and UK disclosure rules differ on the label: FTC staff accept 'paid link' and reject 'affiliate link' alone, while the UK's Advertising Standards Authority calls 'Ad' the main acceptable label and the Competition and Markets Authority recommends 'ad' or a close variant.
+> Summary: Affiliate programs pay publishers, referral programs reward customers, partner programs pay companies. Published payouts from named programs, compared.
 
 <section id="answer">
 
@@ -53,7 +53,7 @@ Vendors treat partner and affiliate status as different things. Webflow's affili
 
 Few partner programs publish what they pay. The AWS services partner tiers page lists no commission. It lists funding and marketing benefits, and a $2,500 annual fee that the partner pays AWS ([AWS](https://aws.amazon.com/partners/services-tiers)). HubSpot's Solutions Partner tiers page does not publish a commission percentage; it points to a separate benefits guide ([HubSpot](https://www.hubspot.com/partners/how-tiers-work)). Of the partner programs **lowob** read for this piece and its sibling, Shopify's is the only one that publishes a revenue share in full.
 
-Tiers and their entry requirements are covered in [partner program: types, tiers and how to start one](/research/what-is-a-partner-program/). Shopify's tier names change on January 1, 2027, when Registered, Silver, Gold, Platinum and Diamond replace Select, Plus and Premier ([Shopify](https://help.shopify.com/en/partners/partner-program/about)). The payout terms above were unchanged on the page read December 11, 2026.
+Tiers and their entry requirements are covered in [partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/). Shopify's tier names change on January 1, 2027, when Registered, Silver, Gold, Platinum and Diamond replace Select, Plus and Premier ([Shopify](https://help.shopify.com/en/partners/partner-program/about)). The payout terms above were unchanged on the page read December 11, 2026.
 
 ## How do the three compare side by side?
 
@@ -73,8 +73,9 @@ The rows marked "published examples" cite the program terms covered below. The o
 
 Percent-of-revenue payouts in the sample run from 1% of a sale in Amazon's lowest paid categories to 50% of a year's software subscription. Every figure in this section is from the program's own page, read December 13, 2026.
 
-![Four software affiliate programs pay 20% to 50% of year one. Dot plot of published payouts: Amazon Associates pays 1%, 4% or 10% of a sale, once; Notion 20%, HubSpot 30%, Webflow and Kit 50% of a subscription; Shopify Partner 20% for four years.](/assets/research/batch-b/affiliate-vs-partner-vs-referral-1.svg)
-*Chart: **lowob** RESEARCH. Source: Amazon Associates, Notion, HubSpot, Webflow, Kit and Shopify program pages (Dec 13, 2026)*
+![Four software affiliate programs pay 20% to 50% of year one. Dot plot of published payouts: Amazon Associates pays 1%, 4% or 10% of a sale, once; Notion 20%, HubSpot 30%, Webflow and Kit 50% of a subscription; Shopify Partner 20% for four years.](https://lowob.com/assets/research/batch-b/affiliate-vs-partner-vs-referral-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Amazon Associates, Notion, HubSpot, Webflow, Kit and Shopify program pages (Dec 13, 2026)* [Link to this chart](#figure-1)
 
 The chart shows only programs that pay a percentage and publish their terms. The percentages sit on different bases: Amazon's is a share of one sale, and the software rates are a share of up to a year of subscription revenue, so the two groups can't be ranked against each other. Negotiated partner deals are not public, so the partner group is one program and the chart cannot show a typical partner rate.
 
@@ -128,8 +129,9 @@ Pipedrive and Wise run referral programs without publishing the reward on their 
 
 Half of the ten programs with a published structure pay once. The other half pay a recurring share whose base rate ends, after 12 months in four cases and after four years at Shopify.
 
-![Only one of ten sampled programs states a lifetime payout. Bar chart of ten programs sampled in December 2026: five pay once only, five pay a recurring base share that ends, three have tiers, one states a lifetime payout.](/assets/research/batch-b/affiliate-vs-partner-vs-referral-3.svg)
-*Chart: **lowob** RESEARCH. Source: each program's own terms page (Dec 13, 2026); ten programs sampled by **lowob***
+![Only one of ten sampled programs states a lifetime payout. Bar chart of ten programs sampled in December 2026: five pay once only, five pay a recurring base share that ends, three have tiers, one states a lifetime payout.](https://lowob.com/assets/research/batch-b/affiliate-vs-partner-vs-referral-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: each program's own terms page (Dec 13, 2026); ten programs sampled by **lowob***\*\* [Link to this chart](#figure-2)
 
 This is a count of ten programs **lowob** sampled, and it says nothing about market share. The one-time group is Amazon Associates, Shopify's affiliate program, Dropbox, Google Workspace and Pipedrive. The recurring group is the HubSpot, Webflow, Kit and Notion affiliate programs plus Shopify's partner program. Three of the ten add performance tiers (HubSpot, Webflow, Kit). Kit is the only one whose terms state a payout for as long as the customer stays, and only on its extra 10% tier. Webflow's Pro and Premium levels also pay an extra share after the customer's first 12 months, and the page read gives no end date for it, so Webflow may be a second. It is counted here with the time-limited group because its base 50% stops at 12 months.
 
@@ -141,8 +143,9 @@ Cost per customer is the rate multiplied by how long it's paid. This worked exam
 
 Assume software at $100 a month and a customer who stays 24 months. Lifetime revenue is 100 × 24 = $2,400.
 
-![At 50% for 12 months, the affiliate costs more than the partner. Illustrative bar chart of cost per customer for a $100-a-month product: referral $100, flat affiliate bounty $150, 30% affiliate $360, 20% partner share $480, 50% affiliate $600.](/assets/research/batch-b/affiliate-vs-partner-vs-referral-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, rates modeled on published Shopify, HubSpot, Webflow and Kit terms*
+![At 50% for 12 months, the affiliate costs more than the partner. Illustrative bar chart of cost per customer for a $100-a-month product: referral $100, flat affiliate bounty $150, 30% affiliate $360, 20% partner share $480, 50% affiliate $600.](https://lowob.com/assets/research/batch-b/affiliate-vs-partner-vs-referral-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, rates modeled on published Shopify, HubSpot, Webflow and Kit terms* [Link to this chart](#figure-3)
 
 | Model | Terms used | Arithmetic | Cost per customer | Share of lifetime revenue |
 |---|---|---|---|---|
@@ -164,9 +167,9 @@ Each model hands off a different amount of the sale, and the published condition
 
 **In an affiliate program, the publisher does the persuading before the click and your site closes.** The conditions test whether the customer is worth paying for: Shopify's affiliate bounty needs a merchant paying full price for a month after the trial. HubSpot credits a sign-up for 180 days after the click, Webflow and Kit for 90, and the Amazon and Shopify affiliate pages read do not publish a window.
 
-Affiliates work unsupervised, so someone has to check who is getting paid. Edelman and Brandi (Journal of Marketing Research, 2015) found that outside specialists were most effective at removing affiliates that clearly broke the rules, while in-house staff did better at catching borderline practices that still worked against the merchant ([Edelman](https://www.benedelman.org/risk-information-and-incentives-in-online-affiliate-marketing/)). The author's page does not describe the sample. How to write terms that hold up is covered in [affiliate program design without coupon leaks](/research/affiliate-program-asset-or-coupon-leak/).
+Affiliates work unsupervised, so someone has to check who is getting paid. Edelman and Brandi (Journal of Marketing Research, 2015) found that outside specialists were most effective at removing affiliates that clearly broke the rules, while in-house staff did better at catching borderline practices that still worked against the merchant ([Edelman](https://www.benedelman.org/risk-information-and-incentives-in-online-affiliate-marketing/)). The author's page does not describe the sample. How to write terms that hold up is covered in [affiliate program design without coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/).
 
-**In a partner program, the partner does some of the selling or the delivery itself.** Shopify's two payouts make the point: $2,500 for an introduction, a four-year share for a store the partner built. Its referral fee is also paid only if the merchant had no earlier contact with Shopify's sales team, which is a published first-contact rule. Rules of that kind are what [deal registration](/research/what-is-deal-registration/) formalizes, and [referral partners without leakage](/research/referral-partners-without-leakage/) covers how partner referrals go missing between the introduction and the invoice.
+**In a partner program, the partner does some of the selling or the delivery itself.** Shopify's two payouts make the point: $2,500 for an introduction, a four-year share for a store the partner built. Its referral fee is also paid only if the merchant had no earlier contact with Shopify's sales team, which is a published first-contact rule. Rules of that kind are what [deal registration](https://lowob.com/research/what-is-deal-registration/) formalizes, and [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers how partner referrals go missing between the introduction and the invoice.
 
 ## Which program fits which kind of business?
 
@@ -180,7 +183,7 @@ Start with whoever already sends you customers. This section is **lowob**'s view
 
 In the worked example the referral is the cheapest per customer. It is also the hardest to scale, because volume depends on how much people already talk about you. In four experiments by Ryu and Feick, as summarized by [Baylor's Keller Center](https://kellercenter.hankamer.baylor.edu/news/story/2008/insider-referral-reward-programs-and-referral-likelihood) in 2008, a reward raised the likelihood of a referral by more than 20 percentage points for weaker brands and by under 10 for stronger ones. The original paper was not read for this piece.
 
-An affiliate program can be grown by recruiting publishers, which also exposes it to paying for customers you'd have won anyway. If the people recommending you are creators more than publishers, the choice between commission, a flat fee and a sponsorship is covered in [sponsorship, affiliate or paid creative](/research/sponsorship-affiliate-paid-creative-choice/), and the roles are sorted out in [influencer, creator, KOL or ambassador](/research/influencer-creator-kol-ambassador/).
+An affiliate program can be grown by recruiting publishers, which also exposes it to paying for customers you'd have won anyway. If the people recommending you are creators more than publishers, the choice between commission, a flat fee and a sponsorship is covered in [sponsorship, affiliate or paid creative](https://lowob.com/research/sponsorship-affiliate-paid-creative-choice/), and the roles are sorted out in [influencer, creator, KOL or ambassador](https://lowob.com/research/influencer-creator-kol-ambassador/).
 
 A partner program suits a product that needs setup, integration or ongoing service that another company is better placed to provide.
 
@@ -204,7 +207,7 @@ On the affiliate side the number found is a market size. The Performance Marketi
 
 Yes, and the vendors in this sample do. Shopify and HubSpot each run an affiliate program and a partner program on separate terms. Google runs a referral program and a separate affiliate program.
 
-The published terms keep them apart. Webflow's affiliate-or-partner rule, Google's 200-user cap and Shopify's first-contact condition each settle which program pays when two could claim one customer. Decide that before you launch a second program, and give each program its own terms, owner and budget. If you're adding software to manage several at once, [partner platforms compared](/research/partner-ecosystem-platforms/) compares PartnerStack, Impact and Crossbeam, and [partnerships in 2027](/research/partnerships-ecosystems-2027/) has the wider picture.
+The published terms keep them apart. Webflow's affiliate-or-partner rule, Google's 200-user cap and Shopify's first-contact condition each settle which program pays when two could claim one customer. Decide that before you launch a second program, and give each program its own terms, owner and budget. If you're adding software to manage several at once, [partner platforms compared](https://lowob.com/research/partner-ecosystem-platforms/) compares PartnerStack, Impact and Crossbeam, and [partnerships in 2027](https://lowob.com/research/partnerships-ecosystems-2027/) has the wider picture.
 
 ## What disclosure rules apply to paid recommendations?
 
@@ -263,64 +266,68 @@ Two sets of UK guidance were read. One is from the Advertising Standards Authori
 
 The visible difference is the label. The FTC FAQ accepts "paid link" and rejects "affiliate link" alone. The UK bodies want "Ad" or a close variant and reject "affiliate" and "#aff". Wording for a program that runs in both countries is a question for counsel.
 
-## What we'd do
+## What **lowob** would do
 
 1. List your last 20 customers and write down who first told each one about you. Customers point to a referral program, publishers to affiliates, other companies to partners.
 2. For referrals, reward in your own product before you offer cash, the way Dropbox does, and give the new customer something too.
 3. For affiliates, pay on a paid plan after the trial, as Shopify's terms do, and put an end date on any recurring share. Work out the cost per customer at your own retention first.
-4. For partners, name one owner and sign three partners before you build a portal. Read [what is a partner program](/research/what-is-a-partner-program/) before you design tiers.
+4. For partners, name one owner and sign three partners before you build a portal. Read [what is a partner program](https://lowob.com/research/what-is-a-partner-program/) before you design tiers.
 5. Write the order of credit for a customer that two programs could claim.
 6. Put the expected disclosure wording in each program's terms, by country, and have counsel check it.
 
 ## Common questions
 
 ### What is an affiliate referral program?
+
 The phrase blends two programs. A referral program rewards existing customers for introducing people they know. An affiliate program pays outside publishers a commission on tracked sales. Vendors that publish terms, including Google and Shopify, run them separately.
 
 ### What is the difference between a referral program and an affiliate program?
+
 Who recommends and why. Referrers are your customers and get a small reward, often in product: Dropbox gives storage. Affiliates are publishers who recommend products for income: Kit pays 50% of a customer's first 12 months.
 
 ### Is a referral partner the same as an affiliate?
+
 No. As **lowob** uses the terms, a referral partner is a company that introduces a specific buyer and is paid a fee when the deal closes; Shopify pays partners $2,500 per Plus or Enterprise referral. An affiliate sends traffic through a tracked link and is paid on standard terms.
 
 ### What is the difference between a partner program and an affiliate program?
+
 A partner program is company to company and pays for selling, building or implementing as well as introducing. An affiliate program pays publishers per tracked sale on standard terms. Webflow doesn't allow one company to be in both.
 
 ### How much do affiliate programs pay?
+
 In terms read December 13, 2026: Amazon Associates pays 0% to 10% of a sale by category. HubSpot pays 30% for up to a year, Webflow and Kit 50% for up to 12 months, and Notion 20% of year-one revenue plus up to $50. Shopify pays a flat $150 or $25 per merchant.
 
 ### What do referral programs usually pay?
+
 In the programs sampled, a fixed reward, sometimes in product. Dropbox gives 500 MB or 1 GB of storage per referral. Google Workspace pays $8 to $23 per user in the US. Pipedrive and Wise don't publish the amount on their help pages.
 
 ### Are referral programs cheaper than affiliate programs?
+
 In the worked example on this page, yes: a one-month-free referral costs $100, against $150 to $600 for the affiliate models. You can't buy more referrals the way you can recruit more affiliates.
 
 ### Are referred customers more valuable?
+
 In one widely cited study, yes. Referred customers at a German bank had about 18% lower churn and about 16% higher value over six years. The data is from 2006 to 2008, and the premium did not hold for low-margin customers or those over 55.
 
 ### Do affiliate links need a disclosure?
+
 The published guidance in the US and UK says yes. FTC staff say "affiliate link" alone is not adequate and "paid link" is. The UK's Advertising Standards Authority says "Ad" is the main acceptable label and ruled "Affiliate" alone insufficient in 2020. This is a summary of the documents and gives no legal advice.
 
 ### Can one company run all three programs?
+
 Yes. Shopify, HubSpot and Google each run more than one. Keep the terms, owners and budgets separate, and decide in advance which program pays when two could claim the same customer.
 
 ## Next move
 
 Run the last-20-customers exercise this week, then price your likely terms with the arithmetic above at your own retention.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r11) for a one-hour look at which program your customer data points to, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r11) to connect referral, affiliate and partner tracking to your CRM. For how these programs sit inside a wider plan, see [business development](/system/revenue/business-development/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r11)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r11).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r11)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r11) for a one-hour look at which program your customer data points to, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r11) to connect referral, affiliate and partner tracking to your CRM. For how these programs sit inside a wider plan, see [business development](https://lowob.com/system/revenue/business-development/).
 
-- [Partner program: types, tiers and how to start one](/research/what-is-a-partner-program/)
-- [Sponsorship vs affiliate vs paid creative](/research/sponsorship-affiliate-paid-creative-choice/)
-- [Referral partners without leakage](/research/referral-partners-without-leakage/)
-- [Affiliate program design without coupon leaks](/research/affiliate-program-asset-or-coupon-leak/)
-- [PartnerStack vs Impact vs Crossbeam compared](/research/partner-ecosystem-platforms/)
-- [Influencer, creator, KOL or ambassador](/research/influencer-creator-kol-ambassador/)
-- [What is deal registration?](/research/what-is-deal-registration/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r11).
 
 ## Sources
 
@@ -348,6 +355,8 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Competition and Markets Authority (CMA): Social media endorsements, guidance for content creators (updated September 3, 2025)](https://www.gov.uk/government/publications/social-media-endorsements-guide-for-influencers/social-media-endorsements-being-transparent-with-your-followers)
 - [CMA: Online endorsements, guidance for brands and agencies (updated August 28, 2025)](https://www.gov.uk/government/publications/online-reviews-and-endorsements-advice-for-businesses/online-endorsements-being-open-and-honest-with-your-audience)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the comparison and the payout data. Added Webflow, Kit, Notion, Google Workspace, Pipedrive and Wise terms, three charts and a UK disclosure section. Corrected the worked example: at 50% for 12 months an affiliate costs more per customer than a 20% partner share ($600 against $480). Relabeled "typical" rates as named examples. Completed the Amazon rate bands and the Shopify partner fine print ($100 million GMV cap, payouts at Shopify's discretion). Added the limits of the bank study. Noted the PMA's $13.62 billion and $13.63 billion inconsistency. Re-grounded the referral disclosure point in section 255.5. Removed the agreement, tracking and 30-day launch sections, which are covered on the linked pages. Noted that Webflow's page gives no end date for the extra share its Pro and Premium levels pay after month 12.
@@ -355,4 +364,12 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - November 17, 2026: Updated.
 - March 20, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/)
+- [Sponsorship vs affiliate vs paid creative](https://lowob.com/research/sponsorship-affiliate-paid-creative-choice/)
+- [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/)
+- [Affiliate program design without coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/)
+- [PartnerStack vs Impact vs Crossbeam compared](https://lowob.com/research/partner-ecosystem-platforms/)
+- [Influencer, creator, KOL or ambassador](https://lowob.com/research/influencer-creator-kol-ambassador/)
+- [What is deal registration?](https://lowob.com/research/what-is-deal-registration/)

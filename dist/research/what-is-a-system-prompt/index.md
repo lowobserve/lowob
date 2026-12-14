@@ -1,28 +1,33 @@
 # What Is a System Prompt?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-a-system-prompt/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-26 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-26
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A system prompt sets an AI model's role, rules and output format before a user types anything. Model makers give it more authority than user messages, which makes it the right place for job instructions. OWASP warns it is neither secret nor a security control, so permissions and limits must live elsewhere.
+> Summary: A system prompt is the standing instruction a developer gives an AI model before any user message: its role, rules and format. What goes in, what stays out.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 A system prompt is the standing set of instructions that a developer or operator gives an AI model before any user message. It defines the model's role, the task, the rules it should follow and the format of its answers. Model providers give it more authority than what users type. It is the right place to describe a job, and the wrong place to enforce security: OWASP advises that it should not be treated as secret or used as a control.
 
+</section>
 
 ## What a system prompt means
 
-A conversation with a language model is a list of messages. The system prompt is the first, written by whoever built the application rather than by the person using it. In Anthropic's API it is a separate `system` parameter. Other providers call it a system or developer message.
+A conversation with a language model is a list of messages. The system prompt is the first, written by whoever built the application rather than by the person using it. In Anthropic's API it is a separate \`system\` parameter. Other providers call it a system or developer message.
 
 Its content is the job description: who the model is acting as, what it is for, what it should and should not do, and how its answers should look. Anthropic's prompting guidance puts the purpose plainly: "Setting a role in the system prompt focuses Claude's behavior and tone for your use case." It suggests thinking of the model as "a brilliant but new employee who lacks context on your norms and workflows".
 
 | Belongs in a system prompt | Belongs elsewhere |
-| --- | --- |
+|---|---|
 | Role and task: "You draft follow-up emails for account managers" | Permissions: which records and tools the agent may use |
 | Tone, format and length rules | Credentials, API keys, connection strings |
-| Reasons behind rules, so the model can generalise | Discount limits and approval thresholds that must hold |
+| Reasons behind rules, so the model can generalize | Discount limits and approval thresholds that must hold |
 | Pointers to where context will appear | The context itself, which should be retrieved fresh |
 | A few worked examples | Customer data that changes daily |
 
@@ -42,30 +47,30 @@ Anthropic's guidance favors being explicit, explaining why a rule exists and giv
 
 ### It is where the job is defined
 
-A drafting agent's quality depends heavily on its system prompt: who the audience is, what a good follow-up contains, what never to promise. That makes the system prompt a commercial document, not a technical one. Revenue leaders should read it and sign it off.
+A drafting agent's quality depends heavily on its system prompt: who the audience is, what a good follow-up contains, what never to promise. That makes the system prompt a commercial document as much as a technical one. Revenue leaders should read it and sign it off.
 
 ### It is not a lock
 
 OWASP's LLM07:2025, system prompt leakage, is blunt: the system prompt "should not be considered a secret, nor should it be used as a security control." Its examples include prompts that reveal internal transaction limits, which help an attacker work around them. The mitigations are to keep sensitive data out of the prompt, enforce controls outside the model and run agents with least privilege.
 
-For a commercial agent, a line such as "never offer more than 10% discount" is guidance, not enforcement. The enforceable version is a deal desk rule that flags any draft above the limit, and an approval step before it is sent.
+For a commercial agent, a line such as "never offer more than 10% discount" is guidance. Software has to enforce it. The enforceable version is a deal desk rule that flags any draft above the limit, and an approval step before it is sent.
 
 > The system prompt describes the job. Permissions, limits and approvals hold the line.
 
 ## How to manage system prompts
 
 | Practice | What it involves |
-| --- | --- |
+|---|---|
 | Owner | One named person approves changes, usually the business owner of the agent |
 | Version control | Every change dated and kept, with the reason |
 | Re-test on change | Run the agent's eval set before a new version goes live |
 | Leakage check | Assume users can extract it; nothing in it should embarrass or expose the firm |
-| Separation | Retrieved documents and inbound content clearly marked as data, not instructions |
+| Separation | Retrieved documents and inbound content clearly marked as data, so the model never treats them as instructions |
 | Review cycle | Read it quarterly against current pricing, products and policies |
 
 Prompts drift silently. A product line changes, a policy is updated, and the system prompt keeps describing last year's firm. Logging every change, as with any other commercial decision, keeps the instruction set and the business aligned.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **It defines the job.** Role, task, rules, format and examples belong in the system prompt.
 - **It outranks users.** Model makers give developer instructions more authority than user messages.
@@ -93,8 +98,12 @@ No. It can reduce some attacks, but OWASP advises enforcing controls outside the
 ## Sources and notes
 
 - [Anthropic, Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices). Vendor documentation for its own models; principles broadly transfer.
-- [OpenAI, Model Spec](https://model-spec.openai.com/2025-10-27), version of 27 October 2025. Vendor's statement of intended model behaviour, not a guarantee of it.
+- [OpenAI, Model Spec](https://model-spec.openai.com/2025-10-27), version of October 27, 2025. Vendor's statement of intended model behavior, with no guarantee attached.
 - [OWASP Gen AI Security Project, LLM07:2025 System Prompt Leakage](https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/), 2025. Community standard; mitigations are recommendations.
+
+## Changelog
+
+- Oct 26, 2026: First published.
 
 ## Related research
 
@@ -107,4 +116,6 @@ No. It can reduce some attacks, but OWASP advises enforcing controls outside the
 
 Ask for the system prompt of every AI tool your team built or configured. Highlight any number, limit or credential in it, and move each one into a rule the model cannot override.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

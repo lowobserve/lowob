@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1-february-2027-bing-honors-ai-training-and-grounding-preferences@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Bing starts honoring AI training and grounding preferences
+URL:https://lowob.com/research/ground-control/regulation/#1-february-2027-bing-honors-ai-training-and-grounding-preferences
+DESCRIPTION:Record Copilot citations for core queries before February 1 and add the training rule to robots.txt if training is refused
+END:VEVENT
+END:VCALENDAR

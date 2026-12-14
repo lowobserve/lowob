@@ -1,15 +1,21 @@
 # The Enterprise AI and Commercial System Glossary
 
 Source: https://lowob.com/research/enterprise-ai-glossary/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-10
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A reference glossary of more than 110 terms across AI agents, the context layer, the decision record, governance and risk, pricing and the commercial system, written for business readers and linked to lowob research and explainers.
+> Summary: Plain-English definitions of enterprise AI and commercial terms: agents, context layers, MCP, decision records, autonomy levels, RevOps and more.
+
+<section id="answer">
 
 This glossary defines the terms used across The Build Order and the wider enterprise AI market in plain English. Each entry gives a working definition, notes where vendors use the word differently, and links to the research or explainer that goes deeper. Terms are grouped by layer of the brain: agents and reasoning, the wiring, the record, governance and risk, pricing, and the commercial system.
 
-*Figure: No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.*
+</section>
+
+No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.
 
 ## Agents and reasoning
 
@@ -143,11 +149,11 @@ Shared, written definitions of business terms so people and agents mean the same
 
 ### Enterprise brain
 
-In **lowob**'s usage, the loop that connects what a company stores, records what it decided and why, reasons across both, and learns when outcomes come back. No single product is the brain. See [What Is an Enterprise Brain?](https://lowob.com/research/what-is-an-enterprise-brain/).
+In **lowob**'s usage, the loop that connects what a company stores, records what it decided and why, reasons across both, and learns when outcomes come back. No single product is the brain. See [What Is an Enterprise Brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/).
 
 ### Store
 
-The systems where data sits: CRM, drive, inbox, ERP. Necessary for the brain, never sufficient. See [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/).
+The systems where data sits: CRM, drive, inbox, ERP. Necessary for the brain, never sufficient. See [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/).
 
 ### Decision record
 
@@ -257,7 +263,7 @@ Charging for a measured result, such as a resolved support case. Works where out
 
 ### Commercial line
 
-The sales, marketing and account-management work where a company wins and keeps revenue. The Build Order's starting point. See [Why the Brain Starts at the Commercial Line](https://lowob.com/research/why-the-brain-starts-at-the-commercial-line/).
+The sales, marketing and account-management work where a company wins and keeps revenue. The Build Order's starting point. See [Why the Brain Starts at the Commercial Line](https://lowob.com/research/company-brain/16-relationship-intelligence/).
 
 ### Commercial operating system
 
@@ -497,6 +503,10 @@ A design where a named person approves an AI system's output before it takes eff
 - [IT Brief on MCP and the Agentic AI Foundation](https://itbrief.com.au/story/anthropic-donates-mcp-to-new-agentic-ai-foundation), January 2026.
 - [Salesforce, State of Sales 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/).
 
+## Changelog
+
+- Jul 10, 2026: First published.
+
 ## Related research
 
 - [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
@@ -504,9 +514,12 @@ A design where a named person approves an AI system's output before it takes eff
 - [The First Two-Fifths](https://lowob.com/research/the-first-two-fifths/)
 - [Agentic AI vs Generative AI: What Changes When the Model Can Act](https://lowob.com/research/agentic-ai-vs-generative-ai/)
 - [AI Agent vs Chatbot: The Difference That Matters to a Buyer](https://lowob.com/research/ai-agent-vs-chatbot/)
+- [What a Marketing and Commercial Audit Should Cover: A 60-Point Checklist](https://lowob.com/research/marketing-audit-checklist/)
 
 ## Next move
 
 Pick the three terms your team uses most loosely and write down what each means for you. Shared definitions are the cheapest part of the brain to build.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

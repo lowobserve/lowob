@@ -1,11 +1,20 @@
 # Your Community Launch Needs a Job Description
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 7 November 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/your-community-launch-needs-a-job-description/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-07
+Function: Growth
 
+> Summary: Launch a community with one recurring format and a clear job for members. Measure useful peer answers before spending on growth. Member count says little.
+
+<section id="answer">
+
+**In short:** A community launch brief should name the work members can do together, the habit that makes that work repeat, and the person responsible when it breaks down. Start with one recurring format and measure useful participation. Sign-ups come cheap.
+
+</section>
 
 A launch can fill a chat room in a day. The real test comes the first time someone brings a hard question and waits for another member to answer it. So give the community a job worth coming back to do.
-
-**IN SHORT:** A community launch brief should name the work members can do together, the habit that makes that work repeat, and the person responsible when it breaks down. Start with one recurring format and measure useful participation. Sign-ups come cheap.
 
 **If you already know this:** count peer answers and moderator answers separately. Members can feel well supported while the community itself does very little of the work.
 
@@ -27,7 +36,7 @@ Before launch, ask a few likely members to show you the last real time they had 
 | Evidence | Count members raising a real question and questions receiving a useful peer response |
 | Review | Make a keep, change or pause decision after four clinics |
 
-![Twelve of forty recruited members raised a qualifying question. Seven received a useful peer response and three more received help from the moderator.](/assets/research/dec26/your-community-launch-needs-a-job-description-1.svg)
+![Twelve of forty recruited members raised a qualifying question. Seven received a useful peer response and three more received help from the moderator.](https://lowob.com/assets/research/dec26/your-community-launch-needs-a-job-description-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -43,9 +52,9 @@ An acquisition campaign can bring in members faster than the host can give them 
 
 If the community supports a commercial goal, say which one. It might shorten onboarding, improve retention or surface objections that product and marketing should fix. Keep community results separate from sales conversion, and be open about what commercial follow-up members should expect. Use the same qualification rule through the first four clinics, then decide on one change for the next run.
 
-## What we'd do
+## What **lowob** would do
 
-We'd launch with one small recurring session before spending anything to fill the chat, because sign-ups don't tell you whether members can help each other.
+Launch with one small recurring session before spending anything to fill the chat, because sign-ups don't tell you whether members can help each other.
 
 1. **Write the member's job in one sentence:** an action and a result.
 2. **Run one format, such as a monthly clinic,** with a cap on how many people join.
@@ -66,9 +75,17 @@ One named host who knows the subject and can answer when members can't. Their jo
 
 After a few sessions show members answering each other's questions without the host stepping in. Promotion brings more people. It won't fix a format where nobody helps anyone.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 7, 2026: First published.
+
 ## Related research
 
-- [Discord Is Not a Community Strategy. Neither Is Telegram.](https://lowob.com/research/discord-telegram-community-strategy/)
+- [Community Strategy for Discord and Telegram](https://lowob.com/research/discord-telegram-community-strategy/)
 - [Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.](https://lowob.com/research/claude-voice-of-customer-research/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
 - [The B2B Content Brief That Starts With a Sales Objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
@@ -80,33 +97,4 @@ Run a small clinic before paying to fill the chat. See whether another member ca
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-012)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Your Community Launch Needs a Job Description. **lowob** RESEARCH. Published 7 November 2026. https://lowob.com/research/your-community-launch-needs-a-job-description/
-
-```bibtex
-@online{lowob2026yourcommunitylaunchneedsajobdescription,
-  author  = {Wells, Chris},
-  title   = {Your Community Launch Needs a Job Description},
-  organization = {lowob},
-  date    = {2026-11-07},
-  urldate = {2026-11-07},
-  url     = {https://lowob.com/research/your-community-launch-needs-a-job-description/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/your-community-launch-needs-a-job-description/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 7 November 2026: First published.

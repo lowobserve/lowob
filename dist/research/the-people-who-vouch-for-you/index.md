@@ -1,19 +1,29 @@
 # The People Who Vouch for You
 
 Source: https://lowob.com/research/the-people-who-vouch-for-you/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-24 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-24
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: In fintech, your community is the practitioners who advise your segment and the customers willing to be named. Build a vouching system, not a chat room: give it three jobs (referrals, feedback, public trust signals), pay referrers openly where the rules allow it, and measure referred funded accounts and their retention. A bank study found referred customers stayed longer and were worth at least 16% more.
+> Summary: In fintech, community is the practitioners who advise your segment and customers willing to be named. Give them a job, pay openly, and measure referrals.
+
+<section id="answer">
 
 In fintech, your community is the practitioners who advise your segment and the customers willing to be named. Give them a job, pay them openly where the rules allow, and measure referred funded accounts. The evidence that referrals are worth building is good: a study of about 10,000 customers at a German bank found referred customers were at least 16% more valuable over six years and less likely to leave. The rules are specific too. The FTC bans rewards conditioned on positive reviews, the FCA treats some practitioner posts as financial promotions, and in some products, such as US mortgage settlement services, paying for referrals is prohibited outright.
 
-*This is strategic guidance from go-to-market work, not legal or regulatory advice.*
+</section>
+
+![Steps: Recruit eighty practitioners and twenty named customers. Practitioners first; they bring the customers.; Give each job an owner, a cadence and a number. Referrals, feedback and trust signals.; Pay openly, and check the rules first.; Never reward sentiment. Ask for honest reviews and offer nothing tied to the rating.; Measure referred funded accounts and their retention. By practitioner, at 90 and 365 days.](https://lowob.com/assets/research/visuals/the-people-who-vouch-for-you-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+*This is strategic guidance from go-to-market work. It isn't legal or regulatory advice.*
 
 ## Who the community actually is
 
-[Trust is the product](https://lowob.com/research/trust-is-the-product/) set out the order buyers check: who is behind it, who holds the money, who else like me uses it. The third question is answered by people, not copy.
+[Trust is the product](https://lowob.com/research/trust-is-the-product/) set out the order buyers check: who is behind it, who holds the money, who else like me uses it. People answer the third question. Copy can't.
 
 In fintech those people fall into two groups. Practitioners: accountants, bookkeepers, advisers, fractional finance leads, payroll bureaus. And users: the treasury team, the small-business owner, the operations manager who lives in your product.
 
@@ -21,7 +31,7 @@ Neither group wants a server to hang out in. They want to look competent in fron
 
 ## The job, applied to fintech
 
-[Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) said give the community a job before you count it. In fintech there are three jobs, and each is measurable.
+[Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/) said give the community a job before you count it. In fintech there are three jobs, and each is measurable.
 
 **Referrals.** A practitioner who recommends you to a client is the cheapest route to a funded account you will find. [Distribute through whoever already holds the customer](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/) covered the channel economics. The academic evidence supports the bet. Schmitt, Skiera and Van den Bulte tracked about 10,000 customers of a German bank for almost three years. Referred customers had a higher contribution margin at first, a retention advantage that persisted, and an average value at least 16% higher than other customers. The bank paid a €25 voucher per referral, and the authors estimated a return of about 60% on it over six years.
 
@@ -30,7 +40,7 @@ Neither group wants a server to hang out in. They want to look competent in fron
 **Public trust signals.** Reviews on the platforms your segment reads. References you can hand to a procurement team. Complaints answered in public, quickly.
 
 | Job | Owner | Cadence | Number |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Referrals | Partnerships lead | Monthly review per practitioner | Referred funded accounts and their 90- and 365-day retention |
 | Product feedback | Product lead | Quarterly advisory group, plus a standing channel | Issues raised that shipped |
 | Trust signals | Customer or marketing lead | Weekly review response | Response time; named references available |
@@ -51,7 +61,7 @@ Recruit the practitioners first. A practitioner who already trusts you brings th
 
 A practitioner program has four parts. Keep it that simple.
 
-**Education.** Short, useful sessions on the problem, not the product. How to run client treasury. What changes when a client crosses a payment threshold. Practitioners share things that make them look sharp.
+**Education.** Short, useful sessions on the problem. The product comes up naturally. How to run client treasury. What changes when a client crosses a payment threshold. Practitioners share things that make them look sharp.
 
 **Early access.** Let them see a feature before their clients ask about it. It costs you nothing and makes them the person who knew first.
 
@@ -61,10 +71,10 @@ A practitioner program has four parts. Keep it that simple.
 
 > A referral fee that is hidden becomes a trust problem the day it surfaces. One that is disclosed is how the market works.
 
-Disclosure is the minimum, and some rules go further. Check the referrer's own rules and the product's before agreeing terms. Our [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers registering, paying and disclosing introductions so the economics and the trust both hold.
+Disclosure is the minimum, and some rules go further. Check the referrer's own rules and the product's before agreeing terms. The piece [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers registering, paying and disclosing introductions so the economics and the trust both hold.
 
 | Who refers | Rule to check | What it asks |
-| --- | --- | --- |
+|---|---|---|
 | UK chartered accountants | ICAEW Code of Ethics and guidance | Obtain client consent and notify clients of the amounts received |
 | Promoters of a US SEC-registered adviser | SEC marketing rule | Clear and prominent disclosure of whether the promoter is a client and is paid; a written agreement above $1,000 a year |
 | Anyone referring US mortgage settlement business | RESPA Section 8 (Regulation X, 12 CFR 1024.14) | Fees for referrals are prohibited |
@@ -82,7 +92,7 @@ Complaint handling is the other half. A complaint answered in public, within hou
 
 Some things turn a community asset into a liability overnight.
 
-**No incentivized reviews.** The FTC's rule on consumer reviews and testimonials, in force since 21 October 2024, prohibits paying or rewarding reviews that express a particular sentiment. A small reward for any honest review is not inherently unlawful, but a discount for a five-star review is. The FTC's guidance puts it plainly: "You can't condition an incentive, for example a discount, on a review being positive." Penalties can reach $51,744 per violation, adjusted annually.
+**No incentivized reviews.** The FTC's rule on consumer reviews and testimonials, in force since October 21, 2024, prohibits paying or rewarding reviews that express a particular sentiment. A small reward for any honest review is not inherently unlawful, but a discount for a five-star review is. The FTC's guidance puts it plainly: "You can't condition an incentive, for example a discount, on a review being positive." Penalties can reach $51,744 per violation, adjusted annually.
 
 **No testimonial you cannot substantiate.** If a named customer says they saved a number, you need the number in a file.
 
@@ -90,7 +100,7 @@ Some things turn a community asset into a liability overnight.
 
 Then measure the thing that matters: referred funded accounts, by practitioner and by channel, and their 90-day and 365-day retention. Referrals that fund and stay are the only proof the community is doing its job.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Recruit eighty practitioners and twenty named customers.** Practitioners first; they bring the customers.
 - **Give each job an owner, a cadence and a number.** Referrals, feedback and trust signals.
@@ -120,25 +130,31 @@ The best evidence says yes. A study of about 10,000 customers at a German bank f
 
 - [Schmitt, Skiera and Van den Bulte, Referral Programs and Customer Value](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Schmitt-Skiera-vandenBulte-2011-Referral-Programs-Customer-Value.pdf), Journal of Marketing, 2011. Academic study of one German bank, 2006 to 2008.
 - [Baylor University Keller Center, Referral reward programs and referral likelihood](https://kellercenter.hankamer.baylor.edu/news/story/2008/insider-referral-reward-programs-and-referral-likelihood), 2008. Summary of Ryu and Feick's Journal of Marketing experiments; secondary summary of the paper.
-- [FTC, Trade Regulation Rule on the Use of Consumer Reviews and Testimonials](https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm), Federal Register, 22 August 2024. Final rule, effective 21 October 2024; US only.
+- [FTC, Trade Regulation Rule on the Use of Consumer Reviews and Testimonials](https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm), Federal Register, August 22, 2024. Final rule, effective October 21, 2024; US only.
 - [Morgan Lewis, FTC Issues Final Rule on Consumer Reviews and Testimonials](https://www.morganlewis.com/pubs/2024/08/ftc-issues-final-rule-on-consumer-reviews-and-testimonials), August 2024. Law firm summary; source for the sentiment test and penalty figure.
-- [FTC, Endorsement Guides: What People Are Asking](https://consumer.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking), last updated July 2025. Staff guidance, not a rule.
-- [ICAEW, Commissions and fees: fully informed consent](https://www.icaew.com/regulation/regulatory-news/regulatory-news-2025-01/commissions-and-fees--fully-informed-consent), 8 January 2025. Professional body guidance for its members.
+- [FTC, Endorsement Guides: What People Are Asking](https://consumer.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking), last updated July 2025. Staff guidance, without the force of a rule.
+- [ICAEW, Commissions and fees: fully informed consent](https://www.icaew.com/regulation/regulatory-news/regulatory-news-2025-01/commissions-and-fees--fully-informed-consent), January 8, 2025. Professional body guidance for its members.
 - [SEC, Investment Adviser Marketing: small entity compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/investment-adviser-marketing), accessed November 2026. Applies to SEC-registered investment advisers.
 - [CFPB, Regulation X, 12 CFR 1024.14: Prohibition against kickbacks and unearned fees](https://www.consumerfinance.gov/rules-policy/regulations/1024/14/), accessed November 2026. Regulation text; mortgage settlement services only.
-- [FCA, FG24/1 Finalised guidance on financial promotions on social media](https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf), 26 March 2024. UK regulator guidance.
-- The jobs table, referrer rules table and programme design are **lowob**'s framework; the rules table is a starting checklist, not a complete legal map.
+- [FCA, FG24/1 Finalised guidance on financial promotions on social media](https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf), March 26, 2024. UK regulator guidance.
+- The jobs table, referrer rules table and program design are **lowob**'s framework; the rules table is a starting checklist and falls short of a complete legal map.
+
+## Changelog
+
+- Jun 24, 2026: First published.
 
 ## Related research
 
 - [Referral Partners Without Leakage](https://lowob.com/research/referral-partners-without-leakage/)
 - [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
 - [Trust Is the Product](https://lowob.com/research/trust-is-the-product/)
-- [Community Is a Job, Not a Number](https://lowob.com/research/community-is-a-job-not-a-number/)
+- [Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/)
 - [What Makes a Case Study Believable](https://lowob.com/research/what-makes-a-case-study-believable/)
 
 ## Next move
 
 Write the list of eighty practitioners who advise your segment this week, and for each type check which referral rule applies before you offer a fee. Then report referred funded accounts by practitioner from next month.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

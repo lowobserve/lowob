@@ -4,8 +4,8 @@ Source: https://lowob.com/research/product-level-paid-media-agency-brief/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: A two-page agency brief: one row per product, economics, owners, measurement and the Friday decision. What to include and how to test a partner before signing.
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Length | Two pages |
 | Unit of the brief | One row per promoted product |
 | Sections | Commercial job, media scope, production and approvals, measurement, Friday decision |
 | Test before signing | Agency walks through the packet for one real product |
 | Ask for | A sample weekly report ending in one decision |
-
-
-![Key facts: Length: Two pages; Unit of the brief: One row per promoted product; Sections: Commercial job, media scope, production and approvals, measurement, Friday decision](https://lowob.com/assets/research/batch-3/product-level-paid-media-agency-brief.svg)
 
 ## What should a paid media brief include?
 
@@ -38,7 +35,7 @@ Give the agency a short packet before account setup. Start with one row per prom
 
 Then assign the work. Who supplies new assets? Who can approve a claim or edit the landing page? Who can alter the budget? When does account access end if the engagement ends? A media buyer can suggest the next test without owning the shop or raw customer data. Agree on what access the work actually needs and give each team a clear route to request a change.
 
-The brief we would send fits on two pages:
+The brief to send fits on two pages:
 
 1. **Commercial job.** One product, a defined buyer, a reason to act and the economics the test must respect.
 2. **Media scope.** Budget by role, pacing, markets, campaign dates and the change the partner can make independently.
@@ -54,7 +51,7 @@ Give the agency SKU IDs, variant availability, delivered prices, claim limits an
 
 Request a specimen weekly report before approving the test. It should show spending, changed inputs, unresolved measurement questions and one specific next decision.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write one row per promoted product: SKU, variant, market, price, delivery promise, landing page and reason to buy.
 2. Add the contribution target or cost ceiling the agency must work within.
@@ -64,16 +61,20 @@ Request a specimen weekly report before approving the test. It should show spend
 
 ## Common questions
 
-**What information does a media agency need from a brand?**
+### What information does a media agency need from a brand?
+
 Product-level detail (SKUs, variants, prices, stock, delivery promise), the economics each product must hit, who approves what, and how success will be counted.
 
-**Should an agency have full access to our store and data?**
+### Should an agency have full access to our store and data?
+
 Only what the work needs. Agree access scope up front, how changes are requested and when access ends if the engagement does.
 
-**How do I test an agency before hiring?**
+### How do I test an agency before hiring?
+
 Give them your brief for one real product and watch how they handle it. Good partners spot missing inputs and suggest a narrower test.
 
-**What should an agency's weekly report contain?**
+### What should an agency's weekly report contain?
+
 Spend, what changed, unresolved measurement questions and one specific next decision with an owner.
 
 ## Next move
@@ -82,8 +83,18 @@ Draft the product row for the one product you'll promote next. If you can't fill
 
 Related: [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Analytics campaign parameters](https://support.google.com/analytics/answer/10917952)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

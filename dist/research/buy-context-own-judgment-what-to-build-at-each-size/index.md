@@ -1,19 +1,27 @@
 # Buy Context. Own Judgment. What Enterprise AI Teams Should Build
 
 Source: https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-20 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-20
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: At every company size, rent the context layer as it matures and own the record of how you decide. Most enterprises now buy rather than build their AI, which makes the decision record, and the right to take it with you, the part to control. What 'own' means grows from a document and a habit at two people to a governed service at ten thousand.
+> Summary: At every size, the same rule holds: rent the context layer as it matures, and own the record of how you decide.
+
+<section id="answer">
 
 At every size, the same rule holds: rent the context layer as it matures, and own the record of how you decide. Models, connectors, search, assistants and agent registries are products you can rent and replace. Approvals, reasoning, decision history and the ability to change vendors are what the company must control. Most firms now buy rather than build their AI, so the practical question is less "build or buy" than what to keep portable, and that answer grows with headcount.
 
-*Figure: No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.*
+</section>
+
+Go deeper: [Keep, Buy, Configure or Build: Deciding Every Part of Your AI Stack](https://lowob.com/research/company-brain/03-keep-buy-configure-build/) (Chapter 3 of The Company Brain).
+
+No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.
 
 AI tools make company information easier to find. But before buying an enterprise brain, decide what the company needs to retain control of: approvals, reasoning, history and the ability to change vendors.
 
-The buy-versus-build question isn't settled for every business. Some teams rent models and search systems; others have specific reasons to build. The more useful starting point is deciding what information and decision history the company needs to control. Our [build vs buy guide for AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) covers the agent layer in detail.
+The buy-versus-build question isn't settled for every business. Some teams rent models and search systems; others have specific reasons to build. The more useful starting point is deciding what information and decision history the company needs to control. The [build vs buy guide for AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) covers the agent layer in detail.
 
 ## Most firms are already renting
 
@@ -26,7 +34,7 @@ The question changes as the organization grows. Buying everything can leave deci
 ## What changes as the company grows
 
 | Size | Buy or rent | Own | Don't build yet |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Two | A model, transcription, a shared document | The founders' ledger and the weekly review | Knowledge base, taxonomy, integrations |
 | Ten | An assistant that can read your documents | The ledger, readable by strangers; first definitions | A wiki organized by topic |
 | Fifty | Meeting and writing tools that export | Glossary with owners; decision rights; one home for records | An ontology |
@@ -34,7 +42,7 @@ The question changes as the organization grows. Buying everything can leave deci
 | One thousand | Enterprise search, agent registry, identity and permissions | Trace specification; function-owned records; evidenced review | A single enterprise ontology |
 | Ten thousand | Most of the context layer, at scale and under contract | Central invariants, export format, calibration, the learning layer | Anything that forces divisions into one model |
 
-These rows are **lowob**'s illustrations, not universal rules. Each rung has its own piece: [the founders' ledger](https://lowob.com/research/two-people-the-founders-ledger/), [the first stranger](https://lowob.com/research/ten-people-the-first-stranger/), [when words start to mean different things](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/), [reasoning that travels without its author](https://lowob.com/research/two-hundred-people-reasoning-that-travels-without-its-author/), [when governance arrives](https://lowob.com/research/one-thousand-people-governance-arrives/) and [the case for federation](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/). For the commercial side of the same progression, see [Building the commercial system at 20, 50 and 200 people](https://lowob.com/research/building-the-commercial-system-at-every-size/).
+These rows are **lowob**'s illustrations. Adapt them to your own case. Each rung has its own piece: [the founders' ledger](https://lowob.com/research/two-people-the-founders-ledger/), [the first stranger](https://lowob.com/research/ten-people-the-first-stranger/), [when words start to mean different things](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/), [reasoning that travels without its author](https://lowob.com/research/two-hundred-people-reasoning-that-travels-without-its-author/), [when governance arrives](https://lowob.com/research/one-thousand-people-governance-arrives/) and [the case for federation](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/). For the commercial side of the same progression, see [Building the commercial system at 20, 50 and 200 people](https://lowob.com/research/building-the-commercial-system-at-every-size/).
 
 The column worth reading twice is "Don't build yet". A precedent slot, described in [A loop with good context](https://lowob.com/research/a-loop-with-good-context/), is worth carrying at two hundred people because there are enough comparable decisions to fill it. At ten people, the same effort is better spent making the ledger readable by someone who was not in the room.
 
@@ -43,25 +51,25 @@ The column worth reading twice is "Don't build yet". A precedent slot, described
 ## Three tests before buying anything that touches decisions
 
 | Test | Question | Pass looks like |
-| --- | --- | --- |
+|---|---|---|
 | Export | Can the tool export every decision record, including its history, in a documented format? | A published schema and a sample export your team can read without the vendor |
-| Replaceability | Will those records remain usable if the vendor is replaced? | Records stored as data with links, not as model state or prompts |
+| Replaceability | Will those records remain usable if the vendor is replaced? | Records stored as data with links, kept out of model state and prompts |
 | Control | Does the company control retention and deletion for individual records? | Record-level retention settings and a deletion log |
 
 If any answer is no, either negotiate it into the contract or keep the record elsewhere and let the tool read from it.
 
-Regulation sets a floor in the EU. Since 12 September 2025, the Data Act has required providers of data processing services, SaaS included, to support switching within a 30-day transition and to port exportable data "including metadata", with switching charges eliminated from 12 January 2027. It does not cover everything a decision record holds, and it does not apply outside its scope, so the three tests still matter. [Whoever holds the record holds the company](https://lowob.com/research/whoever-holds-the-record-holds-the-company/) sets out the contract clauses.
+Regulation sets a floor in the EU. Since September 12, 2025, the Data Act has required providers of data processing services, SaaS included, to support switching within a 30-day transition and to port exportable data "including metadata", with switching charges eliminated from January 12, 2027. It does not cover everything a decision record holds, and it does not apply outside its scope, so the three tests still matter. [Whoever holds the record holds the company](https://lowob.com/research/company-brain/08-ownership-and-exit/) sets out the contract clauses.
 
 For governance, the NIST AI Risk Management Framework, released in January 2023 and intended for voluntary use, organizes the work into four functions: Govern, Map, Measure and Manage. Its Generative AI Profile followed in July 2024. Neither prescribes the size-based rows above; they are a way to decide how much of that governance a company needs at each stage.
 
 ## The cost of getting it wrong in each direction
 
-Over-building early costs time, money and, more subtly, accuracy: structures designed before the organization knows what it needs encode guesses that later have to be unwound. An ontology built at fifty people fixes definitions the company has not yet argued about. Our piece on [what we would cut from the build order](https://lowob.com/research/what-we-would-cut-from-the-build-order/) lists the common cases.
+Over-building early costs time, money and, more subtly, accuracy: structures designed before the organization knows what it needs encode guesses that later have to be unwound. An ontology built at fifty people fixes definitions the company has not yet argued about. The piece on [what to cut from the build order](https://lowob.com/research/what-we-would-cut-from-the-build-order/) lists the common cases.
 
 Under-owning late costs more. An organization that let its decision history accumulate inside several vendors' products discovers, at the first migration or audit, that its judgment is spread across systems it cannot query together and may not be able to export.
 
 | Error | When it happens | What it costs |
-| --- | --- | --- |
+|---|---|---|
 | Over-building | Two to fifty people | Time, money, and definitions fixed before they were understood |
 | Under-owning | Two hundred people and up | Decision history trapped across vendors; failed reconstruction at migration or audit |
 
@@ -71,10 +79,10 @@ Start with the company-size guide above and check whether you are building somet
 
 **What would prove this wrong:** organizations that rent their entire judgment record inside vendor products, never owning it, and suffer no loss of capability or bargaining power through migrations, audits and renewals.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Rent the tools, own the record.** Rent useful tools where they solve a real task; keep important decision records portable.
-- **Use the size table as a starting point.** It is an illustration, not a universal architecture rule.
+- **Use the size table as a starting point.** It is an illustration, so adapt the architecture to your case.
 - **Run the three tests.** Export, replaceability and record-level retention, before committing.
 - **Watch both errors.** Over-building early and under-owning late.
 
@@ -98,23 +106,29 @@ Rarely as a single model. Up to fifty people it fixes definitions too early; at 
 
 ## Sources and notes
 
-- [Menlo Ventures, 2025: The State of Generative AI in the Enterprise](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/), 9 December 2025. Investor research; survey of 495 US enterprise decision-makers.
-- [McKinsey, The state of AI in 2025](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), 5 November 2025. Self-reported survey of 1,993 respondents.
+- [Menlo Ventures, 2025: The State of Generative AI in the Enterprise](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/), December 9, 2025. Investor research; survey of 495 US enterprise decision-makers.
+- [McKinsey, The state of AI in 2025](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), November 5, 2025. Self-reported survey of 1,993 respondents.
 - [w.media, Over 40 percent of agentic AI projects could face the axe by end of 2027: Gartner](https://w.media/over-40-percent-of-agentic-ai-projects-could-face-the-axe-by-end-of-2027-gartner/), June 2025. Analyst forecast reported secondhand.
 - [Cooley, New switching rules will become applicable in EU](https://www.cooley.com/news/insight/2025/2025-09-08-paas-iaas-or-saas-be-aware-new-switching-rules-will-become-applicable-in-eu), September 2025. Law-firm summary of the EU Data Act; not legal advice.
-- [NIST, AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework). Voluntary US framework; the company-size examples here are **lowob** illustrations, not NIST recommendations.
+- [NIST, AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework). Voluntary US framework; the company-size examples here are **lowob** illustrations. NIST doesn't make them.
 - The size table, three tests and cost comparison are **lowob**'s framework.
+
+## Changelog
+
+- Oct 20, 2026: First published.
 
 ## Related research
 
 - [Build vs Buy AI Agents: A Decision Guide for Mid-Size Firms](https://lowob.com/research/build-vs-buy-ai-agents/)
 - [Building the Commercial System at 20, 50 and 200 People](https://lowob.com/research/building-the-commercial-system-at-every-size/)
-- [What We Would Cut From the Build Order](https://lowob.com/research/what-we-would-cut-from-the-build-order/)
-- [Whoever Holds the Record Holds the Company](https://lowob.com/research/whoever-holds-the-record-holds-the-company/)
+- [What to Cut From the Build Order](https://lowob.com/research/what-we-would-cut-from-the-build-order/)
+- [Whoever Holds the Record Holds the Company](https://lowob.com/research/company-brain/08-ownership-and-exit/)
 - [What Is Organizational Memory, and How AI Changes It](https://lowob.com/research/what-is-organizational-memory/)
 
 ## Next move
 
 Find your row in the size table and check the "Don't build yet" column against what is on this quarter's roadmap. Then run the three tests on the one tool that writes most of your important decisions.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # Programmatic Supply Paths: What the Agency Owes the Buyer
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-09
+Function: Distribution
 
+> Summary: Ask your agency who sold each placement, which intermediaries took fees and how it ties to the invoice. Move budget to paths that can explain themselves.
+
+<section id="answer">
+
+**In short:** A programmatic (ads bought automatically across many sites through software) buyer should be able to explain who was allowed to sell the inventory (the ad space being sold), which middlemen handled each request, how fees were worked out and what evidence matches the invoice.
+
+</section>
 
 A report full of familiar publishers is reassuring until someone asks who got paid and on what basis. Before you move budget because one route has a cheaper fee, follow a sample through the seller records and the invoice.
-
-**IN SHORT:** A programmatic (ads bought automatically across many sites through software) buyer should be able to explain who was allowed to sell the inventory (the ad space being sold), which middlemen handled each request, how fees were worked out and what evidence matches the invoice.
 
 **If you already know this:** check that fees are compared on the same base. A percentage of gross buyer spend and a percentage of media cost look alike and aren't.
 
@@ -24,7 +33,7 @@ Ask the agency for the fields it's legally and contractually allowed to share. U
 | Evidenced inventory and other line items | $8,200 | $7,000 |
 | Unreconciled amount | $0 | $600 |
 
-![Both paths cost $10,000. Path A has $1,800 fees and $8,200 evidenced remaining cost. Path B has $2,400 fees, $7,000 evidenced remaining cost and $600 unreconciled.](/assets/research/dec26/programmatic-supply-paths-what-the-agency-owes-the-buyer-1.svg)
+![Both paths cost $10,000. Path A has $1,800 fees and $8,200 evidenced remaining cost. Path B has $2,400 fees, $7,000 evidenced remaining cost and $600 unreconciled.](https://lowob.com/assets/research/dec26/programmatic-supply-paths-what-the-agency-owes-the-buyer-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Ask how the agency chooses routes and whether its own revenue, rebates or commer
 
 If both routes serve the same goal and one reconciles on comparable delivery, move a limited slice of budget and watch for changes in availability or total cost. If the agency can't reconcile a meaningful share of spend, leave that spend out of performance comparisons until you know its scope. If one route has inventory the other can't reach, price that difference openly. The agency owes you evidence you can use in a spending decision, with clear notes on what it doesn't cover.
 
-## What we'd do
+## What **lowob** would do
 
-We'd follow one invoice back through the seller records before moving budget to a route with a cheaper fee.
+**lowob** would follow one invoice back through the seller records before moving budget to a route with a cheaper fee.
 
 1. **Ask the agency for one invoice** and the seller path behind it.
 2. **Use a sample from the part of the campaign** that drives your next spend decision.
@@ -63,12 +72,23 @@ Check one invoice in depth each quarter, and whenever an agency proposes moving 
 
 Treat the gap as unresolved and hold any budget increase on that route until it's explained. A missing path record isn't proof of a problem, and it isn't proof of good supply either.
 
+## Sources and notes
+
+- [IAB Tech Lab connected TV Programmatic Guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
+- [IAB Tech Lab ads.txt specification](https://iabtechlab.com/ads-txt/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 9, 2026: First published.
+
 ## Related research
 
 - [You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)
 - [Where Your Advertising Dollar Goes After You Press Buy](https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/)
 - [Commercial Due Diligence Before Buying a Media Property](https://lowob.com/research/commercial-due-diligence-before-buying-a-media-property/)
 - [A Television Commercial Without a Television Budget](https://lowob.com/research/a-television-commercial-without-a-television-budget/)
+- [How to Price a Live Retrieval Feed for AI Buyers](https://lowob.com/research/price-live-retrieval-feed/)
 
 ## Next move
 
@@ -76,35 +96,4 @@ Ask for one invoice, one seller path and the evidence that connects them.
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-019)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB Tech Lab connected TV Programmatic Guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
-- [IAB Tech Lab ads.txt specification](https://iabtechlab.com/ads-txt/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Programmatic Supply Paths: What the Agency Owes the Buyer. **lowob** RESEARCH. Published 9 November 2026. https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/
-
-```bibtex
-@online{lowob2026programmaticsupplypathswhattheagencyowes,
-  author  = {Wells, Chris},
-  title   = {Programmatic Supply Paths: What the Agency Owes the Buyer},
-  organization = {lowob},
-  date    = {2026-11-09},
-  urldate = {2026-11-09},
-  url     = {https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 9 November 2026: First published.

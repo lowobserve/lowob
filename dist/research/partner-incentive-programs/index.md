@@ -4,10 +4,9 @@ Source: https://lowob.com/research/partner-incentive-programs/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Distribution
 
-> Summary: A partner incentive program is the set of payments a vendor makes to partners for specific behavior: market development funds (MDF) paid up front for marketing, co-op funds earned from past sales, SPIFFs paid per qualifying sale, rebates and extra deal-registration discounts. Microsoft caps customer offers and internal incentives and SPIFFs at 25% of earned co-op funds each, and AWS ties funding to the revenue a partner drives. The Incentive Research Foundation's 2026 report puts typical technology budgets at 0.5% to 2% of sales, with 75% to 90% going to rewards. Pay only for what you can verify.
+> Summary: Partner incentive programs explained: MDF vs co-op funds, SPIFFs, deal-reg discounts, Microsoft co-op caps and IRF budget ranges of 0.5% to 2% of sales.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: Distribution
 
 </section>
 
-This page covers the incentive layer that sits on top of a partner program. Tiers, partner types and what each tier gets are on the hub, [what a partner program is and how to start one](/research/what-is-a-partner-program/), and the economics behind a partner's decision to sell are in [partner channel design](/research/partner-channel-design/).
+This page covers the incentive layer that sits on top of a partner program. Tiers, partner types and what each tier gets are on the hub, [what a partner program is and how to start one](https://lowob.com/research/what-is-a-partner-program/), and the economics behind a partner's decision to sell are in [partner channel design](https://lowob.com/research/partner-channel-design/).
 
 **IN SHORT:** Incentives buy behavior, so start with the behavior you want and how you'll prove it happened. MDF pays for marketing up front and can reach partners who don't resell. Co-op pays back a share of sales and suits volume sellers. SPIFFs and deal-registration boosts are short pushes with an end date. Microsoft publishes caps by activity and the proof it wants; AWS publishes categories and no amounts. Budget about 1% of the partner sales you expect, spend most of it on rewards, and pay only for what your own records can confirm.
 
@@ -71,13 +70,13 @@ Microsoft treats SPIFFs as a co-op activity. Its core requirements page caps "in
 
 ## How do deal registration discounts work as an incentive?
 
-The partner registers an opportunity first, and if the vendor approves it, the partner gets a better price on that deal. The discount rewards the partner for telling the vendor early, which is the behavior a channel team most wants. The mechanics of registration itself (eligibility, duplicate checks, validity windows) are in [what deal registration is](/research/what-is-deal-registration/).
+The partner registers an opportunity first, and if the vendor approves it, the partner gets a better price on that deal. The discount rewards the partner for telling the vendor early, which is the behavior a channel team most wants. The mechanics of registration itself (eligibility, duplicate checks, validity windows) are in [what deal registration is](https://lowob.com/research/what-is-deal-registration/).
 
 Sophos publishes a dated example. It offered a 10% extra discount on top of the reseller discount for Sophos Firewall orders with an approved deal registration. The promotion covered existing customers only, with a separate code for new customers, couldn't be combined with other deal-registration boosters, ran globally and was valid from February 5 to March 31, 2026 ([Sophos](https://www.sophos.com/en-us/partner-news/sophos-firewall-10-deal-reg-booster), copy checked December 3, 2026). It has expired, so read it as a dated example of the structure.
 
 Sophos also says it removed all minimum deal-size requirements for registration and that the registration discount applies across all line items. A minimum deal size tells partners small deals aren't worth protecting. With no minimum, every registered deal earns the incentive. The likely trade is higher cost in return for early sight of more deals.
 
-A registration boost is a poor fit if your approval takes days. The partner is waiting on an answer before it can quote, and [channel conflict](/research/channel-conflict-and-how-to-manage-it/) covers what happens when vendor and partner sellers end up chasing the same buyer.
+A registration boost is a poor fit if your approval takes days. The partner is waiting on an answer before it can quote, and [channel conflict](https://lowob.com/research/channel-conflict-and-how-to-manage-it/) covers what happens when vendor and partner sellers end up chasing the same buyer.
 
 ## What do AWS and Microsoft fund, and what do they ask for in return?
 
@@ -92,12 +91,13 @@ AWS publishes what it funds and how partners qualify, with no amounts. Microsoft
 | Sell | Discovery, Proof of Value, Deploy, and AWS Marketplace incentives |
 | Adopt and Grow | Service Adoption, Resell, Managed Services, Outcome Realization, Portfolio Performance |
 
-The page says funding options expand with AWS Partner Network membership, partner programs and AWS Specializations, and reflect the AWS revenue a partner drives, measured through AWS Revenue Measurement. Requests go through AWS Partner Central, which can also be reached through an agent, APIs or a Partner Central MCP server, and a partner needs an AWS Payee Central account to receive funds. The page publishes no amounts, percentages or deadlines. MDF opens at the Advanced tier, as the [partner program hub](/research/what-is-a-partner-program/) shows, and earning AWS seller attention is covered in [co-selling with platforms](/research/co-selling-with-platforms/).
+The page says funding options expand with AWS Partner Network membership, partner programs and AWS Specializations, and reflect the AWS revenue a partner drives, measured through AWS Revenue Measurement. Requests go through AWS Partner Central, which can also be reached through an agent, APIs or a Partner Central MCP server, and a partner needs an AWS Payee Central account to receive funds. The page publishes no amounts, percentages or deadlines. MDF opens at the Advanced tier, as the [partner program hub](https://lowob.com/research/what-is-a-partner-program/) shows, and earning AWS seller attention is covered in [co-selling with platforms](https://lowob.com/research/co-selling-with-platforms/).
 
 **Microsoft.** Microsoft's co-op rules cap how much of a partner's co-op balance each type of activity may use. The caps below are for non-Surface partners, per usage period unless stated.
 
-![On-site Champ has the highest Microsoft co-op cap, at 50%. Bar chart of Microsoft co-op caps by activity for non-Surface partners: customer offers 25%, internal incentives and SPIFFs 25%, On-site Champ 50%, product seeding 10% of accrued or $3,000.](/assets/research/batch-d/partner-incentive-programs-1.svg)
-*Chart: **lowob** RESEARCH. Source: Microsoft Learn, Partner Center co-op core requirements (copy checked Nov 8, 2026)*
+![On-site Champ has the highest Microsoft co-op cap, at 50%. Bar chart of Microsoft co-op caps by activity for non-Surface partners: customer offers 25%, internal incentives and SPIFFs 25%, On-site Champ 50%, product seeding 10% of accrued or $3,000.](https://lowob.com/assets/research/batch-d/partner-incentive-programs-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Microsoft Learn, Partner Center co-op core requirements (copy checked Nov 8, 2026)* [Link to this chart](#figure-1)
 
 | Activity | Cap |
 |---|---|
@@ -135,8 +135,9 @@ The IRF report puts the principle in one line. "Incentivize only what you can ve
 
 Start near 1% of the partner sales you expect, and put most of it into rewards. The IRF's 2026 report gives typical budgets of about 1% of sales in building materials and distribution, and 0.5% to 2% in technology and manufacturing.
 
-![IRF says 75% to 90% of an incentive budget should go to rewards. Range chart from the IRF 2026 report: rewards 75% to 90% of budget, pre-sale 40% to 50% (best-in-class), final sales 50% to 60% (sample), opt-in participation 40% to 60%.](/assets/research/batch-d/partner-incentive-programs-2.svg)
-*Chart: **lowob** RESEARCH. Source: Incentive Research Foundation, 2026 Channel Incentive Report (read Dec 13, 2026)*
+![IRF says 75% to 90% of an incentive budget should go to rewards. Range chart from the IRF 2026 report: rewards 75% to 90% of budget, pre-sale 40% to 50% (best-in-class), final sales 50% to 60% (sample), opt-in participation 40% to 60%.](https://lowob.com/assets/research/batch-d/partner-incentive-programs-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Incentive Research Foundation, 2026 Channel Incentive Report (read Dec 13, 2026)* [Link to this chart](#figure-2)
 
 The same report says participant rewards should be 75% to 90% of the budget and flags overhead above 25% as a concern. In the worked example further down, overhead means platform and admin costs. The report expects participation of 40% to 60% for opt-in programs, and predicts sales lift of 8% to 12% in its conservative case and 25% to 30% in its high case.
 
@@ -144,7 +145,7 @@ Read those figures for what they are. The IRF built the report from a literature
 
 Forrester points the same direction on spending. In a September 22, 2026 blog post, Forrester's Kathy Contreras reported that, based on Forrester's 2026 partner marketing survey, most organizations offer several fund types (development, GTM or go to market, MDF or co-op, co-marketing), nearly two-thirds plan to add incentives, update programs or significantly change strategy within 12 months, and investment in partner incentive management software is growing ([Forrester](https://www.forrester.com/blogs/beyond-mdf-partner-incentives-enter-a-new-era-of-strategic-investment/)).
 
-Before setting the number, check what the partner already earns per deal, because an incentive can't make up for a margin that doesn't cover the partner's cost of sale. [The channel economics sheet](/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/) shows whether it does.
+Before setting the number, check what the partner already earns per deal, because an incentive can't make up for a margin that doesn't cover the partner's cost of sale. [The channel economics sheet](https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/) shows whether it does.
 
 ## Which behaviors should you pay for: pipeline or closed sales?
 
@@ -154,7 +155,7 @@ Pre-sale behavior means work before the order: registering an opportunity, runni
 
 One workable rule is to pay pre-sale rewards on an accepted registration, meaning one your team has checked against the CRM for duplicates and confirmed with a named contact. Pay closed-sale rewards on the invoice. AWS draws a similar line in its funding stages, listing Sell funding (Discovery, Proof of Value, Deploy) apart from Adopt and Grow funding.
 
-Discounts deserve a separate note. A deal-registration discount comes out of price, so it needs the same approval logic as any other discount. [Discount governance](/research/discount-governance/) covers who should approve what, and [deal desk software compared](/research/deal-desk-software-compared/) covers the tools that route those approvals.
+Discounts deserve a separate note. A deal-registration discount comes out of price, so it needs the same approval logic as any other discount. [Discount governance](https://lowob.com/research/discount-governance/) covers who should approve what, and [deal desk software compared](https://lowob.com/research/deal-desk-software-compared/) covers the tools that route those approvals.
 
 ## How does a small vendor start with one incentive?
 
@@ -162,8 +163,9 @@ Pick one behavior, attach one reward to it, set an end date and decide the proof
 
 Here's a first-year budget for an invented vendor, built with the IRF ranges. It's illustrative arithmetic and sets no benchmark.
 
-![Illustrative: 1% of $5M in partner sales is a $50,000 budget. Bar chart of a worked example: $50,000 budget, $40,000 rewards, $10,000 overhead, $22,000 closed-sales rewards, $18,000 pre-sale rewards, $4,000 per active partner.](/assets/research/batch-d/partner-incentive-programs-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example using IRF 2026 Channel Incentive Report ranges*
+![Illustrative: 1% of $5M in partner sales is a $50,000 budget. Bar chart of a worked example: $50,000 budget, $40,000 rewards, $10,000 overhead, $22,000 closed-sales rewards, $18,000 pre-sale rewards, $4,000 per active partner.](https://lowob.com/assets/research/batch-d/partner-incentive-programs-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example using IRF 2026 Channel Incentive Report ranges* [Link to this chart](#figure-3)
 
 **Worked example (illustrative).** The vendor expects $5,000,000 of partner-sourced sales next year.
 
@@ -179,7 +181,7 @@ Here's a first-year budget for an invented vendor, built with the IRF ranges. It
 
 $4,000 a year per active partner is a modest sum. It's enough to make registration worth a partner's time, and too small to pay for an MDF program with proposal reviews, which is why MDF can wait. If participation comes in at 40% instead of 50%, eight partners share the same pool, at $5,000 each ($40,000 ÷ 8).
 
-This approach is not for a vendor with no partner sales yet. With nothing to take 1% of, an incentive pays partners to try a product no buyer has asked for. The [hub's starter steps](/research/what-is-a-partner-program/) cover what to put in place first.
+This approach is not for a vendor with no partner sales yet. With nothing to take 1% of, an incentive pays partners to try a product no buyer has asked for. The [hub's starter steps](https://lowob.com/research/what-is-a-partner-program/) cover what to put in place first.
 
 ## What **lowob** would do
 
@@ -192,55 +194,54 @@ This approach is not for a vendor with no partner sales yet. With nothing to tak
 ## Common questions
 
 ### What is a partner incentive program?
+
 A set of funds, payments and discounts a vendor gives partners for specific actions, such as marketing the product, registering deals or closing sales. It sits on top of the partner program, which sets who qualifies and what each tier gets.
 
 ### What are market development funds?
+
 Money a vendor sets aside for partners' marketing, such as ads, promotions and lead generation. Salesforce describes it as discretionary and given up front, and says brands should require documented costs.
 
 ### What is the difference between MDF and co-op funds?
+
 MDF is given before the activity and isn't tied to past sales. Co-op accrues from the partner's sales and is paid after the fact, and mostly goes to high-volume sellers.
 
 ### What is a SPIFF in partner sales?
+
 A short-term cash or reward payment per qualifying sale or action. Microsoft lets partners use up to 25% of earned co-op funds on internal incentives and SPIFFs.
 
 ### What is a deal reg incentive?
+
 A reward, usually an extra discount, for registering an opportunity with the vendor before closing it. Sophos added 10% on top of the reseller discount for registered Sophos Firewall deals from February 5 to March 31, 2026.
 
 ### How much should a partner incentive budget be?
+
 The IRF's 2026 report puts typical budgets at 0.5% to 2% of sales in technology and manufacturing, and about 1% in building materials and distribution. It says 75% to 90% should go to rewards.
 
 ### Does AWS publish MDF amounts?
+
 No. The AWS partner funding page, updated December 8, 2026, lists funding categories and how eligibility expands with membership and AWS revenue driven, with no amounts, percentages or deadlines.
 
 ### How do you claim Microsoft co-op funds?
+
 Create a claim in Partner Center and attach invoices, proof documents and metrics on the claim detail page. Claims can't be edited after submission unless a reviewer asks for more information.
 
 ### Should partner incentives pay for pipeline or closed deals?
+
 Both. The IRF says best-in-class programs may put 40% to 50% of budget into pre-sale behaviors, with a sample allocation of 50% to 60% for final sales. Pay pipeline rewards only on opportunities you can verify.
 
 ### How many incentive programs do partners join?
+
 The IRF says partners typically face 10 to 50 incentive programs and actively take part in about half. Simple claims and clear proof rules help yours land in the half they use.
 
 ## Next move
 
-List the partner behaviors you'd pay for and, beside each, the record that would prove it. Cross out any row without a record, then price the rest at about 1% of expected partner sales. For how incentives fit with tiers and partner types, start from the [partner program hub](/research/what-is-a-partner-program/).
+List the partner behaviors you'd pay for and, beside each, the record that would prove it. Cross out any row without a record, then price the rest at about 1% of expected partner sales. For how incentives fit with tiers and partner types, start from the [partner program hub](https://lowob.com/research/what-is-a-partner-program/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-19) for a one-hour look at your partner terms, incentives and where deals are leaking. Bring the list from the step above.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-19)
 
-Planning partner meetings around a conference? The [groundcontrol by **lowob** BETA 2027 conference calendar](/research/ground-control/events/) lists 285 events by month and market (checked December 13, 2026).
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-19) for a one-hour look at your partner terms, incentives and where deals are leaking. Bring the list from the step above.
 
-## Related research
-
-- [Partner program: types, tiers and how to start one](/research/what-is-a-partner-program/)
-- [Partner channel design](/research/partner-channel-design/)
-- [What is deal registration?](/research/what-is-deal-registration/)
-- [Co-selling with platforms](/research/co-selling-with-platforms/)
-- [Channel conflict, and how to manage it](/research/channel-conflict-and-how-to-manage-it/)
-- [How to build a channel economics sheet before signing resellers](/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/)
-- [Discount governance](/research/discount-governance/)
-- [B2B referral program examples: rewards and rules](/research/b2b-referral-program-examples/)
-- [Affiliate commission rates in 2027: rates by category](/research/affiliate-commission-rates/)
-- [Deal desk software compared: CPQ, approvals and pricing](/research/deal-desk-software-compared/)
+Planning partner meetings around a conference? The [groundcontrol by **lowob** BETA 2027 conference calendar](https://lowob.com/research/ground-control/events/) lists 285 events by month and market (checked December 13, 2026).
 
 ## Sources
 
@@ -254,8 +255,21 @@ Planning partner meetings around a conference? The [groundcontrol by **lowob** B
 - [Incentive Research Foundation: Using Incentives to Drive Pipeline, 2026 Channel Incentive Report](https://theirf.org/wp-content/uploads/2026/04/1_2026-Channel-Incentive-Report.pdf) (read December 13, 2026)
 - [Forrester: Beyond MDF, blog post on partner incentives](https://www.forrester.com/blogs/beyond-mdf-partner-incentives-enter-a-new-era-of-strategic-investment/) (Kathy Contreras, September 22, 2026; analyst blog)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published with Microsoft co-op caps and proof rules, AWS funding stages, Sophos deal-registration and SPIFF examples, IRF budget ranges and an illustrative first-year budget.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/)
+- [Partner channel design](https://lowob.com/research/partner-channel-design/)
+- [What is deal registration?](https://lowob.com/research/what-is-deal-registration/)
+- [Co-selling with platforms](https://lowob.com/research/co-selling-with-platforms/)
+- [Channel conflict, and how to manage it](https://lowob.com/research/channel-conflict-and-how-to-manage-it/)
+- [How to build a channel economics sheet before signing resellers](https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/)
+- [Discount governance](https://lowob.com/research/discount-governance/)
+- [B2B referral program examples: rewards and rules](https://lowob.com/research/b2b-referral-program-examples/)
+- [Affiliate commission rates in 2027: rates by category](https://lowob.com/research/affiliate-commission-rates/)
+- [Deal desk software compared: CPQ, approvals and pricing](https://lowob.com/research/deal-desk-software-compared/)

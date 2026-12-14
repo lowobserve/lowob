@@ -1,24 +1,34 @@
 # Brand vs Performance Marketing: Different Time Horizons
 
 Source: https://lowob.com/research/brand-vs-performance-marketing/
-Publisher: lowob (https://lowob.com)
-Published: 2026-04-29 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-04-29
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Brand and performance marketing are not rivals; they work on different clocks. Performance buys measurable outcomes now, while brand makes future outcomes more likely and cheaper. The IPA evidence puts the long-run optimum near 60:40 brand to activation for consumer brands and 46:54 in B2B. Most small companies should fund performance first, then shift a growing share toward brand, measuring each on its own timescale.
+> Summary: Brand versus performance is mostly a misunderstanding. What each does, over what time, how they interact, and how a small company should split its budget.
 
-Brand and performance marketing are not rivals; they work on different clocks. Performance buys measurable outcomes now. Brand makes future outcomes more likely and cheaper. The best-known evidence, Binet and Field's analysis of IPA effectiveness cases, puts the long-run optimum near 60% brand and 40% activation for consumer brands, and 46:54 in B2B. Most small companies cannot start there. They should fund performance first, then shift a growing share toward brand as revenue allows, measuring each on its own timescale.
+<section id="answer">
+
+Brand and performance marketing work together on different clocks. Performance buys measurable outcomes now. Brand makes future outcomes more likely and cheaper. The best-known evidence, Binet and Field's analysis of IPA effectiveness cases, puts the long-run optimum near 60% brand and 40% activation for consumer brands, and 46:54 in B2B. Most small companies cannot start there. They should fund performance first, then shift a growing share toward brand as revenue allows, measuring each on its own timescale.
+
+</section>
+
+![Steps: Different clocks within one team.; Brand lowers the cost of performance. The rising cost per outcome is the bill for the brand work not done.; Start where cash allows, head for the benchmark.; Measure brand on its own clock. Branded search, share of search, recall and the trend in cost per outcome.](https://lowob.com/assets/research/visuals/brand-vs-performance-marketing-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Marketing teams have argued about brand versus performance for as long as both words have existed. The argument is real, but it is mostly about time.
 
 ## The two, defined
 
-**Performance marketing** is spending aimed at a measurable outcome in a short window: a click, a lead, an account, a purchase, attributed to the spend that produced it. It is judged in days or weeks, on cost per outcome. Its tools are the auction platforms, affiliate, creator programs on cost-per-outcome terms, programmatic optimized to conversions. Our piece on [performance marketing as a way of paying](https://lowob.com/research/performance-marketing-way-of-paying/) sets out when those terms hold.
+**Performance marketing** is spending aimed at a measurable outcome in a short window: a click, a lead, an account, a purchase, attributed to the spend that produced it. It is judged in days or weeks, on cost per outcome. Its tools are the auction platforms, affiliate, creator programs on cost-per-outcome terms, programmatic optimized to conversions. The piece on [performance marketing as a way of paying](https://lowob.com/research/performance-marketing-way-of-paying/) sets out when those terms hold.
 
 **Brand marketing** is spending aimed at changing what people know, believe or feel about the company, so that future outcomes become more likely and cheaper. It is judged over months or years, on recall, consideration, preference and, eventually, on the falling cost of performance marketing. Its tools are content, earned media, events, sponsorship, design, consistent presence and advertising that explains rather than asks.
 
-|  | Performance | Brand |
-| --- | --- | --- |
+| | Performance | Brand |
+|---|---|---|
 | Aim | An outcome now | More likely and cheaper outcomes later |
 | Audience | People in the market | Future buyers, most of whom are not in the market |
 | Clock | Days to weeks | Months to years |
@@ -58,26 +68,17 @@ The IPA benchmarks are long-run optima for established brands: about 60:40 brand
 
 For a company past its first channel, a workable starting point is roughly three quarters of spend on performance, measured on cost per outcome against customer value, and roughly a quarter on brand. Then move the split toward the benchmarks as cash and payback allow.
 
-Measure the brand quarter on its own clock. Branded search and direct traffic are free and weekly. Share of search, a brand's share of organic searches in its category from Google Trends, was shown by Les Binet in an IPA presentation to correlate with and lead market share in three consumer categories, by up to a year in cars. Recall can be surveyed where budgets allow. Above all, watch the trend in performance cost per outcome over time. Our piece on [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/) covers share of search, shortlist rate and category entry points in detail, and [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers the capture and creation split.
+Measure the brand quarter on its own clock. Branded search and direct traffic are free and weekly. Share of search, a brand's share of organic searches in its category from Google Trends, was shown by Les Binet in an IPA presentation to correlate with and lead market share in three consumer categories, by up to a year in cars. Recall can be surveyed where budgets allow. Above all, watch the trend in performance cost per outcome over time. The piece on [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/) covers share of search, shortlist rate and category entry points in detail, and [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers the capture and creation split.
 
 Illustrative example: moving the split
-
-Decision
-:   Move from 90:10 performance to brand toward 70:30 over three quarters.
-
-Reason and owner
-:   Cost per acquisition on the main paid channel had risen for four consecutive quarters while volume stayed flat, and branded search was flat. Owned by the head of growth, with the finance lead agreeing a payback limit for the performance share.
-
-What changed
-:   Branded search and direct sign-ups rose over the following two quarters, and the rise in cost per acquisition slowed. The split was held at 75:25 while the trend was confirmed.
 
 Illustrative: a composite of a B2B software company with around 60 staff, built from patterns across engagements.
 
 The point is not the ratio. It is that both sides are funded, both are measured on their own clock, and the company understands that the second one is what makes the first one affordable.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Different clocks, not different teams.** Performance is judged in weeks on cost per outcome; brand over months or years.
+- **Different clocks within one team.** Performance is judged in weeks on cost per outcome; brand over months or years.
 - **Brand lowers the cost of performance.** The rising cost per outcome is the bill for the brand work not done.
 - **Start where cash allows, head for the benchmark.** Roughly 75:25 for a small company past its first channel, moving toward 46:54 in B2B or 60:40 in consumer markets.
 - **Measure brand on its own clock.** Branded search, share of search, recall and the trend in cost per outcome.
@@ -103,22 +104,29 @@ On branded search, direct traffic, share of search, recall where it can be surve
 ## Sources and notes
 
 - [IPA, The Long and the Short of It, presentation by Les Binet and Peter Field](https://ipa.co.uk/media/14463/long_and_short_of_it_presentation_final_030424.pdf). Analysis of IPA Databank effectiveness award entries, largely UK consumer brands; award entries skew to successful campaigns.
-- [LinkedIn, How B2B marketing really drives growth](https://business.linkedin.com/en-uk/marketing-solutions/blog/posts/B2B-Marketing/2019/How-B2B-marketing-really-drives-growth), 16 October 2019. Platform summary of Binet and Field's B2B Institute study; LinkedIn sells B2B advertising.
+- [LinkedIn, How B2B marketing really drives growth](https://business.linkedin.com/en-uk/marketing-solutions/blog/posts/B2B-Marketing/2019/How-B2B-marketing-really-drives-growth), October 16, 2019. Platform summary of Binet and Field's B2B Institute study; LinkedIn sells B2B advertising.
 - [Ehrenberg-Bass Institute, Advertising effectiveness and the 95-5 rule](https://marketingscience.info/news-and-insights/advertising-effectiveness-and-the-95-5-rule-most-b2b-buyers-are-not-in-the-market-right-now), John Dawes, May 2021. Produced for LinkedIn's B2B Institute; the 5% is a heuristic estimate from replacement cycles.
-- [IPA, Binet presents fast, cheap, predictive Share of Search metric](https://ipa.co.uk/news/binet-presents-fast-cheap-predictive-share-of-search-metric/), 14 October 2020. Three consumer categories; B2B use is by extension.
-- The comparison table, the 75:25 starting point and the example are **lowob**'s guidance and illustration, not findings from these sources.
+- [IPA, Binet presents fast, cheap, predictive Share of Search metric](https://ipa.co.uk/news/binet-presents-fast-cheap-predictive-share-of-search-metric/), October 14, 2020. Three consumer categories; B2B use is by extension.
+- The comparison table, the 75:25 starting point and the example are **lowob**'s guidance and illustration. The sources don't make these findings.
+
+## Changelog
+
+- Apr 29, 2026: First published.
 
 ## Related research
 
 - [Measuring Brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/)
 - [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/)
-- [Performance Marketing Is Not a Channel. It Is a Way of Paying.](https://lowob.com/research/performance-marketing-way-of-paying/)
+- [Performance Marketing Is a Way of Paying](https://lowob.com/research/performance-marketing-way-of-paying/)
 - [Founder, Brand and Community Accounts Need Different Jobs](https://lowob.com/research/founder-brand-community-social-strategy/)
-- [Intent, Not a Destination](https://lowob.com/research/intent-not-a-destination/)
+- [Prompt for the Decision, Leave the Answer Open](https://lowob.com/research/intent-not-a-destination/)
 - [Brand Safety vs Brand Suitability: What They Cost You](https://lowob.com/research/brand-safety-and-suitability/)
+- [What Is a Marketing Funnel? Stages, Metrics, B2B Benchmarks and How to Find the Leak](https://lowob.com/research/what-is-a-marketing-funnel/)
 
 ## Next move
 
 Chart your cost per outcome on the main paid channel by quarter for the last two years next to branded search volume. If cost is rising while branded search is flat, move a fixed slice of next quarter's budget to brand and agree in advance how you will judge it.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # The CTV Test a Midmarket Brand Can Evaluate
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-09
+Function: Distribution
 
+> Summary: A $15,000 CTV test can prove delivery or estimate added demand. Doing both cheaply is rare. Pick the question, set the cost ceiling and plan a comparison.
+
+<section id="answer">
+
+**In short:** Give a connected-TV campaign one commercial question and a comparison that can answer it. Check delivery with inventory (the ad space being sold) evidence, and judge impact on a business outcome over a long enough window.
+
+</section>
 
 The video is ready and the media plan looks affordable. Before you buy, ask two things. Can your crews serve the markets you've picked? And could the reported result tell a useful effect apart from ordinary week-to-week noise?
-
-**IN SHORT:** Give a connected-TV campaign one commercial question and a comparison that can answer it. Check delivery with inventory (the ad space being sold) evidence, and judge impact on a business outcome over a long enough window.
 
 **If you already know this:** one pair of similar-looking territories gives you a pilot with a wide range of possible answers. A causal claim usually needs several territories per group, or a different design that fits your data.
 
@@ -24,7 +33,7 @@ If you need to estimate extra qualified inquiries, pick a comparison you can tru
 | After outcome lag | Qualified inquiries and completed jobs | Estimate of added outcomes with uncertainty |
 | Allocation review | Incremental cost, contribution and unresolved conditions | Repeat, redesign or hold |
 
-![At a $300 ceiling, a $15,000 flight needs 50 incremental qualified orders. Adding $3,000 of separate creative raises the threshold to 60 orders.](/assets/research/dec26/the-ctv-test-a-midmarket-brand-can-evaluate-1.svg)
+![At a $300 ceiling, a $15,000 flight needs 50 incremental qualified orders. Adding $3,000 of separate creative raises the threshold to 60 orders.](https://lowob.com/assets/research/dec26/the-ctv-test-a-midmarket-brand-can-evaluate-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Before spending, ask whether your historical volume and the design could detect 
 
 Give one person the job of watching the spending cap and verified delivery, and another the job of checking that outcomes are captured the same way in every territory. A competitor's promotion, an outage or an unplanned offer in one market can throw off the comparison. Log the incident with dates, regions and what you did. A support rep can keep valid inquiries while the analyst decides whether to extend, redesign or treat the result as descriptive. Keep any extra spend under its own approval.
 
-## What we'd do
+## What **lowob** would do
 
-We'd decide what the flight has to prove before we look at proposals, because a delivery check and a demand test need different budgets.
+Decide what the flight has to prove before looking at proposals, because a delivery check and a demand test need different budgets.
 
 1. **Choose one question:** did the ads run as bought, or did they create extra demand?
 2. **Set your cost ceiling and work out the extra orders** it would take to clear it.
@@ -61,12 +70,24 @@ Long enough for the outcome you're measuring to show up, which for a considered 
 
 Ask the seller for the shortfall by market and time, then agree a makegood or a credit. A demand test is hard to read when delivery fell short in some markets.
 
+## Sources and notes
+
+- [IAB Tech Lab CTV Programmatic Guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
+- [Meridian GeoX design methodology](https://developers.google.com/meridian/geox/design-methodology)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 9, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [A Television Commercial Without a Television Budget](https://lowob.com/research/a-television-commercial-without-a-television-budget/)
 - [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
 - [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
+- [A Distribution Diagnostic for an Independent Brand](https://lowob.com/research/distribution-diagnostic-independent-brand/)
+- [How to Run a Cross-Market Test for an Independent Brand](https://lowob.com/research/ecommerce-cross-market-test/)
 
 ## Next move
 
@@ -74,35 +95,4 @@ Decide whether this CTV buy has to prove delivery or estimate additional demand.
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-018)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB Tech Lab CTV Programmatic Guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
-- [Meridian GeoX design methodology](https://developers.google.com/meridian/geox/design-methodology)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The CTV Test a Midmarket Brand Can Evaluate. **lowob** RESEARCH. Published 9 November 2026. https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/
-
-```bibtex
-@online{lowob2026thectvtestamidmarketbrandcanevaluate,
-  author  = {Wells, Chris},
-  title   = {The CTV Test a Midmarket Brand Can Evaluate},
-  organization = {lowob},
-  date    = {2026-11-09},
-  urldate = {2026-11-09},
-  url     = {https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 9 November 2026: First published.

@@ -4,10 +4,10 @@ Source: https://lowob.com/research/when-to-add-a-studio-service/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-29
 
-> Summary: Add a service when the same buyer keeps asking, a paid pilot gets used, delivery has an owner and the economics hold. Four gates and a worked $3,000 brief example.
+> Summary: Add a service when the same buyer keeps asking, a paid pilot gets used, delivery has an owner and the economics hold. Four gates and a worked example.
 
 <section id="answer">
 
@@ -20,23 +20,20 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Gates | Buyer overlap, demand, delivery, economics |
 | Example revenue | $3,000 a month for a weekly brief |
 | Example cost | 25 hours at $80 plus $300 inputs |
 | Left before overhead | $700; $220 with six extra custom hours |
 | Until gates pass | Keep it bespoke |
 
-
-![Key facts: Gates: Buyer overlap, demand, delivery, economics; Example revenue: $3,000 a month for a weekly brief; Example cost: 25 hours at $80 plus $300 inputs](https://lowob.com/assets/research/batch-3/when-to-add-a-studio-service.svg)
-
 ## How do you know a new service is worth adding?
 
-A client asks for something adjacent to what you do. You can say yes to the project without putting a new service on the site. We'd wait to see whether the same buyer asks for a similar piece of work and whether you can deliver it well without making your main offer harder to explain.
+A client asks for something adjacent to what you do. You can say yes to the project without putting a new service on the site. Wait to see whether the same buyer asks for a similar piece of work and whether you can deliver it well without making your main offer harder to explain.
 
 Suppose a studio running distribution pilots gets three requests to maintain a weekly commercial intelligence brief. Test a narrow version for one buyer. Write down what the customer needs to decide, how often data changes and which operator owns the brief. Estimate what it costs to source, verify, write and review it. Give the customer a defined term and learn whether they use the output after the kickoff.
 
-| Service gate | Evidence we'd want |
+| Service gate | Evidence to look for |
 |---|---|
 | Buyer overlap | The same kind of client needs it repeatedly |
 | Demand | At least one paid engagement with meaningful use |
@@ -51,7 +48,7 @@ If the service depends on an unusual account or an unrepeatable effort from the 
 
 Compare the brief with the client's current alternative. They may want a weekly decision meeting more than another document. Check whether they act on the work, how often they need custom handling and what kind of questions are repeatable across buyers. The SBA's market research guidance provides a useful starting point for distinguishing buyer demand and the competitive alternatives. The paid pilot should establish whether the studio can serve that demand at the intended margin.
 
-## What we'd do
+## What **lowob** would do
 
 1. Track how many similar buyers ask for the same adjacent work.
 2. Run one paid, time-boxed version and check whether the client uses the output.
@@ -61,16 +58,20 @@ Compare the brief with the client's current alternative. They may want a weekly 
 
 ## Common questions
 
-**Should an agency say yes to adjacent work?**
+### Should an agency say yes to adjacent work?
+
 Often, as a project. Don't turn it into a service until demand and delivery repeat.
 
-**How do I price a new service?**
+### How do I price a new service?
+
 Count sourcing, delivery and review hours plus inputs, then test how custom requests change the margin.
 
-**What if only the founder can deliver it?**
+### What if only the founder can deliver it?
+
 Keep it bespoke until someone else can deliver it repeatably.
 
-**What's a good sign a service works?**
+### What's a good sign a service works?
+
 Clients act on the output and renew, and the same buyer type keeps asking.
 
 ## Next move
@@ -79,8 +80,18 @@ List the adjacent requests you got this quarter. Any that came from three simila
 
 Related: [Building the commercial system at every size](https://lowob.com/research/building-the-commercial-system-at-every-size/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [SBA market research and competitive analysis](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my commercial plan](https://lowob.com/the-read/)

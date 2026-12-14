@@ -1,16 +1,21 @@
 # The Field That Makes a Record a Judgment
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/the-field-that-makes-a-record-a-judgment/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-07
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A decision record without a stated falsifier is a press release. The one field that turns it into judgment is "what would prove this wrong, by when": a measure, a threshold, a date and an observer. It turns a decision into a prediction that can be graded, and it reveals at the moment of decision whether the people agreeing actually agree.
+> Summary: A decision record needs a falsifier: a measure, a threshold, a date and an observer that would prove the call wrong. How to write one, with examples.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A decision record without a stated falsifier is a press release. The one field that turns it into judgment is "what would prove this wrong, by when". A good falsifier names a measure, a threshold, a date and an observer, which turns a decision into a prediction that someone other than the author can grade. It is also the field that reveals, at the moment of decision, whether the people agreeing actually agree.
 
+</section>
 
 A rationale is an argument, and arguments do not expire. Most decision templates ask for context, options, the choice and the rationale. Every one of those can be written persuasively after the fact, and none of them can be checked. The [decision record](https://lowob.com/research/what-is-a-decision-record/) explainer calls the remedy the expected outcome; this piece is about writing it well.
 
@@ -29,8 +34,8 @@ Daniel Kahneman and Gary Klein reached a related conclusion from opposite direct
 Four parts, all required:
 
 | Part | What it is | Weak version | Why the weak version fails |
-| --- | --- | --- | --- |
-| Measure | A quantity or an observable event, not a feeling | "If it doesn't work out" | No measure |
+|---|---|---|---|
+| Measure | A quantity or an observable event. Feelings don't count | "If it doesn't work out" | No measure |
 | Threshold | The level at which you would say the decision was wrong | "If adoption is disappointing" | No threshold |
 | Date | When you will look | "If we don't see results" | No date |
 | Observer | Who checks, and from what source | Left blank | Nobody looks |
@@ -40,13 +45,13 @@ Weak falsifiers are not falsifiers. They are permission to decide later what the
 Some examples across decision classes:
 
 | Decision class | Falsifier |
-| --- | --- |
+|---|---|
 | Credit | "If the leverage ratio exceeds 5.5x at the next two reporting dates, the approval assumptions failed." |
 | Pricing | "If win rate in the mid-market band drops more than 8 points over the next 40 opportunities, the new price is wrong." |
 | Partnership | "If the partner has not sourced three qualified introductions by end of Q2, the channel thesis is wrong." |
 | Hiring | "If the new team lead has not run the weekly review independently by month four, the internal promotion was the wrong call." |
 
-Notice that the pricing example counts opportunities rather than weeks. Where volume is low, a count-based date stops the check arriving before there is enough evidence to read. Our piece on [campaign tests that reach a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) applies the same logic to marketing experiments.
+Notice that the pricing example counts opportunities rather than weeks. Where volume is low, a count-based date stops the check arriving before there is enough evidence to read. The piece on [campaign tests that reach a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) applies the same logic to marketing experiments.
 
 ## The falsifier as an alignment test
 
@@ -54,22 +59,22 @@ Writing a falsifier does work at the moment of decision. It forces each person t
 
 That disagreement is worth more than the agreement. Surfacing it before the decision is cheaper than discovering it in the post-mortem. Klein's premortem works on the same principle: the team imagines the project has already failed and lists why. Klein cites 1989 research by Deborah Mitchell, Jay Russo and Nancy Pennington finding that this kind of prospective hindsight "increases the ability to correctly identify reasons for future outcomes by 30%". Kahneman called the premortem "a low-cost, high-payoff kind of thing". A falsifier is a premortem reduced to one line and attached to the record.
 
-The order matters. Ask each decision-maker to write their own falsifier before discussion, then compare. Written after discussion, falsifiers converge on whoever spoke first. Our piece [Dissent is the data you are throwing away](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) makes the wider case for recording the disagreement.
+The order matters. Ask each decision-maker to write their own falsifier before discussion, then compare. Written after discussion, falsifiers converge on whoever spoke first. The piece [Dissent is the data you are throwing away](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) makes the wider case for recording the disagreement.
 
-> Two people who agree on a choice often write different falsifiers. They agreed on what to do, not on why.
+> Two people who agree on a choice often write different falsifiers. They agreed on what to do. Why stayed unresolved.
 
 ## What happens when one triggers
 
 Record it as triggered. Then make one of three explicit choices: reverse the decision, hold it with a new and recorded reason, or accept the loss and close the record. What must never happen is a quiet edit of the threshold. Moving the goalposts is sometimes legitimate, but it is a new decision, and it should be recorded as a supersession with its own reason, as set out in [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/).
 
-The outcome itself goes back to the same record. Our explainer on [outcome write-back](https://lowob.com/research/what-is-outcome-write-back/) covers the mechanics.
+The outcome itself goes back to the same record. The explainer on [outcome write-back](https://lowob.com/research/what-is-outcome-write-back/) covers the mechanics.
 
 ## Calibrating the falsifiers themselves
 
 Track the share of decisions whose falsifiers trigger. If it is close to zero, the falsifiers are too safe and are measuring nothing. If it is very high, either the decisions are too bold or the thresholds too tight. Somewhere in between, you are learning. There is no published benchmark for the right share in business decisions; the useful signal is the trend in your own record and whether people can explain it. [Calibration is the honest learning signal](https://lowob.com/research/calibration-is-the-honest-learning-signal/) covers how to read that trend.
 
 | Report monthly | What it shows |
-| --- | --- |
+|---|---|
 | Share of material decisions with a valid falsifier | Whether the habit is holding |
 | Share checked on or before the date | Whether observers are doing their part |
 | Share triggered | Whether thresholds are honest |
@@ -77,13 +82,13 @@ Track the share of decisions whose falsifiers trigger. If it is close to zero, t
 
 ## In practice
 
-Make measure, threshold, date and observer required on every material decision. Ask each decision-maker to write their own falsifier before discussion, then compare. Put the check date in the observer's calendar, not just the record.
+Make measure, threshold, date and observer required on every material decision. Ask each decision-maker to write their own falsifier before discussion, then compare. Put the check date in the observer's calendar as well as the record.
 
 Report the share with valid falsifiers, the share reviewed on time, and the share triggered.
 
 **What would prove this wrong:** decisions recorded with falsifiers showing no better follow-through, learning or later outcomes than decisions recorded without them. Then the field is ritual.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Four parts, all required.** Measure, threshold, date and observer.
 - **Write them before discussion.** Different falsifiers reveal different bets.
@@ -110,11 +115,15 @@ Record it as triggered, then explicitly reverse the decision, hold it with a new
 
 ## Sources and notes
 
-- [Mellers et al., Psychological Strategies for Winning a Geopolitical Forecasting Tournament](https://www.psychologicalscience.org/journals/psychological-science/0956797614524255/), *Psychological Science*, 2014. Academic study; geopolitical questions, not business decisions.
+- [Mellers et al., Psychological Strategies for Winning a Geopolitical Forecasting Tournament](https://www.psychologicalscience.org/journals/psychological-science/0956797614524255/), *Psychological Science*, 2014. Academic study; geopolitical questions, so read across to business decisions with care.
 - [Gary Klein, Performing a Project Premortem](https://wiki.duraspace.org/download/attachments/104563925/ProjectPremortem.pdf?api=v2), *Harvard Business Review*, September 2007. Practitioner article; the 30% figure is from 1989 research it cites. Copy hosted by a third party.
 - [Kahneman and Klein, Conditions for intuitive expertise: a failure to disagree](https://pubmed.ncbi.nlm.nih.gov/19739881/), *American Psychologist* 64(6), 2009. Academic review; abstract only.
-- [McKinsey Quarterly, Strategic decisions: When can you trust your gut?](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/strategic-decisions-when-can-you-trust-your-gut), 1 March 2010. Interview with Kahneman and Klein; opinion, not new data.
+- [McKinsey Quarterly, Strategic decisions: When can you trust your gut?](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/strategic-decisions-when-can-you-trust-your-gut), March 1, 2010. Interview with Kahneman and Klein; opinion, with no new data.
 - The four-part falsifier, the alignment test and the trigger-rate report are **lowob**'s working method.
+
+## Changelog
+
+- Sep 7, 2026: First published.
 
 ## Related research
 
@@ -128,4 +137,6 @@ Record it as triggered, then explicitly reverse the decision, hold it with a new
 
 At your next material decision, ask each person to write their own falsifier before discussion, with a measure, threshold, date and observer. Compare them before you decide, and put the check date in the observer's calendar.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

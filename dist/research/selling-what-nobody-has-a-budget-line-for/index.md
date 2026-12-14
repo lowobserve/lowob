@@ -1,13 +1,25 @@
 # Selling What Nobody Has a Budget Line For
 
 Source: https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-06 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-06
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: When no budget line exists, sell against the cost of what the buyer does today, through a category they already recognize, to the person who owns the pain. The real competitor is the status quo: research on 2.5 million sales calls found 40% to 60% of lost deals end in no decision. The category story is for investors; customers buy a specific problem solved this quarter.
+> Summary: When no budget line exists, you sell against the cost of what the buyer does today, through a category they already recognize, to the person who owns the pain.
+
+<section id="answer">
 
 When no budget line exists, you sell against the cost of what the buyer does today, through a category they already recognize, to the person who owns the pain. The category story is for investors. The evidence on lost deals supports this: Matthew Dixon and Ted McKenna's analysis of 2.5 million recorded sales conversations found 40% to 60% of lost deals ended in no decision. In emerging technology, the status quo is the competitor you lose to most.
+
+</section>
+
+![Steps: Position against the status quo. Price against what it costs.; Expect to lose to no decision. Make the cost of waiting visible to every member of the buying group.; Sell to the cost owner. Use the visionary as a sponsor.; Keep two stories apart. Investor and customer stories in separate documents with separate owners.](https://lowob.com/assets/research/visuals/selling-what-nobody-has-a-budget-line-for-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+For who buys an agent and what each person needs, see [Who actually buys an AI agent](https://lowob.com/research/selling-ai-agents-who-buys/).
 
 ## The buyer has no budget, no title and no comparison set
 
@@ -19,7 +31,7 @@ Each audience needs one belief (see [One truth, three audiences](https://lowob.c
 
 The money for new technology does exist, but it moves quickly out of experimental pots. Andreessen Horowitz's 2025 survey of 100 enterprise CIOs found innovation budgets had fallen from about a quarter of AI model spend to 7%, as spend moved into centralized IT and business-unit budgets. Menlo Ventures' 2026 survey found new budgets funded 55% of incremental enterprise AI spend, with existing software budgets funding 22%. Both are investor surveys about AI, not every emerging category, but the pattern is the one that matters: once a technology proves a saving, an owner creates a permanent line for it. Until then, you are competing for money that is already allocated to the current way of doing things.
 
-## Position against the status quo, not against competitors
+## Position against the status quo. Competitors are a smaller threat
 
 You do not have competitors in the usual sense. You have the current way of doing things. That is your real rival, and it is cheaper to describe than a category.
 
@@ -27,12 +39,12 @@ The research on indecision makes the point in numbers. Dixon and McKenna's work,
 
 Write down what the status quo costs. Manual inspections and the people who do them. Downtime between failures. Compliance fines and the audit hours that precede them. Energy bought at the wrong time. Fraud losses and the checks that fail to catch them.
 
-Then price your product against that number, not against a budget that does not exist. A buyer can approve a saving. They cannot approve a category. Our explainer on [value-based pricing](https://lowob.com/research/what-is-value-based-pricing/) sets out how to price against the buyer's next best option.
+Then price your product against that number. The budget doesn't exist yet. A buyer can approve a saving. They cannot approve a category. The explainer on [value-based pricing](https://lowob.com/research/what-is-value-based-pricing/) sets out how to price against the buyer's next best option.
 
 Be specific about where the cost sits. "Inefficiency" is not a line item. "Four field engineers spending a day a week on site visits that a sensor could replace" is.
 
 | Status quo cost | Where it sits | Who owns it | Evidence to ask for |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Labor on manual checks | Operations headcount | Head of operations | Hours per week, loaded cost per hour |
 | Unplanned downtime | Maintenance and lost output | Plant or service lead | Incidents per year, cost per incident |
 | Compliance effort and fines | Risk and audit budget | Compliance or risk lead | Audit hours, findings, penalties paid |
@@ -42,14 +54,14 @@ Be specific about where the cost sits. "Inefficiency" is not a line item. "Four 
 
 ## Borrow a category to get the meeting, then expand
 
-Buyers file new things under old names. Use that. If your agent infrastructure looks like workflow automation to a procurement team, let it get in the door as workflow automation. Our comparison of [workflow automation and AI agents](https://lowob.com/research/workflow-automation-vs-ai-agents/) shows how close the two can look from the outside.
+Buyers file new things under old names. Use that. If your agent infrastructure looks like workflow automation to a procurement team, let it get in the door as workflow automation. The comparison of [workflow automation and AI agents](https://lowob.com/research/workflow-automation-vs-ai-agents/) shows how close the two can look from the outside.
 
-The borrowed category is a door, not a home. Once you are inside and the first use case is proven, you widen the frame. The sequence is: familiar name, narrow pilot, visible result, then the real story.
+The borrowed category is a door. You still need your own place. Once you are inside and the first use case is proven, you widen the frame. The sequence is: familiar name, narrow pilot, visible result, then the real story.
 
 Founders resist this because the borrowed category undersells the product. That is fine. The first meeting does not need to understand you. It needs to happen.
 
 | Stage | What you call it | Who hears it |
-| --- | --- | --- |
+|---|---|---|
 | First meeting | The nearest existing category | Procurement, the budget holder |
 | Pilot | A narrow problem with a cost attached | The operational owner |
 | Expansion | What it really is | The sponsor and the board |
@@ -60,7 +72,7 @@ The visionary in the organization will love your product. They will take every m
 
 Find the person with a hard cost on their own budget: the head of operations with a maintenance bill, the risk lead with a loss number, the compliance manager with an audit deadline. They have a reason to act this quarter. The visionary has a reason to talk.
 
-Use the visionary as a sponsor. Ask them to open the door to the owner of the cost. Then build the case for that owner, in their numbers, on their timeline. Gartner's consensus finding is the reason to do it in that order: the cost owner is the person who can turn a group of different opinions into one decision. Our explainer on the [buying committee](https://lowob.com/research/what-is-a-buying-committee/) covers the other roles to map.
+Use the visionary as a sponsor. Ask them to open the door to the owner of the cost. Then build the case for that owner, in their numbers, on their timeline. Gartner's consensus finding is the reason to do it in that order: the cost owner is the person who can turn a group of different opinions into one decision. The explainer on the [buying committee](https://lowob.com/research/what-is-a-buying-committee/) covers the other roles to map.
 
 First customers are design partners (see [Your first ten customers are design partners](https://lowob.com/research/your-first-ten-customers-are-design-partners/)). Here the design partner must also be a cost owner, or the pilot never converts. The next part of this series, [First customers in a market that doesn't exist yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/), sets out how to choose them.
 
@@ -68,7 +80,7 @@ First customers are design partners (see [Your first ten customers are design pa
 
 The product truth still applies: one sentence about what the product does that is true today. For a new technology, the temptation is to write what it will do. Resist it.
 
-The claims register is harder when references are few. Keep three columns: what we claim, what evidence supports it, who can verify it. Where the evidence is a lab result rather than a deployment, say so. Where the only reference is a pilot under NDA, record what you can share and what you cannot.
+The claims register is harder when references are few. Keep three columns: what you claim, what evidence supports it, who can verify it. Where the evidence is a lab result rather than a deployment, say so. Where the only reference is a pilot under NDA, record what you can share and what you cannot.
 
 Buyers in new categories expect thin proof. They do not expect exaggeration. One overstated claim costs more than ten honest gaps.
 
@@ -81,17 +93,17 @@ Keep them in separate documents with separate owners. When the customer story le
 This is one system, not three problems (see [You don't have three problems](https://lowob.com/research/you-dont-have-three-problems/)). In emerging tech that means the two stories share a product truth and a claims register, and nothing else.
 
 | Check | Done when |
-| --- | --- |
+|---|---|
 | Status quo cost | Written down in the buyer's own numbers |
 | Category | A borrowed category gets the first meeting; the expansion story is ready for after the pilot |
-| Buyer | A named cost owner, not the visionary |
-| Product truth | Describes what works today, not the roadmap |
+| Buyer | A named cost owner, who may differ from the visionary |
+| Product truth | Describes what works today, leaving out the roadmap |
 | Claims register | Each claim marked as deployed, piloted or tested in lab |
 | Two stories | Investor story and customer story in separate documents |
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Position against the status quo.** Price against what it costs, not against a budget that does not exist.
+- **Position against the status quo.** Price against what it costs. The budget doesn't exist yet.
 - **Expect to lose to no decision.** Make the cost of waiting visible to every member of the buying group.
 - **Sell to the cost owner.** Use the visionary as a sponsor.
 - **Keep two stories apart.** Investor and customer stories in separate documents with separate owners.
@@ -100,7 +112,7 @@ This is one system, not three problems (see [You don't have three problems](http
 
 ### How do you sell a new technology when the customer has no budget for it?
 
-Write down what the current way of doing things costs in the buyer's own numbers, then price the product against that. A buyer can approve a saving, not a category. Once the saving is proven, the owner can create a permanent budget line.
+Write down what the current way of doing things costs in the buyer's own numbers, then price the product against that. A buyer can approve a saving. A new category is much harder to sign off. Once the saving is proven, the owner can create a permanent budget line.
 
 ### Why do so many B2B deals end in no decision?
 
@@ -116,17 +128,21 @@ Not at first. Use the nearest existing category to get the meeting, prove a narr
 
 ## In the news
 
-- 3 November 2026 · Menlo Ventures[Menlo Ventures publishes its 2026 State of Enterprise AI](https://lowob.com/news/#2026-11-03-menlo-ventures-publishes-its-2026-state-of-enterprise-ai)Nearly 400 enterprise buyers on where AI spend is going. Menlo invests in AI companies, so weigh it against buyer-side data.
+- November 3, 2026 · Menlo Ventures [Menlo Ventures publishes its 2026 State of Enterprise AI](https://lowob.com/news/#2026-11-03-menlo-ventures-publishes-its-2026-state-of-enterprise-ai) Nearly 400 enterprise buyers on where AI spend is going. Menlo invests in AI companies, so weigh it against buyer-side data.
 
-Tracked on the [**lowob** News Desk](https://lowob.com/news/).
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources and notes
 
-- [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/), 22 February 2024. Sales consultancy summary of Dixon and McKenna's research on 2.5 million recorded calls; the underlying dataset is not public.
-- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict" During the Decision Process](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), 7 May 2025. Survey of 632 B2B buyers, August to September 2024.
-- [Andreessen Horowitz, How 100 Enterprise CIOs Are Building and Buying Gen AI in 2025](https://a16z.com/ai-enterprise-2025/), 10 June 2025. Investor research; AI budgets only, data as of May 2025.
-- [Menlo Ventures, 2026: The State of Enterprise AI](https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf), 3 November 2026. Investor research; nearly 400 US enterprise decision makers, September 2026; AI only.
+- [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/), February 22, 2024. Sales consultancy summary of Dixon and McKenna's research on 2.5 million recorded calls; the underlying dataset is not public.
+- [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict" During the Decision Process](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), May 7, 2025. Survey of 632 B2B buyers, August to September 2024.
+- [Andreessen Horowitz, How 100 Enterprise CIOs Are Building and Buying Gen AI in 2025](https://a16z.com/ai-enterprise-2025/), June 10, 2025. Investor research; AI budgets only, data as of May 2025.
+- [Menlo Ventures, 2026: The State of Enterprise AI](https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf), November 3, 2026. Investor research; nearly 400 US enterprise decision makers, September 2026; AI only.
 - The status quo cost table, stage table and checklist are **lowob**'s framework.
+
+## Changelog
+
+- Aug 6, 2026: First published.
 
 ## Related research
 
@@ -138,6 +154,8 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 
 ## Next move
 
-Write down what the current way of doing things costs in the buyer's own numbers, then price the product against that. A buyer can approve a saving, not a category. Pick one target account this week and name the person whose budget carries that cost.
+Write down what the current way of doing things costs in the buyer's own numbers, then price the product against that. A buyer can approve a saving. A new category is much harder to sign off. Pick one target account this week and name the person whose budget carries that cost.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

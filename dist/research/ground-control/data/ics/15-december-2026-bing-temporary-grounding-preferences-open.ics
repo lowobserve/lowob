@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:15-december-2026-bing-temporary-grounding-preferences-open@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Bing Webmaster Tools temporary AI grounding preferences open
+URL:https://lowob.com/research/ground-control/regulation/#15-december-2026-bing-temporary-grounding-preferences-open
+DESCRIPTION:Decide AI training and AI grounding as two separate policies before February 1
+END:VEVENT
+END:VCALENDAR

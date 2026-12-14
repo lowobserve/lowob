@@ -1,11 +1,20 @@
 # Why Two Departments Can Give AI Two Different Answers
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 2 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/why-two-departments-can-give-ai-two-different-answers/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-02
+Function: Synapse
 
+> Summary: Two departments can get two right answers from AI. Check the measure, date and source, and make the assistant say which rule it used.
+
+<section id="answer">
+
+**In short:** When two departments get different answers from an AI, check the measure, the date being counted and the source. Two counts with different scopes can both be right. The assistant should explain which question each one answers.
+
+</section>
 
 Sales counts when the customer signs. Finance counts when the agreement is booked. Tell the assistant which date the meeting needs before you decide either team got the number wrong.
-
-**IN SHORT:** When two departments get different answers from an AI, check the measure, the date being counted and the source. Two counts with different scopes can both be right. The assistant should explain which question each one answers.
 
 **If you already know this:** every answer should state its date and counting rule. A confident number with a hidden denominator is very hard to challenge, and that's where most "the AI got it wrong" arguments start.
 
@@ -17,7 +26,7 @@ Sales sees forty renewals. Finance sees thirty-six. Both ask the assistant and e
 | Finance ledger | Renewals booked during the same period among those signatures | 36 |
 | Reconciliation | Signed in the quarter, unbooked at close | 4 |
 
-![Of 40 signed renewals, 36 were booked in the stated window and four had not been booked at its close.](/assets/research/dec26/why-two-departments-can-give-ai-two-different-answers-1.svg)
+![Of 40 signed renewals, 36 were booked in the stated window and four had not been booked at its close.](https://lowob.com/assets/research/dec26/why-two-departments-can-give-ai-two-different-answers-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Ask the meeting owner what action depends on the count. To plan account follow-u
 
 Give the assistant enough detail to show that difference directly. Put the cohort (a group that started in the same period) rule, reporting period, counting unit and source in the answer. If someone still wants a single number, send the choice to the person who owns that decision, rather than picking the bigger total. Use one of the disputed records to check that the definition holds up against late bookings, merged subsidiaries and changed dates where they apply. A number is only shared when the teams share the definition behind it.
 
-## What we'd do
+## What **lowob** would do
 
-We'd ask which decision the number is for before deciding which team is wrong, because both counts can be right.
+Ask which decision the number is for before deciding which team is wrong, because both counts can be right.
 
 1. **Name the decision** that depends on the number.
 2. **Define the counting unit, period, filters** and source for each team.
@@ -62,6 +71,15 @@ State the measure, the period and the source alongside the number. Then a reader
 
 Name the decision first, then show both numbers with their rules and agree which one that decision needs. The other number stays useful for its own question.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 2, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
@@ -75,34 +93,4 @@ State the counting rule before reading the renewal figure out loud.
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-086)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Why Two Departments Can Give AI Two Different Answers. **lowob** RESEARCH. Published 2 December 2026. https://lowob.com/research/why-two-departments-can-give-ai-two-different-answers/
-
-```bibtex
-@online{lowob2026whytwodepartmentscangiveaitwodifferentan,
-  author  = {Wells, Chris},
-  title   = {Why Two Departments Can Give AI Two Different Answers},
-  organization = {lowob},
-  date    = {2026-12-02},
-  urldate = {2026-12-02},
-  url     = {https://lowob.com/research/why-two-departments-can-give-ai-two-different-answers/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/why-two-departments-can-give-ai-two-different-answers/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 2 December 2026: First published.

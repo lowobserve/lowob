@@ -16,6 +16,33 @@
    "research": []
   },
   {
+   "name": "1Password",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/1password/",
+   "research": [
+    "https://lowob.com/cortex/tools/1password/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
+   "name": "3686 Pitch Competition (Launch Tennessee)",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://launchtn.org/pitch-competition-tennessee/",
+   "research": []
+  },
+  {
    "name": "500 Global",
    "types": [
     "Accelerator"
@@ -100,6 +127,21 @@
    "research": []
   },
   {
+   "name": "Ahrefs",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/ahrefs/",
+   "research": [
+    "https://lowob.com/synapse/tools/ahrefs/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
    "name": "AI Engineer World's Fair",
    "types": [
     "Event",
@@ -113,6 +155,18 @@
     "ai"
    ],
    "url": "https://www.ai.engineer/worldsfair/2027",
+   "research": []
+  },
+  {
+   "name": "AI Grant",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://aigrant.com/",
    "research": []
   },
   {
@@ -146,6 +200,18 @@
    "research": []
   },
   {
+   "name": "AlphaLab",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.innovationworks.org/founders/alphalab/",
+   "research": []
+  },
+  {
    "name": "Amazon Web Services",
    "types": [
     "Accelerator"
@@ -174,6 +240,21 @@
    "research": []
   },
   {
+   "name": "Anthropic",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/anthropic/",
+   "research": [
+    "https://lowob.com/synapse/tools/anthropic/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
    "name": "Antler",
    "types": [
     "Accelerator"
@@ -186,6 +267,111 @@
    ],
    "url": "https://www.antler.co/cohort-start-dates",
    "research": []
+  },
+  {
+   "name": "Apollo",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/apollo/",
+   "research": [
+    "https://lowob.com/synapse/tools/apollo/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Apple Health",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/apple-health/",
+   "research": [
+    "https://lowob.com/cortex/tools/apple-health/",
+    "lowob-top-picks-2027-health"
+   ]
+  },
+  {
+   "name": "Apple Home",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Home, smart home and car"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/apple-home/",
+   "research": [
+    "https://lowob.com/cortex/tools/apple-home/",
+    "lowob-top-picks-2027-home-and-car"
+   ]
+  },
+  {
+   "name": "Apple Intelligence",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Personal AI assistants"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/apple-intelligence/",
+   "research": [
+    "https://lowob.com/cortex/tools/apple-intelligence/",
+    "lowob-top-picks-2027-personal-assistants"
+   ]
+  },
+  {
+   "name": "Apple Passwords",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/apple-passwords/",
+   "research": [
+    "https://lowob.com/cortex/tools/apple-passwords/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
+   "name": "Apple Shortcuts",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Connectors and automation for one person"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/apple-shortcuts/",
+   "research": [
+    "https://lowob.com/cortex/tools/apple-shortcuts/",
+    "lowob-top-picks-2027-personal-automation"
+   ]
+  },
+  {
+   "name": "Apple Watch",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/apple-watch/",
+   "research": [
+    "https://lowob.com/cortex/tools/apple-watch/",
+    "lowob-top-picks-2027-health"
+   ]
   },
   {
    "name": "Aptos Foundation",
@@ -233,6 +419,51 @@
    ]
   },
   {
+   "name": "Atlan",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/atlan/",
+   "research": [
+    "https://lowob.com/synapse/tools/atlan/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
+   "name": "Attio",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/attio/",
+   "research": [
+    "https://lowob.com/synapse/tools/attio/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Avoma",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/avoma/",
+   "research": [
+    "https://lowob.com/synapse/tools/avoma/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
    "name": "AWS re:Invent",
    "types": [
     "Event"
@@ -246,6 +477,21 @@
    "url": "https://aws.amazon.com/events/reinvent/",
    "research": [
     "top-10-applied-ai-events-nov-2026-jun-2027"
+   ]
+  },
+  {
+   "name": "beehiiv",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/beehiiv/",
+   "research": [
+    "https://lowob.com/synapse/tools/beehiiv/",
+    "lowob-top-picks-2027-marketing"
    ]
   },
   {
@@ -263,6 +509,21 @@
    "research": []
   },
   {
+   "name": "Bing Webmaster Tools",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/bing-webmaster-tools/",
+   "research": [
+    "https://lowob.com/synapse/tools/bing-webmaster-tools/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
    "name": "Bitcoin 2027",
    "types": [
     "Event"
@@ -273,9 +534,24 @@
    "markets": [
     "web3"
    ],
-   "url": "https://bitcoinmagazine.com/news/bitcoin-2027-conference-nashville",
+   "url": "https://conference.b.tc/",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Bitwarden",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/bitwarden/",
+   "research": [
+    "https://lowob.com/cortex/tools/bitwarden/",
+    "lowob-top-picks-2027-security-and-privacy"
    ]
   },
   {
@@ -293,6 +569,18 @@
    "research": [
     "the-financial-data-providers-your-agents-can-call-today"
    ]
+  },
+  {
+   "name": "Blue Ridge Labs Catalyst",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://robinhood.org/our-work/blue-ridge-labs/catalyst/",
+   "research": []
   },
   {
    "name": "Bluechip26",
@@ -327,7 +615,8 @@
   {
    "name": "Braintrust",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "LLM observability and evaluation"
@@ -337,7 +626,113 @@
    ],
    "url": null,
    "research": [
-    "top-5-llm-observability-and-evaluation-platforms"
+    "top-5-llm-observability-and-evaluation-platforms",
+    "https://lowob.com/synapse/tools/braintrust/"
+   ]
+  },
+  {
+   "name": "Cal.com",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/cal-com/",
+   "research": [
+    "https://lowob.com/cortex/tools/cal-com/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
+  },
+  {
+   "name": "Calendly",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/calendly/",
+   "research": [
+    "https://lowob.com/cortex/tools/calendly/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
+  },
+  {
+   "name": "California DROP",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/california-drop/",
+   "research": [
+    "https://lowob.com/cortex/tools/california-drop/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
+   "name": "Canva",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/canva/",
+   "research": [
+    "https://lowob.com/synapse/tools/canva/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
+   "name": "ChatGPT",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Personal AI assistants"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/chatgpt/",
+   "research": [
+    "https://lowob.com/cortex/tools/chatgpt/",
+    "lowob-top-picks-2027-personal-assistants"
+   ]
+  },
+  {
+   "name": "ChatGPT Go",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Personal AI assistants"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/chatgpt-go/",
+   "research": [
+    "https://lowob.com/cortex/tools/chatgpt-go/",
+    "lowob-top-picks-2027-personal-assistants"
+   ]
+  },
+  {
+   "name": "ChatGPT Health",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/chatgpt-health/",
+   "research": [
+    "https://lowob.com/cortex/tools/chatgpt-health/",
+    "lowob-top-picks-2027-health"
    ]
   },
   {
@@ -357,9 +752,29 @@
    ]
   },
   {
+   "name": "Claude",
+   "types": [
+    "Tool for your company",
+    "Tool for your life"
+   ],
+   "categories": [
+    "Content creation",
+    "Personal AI assistants"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/claude/",
+   "research": [
+    "https://lowob.com/synapse/tools/claude/",
+    "lowob-top-picks-2027-content",
+    "https://lowob.com/cortex/tools/claude/",
+    "lowob-top-picks-2027-personal-assistants"
+   ]
+  },
+  {
    "name": "Claude Agent SDK",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "Agent frameworks"
@@ -369,7 +784,68 @@
    ],
    "url": null,
    "research": [
-    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud",
+    "https://lowob.com/synapse/tools/claude-agent-sdk/"
+   ]
+  },
+  {
+   "name": "Claude Code",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/claude-code/",
+   "research": [
+    "https://lowob.com/synapse/tools/claude-code/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
+   "name": "Claude Enterprise",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/claude-enterprise/",
+   "research": [
+    "https://lowob.com/synapse/tools/claude-enterprise/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
+   "name": "Clay",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/clay/",
+   "research": [
+    "https://lowob.com/synapse/tools/clay/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Cloudflare",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/cloudflare/",
+   "research": [
+    "https://lowob.com/synapse/tools/cloudflare/",
+    "lowob-top-picks-2027-websites"
    ]
   },
   {
@@ -400,6 +876,21 @@
    "url": null,
    "research": [
     "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  },
+  {
+   "name": "Cognism",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/cognism/",
+   "research": [
+    "https://lowob.com/synapse/tools/cognism/",
+    "lowob-top-picks-2027-sales"
    ]
   },
   {
@@ -445,6 +936,36 @@
    "research": []
   },
   {
+   "name": "Common Room",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/common-room/",
+   "research": [
+    "https://lowob.com/synapse/tools/common-room/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Composio",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/composio/",
+   "research": [
+    "https://lowob.com/synapse/tools/composio/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
    "name": "Consensus Hong Kong",
    "types": [
     "Event"
@@ -455,7 +976,7 @@
    "markets": [
     "web3"
    ],
-   "url": "https://www.coingabbar.com/en/event-details/consensus-hong-kong-2027",
+   "url": "https://consensus-hongkong.coindesk.com/",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
    ]
@@ -471,7 +992,7 @@
    "markets": [
     "web3"
    ],
-   "url": "https://www.coingabbar.com/en/event-details/consensus-miami-2027",
+   "url": "https://consensus.coindesk.com/",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
    ]
@@ -491,6 +1012,51 @@
    "research": []
   },
   {
+   "name": "Copilot Money",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Money apps"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/copilot-money/",
+   "research": [
+    "https://lowob.com/cortex/tools/copilot-money/",
+    "lowob-top-picks-2027-personal-money"
+   ]
+  },
+  {
+   "name": "Copilot Studio and Agent 365",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/copilot-studio-and-agent-365/",
+   "research": [
+    "https://lowob.com/synapse/tools/copilot-studio-and-agent-365/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
+   "name": "Cozi",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Family and kids' logistics"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/cozi/",
+   "research": [
+    "https://lowob.com/cortex/tools/cozi/",
+    "lowob-top-picks-2027-family"
+   ]
+  },
+  {
    "name": "Credo AI",
    "types": [
     "Vendor"
@@ -504,6 +1070,36 @@
    "url": null,
    "research": [
     "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "Crunchbase",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/crunchbase/",
+   "research": [
+    "https://lowob.com/synapse/tools/crunchbase/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Cube",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/cube/",
+   "research": [
+    "https://lowob.com/synapse/tools/cube/",
+    "lowob-top-picks-2027-data-and-memory"
    ]
   },
   {
@@ -581,9 +1177,25 @@
    ]
   },
   {
+   "name": "dbt",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/dbt/",
+   "research": [
+    "https://lowob.com/synapse/tools/dbt/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
    "name": "Decagon",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "AI customer service agents"
@@ -593,7 +1205,8 @@
    ],
    "url": null,
    "research": [
-    "top-5-ai-customer-service-agents-by-pricing-model"
+    "top-5-ai-customer-service-agents-by-pricing-model",
+    "https://lowob.com/synapse/tools/decagon/"
    ]
   },
   {
@@ -613,6 +1226,51 @@
    ]
   },
   {
+   "name": "DefiLlama",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Web3 go-to-market"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/defillama/",
+   "research": [
+    "https://lowob.com/synapse/tools/defillama/",
+    "lowob-top-picks-2027-web3"
+   ]
+  },
+  {
+   "name": "DeleteMe",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/deleteme/",
+   "research": [
+    "https://lowob.com/cortex/tools/deleteme/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
+   "name": "Descript",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/descript/",
+   "research": [
+    "https://lowob.com/synapse/tools/descript/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
    "name": "Devcon 8",
    "types": [
     "Event"
@@ -623,9 +1281,93 @@
    "markets": [
     "web3"
    ],
-   "url": "https://cryptobriefing.com/devcon-8-mumbai-november-2026/",
+   "url": "https://devcon.org/",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
+   ]
+  },
+  {
+   "name": "Dify",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/dify/",
+   "research": [
+    "https://lowob.com/synapse/tools/dify/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
+   "name": "Discord",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/discord/",
+   "research": [
+    "https://lowob.com/synapse/tools/discord/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "Docling",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/docling/",
+   "research": [
+    "https://lowob.com/synapse/tools/docling/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
+   "name": "DoD SBIR/STTR FY2027 Release 2",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.defensesbirsttr.mil/SBIR-STTR/",
+   "research": []
+  },
+  {
+   "name": "DOE SBIR/STTR Phase I topics",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.energy.gov/technologycommercialization/doe-small-business-innovation-research-sbir-and-small-business",
+   "research": []
+  },
+  {
+   "name": "Dune",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Web3 go-to-market"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/dune/",
+   "research": [
+    "https://lowob.com/synapse/tools/dune/",
+    "lowob-top-picks-2027-web3"
    ]
   },
   {
@@ -657,6 +1399,75 @@
    ],
    "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
    "research": []
+  },
+  {
+   "name": "EDA Build to Scale 2027",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://simpler.grants.gov/opportunity/a4cfaa8f-89c1-4f3d-a218-7679759702d8",
+   "research": []
+  },
+  {
+   "name": "ElevenLabs",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/elevenlabs/",
+   "research": [
+    "https://lowob.com/synapse/tools/elevenlabs/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
+   "name": "ElevenLabs Agents",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/elevenlabs-agents/",
+   "research": [
+    "https://lowob.com/synapse/tools/elevenlabs-agents/",
+    "lowob-top-picks-2027-customer-support"
+   ]
+  },
+  {
+   "name": "Empire State Development accelerators and competitions",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://esd.ny.gov/accelerators-competitions",
+   "research": []
+  },
+  {
+   "name": "Empower",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Money apps"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/empower/",
+   "research": [
+    "https://lowob.com/cortex/tools/empower/",
+    "lowob-top-picks-2027-personal-money"
+   ]
   },
   {
    "name": "Entrepreneur First",
@@ -697,7 +1508,7 @@
    "markets": [
     "web3"
    ],
-   "url": "https://en.palaisdesfestivals.com/offers/ethereum-community-conference-cannes-en-5198662/",
+   "url": "https://ethcc.io/",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
    ]
@@ -778,6 +1589,21 @@
    "research": []
   },
   {
+   "name": "Exa",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/exa/",
+   "research": [
+    "https://lowob.com/synapse/tools/exa/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
    "name": "FactSet",
    "types": [
     "Vendor"
@@ -794,9 +1620,40 @@
    ]
   },
   {
+   "name": "Fambot",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Family and kids' logistics"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/fambot/",
+   "research": [
+    "https://lowob.com/cortex/tools/fambot/",
+    "lowob-top-picks-2027-family"
+   ]
+  },
+  {
+   "name": "Fantastical",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/fantastical/",
+   "research": [
+    "https://lowob.com/cortex/tools/fantastical/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
+  },
+  {
    "name": "Fathom",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "AI notetakers"
@@ -806,7 +1663,35 @@
    ],
    "url": null,
    "research": [
-    "top-5-ai-notetakers-for-decision-capture"
+    "top-5-ai-notetakers-for-decision-capture",
+    "https://lowob.com/synapse/tools/fathom/"
+   ]
+  },
+  {
+   "name": "Fetch.ai Startup Accelerator",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://innovationlab.fetch.ai/startup-accelerator",
+   "research": []
+  },
+  {
+   "name": "Fi Series 3+",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Pet tech and records"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/fi-series-3/",
+   "research": [
+    "https://lowob.com/cortex/tools/fi-series-3/",
+    "lowob-top-picks-2027-pets"
    ]
   },
   {
@@ -869,6 +1754,45 @@
    "research": []
   },
   {
+   "name": "Fintech AI Innovation Grants (Gen AI Fund)",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://genaifund.ai/fintech-ai-innovation-grants/",
+   "research": []
+  },
+  {
+   "name": "FinTech Innovation Lab (New York)",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.fintechinnovationlab.com/",
+   "research": []
+  },
+  {
+   "name": "Firecrawl",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/firecrawl/",
+   "research": [
+    "https://lowob.com/synapse/tools/firecrawl/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
    "name": "Fireflies.ai",
    "types": [
     "Vendor"
@@ -913,6 +1837,33 @@
    "research": []
   },
   {
+   "name": "FoundersBoost pre-accelerator",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.foundersboost.com/",
+   "research": []
+  },
+  {
+   "name": "Framer",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/framer/",
+   "research": [
+    "https://lowob.com/synapse/tools/framer/",
+    "lowob-top-picks-2027-websites"
+   ]
+  },
+  {
    "name": "Franklin Templeton",
    "types": [
     "Company"
@@ -929,7 +1880,8 @@
   {
    "name": "Galxe",
    "types": [
-    "Company"
+    "Company",
+    "Tool for your company"
    ],
    "categories": [
     "Web3 quests (closing)"
@@ -938,7 +1890,24 @@
     "web3"
    ],
    "url": "https://www.galxe.com",
-   "research": []
+   "research": [
+    "https://lowob.com/synapse/tools/galxe/"
+   ]
+  },
+  {
+   "name": "Garmin",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/garmin/",
+   "research": [
+    "https://lowob.com/cortex/tools/garmin/",
+    "lowob-top-picks-2027-health"
+   ]
   },
   {
    "name": "Gartner Data & Analytics Summit",
@@ -957,9 +1926,59 @@
    ]
   },
   {
+   "name": "Gemini",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Personal AI assistants"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/gemini/",
+   "research": [
+    "https://lowob.com/cortex/tools/gemini/",
+    "lowob-top-picks-2027-personal-assistants"
+   ]
+  },
+  {
+   "name": "Gemini Enterprise",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/gemini-enterprise/",
+   "research": [
+    "https://lowob.com/synapse/tools/gemini-enterprise/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
+   "name": "Gemini Notebook",
+   "types": [
+    "Tool for your company",
+    "Tool for your life"
+   ],
+   "categories": [
+    "Content creation",
+    "Notes, documents and your store of record"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/notebooklm/",
+   "research": [
+    "https://lowob.com/synapse/tools/notebooklm/",
+    "lowob-top-picks-2027-content",
+    "https://lowob.com/cortex/tools/notebooklm/",
+    "lowob-top-picks-2027-personal-notes"
+   ]
+  },
+  {
    "name": "Glean",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "Enterprise context platforms"
@@ -969,7 +1988,38 @@
    ],
    "url": null,
    "research": [
-    "the-5-enterprise-context-platforms-ranked-for-regulated-firms"
+    "the-5-enterprise-context-platforms-ranked-for-regulated-firms",
+    "https://lowob.com/synapse/tools/glean/"
+   ]
+  },
+  {
+   "name": "Gmail with AI Inbox",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/gmail-with-ai-inbox/",
+   "research": [
+    "https://lowob.com/cortex/tools/gmail-with-ai-inbox/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
+  },
+  {
+   "name": "Gong",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/gong/",
+   "research": [
+    "https://lowob.com/synapse/tools/gong/",
+    "lowob-top-picks-2027-sales"
    ]
   },
   {
@@ -986,6 +2036,21 @@
    "url": null,
    "research": [
     "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "Google AI Plus",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Personal AI assistants"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/google-ai-plus/",
+   "research": [
+    "https://lowob.com/cortex/tools/google-ai-plus/",
+    "lowob-top-picks-2027-personal-assistants"
    ]
   },
   {
@@ -1019,6 +2084,21 @@
    ]
   },
   {
+   "name": "Google Family calendar",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Family and kids' logistics"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/google-family-calendar/",
+   "research": [
+    "https://lowob.com/cortex/tools/google-family-calendar/",
+    "lowob-top-picks-2027-family"
+   ]
+  },
+  {
    "name": "Google Gemini Enterprise",
    "types": [
     "Vendor"
@@ -1035,6 +2115,21 @@
    ]
   },
   {
+   "name": "Google Home",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Home, smart home and car"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/google-home/",
+   "research": [
+    "https://lowob.com/cortex/tools/google-home/",
+    "lowob-top-picks-2027-home-and-car"
+   ]
+  },
+  {
    "name": "Google Meet with Gemini notes",
    "types": [
     "Vendor"
@@ -1048,6 +2143,21 @@
    "url": null,
    "research": [
     "top-5-ai-notetakers-for-decision-capture"
+   ]
+  },
+  {
+   "name": "Google Search Console",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/google-search-console/",
+   "research": [
+    "https://lowob.com/synapse/tools/google-search-console/",
+    "lowob-top-picks-2027-marketing"
    ]
   },
   {
@@ -1081,7 +2191,8 @@
   {
    "name": "Granola",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "AI notetakers"
@@ -1091,7 +2202,23 @@
    ],
    "url": null,
    "research": [
-    "top-5-ai-notetakers-for-decision-capture"
+    "top-5-ai-notetakers-for-decision-capture",
+    "https://lowob.com/synapse/tools/granola/"
+   ]
+  },
+  {
+   "name": "Grok Build (formerly Cursor)",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/cursor/",
+   "research": [
+    "https://lowob.com/synapse/tools/cursor/",
+    "lowob-top-picks-2027-ai-agents"
    ]
   },
   {
@@ -1107,6 +2234,140 @@
    ],
    "url": null,
    "research": []
+  },
+  {
+   "name": "Health Connect",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/health-connect/",
+   "research": [
+    "https://lowob.com/cortex/tools/health-connect/",
+    "lowob-top-picks-2027-health"
+   ]
+  },
+  {
+   "name": "Help Scout",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/help-scout/",
+   "research": [
+    "https://lowob.com/synapse/tools/help-scout/",
+    "lowob-top-picks-2027-customer-support"
+   ]
+  },
+  {
+   "name": "HeyGen",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/heygen/",
+   "research": [
+    "https://lowob.com/synapse/tools/heygen/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
+   "name": "Home Assistant",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Home, smart home and car"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/home-assistant/",
+   "research": [
+    "https://lowob.com/cortex/tools/home-assistant/",
+    "lowob-top-picks-2027-home-and-car"
+   ]
+  },
+  {
+   "name": "Home Assistant MCP server",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Connectors and automation for one person"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/home-assistant-mcp-server/",
+   "research": [
+    "https://lowob.com/cortex/tools/home-assistant-mcp-server/",
+    "lowob-top-picks-2027-personal-automation"
+   ]
+  },
+  {
+   "name": "HomeZada",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Home, smart home and car"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/homezada/",
+   "research": [
+    "https://lowob.com/cortex/tools/homezada/",
+    "lowob-top-picks-2027-home-and-car"
+   ]
+  },
+  {
+   "name": "HubSpot",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/hubspot/",
+   "research": [
+    "https://lowob.com/synapse/tools/hubspot/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "HubSpot Marketing Hub",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/hubspot-marketing-hub/",
+   "research": [
+    "https://lowob.com/synapse/tools/hubspot-marketing-hub/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "HubSpot Prospecting Agent",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/research/top-5-ai-sdr-tools/",
+   "research": [
+    "top-5-ai-sdr-tools"
+   ]
   },
   {
    "name": "Human Rights Foundation",
@@ -1171,6 +2432,21 @@
    "research": []
   },
   {
+   "name": "Incogni",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/incogni/",
+   "research": [
+    "https://lowob.com/cortex/tools/incogni/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
    "name": "INSEAD",
    "types": [
     "Accelerator"
@@ -1183,6 +2459,48 @@
    ],
    "url": null,
    "research": []
+  },
+  {
+   "name": "Instantly",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/instantly/",
+   "research": [
+    "https://lowob.com/synapse/tools/instantly/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Kentucky SBIR/STTR Matching Funds",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://soar-ky.org/unlock-funding-and-resources-for-your-startup-the-sbir-sttr-program-and-kentuckys-matching-funds/",
+   "research": []
+  },
+  {
+   "name": "Klaviyo",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/klaviyo/",
+   "research": [
+    "https://lowob.com/synapse/tools/klaviyo/",
+    "lowob-top-picks-2027-marketing"
+   ]
   },
   {
    "name": "Korea Blockchain Week",
@@ -1199,9 +2517,40 @@
    "research": []
   },
   {
+   "name": "Lago",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Run and govern"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/lago/",
+   "research": [
+    "https://lowob.com/synapse/tools/lago/",
+    "lowob-top-picks-2027-ai-governance"
+   ]
+  },
+  {
+   "name": "Lakera",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Run and govern"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/lakera/",
+   "research": [
+    "https://lowob.com/synapse/tools/lakera/",
+    "lowob-top-picks-2027-ai-governance"
+   ]
+  },
+  {
    "name": "Langfuse",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "LLM observability and evaluation"
@@ -1211,13 +2560,15 @@
    ],
    "url": null,
    "research": [
-    "top-5-llm-observability-and-evaluation-platforms"
+    "top-5-llm-observability-and-evaluation-platforms",
+    "https://lowob.com/synapse/tools/langfuse/"
    ]
   },
   {
    "name": "LangGraph",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "Agent frameworks"
@@ -1227,7 +2578,8 @@
    ],
    "url": null,
    "research": [
-    "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+    "top-5-agent-frameworks-for-production-by-state-model-and-cloud",
+    "https://lowob.com/synapse/tools/langgraph/"
    ]
   },
   {
@@ -1247,6 +2599,60 @@
    ]
   },
   {
+   "name": "LAUNCH Accelerator",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://launchaccelerator.co/",
+   "research": []
+  },
+  {
+   "name": "LaunchKC Grants Competition",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.launchkc.org/",
+   "research": []
+  },
+  {
+   "name": "Layer3",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Web3 go-to-market"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/layer3/",
+   "research": [
+    "https://lowob.com/synapse/tools/layer3/",
+    "lowob-top-picks-2027-web3"
+   ]
+  },
+  {
+   "name": "lemlist",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/lemlist/",
+   "research": [
+    "https://lowob.com/synapse/tools/lemlist/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
    "name": "Letta",
    "types": [
     "Vendor"
@@ -1260,6 +2666,51 @@
    "url": null,
    "research": [
     "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+   ]
+  },
+  {
+   "name": "LinkedIn Ads",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/linkedin-ads/",
+   "research": [
+    "https://lowob.com/synapse/tools/linkedin-ads/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "LiteLLM",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Run and govern"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/litellm/",
+   "research": [
+    "https://lowob.com/synapse/tools/litellm/",
+    "lowob-top-picks-2027-ai-governance"
+   ]
+  },
+  {
+   "name": "Lovable",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/lovable/",
+   "research": [
+    "https://lowob.com/synapse/tools/lovable/",
+    "lowob-top-picks-2027-websites"
    ]
   },
   {
@@ -1279,9 +2730,37 @@
    ]
   },
   {
+   "name": "Luma",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/luma/",
+   "research": [
+    "https://lowob.com/synapse/tools/luma/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "Maryland Community Investment Venture Fund (MCIV)",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://labor.maryland.gov/finance/mciv/",
+   "research": []
+  },
+  {
    "name": "Mem0",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "Agent memory layers"
@@ -1291,7 +2770,23 @@
    ],
    "url": null,
    "research": [
-    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them",
+    "https://lowob.com/synapse/tools/mem0/"
+   ]
+  },
+  {
+   "name": "Metricool",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/metricool/",
+   "research": [
+    "https://lowob.com/synapse/tools/metricool/",
+    "lowob-top-picks-2027-marketing"
    ]
   },
   {
@@ -1322,6 +2817,21 @@
    "url": null,
    "research": [
     "top-5-agent-frameworks-for-production-by-state-model-and-cloud"
+   ]
+  },
+  {
+   "name": "Microsoft Clarity",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/microsoft-clarity/",
+   "research": [
+    "https://lowob.com/synapse/tools/microsoft-clarity/",
+    "lowob-top-picks-2027-marketing"
    ]
   },
   {
@@ -1357,6 +2867,21 @@
    ]
   },
   {
+   "name": "Model Context Protocol",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/model-context-protocol/",
+   "research": [
+    "https://lowob.com/synapse/tools/model-context-protocol/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
    "name": "ModelOp",
    "types": [
     "Vendor"
@@ -1370,6 +2895,21 @@
    "url": null,
    "research": [
     "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "Monarch Money",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Money apps"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/monarch-money/",
+   "research": [
+    "https://lowob.com/cortex/tools/monarch-money/",
+    "lowob-top-picks-2027-personal-money"
    ]
   },
   {
@@ -1435,6 +2975,55 @@
    ]
   },
   {
+   "name": "Motion",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/motion/",
+   "research": [
+    "https://lowob.com/synapse/tools/motion/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "n8n",
+   "types": [
+    "Tool for your company",
+    "Tool for your life"
+   ],
+   "categories": [
+    "Agents and AI providers",
+    "Connectors and automation for one person"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/n8n/",
+   "research": [
+    "https://lowob.com/synapse/tools/n8n/",
+    "lowob-top-picks-2027-ai-agents",
+    "https://lowob.com/cortex/tools/n8n/",
+    "lowob-top-picks-2027-personal-automation"
+   ]
+  },
+  {
+   "name": "Nano Banana",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/nano-banana/",
+   "research": [
+    "https://lowob.com/synapse/tools/nano-banana/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
    "name": "NeurIPS",
    "types": [
     "Event organiser"
@@ -1446,6 +3035,30 @@
     "ai"
    ],
    "url": null,
+   "research": []
+  },
+  {
+   "name": "NIA Start-Up Challenge and Accelerator 2027",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://grantedai.com/grants/2027-nia-start-up-challenge-and-accelerator-national-institutes-of-health-43983dbf",
+   "research": []
+  },
+  {
+   "name": "NIDILRR SBIR Phase I",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://simpler.grants.gov/opportunity/474541a4-7569-4d5f-9ca2-b7ecd7aaf9d6",
    "research": []
   },
   {
@@ -1463,9 +3076,22 @@
    "research": []
   },
   {
+   "name": "NIST SBIR (AI-related topics)",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology",
+   "research": []
+  },
+  {
    "name": "Notion",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your life"
    ],
    "categories": [
     "Decision log tools"
@@ -1475,8 +3101,21 @@
    ],
    "url": null,
    "research": [
-    "top-5-tools-for-a-founders-decision-ledger"
+    "top-5-tools-for-a-founders-decision-ledger",
+    "https://lowob.com/cortex/tools/notion/"
    ]
+  },
+  {
+   "name": "NSF SBIR/STTR: Financial Technologies topic (NSF 26-510)",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation",
+   "research": []
   },
   {
    "name": "NVIDIA",
@@ -1513,7 +3152,8 @@
   {
    "name": "Obsidian",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your life"
    ],
    "categories": [
     "Decision log tools"
@@ -1523,7 +3163,38 @@
    ],
    "url": null,
    "research": [
-    "top-5-tools-for-a-founders-decision-ledger"
+    "top-5-tools-for-a-founders-decision-ledger",
+    "https://lowob.com/cortex/tools/obsidian/"
+   ]
+  },
+  {
+   "name": "Ohai",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Family and kids' logistics"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/ohai/",
+   "research": [
+    "https://lowob.com/cortex/tools/ohai/",
+    "lowob-top-picks-2027-family"
+   ]
+  },
+  {
+   "name": "OpenAI",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/openai/",
+   "research": [
+    "https://lowob.com/synapse/tools/openai/",
+    "lowob-top-picks-2027-ai-agents"
    ]
   },
   {
@@ -1543,6 +3214,66 @@
    ]
   },
   {
+   "name": "OpenRouter",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Run and govern"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/openrouter/",
+   "research": [
+    "https://lowob.com/synapse/tools/openrouter/",
+    "lowob-top-picks-2027-ai-governance"
+   ]
+  },
+  {
+   "name": "Optery",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/optery/",
+   "research": [
+    "https://lowob.com/cortex/tools/optery/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
+   "name": "Opus Clip",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/opus-clip/",
+   "research": [
+    "https://lowob.com/synapse/tools/opus-clip/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
+   "name": "Oura",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/oura/",
+   "research": [
+    "https://lowob.com/cortex/tools/oura/",
+    "lowob-top-picks-2027-health"
+   ]
+  },
+  {
    "name": "Outlier Ventures",
    "types": [
     "Accelerator"
@@ -1555,6 +3286,21 @@
    ],
    "url": "https://outlierventures.io/base-camp/call-for-builders/",
    "research": []
+  },
+  {
+   "name": "PandaDoc",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/pandadoc/",
+   "research": [
+    "https://lowob.com/synapse/tools/pandadoc/",
+    "lowob-top-picks-2027-sales"
+   ]
   },
   {
    "name": "Pear VC",
@@ -1571,6 +3317,81 @@
    "research": []
   },
   {
+   "name": "Peec AI",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/peec-ai/",
+   "research": [
+    "https://lowob.com/synapse/tools/peec-ai/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "People Data Labs",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/people-data-labs/",
+   "research": [
+    "https://lowob.com/synapse/tools/people-data-labs/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "PetPace",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Pet tech and records"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/petpace/",
+   "research": [
+    "https://lowob.com/cortex/tools/petpace/",
+    "lowob-top-picks-2027-pets"
+   ]
+  },
+  {
+   "name": "pgvector",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/pgvector/",
+   "research": [
+    "https://lowob.com/synapse/tools/pgvector/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
+   "name": "PostHog",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/posthog/",
+   "research": [
+    "https://lowob.com/synapse/tools/posthog/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
    "name": "Prezenti (Celo)",
    "types": [
     "Funder"
@@ -1585,6 +3406,66 @@
    "research": []
   },
   {
+   "name": "Profound",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/profound/",
+   "research": [
+    "https://lowob.com/synapse/tools/profound/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
+   "name": "Proton Pass",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Passwords, security and privacy"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/proton-pass/",
+   "research": [
+    "https://lowob.com/cortex/tools/proton-pass/",
+    "lowob-top-picks-2027-security-and-privacy"
+   ]
+  },
+  {
+   "name": "Qdrant",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/qdrant/",
+   "research": [
+    "https://lowob.com/synapse/tools/qdrant/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
+   "name": "Qwen",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/qwen/",
+   "research": [
+    "https://lowob.com/synapse/tools/qwen/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
    "name": "RAISE Summit",
    "types": [
     "Event organiser"
@@ -1597,6 +3478,81 @@
    ],
    "url": null,
    "research": []
+  },
+  {
+   "name": "Reclaim.ai",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/reclaim-ai/",
+   "research": [
+    "https://lowob.com/cortex/tools/reclaim-ai/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
+  },
+  {
+   "name": "Regie.ai",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/regie-ai/",
+   "research": [
+    "https://lowob.com/synapse/tools/regie-ai/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
+   "name": "Relevance AI",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/relevance-ai/",
+   "research": [
+    "https://lowob.com/synapse/tools/relevance-ai/",
+    "lowob-top-picks-2027-ai-agents"
+   ]
+  },
+  {
+   "name": "Replit",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/replit/",
+   "research": [
+    "https://lowob.com/synapse/tools/replit/",
+    "lowob-top-picks-2027-websites"
+   ]
+  },
+  {
+   "name": "Rocket Money",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Money apps"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/rocket-money/",
+   "research": [
+    "https://lowob.com/cortex/tools/rocket-money/",
+    "lowob-top-picks-2027-personal-money"
+   ]
   },
   {
    "name": "RSAC 2027 Conference",
@@ -1659,6 +3615,51 @@
    ]
   },
   {
+   "name": "SaneBox",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/sanebox/",
+   "research": [
+    "https://lowob.com/cortex/tools/sanebox/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
+  },
+  {
+   "name": "Sanity",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/sanity/",
+   "research": [
+    "https://lowob.com/synapse/tools/sanity/",
+    "lowob-top-picks-2027-websites"
+   ]
+  },
+  {
+   "name": "SE Ranking",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/se-ranking/",
+   "research": [
+    "https://lowob.com/synapse/tools/se-ranking/",
+    "lowob-top-picks-2027-marketing"
+   ]
+  },
+  {
    "name": "ServiceNow AI Control Tower",
    "types": [
     "Vendor"
@@ -1672,6 +3673,21 @@
    "url": null,
    "research": [
     "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "Shortwave",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/shortwave/",
+   "research": [
+    "https://lowob.com/cortex/tools/shortwave/",
+    "lowob-top-picks-2027-personal-email-calendar"
    ]
   },
   {
@@ -1701,8 +3717,23 @@
    "markets": [
     "web3"
    ],
-   "url": "https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/",
+   "url": "https://signalweek.com/",
    "research": []
+  },
+  {
+   "name": "Skylight Calendar",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Family and kids' logistics"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/skylight-calendar/",
+   "research": [
+    "https://lowob.com/cortex/tools/skylight-calendar/",
+    "lowob-top-picks-2027-family"
+   ]
   },
   {
    "name": "Slite",
@@ -1735,6 +3766,21 @@
    "research": []
   },
   {
+   "name": "SmartThings",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Home, smart home and car"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/smartthings/",
+   "research": [
+    "https://lowob.com/cortex/tools/smartthings/",
+    "lowob-top-picks-2027-home-and-car"
+   ]
+  },
+  {
    "name": "Snowflake Summit",
    "types": [
     "Event"
@@ -1761,7 +3807,7 @@
    "markets": [
     "web3"
    ],
-   "url": "https://solanacompass.com/news/solana-breakpoint-2026-comes-to-london-for-the-first-time-november-15-17-at-olympia",
+   "url": "https://solana.com/breakpoint",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
    ]
@@ -1780,6 +3826,18 @@
     "web3"
    ],
    "url": "https://solana.org/grants-funding",
+   "research": []
+  },
+  {
+   "name": "Solo Founders Program",
+   "types": [
+    "Public funding listing"
+   ],
+   "categories": [
+    "Public listing, not yet checked"
+   ],
+   "markets": [],
+   "url": "https://solofounders.com/program",
    "research": []
   },
   {
@@ -1837,6 +3895,51 @@
    ],
    "url": null,
    "research": []
+  },
+  {
+   "name": "Stripe",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Run and govern"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/stripe/",
+   "research": [
+    "https://lowob.com/synapse/tools/stripe/",
+    "lowob-top-picks-2027-ai-governance"
+   ]
+  },
+  {
+   "name": "Supabase",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Data, memory and context"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/supabase/",
+   "research": [
+    "https://lowob.com/synapse/tools/supabase/",
+    "lowob-top-picks-2027-data-and-memory"
+   ]
+  },
+  {
+   "name": "Superhuman Mail",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Email, messages and calendar"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/superhuman-mail/",
+   "research": [
+    "https://lowob.com/cortex/tools/superhuman-mail/",
+    "lowob-top-picks-2027-personal-email-calendar"
+   ]
   },
   {
    "name": "Supermemory",
@@ -1929,6 +4032,21 @@
    ]
   },
   {
+   "name": "Tiller",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Money apps"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/tiller/",
+   "research": [
+    "https://lowob.com/cortex/tools/tiller/",
+    "lowob-top-picks-2027-personal-money"
+   ]
+  },
+  {
    "name": "TOKEN2049",
    "types": [
     "Event organiser"
@@ -1953,7 +4071,7 @@
    "markets": [
     "web3"
    ],
-   "url": "https://www.theblock.co/post/393543/token2049-dubai-moved-to-2027",
+   "url": "https://token2049.com/dubai",
    "research": [
     "the-10-crypto-events-worth-the-trip-nov-2026-jul-2027"
    ]
@@ -1971,6 +4089,36 @@
    ],
    "url": "https://token2049.com/singapore/faqs",
    "research": []
+  },
+  {
+   "name": "Tractive",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Pet tech and records"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/tractive/",
+   "research": [
+    "https://lowob.com/cortex/tools/tractive/",
+    "lowob-top-picks-2027-pets"
+   ]
+  },
+  {
+   "name": "Typefully",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Marketing and distribution"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/typefully/",
+   "research": [
+    "https://lowob.com/synapse/tools/typefully/",
+    "lowob-top-picks-2027-marketing"
+   ]
   },
   {
    "name": "UK Research and Innovation",
@@ -2002,6 +4150,21 @@
    "research": []
   },
   {
+   "name": "UserGems",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Sales generation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/usergems/",
+   "research": [
+    "https://lowob.com/synapse/tools/usergems/",
+    "lowob-top-picks-2027-sales"
+   ]
+  },
+  {
    "name": "ValidMind",
    "types": [
     "Vendor"
@@ -2015,6 +4178,66 @@
    "url": null,
    "research": [
     "top-5-ai-governance-and-audit-trail-tools"
+   ]
+  },
+  {
+   "name": "Vanta",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Run and govern"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/vanta/",
+   "research": [
+    "https://lowob.com/synapse/tools/vanta/",
+    "lowob-top-picks-2027-ai-governance"
+   ]
+  },
+  {
+   "name": "Vapi",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/vapi/",
+   "research": [
+    "https://lowob.com/synapse/tools/vapi/",
+    "lowob-top-picks-2027-customer-support"
+   ]
+  },
+  {
+   "name": "Veo (Google Flow)",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Content creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/veo-google-flow/",
+   "research": [
+    "https://lowob.com/synapse/tools/veo-google-flow/",
+    "lowob-top-picks-2027-content"
+   ]
+  },
+  {
+   "name": "Vercel",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/vercel/",
+   "research": [
+    "https://lowob.com/synapse/tools/vercel/",
+    "lowob-top-picks-2027-websites"
    ]
   },
   {
@@ -2056,8 +4279,38 @@
    "markets": [
     "ai"
    ],
-   "url": "https://innovatebc.ca/websummitvancouver",
+   "url": "https://vancouver.websummit.com/web-summit-vancouver-2027/",
    "research": []
+  },
+  {
+   "name": "Webflow",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Site creation"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/webflow/",
+   "research": [
+    "https://lowob.com/synapse/tools/webflow/",
+    "lowob-top-picks-2027-websites"
+   ]
+  },
+  {
+   "name": "WHOOP",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Health data and wearables"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/whoop/",
+   "research": [
+    "https://lowob.com/cortex/tools/whoop/",
+    "lowob-top-picks-2027-health"
+   ]
   },
   {
    "name": "Writer",
@@ -2090,6 +4343,21 @@
    "research": []
   },
   {
+   "name": "YNAB",
+   "types": [
+    "Tool for your life"
+   ],
+   "categories": [
+    "Money apps"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/cortex/tools/ynab/",
+   "research": [
+    "https://lowob.com/cortex/tools/ynab/",
+    "lowob-top-picks-2027-personal-money"
+   ]
+  },
+  {
    "name": "Z Fellows",
    "types": [
     "Accelerator"
@@ -2102,6 +4370,25 @@
    ],
    "url": "https://www.zfellows.com/",
    "research": []
+  },
+  {
+   "name": "Zapier",
+   "types": [
+    "Tool for your company",
+    "Tool for your life"
+   ],
+   "categories": [
+    "Agents and AI providers",
+    "Connectors and automation for one person"
+   ],
+   "markets": [],
+   "url": "https://lowob.com/synapse/tools/zapier/",
+   "research": [
+    "https://lowob.com/synapse/tools/zapier/",
+    "lowob-top-picks-2027-ai-agents",
+    "https://lowob.com/cortex/tools/zapier/",
+    "lowob-top-picks-2027-personal-automation"
+   ]
   },
   {
    "name": "Zendesk AI agents",
@@ -2122,7 +4409,8 @@
   {
    "name": "Zep",
    "types": [
-    "Vendor"
+    "Vendor",
+    "Tool for your company"
    ],
    "categories": [
     "Agent memory layers"
@@ -2132,7 +4420,8 @@
    ],
    "url": null,
    "research": [
-    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them"
+    "the-5-agent-memory-layers-worth-testing-and-how-to-test-them",
+    "https://lowob.com/synapse/tools/zep/"
    ]
   }
  ]

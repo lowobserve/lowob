@@ -1,16 +1,21 @@
 # What Is CAC Payback?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-cac-payback/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-16
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: CAC payback measures how many months of gross profit a new customer must generate before the cost of acquiring them is recovered. It is one of the clearest tests of whether growth spending is affordable. This explainer sets out the formula, the benchmarks investors use, and the choices that make the number honest or flattering.
+> Summary: CAC payback is the number of months a new customer takes to repay what it cost to win them, measured on gross profit. It shows how long growth ties up cash.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 CAC payback is the number of months it takes for the gross profit from a new customer to repay the cost of acquiring that customer. The common formula is customer acquisition cost divided by monthly revenue per customer multiplied by gross margin. A shorter payback means growth ties up less cash and survives more churn. The number is only useful if the cost side includes everything spent to win the customer.
 
+</section>
 
 ## What CAC payback means
 
@@ -21,7 +26,7 @@ Gross margin matters because a customer's revenue does not all come back to the 
 An illustrative calculation for a mid-size software firm:
 
 | Input | Value |
-| --- | --- |
+|---|---|
 | Sales and marketing spend in the quarter | £300,000 |
 | New customers won | 20 |
 | CAC | £15,000 |
@@ -45,7 +50,7 @@ For **lowob**, each decision to fund or cut a channel belongs in the commercial 
 Most disagreement about CAC payback comes from a handful of choices. Making them explicit, and holding them constant, matters more than the exact convention chosen.
 
 | Choice | Flattering version | Honest version |
-| --- | --- | --- |
+|---|---|---|
 | Costs included | Media spend only | Sales and marketing salaries, commissions, tools, agencies, events, and discounts or credits given to win the deal |
 | Revenue basis | Total revenue | Gross margin-adjusted revenue |
 | Customers counted | All new logos, including referrals | Paid CAC by channel, alongside blended CAC |
@@ -62,9 +67,9 @@ Three common mistakes are worth checking for:
 
 For a firm without subscription revenue, such as an advisory practice, the same logic works per client: the cost to win the engagement divided by monthly gross profit from it. If most clients do one project and leave, payback must happen inside that project.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Payback is time, not a ratio.** It tells you how long cash is at risk in each new customer.
+- **Payback is a length of time.** It tells you how long cash is at risk in each new customer.
 - **Margin belongs in the formula.** Revenue that goes straight to delivery costs does not repay acquisition.
 - **Compare by channel.** Blended figures can hide a channel that never pays back.
 - **Read it with retention.** A customer who leaves before payback is a net loss, whatever the average says.
@@ -93,6 +98,10 @@ Payback measures how long recovery takes. LTV to CAC compares lifetime profit wi
 - [Bessemer Venture Partners, Scaling to $100 Million](https://www.bvp.com/assets/uploads/2021/09/scaling-to-100-million-by-mary-d-onofrio.pdf), 2021. Venture firm analysis of cloud companies; benchmarks reflect a high-growth sample.
 - [Andreessen Horowitz, 16 Startup Metrics](https://a16z.com/16-startup-metrics/), August 2015, updated 2024. Investor guidance on CAC definitions.
 
+## Changelog
+
+- Jul 16, 2026: First published.
+
 ## Related research
 
 - [What Is Net Revenue Retention (NRR)?](https://lowob.com/research/what-is-net-revenue-retention/)
@@ -104,4 +113,6 @@ Payback measures how long recovery takes. LTV to CAC compares lifetime profit wi
 
 Calculate last quarter's CAC payback twice: once with media spend only, once with every sales and marketing cost included. The gap between the two numbers is the size of the conversation your leadership team needs to have.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

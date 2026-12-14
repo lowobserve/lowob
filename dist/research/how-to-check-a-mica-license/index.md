@@ -1,33 +1,21 @@
----
-title: 'How to Check if a Crypto Firm Has a MiCA License: A Step-by-Step Guide to
-  the ESMA Register'
-seoTitle: How to Check a MiCA License (ESMA Register Steps)
-slug: how-to-check-a-mica-license
-description: About 412 crypto firms hold a MiCA license as of 28 Nov 2026. How to
-  check any provider on ESMA's register in five steps, and what to do if yours isn't
-  listed.
-pillar: Distribution
-type: how-to
-primary_query: how to check mica license
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-02
-related:
-- /research/crypto-market-structure-2027/
-- /research/binance-hack-2026-explained/
-- /research/genius-act-checklist/
-- /research/the-eu-ai-act-for-commercial-teams/
-- /research/what-advisors-do-web3-companies/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # How to Check if a Crypto Firm Has a MiCA License: A Step-by-Step Guide to the ESMA Register
 
-*Updated 30 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/how-to-check-a-mica-license/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Distribution
 
-**IN SHORT:** Since 1 July 2026, any firm offering crypto services to people in the EU needs a MiCA authorization, and the only reliable check is ESMA's register. Download the CASP file from ESMA's MiCA page, search for the provider's exact legal entity name, and confirm it's the same entity named in your contract. About 412 firms were authorized as of 28 November 2026. If yours isn't one of them, move your assets.
+> Summary: About 412 crypto firms hold a MiCA license as of Nov 28, 2026. How to check any provider on ESMA's register in five steps, and what to do if yours isn't listed.
+
+*Updated December 8, 2026 · Next review: February 2027*
+
+<section id="answer">
+
+**IN SHORT:** Since July 1, 2026, any firm offering crypto services to people in the EU needs a MiCA authorization, and the only reliable check is ESMA's register. Download the CASP file from ESMA's MiCA page, search for the provider's exact legal entity name, and confirm it's the same entity named in your contract. About 412 firms were authorized as of November 28, 2026. If yours isn't one of them, move your assets.
+
+</section>
 
 This is not legal or investment advice.
 
@@ -35,13 +23,13 @@ This is not legal or investment advice.
 
 | Fact | As of | Source |
 |---|---|---|
-| The MiCA transitional period ended EU-wide on 1 July 2026; unlicensed firms serving EU clients after that breach EU law | Apr 2026 | [ESMA](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf) |
+| The MiCA transitional period ended EU-wide on July 1, 2026; unlicensed firms serving EU clients after that breach EU law | Apr 2026 | [ESMA](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf) |
 | ESMA publishes the interim MiCA register as five CSV files, updated weekly | Nov 2026 | [ESMA](https://esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica) |
 | 412 authorized crypto-asset service providers, per CASP Tracker's sync of the ESMA register | Nov 2026 | [CASP Tracker](https://www.casptracker.eu/) |
 | Germany has the most authorized providers, with 132 | Nov 2026 | [CASP Tracker](https://www.casptracker.eu/) |
-| The register listed 394 providers on 7 Nov 2026, as reported | Nov 2026 | [edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms) |
+| The register listed 394 providers on Nov 7, 2026, as reported | Nov 2026 | [edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms) |
 | The non-compliant entities list had 167 entries at the end of July 2026 | Aug 2026 | [Cointelegraph](https://cointelegraph.com/news/mica-register-casps-fourth-post-deadline-update) |
-| Binance began halting services across EU countries from 1 July 2026 after failing to secure MiCA approval | Jun 2026 | [Euronews](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval) |
+| Binance began halting services across EU countries from July 1, 2026 after failing to secure MiCA approval | Jun 2026 | [Euronews](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval) |
 
 ## What does a MiCA license actually mean?
 
@@ -91,20 +79,23 @@ Open `NCASP.csv` and search for the brand name and any website domain. National 
 
 Optional: cross-check the national regulator's own register in the firm's home country (BaFin in Germany, the AMF in France, the AFM in the Netherlands). National lists can be more current, because ESMA publishes weekly and authority reports may not appear right away ([ESMA](https://esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)).
 
-If you already know this: third-party trackers that parse the ESMA files, such as CASP Tracker, are faster for browsing, but cite the ESMA file itself for anything you put in a compliance record. Trackers count differently. On 6 November one tracker counting only authorizations already in force showed 387, while the register was reported at 394 ([edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms)).
+If you already know this: third-party trackers that parse the ESMA files, such as CASP Tracker, are faster for browsing, but cite the ESMA file itself for anything you put in a compliance record. Trackers count differently. On November 6 one tracker counting only authorizations already in force showed 387, while the register was reported at 394 ([edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms)).
 
 ## How many firms have a MiCA license?
 
-About 412 CASPs as of 28 November 2026, per CASP Tracker's sync of the ESMA register ([CASP Tracker](https://www.casptracker.eu/)). The count has climbed fast: 321 at the end of July ([Cointelegraph](https://cointelegraph.com/news/mica-register-casps-fourth-post-deadline-update)), 394 reported on 7 November ([edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms)).
+About 412 CASPs as of November 28, 2026, per CASP Tracker's sync of the ESMA register ([CASP Tracker](https://www.casptracker.eu/)). The count has climbed fast: 321 at the end of July ([Cointelegraph](https://cointelegraph.com/news/mica-register-casps-fourth-post-deadline-update)), 394 reported on November 7 ([edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms)).
 
-![Authorized MiCA crypto-asset service providers by country, 28 November 2026: Germany 132, France 36, Netherlands 30, Cyprus 26, Malta 24, Spain 18, Austria 13, Luxembourg 13, Czechia 12, Ireland 12. 412 in total.](/assets/research/charts/how-to-check-a-mica-license-1.svg)
-*Chart: **lowob** RESEARCH. Source: [CASP Tracker](https://www.casptracker.eu/), ESMA register data synced 28 Nov 2026. Latvia and Liechtenstein also have 12 each.*
+*Chart: **lowob** RESEARCH. Source: [CASP Tracker](https://www.casptracker.eu/), ESMA register data synced Nov 28, 2026. Latvia and Liechtenstein also have 12 each.*
+
+![Authorized MiCA crypto-asset service providers by country, November 28, 2026: Germany 132, France 36, Netherlands 30, Cyprus 26, Malta 24, Spain 18, Austria 13, Luxembourg 13, Czechia 12, Ireland 12. 412 in total.](https://lowob.com/assets/research/charts/how-to-check-a-mica-license-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 Germany's lead comes largely from banks. Many recent German entries are cooperative banks adding crypto services, such as Raiffeisenbank Eifel and Volksbank Niederrhein in October 2026 ([edgeX News](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms)). So a big number doesn't mean 412 exchanges. Many entries are banks and brokers offering crypto to existing customers.
 
 ## Which big exchanges are licensed?
 
-From CASP Tracker's listing on 28 November 2026 ([CASP Tracker](https://www.casptracker.eu/)):
+From CASP Tracker's listing on November 28, 2026 ([CASP Tracker](https://www.casptracker.eu/)):
 
 | Brand | Licensed entity seen | Home country |
 |---|---|---|
@@ -115,16 +106,16 @@ From CASP Tracker's listing on 28 November 2026 ([CASP Tracker](https://www.casp
 | Crypto.com | Foris DAX MT Limited | Malta |
 | Blockchain.com | Listed | Malta |
 | Bitvavo | Bitvavo B.V. | Netherlands |
-| Kraken, OKX | Marked licensed by CASP Tracker; we didn't verify the entity rows | n/a |
+| Kraken, OKX | Marked licensed by CASP Tracker; entity rows not verified | n/a |
 | Binance, MEXC | Marked not licensed | n/a |
 
 Verify any of these yourself in `CASPS.csv` before relying on it.
 
 ## What happened to Binance in the EU?
 
-Binance began halting services across EU countries from 1 July 2026 after failing to secure MiCA approval, as Euronews reported on 25 June 2026 ([Euronews](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval)).
+Binance began halting services across EU countries from July 1, 2026 after failing to secure MiCA approval, as Euronews reported on June 25, 2026 ([Euronews](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval)).
 
-It had applied for a license in Greece, then withdrew the application, citing the timeline of the Greek process. French clients were told the French entity would stop taking new clients and end crypto services on 1 July. Similar notices went out in other EU markets, and Binance said it would seek a license through another member state ([Euronews](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval)). It was later hit by the largest crypto theft on record; see [the Binance hack explained](/research/binance-hack-2026-explained/).
+It had applied for a license in Greece, then withdrew the application, citing the timeline of the Greek process. French clients were told the French entity would stop taking new clients and end crypto services on July 1. Similar notices went out in other EU markets, and Binance said it would seek a license through another member state ([Euronews](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval)). It was later hit by the largest crypto theft on record; see [the Binance hack explained](https://lowob.com/research/binance-hack-2026-explained/).
 
 ## Red flags to watch for
 
@@ -137,11 +128,11 @@ It had applied for a license in Greece, then withdrew the application, citing th
 
 ESMA's guidance is direct: move your crypto to an authorized provider or a self-hosted wallet, or consider closing your positions. Staying may mean less legal protection and a greater risk of losing access to your assets ([ESMA](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf)).
 
-Unlicensed firms were supposed to have an orderly wind-down plan in place by 1 July 2026, give clients notice, and help them move assets without undue harm ([ESMA](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf)). If yours didn't, report it to your national regulator.
+Unlicensed firms were supposed to have an orderly wind-down plan in place by July 1, 2026, give clients notice, and help them move assets without undue harm ([ESMA](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf)). If yours didn't, report it to your national regulator.
 
 For businesses, there's a second check. If you route payments or trades through a CASP that failed to get authorized, you may have exposure yourself, so map which CASPs sit behind your transaction flows ([Elliptic](https://www.elliptic.co/insights/what-the-end-of-micas-transitional-period-means-for-crypto-businesses/)).
 
-## What we'd do
+## What **lowob** would do
 
 1. **List every crypto provider you use** with the legal entity named in each contract.
 2. **Check each one in `CASPS.csv`** and `NCASP.csv` today; save the file with the date as evidence.
@@ -150,42 +141,39 @@ For businesses, there's a second check. If you route payments or trades through 
 
 ## Common questions
 
-**How do I check if a crypto exchange is MiCA licensed?**
-Download `CASPS.csv` from ESMA's MiCA page, search for the exchange's exact legal entity name from your contract, and confirm the country and services listed. Also check `NCASP.csv`, the non-compliant entities list.
+**How do I check if a crypto exchange is MiCA licensed?** Download `CASPS.csv` from ESMA's MiCA page, search for the exchange's exact legal entity name from your contract, and confirm the country and services listed. Also check `NCASP.csv`, the non-compliant entities list.
 
-**How many crypto firms have a MiCA license?**
-About 412 as of 28 November 2026, per CASP Tracker's sync of the ESMA register. Germany has the most with 132, then France with 36 and the Netherlands with 30.
+**How many crypto firms have a MiCA license?** About 412 as of November 28, 2026, per CASP Tracker's sync of the ESMA register. Germany has the most with 132, then France with 36 and the Netherlands with 30.
 
-**Is Binance MiCA licensed?**
-No. Binance began halting services across EU countries from 1 July 2026 after failing to secure MiCA approval, per Euronews. It had withdrawn its Greek application. CASP Tracker marks it as not licensed.
+**Is Binance MiCA licensed?** No. Binance began halting services across EU countries from July 1, 2026 after failing to secure MiCA approval, per Euronews. It had withdrawn its Greek application. CASP Tracker marks it as not licensed.
 
-**Is Coinbase MiCA licensed?**
-CASP Tracker lists Coinbase Luxembourg S.A. as an authorized CASP. Check that your account is with that entity.
+**Is Coinbase MiCA licensed?** CASP Tracker lists Coinbase Luxembourg S.A. as an authorized CASP. Check that your account is with that entity.
 
-**What happened when the MiCA transition ended?**
-From 1 July 2026, any firm serving EU clients without MiCA authorization breaches EU law and must stop. Firms were expected to wind down in an orderly way and help clients move assets.
+**What happened when the MiCA transition ended?** From July 1, 2026, any firm serving EU clients without MiCA authorization breaches EU law and must stop. Firms were expected to wind down in an orderly way and help clients move assets.
 
-**Does a pending MiCA application count?**
-No. Only a granted authorization lets a firm keep serving EU clients. A pending application gives no cover.
+**Does a pending MiCA application count?** No. Only a granted authorization lets a firm keep serving EU clients. A pending application gives no cover.
 
-**How often is the ESMA register updated?**
-ESMA publishes a new version weekly. National regulators' reports may take time to appear, so check the home-country register for very recent decisions.
+**How often is the ESMA register updated?** ESMA publishes a new version weekly. National regulators' reports may take time to appear, so check the home-country register for very recent decisions.
 
 ## Next move
 
 Open `CASPS.csv` from ESMA's MiCA page this week and check every crypto provider you or your company uses against it, by legal entity name.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. Five-step register check, file guide, license counts by country, big-exchange status, Binance EU exit, red flags.
-- **Next review, Feb 2027:** refresh counts, confirm whether ESMA has moved the register off CSV files, recheck Kraken, OKX and Binance status.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
 - [ESMA: Markets in Crypto-Assets Regulation (MiCA) page and interim register](https://esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
-- [ESMA: Statement on the end of transitional periods under MiCA (17 Apr 2026)](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf)
-- [CASP Tracker: MiCA crypto-asset service providers (synced 28 Nov 2026)](https://www.casptracker.eu/)
+- [ESMA: Statement on the end of transitional periods under MiCA (Apr 17, 2026)](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf)
+- [CASP Tracker: MiCA crypto-asset service providers (synced Nov 28, 2026)](https://www.casptracker.eu/)
 - [edgeX News: Germany accounts for 122 of 394 MiCA-licensed crypto firms](https://pro.edgex.exchange/en-US/news/article/germany-leads-eu-mica-crypto-firms)
 - [Cointelegraph: MiCA list expands with 12 companies in fourth post-deadline update](https://cointelegraph.com/news/mica-register-casps-fourth-post-deadline-update)
 - [Elliptic: What the end of MiCA's transitional period means for crypto businesses](https://www.elliptic.co/insights/what-the-end-of-micas-transitional-period-means-for-crypto-businesses/)
 - [Euronews: Binance to halt crypto services across EU countries after failing to secure MiCA approval](https://www.euronews.com/business/2026/06/25/binance-to-halt-crypto-services-across-eu-countries-after-failing-to-secure-mica-approval)
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** refresh counts, confirm whether ESMA has moved the register off CSV files, recheck Kraken, OKX and Binance status.

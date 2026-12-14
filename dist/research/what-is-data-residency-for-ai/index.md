@@ -1,23 +1,28 @@
 # What Is Data Residency for AI Tools?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-data-residency-for-ai/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-10
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Data residency for AI tools covers two separate questions: where data is stored at rest and where model inference runs. Vendors now offer both, but differently: OpenAI lists ten residency regions, while Anthropic's API offers US-only inference at a 10% premium. GDPR does not require residency, so the right setting depends on contracts, sector rules and what buyers ask.
+> Summary: Data residency for AI means controlling where prompts, files and outputs are stored and where the model runs. What vendors offer and what to ask before buying.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Data residency for AI tools is the ability to control the geographic location where your prompts, files, conversation history and outputs are stored, and where the model processes them. For AI the second part matters as much as the first: a vendor can store data in Europe and still run inference in another region. Residency is usually a contract or security requirement rather than a legal one, so the right choice depends on what customers, sector rules and your own data map require.
 
+</section>
 
 ## What data residency means for AI
 
 A traditional SaaS application stores records in a database in a chosen region. An AI tool handles data in more places, and each can sit in a different country.
 
 | Where data goes | Example | Residency question |
-| --- | --- | --- |
+|---|---|---|
 | Storage at rest | Saved conversations, uploaded files, custom assistants | Which region holds the stored copy? |
 | Inference | The model call that processes a prompt | Which region's servers run the model? |
 | Logs and safety review | Abuse monitoring logs, flagged content | Where are logs held, and for how long? |
@@ -31,8 +36,8 @@ Residency is not the same as zero data retention, which is about whether data is
 Offerings differ in what they localize and who can use them.
 
 | Provider | What is offered | Notes |
-| --- | --- | --- |
-| OpenAI ChatGPT Enterprise and Edu | Conversations, files, custom GPTs and image outputs stored at rest in the selected region | New workspaces; announcement covers storage, not inference location |
+|---|---|---|
+| OpenAI ChatGPT Enterprise and Edu | Conversations, files, custom GPTs and image outputs stored at rest in the selected region | New workspaces; announcement covers storage, without saying where inference runs |
 | OpenAI API | Region-specific projects with in-region request handling | For enterprise customers approved for advanced data controls |
 | Anthropic Claude API | Inference geo "us" or "global"; workspace geo for storage | Only "us" storage available; US inference at 1.1 times standard price |
 | Microsoft cloud services | EU Data Boundary for customer data, pseudonymized personal data and support data | Core services in EU and EFTA; limited global security transfers |
@@ -48,7 +53,7 @@ Residency requirements more often come from three other places: customer contrac
 ## What to ask an AI vendor
 
 | Question | Why it matters |
-| --- | --- |
+|---|---|
 | Is residency for storage, inference, or both? | Many offers cover one only |
 | Which products, models and features are included? | Tools, connectors and older models may fall outside |
 | Where are abuse monitoring and safety logs held? | Logs are a copy of your data |
@@ -58,11 +63,11 @@ Residency requirements more often come from three other places: customer contrac
 
 Before asking any of these, map which AI uses touch personal or client-confidential data. **lowob**'s Gateway 0 places that question before tool choice. A sales assistant drafting outreach from public information has different needs from a service agent reading support tickets with account details. Residency settings belong on the inventory line for each use, alongside the owner and the autonomy level.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Ask about inference, not only storage.** For AI the model call is a separate location from the database.
+- **Ask about inference as well as storage.** For AI the model call is a separate location from the database.
 - **Residency is not retention.** Where data is kept and whether it is kept are different controls.
-- **GDPR regulates transfers, not location.** Residency demands usually come from contracts and sector rules.
+- **GDPR regulates transfers. Location alone isn't the test.** Residency demands usually come from contracts and sector rules.
 - **Check the fine print.** New workspaces, supported models and price premiums vary by vendor.
 
 ## Common questions
@@ -85,10 +90,14 @@ Residency controls where data is stored and processed. Zero data retention means
 
 ## Sources and notes
 
-- [OpenAI, Expanding data residency access to business customers worldwide](https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide), 25 November 2025. Vendor announcement; regions and scope.
+- [OpenAI, Expanding data residency access to business customers worldwide](https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide), November 25, 2025. Vendor announcement; regions and scope.
 - [Anthropic, Data residency (Claude Platform docs)](https://platform.claude.com/docs/en/manage-claude/data-residency), accessed November 2026. Vendor documentation; inference and workspace geography, pricing.
-- [Microsoft, Microsoft completes landmark EU Data Boundary](https://blogs.microsoft.com/on-the-issues/2025/02/26/microsoft-completes-landmark-eu-data-boundary-offering-enhanced-data-residency-and-transparency/), 26 February 2025. Vendor announcement.
-- [Wilson Sonsini, EU court upholds the validity of the EU-U.S. Data Privacy Framework](https://www.wsgr.com/en/insights/eu-court-upholds-the-validity-of-the-eu-us-data-privacy-framework.html), September 2025, and [WilmerHale, European Court of Justice to review challenge to EU-U.S. Data Privacy Framework](https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20251201-european-court-of-justice-to-review-challenge-to-eu-us-data-privacy-framework), 1 December 2025. Law firm analyses of the judgment and appeal.
+- [Microsoft, Microsoft completes landmark EU Data Boundary](https://blogs.microsoft.com/on-the-issues/2025/02/26/microsoft-completes-landmark-eu-data-boundary-offering-enhanced-data-residency-and-transparency/), February 26, 2025. Vendor announcement.
+- [Wilson Sonsini, EU court upholds the validity of the EU-U.S. Data Privacy Framework](https://www.wsgr.com/en/insights/eu-court-upholds-the-validity-of-the-eu-us-data-privacy-framework.html), September 2025, and [WilmerHale, European Court of Justice to review challenge to EU-U.S. Data Privacy Framework](https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20251201-european-court-of-justice-to-review-challenge-to-eu-us-data-privacy-framework), December 1, 2025. Law firm analyses of the judgment and appeal.
+
+## Changelog
+
+- Sep 10, 2026: First published.
 
 ## Related research
 
@@ -102,4 +111,6 @@ Residency controls where data is stored and processed. Zero data retention means
 
 For each AI tool your teams use, find out this week whether storage and inference each run in a known region, and record both on the inventory. Flag any tool that handles client data with neither answer.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/stablecoin-settlement-corridor-scorecard/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Score stablecoin settlement partners corridor by corridor: eligibility, net received, time to available funds and exception recovery. A worked $25,000 example.
 
@@ -20,23 +20,20 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Unit of comparison | One corridor: payer, currency, destination bank |
 | Score | Eligibility, net received, timing, exception recovery |
 | Example | $35 late-afternoon route vs $80 morning credit on $25,000 |
 | Test | One permitted payment plus one exception drill |
 | Backup check | Shared exchange, bank or off-ramp dependencies |
 
-
-![Key facts: Unit of comparison: One corridor: payer, currency, destination bank; Score: Eligibility, net received, timing, exception recovery; Example: $35 late-afternoon route vs $80 morning credit on $25,000](https://lowob.com/assets/research/batch-3/stablecoin-settlement-corridor-scorecard.svg)
-
 ## How should you compare stablecoin settlement partners?
 
-A partner says it supports a country. We'd put a real payment on the screen and ask which customer, currency, route and bank account that statement covers. Then we'd ask what happens when something arrives late on Friday. A corridor is a service that somebody has to operate at both ends.
+A partner says it supports a country. Put a real payment on the screen and ask which customer, currency, route and bank account that statement covers. Then ask what happens when something arrives late on Friday. A corridor is a service that somebody has to operate at both ends.
 
 Take a marketplace paying a small cohort of suppliers. Compare two partners on the same eligible payer, destination bank and currency. Use one permitted payment and one documented exception drill. Get fees, FX, cutoffs and support assumptions into the same quote. Ask the provider to confirm its coverage for that exact route before selling the promise to a customer.
 
-| Measure | Evidence we'd want |
+| Measure | Evidence to look for |
 |---|---|
 | Eligibility | Approved payer, recipient, use and route |
 | Economics | Net amount received and itemized costs |
@@ -49,9 +46,9 @@ Use the in-route pilot result alongside contract and compliance review. One part
 
 **Weight the result around a real payment.** A supplier who needs cash before a cutoff may prefer a predictable arrival to the cheapest quoted rate. For an illustrative $25,000 payment, one route costs $35 all-in and usually arrives late afternoon. Another costs $80 and can demonstrate a usable morning credit under approved conditions. The $45 difference can be worth negotiating if it avoids a late-payment exception. Ask both providers which conditions were in effect before extrapolating.
 
-We'd score net received, arrival reliability and exception recovery separately. For a backup, check whether both providers use a common exchange, bank or off-ramp. A provider with a different name can still share the dependency that causes a disruption. Treat route independence as an item to confirm, and compare how partners communicate changes to their service.
+Score net received, arrival reliability and exception recovery separately. For a backup, check whether both providers use a common exchange, bank or off-ramp. A provider with a different name can still share the dependency that causes a disruption. Treat route independence as an item to confirm, and compare how partners communicate changes to their service.
 
-## What we'd do
+## What **lowob** would do
 
 1. Define the corridor exactly: payer, recipient, currency, destination bank.
 2. Get fees, FX, cutoffs and support terms into the same quote format.
@@ -61,16 +58,20 @@ We'd score net received, arrival reliability and exception recovery separately. 
 
 ## Common questions
 
-**What is a payment corridor?**
+### What is a payment corridor?
+
 A specific route from one payer type and currency to a recipient bank and currency. Coverage and performance vary by corridor.
 
-**Is the cheapest stablecoin route the best?**
+### Is the cheapest stablecoin route the best?
+
 Not if it misses cutoffs. Predictable arrival can be worth more than a lower fee.
 
-**Does success in one country carry over?**
+### Does success in one country carry over?
+
 No. Each corridor can use different banks, off-ramps and support processes. Test each one.
 
-**How do I choose a backup provider?**
+### How do I choose a backup provider?
+
 Check that it doesn't depend on the same exchange, bank or off-ramp as your main one.
 
 ## Next move
@@ -79,9 +80,19 @@ List your top three payment corridors and ask each provider to quote and test th
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 - [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

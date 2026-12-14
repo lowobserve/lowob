@@ -1,30 +1,36 @@
 # What AI Agents Can Do: A Task Directory for Commercial Teams
 
 Source: https://lowob.com/research/what-ai-agents-can-do-task-directory/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-16
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A reference directory of sixty commercial tasks across sales, marketing, partners, customer success and commercial operations. Each task is rated on lowob's autonomy scale, with today's reliability, the main risk and the guardrail required, and linked to the research behind it.
+> Summary: Sixty sales, marketing, partner, customer and operations tasks, each rated for how far an AI agent can take it today, the main risk and the control needed.
 
-This directory rates sixty commercial tasks by how far an AI agent can take them today. Each row gives the highest sensible autonomy level on **lowob**'s five-step scale, a plain reliability rating, the main risk, and the control that has to be in place. Use it to choose first agents, to challenge vendor claims, and to decide where a person must stay in the loop. Ratings reflect our working view for mid-size commercial teams in late 2026 and will move as capability improves.
+<section id="answer">
 
-*Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
+This directory rates sixty commercial tasks by how far an AI agent can take them today. Each row gives the highest sensible autonomy level on **lowob**'s five-step scale, a plain reliability rating, the main risk, and the control that has to be in place. Use it to choose first agents, to challenge vendor claims, and to decide where a person must stay in the loop. Ratings reflect the **lowob** working view for mid-size commercial teams in late 2026 and will move as capability improves.
+
+</section>
+
+Autonomy is a dial you can turn up or down. Client-facing work stays at level 2 or below until there is evidence to move it.
 
 ## How to read the directory
 
 The directory is the reference table. The [Agents at Work](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/) series walks it one function at a time, with a start-here sequence for each: [sales](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/), [marketing](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/), [commercial operations](https://lowob.com/research/ai-agents-in-commercial-operations/), [partners and distribution](https://lowob.com/research/ai-agents-in-partners-and-distribution/) and [customer success](https://lowob.com/research/ai-agents-in-customer-success-and-account-management/). [What AI Agents Still Cannot Do](https://lowob.com/research/what-ai-agents-still-cannot-do/) covers the limits across all sixty tasks.
 
-**Autonomy level** is the highest level we would set for a mid-size firm today: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. See [What Is an AI Agent?](https://lowob.com/research/what-is-an-ai-agent/) for the full scale.
+**Autonomy level** is the highest level **lowob** would set for a mid-size firm today: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. See [What Is an AI Agent?](https://lowob.com/research/what-is-an-ai-agent/) for the full scale.
 
-**Reliability today** is our rating of how often current tools complete the task to a standard a reviewer would accept without major edits: High, Medium or Low. It reflects the evidence that agents handle checkable, internal work far better than open-ended or client-facing work. METR's measurements show success rates falling sharply as tasks lengthen, and Salesforce's 2026 State of Sales survey found the time sellers expect agents to save sits in research and drafting.
+**Reliability today** is the **lowob** rating of how often current tools complete the task to a standard a reviewer would accept without major edits: High, Medium or Low. It reflects the evidence that agents handle checkable, internal work far better than open-ended or client-facing work. METR's measurements show success rates falling sharply as tasks lengthen, and Salesforce's 2026 State of Sales survey found the time sellers expect agents to save sits in research and drafting.
 
 **Main risk** is what goes wrong when the task fails. **Control** is the minimum guardrail. OWASP's 2025 Top 10 for LLM applications is the reference for the security controls: limit tool scope and permissions, require approval for high-risk actions, and log every tool call.
 
 ## Sales
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Research an account before a meeting | 1 Draft | High | Stale or wrong facts in the brief | Sources attached; current-or-superseded marking |
 | Summarize a sales call and extract next steps | 3 Act and report | High | Missed commitment or misheard figure | Recording consent; owner reviews within 48 hours |
 | Draft a follow-up email after a meeting | 1 Draft | High | Wrong figure or tone sent to a client | Queue to account owner; nothing sends |
@@ -46,7 +52,7 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 ## Marketing
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Monitor competitors and market news | 3 Act and report | High | Missing a material change | Named sources; weekly human read |
 | Turn an interview into draft posts | 1 Draft | High | Claims the company cannot support | Claims checked by a subject owner |
 | Publish social posts | 1 Draft | Medium | Public error; regulatory breach in finance or crypto | Nothing publishes without a person |
@@ -64,7 +70,7 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 ## Partners and distribution
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Research and rank potential partners | 1 Draft | Medium | Partners chosen on surface signals | Human selection; record the reasoning |
 | Draft partner outreach | 1 Draft | High | Overpromising terms | Approved terms only |
 | Track referrals and attribute partner-sourced deals | 3 Act and report | Medium | Disputes over credit | Agreed attribution rules |
@@ -78,7 +84,7 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 ## Customer success and account management
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Prepare a renewal brief from usage and delivery data | 1 Draft | High | Missing a known issue | Account owner review |
 | Flag at-risk accounts | 3 Act and report | Medium | False alarms or missed churn | Health score calibrated against outcomes |
 | Draft a renewal or expansion proposal | 1 Draft | Medium | Wrong pricing or terms | Proposal approver |
@@ -92,7 +98,7 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 ## Commercial operations
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | De-duplicate and clean CRM records | 3 Act and report | High | Wrong merge of distinct accounts | Merge rules; reversible changes; nightly report |
 | Enrich records with third-party data | 3 Act and report | Medium | Inaccurate or non-consented data | Approved sources; privacy rules |
 | Draft quotes from a price book | 1 Draft | Medium | Wrong price becomes a binding offer | Quote reviewer; price book marked current |
@@ -112,22 +118,13 @@ The directory is the reference table. The [Agents at Work](https://lowob.com/res
 
 Three things make a task safe to delegate further: it is internal, it is checkable within minutes, and it is reversible. Research, summaries, tagging and record hygiene meet all three, which is why they cluster at level 3 and at High reliability. Three things hold a task back: it reaches a client or the public, it commits money or terms, or it reads untrusted content while holding permissions. Outbound, pricing, discounts, public posts and access changes all fall here.
 
-The evidence on adoption supports this pattern. Zapier's 2026 survey of enterprise leaders found most production agents still need a person to finish the job, and Gartner expects over 40% of agentic projects to be canceled by 2027, citing costs, unclear value and weak risk controls. Our earlier piece [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) sets out how to choose from the left-hand side of this directory first.
+The evidence on adoption supports this pattern. Zapier's 2026 survey of enterprise leaders found most production agents still need a person to finish the job, and Gartner expects over 40% of agentic projects to be canceled by 2027, citing costs, unclear value and weak risk controls. An earlier **lowob** piece, [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) sets out how to choose from the left-hand side of this directory first.
 
 Illustrative example: using the directory to scope a pilot
 
-Decision
-:   Pilot three tasks rated High reliability (account research, call summaries, stale-deal flags) and decline an autonomous outbound pilot rated Low.
-
-Reason and owner
-:   The three tasks are internal, checkable and reversible; outbound reaches prospects directly. Owned by the head of revenue operations.
-
-What changed
-:   The pilot reports weekly against preparation time and stale-deal counts; outbound is revisited after the approval gate has three months of logs.
-
 Illustrative: a composite of a mid-size B2B services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Start on the left of the table.** Internal, checkable, reversible tasks earn trust first.
 - **Read the control column first.** No control, one level lower.
@@ -170,6 +167,10 @@ Review them quarterly. Agent capability on long tasks has been improving rapidly
 - METR, [Measuring AI Ability to Complete Long Tasks](https://arxiv.org/abs/2503.14499).
 - All ratings are **lowob**'s working framework for mid-size commercial teams, reviewed quarterly; they are not a benchmark.
 
+## Changelog
+
+- Aug 16, 2026: First published.
+
 ## Related research
 
 - [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
@@ -178,9 +179,12 @@ Review them quarterly. Agent capability on long tasks has been improving rapidly
 - [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
 - [The Enterprise AI and Commercial System Glossary](https://lowob.com/research/enterprise-ai-glossary/)
+- [HubSpot Credits Explained: What Each Agent Burns, What Overage Costs, and Why Nothing Rolls Over](https://lowob.com/research/hubspot-credits-explained/)
 
 ## Next move
 
 Take the three agent proposals on your desk and find each task in this directory. If any is rated above the level your controls support, scale it back before you sign.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

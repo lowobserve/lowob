@@ -1,45 +1,21 @@
----
-title: 'Content in 2027: Licensing, Libraries and Who Pays Publishers'
-seoTitle: 'AI Content Licensing 2027: Who Pays Publishers and How Much'
-slug: content-licensing-2027
-description: The largest disclosed AI licensing deals pay about $50M a year, while
-  small publishers lost 60% of search referrals. Who pays for content in 2027.
-pillar: Revenue
-type: outlook-2027
-function: Content and media revenue
-groundControlMarket: Media
-keywords:
-- ai content licensing 2027
-- ai licensing deals publishers
-- who pays publishers ai
-- nyt v openai
-- anthropic authors settlement
-- cloudflare pay per crawl
-- publisher search traffic decline
-- content site valuation multiples
-- ai overviews lawsuit
-primary_query: ai content licensing 2027
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-03
-related:
-- /research/what-is-your-content-library-worth/
-- /research/valuing-content-before-it-earns/
-- /research/advertising-2027-ai-answers/
-- /research/ai-search-citations-2027/
-- /research/community-owned-audience-2027/
-- /research/what-investors-fund-in-media-now/
-- /research/owned-channels-email-content/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Content in 2027: Licensing, Libraries and Who Pays Publishers
 
-*Updated 30 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/content-licensing-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Revenue
+
+> Summary: The largest disclosed AI licensing deals pay about $50M a year, while small publishers lost 60% of search referrals. Who pays for content in 2027.
+
+*Updated December 8, 2026 · Next review: March 2027*
+
+<section id="answer">
 
 **IN SHORT:** AI companies do pay for content, but only a few publishers get meaningful money. The largest disclosed deals run at about $50 million a year (News Corp with OpenAI, and with Meta), while most reported news deals sit between $1 million and $5 million a year. Meanwhile Google search referrals to small publishers fell 60% in two years. In 2027, plan your content business around audiences you own, and treat licensing as a bonus you negotiate from a position of having blocked the crawlers.
+
+</section>
 
 ## Key facts
 
@@ -51,7 +27,7 @@ dateModified: '2026-11-30'
 | A judge gave final approval to Anthropic's $1.5 billion settlement with authors, about $3,000 per book across more than 482,000 books | Jul 2026 | [Fortune](https://www.fortune.com/2026/07/21/anthropic-copyright-settlement-authors/) |
 | Search referrals fell 60% for small publishers, 47% for medium and 22% for large over two years | Mar 2026 | [Axios on Chartbeat](https://www.axios.com/2026/03/17/chartbeat-search-traffic-ai-chatbots) |
 | AI chatbots still send less than 1% of publisher page view referrals | Mar 2026 | [Axios on Chartbeat](https://www.axios.com/2026/03/17/chartbeat-search-traffic-ai-chatbots) |
-| Cloudflare began blocking "mixed-use" crawlers on ad-supported pages by default from 15 September 2026 | Jul 2026 | [TechCrunch](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/) |
+| Cloudflare began blocking "mixed-use" crawlers on ad-supported pages by default from September 15, 2026 | Jul 2026 | [TechCrunch](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/) |
 | Judge Amit Mehta dismissed Penske Media's and Chegg's antitrust suits against Google's AI Overviews; both are appealing | Oct 2026 | [Press Gazette](https://pressgazette.co.uk/news/penske-ai-overviews-lawsuit-dismissed-because-no-formal-bargain-struck-with-google/) |
 
 ## The short version, in numbers
@@ -70,7 +46,7 @@ OpenAI signs the most deals; Meta, Amazon and Microsoft have joined; most money 
 
 Media and the Machine, which tracks public deals, counted 91 by June 2026. OpenAI had 24, Microsoft and Meta had about half that each, and Anthropic had none publicly disclosed. News and journalism made up 48 of the 91, music and audio 16, and images and video 12. The author's own estimate is that every public deal could have 50 to 100 private ones behind it ([Media and the Machine](https://mediaandthemachine.substack.com/p/ai-content-licensing-deals-june-2026)).
 
-Disclosed prices are rare. Press Gazette's tracker, updated 2 November 2026, has the clearest list ([Press Gazette](https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/)):
+Disclosed prices are rare. Press Gazette's tracker, updated November 2, 2026, has the clearest list ([Press Gazette](https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/)):
 
 | Deal | Reported value | Date |
 |---|---|---|
@@ -80,8 +56,11 @@ Disclosed prices are rare. Press Gazette's tracker, updated 2 November 2026, has
 | Times of India owner and OpenAI | About $5M a year | Sep 2026 |
 | Indian Express Group and OpenAI | About $3M a year | Sep 2026 |
 
-![Horizontal bar chart: reported annual values are News Corp and OpenAI about $50 million (more than $250 million over five years), News Corp and Meta up to $50 million, NYT and Amazon $20 million to $25 million, Times of India and OpenAI about $5 million, Indian Express and OpenAI about $3 million.](/assets/research/2027/content-licensing-2027-1.svg)
 *Chart: **lowob** RESEARCH. Source: Press Gazette deal tracker, Nov 2026.*
+
+![Horizontal bar chart: reported annual values are News Corp and OpenAI about $50 million (more than $250 million over five years), News Corp and Meta up to $50 million, NYT and Amazon $20 million to $25 million, Times of India and OpenAI about $5 million, Indian Express and OpenAI about $3 million.](https://lowob.com/assets/research/2027/content-licensing-2027-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 The newer deals look different from the 2024 lump sums. Microsoft's deal with People Inc runs through its Publisher Content Marketplace and pays per use. Reach's Amazon deal is usage-based, and Prorata.ai gives publishers 50% of revenue driven by answers that use their content ([Press Gazette](https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/)). Expect more of that in 2027: smaller, metered payments in place of big annual checks.
 
@@ -124,11 +103,11 @@ Don't build a 2027 budget around litigation money. A Stein ruling in the Times c
 
 You can block them cheaply. Getting paid is still early.
 
-Cloudflare launched Pay Per Crawl, a marketplace that lets sites charge AI bots, on 1 July 2025. A year later it gave AI companies until 15 September 2026 to separate search crawlers from training and agent crawlers. From that date its default settings block "mixed-use" crawlers from ad-supported pages for new customers, new sites and all free customers. Pay Per Crawl is evolving into "Pay Per Use," which charges when content creates value, with Ceramic.ai and You.com as first partners. Cloudflare also says over 50% of AI crawler traffic goes to re-fetching unchanged pages ([TechCrunch](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/)).
+Cloudflare launched Pay Per Crawl, a marketplace that lets sites charge AI bots, on July 1, 2025. A year later it gave AI companies until September 15, 2026 to separate search crawlers from training and agent crawlers. From that date its default settings block "mixed-use" crawlers from ad-supported pages for new customers, new sites and all free customers. Pay Per Crawl is evolving into "Pay Per Use," which charges when content creates value, with Ceramic.ai and You.com as first partners. Cloudflare also says over 50% of AI crawler traffic goes to re-fetching unchanged pages ([TechCrunch](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/)).
 
 The catch is Google. Googlebot crawls for Search, including AI Overviews and AI Mode, and Google says its separate Google-Extended control only covers AI training ([TechCrunch](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/)). Blocking Google's AI features means blocking Search.
 
-We'd block training crawlers you have no deal with, allow search crawlers, and log both. The log is your negotiating evidence.
+Block training crawlers you have no deal with, allow search crawlers, and log both. The log is your negotiating evidence.
 
 ## How much traffic have publishers lost?
 
@@ -136,12 +115,15 @@ A lot, and small publishers have lost the most.
 
 Chartbeat data reported by Axios shows search referral traffic fell 60% for small publishers (1,000 to 10,000 daily page views), 47% for medium and 22% for large ones over two years. Google Search page views fell 34% from December 2024 to December 2025, and Google Discover 15%. ChatGPT referrals rose more than 200% in the same period, but chatbots still send under 1% of publisher referrals ([Axios on Chartbeat](https://www.axios.com/2026/03/17/chartbeat-search-traffic-ai-chatbots)).
 
-![Bar chart: over two years, search referral traffic fell 60% for small publishers, 47% for medium publishers and 22% for large publishers.](/assets/research/2027/content-licensing-2027-2.svg)
 *Chart: **lowob** RESEARCH. Source: Chartbeat via Axios, Mar 2026.*
+
+![Bar chart: over two years, search referral traffic fell 60% for small publishers, 47% for medium publishers and 22% for large publishers.](https://lowob.com/assets/research/2027/content-licensing-2027-2.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 
 FE International, citing Reuters Institute analysis of Chartbeat data, reports Google organic traffic to more than 2,500 news sites was a third lower in November 2025 than a year earlier, and 38% lower in the US. Media leaders expect another 43% fall within three years ([FE International](https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026)).
 
-AI answers won't make up the difference in 2027. Our [AI search citations in 2027](/research/ai-search-citations-2027/) report covers how to get cited, but citations send little traffic.
+AI answers won't make up the difference in 2027. The [AI search citations in 2027](https://lowob.com/research/ai-search-citations-2027/) report covers how to get cited, but citations send little traffic.
 
 ## What is a content library worth now?
 
@@ -149,26 +131,29 @@ Less than before, and buyers now price search dependence directly.
 
 FE International puts private internet businesses at roughly 3x to 10x annual earnings, with content sites, blogs and affiliate sites usually in the lower-to-middle part of that range; one travel blog it cites sold at 3.5x. Buyers now estimate how much revenue search controls and discount it: in FE's illustration, a site with 90% of revenue from search has about 39% of revenue exposed over three years. Higher exposure lowers the multiple and moves part of the price into an earnout (a payment that depends on future performance) ([FE International](https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026)).
 
-Empire Flippers switched to annual multiples on 8 September 2026. Its 2026 average listing multiples are 1.1x annual profit for distressed businesses, 2.3x typical, 2.6x premium and 3.4x for seven-figure premium businesses, across all categories rather than content alone ([Empire Flippers](https://empireflippers.com/switching-to-annual-multiples/)).
+Empire Flippers switched to annual multiples on September 8, 2026. Its 2026 average listing multiples are 1.1x annual profit for distressed businesses, 2.3x typical, 2.6x premium and 3.4x for seven-figure premium businesses, across all categories rather than content alone ([Empire Flippers](https://empireflippers.com/switching-to-annual-multiples/)).
 
-![Bar chart: Empire Flippers average annual listing multiples are 1.1x for distressed, 2.3x typical, 2.6x premium and 3.4x for seven-figure premium businesses.](/assets/research/2027/content-licensing-2027-3.svg)
 *Chart: **lowob** RESEARCH. Source: Empire Flippers 2026 State of the Industry, Sep 2026.*
 
-We've seen Flippa's H1 2026 report cited at a 2.32x average multiple for content sites and 4.68x for the top quartile, but we couldn't open the report to confirm those figures, so treat them as unconfirmed.
+![Bar chart: Empire Flippers average annual listing multiples are 1.1x for distressed, 2.3x typical, 2.6x premium and 3.4x for seven-figure premium businesses.](https://lowob.com/assets/research/2027/content-licensing-2027-3.svg)
 
-To value your own archive, see [what is your content library worth](/research/what-is-your-content-library-worth/) and [valuing content before it earns](/research/valuing-content-before-it-earns/).
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+
+Flippa's H1 2026 report has been cited at a 2.32x average multiple for content sites and 4.68x for the top quartile, but the report could not be opened to confirm those figures, so treat them as unconfirmed.
+
+To value your own archive, see [what is your content library worth](https://lowob.com/research/what-is-your-content-library-worth/) and [valuing content before it earns](https://lowob.com/research/valuing-content-before-it-earns/).
 
 ## What should a brand that publishes content do?
 
 Most of this report is about publishers who sell ads or subscriptions. If you publish content to win customers (a software company's blog, a research hub, a newsletter), the numbers above still apply, but the decision is simpler. You probably won't get a licensing check, and you probably want AI answer engines to read and cite you.
 
-So we'd do the opposite of a news publisher on crawlers: allow the major AI search crawlers, make pages easy to quote (a dated answer up top, clear numbers, sources), and measure what citations send you. Block only the crawlers that take content for training with no prospect of citation or traffic. Our [advertising in 2027](/research/advertising-2027-ai-answers/) report covers how paid placements inside AI answers are developing, which is the other way brands will pay to appear there.
+So the crawler approach here is the opposite of a news publisher's: allow the major AI search crawlers, make pages easy to quote (a dated answer up top, clear numbers, sources), and measure what citations send you. Block only the crawlers that take content for training with no prospect of citation or traffic. The [advertising in 2027](https://lowob.com/research/advertising-2027-ai-answers/) report covers how paid placements inside AI answers are developing, which is the other way brands will pay to appear there.
 
 ## Why owned audience is the real asset in 2027
 
 Email lists, communities and direct traffic hold their value because no search engine or AI company controls them.
 
-FE International notes that sites with strong email, direct and brand-search traffic tend to trade at a premium, and that subscription businesses price closer to software than ad-funded content ([FE International](https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026)). That's the economic case for building owned channels in 2027. We cover it in [community-owned audience in 2027](/research/community-owned-audience-2027/) and [owned channels: email and content](/research/owned-channels-email-content/).
+FE International notes that sites with strong email, direct and brand-search traffic tend to trade at a premium, and that subscription businesses price closer to software than ad-funded content ([FE International](https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026)). That's the economic case for building owned channels in 2027. Both [community-owned audience in 2027](https://lowob.com/research/community-owned-audience-2027/) and [owned channels: email and content](https://lowob.com/research/owned-channels-email-content/) cover it.
 
 Brands that publish to win customers should keep the same scorecard: subscribers and pipeline. Page views will keep sliding as search clicks fall.
 
@@ -176,7 +161,7 @@ Brands that publish to win customers should keep the same scorecard: subscribers
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | Licensing shifts to usage-based marketplaces paying small amounts; big lump-sum deals stay limited to large owners; lawsuits grind on; search referrals keep falling. | More Microsoft-style marketplace deals; Cloudflare Pay Per Use partners grow; Chartbeat data shows continued decline. |
+| **Base case (lowob view)** | Licensing shifts to usage-based marketplaces paying small amounts; big lump-sum deals stay limited to large owners; lawsuits grind on; search referrals keep falling. | More Microsoft-style marketplace deals; Cloudflare Pay Per Use partners grow; Chartbeat data shows continued decline. |
 | **Upside for publishers** | Judge Stein rules against OpenAI on key claims, pushing AI companies to license broadly at higher prices. | A summary judgment ruling for the Times; a wave of new deals with disclosed prices. |
 | **Downside** | Courts extend fair use to news training; Google's AI Mode grows further; licensing prices fall. | A ruling for OpenAI; Penske appeal fails; deal announcements slow. |
 
@@ -189,13 +174,13 @@ Brands that publish to win customers should keep the same scorecard: subscribers
 | 2027 | Distribution of Anthropic settlement payments | Shows how much reaches authors and publishers ([Fortune](https://www.fortune.com/2026/07/21/anthropic-copyright-settlement-authors/)) |
 | Quarterly | Chartbeat and Similarweb referral data | The traffic trend that sets content valuations (**lowob** RESEARCH) |
 
-## The case against our view
+## The case against this view
 
 The case against "licensing stays small" is that the number of deals keeps rising (Media and the Machine projected 36 public deals in 2026, up from 28 in 2024), Meta and Amazon have joined OpenAI as buyers, and AI companies need fresh, reliable content for answers. Competition among buyers could push prices up.
 
 The case against "owned audience wins" is that email and communities are harder to scale than search, and many content businesses can't build them fast enough to offset traffic losses.
 
-We still expect most publishers to earn more from owned audience than from licensing in 2027. Disclosed deals are concentrated in a few large owners, and new deals are increasingly usage-based and small.
+Most publishers are still likely to earn more from owned audience than from licensing in 2027. Disclosed deals are concentrated in a few large owners, and new deals are increasingly usage-based and small.
 
 ## Glossary
 
@@ -210,11 +195,11 @@ We still expect most publishers to earn more from owned audience than from licen
 
 ## The 2027 call
 
-**Our call:** in 2027, fewer than 10 publishers worldwide will disclose AI licensing deals worth $20 million a year or more, while usage-based content marketplaces (Microsoft, Amazon, Cloudflare, Prorata-style) will sign many more publishers at small amounts. Google search referrals to publishers will fall again.
+**The call:** in 2027, fewer than 10 publishers worldwide will disclose AI licensing deals worth $20 million a year or more, while usage-based content marketplaces (Microsoft, Amazon, Cloudflare, Prorata-style) will sign many more publishers at small amounts. Google search referrals to publishers will fall again.
 
-**What would prove us wrong:** a ruling against OpenAI in the Times case followed by a burst of large disclosed deals; or Chartbeat data showing search referrals to publishers stabilizing or rising.
+**What would prove this wrong:** a ruling against OpenAI in the Times case followed by a burst of large disclosed deals; or Chartbeat data showing search referrals to publishers stabilizing or rising.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Block training crawlers you have no deal with.** Keep search crawlers on. Log both.
 2. **Measure your search exposure.** Calculate what share of revenue depends on Google. Buyers will.
@@ -226,42 +211,33 @@ This isn't legal advice: talk to a lawyer before you sue or sign.
 
 ## Common questions
 
-**Do AI companies pay publishers for content?**
-Some do. Media and the Machine counted 91 public deals by June 2026, with OpenAI signing the most. Reported values range from about $3 million a year to about $50 million a year for News Corp's deals with OpenAI and Meta.
+**Do AI companies pay publishers for content?** Some do. Media and the Machine counted 91 public deals by June 2026, with OpenAI signing the most. Reported values range from about $3 million a year to about $50 million a year for News Corp's deals with OpenAI and Meta.
 
-**How much does OpenAI pay publishers?**
-2024 reports put OpenAI's typical news deals at $1 million to $5 million a year. Its News Corp deal is reported at more than $250 million over five years.
+**How much does OpenAI pay publishers?** 2024 reports put OpenAI's typical news deals at $1 million to $5 million a year. Its News Corp deal is reported at more than $250 million over five years.
 
-**What happened in the New York Times v. OpenAI case?**
-As of September 2026 the case was at summary judgment before Judge Sidney Stein, with no trial date set. The Justice Department filed a brief supporting OpenAI.
+**What happened in the New York Times v. OpenAI case?** As of September 2026 the case was at summary judgment before Judge Sidney Stein, with no trial date set. The Justice Department filed a brief supporting OpenAI.
 
-**How much did Anthropic pay authors?**
-Anthropic agreed to a $1.5 billion settlement covering more than 482,000 books, about $3,000 per book. A judge gave final approval in July 2026.
+**How much did Anthropic pay authors?** Anthropic agreed to a $1.5 billion settlement covering more than 482,000 books, about $3,000 per book. A judge gave final approval in July 2026.
 
-**How much search traffic have publishers lost?**
-Chartbeat data shows search referrals fell 60% for small publishers, 47% for medium and 22% for large ones over two years. Google Search page views fell 34% from December 2024 to December 2025.
+**How much search traffic have publishers lost?** Chartbeat data shows search referrals fell 60% for small publishers, 47% for medium and 22% for large ones over two years. Google Search page views fell 34% from December 2024 to December 2025.
 
-**What is Cloudflare Pay Per Crawl?**
-It is a Cloudflare marketplace, launched July 2025, that lets sites charge AI bots for access. Since 15 September 2026, Cloudflare blocks mixed-use crawlers on ad-supported pages by default for new and free customers.
+**What is Cloudflare Pay Per Crawl?** It is a Cloudflare marketplace, launched July 2025, that lets sites charge AI bots for access. Since September 15, 2026, Cloudflare blocks mixed-use crawlers on ad-supported pages by default for new and free customers.
 
-**Did Penske win its lawsuit against Google?**
-No. Judge Amit Mehta dismissed Penske Media's and Chegg's antitrust suits over AI Overviews in 2026, finding no formal agreement between publishers and Google. Both are appealing.
+**Did Penske win its lawsuit against Google?** No. Judge Amit Mehta dismissed Penske Media's and Chegg's antitrust suits over AI Overviews in 2026, finding no formal agreement between publishers and Google. Both are appealing.
 
-**What multiple do content websites sell for?**
-FE International says content sites usually sell in the lower-to-middle part of a 3x to 10x annual earnings range. Empire Flippers' average listing is 2.3x annual profit for a typical business across categories.
+**What multiple do content websites sell for?** FE International says content sites usually sell in the lower-to-middle part of a 3x to 10x annual earnings range. Empire Flippers' average listing is 2.3x annual profit for a typical business across categories.
 
 ## Next move
 
 Pull last year's revenue by traffic source and write down the share that depends on Google search. If it's over half, your 2027 plan starts with owned audience. Licensing can come later.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-We used deal and lawsuit trackers (Press Gazette, Media and the Machine), court coverage (Axios, Fortune, Press Gazette), traffic data (Chartbeat via Axios and FE International) and marketplace data (Empire Flippers, FE International). Most licensing terms are undisclosed, so the deal values we show are exceptions and say little about the average. Valuation multiples come from marketplaces with different definitions of profit. Flippa figures are unconfirmed. Where we give our own view, it is labeled **lowob** RESEARCH. This is not legal or investment advice.
-
-## Changelog
-
-- **30 Nov 2026:** First published. Covers AI licensing deals and values, publisher lawsuits, Cloudflare crawler controls, search traffic declines, content valuations and owned audience.
-- **Next review, Mar 2027:** re-check NYT v. OpenAI ruling, Penske appeal, Anthropic settlement payouts, new disclosed deals, Chartbeat referral data and Flippa's next report.
+Sources: deal and lawsuit trackers (Press Gazette, Media and the Machine), court coverage (Axios, Fortune, Press Gazette), traffic data (Chartbeat via Axios and FE International) and marketplace data (Empire Flippers, FE International). Most licensing terms are undisclosed, so the deal values shown are exceptions and say little about the average. Valuation multiples come from marketplaces with different definitions of profit. Flippa figures are unconfirmed. Where the page gives its own view, it is labeled **lowob** RESEARCH. This is not legal or investment advice.
 
 ## References
 
@@ -274,3 +250,16 @@ We used deal and lawsuit trackers (Press Gazette, Media and the Machine), court 
 7. Press Gazette, "Penske AI Overviews lawsuit dismissed," Oct 2026. https://pressgazette.co.uk/news/penske-ai-overviews-lawsuit-dismissed-because-no-formal-bargain-struck-with-google/
 8. FE International, "Website and content business valuation multiples in 2026," Oct 2026. https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026
 9. Empire Flippers, "We're switching to annual multiples," Sep 2026. https://empireflippers.com/switching-to-annual-multiples/
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** re-check NYT v. OpenAI ruling, Penske appeal, Anthropic settlement payouts, new disclosed deals, Chartbeat referral data and Flippa's next report.
+
+**lowob** SYNAPSE · free tool
+
+### Build your 2027 stack.
+
+Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+
+[Build my stack →](https://lowob.com/synapse/stack/)

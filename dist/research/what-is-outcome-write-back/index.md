@@ -1,25 +1,30 @@
 # What Is Outcome Write-Back?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-outcome-write-back/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-15 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-15
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Outcome write-back is the step that records what happened after a decision against the decision itself, in the system the next decision will read. It is the learning stage of the enterprise brain. The plumbing to move data back into a CRM already exists; what is usually missing is a decision to attach the outcome to.
+> Summary: Outcome write-back records what happened after a decision against that decision, so people and AI agents learn from results. How it works and where to start.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Outcome write-back is the step where what actually happened after a decision is recorded against that decision, in the system the next decision will read from. It is the learning stage of the enterprise brain. Without it, agents and people see what was decided but never whether it worked, so the same mistakes repeat with more confidence each time.
 
+</section>
 
 ## What outcome write-back means
 
 Most AI deployments run in one direction. Context goes in, an answer or a draft comes out, and the system forgets. Outcome write-back adds the return path. When a decision reaches its check date, the result is recorded on the decision record, with the evidence and a short note on whether the expected outcome was met.
 
-The mechanics are not new. Data teams have used "reverse ETL" for years. Hightouch defines it as syncing data directly from a data warehouse into operational tools, and gives the example of pushing a lead score into Salesforce. That moves numbers back into the CRM. It does not say which decision the number grades. Write-back, in our sense, needs three things the sync does not provide: a decision with an expected outcome, a check date, and an owner who confirms the result.
+The mechanics are not new. Data teams have used "reverse ETL" for years. Hightouch defines it as syncing data directly from a data warehouse into operational tools, and gives the example of pushing a lead score into Salesforce. That moves numbers back into the CRM. It does not say which decision the number grades. Write-back, in the sense used here, needs three things the sync does not provide: a decision with an expected outcome, a check date, and an owner who confirms the result.
 
-|  | Data sync (reverse ETL) | Outcome write-back |
-| --- | --- | --- |
+| | Data sync (reverse ETL) | Outcome write-back |
+|---|---|---|
 | What moves | Fields and scores | A result plus a verdict on the expectation |
 | Attached to | A record, such as a contact or account | A specific decision and its reason |
 | Triggered by | A schedule | The decision's check date |
@@ -39,16 +44,16 @@ Write-back also protects against a quieter failure. Approval rates on agent draf
 Pick decisions whose outcomes arrive within a quarter and already land in a system you own.
 
 | Decision | Outcome to write back | Where it comes from | When |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Discount approved | Won or lost; margin realized | CRM and invoice | At close |
 | Account prioritized for the quarter | Pipeline created | CRM | Quarter end |
 | Agent follow-up draft approved | Reply received; edits made | Email and approval log | After 14 days |
 | Deal marked lost | Confirmed loss reason; any return | CRM and call notes | 90 days later |
 | Pricing exception granted | Renewal at or above prior value | Billing | At renewal |
 
-Three rules keep it working. Put the check date in the owner's calendar, not only in the record. Record the outcome as a new entry or a status change, so the original reason stays visible; changing the record in place destroys the comparison that makes it useful. Report the share of decisions reviewed on time, because a loop that is never closed looks identical to one that is.
+Three rules keep it working. Put the check date in the owner's calendar as well as the record. Record the outcome as a new entry or a status change, so the original reason stays visible; changing the record in place destroys the comparison that makes it useful. Report the share of decisions reviewed on time, because a loop that is never closed looks identical to one that is.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **No record, no write-back.** An outcome needs a decision and an expectation to grade.
 - **Timing is the failure point.** Calendar the check date when the decision is made.
@@ -80,15 +85,22 @@ Outcomes that arrive within a quarter: discount approvals graded at close, accou
 - [Hightouch, What is reverse ETL?](https://hightouch.com/blog/reverse-etl). Vendor explainer.
 - [Martin Fowler, Architecture Decision Record](https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html), March 2026, on superseding rather than editing records.
 
+## Changelog
+
+- Aug 15, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
-- [Regulators Want the Chain, Not the Model](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
+- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
 - [A Loop With Good Context](https://lowob.com/research/a-loop-with-good-context/)
+- [Hightouch vs Segment for 2027: Pricing, Billing Meters and Which to Pick](https://lowob.com/research/hightouch-vs-segment/)
 
 ## Next move
 
 Find the five largest discounts approved last quarter and record, against each, whether the deal closed and at what margin. That table is your first written-back outcome set.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

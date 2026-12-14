@@ -4,10 +4,9 @@ Source: https://lowob.com/research/renewal-forecasting/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A renewal forecast estimates how much of the recurring revenue due to renew in a period will actually renew. Build it account by account: tag each renewal with a category such as GitLab's Will Renew, Will Contract or Will Churn, give it a forecast amount, then divide. Gainsight defines gross renewal rate as the renewal forecast divided by renewals due, and net renewal rate as renewal forecast plus upsell, divided by renewals due. That cohort rate is a different number from annual net revenue retention (NRR), which SaaS Capital measures December to December across every existing customer; its 2025 median for $25,000 to $50,000 contracts was 102%. In an illustrative quarter with $2,000,000 due, the forecast lands at 87.0% gross and 95.0% net.
+> Summary: Forecast renewals account by account: tag each one Will Renew, Will Contract or Will Churn, then convert the total into gross and net renewal rate, and NRR.
 
 <section id="answer">
 
@@ -15,9 +14,9 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** A new-business forecast asks which deals will close. A renewal forecast starts from a known list, the contracts that come due, and asks how much of each one you keep. That makes it easier to build and easier to fool yourself with, because in GitLab's published process a Will Churn call is made only very close to the renewal date. The method below follows the [renewals and expansion playbook](/research/renewals-and-expansion/) and turns its calendar into a number finance can plan on.
+**IN SHORT:** A new-business forecast asks which deals will close. A renewal forecast starts from a known list, the contracts that come due, and asks how much of each one you keep. That makes it easier to build and easier to fool yourself with, because in GitLab's published process a Will Churn call is made only very close to the renewal date. The method below follows the [renewals and expansion playbook](https://lowob.com/research/renewals-and-expansion/) and turns its calendar into a number finance can plan on.
 
-This page is for the person who owns the renewal number: a head of customer success, a revenue operations lead, or a founder who still does it on a spreadsheet. If you need the definitions first, start with [what net revenue retention is](/research/what-is-net-revenue-retention/) and [NRR vs GRR](/research/nrr-vs-grr/). If you sell new logos only, [what sales forecasting is](/research/what-is-sales-forecasting/) is the better read.
+This page is for the person who owns the renewal number: a head of customer success, a revenue operations lead, or a founder who still does it on a spreadsheet. If you need the definitions first, start with [what net revenue retention is](https://lowob.com/research/what-is-net-revenue-retention/) and [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/). If you sell new logos only, [what sales forecasting is](https://lowob.com/research/what-is-sales-forecasting/) is the better read.
 
 ## Key facts
 
@@ -37,7 +36,7 @@ This page is for the person who owns the renewal number: a head of customer succ
 
 A renewal forecast is a dated estimate of how much annual recurring revenue (ARR) due to renew in a period will renew, shrink or leave. It differs from a new-business forecast in one way that changes everything else: the denominator is known in advance. Every contract has an end date, so you can list next quarter's renewals today, down to the dollar.
 
-A new-business forecast works from a pipeline of deals that may or may not exist next month. Its categories (Pipeline, Best Case, Commit) describe how likely a deal is to close at all. Those are explained in [what a forecast category is](/research/what-is-a-forecast-category/). A renewal forecast asks a narrower question about each account: at what amount will this one renew?
+A new-business forecast works from a pipeline of deals that may or may not exist next month. Its categories (Pipeline, Best Case, Commit) describe how likely a deal is to close at all. Those are explained in [what a forecast category is](https://lowob.com/research/what-is-a-forecast-category/). A renewal forecast asks a narrower question about each account: at what amount will this one renew?
 
 That narrower question is why the renewal number deserves its own process. **lowob**'s view is that most teams forecast renewals as a single remembered percentage and then explain the miss afterward. A list of named accounts, each with an owner and an amount, can be checked. A habit can't.
 
@@ -74,7 +73,7 @@ GitLab adds a timing rule worth copying with your eyes open. Will Churn and Will
 
 Two quarters is a sensible floor. GitLab's stated goal is to keep two full quarters of forecasted risk, so that by the end of Q1, Q2 and Q3 the following quarter is already forecast ([GitLab handbook](https://handbook.gitlab.com/handbook/customer-experience/renewals-managers/what/)).
 
-The reason is notice periods. If a customer has to give notice 60 or 90 days before the end date, a forecast that only covers the current quarter learns about a churn after the customer has already decided. The [renewals and expansion playbook](/research/renewals-and-expansion/) sets an internal renewal decision at 90 days before the date, and [the renewal conversation should start ninety days earlier](/research/the-renewal-conversation-should-start-ninety-days-earlier/) argues for working back from the customer's own notice and budget dates. A two-quarter forecast gives both of those a number to land in.
+The reason is notice periods. If a customer has to give notice 60 or 90 days before the end date, a forecast that only covers the current quarter learns about a churn after the customer has already decided. The [renewals and expansion playbook](https://lowob.com/research/renewals-and-expansion/) sets an internal renewal decision at 90 days before the date, and [the renewal conversation should start ninety days earlier](https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/) argues for working back from the customer's own notice and budget dates. A two-quarter forecast gives both of those a number to land in.
 
 Further out than two quarters, account-level calls get thin. Beyond that horizon **lowob** would forecast with a rate from your own history and replace it with account calls as each quarter moves inside the window.
 
@@ -96,10 +95,11 @@ Here is a worked example. The numbers are invented and illustrative: one quarter
 | Will Contract | 6 | $300,000 | $240,000 | 80% of target; downsell $60,000 |
 | Will Churn | 4 | $200,000 | $0 | Lost |
 | **Renewal forecast (gross)** | 40 | $2,000,000 | $1,740,000 | $1,500,000 + $240,000 |
-| Upsell (on Will Renew accounts) | | | $160,000 | Invented |
+| Upsell (on Will Renew accounts) | |  | $160,000 | Invented |
 
-![Four Will Churn accounts take $200,000 out of the quarter's forecast. Illustrative stacked bars: ARR due of $2,000,000 split $1.5M Will Renew, $300k Will Contract, $200k Will Churn, against a forecast of $1,740,000 with Will Churn at $0](/assets/research/batch-d/renewal-forecasting-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); category names from GitLab's handbook*
+![Four Will Churn accounts take $200,000 out of the quarter's forecast. Illustrative stacked bars: ARR due of $2,000,000 split $1.5M Will Renew, $300k Will Contract, $200k Will Churn, against a forecast of $1,740,000 with Will Churn at $0](https://lowob.com/assets/research/batch-d/renewal-forecasting-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); category names from GitLab's handbook* [Link to this chart](#figure-1)
 
 The scenarios bracket that forecast:
 
@@ -118,25 +118,27 @@ Divide, then label. With Gainsight's formulas, the worked example gives:
 - **Forecast gross renewal rate:** $1,740,000 ÷ $2,000,000 = 87.0%.
 - **Forecast net renewal rate:** ($1,740,000 + $160,000) ÷ $2,000,000 = 95.0%.
 
-![Illustrative cohort: forecast net renewal rate of 95% on $2.0M due. Waterfall from $2,000,000 due, minus $60,000 contraction and $200,000 churn to a $1,740,000 renewal forecast (87.0%), plus $160,000 upsell to $1,900,000 (95.0%)](/assets/research/batch-d/renewal-forecasting-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); formulas from Gainsight's Renewal Center documentation, checked December 13, 2026*
+![Illustrative cohort: forecast net renewal rate of 95% on $2.0M due. Waterfall from $2,000,000 due, minus $60,000 contraction and $200,000 churn to a $1,740,000 renewal forecast (87.0%), plus $160,000 upsell to $1,900,000 (95.0%)](https://lowob.com/assets/research/batch-d/renewal-forecasting-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); formulas from Gainsight's Renewal Center documentation, checked December 13, 2026* [Link to this chart](#figure-2)
 
 To get from there to annual NRR, the SaaS Capital kind, you need three more inputs: the cohort forecasts for all four quarters, expansion and contraction on accounts that aren't up for renewal during the year (mid-term seat additions and downgrades), and price increases. NRR is then next December's forecast revenue from today's customers, divided by today's revenue from those same customers. New customers stay out of both sides.
 
-GRR works the same way without the expansion and price increases. [NRR vs GRR](/research/nrr-vs-grr/) has the formulas and a two-firm example showing how the same NRR can hide very different churn.
+GRR works the same way without the expansion and price increases. [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/) has the formulas and a two-firm example showing how the same NRR can hide very different churn.
 
 For a benchmark, SaaS Capital's 2025 survey puts median NRR at 102% for companies with annual contract values (ACV) of $25,000 to $50,000, with a top quartile of 111% and a lowest quartile of 97% ([SaaS Capital](https://www.saas-capital.com/blog-posts/what-is-a-good-retention-rate-for-a-saas-company/)). The same survey found median growth of 24% for companies over $1M ARR, with groups at NRR of 110% or more growing faster than that and groups below 100% growing slower. SaaS Capital's other contract-size bands and its GRR medians appear only in chart images, and the research page doesn't state the sample size.
 
-![SaaS Capital puts median NRR at 102% for $25K to $50K contracts. Dot plot of lowest quartile 97%, median 102% and top quartile 111%, with the worked example's 95% shown on a separate row as a one-quarter net renewal rate](/assets/research/batch-d/renewal-forecasting-3.svg)
-*Chart: **lowob** RESEARCH. Source: SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies (September 18, 2025); **lowob** worked example*
+![SaaS Capital puts median NRR at 102% for $25K to $50K contracts. Dot plot of lowest quartile 97%, median 102% and top quartile 111%, with the worked example's 95% shown on a separate row as a one-quarter net renewal rate](https://lowob.com/assets/research/batch-d/renewal-forecasting-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies (September 18, 2025); **lowob** worked example* [Link to this chart](#figure-3)
 
 The worked example's 95% sits on its own row for a reason. It's one quarter's cohort, so it can't be read against an annual figure. The High Alpha and Kyle Poyar 2025 SaaS Benchmarks report, with more than 800 participants, doesn't give NRR or GRR medians on its free page; those sit in the full report ([Growth Unhinged](https://www.growthunhinged.com/p/2025-saas-benchmarks-report)).
 
 ## How do health scores and QBR findings feed the forecast?
 
-They feed the category decision. They shouldn't set the amount on their own. A health score, the weighted account score explained in [what customer health scoring is](/research/what-is-customer-health-scoring/), tells an owner which renewals to look at first. That page also notes that no public study with a named sample shows how accurately health scores predict churn, so a Red score is a reason to ask questions before moving the account to Will Churn, and it doesn't settle the call.
+They feed the category decision. They shouldn't set the amount on their own. A health score, the weighted account score explained in [what customer health scoring is](https://lowob.com/research/what-is-customer-health-scoring/), tells an owner which renewals to look at first. That page also notes that no public study with a named sample shows how accurately health scores predict churn, so a Red score is a reason to ask questions before moving the account to Will Churn, and it doesn't settle the call.
 
-A quarterly business review (QBR) is where the forecast amount gets tested with the customer. [The QBR that sells the renewal](/research/the-qbr-that-sells-the-renewal/) covers the meeting itself. For the forecast, the useful outputs are plain: is the sponsor still there, did the customer agree a goal for next term, and did anyone mention seats, budget or a competitor. Each answer should move a category or an amount, with a dated note saying why.
+A quarterly business review (QBR) is where the forecast amount gets tested with the customer. [The QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/) covers the meeting itself. For the forecast, the useful outputs are plain: is the sponsor still there, did the customer agree a goal for next term, and did anyone mention seats, budget or a competitor. Each answer should move a category or an amount, with a dated note saying why.
 
 **lowob** would add one rule here. When a health score and an owner's category disagree, the forecast call should record both and the reason the owner overruled the score. A year of those notes tells you which one to trust. GitLab's handbook also carries a Renewal Forecast Health field (Red, Yellow, Green), based on net ARR, on the renewal alongside the forecast category ([GitLab handbook](https://handbook.gitlab.com/handbook/customer-experience/renewals-managers/what/)).
 
@@ -152,7 +154,7 @@ These are the five mistakes **lowob** would check for first.
 
 **Forecasting a rate instead of a list.** A single percentage can't be checked against anything. A list of 40 named accounts can, at quarter end, one by one.
 
-**Never scoring the forecast.** This research found no published benchmark for renewal forecast accuracy, so the only useful comparison is your own history. [Forecasting that holds](/research/forecasting-that-holds/) sets out how to freeze a forecast, compare it with the outcome and correct the bias. The same method works for renewals, and it's simpler, because the denominator doesn't move.
+**Never scoring the forecast.** This research found no published benchmark for renewal forecast accuracy, so the only useful comparison is your own history. [Forecasting that holds](https://lowob.com/research/forecasting-that-holds/) sets out how to freeze a forecast, compare it with the outcome and correct the bias. The same method works for renewals, and it's simpler, because the denominator doesn't move.
 
 ## How do you set renewal forecasting up in HubSpot, Salesforce or a CS platform?
 
@@ -162,11 +164,11 @@ All three can carry a renewal forecast. They differ in how much of the renewal m
 
 Custom pipelines need Starter, Professional or Enterprise, with limits of 15, 100 and 350 custom pipelines on those tiers ([HubSpot](https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines), updated October 22, 2026). So a separate renewal pipeline is possible on paid tiers. That's **lowob**'s inference; HubSpot's forecast page doesn't mention renewal pipelines. On a renewal pipeline, **lowob** would use the total amount option plus your own renewal outcome field. That is closer to the account-level method above than a weighted amount, which multiplies each renewal by a stage probability.
 
-**Salesforce.** Salesforce's forecast categories and how they roll up are covered in [what a forecast category is](/research/what-is-a-forecast-category/). The same advice applies: keep the CRM categories for rollups and add a renewal outcome field.
+**Salesforce.** Salesforce's forecast categories and how they roll up are covered in [what a forecast category is](https://lowob.com/research/what-is-a-forecast-category/). The same advice applies: keep the CRM categories for rollups and add a renewal outcome field.
 
 **A CS platform.** Gainsight's Renewal Center calculates renewals due, renewal forecast, gross and net renewal rate, upsell and churn actuals from renewal opportunities. It also offers a "Gainsight Forecast," a data-science forecast built on historic revenue conversion rates rather than renewal close rates, and a CRM Probability scenario that sums expected forecast across all categories. Its calculations page doesn't define the category names it uses. In **lowob**'s view, a platform earns its cost when the renewal list is long enough that a spreadsheet stops being updated; a team with 40 renewals a quarter can run this method in a sheet.
 
-If you're on the buying side of renewals, the free [SaaS renewal checker](/synapse/renewal-checker/) maps your own software contracts by notice date, and the [subscription renewal planner](/cortex/renewals/) lists recurring subscriptions and builds a calendar file that reminds you a few days before each charge.
+If you're on the buying side of renewals, the free [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) maps your own software contracts by notice date, and the [subscription renewal planner](https://lowob.com/cortex/renewals/) lists recurring subscriptions and builds a calendar file that reminds you a few days before each charge.
 
 ## What **lowob** would do
 
@@ -180,52 +182,54 @@ If you're on the buying side of renewals, the free [SaaS renewal checker](/synap
 ## Common questions
 
 ### What is a renewal forecast?
+
 An estimate of how much of the recurring revenue due to renew in a period will renew, shrink or leave, built from a list of named renewals with an owner, a category and a forecast amount for each.
 
 ### How do you forecast renewals?
+
 List every renewal due, assign one owner each, tag each as Will Renew, Will Contract or Will Churn with a forecast amount, record upsell separately, then divide the total by renewals due.
 
 ### What does NRR stand for?
+
 Net revenue retention. Some CS platforms, including Gainsight's Renewal Center, also use NRR for net renewal rate on a single renewal cohort, so check which one a report means.
 
 ### What is the difference between NRR and GRR?
-NRR includes upsell, cross-sell and price increases and can exceed 100%. GRR leaves them out and can't exceed 100%. [NRR vs GRR](/research/nrr-vs-grr/) has the formulas and a worked example.
+
+NRR includes upsell, cross-sell and price increases and can exceed 100%. GRR leaves them out and can't exceed 100%. [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/) has the formulas and a worked example.
 
 ### How do you calculate gross renewal rate?
+
 Renewal forecast divided by renewals due, with any upsell above the target amount left out. In the illustrative example, $1,740,000 ÷ $2,000,000 = 87.0%.
 
 ### How do you calculate net renewal rate?
+
 Renewal forecast plus upsell forecast, divided by renewals due. In the illustrative example, ($1,740,000 + $160,000) ÷ $2,000,000 = 95.0%.
 
 ### What is a good NRR?
+
 SaaS Capital's 2025 survey puts the median at 102% for companies with ACV of $25,000 to $50,000, with a top quartile of 111% and a lowest quartile of 97%. Compare against companies with a similar contract size.
 
 ### How far ahead should you forecast renewals?
+
 At least two quarters. GitLab's renewals team aims to keep two full quarters of forecasted risk, so the next quarter is already forecast before the current one ends.
 
 ### What forecast categories should you use for renewals?
+
 Outcome categories such as GitLab's Will Renew, Will Contract and Will Churn. New-business labels like Commit describe confidence and say nothing about the renewal amount.
 
 ### How accurate are renewal forecasts?
+
 No published benchmark for renewal forecast accuracy turned up in this research. Score your own forecast against what renewed each quarter and use that as the baseline.
 
 ## Next move
 
-Pull next quarter's renewals into one list today, with an owner and a category against each, and freeze it. Compare it with what renews when the quarter closes. The [renewals and expansion playbook](/research/renewals-and-expansion/) has the calendar that feeds it.
+Pull next quarter's renewals into one list today, with an owner and a category against each, and freeze it. Compare it with what renews when the quarter closes. The [renewals and expansion playbook](https://lowob.com/research/renewals-and-expansion/) has the calendar that feeds it.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-13) for a one-hour look at your renewal list, categories and forecast, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchd-bd-13) to set the fields up in your CRM.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-13)
 
-## Related research
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-13)
 
-- [Renewals and expansion](/research/renewals-and-expansion/)
-- [What is net revenue retention (NRR)?](/research/what-is-net-revenue-retention/)
-- [NRR vs GRR: which retention number to report](/research/nrr-vs-grr/)
-- [The renewal conversation should start ninety days earlier](/research/the-renewal-conversation-should-start-ninety-days-earlier/)
-- [The QBR that sells the renewal](/research/the-qbr-that-sells-the-renewal/)
-- [Customer health score: formula, weights and an example](/research/what-is-customer-health-scoring/)
-- [What is a forecast category?](/research/what-is-a-forecast-category/)
-- [Forecasting that holds](/research/forecasting-that-holds/)
-- [What is sales forecasting?](/research/what-is-sales-forecasting/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-13) for a one-hour look at your renewal list, categories and forecast, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-13) to set the fields up in your CRM.
 
 ## Sources
 
@@ -237,8 +241,20 @@ Pull next quarter's renewals into one list today, with an owner and a category a
 - [HubSpot Knowledge Base: Set up the forecast tool (updated September 9, 2026)](https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool)
 - [HubSpot Knowledge Base: Set up and customize pipelines (updated October 22, 2026)](https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Renewals and expansion](https://lowob.com/research/renewals-and-expansion/)
+- [What is net revenue retention (NRR)?](https://lowob.com/research/what-is-net-revenue-retention/)
+- [NRR vs GRR: which retention number to report](https://lowob.com/research/nrr-vs-grr/)
+- [The renewal conversation should start ninety days earlier](https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/)
+- [The QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/)
+- [Customer health score: formula, weights and an example](https://lowob.com/research/what-is-customer-health-scoring/)
+- [What is a forecast category?](https://lowob.com/research/what-is-a-forecast-category/)
+- [Forecasting that holds](https://lowob.com/research/forecasting-that-holds/)
+- [What is sales forecasting?](https://lowob.com/research/what-is-sales-forecasting/)

@@ -1,15 +1,21 @@
 # Build vs Buy AI Agents: A Decision Guide for Mid-Size Firms
 
 Source: https://lowob.com/research/build-vs-buy-ai-agents/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-24 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-24
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Enterprise buyers have shifted toward buying AI: one investor survey found 76% of use cases were purchased in 2025. For a firm of 20 to 500 people the real choice is between buying a packaged agent, configuring one on a platform it already uses, and building on a framework. lowob's rule is to rent the wiring and own the record.
+> Summary: Most firms now buy AI rather than build it. For a mid-size firm, buy the agent and the wiring, and own the record of decisions and outcomes it produces.
+
+<section id="answer">
 
 Buying an AI agent means paying a vendor for a packaged product that does a defined job. Building one means assembling models, tools and orchestration code yourself. For most firms of 20 to 500 people the answer is to buy or configure the agent, and to own the part no vendor can supply: the record of what was decided, by whom, and what happened next.
 
-*Figure: The Build Order, end to end. This piece maps the whole route.*
+</section>
+
+The Build Order, end to end. This piece maps the whole route.
 
 ## What the options really are
 
@@ -21,8 +27,8 @@ Buying an AI agent means paying a vendor for a packaged product that does a defi
 
 **Build** on a model API and an agent framework, with your own code for tools, memory and guardrails. You own everything, including the maintenance.
 
-|  | Buy | Configure | Build |
-| --- | --- | --- | --- |
+| | Buy | Configure | Build |
+|---|---|---|---|
 | Time to first use | Fastest | Fast, if the platform fits | Slowest |
 | Upfront cost | Low; subscription | Low to medium; platform add-on | High; engineering time |
 | Running cost | Per seat, usage or outcome | Platform pricing, often usage | Model tokens, hosting, staff |
@@ -44,11 +50,11 @@ Building has a narrow case at this size. It is justified when the process is a g
 Answer each question for one specific job, not for "AI agents" in general.
 
 | Question | If yes, lean toward |
-| --- | --- |
+|---|---|
 | Does a vendor already do this exact job for firms like yours? | Buy |
 | Does a platform you already pay for offer an agent that reaches the right systems? | Configure |
 | Is the process how you win against competitors? | Build, or configure deeply |
-| Do you have an engineer who can own it for two years, not just ship it? | Build is possible |
+| Do you have an engineer who can own it for two years after it ships? | Build is possible |
 | Would losing the vendor lose your decision history? | Fix the contract, or do not buy |
 | Can you export runs, approvals and outcomes in a usable format? | Required for any option |
 | Is the job client-facing or hard to check? | Start at draft level whichever you choose |
@@ -61,9 +67,9 @@ So the buying test is less about features and more about exit. Before signing, c
 
 Whatever the choice, set the autonomy dial separately from the purchase: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. A bought agent that can send email should still start at draft, with a person approving.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **There are three options, not two.** Buy a packaged agent, configure one on your platform, or build on a framework.
+- **There are three options.** Buy a packaged agent, configure one on your platform, or build on a framework.
 - **Most mid-size firms should buy or configure.** Survey evidence favors vendor and partner routes over internal builds.
 - **Own the record whichever you choose.** Decisions, approvals and outcomes must be exportable and yours.
 - **Autonomy is a separate decision.** Start every agent at draft level until the record shows it can go further.
@@ -84,11 +90,15 @@ Which systems it can write to, which actions need approval, whether you can expo
 
 ## Sources and notes
 
-- [Menlo Ventures, 2025: The state of generative AI in the enterprise](https://menlovc.com/perspective/2025-the-state-of-generative-AI-in-the-enterprise/), 9 December 2025. Survey by an AI investor; 495 US respondents, self-reported.
-- [Fortune via Yahoo Finance, MIT report: 95% of generative AI pilots at companies are failing](https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html), 18 August 2025. News report of MIT NANDA research; success definitions are the authors' own.
-- [Reuters via The Star, Over 40% of agentic AI projects will be scrapped by 2027, Gartner says](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says), 25 June 2025. News report of an analyst prediction, not a measured outcome.
+- [Menlo Ventures, 2025: The state of generative AI in the enterprise](https://menlovc.com/perspective/2025-the-state-of-generative-AI-in-the-enterprise/), December 9, 2025. Survey by an AI investor; 495 US respondents, self-reported.
+- [Fortune via Yahoo Finance, MIT report: 95% of generative AI pilots at companies are failing](https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html), August 18, 2025. News report of MIT NANDA research; success definitions are the authors' own.
+- [Reuters via The Star, Over 40% of agentic AI projects will be scrapped by 2027, Gartner says](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says), June 25, 2025. News report of an analyst prediction, with no measured outcome.
 - [OpenAI, A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf), 2025. Vendor guide; guardrail and human-oversight patterns for builders.
 - "Rent the wiring, own the record" and the autonomy dial are **lowob**'s framework.
+
+## Changelog
+
+- Oct 24, 2026: First published.
 
 ## Related research
 
@@ -102,4 +112,6 @@ Which systems it can write to, which actions need approval, whether you can expo
 
 Pick the one agent you are closest to buying and ask the vendor for a sample export of a week's runs, approvals and outcomes. If they cannot produce one, treat that as the deciding answer.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # Price an AI Workflow by the Work It Saves
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 13 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-13
+Function: Revenue
 
+> Summary: Price AI work per accepted result the buyer can check. Keep tokens in your cost model and use the buyer's real savings to set the price.
+
+<section id="answer">
+
+**In short:** Price AI delivery against a unit of work the buyer accepts and can audit. Keep tokens in your own cost model, and negotiate on the buyer's real savings and your full delivery cost.
+
+</section>
 
 A buyer can't tell whether an extra thousand tokens saved any work. They can tell whether a case got resolved and whether someone had to redo it. So price the work on a unit both sides can check.
-
-**IN SHORT:** Price AI delivery against a unit of work the buyer accepts and can audit. Keep tokens in your own cost model, and negotiate on the buyer's real savings and your full delivery cost.
 
 **If you already know this:** saved minutes aren't saved cash unless someone changes a budget. If supervisors move the time to harder cases, the value is a shorter queue, and the price should reflect that.
 
@@ -28,7 +37,7 @@ Before you put a value on it, measure the current work on similar cases. Separat
 | Price per accepted resolution | $1.25 |
 | Vendor contribution before fixed overhead | $500 |
 
-![The worked case has $200 inference and workflow cost, $300 vendor review and $1,000 outcome fees, leaving $500 vendor contribution before overhead.](/assets/research/dec26/pricing-an-ai-workflow-around-saved-work-not-tokens-1.svg)
+![The worked case has $200 inference and workflow cost, $300 vendor review and $1,000 outcome fees, leaving $500 vendor contribution before overhead.](https://lowob.com/assets/research/dec26/pricing-an-ai-workflow-around-saved-work-not-tokens-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ If accepted outcomes fall to 600 while the vendor's costs stay the same, variabl
 
 Tell procurement how disputed work is charged, when bills are reconciled and what happens after an acceptance rule changes. For a first contract, model the long tail of delivery and set a review threshold before widening use. A vendor can also run on a fixed test fee while it learns the true cost of a completed case. [**lowob**'s AI credit economics](https://lowob.com/research/ai-credits-explained/) · [**lowob**'s AI product pricing decision tree](https://lowob.com/research/how-to-price-an-ai-product/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd bill on a finished task the buyer can check. Tokens are your cost, and the buyer pays for the result.
+**lowob** would bill on a finished task the buyer can check. Tokens are your cost, and the buyer pays for the result.
 
 1. **Define a finished task in writing,** including whether a human-assisted answer counts.
 2. **Agree who absorbs the hard cases** and how disputed work is charged.
@@ -63,13 +72,23 @@ Agree it in writing before pricing: the output, the acceptance check and whether
 
 Set a minimum and a cap, or a tiered price per accepted task. Volume swings change your costs, and the contract should say who absorbs them.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 13, 2026: First published.
+
 ## Related research
 
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
 - [Would You Pay an AI Vendor Only When It Gets the Job Done?](https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [The $5 AI Feature That Costs $8 to Deliver](https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/)
+- [What IT and Revenue Leaders Should Both Sign Off on Before an AI Rollout](https://lowob.com/research/it-revenue-ai-workflow-signoff/)
+- [Zendesk AI agent pricing 2027: automated resolutions explained](https://lowob.com/research/zendesk-ai-agent-pricing/)
 
 ## Next move
 
@@ -77,33 +96,4 @@ Put case cost, acceptance and disputes on one pilot invoice before choosing the 
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-031)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Price an AI Workflow by the Work It Saves. **lowob** RESEARCH. Published 13 November 2026. https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/
-
-```bibtex
-@online{lowob2026pricinganaiworkflowaroundsavedworknottok,
-  author  = {Wells, Chris},
-  title   = {Price an AI Workflow by the Work It Saves},
-  organization = {lowob},
-  date    = {2026-11-13},
-  urldate = {2026-11-13},
-  url     = {https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 13 November 2026: First published.

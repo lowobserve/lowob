@@ -7,7 +7,7 @@ Published: 2026-03-02
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: A press release is a short, factual document a company issues to announce news so journalists, partners, investors and AI tools can quote it accurately. Cision's 2026 survey of 1,899 journalists found 66% rely on PR-provided content for story ideas, but only 22% want more press releases, against 47% who want more data or research. A typical release has seven parts in about 300 to 500 words (lowob guideline). Published wire prices checked December 13, 2026 run from $149 for one EIN Presswire Basic release to $850 and up for a 400-word PR Newswire National release, plus a membership fee.
+> Summary: A press release is the official record of an announcement. Copy the template, see what a wire costs ($149 to $850 and up) and what journalists want in 2026.
 
 <section id="answer">
 
@@ -39,7 +39,7 @@ What it does poorly is earn coverage on its own. Cision's 2026 survey found that
 
 A note on the source, since it carries much of this page. Cision ran the survey among members of its own media database and users of PR Newswire for Journalists, and Cision owns PR Newswire, a wire service priced further down. It's still a large sample: 1,899 respondents in 19 markets across North America, EMEA and APAC, surveyed in January and February 2026.
 
-If you already know this: in **lowob**'s view, a release's longest-lived reader is often a search engine or an AI assistant looking for the canonical fact. Publish it on your own newsroom page first, with exact numbers and a visible date, and let wire copies link back. For where a release sits among paid, earned and owned channels, see [paid, earned, shared and owned media explained](/research/paid-earned-shared-owned-media/).
+If you already know this: in **lowob**'s view, a release's longest-lived reader is often a search engine or an AI assistant looking for the canonical fact. Publish it on your own newsroom page first, with exact numbers and a visible date, and let wire copies link back. For where a release sits among paid, earned and owned channels, see [paid, earned, shared and owned media explained](https://lowob.com/research/paid-earned-shared-owned-media/).
 
 ## What are the parts of a press release?
 
@@ -63,7 +63,7 @@ The quote gets one slot. Spend it on an opinion or a reason. An opening like "th
 
 ## What does a press release look like?
 
-<a id="template"></a>Here is the template. Copy it, fill the brackets, and delete anything optional you don't need.
+Here is the template. Copy it, fill the brackets, and delete anything optional you don't need.
 
 ```text
 FOR IMMEDIATE RELEASE (or: EMBARGOED UNTIL [date, time, time zone])
@@ -141,15 +141,17 @@ In **lowob**'s view, length past 500 words rarely helps. Reporters and AI summar
 
 Data, early access and experts. Press releases come 7th of the 8 content types Cision asked about.
 
-![Only 22% of journalists want more press releases from PR. Cision 2026 survey of 1,899 journalists: data or research 47%, embargoed access 45%, experts 42%, events 38%, multimedia 32%, samples 24%, press releases 22%, quotes 19%.](/assets/research/batch-c/what-is-a-press-release-1.svg)
-*Chart: **lowob** RESEARCH. Source: Cision 2026 State of the Media report (May 2026). Cision owns PR Newswire*
+![Only 22% of journalists want more press releases from PR. Cision 2026 survey of 1,899 journalists: data or research 47%, embargoed access 45%, experts 42%, events 38%, multimedia 32%, samples 24%, press releases 22%, quotes 19%.](https://lowob.com/assets/research/batch-c/what-is-a-press-release-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Cision 2026 State of the Media report (May 2026). Cision owns PR Newswire* [Link to this chart](#figure-1)
 
 Read that chart as a list of what to attach to the pitch. A release that arrives with a data point the reporter can't get elsewhere, an embargoed look before the public, or an expert available to talk is answering the top three requests. A release that arrives alone answers the seventh.
 
 Why pitches get rejected says the same thing from the other side.
 
-![Not relevant is the top reason journalists reject pitches, at 82%. Cision 2026, ten reasons: not relevant 82%, too promotional 53%, no news angle 34%, too generic 27%, too little information 20%, too long 16%, down to 4%.](/assets/research/batch-c/what-is-a-press-release-2.svg)
-*Chart: **lowob** RESEARCH. Source: Cision 2026 State of the Media report (May 2026). Cision owns PR Newswire*
+![Not relevant is the top reason journalists reject pitches, at 82%. Cision 2026, ten reasons: not relevant 82%, too promotional 53%, no news angle 34%, too generic 27%, too little information 20%, too long 16%, down to 4%.](https://lowob.com/assets/research/batch-c/what-is-a-press-release-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Cision 2026 State of the Media report (May 2026). Cision owns PR Newswire* [Link to this chart](#figure-2)
 
 What makes a journalist engage with a pitch, from the same report:
 
@@ -182,8 +184,9 @@ There are three routes, and most announcements need only the first two.
 
 A wire service, or newswire, is a paid service that sends your release to news outlets, databases and websites at once. Prices depend on reach and length. Here are the published per-release prices from two wires, read December 13, 2026.
 
-![A national PR Newswire release starts at $850 before membership. Published prices per release, Dec 13, 2026: EIN Corporate promo $49.95, EIN Basic $149, PR Newswire State $355, Top Markets $650, National $850, National 4-pack $973.75 each.](/assets/research/batch-c/what-is-a-press-release-3.svg)
-*Chart: **lowob** RESEARCH. Source: PR Newswire and EIN Presswire pricing pages (Dec 13, 2026). PR Newswire adds an annual membership fee (amount not published) unless bought as a bundle; the EIN figure is a December promotion*
+![A national PR Newswire release starts at $850 before membership. Published prices per release, Dec 13, 2026: EIN Corporate promo $49.95, EIN Basic $149, PR Newswire State $355, Top Markets $650, National $850, National 4-pack $973.75 each.](https://lowob.com/assets/research/batch-c/what-is-a-press-release-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: PR Newswire and EIN Presswire pricing pages (Dec 13, 2026). PR Newswire adds an annual membership fee (amount not published) unless bought as a bundle; the EIN figure is a December promotion* [Link to this chart](#figure-3)
 
 | Wire and plan | Published price | What the page says it includes |
 |---|---|---|
@@ -242,7 +245,7 @@ Most of the time, the answer is no. A release for weak news trains journalists t
 | "Record quarter" without figures | No | Wait until you can share a number |
 | New license from a regulator | Yes | Release, plus a pitch to the sector trade press |
 
-Should the release include pricing? If the news is a launch and you can share the price, yes. A buyer reads it first, and the lab study in the next section found explicit price information consistently helped a document get cited in its testbed. If you're not sure whether to hire help for this, [specialist vs generalist B2B PR agency](/research/specialist-vs-generalist-b2b-pr-agency/) covers that choice.
+Should the release include pricing? If the news is a launch and you can share the price, yes. A buyer reads it first, and the lab study in the next section found explicit price information consistently helped a document get cited in its testbed. If you're not sure whether to hire help for this, [specialist vs generalist B2B PR agency](https://lowob.com/research/specialist-vs-generalist-b2b-pr-agency/) covers that choice.
 
 ## Do AI answer engines cite press releases?
 
@@ -252,7 +255,7 @@ The first is a preprint (not peer-reviewed) posted to arXiv on May 25, 2026, "Wh
 
 The second is an agency study. Omniscient Digital (published January 20, 2026, updated June 25, 2026) ran 240 branded prompts through Peec AI across ChatGPT, Perplexity, Gemini, AI Mode and AI Overviews and counted 23,387 cited sources ([Omniscient Digital](https://beomniscient.com/blog/content-types-cited-in-llms/)). Reviews and social proof made up 57% of citations, directories and reference pages 17%, product and commercial pages 12%, and education and thought leadership 5.4%. The study says news and press releases were among the least-cited types and gives no percentage for them. Those prompts were about brands, so the result says little about news queries.
 
-Put together, the practical advice is modest. Keep a canonical copy of every release on your own site, dated, with the price and the key numbers stated plainly, and keep the boilerplate identical so summaries describe the company consistently. That last point is **lowob**'s advice; neither study tested it. For the wider picture on what AI answers cite, see [being found in 2027: what AI answers actually cite](/research/ai-search-citations-2027/).
+Put together, the practical advice is modest. Keep a canonical copy of every release on your own site, dated, with the price and the key numbers stated plainly, and keep the boilerplate identical so summaries describe the company consistently. That last point is **lowob**'s advice; neither study tested it. For the wider picture on what AI answers cite, see [being found in 2027: what AI answers actually cite](https://lowob.com/research/ai-search-citations-2027/).
 
 ## What does a good release plus pitch look like?
 
@@ -281,7 +284,7 @@ newsroom page on the 17th. Happy to send anything else you need.
 [Name], [phone]
 ```
 
-From the greeting to the last line, the pitch runs 116 words, inside Cision's 100 to 200 word sweet spot. It opens with the reporter's own beat, offers data plus early access plus two people to interview, which are the top three requests in the chart above, and leaves the facts to the release. The [X] figure is a placeholder: if you can't fill it with a real, shareable number, the pitch has no data, and you should pitch something else or wait. For making customer proof credible, see [how to write a B2B case study people believe](/research/what-makes-a-case-study-believable/).
+From the greeting to the last line, the pitch runs 116 words, inside Cision's 100 to 200 word sweet spot. It opens with the reporter's own beat, offers data plus early access plus two people to interview, which are the top three requests in the chart above, and leaves the facts to the release. The [X] figure is a placeholder: if you can't fill it with a real, shareable number, the pitch has no data, and you should pitch something else or wait. For making customer proof credible, see [how to write a B2B case study people believe](https://lowob.com/research/what-makes-a-case-study-believable/).
 
 ## What **lowob** would do
 
@@ -295,47 +298,52 @@ From the greeting to the last line, the pitch runs 116 words, inside Cision's 10
 ## Common questions
 
 ### What is a press release?
+
 A short, factual document a company issues to announce news, written so journalists, partners and investors can quote it. It's the official record of what was announced, when and by whom.
 
 ### What does a press release look like?
+
 A headline, an optional subheadline, a dateline, a lead sentence, a proof paragraph, one quote, a key facts block, a boilerplate and a media contact. The [template](#template) on this page is copyable.
 
 ### What should a press release include?
+
 A plain headline with the news, a dateline, a lead covering who, what, when, where and why, supporting facts and numbers, one named quote, a short boilerplate and a real media contact. Include the price if it's a launch and you can share it.
 
 ### How long should a press release be?
+
 About 300 to 500 words, one page (**lowob** guideline). PR Newswire's base prices assume 400 words. The pitch email should be about 100 to 200 words, per Cision's 2026 report.
 
 ### How much does a press release cost?
+
 On published prices checked December 13, 2026: $149 for one EIN Presswire Basic release, and from $355 (state) to $850 (national) for a 400-word PR Newswire release, plus an annual membership fee PR Newswire doesn't publish. Posting it on your own site costs nothing.
 
 ### Is a wire service worth paying for?
+
 For material news, or when you need broad public disclosure, yes. A wire guarantees distribution, and attention still has to be earned with a pitch.
 
 ### Do press releases get media coverage?
+
 Rarely on their own. Cision's 2026 survey found 72% of journalists say fewer than a quarter of the pitches they get are relevant, and only 22% want more press releases. Coverage comes from a relevant pitch to the right journalist.
 
 ### Do public companies have to issue press releases?
+
 Regulation FD requires public disclosure of material nonpublic information shared with certain market professionals or shareholders. The rule text names a Form 8-K or another broad, non-exclusionary method, and the SEC's 2000 adopting release lists a release through a widely circulated wire as a typical method. Counsel decides which one a company uses.
 
 ### Do AI tools cite press releases?
+
 Sometimes. A 2026 lab study found relevance and list position drove citations most, with prices and a recent date helping consistently. An agency study of branded prompts found news and press releases among the least-cited content types.
 
 ### Are press releases still relevant in 2027?
+
 Yes, as the citable record of an announcement and, for US listed companies, as one recognized route to broad disclosure. As a way to bring in customers on their own, they don't do much.
 
 ## Next move
 
 Take your last press release and rewrite only the headline and lead sentence with the [template](#template). Then write the 100-word pitch you should have sent with it. Put both side by side with the original.
 
-[Book **lowob** VOICE](/contact/?offer=voice&source=batchc-bc-14) for a review of your announcements, pitches and how AI answers describe your company, or read more about [**lowob** VOICE](/voice/). Starts with a free one-hour consultation.
+[Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=batchc-bc-14)
 
-## Related research
-
-- [Paid, earned, shared and owned media explained](/research/paid-earned-shared-owned-media/)
-- [Being found in 2027: what AI answers actually cite](/research/ai-search-citations-2027/)
-- [Specialist vs generalist B2B PR agency](/research/specialist-vs-generalist-b2b-pr-agency/)
-- [How to write a B2B case study people believe](/research/what-makes-a-case-study-believable/)
+[Book **lowob** VOICE](https://lowob.com/contact/?offer=voice&source=batchc-bc-14) for a review of your announcements, pitches and how AI answers describe your company, or read more about [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -351,6 +359,8 @@ Take your last press release and rewrite only the headline and lead sentence wit
 - [arXiv 2605.25517: What Gets Cited: Competitive GEO in AI Answer Engines (preprint, May 25, 2026)](https://arxiv.org/abs/2605.25517)
 - [Omniscient Digital: Content types cited in LLMs (updated June 25, 2026)](https://beomniscient.com/blog/content-types-cited-in-llms/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt and merged *How to write a B2B press release* into this page (its URL now redirects here). Added the copyable template, the part-by-part notes, the fictional Northfield example and the common mistakes list from that page. Added PR Newswire and EIN Presswire published prices with a worked cost example and a chart, the full Cision 2026 rejection and engagement data, and a section on AI citations. Corrected the merged page's AI claims to match the arXiv study's abstract ("gatekeeper" removed; formatting effect stated as "little impact"; lab testbed noted) and dropped its Omniscient chart, which covered branded prompts. Sourced Regulation FD to the SEC adopting release and the rule text, and removed the Goodwin summary, which wasn't re-read. Replaced dead links to a separate template page with links to the template here. Offer changed to **lowob** VOICE.
@@ -358,4 +368,9 @@ Take your last press release and rewrite only the headline and lead sentence wit
 - November 16, 2026: Updated.
 - March 2, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Paid, earned, shared and owned media explained](https://lowob.com/research/paid-earned-shared-owned-media/)
+- [Being found in 2027: what AI answers actually cite](https://lowob.com/research/ai-search-citations-2027/)
+- [Specialist vs generalist B2B PR agency](https://lowob.com/research/specialist-vs-generalist-b2b-pr-agency/)
+- [How to write a B2B case study people believe](https://lowob.com/research/what-makes-a-case-study-believable/)

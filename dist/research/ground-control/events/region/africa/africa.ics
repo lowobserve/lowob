@@ -37,16 +37,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gitex-africa-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270429
 SUMMARY:GITEX Africa 2027
 LOCATION:Marrakech\, Morocco
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //gitexafrica.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/gitex-africa-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://gi
+ texafrica.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/gitex-africa-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-africa-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -91,6 +91,20 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
  owob.com/research/ground-control/events/seamless-africa-2027/
 URL:https://lowob.com/research/ground-control/events/seamless-africa-2027
  /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-expo-africa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:AI Expo Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ai
+ expoafrica.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/ai-expo-africa-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-africa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

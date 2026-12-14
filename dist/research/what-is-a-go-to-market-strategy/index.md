@@ -1,16 +1,21 @@
 # What Is a Go-to-Market Strategy?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-a-go-to-market-strategy/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-27 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-27
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A go-to-market strategy sets out how a company reaches and wins customers at a cost that leaves a business. lowob treats it as four decisions that must agree: who exactly, what they must believe, how trust moves, and what evidence proves it. Buyer research shows why the third has become harder: buyers use more channels and many prefer to buy without a seller.
+> Summary: A go-to-market strategy is the plan for which buyers a company pursues, what they must believe, how they buy and what evidence shows it is working.
 
-A go-to-market (GTM) strategy is the plan for how a company finds customers, persuades them to buy and does so at a cost that leaves a profitable business. **lowob** treats it as four decisions that must agree with each other: who exactly the buyer is, what they must believe, how trust moves from first contact to contract, and what evidence will show it is working. A list of channels and campaigns is not a GTM strategy; it is a list of tactics.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
 
+<section id="answer">
+
+A go-to-market (GTM) strategy is the plan for how a company finds customers, persuades them to buy and does so at a cost that leaves a profitable business. **lowob** treats it as four decisions that must agree with each other: who exactly the buyer is, what they must believe, how trust moves from first contact to contract, and what evidence will show it is working. A list of channels and campaigns is a list of tactics. A GTM strategy decides which ones and why.
+
+</section>
 
 ## What a go-to-market strategy means
 
@@ -19,7 +24,7 @@ The term covers the commercial choices that sit between having a product and hav
 **lowob**'s working definition, set out in [What Go-to-Market Means](https://lowob.com/research/what-is-gtm-for-founders/), groups the choices into four decisions. Each constrains the others.
 
 | Decision | Question it answers | Evidence it is right |
-| --- | --- | --- |
+|---|---|---|
 | Who, exactly | Which narrowly defined buyers have the costliest version of the problem, the authority and budget to fix it, and a reason to act now? | Win rates and sales cycle by segment |
 | What they must believe | What change does the buyer want, in their own language? | Buyers repeat the message back; loss reasons shift |
 | How trust moves | What is the path from first contact to signed contract: self-serve, sales-led, partner-led or community-led? | Conversion and cost at each step of the path |
@@ -48,7 +53,7 @@ AI agents in sales and marketing amplify whatever strategy they are given. An ou
 ## How to test your go-to-market strategy
 
 | Test | Question to ask the leadership team | Warning sign |
-| --- | --- | --- |
+|---|---|---|
 | Single buyer | Can three leaders describe the target buyer in the same words? | Three different answers |
 | Narrowness | Could a seller name ten real accounts that fit, today? | "Mid-market companies" |
 | Belief | Do win-loss interviews repeat your message? | Buyers cite price or relationships only |
@@ -58,7 +63,7 @@ AI agents in sales and marketing amplify whatever strategy they are given. An ou
 
 Firms of between 20 and 500 people usually run more than one motion. That is workable if one is primary and the others support it. [Product-Led vs Sales-Led vs Partner-Led Growth](https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/) covers how to choose.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Four decisions.** Who, what they must believe, how trust moves and what proves it.
 - **They must agree.** A new segment means a new message, path and set of measures.
@@ -86,13 +91,17 @@ Many prefer not to for much of the journey. Gartner found 61% of B2B buyers pref
 ## Sources and notes
 
 - [Gartner, Go-To-Market Strategy Framework](https://www.gartner.com/en/sales/trends/go-to-market-strategy-framework). Analyst framework page aimed at chief sales officers.
-- [McKinsey, Five fundamental truths: How B2B winners keep growing](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing), 12 September 2024. Consultancy survey of nearly 4,000 B2B decision makers.
-- [Gartner, Gartner Sales Survey Finds 61% of B2B Buyers Prefer a Rep-Free Buying Experience](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), 25 June 2025. Analyst survey of 632 buyers, fielded in 2024.
+- [McKinsey, Five fundamental truths: How B2B winners keep growing](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing), September 12, 2024. Consultancy survey of nearly 4,000 B2B decision makers.
+- [Gartner, Gartner Sales Survey Finds 61% of B2B Buyers Prefer a Rep-Free Buying Experience](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), June 25, 2025. Analyst survey of 632 buyers, fielded in 2024.
+
+## Changelog
+
+- Aug 27, 2026: First published.
 
 ## Related research
 
 - [What Go-to-Market Means: A Plain Guide for Founders](https://lowob.com/research/what-is-gtm-for-founders/)
-- [Your Startup Needs a GTM Strategy, Not Just a List of Tactics](https://lowob.com/research/gtm-strategy-vs-tactics/)
+- [From a List of Tactics to a GTM Strategy](https://lowob.com/research/gtm-strategy-vs-tactics/)
 - [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
 - [Product-Led vs Sales-Led vs Partner-Led Growth](https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/)
 - ["We Shipped Everything and the Number Went Down"](https://lowob.com/research/we-shipped-everything-and-the-number-went-down/)
@@ -101,4 +110,6 @@ Many prefer not to for much of the journey. Gartner found 61% of B2B buyers pref
 
 Ask three members of your leadership team to write, separately, one sentence describing your target buyer. Compare the answers; any gap is the first decision to settle.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

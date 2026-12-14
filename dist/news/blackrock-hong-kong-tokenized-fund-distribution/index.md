@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** BlackRock's HKD Digital Liquidity Fund offers conventional and onchain classes. The Block reported professional investors can subscribe or redeem via HKDAP, with Standard Chartered and Ant International as seed investors.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Run one subscription and one redemption through each route and time them to usable cash.; Show who handles onboarding, custody, cutoffs and delayed instructions.; Check the prospectus and distributor terms for each investor type before quoting a route.](https://lowob.com/assets/news/visuals/blackrock-hong-kong-tokenized-fund-distribution-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ BlackRock's HKD Digital Liquidity Fund lists both a conventional and an onchain 
 
 The onchain route can remove a step for a treasury team that already holds eligible digital balances and add one for a team that lives in bank cash. Both may be prospects for the fund. Distributors that win will be the ones that can serve a defined segment through onboarding, custody, dealing cutoffs and redemption, and charge for that work.
 
-## What we'd do
+## What **lowob** would do
 
 1. Run one subscription and one redemption through each route and time them to usable cash.
 2. Show who handles onboarding, custody, cutoffs and delayed instructions.
@@ -32,13 +34,13 @@ Related: [Partner channel design](https://lowob.com/research/partner-channel-des
 
 ## Go deeper
 
-* [How to Design a Tokenized Fund Distribution Pilot](https://lowob.com/research/tokenized-fund-distributor-pilot/)
+- [How to Design a Tokenized Fund Distribution Pilot](https://lowob.com/research/tokenized-fund-distributor-pilot/)
 
 ## Sources
 
-* [BlackRock conventional class](https://www.blackrock.com/hk/en/products/352131/blackrock-hkd-digital-liquidity-fund)
-* [The Block](https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524)
-* [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
+- [BlackRock conventional class](https://www.blackrock.com/hk/en/products/352131/blackrock-hkd-digital-liquidity-fund)
+- [The Block](https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524)
+- [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -48,10 +50,6 @@ Related: [Partner channel design](https://lowob.com/research/partner-channel-des
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[Partner Channel Design](https://lowob.com/research/partner-channel-design/)[In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)

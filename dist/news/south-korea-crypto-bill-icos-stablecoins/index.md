@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** The FSC's draft lifts the 2017 ICO ban with a public white paper and lets bank-majority groups issue won stablecoins with 100% reserves and no interest.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: If you want to issue a won stablecoin, start finding bank partners willing to hold the majority.; If you've avoided Korea for a token sale, prepare a white paper you'd be comfortable publishing.; Track the merge with lawmakers' bills; the bank-majority clause is the one most likely to move.](https://lowob.com/assets/news/visuals/south-korea-crypto-bill-icos-stablecoins-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ South Korea's Financial Services Commission presented its draft crypto law on No
 
 Korea is one of the largest retail crypto markets, and it has been closed to token sales for nearly a decade. The stablecoin design makes banks the gatekeepers, so distribution runs through whoever already holds the customer.
 
-## What we'd do
+## What **lowob** would do
 
 1. If you want to issue a won stablecoin, start finding bank partners willing to hold the majority.
 2. If you've avoided Korea for a token sale, prepare a white paper you'd be comfortable publishing.
@@ -26,18 +28,18 @@ Korea is one of the largest retail crypto markets, and it has been closed to tok
 
 ## If you already know this
 
-We couldn't load the FSC's own page; these details come from two press reports that agree.
+The FSC's own page wouldn't load; these details come from two press reports that agree.
 
 ## Go deeper
 
-* [Stablecoin Distribution: Whoever Holds the Customer Wins](https://lowob.com/research/stablecoin-distribution/)
-* [How to Sell Into a Bank-Led Stablecoin Partnership](https://lowob.com/research/sell-bank-led-stablecoin-partnership/)
+- [Stablecoin Distribution: Whoever Holds the Customer Wins](https://lowob.com/research/stablecoin-distribution/)
+- [How to Sell Into a Bank-Led Stablecoin Partnership](https://lowob.com/research/sell-bank-led-stablecoin-partnership/)
 
 ## Sources
 
-* [Cointelegraph, Nov 24](https://cointelegraph.com/news/south-korea-draft-bill-crypto-innovation-user-protection)
-* [crypto.news, Nov 24](https://crypto.news/south-korea-crypto-bill-ico-ban-stablecoin-rules/)
-* [The Block, Nov 23](https://www.theblock.co/news/regulation/2026-11-23-south-korea-to-publish-draft-digital-asset-basic-act-444881)
+- [Cointelegraph, Nov 24](https://cointelegraph.com/news/south-korea-draft-bill-crypto-innovation-user-protection)
+- [crypto.news, Nov 24](https://crypto.news/south-korea-crypto-bill-ico-ban-stablecoin-rules/)
+- [The Block, Nov 23](https://www.theblock.co/news/regulation/2026-11-23-south-korea-to-publish-draft-digital-asset-basic-act-444881)
 
 *Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -47,6 +49,6 @@ We couldn't load the FSC's own page; these details come from two press reports t
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)

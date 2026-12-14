@@ -4,10 +4,9 @@ Source: https://lowob.com/research/win-loss-interview-questions/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A win-loss interview is a call of about 30 minutes with a buyer who just chose for or against you. Clozd, a win-loss vendor, recommends organizing the guide by topic with open why and how questions, contacting buyers within two weeks of the decision, and moving any rating questions to a short follow-up survey. Academic studies of interview saturation found new themes stopped appearing within 9 to 17 interviews for fairly similar groups. This page gives a question bank for each topic: the opening story, the decision, product, pricing, the sales process, competitors and no decision, and the close.
+> Summary: Win-loss interview questions by topic, plus how long the call should run, who asks, when to reach out, what to pay buyers and how many interviews you need.
 
 <section id="answer">
 
@@ -15,9 +14,9 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** A good win-loss guide is a short list of topics with a few headline questions each and optional follow-ups, so the interviewer can follow the buyer's story. If you're new to the practice, start with [what win-loss analysis is](/research/what-is-win-loss-analysis/). If you already run it, the useful parts below are the question bank, the 30-minute time plan and the evidence on how many interviews it takes before a pattern is real.
+**IN SHORT:** A good win-loss guide is a short list of topics with a few headline questions each and optional follow-ups, so the interviewer can follow the buyer's story. If you're new to the practice, start with [what win-loss analysis is](https://lowob.com/research/what-is-win-loss-analysis/). If you already run it, the useful parts below are the question bank, the 30-minute time plan and the evidence on how many interviews it takes before a pattern is real.
 
-This page is the question set. The definition, the case for the practice and how a first round works sit on the hub, [What is win-loss analysis?](/research/what-is-win-loss-analysis/). How to keep it going quarter after quarter (sampling rules, coding frames, readouts) is in [Running a win-loss program](/research/win-loss-programmes/). Neither is repeated here.
+This page is the question set. The definition, the case for the practice and how a first round works sit on the hub, [What is win-loss analysis?](https://lowob.com/research/what-is-win-loss-analysis/). How to keep it going quarter after quarter (sampling rules, coding frames, readouts) is in [Running a win-loss program](https://lowob.com/research/win-loss-programmes/). Neither is repeated here.
 
 ## Key facts
 
@@ -49,8 +48,9 @@ About 30 minutes. Clozd recommends that length and says that asking for more tim
 
 Here is how **lowob** would spend the 30 minutes. It's an illustrative plan, built on Clozd's topic list, and the minutes add up: 5 + 5 + 6 + 5 + 4 + 4 + 1 = 30.
 
-![Product fit gets the most time in this 30-minute interview plan. Illustrative bar chart: opening story 5 minutes, decision 5, product fit 6, pricing 5, sales experience 4, competitors or doing nothing 4, close 1.](/assets/research/batch-d/win-loss-interview-questions-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** illustrative plan; topic list and 30-minute length from Clozd, checked December 13, 2026*
+![Product fit gets the most time in this 30-minute interview plan. Illustrative bar chart: opening story 5 minutes, decision 5, product fit 6, pricing 5, sales experience 4, competitors or doing nothing 4, close 1.](https://lowob.com/assets/research/batch-d/win-loss-interview-questions-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** illustrative plan; topic list and 30-minute length from Clozd, checked December 13, 2026* [Link to this chart](#figure-1)
 
 | Block | Minutes | What it's for |
 |---|---|---|
@@ -72,14 +72,15 @@ Outreach is a short email sequence over several days, and the same guide says mo
 
 Clozd recommends paying for the buyer's time. It says incentives start around $25 and can reach several hundred dollars, and it gives an example of increasing the offer with each email. Where a buyer can't accept gifts, it suggests offering a donation to a charity instead.
 
-![Clozd's example doubles the incentive from $25 to $50 by email four. Bar chart: $25 offered at the first email and $50 by the fourth; Clozd does not publish amounts for emails 2 and 3.](/assets/research/batch-d/win-loss-interview-questions-3.svg)
-*Chart: **lowob** RESEARCH. Source: Clozd, how to schedule win-loss interviews, checked December 13, 2026*
+![Clozd's example doubles the incentive from $25 to $50 by email four. Bar chart: $25 offered at the first email and $50 by the fourth; Clozd does not publish amounts for emails 2 and 3.](https://lowob.com/assets/research/batch-d/win-loss-interview-questions-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Clozd, how to schedule win-loss interviews, checked December 13, 2026* [Link to this chart](#figure-2)
 
 Clozd publishes only the two ends of that example, $25 at the first email and $50 by the fourth, so the chart leaves emails two and three blank. It also doesn't publish a response rate on that page, so nobody outside the vendor can say from it how many buyers say yes. Budget for incentives as if most of your interviews will be paid at the higher step. As an illustrative budget, 12 interviews at $25 is 12 × $25 = $300, and at $50 it's 12 × $50 = $600.
 
 ## Who should run the interview?
 
-Someone who didn't work the deal. The hub and the [program page](/research/win-loss-programmes/) set out the case that buyers are more candid with a person who has no stake in the outcome, so it isn't repeated here.
+Someone who didn't work the deal. The hub and the [program page](https://lowob.com/research/win-loss-programmes/) set out the case that buyers are more candid with a person who has no stake in the outcome, so it isn't repeated here.
 
 Two rules from Clozd matter as much as who asks. Sales shouldn't choose which buyers get interviewed; instead, reps can opt specific deals out. And product, sales, sales operations and customer success should all approve the outreach before it goes ([Clozd](https://www.clozd.com/blog/win-loss-101-what-to-ask-buyers-in-win-loss-interviews)). The first rule protects the sample from friendly picks. The second stops a buyer getting a surprise email from a team they've never met.
 
@@ -102,7 +103,7 @@ In the tables below, [Vendor] means your company and [Chosen] means whoever the 
 | When was the decision really made, and by whom? | Whether the formal date was the real one |
 | Looking back, why was it the right call for your team? | The buyer's own summary reason |
 
-The last question is the one to quote. Ask it for wins and losses alike, then compare the answer with the closed-lost reason in the CRM. The [closed-lost reason](/research/what-is-a-closed-lost-reason/) page covers how that field should be designed and cites the vendor research on how rarely seller and buyer reasons match.
+The last question is the one to quote. Ask it for wins and losses alike, then compare the answer with the closed-lost reason in the CRM. The [closed-lost reason](https://lowob.com/research/what-is-a-closed-lost-reason/) page covers how that field should be designed and cites the vendor research on how rarely seller and buyer reasons match.
 
 ## What questions should you ask about product, pricing and the sales process?
 
@@ -144,7 +145,7 @@ Phrase these neutrally. Clozd's advice is to ask "what was the interaction like"
 
 ## How do you ask about competitors and "no decision"?
 
-Ask what the buyer did instead, and let them name the alternative. If you name the rival first, you've told them what answer you expect. Some buyers chose another vendor. Others kept a spreadsheet, renewed the incumbent or put the project off, and those need the same attention. The hub and the [closed-lost reason](/research/what-is-a-closed-lost-reason/) page cite Dixon and McKenna's research that 40% to 60% of lost deals end in no decision.
+Ask what the buyer did instead, and let them name the alternative. If you name the rival first, you've told them what answer you expect. Some buyers chose another vendor. Others kept a spreadsheet, renewed the incumbent or put the project off, and those need the same attention. The hub and the [closed-lost reason](https://lowob.com/research/what-is-a-closed-lost-reason/) page cite Dixon and McKenna's research that 40% to 60% of lost deals end in no decision.
 
 | Question | What it tells you |
 |---|---|
@@ -155,7 +156,7 @@ Ask what the buyer did instead, and let them name the alternative. If you name t
 | What would have had to be true for you to go ahead now? | The missing condition |
 | What would have changed your mind? | The fix, in the buyer's words |
 
-The last one is the close for every interview. The [competitor map built from lost deals](/research/a-competitor-map-built-from-lost-deals-not-logos/) suggests asking what the buyer would have needed to see a month earlier, which is the same question with a date on it. Both turn a complaint into something a team can test.
+The last one is the close for every interview. The [competitor map built from lost deals](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/) suggests asking what the buyer would have needed to see a month earlier, which is the same question with a date on it. Both turn a complaint into something a team can test.
 
 For a no-decision deal, ask about the timeline too. Clozd lists the decision timeline as its own topic, and a deal that stalled often has a date in it: a renewal, a budget cycle, a reorganization. That date is the thing to put in the CRM, so the deal can come back at the right time.
 
@@ -176,20 +177,21 @@ Clozd recommends a light survey after every closed deal, about 5 to 10 questions
 | What was the main factor in your decision? | Multiple choice: product, price, sales experience, implementation, timing, decided not to buy, other |
 | Anything else you'd like to add? | Free text |
 
-Make the main decision factor's options match your CRM loss reason list, so the two can be compared deal by deal. The [closed-lost reasons report](/research/closed-lost-reasons-report/) covers how to set that list up and report on it. The survey is for coverage across every deal; it won't tell you why. Keep the interview for the deals where why matters.
+Make the main decision factor's options match your CRM loss reason list, so the two can be compared deal by deal. The [closed-lost reasons report](https://lowob.com/research/closed-lost-reasons-report/) covers how to set that list up and report on it. The survey is for coverage across every deal; it won't tell you why. Keep the interview for the deals where why matters.
 
-Lost customers after a sale are a different audience. Questions for accounts that cancel belong in a cancellation survey, covered in [churn reasons](/research/churn-reasons/).
+Lost customers after a sale are a different audience. Questions for accounts that cancel belong in a cancellation survey, covered in [churn reasons](https://lowob.com/research/churn-reasons/).
 
 ## How many interviews do you need before the pattern is real?
 
 For one fairly similar group of buyers, expect new themes to stop appearing somewhere between 9 and 17 interviews. Plan for more if your deals vary a lot.
 
-![Academic studies reached saturation within 9 to 17 interviews. Range chart: Guest et al. 2006 basic metathemes by 6 and saturation within 12 of 60; 2022 review 9 to 17; Clozd vendor guidance 25 to 30 per segment.](/assets/research/batch-d/win-loss-interview-questions-1.svg)
-*Chart: **lowob** RESEARCH. Source: Guest, Bunce and Johnson 2006 (Field Methods); systematic review, Social Science & Medicine 292 (2022); Clozd guidance as cited on the **lowob** program page*
+![Academic studies reached saturation within 9 to 17 interviews. Range chart: Guest et al. 2006 basic metathemes by 6 and saturation within 12 of 60; 2022 review 9 to 17; Clozd vendor guidance 25 to 30 per segment.](https://lowob.com/assets/research/batch-d/win-loss-interview-questions-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Guest, Bunce and Johnson 2006 (Field Methods); systematic review, Social Science & Medicine 292 (2022); Clozd guidance as cited on the **lowob** program page* [Link to this chart](#figure-3)
 
 The research term is **saturation**: the point where more interviews stop producing new themes. In Guest, Bunce and Johnson's 2006 study in Field Methods, saturation occurred within the first 12 of 60 in-depth interviews, and the basic elements of the broad themes were there by 6 ([catalog record](https://library.alnap.org/node/58582)). A 2022 systematic review in Social Science & Medicine looked at 23 articles, 17 of them empirical. The empirical studies reached saturation at 9 to 17 interviews, or 4 to 8 focus groups, mainly where the group was fairly homogeneous and the objective narrow. Broader studies needed more ([PubMed](https://pubmed.ncbi.nlm.nih.gov/34785096/)).
 
-A win-loss program isn't one narrow group. Wins, competitive losses and no-decisions are different stories, and so are small and large accounts. Clozd's guidance of 25 to 30 interviews per segment, as cited on the [program page](/research/win-loss-programmes/), is higher than the academic range and comes from a vendor; it hasn't been re-checked for this page.
+A win-loss program isn't one narrow group. Wins, competitive losses and no-decisions are different stories, and so are small and large accounts. Clozd's guidance of 25 to 30 interviews per segment, as cited on the [program page](https://lowob.com/research/win-loss-programmes/), is higher than the academic range and comes from a vendor; it hasn't been re-checked for this page.
 
 As an illustrative plan: if you treat wins, competitive losses and no-decisions as three groups and aim for the 12 interviews where Guest and colleagues saw saturation, that's 3 × 12 = 36 interviews. In the same study, basic elements of the broad themes were already present by 6 interviews, so 18 interviews (3 × 6) can support a first read of the broad themes and little more. The program page covers how to set a sampling rule so those interviews describe your pipeline and not your friendliest buyers.
 
@@ -199,7 +201,7 @@ Summarize each interview the day you run it, code it against a fixed list of the
 
 A one-page summary that works for most teams has five lines: the outcome, the buyer's one-sentence reason in their words, the alternative they chose, the moment the decision turned, and what would have changed it. Those map to the opening and closing questions above, which is why both are worth protecting in the time plan.
 
-The coding frame, readout cadence and the step of turning each recurring theme into a decision with an owner are set out in [Running a win-loss program](/research/win-loss-programmes/). If the interviews keep pointing at who you should be selling to in the first place, the [customer interviews to ICP](/research/turn-customer-interviews-into-a-defensible-icp/) method takes the same transcripts and turns them into a qualifying rule.
+The coding frame, readout cadence and the step of turning each recurring theme into a decision with an owner are set out in [Running a win-loss program](https://lowob.com/research/win-loss-programmes/). If the interviews keep pointing at who you should be selling to in the first place, the [customer interviews to ICP](https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/) method takes the same transcripts and turns them into a qualifying rule.
 
 ## What **lowob** would do
 
@@ -214,50 +216,52 @@ This isn't for a team closing a handful of deals a quarter in very different mar
 ## Common questions
 
 ### What questions should you ask in a win-loss interview?
+
 Start with what prompted the evaluation and how the buyer ran it. Then ask a few open questions each on the decision, product fit, pricing, the sales experience and the alternatives, including doing nothing. Close with "what would have changed your mind?"
 
 ### How are win-loss interviews typically conducted?
+
 Someone with no stake in the deal emails the buyer within two weeks of the decision, offers a small incentive and books a call of about 30 minutes. The call follows a topic guide and is recorded, with consent, and transcribed.
 
 ### How long should a win-loss interview take?
+
 About 30 minutes. Clozd, a win-loss vendor, says longer requests lower response rates and raise no-shows.
 
 ### Should you pay buyers for a win-loss interview?
+
 Clozd recommends it. It says incentives start around $25 and can reach several hundred dollars, with a charity donation for buyers who can't accept gifts.
 
 ### How many win-loss interviews do you need?
+
 Academic studies found new themes stopped appearing within 9 to 17 interviews for fairly similar groups. Win-loss deals vary more, so plan per segment. Clozd's guidance, as cited on the **lowob** program page and not re-checked for this page, is 25 to 30 per segment.
 
 ### Should salespeople run win-loss interviews?
+
 **lowob**'s view is no, not on their own deals. Clozd says sales shouldn't pick who gets interviewed, though reps can opt specific deals out.
 
 ### What is the difference between win-loss analysis and closed-lost analysis?
-Closed-lost analysis usually means reporting on the loss reasons sellers record in the CRM. Win-loss analysis asks the buyers, covers wins too, and checks those recorded reasons. See the [closed-lost reasons report](/research/closed-lost-reasons-report/).
+
+Closed-lost analysis usually means reporting on the loss reasons sellers record in the CRM. Win-loss analysis asks the buyers, covers wins too, and checks those recorded reasons. See the [closed-lost reasons report](https://lowob.com/research/closed-lost-reasons-report/).
 
 ### Can you run win-loss research with a survey instead of interviews?
+
 For coverage, yes. Clozd suggests a 5- to 10-question survey after every closed deal. A survey gives you ratings and a main factor, though, and the interview is where you learn why.
 
 ### Should you interview buyers who chose to do nothing?
+
 Yes. Research cited on the hub page puts no-decision outcomes at 40% to 60% of lost deals, so leaving them out skips a large share of losses.
 
 ### Should you record win-loss interviews?
+
 Clozd recommends recording and transcribing so quotes can be checked. Ask for consent first and follow local law.
 
 ## Next move
 
-Pick the last five closed deals, wins and losses, and draft the opening and closing questions for each buyer this week. If you want to see where win-loss fits in the wider system first, start at [What is win-loss analysis?](/research/what-is-win-loss-analysis/).
+Pick the last five closed deals, wins and losses, and draft the opening and closing questions for each buyer this week. If you want to see where win-loss fits in the wider system first, start at [What is win-loss analysis?](https://lowob.com/research/what-is-win-loss-analysis/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-14) for a one-hour look at your loss reasons, your pipeline and what your buyers are telling you.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-14)
 
-## Related research
-
-- [What is win-loss analysis?](/research/what-is-win-loss-analysis/)
-- [Running a win-loss program](/research/win-loss-programmes/)
-- [What is a closed-lost reason?](/research/what-is-a-closed-lost-reason/)
-- [Closed-lost reasons report in Salesforce and HubSpot](/research/closed-lost-reasons-report/)
-- [Map competitors from the deals you lost](/research/a-competitor-map-built-from-lost-deals-not-logos/)
-- [Churn reasons: how to record why customers really leave](/research/churn-reasons/)
-- [Turn customer interviews into a defensible ICP](/research/turn-customer-interviews-into-a-defensible-icp/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-14) for a one-hour look at your loss reasons, your pipeline and what your buyers are telling you.
 
 ## Sources
 
@@ -268,8 +272,18 @@ Pick the last five closed deals, wins and losses, and draft the opening and clos
 - [Systematic review of sample sizes for saturation, Social Science & Medicine 292 (2022), 114523](https://pubmed.ncbi.nlm.nih.gov/34785096/)
 - [Forrester: The Forrester Win/Loss Interview Guide (paywalled, not read)](https://www.forrester.com/report/the-forrester-winloss-interview-guide/RES174041)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is win-loss analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
+- [Running a win-loss program](https://lowob.com/research/win-loss-programmes/)
+- [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/)
+- [Closed-lost reasons report in Salesforce and HubSpot](https://lowob.com/research/closed-lost-reasons-report/)
+- [Map competitors from the deals you lost](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/)
+- [Churn reasons: how to record why customers really leave](https://lowob.com/research/churn-reasons/)
+- [Turn customer interviews into a defensible ICP](https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/)

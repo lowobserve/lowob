@@ -1,16 +1,21 @@
 # What Is Intent Data, and How Reliable Is It?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-intent-data/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-07
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Intent data records research behavior, such as content consumption on publisher networks or visits to your own site, and infers which companies may be in market. Forrester finds most users report benefits but fall short of expectations, especially in sales. This explainer covers the types of intent data, how third-party signals are built, and how to test a provider before trusting it.
+> Summary: Intent data is behavioral evidence that a company is researching a topic, used to time outreach. How it is collected, where it misleads, and how to test it.
 
-Intent data is behavioral evidence that an organization is researching a topic, used to infer that it may be preparing to buy. It comes from your own channels, from partner sites and from third-party publisher networks. It is a useful timing signal at account level and a weak one at person level, so it should prioritize attention, not replace qualification.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 
+<section id="answer">
+
+Intent data is behavioral evidence that an organization is researching a topic, used to infer that it may be preparing to buy. It comes from your own channels, from partner sites and from third-party publisher networks. It is a useful timing signal at account level and a weak one at person level, so use it to prioritize attention. Qualification still has to happen.
+
+</section>
 
 ## What intent data means
 
@@ -19,7 +24,7 @@ Intent data is a record of research behavior attributed to an organization.
 There are three common sources. First-party intent comes from your own properties: website visits, content downloads, pricing page views, product usage and email engagement. Second-party intent is another company's first-party data shared with you, typically a review site or marketplace reporting which accounts viewed your category. Third-party intent is aggregated from networks of publishers you have no relationship with, then resolved to companies and sold as a feed.
 
 | Type | Where it comes from | Strength | Weakness |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | First-party | Your site, product, emails | You control it and know the context | Only sees buyers already aware of you |
 | Second-party | Review sites, marketplaces, partners | Close to a buying decision | Narrow coverage, one source's audience |
 | Third-party | Publisher co-ops and networks | Sees research before buyers find you | Inferred, account-level, hard to audit |
@@ -46,8 +51,8 @@ Forrester's survey, summarized by principal analyst Brett Kahnke in October 2023
 
 The practical limits follow from the mechanics:
 
-- **Account, not person.** Most third-party intent tells you a company is researching, not who. Forrester names this as the top execution challenge.
-- **Research, not buying.** A surge can come from a competitor, a consultant or a student.
+- **Account level only.** Most third-party intent tells you a company is researching, without naming who. Forrester names this as the top execution challenge.
+- **Research, short of buying.** A surge can come from a competitor, a consultant or a student.
 - **Topic taxonomy.** You choose from the provider's topic list. If your category is new, the topics may not describe it.
 - **Overlap.** Using three providers that draw on similar publishers can triple-count the same signal.
 
@@ -63,9 +68,9 @@ Run a test that compares accounts with and without the signal, rather than askin
 
 In **lowob**'s terms, intent data belongs in the context layer: rented wiring that helps a person decide where to look. The decision to contact an account, and the reason, belongs in your own record.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Use intent for timing, not qualification.** It suggests when to look, not whether an account is a fit.
+- **Use intent for timing.** It suggests when to look. Fit is a separate question.
 - **Expect account-level signals.** Plan how you will find the right people before you buy the feed.
 - **Test against a control group.** Conversion of surging accounts alone proves nothing.
 - **Watch for overlap.** More providers can mean the same signal counted several times.
@@ -90,9 +95,13 @@ Usually not. Most third-party intent is resolved to the company level, and Forre
 
 ## Sources and notes
 
-- [Forrester, Intent Data Expectations Vs. Reality: What's Working, And Where Are The Gaps?](https://www.forrester.com/blogs/intent-data-expectations-vs-reality-whats-working-and-where-are-the-gaps), October 2023. Analyst blog summarising Forrester's Q1 2023 Global B2B Intent Data Survey; sample size not stated in the post.
+- [Forrester, Intent Data Expectations Vs. Reality: What's Working, And Where Are The Gaps?](https://www.forrester.com/blogs/intent-data-expectations-vs-reality-whats-working-and-where-are-the-gaps), October 2023. Analyst blog summarizing Forrester's Q1 2023 Global B2B Intent Data Survey; sample size not stated in the post.
 - [Bombora, Company Surge intent data still works despite challenges like remote work and the cookieless future](https://bombora.com/blog/bomboras-company-surge-intent-data-still-works-despite-challenges-like-remote-work-and-the-cookieless-future/), October 2021. Vendor's own account of its collection and identity methods.
 - [Ocean.io, Intent and Surge Score explained](https://support.ocean.io/en/articles/7039013-intent-and-surge-score-explained). Third-party product documentation describing Bombora's score scale and baseline; not Bombora's own documentation.
+
+## Changelog
+
+- Sep 7, 2026: First published.
 
 ## Related research
 
@@ -101,9 +110,12 @@ Usually not. Most third-party intent is resolved to the company level, and Forre
 - [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
 - [What Is a Marketing Funnel, and When Does It Help?](https://lowob.com/research/what-is-a-marketing-funnel/)
+- [Top 5 B2B Intent Data Providers, and How to Test One in 30 Days](https://lowob.com/research/top-5-intent-data-providers/)
 
 ## Next move
 
 Pull the accounts that surged on your intent topics last quarter and the ICP accounts that did not. Compare how many in each group became opportunities, and decide whether the feed is earning its cost.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

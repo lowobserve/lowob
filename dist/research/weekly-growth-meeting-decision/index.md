@@ -4,8 +4,8 @@ Source: https://lowob.com/research/weekly-growth-meeting-decision/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-29
 
 > Summary: A 30-minute growth meeting: state the decision, test explanations against evidence, pick one action and owner, record what would reverse it. Agenda and example.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Length | 30 minutes |
 | 0 to 5 min | State the decision and what changed |
 | 5 to 15 min | Compare explanations against evidence |
 | 15 to 25 min | One action, owner, review date |
 | 25 to 30 min | Record the decision and what would reverse it |
 
-
-![Key facts: Length: 30 minutes; 0 to 5 min: State the decision and what changed; 5 to 15 min: Compare explanations against evidence](https://lowob.com/assets/research/batch-3/weekly-growth-meeting-decision.svg)
-
 ## How do you run a growth meeting that decides something?
 
-We would start a growth meeting by asking which decision needs the room. Spend ten minutes revisiting every metric and you'll usually give the hardest decision the least time. Send the report before the call, identify one change that matters and leave time for disagreement about what caused it.
+Start a growth meeting by asking which decision needs the room. Spend ten minutes revisiting every metric and you'll usually give the hardest decision the least time. Send the report before the call, identify one change that matters and leave time for disagreement about what caused it.
 
 A small brand wants to shift spend from social to search after a poor weekend. The report shows more shoppers started checkout and fewer finished. Support has two examples of delivery costs changing by postal code. The media buyer thinks the new creative brought in the wrong audience. These are testable explanations. Agree to check the delivery quote for the intended locations before changing both the channel and the ad.
 
@@ -51,7 +48,7 @@ Keep one line in the record for what the team ruled out and why. Next week, star
 
 Use the meeting to choose the next action for one owner. If buy-in is split, state both credible explanations and agree which check can resolve them sooner. The change log should work for someone who was not on the call. Keep decisions, metrics and the relevant definitions together so the next reviewer knows why a budget moved instead of only seeing that it did.
 
-## What we'd do
+## What **lowob** would do
 
 1. Send the report before the call and name the decision on the agenda.
 2. List the strongest explanations and the evidence for each.
@@ -61,16 +58,20 @@ Use the meeting to choose the next action for one owner. If buy-in is split, sta
 
 ## Common questions
 
-**How long should a growth meeting be?**
+### How long should a growth meeting be?
+
 Thirty minutes is enough when the report goes out beforehand.
 
-**What if the team disagrees on the cause?**
+### What if the team disagrees on the cause?
+
 Write both explanations and agree which check will settle it fastest.
 
-**Why record what would reverse a decision?**
+### Why record what would reverse a decision?
+
 So next week's data can confirm or overturn it without a fresh debate.
 
-**Who should attend?**
+### Who should attend?
+
 The people who own the numbers and can act on the decision.
 
 ## Next move
@@ -79,8 +80,18 @@ Put one decision at the top of next week's agenda. Send the report a day early a
 
 Related: [Building the commercial system at every size](https://lowob.com/research/building-the-commercial-system-at-every-size/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Strategyzer on framing testable decisions](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my commercial plan](https://lowob.com/the-read/)

@@ -1,31 +1,21 @@
----
-title: 'How the LinkedIn Algorithm Works Going Into 2027: LLM Ranking, Links, Formats and
-  Reach'
-seoTitle: How the LinkedIn Algorithm Works Going Into 2027
-slug: linkedin-algorithm-2026
-description: LinkedIn rebuilt its feed with LLM retrieval in March 2026. One external
-  link cuts median reach 18.8%; text posts got 5x link-post impressions.
-pillar: Distribution
-type: explainer
-primary_query: how does the linkedin algorithm work 2026
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-03
-related:
-- /news/edelman-linkedin-thought-leadership-2026/
-- /research/owned-channels-email-content/
-- /research/community-owned-audience-2027/
-- /research/b2b-buying-2027/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # How the LinkedIn Algorithm Works Going Into 2027: LLM Ranking, Links, Formats and Reach
 
-*Updated 30 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/linkedin-algorithm-2026/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Distribution
+
+> Summary: LinkedIn rebuilt its feed with LLM retrieval in March 2026. One external link cuts median reach 18.8%; text posts got 5x link-post impressions.
+
+*Updated December 9, 2026 · Next review: March 2027*
+
+<section id="answer">
 
 **IN SHORT:** Since March 2026, LinkedIn picks feed posts with one LLM-based retrieval system and ranks them with a model that reads your last 1,000-plus interactions, so it judges what a post is about and who it suits as well as how fast it gets likes. LinkedIn says it's demoting engagement bait, pods and recycled posts. Outside data shows links still cost reach: one external link cut median reach by 18.8% in Richard van der Blom's study of 1.3 million posts.
+
+</section>
 
 ## Key facts
 
@@ -40,7 +30,7 @@ dateModified: '2026-11-30'
 
 ## What changed in LinkedIn's feed in 2026?
 
-Two things, both announced on 12 March 2026.
+Two things, both announced on March 12, 2026.
 
 **The plumbing.** LinkedIn used to pull candidate posts from a mix of sources: a chronological index of your network, trending posts by location, collaborative filtering, industry trends and several embedding systems. It replaced them with one retrieval pipeline built on LLM-generated embeddings, which place members and posts in the same "meaning space" so the system can match a post to people interested in its topic. Ranking now runs on a sequential model (LinkedIn calls it a Generative Recommender) that reads more than 1,000 of a member's past interactions in order. In LinkedIn's words, "a sequential model understands the trajectory" ([PPC Land](https://ppc.land/linkedin-rebuilds-its-feed-from-scratch-with-llms-and-gpu-powered-ranking/)).
 
@@ -59,22 +49,25 @@ If you already know this: the March changes build on 360Brew, LinkedIn's 150-bil
 
 ## What does LinkedIn not say?
 
-LinkedIn's announcement says nothing about external links, AI-written posts or how much a comment weighs against a reaction. It publishes no numbers on any of those. Everything you read about exact weights (including "comments are worth X likes") comes from outside studies or guesswork. We'd treat any precise weighting claim without a named dataset as folklore.
+LinkedIn's announcement says nothing about external links, AI-written posts or how much a comment weighs against a reaction. It publishes no numbers on any of those. Everything you read about exact weights (including "comments are worth X likes") comes from outside studies or guesswork. Treat any precise weighting claim without a named dataset as folklore.
 
 ## Do external links still hurt reach?
 
-Yes. The only figure we found with a named source and sample: Richard van der Blom's research on 1.3 million posts found one external link in the post body reduced median reach by 18.8% ([Agility PR](https://www.agilitypr.com/pr-news/social-media-influencer-marketing/the-linkedin-link-tax-why-sharing-your-blog-is-costing-you-60-percent-of-your-audience/)).
+Yes. The only figure found with a named source and sample: Richard van der Blom's research on 1.3 million posts found one external link in the post body reduced median reach by 18.8% ([Agility PR](https://www.agilitypr.com/pr-news/social-media-influencer-marketing/the-linkedin-link-tax-why-sharing-your-blog-is-costing-you-60-percent-of-your-audience/)).
 
-You'll also see "about 60%" quoted widely. The Agility PR piece uses that figure in its headline but doesn't name a source for it, and one marketing blog that repeats it lists a mix of sources in a table footer without tying the number to any one of them ([Dataslayer](https://dataslayer.ai/blog/linkedin-algorithm-february-2026-whats-working-now)). We'd plan on 18.8% as the measured figure and treat 60% as unconfirmed.
+You'll also see "about 60%" quoted widely. The Agility PR piece uses that figure in its headline but doesn't name a source for it, and one marketing blog that repeats it lists a mix of sources in a table footer without tying the number to any one of them ([Dataslayer](https://dataslayer.ai/blog/linkedin-algorithm-february-2026-whats-working-now)). Plan on 18.8% as the measured figure and treat 60% as unconfirmed.
 
 DSMN8's data on employee posts points the same way and is starker on impressions: text posts averaged 775, link posts 149, about five times fewer ([DSMN8](https://dsmn8.com/blog/whats-working-on-linkedin-in-2026-report-key-findings/)). But link posts did their job. They averaged 4.84 clicks against 3.03 for text posts.
 
-![Average impressions per post in DSMN8's study of 110,000 employee LinkedIn posts, January to February 2026: text posts 775, link posts 149.](/assets/research/charts/linkedin-algorithm-2026-1.svg)
-*Chart: **lowob** RESEARCH. Source: [DSMN8](https://dsmn8.com/blog/whats-working-on-linkedin-in-2026-report-key-findings/), 110,000 employee posts, 1 Jan to 16 Feb 2026.*
+*Chart: **lowob** RESEARCH. Source: [DSMN8](https://dsmn8.com/blog/whats-working-on-linkedin-in-2026-report-key-findings/), 110,000 employee posts, Jan 1 to Feb 16, 2026.*
+
+![Average impressions per post in DSMN8's study of 110,000 employee LinkedIn posts, January to February 2026: text posts 775, link posts 149.](https://lowob.com/assets/research/charts/linkedin-algorithm-2026-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 The tradeoff, then: a link post reaches fewer people and gets more of them to your site. If clicks are the goal and your audience already knows you, a link post can be the right call. If reach is the goal, keep the link out.
 
-What about putting the link in the first comment? Agility PR says that was penalized too as of early 2026, but gives no data ([Agility PR](https://www.agilitypr.com/pr-news/social-media-influencer-marketing/the-linkedin-link-tax-why-sharing-your-blog-is-costing-you-60-percent-of-your-audience/)). We haven't seen a clean test either way.
+What about putting the link in the first comment? Agility PR says that was penalized too as of early 2026, but gives no data ([Agility PR](https://www.agilitypr.com/pr-news/social-media-influencer-marketing/the-linkedin-link-tax-why-sharing-your-blog-is-costing-you-60-percent-of-your-audience/)). No clean test either way has turned up.
 
 ## Which post formats perform best?
 
@@ -91,9 +84,9 @@ Two notes. Social Media Today points out that documents' lead may partly reflect
 
 ## Company page or personal profile?
 
-We didn't find a 2026 study comparing company page and personal reach on the same footing that we'd stand behind. Socialinsider's data covers company pages only; DSMN8's covers employees posting through an advocacy tool. What we can say is that LinkedIn's own description of the new feed is about matching posts to people's interests and professional profiles, and a person has a profile for it to match against in a way a logo doesn't. Our working rule (a **lowob** view; we haven't measured it): put the ideas on people's profiles and use the company page for announcements, hiring and proof.
+This review found no 2026 study comparing company page and personal reach on the same footing that it would stand behind. Socialinsider's data covers company pages only; DSMN8's covers employees posting through an advocacy tool. What can be said is that LinkedIn's own description of the new feed is about matching posts to people's interests and professional profiles, and a person has a profile for it to match against in a way a logo doesn't. The working rule (a **lowob** view, not measured): put the ideas on people's profiles and use the company page for announcements, hiring and proof.
 
-For why that matters for B2B buyers, see our notes on [the Edelman-LinkedIn thought leadership study](/news/edelman-linkedin-thought-leadership-2026/).
+For why that matters for B2B buyers, see the notes on [the Edelman-LinkedIn thought leadership study](https://lowob.com/news/edelman-linkedin-thought-leadership-2026/).
 
 ## What should you stop doing?
 
@@ -107,7 +100,7 @@ Based on what LinkedIn has said it will demote:
 
 None of these need a study to justify dropping, because LinkedIn named them in its own announcement.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Pick one topic lane per person.** A sequential model learns who engages with what over time. Posting about five unrelated things makes you harder to match.
 2. **Run a four-week format test on your own account.** Alternate text-only and document posts on the same topic. Track impressions and profile visits as well as likes.
@@ -117,35 +110,27 @@ None of these need a study to justify dropping, because LinkedIn named them in i
 
 ## Common questions
 
-**How does the LinkedIn algorithm work going into 2027?**
-LinkedIn retrieves candidate posts with one LLM-embedding system that matches posts to members by topic, then ranks them with a sequential model that reads each member's last 1,000-plus interactions. It says it favors posts with real expertise and demotes engagement bait, pods and recycled content.
+**How does the LinkedIn algorithm work going into 2027?** LinkedIn retrieves candidate posts with one LLM-embedding system that matches posts to members by topic, then ranks them with a sequential model that reads each member's last 1,000-plus interactions. It says it favors posts with real expertise and demotes engagement bait, pods and recycled content.
 
-**Do external links reduce reach on LinkedIn?**
-Yes. Richard van der Blom's study of 1.3 million posts found one external link in the post body cut median reach by 18.8%. Higher figures like 60% circulate but we couldn't trace them to a named dataset.
+**Do external links reduce reach on LinkedIn?** Yes. Richard van der Blom's study of 1.3 million posts found one external link in the post body cut median reach by 18.8%. Higher figures like 60% circulate but couldn't be traced to a named dataset.
 
-**What is the best post format on LinkedIn for 2027?**
-For company pages, Socialinsider's study of 1.3 million posts found document posts had the highest engagement. For employee posts, DSMN8 found text posts got the most impressions (775 on average) and link posts the most clicks.
+**What is the best post format on LinkedIn for 2027?** For company pages, Socialinsider's study of 1.3 million posts found document posts had the highest engagement. For employee posts, DSMN8 found text posts got the most impressions (775 on average) and link posts the most clicks.
 
-**Does LinkedIn penalize AI-generated posts?**
-LinkedIn hasn't said so. Its March 2026 announcement targets engagement bait, pods, comment automation and recycled posts, and doesn't mention AI-written content. Posts that sound generic tend to struggle anyway because they don't match anyone's interests well.
+**Does LinkedIn penalize AI-generated posts?** LinkedIn hasn't said so. Its March 2026 announcement targets engagement bait, pods, comment automation and recycled posts, and doesn't mention AI-written content. Posts that sound generic tend to struggle anyway because they don't match anyone's interests well.
 
-**Should I put the link in the first comment on LinkedIn?**
-There's no clean public data either way. One industry article says link-in-comment posts were also penalized in early 2026 but gives no figures. Test it on your own account against a no-link version.
+**Should I put the link in the first comment on LinkedIn?** There's no clean public data either way. One industry article says link-in-comment posts were also penalized in early 2026 but gives no figures. Test it on your own account against a no-link version.
 
-**What is 360Brew?**
-360Brew is LinkedIn's research on a 150-billion-parameter decoder model that handles more than 30 ranking and recommendation tasks. The paper has been withdrawn from arXiv, so treat it as background on the direction of LinkedIn's feed. It isn't a spec.
+**What is 360Brew?** 360Brew is LinkedIn's research on a 150-billion-parameter decoder model that handles more than 30 ranking and recommendation tasks. The paper has been withdrawn from arXiv, so treat it as background on the direction of LinkedIn's feed. It isn't a spec.
 
-**Does LinkedIn reward engagement pods?**
-No. LinkedIn said in March 2026 that it is working to make engagement pods ineffective, along with comment automation and third-party tools that fake conversations.
+**Does LinkedIn reward engagement pods?** No. LinkedIn said in March 2026 that it is working to make engagement pods ineffective, along with comment automation and third-party tools that fake conversations.
 
 ## Next move
 
 Look at your last 20 posts, split them into "had a link" and "no link", and compare median impressions. That one number tells you how much the link penalty is costing you specifically.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. LinkedIn's March 2026 feed rebuild and policy changes, link penalty data (van der Blom, DSMN8), format studies (Socialinsider, DSMN8).
-- **Next review, Mar 2027:** check for new LinkedIn engineering posts, an updated van der Blom report, and company vs personal reach data.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -156,3 +141,9 @@ Look at your last 20 posts, split them into "had a link" and "no link", and comp
 - [DSMN8: What's working on LinkedIn in 2026, key findings](https://dsmn8.com/blog/whats-working-on-linkedin-in-2026-report-key-findings/)
 - [Social Media Today: Report shows document posts on LinkedIn see more engagement](https://www.socialmediatoday.com/news/report-shows-document-posts-on-linkedin-see-more-engagement/816551/)
 - [Dataslayer: LinkedIn algorithm 2026](https://dataslayer.ai/blog/linkedin-algorithm-february-2026-whats-working-now)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** check for new LinkedIn engineering posts, an updated van der Blom report, and company vs personal reach data.

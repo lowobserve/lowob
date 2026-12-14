@@ -1,55 +1,41 @@
----
-title: 'The Life Audit: Everything AI Can Now Help With'
-seoTitle: 'The Life Audit: Mapping Your Life for an AI Assistant'
-slug: personal-os/05-the-life-audit
-description: Map all 14 domains of your life that AI can now reach, from email and money to kids, pets, health, home and the car, with the sources,
-  signals and doors in each.
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 5
-part: II · The life audit
-primary_query: ai for everyday life
-secondary_queries:
-- how to use ai to organize your life
-- life admin audit
-- ai personal assistant setup checklist
-- what can ai do for my personal life
-- life admin system
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/06-accounts-and-digital-trail/
-- /research/personal-os/07-devices-and-sensors/
-- /research/personal-os/12-connectors-and-mcp/
-- /research/company-brain/05-tool-inventory/
-- /research/the-2027-stack-audit/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/05-the-life-audit-1.svg
----
-
 # The life audit: everything AI can now help with
 
-<p class="research-dek">Fourteen areas, from email and money to kids, pets and health, and how to pick the three to start with.</p>
+Source: https://lowob.com/research/personal-os/05-the-life-audit/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-08
+Function: Strategy
 
-*Chapter 5 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part II: The life audit*
+> Summary: Map all 14 domains of your life that AI can now reach, from email and money to kids, pets, health, home and the car, with the sources, signals and doors in each.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 5 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part II: The life audit*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+Fourteen areas, from email and money to kids, pets and health, and how to pick the three to start with.
 
-<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Think your life has a dozen moving parts? Most people find about sixty.</p><p><strong>In this chapter:</strong> how to list every part of your life an assistant could help with.</p><p><strong>You'll leave with:</strong> the three areas to start with.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div>
+*Updated December 8, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+Read this first
+
+Think your life has a dozen moving parts? Most people find about sixty.
+
+**In this chapter:** how to list every part of your life an assistant could help with.
+
+**You'll leave with:** the three areas to start with.
+
+New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.
+
+<section id="answer">
 
 **IN SHORT:** You can't build a personal OS around a life you haven't mapped. The life audit walks through 14 domains, from email and calendars to money, kids, pets, health, home, the car, documents and the people who matter, and asks the same five questions of each: what are the **sources** (apps, accounts, devices, documents, people), what **signals** do they produce, what **doors** let an assistant in, how much **pain** does the domain cause you, and how much **risk** does it carry if something goes wrong. The output is one table. It tells you which three domains to wire first, which to keep manual, and which an assistant should never touch. Most people finish it in two evenings and find their life has two to three times more moving parts than they thought.
 
+</section>
+
 > **Run this with the worksheet at the end.** The master audit table is the first page of the Personal OS Starter Kit.
 
-**Go deeper:** [The Company Brain, Chapter 5](/research/company-brain/05-tool-inventory/) runs the same audit for a business, and [The 2027 Stack Audit](/research/the-2027-stack-audit/) has the company workbook.
+**Go deeper:** [The Company Brain, Chapter 5](https://lowob.com/research/company-brain/05-tool-inventory/) runs the same audit for a business, and [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/) has the company workbook.
 
 ## Key facts
 
@@ -61,9 +47,9 @@ chart: /assets/research/personal-os/05-the-life-audit-1.svg
 | One family-assistant founder reported more than 40 kid-related emails a week, plus 10 WhatsApp groups | Sep 2026 | [PR Newswire via Webull](https://www.webull.com/news/15503345659143168) |
 | Assistants can now connect to Apple Health and medical records, bank accounts, and smart homes through official connectors | 2026 | [OpenAI](https://openai.com/index/health-in-chatgpt/); [Home Assistant](https://www.home-assistant.io/integrations/mcp%5Fserver/) |
 
-![The 14 domains of a life around one person, each marked by door type: connector, export, forwarding, phone automation or manual.](/assets/research/personal-os/05-the-life-audit-1.svg)
+![The 14 domains of a life around one person, each marked by door type: connector, export, forwarding, phone automation or manual.](https://lowob.com/assets/research/personal-os/05-the-life-audit-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## Two evenings at the kitchen table
 
@@ -75,14 +61,14 @@ None of it was surprising on its own. Seeing it together was. That's what the au
 
 ## Why audit first?
 
-For the same reason companies audit their stack before buying tools ([The Company Brain, Chapter 5](/research/company-brain/05-tool-inventory/)): every later decision depends on knowing what you have.
+For the same reason companies audit their stack before buying tools ([The Company Brain, Chapter 5](https://lowob.com/research/company-brain/05-tool-inventory/)): every later decision depends on knowing what you have.
 
-- **[Chapter 3](/research/personal-os/03-own-the-core/)'s core** needs the people, accounts and devices maps the audit produces.
-- **[Chapter 4](/research/personal-os/04-the-firewall/)'s firewall** needs to know which sources are work and which are personal.
-- **[Chapter 12](/research/personal-os/12-connectors-and-mcp/)** needs to know which doors exist.
+- **[Chapter 3](https://lowob.com/research/personal-os/03-own-the-core/)'s core** needs the people, accounts and devices maps the audit produces.
+- **[Chapter 4](https://lowob.com/research/personal-os/04-the-firewall/)'s firewall** needs to know which sources are work and which are personal.
+- **[Chapter 12](https://lowob.com/research/personal-os/12-connectors-and-mcp/)** needs to know which doors exist.
 - **Part IV's domain chapters** each start from the domain's rows in your audit.
 
-And the audit finds things on its own: subscriptions you forgot ([Chapter 6](/research/personal-os/06-accounts-and-digital-trail/)), devices sharing more than you knew ([Chapter 7](/research/personal-os/07-devices-and-sensors/)), and the places your life depends on one person's memory, usually yours.
+And the audit finds things on its own: subscriptions you forgot ([Chapter 6](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/)), devices sharing more than you knew ([Chapter 7](https://lowob.com/research/personal-os/07-devices-and-sensors/)), and the places your life depends on one person's memory, usually yours.
 
 ## The five questions, for every domain
 
@@ -101,74 +87,60 @@ Pain tells you where to start. Risk tells you how tight the rules must be. A dom
 Work through them in this order. The first six are the obvious ones; the rest are where most people find the surprises.
 
 ### 1. Email and messages
-**Sources:** every inbox (personal, old addresses, iCloud or Outlook accounts you forgot), text messages, WhatsApp and other group chats, social DMs.
-**Look for:** old addresses still receiving bills; group chats that carry real logistics (schedule changes, payment requests).
-**Typical doors:** official email connectors; forwarding from old addresses; chat exports. → [Chapter 14](/research/personal-os/14-email-and-messages/)
+
+**Sources:** every inbox (personal, old addresses, iCloud or Outlook accounts you forgot), text messages, WhatsApp and other group chats, social DMs. **Look for:** old addresses still receiving bills; group chats that carry real logistics (schedule changes, payment requests). **Typical doors:** official email connectors; forwarding from old addresses; chat exports. → [Chapter 14](https://lowob.com/research/personal-os/14-email-and-messages/)
 
 ### 2. Time and calendar
-**Sources:** your calendar(s), your partner's, the family calendar, work hours (as free/busy only), booking confirmations.
-**Look for:** calendars nobody else can see; appointments that live only in confirmation emails.
-**Typical doors:** calendar connectors; email parsing for bookings. → [Chapter 15](/research/personal-os/15-time-travel-errands/)
+
+**Sources:** your calendar(s), your partner's, the family calendar, work hours (as free/busy only), booking confirmations. **Look for:** calendars nobody else can see; appointments that live only in confirmation emails. **Typical doors:** calendar connectors; email parsing for bookings. → [Chapter 15](https://lowob.com/research/personal-os/15-time-travel-errands/)
 
 ### 3. Travel and errands
-**Sources:** airline and hotel accounts, loyalty programs, trip apps, delivery and grocery apps, returns.
-**Look for:** expiring points, return windows, passport and visa dates.
-**Typical doors:** confirmation emails; trip apps; manual. → [Chapter 15](/research/personal-os/15-time-travel-errands/)
+
+**Sources:** airline and hotel accounts, loyalty programs, trip apps, delivery and grocery apps, returns. **Look for:** expiring points, return windows, passport and visa dates. **Typical doors:** confirmation emails; trip apps; manual. → [Chapter 15](https://lowob.com/research/personal-os/15-time-travel-errands/)
 
 ### 4. People
-**Sources:** phone contacts, social networks, birthdays, the people who rely on you (kids, parents, a partner) and the people you rely on (doctor, accountant, sitter, neighbor with a key).
-**Look for:** people you'd call in an emergency who aren't written down anywhere.
-**Typical doors:** contacts sync; manual. → [Chapter 16](/research/personal-os/16-people/)
+
+**Sources:** phone contacts, social networks, birthdays, the people who rely on you (kids, parents, a partner) and the people you rely on (doctor, accountant, sitter, neighbor with a key). **Look for:** people you'd call in an emergency who aren't written down anywhere. **Typical doors:** contacts sync; manual. → [Chapter 16](https://lowob.com/research/personal-os/16-people/)
 
 ### 5. Bills and spending
-**Sources:** bank and card accounts, utilities, insurance, subscriptions, app-store subscriptions, buy-now-pay-later.
-**Look for:** subscriptions billed to old cards; annual renewals; trials that converted.
-**Typical doors:** read-only aggregators; statements; email receipts. → [Chapters 6](/research/personal-os/06-accounts-and-digital-trail/) and [17](/research/personal-os/17-bills-and-spending/)
+
+**Sources:** bank and card accounts, utilities, insurance, subscriptions, app-store subscriptions, buy-now-pay-later. **Look for:** subscriptions billed to old cards; annual renewals; trials that converted. **Typical doors:** read-only aggregators; statements; email receipts. → [Chapters 6](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/) and [17](https://lowob.com/research/personal-os/17-bills-and-spending/)
 
 ### 6. Goals, savings and taxes
-**Sources:** savings, retirement and brokerage accounts; tax documents; loans; any business you own (on the other side of the wall).
-**Look for:** documents scattered across email and drawers at tax time.
-**Typical doors:** read-only views; a tax folder; never anything that can move money. → [Chapter 18](/research/personal-os/18-goals-and-tax-season/)
+
+**Sources:** savings, retirement and brokerage accounts; tax documents; loans; any business you own (on the other side of the wall). **Look for:** documents scattered across email and drawers at tax time. **Typical doors:** read-only views; a tax folder; never anything that can move money. → [Chapter 18](https://lowob.com/research/personal-os/18-goals-and-tax-season/)
 
 ### 7. Kids and family
-**Sources:** school email and newsletters, school apps (often two or three), activity and sports apps, class group chats, caregivers and grandparents, kids' devices, medical and dental for each child.
-**Look for:** the streams only one parent sees; forms buried in newsletters; schedule changes announced only in group chats.
-**Typical doors:** email forwarding to one address; family-assistant apps; shared calendars. **Rule:** this is the parent's logistics, not a profile of the child. → [Chapter 19](/research/personal-os/19-kids-and-family/)
+
+**Sources:** school email and newsletters, school apps (often two or three), activity and sports apps, class group chats, caregivers and grandparents, kids' devices, medical and dental for each child. **Look for:** the streams only one parent sees; forms buried in newsletters; schedule changes announced only in group chats. **Typical doors:** email forwarding to one address; family-assistant apps; shared calendars. **Rule:** this is the parent's logistics, with no profile of the child. → [Chapter 19](https://lowob.com/research/personal-os/19-kids-and-family/)
 
 ### 8. Pets
-**Sources:** vet portals and reminders, medication schedules, pet insurance, food and supply subscriptions, GPS and health collars, smart feeders and cameras, walkers and sitters, microchip registration.
-**Look for:** the medication nobody else knows the schedule for; a microchip still registered to an old phone number.
-**Typical doors:** vet reminder emails; collar apps (some now read vet records you upload); manual. → [Chapter 20](/research/personal-os/20-pets/)
+
+**Sources:** vet portals and reminders, medication schedules, pet insurance, food and supply subscriptions, GPS and health collars, smart feeders and cameras, walkers and sitters, microchip registration. **Look for:** the medication nobody else knows the schedule for; a microchip still registered to an old phone number. **Typical doors:** vet reminder emails; collar apps (some now read vet records you upload); manual. → [Chapter 20](https://lowob.com/research/personal-os/20-pets/)
 
 ### 9. Health and body
-**Sources:** wearables, fitness and sleep apps, Apple Health or Health Connect, patient portals, pharmacy, insurance, appointments, and anyone you manage care for.
-**Look for:** the same data in three apps; refills that depend on memory; portals you can't log into.
-**Typical doors:** Apple Health or Health Connect as a hub; official health connectors; local-first where possible. **Rule:** organize, don't diagnose. → [Chapter 21](/research/personal-os/21-health-and-body/)
+
+**Sources:** wearables, fitness and sleep apps, Apple Health or Health Connect, patient portals, pharmacy, insurance, appointments, and anyone you manage care for. **Look for:** the same data in three apps; refills that depend on memory; portals you can't log into. **Typical doors:** Apple Health or Health Connect as a hub; official health connectors; local-first where possible. **Rule:** organize, don't diagnose. → [Chapter 21](https://lowob.com/research/personal-os/21-health-and-body/)
 
 ### 10. Home
-**Sources:** smart devices (speakers, thermostat, cameras, doorbell, lights, locks), utilities, home or renter's insurance, warranties and manuals, contractors, maintenance schedules, the lease or mortgage.
-**Look for:** warranties you can't find; filters and services nobody tracks; devices you forgot are online.
-**Typical doors:** Home Assistant and its MCP server; manufacturer apps; a manuals-and-receipts folder. → [Chapter 22](/research/personal-os/22-home-and-car/)
+
+**Sources:** smart devices (speakers, thermostat, cameras, doorbell, lights, locks), utilities, home or renter's insurance, warranties and manuals, contractors, maintenance schedules, the lease or mortgage. **Look for:** warranties you can't find; filters and services nobody tracks; devices you forgot are online. **Typical doors:** Home Assistant and its MCP server; manufacturer apps; a manuals-and-receipts folder. → [Chapter 22](https://lowob.com/research/personal-os/22-home-and-car/)
 
 ### 11. Car and transport
-**Sources:** the car's app, service records, insurance, registration, tolls, parking, fuel or charging apps.
-**Look for:** what the car is reporting, and to whom ([Chapter 7](/research/personal-os/07-devices-and-sensors/)); renewal dates.
-**Typical doors:** the car app; service emails; a documents folder. → [Chapter 22](/research/personal-os/22-home-and-car/)
+
+**Sources:** the car's app, service records, insurance, registration, tolls, parking, fuel or charging apps. **Look for:** what the car is reporting, and to whom ([Chapter 7](https://lowob.com/research/personal-os/07-devices-and-sensors/)); renewal dates. **Typical doors:** the car app; service emails; a documents folder. → [Chapter 22](https://lowob.com/research/personal-os/22-home-and-car/)
 
 ### 12. Documents and identity
-**Sources:** passport, licenses, birth and marriage certificates, insurance policies, contracts, wills, deeds, titles.
-**Look for:** expiry dates; originals with no scan; scans with no original.
-**Typical doors:** scans in your own store, indexed by date and type. **Rule:** never in an assistant's memory, and numbers never in any file an assistant reads ([Chapter 23](/research/personal-os/23-guardrails/)). → [Chapter 9](/research/personal-os/09-the-record/)
+
+**Sources:** passport, licenses, birth and marriage certificates, insurance policies, contracts, wills, deeds, titles. **Look for:** expiry dates; originals with no scan; scans with no original. **Typical doors:** scans in your own store, indexed by date and type. **Rule:** never in an assistant's memory, and numbers never in any file an assistant reads ([Chapter 23](https://lowob.com/research/personal-os/23-guardrails/)). → [Chapter 9](https://lowob.com/research/personal-os/09-the-record/)
 
 ### 13. Learning, interests and community
-**Sources:** courses, reading, hobbies, clubs, volunteering, faith community, giving.
-**Look for:** commitments that recur (a rota, a monthly meeting) and live only in one group chat.
-**Typical doors:** notes; calendar; manual. → [Chapter 10](/research/personal-os/10-profile-rules-voice/)
+
+**Sources:** courses, reading, hobbies, clubs, volunteering, faith community, giving. **Look for:** commitments that recur (a rota, a monthly meeting) and live only in one group chat. **Typical doors:** notes; calendar; manual. → [Chapter 10](https://lowob.com/research/personal-os/10-profile-rules-voice/)
 
 ### 14. Work (the other side of the wall)
-**Sources:** work email, calendar, tools.
-**Look for:** personal things that live in work accounts (bills, doctors, banks), and work things in personal ones.
-**Door:** none. Only free/busy crosses ([Chapter 4](/research/personal-os/04-the-firewall/)).
+
+**Sources:** work email, calendar, tools. **Look for:** personal things that live in work accounts (bills, doctors, banks), and work things in personal ones. **Door:** none. Only free/busy crosses ([Chapter 4](https://lowob.com/research/personal-os/04-the-firewall/)).
 
 ## Two rows people always miss
 
@@ -178,9 +150,9 @@ Work through them in this order. The first six are the obvious ones; the rest ar
 
 ## A worked audit: Priya's top rows
 
-![Bills and family had the most sources and the most pain in Priya's audit: bills and spending 14 sources, kids and family 11, both scored 3 for pain.](/assets/research/personal-os/05-the-life-audit-2.svg)
+![Bills and family had the most sources and the most pain in Priya's audit: bills and spending 14 sources, kids and family 11, both scored 3 for pain.](https://lowob.com/assets/research/personal-os/05-the-life-audit-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 | Domain | Sources | Main signals | Best door | Pain | Risk | Decision |
 |---|---|---|---|---|---|---|
@@ -210,7 +182,7 @@ The number of sources. Priya expected a dozen and found 61. The usual surprises:
 - **Payment apps for one activity.** A school lunch account, a swim school portal, a parking app.
 - **Accounts in someone else's name.** A streaming service on a parent's card, a utility in a former partner's name.
 - **Paper that never became digital.** Warranties, the house closing folder, the car title.
-- **Devices that report somewhere.** The doorbell, the thermostat, the pet's collar, the car ([Chapter 7](/research/personal-os/07-devices-and-sensors/)).
+- **Devices that report somewhere.** The doorbell, the thermostat, the pet's collar, the car ([Chapter 7](https://lowob.com/research/personal-os/07-devices-and-sensors/)).
 - **People as sources.** The sitter who texts, the neighbor with a key, the teacher who only uses one app.
 
 ## What are the red flags in an audit?
@@ -218,7 +190,7 @@ The number of sources. Priya expected a dozen and found 61. The usual surprises:
 - **A domain with more than ten sources and pain of 3.** Wire it first, read-only.
 - **A source you can't name the owner of.** Find out whose account it is before anything connects to it.
 - **A domain with risk 3 and no door.** Good. Leave it manual; documents and identity usually belong here.
-- **Anything work-related in a personal domain.** Move it behind the wall ([Chapter 4](/research/personal-os/04-the-firewall/)).
+- **Anything work-related in a personal domain.** Move it behind the wall ([Chapter 4](https://lowob.com/research/personal-os/04-the-firewall/)).
 
 ## How does the audit change by household?
 
@@ -236,9 +208,9 @@ Two evenings of about two hours each. The first evening lists sources for every 
 
 ## How will you know the audit paid off?
 
-![After the audit: day 30, the first three domains chosen and the first one wired; day 60, the next two wired and at least one forgotten subscription cancelled; day 90, the audit re-run with nothing new surprising you.](/assets/research/personal-os/05-the-life-audit-3.svg)
+![After the audit: day 30, the first three domains chosen and the first one wired; day 60, the next two wired and at least one forgotten subscription canceled; day 90, the audit re-run with nothing new surprising you.](https://lowob.com/assets/research/personal-os/05-the-life-audit-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ## How do you run the audit in two weeks?
 
@@ -248,29 +220,43 @@ Two evenings of about two hours each. The first evening lists sources for every 
 | 3 to 4 | Score pain and risk for each domain |
 | 5 | Mark the best door for each source |
 | 6 to 7 | Pick your first three domains |
-| 8 to 10 | Accounts pass ([Chapter 6](/research/personal-os/06-accounts-and-digital-trail/)) and device pass ([Chapter 7](/research/personal-os/07-devices-and-sensors/)) |
+| 8 to 10 | Accounts pass ([Chapter 6](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/)) and device pass ([Chapter 7](https://lowob.com/research/personal-os/07-devices-and-sensors/)) |
 | 11 to 14 | Wire the first domain, read-only |
 
 ## Three ways to run the audit
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The master audit worksheet below, or the Life Audit workbook | The [Personal OS builder](/cortex/builder/) turns ten answers into your first three domains and their doors | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch05-ways) runs the audit with you in one session |
+| What it looks like | The master audit worksheet below, or the Life Audit workbook | The [Personal OS builder](https://lowob.com/cortex/builder/) turns ten answers into your first three domains and their doors | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch05-ways) runs the audit with you in one session |
 | Best for | Thorough people with two free evenings | People who want a fast starting point | Busy households |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best AI Personal Assistants for 2027](https://lowob.com/cortex/stack/ai-personal-assistants/)
+- [The Best Personal Automation Tools for 2027](https://lowob.com/cortex/stack/personal-automation/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Priya and Tom run the life audit together and find the school paperwork costs them more hours than anything else, so that's where they start.
+
+Read the portrait: [A Personal OS for Parents of Young Kids](https://lowob.com/research/personal-os-for-parents-of-young-kids/)
 
 ## More from **lowob** RESEARCH
 
-- [The 2027 Stack Audit](/research/the-2027-stack-audit/): the company version, with a [workbook](/research/the-2027-stack-audit/workbook/).
-- [AI Tool Audit Checklist](/research/company-brain/05-tool-inventory/): every tool, seat and hidden AI feature.
-- [What Is Shadow AI?](/research/what-is-shadow-ai/): the AI features you didn't know you'd switched on.
+- [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/): the company version, with a [workbook](https://lowob.com/research/the-2027-stack-audit/workbook/).
+- [AI Tool Audit Checklist](https://lowob.com/research/company-brain/05-tool-inventory/): every tool, seat and hidden AI feature.
+- [What Is Shadow AI?](https://lowob.com/research/what-is-shadow-ai/): the AI features you didn't know you'd switched on.
 
 ## What the research says, in plain English
 
 Three findings explain why mapping your life first makes everything after it easier.
 
-**1. We underestimate what's on our plate, and listing the parts helps.** People reliably underestimate how long things will take, even tasks they've done before. When they break a job into its parts first, their estimates get more realistic. The life audit does the same for your whole life. [1, 2]
+**1. People underestimate what's on their plate, and listing the parts helps.** People reliably underestimate how long things will take, even tasks they've done before. When they break a job into its parts first, their estimates get more realistic. The life audit does the same for your whole life. [1, 2]
 
-*What it means for you:* list every source, not just the obvious ones. The total is usually two or three times what you'd guess.
+*What it means for you:* list every source, including the less obvious ones. The total is usually two or three times what you'd guess.
 
 **2. Unfinished tasks nag at you until you make a plan.** Experiments found that loose ends keep popping into people's minds and get in the way of other work. Making a specific plan for them, even without doing them yet, quiets that. [3]
 
@@ -280,77 +266,71 @@ Three findings explain why mapping your life first makes everything after it eas
 
 *What it means for you:* the audit makes that work visible, which is the first step to sharing it, with your partner or with your assistant.
 
-**What we don't know yet.** None of these studies tested a full life audit. They support the idea behind it. Whether two evenings is the right amount of time is our experience, not a finding.
+**What isn't known yet.** None of these studies tested a full life audit. They support the idea behind it. Whether two evenings is the right amount of time is a judgment from experience. No study tested it.
 
 ## If you already know this:
 
-Count sources, not apps. A domain's difficulty comes from how many separate places its signals land, and the fix is usually to route them to one place (often one email address) before any AI is involved. Score pain and risk separately: pain picks the order, risk sets the rules.
+Count sources. Apps undercount them. A domain's difficulty comes from how many separate places its signals land, and the fix is usually to route them to one place (often one email address) before any AI is involved. Score pain and risk separately: pain picks the order, risk sets the rules.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Evening one:** list sources for domains 1 to 7.
 2. **Evening two:** domains 8 to 14, plus the people who depend on you and your digital legacy.
 3. **Mark signals and doors** for every source.
 4. **Score pain and risk,** then pick three domains.
-5. **Send the audit to [Chapter 6](/research/personal-os/06-accounts-and-digital-trail/)** (accounts and money) and **[Chapter 7](/research/personal-os/07-devices-and-sensors/)** (devices) for the deeper passes.
+5. **Send the audit to [Chapter 6](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/)** (accounts and money) and **[Chapter 7](https://lowob.com/research/personal-os/07-devices-and-sensors/)** (devices) for the deeper passes.
 
 ## Worksheet: the master life audit
 
 | Domain | Sources (count and list) | Main signals | Best door | Pain (1 to 3) | Risk (1 to 3) | Decision and month |
 |---|---|---|---|---|---|---|
-| Email and messages | | | | | | |
-| Time and calendar | | | | | | |
-| Travel and errands | | | | | | |
-| People | | | | | | |
-| Bills and spending | | | | | | |
-| Goals, savings and taxes | | | | | | |
-| Kids and family | | | | | | |
-| Pets | | | | | | |
-| Health and body | | | | | | |
-| Home | | | | | | |
-| Car and transport | | | | | | |
-| Documents and identity | | | | | | |
-| Learning and community | | | | | | |
-| Work | | | | | | |
+| Email and messages | |  | |  | |  |
+| Time and calendar | |  | |  | |  |
+| Travel and errands | |  | |  | |  |
+| People | |  | |  | |  |
+| Bills and spending | |  | |  | |  |
+| Goals, savings and taxes | |  | |  | |  |
+| Kids and family | |  | |  | |  |
+| Pets | |  | |  | |  |
+| Health and body | |  | |  | |  |
+| Home | |  | |  | |  |
+| Car and transport | |  | |  | |  |
+| Documents and identity | |  | |  | |  |
+| Learning and community | |  | |  | |  |
+| Work | |  | |  | |  |
 
 ## Common questions
 
-**How do I use AI to organize my life?**
-Map your life first: 14 domains, every source in each, and how its information reaches you. Then route each domain's signals to one place, write your rules, and connect an assistant to the three domains that cost you the most.
+**How do I use AI to organize my life?** Map your life first: 14 domains, every source in each, and how its information reaches you. Then route each domain's signals to one place, write your rules, and connect an assistant to the three domains that cost you the most.
 
-**What parts of my life can AI help with now?**
-Email, messages, calendars, travel, bills and spending views, school and family logistics, pet care records, health data organization, smart homes and household documents. The question is less what it can reach and more what it should be allowed to do in each.
+**What parts of my life can AI help with now?** Email, messages, calendars, travel, bills and spending views, school and family logistics, pet care records, health data organization, smart homes and household documents. The question is less what it can reach and more what it should be allowed to do in each.
 
-**Should I connect everything at once?**
-No. Three domains first, read-only where risk is high, then add one domain a month.
+**Should I connect everything at once?** No. Three domains first, read-only where risk is high, then add one domain a month.
 
-**What should an assistant never touch?**
-Identity documents and their numbers, anything that can move money, and anything on the work side of the wall. Health and kids' information get read-only access and the strictest rules.
+**What should an assistant never touch?** Identity documents and their numbers, anything that can move money, and anything on the work side of the wall. Health and kids' information get read-only access and the strictest rules.
 
-**What if my audit finds more than I can handle?**
-Pick three domains and ignore the rest for a month. The audit is a map, not a to-do list.
+**What if my audit finds more than I can handle?** Pick three domains and ignore the rest for a month. The audit is a map. The to-do list comes later.
 
-**Should my partner do their own audit?**
-Yes, for their own domains. Shared domains (family, home, travel) are best audited together.
+**Should my partner do their own audit?** Yes, for their own domains. Shared domains (family, home, travel) are best audited together.
 
 ## Next move
 
-Do the audit over two evenings. Then run the money and accounts pass in [Chapter 6](/research/personal-os/06-accounts-and-digital-trail/). To do it with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch05).
+Do the audit over two evenings. Then run the money and accounts pass in [Chapter 6](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/). To do it with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch05).
 
-*Previous: [Chapter 4: The firewall](/research/personal-os/04-the-firewall/) · Next: [Chapter 6: Accounts, subscriptions and your digital trail](/research/personal-os/06-accounts-and-digital-trail/)*
+*Previous: [Chapter 4: The firewall](https://lowob.com/research/personal-os/04-the-firewall/) · Next: [Chapter 6: Accounts, subscriptions and your digital trail](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
 
-- **3 Dec 2026:** First published as Chapter 5 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+- **Dec 3, 2026:** First published as Chapter 5 of The Personal OS.
 
 ## References
 
-1. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381.
-2. Kruger, J., & Evans, M. (2004). If you don't want to be late, enumerate: Unpacking reduces the planning fallacy. *Journal of Experimental Social Psychology, 40*(5), 586–598.
-3. Masicampo, E. J., & Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. *Journal of Personality and Social Psychology, 101*(4), 667–683.
-4. Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review, 84*(4), 609–633. [https://doi.org/10.1177/0003122419859007](https://doi.org/10.1177/0003122419859007)
+1. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366-381.
+2. Kruger, J., & Evans, M. (2004). If you don't want to be late, enumerate: Unpacking reduces the planning fallacy. *Journal of Experimental Social Psychology, 40*(5), 586-598.
+3. Masicampo, E. J., & Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. *Journal of Personality and Social Psychology, 101*(4), 667-683.
+4. Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review, 84*(4), 609-633. [https://doi.org/10.1177/0003122419859007](https://doi.org/10.1177/0003122419859007)
 
 ## Sources
 

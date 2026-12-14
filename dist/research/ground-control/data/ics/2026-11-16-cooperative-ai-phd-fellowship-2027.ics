@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-11-16-cooperative-ai-phd-fellowship-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Cooperative AI PhD Fellowship 2027
+URL:https://lowob.com/research/ground-control/deadlines/#2026-11-16-cooperative-ai-phd-fellowship-2027
+DESCRIPTION:The 2027 round is open: apply by 23:59 anywhere on earth on December 20\, 2026. Fellows get compute\, conference and wellbeing budgets.
+END:VEVENT
+END:VCALENDAR

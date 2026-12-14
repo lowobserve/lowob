@@ -1,11 +1,20 @@
 # Publisher Revenue Diversification Without Inventing Five New Products
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 13 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-13
+Function: Revenue
 
+> Summary: Test one or two new revenue lines that reuse what your publication does well. Compare profit per hour of scarce editor time alongside contract size.
+
+<section id="answer">
+
+**In short:** A publisher spreads its revenue by testing different ways buyers will pay for the same editorial strength. Compare demand, what you keep and the staff time each offer takes before you add more products.
+
+</section>
 
 A publisher can turn one loyal audience into several offers. The editor still only has one week at a time. So compare offers on what a buyer will pay, and on how much of that week each one uses up.
-
-**IN SHORT:** A publisher spreads its revenue by testing different ways buyers will pay for the same editorial strength. Compare demand, what you keep and the staff time each offer takes before you add more products.
 
 **If you already know this:** compare contribution (revenue left after the direct costs of each sale) per constrained staff hour. Total dollars mislead when editors are the bottleneck. The offer that earns more in total can earn less for the hours your editors can't get back.
 
@@ -20,7 +29,7 @@ Describe what you own that someone could buy again and again. A subscriber might
 | Research data license | $20,000 | $7,000 | $13,000 | 100 hours |
 | Disclosed sponsorship | $12,000 | $3,000 | $9,000 | 50 hours |
 
-![The illustrative research license contributes $130 per constrained hour. Sponsorship contributes $180 per constrained hour.](/assets/research/dec26/publisher-revenue-diversification-without-inventing-five-new-products-1.svg)
+![The illustrative research license contributes $130 per constrained hour. Sponsorship contributes $180 per constrained hour.](https://lowob.com/assets/research/dec26/publisher-revenue-diversification-without-inventing-five-new-products-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -36,9 +45,9 @@ Decide what renewal evidence looks like at the first sale. For sponsorship, reco
 
 Keep a process for labeling paid material and approving what sponsors can claim. Federal Trade Commission (FTC, the US consumer-protection agency) guidance on native advertising explains how clear disclosure helps readers tell paid material apart in US editorial settings. Check which rules apply to you, and protect the publication's own judgment over its research. For data licensing, check reuse rights and your ability to support a typical delivery. Stop or reprice any offer that needs custom work you can't sustain without eroding the core editorial product. [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
 
-## What we'd do
+## What **lowob** would do
 
-We'd test two offers at real prices before inventing five, because every new offer spends the same editorial hours.
+**lowob** would test two offers at real prices before inventing five, because every new offer spends the same editorial hours.
 
 1. **Write what the publication owns** that someone could buy again and again.
 2. **Quote two offers to a small group of buyers** at real prices.
@@ -59,11 +68,22 @@ One that sells something the publication already does well, to buyers who'll pay
 
 When it can't earn more per editorial hour than the work it displaces, or when custom requests keep growing past the cap. Reprice it first, then stop it if the numbers still don't work.
 
+## Sources and notes
+
+- [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 13, 2026: First published.
+
 ## Related research
 
 - [Media Inventory Packaging for Niche B2B Publishers](https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/)
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
 - [When a Partnership Turns Into a Real Business](https://lowob.com/research/when-a-partnership-turns-into-a-real-business/)
+- [Collective vs Direct AI Licensing: How Publishers Should Choose](https://lowob.com/research/collective-vs-direct-ai-licensing/)
+- [Paid Newsletter, Paywall or Both? Where to Manage Reader Access](https://lowob.com/research/publisher-paid-newsletter-paywall-access-stack/)
 
 ## Next move
 
@@ -71,34 +91,4 @@ Quote two offers at real prices and count the hours the publication would have t
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-030)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [FTC native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Publisher Revenue Diversification Without Inventing Five New Products. **lowob** RESEARCH. Published 13 November 2026. https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/
-
-```bibtex
-@online{lowob2026publisherrevenuediversificationwithoutin,
-  author  = {Wells, Chris},
-  title   = {Publisher Revenue Diversification Without Inventing Five New Products},
-  organization = {lowob},
-  date    = {2026-11-13},
-  urldate = {2026-11-13},
-  url     = {https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 13 November 2026: First published.

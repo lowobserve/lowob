@@ -1,11 +1,20 @@
 # The Campaign Works. Fix the Landing Page.
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 21 November 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-21
+Function: Growth
 
+> Summary: Before changing the campaign, try to book on your phone. Test one page change on comparable traffic and judge it on qualified leads.
+
+<section id="answer">
+
+**In short:** Check the path from click to accepted inquiry before you change the campaign. Test the landing page on comparable traffic, and confirm that more forms really means more useful leads.
+
+</section>
 
 Before you change the bid strategy, try to make a booking yourself. That small test can show where a prospect loses the thread between a good ad and a form sales can use.
-
-**IN SHORT:** Check the path from click to accepted inquiry before you change the campaign. Test the landing page on comparable traffic, and confirm that more forms really means more useful leads.
 
 **If you already know this:** a variant can look worse just because its appointments are booked further out. Compare booked, completed and qualified results over the same window before you pick a winner.
 
@@ -24,7 +33,7 @@ Check that the ad, the page and the form all describe the same offer. Test the r
 | Media cost per booking | $100 | $57.14 |
 | Media cost per qualified inquiry | $200 | $222.22 |
 
-![Page B yields 35 forms compared with 20 on Page A, but nine qualified inquiries compared with ten.](/assets/research/dec26/the-campaign-is-not-broken-the-landing-page-is-1.svg)
+![Page B yields 35 forms compared with 20 on Page A, but nine qualified inquiries compared with ten.](https://lowob.com/assets/research/dec26/the-campaign-is-not-broken-the-landing-page-is-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -46,9 +55,9 @@ In the worked table, Page B earns fifteen extra bookings and can still create le
 
 Give the review a fixed rule about timing. A page variant can look worse simply because its appointments are booked further out. Show booked, completed and qualified results with their dates, and wait for a comparable window. If a real bug stops people from acting, pause that variant right away. That's a different decision from picking a winner on mature results, so keep the two apart in the buyer's log.
 
-## What we'd do
+## What **lowob** would do
 
-We'd check the path from click to accepted inquiry before touching the campaign, because a broken page can make good ads look bad.
+**lowob** would check the path from click to accepted inquiry before touching the campaign, because a broken page can make good ads look bad.
 
 1. **Check that the ad, page and form** describe the same offer.
 2. **Book a test appointment on a phone** and follow it into the CRM.
@@ -69,11 +78,28 @@ Follow a test visit from the ad through the form and into the CRM on a phone. If
 
 Until both versions have had comparable traffic and enough time for appointments to be booked, completed and qualified. Picking a winner on form fills alone can favor the version that books further out.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- [Google Analytics 4 traffic acquisition documentation](https://support.google.com/analytics/answer/12923437)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 21, 2026: First published.
+
 ## Related research
 
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
 - [Running a Growth Experiment When Attribution Is Incomplete](https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/)
 - [The Marketing Report That Gets the CEO to Make a Decision](https://lowob.com/research/the-marketing-report-that-gets-the-ceo-to-make-a-decision/)
+- [What a Strong Product Page Does Before Checkout](https://lowob.com/research/ecommerce-product-page-diagnostic/)
+- [What Happens After a Missed Inquiry? CRM for Multi-Location Appointment Businesses](https://lowob.com/research/multi-location-inquiry-to-booking-crm/)
 
 ## Next move
 
@@ -81,34 +107,4 @@ Check the page on the device buyers use and follow the test booking all the way 
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-055)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google Analytics 4 traffic acquisition documentation](https://support.google.com/analytics/answer/12923437)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Campaign Works. Fix the Landing Page.. **lowob** RESEARCH. Published 21 November 2026. https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/
-
-```bibtex
-@online{lowob2026thecampaignisnotbrokenthelandingpageis,
-  author  = {Wells, Chris},
-  title   = {The Campaign Works. Fix the Landing Page.},
-  organization = {lowob},
-  date    = {2026-11-21},
-  urldate = {2026-11-21},
-  url     = {https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 21 November 2026: First published.

@@ -1,16 +1,21 @@
 # What Is a Customer Data Platform?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-a-customer-data-platform/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-10
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: A customer data platform is packaged software that collects customer data from many sources, links it into one persistent profile per customer and makes those profiles available to other systems. The CDP Institute tracked 213 active vendors in July 2026, and Gartner reports that marketers use only about half of the capabilities they buy. For a B2B firm the key questions are account-level support, the warehouse it already has, and who will own the profiles.
+> Summary: A customer data platform (CDP) collects customer data from many sources, unifies it into persistent profiles and shares them with other tools. How to judge one.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 A customer data platform (CDP) is packaged software that collects customer data from many sources, links it into one persistent profile per customer and shares those profiles with other systems, mostly for marketing. It differs from a CRM, which people work in, and a data warehouse, which holds history for analysis. Many B2B firms of 20 to 500 people can meet the need with a warehouse; a CDP earns its place when high-volume behavioral data must reach many channels quickly.
 
+</section>
 
 ## What a customer data platform means
 
@@ -21,9 +26,9 @@ The CDP Institute, the category's industry association, says a CDP "ingests data
 The Institute's RealCDP checklist turns the definition into seven tests.
 
 | RealCDP capability | What it means in practice |
-| --- | --- |
+|---|---|
 | Ingest any source | Accepts data from web, app, CRM, billing, files and other systems |
-| Capture full detail | Keeps individual events, not only summaries |
+| Capture full detail | Keeps individual events as well as summaries |
 | Persist the data | Retains history rather than passing data through |
 | Unified profiles | Links records that belong to the same customer |
 | Open access | Shares profiles with any other system |
@@ -34,7 +39,7 @@ Which data belongs in a CDP, a CRM or a warehouse is covered in [CRM vs CDP vs D
 
 ## How it works
 
-The core job is identity resolution, a form of [entity resolution](https://lowob.com/research/what-is-entity-resolution/). Twilio Segment's documentation describes an identity graph that "merges the complete history of each customer into a single profile", using cookie IDs, device IDs, email addresses and custom IDs. Salesforce's Data 360 uses match rules to group records and reconciliation rules to choose field values. The result is a [golden record](https://lowob.com/research/what-is-a-golden-record/) per customer. Marketers then build audiences from those profiles and send them to advertising, email or personalization tools.
+The core job is identity resolution, a form of [entity resolution](https://lowob.com/research/what-is-a-golden-record/). Twilio Segment's documentation describes an identity graph that "merges the complete history of each customer into a single profile", using cookie IDs, device IDs, email addresses and custom IDs. Salesforce's Data 360 uses match rules to group records and reconciliation rules to choose field values. The result is a [golden record](https://lowob.com/research/what-is-a-golden-record/) per customer. Marketers then build audiences from those profiles and send them to advertising, email or personalization tools.
 
 The market is crowded. The CDP Institute counted 213 active vendors in July 2026 and $13.5 billion of cumulative disclosed financing. Gartner's critical capabilities cover data collection, profile unification, integrations, segmentation, experimentation, and data science and privacy.
 
@@ -49,21 +54,21 @@ In **lowob**'s model the CDP is the store. It answers "who is this customer and 
 ## How to evaluate a CDP
 
 | Question | Why it matters |
-| --- | --- |
+|---|---|
 | Do we already have a warehouse with clean customer data? | A warehouse-native approach may avoid a second copy of the data |
-| Does it model accounts and buying groups, not only individuals? | B2B decisions are made by groups at one account |
+| Does it model accounts and buying groups as well as individuals? | B2B decisions are made by groups at one account |
 | Which identity rules does it use, and can we see them? | Hidden matching rules produce merges nobody can explain |
 | Who will own the profiles and the definitions? | Gartner's five-funder finding suggests ownership is often unclear |
 | How are consent and deletion handled across destinations? | Governance is a RealCDP test, and some products are audited against it |
 
 Start with a use case, not a platform: the decision the profiles will improve, such as which accounts receive a renewal campaign. Then check that the data is not already in the CRM or warehouse.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **A CDP unifies identity.** Its core job is one persistent profile per customer, shared with other tools.
 - **Check the warehouse first.** Many B2B firms can meet the need with data they already hold.
 - **Name one owner.** Underused capability and many funders point to unclear ownership.
-- **It is store, not judgment.** Profiles say who and what; decision records say why.
+- **It is a store. Judgment lives elsewhere.** Profiles say who and what; decision records say why.
 
 ## Common questions
 
@@ -86,6 +91,10 @@ Some do, mainly those with high volumes of web or product data feeding many chan
 - [Twilio Segment, Identity Resolution overview](https://www.twilio.com/docs/segment/unify/identity-resolution), undated. Vendor product documentation, cited as a category example.
 - [Salesforce Trailhead, Unify Your Data (Data 360)](https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/unify-your-data), undated. Vendor training project, cited as a category example.
 
+## Changelog
+
+- Oct 10, 2026: First published.
+
 ## Related research
 
 - [CRM vs CDP vs Data Warehouse: Which Holds What](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
@@ -93,9 +102,15 @@ Some do, mainly those with high volumes of web or product data feeding many chan
 - [Intent Data vs First-Party Data](https://lowob.com/research/intent-data-vs-first-party-data/)
 - [What Is Reverse ETL?](https://lowob.com/research/what-is-reverse-etl/)
 - [What Is Prompt Engineering?](https://lowob.com/research/what-is-prompt-engineering/)
+- [Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/)
+- [Hightouch vs Segment for 2027: Pricing, Billing Meters and Which to Pick](https://lowob.com/research/hightouch-vs-segment/)
+- [Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/)
+- [Hightouch vs Segment for 2027: Pricing, Billing Meters and Which to Pick](https://lowob.com/research/hightouch-vs-segment/)
 
 ## Next move
 
 List every system holding customer identifiers and the ID each uses. If your warehouse already joins three or more, test a warehouse-native approach before shortlisting a CDP.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

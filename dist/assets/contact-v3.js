@@ -30,9 +30,9 @@
     query.get("event") && "event: " + query.get("event")].filter(Boolean).map(v => clip(v, 80)).join(" · ");
 
   const copy = {
-    "the-read": ["Where is the business getting stuck? (required)", "Not sure? Pick the closest. We'll sort it out on the call.", "New lowob READ brief"],
+    "the-read": ["Where is the business getting stuck? (required)", "Not sure? Pick the closest. lowob will sort it out on the call.", "New lowob READ brief"],
     synapse: ["Which tools, data or agents aren't working together? (required)", "Tried the free stack builder? Paste what it gave you.", "New lowob SYNAPSE brief"],
-    reach: ["What do you want your ads to achieve, and what do you spend now? (required)", "Ad spend stays on your own accounts. We'll talk budget on the call.", "New lowob REACH brief"],
+    reach: ["What do you want your ads to achieve, and what do you spend now? (required)", "Ad spend stays on your own accounts. lowob will talk budget on the call.", "New lowob REACH brief"],
     voice: ["What story do you want told, and who needs to hear it? (required)", "Press, AI search, founder voice or an event. Pick the closest.", "New lowob VOICE brief"],
     cortex: ["What would you like your Personal OS to help with? (required)", "Tried the free Personal OS builder? Paste what it gave you.", "New lowob CORTEX brief"],
     raise: ["Where are you in the raise: stage, amount and timing? (required)", "Pre-seed to Series A. A few lines is enough.", "New fundraising brief"],
@@ -40,7 +40,7 @@
     featured: ["Your story: what happened, the customer or number behind it, and a link (required)", "Coverage in lowob RESEARCH and NEWSDESK is editorial and free. Paid visibility is lowob VOICE.", "Story pitch"],
   };
   function sync() {
-    const c = copy[problem.value] || ["Where is the business getting stuck? (required)", "Not sure? Pick the closest. We'll sort it out on the call.", "New brief from lowob.com"];
+    const c = copy[problem.value] || ["Where is the business getting stuck? (required)", "Not sure? Pick the closest. lowob will sort it out on the call.", "New brief from lowob.com"];
     label.textContent = c[0]; hint.textContent = c[1]; fields.namedItem("_subject").value = c[2];
     budget.style.visibility = (problem.value === "directory-review" || problem.value === "featured") ? "hidden" : "visible";
   }

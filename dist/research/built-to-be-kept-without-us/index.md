@@ -1,13 +1,23 @@
 # Built to Be Kept Without Us
 
 Source: https://lowob.com/research/built-to-be-kept-without-us/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-02 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-02
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: The honest test of a judgment system, and of anyone who installs one, is whether it keeps working after they leave. That requires client ownership, full export, documented routines and a handover pack. Regulators in the EU and UK now treat switching barriers as a market problem, but no law makes a record readable without its builders. A record nobody maintains depreciates, so the handover should include a small maintenance rhythm.
+> Summary: The honest test of any judgment system, and of anyone who installs one, is whether it keeps working after they leave.
+
+<section id="answer">
 
 The honest test of any judgment system, and of anyone who installs one, is whether it keeps working after they leave. A system whose operators cannot be removed without the record degrading has the same flaw it was built to fix. Regulators now treat switching barriers as a market failure: the EU Data Act bans cloud switching charges from January 2027, and the UK's competition authority found egress fees and interoperability barriers limit customer choice. Those rules help you leave a vendor. They do not make a record readable without the people who built it, which is the harder test.
+
+</section>
+
+![Steps: Own it outright. The organization should own the records, sources and accounts.; Test the exit early. Export the record and have someone else run a week of routines from the documentation; Hand over the reasoning. Every engagement should end with a pack of the builder's own reasoning; Budget for maintenance. A record without a weekly, quarterly and annual rhythm depreciates and starts to](https://lowob.com/assets/research/visuals/built-to-be-kept-without-us-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Most enterprise software, and most advisory work, is built to be needed. The vendor holds the data, the model and the definitions. The consultant holds the context. Leaving is expensive by design, and that expense is part of the business model.
 
@@ -17,7 +27,7 @@ A judgment record argues for the opposite. Its whole value is that reasoning sur
 
 Switching costs used to be treated as a commercial matter between buyer and supplier. That has changed in two large markets.
 
-In the EU, the Data Act's switching rules have applied since 12 September 2025 to infrastructure, platform and software-as-a-service providers serving EU customers. Contracts must let a customer start switching on no more than two months' notice, the switch must normally be completed within 30 days, the contract must specify which data and digital assets can be exported, and providers must support the customer's exit strategy. Switching charges have been limited to cost since January 2024 and are prohibited outright from 12 January 2027.
+In the EU, the Data Act's switching rules have applied since September 12, 2025 to infrastructure, platform and software-as-a-service providers serving EU customers. Contracts must let a customer start switching on no more than two months' notice, the switch must normally be completed within 30 days, the contract must specify which data and digital assets can be exported, and providers must support the customer's exit strategy. Switching charges have been limited to cost since January 2024 and are prohibited outright from January 12, 2027.
 
 In the UK, the Competition and Markets Authority's 2025 cloud market investigation found that data egress fees and interoperability barriers limit customer choice by making switching and multi-cloud use harder. In March 2026 it announced a package of further actions, including a strategic market status investigation into Microsoft's business software ecosystem.
 
@@ -34,13 +44,13 @@ These rules address one kind of lock-in: the cost of moving data. A judgment rec
 **A handover at the end.** Every engagement closes with a handover pack of the builder's own reasoning: what was recommended, what was rejected and why, what to watch, and the graveyard of approaches tried and dropped during the engagement.
 
 | Requirement | What it means | How to test it | Failure it prevents |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Ownership | Records, sources and accounts held by the organization | Check whose name each account and storage location is in | Access withdrawn at cancellation |
 | Portability | Full export with history, supersession links and outcomes | Export everything and open it without the original tools | Data that moves but cannot be read |
 | Operability | Routines documented for the organization's own people | Someone else runs a week of routines from the documents alone | Only the builder can keep it alive |
 | Handover pack | The builder's reasoning, including rejected options | Ask a new hire to explain a past decision from the pack | The next team repeats dropped approaches |
 
-The portability test has a precedent in software. Michael Nygard's 2011 proposal for architecture decision records kept each decision as a short text file in the project's own repository, with its context, status and consequences. Superseded records stay, marked with what replaced them, and numbers are never reused. Plain files in the client's own store are about as portable as a record can be. Our piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) applies the same rule to judgment records, and our explainer on [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) sets out the fields.
+The portability test has a precedent in software. Michael Nygard's 2011 proposal for architecture decision records kept each decision as a short text file in the project's own repository, with its context, status and consequences. Superseded records stay, marked with what replaced them, and numbers are never reused. Plain files in the client's own store are about as portable as a record can be. The piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) applies the same rule to judgment records, and the explainer on [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) sets out the fields.
 
 ## The honest caveat: a static record depreciates
 
@@ -49,7 +59,7 @@ Ownership is necessary and not sufficient. A judgment record that nobody maintai
 So say it plainly, in the same breath as handing it over: you own this, and it depreciates unless someone keeps it current. Then give the organization what it needs to do that itself: a maintenance rhythm small enough to survive, with a weekly decision review, a quarterly falsifier sweep and an annual read of what keeps going wrong.
 
 | Rhythm | What happens | What it catches |
-| --- | --- | --- |
+|---|---|---|
 | Weekly decision review | New decisions captured; open ones checked for owner and status | Decisions made but never recorded |
 | Quarterly falsifier sweep | Each live view checked against what would have proved it wrong | Views the world has superseded |
 | Annual read | Patterns across the year's outcomes and dropped approaches | The mistakes the organization keeps repeating |
@@ -60,15 +70,15 @@ The cost of skipping it is measurable in other settings. Panopto's 2018 survey o
 
 ## The standard we hold ourselves to
 
-At **lowob** the client owns the records, the sources and the accounts, and can export everything with its history at any time. Every engagement ends with a handover pack of our own reasoning. Cancellation never holds a client's memory hostage. And when we hand the record over, we say clearly that it is a depreciating asset without maintenance, and show how to maintain it.
+At **lowob** the client owns the records, the sources and the accounts, and can export everything with its history at any time. Every engagement ends with a handover pack of the firm's own reasoning. Cancellation never holds a client's memory hostage. And when the record is handed over, the firm says clearly that it is a depreciating asset without maintenance, and shows how to maintain it.
 
 Handing over the memory gives up one reason to be rehired. That is deliberate.
 
 ## The bet
 
-Organizations rehire the people and products that left them better off, not the ones they could not get rid of. In a market where every vendor can reach the same data through the same protocol with the same models, trust earned that way may be the most durable advantage left.
+Organizations rehire the people and products that left them better off. Nobody rehires what they struggled to get rid of. In a market where every vendor can reach the same data through the same protocol with the same models, trust earned that way may be the most durable advantage left.
 
-The enterprise brain worth having is the one that can show what it decided, why, what would have proved it wrong, and when it changed its mind, and that still can, after everyone who built it has gone. Our explainer on [what an enterprise brain is](https://lowob.com/research/what-is-an-enterprise-brain/) sets out the loop the record sits inside.
+The enterprise brain worth having is the one that can show what it decided, why, what would have proved it wrong, and when it changed its mind, and that still can, after everyone who built it has gone. The explainer on [what an enterprise brain is](https://lowob.com/research/company-brain/01-what-a-company-brain-is/) sets out the loop the record sits inside.
 
 **In practice**
 
@@ -78,9 +88,9 @@ Test whether your judgment record survives the removal of its builders: export i
 
 Evidence that clients consistently prefer, and get better outcomes from, judgment systems operated entirely by vendors, with no ownership or portability, over several years.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Own it outright.** The organization should own the records, sources and accounts, not hold a license to view them.
+- **Own it outright.** The organization should own the records, sources and accounts. A license to view them isn't ownership.
 - **Test the exit early.** Export the record and have someone else run a week of routines from the documentation alone.
 - **Hand over the reasoning.** Every engagement should end with a pack of the builder's own reasoning, including rejected approaches.
 - **Budget for maintenance.** A record without a weekly, quarterly and annual rhythm depreciates and starts to mislead.
@@ -93,7 +103,7 @@ Put ownership, export and exit terms in every contract that touches decision rec
 
 ### Does the EU Data Act stop SaaS lock-in?
 
-It helps. Since September 2025 providers serving EU customers must support switching on no more than two months' notice, usually within 30 days, and switching charges are banned from 12 January 2027. It moves the data; it does not make the reasoning readable.
+It helps. Since September 2025 providers serving EU customers must support switching on no more than two months' notice, usually within 30 days, and switching charges are banned from January 12, 2027. It moves the data; it does not make the reasoning readable.
 
 ### What should a consultant hand over at the end of an engagement?
 
@@ -106,14 +116,18 @@ No. An unmaintained record depreciates and starts to mislead. It needs a mainten
 ## Sources and notes
 
 - [Latham & Watkins, EU Data Act: significant new switching requirements](https://www.lw.com/en/insights/2025/08/EU-Data-Act-Significant-New-Switching-Requirements-Due-to-Take-Effect-for-Data-Processing-Services), August 2025. Law firm summary of Regulation (EU) 2023/2854; not legal advice for any specific contract.
-- [UK Competition and Markets Authority, CMA announces package of actions on business software and cloud services](https://www.gov.uk/government/news/cma-announces-package-of-actions-on-business-software-and-cloud-services), 31 March 2026. Regulator press release; UK market, focused on large cloud providers.
-- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), 15 November 2011. Practitioner essay for software teams.
-- [HR Dive, Inefficient knowledge sharing costs large US businesses $47M a year](https://www.hrdive.com/news/inefficient-knowledge-sharing-costs-large-us-businesses-47m-a-year/527892/), 18 July 2018. Reports a Panopto survey of 1,000 workers; vendor research, older.
+- [UK Competition and Markets Authority, CMA announces package of actions on business software and cloud services](https://www.gov.uk/government/news/cma-announces-package-of-actions-on-business-software-and-cloud-services), March 31, 2026. Regulator press release; UK market, focused on large cloud providers.
+- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), November 15, 2011. Practitioner essay for software teams.
+- [HR Dive, Inefficient knowledge sharing costs large US businesses $47M a year](https://www.hrdive.com/news/inefficient-knowledge-sharing-costs-large-us-businesses-47m-a-year/527892/), July 18, 2018. Reports a Panopto survey of 1,000 workers; vendor research, older.
 - The requirements table and maintenance rhythm are **lowob**'s framework.
+
+## Changelog
+
+- Oct 2, 2026: First published.
 
 ## Related research
 
-- [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
+- [The Enterprise Brain Is a Record](https://lowob.com/research/company-brain/13-capturing-reasoning/)
 - [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/)
 - [What Is Decision Precedent in AI?](https://lowob.com/research/what-is-decision-precedent-in-ai/)
 - [The Graveyard](https://lowob.com/research/the-graveyard/)
@@ -123,4 +137,6 @@ No. An unmaintained record depreciates and starts to mislead. It needs a mainten
 
 Test a record by exporting it and having someone else run a week of routines from the documentation alone. Note every point where they had to ask the builder, and write those answers into the documentation.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

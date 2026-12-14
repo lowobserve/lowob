@@ -1,16 +1,21 @@
 # What Is Prompt Caching?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-prompt-caching/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-18 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-18
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Prompt caching stores the processed form of a prompt's fixed opening, such as instructions, tools or a policy document, so later requests that start the same way skip that work. Cache hits are billed at a fraction of the input price and answers start sooner; output is unchanged. The saving depends on prompt order and on keeping the fixed part identical.
+> Summary: Prompt caching reuses the processed start of a prompt across AI requests, so repeated input costs less and runs faster. How it works, and how to design for it.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Prompt caching is a provider feature that stores the processed form of the fixed start of a prompt, such as instructions, tool definitions or a long document, so later requests that begin the same way skip that work. Cached input is billed at a fraction of the normal rate and the response starts sooner. The answer itself is unchanged. It only works if the repeated part comes first and stays identical, so prompt design decides whether a team gets the saving.
 
+</section>
 
 ## What prompt caching means
 
@@ -20,8 +25,8 @@ Prompt caching keeps the result of that processing for a short period. Research 
 
 Providers now offer caching as a billing feature, and the mechanics differ.
 
-|  | Anthropic | OpenAI | Google Gemini API |
-| --- | --- | --- | --- |
+| | Anthropic | OpenAI | Google Gemini API |
+|---|---|---|---|
 | How it is turned on | A cache breakpoint on a block, or one top-level setting for automatic caching | On by default for supported models | Implicit caching on by default for Gemini 2.5 and newer |
 | Minimum prompt size | 512 to 4,096 tokens, by model | 1,024 tokens on recent models | 2,048 to 4,096 tokens, by model |
 | How long it lasts | 5 minutes, refreshed on each use; 1-hour option | Typically 5 to 10 minutes of inactivity, up to an hour; extended retention up to 24 hours | Not stated for implicit caching |
@@ -34,7 +39,7 @@ Anthropic's documentation states that caching "has no effect on output token gen
 
 Most commercial AI work has a large fixed part and a small variable part. A proposal checker carries the same pricing rules and discount policy on every call; only the proposal changes. An account assistant carries the same [system prompt](https://lowob.com/research/what-is-a-system-prompt/) and tool definitions; only the question changes. An agent re-sends its instructions and tools at every step of its loop. The fixed part is where caching pays.
 
-A worked example, illustrative, using Anthropic's list prices for Claude Sonnet 5.5 on 16 November 2026: $2 per million input tokens, $2.50 for a five-minute cache write and $0.10 for a cache read. A 20,000-token policy prefix is sent 100 times in a session, with no gap longer than five minutes. Uncached, that prefix costs $4.00. Cached, one write costs $0.05 and 99 reads cost about $0.20, so about $0.25 in total, or roughly 94% less. Output and the variable part are billed as normal. See [AI inference cost](https://lowob.com/research/what-is-ai-inference-cost/) for the other levers.
+A worked example, illustrative, using Anthropic's list prices for Claude Sonnet 5.5 on November 16, 2026: $2 per million input tokens, $2.50 for a five-minute cache write and $0.10 for a cache read. A 20,000-token policy prefix is sent 100 times in a session, with no gap longer than five minutes. Uncached, that prefix costs $4.00. Cached, one write costs $0.05 and 99 reads cost about $0.20, so about $0.25 in total, or roughly 94% less. Output and the variable part are billed as normal. See [AI inference cost](https://lowob.com/research/what-is-ai-inference-cost/) for the other levers.
 
 Speed improves too: Anthropic says caching generally improves time-to-first-token for long documents, and OpenAI that it reduces input processing time before the response starts.
 
@@ -47,14 +52,14 @@ Prompt caching is different from response caching, which some [LLM gateways](htt
 ## How to design for caching
 
 | Do | Avoid |
-| --- | --- |
+|---|---|
 | Put fixed material first: tools, system prompt, policies, reference documents | Dates, user names or request IDs at the top of the prompt |
 | Put the variable question or record last | Reordering tool definitions between calls |
 | Version system prompts and change them deliberately | Small edits to live instructions during the day |
-| Check the usage fields: cache\_read\_input\_tokens at Anthropic, cached\_tokens at OpenAI | Assuming caching worked because it is switched on |
+| Check the usage fields: cache_read_input_tokens at Anthropic, cached_tokens at OpenAI | Assuming caching worked because it is switched on |
 | Send related calls close together | Spacing calls so the cache expires between them |
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Caching reuses the fixed start of a prompt.** Input gets cheaper and faster; the answer is unchanged.
 - **Order decides the saving.** Fixed material first, variable material last.
@@ -82,10 +87,14 @@ Anthropic and OpenAI both state that caches are isolated between organizations, 
 ## Sources and notes
 
 - [Anthropic, Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching), accessed November 2026. Vendor documentation.
-- [Anthropic, Pricing (Claude API documentation)](https://platform.claude.com/docs/en/about-claude/pricing), accessed 16 November 2026. Vendor list prices; change often.
-- [OpenAI, Prompt caching guide](https://developers.openai.com/api/docs/guides/prompt-caching), accessed November 2026. Vendor documentation; retention periods are typical, not guaranteed.
+- [Anthropic, Pricing (Claude API documentation)](https://platform.claude.com/docs/en/about-claude/pricing), accessed November 16, 2026. Vendor list prices; change often.
+- [OpenAI, Prompt caching guide](https://developers.openai.com/api/docs/guides/prompt-caching), accessed November 2026. Vendor documentation; retention periods are typical, with no guarantee.
 - [Google, Gemini API context caching](https://ai.google.dev/gemini-api/docs/interactions/caching.md.txt), accessed November 2026. Vendor documentation; this page covers implicit caching only.
 - [Gim et al., Prompt Cache: Modular Attention Reuse for Low-Latency Inference](https://arxiv.org/abs/2311.04934), November 2023, revised April 2024. Academic preprint; latency gains measured on the authors' own setup.
+
+## Changelog
+
+- Sep 18, 2026: First published.
 
 ## Related research
 
@@ -99,4 +108,6 @@ Anthropic and OpenAI both state that caches are isolated between organizations, 
 
 Take your highest-volume AI task and move every fixed element (instructions, tools and policy text) to the start of the prompt, with anything dated or user-specific at the end. Then check the cache-read field on the next hundred calls.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

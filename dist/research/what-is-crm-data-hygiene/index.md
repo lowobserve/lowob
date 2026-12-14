@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-is-crm-data-hygiene/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-05-23
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: CRM data hygiene keeps records accurate, complete, unique and current. Sourced 2026 decay rates, a monthly checklist, and the rules that stop the mess coming back.
+> Summary: CRM data hygiene keeps records accurate, unique and current. Sourced 2026 decay rates, a monthly checklist, and rules that stop the mess returning.
 
 <section id="answer">
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Email addresses that went bad in a year | At least 23% (ZeroBounce, 11 billion+ addresses checked in 2025; 28% the year before) |
 | US sales VP and C-suite who changed jobs in 12 months | 12.25% (Lusha, measured September 2026) |
 | Same measure, UK | 21.4% (Lusha, September 2026) |
@@ -36,7 +36,7 @@ Research checked: 2026-11-28
 CRM data hygiene means your records are right, filled in, not duplicated, up to date and recorded the same way every time. Those are the five dimensions most data teams use:
 
 | Dimension | What it means | What failure looks like |
-| --- | --- | --- |
+|---|---|---|
 | **Accuracy** | The value is true | Contact's title is two jobs out of date |
 | **Completeness** | The fields you need are filled | Deal has no close date or next step |
 | **Uniqueness** | One real thing, one record | "Acme Inc", "ACME" and "Acme, Inc." as three accounts |
@@ -54,7 +54,7 @@ If you already know this: the useful distinction is between **decay** (the world
 Quickly, and the rate depends on what you measure. Two current, dated measurements are worth knowing:
 
 | Measure | 12-month rate | Who measured it, how | Caveat |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Email addresses invalid | At least 23% | ZeroBounce, from more than 11 billion addresses it verified January to December 2025 | Down from 28% in its prior report; ZeroBounce sells verification |
 | US sales VP and C-suite job changes | 12.25% (25.67% over 24 months) | Lusha, its own contact database, cohort of about 140,000, September 12, 2026 | Counts detected job changes only, so it's a floor |
 | UK sales VP and C-suite job changes | 21.4% | Lusha, cohort of 4,214 | Small cohort |
@@ -64,9 +64,9 @@ Quickly, and the rate depends on what you measure. Two current, dated measuremen
 
 Three things follow. First, a list goes stale at roughly 1% to 2% a month, every month, so a cleanup done in January is visibly worse by summer. Second, decay is uneven: the UK sales-leader rate is about 1.75 times the US rate in Lusha's numbers, so a European pipeline needs more frequent refresh. Third, these figures are floors. Lusha only counts job moves it detected, not title, phone or email changes, and it says so.
 
-You'll see older, round "30% a year" or "70% a year" decay figures quoted widely. We left them out because we couldn't trace them to a primary, dated measurement. Use the numbers above, and better still, measure your own: count bounces and "no longer at company" replies each month.
+You'll see older, round "30% a year" or "70% a year" decay figures quoted widely. They are left out here because they couldn't be traced to a primary, dated measurement. Use the numbers above, and better still, measure your own: count bounces and "no longer at company" replies each month.
 
-> **Both decay sources sell data or verification.** Their methodology is published and their numbers are specific, which is why we use them, but treat them as directional.
+> **Both decay sources sell data or verification.** Their methodology is published and their numbers are specific, which is why **lowob** uses them, but treat them as directional.
 
 ## Why does CRM data hygiene matter?
 
@@ -87,14 +87,14 @@ AI agents act on records directly, so a bad field becomes a bad action before an
 
 The Validity 2026 survey puts numbers on it: 45% of marketers said they already use agentic AI that can act without human review, and two-thirds of organizations had increased the marketing decisions delegated to autonomous agents over the past year. Only 21% considered their CRM data very well prepared for the AI tools they use or plan to use. And 19% said they frequently presented or acted on an AI recommendation they later suspected was wrong.
 
-The fix isn't to slow AI down. It's to make the data it reads trustworthy, and to know which fields an agent is allowed to act on. We cover the wider point in [your CRM is memory, not a brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/).
+The fix is to make the data it reads trustworthy, and to know which fields an agent is allowed to act on. The wider point is covered in [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/).
 
 ## How do you stop bad data getting in?
 
 Prevention beats cleanup. Four rules do most of the work:
 
 1. **Matching and duplicate rules.** In Salesforce, matching rules find likely duplicates and duplicate rules decide what happens: alert the rep (who can bypass) or block the save. Each duplicate rule can use up to three matching rules. Block on contacts, alert on accounts and leads, and report on the bypasses. In HubSpot, the manage duplicates tool needs a Professional or Enterprise subscription; custom duplicate rules and bulk management need Data Hub Professional or Enterprise.
-2. **Picklists, not free text.** Country, industry, lead source and loss reason should be fixed lists. Free text guarantees inconsistency.
+2. **Picklists in place of free text.** Country, industry, lead source and loss reason should be fixed lists. Free text guarantees inconsistency.
 3. **Required fields at the right moment.** Make a field required when the rep can actually know it. Requiring loss reason at closed-lost works. Requiring budget at lead creation invites made-up values.
 4. **Automatic capture.** Sync email and calendar activity so "last activity" is true without anyone typing it. Stale-deal checks only work if activity is captured.
 
@@ -102,7 +102,7 @@ Then one rule about people: name a single owner. In Validity's 2026 survey only 
 
 ## The CRM data hygiene checklist
 
-Save each check as a report so the monthly run is a review, not a build.
+Save each check as a report so the monthly run is a quick review.
 
 ### Monthly (30 to 60 minutes)
 
@@ -118,7 +118,7 @@ Save each check as a report so the monthly run is a review, not a build.
 
 - [ ] Re-verify emails for contacts in active sequences or target accounts.
 - [ ] Check job changes for your top accounts' buying committees.
-- [ ] Review picklist values and kill "Other" if it's above 10% of entries (our rule of thumb).
+- [ ] Review picklist values and kill "Other" if it's above 10% of entries (a **lowob** rule of thumb).
 - [ ] Review duplicate rule bypass reports: who bypasses warnings, and why.
 - [ ] Audit fields an AI agent reads or writes, and confirm their fill rate.
 
@@ -133,7 +133,7 @@ Save each check as a report so the monthly run is a review, not a build.
 These are illustrative numbers, using the decay rates above.
 
 | Step | Calculation | Result |
-| --- | --- | --- |
+|---|---|---|
 | Contacts at the start of the year | | 20,000 |
 | Email addresses gone bad in 12 months | 20,000 × 23% | About 4,600, roughly 380 a month |
 | Senior US sales contacts (say 3,000) who change jobs | 3,000 × 12.25% | About 370 a year |
@@ -144,7 +144,7 @@ If nobody touches the database, about one contact in four has a bad email by yea
 ## What are the common mistakes?
 
 | Mistake | Why it goes wrong | What to do instead |
-| --- | --- | --- |
+|---|---|---|
 | Treating hygiene as a project | Decay restarts the day after | Monthly checks and entry rules |
 | Requiring too many fields | Reps type anything to save the record | Require fields only when the rep can know them |
 | No owner | Rules drift; nobody fixes them | One named owner with authority over fields |
@@ -152,7 +152,7 @@ If nobody touches the database, about one contact in four has a bad email by yea
 | Bulk merges without review | Some merges are permanent (HubSpot says merged records can't be reverted) | Set merge criteria, spot-check a sample first |
 | Buying enrichment first | Enriches the duplicates too | Fix rules, then enrich |
 
-## What we'd do
+## What **lowob** would do
 
 1. **This week:** name one owner for CRM data and give them edit rights over fields and rules.
 2. **Build the five monthly reports:** duplicates, stale deals, missing next steps, missing loss reasons, bounces. Run them once and write down the counts.
@@ -163,37 +163,45 @@ If nobody touches the database, about one contact in four has a bad email by yea
 
 ## Common questions
 
-**What is CRM data hygiene?**
-The ongoing practice of keeping CRM records accurate, complete, unique, current and consistent. It's a habit made of rules, automatic capture and a short monthly review, not a one-off cleanup project.
+### What is CRM data hygiene?
 
-**How fast does CRM data decay?**
+The ongoing practice of keeping CRM records accurate, complete, unique, current and consistent. It's a habit made of rules, automatic capture and a short monthly review. A one-off cleanup decays within months.
+
+### How fast does CRM data decay?
+
 Faster than most teams assume. ZeroBounce found at least 23% of email addresses went bad in 2025 data from more than 11 billion checks, and Lusha measured 12.25% of US sales VPs and C-suite changing jobs in 12 months, with 21.4% in the UK.
 
-**How often should you clean CRM data?**
+### How often should you clean CRM data?
+
 Run a short check monthly, a deeper review quarterly, and a full audit once a year. Monthly checks take under an hour for most mid-size teams once the reports are saved.
 
-**What are the most common CRM data problems?**
+### What are the most common CRM data problems?
+
 Duplicate accounts and contacts, stale contacts who have left the company, open deals with no recent activity or no next step, closed-lost deals with no loss reason, and free-text fields that should be picklists.
 
-**Who should own CRM data hygiene?**
+### Who should own CRM data hygiene?
+
 One named person, usually in RevOps or sales operations, with authority to change rules and fields. In Validity's 2026 survey only 41% of organizations had a dedicated data governance team or owner.
 
-**Should you delete old CRM records?**
+### Should you delete old CRM records?
+
 Usually not. Mark them inactive or archive them so history, attribution and reporting stay intact. Merges are also permanent in some CRMs: HubSpot says merged records can't be reverted.
 
-**Does bad CRM data matter more with AI?**
+### Does bad CRM data matter more with AI?
+
 Yes. AI agents act on records directly, so a wrong field can trigger outreach or scoring before anyone looks. In Validity's 2026 survey, 45% of marketers said they already use agentic AI that acts without human review.
 
-**What tools help with CRM data hygiene?**
+### What tools help with CRM data hygiene?
+
 Start with what your CRM already has: Salesforce matching and duplicate rules, HubSpot's duplicate management and data quality tools. Add enrichment or email verification tools only once the rules are in place.
 
 ## Next move
 
 Build the five monthly reports this week and log the first counts. When you're ready to refresh contacts at scale, compare data providers in [Clay vs Apollo vs ZoomInfo](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/), and if you're deciding where clean data should live, read [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Added sourced 2026 decay rates (ZeroBounce email decay, Lusha job-change rates), a decay chart, a monthly, quarterly and annual checklist, a worked example, Salesforce and HubSpot duplicate tooling details, a mistakes table and eight FAQs. Kept the Validity 2025 and 2026 findings and the Gartner forecasting data.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -208,3 +216,7 @@ Build the five monthly reports this week and log the first counts. When you're r
 - [HubSpot Knowledge Base: Data quality tools](https://knowledge.hubspot.com/reports/data-quality-command-center)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Added sourced 2026 decay rates (ZeroBounce email decay, Lusha job-change rates), a decay chart, a monthly, quarterly and annual checklist, a worked example, Salesforce and HubSpot duplicate tooling details, a mistakes table and eight FAQs. Kept the Validity 2025 and 2026 findings and the Gartner forecasting data.

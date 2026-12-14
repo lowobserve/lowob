@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-is-connected-tv-advertising/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-30
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
 > Summary: What connected TV advertising is, whether it works for B2B, what it costs per thousand, how to measure it with lift tests and clean rooms, and when to skip it.
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it is | Ads on streaming TV, bought like digital, watched like TV |
 | US CTV ad spend growth, 2026 | 13.8% forecast (IAB, January 2026); 11% (IAB, May 2026) |
 | US digital video ad spend, 2026 | Above $80 billion, more than 60% of TV and video spend for the first time (IAB, May 2026) |
@@ -43,23 +43,23 @@ The main change for B2B is targeting. LinkedIn CTV Ads let you reach the same pr
 What the evidence says, and how much weight it carries:
 
 | Claim | Figure | Who measured it | How to read it |
-| --- | --- | --- | --- |
-| Cost per lead for audiences first reached by CTV | 30% lower | LinkedIn internal data, 2025 | Vendor's own data; promising, not independent |
-| Extra unique B2B audience reached beyond the LinkedIn feed | 24% more | LinkedIn internal data, 2025 | Reach, not revenue |
-| Effectiveness at reaching B2B audiences vs other CTV platforms | About 2.2 times; about 4.3 times vs linear TV | Early iSpot results, published by LinkedIn | Measures reach accuracy, not sales |
+|---|---|---|---|
+| Cost per lead for audiences first reached by CTV | 30% lower | LinkedIn internal data, 2025 | Vendor's own data; promising, though nobody independent has checked it |
+| Extra unique B2B audience reached beyond the LinkedIn feed | 24% more | LinkedIn internal data, 2025 | Reach without revenue |
+| Effectiveness at reaching B2B audiences vs other CTV platforms | About 2.2 times; about 4.3 times vs linear TV | Early iSpot results, published by LinkedIn | Measures reach accuracy, with no sales data |
 | Purchase intent among LinkedIn professionals seeing B2B streaming ads | 57% above the streaming TV norm | Kantar with MediaScience for LinkedIn, April to May 2026, 9,906 people, 8 ads | Commissioned lab study; control vs exposed design |
 | Ad recall among those professionals | 13% higher than the general market | Same Kantar study | Small effect, honestly reported |
 
-Our read: the evidence that CTV reaches business buyers is decent; the evidence that it produces pipeline is thin and mostly from vendors. That's a reason to test with a holdout, not to skip it.
+**lowob**'s read: the evidence that CTV reaches business buyers is decent; the evidence that it produces pipeline is thin and mostly from vendors. That's a reason to test with a holdout.
 
-> **If you already know this:** the useful B2B metric isn't completion rate or reach. It's the lift in target-account engagement (site visits, demo requests, opportunity creation) for exposed accounts versus a matched unexposed group, over a window long enough for your sales cycle.
+> **If you already know this:** the useful B2B metric is the lift in target-account engagement (site visits, demo requests, opportunity creation) for exposed accounts versus a matched unexposed group, over a window long enough for your sales cycle.
 
 ## How is CTV bought?
 
 There are three routes, and most mid-sized buyers end up on the third.
 
 | Route | Best for | Catch |
-| --- | --- | --- |
+|---|---|---|
 | Direct from a streaming service or broadcaster | Large budgets, premium shows, upfront deals | Minimum spends; one service at a time |
 | Platform self-serve or managed (for example, Roku Ads Manager, LinkedIn Campaign Manager) | Small tests on one platform | Reach limited to that platform; category rules apply |
 | Programmatic through a DSP | Tests across several services, audience targeting | You need curated deals to know where ads ran |
@@ -73,20 +73,20 @@ DoubleVerify, writing in June 2026, said that of every 100 CTV ads it measured, 
 CTV costs more per thousand impressions (CPM) than display or social video, and B2B targeting usually adds a premium on top. The cleanest public benchmarks are the upfront CPMs from Media Dynamics, reported in August 2026 for the 2026-27 season:
 
 | Inventory | Primetime upfront CPM, 2026-27 | Change |
-| --- | --- | --- |
+|---|---|---|
 | Broadcast TV | $41.65 | Down from $43.50 |
 | Streaming | $25.90 | Down from $27.75 |
 | Cable | $17.70 | Down from $19.35 |
 
 For contrast, the ANA's Q1 2026 benchmark put the average programmatic CPM across web, mobile and CTV at $4.42. That's blended, not a CTV price, but it shows why CTV feels expensive in a programmatic plan. The ANA also found the gap that matters: lower-performing advertisers paid $19.04 per thousand qualified impressions against $7.46 for the best, because so much of their spend went to low-quality inventory.
 
-We couldn't find a reliable public benchmark for B2B-targeted CTV CPMs; LinkedIn reports eCPM to advertisers but doesn't publish a rate. Get quotes from at least two routes and compare them on cost per thousand target-account households reached, not raw CPM.
+A reliable public benchmark for B2B-targeted CTV CPMs couldn't be found; LinkedIn reports eCPM to advertisers but doesn't publish a rate. Get quotes from at least two routes and compare them on cost per thousand target-account households reached. Raw CPM hides the waste.
 
 **Worked example (illustrative numbers):** you want to reach 4,000 target accounts with three exposures each. If roughly one in four ads reaches a household in a target account, you need about 48,000 impressions. At an illustrative $60 CPM for B2B-targeted inventory, that's about $2,900 a month in media. The IAB found 44% of small and mid-sized buyers worry about high cost per acquisition on CTV, against 28% of the largest spenders; this math is why.
 
 ## How is CTV measured?
 
-Measure outcomes, not completions. Because most CTV ads can't be skipped, completion rates are high and tell you almost nothing. Viewability is harder to confirm because ads are stitched into streams on the server side. And you can't click a TV: in the IAB survey, 39% of buyers named the lack of click-through as a barrier and 38% the need for a second device.
+Measure outcomes. Completions say little. Because most CTV ads can't be skipped, completion rates are high and tell you almost nothing. Viewability is harder to confirm because ads are stitched into streams on the server side. And you can't click a TV: in the IAB survey, 39% of buyers named the lack of click-through as a barrier and 38% the need for a second device.
 
 What works better, in order of rigor:
 
@@ -106,17 +106,17 @@ A clean room lets you match your customer and pipeline data to a publisher's exp
 The big streaming sellers now offer them:
 
 | Publisher | Clean room or data option | Date |
-| --- | --- | --- |
+|---|---|---|
 | Netflix | Data clean room integrated with Snowflake and AWS; InfoSum planned by end of 2026 | Announced May 13, 2026 |
 | Netflix | Conversions API to attribute site and app outcomes to Netflix campaigns | Announced March 2026 |
 | Amazon | Amazon Marketing Cloud includes Prime Video viewing signals (title, content type, show) for combining with your own data | Open beta from November 11, 2025 |
 
-For B2B, a clean room is only as good as your data: a target account list with matchable identifiers and a CRM that records outcomes reliably. If your CRM can't say which accounts created opportunities last quarter, fix that first. Our guide to [data clean rooms](https://lowob.com/research/what-is-a-data-clean-room/) explains the mechanics and match-rate limits.
+For B2B, a clean room is only as good as your data: a target account list with matchable identifiers and a CRM that records outcomes reliably. If your CRM can't say which accounts created opportunities last quarter, fix that first. The guide to [data clean rooms](https://lowob.com/research/what-is-a-data-clean-room/) explains the mechanics and match-rate limits.
 
 ## When does CTV make sense for B2B, and when doesn't it?
 
 | Buy CTV when | Skip it when |
-| --- | --- |
+|---|---|
 | Your product can be explained in 15 to 30 seconds | You need a demo to explain what you do |
 | You know your cost per outcome on your best channel | No channel yet produces customers at a cost you can live with |
 | Low awareness measurably hurts conversion in target accounts | Your target list is a few hundred accounts you can reach directly |
@@ -127,47 +127,55 @@ For B2B, a clean room is only as good as your data: a target account list with m
 
 Streaming platforms set their own ad policies, often stricter than the open web. Roku's self-serve policy, for example, requires prior approval for crypto ads, allows only some crypto products and only in the US, bans ads for individual securities, may require licensing proof for credit, loan and insurance advertisers, and prohibits prescription drugs and medical providers on the self-serve platform. Direct and programmatic deals with the same platform may follow different rules, so confirm in writing by service and by market.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down your current cost per qualified opportunity on your best channel and the lift a CTV test must show to beat it.
 2. Build a target account list with matchable identifiers and split it into exposed and holdout groups.
-3. Get quotes from two routes (for example, LinkedIn CTV Ads and a curated DSP deal) and compare cost per thousand target-account households, not CPM.
-4. Run one 15 or 30 second ad for six to eight weeks alongside your existing channel, not instead of it.
+3. Get quotes from two routes (for example, LinkedIn CTV Ads and a curated DSP deal) and compare cost per thousand target-account households. Raw CPM hides the waste.
+4. Run one 15 or 30 second ad for six to eight weeks alongside your existing channel.
 5. Read the result on pipeline in exposed versus holdout accounts, then decide whether to scale, change the creative or stop.
 
 ## Common questions
 
-**Is connected TV advertising effective for B2B?**
-It can be, when you can target business audiences and measure lift against a holdout. LinkedIn reports a 30% lower cost per lead for audiences first reached by its CTV ads (its own 2025 data). It works as an amplifier for a channel that already converts, not as a lead source on its own.
+### Is connected TV advertising effective for B2B?
 
-**What is connected TV advertising?**
+It can be, when you can target business audiences and measure lift against a holdout. LinkedIn reports a 30% lower cost per lead for audiences first reached by its CTV ads (its own 2025 data). It works as an amplifier for a channel that already converts. On its own it's a weak lead source.
+
+### What is connected TV advertising?
+
 Ads shown on TV watched through an internet connection, such as streaming services, smart TV apps and plugged-in devices. They are bought and measured like digital media but watched like television, on a big screen with sound.
 
-**How much does CTV advertising cost?**
+### How much does CTV advertising cost?
+
 More per thousand impressions than display or social video. Media Dynamics puts the 2026-27 streaming primetime upfront CPM at $25.90, against $41.65 for broadcast and $17.70 for cable. Programmatic and B2B-targeted CPMs vary by deal and aren't publicly benchmarked well.
 
-**How do you measure CTV ad performance?**
+### How do you measure CTV ad performance?
+
 Link exposure to outcomes: household site visits and conversions, lift in branded search and direct traffic during flights, and geographic or holdout tests. The question is whether outcomes rose where ads ran compared with where they didn't.
 
-**What is a clean room in CTV advertising?**
+### What is a clean room in CTV advertising?
+
 A shared environment where you and a publisher match your customer data to their exposure data without either side seeing the other's raw records. Netflix's clean room works with Snowflake and AWS, and Amazon Marketing Cloud includes Prime Video viewing signals.
 
-**How much is spent on CTV advertising?**
+### How much is spent on CTV advertising?
+
 The IAB's January 2026 Outlook forecast US CTV ad spend growing 13.8% in 2026. Its May 2026 video report put CTV growth at 11% within US digital video spend above $80 billion.
 
-**Can fintech or crypto companies advertise on CTV?**
+### Can fintech or crypto companies advertise on CTV?
+
 Often, with restrictions. Roku's self-serve policy requires prior approval for crypto ads, limits them to the US, and bans ads for individual securities. Confirm each service's rules by market before planning spend.
 
-**What budget does a B2B CTV test need?**
+### What budget does a B2B CTV test need?
+
 Enough to show a readable difference between exposed and unexposed accounts. Work backward from your current cost per outcome and the lift you need to see, then add a holdout. If that number is more than you can lose, don't run the test yet.
 
 ## Next move
 
 Before any CTV spend, record your cost per qualified opportunity on your best channel and set up a holdout group from your target account list. Then read how [data clean rooms](https://lowob.com/research/what-is-a-data-clean-room/) match your data, and how to design a [test that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Retitled around the B2B question. Added a B2B effectiveness section with LinkedIn CTV Ads, Kantar and iSpot evidence and how much weight each carries; 2026-27 upfront CPMs by inventory type and ANA Q1 2026 programmatic CPMs; a worked budget example; a measurement ladder; a clean room section with Netflix and Amazon options; DoubleVerify placement data; expanded FAQ.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -187,3 +195,7 @@ Before any CTV spend, record your cost per qualified opportunity on your best ch
 - [Roku Ads Manager: Ad policies](https://help.ads.roku.com/en/articles/7134032-ad-policies)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Retitled around the B2B question. Added a B2B effectiveness section with LinkedIn CTV Ads, Kantar and iSpot evidence and how much weight each carries; 2026-27 upfront CPMs by inventory type and ANA Q1 2026 programmatic CPMs; a worked budget example; a measurement ladder; a clean room section with Netflix and Amazon options; DoubleVerify placement data; expanded FAQ.

@@ -1,13 +1,23 @@
 # Building a Community That Lasts: The Complete Guide
 
 Source: https://lowob.com/research/building-a-community-that-lasts/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-19 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-19
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Most company communities are audiences with a chat room, recruited for a payout and measured by headcount. This guide brings together lowob's research on community into one sequence: name what you have, give it a job, recruit the first hundred by hand, design the spaces and roles, treat incentives as acquisition costs, and measure contribution and retention after the money stops.
+> Summary: How to build a community that lasts: tell it from an audience, give it a job, recruit the first hundred, use incentives with care and measure retention.
+
+<section id="answer">
 
 A community that lasts is a group of people doing a job together, with a reason to return that does not depend on being paid. Most company communities fail one of three tests: they are audiences rather than groups whose members create value for each other, they were recruited with incentives that selected for people who leave, or they are measured by member count, which says little about either. This guide sets out the sequence **lowob** recommends, from naming what you have to measuring who is still there after the incentives stop, and points to the article that covers each stage in depth.
+
+</section>
+
+![Steps: Name the group. Run the peer-value test before calling anything a community.; Assign one or two jobs. Test, teach, refer, build or govern, each with its own contribution measure.; Recruit the first hundred by hand. Ask for judgment, close the loop and answer every first contribution.; Design small and host it. A few spaces with clear jobs, run by a host rather than a publisher.; Cost the incentives. Airdrops,](https://lowob.com/assets/research/visuals/building-a-community-that-lasts-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## Why most communities do not last
 
@@ -24,9 +34,9 @@ The field still counts heads. CMX's 2025 survey of 589 community professionals f
 ## The guide in one table
 
 | Stage or problem | The question it answers | Read |
-| --- | --- | --- |
+|---|---|---|
 | Naming what you have | Is this an audience, a user base, a network or a community? | [Audience vs community](https://lowob.com/research/community-vs-audience/) |
-| Choosing the job | What work does the community do that the company would otherwise pay for? | [Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) |
+| Choosing the job | What work does the community do that the company would otherwise pay for? | [Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/) |
 | Recruiting the first hundred | Who do we ask, what do we ask, and how do 30 names become 100? | [The first hundred](https://lowob.com/research/the-first-hundred/) |
 | Running the first hundred | What counts as caring, which ritual, which roles, when to grow? | [Find your first 100 people who actually care](https://lowob.com/research/first-100-community-members/) |
 | Designing the spaces | Which channels, rules and platforms does the job need? | [Discord is not a community strategy](https://lowob.com/research/discord-telegram-community-strategy/) |
@@ -45,14 +55,14 @@ The quickest test is the peer-value test: remove the company for a week and see 
 
 The test can also be run on data. Common Room's 2022 analysis of 141 communities (vendor research) found members replied to each other 28% of the time outside GitHub, against 13% for staff. Where staff answer everything, the community is a help desk.
 
-Some companies should stop here: products that need onboarding and support more than peer relationships should invest in those. Our piece on [audience vs community](https://lowob.com/research/community-vs-audience/) sets out the four groups, the "members return because" sentence and when not to build a community at all.
+Some companies should stop here: products that need onboarding and support more than peer relationships should invest in those. The piece on [audience vs community](https://lowob.com/research/community-vs-audience/) sets out the four groups, the "members return because" sentence and when not to build a community at all.
 
 ## Stage 2: Give it a job
 
 A community earns its keep by doing work the company would otherwise pay for. **lowob**'s framework names five jobs:
 
 | Job | What members do | Contribution measure |
-| --- | --- | --- |
+|---|---|---|
 | Test | Use early builds, report bugs, give feedback | Bugs found, release sign-offs |
 | Teach | Answer questions, write guides, onboard newcomers | Share of questions answered by members |
 | Refer | Bring customers, partners or hires | Referred sign-ups and their conversion |
@@ -61,15 +71,15 @@ A community earns its keep by doing work the company would otherwise pay for. **
 
 Pick one or two. A community asked to do all five does none of them well.
 
-Governance needs particular care in crypto. A 2024 study of Aave, Compound, Lido and Uniswap found only about 5% of tokens were cast on a typical proposal and the top three or four holders could decide almost every vote. Counting the largest wallets measures concentration, not community.
+Governance needs particular care in crypto. A 2024 study of Aave, Compound, Lido and Uniswap found only about 5% of tokens were cast on a typical proposal and the top three or four holders could decide almost every vote. Counting the largest wallets measures concentration. Community is something else.
 
-The job also protects against platform risk. On 15 January 2026, X revoked API access for apps that paid users to post, and The Block reported the KAITO token fell 14.5% that day. [Community is a job, not a number](https://lowob.com/research/community-is-a-job-not-a-number/) covers the design choices that follow from each job: channel, rituals, recognition and ownership of the record.
+The job also protects against platform risk. On January 15, 2026, X revoked API access for apps that paid users to post, and The Block reported the KAITO token fell 14.5% that day. [Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/) covers the design choices that follow from each job: channel, rituals, recognition and ownership of the record.
 
 > Silence is the correct response to no job. A community with nothing to do will do nothing, however many people are in it.
 
 ## Stage 3: Recruit and run the first hundred
 
-The first hundred community members are recruited, not attracted. Paul Graham's essay "Do Things That Don't Scale" makes the general point for start-ups: "The most common unscalable thing founders have to do at the start is to recruit users manually."
+The first hundred community members are recruited one by one. Paul Graham's essay "Do Things That Don't Scale" makes the general point for start-ups: "The most common unscalable thing founders have to do at the start is to recruit users manually."
 
 **lowob** splits this stage across two pieces.
 
@@ -83,9 +93,9 @@ For media businesses, the first hundred are the hundred readers whose job titles
 
 ## Stage 4: Design the spaces and staff them
 
-Opening a Discord or Telegram is one of the fastest ways for a project to feel operational. The interface resembles a community before the relationships exist. [Discord is not a community strategy. Neither is Telegram.](https://lowob.com/research/discord-telegram-community-strategy/) argues for starting with the jobs members need the environment to do, then building a small architecture: a start-here space with rules and security warnings, read-only announcements, structured help, one or two discussion spaces, a contribute space and events.
+Opening a Discord or Telegram is one of the fastest ways for a project to feel operational. The interface resembles a community before the relationships exist. [Community Strategy for Discord and Telegram](https://lowob.com/research/discord-telegram-community-strategy/) argues for starting with the jobs members need the environment to do, then building a small architecture: a start-here space with rules and security warnings, read-only announcements, structured help, one or two discussion spaces, a contribute space and events.
 
-Platform metrics help if read correctly. Discord's Server Insights tracks visitors, communicators who post, and the share of new members who return after a week, and suggests about 30% communicators as a healthy goal. These measure presence, not whether the job is getting done.
+Platform metrics help if read correctly. Discord's Server Insights tracks visitors, communicators who post, and the share of new members who return after a week, and suggests about 30% communicators as a healthy goal. These measure presence. They can't show whether the job is getting done.
 
 Staffing follows from the same logic. [Community management vs social media management](https://lowob.com/research/community-vs-social-media-management/) sets out why they are different jobs. Social media management is editorial: the company's voice on its accounts. Community management is hosting: members' voices in the company's spaces. Combining them by default means one gets neglected, and which one depends on the person's temperament rather than the company's needs. The resourcing gap is real: CMX found 17% of organizations had no one working full time on community, the highest share it had recorded.
 
@@ -104,7 +114,7 @@ Paid creators are the same problem in a different channel. [KOL campaigns need m
 Member count is the easiest number to inflate and one of the weakest indicators of health. Replace it with measures that match the job and show whether people stay.
 
 | Measure | What it shows | Where it fits |
-| --- | --- | --- |
+|---|---|---|
 | Meaningful first contributions by newcomers | Whether people move past reading | Every community |
 | Time to a useful response | Whether newcomers are being answered | Every community; critical in the first hundred |
 | Share of questions answered by members | Peer value exists | Teach job |
@@ -114,13 +124,13 @@ Member count is the easiest number to inflate and one of the weakest indicators 
 | Retained usage 30 days after incentives stop | The community that remains | Any incentive program |
 | Member retention and paid revenue from referring members | Whether peer value funds the business | Media memberships |
 
-The single most important line is the retained-usage figure. Define the action that means someone is using the product, not visiting it. Run incentives for a set period, stop, and count how many keep doing it. Write the decision you will make on the result before you start; [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how. Keep that record (a member list, a contribution log and a way to reach people) on systems you own, so a platform policy change cannot take it.
+The single most important line is the retained-usage figure. Define the action that means someone is using the product. A visit doesn't count. Run incentives for a set period, stop, and count how many keep doing it. Write the decision you will make on the result before you start; [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how. Keep that record (a member list, a contribution log and a way to reach people) on systems you own, so a platform policy change cannot take it.
 
 ## When it has gone wrong
 
 A large, silent group was usually recruited for a payout, lives on a rented platform and shares only an interest in price or launch news. Some silence is normal, but a large group with no active core has a design problem. ["40,000 members and nobody does anything"](https://lowob.com/research/40-000-members-and-nobody-does-anything/) sets out the turnaround: pick one job, hand-recruit thirty people from the channel history who asked real questions or helped others, ask them for judgment on a real decision, close the loop in public, switch incentives off for a month and count who stays. Do not buy more members or announce a token to wake the group up.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Name the group.** Run the peer-value test before calling anything a community.
 - **Assign one or two jobs.** Test, teach, refer, build or govern, each with its own contribution measure.
@@ -133,7 +143,7 @@ Gateway card
 
 ### Before you call it a community
 
-- You can complete "members return because they can \_\_\_ with people they could not easily \_\_\_ elsewhere"
+- You can complete "members return because they can ___ with people they could not easily ___ elsewhere"
 - One or two named jobs, each with a contribution measure
 - A named first hundred, recruited by hand, with a record of each person's first contribution
 - One recurring ritual and a host responsible for answering newcomers
@@ -160,27 +170,31 @@ Contribution to the community's job, newcomers' first contributions, time to a u
 
 ## Sources and notes
 
-- [Nielsen Norman Group, Participation Inequality: The 90-9-1 Rule](https://www.nngroup.com/articles/participation-inequality/), 8 October 2006. Practitioner analysis; ratios are a rule of thumb.
-- [van Mierlo, The 1% Rule in Four Digital Health Social Networks, Journal of Medical Internet Research](https://www.jmir.org/2014/2/e33/), 4 February 2014. Peer-reviewed; 63,990 members of health networks.
-- [Kraut, Wang, Butler, Joyce and Burke, Beyond Information: Developing the Relationship between the Individual and the Group in Online Communities](https://www.dhi.ac.uk/san/waysofbeing/data/communication-zangana-kraut-2008.pdf), manuscript dated 18 April 2008. Working paper; Usenet groups; behavioural measures.
+- [Nielsen Norman Group, Participation Inequality: The 90-9-1 Rule](https://www.nngroup.com/articles/participation-inequality/), October 8, 2006. Practitioner analysis; ratios are a rule of thumb.
+- [van Mierlo, The 1% Rule in Four Digital Health Social Networks, Journal of Medical Internet Research](https://www.jmir.org/2014/2/e33/), February 4, 2014. Peer-reviewed; 63,990 members of health networks.
+- [Kraut, Wang, Butler, Joyce and Burke, Beyond Information: Developing the Relationship between the Individual and the Group in Online Communities](https://www.dhi.ac.uk/san/waysofbeing/data/communication-zangana-kraut-2008.pdf), manuscript dated April 18, 2008. Working paper; Usenet groups; behavioral measures.
 - [Kraut and Resnick, Building Successful Online Communities: Evidence-Based Social Design, MIT Press](https://mitpressbookstore.mit.edu/book/9780262528917), paperback edition February 2016. Academic book; publisher description consulted.
 - [Halfaker, Geiger, Morgan and Riedl, The Rise and Decline of an Open Collaboration System, summary on Wikimedia Meta](https://meta.wikimedia.org/wiki/Research:The_Rise_and_Decline), 2013. Published in American Behavioral Scientist; English Wikipedia only.
 - [Paul Graham, Do Things That Don't Scale](https://www.paulgraham.com/ds.htm), July 2013. Founder essay.
 - [CMX, 2025 Community Industry Report](https://start.bevy.com/hubfs/2025%20CMX%20Community%20Industry%20Report-1.pdf?hsLang=en), 2025. Survey of 589 community professionals; CMX is owned by Bevy, a community software vendor; self-reported.
-- [Common Room, 360: Community-Led Growth Report](https://www.commonroom.io/blog/360-community-led-growth-report/), 17 November 2022. Vendor research on 141 communities using Common Room.
+- [Common Room, 360: Community-Led Growth Report](https://www.commonroom.io/blog/360-community-led-growth-report/), November 17, 2022. Vendor research on 141 communities using Common Room.
 - [Discord, Getting to Know Your Server With Server Insights](https://discord.com/community/understanding-server-insights), undated. Platform documentation.
 - [Messias, Yaish and Livshits, Airdrops: Giving Money Away Is Harder Than It Seems, arXiv](https://arxiv.org/html/2312.02752v4), revised July 2025. Academic preprint; nine airdrops.
 - [Dune, The Uniswap Airdrop: Lessons for the Industry](https://community.dune.com/blog/uni-airdrop-analysis), late 2022. Community analysis on Dune's analytics platform; one airdrop.
-- [Keyrock, Airdrops in the Barren Desert](https://keyrock.com/airdrops-in-the-barren-desert/), 25 September 2024. Research by a crypto market maker; price performance of 62 airdrops.
-- [Falk, Pathan, Rigas and Tsoukalas, Blockchain Governance: An Empirical Analysis of User Engagement on DAOs, arXiv](https://arxiv.org/html/2407.10945v1), 15 July 2024. Preprint; four DeFi protocols.
-- [The Block, Kaito token plummets after X revises API policies to ban InfoFi crypto projects](https://www.theblock.co/post/385805/kaito-token-plummets-x-revises-api-policies-ban-infofi-crypto-projects), 15 January 2026. News report.
-- [Reuters Institute, Digital News Report 2026: executive summary](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), 16 June 2026. Survey of 97,520 people in 48 markets.
+- [Keyrock, Airdrops in the Barren Desert](https://keyrock.com/airdrops-in-the-barren-desert/), September 25, 2024. Research by a crypto market maker; price performance of 62 airdrops.
+- [Falk, Pathan, Rigas and Tsoukalas, Blockchain Governance: An Empirical Analysis of User Engagement on DAOs, arXiv](https://arxiv.org/html/2407.10945v1), July 15, 2024. Preprint; four DeFi protocols.
+- [The Block, Kaito token plummets after X revises API policies to ban InfoFi crypto projects](https://www.theblock.co/post/385805/kaito-token-plummets-x-revises-api-policies-ban-infofi-crypto-projects), January 15, 2026. News report.
+- [Reuters Institute, Digital News Report 2026: executive summary](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), June 16, 2026. Survey of 97,520 people in 48 markets.
 - The stage table, five-jobs table, measures table, gateway and example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Oct 19, 2026: First published.
 
 ## Related research
 
 - [Audience vs Community: What Actually Makes the Difference?](https://lowob.com/research/community-vs-audience/)
-- [Community Is a Job, Not a Number](https://lowob.com/research/community-is-a-job-not-a-number/)
+- [Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/)
 - [The First Hundred](https://lowob.com/research/the-first-hundred/)
 - [Community That Survives the Airdrop](https://lowob.com/research/community-that-survives-the-airdrop/)
 - [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/)
@@ -190,4 +204,6 @@ Contribution to the community's job, newcomers' first contributions, time to a u
 
 Run the peer-value test this week: count last month's answered questions and how many members answered without staff. Then write down the one job your community does and the number you will report instead of member count.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,10 +4,9 @@ Source: https://lowob.com/research/affiliate-commission-rates/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Distribution
 
-> Summary: No standards body publishes an average affiliate commission rate; the Performance Marketing Association's 2024 brand survey has no commission data. In the published terms of named programs read September to December 2026, headline percentages run from 15% to 55% (Coursera's floor to Elementor One's launch rate) and flat fees from $30 to $300 per sale at base tiers. In this sample, website builders and hosting pay the highest one-time percentages, the SaaS programs pay a flat fee or a recurring share that ends at 12 months, and retail marketplaces mostly do not publish rates on their landing pages. Compare programs on commission per customer, because a flat fee costs more than a recurring share on a small customer and less on a large one.
+> Summary: Headline affiliate rates run 15% to 55% and $30 to $300 a sale across nine published programs. Rates by category, cookie windows, payout timing, setting yours.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: Distribution
 
 </section>
 
-**IN SHORT:** An affiliate commission is what a company pays an outside publisher for a tracked sale or sign-up. The headline rate is the least useful number on a program page. What decides the cost is the base the rate applies to, how long it's paid, and how long the click counts. A $200 flat fee costs more than 30% recurring on a $50-a-month customer and less on a $150-a-month one. This page covers programs that the [affiliate vs referral vs partner guide](/research/affiliate-vs-partner-vs-referral/) does not. For Amazon's category table and the HubSpot, Webflow, Kit, Notion and Shopify terms, [read that page's rate section](/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay).
+**IN SHORT:** An affiliate commission is what a company pays an outside publisher for a tracked sale or sign-up. The headline rate is the least useful number on a program page. What decides the cost is the base the rate applies to, how long it's paid, and how long the click counts. A $200 flat fee costs more than 30% recurring on a $50-a-month customer and less on a $150-a-month one. This page covers programs that the [affiliate vs referral vs partner guide](https://lowob.com/research/affiliate-vs-partner-vs-referral/) does not. For Amazon's category table and the HubSpot, Webflow, Kit, Notion and Shopify terms, [read that page's rate section](https://lowob.com/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay).
 
 ## Key facts
 
@@ -44,8 +43,9 @@ A few terms first. A **commission** is the payment to the affiliate. **CPA** (co
 
 The category sets the shape of the deal more than the size of it. The percentage programs among hosting and site builders in this sample pay from 40% to 55% of a sale. The SaaS programs pay a flat fee or a share of up to a year of subscription. Fiverr, the one freelance marketplace here, pays a smaller share that follows the buyer for a year. Retail mostly keeps its rate cards off the public page, and the one full table read for the hub guide, Amazon's, tops out at 10%.
 
-![Elementor One's 55% launch rate is the top published percentage. Headline affiliate rates from program pages read October to December 2026 (Coinbase copy undated), with percentage and flat-fee programs in separate panels.](/assets/research/batch-d/affiliate-commission-rates-1.svg)
-*Chart: **lowob** RESEARCH. Source: each program's own affiliate page, read October to December 2026 (Coinbase stored copy undated)*
+![Elementor One's 55% launch rate is the top published percentage. Headline affiliate rates from program pages read October to December 2026 (Coinbase copy undated), with percentage and flat-fee programs in separate panels.](https://lowob.com/assets/research/batch-d/affiliate-commission-rates-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: each program's own affiliate page, read October to December 2026 (Coinbase stored copy undated)* [Link to this chart](#figure-1)
 
 | Program | Category | Rate as published | Basis | Paid for | Page read |
 |---|---|---|---|---|---|
@@ -71,9 +71,9 @@ SaaS programs in this sample pay one of two ways: a flat fee per sale, or a recu
 
 [Wix](https://www.wix.com/about/affiliates) says it pays recurring commissions on Premium conversions but does not publish the rate on its affiliate page (stored copy, December 12, 2026). It runs on Impact.
 
-One crossover worth knowing: [Xero's customer referral program](https://www.xero.com/us/campaign/refer-a-friend/faqs/) pays 30% of the referred customer's net subscription each month for up to 12 months, capped at 25 referred subscribers (read December 13, 2026). It's a customer referral program marked beta, so it belongs with the programs in [B2B referral program examples: rewards and rules](/research/b2b-referral-program-examples/), but its rate sits in the same band as SaaS affiliate programs.
+One crossover worth knowing: [Xero's customer referral program](https://www.xero.com/us/campaign/refer-a-friend/faqs/) pays 30% of the referred customer's net subscription each month for up to 12 months, capped at 25 referred subscribers (read December 13, 2026). It's a customer referral program marked beta, so it belongs with the programs in [B2B referral program examples: rewards and rules](https://lowob.com/research/b2b-referral-program-examples/), but its rate sits in the same band as SaaS affiliate programs.
 
-The 12-month cap is the pattern to notice. ActiveCampaign and Xero both stop at a year, and so does the base share on every software affiliate page the [hub guide](/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay) read.
+The 12-month cap is the pattern to notice. ActiveCampaign and Xero both stop at a year, and so does the base share on every software affiliate page the [hub guide](https://lowob.com/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay) read.
 
 ## What do web hosting and website-builder programs pay?
 
@@ -101,7 +101,7 @@ Travel is the gap. [Booking.com's affiliate page](https://www.booking.com/affili
 
 ## What do retail marketplaces pay?
 
-Most of the big retail names don't publish a rate on the page you land on. Amazon is the exception, and its full category table (0% to 10%) is on the [affiliate vs referral vs partner page](/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay).
+Most of the big retail names don't publish a rate on the page you land on. Amazon is the exception, and its full category table (0% to 10%) is on the [affiliate vs referral vs partner page](https://lowob.com/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay).
 
 [eBay Partner Network](https://ebaypartnernetwork.ebay.com/our-program/rate-card) shows its category rates only in an image and a PDF, which weren't read for this page (stored copy, September 24, 2026). Its attribution rules are in text. A Buy It Now or Best Offer purchase counts if it happens within 24 hours of the click. For auctions, the bid must be placed within 24 hours and won within 10 days. The page says "earnings caps apply per transaction."
 
@@ -115,8 +115,9 @@ It depends on the size of the customer. A flat fee costs the same whatever the c
 
 Assume a software customer who pays $50 a month and stays 24 months, so lifetime revenue is 50 × 24 = $1,200. For the marketplace row, assume a buyer with a $200 first order who then spends $100 a month.
 
-![On a $50-a-month customer, the $200 flat fee costs the most. Illustrative worked example of commission per customer under four structures modeled on Semrush, ActiveCampaign, Fiverr and Elementor terms.](/assets/research/batch-d/affiliate-commission-rates-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, rates modeled on published program terms*
+![On a $50-a-month customer, the $200 flat fee costs the most. Illustrative worked example of commission per customer under four structures modeled on Semrush, ActiveCampaign, Fiverr and Elementor terms.](https://lowob.com/assets/research/batch-d/affiliate-commission-rates-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, rates modeled on published program terms* [Link to this chart](#figure-2)
 
 | Structure | Modeled on | At $50 a month | At $150 a month |
 |---|---|---|---|
@@ -127,14 +128,15 @@ Assume a software customer who pays $50 a month and stays 24 months, so lifetime
 
 At $50 a month the flat fee is the most expensive structure, at $200, or 16.7% of the $1,200 lifetime. Triple the customer to $150 a month and the 30% recurring share becomes the most expensive by a wide margin at $540, while the flat fee stays at $200. The Elementor-style first-purchase rate moves too, to $247.50, because it's tied to the first three payments.
 
-So a flat fee suits a seller whose customers vary a lot in size and who wants a known cost per sale. A recurring share suits a seller who would rather pay only when the customer keeps paying. It's a poor fit for a seller whose customers grow fast in year one, because the affiliate takes a share of growth the affiliate didn't cause. The hub guide runs [a second cost-per-customer example](/research/affiliate-vs-partner-vs-referral/#what-does-each-model-cost-per-customer) at $100 a month against referral and partner payouts.
+So a flat fee suits a seller whose customers vary a lot in size and who wants a known cost per sale. A recurring share suits a seller who would rather pay only when the customer keeps paying. It's a poor fit for a seller whose customers grow fast in year one, because the affiliate takes a share of growth the affiliate didn't cause. The hub guide runs [a second cost-per-customer example](https://lowob.com/research/affiliate-vs-partner-vs-referral/#what-does-each-model-cost-per-customer) at $100 a month against referral and partner payouts.
 
 ## How long are cookie windows, and how fast are affiliates paid?
 
 Published cookie windows in this sample run from 24 hours (eBay) to 120 days (Semrush). Where programs publish timing, payment arrives weeks to months after the sale, and some wait out the refund period first.
 
-![Semrush gives 120 days to credit a sale; eBay gives 24 hours. Cookie or attribution windows as published on each program's own page, read September to December 2026.](/assets/research/batch-d/affiliate-commission-rates-2.svg)
-*Chart: **lowob** RESEARCH. Source: each program's own page, read September to December 2026*
+![Semrush gives 120 days to credit a sale; eBay gives 24 hours. Cookie or attribution windows as published on each program's own page, read September to December 2026.](https://lowob.com/assets/research/batch-d/affiliate-commission-rates-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: each program's own page, read September to December 2026* [Link to this chart](#figure-3)
 
 | Program | Window | When commission is paid | Minimum payout |
 |---|---|---|---|
@@ -150,7 +152,7 @@ Published cookie windows in this sample run from 24 hours (eBay) to 120 days (Se
 
 As an illustration of the Semrush timing, a sale on January 31 locks 27 days after month end, around February 27, and is paid 21 days later, around March 20. That's about seven weeks. Fiverr's own example puts January earnings in early March.
 
-The HubSpot, Webflow, Kit and Notion windows (90 to 180 days) are on the [hub guide](/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay). Set your window to the buying cycle. The [coupon leak piece](/research/affiliate-program-asset-or-coupon-leak/) explains why a long last-click window also rewards whoever shows up at checkout.
+The HubSpot, Webflow, Kit and Notion windows (90 to 180 days) are on the [hub guide](https://lowob.com/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay). Set your window to the buying cycle. The [coupon leak piece](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/) explains why a long last-click window also rewards whoever shows up at checkout.
 
 ## How should you set your own commission rate?
 
@@ -166,11 +168,11 @@ Then pick the structure that matches the risk you want to carry:
 - **Recurring for 12 months** if churn in the first year is your main risk. You pay only while the customer pays.
 - **First purchase plus a short share** if repeat purchases are uneven, which is the marketplace case Fiverr's terms fit.
 
-Last, check the rate against what affiliates in your category can already earn. A publisher choosing between your 15% and a competitor's 40% has little reason to pick yours. The programs on this page and the [affiliate and partner platforms directory](/reach/directory/affiliate-and-partner-platforms/) give you a starting set to compare against. [Partner channel design](/research/partner-channel-design/) covers what to change once a few affiliates drive most of the volume.
+Last, check the rate against what affiliates in your category can already earn. A publisher choosing between your 15% and a competitor's 40% has little reason to pick yours. The programs on this page and the [affiliate and partner platforms directory](https://lowob.com/reach/directory/affiliate-and-partner-platforms/) give you a starting set to compare against. [Partner channel design](https://lowob.com/research/partner-channel-design/) covers what to change once a few affiliates drive most of the volume.
 
 ## What rules apply to affiliate links?
 
-Affiliate links are paid recommendations, and both US and UK regulators publish guidance on labeling them. The [disclosure section of the hub guide](/research/affiliate-vs-partner-vs-referral/#what-disclosure-rules-apply-to-paid-recommendations) quotes what FTC staff and the UK's ASA say about acceptable labels. Your program terms should require the disclosure and say what an affiliate may and may not claim about your product. This page doesn't give legal advice; take the wording of your terms to counsel.
+Affiliate links are paid recommendations, and both US and UK regulators publish guidance on labeling them. The [disclosure section of the hub guide](https://lowob.com/research/affiliate-vs-partner-vs-referral/#what-disclosure-rules-apply-to-paid-recommendations) quotes what FTC staff and the UK's ASA say about acceptable labels. Your program terms should require the disclosure and say what an affiliate may and may not claim about your product. This page doesn't give legal advice; take the wording of your terms to counsel.
 
 ## What **lowob** would do
 
@@ -178,55 +180,57 @@ Affiliate links are paid recommendations, and both US and UK regulators publish 
 2. Price your top two structures at your smallest and largest typical customer, as in the table above, and pick the one whose cost you can live with at both ends.
 3. Match your window to your sales cycle and say it on the page. ActiveCampaign, Fiverr and Hostinger publish no window, and Etsy calls its window "competitive" without a number, so a publisher can't compare them.
 4. Hold commission until your refund period clears, and publish the payout timing and minimum.
-5. Put the program on a network that fits the program type, using the [platform guide](/reach/guides/affiliate-and-partnership-platforms/) and the [platform comparison](/research/partner-ecosystem-platforms/), and review the top ten affiliates by hand each month.
+5. Put the program on a network that fits the program type, using the [platform guide](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/) and the [platform comparison](https://lowob.com/research/partner-ecosystem-platforms/), and review the top ten affiliates by hand each month.
 
 ## Common questions
 
 ### What is a typical affiliate commission rate?
+
 No primary source publishes one. In the program terms read for this page, percentage programs pay 15% to 55% and flat-fee programs pay $30 to $300 per sale at base tiers. Read the basis and the duration before comparing.
 
 ### What is a good affiliate commission rate?
+
 One that fits your margin and beats what affiliates in your category already earn. Compute the ceiling as gross margin per month times the payback months you accept on paid search, then check the published rates of the programs you compete with.
 
 ### Which affiliate programs pay the highest commission?
+
 In this sample, Elementor One's 55% of a first purchase during a launch phase is the highest percentage, and Semrush One's $300 base fee (up to $450 at Platinum) is the highest flat amount. Coinbase pays 50%, but of trading fees.
 
 ### What do SaaS affiliate programs pay?
+
 ActiveCampaign pays 20% to 30% recurring for up to 12 months. Semrush pays $50 to $300 per sale at its base tier depending on the product. The hub guide covers HubSpot, Webflow, Kit and Notion.
 
 ### What do web hosting affiliate programs pay?
+
 Hostinger starts at 40% and Bluehost starts at $65 per qualified sale. Elementor pays 45% on Elementor Host and Editor Pro. All three pages say "starts at" or describe a launch rate, so check the current terms.
 
 ### Is recurring commission better than one-time?
+
 For the affiliate, recurring pays more when customers are large and stay. For the seller, a recurring share costs less on small customers and more on large ones. In the worked example, 30% for 12 months costs $180 at $50 a month and $540 at $150 a month, against a flat $200.
 
 ### How long do affiliate cookies last?
+
 In this sample, from 24 hours at eBay Partner Network to 120 days at Semrush, with Elementor at 45 days and Coursera and Bluehost at 30. ActiveCampaign, Fiverr and Hostinger don't publish a window on their pages.
 
 ### How fast do affiliate programs pay?
+
 Where it's published, weeks to months after the sale. Bluehost processes payments 45 to 70 days after a sale. Fiverr pays net 30 from the start of the following month. Elementor pays within 30 days after its 30-day refund period.
 
 ### Why don't Etsy, Walmart and Booking.com publish their rates?
+
 Their pages don't say why. Etsy and Booking.com describe how commission is calculated but give no percentage, and Walmart's landing page has no rate table. eBay puts its category rates in an image and a PDF.
 
 ### How do you set an affiliate commission rate?
+
 Start from margin. Multiply gross margin per customer per month by the payback months you accept on paid search. That's the ceiling. Pick a structure, flat or recurring, based on how much customer size varies.
 
 ## Next move
 
-Compute your ceiling this week, then price a flat fee and a 12-month share at your smallest and largest customer. The [affiliate vs referral vs partner guide](/research/affiliate-vs-partner-vs-referral/) will tell you whether an affiliate program is the right channel in the first place.
+Compute your ceiling this week, then price a flat fee and a 12-month share at your smallest and largest customer. The [affiliate vs referral vs partner guide](https://lowob.com/research/affiliate-vs-partner-vs-referral/) will tell you whether an affiliate program is the right channel in the first place.
 
-[Book **lowob** REACH](/contact/?offer=reach&source=batchd-bd-18) to plan the program, pick the network and set terms that pay for customers you wouldn't have won anyway. Meeting affiliates in person? See the [Affiliate Summit West 2027](/research/ground-control/events/affiliate-summit-west-2027/) listing.
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batchd-bd-18)
 
-## Related research
-
-- [Affiliate vs referral vs partner program: key differences and what each pays](/research/affiliate-vs-partner-vs-referral/)
-- [Build an affiliate program without paying for coupon leaks](/research/affiliate-program-asset-or-coupon-leak/)
-- [Partner platforms compared: PartnerStack, Impact, Crossbeam](/research/partner-ecosystem-platforms/)
-- [Affiliate and partnership platforms](/reach/guides/affiliate-and-partnership-platforms/)
-- [B2B referral program examples: rewards and rules](/research/b2b-referral-program-examples/)
-- [Partner incentive programs: MDF, SPIFFs and rebates](/research/partner-incentive-programs/)
-- [Affiliate and partner platforms directory](/reach/directory/affiliate-and-partner-platforms/)
+[Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batchd-bd-18) to plan the program, pick the network and set terms that pay for customers you wouldn't have won anyway. Meeting affiliates in person? See the [Affiliate Summit West 2027](https://lowob.com/research/ground-control/events/affiliate-summit-west-2027/) listing.
 
 ## Sources
 
@@ -246,8 +250,18 @@ Compute your ceiling this week, then price a flat fee and a 12-month share at yo
 - [Walmart: Affiliate program](https://affiliates.walmart.com/), stored copy October 22, 2026
 - [Booking.com: Affiliate program](https://www.booking.com/affiliate-program/v2/index.html), stored copy December 13, 2026
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published with fourteen programs across SaaS, hosting and site builders, education, marketplaces, crypto, retail and travel, three charts and two worked examples.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Affiliate vs referral vs partner program: key differences and what each pays](https://lowob.com/research/affiliate-vs-partner-vs-referral/)
+- [Build an affiliate program without paying for coupon leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/)
+- [Partner platforms compared: PartnerStack, Impact, Crossbeam](https://lowob.com/research/partner-ecosystem-platforms/)
+- [Affiliate and partnership platforms](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/)
+- [B2B referral program examples: rewards and rules](https://lowob.com/research/b2b-referral-program-examples/)
+- [Partner incentive programs: MDF, SPIFFs and rebates](https://lowob.com/research/partner-incentive-programs/)
+- [Affiliate and partner platforms directory](https://lowob.com/reach/directory/affiliate-and-partner-platforms/)

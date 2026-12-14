@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-is-a-data-clean-room/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
-> Summary: A data clean room lets two companies match customer data and get aggregate answers without handing raw data over. How it works, vendors, uses, and the FTC's warnings.
+> Summary: A data clean room lets two companies match customer data and get aggregate answers without sharing raw data. How it works, vendors, uses, FTC warnings.
 
 <section id="answer">
 
@@ -15,14 +15,14 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** A clean room lets a brand and a retailer, or an advertiser and a publisher, answer questions about shared customers without swapping customer lists. It's a set of controls, not a magic privacy shield: the FTC says protections depend on how it's configured. You need one when a data-rich partner requires it, and probably not before.
+**IN SHORT:** A clean room lets a brand and a retailer, or an advertiser and a publisher, answer questions about shared customers without swapping customer lists. It's a set of controls with no built-in privacy guarantee: the FTC says protections depend on how it's configured. You need one when a data-rich partner requires it, and probably not before.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it is | A cloud service for joint analysis of data under usage rules (FTC definition) |
-| Typical output | Aggregate results with minimum group sizes, not row-level data |
+| Typical output | Aggregate results with minimum group sizes, with no row-level data |
 | FTC position | Most services don't protect privacy by default; using one doesn't excuse unlawful disclosure (November 13, 2024) |
 | Industry guidance | IAB Tech Lab Data Clean Rooms Guidance and Recommended Practices v1.0, July 2024 |
 | Interoperability standard | IAB Tech Lab PAIR v1.1, finalized July 2025 (replaced OPJA) |
@@ -31,6 +31,8 @@ Research checked: 2026-11-28
 | Google Ads Data Hub thresholds | About 50 users per row (difference checks), 20 (noise injection), 10 (click and conversion data only) |
 
 ## How does a data clean room work?
+
+![A brand and a retailer each send pseudonymized data into a clean room. Inside, records are joined on shared keys, approved queries run and privacy checks drop small groups. Only aggregate results or an activated audience come out; neither side sees the other's raw records.](https://lowob.com/research/what-is-a-data-clean-room/lowob-clean-room-flow.svg)
 
 A clean room works by letting each party put data in, agree what questions can be asked, and get back only answers that meet the rules. Neither side walks away with the other's customer list.
 
@@ -50,7 +52,7 @@ A typical flow:
 Matching works by joining records on an identifier both sides hold, without revealing the identifier in clear text. The details vary by vendor, and they matter.
 
 | Method | How it works | Where you'll see it |
-| --- | --- | --- |
+|---|---|---|
 | Pseudonymized keys | Identifiers like emails replaced with hashed or encrypted values before upload; the room joins on those | Amazon Marketing Cloud (pseudonymized inputs only) |
 | Commutative encryption | Each party encrypts the other's already-encrypted keys, so matches show up without either side decrypting | IAB Tech Lab PAIR, for matching between clean rooms run by different parties |
 | Private set intersection | A cryptographic protocol that finds the overlap between two lists without revealing the non-overlapping parts | Named by IAB Tech Lab among the techniques in its ADMaP attribution protocol |
@@ -61,23 +63,23 @@ Matching works by joining records on an identifier both sides hold, without reve
 
 ## Which vendors offer clean rooms?
 
-Clean rooms come in three shapes: general cloud platforms, ad platform clean rooms, and media owners running one on top of either. This table uses each vendor's own documentation and pricing as of November 2026; we haven't run hands-on tests.
+Clean rooms come in three shapes: general cloud platforms, ad platform clean rooms, and media owners running one on top of either. This table uses each vendor's own documentation and pricing as of November 2026; no hands-on tests were run.
 
 | Vendor | Type | Who's on the other side | Pricing (vendor page) | Notable |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | AWS Clean Rooms | Cloud platform | Any AWS collaborator | $2.00 per CRPU-hour (Spark SQL, US East), billed per second, 60-second minimum; differential privacy +$2.00; ML features priced separately | 32 compute units per query by default; lookalike modeling at $0.04 per 1,000 profiles for training and $0.25 per 1,000 for lookalike segments |
 | Snowflake Data Clean Rooms | Cloud platform | Other Snowflake accounts | Not stated on the overview page; the analysis runner bears the cost of each analysis | Data providers need Enterprise Edition; trial accounts not supported; cross-cloud support |
 | Google Ads Data Hub | Ad platform clean room | Google's ad data | Not covered here | Aggregation thresholds of roughly 10, 20 or 50 users per row by mode |
 | Amazon Marketing Cloud | Ad platform clean room, built on AWS Clean Rooms | Amazon Ads signals | No cost for eligible advertisers | Advertiser data stays in a dedicated instance Amazon can't access; outputs aggregated and anonymous |
 
-Specialist clean room vendors and identity companies also sell cross-platform clean rooms. We've left them out of the table because we couldn't open their current pricing pages for this update.
+Specialist clean room vendors and identity companies also sell cross-platform clean rooms. They're left out of the table because their current pricing pages couldn't be opened for this update.
 
 ## What are clean rooms used for?
 
 Clean rooms are mostly used for three jobs in marketing. IAB Tech Lab lists the same three: addressability and audience activation, consumer insights and data enrichment, and optimization and measurement.
 
 | Use case | The question | Example |
-| --- | --- | --- |
+|---|---|---|
 | Closed-loop measurement | Did people who saw my ads buy more? | A brand matches ad exposure on a retailer's site with that retailer's sales |
 | Audience building | Who are our shared customers, and can we reach lookalikes? | A brand and a streaming TV service find overlapping households and target similar ones |
 | Overlap and planning | How much of my audience does this publisher reach, and how often? | An advertiser checks reach and frequency before a big buy |
@@ -119,7 +121,7 @@ The practical risks underneath:
 A snack brand spends $200,000 on a retailer's onsite ads over eight weeks. The retailer offers clean room measurement.
 
 | Step | Result |
-| --- | --- |
+|---|---|
 | Brand uploads pseudonymized loyalty IDs for 500,000 known customers | Retailer's matched overlap: 180,000 (36% match rate) |
 | Retailer exposure data | 120,000 of the matched customers saw at least one ad |
 | Query: purchase rate, exposed vs. unexposed matched customers | Exposed: 6.0%; unexposed: 5.0% |
@@ -128,7 +130,7 @@ A snack brand spends $200,000 on a retailer's onsite ads over eight weeks. The r
 
 What the brand learns: exposed customers bought more. What it doesn't learn: whether the ad caused it. Exposed and unexposed customers differ (heavy shoppers see more ads), so a simple comparison overstates the effect. The fix is to agree a holdout with the retailer before the campaign, a random group of matched customers who don't see the ads, and run the same query on them. That turns a clean room report into an incrementality test.
 
-## What we'd do
+## What **lowob** would do
 
 1. **List the partners whose data you need.** Retailers, publishers, streaming services. If there are none, stop here.
 2. **Ask each partner what clean room they use.** Join theirs before you buy your own.
@@ -139,37 +141,45 @@ What the brand learns: exposed customers bought more. What it doesn't learn: whe
 
 ## Common questions
 
-**What is a data clean room?**
+### What is a data clean room?
+
 A cloud service where two or more companies combine customer data under rules that limit what each side can see or export. Usually each side gets aggregate answers, such as how many people saw an ad and then bought, without receiving the other's raw records.
 
-**How does a clean room match data?**
+### How does a clean room match data?
+
 Each party brings pseudonymized identifiers, such as hashed or encrypted emails or IDs. The clean room joins records on those keys, runs approved queries, and returns results that meet minimum group sizes. Some use cryptographic methods so neither side ever sees the other's identifiers in clear text.
 
-**Are data clean rooms privacy-safe?**
+### Are data clean rooms privacy-safe?
+
 Not automatically. The FTC says most clean room services don't protect privacy by default; protection comes from how they're configured and monitored. Using one doesn't excuse unlawful sharing of consumer data.
 
-**Who offers data clean rooms?**
+### Who offers data clean rooms?
+
 Cloud platforms (AWS Clean Rooms, Snowflake), ad platforms (Google Ads Data Hub, Amazon Marketing Cloud), and specialist vendors. Retailers and media owners also run their own on top of these.
 
-**How much does a data clean room cost?**
+### How much does a data clean room cost?
+
 It varies by model. AWS Clean Rooms charges $2.00 per compute-unit hour for SQL queries in US East, plus $2.00 more for differential privacy. Amazon Marketing Cloud is free for eligible advertisers. Snowflake charges the party that runs the analysis.
 
-**What's a clean room used for in advertising?**
+### What's a clean room used for in advertising?
+
 Measuring whether ads drove sales, building audiences from overlapping customers, and checking reach and frequency across a media owner's inventory. Retail media and streaming TV sellers use them to prove results without handing over shopper or viewer data.
 
-**Do I need a clean room?**
+### Do I need a clean room?
+
 Only when a partner with data you can't otherwise access (a retailer, publisher or streaming service) requires one, or when you need closed-loop measurement with them. Below that, it's cost and engineering for little gain.
 
-**What is a match rate in a data clean room?**
+### What is a match rate in a data clean room?
+
 The share of your uploaded customers the clean room could find in your partner's data. If you upload 500,000 records and 180,000 match, your match rate is 36%. Every result downstream is limited to that overlap, so ask for it before you plan a campaign.
 
 ## Next move
 
 Ask your biggest media partner which clean room they use and what your match rate would be. If that partner sells streaming inventory, read [what connected TV advertising is](https://lowob.com/research/what-is-connected-tv-advertising/); to judge whose data is worth matching, see [intent data vs first-party data](https://lowob.com/research/intent-data-vs-first-party-data/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: rechecked the FTC post, IAB Tech Lab guidance and PAIR dates, AWS Clean Rooms pricing, Snowflake requirements, Google Ads Data Hub thresholds and Amazon Marketing Cloud terms; added AWS's lookalike segment price, the IAB's exact use case names, Snowflake's free-form SQL condition and the beta status of AMC's third-party data; added an eighth common question on match rate and a flow diagram.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -182,3 +192,7 @@ Ask your biggest media partner which clean room they use and what your match rat
 - [Amazon Ads: Amazon Marketing Cloud](https://advertising.amazon.com/solutions/products/amazon-marketing-cloud)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

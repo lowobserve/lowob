@@ -4,8 +4,8 @@ Source: https://lowob.com/research/ai-funding-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-09
 Function: Strategy
-Research checked: 2026-11-28
 
 > Summary: AI venture funding in 2026 by quarter, stage and valuation, from Crunchbase, PitchBook-NVCA, Stanford and company filings, plus what it means for your raise.
 
@@ -17,10 +17,12 @@ Research checked: 2026-11-28
 
 **IN SHORT:** 2026 is the biggest year for venture funding on record, and AI is almost all of the growth. But the money is concentrated: two labs took 43% of first-half global funding, and big rounds take most of the dollars while AI is still under half of all deals. For a founder, that means the headline number tells you little about your own raise.
 
+**What this means for 2027:** The 2026 data shows AI money concentrated in a handful of companies. If you're raising in 2027, plan against median rounds at your stage, not the headline totals.
+
 ## Key facts
 
 | Stat | Value | Period | Source |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Global AI funding, Q1 2026 | $242B (80% of $300B) | Q1 2026, data as of Mar 31 | Crunchbase |
 | Global venture, H1 2026 | $510B, a half-year record | H1 2026, data as of Jul 1 | Crunchbase |
 | OpenAI + Anthropic share of H1 | $217B, 43% of all startup funding | H1 2026 | Crunchbase |
@@ -32,12 +34,16 @@ Research checked: 2026-11-28
 | Global corporate AI investment, 2025 | $581.69B, of which $344.66B private investment | 2025 | Stanford AI Index 2026 |
 | Median AI valuation step-up | 2.2x between rounds | 2026 through Q3 | PitchBook-NVCA |
 
+![Key numbers: Global AI funding, Q1 2026; Global venture, H1 2026; OpenAI + Anthropic share of H1; Global AI funding, Q3 2026](https://lowob.com/assets/research/visuals/ai-funding-statistics-2026-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## How much went into AI in 2026, quarter by quarter?
 
 More than any year before it, and the first half did most of the work. The frontier-lab rounds (OpenAI's $122 billion in March, Anthropic's $30 billion in February and $65 billion in May) made Q1 and Q2 the two biggest quarters Crunchbase has recorded. Q3 fell back because nothing that size closed, but per Crunchbase it still beat every earlier quarter going back to Q2 2022.
 
 | Quarter | Global venture | AI funding | AI share | Notes |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Q3 2025 | $97B (later revised to $104B) | $45B | 46% | Anthropic's $13B was 29% of the quarter's AI funding |
 | Q1 2026 | $300B (later revised to $305B) | $242B | 80% | OpenAI $122B, Anthropic $30B, xAI $20B, Waymo $16B |
 | Q2 2026 | $205B (later reported as $212B) | Not given | More than 70% | Anthropic $65B was close to a third of the quarter |
@@ -64,7 +70,7 @@ Q2 2026 is left off the chart because Crunchbase gave a share (more than 70%) bu
 Late stage, by a wide margin. In every 2026 quarter, late-stage rounds took more than all other stages combined. Seed dollars held up, but the number of seed deals fell.
 
 | Stage (global) | Q1 2026 | Q2 2026 | Q3 2026 |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Late stage | $246.6B across 584 deals (up 205% year over year) | $134B (up 141% year over year) | $105B (up 73% year over year) |
 | Early stage | $41.3B across 1,800 deals (up 41%) | $58.9B (up more than 100%) | $40.6B (up 25%) |
 | Seed | $12B (up 31%), deal count down 30% to 3,800 | $12B, of which $2.8B in rounds of $100M+ | $13B, of which $2.6B in rounds of $100M+ |
@@ -78,7 +84,7 @@ Two things stand out. First, $100 million rounds are no longer a late-stage thin
 Extremely. A few companies account for most of the dollars, so averages mislead.
 
 | Measure | Value | Source |
-| --- | --- | --- |
+|---|---|---|
 | OpenAI + Anthropic share of global H1 2026 funding | $217B of $510B (43%) | Crunchbase |
 | Top four Q1 2026 rounds (OpenAI, Anthropic, xAI, Waymo) | $188B, 65% of the quarter | Crunchbase |
 | US deals of $100M+ in Q3 2026 | About 5% of deal count, 75% of deal value | PitchBook-NVCA |
@@ -94,7 +100,7 @@ The deal count line is the one founders should read. AI is a little under half o
 The frontier labs, by an order of magnitude. These are taken from each company's own announcement.
 
 | Company | Round | Amount | Valuation | Date |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | OpenAI | Primary round | $122B committed | $852B post-money | Mar 31, 2026 |
 | Anthropic | Series G | $30B | $380B post-money | Feb 12, 2026 |
 | Anthropic | Series H | $65B | $965B post-money | May 28, 2026 |
@@ -107,22 +113,22 @@ Beneath the labs, the Q3 billion-dollar list was broader than in the first half.
 
 ## What about valuations at seed and Series A?
 
-AI companies get a premium, and it compounds. PitchBook-NVCA reports the median AI valuation step-up between rounds is 2.2x in 2026. Its Q3 report charts stage medians for AI and non-AI companies; we've left those exact figures out of the table until we can confirm them against the data pack, because chart readings are easy to get wrong.
+AI companies get a premium, and it compounds. PitchBook-NVCA reports the median AI valuation step-up between rounds is 2.2x in 2026. Its Q3 report charts stage medians for AI and non-AI companies; those exact figures are left out of the table until they can be confirmed against the data pack, because chart readings are easy to get wrong.
 
-**If you already know this:** a median step-up is computed on companies that raised again. Companies that couldn't raise don't appear, so the number is survivor-weighted. It tells you what happens when a round gets done, not your odds of getting one done.
+**If you already know this:** a median step-up is computed on companies that raised again. Companies that couldn't raise don't appear, so the number is survivor-weighted. It tells you what happens when a round gets done. Your odds of getting one done are a separate question.
 
 ## How does 2026 compare with 2025?
 
 It roughly doubled in nine months.
 
 | Measure | 2025 | 2026 |
-| --- | --- | --- |
+|---|---|---|
 | Global AI funding (Crunchbase) | $202.3B for the year, close to 50% of venture | $242B in Q1 alone |
 | US venture deal value (PitchBook-NVCA) | 2021's $357.9B was the prior full-year record | $515.8B through Sep 30, about 44% above that record |
 | US VC fund-raising (PitchBook-NVCA) | $78.3B for the year | $108.5B across 699 funds through Q3 |
 | Global corporate AI investment (Stanford) | $581.69B, including $214.44B of M&A | Next edition due 2027 |
 
-Fund-raising matters for your next round, not this one. PitchBook-NVCA says funds of $500 million or more took 78.1% of capital raised in 2026, but only 6% of funds closed were that large. Big firms have the money. Small and new managers mostly don't.
+Fund-raising matters for your next round more than this one. PitchBook-NVCA says funds of $500 million or more took 78.1% of capital raised in 2026, but only 6% of funds closed were that large. Big firms have the money. Small and new managers mostly don't.
 
 ## Worked example: reading the stats for your own raise
 
@@ -130,17 +136,19 @@ Illustrative numbers. Say you're raising a $4 million seed for an AI workflow pr
 
 1. **Ignore the headline.** $679 billion through Q3 includes $217 billion to two companies in H1. Your market is the seed line: about $12 billion to $13 billion a quarter globally, across all sectors.
 2. **Expect fewer, bigger checks.** Seed deal count fell 30% year over year in Q1 while dollars rose. Plan for a longer list of investors and a higher bar for traction.
-3. **Price the round with peers, not averages.** If a comparable company raised at a 2.2x step-up from its last round, that's the median. Half did worse.
+3. **Price the round with peers. Averages mislead.** If a comparable company raised at a 2.2x step-up from its last round, that's the median. Half did worse.
 4. **Target the managers with money.** Fund-raising is concentrated in large, established firms (88.2% of US capital raised went to firms on fund four or later, per PitchBook-NVCA). A new micro-fund may love you and still be unable to lead.
 
 ## What this means if you're raising
 
-- **The bar is evidence.** When capital is concentrated, investors back proof: revenue, retention, usage that grows on its own. See [raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/).
+- **The bar is evidence.** When capital is concentrated, investors back proof: revenue, retention, usage that grows on its own. See [Raise on Evidence](https://lowob.com/research/raise-against-evidence-not-narrative/).
 - **"AI" is not a category anymore.** It's 80% of the market. You need a sharper answer to why you, why now, and why this wedge.
 - **Infrastructure and applications are priced differently.** Compute and energy deals are capital-heavy. Application companies are judged on unit economics and distribution.
-- **Watch the Q4 data.** Q3's drop came from fewer giant rounds, not a seed or Series A freeze. October came in at $59 billion, up 45% year over year, so the pace held into Q4. If Q4 early-stage numbers fall, that's the real signal.
+- **Watch the Q4 data.** Q3's drop came from fewer giant rounds. Seed and Series A kept moving. October came in at $59 billion, up 45% year over year, so the pace held into Q4. If Q4 early-stage numbers fall, that's the real signal.
 
 ## The dataset
+
+[Download CSV](https://lowob.com/data/ai-funding-statistics-2026.csv)
 
 Every row below is a sourced stat with value, unit, date and source. Copy it below.
 
@@ -168,9 +176,9 @@ openai_round_mar_2026,122,USD billions,2026-03-31,2026-03-31,https://openai.com/
 anthropic_series_h_valuation,965,USD billions post-money,2026-05-28,2026-05-28,https://www.anthropic.com/news/series-h
 ```
 
-## What we'd do
+## What **lowob** would do
 
-1. Pull the seed or Series A line for your stage from the latest Crunchbase quarter, not the headline total.
+1. Pull the seed or Series A line for your stage from the latest Crunchbase quarter. The headline total mixes in giant rounds.
 2. List 10 comparable companies that raised in the last two quarters, with round size and step-up where public.
 3. Build your target investor list from firms that closed a fund in 2025 or 2026.
 4. Write down the three pieces of evidence (revenue, retention, usage) that would make you a top-quartile deal at your stage, and close the gap before you launch the raise.
@@ -178,37 +186,52 @@ anthropic_series_h_valuation,965,USD billions post-money,2026-05-28,2026-05-28,h
 
 ## Common questions
 
-**How much AI funding was there in 2026?**
+### How much AI funding was there in 2026?
+
 Crunchbase data puts global AI funding at $242 billion in Q1, more than 70% of $205 billion in Q2, and $102 billion in Q3 2026. That is more in nine months than Crunchbase counted for all of 2025, about $202 billion. October added 66% of another $59 billion.
 
-**What share of venture capital goes to AI?**
+### What share of venture capital goes to AI?
+
 In the US, PitchBook-NVCA reports 82.7% of 2026 deal value through September went to AI startups, the highest annual share in its data. Globally, Crunchbase put AI at 80% in Q1, 64% in Q3 and 66% in October.
 
-**Is AI funding slowing down?**
+### Is AI funding slowing down?
+
 The dollar totals fell in Q3 2026 because the giant frontier-lab rounds of the first half didn't repeat. Q3 was still, per Crunchbase, the lowest quarter of 2026 but higher than every earlier quarter going back to Q2 2022, and it set a record for billion-dollar rounds.
 
-**What are AI startup valuations at seed and Series A?**
-PitchBook-NVCA reports AI companies get a clear valuation premium in 2026, with a median AI valuation step-up between rounds of 2.2x. Check the report's charts for stage medians, and use your own sector comps, not the headline averages.
+### What are AI startup valuations at seed and Series A?
 
-**How concentrated is AI funding?**
+PitchBook-NVCA reports AI companies get a clear valuation premium in 2026, with a median AI valuation step-up between rounds of 2.2x. Check the report's charts for stage medians, and use your own sector comps. Headline averages mislead at early stages.
+
+### How concentrated is AI funding?
+
 Very. OpenAI and Anthropic took $217 billion of H1 2026's $510 billion global total, per Crunchbase. In the US, deals of $100 million or more were about 5% of Q3 deals but 75% of deal value, per PitchBook-NVCA.
 
-**Why do Crunchbase and PitchBook numbers differ?**
-They count different things. Crunchbase covers global startup funding and revises recent quarters upward as data comes in; PitchBook-NVCA's Venture Monitor covers US venture deals. Compare within one source, not across them.
+### Why do Crunchbase and PitchBook numbers differ?
 
-**Is seed funding for AI getting easier?**
+They count different things. Crunchbase covers global startup funding and revises recent quarters upward as data comes in; PitchBook-NVCA's Venture Monitor covers US venture deals. Compare within one source. Methods differ too much across them.
+
+### Is seed funding for AI getting easier?
+
 Not in deal count. Crunchbase reports Q1 2026 seed dollars up 31% year over year while seed deal count fell 30%, so rounds are larger and rarer. More money is chasing fewer, more proven companies.
 
-**How often is this page updated?**
-Monthly. We add each new quarterly report from Crunchbase and PitchBook-NVCA when it lands, and keep the dated rows so you can see revisions.
+### How often is this page updated?
+
+Monthly. Each new quarterly report from Crunchbase and PitchBook-NVCA is added when it lands, and the dated rows stay so you can see revisions.
+
+On the calendar · **groundcontrol**
+
+- Dec 1, 2026 [INSEAD AI Founder Sprint 2027 applications close](https://lowob.com/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close) Deadline
+- Dec 17, 2026 [Canada AI Compute Access Fund: statement of interest](https://lowob.com/research/ground-control/deadlines/#2026-12-17-canada-ai-compute-access-fund-statement-of-interest) Deadline
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
 Before your next investor meeting, write down your stage's real market size from the stage table above, then read [raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) to see what investors check first.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: replaced the FourWeekMBA summary with Crunchbase's own Q3 2026 report and confirmed every Q3 figure against it; added October 2026 data ($59B, 66% AI, DeepSeek's $15.9B round); noted Crunchbase's revision of Q3 2025 to $104B; added the IPO's private placement total; rechecked PitchBook-NVCA, Stanford, OpenAI and Anthropic figures (all current); removed an unconfirmed CSV download and /data/statistics.json reference; added visual direction.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -229,6 +252,7 @@ Before your next investor meeting, write down your stage's real market size from
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
-## Files
+## Changelog
 
-- [Download CSV](https://lowob.com/data/ai-funding-statistics-2026.csv)
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.
+- Nov 29, 2026: First published.

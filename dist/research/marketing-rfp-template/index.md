@@ -7,7 +7,7 @@ Published: 2026-11-29
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: A marketing RFP is the document you send agencies to get comparable proposals for a defined piece of work. Write a two-page brief first (situation, one outcome with a number and a date, constraints and a budget range), then eight questions, a weighted scoring rubric fixed before responses arrive, a timeline and terms. Full reviews are expensive: the ANA and 4A's put a US review with three finalists at about $1 million across client and agencies in July 2023, and their May 2026 principles suggest 2 to 3 months for a US review. For most companies, lowob recommends a six-week RFP to 3 to 6 agencies, or a three-week short version, ending in a paid first engagement.
+> Summary: How to write a marketing RFP: a copyable template, a weighted scoring rubric with CSV, a six-week timeline and red flags. A US review cost about $1M in 2023.
 
 <section id="answer">
 
@@ -29,7 +29,7 @@ Function: Distribution
 | Recommended review length | 2 to 3 months in the US; 3 to 4 months global (same principles) |
 | This template | 6 parts, a 2-page brief, 8 questions, 3 to 6 agencies, 6 weeks, 6 weighted criteria scored 1 to 5 (**lowob** recommendation) |
 | Industry standard scoring rubric | None exists; the rubric here is **lowob**'s |
-| Formats on this page | Copyable template, Markdown tables, [CSV scoring sheet](/data/marketing-rfp-scoring.csv) |
+| Formats on this page | Copyable template, Markdown tables, [CSV scoring sheet](https://lowob.com/data/marketing-rfp-scoring.csv) |
 | Last checked | December 13, 2026 |
 
 ## The marketing RFP template (copy it)
@@ -116,25 +116,27 @@ Run a review when:
 
 Don't run one when the real problem is an unclear brief, a budget too small for the plan, or no one inside the company owning the work. A new agency inherits all three.
 
-If you do need to choose a new firm, pick the size of process from the spend. A full RFP fits large retainers, procurement-led buying, or a choice between very different kinds of firm. For a smaller engagement, the three-week short version later on this page gets you to a decision with far less cost on either side. If you aren't sure whether you need an agency, a consultancy or an advisor in the first place, settle that first with [agency vs consultancy vs advisor](/research/agency-vs-consultancy-vs-advisor/).
+If you do need to choose a new firm, pick the size of process from the spend. A full RFP fits large retainers, procurement-led buying, or a choice between very different kinds of firm. For a smaller engagement, the three-week short version later on this page gets you to a decision with far less cost on either side. If you aren't sure whether you need an agency, a consultancy or an advisor in the first place, settle that first with [agency vs consultancy vs advisor](https://lowob.com/research/agency-vs-consultancy-vs-advisor/).
 
 ## How much does a full agency review cost?
 
 About $1 million in total for a typical US review with three finalists, according to the ANA and 4A's ["Cost of the Pitch"](https://ana.net/miccontent/show/id/rr-2023-07-ana-4as-cost-of-the-pitch) study, published July 18, 2023 and based on more than 300 interviews with US brand marketers and agency executives in March 2023. The total rises to about $1.2 million when the incumbent pitches. The study gives point figures and publishes no ranges.
 
-![A US agency review with three finalists cost about $1 million in 2023. Bar chart, ANA and 4A's July 2023: client $408,500 or $373,470, each challenger agency $204,461, incumbent $406,092, total about $1 million or $1.2 million](/assets/research/batch-c/marketing-rfp-template-1.svg)
-*Chart: **lowob** RESEARCH. Source: ANA and 4A's, Cost of the Pitch, July 18, 2023 (read December 13, 2026)*
+![A US agency review with three finalists cost about $1 million in 2023. Bar chart, ANA and 4A's July 2023: client $408,500 or $373,470, each challenger agency $204,461, incumbent $406,092, total about $1 million or $1.2 million](https://lowob.com/assets/research/batch-c/marketing-rfp-template-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: ANA and 4A's, Cost of the Pitch, July 18, 2023 (read December 13, 2026)* [Link to this chart](#figure-1)
 
 The split is the useful part. The client spends $408,500 per review when the incumbent stays out and $373,470 when it takes part. Each non-incumbent agency spends $204,461 to compete. The incumbent spends $406,092 to defend its own account, about twice what a challenger spends.
 
 Europe shows the same pattern from the agency side. EACA's ["Cost of pitching" survey](https://eaca.eu/eaca-cost-of-pitching-2025/), published June 11, 2025, covered 412 agencies, about 16% of its membership. It found an average of €43,804 per new-business pitch, €28,355 per incumbent review and about €9,000 in out-of-pocket costs per pitch. A pitch typically took 5 to 8 staff, each putting in more than 44 hours. Media agencies' people costs often passed €65,000 per pitch.
 
-![A European agency spends about €43,800 on an average new pitch. Bar chart, EACA June 2025, 412 agencies: new-business pitch €43,804, incumbent review €28,355, out-of-pocket about €9,000; annual spend €650,937](/assets/research/batch-c/marketing-rfp-template-2.svg)
-*Chart: **lowob** RESEARCH. Source: EACA, Cost of Pitching 2025, June 11, 2025 (read December 13, 2026)*
+![A European agency spends about €43,800 on an average new pitch. Bar chart, EACA June 2025, 412 agencies: new-business pitch €43,804, incumbent review €28,355, out-of-pocket about €9,000; annual spend €650,937](https://lowob.com/assets/research/batch-c/marketing-rfp-template-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: EACA, Cost of Pitching 2025, June 11, 2025 (read December 13, 2026)* [Link to this chart](#figure-2)
 
 Over a year, the average agency in the survey spent €650,937 on pitching. EACA says an agency needs at least €7 million in revenue to cover that at a 10% EBITDA margin. It describes the Europe-wide total only as "hundreds of millions" a year, without a published calculation, so this page doesn't put a number on it.
 
-In **lowob**'s view, agencies recover that money somewhere: in fees, in margins on media, or in junior staffing once the contract is signed. Unpaid speculative work then makes every candidate more expensive over time, which is why the template caps responses at 10 pages and bans spec work. For what agency fees look like once you've chosen, see [how marketing services are priced](/research/how-marketing-services-are-priced/) and [marketing agency fees for 2027](/research/marketing-agency-fees-2026/).
+In **lowob**'s view, agencies recover that money somewhere: in fees, in margins on media, or in junior staffing once the contract is signed. Unpaid speculative work then makes every candidate more expensive over time, which is why the template caps responses at 10 pages and bans spec work. For what agency fees look like once you've chosen, see [how marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/) and [marketing agency fees for 2027](https://lowob.com/research/marketing-agency-fees-2026/).
 
 ## What should a marketing RFP include?
 
@@ -170,7 +172,7 @@ Brief first, questions second, rubric before sending. Seven steps:
 
 ## How should you score agency responses?
 
-Against weights you set before reading a single response, with each evaluator scoring alone first and the panel comparing after. No industry standard rubric exists. The weights below are **lowob**'s recommendation, and they match the [CSV scoring sheet](/data/marketing-rfp-scoring.csv). Change them to fit your situation, but write them down before responses arrive and don't touch them after.
+Against weights you set before reading a single response, with each evaluator scoring alone first and the panel comparing after. No industry standard rubric exists. The weights below are **lowob**'s recommendation, and they match the [CSV scoring sheet](https://lowob.com/data/marketing-rfp-scoring.csv). Change them to fit your situation, but write them down before responses arrive and don't touch them after.
 
 | Criterion | Weight | 1 (poor) | 3 (fine) | 5 (strong) |
 |---|---|---|---|---|
@@ -189,7 +191,7 @@ Commercial fit deserves a closer read than it used to get. The WFA study, as rep
 
 ### Scoring sheet (CSV)
 
-[Download the CSV](/data/marketing-rfp-scoring.csv), or paste this into a file named marketing-rfp-scoring.csv and add one column pair per agency.
+[Download the CSV](https://lowob.com/data/marketing-rfp-scoring.csv), or paste this into a file named marketing-rfp-scoring.csv and add one column pair per agency.
 
 ```csv
 criterion,weight,agency_a_score,agency_a_reason,agency_b_score,agency_b_reason,agency_c_score,agency_c_reason
@@ -222,8 +224,9 @@ Two agencies respond. Here are the scores and the arithmetic.
 
 Agency A: 1.00 + 0.60 + 0.60 + 0.60 + 0.20 + 0.30 = 3.30. Agency B: 0.75 + 1.00 + 0.80 + 0.45 + 0.40 + 0.40 = 3.80.
 
-![Illustrative: Agency B wins 3.80 to 3.30 on weights set in advance. Rubric weights from 25% to 10% with each agency's points per criterion; totals Agency A 3.30, Agency B 3.80](/assets/research/batch-c/marketing-rfp-template-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** rubric and illustrative worked example*
+![Illustrative: Agency B wins 3.80 to 3.30 on weights set in advance. Rubric weights from 25% to 10% with each agency's points per criterion; totals Agency A 3.30, Agency B 3.80](https://lowob.com/assets/research/batch-c/marketing-rfp-template-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** rubric and illustrative worked example* [Link to this chart](#figure-3)
 
 Agency A had the stronger case studies. Agency B named the team, said it would pause LinkedIn for a quarter, and tied reporting to qualified demos. B wins on criteria the panel set before it saw the decks. If category evidence had mattered more to this company, the time to weight it higher was before the RFP went out.
 
@@ -261,7 +264,7 @@ If the full template is too heavy for your budget, run this in about three weeks
 3. Ask two or three for a two-page written approach, with no free deliverables.
 4. Award a small, paid diagnostic with a clear end date, then decide on the bigger contract.
 
-Whichever version you use, hold responses to clear written standards. The [proposal standards](/research/proposal-standards/) set out what **lowob** holds its own proposals to.
+Whichever version you use, hold responses to clear written standards. The [proposal standards](https://lowob.com/research/proposal-standards/) set out what **lowob** holds its own proposals to.
 
 ## What are the red flags in an agency response?
 
@@ -276,7 +279,7 @@ One of these is a question to ask. Three is a pattern.
 - **Nothing they wouldn't do.** Every good firm has limits. If they can't name one, they'll sell you everything.
 - **Pressure to decide before your published date.** A process you set is a process you keep.
 
-Agencies have their own version of this list, and a few of those flags are on you: a brief with no budget, an evaluator who wasn't in the room, a decision date that slips. For the agency types and the fee models each one tends to use, see the [agency types field guide](/research/agency-types-field-guide/).
+Agencies have their own version of this list, and a few of those flags are on you: a brief with no budget, an evaluator who wasn't in the room, a decision date that slips. For the agency types and the fee models each one tends to use, see the [agency types field guide](https://lowob.com/research/agency-types-field-guide/).
 
 ## Should agencies be paid for pitch work?
 
@@ -301,48 +304,52 @@ The simpler fix is the one in the template. Ask only for approach and evidence, 
 ## Common questions
 
 ### What is an RFP in marketing?
+
 A request for proposal: a document that asks a shortlist of agencies or vendors to propose how they'd meet a defined marketing outcome, under scoring rules and dates you publish in advance. It usually follows a short RFI and comes before finalist meetings and a contract.
 
 ### How do you write a marketing RFP?
+
 Write the brief before the questions. Two pages on the situation, the outcome and the constraints including a budget range, then eight to ten questions, a scoring rubric and dates. If you can't write the outcome in one sentence, you aren't ready to send it.
 
 ### What should a marketing RFP include?
+
 Your situation including what hasn't worked, the outcome as a business result with a date, constraints and a budget range, a short list of what you want back, how you'll score responses, the timeline and your terms. Leave out requests for free strategy or creative.
 
 ### Is there a free marketing RFP template?
-Yes. The template on this page is free to copy, with a [CSV scoring sheet](/data/marketing-rfp-scoring.csv). The ANA and 4A's also offer a Standardized RFI Template for the screening round before an RFP.
+
+Yes. The template on this page is free to copy, with a [CSV scoring sheet](https://lowob.com/data/marketing-rfp-scoring.csv). The ANA and 4A's also offer a Standardized RFI Template for the screening round before an RFP.
 
 ### How long should a marketing RFP process take?
+
 This template runs six weeks from issue to a signed first engagement. The ANA and 4A's put a formal review at two to three months in the US and three to four months globally. A smaller company can reach a decision in about three weeks with the short version.
 
 ### How many agencies should get the RFP?
+
 **lowob** recommends three to six for this template. For a formal review, the ANA and 4A's suggest a long list of 8 to 12 and a short list of 3 to 4, plus any incumbent.
 
 ### Should you include a budget in a marketing RFP?
+
 Yes, as a range. Without one, agencies guess, and you can't compare proposals that assume budgets ten times apart. A range also tells agencies whether it's worth responding.
 
 ### How much does an agency pitch cost?
+
 The ANA and 4A's July 2023 study put a typical US review with three finalists at about $1 million in total, or about $1.2 million with an incumbent. EACA found European agencies spend €43,804 on an average new-business pitch (June 2025).
 
 ### How do you score marketing RFP responses?
+
 With weights set before you read anything. The **lowob** rubric weights relevant experience at 25% and the proposed team and approach at 20% each, and scores each criterion 1 to 5 with a written reason, so the decision can be checked later.
 
 ### What role does marketing play in an RFP?
+
 Marketing should write the brief, own the outcome and do most of the scoring. Procurement runs the process and contract terms, and finance approves the budget range. Agree the weights across all three before the RFP goes out.
 
 ## Next move
 
-Write your one-sentence outcome today and share it with whoever signs off the budget. Then fill sections 1 to 5 of the template and check what comes back against the [proposal standards](/research/proposal-standards/).
+Write your one-sentence outcome today and share it with whoever signs off the budget. Then fill sections 1 to 5 of the template and check what comes back against the [proposal standards](https://lowob.com/research/proposal-standards/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-13) for an outside read of your brief, your shortlist and your scoring before the RFP goes out. It starts with a free one-hour consultation. [See how **lowob** READ works](/the-read/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-13)
 
-## Related research
-
-- [Proposal standards](/research/proposal-standards/)
-- [Agency vs consultancy vs advisor](/research/agency-vs-consultancy-vs-advisor/)
-- [How marketing services are priced](/research/how-marketing-services-are-priced/)
-- [Marketing agency fees for 2027](/research/marketing-agency-fees-2026/)
-- [Types of agencies: fee models, best fit and red flags](/research/agency-types-field-guide/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-13) for an outside read of your brief, your shortlist and your scoring before the RFP goes out. It starts with a free one-hour consultation. [See how **lowob** READ works](https://lowob.com/the-read/).
 
 ## Sources
 
@@ -353,9 +360,17 @@ Write your one-sentence outcome today and share it with whoever signs off the bu
 - [Marketing-Interactive: Brands move away from paying agencies for time, September 27, 2026](https://www.marketing-interactive.com/brands-move-away-from-paying-agencies-for-time-as-output-models-gain-ground)
 - Further reading: [ISBA and IPA best-practice guide on agency search and selection](https://www.isba.org.uk/article/isba-and-ipa-publish-best-practice-guide-agency-search-and-selection) and [IPA: The Good Pitch](https://ipa.co.uk/knowledge/the-good-pitch/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt and merged "How to Write a Marketing RFP: Timeline, Scoring Rubric and Red Flags" (first published September 1, 2026 at /research/how-to-run-a-marketing-rfp/) into this page; that URL now redirects here. Added a definition, a run-or-don't-run section, cost figures from ANA and 4A's and EACA with two charts, the five-section content table, a seven-step how-to, a three-way process comparison, the red flags list, the full ANA and 4A's principles, and the WFA briefing and fee-model findings. Kept one rubric, the one that matches the CSV download; the merged page's different rubric was dropped. Stated the ANA client cost as two point figures instead of a range, added the March 2023 interview date, labeled the six-week plan, list size and rubric as **lowob** recommendations, and fixed the updated date, which showed November 28 on a page published November 29. Dropped an unverified reference to 2013 ANA and 4A's guidelines.
 - November 29, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Proposal standards](https://lowob.com/research/proposal-standards/)
+- [Agency vs consultancy vs advisor](https://lowob.com/research/agency-vs-consultancy-vs-advisor/)
+- [How marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/)
+- [Marketing agency fees for 2027](https://lowob.com/research/marketing-agency-fees-2026/)
+- [Types of agencies: fee models, best fit and red flags](https://lowob.com/research/agency-types-field-guide/)

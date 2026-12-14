@@ -7,7 +7,7 @@ Published: 2026-12-01
 Updated: 2026-12-13
 Function: Top picks
 
-> Summary: For 2027, lowob picks Framer and Webflow for marketing sites, Lovable and Replit for small apps and prototypes, Sanity when content feeds more than one place, and Vercel or Cloudflare to host code-built sites. On December 13, 2026, entry paid plans ran from $5 a month (Cloudflare Workers Paid) to $25 (Lovable Pro), in different units. Decide by who edits the site after launch, and export any AI-built code to your own repository before it touches customer data.
+> Summary: Seven site picks for 2027 with December 2026 prices: Framer, Webflow, Lovable, Replit, Sanity, Vercel and Cloudflare, plus who edits each one and how to leave.
 
 <section id="answer">
 
@@ -30,9 +30,9 @@ Function: Top picks
 
 ## How the picks are made
 
-Every pick passes the stack audit test from [The 2027 Stack Audit](/research/the-2027-stack-audit/). Does a named person own it? Can you export everything in an open format? Does it respect your permissions? Does it log what it did? Does it accept open standards such as MCP? Can you cap what it costs? A tool that fails the export and exit questions stays off the list, however good the demo is.
+Every pick passes the stack audit test from [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/). Does a named person own it? Can you export everything in an open format? Does it respect your permissions? Does it log what it did? Does it accept open standards such as MCP? Can you cap what it costs? A tool that fails the export and exit questions stays off the list, however good the demo is.
 
-Each pick also has to agree with the deeper page for its job in the **lowob** SYNAPSE stack map: [AI app builders](/synapse/stack/ai-app-builders/) (14 tools), [website builders](/synapse/stack/website-builders/) (15), [headless CMS](/synapse/stack/headless-cms/) (9) and [hosting and deploy](/synapse/stack/hosting-and-deploy/) (7). On December 13, 2026, all seven picks match those pages. Prices come from vendor pages read that day. This page is documentation-based.
+Each pick also has to agree with the deeper page for its job in the **lowob** SYNAPSE stack map: [AI app builders](https://lowob.com/synapse/stack/ai-app-builders/) (14 tools), [website builders](https://lowob.com/synapse/stack/website-builders/) (15), [headless CMS](https://lowob.com/synapse/stack/headless-cms/) (9) and [hosting and deploy](https://lowob.com/synapse/stack/hosting-and-deploy/) (7). On December 13, 2026, all seven picks match those pages. Prices come from vendor pages read that day. This page is documentation-based.
 
 ## What changed in 2026
 
@@ -42,51 +42,53 @@ Website builders answered with AI of their own. Wix launched Harmony on January 
 
 Hosting costs moved the other way at Cloudflare. New pay-as-you-go R2 accounts pay $0.0185 per GB-month for Standard storage from January 1, 2027. Existing accounts keep $0.015 until March 15, 2027, and egress stays free ([Cloudflare](https://developers.cloudflare.com/r2/platform/pricing/)).
 
-The difference between a site and an app still matters. A site has to stay easy to edit, rank and get cited for years. **lowob**'s [chapter on AI site builders](/research/renewal-season/10-ai-site-builders/) sets out when to switch, stay or run both.
+The difference between a site and an app still matters. A site has to stay easy to edit, rank and get cited for years. **lowob**'s [chapter on AI site builders](https://lowob.com/research/renewal-season/10-ai-site-builders/) sets out when to switch, stay or run both.
 
 ## Website builders
 
-Start with who edits the site after launch. The [website builders](/synapse/stack/website-builders/) page compares 15.
+Start with who edits the site after launch. The [website builders](https://lowob.com/synapse/stack/website-builders/) page compares 15.
 
-**Framer (top pick).** Fast, polished marketing sites your team can edit, with AI help and a CMS. Free gives a Framer domain and 500 AI credits. Basic is $10 a site a month with a custom domain and 30 pages; Pro is $30 with 150 pages and staging. Editors are $20 each a month, extra locales $20 each, and bandwidth overage $6 per 10 GB. Basic and Pro cap at 10 seats, so a larger team needs Enterprise (checked December 13, 2026). [Review](/synapse/tools/framer/).
+**Framer (top pick).** Fast, polished marketing sites your team can edit, with AI help and a CMS. Free gives a Framer domain and 500 AI credits. Basic is $10 a site a month with a custom domain and 30 pages; Pro is $30 with 150 pages and staging. Editors are $20 each a month, extra locales $20 each, and bandwidth overage $6 per 10 GB. Basic and Pro cap at 10 seats, so a larger team needs Enterprise (checked December 13, 2026). [Review](https://lowob.com/synapse/tools/framer/).
 
-**Webflow (top pick for control).** Full design control and a CMS that scales, with a steeper learning curve. The Starter site is free on a webflow.io domain. Basic is $15 a site a month billed yearly, without a CMS; Premium is $25 billed yearly, with the CMS. Workspaces run $19 (Core) or $49 (Growth) a month, a full seat $39 and a limited seat $15, with reviewers free. Team is $2,500 a month on an annual contract. Bandwidth overages trigger an automatic upgrade after two months over (checked December 13, 2026). [Review](/synapse/tools/webflow/).
+**Webflow (top pick for control).** Full design control and a CMS that scales, with a steeper learning curve. The Starter site is free on a webflow.io domain. Basic is $15 a site a month billed yearly, without a CMS; Premium is $25 billed yearly, with the CMS. Workspaces run $19 (Core) or $49 (Growth) a month, a full seat $39 and a limited seat $15, with reviewers free. Team is $2,500 a month on an annual contract. Bandwidth overages trigger an automatic upgrade after two months over (checked December 13, 2026). [Review](https://lowob.com/synapse/tools/webflow/).
 
 **Alternatives.** Wix or Squarespace for small businesses that want templates, Ghost for publishing and memberships, Shopify for selling, WordPress.org for full control with the hosting and security work that comes with it.
 
 ## AI app builders
 
-These turn a prompt into a working app. Use them for calculators, internal tools, prototypes and campaign pages. The [AI app builders](/synapse/stack/ai-app-builders/) page compares 14.
+These turn a prompt into a working app. Use them for calculators, internal tools, prototypes and campaign pages. The [AI app builders](https://lowob.com/synapse/stack/ai-app-builders/) page compares 14.
 
-**Lovable (top pick).** The fastest route from idea to working app for people who don't code. Free costs $0 with no card. Pro is $25 a month with 100 monthly credits, unlimited users, custom domains and rollover. Business is $50 a month with SSO. Credits are shared across the account, and Lovable's own examples put an edit at $0.50 to $1.70 (checked December 13, 2026). Connect GitHub and review security before anything touches customer data. [Review](/synapse/tools/lovable/).
+**Lovable (top pick).** The fastest route from idea to working app for people who don't code. Free costs $0 with no card. Pro is $25 a month with 100 monthly credits, unlimited users, custom domains and rollover. Business is $50 a month with SSO. Credits are shared across the account, and Lovable's own examples put an edit at $0.50 to $1.70 (checked December 13, 2026). Connect GitHub and review security before anything touches customer data. [Review](https://lowob.com/synapse/tools/lovable/).
 
-**Replit (top pick for builders).** Builds, hosts and runs the app in one place, and doesn't hide the code. Core is $20 a month ($18 billed yearly) with $20 toward models. Pro is $100 a month ($90 yearly) for up to 15 collaborators with $100 in credits. Usage beyond the included credits is billed by effort, and the rates aren't shown (checked December 13, 2026). Set a spending limit before a long build. [Review](/synapse/tools/replit/).
+**Replit (top pick for builders).** Builds, hosts and runs the app in one place, and doesn't hide the code. Core is $20 a month ($18 billed yearly) with $20 toward models. Pro is $100 a month ($90 yearly) for up to 15 collaborators with $100 in credits. Usage beyond the included credits is billed by effort, and the rates aren't shown (checked December 13, 2026). Set a spending limit before a long build. [Review](https://lowob.com/synapse/tools/replit/).
 
 **Alternatives.** v0 for React and Next.js interfaces that deploy to Vercel, Bolt.new for quick browser prototypes (token-based, so long sessions add up), and Softr or Glide when the data already lives in a spreadsheet or Airtable.
 
-![Entry paid plans run $5 to $25 a month, in different units. Bar chart of the cheapest paid plan per pick, December 13, 2026: Lovable $25, Replit $20, Vercel $20 per developer seat, Webflow $15 per site, Sanity $15 per seat, Framer $10 per site, Cloudflare $5 minimum](/assets/research/batch-e/lowob-top-picks-2027-websites-1.svg)
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages checked December 13, 2026*
+![Entry paid plans run $5 to $25 a month, in different units. Bar chart of the cheapest paid plan per pick, December 13, 2026: Lovable $25, Replit $20, Vercel $20 per developer seat, Webflow $15 per site, Sanity $15 per seat, Framer $10 per site, Cloudflare $5 minimum](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-websites-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: vendor pricing pages checked December 13, 2026* [Link to this chart](#figure-1)
 
 ## Headless CMS
 
-A headless CMS stores structured content and serves it to sites, apps and AI agents through APIs. It's worth the setup once the same content has to appear in more than one place. The [headless CMS](/synapse/stack/headless-cms/) page compares 9.
+A headless CMS stores structured content and serves it to sites, apps and AI agents through APIs. It's worth the setup once the same content has to appear in more than one place. The [headless CMS](https://lowob.com/synapse/stack/headless-cms/) page compares 9.
 
-**Sanity (top pick).** Structured content from one source, and developer-friendly. Free covers 20 seats and 10,000 documents. Growth is $15 a seat a month for up to 50 seats, so 20 seats cost $300 a month on monthly billing, with viewers free. Pay-as-you-go overages include $1 per 25,000 API requests and $0.30 per GB of bandwidth. Startups get one year of Growth free (checked December 13, 2026). Marketers who want a page builder without developer help should look at Storyblok or Builder.io first. [Review](/synapse/tools/sanity/).
+**Sanity (top pick).** Structured content from one source, and developer-friendly. Free covers 20 seats and 10,000 documents. Growth is $15 a seat a month for up to 50 seats, so 20 seats cost $300 a month on monthly billing, with viewers free. Pay-as-you-go overages include $1 per 25,000 API requests and $0.30 per GB of bandwidth. Startups get one year of Growth free (checked December 13, 2026). Marketers who want a page builder without developer help should look at Storyblok or Builder.io first. [Review](https://lowob.com/synapse/tools/sanity/).
 
 **Alternatives.** Contentful for enterprises across many channels; Strapi, Payload or Directus when the CMS has to be open source and self-hosted. Payload is owned by Figma, so ask about the roadmap before building on it.
 
 ## Hosting and deploy
 
-This shelf only matters once you ship code. A site that lives in a hosted builder can skip it. The [hosting and deploy](/synapse/stack/hosting-and-deploy/) page compares 7.
+This shelf only matters once you ship code. A site that lives in a hosted builder can skip it. The [hosting and deploy](https://lowob.com/synapse/stack/hosting-and-deploy/) page compares 7.
 
-**Vercel (top pick).** Preview links and fast deploys for code-built sites, strongest on Next.js. Hobby is free for non-commercial use. Pro is $20 per developer seat a month with a $20 usage credit and free viewer seats, so only developers need seats. Usage beyond the credit is billed, the default on-demand budget is $200, and SAML SSO is a $300 a month add-on (checked December 13, 2026). [Review](/synapse/tools/vercel/).
+**Vercel (top pick).** Preview links and fast deploys for code-built sites, strongest on Next.js. Hobby is free for non-commercial use. Pro is $20 per developer seat a month with a $20 usage credit and free viewer seats, so only developers need seats. Usage beyond the credit is billed, the default on-demand budget is $200, and SAML SSO is a $300 a month add-on (checked December 13, 2026). [Review](https://lowob.com/synapse/tools/vercel/).
 
-**Cloudflare (best value).** Cheap hosting at the edge, plus controls over which AI crawlers can read your site. Workers Free allows 100,000 requests a day. Workers Paid has a $5 monthly minimum with 10 million requests included and $0.30 per extra million. R2 storage has no egress fees, and the Standard storage rate rises on January 1, 2027 as above (checked December 13, 2026). [Review](/synapse/tools/cloudflare/).
+**Cloudflare (best value).** Cheap hosting at the edge, plus controls over which AI crawlers can read your site. Workers Free allows 100,000 requests a day. Workers Paid has a $5 monthly minimum with 10 million requests included and $0.30 per extra million. R2 storage has no egress fees, and the Standard storage rate rises on January 1, 2027 as above (checked December 13, 2026). [Review](https://lowob.com/synapse/tools/cloudflare/).
 
 **Alternatives.** Netlify for static sites with forms and functions, Render or Railway to run an app next to its database, GitHub Pages for free static docs.
 
-![A 20-person team pays $25 to $400 a month on these self-serve plans. Bar chart for 20 people, December 13, 2026: Vercel Pro with 20 developer seats $400, Sanity Growth with 20 seats $300, Lovable Pro with shared credits $25](/assets/research/batch-e/lowob-top-picks-2027-websites-2.svg)
-*Chart: **lowob** RESEARCH. Source: Vercel, Sanity and Lovable pricing pages, checked December 13, 2026. Before usage overages*
+![A 20-person team pays $25 to $400 a month on these self-serve plans. Bar chart for 20 people, December 13, 2026: Vercel Pro with 20 developer seats $400, Sanity Growth with 20 seats $300, Lovable Pro with shared credits $25](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-websites-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Vercel, Sanity and Lovable pricing pages, checked December 13, 2026. Before usage overages* [Link to this chart](#figure-2)
 
 The chart covers the three picks that publish a self-serve price for 20 people. Lovable's $25 covers unlimited users but only 100 shared credits, so heavy use means top-ups. Vercel's $400 assumes all 20 are developers; viewers are free. Framer can't be priced for 20 without an Enterprise quote, and Webflow doesn't state how seats bundle into workspaces.
 
@@ -94,13 +96,13 @@ The chart covers the three picks that publish a self-serve price for 20 people. 
 
 | Pick | Job | Best for | Price (checked December 13, 2026) | Exit test before you commit | In-depth review |
 |---|---|---|---|---|---|
-| Framer | Website builder | Fast marketing sites | Basic $10/site/mo; editors $20 | Export the CMS collections and check what leaves with them | [Framer](/synapse/tools/framer/) |
-| Webflow | Website builder | Design control and CMS at scale | Basic $15/site/mo yearly; Premium $25 | Try a CSV export of CMS items and a code export, and note what stays behind | [Webflow](/synapse/tools/webflow/) |
-| Lovable | AI app builder | Non-developers building small apps | Free; Pro $25/mo | Sync to GitHub and run the app outside Lovable | [Lovable](/synapse/tools/lovable/) |
-| Replit | AI app builder | Builders who want code and hosting together | Core $20/mo; Pro $100/mo | Clone the repo and deploy it on another host | [Replit](/synapse/tools/replit/) |
-| Sanity | Headless CMS | Content that feeds several places | Free; Growth $15/seat/mo | Export one dataset and import it into a test project | [Sanity](/synapse/tools/sanity/) |
-| Vercel | Hosting | Next.js sites and AI apps | Pro $20/developer seat/mo | Deploy the same repo to a second host from a preview branch | [Vercel](/synapse/tools/vercel/) |
-| Cloudflare | Hosting | Cheap edge hosting and crawler control | Workers Paid from $5/mo | Move one site's DNS and check nothing depends on Workers-only features | [Cloudflare](/synapse/tools/cloudflare/) |
+| Framer | Website builder | Fast marketing sites | Basic $10/site/mo; editors $20 | Export the CMS collections and check what leaves with them | [Framer](https://lowob.com/synapse/tools/framer/) |
+| Webflow | Website builder | Design control and CMS at scale | Basic $15/site/mo yearly; Premium $25 | Try a CSV export of CMS items and a code export, and note what stays behind | [Webflow](https://lowob.com/synapse/tools/webflow/) |
+| Lovable | AI app builder | Non-developers building small apps | Free; Pro $25/mo | Sync to GitHub and run the app outside Lovable | [Lovable](https://lowob.com/synapse/tools/lovable/) |
+| Replit | AI app builder | Builders who want code and hosting together | Core $20/mo; Pro $100/mo | Clone the repo and deploy it on another host | [Replit](https://lowob.com/synapse/tools/replit/) |
+| Sanity | Headless CMS | Content that feeds several places | Free; Growth $15/seat/mo | Export one dataset and import it into a test project | [Sanity](https://lowob.com/synapse/tools/sanity/) |
+| Vercel | Hosting | Next.js sites and AI apps | Pro $20/developer seat/mo | Deploy the same repo to a second host from a preview branch | [Vercel](https://lowob.com/synapse/tools/vercel/) |
+| Cloudflare | Hosting | Cheap edge hosting and crawler control | Workers Paid from $5/mo | Move one site's DNS and check nothing depends on Workers-only features | [Cloudflare](https://lowob.com/synapse/tools/cloudflare/) |
 
 ## How to choose in ten minutes
 
@@ -114,7 +116,7 @@ The chart covers the three picks that publish a self-serve price for 20 people. 
 
 1. List the five pages that do the selling and give each one job.
 2. Rebuild them on Framer or Webflow, with a short plain-language answer near the top of each.
-3. Add structured data, analytics and one conversion goal. The [guide to making a site readable by AI agents](/research/how-to-make-your-site-readable-by-ai-agents/) has the checklist.
+3. Add structured data, analytics and one conversion goal. The [guide to making a site readable by AI agents](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/) has the checklist.
 4. Use an app builder for one useful tool that earns links and leads.
 5. Decide which AI crawlers you allow, on purpose.
 
@@ -123,40 +125,42 @@ The chart covers the three picks that publish a self-serve price for 20 people. 
 ## Common questions
 
 ### Framer or Webflow?
+
 Framer for speed and polish on marketing sites; Webflow when you need deeper CMS structure and design control. Framer's self-serve plans stop at 10 seats.
 
 ### Can a whole company site run on Lovable?
+
 It can, but marketing teams usually edit pages weekly. Keep the main site on a builder they can use, and use app builders for tools and prototypes.
 
 ### Lovable or Replit?
+
 Lovable for non-developers who want an app from a prompt; Replit when the person building wants the code, the agent and the hosting in one place.
 
 ### What is the best headless CMS?
+
 Sanity is the pick for structured content that serves sites, apps and agents. Strapi, Payload and Directus are the open-source options.
 
 ### Do we need a headless CMS?
+
 Only when the same content feeds several places, such as a site, an app and an AI assistant.
 
 ### How much does Webflow cost in 2027?
+
 Basic is $15 a site a month billed yearly and Premium $25, as of December 13, 2026. Workspace plans and seats are billed on top.
 
 ### Vercel or Cloudflare?
+
 Vercel for Next.js teams that want preview links and a managed workflow. Cloudflare for the lowest hosting cost and AI crawler controls.
 
 ### Are AI-built websites good for SEO?
+
 They can be, if titles, structured data, sitemaps and page structure are controlled. Check those before publishing; generated apps don't always include them.
 
 ## Next move
 
-Build a free shortlist for your site stack in the [stack builder](/synapse/stack/), then [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batche-lowob-top-picks-2027-websites) to connect the site, CMS and analytics you keep. More on the method in [Building the Stack in 2027](/research/building-the-stack-2027/).
+Build a free shortlist for your site stack in the [stack builder](https://lowob.com/synapse/stack/), then [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-lowob-top-picks-2027-websites) to connect the site, CMS and analytics you keep. More on the method in [Building the Stack in 2027](https://lowob.com/research/building-the-stack-2027/).
 
-## Related research
-
-- [The website nobody has to ticket: AI site builders](/research/renewal-season/10-ai-site-builders/)
-- [How to make your site readable by AI agents](/research/how-to-make-your-site-readable-by-ai-agents/)
-- [The 2027 Stack Audit](/research/the-2027-stack-audit/)
-- [Building the Stack in 2027](/research/building-the-stack-2027/)
-- [**lowob** top picks for 2027: content creation](/research/lowob-top-picks-2027-content/)
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-lowob-top-picks-2027-websites)
 
 ## Sources
 
@@ -175,9 +179,17 @@ Build a free shortlist for your site stack in the [stack builder](/synapse/stack
 - [Sanity: Pricing](https://www.sanity.io/pricing)
 - [Vercel: Pricing](https://vercel.com/pricing)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt on the top picks template. Added key facts, method, a dated 2026 section, prices checked December 13 for every pick, alternatives per category, team-of-20 costs, an at-a-glance table with exit tests and review links, two charts and ItemList markup. Picks unchanged; all seven checked against the **lowob** SYNAPSE category pages. Replaced the Tech Insider and TechRadar citations with Lovable, Wix and SiliconANGLE. Added Webflow's May 2026 plan change, Framer's editor price cut and Cloudflare's January 1, 2027 R2 rate. Next move now names one offer.
 - December 1, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [The website nobody has to ticket: AI site builders](https://lowob.com/research/renewal-season/10-ai-site-builders/)
+- [How to make your site readable by AI agents](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/)
+- [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)
+- [Building the Stack in 2027](https://lowob.com/research/building-the-stack-2027/)
+- [**lowob** top picks for 2027: content creation](https://lowob.com/research/lowob-top-picks-2027-content/)

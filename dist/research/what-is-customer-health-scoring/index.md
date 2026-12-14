@@ -7,7 +7,7 @@ Published: 2026-09-18
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A customer health score is one number or color per account, calculated as a weighted average of measures such as usage, relationship, support and payment. Gainsight documents the formula: multiply each measure's score by its weight, add up, divide by the sum of the weights. An illustrative account with group scores of 61, 75, 40 and 100 at weights of 40%, 25%, 20% and 15% scores 66.15. No public benchmark shows how accurately health scores anticipate churn, so each team has to back-test its own score against past renewals.
+> Summary: A customer health score is a weighted average of 0 to 100 measures. See the formula, a real set of weights, a fully scored account and how to test your own.
 
 <section id="answer">
 
@@ -30,7 +30,7 @@ Function: Revenue
 | Missing data | Gainsight and GitLab both redistribute the weight of a measure that has no score |
 | Worked example on this page (illustrative) | 66.15, Yellow; the same account scores 72.69 if its support data is missing |
 | Accuracy benchmark | None found. No public study with a named sample shows how well health scores anticipate churn |
-| Retention context | Median net revenue retention 101%, median gross revenue retention 91% ([SaaS Capital](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), 2025 survey) |
+| Retention context | Median net revenue retention 102% at $25,000 to $50,000 annual contract value; top quartile 111%, bottom quartile 97% ([SaaS Capital](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), 2025 survey) |
 | Last checked | December 13, 2026 |
 
 ## What is a customer health score?
@@ -39,7 +39,7 @@ A customer health score is a single number, letter or color per account that sum
 
 The job of the score is to tell a customer success manager (CSM), the person who looks after accounts once the sale closes, where to look first. Someone with a large book of accounts can't review each one every week. A score sorts the book.
 
-The reason to bother is retention. SaaS Capital's 2025 survey of more than 1,000 private B2B software companies put median **net revenue retention** at 101% and median **gross revenue retention** at 91% ([SaaS Capital](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/)). Net revenue retention (NRR) is this year's recurring revenue from last year's customers, divided by last year's recurring revenue from them. Gross revenue retention (GRR) is the same calculation with upsell, cross-sell and price increases taken out. In that sample the median company grew 24%, and companies with NRR of 110% or more grew faster than the median. The full definition is in [what net revenue retention is](/research/what-is-net-revenue-retention/).
+The reason to bother is retention. SaaS Capital's 2025 retention benchmarks for private B2B software companies put median **net revenue retention** at 102% for companies with $25,000 to $50,000 in annual contract value, with a top quartile of 111% and a bottom quartile of 97% ([SaaS Capital](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/)). Net revenue retention (NRR) is this year's recurring revenue from last year's customers, divided by last year's recurring revenue from them. **Gross revenue retention** (GRR) is the same calculation with upsell, cross-sell and price increases taken out. In that sample the median company grew 24%, and companies with NRR of 110% or more grew faster than the median. The full definition is in [what net revenue retention is](https://lowob.com/research/what-is-net-revenue-retention/).
 
 Gartner made a similar point about large accounts in an [October 26, 2021 release](https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g). In its survey, 95% of chief sales officers expected a higher growth rate from key accounts relative to other accounts, and 58% of B2B sales organizations reported missing quota for key accounts. Gartner recommended systematically monitoring key-account relationship health. Read that with its sample in mind, which was 69 sales chiefs, five years ago.
 
@@ -70,17 +70,18 @@ The setup has four groups whose weights add to 100%, and every measure is scored
 | Group (weight) | Measure (weight in group) | Measure score | Group score | Points toward total |
 |---|---|---|---|---|
 | Usage (40%) | Weekly active users vs licensed seats (60%) | 55 | 55 × 0.6 + 70 × 0.4 = 61 | 61 × 0.40 = 24.40 |
-| | Core features used (40%) | 70 | | |
+| | Core features used (40%) | 70 | |  |
 | Relationship (25%) | Executive sponsor engaged (50%) | 50 | 50 × 0.5 + 100 × 0.5 = 75 | 75 × 0.25 = 18.75 |
-| | Champion still in role (50%) | 100 | | |
+| | Champion still in role (50%) | 100 | |  |
 | Support (20%) | Severity-1 tickets, last 90 days (100%) | 40 | 40 | 40 × 0.20 = 8.00 |
 | Commercial (15%) | Invoices paid on time (100%) | 100 | 100 | 100 × 0.15 = 15.00 |
-| **Total** | | | | **66.15** |
+| **Total** | |  | | **66.15** |
 
 24.40 + 18.75 + 8.00 + 15.00 = 66.15. On the bands GitLab publishes (Green 75 to 100, Yellow 50 to 74, Red 0 to 49), that is Yellow.
 
-![Usage is the biggest gap in this account's 66.15 score. Illustrative bars of points earned against points available per group: usage 24.40 of 40, relationship 18.75 of 25, support 8 of 20, commercial 15 of 15.](/assets/research/batch-b/what-is-customer-health-scoring-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); bands as published in GitLab's handbook*
+![Usage is the biggest gap in this account's 66.15 score. Illustrative bars of points earned against points available per group: usage 24.40 of 40, relationship 18.75 of 25, support 8 of 20, commercial 15 of 15.](https://lowob.com/assets/research/batch-b/what-is-customer-health-scoring-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); bands as published in GitLab's handbook* [Link to this chart](#figure-1)
 
 The total tells you less than the breakdown does. Usage earned 24.40 of a possible 40 points, so it lost 15.6. Support earned 8 of 20 and lost 12. Relationship lost 6.25 and commercial lost nothing. A CSM reading this account should start with seat adoption, then the severity-1 tickets. A report that shows 66 and a yellow dot hides both.
 
@@ -138,8 +139,9 @@ You don't need product usage data to start. A [Gainsight blog post from March 20
 
 A score earns its keep as a trend. Here is one illustrative account over twelve months on the same 40/25/20/15 weights, where overall = 0.40 × usage + 0.25 × relationship + 0.20 × support + 0.15 × commercial. Scores in the chart and table are rounded to one decimal, with halves rounded up: November's exact 84.25 shows as 84.3 and August's 62.45 as 62.5.
 
-![A champion leaving moved this account from Green to Yellow in May. Illustrative line chart of one account's monthly score: 88.3 in January, 73.9 in May, a low of 62.5 in August and 87.5 at renewal in December.](/assets/research/batch-b/what-is-customer-health-scoring-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); bands as published in GitLab's handbook*
+![A champion leaving moved this account from Green to Yellow in May. Illustrative line chart of one account's monthly score: 88.3 in January, 73.9 in May, a low of 62.5 in August and 87.5 at renewal in December.](https://lowob.com/assets/research/batch-b/what-is-customer-health-scoring-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); bands as published in GitLab's handbook* [Link to this chart](#figure-2)
 
 | Month | Usage | Relationship | Support | Commercial | Overall | Band | Event |
 |---|---|---|---|---|---|---|---|
@@ -160,7 +162,7 @@ Check May by hand: 76 × 0.40 + 50 × 0.25 + 80 × 0.20 + 100 × 0.15 = 30.4 + 1
 
 Commercial sat at 100 all year, so anyone watching invoices saw nothing. By April, two severity-1 tickets had pulled support from 90 to 60, which at a 20% weight is 6 points, and the account was still Green at 80.7. The champion leaving in May cut the relationship score from 90 to 50. That is 10 points at a 25% weight, enough to move the account to Yellow. The low came three months later, in August, at 62.5, after usage had slid and the sponsor had missed a review.
 
-A sponsor who skips the [quarterly business review](/research/what-is-a-quarterly-business-review/) is a signal the score should carry. In this example it took the relationship score to 25, the lowest reading of the year.
+A sponsor who skips the [quarterly business review](https://lowob.com/research/what-is-a-quarterly-business-review/) is a signal the score should carry. In this example it took the relationship score to 25, the lowest reading of the year.
 
 ## Which scale and bands should you use?
 
@@ -202,8 +204,9 @@ Here is what that produces on an illustrative dataset of 200 invented accounts. 
 | Red (0 to 49) | 20 | 9 | 11 | 45.0% | 25.8% to 65.8% |
 | All | 200 | 167 | 33 | 83.5% | |
 
-![Illustrative back-test: Red caught 11 of 33 churned accounts. Two panels from 200 invented accounts: renewal rate of 92.5% Green, 78.3% Yellow and 45.0% Red with 95% intervals; churned accounts were 9 Green, 13 Yellow, 11 Red.](/assets/research/batch-b/what-is-customer-health-scoring-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** illustrative dataset, not a benchmark*
+![Illustrative back-test: Red caught 11 of 33 churned accounts. Two panels from 200 invented accounts: renewal rate of 92.5% Green, 78.3% Yellow and 45.0% Red with 95% intervals; churned accounts were 9 Green, 13 Yellow, 11 Red.](https://lowob.com/assets/research/batch-b/what-is-customer-health-scoring-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** illustrative dataset, not a benchmark* [Link to this chart](#figure-3)
 
 The good news comes first, and like every number in this table it comes from invented data. The bands separate, at 92.5%, 78.3% and 45.0%. Red accounts churned at 55% (11 of 20), which is 3.3 times the overall churn rate of 16.5% (33 of 200). The lowest plausible Green rate, 86.4%, sits above the highest plausible Red rate, 65.8%. That gives a workable pass rule: the score has signal if the renewal rate falls band by band and the Green and Red intervals don't overlap.
 
@@ -229,7 +232,7 @@ It records how each measure gets its value. Gainsight sets scores manually or au
 
 One scorecard rarely fits every customer. GitLab leaves the Outcomes group out for scale and tech-touch accounts, and one of the companies in Gainsight's 2019 post ran a separate automated score for its lower-touch customers. HubSpot allows up to 50 health scores, each applied to up to five segments.
 
-If you are writing one down for the first time, start from the [customer health score template](/research/customer-health-score-template/).
+If you are writing one down for the first time, start from the [customer health score template](https://lowob.com/research/customer-health-score-template/).
 
 ## Spreadsheet or software: when do you need a platform?
 
@@ -242,7 +245,7 @@ Prove the score in a spreadsheet, and buy software when keeping it current by ha
 | What you get | Weights you can change in a minute | Automatic rules, history, tasks triggered by a band change |
 | What goes wrong | Manual updates slip | Buying the tool before the score has passed a back-test |
 
-What the platforms add is documented. Gainsight snapshots scores daily, at 11:30 PM UTC by default, which gives you the history a back-test needs ([Gainsight scorecard FAQ](https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs)). HubSpot's health scores sit in its customer success workspace, which requires Service Hub Professional or Enterprise and a Service seat (checked December 13, 2026). Other vendors' scoring was not reviewed for this page. The tools are compared in [customer success platforms compared](/research/customer-success-platforms-compared/), and [AI agents in customer success and account management](/research/ai-agents-in-customer-success-and-account-management/) is the related read on AI in the account team.
+What the platforms add is documented. Gainsight snapshots scores daily, at 11:30 PM UTC by default, which gives you the history a back-test needs ([Gainsight scorecard FAQ](https://support.gainsight.com/gainsight_nxt/05Scorecards/FAQs/Scorecard_FAQs)). HubSpot's health scores sit in its customer success workspace, which requires Service Hub Professional or Enterprise and a Service seat (checked December 13, 2026). Other vendors' scoring was not reviewed for this page. The tools are compared in [customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/), and [AI agents in customer success and account management](https://lowob.com/research/ai-agents-in-customer-success-and-account-management/) is the related read on AI in the account team.
 
 ## What goes wrong with health scores?
 
@@ -266,9 +269,9 @@ A suggested set of plays, which is **lowob**'s and not any vendor's default:
 | Yellow | Usage review, training offer, sponsor check-in | CSM | Within 2 weeks |
 | Green | Expansion conversation, reference request | CSM or account executive | Next quarterly review |
 
-Record each intervention and the renewal outcome. Next year's back-test needs both, and the [account plan](/research/what-is-account-planning/) is a sensible place to keep them.
+Record each intervention and the renewal outcome. Next year's back-test needs both, and the [account plan](https://lowob.com/research/what-is-account-planning/) is a sensible place to keep them.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write the scorecard on one page: five to seven measures, three or four groups, weights, a scoring rule for each measure and a staleness rule.
 2. Score ten accounts by hand with the formula above, and show the breakdown next to the total.
@@ -280,53 +283,56 @@ Record each intervention and the renewal outcome. Next year's back-test needs bo
 ## Common questions
 
 ### What is a customer health score?
+
 One number, letter or color per account, calculated from weighted measures such as product usage, support history, sponsor engagement and payment record. It tells an account team where to spend time first.
 
 ### What is the customer health score formula?
+
 Multiply each measure's score by its weight, add the results, and divide by the sum of the weights. Gainsight's documented example is (20 × 47 + 15 × 59 + 22 × 21) / 57 = 40.12.
 
 ### How do you calculate a customer health score, with an example?
+
 Score each measure 0 to 100, roll measures into groups, then weight the groups. In the illustrative account above, 61 × 0.40 + 75 × 0.25 + 40 × 0.20 + 100 × 0.15 = 66.15, which is Yellow on a 50 to 74 band.
 
 ### What weights should a customer health score use?
+
 No public study says. GitLab publishes its own: Product 50%, Risk 25%, Outcomes 10%, Engagement 10%, Voice of customer 5%. Treat any set of weights as a starting guess and test it against your past renewals.
 
 ### What is a good customer health score?
+
 It depends on your bands. In GitLab's published setup, Green is 75 to 100, Yellow 50 to 74 and Red 0 to 49. No public benchmark defines a good score across companies.
 
 ### Does a customer health score predict churn?
+
 No public study with a named sample shows that it does, or how accurately. In the illustrative back-test above, built on 200 invented accounts, Red accounts renewed at 45.0% (95% interval 25.8% to 65.8%) against 83.5% overall, yet the Red band caught only 11 of 33 churned accounts. Test your own score before claiming anything.
 
 ### What is a customer health scorecard?
+
 The configuration behind the score: the measures, their groups, the weights, the grading scheme and the rules for setting each measure. Gainsight defines a scorecard as a collection of measures and measure groups.
 
 ### Can you build a health score without product usage data?
+
 Yes. A 2019 Gainsight post describes an on-premise business scoring on CSM score, partner score, finance metrics, support cases, product requests, product status and software version, and a consumption business using credit drawdown as a stand-in for usage.
 
 ### How often should a health score update?
+
 As often as its inputs change. Gainsight snapshots scores daily by default. Hand-set measures need a staleness rule; GitLab flags CSM sentiment as stale after 90 days and drops it after 120.
 
 ### Do you need software like Gainsight to run a health score?
+
 No. The weighted average runs in a spreadsheet or in CRM fields. A platform adds automatic rules, daily history and tasks triggered by band changes, which matter once manual updates start slipping.
 
 ## Next move
 
 Pull last year's renewals and rebuild your score as of 90 days before each one. Count how many churned accounts each band caught. If the answer is awkward, that is the most useful thing the score has told you so far.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r09) for a one-hour look at your score, your weights and your back-test, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r09) to connect the tools that feed it. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r09)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r09).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r09)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r09) for a one-hour look at your score, your weights and your back-test, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r09) to connect the tools that feed it. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Customer health score template](/research/customer-health-score-template/)
-- [Customer success platforms compared](/research/customer-success-platforms-compared/)
-- [What is a quarterly business review?](/research/what-is-a-quarterly-business-review/)
-- [What is net revenue retention?](/research/what-is-net-revenue-retention/)
-- [What is account planning?](/research/what-is-account-planning/)
-- [AI agents in customer success and account management](/research/ai-agents-in-customer-success-and-account-management/)
-- [What is customer churn?](/research/what-is-customer-churn/)
-- [Marketing Funnel: Stages, Metrics and B2B Benchmarks](/research/what-is-a-marketing-funnel/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r09).
 
 ## Sources
 
@@ -343,11 +349,23 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [SaaS Capital: 2025 B2B SaaS Retention Benchmarks, full report (PDF)](https://www.saas-capital.com/wp-content/uploads/2025/09/RB32WS1-2025-B2B-SaaS-Retention-Benchmarks.pdf)
 - [Gartner: Survey shows 95% of chief sales officers expect higher growth from key accounts (October 26, 2021)](https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
+- December 13, 2026: Retention context corrected: the 101% NRR and 91% GRR medians could not be found in SaaS Capital's text and were replaced with its published $25,000 to $50,000 ACV band (median NRR 102%, top quartile 111%, bottom quartile 97%). The ~101% and ~90% figures belong to the KeyBanc and Sapphire Ventures survey (October 2024).
 - December 13, 2026: Rebuilt around the formula and a fully scored account. Retitled from "Build a Score That Predicts Churn" because no public evidence was found that health scores predict churn. Added Gainsight's documented formula and example, HubSpot's points design, GitLab's group weights, thresholds, override and staleness rules, a missing-data example, a 12-month account, an illustrative back-test with intervals, a scorecard section and three charts. Removed the Reichheld profit figure, which its source does not support with data. Added the sample size to the Gartner survey and replaced an unsourced retention claim with SaaS Capital's 2025 medians. Corrected the weights rule (each set totals at most 100%) and the grading-scheme description, and removed a table column that attributed wording to GitLab.
 - November 28, 2026: Added a worked weighted-score example, scales and bands with GitLab's published thresholds, the three ways to set a measure, a play for each color, common failure modes, a spreadsheet-versus-software comparison and four more common questions.
 - November 17, 2026: Updated.
 - September 18, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Customer health score template](https://lowob.com/research/customer-health-score-template/)
+- [Customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/)
+- [What is a quarterly business review?](https://lowob.com/research/what-is-a-quarterly-business-review/)
+- [What is net revenue retention?](https://lowob.com/research/what-is-net-revenue-retention/)
+- [What is account planning?](https://lowob.com/research/what-is-account-planning/)
+- [AI agents in customer success and account management](https://lowob.com/research/ai-agents-in-customer-success-and-account-management/)
+- [What is customer churn?](https://lowob.com/research/what-is-customer-churn/)
+- [Marketing Funnel: Stages, Metrics and B2B Benchmarks](https://lowob.com/research/what-is-a-marketing-funnel/)

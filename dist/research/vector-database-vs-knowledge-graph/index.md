@@ -1,16 +1,21 @@
 # Vector Database vs Knowledge Graph
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/vector-database-vs-knowledge-graph/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-07
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A vector database finds passages that resemble a question; a knowledge graph follows explicit, typed relationships between things. The two are converging, with graph databases adding vector indexes and Postgres adding vectors. For a commercial team, the vector index is a rebuildable convenience and the relationships in the record are the asset worth owning.
+> Summary: A vector database finds text by similarity of meaning. A knowledge graph stores facts as entities and explicit links. When each fits, and when you need both.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 A vector database stores text as embeddings, lists of numbers that capture meaning, and finds the items closest to a question. A knowledge graph stores facts as entities and the named relationships between them, such as "account A is owned by person B". Vectors are good at "find me things like this". Graphs are good at "show me how these things connect, and prove it". Many AI systems use both, and the products are converging.
 
+</section>
 
 ## What the two terms mean
 
@@ -19,7 +24,7 @@ A [vector database](https://lowob.com/research/what-is-a-vector-database/) holds
 A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) holds things and the links between them. In the W3C's RDF 1.1 standard, a graph is "a set of RDF triples", each one a subject, a predicate and an object. Property graph databases use nodes and relationships with attributes. Either way, the relationship is stored explicitly: "contract X renews on date Y", "deal Z was approved by person W". A query follows those links rather than measuring resemblance.
 
 | Dimension | Vector database | Knowledge graph |
-| --- | --- | --- |
+|---|---|---|
 | Stores | Embeddings of text, images or records | Entities and typed relationships |
 | Question it answers well | "Find passages like this one" | "How are these connected, and through what?" |
 | How a query works | Nearest neighbors by similarity score | Traversal along named links |
@@ -32,11 +37,11 @@ A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) holds
 
 ## Where each one breaks
 
-Vector search struggles when the answer is not in any single passage. The GraphRAG paper by Edge and colleagues at Microsoft names the problem directly: questions that need an understanding of a whole corpus are summarization tasks, not retrieval tasks. Their method uses a language model to extract an entity graph from the text, then summarizes clusters of related entities. On two datasets of about 1 million and 1.7 million tokens, it produced more comprehensive and diverse answers to whole-corpus questions than a vector baseline.
+Vector search struggles when the answer is not in any single passage. The GraphRAG paper by Edge and colleagues at Microsoft names the problem directly: questions that need an understanding of a whole corpus are summarization tasks, which retrieval alone can't handle. Their method uses a language model to extract an entity graph from the text, then summarizes clusters of related entities. On two datasets of about 1 million and 1.7 million tokens, it produced more comprehensive and diverse answers to whole-corpus questions than a vector baseline.
 
-Vectors also blur exact facts. Two contracts with different renewal dates may embed almost identically. A seller asking "which accounts share a parent company with our largest client" needs a relationship, not a resemblance.
+Vectors also blur exact facts. Two contracts with different renewal dates may embed almost identically. A seller asking "which accounts share a parent company with our largest client" needs a relationship. Resemblance won't answer it.
 
-Graphs break in a different place. Someone has to decide what the entities are and keep them clean. If the same company appears under three names, the graph has three companies, which is why [entity resolution](https://lowob.com/research/what-is-entity-resolution/) matters more for graphs than for vectors.
+Graphs break in a different place. Someone has to decide what the entities are and keep them clean. If the same company appears under three names, the graph has three companies, which is why [entity resolution](https://lowob.com/research/what-is-a-golden-record/) matters more for graphs than for vectors.
 
 The benchmark by Sequeda, Allemang and Jacob shows what structure buys. GPT-4 answered questions over an enterprise SQL database with 16% accuracy when asked directly, and 54% when the same data was exposed as a knowledge graph. It is one benchmark on the authors' own test set, so treat the size of the gain as directional.
 
@@ -47,7 +52,7 @@ The choice is less binary than vendor marketing suggests. Neo4j, a graph databas
 ## Which to choose
 
 | If your main question is | Start with | Notes |
-| --- | --- | --- |
+|---|---|---|
 | "Find the policy, case study or past answer that matches this" | Vector index | Fast to stand up from existing documents |
 | "Who owns this account, and who approved its last discount?" | Graph or relational record | An exact fact with a named owner |
 | "What themes run through two years of lost-deal notes?" | Graph-based summarization, or a long-context model | Whole-corpus question |
@@ -63,11 +68,11 @@ A short checklist before buying either:
 
 ## The **lowob** view
 
-The enterprise brain is a loop: store, wiring, record, reasoning, learning. A vector index belongs to the wiring. It is derived from documents and can be regenerated whenever the embedding model changes, so it is a sensible thing to rent. We make the same point in [Keep the Sources, Let the Summary Regenerate](https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/).
+The enterprise brain is a loop: store, wiring, record, reasoning, learning. A vector index belongs to the wiring. It is derived from documents and can be regenerated whenever the embedding model changes, so it is a sensible thing to rent. The same point is made in [Keep the Sources, Let the Summary Regenerate](https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/).
 
 The record is different. A decision record links a decision to an account, an owner, a reason, an expected outcome and the earlier decision it replaced. That is graph-shaped data, whether it sits in a graph database or in well-linked relational tables. It cannot be regenerated, because the reasons were written once by the people who made the call. Own it, keep it structured, and [supersede rather than overwrite](https://lowob.com/research/supersede-never-overwrite/). The learning stage then writes outcomes back onto the same links, which is what lets the next brief show what happened last time.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Vectors find resemblance.** Use them to locate passages that match a question.
 - **Graphs hold relationships.** Use them where the answer is an exact, traceable connection.
@@ -92,21 +97,27 @@ A Microsoft Research method that uses a language model to build a knowledge grap
 
 - [pgvector on PGXN](https://pgxn.org/dist/vector), version 0.8.7, October 2026. Open-source project documentation.
 - [Neo4j, Cypher Manual: Vector indexes](https://www.neo4j.com/docs/cypher-manual/25/indexes/semantic-indexes/vector-indexes/), accessed November 2026. Vendor documentation.
-- [W3C, RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/rdf11-concepts/), 25 February 2014. Standards body Recommendation.
+- [W3C, RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/rdf11-concepts/), February 25, 2014. Standards body Recommendation.
 - [Edge et al., From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130), arXiv, April 2024, revised February 2025. Microsoft-authored preprint; results on the authors' own datasets.
 - [Sequeda, Allemang and Jacob, A Benchmark to Understand the Role of Knowledge Graphs on LLM Accuracy for Question Answering on Enterprise SQL Databases](https://arxiv.org/abs/2311.07509), arXiv, November 2023. Single benchmark on the authors' own test set.
 - The decision table, checklist and brain-loop placement are **lowob**'s working method.
+
+## Changelog
+
+- Oct 7, 2026: First published.
 
 ## Related research
 
 - [What Is a Vector Database?](https://lowob.com/research/what-is-a-vector-database/)
 - [What Is a Knowledge Graph (for AI)?](https://lowob.com/research/what-is-a-knowledge-graph/)
 - [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
-- [What Is Entity Resolution?](https://lowob.com/research/what-is-entity-resolution/)
+- [What Is Entity Resolution?](https://lowob.com/research/what-is-a-golden-record/)
 - [What Are Embeddings?](https://lowob.com/research/what-are-embeddings/)
 
 ## Next move
 
 Write down ten questions your sellers ask before a call and mark each one "resemblance" or "relationship". If most are relationships, fix how accounts, owners and decisions link in your record before you buy a vector database.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

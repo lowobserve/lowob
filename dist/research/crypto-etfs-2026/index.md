@@ -1,31 +1,21 @@
----
-title: Every Type of Crypto ETF in the US Going Into 2027, With Fees and Assets
-seoTitle: 'US Crypto ETFs Going Into 2027: Every Type, Fees, Assets'
-slug: crypto-etfs-2026
-description: 136 US crypto ETFs held $89.44B on 30 Nov 2026, 79% in bitcoin. Spot,
-  staking, altcoin and 2x funds compared, with expense ratios from 0.12% to 2.50%.
-pillar: Distribution
-type: comparison
-primary_query: crypto etfs list 2026
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-02
-related:
-- /research/crypto-market-structure-2027/
-- /research/tokenized-stocks-explained/
-- /research/binance-hack-2026-explained/
-- /research/how-to-check-a-mica-license/
-- /research/onchain-markets-2027/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Every Type of Crypto ETF in the US Going Into 2027, With Fees and Assets
 
-*Updated 30 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/crypto-etfs-2026/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Distribution
 
-**IN SHORT:** The Block tracks 136 US crypto ETFs holding $89.44B as of 30 November 2026, and 79% of that sits in bitcoin funds. Beyond bitcoin and ether you can now buy ETFs for XRP, Solana, Hyperliquid, Zcash, Chainlink, HBAR, Dogecoin and more, many of them paying staking rewards. Fees run from 0.12% for the cheapest bitcoin and staked ether funds to 2.50% for older converted trusts, so check the expense ratio before you check the chart.
+> Summary: 136 US crypto ETFs held $89.44B on Nov 30, 2026, 79% in bitcoin. Spot, staking, altcoin and 2x funds compared, with expense ratios from 0.12% to 2.50%.
+
+*Updated December 9, 2026 · Next review: February 2027*
+
+<section id="answer">
+
+**IN SHORT:** The Block tracks 136 US crypto ETFs holding $89.44B as of November 30, 2026, and 79% of that sits in bitcoin funds. Beyond bitcoin and ether you can now buy ETFs for XRP, Solana, Hyperliquid, Zcash, Chainlink, HBAR, Dogecoin and more, many of them paying staking rewards. Fees run from 0.12% for the cheapest bitcoin and staked ether funds to 2.50% for older converted trusts, so check the expense ratio before you check the chart.
+
+</section>
 
 This is not investment or tax advice. ETF assets change daily; figures here are a snapshot.
 
@@ -36,14 +26,14 @@ This is not investment or tax advice. ETF assets change daily; figures here are 
 | 136 US crypto ETFs hold $89.44B in total | Nov 2026 | [The Block](https://www.theblock.co/etfs?range=1M) |
 | Bitcoin funds hold $71.08B (79%); ether funds $14.54B (16%) | Nov 2026 | [The Block](https://www.theblock.co/etfs?range=1M) |
 | BlackRock's IBIT is the largest at $44.93B, with a 0.12% fee | Nov 2026 | [The Block](https://www.theblock.co/etfs?range=1M) |
-| The SEC approved generic listing standards for spot commodity ETPs, including crypto, on 17 Sep 2025 | Sep 2025 | [SEC](https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares) |
-| The first Hyperliquid ETF (21Shares THYP) listed on 12 May 2026; Bitwise BHYP followed on NYSE | May 2026 | [The Block](https://www.theblock.co/news/markets/2026-05-14-bitwise-hyperliquid-etf-to-start-trading-on-nyse-this-friday-401384) |
-| Grayscale's Zcash Trust began trading as an ETF (ZCSH) on NYSE Arca on 25 Aug 2026 | Aug 2026 | [The Block](https://www.theblock.co/etfs/zcash) |
+| The SEC approved generic listing standards for spot commodity ETPs, including crypto, on Sep 17, 2025 | Sep 2025 | [SEC](https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares) |
+| The first Hyperliquid ETF (21Shares THYP) listed on May 12, 2026; Bitwise BHYP followed on NYSE | May 2026 | [The Block](https://www.theblock.co/news/markets/2026-05-14-bitwise-hyperliquid-etf-to-start-trading-on-nyse-this-friday-401384) |
+| Grayscale's Zcash Trust began trading as an ETF (ZCSH) on NYSE Arca on Aug 25, 2026 | Aug 2026 | [The Block](https://www.theblock.co/etfs/zcash) |
 | Grayscale's GBTC still charges 1.50% and ETHE 2.50% | Nov 2026 | [The Block](https://www.theblock.co/etfs?range=1M) |
 
 ## Why are there suddenly so many crypto ETFs?
 
-Because the approval process changed. On 17 September 2025, the SEC approved rule changes that let exchanges list spot commodity ETPs (exchange-traded products, the wider family that includes ETFs), including crypto ones, under generic listing standards. Exchanges no longer need a separate SEC rule filing for each qualifying product ([SEC](https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares)). The Block called it the "end of an era" for one-by-one crypto ETF approvals ([The Block](https://www.theblock.co/news/regulation/2025-09-18-end-of-an-era-sec-approval-of-exchanges-listing-standards-marks-turning-point-for-crypto-etfs-371319)).
+Because the approval process changed. On September 17, 2025, the SEC approved rule changes that let exchanges list spot commodity ETPs (exchange-traded products, the wider family that includes ETFs), including crypto ones, under generic listing standards. Exchanges no longer need a separate SEC rule filing for each qualifying product ([SEC](https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares)). The Block called it the "end of an era" for one-by-one crypto ETF approvals ([The Block](https://www.theblock.co/news/regulation/2025-09-18-end-of-an-era-sec-approval-of-exchanges-listing-standards-marks-turning-point-for-crypto-etfs-371319)).
 
 By late November 2026, The Block's tracker listed 136 funds ([The Block](https://www.theblock.co/etfs?range=1M)).
 
@@ -51,14 +41,17 @@ Before you buy, know that most spot crypto funds are set up as trusts outside th
 
 ## Where is the money?
 
-![US crypto ETF assets by underlying asset, 30 November 2026: bitcoin $71.08B, ether $14.54B, XRP $1.31B, Solana $1.29B, all others $1.23B. Total $89.44B across 136 funds.](/assets/research/charts/crypto-etfs-2026-1.svg)
-*Chart: **lowob** RESEARCH. Source: [The Block crypto ETF dashboard](https://www.theblock.co/etfs?range=1M), accessed 30 Nov 2026. Includes 2x and strategy funds.*
+*Chart: **lowob** RESEARCH. Source: [The Block crypto ETF dashboard](https://www.theblock.co/etfs?range=1M), accessed Nov 30, 2026. Includes 2x and strategy funds.*
+
+![US crypto ETF assets by underlying asset, November 30, 2026: bitcoin $71.08B, ether $14.54B, XRP $1.31B, Solana $1.29B, all others $1.23B. Total $89.44B across 136 funds.](https://lowob.com/assets/research/charts/crypto-etfs-2026-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 Everything other than bitcoin and ether adds up to about $3.8B, under 5% of the total (**lowob** RESEARCH arithmetic). The long list of altcoin ETFs is real, but most of them are small.
 
 ## The main types, with fees
 
-All figures from [The Block](https://www.theblock.co/etfs?range=1M), accessed 30 November 2026. "Fee" is the annual expense ratio.
+All figures from [The Block](https://www.theblock.co/etfs?range=1M), accessed November 30, 2026. "Fee" is the annual expense ratio.
 
 ### Spot bitcoin
 
@@ -73,7 +66,7 @@ All figures from [The Block](https://www.theblock.co/etfs?range=1M), accessed 30
 | MSBT | Morgan Stanley | $727.06M | 0.14% |
 | EZBC | Franklin Templeton | $306.92M | 0.19% |
 
-GBTC is the old Grayscale trust converted to an ETF. Its 1.50% fee is more than 12 times IBIT's. If you hold it in a taxable account, weigh the tax hit of switching against the fee gap. Our view: for anyone holding more than a few years, the fee gap is hard to ignore.
+GBTC is the old Grayscale trust converted to an ETF. Its 1.50% fee is more than 12 times IBIT's. If you hold it in a taxable account, weigh the tax hit of switching against the fee gap. On balance, for anyone holding more than a few years, the fee gap is hard to ignore.
 
 ### Spot and staked ether
 
@@ -136,7 +129,7 @@ The 2x funds reset daily, so over weeks their returns drift away from "two times
 
 ## Why do the numbers differ between trackers?
 
-Because they're snapshots taken on different days, and crypto prices move fast. StockAnalysis, which shows no data date, lists IBIT at $66.21B ([StockAnalysis](https://stockanalysis.com/list/crypto-etfs)); The Block, which updates assets daily, showed $44.93B when we checked on 30 November ([The Block](https://www.theblock.co/etfs?range=1M)). We use The Block's figures throughout because they're dated. Treat any single assets number as approximate.
+Because they're snapshots taken on different days, and crypto prices move fast. StockAnalysis, which shows no data date, lists IBIT at $66.21B ([StockAnalysis](https://stockanalysis.com/list/crypto-etfs)); The Block, which updates assets daily, showed $44.93B when checked on November 30 ([The Block](https://www.theblock.co/etfs?range=1M)). The Block's figures are used throughout because they're dated. Treat any single assets number as approximate.
 
 ## How do you choose?
 
@@ -146,13 +139,13 @@ Because they're snapshots taken on different days, and crypto prices move fast. 
 4. **Read the structure line.** Most of these are trusts, so the 1940 Act protections don't apply.
 5. **Leave 2x funds alone** unless you're trading actively and watching them daily.
 
-If you already know this: the fee gap between converted trusts (GBTC, ETHE, ZCSH) and newer launches is the clearest pricing signal in the list. Our read is that converted trusts can keep high fees because many long-time holders would owe tax to leave, while new money goes to the cheaper launches.
+If you already know this: the fee gap between converted trusts (GBTC, ETHE, ZCSH) and newer launches is the clearest pricing signal in the list. One reading: converted trusts can keep high fees because many long-time holders would owe tax to leave, while new money goes to the cheaper launches.
 
 ## A note on taxes
 
-We don't give tax advice, and the treatment of crypto funds, especially staking income earned inside a fund, depends on the fund's structure and your situation. Before you switch funds in a taxable account, ask a tax professional what selling would cost you. The fee gap is easy to see in the tables above. The tax cost of switching isn't, so get that number before you sell.
+This isn't tax advice, and the treatment of crypto funds, especially staking income earned inside a fund, depends on the fund's structure and your situation. Before you switch funds in a taxable account, ask a tax professional what selling would cost you. The fee gap is easy to see in the tables above. The tax cost of switching isn't, so get that number before you sell.
 
-## What we'd do
+## What **lowob** would do
 
 1. **List the crypto funds you hold and their fees** today.
 2. **Swap any 1.50%+ fund for a cheaper equivalent** where switching has little or no tax cost; ask your tax adviser which accounts qualify.
@@ -161,41 +154,39 @@ We don't give tax advice, and the treatment of crypto funds, especially staking 
 
 ## Common questions
 
-**What crypto ETFs are available in the US?**
-As of 30 November 2026, The Block tracks 136 US crypto ETFs, covering bitcoin, ether, XRP, Solana, Hyperliquid, Zcash, Chainlink, HBAR, BNB, NEAR, Sui, TRON and more. StockAnalysis also lists Dogecoin, Litecoin, Avalanche and Polkadot funds.
+**What crypto ETFs are available in the US?** As of November 30, 2026, The Block tracks 136 US crypto ETFs, covering bitcoin, ether, XRP, Solana, Hyperliquid, Zcash, Chainlink, HBAR, BNB, NEAR, Sui, TRON and more. StockAnalysis also lists Dogecoin, Litecoin, Avalanche and Polkadot funds.
 
-**What is the cheapest bitcoin ETF?**
-Among large funds, BlackRock's IBIT charges 0.12% and Morgan Stanley's MSBT 0.14%, per The Block on 30 November 2026. Grayscale's GBTC charges 1.50%.
+**What is the cheapest bitcoin ETF?** Among large funds, BlackRock's IBIT charges 0.12% and Morgan Stanley's MSBT 0.14%, per The Block on November 30, 2026. Grayscale's GBTC charges 1.50%.
 
-**Is there a Hyperliquid ETF?**
-Yes. 21Shares' THYP listed on 12 May 2026 and Bitwise's BHYP followed on NYSE. Grayscale's HYPG staking fund also trades. BHYP charges 0.34% and HYPG 0.29%.
+**Is there a Hyperliquid ETF?** Yes. 21Shares' THYP listed on May 12, 2026 and Bitwise's BHYP followed on NYSE. Grayscale's HYPG staking fund also trades. BHYP charges 0.34% and HYPG 0.29%.
 
-**Is there a Zcash ETF?**
-Yes. Grayscale converted its Zcash Trust into an ETF, ZCSH, which began trading on NYSE Arca on 25 August 2026. It charges 2.50%. Bitwise and Winklevoss Zcash funds were pending.
+**Is there a Zcash ETF?** Yes. Grayscale converted its Zcash Trust into an ETF, ZCSH, which began trading on NYSE Arca on August 25, 2026. It charges 2.50%. Bitwise and Winklevoss Zcash funds were pending.
 
-**Can ETFs stake ether and Solana?**
-Yes. BlackRock's ETHB stakes ether and charges 0.12%. Bitwise's BSOL is a Solana staking ETF at 0.20%, and Grayscale's HYPG stakes Hyperliquid.
+**Can ETFs stake ether and Solana?** Yes. BlackRock's ETHB stakes ether and charges 0.12%. Bitwise's BSOL is a Solana staking ETF at 0.20%, and Grayscale's HYPG stakes Hyperliquid.
 
-**How much money is in crypto ETFs?**
-$89.44B across 136 US funds as of 30 November 2026, per The Block. Bitcoin funds hold $71.08B and ether funds $14.54B.
+**How much money is in crypto ETFs?** $89.44B across 136 US funds as of November 30, 2026, per The Block. Bitcoin funds hold $71.08B and ether funds $14.54B.
 
-**Are crypto ETFs safe?**
-They remove the need to hold keys or use an exchange, but the price risk is the same as the coin's. Most spot crypto funds are trusts without the full protections of 1940 Act funds.
+**Are crypto ETFs safe?** They remove the need to hold keys or use an exchange, but the price risk is the same as the coin's. Most spot crypto funds are trusts without the full protections of 1940 Act funds.
 
 ## Next move
 
 Open your brokerage account, find every crypto fund you hold, and compare its expense ratio with the cheapest fund for the same asset in the tables above.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. 136-fund snapshot, assets by underlying, fee tables for bitcoin, ether, XRP, Solana, newer altcoins and 2x funds; how to choose.
-- **Next review, Feb 2027:** refresh assets and fees, add new launches, check pending Zcash and other filings, recheck fee waivers.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
-- [The Block: Crypto ETF dashboard (accessed 30 Nov 2026)](https://www.theblock.co/etfs?range=1M)
+- [The Block: Crypto ETF dashboard (accessed Nov 30, 2026)](https://www.theblock.co/etfs?range=1M)
 - [The Block: Zcash ETFs](https://www.theblock.co/etfs/zcash)
 - [The Block: Bitwise Hyperliquid ETF to start trading on NYSE](https://www.theblock.co/news/markets/2026-05-14-bitwise-hyperliquid-etf-to-start-trading-on-nyse-this-friday-401384)
 - [The Block: "End of an era": SEC approval of exchanges' listing standards](https://www.theblock.co/news/regulation/2025-09-18-end-of-an-era-sec-approval-of-exchanges-listing-standards-marks-turning-point-for-crypto-etfs-371319)
 - [SEC: SEC approves generic listing standards for commodity-based trust shares](https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares)
 - [StockAnalysis: Crypto ETFs list](https://stockanalysis.com/list/crypto-etfs)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** refresh assets and fees, add new launches, check pending Zcash and other filings, recheck fee waivers.

@@ -1,11 +1,20 @@
 # Your Personal AI Needs a Retention and Deletion Schedule
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 18 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/your-personal-ai-needs-a-retention-and-deletion-schedule/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-18
+Function: Cortex
 
+> Summary: Deleting a fact from your AI assistant doesn't clear summaries, indexes or exports. Give each its own retention rule and test after deleting.
+
+<section id="answer">
+
+**In short:** Give what you put into a personal AI, the memories it builds and the exports it creates their own retention rules. Then test that each layer stops reusing information once it expires or is deleted.
+
+</section>
 
 You update the address in your profile. The assistant finds the old one in last week's summary. Retention needs a rule for every place a fact can turn up, including places beyond where you first typed it.
-
-**IN SHORT:** Give what you put into a personal AI, the memories it builds and the exports it creates their own retention rules. Then test that each layer stops reusing information once it expires or is deleted.
 
 **If you already know this:** "deleted" means three different things: the assistant can no longer reach it, it's verifiably gone, or it's kept for a named reason. Record which one you have, and ask providers what their deletion reaches and how fast.
 
@@ -22,7 +31,7 @@ Start with one item and follow its copies. A message can become a source file, a
 | Weekly summary | Rebuild or retire the stale derived view | Updated summary and next report |
 | Historical receipt archive | Keep under separate access if still needed | Confirm no link into routine assistant retrieval |
 
-![After a move the profile, search index and summary need their own checks. A historical receipt can remain in a separately controlled archive.](/assets/research/dec26/your-personal-ai-needs-a-retention-and-deletion-schedule-1.svg)
+![After a move the profile, search index and summary need their own checks. A historical receipt can remain in a separately controlled archive.](https://lowob.com/assets/research/dec26/your-personal-ai-needs-a-retention-and-deletion-schedule-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ When you change a rule, test three things. Ask a question that would bring up th
 
 Downloads, emailed digests and shared household messages can create copies outside the original tool. Before you switch them on, decide which information can appear and what the assistant can take back later. Keep notification detail to a minimum by design where you can. Retention gets easier when fewer copies were allowed to exist in the first place. Check one test item again after any integration change, because a new connector can open a path you hadn't planned for. [**lowob** CORTEX](https://lowob.com/cortex/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd set a retention rule for every place a fact can turn up, including copies far from where you first typed it.
+Set a retention rule for every place a fact can turn up, including copies far from where you first typed it.
 
 1. **Pick one item and find every copy:** inputs, memories, exports, shared spaces.
 2. **Give each copy a reason, an audience and an expiry.**
@@ -61,6 +70,15 @@ As long as each memory has a reason and an audience. Set an expiry for each kind
 
 Ask the assistant the old question again, and check the next routine summary and any exports. If the information still turns up, find the copy that survived.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 18, 2026: First published.
+
 ## Related research
 
 - [A Week With a Personal AI That Stays in Its Lane](https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/)
@@ -73,34 +91,4 @@ Try the old question after deletion and check the next recurring summary as well
 
 [See **lowob** CORTEX →](https://lowob.com/cortex/?source=dec26-045)
 
-Your Personal OS, set up with you.
-
 [Or try the Personal OS Builder →](https://lowob.com/cortex/builder/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Your Personal AI Needs a Retention and Deletion Schedule. **lowob** RESEARCH. Published 18 November 2026. https://lowob.com/research/your-personal-ai-needs-a-retention-and-deletion-schedule/
-
-```bibtex
-@online{lowob2026yourpersonalaineedsaretentionanddeletion,
-  author  = {Wells, Chris},
-  title   = {Your Personal AI Needs a Retention and Deletion Schedule},
-  organization = {lowob},
-  date    = {2026-11-18},
-  urldate = {2026-11-18},
-  url     = {https://lowob.com/research/your-personal-ai-needs-a-retention-and-deletion-schedule/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/your-personal-ai-needs-a-retention-and-deletion-schedule/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 18 November 2026: First published.

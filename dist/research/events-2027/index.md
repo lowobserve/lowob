@@ -1,49 +1,21 @@
----
-title: 'Events in 2027: Which Conferences Pay Back'
-seoTitle: 'B2B Events 2027: Budgets, ROI, AI and Crypto Calendar'
-slug: events-2027
-description: 74% of marketers say they can trace pipeline to events, yet nearly 70%
-  are running fewer. Which 2027 AI and crypto conferences pay back, with dates and
-  costs.
-pillar: Distribution
-type: outlook-2027
-function: Events and field marketing
-groundControlMarket: events
-keywords:
-- events 2027
-- b2b events 2027
-- conferences 2027
-- event roi
-- event marketing budget
-- trade show cost
-- ai conferences 2027
-- crypto conferences 2027
-- humanx 2027
-- saastr ai annual 2027
-- token2049 2027
-- consensus 2027
-primary_query: b2b events 2027
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-02
-related:
-- /research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
-- /research/top-10-applied-ai-events-nov-2026-jun-2027/
-- /research/events-that-pay-back/
-- /research/sponsorships-events-newsletters-podcasts/
-- /research/ground-control/events/
-- /research/community-owned-audience-2027/
-- /research/b2b-buying-2027/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Events in 2027: Which Conferences Pay Back
 
-*Updated 30 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/events-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-13
+Function: Distribution
+
+> Summary: 74% of marketers say they can trace pipeline to events, yet nearly 70% are running fewer. What B2B events cost in 2027, what pays back and how to measure it.
+
+*Updated December 13, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** B2B companies will run fewer, smaller events in 2027 and spend more of the budget on dinners, workshops and side meetings around the big conferences. 74% of marketers in Cvent's 2026 survey say they can trace pipeline to events, but nearly 70% of organizations in Forrester's survey are cutting how many they run. The conferences that pay back are the ones where your buyers already go; skip the biggest booth and own a small room next to them.
+
+</section>
 
 ## Key facts
 
@@ -73,26 +45,29 @@ dateModified: '2026-11-30'
 
 For many B2B companies, more than any other single program. And it's being spent on fewer events.
 
-Forrester's 2026 budget allocation data found nearly half of respondents in manufacturing, and in professional, business and technology services, put more than 30% of their program budgets into events ([Forrester](https://www.forrester.com/report/the-state-of-event-budget-allocation-in-b2b-marketing-programs-2026/RES192766)). We couldn't find an independent, cross-industry average for 2026 within our research budget, so treat "around a third of program spend" as typical for event-heavy sectors only.
+Forrester's 2026 budget allocation data found nearly half of respondents in manufacturing, and in professional, business and technology services, put more than 30% of their program budgets into events ([Forrester](https://www.forrester.com/report/the-state-of-event-budget-allocation-in-b2b-marketing-programs-2026/RES192766)). **lowob** couldn't find an independent, cross-industry average for 2026 within its research budget, so treat "around a third of program spend" as typical for event-heavy sectors only.
 
 Budgets are mixed. Forrester's Q1 2026 State of B2B Events survey of more than 400 event decision-makers found the share of organizations seeing event budget increases above 10% doubled year over year, but two-thirds still have flat or declining budgets ([Forrester](https://www.forrester.com/blogs/the-next-era-of-b2b-events-eight-data-backed-shifts-defining-2026/)). IDC's 2026 sponsor survey of 150 senior marketers found 58% expect event budgets to rise ([IDC](https://www.idc.com/resource-center/blog/why-b2b-tech-marketers-are-doubling-down-on-events-in-2026-2/)).
 
 The clearest signal is volume. Cvent's respondents cut average planned events from 29 in 2024 to 16 in 2025 ([Cvent](https://www.cvent.com/en/blog/events/events-are-revenue-engine)), and nearly 70% of Forrester's respondents are reducing how many events they run. Same money, fewer bets.
 
-If you already know this: overall marketing budgets are flat at 7.8% of revenue in Gartner's 2026 survey, so any event growth comes out of another line. See [go-to-market teams in 2027](/research/gtm-teams-2027/).
+If you already know this: overall marketing budgets are flat at 7.8% of revenue in Gartner's 2026 survey, so any event growth comes out of another line. See [go-to-market teams in 2027](https://lowob.com/research/gtm-teams-2027/).
 
 ## 2. Do events actually pay back?
 
 Marketers say yes; CMOs are less sure. The gap is measurement.
 
-![Horizontal bar chart: in Cvent's 2026 survey, 81% of marketers tie events to business growth, 74% can trace pipeline to event touchpoints, 72% say deals close faster after events, 68% rate events their most effective channel and 49% attribute 21% or more of pipeline to events.](/assets/research/2027/events-2027-1.svg)
 *Chart: **lowob** RESEARCH. Source: Cvent 2026 Event-Led Growth Report.*
+
+![Horizontal bar chart: in Cvent's 2026 survey, 81% of marketers tie events to business growth, 74% can trace pipeline to event touchpoints, 72% say deals close faster after events, 68% rate events their most effective channel and 49% attribute 21% or more of pipeline to events.](https://lowob.com/assets/research/2027/events-2027-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 Cvent's 2026 Event-Led Growth Report, a survey of more than 1,000 marketers, found 68% rate events their most effective channel, 72% say deals close faster when prospects attend events, and 49% attribute at least 21% of their pipeline to events. Among the 53% who call themselves "event-led," 46% say events drove more than 40% of closed-won deals in 2025 ([Cvent](https://www.cvent.com/en/blog/events/events-are-revenue-engine)). Cvent sells event software, and these are self-reported.
 
 Forrester's view is cooler. About half of organizations say their events perform well, but only 38% of CMOs agree ([Forrester](https://www.forrester.com/blogs/the-next-era-of-b2b-events-eight-data-backed-shifts-defining-2026/)). Exhibitors are also feeling cost pressure: 80% cite cost management as their top challenge and 55% say costs outweigh value at some shows, per research cited by Integrate ([Integrate](https://www.integrate.com/blog/event-statistics-for-exhibitors)).
 
-Our reading (**lowob** RESEARCH): events pay back when the people you need are in the room and someone follows up within days. They fail when the goal is "awareness" and nobody owns the meetings. For the full test, see [events that pay back](/research/events-that-pay-back/).
+The reading (**lowob** RESEARCH): events pay back when the people you need are in the room and someone follows up within days. They fail when the goal is "awareness" and nobody owns the meetings. For the full test, see [events that pay back](https://lowob.com/research/events-that-pay-back/).
 
 ## 3. The 2027 AI and B2B calendar
 
@@ -110,28 +85,19 @@ These dates were checked on organizer sites or the SaaStr 2027 guide in November
 | Gartner Marketing Symposium/Xpo | Jun 7 to 9 | Gaylord Rockies, Denver | Not given | [SaaStr](https://www.saastr.com/the-best-ai-b2b-events-to-sponsor-in-2027-where-the-buyers-are/) |
 | GTM Alliance: Go-to-Market Festival | Jun 16 | London | Not given | [SaaStr](https://www.saastr.com/the-best-ai-b2b-events-to-sponsor-in-2027-where-the-buyers-are/) |
 | HumanX (Europe) | Sep 20 to 22 | RAI Amsterdam | See above | [HumanX](https://www.humanx.co/) |
-| Money20/20 USA | October, dates not posted | Las Vegas | 11,000+ from 3,400+ companies in 2026 | [SaaStr](https://www.saastr.com/the-best-ai-b2b-events-to-sponsor-in-2027-where-the-buyers-are/) |
+| Money20/20 USA | Oct 19 to 21 | Las Vegas Convention Center and Resorts World | 11,000+ from 3,400+ companies in 2026 | [SaaStr](https://www.saastr.com/the-best-ai-b2b-events-to-sponsor-in-2027-where-the-buyers-are/) |
 
-Dreamforce, Web Summit Lisbon and several other large shows had not posted 2027 dates on the pages we checked. Web Summit's 2026 Lisbon edition ran November 9 to 12 at the MEO Arena ([Web Summit](https://websummit.com/web-summit-2026)). For our ranked AI shortlist, see [top 10 applied AI events](/research/top-10-applied-ai-events-nov-2026-jun-2027/).
+When this calendar was first checked in November, Dreamforce, Web Summit Lisbon and several other large shows had not posted 2027 dates. Dreamforce has since posted September 21 to 23 and Web Summit November 8 to 11. Web Summit's 2026 Lisbon edition ran November 9 to 12 at the MEO Arena ([Web Summit](https://websummit.com/web-summit-2026)). For the **lowob** ranked AI shortlist, see [top 10 applied AI events](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/). Ranked lists for other markets are in the [event guides 2027](https://lowob.com/research/events/).
 
 ## 4. The 2027 crypto calendar
 
-| Event | Dates (2027) | City and venue | Source |
-|---|---|---|---|
-| Consensus Hong Kong | Feb 1 to 3 (expo Feb 2 to 3) | HKCEC convention venue, Hong Kong | [CoinDesk](https://consensus-hongkong.coindesk.com/) |
-| ETHDenver | Mar 24 to 25 | Denver, venue not yet named | [ETHDenver](https://www.ethdenver.com/) |
-| TOKEN2049 Dubai | Apr 21 to 22 | Madinat Jumeirah | [TOKEN2049](https://www.token2049.com/llms.txt) |
-| Consensus Miami | May 4 to 6 | Miami Beach Convention Center | [CoinDesk](https://consensus.coindesk.com/) |
-| TOKEN2049 New York | Jun 16 to 17 | New York, venue not named | [TOKEN2049](https://www.token2049.com/llms.txt) |
-| Bitcoin 2027 | Jul 15 to 17 | Music City Center, Nashville | [BTC Inc](https://b.tc/conference) |
-| TOKEN2049 Singapore | Oct 6 to 7 | Marina Bay Sands | [TOKEN2049](https://www.token2049.com/llms.txt) |
+The crypto calendar has its own ranked page: [crypto events 2027](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/) lists ten conferences in date order, from Consensus Hong Kong (Feb 1 to 3) to TOKEN2049 Singapore (Oct 6 to 7), with venues and the buyers each one suits. Budget for the big crypto weeks the way you budget any large show: the side events and pre-booked meetings around them cost more than the pass and decide whether the trip pays back.
 
-Consensus Hong Kong claims 10,000+ executives, investors and builders. TOKEN2049 lists 25,000+ attendees for Singapore and 15,000+ for Dubai without naming a year, so treat those as general scale ([CoinDesk](https://consensus-hongkong.coindesk.com/); [TOKEN2049](https://www.token2049.com/llms.txt)). Our full ranking, including DAS NYC, EthCC and Signal Week, is in [the 10 crypto events worth the trip](/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/).
-
-One trend to note: TOKEN2049's first New York edition puts a major crypto show in the US in June, the same quarter as Consensus Miami. If you're US-based, you may be able to skip a long-haul trip in 2027.
-
-![Horizontal bar chart: reported attendance is Web Summit Lisbon 2024 71.5K, Web Summit Rio (June 2026 post) 40.3K, Google Cloud Next 2026 32K on-site, TOKEN2049 Singapore 25K (organizer figure), Web Summit Vancouver 2026 20.2K, HumanX 2027 12K expected across both editions, Money20/20 USA 2026 11K and SaaStr AI Annual 10K.](/assets/research/2027/events-2027-3.svg)
 *Chart: **lowob** RESEARCH. Source: Web Summit, Google via SaaStr, TOKEN2049, HumanX, Money20/20 via SaaStr. Organizer-reported figures.*
+
+![Horizontal bar chart: reported attendance is Web Summit Lisbon 2024 71.5K, Web Summit Rio (June 2026 post) 40.3K, Google Cloud Next 2026 32K on-site, TOKEN2049 Singapore 25K (organizer figure), Web Summit Vancouver 2026 20.2K, HumanX 2027 12K expected across both editions, Money20/20 USA 2026 11K and SaaStr AI Annual 10K.](https://lowob.com/assets/research/2027/events-2027-3.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 
 Web Summit's numbers come from its own posts: 71,528 in Lisbon in 2024, 40,287 at Web Summit Rio (posted June 2026), and 20,235 at Web Summit Vancouver in 2026 with 768 investors and 1,197 startups ([Web Summit](https://websummit.com/blog/web-summit/web-summit-2024-hosts-sold-out-event-with-record-breaking-71528-attendees/); [Web Summit Rio](https://rio.websummit.com/blog/news/record-breaking-web-summit-rio-welcomes-largest-ever-gathering-with-40287-attendees-and-1572-startups/); [Web Summit Vancouver](https://vancouver.websummit.com/blog/news/web-summit-vancouver-welcomes-20235-attendees-with-its-largest-investor-turnout-yet/)). Bigger isn't better for most B2B sellers: at 70,000 people, your buyers are a rounding error unless you've booked meetings in advance.
 
@@ -150,14 +116,17 @@ What's on the record:
 | Example SaaStr sponsorship checks | $50K, $100K and $250K, no official rate card | [SaaStr](https://www.saastr.com/22-reasons-to-sponsor-saastr-ai-2027-900-qualified-leads-is-just-one-of-them/) |
 | Venue labor | Material handling up 21.3% and electrical overtime up 41.2% since 2022 | [Integrate on Exhibitor Advocate](https://www.integrate.com/blog/event-statistics-for-exhibitors) |
 
-![Horizontal bar chart: a typical exhibitor budget is about 60% booth space and design, 25% travel, staffing and logistics and 15% marketing and promotion.](/assets/research/2027/events-2027-2.svg)
 *Chart: **lowob** RESEARCH. Source: Cvent, Trade Show Budgets.*
+
+![Horizontal bar chart: a typical exhibitor budget is about 60% booth space and design, 25% travel, staffing and logistics and 15% marketing and promotion.](https://lowob.com/assets/research/2027/events-2027-2.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
 
 The two space figures differ (60% for space plus design in Cvent's guide, 40% for space alone in CEIR's study); they measure different things, and both point the same way.
 
 Organizers will show you lead counts. SaaStr says its 2026 Diamond-tier sponsors had a median of 896 leads, and the top nine averaged 957 ([SaaStr](https://www.saastr.com/22-reasons-to-sponsor-saastr-ai-2027-900-qualified-leads-is-just-one-of-them/)). Those figures are organizer-reported and count badge scans, which are a long way from meetings. Ask any organizer for the job-title mix of last year's attendees and for references from two past sponsors in your category.
 
-TOKEN2049 and Consensus list partner pages but no prices on the pages we checked ([TOKEN2049](https://www.token2049.com/llms.txt)). Treat any crypto sponsorship quote as negotiable, and ask what's included in side-event access.
+TOKEN2049 and Consensus list partner pages but no prices on the pages **lowob** checked ([TOKEN2049](https://www.token2049.com/llms.txt)). Treat any crypto sponsorship quote as negotiable, and ask what's included in side-event access.
 
 ## 6. Why do small rooms beat big booths?
 
@@ -165,7 +134,7 @@ Buyers go to big conferences for the meetings and dinners, and the survey data n
 
 Forrester found a majority plan more intimate networking events and in-person events under 200 attendees, two-thirds plan more workshops, roundtables and structured networking, and only 18% plan more large hosted events ([Forrester](https://www.forrester.com/blogs/the-next-era-of-b2b-events-eight-data-backed-shifts-defining-2026/)). Cvent's respondents are adding workshops (51%), dinners (43%) and experiential pop-ups (41%) ([Cvent](https://www.cvent.com/en/blog/events/events-are-revenue-engine)). Exhibitors agree: 43% prefer offsite activities for some objectives and 66% find scheduled in-person meetings more effective than trade shows for certain goals ([Integrate](https://www.integrate.com/blog/event-statistics-for-exhibitors)).
 
-The 2027 playbook we'd use (**lowob** RESEARCH): attend the big show with a small team, book 15 to 30 meetings before you land, and host one dinner or roundtable for 12 to 25 buyers. Total cost is often less than a mid-tier booth, and every person in the room is someone you chose.
+The recommended 2027 playbook (**lowob** RESEARCH): attend the big show with a small team, book 15 to 30 meetings before you land, and host one dinner or roundtable for 12 to 25 buyers. Total cost is often less than a mid-tier booth, and every person in the room is someone you chose.
 
 | Format | Best for | Rough cost driver |
 |---|---|---|
@@ -205,7 +174,7 @@ Include follow-up labor in the cost; Integrate defines event ROI as value create
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | Fewer, smaller owned events; big shows used for meetings and side events; event budgets flat but stable; better CRM tracking makes the strongest events easier to defend. | Forrester and Cvent 2027 surveys show event counts falling again and more spend on dinners and workshops. |
+| **Base case (the lowob view)** | Fewer, smaller owned events; big shows used for meetings and side events; event budgets flat but stable; better CRM tracking makes the strongest events easier to defend. | Forrester and Cvent 2027 surveys show event counts falling again and more spend on dinners and workshops. |
 | **Upside** | AI-era buying committees value in-person trust more, event budgets grow faster than marketing overall, and attendance at AI conferences keeps rising. | HumanX and SaaStr hitting or beating their 2027 attendance claims; more companies reporting budget increases above 10%. |
 | **Downside** | Cost inflation (venue labor, travel) and a soft economy push CFOs to cut events first; crypto events shrink if markets weaken. | Organizers discounting sponsorship late; more postponed or shortened shows. |
 
@@ -219,13 +188,13 @@ Include follow-up labor in the cost; Integrate defines event ROI as value create
 | Jun 16 to 17, 2027 | TOKEN2049 New York | First US edition ([TOKEN2049](https://www.token2049.com/llms.txt)) |
 | Oct 6 to 7, 2027 | TOKEN2049 Singapore | The year's biggest crypto week ([TOKEN2049](https://www.token2049.com/llms.txt)) |
 
-## The case against our view
+## The case against this view
 
 The case against "small rooms beat big booths" is that dinners and roundtables only work if people already know you. A new company with no brand may need the expo floor's inbound traffic to get its first meetings. Cvent's event-led respondents, 46% of whom say events drove more than 40% of closed deals, are mostly running a mix of formats that goes well beyond dinners ([Cvent](https://www.cvent.com/en/blog/events/events-are-revenue-engine)).
 
-There's also a measurement problem with our own advice. Small events are easier to attribute because the guest list is short. Big booths create awareness that shows up months later in deals nobody tags to the event. The 38% of CMOs who doubt event performance may be under-crediting them.
+There's also a measurement problem with this advice. Small events are easier to attribute because the guest list is short. Big booths create awareness that shows up months later in deals nobody tags to the event. The 38% of CMOs who doubt event performance may be under-crediting them.
 
-We still back fewer, smaller and better-tracked events in 2027, because the cost data and the buyers' own behavior point that way. But we'd keep one presence a year at the show where your category gathers.
+**lowob** still backs fewer, smaller and better-tracked events in 2027, because the cost data and the buyers' own behavior point that way. But **lowob** would keep one presence a year at the show where your category gathers.
 
 ## Glossary
 
@@ -238,11 +207,11 @@ We still back fewer, smaller and better-tracked events in 2027, because the cost
 
 ## The 2027 call
 
-**Our call:** in 2027, B2B companies will run fewer owned events than in 2026 and move spend from expo booths to hosted dinners, roundtables and pre-booked meetings at the major AI and crypto conferences. The share of event budget spent on booth space will fall for companies that measure pipeline per dollar.
+**The lowob call:** in 2027, B2B companies will run fewer owned events than in 2026 and move spend from expo booths to hosted dinners, roundtables and pre-booked meetings at the major AI and crypto conferences. The share of event budget spent on booth space will fall for companies that measure pipeline per dollar.
 
-**What would prove us wrong:** Forrester or Cvent 2027 data showing event counts rising again; or more than a third of organizations planning more large hosted events, up from 18%.
+**What would prove lowob wrong:** Forrester or Cvent 2027 data showing event counts rising again; or more than a third of organizations planning more large hosted events, up from 18%.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Pick three anchor events for 2027.** One per half-year where your buyers already go, plus one stretch.
 2. **Set meeting targets before you buy.** If you can't name 15 target accounts likely to attend, skip it.
@@ -252,42 +221,25 @@ We still back fewer, smaller and better-tracked events in 2027, because the cost
 
 ## Common questions
 
-**Are B2B events worth it in 2027?**
-They can be, if your buyers are there and you book meetings in advance. 74% of marketers in Cvent's 2026 survey say they can trace pipeline to events, but only 38% of CMOs in Forrester's survey agree their events perform well.
+**Are B2B events worth it in 2027?** They can be, if your buyers are there and you book meetings in advance. 74% of marketers in Cvent's 2026 survey say they can trace pipeline to events, but only 38% of CMOs in Forrester's survey agree their events perform well.
 
-**How much does it cost to exhibit at a trade show?**
-Cvent cites TradeShowLabs at $10,000 to $30,000 per show on average, with booths alone at $10,000 to $60,000. Booth space and design take about 60% of a typical exhibitor budget.
+**How much does it cost to exhibit at a trade show?** Cvent cites TradeShowLabs at $10,000 to $30,000 per show on average, with booths alone at $10,000 to $60,000. Booth space and design take about 60% of a typical exhibitor budget.
 
-**When is HumanX 2027?**
-HumanX runs March 8 to 10, 2027 at Mandalay Bay in Las Vegas, with a European edition September 20 to 22, 2027 at RAI Amsterdam. The organizer expects 12,000+ attendees across both.
+**What share of the marketing budget should go to events?** There's no single benchmark. In Forrester's 2026 data, nearly half of respondents in manufacturing and in professional, business and technology services put more than 30% of program budgets into events.
 
-**When is SaaStr Annual 2027?**
-SaaStr AI Annual 2027 runs May 11 to 12 at the San Mateo County Event Center in the San Francisco Bay Area. SaaStr claims 10,000+ attendees.
-
-**When and where is TOKEN2049 in 2027?**
-Dubai on April 21 to 22 at Madinat Jumeirah, New York on June 16 to 17, and Singapore on October 6 to 7 at Marina Bay Sands.
-
-**When is Consensus 2027?**
-Consensus Hong Kong runs February 1 to 3, 2027 at the HKCEC convention venue, Hong Kong. Consensus Miami runs May 4 to 6, 2027 at the Miami Beach Convention Center.
-
-**What share of the marketing budget should go to events?**
-There's no single benchmark. In Forrester's 2026 data, nearly half of respondents in manufacturing and in professional, business and technology services put more than 30% of program budgets into events.
-
-**How do you measure event ROI?**
-Track pre-booked meetings, meetings held, opportunities created within 30 days and pipeline per dollar of total cost, including travel and follow-up time. Connect your event platform to your CRM so every meeting is logged against an account.
+**How do you measure event ROI?** Track pre-booked meetings, meetings held, opportunities created within 30 days and pipeline per dollar of total cost, including travel and follow-up time. Connect your event platform to your CRM so every meeting is logged against an account.
 
 ## Next move
 
 Open your CRM, list the closed-won deals from the last 12 months, and check how many had a contact who attended one of your events. If you can't answer, fix the tracking before you sign any 2027 sponsorship.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-We used Forrester's 2026 events research and budget data, Cvent's 2026 Event-Led Growth Report and trade show budget guide, IDC's sponsor survey, IAEE's coverage of CEIR, Integrate's summary of exhibitor research, and organizer pages for dates and attendance, all checked in November 2026. Attendance and lead figures are organizer-reported and unaudited. Cvent and Integrate sell event software. Dates can change; check each organizer's site before booking. Where we give our own estimates or rules of thumb we label them **lowob** RESEARCH.
-
-## Changelog
-
-- **30 Nov 2026:** First published. Covers event budgets, ROI evidence, the 2027 AI and crypto calendars with checked dates, sponsorship and exhibit costs, small-format events, measurement and what to skip.
-- **Next review, Feb 2027:** add Dreamforce, Web Summit and other 2027 dates as they're posted; re-check attendance claims and Forrester or Cvent 2027 data.
+This page uses Forrester's 2026 events research and budget data, Cvent's 2026 Event-Led Growth Report and trade show budget guide, IDC's sponsor survey, IAEE's coverage of CEIR, Integrate's summary of exhibitor research, and organizer pages for dates and attendance, all checked in November 2026. Attendance and lead figures are organizer-reported and unaudited. Cvent and Integrate sell event software. Dates can change; check each organizer's site before booking. Where **lowob** gives its own estimates or rules of thumb, it labels them **lowob** RESEARCH.
 
 ## References
 
@@ -311,3 +263,17 @@ We used Forrester's 2026 events research and budget data, Cvent's 2026 Event-Led
 18. Web Summit, "Web Summit 2024 hosts sold out event with record-breaking 71,528 attendees," Nov 2024. https://websummit.com/blog/web-summit/web-summit-2024-hosts-sold-out-event-with-record-breaking-71528-attendees/
 19. Web Summit Rio, "Record-breaking Web Summit Rio welcomes 40,287 attendees," Jun 2026. https://rio.websummit.com/blog/news/record-breaking-web-summit-rio-welcomes-largest-ever-gathering-with-40287-attendees-and-1572-startups/
 20. Web Summit Vancouver, "Web Summit Vancouver welcomes 20,235 attendees," 2026. https://vancouver.websummit.com/blog/news/web-summit-vancouver-welcomes-20235-attendees-with-its-largest-investor-turnout-yet/
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** add Dreamforce, Web Summit and other 2027 dates as they're posted; re-check attendance claims and Forrester or Cvent 2027 data.
+- Dec 13, 2026: Retitled around budgets, costs and payback. The crypto calendar now points to the ranked crypto list, four questions answered on other pages were removed, and Money20/20 USA was updated to its confirmed dates (Oct 19 to 21).
+
+**lowob** SYNAPSE · free tool
+
+### Build your 2027 stack.
+
+Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+
+[Build my stack →](https://lowob.com/synapse/stack/)

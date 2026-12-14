@@ -1,11 +1,20 @@
 # When a Partnership Is a Market Entry Strategy
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 5 November 2026 · 5-minute read · Strategy*
+Source: https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-05
+Function: Strategy
 
+> Summary: A partner is a market entry strategy when it helps you reach, sign and serve buyers. Compare referral and resale economics and test before granting rights.
+
+<section id="answer">
+
+**In short:** A partnership becomes a market-entry strategy when it gives you a capability you need to reach, contract with or serve buyers. Test that capability with named accounts, written economics and a plan for supporting customers if the relationship ends.
+
+</section>
 
 An introduction can get you into the meeting. A route into a market has to get the invoice paid, the customer supported and the renewal handled. So put those jobs next to what the partner says it can reach, and see what's missing.
-
-**IN SHORT:** A partnership becomes a market-entry strategy when it gives you a capability you need to reach, contract with or serve buyers. Test that capability with named accounts, written economics and a plan for supporting customers if the relationship ends.
 
 **If you already know this:** the partner that controls the local account record controls your renewals. Settle who owns the record, the renewal conversation and the exit before you price anything else.
 
@@ -20,7 +29,7 @@ Here's an illustrative negotiation. A payments vendor can sell to regional enter
 | Embedded distribution | Put the capability inside the partner's product or workflow | Who sees usage and can continue serving it after exit? |
 | Co-delivery | Implement or support a jointly sold contract | Who handles escalation and failure in each workstream? |
 
-![Referral retains $50,000 contribution and resale $45,000. An extra $12,000 in support reduces resale contribution to $33,000.](/assets/research/dec26/when-a-partnership-is-a-market-entry-strategy-1.svg)
+![Referral retains $50,000 contribution and resale $45,000. An extra $12,000 in support reduces resale contribution to $33,000.](https://lowob.com/assets/research/dec26/when-a-partnership-is-a-market-entry-strategy-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,9 +53,9 @@ Run a realistic problem as a tabletop test. The integrator closes an account and
 
 Ask the same questions about marketing money. If the partner wants a shared campaign budget, the plan should name the audience, the costs, who sees the performance data and what counts as a qualified introduction. Agree who gets the next inquiry and who handles it. Treat that budget as its own commitment. It succeeds or fails on what the spend adds to the route, separately from the economics of the customer contract.
 
-## What we'd do
+## What **lowob** would do
 
-We'd treat a partner as a market-entry route only after it has carried one real account from introduction to renewal.
+**lowob** would treat a partner as a market-entry route only after it has carried one real account from introduction to renewal.
 
 1. **List the jobs you need the partner to do.** Reach, contract, deliver, support. Put them beside what the partner promised.
 2. **Compare routes on the contribution you keep.** Partner-sourced revenue can flatter a weak route.
@@ -67,11 +76,22 @@ Not before the route is proven on named accounts. Broad rights are hard to take 
 
 Named accounts or one territory, who can quote, invoice and renew, who owns the customer record, and what happens to customers if the partnership ends. Broader rights can come once the route has carried a real account through renewal.
 
+## Sources and notes
+
+- [Choosing a foreign representative](https://www.trade.gov/choosing-foreign-representative)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 5, 2026: First published.
+
 ## Related research
 
 - [When a Partnership Turns Into a Real Business](https://lowob.com/research/when-a-partnership-turns-into-a-real-business/)
 - [How to Build a Channel Economics Sheet Before Signing Resellers](https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/)
 - [What Real Partner Pipeline Looks Like](https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/)
+- [How to Run a Cross-Market Test for an Independent Brand](https://lowob.com/research/ecommerce-cross-market-test/)
+- [What Is a Co-Marketing Agreement?](https://lowob.com/research/what-is-a-co-marketing-agreement/)
 
 ## Next move
 
@@ -79,34 +99,4 @@ Pick one account and have both partners explain who sends the invoice and who an
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-006)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Choosing a foreign representative](https://www.trade.gov/choosing-foreign-representative)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). When a Partnership Is a Market Entry Strategy. **lowob** RESEARCH. Published 5 November 2026. https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/
-
-```bibtex
-@online{lowob2026whenapartnershipisamarketentrystrategy,
-  author  = {Wells, Chris},
-  title   = {When a Partnership Is a Market Entry Strategy},
-  organization = {lowob},
-  date    = {2026-11-05},
-  urldate = {2026-11-05},
-  url     = {https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 5 November 2026: First published.

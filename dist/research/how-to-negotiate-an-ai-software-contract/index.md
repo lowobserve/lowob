@@ -1,32 +1,37 @@
 # How to Negotiate an AI Software Contract: Caps, Credits and Outcome Terms
 
-[The Build Order](/research/#the-build-order) · Gateway 0
-
 Source: https://lowob.com/research/how-to-negotiate-an-ai-software-contract/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: AI contracts move cost risk into terms that classic software contracts never needed: the billable unit, burn rates, caps, rollover and change notice. Published vendor terms show where the defaults sit. This guide sets out ten clauses with an opening ask, a fallback and a dated precedent for each, and the data to bring to the table.
+> Summary: How to negotiate an AI software contract: fix the billable unit, cap spend, win credit rollover or true-up, and get notice before metric or price changes.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
+
+<section id="answer">
 
 To negotiate an AI software contract, fix the billable unit and its definition in the order form, cap spend with alerts and a pause option, secure rollover or a true-up on prepaid credits, and get written notice before any metric or price change. Vendors' published terms show the defaults. Most are written for the seller, and most can be moved.
 
+</section>
 
 The terms that matter follow from the pricing model. **lowob**'s pricing hub, [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), defines each contract term and why it exists. This page is the buyer's side: what to ask for, what to settle for, and which published precedent to point to.
 
 ## What should you negotiate first in an AI contract?
 
-The billable unit and its definition, because every other number depends on it. Put the definition in the order form, not a link to a help page the vendor can edit.
+The billable unit and its definition, because every other number depends on it. Put the definition in the order form. A link to a help page lets the vendor edit it.
 
-Intercom's 2026 change shows why. Its unit widened from resolutions to outcomes, which now include procedure handoffs to a person and disqualifications. A buyer who budgeted on resolutions pays for more events at the same rate. [Per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) recounts a month under both definitions. Ask for the old unit to hold until renewal if the vendor changes it. Intercom renamed itself Fin in May 2026, and on 15 June 2026 Salesforce signed a definitive agreement to acquire it for about $3.6 billion.
+Intercom's 2026 change shows why. Its unit widened from resolutions to outcomes, which now include procedure handoffs to a person and disqualifications. A buyer who budgeted on resolutions pays for more events at the same rate. [Per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) recounts a month under both definitions. Ask for the old unit to hold until renewal if the vendor changes it. Intercom renamed itself Fin in May 2026, and on June 15, 2026 Salesforce signed a definitive agreement to acquire it for about $3.6 billion.
 
 ## Which AI contract clauses matter most?
 
-Ten clauses carry most of the cost risk. The table gives an opening ask, a fallback and a published precedent for each, all checked on vendors' pages on 16 November 2026 unless dated otherwise.
+Ten clauses carry most of the cost risk. The table gives an opening ask, a fallback and a published precedent for each, all checked on vendors' pages on November 16, 2026 unless dated otherwise.
 
 | Clause | Opening ask | Fallback | Published precedent |
-| --- | --- | --- | --- |
-| Billable unit | Definition in the order form, fixed for the term | Old unit honored until renewal | Intercom moved to outcomes on 12 March 2026 |
+|---|---|---|---|
+| Billable unit | Definition in the order form, fixed for the term | Old unit honored until renewal | Intercom moved to outcomes on March 12, 2026 |
 | Change notice | 90 days' written notice of any unit or rate change | 30 days, with a right to exit | Zendesk gives 30 days' notice before moving accounts to resolution tiers |
 | Spend cap | Hard monthly cap per agent and per account | Pause at the limit, with alerts before it | Zendesk lets accounts pause AI features or pay overages as they go |
 | Overage rate | Same rate as committed usage | A capped premium over the committed rate | Salesforce: "no overage penalty", billed monthly in arrears at the contracted rate |
@@ -39,7 +44,7 @@ Ten clauses carry most of the cost risk. The table gives an opening ask, a fallb
 
 ## How do you cap AI spend in a contract?
 
-Ask for a hard cap that stops spend, not just an alert. Zendesk's help center already offers the choice to "automatically pause features" at the limit or "pay for overages as you go". Microsoft's pricing page says administrators manage spending for usage-based Copilot features in Cost Management in the "Microsoft 365 admin center".
+Ask for a hard cap that stops spend. An alert alone won't. Zendesk's help center already offers the choice to "automatically pause features" at the limit or "pay for overages as you go". Microsoft's pricing page says administrators manage spending for usage-based Copilot features in Cost Management in the "Microsoft 365 admin center".
 
 Agents need their own caps, because one looping agent can spend a team's budget. Ask whether caps can be set per agent, and route agent calls you build yourself through an [LLM gateway](https://lowob.com/research/what-is-an-llm-gateway/) that enforces them.
 
@@ -51,9 +56,9 @@ If rollover is refused, commit lower and pay as you go for the rest. Microsoft's
 
 ## How do you negotiate seat prices and renewals?
 
-Trade term length for price, and cap the renewal. Monthly billing costs more: Microsoft lists Copilot Business at $25.20 monthly against $21 annually, and OpenAI lists ChatGPT Business at $25 against $20, as checked on 16 November 2026.
+Trade term length for price, and cap the renewal. Monthly billing costs more: Microsoft lists Copilot Business at $25.20 monthly against $21 annually, and OpenAI lists ChatGPT Business at $25 against $20, as checked on November 16, 2026.
 
-Promotions need a renewal clause. Microsoft's $18 price applies to the first year only, for purchases between 1 July and 31 December 2026. Without a cap, year two renews at list. Microsoft also gives a 7-day window for a prorated refund after a paid subscription begins, so test seat counts quickly. [AI assistant pricing compared](https://lowob.com/research/ai-assistant-pricing-compared-2026/) lists the seat prices side by side.
+Promotions need a renewal clause. Microsoft's $18 price applies to the first year only, for purchases between July 1 and December 31, 2026. Without a cap, year two renews at list. Microsoft also gives a 7-day window for a prorated refund after a paid subscription begins, so test seat counts quickly. [AI assistant pricing compared](https://lowob.com/research/ai-assistant-pricing-compared-2026/) lists the seat prices side by side.
 
 ## What should you bring to the negotiation?
 
@@ -61,10 +66,10 @@ Your own usage data, your cost per task and a credible alternative. Vendors nego
 
 Bring three months of usage by user or agent, the cost per completed task for each tool, and a quote or published price from a competitor. [Value-based pricing](https://lowob.com/research/what-is-value-based-pricing/) explains why the buyer's next best alternative sets the ceiling. Kyle Poyar's May 2026 survey found 70% of sellers said AI spend comes out of customers' technology or software budgets, so expect procurement to compare AI lines with other software. Record the outcome of each negotiation with its reason and owner, so the renewal starts from evidence.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Fix the unit first.** The definition belongs in the order form, with the old unit held until renewal.
-- **Cap, do not just alert.** Ask for a pause at the limit and caps per agent.
+- **Cap it. An alert alone is too little.** Ask for a pause at the limit and caps per agent.
 - **Commit below forecast.** Without rollover, a smaller prepaid amount plus pay-as-you-go is safer.
 - **Cap the renewal.** First-year promotions renew at list unless the contract says otherwise.
 
@@ -88,17 +93,21 @@ Annual is cheaper per seat: Microsoft lists Copilot Business at $21 annually aga
 
 ## Sources and notes
 
-- [Salesforce, Salesforce signs definitive agreement to acquire Fin](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/), 15 June 2026. Vendor press release; Fin is the former Intercom.
-- [Intercom Help Center, Understanding Fin outcomes](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes), accessed 16 November 2026. Vendor documentation.
-- [Salesforce, Agentforce pricing](https://www.salesforce.com/in/agentforce//pricing), accessed 16 November 2026. Vendor pricing page; source of rollover, overage, true-up and mixing terms; subject to change.
-- [Zendesk Help Center, Upgrading from automated resolutions to resolution allowances](https://support.zendesk.com/hc/en-us/articles/10479528943130), accessed 16 November 2026. Vendor documentation; source of pause, rollover and notice terms.
-- [Zendesk Help Center, About automated resolution tiers](https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers), accessed 16 November 2026. Vendor documentation.
-- [Microsoft, Microsoft 365 Copilot plans and pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), accessed 16 November 2026. Vendor pricing page; US prices; promotion and refund terms.
-- [Microsoft, Copilot Studio plans and pricing](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio), accessed 16 November 2026. Vendor pricing page.
-- [OpenAI Help Center, ChatGPT Business](https://help.openai.com/en/articles/8792828), accessed 16 November 2026. Vendor documentation.
-- [Anthropic, Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing), accessed 16 November 2026. Vendor list prices; source of the data residency multiplier.
-- [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), 13 May 2026. Newsletter survey supported by Metronome; seller-reported.
-- The opening asks and fallbacks are **lowob**'s negotiating guidance, not published vendor terms.
+- [Salesforce, Salesforce signs definitive agreement to acquire Fin](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/), June 15, 2026. Vendor press release; Fin is the former Intercom.
+- [Intercom Help Center, Understanding Fin outcomes](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes), accessed November 16, 2026. Vendor documentation.
+- [Salesforce, Agentforce pricing](https://www.salesforce.com/in/agentforce//pricing), accessed November 16, 2026. Vendor pricing page; source of rollover, overage, true-up and mixing terms; subject to change.
+- [Zendesk Help Center, Upgrading from automated resolutions to resolution allowances](https://support.zendesk.com/hc/en-us/articles/10479528943130), accessed November 16, 2026. Vendor documentation; source of pause, rollover and notice terms.
+- [Zendesk Help Center, About automated resolution tiers](https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers), accessed November 16, 2026. Vendor documentation.
+- [Microsoft, Microsoft 365 Copilot plans and pricing](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), accessed November 16, 2026. Vendor pricing page; US prices; promotion and refund terms.
+- [Microsoft, Copilot Studio plans and pricing](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio), accessed November 16, 2026. Vendor pricing page.
+- [OpenAI Help Center, ChatGPT Business](https://help.openai.com/en/articles/8792828), accessed November 16, 2026. Vendor documentation.
+- [Anthropic, Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing), accessed November 16, 2026. Vendor list prices; source of the data residency multiplier.
+- [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), May 13, 2026. Newsletter survey supported by Metronome; seller-reported.
+- The opening asks and fallbacks are **lowob**'s negotiating guidance. Vendors haven't published these terms.
+
+## Changelog
+
+- Nov 16, 2026: First published.
 
 ## Related research
 
@@ -107,9 +116,17 @@ Annual is cheaper per seat: Microsoft lists Copilot Business at $21 annually aga
 - [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)
 - [What Is a Data Processing Agreement for AI Tools?](https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/)
 - [The Humans Carrying Context Are the Price Signal](https://lowob.com/research/the-humans-carrying-context-are-the-price-signal/)
+- [AI Assistant Pricing Compared for 2027: Copilot, ChatGPT, Claude and Gemini for Business](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
+- [Do AI Credits Roll Over? Rollover and Expiry Rules for 12 AI Vendors, From Their Own Pages](https://lowob.com/research/do-ai-credits-roll-over/)
+- [Notion AI Pricing for 2027: Standard and Select Credits, Buying More, and Plus vs Business](https://lowob.com/research/notion-ai-pricing-2027/)
+- [AI Assistant Pricing Compared for 2027: Copilot, ChatGPT, Claude and Gemini for Business](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
+- [Do AI Credits Roll Over? Rollover and Expiry Rules for 12 AI Vendors, From Their Own Pages](https://lowob.com/research/do-ai-credits-roll-over/)
+- [Notion AI Pricing for 2027: Standard and Select Credits, Buying More, and Plus vs Business](https://lowob.com/research/notion-ai-pricing-2027/)
 
 ## Next move
 
 Take your next AI renewal and mark each of the ten clauses in the table as agreed, missing or vendor default. Send the vendor your opening asks on the missing ones at least 60 days before the renewal date.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

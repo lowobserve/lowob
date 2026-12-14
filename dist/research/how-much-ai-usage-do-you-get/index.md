@@ -4,10 +4,9 @@ Source: https://lowob.com/research/how-much-ai-usage-do-you-get/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Strategy
 
-> Summary: Bigger paid AI plans are sold as more of a base plan, and most vendors do not publish the size of the base. As of December 12, 2026, Anthropic states Max as 5x and Ultra as 10x of an unpublished Pro allowance. OpenAI publishes per-five-hour message ranges for Plus and no multiple or weekly size for any Pro tier. xAI publishes only 4x, 15x and 50x of an unpublished Plus pool. Meta is the one vendor that prints a weekly figure, 500 million Muse tokens on Power and 3 billion on Maximum, in a unit it does not define. Buy one tier lower than you think you need, measure a normal week, and learn what happens at the limit before relying on it.
+> Summary: Claude and Grok sell usage as multiples of an unpublished base. ChatGPT prints no multiple for Pro. Meta prints 500M and 3B tokens a week. What it all means.
 
 <section id="answer">
 
@@ -48,8 +47,9 @@ The base plan is one glass of water, and the bigger plans are more glasses. Clau
 
 One test works the same way on all four vendors. Divide a plan's monthly fee by the vendor's own pay-as-you-go price for its top model's output, and the result is the amount of text the fee would buy with no subscription. The chart draws that amount for every plan on one scale, counted in 90,000-word books at 750 words per 1,000 tokens.
 
-![Every Claude, ChatGPT, Grok and Muse plan drawn as a glass on one scale: the monthly fee divided by the vendor's own API price for top-model output, in 90,000-word books. Claude Pro about 4 books, Max 21, Ultra 42. ChatGPT Plus about 4, Pro 100 21, Pro 200 42, Pro 500 104. Grok Plus about 11, Premium 42, Super 139, Ultra 278. Muse Power about 8, Maximum 42.](/assets/research/batch-a/how-much-ai-usage-do-you-get-1.svg)
-*Chart: **lowob** RESEARCH. Source: [Anthropic](https://claude.com/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [xAI](https://docs.grok.com/developers/pricing.md) and [Meta](https://dev.meta.ai/docs/pricing-rate-limits) plan and API price pages, checked Dec 12, 2026; **lowob** arithmetic (illustrative)*
+![Every Claude, ChatGPT, Grok and Muse plan drawn as a glass on one scale: the monthly fee divided by the vendor's own API price for top-model output, in 90,000-word books. Claude Pro about 4 books, Max 21, Ultra 42. ChatGPT Plus about 4, Pro 100 21, Pro 200 42, Pro 500 104. Grok Plus about 11, Premium 42, Super 139, Ultra 278. Muse Power about 8, Maximum 42.](https://lowob.com/assets/research/batch-a/how-much-ai-usage-do-you-get-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [Anthropic](https://claude.com/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [xAI](https://docs.grok.com/developers/pricing.md) and [Meta](https://dev.meta.ai/docs/pricing-rate-limits) plan and API price pages, checked Dec 12, 2026; **lowob** arithmetic (illustrative)* [Link to this chart](#figure-1)
 
 Treat each glass as a break-even floor. A plan that gives you less than its glass costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The test compares cost only. Grok's glasses are the largest because grok-4.7 is the cheapest top model per token, which says nothing about how the models compare in quality or how generous any allowance is.
 
@@ -130,8 +130,9 @@ Large, wherever a number exists. Each conversion below is illustrative: plain ar
 
 **Muse as books.** Take 750 words per 1,000 tokens and call a book 90,000 words, a common length for a novel. Power's 500 million tokens × 0.75 is 375 million words, or about 4,200 books a week. Maximum's 3 billion × 0.75 is 2.25 billion words, or 25,000 books. Applying the rule to Muse is an assumption, because Meta has not said a Muse token equals a model token.
 
-![Illustrative chart of Muse weekly allowances as stacks of books. Power, 500 million Muse tokens, is about 4,200 books of 90,000 words. Maximum, 3 billion Muse tokens, is about 25,000. The reported free allowance of 100 million is about 830.](/assets/research/batch-a/how-much-ai-usage-do-you-get-3.svg)
-*Chart: **lowob** RESEARCH. Source: Meta Help Center (Power, Maximum), press reports (Free); **lowob** illustrative arithmetic*
+![Illustrative chart of Muse weekly allowances as stacks of books. Power, 500 million Muse tokens, is about 4,200 books of 90,000 words. Maximum, 3 billion Muse tokens, is about 25,000. The reported free allowance of 100 million is about 830.](https://lowob.com/assets/research/batch-a/how-much-ai-usage-do-you-get-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Meta Help Center (Power, Maximum), press reports (Free); **lowob** illustrative arithmetic* [Link to this chart](#figure-2)
 
 Nobody needs 4,200 books a week read for them, and a token total says little about fresh work. In the outside coding tests of Claude and ChatGPT described further down, most of the tokens counted were cached input, meaning text the model had already been sent. Meta has not said whether Muse tokens count the same way. One data point for Muse comes from Gizmodo, whose reporter built two small games, a website, 50 music variations and 50 animations, among other things, and saw Muse's own meter at about 6% of the free weekly allowance. If that allowance is the reported 100 million tokens, the session used about 6 million (100,000,000 × 0.06).
 
@@ -195,50 +196,57 @@ Most of it, and soon. Tags show how solid each item is.
 
 The $100 to $200 tiers suit people who run coding agents or long agent tasks most working days and whose measured week on the $20 plan hits the weekly limit. They also suit people who lose real time to the five-hour window, which Claude Ultra (once the account is verified) and all three ChatGPT Pro tiers remove. Grok's paid plans have no five-hour window at any price, and none was found for the Muse agent.
 
-Who is overpaying? Anyone on a $200 plan who mostly chats, and any subscriber whose meter has never passed 50% by reset day. On Claude, Ultra buys no cheaper usage than Max. On Grok, Ultra more than triples Super's pool for double the price (15x to 50x), a discount only for someone who would use 50 glasses. On Muse, Maximum is six times Power's tokens for five times the price. On ChatGPT the comparison can't be made, because no multiple is published. For plan-by-plan fit, see [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
+Who is overpaying? Anyone on a $200 plan who mostly chats, and any subscriber whose meter has never passed 50% by reset day. On Claude, Ultra buys no cheaper usage than Max. On Grok, Ultra more than triples Super's pool for double the price (15x to 50x), a discount only for someone who would use 50 glasses. On Muse, Maximum is six times Power's tokens for five times the price. On ChatGPT the comparison can't be made, because no multiple is published. For plan-by-plan fit, see [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
 
 ## Common questions
 
 ### How many messages do you get with Claude Pro?
+
 Anthropic does not publish a number and says there is no fixed count. A help article gives an example of about 45 short messages per five hours on a lighter model, as an illustration only.
 
 ### What does 5x or 10x usage mean on Claude?
+
 Five or ten times the Pro allowance. Max is 5x Pro per five hours and per week, and Ultra is 10x Pro per week. Pro's allowance is not published.
 
 ### How many messages do you get with ChatGPT Plus?
+
 Everyday chat limits are not numbered. For Work and Codex, OpenAI estimates 18 to 150 messages per five hours on GPT-6.3 Astra and 350 to 3,000 on GPT-6 Luna, and says these are not guarantees.
 
 ### Is ChatGPT Pro unlimited?
+
 Only everyday chat, within abuse guardrails. Work and Codex have a weekly allowance of unpublished size, and Pro models are capped separately.
 
 ### What is the difference between ChatGPT Pro at $100, $200 and $500?
+
 Mainly the size of an allowance OpenAI does not publish. Ultrafast speed is absent on Pro 100, limited to GPT-6.2 Sol in Codex on Pro 200, and available for GPT-6 Astra and GPT-6.1 Sol on Pro 500. Press reported 5x, 20x and 25x of Plus at launch (TechCrunch and The New Stack), and OpenAI later doubled the Pro 100 and Pro 500 allowances.
 
 ### How much usage does Grok Premium include?
+
 Four times the Plus pool. Super is 15x and Ultra is 50x. The Plus pool's size is not published, so the percentage meter is the only way to see it.
 
 ### How many tokens do you get with Muse Power?
+
 500 million Muse tokens a week for $20 a month. Maximum is 3 billion for $100. Meta does not define a Muse token.
 
 ### What happens when you hit the limit?
+
 You wait for the reset, upgrade, or pay for extra usage. Claude and Grok bill extra usage at API list rates, OpenAI sells credits, and Meta sells extra Muse tokens at prices not shown on its help page.
 
 ### Is the $200 plan worth it?
+
 Only if a measured week on the cheaper tier keeps hitting the limit. On Claude, $200 buys twice the weekly usage of $100. On Grok, $200 buys 50x the base against 15x at $100. OpenAI publishes no multiple for Pro 200 against Pro 100, and the Muse agent has no $200 plan.
 
 ## Next move
 
 Pick the plan you pay for now, open its usage meter today, and note the percentage. Do it again in seven days. If the number is under 50%, look at the tier below.
 
-[Book **lowob** READ](/contact/?offer=read&source=batcha-ba-n14) for a one-hour look at your AI spend and plan mix, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n14) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batcha-ba-n14)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n14).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n14)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batcha-ba-n14) for a one-hour look at your AI spend and plan mix, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n14) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
-- [AI credits explained: what one costs, how they burn, and how to budget](/research/ai-credits-explained/)
-- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n14).
 
 ## Sources
 
@@ -279,8 +287,14 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Roborhythms: Grok weekly usage limits (third-party)](https://www.roborhythms.com/grok-weekly-usage-limits/)
 - Gizmodo: Mike Pearl's Muse test (Sep 8, 2026, press)
 
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 12, 2026: First published. Prices and limits checked December 12, 2026.
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
+- [AI credits explained: what one costs, how they burn, and how to budget](https://lowob.com/research/ai-credits-explained/)
+- [Seat vs consumption pricing and budget predictability](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)

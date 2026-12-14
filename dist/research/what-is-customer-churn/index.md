@@ -1,16 +1,21 @@
 # What Is Customer Churn?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-customer-churn/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-14 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-14
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Customer churn measures how many customers, or how much of their recurring revenue, a firm loses over a period. Logo churn counts customers; gross revenue churn counts lost and downgraded revenue and is the complement of gross revenue retention. Reporting both shows whether losses are concentrated in small or large accounts, and recording the reason for each loss is what lets the next renewal go better.
+> Summary: Customer churn is the share of customers, or of their revenue, lost in a period. Logo churn and gross revenue churn formulas, a worked example and pitfalls.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Customer churn is the loss of customers, or of the recurring revenue they bring, over a set period. Logo churn counts the share of customers lost. Gross revenue churn counts the share of starting recurring revenue lost to cancellations and downgrades, and is 100% minus gross revenue retention. The gap between the two shows whether you are losing many small accounts or a few large ones.
 
+</section>
 
 ## What customer churn means
 
@@ -19,7 +24,7 @@ Churn is the opposite of retention. Of the customers paying at the start of a pe
 There is no single churn number. Andreessen Horowitz's startup metrics guide notes that there are "all kinds of churn", including customer churn, dollar churn and net dollar churn, and that definitions vary between companies. Any churn figure should state its kind and period.
 
 | Term | What it counts | Includes downgrades? | Includes expansion? |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Logo churn | Customers lost | No | No |
 | Gross revenue churn | Recurring revenue lost | Yes | No |
 | Net revenue churn | Revenue lost minus expansion | Yes | Yes |
@@ -36,18 +41,18 @@ Recurly uses this structure for subscriber churn, and Andreessen Horowitz's mont
 
 Andreessen Horowitz states the monthly form using monthly recurring revenue (MRR). Gross revenue retention (GRR) is 100% minus this figure. SaaS Capital's GRR method caps each continuing customer's later revenue at its earlier level, so upsells and price rises cannot offset losses.
 
-**Net revenue churn rate** = (revenue lost minus expansion revenue) ÷ revenue at the start. It can be negative, which is the same as net revenue retention above 100%. Our explainer on [net revenue retention](https://lowob.com/research/what-is-net-revenue-retention/) covers that measure, and [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/) covers which to report.
+**Net revenue churn rate** = (revenue lost minus expansion revenue) ÷ revenue at the start. It can be negative, which is the same as net revenue retention above 100%. The explainer on [net revenue retention](https://lowob.com/research/what-is-net-revenue-retention/) covers that measure, and [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/) covers which to report.
 
 ## A worked example (illustrative)
 
 An illustrative firm starts the year with 200 customers paying £2,000,000 in annual recurring revenue.
 
 | Movement over 12 months | Customers | Annual recurring revenue |
-| --- | --- | --- |
+|---|---|---|
 | Start of year | 200 | £2,000,000 |
 | Customers who left | 16 | £80,000 lost |
-| Downgrades among those who stayed |  | £40,000 lost |
-| Expansion among those who stayed |  | £180,000 gained |
+| Downgrades among those who stayed | | £40,000 lost |
+| Expansion among those who stayed | | £180,000 gained |
 | End of year, same customers | 184 | £2,060,000 |
 
 - **Logo churn:** 16 ÷ 200 = 8%.
@@ -60,7 +65,7 @@ Logo churn is higher than revenue churn here, so the firm is losing mainly small
 
 Every pound lost has to be replaced before new business adds growth. Net figures blend upsell with loss, which is why Andreessen Horowitz says "gross churn estimates the actual loss to the business". A firm with healthy expansion can report net retention above 100% while losing many customers. Three measurement errors recur.
 
-**Annualising monthly churn by multiplying.** Recurly notes that "annual churn is not simply 12x monthly churn because of compounding"; 2% a month is about 22% a year, not 24%.
+**Annualizing monthly churn by multiplying.** Recurly notes that "annual churn is not simply 12x monthly churn because of compounding"; 2% a month is about 22% a year.
 
 **Counting failed payments as decisions.** Involuntary churn, from failed payments, needs a billing fix. Mixing it with voluntary churn hides both.
 
@@ -70,11 +75,11 @@ Firms without subscriptions, such as agencies, can apply the same logic to repea
 
 In **lowob**'s model, churn is an outcome to write back. Each lost or shrunk account should carry the customer's stated reason and the account owner's, recorded against the renewal decision that preceded it. [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/) sets out the renewal calendar that produces those records. Over time they show which warning signs, from a [customer health score](https://lowob.com/research/what-is-customer-health-scoring/) or elsewhere, preceded real losses.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Report logo and revenue churn together.** The gap shows whether small or large accounts are leaving.
-- **Use gross, not only net.** Expansion can hide losses that gross churn shows plainly.
-- **Separate involuntary churn.** Failed payments need a billing fix, not a retention campaign.
+- **Use gross as well as net.** Expansion can hide losses that gross churn shows plainly.
+- **Separate involuntary churn.** Failed payments need a billing fix. A retention campaign won't recover them.
 - **Record the reason.** A loss without the customer's reason cannot inform the next renewal.
 
 ## Common questions
@@ -97,9 +102,13 @@ No. Churn compounds: annual churn is one minus monthly retention to the twelfth 
 
 ## Sources and notes
 
-- [Andreessen Horowitz, 16 Startup Metrics](https://a16z.com/16-startup-metrics/?Ref=adhawk), Jeff Jordan, Anu Hariharan, Frank Chen and Preethi Kasireddy, 21 August 2015. Investor guide; formulas are monthly and written for startups.
+- [Andreessen Horowitz, 16 Startup Metrics](https://a16z.com/16-startup-metrics/?Ref=adhawk), Jeff Jordan, Anu Hariharan, Frank Chen and Preethi Kasireddy, August 21, 2015. Investor guide; formulas are monthly and written for startups.
 - [Recurly, Churn rate benchmarks](https://www.recurly.com/research/churn-rate-benchmarks), data as of July 2026. Billing vendor research on its own network; used here for definitions only, as its industry figures are inconsistent across the page.
-- [SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), 18 September 2025. Annual survey of private SaaS firms; self-reported, sample size not stated on the page.
+- [SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), September 18, 2025. Annual survey of private SaaS firms; self-reported, sample size not stated on the page.
+
+## Changelog
+
+- Nov 14, 2026: First published.
 
 ## Related research
 
@@ -112,4 +121,6 @@ No. Churn compounds: annual churn is one minus monthly retention to the twelfth 
 
 Pull last year's starting customer list from billing and count who has left. Calculate logo churn and gross revenue churn side by side, then list the five largest losses with the customer's own reason.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

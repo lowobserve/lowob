@@ -1,15 +1,25 @@
 # What Investors Fund in Media Now
 
 Source: https://lowob.com/research/what-investors-fund-in-media-now/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-13 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-13
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Investors fund media businesses with owned audiences that pay, proprietary products those audiences need, and revenue that does not depend on a platform. Reach is the raw material, not the asset. With search traffic to publishers down a third and only 17% of people paying for online news, the evidence that counts is repeat behavior: paid conversion, renewal, sponsor renewal and signed licensing.
+> Summary: Investors fund media businesses with owned audiences that pay, proprietary products those audiences need, and revenue that does not depend on a platform.
 
-Investors fund media businesses with owned audiences that pay, proprietary products those audiences need, and revenue that does not depend on a platform. Reach is the raw material, not the asset. The 2026 data explains why: Google organic search traffic to more than 2,500 publisher sites fell 33% in a year, the share of people paying for online news held at about 17% across 20 countries, and media leaders expect AI licensing to be a minor contribution at best.
+<section id="answer">
 
-*This is commercial advisory, not investment advice.*
+Investors fund media businesses with owned audiences that pay, proprietary products those audiences need, and revenue that does not depend on a platform. Reach is the raw material. The asset is what you build from it. The 2026 data explains why: Google organic search traffic to more than 2,500 publisher sites fell 33% in a year, the share of people paying for online news held at about 17% across 20 countries, and media leaders expect AI licensing to be a minor contribution at best.
+
+</section>
+
+![Steps: Reach is raw material. The asset is what you build from it. Platform traffic is falling and investors know it.; Lead with repeat behavior. Conversion, renewal, sponsor renewal and signed licenses.; Treat AI licensing as upside. Most media leaders expect a minor contribution or none.; Compare routes before choosing venture. Each needs the same evidence; the terms differ.](https://lowob.com/assets/research/visuals/what-investors-fund-in-media-now-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
+*This is commercial advisory. It isn't investment advice.*
 
 ## What stopped getting funded
 
@@ -21,25 +31,25 @@ Venture money has followed. Carta's first-half 2026 data shows capital raised by
 
 Investors who backed that model carry the scars. When a media founder leads with page views and impressions, the first reaction is not interest. It is pattern recognition.
 
-That does not mean media is unfundable. It means the thing being funded has changed. [Raise against evidence, not narrative](https://lowob.com/research/raise-against-evidence-not-narrative/) says raise on what users have done. In media, the narrative is almost always growth in attention. The evidence is growth in money from people who chose to pay.
+That does not mean media is unfundable. It means the thing being funded has changed. [Raise on Evidence](https://lowob.com/research/raise-against-evidence-not-narrative/) says raise on what users have done. In media, the narrative is almost always growth in attention. The evidence is growth in money from people who chose to pay.
 
 ## What gets funded
 
 Five models attract capital in media today. Most funded companies combine two or three.
 
 | Model | What proves it | The main risk |
-| --- | --- | --- |
+|---|---|---|
 | Owned audience that pays | Free-to-paid conversion and renewal after the first term | A low ceiling on willingness to pay |
 | Proprietary data or research for B2B buyers | Annual contracts, daily use, low churn | Buyers build or buy it elsewhere |
 | Licensing | Signed agreements with terms | Uneven demand; many publishers get no offer |
 | Events and community with margins | Sponsor renewal, ticket revenue, a visible cost base | Break-even events that look like growth |
 | Tooling or software on the audience | Software margins attached to distribution | Becoming a software company without the team |
 
-**Owned audience with demonstrated willingness to pay.** Paid subscriptions, memberships, premium tiers. The proof is not the list size; it is the conversion from free to paid and the renewal after the first term. The ceiling is real: the Digital News Report 2026 found the share paying for online news across its 20-country basket was 17%, against 18% in 2025, with Norway at 40% and the UK at 10%. Even large publishers are not immune. The same report notes USA Today Co. reported a 30% drop in total subscribers during 2025. [Membership is the job](https://lowob.com/research/membership-is-the-job/) covers how to give paying members a reason to stay.
+**Owned audience with demonstrated willingness to pay.** Paid subscriptions, memberships, premium tiers. The proof is the conversion from free to paid and the renewal after the first term. List size alone proves little. The ceiling is real: the Digital News Report 2026 found the share paying for online news across its 20-country basket was 17%, against 18% in 2025, with Norway at 40% and the UK at 10%. Even large publishers are not immune. The same report notes USA Today Co. reported a 30% drop in total subscribers during 2025. [Membership is the job](https://lowob.com/research/membership-is-the-job/) covers how to give paying members a reason to stay.
 
 **Proprietary data or research that B2B buyers pay for.** Market maps, benchmarks, deal data, rankings, surveys. Buyers put these in budgets, sign annual contracts, and rarely churn if the data is used daily.
 
-**Licensing.** Syndication, republication, archive access, and now content licensing to AI developers. The AI licensing market is real, but uneven: terms vary widely, demand favors depth and originality, and many publishers get no offer at all. The Reuters Institute's survey of 280 media leaders found 20% expect AI-related revenue to be substantial, 49% expect a minor contribution, and another 20%, mostly local publishers, public broadcasters and those in smaller countries, expect none. Treat it as upside, not a plan.
+**Licensing.** Syndication, republication, archive access, and now content licensing to AI developers. The AI licensing market is real, but uneven: terms vary widely, demand favors depth and originality, and many publishers get no offer at all. The Reuters Institute's survey of 280 media leaders found 20% expect AI-related revenue to be substantial, 49% expect a minor contribution, and another 20%, mostly local publishers, public broadcasters and those in smaller countries, expect none. Treat it as upside. Plan without it.
 
 **Events and community with margins.** Not a conference that breaks even. A program with sponsor renewal, ticket revenue, and a cost base you can show. Events are rising as a priority: 54% of media leaders in the Reuters Institute survey named them as increasingly important, behind subscription and membership at 76%.
 
@@ -50,15 +60,15 @@ Five models attract capital in media today. Most funded companies combine two or
 Most media decks lead with audience growth charts. Investors look past them to a short set of figures that describe whether the business works.
 
 | Evidence | What it proves |
-| --- | --- |
+|---|---|
 | Paid conversion rate | The audience values the product enough to pay |
 | Renewal rate | They still value it after they have had it |
 | Revenue per subscriber | The economics of one relationship |
-| Sponsor renewal rate | Advertisers got results, not just impressions |
+| Sponsor renewal rate | Advertisers got results beyond impressions |
 | Signed licensing agreements | A third party has valued the content in writing |
 | Share of revenue not platform-dependent | What survives a policy change |
 
-Notice that every line is about repeat behavior. One-off revenue tells an investor you can sell. Repeat revenue tells them you have built something. Report retention the way a subscription business does: our explainers on [net revenue retention](https://lowob.com/research/what-is-net-revenue-retention/) and [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/) cover which number to show.
+Notice that every line is about repeat behavior. One-off revenue tells an investor you can sell. Repeat revenue tells them you have built something. Report retention the way a subscription business does: the explainers on [net revenue retention](https://lowob.com/research/what-is-net-revenue-retention/) and [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/) cover which number to show.
 
 If you cannot populate this table yet, that is your pre-raise work. [Your first ten sponsors are design partners](https://lowob.com/research/your-first-ten-sponsors-are-design-partners/) covers the media version of design partners: your first paying cohort and your first renewing sponsors.
 
@@ -69,7 +79,7 @@ If you cannot populate this table yet, that is your pre-raise work. [Your first 
 Venture suits a small share of media businesses: those with a software layer, a large addressable B2B market, or a data product that compounds. For many others, venture terms are a poor fit for the growth rate media can deliver.
 
 | Route | Suits | What it needs |
-| --- | --- | --- |
+|---|---|---|
 | Venture | Software layer, large B2B market, compounding data | A path to venture-scale growth |
 | Revenue-based finance | Predictable subscription or sponsorship income | Steady monthly revenue to repay from |
 | Strategic investors | Audience or data a larger company wants | Clarity on what they get and the exit path |
@@ -82,13 +92,13 @@ Each route needs the same evidence as venture. The buyer changes, the proof does
 
 [Run the round like a sales process](https://lowob.com/research/run-the-round-like-a-sales-process/) covers the method. Media founders often skip this because they are used to pitching sponsors, which is a different sale.
 
-A sponsor buys next quarter. An investor buys the next five years. The materials need to show the model, not the audience. The data room needs the claims register from [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/), the evidence table above, and the cohort behavior behind it. Our [Build Order for media and publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/) covers how to keep those records as routine.
+A sponsor buys next quarter. An investor buys the next five years. The materials need to show the model. The audience is only the start. The data room needs the claims register from [One truth, three audiences](https://lowob.com/research/one-truth-three-audiences/), the evidence table above, and the cohort behavior behind it. The [Build Order for media and publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/) covers how to keep those records as routine.
 
-The most common gap I see is a strong audience and no revenue story. Fix the revenue story first. It changes who you can talk to and what they will offer.
+The most common gap in media pitches is a strong audience and no revenue story. Fix the revenue story first. It changes who you can talk to and what they will offer.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Reach is raw material, not the asset.** Platform traffic is falling and investors know it.
+- **Reach is raw material. The asset is what you build from it.** Platform traffic is falling and investors know it.
 - **Lead with repeat behavior.** Conversion, renewal, sponsor renewal and signed licenses.
 - **Treat AI licensing as upside.** Most media leaders expect a minor contribution or none.
 - **Compare routes before choosing venture.** Each needs the same evidence; the terms differ.
@@ -105,7 +115,7 @@ Paid conversion rate, renewal rate, revenue per subscriber, sponsor renewal rate
 
 ### Is AI content licensing a reliable revenue stream for publishers?
 
-Not yet. In the Reuters Institute's 2026 survey of 280 media leaders, 20% expected substantial AI revenue, 49% a minor contribution and 20% none. Treat it as upside, not a plan.
+Not yet. In the Reuters Institute's 2026 survey of 280 media leaders, 20% expected substantial AI revenue, 49% a minor contribution and 20% none. Treat it as upside. Plan without it.
 
 ### How many people pay for online news?
 
@@ -113,21 +123,27 @@ About 17% across the Reuters Institute's 20-country basket in 2026, against 18% 
 
 ## Sources and notes
 
-- [Reuters Institute, Journalism, media and technology trends and predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026), 12 January 2026. Strategic sample of 280 digital leaders in 51 countries, plus Chartbeat traffic data; not representative of all publishers.
-- [Reuters Institute, Digital News Report 2026: executive summary](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), 16 June 2026. Online survey of 97,520 people across markets, about 2,000 per market; online samples under-represent offline users.
-- [Carta, The venture market shifted in the first half of the year](https://carta.com/data/newsletter-venture-market-shifted-first-half/), 8 July 2026. Carta platform data; advertising technology category is Carta's.
+- [Reuters Institute, Journalism, media and technology trends and predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026), January 12, 2026. Strategic sample of 280 digital leaders in 51 countries, plus Chartbeat traffic data; not representative of all publishers.
+- [Reuters Institute, Digital News Report 2026: executive summary](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary), June 16, 2026. Online survey of 97,520 people across markets, about 2,000 per market; online samples under-represent offline users.
+- [Carta, The venture market shifted in the first half of the year](https://carta.com/data/newsletter-venture-market-shifted-first-half/), July 8, 2026. Carta platform data; advertising technology category is Carta's.
 - The model, evidence and routes tables are **lowob**'s framework.
+
+## Changelog
+
+- Jul 13, 2026: First published.
 
 ## Related research
 
 - [How to Raise for an Emerging Tech Company: The Complete Guide](https://lowob.com/research/how-to-raise-for-an-emerging-tech-company/)
 - [The Build Order for Media and Publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/)
 - [What Is Net Revenue Retention (NRR)?](https://lowob.com/research/what-is-net-revenue-retention/)
-- [An Audience Is Not a Business](https://lowob.com/research/an-audience-is-not-a-business/)
+- [Turning an Audience Into a Media Business](https://lowob.com/research/an-audience-is-not-a-business/)
 - [From Reach to Recurring](https://lowob.com/research/from-reach-to-recurring/)
 
 ## Next move
 
 Fill in the six-line evidence table with your own verified numbers this week. Any line you cannot fill is your pre-raise work; any line that depends on one platform is your first risk to price.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,22 +1,28 @@
 # AI Agents in Sales: What They Can Do Now, Task by Task
 
 Source: https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-21 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-21
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A task-by-task guide to AI agents in sales, built on the seventeen sales rows of the lowob Agent Task Directory. Each task carries an autonomy level, a reliability rating, its main risk and the control it needs. The guide maps every task to the layer of the brain it reads and writes, sets a starting autonomy level, and names the first three tasks to hand over.
+> Summary: Seventeen sales tasks rated for how far an AI agent can take them today, the main risk, the control, where each plugs into the brain and where to start.
+
+<section id="answer">
 
 Of the seventeen sales tasks in the **lowob** Agent Task Directory, three can run and report today, three can act with a seller's approval, ten should stay as drafts and one, approving a discount, should never leave a person. Agents are reliable on internal work a seller can check in a minute: call summaries, stale-deal flags, source tags and meeting briefs. They are weak wherever a task reaches a prospect, commits money or shapes the forecast. Start with the first group and move one task up the dial at a time, on evidence.
 
-*Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
+</section>
+
+Autonomy is a dial you can turn up or down. Client-facing work stays at level 2 or below until there is evidence to move it.
 
 The common brief for a first sales agent researches prospects, writes sequences and sends them. It pairs the task agents do best (research) with the one they do worst (unsupervised contact with buyers). This guide walks all seventeen sales rows of the [Agent Task Directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/). The ratings are **lowob**'s working framework for 20- to 500-person teams, reviewed quarterly, and assume the control in the last column is in place. If it is not, drop the task one level.
 
 ## The seventeen sales tasks, rated
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Research an account before a meeting | 1 Draft | High | Stale or wrong facts in the brief | Sources attached; current-or-superseded marking |
 | Summarize a sales call and extract next steps | 3 Act and report | High | Missed commitment or misheard figure | Recording consent; owner reviews within 48 hours |
 | Draft a follow-up email after a meeting | 1 Draft | High | Wrong figure or tone sent to a client | Queue to account owner; nothing sends |
@@ -35,14 +41,14 @@ The common brief for a first sales agent researches prospects, writes sequences 
 | Answer a security questionnaire | 1 Draft | Medium | Inaccurate security claims | Approved answer library; security owner review |
 | Forecast the quarter | 1 Draft | Medium | False confidence | Human forecast call; agent shows evidence |
 
-METR's study of long tasks found model success falls as the human time a task needs rises. A call summary is short and bounded, with the answer in the transcript; a forecast is a long chain of judgments. The reliability column tracks that difference. Salesforce's 2026 State of Sales survey of more than 4,000 sellers put selling time at 40% of the week, and Australian respondents expected agents to cut research time by 36% and email drafting by 37%. Those savings sit in the level 1 and 3 rows, not the client-facing ones.
+METR's study of long tasks found model success falls as the human time a task needs rises. A call summary is short and bounded, with the answer in the transcript; a forecast is a long chain of judgments. The reliability column tracks that difference. Salesforce's 2026 State of Sales survey of more than 4,000 sellers put selling time at 40% of the week, and Australian respondents expected agents to cut research time by 36% and email drafting by 37%. Those savings sit in the level 1 and 3 rows. The client-facing rows save less.
 
 ## Where each task plugs into the brain
 
 **lowob** treats the brain as a loop: the **store** (CRM, email, calendar, recordings), the **context** layer that wires them with definitions and permissions, the **record** of decisions with reason, owner, status and expected outcome, **reasoning** by models and agents, and **learning** when outcomes are written back. Each task leans on one layer, and fails there if the build is weak.
 
 | Task | Main layer | Start at | Move up when |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Account research | Context | 1 | Stays at 1 |
 | Call summary and next steps | Store | 2, then 3 | Four clean weekly spot-checks |
 | Follow-up email | Reasoning | 1 | Stays at 1; nothing sends |
@@ -69,11 +75,11 @@ Five rows carry the weight: the best early win, and the common ways a program en
 
 ### Call summaries and next steps
 
-The strongest level 3 task in sales: the transcript is the source and the output is checkable against it. The control has two parts. The first is consent. California Penal Code section 632 makes it an offense to record a confidential communication without the consent of all parties, with fines of up to $2,500 per violation, and several other jurisdictions have similar all-party rules. Recording consent belongs in the meeting invite and the opening of the call. The second is review within 48 hours, because a misheard figure in a summary becomes a wrong figure in a follow-up.
+The strongest level 3 task in sales: the transcript is the source and the output is checkable against it. The control has two parts. The first is consent. California Penal Code section 632 makes it an offense to record a confidential communication without the consent of all parties, with fines of up to USD 2,500 per violation, and several other jurisdictions have similar all-party rules. Recording consent belongs in the meeting invite and the opening of the call. The second is review within 48 hours, because a misheard figure in a summary becomes a wrong figure in a follow-up.
 
 ### Deal stage updates
 
-An agent can read an email that says "we signed" or a canceled steering meeting and suggest a stage change. It should not make it. Stage drives the forecast, so the control is a suggestion the owner accepts, with the evidence attached. Read acceptance rates with care: our piece on [approval rate and fatigue](https://lowob.com/research/approval-rate-measures-fatigue-too/) shows how approval climbs as reviewers tire, so pair it with a weekly random sample.
+An agent can read an email that says "we signed" or a canceled steering meeting and suggest a stage change. It should not make it. Stage drives the forecast, so the control is a suggestion the owner accepts, with the evidence attached. Read acceptance rates with care: the **lowob** piece on [approval rate and fatigue](https://lowob.com/research/approval-rate-measures-fatigue-too/) shows how approval climbs as reviewers tire, so pair it with a weekly random sample.
 
 ### Inbound qualification
 
@@ -105,15 +111,6 @@ This is the pipeline clerk from [The First AI Agent Should Be Boring](https://lo
 
 Illustrative example: scoping a sales agent pilot
 
-Decision
-:   Approve call summaries, stale-deal flags and meeting briefs for a twelve-seller team; decline a vendor's autonomous outbound proposal.
-
-Reason and owner
-:   The approved tasks are internal and checkable in a minute; the outbound proposal had no volume caps, no per-sequence approval and send rights on the main domain. Owned by the head of sales; revenue operations runs spot-checks.
-
-What changed
-:   After four weeks, meetings without a logged next step fall and every stale deal is flagged; outbound copy drafting follows at level 1.
-
 Illustrative: a composite of a mid-size B2B services firm, built from patterns across engagements.
 
 ## Moving a task up the dial
@@ -122,7 +119,7 @@ Illustrative: a composite of a mid-size B2B services firm, built from patterns a
 
 Zapier's 2026 survey of 513 US managers at firms of 1,000 or more staff found only 30% of leaders say their agents handle a majority of tasks without human help. For most sales teams the realistic target this year is a few level 3 tasks on the store and context layers, and a larger set of level 1 drafts that make sellers faster without speaking for them.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Start where the seller can check in a minute.** Summaries, flags, tags and briefs earn trust first.
 - **Keep money and prospects behind a person.** Pricing, discounts and sends stay at level 2 or below.
@@ -160,16 +157,20 @@ It should assemble the evidence: stage history, activity and slippage. The call 
 
 ## Sources and notes
 
-- [Gartner forecast on agentic AI cancellations, as reported by Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says), 25 June 2025. Analyst forecast reported second-hand; Gartner's own release could not be opened during this review.
-- [Salesforce State of Sales 2026, as reported by Dynamic Business](https://dynamicbusiness.com/topics/news/high-performing-sales-teams-are-1-7x-more-likely-to-use-ai-agents). Vendor-run survey of 4,000+ sellers; the 36% and 37% figures are Australian respondents' expectations, not measured savings.
-- [METR, Measuring AI Ability to Complete Long Software Tasks (arXiv:2503.14499)](https://arxiv.org/html/2503.14499v3). Measured on software and research tasks, not sales work; used here for the relationship between task length and success.
+- [Gartner forecast on agentic AI cancellations, as reported by Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says), June 25, 2025. Analyst forecast reported second-hand; Gartner's own release could not be opened during this review.
+- [Salesforce State of Sales 2026, as reported by Dynamic Business](https://dynamicbusiness.com/topics/news/high-performing-sales-teams-are-1-7x-more-likely-to-use-ai-agents). Vendor-run survey of 4,000+ sellers; the 36% and 37% figures are Australian respondents' expectations, with no measured savings behind them.
+- [METR, Measuring AI Ability to Complete Long Software Tasks (arXiv:2503.14499)](https://arxiv.org/html/2503.14499v3). Measured on software and research tasks, with no sales work tested; used here for the relationship between task length and success.
 - [Federal Trade Commission, CAN-SPAM Act: A Compliance Guide for Business](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). US law only; the penalty figure is inflation-adjusted and changes annually.
 - [Google, Email sender guidelines](https://support.google.com/mail/answer/81126?hl=en). Applies to mail sent to Gmail accounts; other mailbox providers set their own rules.
 - [OWASP, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Security guidance for LLM applications; not sales-specific.
 - [California Penal Code section 632, via Justia](https://law.justia.com/codes/california/code-pen/part-1/title-15/chapter-1-5/section-632). One state's statute; recording rules vary by jurisdiction and this is not legal advice.
-- [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do). Small-claims tribunal decision in one Canadian province; persuasive, not binding elsewhere.
+- [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do). Small-claims tribunal decision in one Canadian province; persuasive elsewhere, though not binding.
 - [Zapier, 2026 AI agents survey](https://zapier.com/blog/ai-agents-survey/). Vendor-commissioned survey of 513 US managers at firms of 1,000+ staff; self-reported.
 - Autonomy levels, reliability ratings, brain-layer mapping and starting levels are **lowob**'s working framework, reviewed quarterly.
+
+## Changelog
+
+- Aug 21, 2026: First published.
 
 ## Related research
 
@@ -178,9 +179,12 @@ It should assemble the evidence: stage history, activity and slippage. The call 
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
 - [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/)
 - [What Is an AI SDR?](https://lowob.com/research/what-is-an-ai-sdr/)
+- [How to Set an Escalation Threshold for an AI Agent Task](https://lowob.com/research/agent-task-escalation-threshold/)
 
 ## Next move
 
 Find each sales agent you run or are being sold in the table above. Where its control is missing, move it down one level this week and write the control before moving it back.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,11 +1,20 @@
 # Identity Resolution Before You Add Sales Agents
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 16 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/identity-resolution-before-you-add-sales-agents/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
+Function: Synapse
 
+> Summary: AI sales agents amplify CRM mess. Resolve people, companies and relationships separately, protect opt-outs and keep uncertain matches out of outreach.
+
+<section id="answer">
+
+**In short:** Resolve the person, the organization and the buying relationship separately before you automate sales tasks. Keep the match evidence, the uncertainty, the scope of each preference and a way to undo mistakes.
+
+</section>
 
 Sam Rivera changes jobs. Three systems remember three different versions of the relationship. If the assistant picks one automatically, the mistake can travel all the way to a customer. Sort out who's who before you give it permission to act.
-
-**IN SHORT:** Resolve the person, the organization and the buying relationship separately before you automate sales tasks. Keep the match evidence, the uncertainty, the scope of each preference and a way to undo mistakes.
 
 **If you already know this:** a sample of candidate links tells you how good your suggestions are. It says nothing about the matches you missed. Measure false merges and missed merges with separate samples.
 
@@ -21,7 +30,7 @@ A person can change employers. A parent company can have several subsidiaries wi
 | Rejected after review | 11 | Remain separate |
 | Unresolved | 7 | Queue for review, no automated action relying on link |
 
-![Of 100 illustrative candidate links, 82 were confirmed, 11 rejected and seven still unresolved.](/assets/research/dec26/identity-resolution-before-you-add-sales-agents-1.svg)
+![Of 100 illustrative candidate links, 82 were confirmed, 11 rejected and seven still unresolved.](https://lowob.com/assets/research/dec26/identity-resolution-before-you-add-sales-agents-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -37,9 +46,9 @@ Test an approved sample with duplicate leads, a shared role mailbox, a shared co
 
 Track how precise reviewed matches are where you have a reference set, and estimate missed matches with a separate sample. Report what's still unresolved and the impact of false merges. Give sales a way to challenge a link with evidence. Start with internal suggestions and run checks before enabling anything that can change CRM records or reach people outside the company. Set the approval boundary separately from the matching rule.
 
-## What we'd do
+## What **lowob** would do
 
-We'd resolve people, companies and relationships before any sales agent acts on them, because a wrong merge sends the wrong message to a real person.
+**lowob** would resolve people, companies and relationships before any sales agent acts on them, because a wrong merge sends the wrong message to a real person.
 
 1. **Keep the source records and the link between them** instead of overwriting.
 2. **Store consent and suppression as their own records.** Never infer permission from a match.
@@ -60,12 +69,23 @@ Sample proposed links to measure false merges, and sample confirmed pairs to mea
 
 Undo the link, restore both source records and check whether any message or action used the bad match. That's why the source records should never be overwritten.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology's Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 16, 2026: First published.
+
 ## Related research
 
 - [What Is a Golden Record?](https://lowob.com/research/what-is-a-golden-record/)
 - [The Integration Audit That Finds the Broken Handoff](https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/)
 - [A Shared Commercial Dictionary Is More Valuable Than Another Dashboard](https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/)
 - [What an AI Sales Agent Must Never Be Allowed to Do](https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/)
+- [What an AI Agent Should Hand Off When a CRM Record Is Wrong](https://lowob.com/research/agent-account-record-exception-handoff/)
+- [Which Product Signals Should Trigger an Enterprise Sales Conversation?](https://lowob.com/research/product-usage-signals-enterprise-sales/)
 
 ## Next move
 
@@ -73,34 +93,4 @@ Keep a disputed relationship out of automated sales activity until the steward c
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-038)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology's Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Identity Resolution Before You Add Sales Agents. **lowob** RESEARCH. Published 16 November 2026. https://lowob.com/research/identity-resolution-before-you-add-sales-agents/
-
-```bibtex
-@online{lowob2026identityresolutionbeforeyouaddsalesagent,
-  author  = {Wells, Chris},
-  title   = {Identity Resolution Before You Add Sales Agents},
-  organization = {lowob},
-  date    = {2026-11-16},
-  urldate = {2026-11-16},
-  url     = {https://lowob.com/research/identity-resolution-before-you-add-sales-agents/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/identity-resolution-before-you-add-sales-agents/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 16 November 2026: First published.

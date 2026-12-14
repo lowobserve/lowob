@@ -1,11 +1,20 @@
 # Pricing a Pilot When the Customer Wants a Proof of Concept
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 4 November 2026 · 5-minute read · Strategy*
+Source: https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-04
+Function: Strategy
 
+> Summary: Price a pilot around the buying decision it settles. Agree acceptance tests, buyer commitments and what each result triggers before quoting a fee.
+
+<section id="answer">
+
+**In short:** Price a pilot around one specific buying decision. Agree what you'll test, who supplies the evidence, what each result triggers and how much delivery time is included before you put a fee on it.
+
+</section>
 
 "Can we do a quick proof of concept?" sounds cheap until engineering opens the scope. Before you agree, ask what the buyer will be able to decide at the end, and what work both sides have to do to get there.
-
-**IN SHORT:** Price a pilot around one specific buying decision. Agree what you'll test, who supplies the evidence, what each result triggers and how much delivery time is included before you put a fee on it.
 
 **If you already know this:** start the test clock on the day the buyer's data is accepted. Kickoff is too early. Otherwise setup eats half the window and the pilot measures your patience.
 
@@ -28,7 +37,7 @@ Protect the measurement window. If data arrives late, that should trigger either
 | Proposed fee | $10,000 |
 | Contribution before overhead | $3,000 |
 
-![A $10,000 pilot leaves $3,000 contribution before overhead, or $1,600 if ten extra engineering hours are absorbed.](/assets/research/dec26/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept-1.svg)
+![A $10,000 pilot leaves $3,000 contribution before overhead, or $1,600 if ten extra engineering hours are absorbed.](https://lowob.com/assets/research/dec26/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,11 +53,11 @@ A pass moves to a dated procurement step owned by the sponsor. A fail records wh
 
 A vendor can end up carrying the delivery cost while the buyer puts off the work that makes evaluation possible. So spell out how many analysts will take part, who signs off the baseline and when the data has to be ready. Give every precondition an owner on the buyer's side. If nothing can start until the data is prepared, start the clock when that data is accepted. That protects both teams from losing half the test to setup.
 
-Add a small scorecard with baselines, pass marks and who decides. Plan for unclear results. A small sample may need a short check, while one critical error can end the evaluation even if the average time saving clears the bar. The UK Government Service Manual's alpha guidance is a useful comparison: test your riskiest assumptions before committing to a bigger build. The commercial terms and thresholds in the example are our own analysis. [GOV.UK alpha phase guidance](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works)
+Add a small scorecard with baselines, pass marks and who decides. Plan for unclear results. A small sample may need a short check, while one critical error can end the evaluation even if the average time saving clears the bar. The UK Government Service Manual's alpha guidance is a useful comparison: test your riskiest assumptions before committing to a bigger build. The commercial terms and thresholds in the example are **lowob**'s own analysis. [GOV.UK alpha phase guidance](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works)
 
-## What we'd do
+## What **lowob** would do
 
-We'd refuse to price a proof of concept until both sides agree what it will let the buyer decide.
+**lowob** would refuse to price a proof of concept until both sides agree what it will let the buyer decide.
 
 1. **Ask what the buyer will decide at the end.** Write that decision into the scope.
 2. **Turn proof into acceptance conditions.** Minimum sample, edge cases and the operational improvement that counts as a pass.
@@ -69,12 +78,23 @@ Agree in advance what a pass triggers, including the procurement review that sti
 
 Pause the clock and say so in writing. The pilot fee covers a set amount of delivery time, so a delay on the buyer's side moves the end date instead of eating the test window.
 
+## Sources and notes
+
+- [GOV.UK alpha phase guidance](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 4, 2026: First published.
+
 ## Related research
 
 - [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
 - [The Market Entry Memo That Can Kill a Launch](https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/)
 - [Should You Hire a Media Buyer or Bring in an Agency?](https://lowob.com/research/should-you-hire-a-media-buyer-or-bring-in-an-agency/)
 - [Price an AI Workflow by the Work It Saves](https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/)
+- [When Is an AI Licensing Pilot Ready for a Commercial Contract?](https://lowob.com/research/ai-licensing-pilot-commercial-contract/)
+- [Your Fintech API Sandbox Is Busy. Which Teams Are Ready for a Paid Pilot?](https://lowob.com/research/fintech-api-sandbox-to-paid-pilot/)
 
 ## Next move
 
@@ -82,34 +102,4 @@ Agree the acceptance test before you quote the scope.
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-005)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [GOV.UK alpha phase guidance](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Pricing a Pilot When the Customer Wants a Proof of Concept. **lowob** RESEARCH. Published 4 November 2026. https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/
-
-```bibtex
-@online{lowob2026pricingapilotwhenthecustomerwantsaproofo,
-  author  = {Wells, Chris},
-  title   = {Pricing a Pilot When the Customer Wants a Proof of Concept},
-  organization = {lowob},
-  date    = {2026-11-04},
-  urldate = {2026-11-04},
-  url     = {https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 4 November 2026: First published.

@@ -1,9 +1,18 @@
 # How to build a conversion funnel from organic content
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 7 December 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/organic-content-conversion-funnel/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-07
+Function: Growth
 
+> Summary: Map the journey from article to qualified lead, calculate the traffic you need, and find where a funnel is losing real requests.
 
-**IN SHORT:** A conversion funnel measures observable steps toward a business outcome. Start with a question a buyer needs to answer, give them something they can use, then make the next decision easy. Check what happens after the form reaches sales before deciding whether the content worked.
+<section id="answer">
+
+**In short:** A conversion funnel measures observable steps toward a business outcome. Start with a question a buyer needs to answer, give them something they can use, then make the next decision easy. Check what happens after the form reaches sales before deciding whether the content worked.
+
+</section>
 
 **If you already know this:** a funnel built from analytics alone overstates what content did on screen and misses what it influenced offline. Join the CRM outcome to the first touch you can see, ask each new inquiry what prompted it, and treat the rest as unmeasured. Unmeasured isn't zero.
 
@@ -16,7 +25,7 @@ That's a familiar problem with organic content. A good article can support a dec
 A funnel is a model of the actions you can observe on the way to a business outcome. For a service firm, the path you want to study might start at a guide, continue to a service page, and end at an accepted inquiry. The CRM (the sales team's customer records system) then tells you whether the request fit the business and whether it became booked work. Some buyers arrive directly on the service page. Others bring colleagues into the decision. Account for those journeys when you interpret the chart.
 
 | Step | Record to inspect | Decision it can inform |
-| --- | --- | --- |
+|---|---|---|
 | A reader lands on the guide | Entry page and journey data | Is the article answering a useful entry question? |
 | They open the service page | Measured continuation from the guide | Does the article make the next decision clear? |
 | The form accepts an inquiry | Confirmed receipt and CRM record | Did the action work and reach the right owner? |
@@ -38,7 +47,7 @@ Suppose the firm wants four customers. At a 25% qualified-to-won rate it needs a
 
 Now suppose a measured cohort shows 1,000 readers, 180 service-page visitors, 18 accepted inquiries and nine qualified leads. If these are linked steps for the same cohort, the continuation rates are 18%, 10% and 50%. Start by asking what people came to do. A guide that many readers use as a reference will behave differently from a comparison they read when choosing a vendor. Check the exit that matters to the offer and compare similar readers before rewriting the page.
 
-![Bar chart of an illustrative funnel: 1,000 readers, 180 service-page visitors, 18 accepted inquiries and 9 qualified leads.](/assets/research/growth/organic-content-conversion-funnel-1.svg)
+![Bar chart of an illustrative funnel: 1,000 readers, 180 service-page visitors, 18 accepted inquiries and 9 qualified leads.](https://lowob.com/assets/research/growth/organic-content-conversion-funnel-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -46,9 +55,9 @@ Now suppose a measured cohort shows 1,000 readers, 180 service-page visitors, 18
 
 The service page can be excellent and still produce no sales if the form drops requests or a rep sees them three days later. Take one test submission through the entire path. Look for the receipt, the CRM record, a staffed queue and an acknowledgment. Try it again outside normal hours. Then review rejection reasons and pending lead age. You may discover that the next assignment belongs to intake instead of the writer.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give every article one job and measure only the steps you can see, because most content helps before anyone fills in a form.
+Give every article one job and measure only the steps you can see, because most content helps before anyone fills in a form.
 
 1. **Start from a question a buyer needs to answer.** A topic alone gives the reader no next step.
 2. **Give them something they can use,** such as a worksheet.
@@ -73,47 +82,30 @@ Work backward from the customers you need, through your conversion rates at each
 
 Examples and figures are hypothetical. A measured journey can inform operating decisions. It cannot establish what sales would have occurred without the content. [**lowob** on attribution and incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
-## Related research
+## Learn it step by step
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
-- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
-- [How to manage paid media and build the stack behind it](https://lowob.com/research/paid-media-management-stack/)
-- [Manage paid media in-house or hire an agency? Start with the work](https://lowob.com/research/in-house-vs-agency-paid-media/)
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
 
-## Next move
-
-[Run the reader guide](../reader-guide.html) for a backward forecast, then [work through the editorial case](../cases/02-editorial.md) to see how the article, service page and sales promise fit together.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=growth-funnel)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
 
 ## Sources and notes
 
 - [GA4 funnel exploration](https://support.google.com/analytics/answer/9327974)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to build a conversion funnel from organic content. **lowob** RESEARCH. Published 7 December 2026. https://lowob.com/research/organic-content-conversion-funnel/
-
-```bibtex
-@online{lowob2026organiccontentconversionfunnel,
-  author  = {Wells, Chris},
-  title   = {How to build a conversion funnel from organic content},
-  organization = {lowob},
-  date    = {2026-12-07},
-  urldate = {2026-12-07},
-  url     = {https://lowob.com/research/organic-content-conversion-funnel/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/organic-content-conversion-funnel/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 7 December 2026: First published.
+- Dec 7, 2026: First published.
+
+## Related research
+
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
+- [How to manage paid media and build the stack behind it](https://lowob.com/research/paid-media-management-stack/)
+- [Manage paid media in-house or hire an agency? Start with the work](https://lowob.com/research/in-house-vs-agency-paid-media/)
+
+## Next move
+
+[Run the reader guide](https://lowob.com/research/learn/paid-media/#funnel-track)
+
+[work through the editorial case](https://lowob.com/research/learn/paid-media/monday-file-2-fix-the-path-from-article-to-inquiry/)

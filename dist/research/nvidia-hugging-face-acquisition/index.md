@@ -1,31 +1,21 @@
----
-title: 'NVIDIA Buying Hugging Face: What Happens to Open Models, the Hub and Its Users'
-seoTitle: 'NVIDIA Hugging Face Acquisition: What Users Should Know'
-slug: nvidia-hugging-face-acquisition
-description: NVIDIA agreed to buy Hugging Face for $12.93B on 3 Sep 2026. Deal status,
-  the DOJ questions, NVIDIA's openness pledges and what Hub users should do now.
-pillar: Strategy
-type: explainer
-primary_query: nvidia hugging face acquisition
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-03
-related:
-- /research/sovereign-and-open-ai-2027/
-- /research/ai-compute-power-memory-2027/
-- /research/how-to-negotiate-an-ai-software-contract/
-- /research/what-is-an-ai-bill-of-materials/
-- /research/ai-startup-valuations-2026/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # NVIDIA Buying Hugging Face: What Happens to Open Models, the Hub and Its Users
 
-*Updated 30 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/nvidia-hugging-face-acquisition/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Strategy
 
-**IN SHORT:** NVIDIA agreed on 3 September 2026 to buy Hugging Face, the largest public library of open AI models, for $12.93B. NVIDIA has promised the Hub stays open and that its chips won't be required to use it. The US Justice Department is asking questions, and the deal is expected to close in the first half of 2027, so nothing has changed for users yet. Use the time to make sure you could run without the Hub if you had to.
+> Summary: NVIDIA agreed to buy Hugging Face for $12.93B on Sep 3, 2026. Deal status, the DOJ questions, NVIDIA's openness pledges and what Hub users should do now.
+
+*Updated December 8, 2026 · Next review: March 2027*
+
+<section id="answer">
+
+**IN SHORT:** NVIDIA agreed on September 3, 2026 to buy Hugging Face, the largest public library of open AI models, for $12.93B. NVIDIA has promised the Hub stays open and that its chips won't be required to use it. The US Justice Department is asking questions, and the deal is expected to close in the first half of 2027, so nothing has changed for users yet. Use the time to make sure you could run without the Hub if you had to.
+
+</section>
 
 ## Key facts
 
@@ -47,12 +37,15 @@ NVIDIA's announcement put the price at exactly $12,930,300,000. It did not say w
 
 With annualized revenue of about $150M ([TechCrunch](https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/)), the price works out to roughly 86 times revenue (**lowob** RESEARCH arithmetic). Current revenue covers a sliver of the price. What NVIDIA is buying is the place where open models get distributed.
 
-![Announced 2026 AI tooling deal values: SpaceX and Cursor $60B, NVIDIA and Hugging Face $12.9B, AMD and World Labs $8.2B, Stripe and OpenRouter about $7.5B (reported), Qualcomm and Modular $3.9B, Dynatrace and Arize about $0.9B.](/assets/research/charts/nvidia-hugging-face-acquisition-1.svg)
 *Chart: **lowob** RESEARCH. Source: [NVIDIA](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) for Hugging Face; other deal values from the **lowob** RESEARCH 2026 deal tracker (company announcements and press reports; OpenRouter value is reported, not confirmed).*
+
+![Announced 2026 AI tooling deal values: SpaceX and Cursor $60B, NVIDIA and Hugging Face $12.9B, AMD and World Labs $8.2B, Stripe and OpenRouter about $7.5B (reported), Qualcomm and Modular $3.9B, Dynatrace and Arize about $0.9B.](https://lowob.com/assets/research/charts/nvidia-hugging-face-acquisition-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## Why does NVIDIA want it?
 
-Three reasons, in our reading:
+Three likely reasons:
 
 1. **Distribution.** Jensen Huang said almost all open models run on NVIDIA hardware ([TechCrunch](https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/)). Owning the place those models are found puts NVIDIA at the start of every open-model project. Today it mostly shows up at the end, when someone buys GPUs.
 2. **Selling compute.** TechCrunch noted NVIDIA can sell unused capacity to enterprise customers bundled with Hugging Face's offering ([TechCrunch](https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/)).
@@ -84,9 +77,9 @@ What is not in the announcement: how long these promises last, whether they woul
 
 | Regulator | Status | Source |
 |---|---|---|
-| US Justice Department | Asking whether the deal would give NVIDIA control of a "foundational point of distribution for AI" | [PYMNTS](https://pymnts.com/cpi-posts/nvidias-12-9-billion-hugging-face-deal-draws-justice-department-questions) (28 Oct 2026) |
-| European Commission | NVIDIA was still assessing whether to file | [Global Competition Review](https://globalcompetitionreview.com/article/nvidia-yet-finalise-eu-notification-strategy-hugging-face-tie?int_src=related) (8 Sep 2026) |
-| UK CMA | No public review found in our checks | n/a |
+| US Justice Department | Asking whether the deal would give NVIDIA control of a "foundational point of distribution for AI" | [PYMNTS](https://pymnts.com/cpi-posts/nvidias-12-9-billion-hugging-face-deal-draws-justice-department-questions) (Oct 28, 2026) |
+| European Commission | NVIDIA was still assessing whether to file | [Global Competition Review](https://globalcompetitionreview.com/article/nvidia-yet-finalise-eu-notification-strategy-hugging-face-tie?int_src=related) (Sep 8, 2026) |
+| UK CMA | No public review found in checks so far | n/a |
 
 The DOJ's questions sit inside a wider look at NVIDIA's deals. PYMNTS reports reviews of NVIDIA's December 2025 purchase of SchedMD, open-source supercomputer scheduling software, and a Bloomberg report that the DOJ is examining whether NVIDIA's $20B Groq licensing deal was structured to avoid antitrust review ([PYMNTS](https://pymnts.com/cpi-posts/nvidias-12-9-billion-hugging-face-deal-draws-justice-department-questions)). An investigation is not a finding of wrongdoing and may lead to no action.
 
@@ -109,45 +102,37 @@ If you already know this: the openness pledge is the likely shape of any remedy.
 
 These are **lowob** RESEARCH scenarios; nobody has reported any such plans. Existing open-source code and model files keep the licenses they were released under; a change of owner cannot retroactively change the license on a copy you already downloaded.
 
-## What we'd do
+## What **lowob** would do
 
-1. **List every model you depend on and where it comes from.** If your production stack pulls weights from the Hub at deploy time, that's a dependency on one company. An [AI bill of materials](/research/what-is-an-ai-bill-of-materials/) is the tidy way to do this.
+1. **List every model you depend on and where it comes from.** If your production stack pulls weights from the Hub at deploy time, that's a dependency on one company. An [AI bill of materials](https://lowob.com/research/what-is-an-ai-bill-of-materials/) is the tidy way to do this.
 2. **Mirror the weights you need.** Keep a copy of each production model, with its license file and version hash, in your own storage.
 3. **Record each model's license now.** Note the license on the date you downloaded it.
-4. **Check your paid Hugging Face contracts** for change-of-control and price-change clauses before renewal (see [how to negotiate an AI software contract](/research/how-to-negotiate-an-ai-software-contract/)).
+4. **Check your paid Hugging Face contracts** for change-of-control and price-change clauses before renewal (see [how to negotiate an AI software contract](https://lowob.com/research/how-to-negotiate-an-ai-software-contract/)).
 5. **Keep one non-NVIDIA inference path tested** if hardware neutrality matters to your cost plan.
 
 ## Common questions
 
-**Did NVIDIA buy Hugging Face?**
-NVIDIA agreed to buy Hugging Face on 3 September 2026 for $12.93B. As of late October 2026 the deal was under questioning by the US Justice Department and was expected to close in the first half of 2027.
+**Did NVIDIA buy Hugging Face?** NVIDIA agreed to buy Hugging Face on September 3, 2026 for $12.93B. As of late October 2026 the deal was under questioning by the US Justice Department and was expected to close in the first half of 2027.
 
-**How much did NVIDIA pay for Hugging Face?**
-$12,930,300,000, per NVIDIA's announcement. NVIDIA has not said whether that is paid in cash, stock or a mix.
+**How much did NVIDIA pay for Hugging Face?** $12,930,300,000, per NVIDIA's announcement. NVIDIA has not said whether that is paid in cash, stock or a mix.
 
-**Will Hugging Face stay open source?**
-NVIDIA has said Hugging Face "will remain an open platform for the entire AI ecosystem" and will keep supporting open models from all builders. Existing open-source libraries and model files keep the licenses they were released under.
+**Will Hugging Face stay open source?** NVIDIA has said Hugging Face "will remain an open platform for the entire AI ecosystem" and will keep supporting open models from all builders. Existing open-source libraries and model files keep the licenses they were released under.
 
-**Will I need NVIDIA GPUs to use Hugging Face?**
-No, according to NVIDIA, which said its compute "will not be required to build on or deploy through Hugging Face." It also committed to multi-cloud and multi-accelerator support.
+**Will I need NVIDIA GPUs to use Hugging Face?** No, according to NVIDIA, which said its compute "will not be required to build on or deploy through Hugging Face." It also committed to multi-cloud and multi-accelerator support.
 
-**Is the NVIDIA Hugging Face deal under antitrust review?**
-Yes in the US. PYMNTS, citing Reuters, reported in October 2026 that the Justice Department is asking whether the deal gives NVIDIA control of a "foundational point of distribution for AI." NVIDIA was still assessing in September whether to file with the European Commission.
+**Is the NVIDIA Hugging Face deal under antitrust review?** Yes in the US. PYMNTS, citing Reuters, reported in October 2026 that the Justice Department is asking whether the deal gives NVIDIA control of a "foundational point of distribution for AI." NVIDIA was still assessing in September whether to file with the European Commission.
 
-**How big is Hugging Face?**
-More than 3 million models, about 500,000 datasets, 1 million applications, 18 million-plus developers and 200,000-plus companies, per NVIDIA's announcement. Annualized revenue was about $150M, per The Information via TechCrunch.
+**How big is Hugging Face?** More than 3 million models, about 500,000 datasets, 1 million applications, 18 million-plus developers and 200,000-plus companies, per NVIDIA's announcement. Annualized revenue was about $150M, per The Information via TechCrunch.
 
-**Should I move off Hugging Face?**
-Not yet; nothing has changed. Do keep your own copies of the model weights you rely on, note their licenses, and make sure you could deploy without pulling from the Hub.
+**Should I move off Hugging Face?** Not yet; nothing has changed. Do keep your own copies of the model weights you rely on, note their licenses, and make sure you could deploy without pulling from the Hub.
 
 ## Next move
 
 Run a one-hour audit this week: list every model your products load from Hugging Face at runtime, and copy the weights and license for each into storage you control.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. Deal terms, Hub metrics, NVIDIA's pledges, DOJ and EU status, user scenarios and steps.
-- **Next review, Mar 2027:** check DOJ outcome, any EU or UK filing, closing date and any pricing or product changes.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -155,3 +140,8 @@ Run a one-hour audit this week: list every model your products load from Hugging
 - [TechCrunch: NVIDIA confirms it will buy Hugging Face for $12.9 billion](https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/)
 - [PYMNTS: NVIDIA's $12.9 billion Hugging Face deal draws Justice Department questions](https://pymnts.com/cpi-posts/nvidias-12-9-billion-hugging-face-deal-draws-justice-department-questions)
 - [Global Competition Review: NVIDIA yet to finalise EU notification strategy for Hugging Face tie-up](https://globalcompetitionreview.com/article/nvidia-yet-finalise-eu-notification-strategy-hugging-face-tie?int_src=related)
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** check DOJ outcome, any EU or UK filing, closing date and any pricing or product changes.

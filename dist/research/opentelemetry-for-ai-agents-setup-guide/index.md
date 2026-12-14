@@ -4,14 +4,13 @@ Source: https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Strategy
 
-> Summary: OpenTelemetry for AI is the OpenTelemetry SDK plus the GenAI semantic conventions, shared gen_ai.* names for model calls, agent runs and tool calls. To set it up for an AI agent, pin the GenAI semantic conventions (semantic-conventions-genai v0.1.0), install the OpenTelemetry SDK, an OTLP exporter and an official instrumentation such as opentelemetry-instrumentation-genai-openai, and leave content capture at no_content. Add invoke_agent and execute_tool spans by hand with gen_ai.* attributes, then point the OTLP exporter at Langfuse, LangSmith, Datadog or Arize and check that tool and model spans nest under the agent span.
+> Summary: Set up OpenTelemetry for an AI agent in six steps: pin GenAI v0.1.0, install the OpenAI instrumentation, keep content off, add agent spans, export over OTLP.
 
 <section id="answer">
 
-**OpenTelemetry for AI is the OpenTelemetry SDK plus the GenAI semantic conventions, a shared set of gen_ai.* names for model calls, agent runs and tool calls. To set it up for an agent, pin the conventions to semantic-conventions-genai v0.1.0, install the SDK with an OTLP exporter and an official model instrumentation, and leave content capture off. Add agent and tool spans by hand, then point the exporter at your backend. It worked when model and tool spans nest under one agent span and token counts match the usage your provider returns.**
+**OpenTelemetry for AI is the OpenTelemetry SDK plus the GenAI semantic conventions, a shared set of gen_ai.\* names for model calls, agent runs and tool calls. To set it up for an agent, pin the conventions to semantic-conventions-genai v0.1.0, install the SDK with an OTLP exporter and an official model instrumentation, and leave content capture off. Add agent and tool spans by hand, then point the exporter at your backend. It worked when model and tool spans nest under one agent span and token counts match the usage your provider returns.**
 
 </section>
 
@@ -34,8 +33,9 @@ Function: Strategy
 
 OpenTelemetry sits in an agent as four pieces. Your app creates spans through the OTel SDK. An instrumentation package adds spans for model calls automatically. An optional Collector (a small service that receives, processes and forwards telemetry) can batch, mask and fan out. A backend such as Langfuse, LangSmith, Datadog or Arize stores and shows the traces.
 
-![Four-step pipeline: your app with the OpenTelemetry SDK, instrumentation that adds inference spans plus hand-written agent and tool spans, an optional Collector, and a backend such as Langfuse, LangSmith, Datadog or Arize.](/assets/research/batch-a/opentelemetry-for-ai-agents-setup-guide-1.svg)
-*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai); [Langfuse](https://langfuse.com/integrations/native/opentelemetry), [LangSmith](https://docs.langchain.com/langsmith/trace-with-opentelemetry), [Datadog](https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/) and [Arize](https://arize.com/docs/ax/concepts/otel-openinference/exporter) OTLP docs*
+![Four-step pipeline: your app with the OpenTelemetry SDK, instrumentation that adds inference spans plus hand-written agent and tool spans, an optional Collector, and a backend such as Langfuse, LangSmith, Datadog or Arize.](https://lowob.com/assets/research/batch-a/opentelemetry-for-ai-agents-setup-guide-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai); [Langfuse](https://langfuse.com/integrations/native/opentelemetry), [LangSmith](https://docs.langchain.com/langsmith/trace-with-opentelemetry), [Datadog](https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/) and [Arize](https://arize.com/docs/ax/concepts/otel-openinference/exporter) OTLP docs* [Link to this chart](#figure-1)
 
 **OpenTelemetry for AI agents: setup steps.** What to do, and how to know each step worked.
 
@@ -52,9 +52,9 @@ OpenTelemetry sits in an agent as four pieces. Your app creates spans through th
 
 ## Step 1: Which conventions version should you pick?
 
-semantic-conventions-genai v0.1.0. The gen_ai.* names in the core semantic-conventions repo were deprecated in v1.42.0 (June 12, 2026), and v0.1.0 is the new repo's only release. Write it in your README next to your package versions.
+semantic-conventions-genai v0.1.0. The gen_ai.\* names in the core semantic-conventions repo were deprecated in v1.42.0 (June 12, 2026), and v0.1.0 is the new repo's only release. Write it in your README next to your package versions.
 
-Read the spec at the v0.1.0 tag, not on the main branch. Main already holds unreleased changes, including new attributes and 12 breaking changes, and a name copied from there may not exist in the version you pinned. The [GenAI conventions explainer](/research/opentelemetry-genai-semantic-conventions-explained/) lists what v0.1.0 renamed and what is waiting for the next release.
+Read the spec at the v0.1.0 tag, not on the main branch. Main already holds unreleased changes, including new attributes and 12 breaking changes, and a name copied from there may not exist in the version you pinned. The [GenAI conventions explainer](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) lists what v0.1.0 renamed and what is waiting for the next release.
 
 ## Step 2: How do you install the instrumentation?
 
@@ -97,7 +97,7 @@ Leave it off in production. The OpenAI package reads its own variable with lower
 export OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=no_content
 ```
 
-no_content is also the default, so this line makes the choice explicit and visible in your deploy config. The other values are span_only, event_only and span_and_event. The spec's generic name is OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT with uppercase values, so check each package's README for the variable it reads. Turn content on only after you've decided retention, access and masking. [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers those decisions.
+no_content is also the default, so this line makes the choice explicit and visible in your deploy config. The other values are span_only, event_only and span_and_event. The spec's generic name is OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT with uppercase values, so check each package's README for the variable it reads. Turn content on only after you've decided retention, access and masking. [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/) covers those decisions.
 
 ## Step 4: How do you add agent and tool spans by hand?
 
@@ -116,7 +116,6 @@ client = OpenAI()
 MODEL = os.environ.get("MODEL", "gpt-6-luna")
 AGENT = "support"
 
-
 def call_tool(name, fn, *args):
     with tracer.start_as_current_span(f"execute_tool {name}") as span:
         span.set_attribute("gen_ai.operation.name", "execute_tool")
@@ -128,7 +127,6 @@ def call_tool(name, fn, *args):
         except Exception as exc:
             span.set_attribute("error.type", type(exc).__qualname__)
             raise
-
 
 def run_agent(question, order_id, conversation_id):
     with tracer.start_as_current_span(f"invoke_agent {AGENT}") as span:
@@ -231,11 +229,11 @@ Run one agent request and look for four things:
 1. **One trace, one root.** The invoke_agent span is the root. The execute_tool span and the chat span sit under it.
 2. **Model and tokens.** The chat span is named chat plus the model, for example chat gpt-6-luna. It carries gen_ai.request.model, gen_ai.usage.input_tokens and gen_ai.usage.output_tokens. Compare them with the usage field in the provider's response; they should be equal.
 3. **No content.** With no_content set, gen_ai.input.messages and gen_ai.output.messages should be absent.
-4. **Nothing dropped.** Datadog keeps only spans with gen_ai.* attributes or a few framework-specific ones, so any custom span without them disappears there. Allow 3 to 5 minutes before you look.
+4. **Nothing dropped.** Datadog keeps only spans with gen_ai.\* attributes or a few framework-specific ones, so any custom span without them disappears there. Allow 3 to 5 minutes before you look.
 
 If nothing arrives, check the endpoint path first. OTEL_EXPORTER_OTLP_ENDPOINT takes a base URL that the exporter extends with /v1/traces; that is the form the LangSmith and Langfuse examples use. The OTEL_EXPORTER_OTLP_TRACES_ENDPOINT variable is used as written, so it needs the full path. Then check the headers: a wrong key usually shows up as a 401 or 403 in the app's logs, not in the backend.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write "semantic-conventions-genai v0.1.0" and your package versions in the repo README.
 2. Ship steps 2 to 4 with content off, and wrap every tool in one helper like call_tool.
@@ -246,7 +244,7 @@ If nothing arrives, check the endpoint path first. OTEL_EXPORTER_OTLP_ENDPOINT t
 
 ### What is OpenTelemetry for AI?
 
-The OpenTelemetry standard plus its GenAI semantic conventions: shared gen_ai.* names for model calls, agent runs, tool calls and token usage, so any compatible backend can read your traces.
+The OpenTelemetry standard plus its GenAI semantic conventions: shared gen_ai.\* names for model calls, agent runs, tool calls and token usage, so any compatible backend can read your traces.
 
 ### Do I need a Collector?
 
@@ -274,17 +272,11 @@ Not yet, per its docs. Use OTLP over HTTP with JSON or protobuf.
 
 ## Next move
 
-If you want tracing wired into your agent and backends without the trial and error, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n07). To see what else your stack needs, try the free [stack builder](/synapse/stack/).
+If you want tracing wired into your agent and backends without the trial and error, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n07). To see what else your stack needs, try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n07).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n07)
 
-## Related research
-
-- [OpenTelemetry GenAI semantic conventions explained](/research/opentelemetry-genai-semantic-conventions-explained/)
-- [LLM observability for multi-step agents: what to trace and why](/research/llm-observability-multi-step-agents/)
-- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
-- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n07).
 
 ## Sources
 
@@ -302,3 +294,15 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Arize AX: Configure your tracer](https://arize.com/docs/ax/instrument/configure-your-tracer)
 
 *Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Dec 12, 2026: First published.
+
+## Related research
+
+- [OpenTelemetry GenAI semantic conventions explained](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/)
+- [LLM observability for multi-step agents: what to trace and why](https://lowob.com/research/llm-observability-multi-step-agents/)
+- [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/)
+- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)
+- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
